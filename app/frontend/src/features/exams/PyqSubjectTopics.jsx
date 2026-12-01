@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import PropTypes from "prop-types";
 import { ChevronDown, ChevronRight } from "lucide-react";
-import { basisNote } from "./PyqSummaryCharts";
 
 // Subject-first view of the PYQ Explorer: subject tabs, then the subject's
 // topics (how many PYQs, what share of the subject, which years they appeared
@@ -181,7 +180,6 @@ export default function PyqSubjectTopics({
   subjects,
   topics,
   yearsAvailable,
-  totalQuestions,
   activeSubjectId,
   onSubjectChange,
   onPractice,
@@ -191,10 +189,6 @@ export default function PyqSubjectTopics({
   if (!subjects || subjects.length === 0) return null;
   const active = subjects.find((s) => s.subject_id === activeSubjectId) || subjects[0];
   const rows = (topics || []).filter((t) => t.subject_id === active.subject_id);
-  const note = basisNote(
-    subjects.reduce((s, r) => s + r.questions, 0),
-    totalQuestions
-  );
 
   return (
     <div className="soft-card rounded-2xl p-4" data-testid="pyq-subject-topics">
@@ -230,12 +224,6 @@ export default function PyqSubjectTopics({
           />
         ))}
       </ul>
-
-      {note ? (
-        <div className="mt-3 text-[11px] text-muted-foreground" data-testid="pyq-subject-topics-basis">
-          {note}
-        </div>
-      ) : null}
     </div>
   );
 }
@@ -250,7 +238,6 @@ PyqSubjectTopics.propTypes = {
   ),
   topics: PropTypes.array,
   yearsAvailable: PropTypes.arrayOf(PropTypes.number),
-  totalQuestions: PropTypes.number,
   activeSubjectId: PropTypes.string,
   onSubjectChange: PropTypes.func.isRequired,
   onPractice: PropTypes.func.isRequired,

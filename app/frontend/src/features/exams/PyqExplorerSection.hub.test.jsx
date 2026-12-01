@@ -294,13 +294,16 @@ test("mixed corpus shows the disclosure; official corpus does not", async () => 
   expect(screen.queryByTestId("pyq-recall-disclosure")).toBeNull();
 });
 
-test("a chart built on part of the corpus says so once, quietly", async () => {
-  summary = makeSummary({ by_phase: [{ phase_key: "1:", phase_name: "Phase I", questions: 7 }] });
-  renderExplorer();
+test("charts and tabs never state how much of the corpus they cover", async () => {
+  // by_phase and by_subject deliberately sum to less than the 12-question total.
+  summary = makeSummary({
+    by_phase: [{ phase_key: "1:", phase_name: "Phase I", questions: 7 }],
+    by_subject: [{ subject_id: "s-fin", subject_name: "Finance", questions: 7 }],
+  });
+  const { container } = renderExplorer();
   await screen.findByTestId("pyq-subject-topics");
-  expect(screen.getByTestId("summary-by-phase-basis")).toHaveTextContent("Based on 7 of 12 questions.");
-  expect(screen.queryByTestId("summary-by-year-basis")).toBeNull(); // sums to the total
-  expect(screen.queryByTestId("pyq-subject-topics-basis")).toBeNull();
+  expect(container.textContent).not.toMatch(/Based on|\bof 12\b/i);
+  expect(container.querySelector('[data-testid$="-basis"]')).toBeNull();
 });
 
 test("phase bars use the group key, so repeated phase names cannot collide", async () => {

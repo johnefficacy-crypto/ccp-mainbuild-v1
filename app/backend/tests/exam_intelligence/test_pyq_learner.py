@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from typing import Any
 
+import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
@@ -358,3 +359,45 @@ def test_past_papers_carry_the_dominant_subject_name():
     assert past["p-2023-2"]["subject_name"] == "Economics"
     assert past["p-2023-1"]["phase_name"] == "Phase I"
     assert past["p-2023-1"]["paper_date"] is None
+
+
+# ── fail-closed reads ───────────────────────────────────────────────────────
+
+
+class _TruncatingSB(SBStub):
+    """Reports the true exact count but returns one row short on ``table`` —
+    a read the server silently truncated."""
+
+    def __init__(self, db: dict[str, Any], table: str):
+        super().__init__(db)
+        self._short_table = table
+
+    def table(self, name: str):
+        query = super().table(name)
+        if name == self._short_table:
+            real_execute = query.execute
+
+            def execute():
+                res = real_execute()
+                res.data = list(res.data)[:-1]
+                return res
+
+            query.execute = execute  # type: ignore[method-assign]
+        return query
+
+
+@pytest.mark.parametrize("table", ["pyq_papers", "pyq_questions"])
+def test_incomplete_walk_raises_from_load_learner_paper_set(table):
+    sb = _TruncatingSB(_cycles_db(), table)
+    with pytest.raises(pyq_learner.IncompleteReadError):
+        pyq_learner.load_learner_paper_set(sb, EXAM)
+
+
+def test_incomplete_read_fails_closed_on_every_surface():
+    db = _cycles_db()
+    summary = _client(_TruncatingSB(db, "pyq_questions")).get(
+        f"/api/exam-intelligence/exams/{SLUG}/pyq-summary"
+    ).json()
+    assert summary["totals"] == {"papers": 0, "questions": 0}
+    assert summary["by_topic"] == [] and "error" in summary
+    assert verified_pyq_papers(_TruncatingSB(db, "pyq_questions"), EXAM) == []

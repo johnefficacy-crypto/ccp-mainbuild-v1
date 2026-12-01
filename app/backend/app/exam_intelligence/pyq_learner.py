@@ -14,7 +14,8 @@ can no longer disagree:
   from every count, matching ``coverage.verified_pyq_topic_counts``.
 * **Topic roll-up (L4)** — a microtopic rolls up to ``topics.parent_topic_id``.
 
-Every read here is ordered and range-paginated. Read failures RAISE: each
+Every read here is ordered, range-paginated and checked against the server's
+exact count. A failed or truncated read RAISES (``IncompleteReadError``): each
 caller owns its own fail-closed posture (the API handlers return empty
 payloads; ``verified_pyq_papers`` degrades to ``[]``).
 """
@@ -33,8 +34,24 @@ _PAPER_SELECT = (
 )
 
 
-def _paginate(build_query: Callable[[int, int], Any]) -> list[dict[str, Any]]:
-    return paginate(build_query, page_size=_PAGE, table="pyq_learner").rows
+class IncompleteReadError(RuntimeError):
+    """A paginated read came back short of the server's own exact count."""
+
+
+def _paginate(build_query: Callable[[int, int], Any], *, table: str) -> list[dict[str, Any]]:
+    """Every row of a range-paginated read, or raise.
+
+    ``build_query(from_n, to_n)`` returns the PostgREST RESPONSE (not ``.data``)
+    of a query that asked for ``count="exact"``, so the walk can be checked
+    against the server's match total. A walk that failed part-way, or collected
+    fewer rows than the server counted, raises instead of returning a prefix —
+    a learner count built on a truncated read would be silently wrong.
+    """
+    walk = paginate(build_query, page_size=_PAGE, table=table, operation="pyq_learner")
+    rows = walk.verified_rows(table=table, operation="pyq_learner")
+    if rows is None:
+        raise IncompleteReadError(f"pyq_learner: incomplete read of {table}")
+    return rows
 
 
 def _read_in(
@@ -46,11 +63,11 @@ def _read_in(
     unique = [i for i in dict.fromkeys(ids) if i]
     for chunk in chunks(unique, _BATCH):
         def _page(from_n: int, to_n: int, c: list[Any] = chunk) -> Any:
-            q = supabase.table(table).select(select).in_(column, c)
+            q = supabase.table(table).select(select, count="exact").in_(column, c)
             if extra is not None:
                 q = extra(q)
-            return q.order("id").range(from_n, to_n).execute().data
-        rows.extend(_paginate(_page))
+            return q.order("id").range(from_n, to_n).execute()
+        rows.extend(_paginate(_page, table=table))
     return rows
 
 
@@ -76,14 +93,14 @@ def load_learner_paper_set(
     papers = _paginate(
         lambda from_n, to_n: (
             supabase.table("pyq_papers")
-            .select(_PAPER_SELECT)
+            .select(_PAPER_SELECT, count="exact")
             .eq("exam_id", exam_id)
             .eq("trust_status", "verified")
             .order("id")
             .range(from_n, to_n)
             .execute()
-            .data
-        )
+        ),
+        table="pyq_papers",
     )
     papers = [
         p for p in papers

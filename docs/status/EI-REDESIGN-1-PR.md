@@ -104,7 +104,7 @@
 ```bash
 # backend (Python 3.12 venv)
 python -m pytest tests/exam_intelligence tests/study_os -q
-# 4597 passed, 260 skipped, 1 deselected   (origin/main baseline: 4560 passed)
+# 4600 passed, 260 skipped, 1 deselected   (origin/main baseline: 4560 passed)
 
 # frontend
 CI=true npx react-scripts test --watchAll=false src/features/exams src/pages/study/mocks

@@ -29,18 +29,9 @@ Bar.propTypes = {
   tone: PropTypes.string,
 };
 
-// A chart that covers only part of the corpus says so once, quietly, at the
-// bottom — and says nothing about what is missing or why.
-export function basisNote(counted, total) {
-  if (!Number.isFinite(counted) || !Number.isFinite(total)) return null;
-  if (counted <= 0 || counted >= total) return null;
-  return `Based on ${counted.toLocaleString("en-IN")} of ${total.toLocaleString("en-IN")} questions.`;
-}
-
-function Block({ title, rows, tone, testId, total }) {
+function Block({ title, rows, tone, testId }) {
   if (!rows || rows.length === 0) return null;
   const max = rows.reduce((m, r) => Math.max(m, r.value), 0);
-  const note = basisNote(rows.reduce((s, r) => s + r.value, 0), total);
   return (
     <div className="soft-card rounded-2xl p-4" data-testid={testId}>
       <div className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground font-semibold">{title}</div>
@@ -49,11 +40,6 @@ function Block({ title, rows, tone, testId, total }) {
           <Bar key={r.key} label={r.label} value={r.value} max={max} tone={tone} />
         ))}
       </div>
-      {note ? (
-        <div className="mt-3 text-[11px] text-muted-foreground" data-testid={`${testId}-basis`}>
-          {note}
-        </div>
-      ) : null}
     </div>
   );
 }
@@ -65,7 +51,6 @@ Block.propTypes = {
   ),
   tone: PropTypes.string,
   testId: PropTypes.string.isRequired,
-  total: PropTypes.number,
 };
 
 function Tile({ label, value, detail, testId }) {
@@ -115,8 +100,8 @@ export default function PyqSummaryCharts({ summary }) {
       </div>
 
       <div className="grid md:grid-cols-2 gap-3">
-        <Block title="By year" rows={byYear} tone="sage" testId="summary-by-year" total={total} />
-        <Block title="By phase" rows={byPhase} tone="dusk" testId="summary-by-phase" total={total} />
+        <Block title="By year" rows={byYear} tone="sage" testId="summary-by-year" />
+        <Block title="By phase" rows={byPhase} tone="dusk" testId="summary-by-phase" />
       </div>
     </div>
   );

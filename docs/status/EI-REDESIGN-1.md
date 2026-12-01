@@ -2,7 +2,7 @@
 
 - **Branch:** `ei-redesign-1` (local only, not pushed)
 - **Base:** `origin/main` @ `4af2a896fc77d983807efa4013a4839e96819ec8`
-- **Code commit:** `b3435eac830746c1f498e148335ec0447617beed` (this document and the PR body are in the commit after it)
+- **Code commit:** `b3435eac830746c1f498e148335ec0447617beed`; docs `d5901c4`; fix-up F1 in the commit after that (section 7)
 - **Audit:** `docs/audits/EI-FLOW-1-exam-intelligence-flow.md` on `ei-flow-1-investigation` @ `09e74f6`. Defect IDs below (D1–D24) are that document's.
 - **Scope:** code and tests only. No migration, no DB access, no `--live` run. No slug branching: SEBI, PFRDA and IFSCA run the same path as every other exam.
 - **Graph:** `graphify-out` predates HEAD and was used for orientation only. Every citation here was read from source. Paths are relative to `app/`.
@@ -64,7 +64,7 @@ Design-locked files (`ExamIntelligence.jsx`, `ExamActionConsole.jsx`, `ConsoleWo
 
 ### Decisions I made that the spec did not dictate
 
-- **Partial charts.** When BY YEAR, BY PHASE or the subject tabs cover fewer questions than the total (NULL year, no phase, no single primary tag), the block shows one quiet line at the bottom: "Based on N of M questions." This follows the learner-surface rule in `CLAUDE.md` and is how D17 is addressed.
+- **Partial charts say nothing.** BY YEAR, BY PHASE and the subject tabs can cover fewer questions than the PYQs tile (NULL year, no phase, no single primary tag). The surface does not state the difference (fix-up F1).
 - **`/pyqs` gained `phase_key`.** The Phase chip sends the L2 group key. The old `phase` slug parameter still works.
 - **`/pyqs` topic filter includes microtopics.** `topic_id=<parent>` matches a tag on the parent or a primary tag on one of its microtopics, so selecting a parent returns the count its row shows. A direct tag of any role still matches, as before.
 - **`/pyqs` subject and topic filters now combine.** Previously `topic_id` silently overrode `subject_id`.
@@ -144,7 +144,7 @@ Additive. `select_practice_rows`' existing branches, `_row_matches_topic_target`
 | D12, D13, D14 | Label, "Show all N" toggle, no date line. |
 | D15 | Multi-primary questions excluded. |
 | D16 | `topics: [{id, name}]`. |
-| D17 | NULL-phase questions get no bar; the block states its basis. |
+| D17 | NULL-phase questions get no bar. BY PHASE can still sum below the total; the page does not say so (F1). |
 | D19 | NULL year no longer charted. |
 | D21 | Paginated paper read on the L1 set. |
 | D22 | `source_type` removed from `/pyqs` items. |
@@ -163,13 +163,13 @@ Left as is: the Browse question card keeps its "Practice this paper" button in `
 | Command | Result |
 |---|---|
 | `pytest tests/exam_intelligence tests/study_os -q` on `origin/main` (baseline) | 4560 passed, 260 skipped, 1 deselected |
-| Same, on this branch | **4597 passed**, 260 skipped, 1 deselected |
-| `react-scripts test --watchAll=false src/features/exams src/pages/study/mocks` | **34 suites, 302 tests passed** |
+| Same, on this branch (after F1) | **4600 passed**, 260 skipped, 1 deselected |
+| `react-scripts test --watchAll=false src/features/exams src/pages/study/mocks` (after F1) | **34 suites, 302 tests passed** |
 | `eslint` on every touched frontend file | 0 errors, 1 warning (unused `waitFor` in `ExamIntelligenceTab.teaser.test.jsx`, present on main) |
 | `ruff check --select F,E9` on every touched backend file | clean (the repo has no ruff config; this is a pyflakes-level check only) |
 | `npm run check:study-copy` | passed |
 | `npm run build` | passed |
-| `npm run check:bundle-budget` | passed, `main` 193.4 KB gzip against a 220 KB budget |
+| `npm run check:bundle-budget` (after F1) | passed, `main` 193.4 KB gzip against a 220 KB budget |
 
 Backend tests were run on Python 3.12 in a virtualenv with `requirements.txt` minus `python-Levenshtein` (its wheel does not build in this container; the prebuilt `Levenshtein` wheel was installed instead).
 
@@ -177,7 +177,7 @@ New and changed test files:
 
 | File | Tests |
 |---|---|
-| `backend/tests/exam_intelligence/test_pyq_learner.py` (new) | 19 |
+| `backend/tests/exam_intelligence/test_pyq_learner.py` (new) | 22 |
 | `backend/tests/exam_intelligence/test_pyq_summary.py` (updated) | 9 |
 | `backend/tests/study_os/test_pyq_practice_rollup.py` (new) | 18 |
 | `backend/tests/study_os/test_pyq_source_label_snapshot.py` (new) | 3 |
@@ -193,3 +193,12 @@ New and changed test files:
 **Not regenerated:** `docs/status/corpus-readiness.md`. This change imports, splits, re-parents and projects nothing, and there was no DB access.
 
 Screenshots: not required.
+
+---
+
+## 7. Fix-up F1
+
+1. **"Based on N of M questions." removed** from BY YEAR, BY PHASE and the subject tabs (`PyqSummaryCharts.jsx`, `PyqSubjectTopics.jsx`, `PyqExplorerSection.jsx`). It was computed in the browser from `totals.questions`, so no payload field existed only to feed it and the API is unchanged. The hub test that asserted the line now asserts its absence; the frontend test count is unchanged at 302.
+2. **Learner reads fail closed.** `pyq_learner._paginate` now uses `PageWalk.verified_rows()`: every read asks for `count="exact"`, and a walk that failed or collected fewer rows than the server counted raises `IncompleteReadError` (`backend/app/exam_intelligence/pyq_learner.py`). The API handlers turn that into their empty payload with `error`; `verified_pyq_papers` returns `[]`. Three tests added in `test_pyq_learner.py`: a truncated `pyq_papers` read and a truncated `pyq_questions` read each raise from `load_learner_paper_set`, and a truncated read fails closed on `/pyq-summary` and Past papers.
+
+Not touched: `PaperCompositionCard.jsx:318` and `CsatCompositionSection.jsx:452` carry their own "Based on N of M" lines. They predate this work and are outside the explorer.

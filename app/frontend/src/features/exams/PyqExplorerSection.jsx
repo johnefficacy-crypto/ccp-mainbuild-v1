@@ -373,7 +373,6 @@ export default function PyqExplorerSection({ examSlug, examName }) {
             subjects={subjects}
             topics={summary?.by_topic}
             yearsAvailable={summary?.years_available}
-            totalQuestions={summary?.totals?.questions}
             activeSubjectId={activeSubjectId}
             onSubjectChange={changeSubject}
             onPractice={startTopicPractice}
