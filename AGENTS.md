@@ -451,6 +451,18 @@ same question do NOT inflate frequency. This is intentional. Do not revert
 to all-role counting without an explicit architectural decision and downstream
 consumer audit.
 
+### 20. Memory-based PYQs cap at `medium` (write-time guard)
+
+A question on a `pyq_papers` row with `source_type='memory_based'` may not have
+`observed_difficulty='hard'` (rule locked 2026-09-05). The one validator is
+`app/backend/app/exam_intelligence/difficulty_cap.py`; every CMS write path that
+sets a question's difficulty or a paper's source type calls it. A breaching
+question write returns HTTP 422 and a paper that would become memory-based while
+holding a `hard` question returns HTTP 409, both with
+`detail.code = "difficulty_cap_memory_based"`. It is enforced at write time only:
+do not clamp on read, do not add a trigger, and route any new writer of either
+column through this module. Tests: `tests/exam_intelligence/test_difficulty_cap_memory_based.py`.
+
 ## English Writing Practice module contracts
 
 Architecture doc: `docs/architecture/english-writing-practice.md`.

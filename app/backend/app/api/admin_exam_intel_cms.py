@@ -39,6 +39,16 @@ from pydantic import BaseModel, Field
 from app.core.auth import require_permission
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
+from app.exam_intelligence.difficulty_cap import (
+    DifficultyCapError,
+    MEMORY_BASED_SOURCE_TYPE,
+    count_hard_questions,
+    is_capped_difficulty,
+    paper_cap_detail,
+    paper_source_type,
+    question_cap_detail,
+    violates_difficulty_cap,
+)
 from app.exam_intelligence.diagnostics import (
     find_orphan_questions,
     find_stuck_documents,
@@ -1020,6 +1030,25 @@ def review_syllabus_document(
 # ════════════════════════════════════════════════════════════════════════
 
 
+def _reject_memory_based_with_hard_questions(
+    supabase, paper_id: str, *, previous_source_type: Any, resulting_source_type: Any,
+) -> None:
+    """EI-DIFFCAP-1: a paper may not BECOME memory-based while it holds a
+    question marked 'hard' (see app/exam_intelligence/difficulty_cap.py).
+
+    Checked on the transition only. A paper that is already memory-based is
+    not re-examined on every unrelated edit, so a legacy row awaiting data
+    correction can still have its paper_code or metadata fixed.
+    """
+    if resulting_source_type != MEMORY_BASED_SOURCE_TYPE:
+        return
+    if previous_source_type == MEMORY_BASED_SOURCE_TYPE:
+        return
+    hard = count_hard_questions(supabase, paper_id)
+    if hard:
+        raise HTTPException(status_code=409, detail=paper_cap_detail(hard))
+
+
 _PAPER_FIELDS = {
     "pyq_source_id", "exam_id", "exam_cycle_id", "exam_phase_id",
     "year", "paper_date", "shift", "paper_code", "source_url",
@@ -1222,6 +1251,12 @@ def update_pyq_paper(
                 ),
             },
         )
+    if "source_type" in patch:
+        _reject_memory_based_with_hard_questions(
+            supabase, paper_id,
+            previous_source_type=existing.get("source_type"),
+            resulting_source_type=patch.get("source_type"),
+        )
     updated = supabase.table("pyq_papers").update(patch).eq("id", paper_id).execute().data or []
     audit_id = _audit(
         supabase, admin, "exam_intel.cms.pyq_paper.update",
@@ -1302,6 +1337,14 @@ def set_pyq_paper_provenance(
             status_code=422,
             detail={"error": "provenance_incomplete", "blocking_fields": blocking},
         )
+
+    # EI-DIFFCAP-1: the RPC below is the write; this is the last Python-side
+    # point before it. The RPC itself does not know the rule.
+    _reject_memory_based_with_hard_questions(
+        supabase, paper_id,
+        previous_source_type=existing.get("source_type"),
+        resulting_source_type=result_source_type,
+    )
 
     was_verified = existing.get("trust_status") == "verified"
 
@@ -1948,6 +1991,13 @@ def pyq_bulk_commit(
         )
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except DifficultyCapError as exc:
+        # EI-DIFFCAP-1: raised before the token is claimed and before any row
+        # is written. The token still holds the offending rows, so the way
+        # forward is a fresh preflight on the corrected file.
+        raise HTTPException(
+            status_code=422, detail=question_cap_detail(exc.offending),
+        ) from exc
     except ValueError as exc:
         # Batch-level conflict (e.g. checkpost round 3 fix #3b: a stimulus
         # ref's content diverges from the already-canonical stored row) —
@@ -2069,6 +2119,20 @@ def create_pyq_question(
             status_code=422,
             detail=f"observed_difficulty must be one of {_OBSERVED_DIFFICULTIES}",
         )
+    # EI-DIFFCAP-1: memory-based papers cap at 'medium'. The paper is read only
+    # when the proposed value is the capped one, so every other create costs
+    # nothing extra.
+    if is_capped_difficulty(row.get("observed_difficulty")) and violates_difficulty_cap(
+        paper_source_type(supabase, row["pyq_paper_id"]), row["observed_difficulty"]
+    ):
+        raise HTTPException(
+            status_code=422,
+            detail=question_cap_detail([{
+                "question_id": None,
+                "pyq_paper_id": row["pyq_paper_id"],
+                "observed_difficulty": row["observed_difficulty"],
+            }]),
+        )
     row["reviewer_status"] = "pending"
     if not row.get("normalized_question_hash"):
         q_hash = question_hash(row.get("question_text"))
@@ -2150,6 +2214,27 @@ def update_pyq_question(
             status_code=422,
             detail=f"observed_difficulty must be one of {_OBSERVED_DIFFICULTIES}",
         )
+    # EI-DIFFCAP-1: validated only when this patch can change the answer — it
+    # sets the difficulty, or it moves the question to another paper. A patch
+    # that touches neither (text, section, metadata …) is never blocked, even
+    # on a legacy row that already breaches the cap.
+    if "observed_difficulty" in patch or "pyq_paper_id" in patch:
+        result_difficulty = (
+            patch["observed_difficulty"] if "observed_difficulty" in patch
+            else existing.get("observed_difficulty")
+        )
+        result_paper_id = patch.get("pyq_paper_id") or existing.get("pyq_paper_id")
+        if is_capped_difficulty(result_difficulty) and violates_difficulty_cap(
+            paper_source_type(supabase, result_paper_id), result_difficulty
+        ):
+            raise HTTPException(
+                status_code=422,
+                detail=question_cap_detail([{
+                    "question_id": question_id,
+                    "pyq_paper_id": result_paper_id,
+                    "observed_difficulty": result_difficulty,
+                }]),
+            )
     # Re-hash the question text if it changed and the caller didn't supply a hash.
     if patch.get("question_text") and not patch.get("normalized_question_hash"):
         q_hash = question_hash(patch["question_text"])
@@ -5161,6 +5246,39 @@ def _validate_bulk_row(cfg: dict[str, Any], row: dict[str, Any], supabase, fk_ca
     return cleaned, None
 
 
+def _bulk_difficulty_cap_offenders(supabase, rows: list[Any]) -> list[dict[str, Any]]:
+    """Rows of a generic pyq-questions import that put 'hard' on a memory-based
+    paper, as ``[{index, pyq_paper_id, observed_difficulty}]`` (0-based index,
+    matching this endpoint's per-row ``index``).
+
+    Only rows proposing the capped value are looked at, and each distinct paper
+    is read once. A paper id that is not a UUID is skipped here — the per-row
+    FK validation rejects that row with its own message — so a malformed id
+    cannot turn into a database error for the whole batch.
+    """
+    import uuid as _uuid
+
+    source_types: dict[str, str | None] = {}
+    offending: list[dict[str, Any]] = []
+    for idx, raw in enumerate(rows):
+        if not isinstance(raw, dict) or not is_capped_difficulty(raw.get("observed_difficulty")):
+            continue
+        paper_id = raw.get("pyq_paper_id")
+        try:
+            key = str(_uuid.UUID(str(paper_id)))
+        except (ValueError, TypeError, AttributeError):
+            continue
+        if key not in source_types:
+            source_types[key] = paper_source_type(supabase, key)
+        if violates_difficulty_cap(source_types[key], raw.get("observed_difficulty")):
+            offending.append({
+                "index": idx,
+                "pyq_paper_id": paper_id,
+                "observed_difficulty": raw.get("observed_difficulty"),
+            })
+    return offending
+
+
 @router.post("/bulk-import")
 def bulk_import(
     body: BulkImportBody,
@@ -5182,6 +5300,13 @@ def bulk_import(
     if len(body.rows) > cap:
         raise HTTPException(status_code=422, detail=f"{body.entity!r} accepts at most {cap} rows per request; got {len(body.rows)}")
     supabase = get_supabase_admin()
+    # EI-DIFFCAP-1: this endpoint is otherwise per-row, but the cap is checked
+    # for the whole request before the first insert — a batch that breaches it
+    # is rejected entire, not imported around the offending rows.
+    if cfg["table"] == "pyq_questions":
+        offending = _bulk_difficulty_cap_offenders(supabase, body.rows)
+        if offending:
+            raise HTTPException(status_code=422, detail=question_cap_detail(offending))
     fk_cache: dict = {}
     results: list[dict[str, Any]] = []
     ok_count = 0
