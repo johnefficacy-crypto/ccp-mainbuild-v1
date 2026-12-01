@@ -11,7 +11,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { ArrowRight, BarChart3, ExternalLink, FileText, ShieldCheck } from "lucide-react";
+import { ArrowRight, BarChart3, ShieldCheck } from "lucide-react";
 import { api } from "../../lib/api";
 import CsatCompositionSection from "./CsatCompositionSection";
 import OptionInsightsCard from "./OptionInsightsCard";
@@ -64,33 +64,6 @@ function paperOptionLabel(p) {
   return [p.year, p.phase_name, p.paper_code].filter(Boolean).join(" · ") || p.id;
 }
 
-// How many past papers show before the "Show all" toggle.
-const PAST_PAPERS_PREVIEW = 12;
-
-function PaperRow({ p }) {
-  const title = [p.phase_name, p.year, p.subject_name].filter(Boolean).join(" · ") || "Paper";
-  return (
-    <li className="flex items-start justify-between gap-3 py-2 border-b border-clay-100/80 last:border-0">
-      <div className="min-w-0">
-        <div className="text-sm font-medium truncate">{title}</div>
-        {p.paper_date ? (
-          <div className="text-[11px] text-muted-foreground">{p.paper_date}</div>
-        ) : null}
-      </div>
-      {p.source_url ? (
-        <a
-          href={p.source_url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-xs text-clay-700 hover:underline inline-flex items-center gap-1 shrink-0"
-        >
-          Open <ExternalLink className="h-3 w-3" />
-        </a>
-      ) : null}
-    </li>
-  );
-}
-
 function cutoffChartData(cutoffSeries) {
   const years = new Set();
   Object.values(cutoffSeries || {}).forEach((points) =>
@@ -129,7 +102,6 @@ export default function ExamIntelligenceTab({ examSlug }) {
   // Composition is a per-PAPER question, so the card needs one paper chosen.
   // null means "not chosen yet" and resolves to the newest paper below.
   const [selectedPaperId, setSelectedPaperId] = useState(null);
-  const [showAllPapers, setShowAllPapers] = useState(false);
 
   useEffect(() => {
     // Reset when the user switches exams so a leftover t1 from UPSC
@@ -235,42 +207,19 @@ export default function ExamIntelligenceTab({ examSlug }) {
         <span className="pill pill-sage inline-flex items-center gap-1">
           <ShieldCheck className="h-3 w-3" /> Verified-only
         </span>
-        <span>
-          {data.competition_series?.length || 0} reviewed cycles ·{" "}
-          {data.pyq_papers?.length || 0} verified PYQ papers ·{" "}
-          {data.difficulty_heatmap?.verified_question_count || 0} verified questions
-        </span>
+        <span>{data.difficulty_heatmap?.verified_question_count || 0} verified questions</span>
       </div>
 
-      {/* Aspirant study summary: what verified PYQ coverage exists, and a jump
-          to the PYQ Explorer (which owns the actual practice-launch state).
-          Replaces the operator-facing "PYQ availability trend" chart —
-          readiness/ingestion trends belong in the admin exam workspace. These
-          are verified-corpus counts, NOT a practice-launch readiness check
-          (that predicate — active projection, non-expired, MCQ snapshot with
-          options + correct_option_id — lives in start_pyq_practice), so the
-          copy deliberately avoids claiming a paper can be practiced now. */}
+      {/* A jump to the PYQ Explorer, which owns the counts, the topic
+          breakdown and the practice-launch state. No numbers here: the
+          explorer shows them one scroll down. */}
       <div className="soft-card rounded-2xl p-5" data-testid="pyq-practice-summary">
         <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
           Verified PYQ coverage
         </div>
-        {/* Single headline card only. This box is a teaser whose job is to
-            prove real verified content exists before sending the aspirant to
-            the full explorer below; "Verified papers" is already surfaced in
-            PyqExplorerSection's own summary a scroll down (redundant here), and
-            "Covered subjects" as a bare count with no subject names was
-            low-value in this teaser. See PR body. */}
-        <div className="mt-3">
-          <div className="rounded-xl bg-clay-50/70 border border-clay-100 p-3 sm:max-w-xs">
-            <div className="text-[10px] uppercase tracking-wider text-clay-700">Verified questions</div>
-            <div className="font-heading text-2xl font-semibold mt-1" data-testid="verified-question-count">
-              {(data.difficulty_heatmap?.verified_question_count || 0).toLocaleString("en-IN")}
-            </div>
-          </div>
-        </div>
         <a
           href="#pyq-explorer"
-          className="btn btn-primary inline-flex mt-4"
+          className="btn btn-primary inline-flex mt-3"
           data-testid="intel-start-pyq-cta"
         >
           Browse &amp; practice PYQs <ArrowRight className="h-4 w-4" />
@@ -463,40 +412,6 @@ export default function ExamIntelligenceTab({ examSlug }) {
           />
         </div>
       ) : null}
-
-      <div className="soft-card rounded-2xl p-5" data-testid="pyq-papers-card">
-        <div className="flex items-center gap-2">
-          <FileText className="h-4 w-4 text-clay-500" />
-          <div>
-            <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
-              Verified PYQ papers
-            </div>
-            <div className="font-heading text-lg font-semibold mt-0.5">Past papers ({data.pyq_papers?.length || 0})</div>
-          </div>
-        </div>
-        {(data.pyq_papers || []).length === 0 ? (
-          <div className="mt-3 text-sm text-muted-foreground">No verified PYQ papers yet.</div>
-        ) : (
-          <>
-            <ul className="mt-3" data-testid="past-papers-list">
-              {(showAllPapers ? data.pyq_papers : data.pyq_papers.slice(0, PAST_PAPERS_PREVIEW)).map((p) => (
-                <PaperRow key={p.id} p={p} />
-              ))}
-            </ul>
-            {data.pyq_papers.length > PAST_PAPERS_PREVIEW ? (
-              <button
-                type="button"
-                className="btn btn-ghost text-xs mt-2"
-                onClick={() => setShowAllPapers((v) => !v)}
-                aria-expanded={showAllPapers}
-                data-testid="past-papers-toggle"
-              >
-                {showAllPapers ? "Show fewer" : `Show all ${data.pyq_papers.length}`}
-              </button>
-            ) : null}
-          </>
-        )}
-      </div>
 
       <OptionInsightsCard
         examSlug={examSlug}
