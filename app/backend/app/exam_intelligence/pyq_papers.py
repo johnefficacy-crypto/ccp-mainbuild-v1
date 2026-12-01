@@ -10,6 +10,7 @@ from __future__ import annotations
 import logging
 from typing import Any, Callable
 from app.common.pagination import chunks, paginate
+from app.exam_intelligence import pyq_learner
 
 logger = logging.getLogger("career_copilot.exam_intelligence.pyq_papers")
 
@@ -85,48 +86,36 @@ def _normalize_difficulty(value: Any) -> str:
 
 
 def verified_pyq_papers(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
-    """Return verified PYQ papers for ``exam_id`` newest first."""
+    """Return the learner paper set for ``exam_id``, newest first.
+
+    The set is ``pyq_learner.load_learner_paper_set`` — verified, not thematic
+    or retired, with at least one verified question — the same one the PYQ
+    Explorer counts, so the "Past papers" list and the explorer agree.
+    ``subject_name`` is the most common primary-tag subject among the paper's
+    questions (``None`` when none resolves). Degrades to ``[]`` on a read
+    failure.
+    """
     if not exam_id:
         return []
-    rows = _paginate(
-        lambda from_n, to_n: (
-            supabase.table("pyq_papers")
-            .select(
-                "id, exam_id, exam_cycle_id, exam_phase_id, year, "
-                "paper_date, shift, paper_code, source_url, source_type, trust_status"
-            )
-            .eq("exam_id", exam_id)
-            .eq("trust_status", "verified")
-            .order("id")
-            .range(from_n, to_n)
-            .execute()
-            .data
+    try:
+        papers, questions = pyq_learner.load_learner_paper_set(supabase, exam_id)
+        if not papers:
+            return []
+        phases = pyq_learner.load_phase_meta(supabase, papers)
+        question_topic = pyq_learner.load_primary_topics(supabase, [q["id"] for q in questions])
+        topics = pyq_learner.load_topics(supabase, question_topic.values())
+        subject_names = pyq_learner.load_subject_names(
+            supabase, [t.get("subject_id") for t in topics.values()]
         )
-    )
-
-    phase_ids = {r.get("exam_phase_id") for r in rows if r.get("exam_phase_id")}
-    phases_by_id: dict[str, dict[str, Any]] = {}
-    if phase_ids:
-        phase_rows: list[dict[str, Any]] = []
-        for chunk in _chunks(list(phase_ids), _BATCH):
-            phase_rows.extend(
-                _paginate(
-                    lambda from_n, to_n, c=chunk: (
-                        supabase.table("exam_phases")
-                        .select("id, phase_name, phase_slug")
-                        .in_("id", c)
-                        .order("id")
-                        .range(from_n, to_n)
-                        .execute()
-                        .data
-                    )
-                )
-            )
-        phases_by_id = {p["id"]: p for p in phase_rows if p.get("id")}
+        _, subject_by_q = pyq_learner.build_subject_rows(question_topic, topics, subject_names)
+        paper_subject = pyq_learner.dominant_subject_by_paper(questions, subject_by_q)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("pyq_papers read failed: %s", exc)
+        return []
 
     out: list[dict[str, Any]] = []
-    for r in rows:
-        phase = phases_by_id.get(r.get("exam_phase_id") or "") or {}
+    for r in papers:
+        phase = phases.get(r.get("exam_phase_id") or "") or {}
         out.append(
             {
                 "id": r.get("id"),
@@ -139,10 +128,11 @@ def verified_pyq_papers(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
                 "phase_id": r.get("exam_phase_id"),
                 "phase_name": phase.get("phase_name"),
                 "phase_slug": phase.get("phase_slug"),
+                "subject_name": subject_names.get(paper_subject.get(r.get("id")) or ""),
             }
         )
 
-    out.sort(key=lambda p: (p.get("year") or 0, p.get("paper_date") or ""), reverse=True)
+    out.sort(key=lambda p: (p.get("year") or 0, p.get("paper_date") or "", str(p.get("id"))), reverse=True)
     return out
 
 

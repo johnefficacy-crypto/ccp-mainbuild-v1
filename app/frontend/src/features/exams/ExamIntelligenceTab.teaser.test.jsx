@@ -9,7 +9,7 @@ const ExamIntelligenceTab = require("./ExamIntelligenceTab").default;
 // Verified-only intelligence payload with more than one paper and more than one
 // heatmap row, so the OLD teaser would have rendered "Verified papers" (2) and
 // "Covered subjects" (2) cards. The trimmed teaser must show ONLY the headline
-// "Verified tagged questions" card.
+// "Verified questions" card.
 const payload = {
   available: true,
   competition_series: [],
@@ -41,8 +41,8 @@ async function renderTeaser() {
 test("teaser renders a single verified-questions card, not the redundant 3-card grid", async () => {
   const box = await renderTeaser();
 
-  // The one headline card: verified tagged questions, formatted en-IN.
-  expect(box.getByText("Verified tagged questions")).toBeInTheDocument();
+  // The one headline card: verified questions, formatted en-IN.
+  expect(box.getByText("Verified questions")).toBeInTheDocument();
   expect(box.getByTestId("verified-question-count")).toHaveTextContent("1,234");
 
   // The two removed cards must be gone from THIS teaser (Verified papers lives

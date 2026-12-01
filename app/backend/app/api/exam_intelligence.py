@@ -18,9 +18,10 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.lookup import filter_exams_by_query, list_active_exams
+from app.exam_intelligence import pyq_learner
 from app.study_os.pyq_practice import (
-    is_paper_practiceable,
-    practice_ready_counts_by_paper,
+    practiceable_rollup_topic_ids,
+    practiceable_topic_ids,
 )
 from app.exam_intelligence.option_insights import option_insights
 from app.exam_intelligence.reachability import (
@@ -305,6 +306,7 @@ def list_exam_pyqs(
     slug: str,
     year: int | None = Query(None, ge=1980, le=2100),
     phase: str | None = Query(None),
+    phase_key: str | None = Query(None, max_length=80),
     subject_id: str | None = Query(None),
     topic_id: str | None = Query(None),
     difficulty: str | None = Query(None, pattern="^(easy|medium|hard|unknown)$"),
@@ -315,9 +317,15 @@ def list_exam_pyqs(
 ) -> dict[str, Any]:
     """Browsable PYQ explorer — verified questions only, paginated.
 
-    Filters: year, phase (slug), subject_id, topic_id, difficulty,
-    source_type. All filters are optional and combinable. Returns
-    question rows with their options and topic tags.
+    Reads the same learner paper set as ``/pyq-summary`` (``pyq_learner``), so a
+    filter here returns the count the summary shows for it.
+
+    Filters (all optional, combinable): ``year``; ``phase_key`` (a ``by_phase``
+    group key from the summary) or ``phase`` (a raw ``phase_slug``);
+    ``subject_id`` (subject of the question's single primary tag);
+    ``topic_id`` (a tag on that topic, or a primary tag on one of its
+    microtopics); ``difficulty`` (``unknown`` matches a NULL difficulty);
+    ``source_type``. ``source_type`` is a filter only — it is never returned.
     """
     sb = get_supabase_admin()
     empty = {
@@ -346,72 +354,37 @@ def list_exam_pyqs(
     exam_id = exam_row["id"]
 
     try:
-        # 1. Get verified paper ids for this exam, optionally filtered by year/phase/source_type
-        paper_q = (
-            sb.table("pyq_papers")
-            .select("id, year, shift, paper_code, paper_date, source_type, exam_phase_id")
-            .eq("exam_id", exam_id)
-            .eq("trust_status", "verified")
-            .limit(2000)
-        )
+        # 1. Learner paper set (verified, real papers, >=1 verified question),
+        # range-paginated. Phase groups are computed over the WHOLE set so a
+        # group's label does not change with the other filters.
+        all_papers, _ = pyq_learner.load_learner_paper_set(sb, exam_id)
+        phase_meta = pyq_learner.load_phase_meta(sb, all_papers)
+        phase_groups, group_by_paper = pyq_learner.group_phases(all_papers, phase_meta)
+        group_label = {g["phase_key"]: g["phase_name"] for g in phase_groups}
+
+        paper_rows = all_papers
         if year is not None:
-            paper_q = paper_q.eq("year", year)
+            paper_rows = [p for p in paper_rows if p.get("year") == year]
         if source_type is not None:
-            paper_q = paper_q.eq("source_type", source_type)
-
-        paper_rows = paper_q.execute().data or []
-
-        # Phase filter: resolve phase_id from slug.
-        # phase_slug is NOT globally unique - 86 exams carry a phase slugged
-        # 'mains'. Without the exam_id scope this resolved to whichever exam
-        # PostgREST returned first and the explorer returned 0 rows for every
-        # other exam. Nor is it unique WITHIN an exam: UPSC CSE has three
-        # 'mains' phases (one null-cycle template plus cycle-specific ones
-        # promoted from it), so match every phase on this exam rather than
-        # picking one arbitrarily. mock_readiness_cli.py:62-71 already scopes
-        # its lookup this way.
+            paper_rows = [p for p in paper_rows if p.get("source_type") == source_type]
+        if phase_key:
+            paper_rows = [p for p in paper_rows if group_by_paper.get(p["id"]) == phase_key]
         if phase:
-            phase_id_rows = (
-                sb.table("exam_phases")
-                .select("id")
-                .eq("exam_id", exam_id)
-                .eq("phase_slug", phase)
-                .limit(50)
-                .execute()
-                .data
-                or []
-            )
-            if phase_id_rows:
-                phase_uuids = {r["id"] for r in phase_id_rows}
-                paper_rows = [p for p in paper_rows
-                              if p.get("exam_phase_id") in phase_uuids]
-            else:
-                paper_rows = []
+            # phase_slug is not unique within an exam (per-cycle rows, and
+            # null-cycle templates), so match every phase row carrying it.
+            paper_rows = [
+                p for p in paper_rows
+                if (phase_meta.get(p.get("exam_phase_id") or "") or {}).get("phase_slug") == phase
+            ]
 
-        paper_ids = [p["id"] for p in paper_rows if p.get("id")]
+        paper_ids = [p["id"] for p in paper_rows]
         paper_meta = {p["id"]: p for p in paper_rows}
 
         if not paper_ids:
             return {**empty, "exam_id": exam_id}
 
-        # Phase names for the papers on this page's exam (item 8 enrichment).
-        phase_ids = list({p.get("exam_phase_id") for p in paper_rows if p.get("exam_phase_id")})
-        phase_meta: dict[str, dict] = {}
-        if phase_ids:
-            ph_rows = (
-                sb.table("exam_phases")
-                .select("id, phase_slug, phase_name")
-                .in_("id", phase_ids)
-                .limit(500)
-                .execute()
-                .data
-                or []
-            )
-            phase_meta = {p["id"]: p for p in ph_rows}
-
         # 2. Get verified questions — batched over paper_ids and range-paginated so
-        # the server db-max-rows cap can't truncate the set to an arbitrary sample
-        # (the same defect class fixed in the three other exam-intelligence readers).
+        # the server db-max-rows cap can't truncate the set to an arbitrary sample.
         def _question_page(chunk: list[str], from_n: int, to_n: int) -> list[dict]:
             q = (
                 sb.table("pyq_questions")
@@ -422,7 +395,11 @@ def list_exam_pyqs(
                 .in_("pyq_paper_id", chunk)
                 .eq("reviewer_status", "verified")
             )
-            if difficulty is not None:
+            if difficulty == "unknown":
+                # "unknown" is how a NULL difficulty is reported; no row stores
+                # the literal string.
+                q = q.is_("observed_difficulty", None)
+            elif difficulty is not None:
                 q = q.eq("observed_difficulty", difficulty)
             return q.order("id").range(from_n, to_n).execute().data
 
@@ -432,19 +409,15 @@ def list_exam_pyqs(
                 _paginate_all(lambda f, t, c=chunk: _question_page(c, f, t))
             )
 
-        # topic/subject filter — needs tag join. The tag read is batched by 250
-        # question ids per IN() (PostgREST URL-length ceiling): an unbatched
-        # .in_() over every verified question id overflowed the request, failed,
-        # and surfaced as a false "0 results" for every topic/subject selection.
-        if topic_id or subject_id:
-            question_ids = [q["id"] for q in all_questions]
-            tag_rows: list[dict] = []
+        def _verified_tags(question_ids: list[str]) -> list[dict]:
+            # Batched by 250 question ids per IN() (PostgREST URL-length ceiling).
+            out: list[dict] = []
             for chunk in _chunks(question_ids, _BATCH):
-                tag_rows.extend(
+                out.extend(
                     _paginate_all(
                         lambda f, t, c=chunk: (
                             sb.table("pyq_question_topic_tags")
-                            .select("question_id, topic_id")
+                            .select("id, question_id, topic_id, tag_role, reviewer_status")
                             .in_("question_id", c)
                             .eq("reviewer_status", "verified")
                             .order("id")
@@ -454,31 +427,33 @@ def list_exam_pyqs(
                         )
                     )
                 )
+            return out
+
+        # topic/subject filter — needs the tag join.
+        if topic_id or subject_id:
+            tag_rows = _verified_tags([q["id"] for q in all_questions])
+            primary_topic = pyq_learner.single_primary_topics(tag_rows)
+            filter_topics = pyq_learner.load_topics(sb, primary_topic.values())
+            keep_qids = {q["id"] for q in all_questions}
+            if subject_id:
+                # Primary-only, like the summary's subject counts.
+                keep_qids &= {
+                    qid for qid, tid in primary_topic.items()
+                    if (filter_topics.get(tid) or {}).get("subject_id") == subject_id
+                }
             if topic_id:
-                keep_qids = {t["question_id"] for t in tag_rows if t.get("topic_id") == topic_id}
-            else:
-                # subject filter: find topics belonging to subject (IN() batched too).
-                topic_ids_for_subject: set[str] = set()
-                all_topic_ids = list({t["topic_id"] for t in tag_rows if t.get("topic_id")})
-                for chunk in _chunks(all_topic_ids, _BATCH):
-                    t_rows = (
-                        sb.table("topics")
-                        .select("id, subject_id")
-                        .in_("id", chunk)
-                        .eq("subject_id", subject_id)
-                        .limit(_BATCH)
-                        .execute()
-                        .data
-                        or []
-                    )
-                    topic_ids_for_subject.update(t["id"] for t in t_rows if t.get("id"))
-                keep_qids = {t["question_id"] for t in tag_rows if t.get("topic_id") in topic_ids_for_subject}
+                direct = {t["question_id"] for t in tag_rows if t.get("topic_id") == topic_id}
+                rolled_up = {
+                    qid for qid, tid in primary_topic.items()
+                    if (filter_topics.get(tid) or {}).get("parent_topic_id") == topic_id
+                }
+                keep_qids &= direct | rolled_up
             all_questions = [q for q in all_questions if q["id"] in keep_qids]
 
         # 3. Deterministic sort: paper year desc, question_number asc
         def _sort_key(q):
             paper = paper_meta.get(q.get("pyq_paper_id") or "", {})
-            return (-(paper.get("year") or 0), q.get("question_number") or 0)
+            return (-(paper.get("year") or 0), q.get("question_number") or 0, str(q.get("id")))
 
         all_questions.sort(key=_sort_key)
 
@@ -512,72 +487,36 @@ def list_exam_pyqs(
                 }
             )
 
-        # 5. Fetch topic tags for this page
-        tag_rows2 = (
-            sb.table("pyq_question_topic_tags")
-            .select("question_id, topic_id, tag_role")
-            .in_("question_id", page_q_ids)
-            .eq("reviewer_status", "verified")
-            .limit(page_size * 20)
-            .execute()
-            .data
-            or []
+        # 5. Topic tags, topic names and subjects for this page.
+        page_tags = _verified_tags(page_q_ids)
+        tags_by_qid: dict[str, list[str]] = {}
+        for tag in page_tags:
+            if tag.get("topic_id"):
+                tags_by_qid.setdefault(tag["question_id"], []).append(tag["topic_id"])
+        page_primary = pyq_learner.single_primary_topics(page_tags)
+        topic_meta = pyq_learner.load_topics(sb, [t["topic_id"] for t in page_tags if t.get("topic_id")])
+        subject_meta = pyq_learner.load_subject_names(
+            sb, [t.get("subject_id") for t in topic_meta.values()]
         )
-        tags_by_qid: dict[str, list[dict]] = {}
-        for tag in tag_rows2:
-            tags_by_qid.setdefault(tag["question_id"], []).append(
-                {"topic_id": tag["topic_id"], "tag_role": tag["tag_role"]}
-            )
-
-        # 5b. Resolve topic + subject names for this page (item 8 enrichment).
-        page_topic_ids = list({t["topic_id"] for t in tag_rows2 if t.get("topic_id")})
-        topic_meta: dict[str, dict] = {}
-        subject_meta: dict[str, dict] = {}
-        if page_topic_ids:
-            t_rows = (
-                sb.table("topics")
-                .select("id, name, subject_id")
-                .in_("id", page_topic_ids)
-                .limit(5000)
-                .execute()
-                .data
-                or []
-            )
-            topic_meta = {t["id"]: t for t in t_rows}
-            subj_ids = list({t.get("subject_id") for t in t_rows if t.get("subject_id")})
-            if subj_ids:
-                s_rows = (
-                    sb.table("subjects")
-                    .select("id, name")
-                    .in_("id", subj_ids)
-                    .limit(1000)
-                    .execute()
-                    .data
-                    or []
-                )
-                subject_meta = {s["id"]: s for s in s_rows}
 
         # 6. Shape output
         items = []
         for q in page_questions:
             paper = paper_meta.get(q.get("pyq_paper_id") or "", {})
-            phase = phase_meta.get(paper.get("exam_phase_id") or "", {})
-            qtags = tags_by_qid.get(q["id"], [])
-            qtopic_ids = [t["topic_id"] for t in qtags if t.get("topic_id")]
-            topic_names = [
-                topic_meta[tid]["name"]
-                for tid in qtopic_ids
-                if tid in topic_meta and topic_meta[tid].get("name")
-            ]
-            # Subject from the primary tag when present, else the first tag.
-            primary = next((t for t in qtags if t.get("tag_role") == "primary"), None) or (
-                qtags[0] if qtags else None
-            )
-            subj_id = None
-            subj_name = None
-            if primary and topic_meta.get(primary.get("topic_id")):
-                subj_id = topic_meta[primary["topic_id"]].get("subject_id")
-                subj_name = (subject_meta.get(subj_id) or {}).get("name")
+            raw_phase = phase_meta.get(paper.get("exam_phase_id") or "", {})
+            q_phase_key = group_by_paper.get(paper.get("id") or "")
+            # {id, name} pairs: an unresolved topic drops its whole pair, so a
+            # name can never slide onto a neighbouring id.
+            seen_topics: set[str] = set()
+            q_topics = []
+            for tid in tags_by_qid.get(q["id"], []):
+                name = (topic_meta.get(tid) or {}).get("name")
+                if name and tid not in seen_topics:
+                    seen_topics.add(tid)
+                    q_topics.append({"id": tid, "name": name})
+            # Subject from the single primary tag only (the summary's rule).
+            subj_id = (topic_meta.get(page_primary.get(q["id"]) or "") or {}).get("subject_id")
+            subj_name = subject_meta.get(subj_id) if subj_id else None
             items.append(
                 {
                     "id": q["id"],
@@ -585,22 +524,19 @@ def list_exam_pyqs(
                     "paper_year": paper.get("year"),
                     "paper_date": paper.get("paper_date"),
                     "shift": paper.get("shift"),
-                    # source_type stays in the payload for admin/diagnostic use;
-                    # the learner UI intentionally does not surface it (item 11).
-                    "source_type": paper.get("source_type"),
                     "phase_id": paper.get("exam_phase_id"),
-                    "phase_slug": phase.get("phase_slug"),
-                    "phase_name": phase.get("phase_name"),
-                    "subject_id": subj_id,
+                    "phase_slug": raw_phase.get("phase_slug"),
+                    "phase_key": q_phase_key,
+                    "phase_name": group_label.get(q_phase_key) or raw_phase.get("phase_name"),
+                    "subject_id": subj_id if subj_name else None,
                     "subject_name": subj_name,
-                    "topic_names": topic_names,
+                    "topics": q_topics,
                     "question_number": q.get("question_number"),
                     "question_text": q.get("question_text"),
                     "question_type": q.get("question_type"),
                     "difficulty": q.get("observed_difficulty"),
                     "explanation": q.get("explanation_text"),
                     "options": options_by_qid.get(q["id"], []),
-                    "topic_tags": qtags,
                 }
             )
 
@@ -618,30 +554,65 @@ def list_exam_pyqs(
         return {**empty, "exam_id": exam_id, "error": str(exc)[:200]}
 
 
+# The explorer's Practice buttons launch with this cap (the launcher's maximum),
+# so availability is judged over the same slice the launch would freeze.
+_TOPIC_PRACTICE_LIMIT = 200
+
+
+def _topic_practice_availability(
+    sb: Any, exam_id: str, topic_ids: list[str]
+) -> tuple[set[str], set[str]]:
+    """``(practiceable, practiceable_rollup)`` for the explorer's topic rows.
+
+    Best-effort: availability is a convenience on a read endpoint, so a probe
+    failure hides the Practice buttons rather than failing the summary.
+    """
+    try:
+        plain = practiceable_topic_ids(
+            sb, exam_id=exam_id, topic_ids=topic_ids, limit=_TOPIC_PRACTICE_LIMIT
+        )
+    except Exception:  # noqa: BLE001
+        logger.warning("pyq-summary: topic practice probe failed", exc_info=True)
+        plain = set()
+    try:
+        rollup = practiceable_rollup_topic_ids(
+            sb, exam_id=exam_id, parent_ids=topic_ids, limit=_TOPIC_PRACTICE_LIMIT
+        )
+    except Exception:  # noqa: BLE001
+        logger.warning("pyq-summary: roll-up practice probe failed", exc_info=True)
+        rollup = set()
+    return plain, rollup
+
+
 @router.get("/exams/{slug}/pyq-summary")
 def get_exam_pyq_summary(
     slug: str,
     _user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
-    """Verified-only PYQ distribution + per-paper practice availability.
+    """Verified-only PYQ distribution for the subject-first PYQ Explorer.
 
-    The default PYQ-Explorer view for exams with many papers: totals and
-    year/phase/subject/difficulty splits, plus per-paper practice cards whose
-    ``practice_ready_count`` reflects the ACTIVE projection bridge (mirrors
-    ``start_pyq_practice``), not the raw verified-question count. Counts only
-    verified paper/question rows. Fails closed to empty arrays so a read error
-    never crashes the learner UI. ``source_type`` is intentionally not surfaced.
+    Built over the learner paper set (``pyq_learner``): totals, ``by_year``,
+    ``by_phase`` (one row per ``(phase_order, stream_id)`` group), ``by_subject``
+    and ``by_topic`` (parent topic with its microtopics, the years each
+    appeared, and whether topic practice can launch). ``recall_basis`` tells the
+    page whether to show the memory-based disclosure. Fails closed to empty
+    arrays so a read error never crashes the learner UI.
+
+    Nothing internal is returned: no projection/practice-ready counts, no
+    per-paper cards, no difficulty split, and no bucket for questions that lack
+    a year, a phase or a primary tag.
     """
     sb = get_supabase_admin()
     empty = {
         "exam_id": None,
         "verified_only": True,
-        "totals": {"papers": 0, "questions": 0, "projected_practice_ready": 0},
+        "totals": {"papers": 0, "questions": 0},
+        "years_available": [],
+        "recall_basis": None,
         "by_year": [],
         "by_phase": [],
         "by_subject": [],
-        "by_difficulty": [],
-        "papers": [],
+        "by_topic": [],
     }
 
     try:
@@ -657,243 +628,73 @@ def get_exam_pyq_summary(
     exam_id = exam_row["id"]
 
     try:
-        papers = _paginate_all(
-            lambda from_n, to_n: (
-                sb.table("pyq_papers")
-                .select("id, year, exam_phase_id, paper_code, metadata")
-                .eq("exam_id", exam_id)
-                .eq("trust_status", "verified")
-                .order("id")
-                .range(from_n, to_n)
-                .execute()
-                .data
-            )
-        )
-        # Structurally non-paper rows are dropped before anything else reads
-        # them (PRACTICE-PAPER-01). The thematic half of the optional corpus has
-        # no paper structure at all and retired rows are superseded lineage; both
-        # would otherwise be counted, charted and offered for paper practice.
-        # Shared with the launcher via pyq_practice.paper_practice_exclusion so
-        # the picker and the 409 can never disagree about what a paper is.
-        papers = [p for p in papers if is_paper_practiceable(p.get("metadata"))]
-        paper_ids = [p["id"] for p in papers if p.get("id")]
-        if not paper_ids:
+        papers, questions = pyq_learner.load_learner_paper_set(sb, exam_id)
+        if not papers:
             return {**empty, "exam_id": exam_id}
-
         paper_by_id = {p["id"]: p for p in papers}
 
-        # Phase names.
-        phase_ids = list({p.get("exam_phase_id") for p in papers if p.get("exam_phase_id")})
-        phase_meta: dict[str, dict] = {}
-        if phase_ids:
-            ph_rows: list[dict] = []
-            for chunk in _chunks(phase_ids, _BATCH):
-                ph_rows.extend(
-                    _paginate_all(
-                        lambda from_n, to_n, c=chunk: (
-                            sb.table("exam_phases")
-                            .select("id, phase_slug, phase_name")
-                            .in_("id", c)
-                            .order("id")
-                            .range(from_n, to_n)
-                            .execute()
-                            .data
-                        )
-                    )
-                )
-            phase_meta = {p["id"]: p for p in ph_rows}
+        phase_meta = pyq_learner.load_phase_meta(sb, papers)
+        phase_groups, group_by_paper = pyq_learner.group_phases(papers, phase_meta)
 
-        # Verified questions across the exam's verified papers.
-        questions: list[dict] = []
-        for chunk in _chunks(paper_ids, _BATCH):
-            questions.extend(
-                _paginate_all(
-                    lambda from_n, to_n, c=chunk: (
-                        sb.table("pyq_questions")
-                        .select("id, pyq_paper_id, observed_difficulty")
-                        .in_("pyq_paper_id", c)
-                        .eq("reviewer_status", "verified")
-                        .order("id")
-                        .range(from_n, to_n)
-                        .execute()
-                        .data
-                    )
-                )
-            )
+        question_topic = pyq_learner.load_primary_topics(sb, [q["id"] for q in questions])
+        topics = pyq_learner.load_topics(sb, question_topic.values())
+        subject_names = pyq_learner.load_subject_names(
+            sb, [t.get("subject_id") for t in topics.values()]
+        )
+        by_subject, subject_by_q = pyq_learner.build_subject_rows(
+            question_topic, topics, subject_names
+        )
 
-        # Primary-tag subject per question (defense: primary tags only).
-        primary_subject_by_qid: dict[str, str] = {}
-        subj_names: dict[str, str] = {}
-        qids = [q["id"] for q in questions]
-        if qids:
-            tags: list[dict] = []
-            for chunk in _chunks(qids, _BATCH):
-                tags.extend(
-                    _paginate_all(
-                        lambda from_n, to_n, c=chunk: (
-                            sb.table("pyq_question_topic_tags")
-                            .select("question_id, topic_id, tag_role")
-                            .in_("question_id", c)
-                            .eq("reviewer_status", "verified")
-                            .order("id")
-                            .range(from_n, to_n)
-                            .execute()
-                            .data
-                        )
-                    )
-                )
-            topic_ids = list({t["topic_id"] for t in tags if t.get("topic_id")})
-            topic_subj: dict[str, str] = {}
-            if topic_ids:
-                t_rows: list[dict] = []
-                for chunk in _chunks(topic_ids, _BATCH):
-                    t_rows.extend(
-                        _paginate_all(
-                            lambda from_n, to_n, c=chunk: (
-                                sb.table("topics")
-                                .select("id, subject_id")
-                                .in_("id", c)
-                                .order("id")
-                                .range(from_n, to_n)
-                                .execute()
-                                .data
-                            )
-                        )
-                    )
-                topic_subj = {t["id"]: t.get("subject_id") for t in t_rows}
-                subj_ids = list({sid for sid in topic_subj.values() if sid})
-                if subj_ids:
-                    s_rows: list[dict] = []
-                    for chunk in _chunks(subj_ids, _BATCH):
-                        s_rows.extend(
-                            _paginate_all(
-                                lambda from_n, to_n, c=chunk: (
-                                    sb.table("subjects")
-                                    .select("id, name")
-                                    .in_("id", c)
-                                    .order("id")
-                                    .range(from_n, to_n)
-                                    .execute()
-                                    .data
-                                )
-                            )
-                        )
-                    subj_names = {s["id"]: s.get("name") for s in s_rows}
-            for t in tags:
-                if t.get("tag_role") == "primary" and topic_subj.get(t.get("topic_id")):
-                    qid = t["question_id"]
-                    if qid not in primary_subject_by_qid:
-                        primary_subject_by_qid[qid] = topic_subj[t["topic_id"]]
-
-        # Constrain readiness to THIS summary's verified paper set so a stale
-        # active projection on a pending/unverified paper cannot inflate totals.
-        ready_by_paper = practice_ready_counts_by_paper(sb, exam_id, paper_ids=paper_ids)
-
-        # Distributions.
-        year_q: dict[Any, int] = {}
-        year_p: dict[Any, set] = {}
+        year_by_q: dict[str, Any] = {}
+        year_q: dict[int, int] = {}
+        year_p: dict[int, set] = {}
         phase_q: dict[str, int] = {}
-        diff_q: dict[str, int] = {}
-        subj_q: dict[str, int] = {}
-        paper_qcount: dict[str, int] = {}
-        paper_subj_tally: dict[str, dict[str, int]] = {}
         for q in questions:
             pid = q.get("pyq_paper_id")
-            p = paper_by_id.get(pid)
-            if not p:
+            paper = paper_by_id.get(pid)
+            if not paper:
                 continue
-            y = p.get("year")
-            year_q[y] = year_q.get(y, 0) + 1
-            year_p.setdefault(y, set()).add(pid)
-            ph = p.get("exam_phase_id")
-            if ph:
-                phase_q[ph] = phase_q.get(ph, 0) + 1
-            d = q.get("observed_difficulty") or "unknown"
-            diff_q[d] = diff_q.get(d, 0) + 1
-            paper_qcount[pid] = paper_qcount.get(pid, 0) + 1
-            sid = primary_subject_by_qid.get(q["id"])
-            if sid:
-                subj_q[sid] = subj_q.get(sid, 0) + 1
-                paper_subj_tally.setdefault(pid, {})
-                paper_subj_tally[pid][sid] = paper_subj_tally[pid].get(sid, 0) + 1
+            y = paper.get("year")
+            year_by_q[q["id"]] = y
+            if y is not None:
+                year_q[y] = year_q.get(y, 0) + 1
+                year_p.setdefault(y, set()).add(pid)
+            key = group_by_paper.get(pid)
+            if key:
+                phase_q[key] = phase_q.get(key, 0) + 1
 
         by_year = [
             {"year": y, "questions": year_q[y], "papers": len(year_p[y])}
-            for y in sorted(year_q, key=lambda x: (x is None, -(x or 0)))
+            for y in sorted(year_q, reverse=True)
         ]
         by_phase = [
             {
-                "phase_slug": (phase_meta.get(ph) or {}).get("phase_slug"),
-                "phase_name": (phase_meta.get(ph) or {}).get("phase_name"),
-                "questions": c,
+                "phase_key": g["phase_key"],
+                "phase_name": g["phase_name"],
+                "questions": phase_q.get(g["phase_key"], 0),
             }
-            for ph, c in phase_q.items()
+            for g in phase_groups
+            if g["phase_name"] and phase_q.get(g["phase_key"])
         ]
-        by_difficulty = [{"difficulty": d, "questions": diff_q[d]} for d in sorted(diff_q)]
-        by_subject = [
-            {"subject_id": sid, "subject_name": subj_names.get(sid), "questions": c}
-            for sid, c in subj_q.items()
-        ]
-        # Verified questions with no primary-subject mapping go into an explicit
-        # "Untagged" bucket so by_subject always sums to totals.questions (it is a
-        # primary-tagged-only distribution otherwise, and would silently undercount
-        # during partial import/validation states).
-        untagged = len(questions) - sum(subj_q.values())
-        if untagged > 0:
-            by_subject.append({"subject_id": None, "subject_name": "Untagged", "questions": untagged})
 
-        # Per-paper cards, with dominant subject (best-effort) + practice readiness.
-        paper_subject = {pid: max(tally, key=tally.get) for pid, tally in paper_subj_tally.items()}
-        papers_out = []
-        for p in papers:
-            pid = p["id"]
-            ph = p.get("exam_phase_id")
-            sid = paper_subject.get(pid)
-            ready = int(ready_by_paper.get(pid, 0))
-            meta = p.get("metadata") if isinstance(p.get("metadata"), dict) else {}
-            papers_out.append(
-                {
-                    "paper_id": pid,
-                    "year": p.get("year"),
-                    "phase_slug": (phase_meta.get(ph) or {}).get("phase_slug"),
-                    "phase_name": (phase_meta.get(ph) or {}).get("phase_name"),
-                    "subject_id": sid,
-                    "subject_name": subj_names.get(sid) if sid else None,
-                    "question_count": paper_qcount.get(pid, 0),
-                    "practice_ready_count": ready,
-                    "practice_enabled": ready > 0,
-                    # Reviewed display identity so two same-year/same-phase papers
-                    # (e.g. CSAT Set-A vs Set-B) are distinguishable on the card.
-                    # Only safe operator-typed fields — never the raw metadata blob.
-                    "paper_code": p.get("paper_code"),
-                    "set_code": meta.get("set_code"),
-                    "paper_set": meta.get("paper_set"),
-                    "set_label": _pyq_paper_set_label(meta),
-                }
-            )
-        # `papers[]` drives the paper-practice picker (PyqPaperPracticeCards) and
-        # nothing else, so it carries only what can actually launch. A card that
-        # cannot start is worse than no card: the learner picks it and gets a 409.
-        # The summary's own totals stay over the full verified paper set, with the
-        # practiceable count reported separately rather than silently substituted.
-        practiceable_out = [r for r in papers_out if r["practice_enabled"]]
-        practiceable_out.sort(key=lambda r: (-(r["year"] or 0), r.get("phase_slug") or ""))
-        papers_out = practiceable_out
+        practiceable, practiceable_rollup = _topic_practice_availability(
+            sb, exam_id, list(topics)
+        )
+        by_topic = pyq_learner.build_topic_rows(
+            question_topic, subject_by_q, topics, year_by_q,
+            practiceable=practiceable, practiceable_rollup=practiceable_rollup,
+        )
 
         return {
             "exam_id": exam_id,
             "verified_only": True,
-            "totals": {
-                "papers": len(papers),
-                "questions": len(questions),
-                "projected_practice_ready": int(sum(ready_by_paper.values())),
-                "practiceable_papers": len(papers_out),
-            },
+            "totals": {"papers": len(papers), "questions": len(questions)},
+            "years_available": pyq_learner.years_available(papers),
+            "recall_basis": pyq_learner.recall_basis(papers),
             "by_year": by_year,
             "by_phase": by_phase,
             "by_subject": by_subject,
-            "by_difficulty": by_difficulty,
-            "papers": papers_out,
+            "by_topic": by_topic,
         }
     except Exception as exc:  # noqa: BLE001
         logger.exception("pyq-summary failed for %s", slug)

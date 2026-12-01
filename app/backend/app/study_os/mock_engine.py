@@ -306,6 +306,10 @@ def _question_snapshot(q: dict, *, marks_per_correct: float = 1.0, marks_per_wro
         "pyq_year": q.get("pyq_year"),
         "pyq_question_id": q.get("pyq_question_id"),
         "pyq_paper_id": q.get("pyq_paper_id"),
+        # Provenance of the source paper (official / memory_based / ...), so the
+        # attempt and review can label a recalled PYQ as such. Additive: older
+        # snapshots have no key and render the year-only label.
+        "pyq_source_type": q.get("pyq_source_type"),
         # PR-5/6 render fidelity: the projection (migration 229) carries the
         # source section and the shared passage/stimulus snapshot into the bank;
         # freeze them here so the attempt-taking, review, and result paths can
@@ -797,6 +801,10 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             # so a projected PYQ renders its passage while the learner attempts it.
             "stimuli": snap.get("stimuli") or [],
             "section_id": snap.get("section_id"),
+            # Where the question comes from, for the per-question source label.
+            "source_kind": snap.get("source_kind"),
+            "pyq_year": snap.get("pyq_year"),
+            "pyq_source_type": snap.get("pyq_source_type"),
             # Ordering PYQs: segments + per-option orders only. The correct order
             # stays inside the frozen snapshot until review, like correct_option_id.
             "sequence": public_sequence(snap.get("sequence")),

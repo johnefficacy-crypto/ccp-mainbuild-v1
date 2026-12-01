@@ -9,7 +9,7 @@ const PyqExplorerSection = require("./PyqExplorerSection").default;
 
 const PAPER_ID = "44444444-4444-4444-4444-444444444444";
 
-// One verified question row; topic_tags/topic_names are index-paired exactly as
+// One verified question row; `topics` is a list of {id, name} pairs exactly as
 // the /pyqs endpoint returns them.
 const questionRow = (overrides = {}) => ({
   id: "q1",
@@ -43,9 +43,7 @@ beforeEach(() => {
 });
 
 test("renders exactly one topic pill for a question with a single topic tag", async () => {
-  api.get.mockResolvedValue(
-    payloadWith({ topic_tags: [{ topic_id: "t1" }], topic_names: ["Ancient India"] })
-  );
+  api.get.mockResolvedValue(payloadWith({ topics: [{ id: "t1", name: "Ancient India" }] }));
   const card = await openBrowseAndGetCard();
 
   const pills = card.getAllByTestId("pyq-topic-pill");
@@ -56,8 +54,8 @@ test("renders exactly one topic pill for a question with a single topic tag", as
   expect(card.getByText("General Studies I")).toHaveClass("pill-sage");
 });
 
-test("renders no topic pill when the question has zero topic tags", async () => {
-  api.get.mockResolvedValue(payloadWith({ topic_tags: [], topic_names: [] }));
+test("renders no topic pill when the question has zero topics", async () => {
+  api.get.mockResolvedValue(payloadWith({ topics: [] }));
   const card = await openBrowseAndGetCard();
 
   expect(card.queryAllByTestId("pyq-topic-pill")).toHaveLength(0);
@@ -65,18 +63,20 @@ test("renders no topic pill when the question has zero topic tags", async () => 
   expect(card.getByText("A question")).toBeInTheDocument();
 });
 
-test("renders no topic pill and does not crash when topic fields are missing entirely", async () => {
-  api.get.mockResolvedValue(payloadWith({})); // no topic_tags / topic_names keys
+test("renders no topic pill and does not crash when the topics field is missing entirely", async () => {
+  api.get.mockResolvedValue(payloadWith({})); // no topics key
   const card = await openBrowseAndGetCard();
 
   expect(card.queryAllByTestId("pyq-topic-pill")).toHaveLength(0);
 });
 
-test("renders one pill per tag, index-paired, for a multi-topic question", async () => {
+test("renders one pill per pair for a multi-topic question", async () => {
   api.get.mockResolvedValue(
     payloadWith({
-      topic_tags: [{ topic_id: "t1" }, { topic_id: "t2" }],
-      topic_names: ["Ancient India", "Medieval India"],
+      topics: [
+        { id: "t1", name: "Ancient India" },
+        { id: "t2", name: "Medieval India" },
+      ],
     })
   );
   const card = await openBrowseAndGetCard();
@@ -85,11 +85,10 @@ test("renders one pill per tag, index-paired, for a multi-topic question", async
   expect(pills.map((p) => p.textContent)).toEqual(["Ancient India", "Medieval India"]);
 });
 
-test("renders only cleanly-resolved pairs on a names/tags length mismatch (no 'undefined')", async () => {
+test("skips an incomplete pair instead of rendering 'undefined'", async () => {
   api.get.mockResolvedValue(
     payloadWith({
-      topic_tags: [{ topic_id: "t1" }, { topic_id: "t2" }],
-      topic_names: ["Only One"], // shorter than tags — second pair can't resolve
+      topics: [{ id: "t1", name: "Only One" }, { id: "t2" }, { name: "No id" }],
     })
   );
   const card = await openBrowseAndGetCard();
@@ -98,4 +97,10 @@ test("renders only cleanly-resolved pairs on a names/tags length mismatch (no 'u
   expect(pills).toHaveLength(1);
   expect(pills[0]).toHaveTextContent("Only One");
   expect(card.queryByText(/undefined/i)).toBeNull();
+});
+
+test("never renders an 'Unknown' difficulty pill", async () => {
+  api.get.mockResolvedValue(payloadWith({ difficulty: "unknown" }));
+  const card = await openBrowseAndGetCard();
+  expect(card.queryByText(/unknown/i)).toBeNull();
 });
