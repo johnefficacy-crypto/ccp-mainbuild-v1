@@ -91,8 +91,8 @@ from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from app.exam_intelligence.difficulty_cap import (
-    DifficultyCapError,
     MEMORY_BASED_SOURCE_TYPE,
+    DifficultyCapError,
     paper_source_type,
     violates_difficulty_cap,
 )
@@ -1146,7 +1146,7 @@ def commit(
     # promote any of them into the write set. Both reads fail closed.
     try:
         cap_source_type = paper_source_type(supabase, paper_id)
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc:
         raise RuntimeError(
             f"commit: could not read pyq_papers.source_type for paper {paper_id!r}; "
             f"refusing to commit without evaluating the difficulty cap: {exc}"
@@ -1154,7 +1154,7 @@ def commit(
     if cap_source_type == MEMORY_BASED_SOURCE_TYPE:
         try:
             peeked = _load_token(supabase, token=import_token, paper_id=paper_id)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             raise RuntimeError(
                 f"commit: could not read import token for paper {paper_id!r}; "
                 f"refusing to commit without evaluating the difficulty cap: {exc}"

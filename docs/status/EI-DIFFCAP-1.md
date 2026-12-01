@@ -165,7 +165,7 @@ Environment caveats:
 - Tests ran in a throwaway virtualenv on Python 3.13; the project targets 3.12.
 - `python-Levenshtein==0.25.1` (pinned in `requirements.txt:81`) does not build on 3.13, so an unpinned prebuilt `Levenshtein` 0.27.6 was installed instead. Only `tests/exam_intelligence/extraction/` imports it.
 
-Lint: `AGENTS.md` names no lint command and CI (`.github/workflows/ci.yml`) runs none for the backend; the repository has no ruff configuration. `ruff check --select F` (pyflakes) is clean on the new module and the new test file; the one pyflakes finding in the touched files (`result_pyq_source_id` unused in `set_pyq_paper_provenance`) predates this change. Under ruff's full default rule set the two edited files go from 240 findings to 244; the four additions are style findings, at least two of them the file's own `# noqa: BLE001` convention being reported as unused.
+Lint: `AGENTS.md` names no lint command and CI (`.github/workflows/ci.yml`) runs none for the backend; the repository has no ruff configuration. `ruff check --select F` (pyflakes) is clean on the new module and the new test file; the one pyflakes finding in the touched files (`result_pyq_source_id` unused in `set_pyq_paper_provenance`) predates this change. Under ruff's full default rule set the two edited files hold 240 findings before and after this change; the four it first introduced (two import-order, two unused `# noqa: BLE001`) were fixed in the follow-up commit.
 
 `graphify update .` was not run: the `graphify` command is not installed in this environment.
 

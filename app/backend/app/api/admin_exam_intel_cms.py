@@ -39,20 +39,20 @@ from pydantic import BaseModel, Field
 from app.core.auth import require_permission
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
+from app.exam_intelligence.diagnostics import (
+    find_orphan_questions,
+    find_stuck_documents,
+    find_stuck_text_extract_jobs,
+)
 from app.exam_intelligence.difficulty_cap import (
-    DifficultyCapError,
     MEMORY_BASED_SOURCE_TYPE,
+    DifficultyCapError,
     count_hard_questions,
     is_capped_difficulty,
     paper_cap_detail,
     paper_source_type,
     question_cap_detail,
     violates_difficulty_cap,
-)
-from app.exam_intelligence.diagnostics import (
-    find_orphan_questions,
-    find_stuck_documents,
-    find_stuck_text_extract_jobs,
 )
 from app.exam_intelligence.document_policy import CLASSIFIED_PHASE_KINDS
 from app.exam_intelligence.lookup import invalidate_exam_lookup_cache
