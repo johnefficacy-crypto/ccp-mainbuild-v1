@@ -14,6 +14,7 @@ from app.exam_intelligence.coverage import (
     verified_pyq_topic_counts,
 )
 from app.exam_intelligence.lookup import resolve_exam_by_id, resolve_exam_by_slug
+from app.exam_intelligence.pattern import exam_pattern
 from app.exam_intelligence.pyq_papers import difficulty_heatmap, verified_pyq_papers
 
 logger = logging.getLogger("career_copilot.exam_intelligence.status")
@@ -124,6 +125,7 @@ def exam_intelligence_summary(
             "vacancy_series": {"total": [], "by_category": {}},
             "pyq_papers": [],
             "difficulty_heatmap": {"buckets": ["easy", "medium", "hard", "unknown"], "rows": [], "verified_question_count": 0},
+            "pattern": None,
             "verified_only": True,
         }
 
@@ -136,6 +138,9 @@ def exam_intelligence_summary(
     vacancies = vacancy_series(competition)
     pyq_papers = verified_pyq_papers(supabase, exam_id)
     heatmap = difficulty_heatmap(supabase, exam_id)
+    # Exam pattern (EI-UI-1). Deliberately NOT part of `available`: that flag
+    # means "verified PYQ / coverage / competition intelligence exists".
+    pattern = exam_pattern(supabase, exam_id)
 
     topics_payload: list[dict[str, Any]] = []
     for row in coverage:
@@ -170,5 +175,6 @@ def exam_intelligence_summary(
         "vacancy_series": vacancies,
         "pyq_papers": pyq_papers,
         "difficulty_heatmap": heatmap,
+        "pattern": pattern,
         "verified_only": True,
     }

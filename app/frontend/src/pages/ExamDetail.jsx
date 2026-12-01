@@ -15,7 +15,7 @@ import {
   Users,
 } from "lucide-react";
 import { api } from "../lib/api";
-import ExamIntelligenceTab from "../features/exams/ExamIntelligenceTab";
+import ExamIntelligenceTab, { patternPhaseSummary } from "../features/exams/ExamIntelligenceTab";
 import ExamDetailAnchorNav from "../features/exams/ExamDetailAnchorNav";
 import PyqExplorerSection from "../features/exams/PyqExplorerSection";
 import ExamDocumentsSection from "../features/exams/ExamDocumentsSection";
@@ -104,6 +104,9 @@ export default function ExamDetail() {
   const [error, setError] = useState("");
   const [errorStatus, setErrorStatus] = useState(null);
   const [busy, setBusy] = useState(false);
+  // Exam pattern for the compact summary row. It arrives with the
+  // exam-intelligence payload the #competition section already loads.
+  const [pattern, setPattern] = useState(null);
 
   async function load() {
     try {
@@ -337,6 +340,35 @@ export default function ExamDetail() {
         </div>
       )}
 
+      {pattern?.phases?.length ? (
+        <div
+          className="soft-card rounded-2xl px-5 py-4 flex flex-wrap items-center gap-x-3 gap-y-2"
+          data-testid="exam-pattern-summary"
+        >
+          <span className="text-[11px] uppercase tracking-widest text-muted-foreground font-semibold">
+            Exam pattern
+          </span>
+          <ul className="flex flex-wrap items-center gap-2 text-sm">
+            {pattern.phases.map((phase, i) => (
+              <li
+                key={`${phase.phase_slug}-${i}`}
+                className="rounded-full border border-border px-3 py-1"
+                data-testid="exam-pattern-chip"
+              >
+                {patternPhaseSummary(phase)}
+              </li>
+            ))}
+          </ul>
+          <a
+            href="#exam-pattern"
+            className="text-sm font-semibold link-under"
+            data-testid="exam-pattern-full-link"
+          >
+            Full pattern
+          </a>
+        </div>
+      ) : null}
+
       <ExamDetailAnchorNav sections={visibleSections} ready={Boolean(r || examMeta)} />
 
       <div className="space-y-12 pb-24">
@@ -538,7 +570,10 @@ export default function ExamDetail() {
           eyebrow="Competition + exam intelligence"
           title="What we know about this exam"
         >
-          <ExamIntelligenceTab examSlug={examSlug} />
+          <ExamIntelligenceTab
+            examSlug={examSlug}
+            onData={(d) => setPattern(d?.pattern || null)}
+          />
         </Section>
 
         {/* ─── PYQ Explorer ──────────────────────────────────────── */}
