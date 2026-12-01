@@ -27,7 +27,10 @@ concurrency:
 
 jobs:
   e2e:
-    runs-on: ubuntu-latest
+    # Pinned: `ubuntu-latest` now resolves to 26.04, which the locked
+    # Playwright release has no Chromium build for ("Playwright does not
+    # support chromium on ubuntu26.04-x64"). Unpin when Playwright is bumped.
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - name: Decide whether Chromium E2E is required
