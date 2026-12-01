@@ -390,15 +390,21 @@ export default function ExamDetail() {
                 </p>
               ) : (
                 <ul className="mt-3 space-y-2 text-sm" data-testid="posts-list">
-                  {(r.posts || []).map((p) => (
-                    <li key={p.id} className="flex items-start gap-2">
+                  {/* /api/recruitments/:id returns each post as
+                      { name, vacancies, payScale } — no id, no group_type. */}
+                  {(r.posts || []).map((p, i) => (
+                    <li key={p.id ?? `${p.name}-${i}`} className="flex items-start gap-2">
                       <CheckCircle2 className="h-4 w-4 text-sage-500 mt-0.5 shrink-0" />
                       <div>
-                        <div className="font-medium">{p.post_name}</div>
-                        {p.group_type && (
+                        <div className="font-medium">{p.name}</div>
+                        {(p.group_type || p.payScale) && (
                           <div className="text-xs text-muted-foreground">
-                            Group {p.group_type}
-                            {p.pay_level ? ` · Pay level ${p.pay_level}` : ""}
+                            {[
+                              p.group_type ? `Group ${p.group_type}` : null,
+                              p.payScale ? `Pay level ${p.payScale}` : null,
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}
                           </div>
                         )}
                       </div>
@@ -485,18 +491,19 @@ export default function ExamDetail() {
               </p>
             ) : (
               <ul className="space-y-3 text-sm">
-                {(r.posts || []).map((p) => (
+                {(r.posts || []).map((p, i) => (
                   <li
-                    key={p.id}
+                    key={p.id ?? `${p.name}-${i}`}
                     className="rounded-xl border border-border p-3 bg-white/60"
+                    data-testid="post-requirements-item"
                   >
                     <div className="flex items-start gap-2">
                       <FileText className="h-4 w-4 text-clay-600 mt-0.5 shrink-0" />
                       <div className="min-w-0">
-                        <div className="font-medium">{p.post_name}</div>
+                        <div className="font-medium">{p.name}</div>
                         <div className="text-xs text-muted-foreground mt-0.5">
                           {p.group_type ? `Group ${p.group_type}` : "Group —"}
-                          {p.pay_level ? ` · Pay level ${p.pay_level}` : ""}
+                          {p.payScale ? ` · Pay level ${p.payScale}` : ""}
                         </div>
                         {p.documents_required?.length ? (
                           <div className="text-xs text-muted-foreground mt-2">
