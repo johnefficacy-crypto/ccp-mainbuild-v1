@@ -91,21 +91,57 @@ function PaperRow({ p }) {
   );
 }
 
-function cutoffChartData(cutoffSeries) {
-  const years = new Set();
-  Object.values(cutoffSeries || {}).forEach((points) =>
-    (points || []).forEach((p) => years.add(p.year))
-  );
-  const rows = Array.from(years)
-    .sort((a, b) => a - b)
-    .map((year) => ({ year }));
+// A cutoff point is identified by (year, phase). Keying by year alone let a
+// second phase of the same year overwrite the first, so each phase gets its
+// own chart. A point with no phase (a cycle-level cutoff) is "Overall".
+const OVERALL_PHASE_KEY = "__overall__";
+
+function phaseLabel(point) {
+  if (point.phase_slug == null) return "Overall";
+  if (point.phase_name) return point.phase_name;
+  return String(point.phase_slug)
+    .split(/[-_]/)
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+export function cutoffChartPhases(cutoffSeries) {
+  const phases = new Map();
   Object.entries(cutoffSeries || {}).forEach(([category, points]) => {
     (points || []).forEach((p) => {
-      const row = rows.find((r) => r.year === p.year);
-      if (row) row[category] = p.marks;
+      if (!p || p.year == null) return;
+      const key = p.phase_slug == null ? OVERALL_PHASE_KEY : String(p.phase_slug);
+      if (!phases.has(key)) {
+        phases.set(key, {
+          key,
+          label: phaseLabel(p),
+          order: null,
+          categories: [],
+          byYear: new Map(),
+        });
+      }
+      const phase = phases.get(key);
+      if (typeof p.phase_order === "number" && (phase.order == null || p.phase_order > phase.order)) {
+        phase.order = p.phase_order;
+      }
+      if (!phase.categories.includes(category)) phase.categories.push(category);
+      if (!phase.byYear.has(p.year)) phase.byYear.set(p.year, { year: p.year });
+      phase.byYear.get(p.year)[category] = p.marks;
     });
   });
-  return rows;
+  return Array.from(phases.values())
+    .map(({ byYear, ...phase }) => ({
+      ...phase,
+      rows: Array.from(byYear.values()).sort((a, b) => a.year - b.year),
+    }))
+    .sort((a, b) => {
+      // Stage order ascending; phases with no stage order ("Overall") first.
+      const ao = a.order == null ? -Infinity : a.order;
+      const bo = b.order == null ? -Infinity : b.order;
+      if (ao !== bo) return ao - bo;
+      return a.label.localeCompare(b.label);
+    });
 }
 
 function heatmapIntensity(count, max) {
@@ -163,11 +199,13 @@ export default function ExamIntelligenceTab({ examSlug }) {
     };
   }, [examSlug]);
 
-  const cutoffData = useMemo(() => cutoffChartData(data?.cutoff_series || {}), [data]);
-  const cutoffCategories = useMemo(
-    () => Object.keys(data?.cutoff_series || {}),
-    [data]
-  );
+  const cutoffPhases = useMemo(() => cutoffChartPhases(data?.cutoff_series || {}), [data]);
+  // No explicit choice -> the final stage (highest stage order, sorted last).
+  const [cutoffPhaseKey, setCutoffPhaseKey] = useState(null);
+  const activeCutoffPhase =
+    cutoffPhases.find((p) => p.key === cutoffPhaseKey) ||
+    cutoffPhases[cutoffPhases.length - 1] ||
+    null;
   const vacancyData = useMemo(
     () => (data?.vacancy_series?.total || []).map((p) => ({ year: p.year, vacancies: p.count })),
     [data]
@@ -287,18 +325,68 @@ export default function ExamIntelligenceTab({ examSlug }) {
               <div className="font-heading text-lg font-semibold mt-0.5">Cutoff history</div>
             </div>
           </div>
-          {cutoffData.length === 0 ? (
+          {cutoffPhases.length > 1 ? (
+            <div
+              className="mt-3 flex flex-wrap gap-1.5"
+              role="tablist"
+              aria-label="Cutoff history by exam stage"
+              data-testid="cutoff-phase-tabs"
+            >
+              {cutoffPhases.map((phase) => {
+                const selected = phase.key === activeCutoffPhase?.key;
+                return (
+                  <button
+                    key={phase.key}
+                    type="button"
+                    role="tab"
+                    id={`cutoff-phase-tab-${phase.key}`}
+                    aria-selected={selected}
+                    aria-controls="cutoff-phase-panel"
+                    tabIndex={selected ? 0 : -1}
+                    onClick={() => setCutoffPhaseKey(phase.key)}
+                    onKeyDown={(e) => {
+                      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+                      e.preventDefault();
+                      const i = cutoffPhases.findIndex((p) => p.key === activeCutoffPhase?.key);
+                      const step = e.key === "ArrowRight" ? 1 : -1;
+                      const next = cutoffPhases[(i + step + cutoffPhases.length) % cutoffPhases.length];
+                      setCutoffPhaseKey(next.key);
+                      document.getElementById(`cutoff-phase-tab-${next.key}`)?.focus();
+                    }}
+                    className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                      selected
+                        ? "border-foreground bg-foreground text-background"
+                        : "border-border text-muted-foreground hover:text-foreground"
+                    }`}
+                    data-testid={`cutoff-phase-tab-${phase.key}`}
+                  >
+                    {phase.label}
+                  </button>
+                );
+              })}
+            </div>
+          ) : null}
+          {!activeCutoffPhase ? (
             <div className="mt-4 text-sm text-muted-foreground">No verified cutoff rows yet.</div>
           ) : (
-            <div className="h-56 mt-4">
+            <div
+              className="h-56 mt-4"
+              id="cutoff-phase-panel"
+              role={cutoffPhases.length > 1 ? "tabpanel" : undefined}
+              aria-labelledby={
+                cutoffPhases.length > 1 ? `cutoff-phase-tab-${activeCutoffPhase.key}` : undefined
+              }
+              data-testid="cutoff-chart"
+              data-phase={activeCutoffPhase.label}
+            >
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={cutoffData}>
+                <LineChart data={activeCutoffPhase.rows}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#E8DFD3" vertical={false} />
                   <XAxis dataKey="year" stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
                   <YAxis stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
                   <Tooltip />
                   <Legend iconSize={8} wrapperStyle={{ fontSize: 11 }} />
-                  {cutoffCategories.map((cat) => (
+                  {activeCutoffPhase.categories.map((cat) => (
                     <Line
                       key={cat}
                       type="monotone"

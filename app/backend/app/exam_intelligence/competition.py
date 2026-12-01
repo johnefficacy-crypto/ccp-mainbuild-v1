@@ -165,6 +165,7 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
                 "phase_id": phase_id,
                 "phase_name": (phase or {}).get("phase_name"),
                 "phase_slug": (phase or {}).get("phase_slug"),
+                "phase_order": (phase or {}).get("phase_order"),
                 "vacancy_total": None,
                 "vacancy_by_category": {},
                 "applicant_count": None,
@@ -285,10 +286,15 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
     for rows not yet disposed to the new shape. Result shape::
 
         {
-          "general":  [{"year": 2024, "marks": 105.34, "max_marks": 200, "phase_slug": "prelims"}, ...],
+          "general":  [{"year": 2024, "marks": 105.34, "max_marks": 200, "phase_slug": "prelims",
+                        "phase_name": "Prelims", "phase_order": 1}, ...],
           "obc":      [...],
           ...
         }
+
+    Every point carries its phase identity (``phase_slug`` / ``phase_name`` /
+    ``phase_order``; all None for a cycle-level row) so a consumer can key by
+    (year, phase) — two phases of one year are two points, never one.
     """
     out: dict[str, list[dict[str, Any]]] = {}
     for row in series:
@@ -296,6 +302,11 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
         if year is None:
             continue
         phase_slug = row.get("phase_slug")
+        phase = {
+            "phase_slug": phase_slug,
+            "phase_name": row.get("phase_name"),
+            "phase_order": row.get("phase_order"),
+        }
         by_cat = row.get("cutoff_by_category") or {}
         if isinstance(by_cat, dict) and by_cat:
             for category, val in by_cat.items():
@@ -304,7 +315,7 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
                 marks = _coerce_number(val.get("marks"))
                 if marks is None:
                     continue
-                point: dict[str, Any] = {"year": year, "marks": marks, "phase_slug": phase_slug}
+                point: dict[str, Any] = {"year": year, "marks": marks, **phase}
                 max_marks = _coerce_number(val.get("max_marks"))
                 if max_marks is not None:
                     point["max_marks"] = max_marks
@@ -323,7 +334,7 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
             if marks is None:
                 continue
             out.setdefault(str(category).lower(), []).append(
-                {"year": year, "marks": marks, "phase_slug": phase_slug}
+                {"year": year, "marks": marks, **phase}
             )
     for points in out.values():
         points.sort(key=lambda p: (p.get("year") or 0, p.get("phase_slug") or ""))
