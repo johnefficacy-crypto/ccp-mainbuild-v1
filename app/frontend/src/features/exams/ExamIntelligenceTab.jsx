@@ -11,7 +11,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { ArrowRight, BarChart3, ShieldCheck } from "lucide-react";
+import { ArrowRight, BarChart3, ExternalLink, ShieldCheck } from "lucide-react";
 import { api } from "../../lib/api";
 import CsatCompositionSection from "./CsatCompositionSection";
 import OptionInsightsCard from "./OptionInsightsCard";
@@ -62,6 +62,23 @@ function EmptyState({ icon: Icon, title, body }) {
 
 function paperOptionLabel(p) {
   return [p.year, p.phase_name, p.paper_code].filter(Boolean).join(" · ") || p.id;
+}
+
+// The one paper link a learner may be shown: the official question paper.
+// Returns the URL only for a paper whose source is `official` and whose
+// `source_url` is a real http(s) address. Coaching, aggregator and
+// memory-based sources are never linked, and any other scheme (javascript:,
+// data:, a relative path) is refused.
+export function officialPaperUrl(paper) {
+  if (!paper || paper.source_type !== "official") return null;
+  const raw = typeof paper.source_url === "string" ? paper.source_url.trim() : "";
+  if (!raw) return null;
+  try {
+    const url = new URL(raw);
+    return url.protocol === "https:" || url.protocol === "http:" ? raw : null;
+  } catch {
+    return null;
+  }
 }
 
 function cutoffChartData(cutoffSeries) {
@@ -156,6 +173,7 @@ export default function ExamIntelligenceTab({ examSlug }) {
       null,
     [compositionPapers, selectedPaperId]
   );
+  const activePaperUrl = officialPaperUrl(activePaper);
   const heatmapMax = useMemo(() => {
     const rows = data?.difficulty_heatmap?.rows || [];
     let m = 0;
@@ -385,27 +403,40 @@ export default function ExamIntelligenceTab({ examSlug }) {
           two views of one dataset. */}
       {compositionPapers.length > 0 ? (
         <div className="space-y-2" data-testid="paper-composition-section">
-          <label
-            className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground"
-            htmlFor="paper-composition-picker"
-          >
-            <span className="font-semibold uppercase tracking-[0.18em] text-[11px]">
-              Paper
-            </span>
-            <select
-              id="paper-composition-picker"
-              data-testid="paper-composition-picker"
-              className="rounded-lg border border-clay-200 bg-white px-2 py-1 text-xs"
-              value={activePaper?.id || ""}
-              onChange={(e) => setSelectedPaperId(e.target.value || null)}
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <label
+              className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground"
+              htmlFor="paper-composition-picker"
             >
-              {compositionPapers.map((p) => (
-                <option key={p.id} value={p.id}>
-                  {paperOptionLabel(p)}
-                </option>
-              ))}
-            </select>
-          </label>
+              <span className="font-semibold uppercase tracking-[0.18em] text-[11px]">
+                Paper
+              </span>
+              <select
+                id="paper-composition-picker"
+                data-testid="paper-composition-picker"
+                className="rounded-lg border border-clay-200 bg-white px-2 py-1 text-xs"
+                value={activePaper?.id || ""}
+                onChange={(e) => setSelectedPaperId(e.target.value || null)}
+              >
+                {compositionPapers.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {paperOptionLabel(p)}
+                  </option>
+                ))}
+              </select>
+            </label>
+            {activePaperUrl ? (
+              <a
+                href={activePaperUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs text-clay-700 hover:underline inline-flex items-center gap-1"
+                data-testid="official-paper-link"
+              >
+                Official question paper <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
+            ) : null}
+          </div>
           <PaperCompositionCard
             paperId={activePaper?.id || null}
             paperLabel={activePaper ? paperOptionLabel(activePaper) : null}
