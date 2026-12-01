@@ -99,7 +99,12 @@ jobs:
       - uses: supabase/setup-cli@v1
         if: steps.changes.outputs.run_e2e == 'true'
         with:
-          version: latest
+          # Pinned. `latest` is resolved through the GitHub API on every run,
+          # which fails the job when the runner is rate-limited ("Failed to
+          # resolve latest Supabase CLI release: rate limit exceeded"), and it
+          # lets a CLI release break CI with no change in this repo (the
+          # [inbucket] -> [local_smtp] rename did). Bump deliberately.
+          version: 3.5.0
 
       - name: Start Supabase (applies migrations)
         if: steps.changes.outputs.run_e2e == 'true'
