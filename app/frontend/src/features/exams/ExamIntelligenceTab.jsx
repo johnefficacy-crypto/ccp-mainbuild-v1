@@ -64,17 +64,18 @@ function paperOptionLabel(p) {
   return [p.year, p.phase_name, p.paper_code].filter(Boolean).join(" · ") || p.id;
 }
 
+// How many past papers show before the "Show all" toggle.
+const PAST_PAPERS_PREVIEW = 12;
+
 function PaperRow({ p }) {
+  const title = [p.phase_name, p.year, p.subject_name].filter(Boolean).join(" · ") || "Paper";
   return (
     <li className="flex items-start justify-between gap-3 py-2 border-b border-clay-100/80 last:border-0">
       <div className="min-w-0">
-        <div className="text-sm font-medium truncate">
-          {p.phase_name || "Paper"} · {p.year}
-          {p.paper_code ? ` · ${p.paper_code}` : ""}
-        </div>
-        <div className="text-[11px] text-muted-foreground">
-          {p.paper_date || "Date n/a"}
-        </div>
+        <div className="text-sm font-medium truncate">{title}</div>
+        {p.paper_date ? (
+          <div className="text-[11px] text-muted-foreground">{p.paper_date}</div>
+        ) : null}
       </div>
       {p.source_url ? (
         <a
@@ -128,6 +129,7 @@ export default function ExamIntelligenceTab({ examSlug }) {
   // Composition is a per-PAPER question, so the card needs one paper chosen.
   // null means "not chosen yet" and resolves to the newest paper below.
   const [selectedPaperId, setSelectedPaperId] = useState(null);
+  const [showAllPapers, setShowAllPapers] = useState(false);
 
   useEffect(() => {
     // Reset when the user switches exams so a leftover t1 from UPSC
@@ -236,7 +238,7 @@ export default function ExamIntelligenceTab({ examSlug }) {
         <span>
           {data.competition_series?.length || 0} reviewed cycles ·{" "}
           {data.pyq_papers?.length || 0} verified PYQ papers ·{" "}
-          {data.difficulty_heatmap?.verified_question_count || 0} tagged questions
+          {data.difficulty_heatmap?.verified_question_count || 0} verified questions
         </span>
       </div>
 
@@ -260,7 +262,7 @@ export default function ExamIntelligenceTab({ examSlug }) {
             low-value in this teaser. See PR body. */}
         <div className="mt-3">
           <div className="rounded-xl bg-clay-50/70 border border-clay-100 p-3 sm:max-w-xs">
-            <div className="text-[10px] uppercase tracking-wider text-clay-700">Verified tagged questions</div>
+            <div className="text-[10px] uppercase tracking-wider text-clay-700">Verified questions</div>
             <div className="font-heading text-2xl font-semibold mt-1" data-testid="verified-question-count">
               {(data.difficulty_heatmap?.verified_question_count || 0).toLocaleString("en-IN")}
             </div>
@@ -475,11 +477,24 @@ export default function ExamIntelligenceTab({ examSlug }) {
         {(data.pyq_papers || []).length === 0 ? (
           <div className="mt-3 text-sm text-muted-foreground">No verified PYQ papers yet.</div>
         ) : (
-          <ul className="mt-3">
-            {data.pyq_papers.slice(0, 12).map((p) => (
-              <PaperRow key={p.id} p={p} />
-            ))}
-          </ul>
+          <>
+            <ul className="mt-3" data-testid="past-papers-list">
+              {(showAllPapers ? data.pyq_papers : data.pyq_papers.slice(0, PAST_PAPERS_PREVIEW)).map((p) => (
+                <PaperRow key={p.id} p={p} />
+              ))}
+            </ul>
+            {data.pyq_papers.length > PAST_PAPERS_PREVIEW ? (
+              <button
+                type="button"
+                className="btn btn-ghost text-xs mt-2"
+                onClick={() => setShowAllPapers((v) => !v)}
+                aria-expanded={showAllPapers}
+                data-testid="past-papers-toggle"
+              >
+                {showAllPapers ? "Show fewer" : `Show all ${data.pyq_papers.length}`}
+              </button>
+            ) : null}
+          </>
         )}
       </div>
 

@@ -100,165 +100,65 @@ def _summary(sb: SBStub) -> dict:
     return r.json()
 
 
-def _all_papers_practiceable(seed: dict) -> dict:
-    """Make every seeded bank row actively projected.
-
-    `papers[]` now lists only launchable papers (PRACTICE-PAPER-01), so a test
-    about CARD IDENTITY must state that both its papers are practiceable —
-    otherwise it silently depends on the picker filter and fails for a reason
-    that has nothing to do with what it is testing.
-    """
-    seed["pyq_mock_question_projections"] = [
-        {"mock_question_id": b["id"], "sync_status": "active"}
-        for b in seed["mock_question_bank"]
-    ]
-    return seed
-
-
 def test_pyq_summary_verified_only():
     body = _summary(SBStub(_seed()))
     # p3 (pending paper) and q4 (pending question) / q5 (on pending paper) excluded.
-    assert body["totals"]["papers"] == 2
-    assert body["totals"]["questions"] == 3
-    # `papers[]` is the practice picker's list, so it carries only what can
-    # launch (PRACTICE-PAPER-01). p2 has no active projection, so it is counted
-    # in totals but not offered as a card. Before this change it appeared as a
-    # permanently disabled card, which for a descriptive optional paper meant a
-    # card that could never become enabled.
-    assert {p["paper_id"] for p in body["papers"]} == {"p1"}
-    assert body["totals"]["practiceable_papers"] == 1
+    assert body["totals"] == {"papers": 2, "questions": 3}
+    assert body["years_available"] == [2023, 2024]
 
 
-def test_pyq_summary_counts_by_year_phase_subject_difficulty():
+def test_pyq_summary_counts_by_year_phase_subject():
     body = _summary(SBStub(_seed()))
     by_year = {row["year"]: row for row in body["by_year"]}
     assert by_year[2024]["questions"] == 2 and by_year[2024]["papers"] == 1
     assert by_year[2023]["questions"] == 1 and by_year[2023]["papers"] == 1
 
-    by_phase = {row["phase_slug"]: row for row in body["by_phase"]}
-    assert by_phase["prelims"]["questions"] == 3
-    assert by_phase["prelims"]["phase_name"] == "Prelims"
+    assert [(r["phase_name"], r["questions"]) for r in body["by_phase"]] == [("Prelims", 3)]
+    assert body["by_phase"][0]["phase_key"]
 
-    by_diff = {row["difficulty"]: row["questions"] for row in body["by_difficulty"]}
-    assert by_diff == {"medium": 2, "hard": 1}
-
-    by_subject = {row["subject_name"]: row["questions"] for row in body["by_subject"]}
-    assert by_subject == {"General Studies": 3}
-
-
-def test_pyq_summary_paper_practice_ready_count_uses_active_projection():
-    body = _summary(SBStub(_seed()))
-    papers = {p["paper_id"]: p for p in body["papers"]}
-    # p1: b1 + b2 active → 2 ready, enabled.
-    assert papers["p1"]["practice_ready_count"] == 2
-    assert papers["p1"]["practice_enabled"] is True
-    # p2: b3 projection inactive → 0 ready, disabled (even though q3 is verified).
-    # p2's active projection points at a question that is not practice-ready, so
-    # it never reaches the picker at all.
-    assert "p2" not in papers
-    assert body["totals"]["projected_practice_ready"] == 2
-
-
-def test_practice_ready_ignores_active_projection_on_unverified_paper():
-    """An active, snapshot-ready projected bank row on a PENDING paper must not
-    inflate the verified-only summary totals (checkpost #944 finding 1)."""
-    seed = _seed()
-    # b4 is fully launchable BUT its paper p3 is pending (excluded from summary).
-    seed["mock_question_bank"].append(
-        {"id": "b4", "exam_id": "e1", "pyq_paper_id": "p3", "pyq_question_id": "q5", "reviewer_status": "verified", "valid_until": None, "question_text": "Q5", "question_type": "mcq", "correct_option_id": "mo4a"}
-    )
-    seed["mock_question_options"] += [
-        {"id": "mo4a", "question_id": "b4", "option_index": 0, "option_text": "one", "is_correct": True},
-        {"id": "mo4b", "question_id": "b4", "option_index": 1, "option_text": "two", "is_correct": False},
+    assert body["by_subject"] == [
+        {"subject_id": "s1", "subject_name": "General Studies", "questions": 3}
     ]
-    seed["pyq_mock_question_projections"].append({"mock_question_id": "b4", "sync_status": "active"})
-
-    body = _summary(SBStub(seed))
-    # Still only p1's two ready rows — p3 is not a verified paper.
-    assert body["totals"]["projected_practice_ready"] == 2
-    # `papers[]` is the practice picker's list, so it carries only what can
-    # launch (PRACTICE-PAPER-01). p2 has no active projection, so it is counted
-    # in totals but not offered as a card. Before this change it appeared as a
-    # permanently disabled card, which for a descriptive optional paper meant a
-    # card that could never become enabled.
-    assert {p["paper_id"] for p in body["papers"]} == {"p1"}
-    assert body["totals"]["practiceable_papers"] == 1
 
 
-def test_practice_ready_excludes_snapshot_unready_row():
-    """An active projection whose frozen snapshot lacks options/correct answer
-    must not count as practice-ready (checkpost #944 finding 2)."""
+def test_pyq_summary_carries_no_internal_state():
+    """EI-REDESIGN-1 L5: projection/practice-ready counts, per-paper cards and
+    the difficulty split are gone from the learner payload."""
+    body = _summary(SBStub(_seed()))
+    assert set(body) == {
+        "exam_id", "verified_only", "totals", "years_available", "recall_basis",
+        "by_year", "by_phase", "by_subject", "by_topic",
+    }
+    assert set(body["totals"]) == {"papers", "questions"}
+
+
+def test_by_subject_has_no_bucket_for_questions_without_a_primary_tag():
+    """A verified question with no primary tag is counted in the total but gets
+    no subject row — there is no 'Untagged' bucket on the learner surface."""
     seed = _seed()
-    # b5 on p1: active projection, but no options and no correct_option_id.
-    seed["mock_question_bank"].append(
-        {"id": "b5", "exam_id": "e1", "pyq_paper_id": "p1", "pyq_question_id": "q1", "reviewer_status": "verified", "valid_until": None, "question_text": "broken", "question_type": "mcq", "correct_option_id": None}
-    )
-    seed["pyq_mock_question_projections"].append({"mock_question_id": "b5", "sync_status": "active"})
-
-    body = _summary(SBStub(seed))
-    papers = {p["paper_id"]: p for p in body["papers"]}
-    # p1 still only 2 ready (b1, b2) — the broken b5 does not count.
-    assert papers["p1"]["practice_ready_count"] == 2
-    assert body["totals"]["projected_practice_ready"] == 2
-
-
-def test_by_subject_untagged_bucket_sums_to_total():
-    """Verified questions with no primary-subject mapping fall into an explicit
-    'Untagged' bucket so by_subject sums to totals.questions (finding 3)."""
-    seed = _seed()
-    # q3 loses its primary subject tag → becomes untagged.
     seed["pyq_question_topic_tags"] = [t for t in seed["pyq_question_topic_tags"] if t["question_id"] != "q3"]
     body = _summary(SBStub(seed))
-    by_subject = {row["subject_name"]: row["questions"] for row in body["by_subject"]}
-    assert by_subject.get("General Studies") == 2
-    assert by_subject.get("Untagged") == 1
-    assert sum(row["questions"] for row in body["by_subject"]) == body["totals"]["questions"]
+    assert body["totals"]["questions"] == 3
+    assert [(r["subject_name"], r["questions"]) for r in body["by_subject"]] == [("General Studies", 2)]
+    assert all(r["subject_id"] for r in body["by_subject"])
 
 
-def test_pyq_summary_paper_card_exposes_reviewed_set_identity():
-    """Two same-year/same-phase papers must be distinguishable on the learner
-    card via reviewed paper_code + set label (audit 2026-07-14 defect #1)."""
+def test_by_topic_practice_enabled_follows_the_active_projection():
+    """`practice_enabled` mirrors what topic-mode launch would assemble: b1/b2
+    are actively projected on topic t1, so its row can launch."""
     seed = _seed()
-    # Two CSAT papers, identical year + phase, differing only by set.
-    seed["pyq_papers"] = [
-        {"id": "p1", "exam_id": "e1", "year": 2025, "exam_phase_id": "ph1",
-         "trust_status": "verified", "paper_code": "GS-PAPER-II-CSAT",
-         "metadata": {"set_code": "A", "paper_set": "SET-A", "note": "internal-only"}},
-        {"id": "p2", "exam_id": "e1", "year": 2025, "exam_phase_id": "ph1",
-         "trust_status": "verified", "paper_code": "GS-PAPER-II-CSAT",
-         "metadata": {"set_code": "B", "paper_set": "SET-B", "note": "internal-only"}},
-    ]
-    _all_papers_practiceable(seed)
+    for row in seed["mock_question_bank"]:
+        row["topic_id"] = "t1"
     body = _summary(SBStub(seed))
-    cards = {p["paper_id"]: p for p in body["papers"]}
-    assert cards["p1"]["paper_code"] == "GS-PAPER-II-CSAT"
-    assert cards["p1"]["set_label"] == "Set A"
-    assert cards["p2"]["set_label"] == "Set B"
-    # Same year + phase, yet each card carries a distinct reviewed identity.
-    assert cards["p1"]["year"] == cards["p2"]["year"] == 2025
-    assert cards["p1"]["phase_slug"] == cards["p2"]["phase_slug"] == "prelims"
-    assert cards["p1"]["set_label"] != cards["p2"]["set_label"]
-    # The raw metadata blob (internal notes) is never surfaced on the card.
-    assert "metadata" not in cards["p1"]
-    assert "note" not in cards["p1"]
+    (row,) = body["by_topic"]
+    assert row["topic_id"] == "t1" and row["questions"] == 3
+    assert row["practice_mode"] == "topic"
+    assert row["practice_enabled"] is True
 
-
-def test_pyq_summary_set_label_falls_back_to_paper_set():
-    """When only paper_set is present it is normalized to a 'Set X' label; a
-    paper with no set identity carries a null label (no set pill)."""
-    seed = _seed()
-    seed["pyq_papers"] = [
-        {"id": "p1", "exam_id": "e1", "year": 2025, "exam_phase_id": "ph1",
-         "trust_status": "verified", "paper_code": "GS-PAPER-II-CSAT",
-         "metadata": {"paper_set": "SET-B"}},
-        {"id": "p2", "exam_id": "e1", "year": 2024, "exam_phase_id": "ph1",
-         "trust_status": "verified", "paper_code": "GS-PAPER-I", "metadata": {}},
-    ]
-    _all_papers_practiceable(seed)
-    body = _summary(SBStub(seed))
-    cards = {p["paper_id"]: p for p in body["papers"]}
-    assert cards["p1"]["set_label"] == "Set B"
-    assert cards["p2"]["set_label"] is None
+    # No active projection at all -> nothing to launch -> no Practice button.
+    seed["pyq_mock_question_projections"] = []
+    (row,) = _summary(SBStub(seed))["by_topic"]
+    assert row["practice_enabled"] is False
 
 
 def test_pyq_summary_totals_survive_server_row_cap(monkeypatch):
@@ -309,34 +209,25 @@ def test_pyq_list_includes_phase_and_subject_metadata():
     assert q1["phase_slug"] == "prelims"
     assert q1["phase_name"] == "Prelims"
     assert q1["subject_name"] == "General Studies"
-    assert q1["topic_names"] == ["Polity"]
+    assert q1["topics"] == [{"id": "t1", "name": "Polity"}]
+    assert "topic_names" not in q1 and "topic_tags" not in q1
+    assert "source_type" not in q1
 
 
-# ── picker eligibility (PRACTICE-PAPER-01) ─────────────────────────────────
+# ── learner paper set: structural exclusions ───────────────────────────────
 
-def test_picker_excludes_descriptive_only_thematic_and_retired_papers():
-    """`papers[]` is the paper-practice picker's list. It must offer exactly the
-    papers that will launch:
-
-      * a descriptive-only paper (UPSC Mains optional) has no projection, so it
-        is excluded — that is the bug this work exists for;
-      * a thematic collection is not a paper at all and is excluded before any
-        projection read;
-      * a retired row is superseded lineage and is excluded the same way;
-      * an MCQ paper with an active projection is included.
-    """
+def test_thematic_and_retired_papers_are_not_counted():
+    """A thematic collection is not a paper and a retired row is superseded
+    lineage; neither is counted, charted or listed."""
     seed = _seed()
     seed["pyq_papers"] = [
         {"id": "p1", "exam_id": "e1", "year": 2024, "exam_phase_id": "ph1",
          "trust_status": "verified", "metadata": {}},
-        # descriptive optional paper — verified, but nothing projected
         {"id": "pd", "exam_id": "e1", "year": 2019, "exam_phase_id": "ph1",
          "trust_status": "verified", "metadata": {"paper_kind": "optional"}},
-        # thematic half of the optional corpus — never paper-shaped
-        {"id": "pt", "exam_id": "e1", "year": 2019, "exam_phase_id": "ph1",
+        {"id": "pt", "exam_id": "e1", "year": 2018, "exam_phase_id": "ph1",
          "trust_status": "verified", "metadata": {"corpus_half": "thematic"}},
-        # retired bucket kept for lineage after a split
-        {"id": "pr", "exam_id": "e1", "year": 2019, "exam_phase_id": "ph1",
+        {"id": "pr", "exam_id": "e1", "year": 2017, "exam_phase_id": "ph1",
          "trust_status": "verified", "metadata": {"retired": True}},
     ]
     seed["pyq_questions"] = [
@@ -349,18 +240,6 @@ def test_picker_excludes_descriptive_only_thematic_and_retired_papers():
         {"id": "qr", "pyq_paper_id": "pr", "question_number": 1, "question_text": "Retired",
          "observed_difficulty": "easy", "reviewer_status": "verified"},
     ]
-    # Only the MCQ paper is projected. The descriptive/thematic/retired papers
-    # have verified questions but no bank rows at all - exactly the live shape.
-    seed["mock_question_bank"] = [
-        {"id": "b1", "exam_id": "e1", "pyq_paper_id": "p1", "pyq_question_id": "q1",
-         "reviewer_status": "verified", "valid_until": None, "question_text": "Q1",
-         "question_type": "mcq", "correct_option_id": "mo1a"},
-    ]
-    seed["pyq_mock_question_projections"] = [{"mock_question_id": "b1", "sync_status": "active"}]
-
     body = _summary(SBStub(seed))
-    assert {p["paper_id"] for p in body["papers"]} == {"p1"}
-    assert body["totals"]["practiceable_papers"] == 1
-    # Thematic and retired rows are dropped from the summary entirely - they are
-    # not papers - so they do not inflate the paper count either.
-    assert body["totals"]["papers"] == 2  # p1 + pd; pt and pr are not papers
+    assert body["totals"] == {"papers": 2, "questions": 2}  # p1 + pd
+    assert body["years_available"] == [2019, 2024]

@@ -8,6 +8,7 @@ import useAnswerSync, { SYNC } from "./useAnswerSync";
 import AnswerSyncIndicator from "./AnswerSyncIndicator";
 import QuestionStem from "./components/questions/shared/QuestionStem";
 import QuestionStimuli from "./components/questions/shared/QuestionStimuli";
+import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLabel";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { formatOptionLabel } from "./optionLabels";
 
@@ -647,6 +648,7 @@ export default function MockAttemptShell() {
                   onRetry={() => answerSync.retryNow(q.question_id)}
                 />
               </div>
+              <QuestionSourceLabel question={q} style={styles.qSource} />
               {/* Structured stem + shared passage/table stimuli so statement,
                   match-the-following, and list questions render legibly instead
                   of collapsing into one flat paragraph. */}
@@ -887,6 +889,7 @@ const styles = {
   questionCard: { padding: "20px 28px 12px", maxWidth: 900, margin: 0, width: "100%", textAlign: "left" },
   qMetaRow: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 10 },
   qMeta: { fontSize: 13, color: "#6b7280" },
+  qSource: { fontSize: 11, letterSpacing: "0.06em", textTransform: "uppercase", color: "#9ca3af", marginBottom: 10 },
   qText: { fontSize: 17, lineHeight: 1.6, marginBottom: 20, color: "#f3f4f6" },
   options: { display: "flex", flexDirection: "column", gap: 10 },
   optBtn: { padding: "12px 16px", borderRadius: 8, color: "#f9fafb", cursor: "pointer", textAlign: "left", fontSize: 15, display: "flex", gap: 10, alignItems: "flex-start" },

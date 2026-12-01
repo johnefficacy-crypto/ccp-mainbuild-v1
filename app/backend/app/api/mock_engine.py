@@ -17,7 +17,11 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
-from app.study_os.pyq_practice import diagnose_empty_pool, start_pyq_practice
+from app.study_os.pyq_practice import (
+    RollupTargetError,
+    diagnose_empty_pool,
+    start_pyq_practice,
+)
 from app.study_os.mastery_writer import (
     MasteryClassificationNotReady,
     MasteryWriter,
@@ -74,7 +78,8 @@ class SubmitBody(BaseModel):
 
 
 class StartPracticeBody(BaseModel):
-    mode: Literal["paper", "section", "topic"]
+    # "topic_rollup": a top-level topic plus its active descendants as one set.
+    mode: Literal["paper", "section", "topic", "topic_rollup"]
     target_id: str = Field(min_length=1)
     exam_id: str | None = None
     limit: int = Field(default=100, ge=1, le=200)
@@ -106,6 +111,8 @@ async def start_practice(
             limit=body.limit,
             include_other_tier=body.include_other_tier,
         )
+    except RollupTargetError as exc:
+        raise HTTPException(status_code=422, detail={"detail": str(exc), "code": exc.code})
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
     except RuntimeError:

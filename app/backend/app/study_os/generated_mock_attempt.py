@@ -100,6 +100,31 @@ def _parse_negative_marking(value) -> float:
         return _DEFAULT_MARKS_PER_WRONG
 
 
+def _load_paper_source_types(sb, paper_ids: list) -> dict[str, str]:
+    """``{pyq_paper_id: source_type}`` for the projected rows' source papers.
+
+    Best-effort and display-only: a failed read returns what it has (possibly
+    nothing) rather than blocking the freeze — the attempt then shows the
+    year-only source label.
+    """
+    ids = [p for p in dict.fromkeys(paper_ids) if p]
+    out: dict[str, str] = {}
+    for chunk in _chunks(ids, _ID_BATCH):
+        rows = safe_required(
+            lambda c=chunk: sb.table("pyq_papers")
+            .select("id,source_type")
+            .in_("id", c)
+            .execute(),
+            op="generated_mock_attempt.load_paper_source_types",
+            log=logger,
+            allow_empty=True,
+        )
+        for row in rows or []:
+            if row.get("id") and row.get("source_type"):
+                out[row["id"]] = row["source_type"]
+    return out
+
+
 def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     """Fetch question rows + ordered options for the selected ids.
 
@@ -192,11 +217,16 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     for s in (stim_data or []):
         stim_by_q.setdefault(s["mock_question_id"], []).append(s)
     seq_by_pyq = _load_sequence_records(sb, [r.get("pyq_question_id") for r in q_rows])
+    paper_source = _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows])
     return {
         r["id"]: {
             **r,
             "options": opts_by_q.get(r["id"], []),
             "stimuli": stim_by_q.get(r["id"], []),
+            # The source paper's provenance (official / memory_based / ...), frozen
+            # into the snapshot so the attempt can say a PYQ is a recall. None for
+            # authored rows and when the paper read failed.
+            "pyq_source_type": paper_source.get(r.get("pyq_paper_id")),
             # Reviewed ordering answer (pyq_questions.metadata.correct_order), for
             # _question_snapshot to validate and freeze. Absent → plain MCQ.
             "pyq_sequence_record": seq_by_pyq.get(str(r.get("pyq_question_id"))),

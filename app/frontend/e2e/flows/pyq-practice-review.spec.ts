@@ -14,8 +14,8 @@ import {
  * because the workspace seed had no projected verified-PYQ pool.
  *
  * Drives the real learner path end-to-end: open the top-level Exam Intelligence
- * detail surface → PYQ Explorer intelligence overview + practice-by-paper cards
- * (`/pyq-summary`) → launch practice from a launch-accurate paper card
+ * detail surface → PYQ Explorer overview (`/pyq-summary`) → Browse questions
+ * (`/pyqs`) → launch paper practice from the seeded paper's question card
  * (`POST /practice/start` → generated-blueprint attempt) → answer every question
  * on the shared attempt shell → submit → result → review with the projected
  * question's printed correct answer. This also validates the live schema path
@@ -37,7 +37,7 @@ test.describe("Flow: projected-PYQ practice → submit → review", () => {
     await resetPyqPracticeAttempts(user.id);
   });
 
-  test("verified paper card → practice attempt → submit → review", async ({ page }) => {
+  test("verified paper → practice attempt → submit → review", async ({ page }) => {
     await loginViaUi(page);
     await expect(page.getByTestId("auth-checking")).toBeHidden({ timeout: 90_000 });
     await expect(page.getByTestId("backend-sync-pending")).toBeHidden({ timeout: 90_000 });
@@ -52,8 +52,15 @@ test.describe("Flow: projected-PYQ practice → submit → review", () => {
     // Intelligence overview comes from /pyq-summary (verified-only distributions).
     await expect(page.getByTestId("pyq-summary-charts")).toBeVisible({ timeout: 30_000 });
 
-    // Practice-by-paper: our verified, actively-projected paper offers a Practice CTA.
-    const practiceBtn = page.getByTestId("pyq-paper-practice-btn").first();
+    // The explorer is subject-first (EI-REDESIGN-1); paper practice is launched
+    // from a question card in Browse. Pick the seeded paper's own card so the
+    // attempt holds exactly its questions.
+    await page.getByTestId("pyq-browse-toggle").click();
+    const practiceBtn = page
+      .getByTestId("pyq-question-card")
+      .filter({ hasText: "PYQ practice question" })
+      .first()
+      .getByTestId("pyq-practice-paper-btn");
     await expect(practiceBtn).toBeEnabled({ timeout: 30_000 });
 
     const startResponse = page.waitForResponse(

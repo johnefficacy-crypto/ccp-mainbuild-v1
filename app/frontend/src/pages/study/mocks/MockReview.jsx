@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import QuestionRenderer from "./components/questions/QuestionRenderer";
 import SolutionStrategyPanel from "./components/questions/shared/SolutionStrategyPanel";
+import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLabel";
 import { errorTypeLabel } from "./errorTypeLabels";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 
@@ -187,6 +188,10 @@ export default function MockReview() {
           <h3 className="font-heading text-lg">
             Q{current._num} · <span data-testid="review-error-label">{errorTypeLabel(current.error_type)}</span>
           </h3>
+          <QuestionSourceLabel
+            question={current.question_snapshot}
+            className="mt-0.5 font-mono text-[11px] uppercase tracking-wider text-clay-700"
+          />
           {currentStimulusStrategyGroups.map((group) => (
             <SolutionStrategyPanel
               key={group.pyq_stimulus_id}

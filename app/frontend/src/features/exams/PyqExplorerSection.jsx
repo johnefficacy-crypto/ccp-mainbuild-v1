@@ -1,19 +1,15 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ChevronDown, ChevronUp, Search } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { setAttemptReturnContext } from "../../pages/study/mocks/attemptReturnContext";
 import PyqSummaryCharts from "./PyqSummaryCharts";
-import PyqPaperPracticeCards from "./PyqPaperPracticeCards";
+import PyqSubjectTopics from "./PyqSubjectTopics";
 
-const DIFFICULTY_OPTIONS = [
-  { value: "", label: "Any difficulty" },
-  { value: "easy", label: "Easy" },
-  { value: "medium", label: "Medium" },
-  { value: "hard", label: "Hard" },
-  { value: "unknown", label: "Unknown" },
-];
+// Topic practice launches with the launcher's maximum set size, so a topic
+// with more than the default 100 questions is not silently cut short.
+const TOPIC_PRACTICE_LIMIT = 200;
 
 function FilterSelect({ label, value, onChange, options }) {
   return (
@@ -36,17 +32,12 @@ function FilterSelect({ label, value, onChange, options }) {
 
 function QuestionCard({ q, onPractice, practicing, practiceDisabled }) {
   const [expanded, setExpanded] = useState(false);
-  // Pair topic_tags with topic_names by index — the same pairing the topic-filter
-  // dropdown uses (q.topic_names[i] belongs to q.topic_tags[i]). Keep only pairs
-  // that resolve cleanly so a length mismatch can never render "undefined", and a
-  // question with 0 tags simply yields no pills.
-  const topicPills = useMemo(() => {
-    const tags = q.topic_tags || [];
-    const names = q.topic_names || [];
-    return tags
-      .map((t, i) => ({ id: t?.topic_id, name: names[i] }))
-      .filter((p) => p.id && p.name);
-  }, [q.topic_tags, q.topic_names]);
+  // `topics` arrives as {id, name} pairs, so a name can never be shown against
+  // the wrong topic. Keep only complete pairs.
+  const topicPills = useMemo(
+    () => (q.topics || []).filter((t) => t?.id && t?.name),
+    [q.topics]
+  );
   return (
     <div className="rounded-xl border border-clay-100 bg-white p-4 space-y-2" data-testid="pyq-question-card">
       <div className="flex items-start justify-between gap-2">
@@ -63,7 +54,7 @@ function QuestionCard({ q, onPractice, practicing, practiceDisabled }) {
               {tp.name}
             </span>
           ))}
-          {q.difficulty && q.difficulty !== "unknown" ? (
+          {["easy", "medium", "hard"].includes(q.difficulty) ? (
             <span className="pill pill-dusk text-[11px] capitalize">{q.difficulty}</span>
           ) : null}
           {q.question_number != null ? (
@@ -99,7 +90,7 @@ function QuestionCard({ q, onPractice, practicing, practiceDisabled }) {
 
       {expanded && (
         <div className="mt-2 space-y-1.5">
-          {q.options.length > 0 && (
+          {(q.options || []).length > 0 && (
             <ul className="space-y-1">
               {q.options.map((opt) => (
                 <li
@@ -133,28 +124,46 @@ function QuestionCard({ q, onPractice, practicing, practiceDisabled }) {
   );
 }
 
-function useDebounce(value, delay) {
-  const [debounced, setDebounced] = useState(value);
-  useEffect(() => {
-    const t = setTimeout(() => setDebounced(value), delay);
-    return () => clearTimeout(t);
-  }, [value, delay]);
-  return debounced;
+const RECALL_DISCLOSURE =
+  "These questions are reconstructed from candidates' recollections. Wording and answer keys may differ from the actual paper.";
+
+function ChipGroup({ label, value, onChange, options, testId }) {
+  if (options.length === 0) return null;
+  return (
+    <div className="flex flex-col gap-1 min-w-0" data-testid={testId}>
+      <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-semibold">{label}</span>
+      <div className="flex flex-wrap gap-1.5" role="group" aria-label={label}>
+        {options.map((o) => {
+          const selected = value === o.value;
+          return (
+            <button
+              key={o.value}
+              type="button"
+              aria-pressed={selected}
+              onClick={() => onChange(selected ? "" : o.value)}
+              className={`pill text-xs ${selected ? "pill-ink" : "pill-outline hover:bg-clay-50"}`}
+            >
+              {o.label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
 }
 
 export default function PyqExplorerSection({ examSlug, examName }) {
   const navigate = useNavigate();
   const { run, busy } = useApiAction();
 
-  // Intelligence overview + paper cards (default primary view).
+  // Overview, subject tabs and topic rows all come from one summary read.
   const [summary, setSummary] = useState(null);
 
-  // Learner filters (Browse section). Source/Trust is intentionally gone.
-  const [year, setYear] = useState("");
-  const [phase, setPhase] = useState(""); // phase_slug
+  // The active subject tab scopes both the topic list and Browse.
   const [subject, setSubject] = useState(""); // subject_id
+  const [year, setYear] = useState("");
+  const [phase, setPhase] = useState(""); // phase_key
   const [topic, setTopic] = useState(""); // topic_id
-  const [difficulty, setDifficulty] = useState("");
 
   const [browseOpen, setBrowseOpen] = useState(false);
   const [page, setPage] = useState(1);
@@ -163,15 +172,9 @@ export default function PyqExplorerSection({ examSlug, examName }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const [practicingPaperId, setPracticingPaperId] = useState(null);
+  const [practicingId, setPracticingId] = useState(null);
   const [practiceError, setPracticeError] = useState("");
 
-  const [topicOptions, setTopicOptions] = useState([]); // {id, name, subject_id}
-  const auxLoaded = useRef(false);
-
-  const debouncedYear = useDebounce(year, 300);
-
-  // ── intelligence summary (totals, distributions, paper cards) ──────────────
   useEffect(() => {
     if (!examSlug) return undefined;
     let cancelled = false;
@@ -184,66 +187,24 @@ export default function PyqExplorerSection({ examSlug, examName }) {
     };
   }, [examSlug]);
 
-  // ── Topic filter options — derived from /pyqs, but strictly opt-in ─────────
-  // Fetched only AFTER Browse is opened (never on initial render, so the hub
-  // default hits /pyq-summary alone), once per mount, and paginated to
-  // completeness so no topic that first appears after page 1 is silently
-  // dropped. Fails closed: on any page error we clear the (possibly partial)
-  // set and allow a retry on the next open rather than showing a misleading
-  // partial topic list.
-  useEffect(() => {
-    if (!examSlug || !browseOpen || auxLoaded.current) return undefined;
-    auxLoaded.current = true;
-    let cancelled = false;
-    const PAGE_SIZE = 100;
-    const MAX_PAGES = 50; // safety cap (≤ 5000 questions) so this can't run away
-    (async () => {
-      const map = new Map();
-      try {
-        for (let pg = 1; pg <= MAX_PAGES; pg += 1) {
-          // eslint-disable-next-line no-await-in-loop
-          const d = await api.get(
-            `/api/exam-intelligence/exams/${examSlug}/pyqs?page=${pg}&page_size=${PAGE_SIZE}`
-          );
-          if (cancelled) return;
-          const rows = d?.items || [];
-          rows.forEach((q) => {
-            const tags = q.topic_tags || [];
-            const names = q.topic_names || [];
-            tags.forEach((t, i) => {
-              const name = names[i];
-              if (t?.topic_id && name && !map.has(t.topic_id)) {
-                map.set(t.topic_id, { id: t.topic_id, name, subject_id: q.subject_id || null });
-              }
-            });
-          });
-          const totalRows = Number.isFinite(d?.total) ? d.total : rows.length;
-          if (rows.length < PAGE_SIZE || pg * PAGE_SIZE >= totalRows) break;
-        }
-        if (!cancelled) setTopicOptions([...map.values()]);
-      } catch {
-        if (!cancelled) {
-          auxLoaded.current = false; // permit a retry next time Browse opens
-          setTopicOptions([]);
-        }
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [examSlug, browseOpen]);
+  const subjects = useMemo(
+    () => (summary?.by_subject || []).filter((r) => r.subject_id && r.subject_name),
+    [summary]
+  );
+  const activeSubjectId = subjects.some((s) => s.subject_id === subject)
+    ? subject
+    : subjects[0]?.subject_id || "";
 
   const buildUrl = useCallback(() => {
     const p = new URLSearchParams();
     p.set("page", page);
     p.set("page_size", 20);
-    if (debouncedYear) p.set("year", debouncedYear);
-    if (phase) p.set("phase", phase);
-    if (subject) p.set("subject_id", subject);
+    if (year) p.set("year", year);
+    if (phase) p.set("phase_key", phase);
+    if (activeSubjectId) p.set("subject_id", activeSubjectId);
     if (topic) p.set("topic_id", topic);
-    if (difficulty) p.set("difficulty", difficulty);
     return `/api/exam-intelligence/exams/${examSlug}/pyqs?${p.toString()}`;
-  }, [examSlug, page, debouncedYear, phase, subject, topic, difficulty]);
+  }, [examSlug, page, year, phase, activeSubjectId, topic]);
 
   // Browse list fetches only when the (collapsed-by-default) section is open.
   useEffect(() => {
@@ -267,29 +228,34 @@ export default function PyqExplorerSection({ examSlug, examName }) {
 
   useEffect(() => {
     setPage(1);
-  }, [debouncedYear, phase, subject, topic, difficulty]);
+  }, [year, phase, activeSubjectId, topic]);
+
+  const changeSubject = useCallback((id) => {
+    setSubject(id);
+    setTopic(""); // a topic belongs to one subject
+  }, []);
 
   const examId = summary?.exam_id || data?.exam_id || null;
 
-  const startPaperPractice = useCallback(
-    async (paperId) => {
-      if (!paperId || busy) return;
-      setPracticingPaperId(paperId);
+  // One launcher for every entry point. `mode` comes from the caller — for a
+  // topic row it is the API's `practice_mode`, never inferred here.
+  const startPractice = useCallback(
+    async ({ mode, targetId, limit, noun }) => {
+      if (!targetId || busy) return;
+      setPracticingId(targetId);
       setPracticeError("");
       await run({
         action: async () => {
           try {
             return await api.post("/api/study/mocks/practice/start", {
-              mode: "paper",
-              target_id: paperId,
+              mode,
+              target_id: targetId,
               ...(examId ? { exam_id: examId } : {}),
+              ...(limit ? { limit } : {}),
             });
           } catch (e) {
             // 409 = no pool for this selection, with zero writes. The backend
-            // now says WHY in {detail, code}; surface its text rather than the
-            // old one-size-fits-all sentence, which told a learner who picked a
-            // descriptive optional paper to wait for verification that will
-            // never make it practiceable.
+            // says WHY in {detail, code}; surface its text.
             if (e?.status === 409) {
               return { emptyPool: true, emptyPoolMessage: getApiErrorMessage(e) };
             }
@@ -299,8 +265,7 @@ export default function PyqExplorerSection({ examSlug, examName }) {
         onSuccess: (out) => {
           if (out?.emptyPool) {
             setPracticeError(
-              out.emptyPoolMessage ||
-                "This paper isn't available for practice yet — its questions need to be verified and projected to the mock bank first."
+              out.emptyPoolMessage || `This ${noun} isn't available for practice yet.`
             );
             return;
           }
@@ -312,55 +277,68 @@ export default function PyqExplorerSection({ examSlug, examName }) {
             navigate(`/app/study/mocks/attempts/${out.attempt_id}`);
             return;
           }
-          setPracticeError("This paper isn't available for practice yet.");
+          setPracticeError(`This ${noun} isn't available for practice yet.`);
         },
         errorMessage: "Couldn't start practice. Please try again.",
       });
-      setPracticingPaperId(null);
+      setPracticingId(null);
     },
     [run, busy, navigate, examId, examSlug, examName]
   );
 
+  const startPaperPractice = useCallback(
+    (paperId) => startPractice({ mode: "paper", targetId: paperId, noun: "paper" }),
+    [startPractice]
+  );
+  const startTopicPractice = useCallback(
+    (row) =>
+      startPractice({
+        mode: row.practice_mode || "topic",
+        targetId: row.topic_id,
+        limit: TOPIC_PRACTICE_LIMIT,
+        noun: "topic",
+      }),
+    [startPractice]
+  );
+
   const yearOptions = useMemo(
-    () => [
-      { value: "", label: "Any year" },
-      ...(summary?.by_year || []).map((r) => ({ value: String(r.year), label: String(r.year) })),
-    ],
+    () => (summary?.years_available || []).map((y) => ({ value: String(y), label: String(y) })),
     [summary]
   );
   const phaseOptions = useMemo(
-    () => [
-      { value: "", label: "Any phase" },
-      ...(summary?.by_phase || [])
-        .filter((r) => r.phase_slug)
-        .map((r) => ({ value: r.phase_slug, label: r.phase_name || r.phase_slug })),
-    ],
+    () =>
+      (summary?.by_phase || [])
+        .filter((r) => r.phase_key && r.phase_name)
+        .map((r) => ({ value: r.phase_key, label: r.phase_name })),
     [summary]
   );
-  const subjectOptions = useMemo(
-    () => [
-      { value: "", label: "Any subject" },
-      ...(summary?.by_subject || [])
-        .filter((r) => r.subject_id)
-        .map((r) => ({ value: r.subject_id, label: r.subject_name || "Subject" })),
-    ],
-    [summary]
-  );
+  // Topic options come straight from the summary's topic tree for the active
+  // subject — no paging through the question feed to discover them.
   const topicSelectOptions = useMemo(() => {
-    const scoped = subject ? topicOptions.filter((t) => t.subject_id === subject) : topicOptions;
-    return [{ value: "", label: "Any topic" }, ...scoped.map((t) => ({ value: t.id, label: t.name }))];
-  }, [topicOptions, subject]);
+    const out = [{ value: "", label: "Any topic" }];
+    (summary?.by_topic || [])
+      .filter((t) => t.subject_id === activeSubjectId && t.topic_name)
+      .forEach((t) => {
+        out.push({ value: t.topic_id, label: t.topic_name });
+        (t.microtopics || [])
+          .filter((m) => m.topic_name)
+          .forEach((m) => out.push({ value: m.topic_id, label: `— ${m.topic_name}` }));
+      });
+    return out;
+  }, [summary, activeSubjectId]);
 
   if (!examSlug) return null;
 
   const items = data?.items || [];
   const total = data?.total ?? 0;
   const totalPages = Math.ceil(total / 20) || 1;
-  const hasFilters = year || phase || subject || topic || difficulty;
+  const hasFilters = year || phase || topic;
+  const activeSubjectName = subjects.find((s) => s.subject_id === activeSubjectId)?.subject_name;
+  const showDisclosure = Boolean(summary?.recall_basis) && summary.recall_basis !== "official";
 
   return (
     <div className="space-y-6" data-testid="pyq-explorer">
-      {/* ── A. PYQ Intelligence overview ─────────────────────────────────── */}
+      {/* ── A. Overview ──────────────────────────────────────────────────── */}
       <div>
         <div className="font-heading text-lg font-semibold mb-3">PYQ intelligence</div>
         {summary ? (
@@ -370,6 +348,11 @@ export default function PyqExplorerSection({ examSlug, examName }) {
             Loading PYQ intelligence…
           </div>
         )}
+        {showDisclosure ? (
+          <p className="mt-3 text-xs text-muted-foreground" data-testid="pyq-recall-disclosure">
+            {RECALL_DISCLOSURE}
+          </p>
+        ) : null}
       </div>
 
       {practiceError ? (
@@ -382,17 +365,23 @@ export default function PyqExplorerSection({ examSlug, examName }) {
         </div>
       ) : null}
 
-      {/* ── B. Practice by paper (primary) ───────────────────────────────── */}
-      <div>
-        <div className="font-heading text-lg font-semibold mb-3">Practice by paper</div>
-        <PyqPaperPracticeCards
-          papers={summary?.papers}
-          onPractice={startPaperPractice}
-          practicingPaperId={practicingPaperId}
-          practiceDisabled={busy}
-          sr={busy}
-        />
-      </div>
+      {/* ── B. By subject → topics (primary) ─────────────────────────────── */}
+      {subjects.length > 0 ? (
+        <div>
+          <div className="font-heading text-lg font-semibold mb-3">By subject</div>
+          <PyqSubjectTopics
+            subjects={subjects}
+            topics={summary?.by_topic}
+            yearsAvailable={summary?.years_available}
+            totalQuestions={summary?.totals?.questions}
+            activeSubjectId={activeSubjectId}
+            onSubjectChange={changeSubject}
+            onPractice={startTopicPractice}
+            practicingId={busy ? practicingId : null}
+            practiceDisabled={busy}
+          />
+        </div>
+      ) : null}
 
       {/* ── C. Browse questions (secondary, collapsible) ─────────────────── */}
       <div>
@@ -403,27 +392,27 @@ export default function PyqExplorerSection({ examSlug, examName }) {
           aria-expanded={browseOpen}
           className="w-full flex items-center justify-between soft-card rounded-2xl px-4 py-3"
         >
-          <span className="font-heading text-lg font-semibold">Browse questions</span>
+          <span className="font-heading text-lg font-semibold">
+            Browse questions{activeSubjectName ? ` · ${activeSubjectName}` : ""}
+          </span>
           {browseOpen ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
         </button>
 
         {browseOpen && (
           <div className="mt-3 space-y-4" data-testid="pyq-browse">
-            <div className="soft-card rounded-2xl p-4 flex flex-wrap gap-3 items-end">
-              <FilterSelect label="Year" value={year} onChange={setYear} options={yearOptions} />
-              <FilterSelect label="Phase" value={phase} onChange={setPhase} options={phaseOptions} />
-              <FilterSelect label="Subject" value={subject} onChange={setSubject} options={subjectOptions} />
-              <FilterSelect label="Topic" value={topic} onChange={setTopic} options={topicSelectOptions} />
-              <FilterSelect label="Difficulty" value={difficulty} onChange={setDifficulty} options={DIFFICULTY_OPTIONS} />
+            <div className="soft-card rounded-2xl p-4 flex flex-wrap gap-x-5 gap-y-3 items-end">
+              <ChipGroup label="Year" value={year} onChange={setYear} options={yearOptions} testId="pyq-year-chips" />
+              <ChipGroup label="Phase" value={phase} onChange={setPhase} options={phaseOptions} testId="pyq-phase-chips" />
+              {topicSelectOptions.length > 1 ? (
+                <FilterSelect label="Topic" value={topic} onChange={setTopic} options={topicSelectOptions} />
+              ) : null}
               {hasFilters && (
                 <button
                   type="button"
                   onClick={() => {
                     setYear("");
                     setPhase("");
-                    setSubject("");
                     setTopic("");
-                    setDifficulty("");
                   }}
                   className="btn btn-ghost text-xs self-end"
                 >
@@ -431,7 +420,7 @@ export default function PyqExplorerSection({ examSlug, examName }) {
                 </button>
               )}
               <div className="ml-auto self-end text-xs text-muted-foreground">
-                {loading ? "Loading…" : `${total.toLocaleString()} verified question${total !== 1 ? "s" : ""}`}
+                {loading ? "Loading…" : `${total.toLocaleString()} question${total !== 1 ? "s" : ""}`}
               </div>
             </div>
 
@@ -450,9 +439,7 @@ export default function PyqExplorerSection({ examSlug, examName }) {
               >
                 <Search className="h-5 w-5 mx-auto text-clay-500" />
                 <div className="mt-2 font-heading text-base font-semibold">No questions found</div>
-                <p className="mt-1 text-xs text-muted-foreground">
-                  Try removing some filters, or check back once more questions are verified.
-                </p>
+                <p className="mt-1 text-xs text-muted-foreground">Try removing some filters.</p>
               </div>
             ) : (
               <div className="space-y-3">
@@ -461,7 +448,7 @@ export default function PyqExplorerSection({ examSlug, examName }) {
                     key={q.id}
                     q={q}
                     onPractice={startPaperPractice}
-                    practicing={busy && practicingPaperId === q.paper_id}
+                    practicing={busy && practicingId === q.paper_id}
                     practiceDisabled={busy}
                   />
                 ))}

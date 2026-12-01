@@ -73,6 +73,25 @@ class PracticeInputError(ValueError):
     """Bad practice request — mapped to HTTP 422 by the endpoint."""
 
 
+class RollupTargetError(PracticeInputError):
+    """A ``topic_rollup`` target that is not a ``level='topic'`` topics row —
+    mapped to HTTP 422 ``{code: 'rollup_target_not_topic'}`` by the endpoint."""
+
+    code = "rollup_target_not_topic"
+
+
+# ``topic_rollup`` (EI-REDESIGN-1 A1): a top-level topic plus every active
+# descendant, practised as one set. It is NOT a key of ``_MODES`` — the existing
+# paper/section/topic branches never see it — and it reuses topic mode's
+# blueprint source tag, so everything keyed on the source (the
+# ``mock_generated_blueprints.source`` CHECK in migration 231, persona signals)
+# treats a roll-up attempt exactly as a topic attempt.
+ROLLUP_MODE = "topic_rollup"
+_ROLLUP_SOURCE = _MODES["topic"][0]
+# topics.level is topic -> microtopic -> concept; bounds the descendant walk.
+_ROLLUP_MAX_DEPTH = 3
+
+
 def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
@@ -622,6 +641,166 @@ def practiceable_topic_ids(
     }
 
 
+def rollup_target_sets(sb, parent_ids: list[str]) -> dict[str, list[str]]:
+    """``{parent_id: [parent_id, *active descendant ids]}`` for roll-up practice.
+
+    Only ids that are ``level='topic'`` topics rows appear as keys; anything else
+    (unknown id, microtopic, concept) is absent. Descendants are found through
+    ``topics.parent_topic_id``, recursively, ``is_active`` rows only — an inactive
+    row is dropped together with everything beneath it. Raises ``RuntimeError``
+    when a read fails (never a partial tree).
+    """
+    ids = [str(t) for t in dict.fromkeys(parent_ids) if t]
+    if not ids:
+        return {}
+    roots: list[str] = []
+    for chunk in _chunks(ids, _ID_BATCH):
+        rows = _read_paged(
+            lambda f, t, c=chunk: sb.table("topics")
+            .select("id,level")
+            .in_("id", c)
+            .order("id")
+            .range(f, t),
+            op="pyq_practice.rollup_roots",
+        )
+        if rows is None:
+            raise RuntimeError("pyq_practice: could not read roll-up target topics")
+        roots.extend(str(r["id"]) for r in rows if r.get("id") and r.get("level") == "topic")
+
+    # root_of[id] = the roll-up parent that id belongs to. Top-level topics have
+    # no parent, so no id can be reached from two roots.
+    root_of: dict[str, str] = {r: r for r in roots}
+    sets: dict[str, list[str]] = {r: [r] for r in roots}
+    frontier = list(roots)
+    for _ in range(_ROLLUP_MAX_DEPTH - 1):
+        if not frontier:
+            break
+        children: list[dict] = []
+        for chunk in _chunks(frontier, _ID_BATCH):
+            rows = _read_paged(
+                lambda f, t, c=chunk: sb.table("topics")
+                .select("id,parent_topic_id,is_active")
+                .in_("parent_topic_id", c)
+                .eq("is_active", True)
+                .order("id")
+                .range(f, t),
+                op="pyq_practice.rollup_descendants",
+            )
+            if rows is None:
+                raise RuntimeError("pyq_practice: could not read roll-up descendant topics")
+            children.extend(rows)
+        frontier = []
+        for row in children:
+            cid = str(row.get("id") or "")
+            root = root_of.get(str(row.get("parent_topic_id") or ""))
+            if not cid or not root or cid in root_of or row.get("is_active") is False:
+                continue
+            root_of[cid] = root
+            sets[root].append(cid)
+            frontier.append(cid)
+    return sets
+
+
+def select_rollup_practice_rows(
+    sb, *, exam_id: str, target_id: str, limit: int, include_other_tier: bool = False,
+) -> list[dict]:
+    """Bank rows for ``topic_rollup`` practice: a top-level topic and all of its
+    active descendants, as one set.
+
+    Composes topic mode rather than widening it. Each id of the target set is
+    matched with the SAME level-preserving rule topic mode uses
+    (:func:`_row_level_id`, i.e. :func:`_row_matches_topic_target` per id); the
+    per-id results are unioned, de-duplicated by bank id, then ordered and capped
+    exactly as topic mode does. Authored rows join through
+    :func:`_authored_rows_for_targets` over the full target set, with topic
+    mode's ``same_tier_only`` semantics. Raises :class:`RollupTargetError` when
+    the target is not a ``level='topic'`` row.
+    """
+    _require_uuid(target_id, "target_id")
+    target_ids = rollup_target_sets(sb, [target_id]).get(str(target_id))
+    if not target_ids:
+        raise RollupTargetError("topic_rollup target_id must be a top-level topic")
+    wanted = set(target_ids)
+    now_iso = _now_iso()
+
+    found: dict[str, dict] = {}
+    for chunk in _chunks(target_ids, _ID_BATCH):
+        # A target sits in `topic_id` or `microtopic_id` (see
+        # _topic_target_or_filter); read each column per chunk and union by id.
+        for col in ("topic_id", "microtopic_id"):
+            rows = _read_paged(
+                lambda f, t, c=chunk, k=col: sb.table("mock_question_bank")
+                .select(
+                    "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
+                    "exam_id,reviewer_status,valid_until,pyq_year"
+                )
+                .in_("reviewer_status", list(_SELECTABLE))
+                .in_(k, c)
+                .not_.is_("pyq_question_id", "null")
+                .eq("exam_id", exam_id)
+                .or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
+                .order("id")
+                .range(f, t),
+                op="pyq_practice.select_rollup_rows",
+            )
+            if rows is None:
+                raise RuntimeError("pyq_practice: could not read the practice question pool")
+            found.update({r["id"]: r for r in rows if r.get("id")})
+
+    # The superset read above matches a column; the level rule narrows it. A
+    # re-synced child row carries its parent in `topic_id`, and is kept here only
+    # because its own level id (the microtopic) is in the target set.
+    candidates = [
+        r for r in found.values()
+        if r.get("pyq_question_id")
+        and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+        and (_row_level_id(r) or "") in wanted
+    ]
+    pool: list[dict] = []
+    if candidates:
+        active = _active_projection_ids(sb, [r["id"] for r in candidates])
+        pool = [r for r in candidates if r["id"] in active]
+
+    seen = {r["id"] for r in pool}
+    for r in _authored_rows_for_targets(
+        sb, exam_id=exam_id, target_ids=target_ids, now_iso=now_iso,
+        same_tier_only=not include_other_tier,
+    ):
+        if r["id"] not in seen:
+            seen.add(r["id"])
+            pool.append(r)
+    if not pool:
+        return []
+    pool.sort(key=_topic_order_key)
+    return _cap_topic_rows(pool, limit)
+
+
+def practiceable_rollup_topic_ids(
+    sb, *, exam_id: str | None, parent_ids: list[str], limit: int = _DEFAULT_LIMIT
+) -> set[str]:
+    """Parent ids (subset of ``parent_ids``) whose ``topic_rollup`` practice has
+    something to launch: at least one id of the parent's target set is
+    practiceable in topic mode.
+
+    Computed by expanding each parent to its target set, asking the unchanged
+    :func:`practiceable_topic_ids` about every expanded id, and mapping back.
+    Ids that are not ``level='topic'`` rows are never returned. Fail-closed: a
+    read failure yields no availability.
+    """
+    if not exam_id:
+        return set()
+    try:
+        sets = rollup_target_sets(sb, parent_ids)
+    except Exception:  # noqa: BLE001 — fail-closed: an unreadable tree => no availability
+        logger.warning("practiceable_rollup_topic_ids: topic tree read failed", exc_info=True)
+        return set()
+    expanded = [tid for ids in sets.values() for tid in ids]
+    if not expanded:
+        return set()
+    ready = practiceable_topic_ids(sb, exam_id=exam_id, topic_ids=expanded, limit=limit)
+    return {parent for parent, ids in sets.items() if any(tid in ready for tid in ids)}
+
+
 def _resolve_exam_phase(sb, mode: str, target_id: str, rows: list[dict]) -> str | None:
     """Best-effort exam-phase for the blueprint (nullable on the attempt path)."""
     if mode == "section":
@@ -758,7 +937,8 @@ def start_pyq_practice(
     double-click / retry returns the same attempt; once that attempt is submitted,
     the same id correctly starts a fresh attempt. Omit for a one-shot attempt.
     """
-    if mode not in _MODES:
+    is_rollup = mode == ROLLUP_MODE
+    if mode not in _MODES and not is_rollup:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
     if not target_id:
         raise PracticeInputError("target_id is required")
@@ -769,14 +949,22 @@ def start_pyq_practice(
     # inside one exam, so exam_id is mandatory for topic mode.
     if mode == "topic" and not exam_id:
         raise PracticeInputError("exam_id is required for topic practice")
+    if is_rollup and not exam_id:
+        raise PracticeInputError("exam_id is required for topic practice")
 
-    source, _ = _MODES[mode]
+    source = _ROLLUP_SOURCE if is_rollup else _MODES[mode][0]
     limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
 
-    rows = select_practice_rows(
-        sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
-        include_other_tier=include_other_tier,
-    )
+    if is_rollup:
+        rows = select_rollup_practice_rows(
+            sb, exam_id=exam_id, target_id=target_id, limit=limit,
+            include_other_tier=include_other_tier,
+        )
+    else:
+        rows = select_practice_rows(
+            sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
+            include_other_tier=include_other_tier,
+        )
     if not rows:
         return {"outcome": "empty_pool", "question_count": 0}
 
