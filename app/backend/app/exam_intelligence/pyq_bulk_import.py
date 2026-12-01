@@ -90,6 +90,13 @@ import logging
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+from app.exam_intelligence.difficulty_cap import (
+    MEMORY_BASED_SOURCE_TYPE,
+    DifficultyCapError,
+    paper_source_type,
+    violates_difficulty_cap,
+)
+
 logger = logging.getLogger("career_copilot.exam_intelligence.pyq_bulk_import")
 
 # ── Token store (Supabase-backed) ─────────────────────────────────────────────
@@ -1129,6 +1136,45 @@ def commit(
             ref = meta.get("import_ref")
             if ref and ref not in existing_stimuli_by_ref:
                 existing_stimuli_by_ref[ref] = sr
+
+    # EI-DIFFCAP-1: memory-based papers cap at 'medium'. Checked for the WHOLE
+    # batch here — before the token is claimed and before any row is written —
+    # so a breach rejects the commit entire instead of importing around it, and
+    # does not burn the one-shot token for a call that wrote nothing. The token
+    # is only PEEKED (read-only); the atomic claim below is unchanged. Rows are
+    # checked whatever their preflight status, because override_errors can
+    # promote any of them into the write set. Both reads fail closed.
+    try:
+        cap_source_type = paper_source_type(supabase, paper_id)
+    except Exception as exc:
+        raise RuntimeError(
+            f"commit: could not read pyq_papers.source_type for paper {paper_id!r}; "
+            f"refusing to commit without evaluating the difficulty cap: {exc}"
+        ) from exc
+    if cap_source_type == MEMORY_BASED_SOURCE_TYPE:
+        try:
+            peeked = _load_token(supabase, token=import_token, paper_id=paper_id)
+        except Exception as exc:
+            raise RuntimeError(
+                f"commit: could not read import token for paper {paper_id!r}; "
+                f"refusing to commit without evaluating the difficulty cap: {exc}"
+            ) from exc
+        if peeked is not None:
+            peek_payload: dict = peeked.get("preflight_rows") or {}
+            peek_parsed: list[dict | None] = peek_payload.get("parsed", [])
+            peek_preview: list[dict] = peek_payload.get("preview", [])
+            offending = [
+                {
+                    "row": (peek_preview[i].get("row", i + 1) if i < len(peek_preview) else i + 1),
+                    "question_number": row.get("question_number"),
+                    "observed_difficulty": row.get("observed_difficulty"),
+                }
+                for i, row in enumerate(peek_parsed)
+                if isinstance(row, dict)
+                and violates_difficulty_cap(cap_source_type, row.get("observed_difficulty"))
+            ]
+            if offending:
+                raise DifficultyCapError(offending)
 
     store = _claim_token(supabase, token=import_token, paper_id=paper_id)
     if store is None:
