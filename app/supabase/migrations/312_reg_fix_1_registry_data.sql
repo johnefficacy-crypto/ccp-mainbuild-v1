@@ -53,10 +53,22 @@
 -- Deliberately NOT public.exam_registry_actions: it requires report_id and
 -- applied_by, and its exam_cycle_id FK would itself count as a D3 dependent.
 --
+-- Scope: this fix targets the PRODUCTION registry, identified by the two
+-- organization ids being renamed. On any database that has neither (a fresh
+-- local / CI / e2e database built from migrations) the migration raises a
+-- WARNING and changes nothing. A database holding only one of them is refused.
+--
 -- Operator verification: workbench/sql/REG-FIX-1_verify.sql (run its Query 0
 -- BEFORE applying).
 
 BEGIN;
+
+-- ── C. Context: is this the production registry? ─────────────────────────────
+CREATE TEMP TABLE _reg_fix_1_ctx ON COMMIT DROP AS
+SELECT count(*) = 2 AS applies, count(*) AS anchors
+FROM public.organizations
+WHERE id IN ('93c40cb4-363a-42f9-a35e-76c08d262c3c',
+             '7e4f20e4-7520-460e-8ecd-2e2059afbf3e');
 
 -- ── P. Pre-migration snapshots (drive the audit diff and the self-check) ─────
 CREATE TEMP TABLE _reg_fix_1_exam_snapshot ON COMMIT DROP AS
@@ -166,6 +178,14 @@ DECLARE
   v_bad text;
   v_n   int;
 BEGIN
+  SELECT anchors INTO v_n FROM _reg_fix_1_ctx;
+  IF v_n = 0 THEN
+    RAISE WARNING 'reg-fix-1: production registry anchors absent; skipping (no changes made)';
+    RETURN;
+  ELSIF v_n <> 2 THEN
+    RAISE EXCEPTION 'reg-fix-1 guard: only % of the 2 organizations to rename exist', v_n;
+  END IF;
+
   -- Repoint targets must be the orgs D1 names.
   SELECT string_agg(format('%s (expected "%s", found %s)', t.id, t.expected,
                            coalesce('"' || o.name || '"', 'no row')), '; ')
@@ -316,9 +336,10 @@ FROM (VALUES
   ('National Testing Agency'),
   ('Central Board of Secondary Education')
 ) AS n(name)
-WHERE NOT EXISTS (
-  SELECT 1 FROM public.organizations o WHERE o.name = n.name
-);
+WHERE (SELECT applies FROM _reg_fix_1_ctx)
+  AND NOT EXISTS (
+    SELECT 1 FROM public.organizations o WHERE o.name = n.name
+  );
 
 
 -- ── S2. Repoint exams.conducting_organization_id ─────────────────────────────
@@ -374,7 +395,8 @@ UPDATE public.exams e
 SET conducting_organization_id = m.target_org_id,
     updated_at = now()
 FROM _reg_fix_1_exam_org_map m
-WHERE e.slug = m.slug
+WHERE (SELECT applies FROM _reg_fix_1_ctx)
+  AND e.slug = m.slug
   AND e.conducting_organization_id IS DISTINCT FROM m.target_org_id
   AND (
     e.conducting_organization_id IS NULL
@@ -388,7 +410,8 @@ WHERE e.slug = m.slug
 UPDATE public.exams
 SET is_active = false,
     updated_at = now()
-WHERE is_active = true
+WHERE (SELECT applies FROM _reg_fix_1_ctx)
+  AND is_active = true
   AND slug IN (
     'delhi-ailet',
     'national-cat-common-admission-test',
@@ -416,7 +439,8 @@ SET reviewer_status = 'draft',
     reviewed_by = NULL,
     reviewed_at = NULL,
     updated_at = now()
-WHERE ec.reviewer_status = 'verified'
+WHERE (SELECT applies FROM _reg_fix_1_ctx)
+  AND ec.reviewer_status = 'verified'
   AND ec.notification_date IS NULL
   AND ec.application_start IS NULL
   AND ec.application_end IS NULL
@@ -479,6 +503,11 @@ DECLARE
   v_bad text;
   v_n   int;
 BEGIN
+  IF NOT (SELECT applies FROM _reg_fix_1_ctx) THEN
+    RAISE NOTICE 'reg-fix-1 self-check: skipped (not the production registry)';
+    RETURN;
+  END IF;
+
   -- 1. Every D1 slug sits on its mapped target org.
   SELECT string_agg(m.slug, ', ' ORDER BY m.slug) INTO v_bad
   FROM _reg_fix_1_exam_org_map m

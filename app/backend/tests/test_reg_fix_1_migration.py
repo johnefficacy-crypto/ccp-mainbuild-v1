@@ -193,9 +193,9 @@ def test_s1_creates_six_orgs_only_when_absent():
         assert f"('{name}')" in stmt
     assert stmt.split("values", 1)[1].count("('") == len(CREATE_ASSIGN)
     assert (
-        "where not exists ( select 1 from public.organizations o where o.name = n.name )"
-        in stmt
-    )
+        "where (select applies from _reg_fix_1_ctx) and not exists "
+        "( select 1 from public.organizations o where o.name = n.name )"
+    ) in stmt
 
 
 # ── S2 repoint ───────────────────────────────────────────────────────────────
@@ -229,7 +229,7 @@ def test_s2_update_only_overwrites_null_or_known_wrong_org():
     updates = [s for s in _statements("update") if "conducting_organization_id = m.target_org_id" in s]
     assert len(updates) == 1
     stmt = updates[0]
-    assert "where e.slug = m.slug" in stmt
+    assert "where (select applies from _reg_fix_1_ctx) and e.slug = m.slug" in stmt
     assert (
         "and ( e.conducting_organization_id is null or e.conducting_organization_id in "
         "( select w.id from public.organizations w where w.name = m.wrong_org_name ) )"
@@ -248,7 +248,7 @@ def test_s3_deactivates_exactly_the_d2_slugs():
     updates = [s for s in _statements("update") if "set is_active = false" in s]
     assert len(updates) == 1
     stmt = updates[0]
-    assert "where is_active = true and slug in (" in stmt
+    assert "where (select applies from _reg_fix_1_ctx) and is_active = true and slug in (" in stmt
     listed = re.findall(r"'([a-z0-9-]+)'", stmt.split("slug in (", 1)[1])
     assert sorted(listed) == sorted(DEACTIVATE)
     assert "management_mode" not in BODY
@@ -267,7 +267,9 @@ def test_s4_downgrade_predicate():
     assert len(updates) == 1
     stmt = updates[0]
     assert "set reviewer_status = 'draft'" in stmt
-    assert stmt.endswith("where " + PLACEHOLDER_PREDICATE)
+    assert stmt.endswith(
+        "where (select applies from _reg_fix_1_ctx) and " + PLACEHOLDER_PREDICATE
+    )
 
 
 @pytest.mark.parametrize("table", CYCLE_FK_TABLES)
@@ -336,6 +338,19 @@ def test_s6_self_check_assertions():
     assert "raise notice 'reg-fix-1 self-check: passed'" in s6
 
 
+def test_no_op_on_a_database_without_the_production_registry():
+    """e2e / local `supabase start` applies every migration to a fresh database."""
+    assert "create temp table _reg_fix_1_ctx on commit drop as select count(*) = 2 as applies" in BODY
+    assert "raise warning 'reg-fix-1: production registry anchors absent; skipping (no changes made)'; return;" in BODY
+    assert "raise notice 'reg-fix-1 self-check: skipped (not the production registry)'; return;" in BODY
+    # Every write to a real table is gated on the context flag.
+    gated = [s for s in _statements("update") if "public.exam" in s]
+    gated += [s for s in _statements("insert") if s.startswith("insert into public.organizations")]
+    assert len(gated) == 4
+    for stmt in gated:
+        assert "(select applies from _reg_fix_1_ctx)" in stmt
+
+
 def test_snapshot_taken_before_any_write():
     first_write = min(
         BODY.index("update public.organizations"),
@@ -383,10 +398,10 @@ def test_no_ddl_and_no_row_removal(pattern):
 
 def test_only_temp_tables_are_created_and_all_are_transaction_scoped():
     creates = re.findall(r"\bcreate\s+[a-z ]*?table\s+(\S+)", BODY)
-    assert len(creates) == 5
+    assert len(creates) == 6
     assert all(name.startswith("_reg_fix_1_") for name in creates)
-    assert BODY.count("create temp table") == 5
-    assert BODY.count("on commit drop") == 5
+    assert BODY.count("create temp table") == 6
+    assert BODY.count("on commit drop") == 6
 
 
 def test_no_slug_or_exam_name_edits():
