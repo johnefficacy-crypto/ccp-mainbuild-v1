@@ -79,8 +79,8 @@ def test_cutoff_series_pivots_by_category():
     cuts = cutoff_series(series)
     assert sorted(cuts.keys()) == ["general", "obc", "sc", "st"]
     assert cuts["general"] == [
-        {"year": 2022, "marks": 88.22, "phase_slug": "prelims"},
-        {"year": 2023, "marks": 75.41, "phase_slug": "prelims"},
+        {"year": 2022, "marks": 88.22, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1},
+        {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1},
     ]
 
 
@@ -90,7 +90,9 @@ def test_cutoff_series_handles_list_payload_takes_last_value():
          "cutoff_trend": {"general": [None, 880, 905]}},
     ]
     cuts = cutoff_series(series)
-    assert cuts["general"] == [{"year": 2023, "marks": 905.0, "phase_slug": "mains"}]
+    assert cuts["general"] == [
+        {"year": 2023, "marks": 905.0, "phase_slug": "mains", "phase_name": None, "phase_order": None}
+    ]
 
 
 def test_cutoff_series_skips_garbage_payloads():
@@ -100,7 +102,10 @@ def test_cutoff_series_skips_garbage_payloads():
          "cutoff_trend": {"general": "n/a", "obc": None, "ews": "57.1"}},
     ]
     cuts = cutoff_series(series)
-    assert cuts == {"ews": [{"year": 2024, "marks": 57.1, "phase_slug": "prelims"}]}
+    assert cuts == {
+        "ews": [{"year": 2024, "marks": 57.1, "phase_slug": "prelims", "phase_name": None, "phase_order": None}]
+    }
+
 
 
 def test_vacancy_series_collapses_phases_per_cycle():
@@ -203,7 +208,41 @@ def test_cutoff_series_prefers_cutoff_by_category_over_legacy_trend():
         },
     ]
     cuts = cutoff_series(series)
-    assert cuts["general"] == [{"year": 2023, "marks": 75.41, "phase_slug": "prelims", "max_marks": 200}]
+    assert cuts["general"] == [
+        {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": None, "phase_order": None,
+         "max_marks": 200}
+    ]
+
+
+def test_cutoff_series_keeps_both_phases_of_one_year_with_phase_identity():
+    """EI-BUG-1: two phases of the same year are two points, each carrying the
+    phase identity a chart needs to key by (year, phase); a cycle-level row
+    (no phase) carries None for all three fields."""
+    db = {k: list(v) for k, v in _BASE_DB.items()}
+    db["exam_competition_metrics"] = [
+        {"id": "p1", "exam_id": "exam-1", "exam_cycle_id": "cy-2023", "metric_kind": "phase_cutoff",
+         "is_current_published": True, "exam_phase_id": "ph-prelims",
+         "cutoff_by_category": {"general": {"marks": 75.41, "max_marks": 200}},
+         "reviewer_status": "locked"},
+        {"id": "p2", "exam_id": "exam-1", "exam_cycle_id": "cy-2023", "metric_kind": "phase_cutoff",
+         "is_current_published": True, "exam_phase_id": "ph-mains",
+         "cutoff_by_category": {"general": {"marks": 741, "max_marks": 1750}},
+         "reviewer_status": "locked"},
+        {"id": "p3", "exam_id": "exam-1", "exam_cycle_id": "cy-2022", "exam_phase_id": None,
+         "cutoff_trend": {"general": 960},
+         "reviewer_status": "locked"},
+    ]
+    cuts = cutoff_series(competition_series(SBStub(db), "exam-1"))
+    assert cuts["general"] == [
+        {"year": 2022, "marks": 960.0, "phase_slug": None, "phase_name": None, "phase_order": None},
+        {"year": 2023, "marks": 741.0, "phase_slug": "mains", "phase_name": "Mains", "phase_order": 2,
+         "max_marks": 1750.0},
+        {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1,
+         "max_marks": 200.0},
+    ]
+    for points in cuts.values():
+        for point in points:
+            assert {"phase_slug", "phase_name", "phase_order"} <= set(point)
 
 
 def test_ratio_contract_fields_null_until_pr2_denominator():
