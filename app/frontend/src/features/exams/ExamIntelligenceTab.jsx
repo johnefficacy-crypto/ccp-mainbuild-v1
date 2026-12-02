@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   Bar,
   BarChart,
@@ -134,6 +134,116 @@ export function cutoffChartPhases(cutoffSeries) {
     });
 }
 
+// ── Exam pattern (EI-UI-1) ───────────────────────────────────────────────────
+// `pattern` comes from the exam-intelligence payload already shaped: one source
+// (current cycle OR typical), absent fields omitted. Nothing is derived here —
+// no summing of sections, no interpreting of the negative-marking text.
+const hasValue = (v) => v !== undefined && v !== null && v !== "";
+
+export function patternPhaseSummary(phase) {
+  const parts = [phase?.phase_name || phase?.phase_slug || "Phase"];
+  if (hasValue(phase?.total_questions)) parts.push(`${phase.total_questions} Q`);
+  if (hasValue(phase?.total_marks)) parts.push(`${phase.total_marks} marks`);
+  if (hasValue(phase?.duration_mins)) parts.push(`${phase.duration_mins} min`);
+  return parts.join(" · ");
+}
+
+export function patternProvenance(pattern) {
+  if (!pattern) return "";
+  if (pattern.source === "cycle") {
+    return pattern.cycle_name
+      ? `As per ${pattern.cycle_name} notification`
+      : "As per the current notification";
+  }
+  return "Typical pattern";
+}
+
+function PatternCell({ value, suffix = "" }) {
+  return <td className="py-1.5 pr-3 align-top">{hasValue(value) ? `${value}${suffix}` : "—"}</td>;
+}
+
+export function ExamPatternCard({ pattern }) {
+  const phases = pattern?.phases || [];
+  return (
+    <div
+      className="soft-card rounded-2xl p-5 scroll-mt-28"
+      id="exam-pattern"
+      data-testid="exam-pattern-card"
+    >
+      <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
+        Stages, sections and marking
+      </div>
+      <div className="font-heading text-lg font-semibold mt-0.5">Exam pattern</div>
+      {phases.length === 0 ? (
+        <div className="mt-4 text-sm text-muted-foreground" data-testid="exam-pattern-empty">
+          Exam pattern not published yet.
+        </div>
+      ) : (
+        <>
+          <div className="mt-1 text-xs text-muted-foreground" data-testid="exam-pattern-provenance">
+            {patternProvenance(pattern)}
+          </div>
+          <div className="mt-4 space-y-5">
+            {phases.map((phase, i) => {
+              const hasTotals =
+                hasValue(phase.total_questions) ||
+                hasValue(phase.total_marks) ||
+                hasValue(phase.duration_mins) ||
+                hasValue(phase.negative_marking);
+              return (
+                <div
+                  key={`${phase.phase_slug}-${i}`}
+                  className="overflow-x-auto"
+                  data-testid={`exam-pattern-phase-${phase.phase_slug}`}
+                >
+                  <table className="w-full text-sm text-left">
+                    <caption className="text-left font-heading font-semibold pb-2">
+                      {patternPhaseSummary(phase)}
+                    </caption>
+                    <thead>
+                      <tr className="text-[11px] uppercase tracking-widest text-muted-foreground border-b border-border">
+                        <th scope="col" className="py-1.5 pr-3 font-semibold">Section</th>
+                        <th scope="col" className="py-1.5 pr-3 font-semibold">Questions</th>
+                        <th scope="col" className="py-1.5 pr-3 font-semibold">Marks</th>
+                        <th scope="col" className="py-1.5 pr-3 font-semibold">Time</th>
+                        <th scope="col" className="py-1.5 pr-3 font-semibold">Negative marking</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {(phase.sections || []).map((section, j) => (
+                        <tr key={`${section.name}-${j}`} className="border-b border-border/60">
+                          <th scope="row" className="py-1.5 pr-3 font-medium align-top">
+                            {section.name || "—"}
+                          </th>
+                          <PatternCell value={section.question_count} />
+                          <PatternCell value={section.marks} />
+                          <PatternCell value={section.duration_mins} suffix=" min" />
+                          <PatternCell value={section.negative_marking} />
+                        </tr>
+                      ))}
+                      {hasTotals ? (
+                        <tr data-testid={`exam-pattern-total-${phase.phase_slug}`}>
+                          <th scope="row" className="py-1.5 pr-3 font-semibold align-top">
+                            Total
+                          </th>
+                          <PatternCell value={phase.total_questions} />
+                          <PatternCell value={phase.total_marks} />
+                          <PatternCell value={phase.duration_mins} suffix=" min" />
+                          <PatternCell value={phase.negative_marking} />
+                        </tr>
+                      ) : null}
+                    </tbody>
+                  </table>
+                </div>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 function heatmapIntensity(count, max) {
   if (!max || count === 0) return 0;
   return Math.min(1, count / max);
@@ -145,7 +255,11 @@ function heatmapColor(intensity) {
   return intensity === 0 ? "#F5EEE3" : `rgba(84, 121, 78, ${0.15 + a})`;
 }
 
-export default function ExamIntelligenceTab({ examSlug }) {
+export default function ExamIntelligenceTab({ examSlug, onData }) {
+  // The exam page reads the same payload (for its pattern summary) through
+  // this callback instead of issuing a second request for it.
+  const onDataRef = useRef(onData);
+  onDataRef.current = onData;
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -176,11 +290,13 @@ export default function ExamIntelligenceTab({ examSlug }) {
         if (cancelled) return;
         setData(d);
         setError("");
+        onDataRef.current?.(d);
       })
       .catch((e) => {
         if (cancelled) return;
         setError(e?.message || "Failed to load exam intelligence.");
         setData(null);
+        onDataRef.current?.(null);
       })
       .finally(() => !cancelled && setLoading(false));
     return () => {
@@ -249,11 +365,14 @@ export default function ExamIntelligenceTab({ examSlug }) {
 
   if (!data?.available) {
     return (
-      <EmptyState
-        icon={ShieldCheck}
-        title="Verified intelligence not available yet"
-        body="Career Copilot only surfaces PYQ, cutoff and vacancy data once admins have reviewed and locked the underlying rows. Check back as more sources are verified."
-      />
+      <div className="space-y-6">
+        {data?.pattern ? <ExamPatternCard pattern={data.pattern} /> : null}
+        <EmptyState
+          icon={ShieldCheck}
+          title="Verified intelligence not available yet"
+          body="Career Copilot only surfaces PYQ, cutoff and vacancy data once admins have reviewed and locked the underlying rows. Check back as more sources are verified."
+        />
+      </div>
     );
   }
 
@@ -265,6 +384,8 @@ export default function ExamIntelligenceTab({ examSlug }) {
         </span>
         <span>{data.difficulty_heatmap?.verified_question_count || 0} verified questions</span>
       </div>
+
+      <ExamPatternCard pattern={data.pattern} />
 
       {/* A jump to the PYQ Explorer, which owns the counts, the topic
           breakdown and the practice-launch state. No numbers here: the
