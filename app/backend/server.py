@@ -37,6 +37,7 @@ from app.api.admin_persona import router as admin_persona_router
 from app.api.admin_scrape import router as admin_scrape_router
 from app.api.admin_study_os import router as admin_study_os_router
 from app.api.admin_exam_intel_cms import router as admin_exam_intel_cms_router
+from app.api.admin_exam_cycle_bulk_import import router as admin_exam_cycle_bulk_import_router
 from app.api.admin_exam_intel_manage import router as admin_exam_intel_manage_router
 from app.api.content_studio import router as content_studio_router
 from app.api.admin_answer_structures import router as admin_answer_structures_router
@@ -387,6 +388,7 @@ api.include_router(admin_templates_router)      # PR2d mock template authoring
 api.include_router(admin_mocks_router)          # PR2 Admin question bank + review workflow
 api.include_router(admin_study_os_router)  # admin Study OS ops (flagged via ADMIN_STUDY_OS_ENABLED)
 api.include_router(admin_exam_intel_cms_router)  # admin Exam Intelligence CMS — Phase 4 (same flag)
+api.include_router(admin_exam_cycle_bulk_import_router)  # CYC-1 bulk exam-cycle import (same flag)
 api.include_router(admin_exam_intel_manage_router)  # J2 Manage Exam operational editors (exam_intelligence.manage)
 api.include_router(content_studio_router)  # Content Studio — subject-scoped writing-prompt ops (EWP Stage 1)
 api.include_router(admin_answer_structures_router)  # Content Studio — answer structure review queue (migration 303)
