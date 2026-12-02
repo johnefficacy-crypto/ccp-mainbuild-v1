@@ -1,24 +1,10 @@
 import React from "react";
-import { fireEvent, render, screen, within } from "@testing-library/react";
-
-jest.mock("recharts", () => {
-  const actual = jest.requireActual("recharts");
-  const mockReact = jest.requireActual("react");
-  return {
-    ...actual,
-    ResponsiveContainer: ({ children }) =>
-      mockReact.createElement(
-        "div",
-        { style: { width: 800, height: 400 } },
-        mockReact.cloneElement(children, { width: 800, height: 400 })
-      ),
-  };
-});
-
-jest.mock("../../lib/api", () => ({ api: { get: jest.fn() } }));
+import { render, screen, within } from "@testing-library/react";
 
 import { api } from "../../lib/api";
-import PaperCompositionCard from "./PaperCompositionCard";
+import PaperCompositionCard, { rankedTopicRows } from "./PaperCompositionCard";
+
+jest.mock("../../lib/api", () => ({ api: { get: jest.fn() } }));
 
 // A microtopic-tagged paper: the nine GS-I papers look like this.
 const MICROTOPIC_PAPER = {
@@ -115,60 +101,82 @@ describe("no internal state reaches the reader", () => {
   });
 });
 
-describe("grouping", () => {
-  it("shows the parent breakdown by default, microtopics hidden", async () => {
+describe("ranked topic list", () => {
+  it("lists each topic with its name, question count and share of the paper", async () => {
+    mount(MICROTOPIC_PAPER);
+    const polity = await screen.findByTestId("paper-composition-row-t-polity");
+    expect(polity).toHaveTextContent("Polity");
+    expect(polity).toHaveTextContent("24 questions · 24%");
+    expect(screen.getByTestId("paper-composition-row-t-eco")).toHaveTextContent(
+      "18 questions · 18%"
+    );
+  });
+
+  it("ranks topics by question count, largest first", async () => {
+    mount({
+      ...TOPIC_PAPER,
+      groups: [...TOPIC_PAPER.groups].reverse(),
+    });
+    const chart = await screen.findByTestId("paper-composition-chart");
+    const names = within(chart)
+      .getAllByRole("listitem")
+      .map((li) => li.textContent);
+    expect(names[0]).toMatch(/^Comprehension/);
+    expect(names[1]).toMatch(/^Reasoning/);
+  });
+
+  it("shows topics only — no microtopic rows and nothing to expand", async () => {
     mount(MICROTOPIC_PAPER);
     const card = await screen.findByTestId("paper-composition-card");
-    expect(within(card).getAllByText("Polity").length).toBeGreaterThan(0);
-    expect(within(card).getAllByText("Economy").length).toBeGreaterThan(0);
     expect(within(card).queryByText(/Fundamental Rights/)).toBeNull();
+    expect(screen.queryByTestId("paper-composition-toggle-all")).toBeNull();
+    expect(screen.queryByTestId("paper-composition-expand-t-polity")).toBeNull();
   });
 
-  it("expands a parent to its microtopics, and collapses again", async () => {
-    mount(MICROTOPIC_PAPER);
-    const toggle = await screen.findByTestId("paper-composition-expand-t-polity");
-    expect(toggle).toHaveAttribute("aria-expanded", "false");
+  it("keeps the top ten and folds the rest into one Other topics row", async () => {
+    const groups = Array.from({ length: 13 }, (_, i) => ({
+      topic_id: `t-${i}`,
+      topic_name: `Topic ${String(i).padStart(2, "0")}`,
+      questions: 20 - i,
+      children: [],
+    }));
+    const total = groups.reduce((n, g) => n + g.questions, 0);
+    mount({ ...TOPIC_PAPER, total_questions: total, tagged_questions: total, groups });
 
-    fireEvent.click(toggle);
-    expect(toggle).toHaveAttribute("aria-expanded", "true");
-    const card = screen.getByTestId("paper-composition-card");
-    expect(within(card).getAllByText(/Fundamental Rights/).length).toBeGreaterThan(0);
-    expect(within(card).getAllByText(/Parliament/).length).toBeGreaterThan(0);
-    // The other parent stays collapsed — expansion is per topic.
-    expect(within(card).queryByText(/Fiscal policy/)).toBeNull();
+    const chart = await screen.findByTestId("paper-composition-chart");
+    expect(within(chart).getAllByRole("listitem")).toHaveLength(11);
+    expect(screen.getByTestId("paper-composition-row-t-9")).toBeInTheDocument();
+    expect(screen.queryByTestId("paper-composition-row-t-10")).toBeNull();
 
-    fireEvent.click(toggle);
-    expect(toggle).toHaveAttribute("aria-expanded", "false");
-    expect(within(card).queryByText(/Fundamental Rights/)).toBeNull();
+    // The three smallest topics: 10 + 9 + 8 questions.
+    const other = screen.getByTestId("paper-composition-other");
+    expect(other).toHaveTextContent("Other topics (3)");
+    expect(other).toHaveTextContent("27 questions");
+    expect(screen.getAllByTestId("paper-composition-other")).toHaveLength(1);
   });
 
-  it("expands and collapses every parent at once", async () => {
-    mount(MICROTOPIC_PAPER);
-    const all = await screen.findByTestId("paper-composition-toggle-all");
-    fireEvent.click(all);
-    const card = screen.getByTestId("paper-composition-card");
-    expect(within(card).getAllByText(/Fundamental Rights/).length).toBeGreaterThan(0);
-    expect(within(card).getAllByText(/Fiscal policy/).length).toBeGreaterThan(0);
-    fireEvent.click(screen.getByTestId("paper-composition-toggle-all"));
-    expect(within(card).queryByText(/Fiscal policy/)).toBeNull();
-  });
-
-  it("offers no expansion for a top-level-tagged paper", async () => {
+  it("adds no Other row for ten topics or fewer", async () => {
     mount(TOPIC_PAPER);
     await screen.findByTestId("paper-composition-card");
-    expect(screen.queryByTestId("paper-composition-toggle-all")).toBeNull();
-    expect(screen.queryByTestId("paper-composition-expand-t-compre")).toBeNull();
+    expect(screen.queryByTestId("paper-composition-other")).toBeNull();
+  });
+
+  it("takes the share against the whole paper, not just the part with a breakdown", () => {
+    const rows = rankedTopicRows([{ topic_id: "a", topic_name: "A", questions: 45 }], 90);
+    expect(rows[0].percent).toBe(50);
+    // No paper total: fall back to the listed questions.
+    expect(rankedTopicRows([{ topic_id: "a", topic_name: "A", questions: 45 }], 0)[0].percent).toBe(
+      100
+    );
   });
 });
 
 describe("bars, not a pie", () => {
-  it("draws a horizontal bar chart", async () => {
+  it("draws one horizontal bar per row and no chart library output", async () => {
     mount(MICROTOPIC_PAPER);
     const chart = await screen.findByTestId("paper-composition-chart");
-    // A pie would render <path> sectors and no axes. Bars render rects under a
-    // category axis.
-    expect(chart.querySelectorAll(".recharts-bar-rectangle").length).toBeGreaterThan(0);
-    expect(chart.querySelector(".recharts-yAxis")).toBeTruthy();
+    expect(chart.querySelectorAll("li")).toHaveLength(2);
+    expect(chart.querySelector("svg")).toBeNull();
   });
 });
 

@@ -11,13 +11,11 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { ArrowRight, BarChart3, ExternalLink, ShieldCheck } from "lucide-react";
+import { BarChart3, ExternalLink, ShieldCheck } from "lucide-react";
 import { api } from "../../lib/api";
 import CsatCompositionSection from "./CsatCompositionSection";
-import OptionInsightsCard from "./OptionInsightsCard";
 import PaperCompositionCard from "./PaperCompositionCard";
 import ReachabilityTrendCard from "./ReachabilityTrendCard";
-import TrapDrillLauncher from "./TrapDrillLauncher";
 
 const CATEGORY_LABELS = {
   general: "General",
@@ -60,8 +58,12 @@ function EmptyState({ icon: Icon, title, body }) {
   );
 }
 
-function paperOptionLabel(p) {
-  return [p.year, p.phase_name, p.paper_code].filter(Boolean).join(" · ") || p.id;
+// A readable name for one paper: year, phase and the paper's subject. The raw
+// paper code is the last resort, for a paper whose subject does not resolve.
+export function paperOptionLabel(p) {
+  return (
+    [p.year, p.phase_name, p.subject_name || p.paper_code].filter(Boolean).join(" · ") || p.id
+  );
 }
 
 // The one paper link a learner may be shown: the official question paper.
@@ -263,17 +265,13 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
-  // Lifted out of OptionInsightsCard so the same selection drives the
-  // drill launcher below — one topic picker, two consumers.
-  const [selectedTopicId, setSelectedTopicId] = useState(null);
   // Composition is a per-PAPER question, so the card needs one paper chosen.
   // null means "not chosen yet" and resolves to the newest paper below.
   const [selectedPaperId, setSelectedPaperId] = useState(null);
 
   useEffect(() => {
-    // Reset when the user switches exams so a leftover t1 from UPSC
-    // doesn't bleed into SSC's launcher.
-    setSelectedTopicId(null);
+    // Reset when the user switches exams so one exam's paper choice does not
+    // bleed into the next.
     setSelectedPaperId(null);
   }, [examSlug]);
 
@@ -328,6 +326,15 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
     [compositionPapers, selectedPaperId]
   );
   const activePaperUrl = officialPaperUrl(activePaper);
+  // The reachability payload names a paper's phase but not the paper itself, so
+  // its row labels borrow the subject from the paper list already loaded here.
+  const paperNames = useMemo(() => {
+    const names = {};
+    compositionPapers.forEach((p) => {
+      if (p.subject_name) names[p.id] = p.subject_name;
+    });
+    return names;
+  }, [compositionPapers]);
   const heatmapMax = useMemo(() => {
     const rows = data?.difficulty_heatmap?.rows || [];
     let m = 0;
@@ -386,22 +393,6 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
       </div>
 
       <ExamPatternCard pattern={data.pattern} />
-
-      {/* A jump to the PYQ Explorer, which owns the counts, the topic
-          breakdown and the practice-launch state. No numbers here: the
-          explorer shows them one scroll down. */}
-      <div className="soft-card rounded-2xl p-5" data-testid="pyq-practice-summary">
-        <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
-          Verified PYQ coverage
-        </div>
-        <a
-          href="#pyq-explorer"
-          className="btn btn-primary inline-flex mt-3"
-          data-testid="intel-start-pyq-cta"
-        >
-          Browse &amp; practice PYQs <ArrowRight className="h-4 w-4" />
-        </a>
-      </div>
 
       <div className="grid lg:grid-cols-2 gap-4">
         <div className="soft-card rounded-2xl p-5" data-testid="cutoff-trend-card">
@@ -591,7 +582,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
           that went through a judging pass and says so in its own provenance
           line. See the PR body for the collision and the proposed resolution —
           the table is deliberately left untouched here. */}
-      <ReachabilityTrendCard examSlug={examSlug} />
+      <ReachabilityTrendCard examSlug={examSlug} paperNames={paperNames} />
 
       {/* Immediately beneath the trend, and deliberately NOT on it. The
           reachability rubric was written for GS-I and does not transfer to
@@ -652,14 +643,6 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
           />
         </div>
       ) : null}
-
-      <OptionInsightsCard
-        examSlug={examSlug}
-        topics={data.topics}
-        onTopicChange={setSelectedTopicId}
-      />
-
-      <TrapDrillLauncher examSlug={examSlug} topicId={selectedTopicId} />
 
       <div className="text-[11px] text-muted-foreground">
         Source: deterministic Exam Intelligence engine. Only rows reviewed and locked by admins are surfaced here. AI never publishes intelligence claims.

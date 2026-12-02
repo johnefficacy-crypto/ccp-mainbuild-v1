@@ -49,8 +49,9 @@ test.describe("Flow: projected-PYQ practice → submit → review", () => {
       "pyq-explorer",
     );
 
-    // Intelligence overview comes from /pyq-summary (verified-only distributions).
-    await expect(page.getByTestId("pyq-summary-charts")).toBeVisible({ timeout: 30_000 });
+    // The stats block is gone (EI-UX-1 D6); the explorer's practice entry point
+    // is what proves the surface loaded.
+    await expect(page.getByTestId("pyq-browse-toggle")).toBeVisible({ timeout: 30_000 });
 
     // The explorer is subject-first (EI-REDESIGN-1); paper practice is launched
     // from a question card in Browse. Pick the seeded paper's own card so the

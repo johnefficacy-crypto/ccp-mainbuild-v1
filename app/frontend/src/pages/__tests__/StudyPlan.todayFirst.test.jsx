@@ -186,7 +186,7 @@ test("the honest-state panel shows only the fields that carry a real value", asy
     "You finished 8 of 12 blocks this week.",
   );
   expect(within(panel).getByTestId("week-truth-backlog").textContent).toContain(
-    "3 blocks from earlier days",
+    "3 study blocks from earlier days are unfinished.",
   );
   // Absent, not rendered as a zero or as "Not available yet".
   expect(screen.queryByTestId("week-truth-revision")).not.toBeInTheDocument();

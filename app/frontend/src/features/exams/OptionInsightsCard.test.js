@@ -1,13 +1,13 @@
 import React from "react";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
+import { api } from "../../lib/api";
+import OptionInsightsCard from "./OptionInsightsCard";
+
 jest.mock("../../lib/api", () => {
   const get = jest.fn();
   return { __esModule: true, api: { get } };
 });
-
-import { api } from "../../lib/api";
-import OptionInsightsCard from "./OptionInsightsCard";
 
 afterEach(() => {
   api.get.mockReset();
@@ -177,4 +177,33 @@ test("topics list is deduped and sorted alphabetically", async () => {
     (o) => o.textContent
   );
   expect(optionTexts).toEqual(["All topics", "Algebra", "Banking"]);
+});
+
+// ── EI-UX-1 D3: learner mounts render the card only when insights exist ──────
+test("hideWhenEmpty renders nothing when there are no insights", async () => {
+  api.get.mockResolvedValue({ has_data: false, recurring_distractors: [], elimination_tips: [] });
+  const { container } = render(<OptionInsightsCard examSlug="upsc-cse" hideWhenEmpty />);
+  await waitFor(() => expect(api.get).toHaveBeenCalled());
+  await waitFor(() => expect(container).toBeEmptyDOMElement());
+  expect(screen.queryByTestId("option-insights-loading")).toBeNull();
+  expect(screen.queryByTestId("option-insights-card")).toBeNull();
+});
+
+test("hideWhenEmpty renders nothing when the read fails", async () => {
+  api.get.mockRejectedValue(new Error("boom"));
+  const { container } = render(<OptionInsightsCard examSlug="upsc-cse" hideWhenEmpty />);
+  await waitFor(() => expect(api.get).toHaveBeenCalled());
+  await waitFor(() => expect(container).toBeEmptyDOMElement());
+  expect(screen.queryByTestId("option-insights-error")).toBeNull();
+});
+
+test("hideWhenEmpty still renders the card once insights exist", async () => {
+  api.get.mockResolvedValue({
+    has_data: true,
+    recurring_distractors: [{ normalized_value: "1947", occurrence_count: 4, tip: "Check the year." }],
+    elimination_tips: [],
+  });
+  render(<OptionInsightsCard examSlug="upsc-cse" hideWhenEmpty />);
+  expect(await screen.findByTestId("option-insights-card")).toBeInTheDocument();
+  expect(screen.getByText("Distractors examiners reuse")).toBeInTheDocument();
 });

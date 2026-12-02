@@ -166,10 +166,38 @@ def _mocks_in_week(
     return getattr(rows, "data", None) or []
 
 
+def _mock_score_rows(rows: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
+    """``{id, name, percentage}`` for the SCORED mocks in ``rows``, order kept.
+
+    A mock with ``total_marks`` NULL or 0 was never scored — abandoned, or
+    logged without marks. It has no percentage, so it is left out rather than
+    reported as 0%, which reads as a mock the aspirant failed.
+    """
+    out: list[dict[str, Any]] = []
+    for m in rows or []:
+        try:
+            total = float(m.get("total_marks") or 0)
+            scored = float(m.get("scored_marks") or 0)
+        except (TypeError, ValueError):
+            continue
+        if total <= 0:
+            continue
+        out.append({
+            "id": m.get("id"),
+            "name": m.get("test_name"),
+            "percentage": round((scored / total) * 100, 1),
+        })
+    return out
+
+
 def _mock_trend_history(
     supabase: Any, user_id: str, week_end: date, weeks: int = 6
 ) -> list[dict[str, Any]]:
-    """The last N mocks' percentages, oldest first — for the headline trend."""
+    """The last N scored mocks' percentages, oldest first — for the headline trend.
+
+    Unscored mocks are excluded (see ``_mock_score_rows``). The read over-fetches
+    so that dropping them does not shorten the history below ``weeks``.
+    """
     rows = _safe(
         lambda: (
             supabase.table("mock_tests")
@@ -177,23 +205,13 @@ def _mock_trend_history(
             .eq("user_id", user_id)
             .lte("attempted_at", _isofmt(week_end + timedelta(days=1)))
             .order("attempted_at", desc=True)
-            .limit(weeks)
+            .limit(weeks * 4)
             .execute()
         ),
         default=None,
     )
     items = list(reversed(getattr(rows, "data", None) or []))
-    out: list[dict[str, Any]] = []
-    for m in items:
-        scored = m.get("scored_marks") or 0
-        total = m.get("total_marks") or 0
-        pct = round((float(scored) / float(total)) * 100, 1) if float(total or 0) > 0 else 0
-        out.append({
-            "id": m.get("id"),
-            "name": m.get("test_name"),
-            "percentage": pct,
-        })
-    return out
+    return _mock_score_rows(items)[-weeks:]
 
 
 def _previous_review(
@@ -334,7 +352,11 @@ def _derive_items(
 
 
 # ─────────────────────────── compute + persist ──────────────────────────────
-def _serialise_review(review: dict[str, Any], items: Iterable[dict[str, Any]]) -> dict[str, Any]:
+def _serialise_review(
+    review: dict[str, Any],
+    items: Iterable[dict[str, Any]],
+    mocks_this_week: Iterable[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
     by_kind: dict[str, list[dict[str, Any]]] = {"improved": [], "declined": [], "next_change": []}
     for it in items or []:
         by_kind.setdefault(it.get("kind") or "", []).append(it)
@@ -352,6 +374,9 @@ def _serialise_review(review: dict[str, Any], items: Iterable[dict[str, Any]]) -
         "tasks_planned": review.get("tasks_planned") or 0,
         "mocks_taken": review.get("mocks_taken") or 0,
         "mock_trend": list(review.get("mock_trend") or []),
+        # Scores of the mocks attempted INSIDE this week only. Response-only:
+        # derived from mock_tests on every read, never stored on the review row.
+        "mocks_this_week": _mock_score_rows(mocks_this_week or []),
         "backlog_start": review.get("backlog_start"),
         "backlog_end": review.get("backlog_end"),
         "revision_coverage": review.get("revision_coverage"),
@@ -475,7 +500,7 @@ def compute_weekly_review(
                 .execute(),
             )
 
-    return _serialise_review(review, derived)
+    return _serialise_review(review, derived, mocks)
 
 
 def get_weekly_review(
@@ -509,4 +534,15 @@ def get_weekly_review(
         ),
         default=None,
     )
-    return _serialise_review(review, getattr(item_rows, "data", None) or [])
+    # A persisted row may predate the unscored-mock exclusion and still hold 0%
+    # entries, so both mock lists are re-read rather than trusted from the row.
+    week_end = week_start + timedelta(days=6)
+    review = {
+        **review,
+        "mock_trend": _mock_trend_history(supabase, user_id, week_end, weeks=6),
+    }
+    return _serialise_review(
+        review,
+        getattr(item_rows, "data", None) or [],
+        _mocks_in_week(supabase, user_id, week_start, week_end),
+    )

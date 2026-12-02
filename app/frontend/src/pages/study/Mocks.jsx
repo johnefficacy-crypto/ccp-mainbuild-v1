@@ -11,6 +11,8 @@ import {
 } from "../../shared/ui/studyos";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { validateMockForm } from "./mocks/validateMockForm";
+import OptionInsightsCard from "../../features/exams/OptionInsightsCard";
+import TrapDrillLauncher from "../../features/exams/TrapDrillLauncher";
 
 // ── Helpers ──────────────────────────────────────────────────────────────
 const ERROR_ROWS = [
@@ -66,6 +68,10 @@ export default function Mocks() {
   const [loadingAnalysis, setLoadingAnalysis] = useState(false);
   const [open, setOpen] = useState(false);
   const [examSlugs, setExamSlugs] = useState(EXAM_SLUG_FALLBACK);
+  // The aspirant's target EXAM (exam-master slug), which the trap drill and the
+  // distractor insights are scoped to. Distinct from `examSlugs` above, which
+  // are recruitment slugs for the log-a-mock form and never identify an exam.
+  const [targetExamSlug, setTargetExamSlug] = useState(null);
   const [form, setForm] = useState({
     name: "",
     exam_slug: "",
@@ -145,6 +151,23 @@ export default function Mocks() {
         setForm((prev) =>
           prev.exam_slug ? prev : { ...prev, exam_slug: EXAM_SLUG_FALLBACK[0] },
         );
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // Same source the Study plan and Answer writing surfaces hydrate from. No
+  // target exam, or a failed read, simply leaves the trap-practice block out.
+  useEffect(() => {
+    let cancelled = false;
+    api
+      .get("/api/study/target-exam")
+      .then((d) => {
+        if (!cancelled) setTargetExamSlug(d?.selected_exam?.slug || null);
+      })
+      .catch(() => {
+        if (!cancelled) setTargetExamSlug(null);
       });
     return () => {
       cancelled = true;
@@ -360,6 +383,16 @@ export default function Mocks() {
           foot={drift === null ? "Log 2+ mocks" : "First → latest"}
         />
       </div>
+
+      {/* Trap practice for the target exam. The drill runs across all topics —
+          this page has no topic context — and the distractor card renders only
+          when insights exist, so there is never an empty frame here. */}
+      {targetExamSlug ? (
+        <div className="space-y-4" data-testid="mocks-trap-practice">
+          <TrapDrillLauncher examSlug={targetExamSlug} />
+          <OptionInsightsCard examSlug={targetExamSlug} hideWhenEmpty />
+        </div>
+      ) : null}
 
       {items.length === 0 ? (
         <StudyCard>
