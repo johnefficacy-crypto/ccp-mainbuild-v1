@@ -324,10 +324,22 @@ def test_TRUST_GUARD_no_auto_apply_path_exists():
     # - admin_exam_intel_cms: CMS lifecycle CRUD (operator-only creation/edit)
     # - admin_exam_intelligence: review-lifecycle promotion (reviewer_status
     #   updates on existing rows — not corrigendum auto-apply)
+    # - cycle_bulk_import (CYC-1): operator-only CSV import. Allowed ONLY while
+    #   all of these hold, each pinned by a test below:
+    #     * it is reachable only from the admin route
+    #       api/admin_exam_cycle_bulk_import.py, which requires
+    #       exam_intelligence.cms + exam_intelligence.review (super_admin
+    #       bypasses); no scraper / runner / gateway imports it;
+    #     * promotion happens only through the review_exam_cycle RPC
+    #       (migration 261), which enforces reviewer != author (created_by); it
+    #       never writes reviewer_status='verified' into an exam_cycles payload;
+    #     * the whole file is validated before any write (apply_plan refuses a
+    #       plan with any row error).
     _ALLOWED_MODULES = {
         "exam_intelligence/registry_action_service.py",
         "api/admin_exam_intel_cms.py",
         "api/admin_exam_intelligence.py",
+        "exam_intelligence/cycle_bulk_import.py",
     }
 
     for dirpath, _dirnames, filenames in os.walk(backend_root):
@@ -387,6 +399,156 @@ def test_TRUST_GUARD_no_auto_apply_path_exists():
         "outside the operator gate (registry_action_service / admin_exam_intel_cms):\n"
         + "\n".join(violations)
     )
+
+
+# ── 2b. CYC-1 allowlist pins — the conditions under which cycle_bulk_import ─
+#        may write exam_cycles. If one of these fails, the allowlist entry in
+#        test_TRUST_GUARD_no_auto_apply_path_exists no longer holds.
+
+_APP_ROOT = __import__("pathlib").Path(__file__).resolve().parents[2] / "app"
+_CYC_MODULE = _APP_ROOT / "exam_intelligence" / "cycle_bulk_import.py"
+_CYC_ROUTE_MODULE = "api/admin_exam_cycle_bulk_import.py"
+
+
+def _cyc_tree():
+    import ast
+
+    return ast.parse(_CYC_MODULE.read_text(encoding="utf-8"), filename=str(_CYC_MODULE))
+
+
+def _exam_cycles_write_payloads(tree):
+    """Yield (enclosing function name, lineno, payload node) for every
+    ``.table("exam_cycles").insert/update/upsert(payload)`` call."""
+    import ast
+
+    for fn in ast.walk(tree):
+        if not isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            continue
+        for node in ast.walk(fn):
+            if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                    and node.func.attr in {"insert", "update", "upsert"}):
+                continue
+            chain = node.func.value
+            while isinstance(chain, ast.Call) and isinstance(chain.func, ast.Attribute):
+                if (chain.func.attr == "table" and chain.args
+                        and isinstance(chain.args[0], ast.Constant)
+                        and chain.args[0].value == "exam_cycles"):
+                    yield fn.name, node.lineno, (node.args[0] if node.args else None)
+                    break
+                chain = chain.func.value
+
+
+def test_CYC1_PIN_never_writes_reviewer_status_verified_to_exam_cycles():
+    """Promotion goes only through review_exam_cycle. No exam_cycles payload may
+    carry reviewer_status='verified', and a non-literal reviewer_status is
+    allowed only in _rollback (restoring the state a row held before the run)."""
+    import ast
+
+    tree = _cyc_tree()
+    found = list(_exam_cycles_write_payloads(tree))
+    assert found, "expected exam_cycles writes in cycle_bulk_import (the guard test lists them)"
+
+    problems: list[str] = []
+    for fn_name, lineno, payload in found:
+        for d in ast.walk(payload) if payload is not None else ():
+            if not isinstance(d, ast.Dict):
+                continue
+            for k, v in zip(d.keys, d.values):
+                if not (isinstance(k, ast.Constant) and k.value == "reviewer_status"):
+                    continue
+                if isinstance(v, ast.Constant):
+                    if v.value == "verified":
+                        problems.append(f"{fn_name}:{lineno} writes reviewer_status='verified'")
+                elif fn_name != "_rollback":
+                    problems.append(f"{fn_name}:{lineno} writes a computed reviewer_status")
+    # Indirect payloads: a variable passed as a write payload (e.g. ``patch``)
+    # must never get a reviewer_status key, and the CSV-derived state that is
+    # spread into the insert (_desired_state) must never carry one.
+    payload_vars = {p.id for _f, _l, p in found if isinstance(p, ast.Name)}
+    for node in ast.walk(tree):
+        if isinstance(node, ast.FunctionDef) and node.name == "_desired_state":
+            if any(isinstance(c, ast.Constant) and c.value == "reviewer_status"
+                   for c in ast.walk(node)):
+                problems.append("_desired_state carries reviewer_status")
+        if (isinstance(node, ast.Subscript) and isinstance(node.ctx, ast.Store)
+                and isinstance(node.value, ast.Name) and node.value.id in payload_vars
+                and isinstance(node.slice, ast.Constant) and node.slice.value == "reviewer_status"):
+            problems.append(f"line {node.lineno}: {node.value.id}[\"reviewer_status\"] in a write payload")
+    # The planned reviewer_status diff is report-only: apply_plan strips it
+    # before building the update patch.
+    apply_src = ast.unparse(next(n for n in ast.walk(tree)
+                                 if isinstance(n, ast.FunctionDef) and n.name == "apply_plan"))
+    if "- {'reviewer_status'}" not in apply_src:
+        problems.append("apply_plan no longer strips reviewer_status from the update patch")
+    assert not problems, "\n".join(problems)
+
+    rpcs = {
+        n.args[0].value
+        for n in ast.walk(tree)
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+        and n.func.attr == "rpc" and n.args and isinstance(n.args[0], ast.Constant)
+    }
+    assert rpcs == {"review_exam_cycle"}, rpcs
+
+
+def test_CYC1_PIN_whole_file_validated_before_any_write():
+    import ast
+
+    tree = _cyc_tree()
+    apply_plan = next(n for n in ast.walk(tree)
+                      if isinstance(n, ast.FunctionDef) and n.name == "apply_plan")
+    body = [s for s in apply_plan.body
+            if not (isinstance(s, ast.Expr) and isinstance(s.value, ast.Constant))]
+    first = body[0]
+    assert isinstance(first, ast.If) and isinstance(first.body[0], ast.Raise), (
+        "apply_plan must refuse a plan with row errors before it writes anything"
+    )
+    assert "plan[\"ok\"]" in ast.unparse(first.test).replace("'", '"')
+
+
+def test_CYC1_PIN_only_the_admin_route_imports_cycle_bulk_import():
+    """No scraper / runner / gateway (or any other app module) may reach the
+    importer; only the admin route module does."""
+    import ast
+
+    importers: set[str] = set()
+    for path in _APP_ROOT.rglob("*.py"):
+        rel = path.relative_to(_APP_ROOT).as_posix()
+        if rel == "exam_intelligence/cycle_bulk_import.py":
+            continue
+        src = path.read_text(encoding="utf-8")
+        if "cycle_bulk_import" not in src:
+            continue
+        for node in ast.walk(ast.parse(src, filename=str(path))):
+            names: list[str] = []
+            if isinstance(node, ast.ImportFrom):
+                names = [f"{node.module or ''}.{a.name}" for a in node.names] + [node.module or ""]
+            elif isinstance(node, ast.Import):
+                names = [a.name for a in node.names]
+            if any(n.endswith("cycle_bulk_import") and "admin_exam_cycle_bulk_import" not in n
+                   for n in names):
+                importers.add(rel)
+    forbidden = {r for r in importers
+                 if r.startswith(("scraping/", "runners/")) or "runner" in r or "gateway" in r}
+    assert not forbidden, f"scraper/runner/gateway imports cycle_bulk_import: {sorted(forbidden)}"
+    assert importers == {_CYC_ROUTE_MODULE}, sorted(importers)
+
+
+def test_CYC1_PIN_route_requires_cms_and_review_permissions():
+    """The bulk-import route carries both permission dependencies.
+    Behaviour (403 for user / partial permission / anonymous) is covered by
+    test_cycle_bulk_import.py::test_non_admin_or_partial_permission_is_403."""
+    from app.api import admin_exam_cycle_bulk_import as bulk_api
+    from app.api.admin_exam_intel_cms import PERM_CMS, PERM_REVIEW
+
+    route = next(r for r in bulk_api.router.routes
+                 if getattr(r, "path", "").endswith("/exam-cycles/bulk-import"))
+    perms: set[str] = set()
+    for dep in route.dependant.dependencies:
+        for cell in getattr(dep.call, "__closure__", None) or ():
+            if isinstance(cell.cell_contents, str):
+                perms.add(cell.cell_contents)
+    assert {PERM_CMS, PERM_REVIEW} <= perms, perms
 
 
 def test_TRUST_GUARD_every_action_row_carries_report_id():
