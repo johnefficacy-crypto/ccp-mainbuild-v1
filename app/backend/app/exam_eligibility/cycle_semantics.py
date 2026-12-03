@@ -1,0 +1,561 @@
+"""Cycle-layer eligibility semantics (ELIG-1, decisions D4–D8).
+
+One verdict per (verified current cycle, stream) built from:
+
+  * the cycle's rules: cycle-wide rows (``stream_id`` NULL) merged with the
+    stream's rows — a stream row overrides the cycle-wide row of the same
+    scope + rule_type (``age_relaxation``: same kind / category /
+    qualification / label);
+  * the baseline qualification rules of that stream (education level,
+    discipline, %, certification, combination), evaluated under the cycle's
+    ``marks_policy`` and ``result_awaited_policy``. A cycle rule of the same
+    scope + rule_type overrides the baseline one.
+
+Age is the notification's DOB window plus stacked relaxations (D5/D6); the
+result policy decides whether results-awaited records count (D4); typed
+experience is a knockout, a waivable knockout or desirable-only (D7).
+
+Four-state contract: ``eligible`` / ``conditional`` / ``not_eligible`` /
+``unknown``. A date the cycle does not publish makes the dependent check
+``unknown``; nothing is ever measured against today.
+"""
+from __future__ import annotations
+
+from datetime import date, timedelta
+from typing import Any, Iterable, Mapping
+
+from app.eligibility import experience as exp_mod
+from app.eligibility.marks import fmt, to_decimal
+
+SEMANTIC_RULE_TYPES = frozenset({
+    "dob_window", "age_relaxation", "reserved_posts", "marks_policy", "qualification_as_on",
+    "result_awaited_policy", "experience_requirement", "application_limit",
+})
+QUALIFICATION_RULE_TYPES = frozenset({
+    "education_min_level", "discipline", "min_percentage", "certification",
+    "qualification_combination",
+})
+
+_STATUS_ORDER = ("not_eligible", "unknown", "conditional", "eligible")
+_CATEGORY_LABEL = {"sc": "SC", "st": "ST", "obc": "OBC", "ews": "EWS", "general": "General"}
+_PROOF_TEXT = {
+    "before_phase_3": "before Phase III",
+    "before_joining": "before joining",
+    "with_mains_application": "with the Mains application",
+}
+
+
+# ── small helpers ───────────────────────────────────────────────────────────
+
+def _as_date(value: Any) -> date | None:
+    if value is None:
+        return None
+    if isinstance(value, date):
+        return value
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return None
+
+
+def _d(value: date) -> str:
+    return value.strftime("%d %b %Y")
+
+
+def _minus_years(value: date, years: int) -> date:
+    try:
+        return value.replace(year=value.year - years)
+    except ValueError:  # 29 Feb in a non-leap target year
+        return value.replace(year=value.year - years, day=28)
+
+
+def _norm(value: Any) -> str | None:
+    if value is None:
+        return None
+    text = str(value).strip().lower()
+    return text or None
+
+
+def user_category(profile: Mapping[str, Any]) -> str | None:
+    cat = _norm(profile.get("category"))
+    if cat is None:
+        return None
+    cat = cat.replace("_", "-")
+    if cat.startswith("obc"):
+        return "obc"
+    if cat in ("gen", "ur", "unreserved", "general"):
+        return "general"
+    return cat if cat in ("sc", "st", "ews") else None
+
+
+def is_pwbd(profile: Mapping[str, Any]) -> bool:
+    return _norm(profile.get("pwbd_status")) not in (None, "", "none", "no", "false")
+
+
+def _value(rule: Mapping[str, Any] | None) -> dict[str, Any]:
+    v = (rule or {}).get("value_json")
+    return v if isinstance(v, dict) else {}
+
+
+def _relaxation_key(rule: Mapping[str, Any]) -> tuple:
+    v = _value(rule)
+    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+
+
+def merge_cycle_rules(
+    cycle_wide: Iterable[Mapping[str, Any]], stream_rules: Iterable[Mapping[str, Any]]
+) -> list[dict[str, Any]]:
+    """Cycle-wide rows merged with one stream's rows (stream overrides)."""
+    def key(r: Mapping[str, Any]) -> tuple:
+        if r.get("rule_type") == "age_relaxation":
+            return ("age_relaxation",) + _relaxation_key(r)
+        return (r.get("rule_type"), r.get("scope"))
+
+    stream_rules = [dict(r) for r in stream_rules]
+    override = {key(r) for r in stream_rules}
+    merged = [dict(r) for r in cycle_wide if key(r) not in override]
+    merged.extend(stream_rules)
+    return merged
+
+
+def _one(rules: list[dict[str, Any]], rule_type: str) -> dict[str, Any] | None:
+    found = [r for r in rules if r.get("rule_type") == rule_type]
+    return found[0] if found else None
+
+
+def _component(status: str | None, reasons=None, missing=None, explanations=None) -> dict[str, Any]:
+    return {"status": status, "reasons": list(reasons or []), "missing_fields": list(missing or []),
+            "explanations": list(explanations or [])}
+
+
+# ── age: DOB window + relaxations ───────────────────────────────────────────
+
+def _reserved_for(reserved: Mapping[str, Any] | None, key: str) -> int | None:
+    if reserved is None:
+        return None
+    try:
+        return int(reserved.get(key) or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def _holds_qualification(profile: Mapping[str, Any], wanted: str | None) -> bool | None:
+    want = _norm(wanted)
+    if not want:
+        return None
+    records = profile.get("education_records")
+    if records is None and profile.get("certifications") is None:
+        return None
+    haystack: list[str] = []
+    for rec in records or []:
+        haystack.extend(str(x) for x in (rec.get("disciplines") or []))
+        if rec.get("level"):
+            haystack.append(str(rec["level"]))
+    haystack.extend(str(c) for c in (profile.get("certifications") or []))
+    return any(want == _norm(h) or want in (_norm(h) or "").split() for h in haystack)
+
+
+def evaluate_age(
+    rules: list[dict[str, Any]], profile: Mapping[str, Any], *, reckon: date | None
+) -> dict[str, Any] | None:
+    window_rule = _one(rules, "dob_window")
+    if window_rule is None:
+        return None
+    win = _value(window_rule)
+    after, before = _as_date(win.get("born_on_or_after")), _as_date(win.get("born_on_or_before"))
+    if after is None or before is None:
+        return _component("unknown", ["This cycle's age window could not be read."])
+    window_text = f"The notification's age window (General/EWS) is born {_d(after)} to {_d(before)}."
+    dob = _as_date(profile.get("date_of_birth") or profile.get("dob"))
+    if dob is None:
+        return _component("conditional", [], ["date_of_birth"], [window_text])
+    if dob > before:
+        return _component(
+            "not_eligible",
+            [f"Age: you must be born on or before {_d(before)} (you were born {_d(dob)})."],
+            [], [window_text],
+        )
+    if dob >= after:
+        return _component("eligible", [], [], [window_text + " Your date of birth is inside it."])
+
+    # Older than the unrelaxed window: work out the relaxation.
+    cat = user_category(profile)
+    pwbd = is_pwbd(profile)
+    esm = bool(profile.get("ex_serviceman"))
+    reserved = _value(_one(rules, "reserved_posts")) or None
+    relaxations = [_value(r) for r in rules if r.get("rule_type") == "age_relaxation"]
+    notes: list[str] = [window_text]
+    unresolved: list[str] = []
+    missing: list[str] = []
+    conditional_notes: list[str] = []
+
+    def reservation_ok(row: Mapping[str, Any], key: str, label: str) -> bool | None:
+        if not row.get("requires_reserved_posts"):
+            return True
+        n = _reserved_for(reserved, key)
+        if n is None:
+            unresolved.append(f"The vacancy table for {label} posts isn't published, so the "
+                              f"{label} relaxation can't be confirmed.")
+            return None
+        if n > 0:
+            return True
+        notes.append(f"{label} age relaxation not applied: no posts are reserved for {label} "
+                     "in this stream.")
+        return False
+
+    r_cat = 0
+    category_rows = [r for r in relaxations if r.get("kind") == "category"]
+    if cat is None and category_rows:
+        missing.append("category")
+    cat_row = next((r for r in category_rows if r.get("category") == cat), None)
+    if cat_row is not None:
+        label = _CATEGORY_LABEL.get(cat, cat.upper())
+        if reservation_ok(cat_row, cat, label):
+            r_cat = int(cat_row.get("years") or 0)
+            notes.append(f"{label} age relaxation of {r_cat} years applied.")
+
+    r_base = r_cat
+    if pwbd:
+        pw_rows = [r for r in relaxations if r.get("kind") == "pwbd"]
+        pw_row = next((r for r in pw_rows if r.get("category") == cat), None) or next(
+            (r for r in pw_rows if r.get("category") is None), None)
+        if pw_row is None and pw_rows and cat is None:
+            missing.append("category")
+        if pw_row is not None and reservation_ok(pw_row, "pwbd", "PwBD"):
+            pw_years = int(pw_row.get("years") or 0)
+            r_base = max(r_cat, pw_years)
+            notes.append(f"PwBD age relaxation of {pw_years} years (total, already including any "
+                         f"category relaxation); relaxation used: {r_base} years.")
+
+    total = r_base
+    if esm:
+        esm_rows = [r for r in relaxations if r.get("kind") == "ex_serviceman"]
+        esm_row = next((r for r in esm_rows if r.get("category") == cat), None) or next(
+            (r for r in esm_rows if r.get("category") is None), None)
+        if esm_row is not None:
+            if esm_row.get("method") == "service_deduction":
+                conditional_notes.append(
+                    "Ex-servicemen relaxation is worked out by deducting your military service "
+                    f"from your age and allowing {esm_row.get('years')} years; check it against "
+                    "your discharge certificate.")
+            elif reservation_ok(esm_row, cat or "ur", "ex-servicemen"):
+                years = int(esm_row.get("years") or 0)
+                total = total + years if esm_row.get("cumulative_with_category") else max(total, years)
+                notes.append(
+                    f"Ex-servicemen relaxation of {years} years "
+                    + ("added to the category relaxation." if esm_row.get("cumulative_with_category")
+                       else "(not cumulative; the larger relaxation is used)."))
+
+    ceiling_bounds: list[date] = []
+    for row in relaxations:
+        kind = row.get("kind")
+        if kind not in ("experience", "qualification", "other"):
+            continue
+        label = row.get("label") or row.get("qualification") or kind
+        if kind == "experience":
+            if reckon is None:
+                unresolved.append("This cycle's reckoning date isn't published, so the experience "
+                                  "relaxation can't be worked out.")
+                continue
+            yrs = exp_mod.years_of(
+                profile.get("experience_records") or [],
+                {"experience_types": row.get("experience_types") or []},
+                reckoned_on=reckon,
+            )
+            if yrs == exp_mod.MISSING:
+                missing.append("experience_details")
+                continue
+            cap = row.get("max_years")
+            add = min(int(yrs), int(cap)) if cap is not None else int(yrs)
+            if add <= 0:
+                continue
+            capped = f", capped at {cap}" if cap is not None and int(yrs) > int(cap) else ""
+            text = f"Experience relaxation: {yrs} completed years{capped}, so {add} years."
+        elif kind == "qualification":
+            held = _holds_qualification(profile, row.get("qualification"))
+            if not held:
+                continue
+            add = int(row.get("years") or 0)
+            text = f"{label} relaxation of {add} years applied."
+        else:
+            notes.append(f"A further relaxation ({label}) may apply; it isn't checked here.")
+            continue
+        if row.get("requires_reserved_posts") and not reservation_ok(row, cat or "ur", str(label)):
+            continue
+        ceiling = row.get("ceiling_age")
+        if ceiling is not None:
+            if reckon is None:
+                unresolved.append("This cycle's reckoning date isn't published, so the age ceiling "
+                                  "can't be applied.")
+                continue
+            ceiling_bounds.append(_minus_years(reckon, int(ceiling)) + timedelta(days=1))
+            text += f" Overall ceiling: must not have attained {ceiling} on {_d(reckon)}."
+        total = total + add if row.get("cumulative_with_category") else max(total, add)
+        notes.append(text)
+
+    lower = _minus_years(after, total)
+    if ceiling_bounds:
+        lower = max(lower, max(ceiling_bounds))
+    if dob >= lower:
+        return _component("eligible", [], [], notes + [
+            f"With {total} years of relaxation you must be born on or after {_d(lower)}; "
+            f"you were born {_d(dob)}."])
+    if unresolved:
+        return _component("unknown", unresolved, missing, notes)
+    if missing:
+        return _component("conditional", [], missing, notes)
+    if conditional_notes:
+        return _component("conditional", conditional_notes, [], notes)
+    refused = [n for n in notes if "not applied" in n]
+    return _component(
+        "not_eligible",
+        [f"Age: with {total} years of relaxation you must be born on or after {_d(lower)} "
+         f"(you were born {_d(dob)})."] + refused,
+        [], notes,
+    )
+
+
+# ── experience requirements ─────────────────────────────────────────────────
+
+def _waiver_matches(waivers: Iterable[Mapping[str, Any]] | None, profile: Mapping[str, Any]) -> str | None:
+    from app.exam_eligibility import evaluator as ev  # local: evaluator imports this module
+
+    for w in waivers or []:
+        rt, text = w.get("rule_type"), w.get("value_text")
+        res = ev._eval_atomic(rt, None, text, profile)  # noqa: SLF001
+        if res == "pass":
+            return str(text)
+    return None
+
+
+def _qualification_date(profile: Mapping[str, Any]) -> date | None:
+    """Result date of the earliest declared degree-level record (graduation or
+    above) — the qualification "post-qualification" experience is counted from."""
+    from app.exam_eligibility import evaluator as ev
+
+    dates = [
+        _as_date(r.get("result_declared_date"))
+        for r in profile.get("education_records") or []
+        if (ev._education_rank(r.get("level")) or -1) >= ev._education_rank("graduation")  # noqa: SLF001
+    ]
+    dates = [d for d in dates if d is not None]
+    return min(dates) if dates else None
+
+
+def _types_text(req: Mapping[str, Any]) -> str:
+    return ", ".join(str(t).replace("_", " ") for t in req.get("experience_types") or [])
+
+
+def evaluate_experience(
+    rules: list[dict[str, Any]], profile: Mapping[str, Any]
+) -> tuple[dict[str, Any] | None, list[str]]:
+    reqs = [_value(r) for r in rules if r.get("rule_type") == "experience_requirement"]
+    if not reqs:
+        return None, []
+    records = profile.get("experience_records") or []
+    qdate = _qualification_date(profile)
+    advantages: list[str] = []
+    component: dict[str, Any] | None = None
+
+    for req in reqs:
+        need = to_decimal(req.get("min_years")) or 0
+        yrs = exp_mod.years_of(records, req, qdate, min_years=float(need))
+        met = yrs != exp_mod.MISSING and yrs >= need
+        if req.get("kind") == "desirable":
+            if met:
+                advantages.append(f"You have {yrs} years of {_types_text(req)} experience, which the "
+                                  "notification lists as desirable.")
+            continue
+        # knockout
+        waived = _waiver_matches(req.get("waived_by"), profile)
+        if waived:
+            component = _component("eligible", [], [], [
+                f"The {fmt(need) if need % 1 else int(need)}-year experience requirement is waived "
+                f"because you hold {waived}."])
+            continue
+        if met:
+            component = _component("eligible", [], [], [
+                f"You have {yrs} completed years of matching experience; {need} are required."])
+            continue
+        alt_states = []
+        for alt in req.get("alternatives") or []:
+            a_need = to_decimal(alt.get("min_years")) or 0
+            a_yrs = exp_mod.years_of(records, alt, qdate, min_years=float(a_need))
+            alt_states.append("missing" if a_yrs == exp_mod.MISSING else ("met" if a_yrs >= a_need else "short"))
+        if "met" in alt_states:
+            component = _component("eligible", [], [], [
+                "You meet an alternative experience requirement in the notification."])
+            continue
+        if yrs == exp_mod.MISSING or "missing" in alt_states:
+            component = _component("conditional", [], ["experience_details"], [
+                f"Add the type, level, organisation and dates of your experience to check the "
+                f"{need}-year {_types_text(req)} requirement."])
+            continue
+        excluded = set(req.get("excluded_types") or [])
+        had_excluded = any(r.get("experience_type") in excluded for r in records)
+        reasons = [f"Requires {need} years of {_types_text(req)} experience; you have {yrs} "
+                   "matching completed years."]
+        if had_excluded:
+            reasons.append("Experience only in "
+                           + ", ".join(t.replace("_", " ") for t in sorted(excluded))
+                           + " does not count.")
+        return _component("not_eligible", reasons), advantages
+    return component, advantages
+
+
+# ── result-awaited policy ───────────────────────────────────────────────────
+
+def _proof_text(policy: Mapping[str, Any]) -> str:
+    proof_by = policy.get("proof_by")
+    if proof_by == "by_date":
+        d = _as_date(policy.get("proof_date"))
+        return f"by {_d(d)}" if d else "by the date in the notification"
+    return _PROOF_TEXT.get(proof_by, "as the notification requires")
+
+
+def _exception_matches(policy: Mapping[str, Any], record: Mapping[str, Any], profile: Mapping[str, Any]) -> bool:
+    from app.exam_eligibility import evaluator as ev
+
+    for exc in policy.get("exceptions") or []:
+        view = {**profile, "disciplines": record.get("disciplines")}
+        if ev._eval_atomic(exc.get("rule_type"), None, exc.get("value_text"), view) == "pass":  # noqa: SLF001
+            return True
+    return False
+
+
+def _with_records(profile: Mapping[str, Any], records: list[dict[str, Any]], marks_policy) -> dict[str, Any]:
+    from app.exam_eligibility import evaluator as ev
+
+    out = dict(profile)
+    out["_marks_policy"] = marks_policy
+    out["education_records"] = records
+    best = None
+    disciplines: list[str] = []
+    for rec in records:
+        disciplines.extend(rec.get("disciplines") or [])
+        rank = ev._education_rank(rec.get("level"))  # noqa: SLF001
+        if rank is not None and (best is None or rank > best[0]):
+            best = (rank, rec.get("level"))
+    if records or "disciplines" in profile:
+        out["disciplines"] = disciplines
+    if best:
+        out["education_level"] = best[1]
+    else:
+        out.pop("education_level", None)
+    return out
+
+
+def _better(status: str) -> bool:
+    return status in ("eligible", "conditional")
+
+
+# ── the per-stream verdict ──────────────────────────────────────────────────
+
+def evaluate_cycle_stream(
+    cycle_rules: list[dict[str, Any]],
+    profile: Mapping[str, Any],
+    *,
+    cycle: Mapping[str, Any] | None,
+    baseline_rules: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """``{status, reasons, missing_fields, explanations, advantages}``."""
+    from app.exam_eligibility import evaluator as ev
+
+    semantic = [r for r in cycle_rules if r.get("rule_type") in SEMANTIC_RULE_TYPES]
+    legacy = [r for r in cycle_rules if r.get("rule_type") not in SEMANTIC_RULE_TYPES]
+    overridden = {(r.get("rule_type"), r.get("scope")) for r in legacy}
+    legacy += [
+        dict(r) for r in baseline_rules or []
+        if r.get("rule_type") in QUALIFICATION_RULE_TYPES
+        and (r.get("rule_type"), r.get("scope")) not in overridden
+    ]
+
+    marks_policy = _value(_one(semantic, "marks_policy")) or None
+    as_on = _as_date(_value(_one(semantic, "qualification_as_on")).get("date"))
+    policy_rule = _one(semantic, "result_awaited_policy")
+    policy = _value(policy_rule) if policy_rule else None
+
+    all_records = list(profile.get("all_education_records") or profile.get("education_records") or [])
+    declared, awaited, late = [], [], []
+    for rec in all_records:
+        if rec.get("awaited"):
+            awaited.append(rec)
+        elif as_on and (_as_date(rec.get("result_declared_date")) or date.min) > as_on:
+            late.append(rec)
+        else:
+            declared.append(rec)
+
+    components: list[dict[str, Any]] = []
+    explanations: list[str] = []
+
+    def run(records: list[dict[str, Any]]) -> dict[str, Any]:
+        res = ev.evaluate_exam_for_user(legacy, _with_records(profile, records, marks_policy),
+                                        cutoff_context={"cycle": cycle})
+        res.setdefault("explanations", [])
+        return res
+
+    if legacy:
+        res = run(declared)
+        has_qual = any(r.get("rule_type") in QUALIFICATION_RULE_TYPES for r in legacy)
+        if has_qual and not res["status"] == "eligible" and (awaited or late):
+            if awaited and policy is None:
+                if _better(run(declared + awaited)["status"]):
+                    res = _component("unknown", [
+                        "Your qualifying result is awaited and this cycle's result-awaited "
+                        "policy isn't published yet."], res["missing_fields"], res["explanations"])
+            elif awaited:
+                allowed = [a for a in awaited
+                           if policy.get("allowed") or _exception_matches(policy, a, profile)]
+                if allowed and _better((res2 := run(declared + allowed))["status"]):
+                    res = _component(
+                        "conditional",
+                        [f"Your qualifying result is awaited: the notification allows this, but you "
+                         f"must submit proof of passing {_proof_text(policy)}."],
+                        res2["missing_fields"], res2.get("explanations"))
+                elif not allowed and _better(run(declared + awaited)["status"]):
+                    when = f" on {_d(as_on)}" if as_on else ""
+                    res = _component(
+                        "not_eligible",
+                        [f"The notification does not accept results-awaited candidates: the "
+                         f"qualification must be held{when}."],
+                        [], res.get("explanations"))
+            if late and res["status"] != "conditional" and _better(run(declared + late)["status"]):
+                res = _component(
+                    "not_eligible",
+                    [f"Your qualifying result was declared after {_d(as_on)}, the date the "
+                     "qualification must be held by."], [], res.get("explanations"))
+        components.append(res)
+
+    age = evaluate_age(semantic, profile, reckon=as_on)
+    if age is not None:
+        components.append(age)
+
+    exp_component, advantages = evaluate_experience(semantic, profile)
+    if exp_component is not None:
+        components.append(exp_component)
+
+    limit = _value(_one(semantic, "application_limit"))
+    if limit.get("max_streams"):
+        explanations.append(f"You may apply for at most {limit['max_streams']} streams.")
+    if limit.get("max_posts"):
+        explanations.append(f"You may apply for at most {limit['max_posts']} post(s).")
+
+    statuses = [c["status"] for c in components if c.get("status")]
+    if not statuses:
+        return {"status": "unknown", "reasons": [], "missing_fields": [],
+                "explanations": explanations, "advantages": advantages}
+    final = next(s for s in _STATUS_ORDER if s in statuses)
+    reasons: list[str] = []
+    missing: set[str] = set()
+    for c in components:
+        explanations.extend(c.get("explanations") or [])
+        missing.update(c.get("missing_fields") or [])
+        if c["status"] == final or (final == "conditional" and c["status"] == "conditional"):
+            reasons.extend(c.get("reasons") or [])
+    return {
+        "status": final,
+        "reasons": reasons,
+        "missing_fields": sorted(missing) if final in ("conditional", "unknown") else [],
+        "explanations": explanations,
+        "advantages": advantages,
+    }
