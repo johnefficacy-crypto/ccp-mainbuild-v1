@@ -1017,6 +1017,17 @@ def post_trap_drill_attempts(
     return {"exam_id": exam_row["id"], **result}
 
 
+@router.get("/exams/{slug}/eligibility-rules")
+def get_exam_eligibility_rules(
+    slug: str,
+    _user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """Verified eligibility rules: baseline + the current verified cycle (ELIG-1)."""
+    from app.exam_eligibility.public_rules import public_eligibility_rules
+
+    return public_eligibility_rules(get_supabase_admin(), slug)
+
+
 @router.get("/exams/{slug}/documents")
 def get_exam_documents(
     slug: str,
