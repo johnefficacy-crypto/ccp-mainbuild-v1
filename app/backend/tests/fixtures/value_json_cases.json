@@ -1,0 +1,815 @@
+{
+ "_comment": "value_json parity cases (ELIG-1 L4). `valid` is migration 315's public.is_valid_<rule_type>(value_json) result, captured on PostgreSQL 16 with 315 applied. app/exam_eligibility/value_json.py must agree on every case (tests/exam_eligibility/test_value_json_parity.py).",
+ "cases": [
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "2005-11-21",
+    "born_on_or_before": "2005-11-21"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "2005-11-22",
+    "born_on_or_before": "2005-11-21"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "2026-02-29",
+    "born_on_or_before": "2027-01-01"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "2024-02-29",
+    "born_on_or_before": "2027-01-01"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "x": 1
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "21-11-1996",
+    "born_on_or_before": "2005-11-21"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 0,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3.0,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3.5,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": true,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "OBC",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "service_deduction"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "service_deduction"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "pwbd",
+    "years": 13,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "experience",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "experience_types": [
+     "lending_credit"
+    ],
+    "max_years": 3,
+    "ceiling_age": 33
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "experience",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "experience",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "experience_types": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "qualification",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "qualification": "  "
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "qualification",
+    "years": 3,
+    "category": null,
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "qualification": "phd",
+    "label": "PhD"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 1,
+    "ews": 0,
+    "obc": 1,
+    "sc": 0,
+    "st": 0,
+    "pwbd": 0
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": -1,
+    "ews": 0,
+    "obc": 1,
+    "sc": 0,
+    "st": 0,
+    "pwbd": 0
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 1,
+    "ews": 0,
+    "obc": 1,
+    "sc": 0,
+    "st": 0
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 1.0,
+    "ews": 0,
+    "obc": 1,
+    "sc": 0,
+    "st": 0,
+    "pwbd": 0
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 1,
+    "ews": 0,
+    "obc": 1,
+    "sc": 0,
+    "st": 0,
+    "pwbd": 0,
+    "extra": 0
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 10,
+     "points": [
+      [
+       6.75,
+       60
+      ]
+     ]
+    }
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 4,
+     "points": [
+      [
+       2.7,
+       60
+      ]
+     ]
+    }
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 10,
+     "points": []
+    }
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 10,
+     "points": [
+      [
+       6.75,
+       60,
+       1
+      ]
+     ]
+    }
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 10,
+     "points": [
+      [
+       0,
+       60
+      ]
+     ]
+    }
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": {
+     "scale": 10,
+     "points": [
+      [
+       "6.75",
+       60
+      ]
+     ]
+    }
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "cgpa_equivalence": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "best_of",
+    "rounding": "truncate",
+    "university_formula_first": true
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": "yes"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "qualification_as_on",
+   "value_json": {
+    "date": "2026-12-11"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "qualification_as_on",
+   "value_json": {
+    "date": "2026-13-11"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "qualification_as_on",
+   "value_json": {},
+   "valid": false
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": false
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": true,
+    "proof_by": "before_phase_3"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": true,
+    "proof_by": "by_date"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": true,
+    "proof_by": "by_date",
+    "proof_date": "2026-06-30"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": false,
+    "exceptions": [
+     {
+      "rule_type": "certification",
+      "value_text": "CA"
+     }
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": false,
+    "exceptions": [
+     {
+      "rule_type": "education_min_level",
+      "value_text": "pg"
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "result_awaited_policy",
+   "value_json": {
+    "allowed": "no"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 0.5,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": -1,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "banking"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "role_levels": [
+     "officer"
+    ],
+    "organisation_kinds": [
+     "scb",
+     "nbfc"
+    ],
+    "employment_bases": [
+     "permanent"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "role_levels": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "excluded_types": []
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "excluded_types": [
+     "retail_lending_only"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "waived_by": [
+     {
+      "rule_type": "certification",
+      "value_text": "CA"
+     }
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "alternatives": [
+     {
+      "kind": "knockout",
+      "min_years": 1,
+      "experience_types": [
+       "lending_credit"
+      ],
+      "post_qualification": true,
+      "reckoned_on": "2026-12-11"
+     }
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11",
+    "alternatives": [
+     {
+      "kind": "knockout",
+      "min_years": 2,
+      "experience_types": [
+       "lending_credit"
+      ],
+      "post_qualification": true,
+      "reckoned_on": "2026-12-11",
+      "waived_by": []
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "desirable",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true,
+    "reckoned_on": "2026-12-11"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "experience_requirement",
+   "value_json": {
+    "kind": "knockout",
+    "min_years": 2,
+    "experience_types": [
+     "lending_credit"
+    ],
+    "post_qualification": true
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {},
+   "valid": true
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "max_streams": 1
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "max_posts": 0
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "max_posts": 2,
+    "max_streams": 1,
+    "x": 1
+   },
+   "valid": false
+  }
+ ]
+}

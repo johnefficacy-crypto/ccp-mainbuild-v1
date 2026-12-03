@@ -28,6 +28,17 @@ Endpoint group (all require ``exam_eligibility.manage`` permission):
          Soft-delete via ``reviewer_status = 'archived'`` (the row stays
          for audit). Pass ``?hard=true`` to actually delete the row.
 
+ELIG-1 (migration 315) adds, all audited and draft-at-birth:
+
+  POST   /exams/{exam_id}/streams, PATCH /exams/{exam_id}/streams/{stream_id}
+  GET    /exams/{exam_id}/cycle-rules
+  POST   /cycles/{cycle_id}/rules
+  PUT    /cycle-rules/{rule_id}, DELETE /cycle-rules/{rule_id}
+  POST   /cycle-rules/{rule_id}/review   (RPC review_exam_cycle_eligibility_rule)
+  GET    /cgpa-formulas, POST /cgpa-formulas
+  PUT    /cgpa-formulas/{formula_id}, DELETE /cgpa-formulas/{formula_id}
+  POST   /cgpa-formulas/{formula_id}/review (RPC review_cgpa_conversion_formula)
+
 The user-facing evaluator (``GET /api/exams/eligibility-summary``)
 already filters to ``reviewer_status='verified'`` only, so a rule
 moves in/out of the live summary purely by status changes here.
@@ -96,6 +107,12 @@ _TEXT_RULE_TYPES = {
     "education_min_level", "nationality", "gender", "discipline", "certification", "stream_availability"
 }
 _JSON_RULE_TYPES = {"qualification_combination"}
+# Migration 315's rule_types live on exam_cycle_stream_eligibility only.
+_CYCLE_ONLY_RULE_TYPES = {
+    "dob_window", "age_relaxation", "reserved_posts", "marks_policy", "qualification_as_on",
+    "result_awaited_policy", "experience_requirement", "application_limit",
+}
+_DISPLAY_FIELDS = ("explainer", "clause_ref", "worked_example")
 
 _QC_TEXT_TYPES = {"discipline", "certification", "education_min_level", "nationality"}
 # experience_min_years is cycle-only (§4) and is NOT allowed in a baseline combo.
@@ -139,6 +156,10 @@ class RuleCreate(BaseModel):
     source_page_end: int | None = None
     reviewer_status: str = Field(default="draft")
     waiver_reason: str | None = None
+    # Aspirant-facing display fields (migration 315), shown with the verified rule.
+    explainer: str | None = None
+    clause_ref: str | None = None
+    worked_example: str | None = None
 
 
 class RuleUpdate(BaseModel):
@@ -156,6 +177,9 @@ class RuleUpdate(BaseModel):
     source_page_end: int | None = None
     reviewer_status: str | None = None
     waiver_reason: str | None = None
+    explainer: str | None = None
+    clause_ref: str | None = None
+    worked_example: str | None = None
 
 
 # Provenance columns surfaced in list/detail responses (migration 257).
@@ -163,7 +187,7 @@ _RULE_SELECT = (
     "id, exam_id, stream_id, scope, rule_type, value_num, value_text, value_json, "
     "is_knockout, source_url, source_notes, source_document_id, source_page_start, "
     "source_page_end, created_by, reviewer_status, verified_by, verified_at, "
-    "created_at, updated_at"
+    "created_at, updated_at, explainer, clause_ref, worked_example"
 )
 
 # Material fields whose mutation on a verified rule must demote it back to draft
@@ -171,6 +195,8 @@ _RULE_SELECT = (
 _MATERIAL_FIELDS = {
     "scope", "rule_type", "stream_id", "value_num", "value_text", "value_json",
     "is_knockout", "source_document_id", "source_page_start", "source_page_end",
+    # Migration 315: shown to aspirants with the verified rule.
+    "explainer", "clause_ref", "worked_example",
 }
 
 
@@ -202,6 +228,14 @@ def _validate_rule_shape(
     if scope not in _ALLOWED_SCOPES:
         raise HTTPException(status_code=400, detail=f"invalid_scope: {scope}")
     if rule_type not in _ALLOWED_RULE_TYPES:
+        if rule_type in _CYCLE_ONLY_RULE_TYPES:
+            raise HTTPException(
+                status_code=400,
+                detail=(
+                    f"invalid_rule_type: {rule_type} is cycle-only (migration 315); "
+                    "author it with POST /cycles/{cycle_id}/rules"
+                ),
+            )
         raise HTTPException(status_code=400, detail=f"invalid_rule_type: {rule_type}")
     if reviewer_status not in _ALLOWED_REVIEWER_STATUS:
         raise HTTPException(status_code=400, detail=f"invalid_reviewer_status: {reviewer_status}")
@@ -518,6 +552,7 @@ def create_rule(
         # separation (created_by != verifier) can be enforced at verify time.
         "created_by": admin.get("id"),
         "reviewer_status": body.reviewer_status,
+        **{f: getattr(body, f) for f in _DISPLAY_FIELDS},
     }
     inserted = (
         supabase.table("exam_eligibility_rules")
@@ -639,6 +674,9 @@ def update_rule(
         patch["source_page_start"] = body.source_page_start
     if "source_page_end" in body.model_fields_set:
         patch["source_page_end"] = body.source_page_end
+    for f in _DISPLAY_FIELDS:
+        if f in body.model_fields_set:
+            patch[f] = getattr(body, f)
 
     # A material edit to a currently-verified rule silently demotes it to draft
     # and clears the verification stamp: trusted content may not drift while the
@@ -754,6 +792,20 @@ def review_rule(
                 f"Allowed targets from '{from_status}': {list(allowed)}"
             ),
         )
+    # ELIG-1: age is cycle-only. Migration 315 forbids a verified baseline
+    # age_min/age_max (CHECK); say so before the RPC would fail.
+    if body.status == "verified" and existing[0].get("rule_type") in ("age_min", "age_max"):
+        raise HTTPException(
+            status_code=422,
+            detail={
+                "error": "baseline_age_not_verifiable",
+                "message": (
+                    "Baseline age_min/age_max rules can no longer be verified: age is "
+                    "evaluated per cycle. Author a dob_window (and age_relaxation rows) on "
+                    "the cycle with POST /cycles/{cycle_id}/rules."
+                ),
+            },
+        )
 
     try:
         result = supabase.rpc(
@@ -775,26 +827,30 @@ def review_rule(
     return {"ok": True, "audit_id": data["audit_id"], "rule": data["row"]}
 
 
-def _map_rpc_error(exc: Exception) -> HTTPException:
-    """Map a review RPC failure to a stable HTTP status."""
+def _map_rpc_error(exc: Exception, not_found_detail: str = "rule_not_found") -> HTTPException:
+    """Map a review RPC failure to a stable HTTP status.
+
+    ``provenance_incomplete`` is matched first: its blocking fields can contain
+    ``*_not_found`` (``cycle_not_found``, ``source_document_id_not_found``),
+    which are 422 trust-gate failures, not a missing row."""
     msg = str(exc)
     low = msg.lower()
+    if "provenance_incomplete" in low:
+        blocking: list[str] = []
+        if "blocking_fields=" in low:
+            fields_raw = low.split("blocking_fields=", 1)[1].split()[0].rstrip(".,'\"}")
+            blocking = [f for f in fields_raw.split(",") if f]
+        return HTTPException(
+            status_code=422,
+            detail={"error": "provenance_incomplete", "blocking_fields": blocking},
+        )
     if "concurrent_modification" in low:
         return HTTPException(
             status_code=409,
             detail="Concurrent modification: rule status changed since read. Re-fetch and retry.",
         )
     if "not_found" in low:
-        return HTTPException(status_code=404, detail="rule_not_found")
-    if "provenance_incomplete" in low:
-        blocking: list[str] = []
-        if "blocking_fields=" in low:
-            fields_raw = low.split("blocking_fields=", 1)[1].split()[0].rstrip(".,")
-            blocking = [f for f in fields_raw.split(",") if f]
-        return HTTPException(
-            status_code=422,
-            detail={"error": "provenance_incomplete", "blocking_fields": blocking},
-        )
+        return HTTPException(status_code=404, detail=not_found_detail)
     if any(tok in low for tok in (
         "transition_not_allowed", "invalid_reason", "invalid_target_status",
         "reviewer_is_creator", "creator_missing", "ambiguous_linked_qualification",
@@ -861,5 +917,790 @@ def delete_rule(
         after_payload={**current, **archive_patch},
         metadata=waiver_reason,
     )
+    invalidate_eligibility_rules_cache()
+    return {"deleted": True, "hard": False, "archived_by": admin.get("id")}
+
+
+# ═════════════════════════════════════════════════════════════════════════
+# ELIG-1 (migration 315): exam streams, cycle rules, CGPA formulas
+# ═════════════════════════════════════════════════════════════════════════
+
+import re as _re  # noqa: E402
+from decimal import Decimal  # noqa: E402
+
+from pydantic import ConfigDict  # noqa: E402
+
+from app.exam_eligibility.value_json import SCOPE_ALL_ONLY, value_json_errors  # noqa: E402
+
+_STREAM_KEY_RE = _re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
+_STREAM_UNITS = {"post", "stream"}
+
+
+def _validate_stream_metadata(metadata: dict[str, Any] | None) -> None:
+    if metadata is None:
+        return
+    if "provenance" in metadata:
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "invalid_metadata", "errors": [{
+                "path": "metadata.provenance",
+                "message": "provenance is governed (streams are created 'draft') and cannot be set here",
+            }]},
+        )
+    unit = metadata.get("unit")
+    if unit is not None and unit not in _STREAM_UNITS:
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "invalid_metadata", "errors": [{
+                "path": "metadata.unit", "message": "unit must be 'post' or 'stream'",
+            }]},
+        )
+
+
+class StreamCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    stream_key: str
+    name: str = Field(..., min_length=1, max_length=200)
+    description: str | None = None
+    metadata: dict[str, Any] | None = None
+
+
+class StreamPatch(BaseModel):
+    """Only name, is_active and metadata are editable; ``stream_key`` is the
+    identity rules and cycles hang off, so it never changes."""
+    model_config = ConfigDict(extra="forbid")
+    name: str | None = Field(default=None, min_length=1, max_length=200)
+    is_active: bool | None = None
+    metadata: dict[str, Any] | None = None
+
+
+_STREAM_SELECT = "id, exam_id, stream_key, name, description, is_active, metadata, created_at, updated_at"
+
+
+@router.post("/exams/{exam_id}/streams")
+def create_stream(
+    exam_id: UUID,
+    body: StreamCreate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Create one exam stream / post. Lands with ``metadata.provenance='draft'``
+    and ``is_active=false``: it reaches aspirants only once an admin activates
+    it with PATCH. Posts are never seeded here."""
+    if not _STREAM_KEY_RE.match(body.stream_key or ""):
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "invalid_stream_key", "errors": [{
+                "path": "stream_key",
+                "message": "lowercase letters, digits, '_' or '-', starting with a letter or digit (max 64)",
+            }]},
+        )
+    _validate_stream_metadata(body.metadata)
+    supabase = get_supabase_admin()
+    if not supabase.table("exams").select("id").eq("id", str(exam_id)).limit(1).execute().data:
+        raise HTTPException(status_code=404, detail="exam_not_found")
+    dup = (
+        supabase.table("exam_streams").select("id")
+        .eq("exam_id", str(exam_id)).eq("stream_key", body.stream_key)
+        .limit(1).execute().data
+        or []
+    )
+    if dup:
+        raise HTTPException(
+            status_code=409,
+            detail={"code": "STREAM_ALREADY_EXISTS", "stream_id": dup[0]["id"],
+                    "message": "A stream with this stream_key already exists for the exam."},
+        )
+    payload = {
+        "exam_id": str(exam_id),
+        "stream_key": body.stream_key,
+        "name": body.name,
+        "description": body.description,
+        "is_active": False,
+        "metadata": {**(body.metadata or {}), "provenance": "draft"},
+    }
+    row = (supabase.table("exam_streams").insert(payload).execute().data or [None])[0]
+    _audit(supabase, admin, "exam_stream.create", "exam_stream",
+           str(row["id"]) if row else "unknown", after_payload=row)
+    invalidate_eligibility_rules_cache()
+    return {"stream": row}
+
+
+@router.patch("/exams/{exam_id}/streams/{stream_id}")
+def update_stream(
+    exam_id: UUID,
+    stream_id: UUID,
+    body: StreamPatch,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    _validate_stream_metadata(body.metadata)
+    supabase = get_supabase_admin()
+    current = (
+        supabase.table("exam_streams").select(_STREAM_SELECT)
+        .eq("id", str(stream_id)).eq("exam_id", str(exam_id))
+        .limit(1).execute().data
+        or []
+    )
+    if not current:
+        raise HTTPException(status_code=404, detail="stream_not_found")
+    before = current[0]
+    patch: dict[str, Any] = {}
+    if body.name is not None:
+        patch["name"] = body.name
+    if body.is_active is not None:
+        patch["is_active"] = body.is_active
+    if body.metadata is not None:
+        # Shallow merge; the governed provenance marker is preserved.
+        old_meta = before.get("metadata") if isinstance(before.get("metadata"), dict) else {}
+        patch["metadata"] = {**old_meta, **body.metadata,
+                             **({"provenance": old_meta["provenance"]} if "provenance" in old_meta else {})}
+    if not patch:
+        raise HTTPException(status_code=422, detail="no editable field supplied (name, is_active, metadata)")
+    patch["updated_at"] = datetime.now(timezone.utc).isoformat()
+    updated = (
+        supabase.table("exam_streams").update(patch)
+        .eq("id", str(stream_id)).eq("exam_id", str(exam_id))
+        .execute().data
+        or []
+    )
+    after = next((r for r in updated if str(r.get("id")) == str(stream_id)), None) or {**before, **patch}
+    _audit(supabase, admin, "exam_stream.update", "exam_stream", str(stream_id),
+           before_payload=before, after_payload=after)
+    invalidate_eligibility_rules_cache()
+    return {"stream": after}
+
+
+# ── cycle rules (exam_cycle_stream_eligibility) ─────────────────────────────
+
+_CYCLE_LEGACY_RULE_TYPES = _ALLOWED_RULE_TYPES | {"experience_min_years"}
+_CYCLE_RULE_TYPES = _CYCLE_LEGACY_RULE_TYPES | _CYCLE_ONLY_RULE_TYPES
+_CUTOFF_BASES = {"cycle_notification", "fixed_date"}
+
+_CYCLE_RULE_SELECT = (
+    "id, exam_cycle_id, stream_id, scope, rule_type, value_num, value_text, value_json, "
+    "cutoff_date_basis, cutoff_date, is_knockout, source_url, source_notes, "
+    "source_document_id, source_page_start, source_page_end, created_by, reviewer_status, "
+    "verified_by, verified_at, created_at, updated_at, explainer, clause_ref, worked_example"
+)
+# Mirrors trg_ecse_block_verified_material_edit (migration 315).
+_CYCLE_MATERIAL_FIELDS = {
+    "scope", "rule_type", "stream_id", "value_num", "value_text", "value_json",
+    "is_knockout", "cutoff_date_basis", "cutoff_date", "source_document_id",
+    "source_page_start", "source_page_end", "explainer", "clause_ref", "worked_example",
+}
+
+
+class CycleRuleCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    stream_id: UUID | None = None  # NULL = cycle-wide (stream-less exams, shared rules)
+    scope: str = Field(default="all")
+    rule_type: str
+    value_num: float | None = None
+    value_text: str | None = None
+    value_json: dict | list | None = None
+    cutoff_date_basis: str | None = None
+    cutoff_date: str | None = None
+    is_knockout: bool = True
+    source_url: str | None = None
+    source_notes: str | None = None
+    source_document_id: UUID | None = None
+    source_page_start: int | None = None
+    source_page_end: int | None = None
+    explainer: str | None = None
+    clause_ref: str | None = None
+    worked_example: str | None = None
+    reviewer_status: str = Field(default="draft")
+
+
+class CycleRuleUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    stream_id: UUID | None = None
+    scope: str | None = None
+    rule_type: str | None = None
+    value_num: float | None = None
+    value_text: str | None = None
+    value_json: dict | list | None = None
+    cutoff_date_basis: str | None = None
+    cutoff_date: str | None = None
+    is_knockout: bool | None = None
+    source_url: str | None = None
+    source_notes: str | None = None
+    source_document_id: UUID | None = None
+    source_page_start: int | None = None
+    source_page_end: int | None = None
+    explainer: str | None = None
+    clause_ref: str | None = None
+    worked_example: str | None = None
+    reviewer_status: str | None = None
+
+
+def _validate_cycle_rule(
+    *, scope: str, rule_type: str, value_num, value_text, value_json,
+    cutoff_date_basis, cutoff_date, reviewer_status: str,
+) -> None:
+    if rule_type not in _CYCLE_RULE_TYPES:
+        raise HTTPException(status_code=400, detail=f"invalid_rule_type: {rule_type}")
+    if scope not in _ALLOWED_SCOPES:
+        raise HTTPException(status_code=400, detail=f"invalid_scope: {scope}")
+    if reviewer_status not in _ALLOWED_REVIEWER_STATUS:
+        raise HTTPException(status_code=400, detail=f"invalid_reviewer_status: {reviewer_status}")
+    if cutoff_date_basis is not None and cutoff_date_basis not in _CUTOFF_BASES:
+        raise HTTPException(status_code=422, detail={"error": "invalid_cutoff", "errors": [{
+            "path": "cutoff_date_basis", "message": "must be 'cycle_notification' or 'fixed_date'"}]})
+    if cutoff_date is not None:
+        try:
+            datetime.strptime(cutoff_date, "%Y-%m-%d")
+        except ValueError:
+            raise HTTPException(status_code=422, detail={"error": "invalid_cutoff", "errors": [{
+                "path": "cutoff_date", "message": "must be a YYYY-MM-DD date"}]}) from None
+    if rule_type in _CYCLE_ONLY_RULE_TYPES:
+        errors = value_json_errors(rule_type, value_json)
+        if rule_type in SCOPE_ALL_ONLY and scope != "all":
+            errors.insert(0, {"path": "scope", "message": f"{rule_type} rows must have scope 'all'"})
+        if errors:
+            raise HTTPException(status_code=422, detail={
+                "error": "invalid_value_json", "rule_type": rule_type, "errors": errors})
+        return
+    if rule_type == "experience_min_years":
+        if value_num is None:
+            raise HTTPException(status_code=400, detail="experience_min_years requires value_num")
+        return
+    _validate_rule_shape(scope=scope, rule_type=rule_type, value_num=value_num,
+                         value_text=value_text, reviewer_status=reviewer_status,
+                         value_json=value_json)
+
+
+def _load_cycle(supabase, cycle_id: str) -> dict[str, Any]:
+    rows = (
+        supabase.table("exam_cycles").select("id, exam_id, cycle_name, reviewer_status, status")
+        .eq("id", cycle_id).limit(1).execute().data
+        or []
+    )
+    if not rows:
+        raise HTTPException(status_code=404, detail="cycle_not_found")
+    return rows[0]
+
+
+def _check_stream_in_cycle(supabase, cycle: dict[str, Any], stream_id: str | None) -> None:
+    """A stream row needs the stream to belong to the cycle's exam and to be
+    linked to the cycle (composite FK to exam_cycle_streams, migration 248)."""
+    if stream_id is None:
+        return
+    stream = (
+        supabase.table("exam_streams").select("id, exam_id")
+        .eq("id", stream_id).limit(1).execute().data
+        or []
+    )
+    if not stream or str(stream[0].get("exam_id")) != str(cycle.get("exam_id")):
+        raise HTTPException(status_code=422, detail={"error": "stream_not_in_exam", "errors": [{
+            "path": "stream_id", "message": "stream does not belong to this cycle's exam"}]})
+    link = (
+        supabase.table("exam_cycle_streams").select("exam_cycle_id")
+        .eq("exam_cycle_id", str(cycle["id"])).eq("stream_id", stream_id)
+        .limit(1).execute().data
+        or []
+    )
+    if not link:
+        raise HTTPException(status_code=422, detail={"error": "stream_not_in_cycle", "errors": [{
+            "path": "stream_id", "message": "stream is not linked to this cycle (exam_cycle_streams)"}]})
+
+
+def _relaxation_identity(value_json: Any) -> tuple:
+    v = value_json if isinstance(value_json, dict) else {}
+    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+
+
+def _cycle_rule_conflict(
+    supabase, cycle_id: str, stream_id: str | None, scope: str, rule_type: str,
+    value_json: Any, exclude_id: str | None = None,
+) -> str | None:
+    """Pre-empt 315's unique indexes (NULLS NOT DISTINCT) with a clean 409."""
+    cands = (
+        supabase.table("exam_cycle_stream_eligibility")
+        .select("id, stream_id, scope, rule_type, value_json")
+        .eq("exam_cycle_id", cycle_id).eq("rule_type", rule_type)
+        .limit(500).execute().data
+        or []
+    )
+    for c in cands:
+        if exclude_id is not None and str(c["id"]) == exclude_id:
+            continue
+        if (str(c["stream_id"]) if c.get("stream_id") else None) != stream_id:
+            continue
+        if rule_type == "age_relaxation":
+            if _relaxation_identity(c.get("value_json")) == _relaxation_identity(value_json):
+                return str(c["id"])
+        elif c.get("scope") == scope:
+            return str(c["id"])
+    return None
+
+
+@router.get("/exams/{exam_id}/cycle-rules")
+def list_cycle_rules_for_exam(
+    exam_id: UUID,
+    _admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Every cycle of the exam with all its rules (every status), cycle-wide
+    rows (``stream_id`` null) included."""
+    supabase = get_supabase_admin()
+    if not supabase.table("exams").select("id").eq("id", str(exam_id)).limit(1).execute().data:
+        raise HTTPException(status_code=404, detail="exam_not_found")
+    cycles = (
+        supabase.table("exam_cycles")
+        .select("id, exam_id, cycle_name, year, status, reviewer_status, notification_date")
+        .eq("exam_id", str(exam_id)).limit(200).execute().data
+        or []
+    )
+    ids = [c["id"] for c in cycles]
+    rules = (
+        supabase.table("exam_cycle_stream_eligibility").select(_CYCLE_RULE_SELECT)
+        .in_("exam_cycle_id", ids).limit(5000).execute().data
+        or []
+    ) if ids else []
+    by_cycle: dict[str, list[dict[str, Any]]] = {}
+    for r in rules:
+        by_cycle.setdefault(str(r["exam_cycle_id"]), []).append(r)
+    return {"cycles": [{**c, "rules": by_cycle.get(str(c["id"]), [])} for c in cycles]}
+
+
+@router.post("/cycles/{cycle_id}/rules")
+def create_cycle_rule(
+    cycle_id: UUID,
+    body: CycleRuleCreate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    if body.reviewer_status != "draft":
+        raise HTTPException(
+            status_code=422,
+            detail=(
+                f"Cycle rules must be created as 'draft' (got '{body.reviewer_status}'). "
+                "Promote via POST /cycle-rules/{rule_id}/review."
+            ),
+        )
+    _validate_cycle_rule(
+        scope=body.scope, rule_type=body.rule_type, value_num=body.value_num,
+        value_text=body.value_text, value_json=body.value_json,
+        cutoff_date_basis=body.cutoff_date_basis, cutoff_date=body.cutoff_date,
+        reviewer_status=body.reviewer_status,
+    )
+    _validate_page_locator(body.source_page_start, body.source_page_end)
+    supabase = get_supabase_admin()
+    cycle = _load_cycle(supabase, str(cycle_id))
+    stream_id = str(body.stream_id) if body.stream_id is not None else None
+    _check_stream_in_cycle(supabase, cycle, stream_id)
+    dup = _cycle_rule_conflict(supabase, str(cycle_id), stream_id, body.scope,
+                               body.rule_type, body.value_json)
+    if dup:
+        raise HTTPException(status_code=409, detail={
+            "code": "RULE_ALREADY_EXISTS", "rule_id": dup,
+            "message": "This cycle already has that rule for the stream/scope. Edit the existing row."})
+    payload: dict[str, Any] = {
+        "exam_cycle_id": str(cycle_id),
+        "stream_id": stream_id,
+        "scope": body.scope,
+        "rule_type": body.rule_type,
+        "value_num": body.value_num,
+        "value_text": body.value_text,
+        "value_json": body.value_json,
+        "cutoff_date_basis": body.cutoff_date_basis,
+        "cutoff_date": body.cutoff_date,
+        "is_knockout": body.is_knockout,
+        "source_url": body.source_url,
+        "source_notes": body.source_notes,
+        "source_document_id": str(body.source_document_id) if body.source_document_id else None,
+        "source_page_start": body.source_page_start,
+        "source_page_end": body.source_page_end,
+        "explainer": body.explainer,
+        "clause_ref": body.clause_ref,
+        "worked_example": body.worked_example,
+        "created_by": admin.get("id"),
+        "reviewer_status": "draft",
+    }
+    row = (supabase.table("exam_cycle_stream_eligibility").insert(payload).execute().data or [None])[0]
+    _audit(supabase, admin, "eligibility_cycle_rule.create", "exam_cycle_stream_eligibility",
+           str(row["id"]) if row else "unknown", after_payload=row)
+    invalidate_eligibility_rules_cache()
+    return {"rule": row}
+
+
+@router.put("/cycle-rules/{rule_id}")
+def update_cycle_rule(
+    rule_id: UUID,
+    body: CycleRuleUpdate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("exam_cycle_stream_eligibility").select(_CYCLE_RULE_SELECT)
+        .eq("id", str(rule_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="rule_not_found")
+    current = existing[0]
+    if body.reviewer_status == "verified" and current.get("reviewer_status") != "verified":
+        raise HTTPException(
+            status_code=422,
+            detail=("Promotion to 'verified' is not allowed via update. Use "
+                    "POST /cycle-rules/{rule_id}/review (document-gated)."),
+        )
+    fields = body.model_fields_set
+
+    def merged(name: str):
+        return getattr(body, name) if name in fields else current.get(name)
+
+    _validate_cycle_rule(
+        scope=merged("scope"), rule_type=merged("rule_type"), value_num=merged("value_num"),
+        value_text=merged("value_text"), value_json=merged("value_json"),
+        cutoff_date_basis=merged("cutoff_date_basis"), cutoff_date=merged("cutoff_date"),
+        reviewer_status=merged("reviewer_status"),
+    )
+    _validate_page_locator(merged("source_page_start"), merged("source_page_end"))
+    cycle = _load_cycle(supabase, str(current["exam_cycle_id"]))
+    new_stream = (str(body.stream_id) if body.stream_id is not None else None) if "stream_id" in fields \
+        else (str(current["stream_id"]) if current.get("stream_id") else None)
+    if "stream_id" in fields:
+        _check_stream_in_cycle(supabase, cycle, new_stream)
+    dup = _cycle_rule_conflict(supabase, str(current["exam_cycle_id"]), new_stream,
+                               merged("scope"), merged("rule_type"), merged("value_json"),
+                               exclude_id=str(rule_id))
+    if dup:
+        raise HTTPException(status_code=409, detail={
+            "code": "RULE_ALREADY_EXISTS", "rule_id": dup,
+            "message": "This cycle already has that rule for the stream/scope."})
+
+    patch: dict[str, Any] = {}
+    for name in fields:
+        if name == "reviewer_status":
+            continue
+        value = getattr(body, name)
+        if isinstance(value, UUID):
+            value = str(value)
+        patch[name] = value
+    currently_verified = current.get("reviewer_status") == "verified"
+    material = any(f in patch and patch[f] != current.get(f) for f in _CYCLE_MATERIAL_FIELDS)
+    demoted = False
+    if currently_verified and material:
+        patch.update(reviewer_status="draft", verified_by=None, verified_at=None)
+        demoted = True
+    elif body.reviewer_status is not None:
+        patch["reviewer_status"] = body.reviewer_status
+        if body.reviewer_status != "verified":
+            patch.update(verified_by=None, verified_at=None)
+    patch["updated_at"] = datetime.now(timezone.utc).isoformat()
+    updated = (
+        supabase.table("exam_cycle_stream_eligibility").update(patch)
+        .eq("id", str(rule_id)).execute().data
+        or []
+    )
+    after = next((r for r in updated if str(r.get("id")) == str(rule_id)), None) or {**current, **patch}
+    _audit(supabase, admin,
+           "eligibility_cycle_rule.demote" if demoted else "eligibility_cycle_rule.update",
+           "exam_cycle_stream_eligibility", str(rule_id), before_payload=current, after_payload=after)
+    invalidate_eligibility_rules_cache()
+    return {"rule": after}
+
+
+@router.post("/cycle-rules/{rule_id}/review")
+def review_cycle_rule(
+    rule_id: UUID,
+    body: RuleReview,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Document-gated trust transition for a cycle rule (RPC
+    ``review_exam_cycle_eligibility_rule``, migration 315): verified cycle,
+    reviewed document on that cycle with a page locator, reviewer ≠ creator."""
+    if body.status not in _RULE_ALL_TARGET_STATUSES:
+        raise HTTPException(status_code=422,
+                            detail=f"status must be one of {sorted(_RULE_ALL_TARGET_STATUSES)}")
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("exam_cycle_stream_eligibility").select("id, reviewer_status")
+        .eq("id", str(rule_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="rule_not_found")
+    from_status = existing[0].get("reviewer_status", "draft")
+    allowed = _RULE_ALLOWED_TRANSITIONS.get(from_status, ())
+    if body.status not in allowed:
+        raise HTTPException(status_code=422, detail=(
+            f"Transition '{from_status}' → '{body.status}' is not allowed. "
+            f"Allowed targets from '{from_status}': {list(allowed)}"))
+    try:
+        result = supabase.rpc("review_exam_cycle_eligibility_rule", {
+            "p_rule_id": str(rule_id),
+            "p_expected_status": from_status,
+            "p_target_status": body.status,
+            "p_reason": body.reason,
+            "p_actor_id": admin.get("id"),
+            "p_actor_email": admin.get("email"),
+        }).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise _map_rpc_error(exc) from exc
+    invalidate_eligibility_rules_cache()
+    data = result.data
+    return {"ok": True, "audit_id": data["audit_id"], "rule": data["row"]}
+
+
+@router.delete("/cycle-rules/{rule_id}")
+def delete_cycle_rule(
+    rule_id: UUID,
+    hard: bool = Query(default=False),
+    waiver_reason: str | None = Query(default=None),
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("exam_cycle_stream_eligibility").select(_CYCLE_RULE_SELECT)
+        .eq("id", str(rule_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="rule_not_found")
+    current = existing[0]
+    if hard:
+        supabase.table("exam_cycle_stream_eligibility").delete().eq("id", str(rule_id)).execute()
+        _audit(supabase, admin, "eligibility_cycle_rule.delete", "exam_cycle_stream_eligibility",
+               str(rule_id), before_payload=current, metadata=waiver_reason)
+        invalidate_eligibility_rules_cache()
+        return {"deleted": True, "hard": True}
+    _require_trust_provenance(current.get("source_url"), waiver_reason)
+    archive_patch = {"reviewer_status": "archived", "verified_by": None, "verified_at": None,
+                     "updated_at": datetime.now(timezone.utc).isoformat()}
+    supabase.table("exam_cycle_stream_eligibility").update(archive_patch).eq("id", str(rule_id)).execute()
+    _audit(supabase, admin, "eligibility_cycle_rule.archive", "exam_cycle_stream_eligibility",
+           str(rule_id), before_payload=current, after_payload={**current, **archive_patch},
+           metadata=waiver_reason)
+    invalidate_eligibility_rules_cache()
+    return {"deleted": True, "hard": False, "archived_by": admin.get("id")}
+
+
+# ── CGPA conversion formulas ────────────────────────────────────────────────
+
+_FORMULA_SELECT = (
+    'id, university_name, applies_to, scale_max, multiplier, "offset", source_document_id, '
+    "source_url, source_page_start, source_page_end, reviewer_status, created_by, "
+    "verified_by, verified_at, created_at, updated_at"
+)
+# Mirrors trg_cgpa_formulas_block_verified_material_edit (migration 315).
+_FORMULA_MATERIAL_FIELDS = {
+    "university_name", "applies_to", "scale_max", "multiplier", "offset",
+    "source_document_id", "source_page_start", "source_page_end",
+}
+
+
+class FormulaCreate(BaseModel):
+    """percentage = cgpa × multiplier + offset, for CGPA on ``scale_max``.
+    Numbers are decimals (sent as strings to keep every digit)."""
+    model_config = ConfigDict(extra="forbid")
+    university_name: str = Field(..., min_length=2, max_length=300)
+    applies_to: str | None = None
+    scale_max: Decimal = Field(..., gt=0)
+    multiplier: Decimal
+    offset: Decimal = Decimal(0)
+    source_document_id: UUID | None = None
+    source_url: str | None = None
+    source_page_start: int | None = None
+    source_page_end: int | None = None
+    reviewer_status: str = Field(default="draft")
+
+
+class FormulaUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    university_name: str | None = Field(default=None, min_length=2, max_length=300)
+    applies_to: str | None = None
+    scale_max: Decimal | None = Field(default=None, gt=0)
+    multiplier: Decimal | None = None
+    offset: Decimal | None = None
+    source_document_id: UUID | None = None
+    source_url: str | None = None
+    source_page_start: int | None = None
+    source_page_end: int | None = None
+    reviewer_status: str | None = None
+
+
+def _formula_value(value: Any) -> Any:
+    if isinstance(value, Decimal):
+        return format(value, "f")
+    if isinstance(value, UUID):
+        return str(value)
+    return value
+
+
+def _same_number(a: Any, b: Any) -> bool:
+    try:
+        return Decimal(str(a)) == Decimal(str(b))
+    except Exception:  # noqa: BLE001
+        return a == b
+
+
+@router.get("/cgpa-formulas")
+def list_cgpa_formulas(
+    status: str | None = Query(default=None),
+    university: str | None = Query(default=None, max_length=200),
+    _admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    supabase = get_supabase_admin()
+    q = supabase.table("cgpa_conversion_formulas").select(_FORMULA_SELECT)
+    if status is not None:
+        if status not in _ALLOWED_REVIEWER_STATUS:
+            raise HTTPException(status_code=422, detail=f"invalid status: {status}")
+        q = q.eq("reviewer_status", status)
+    if university:
+        q = q.ilike("university_name", f"%{university.strip()}%")
+    return {"formulas": q.order("university_name").limit(500).execute().data or []}
+
+
+@router.post("/cgpa-formulas")
+def create_cgpa_formula(
+    body: FormulaCreate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    if body.reviewer_status != "draft":
+        raise HTTPException(status_code=422, detail=(
+            f"Formulas must be created as 'draft' (got '{body.reviewer_status}'). "
+            "Promote via POST /cgpa-formulas/{formula_id}/review."))
+    _validate_page_locator(body.source_page_start, body.source_page_end)
+    supabase = get_supabase_admin()
+    payload = {k: _formula_value(v) for k, v in body.model_dump().items()}
+    payload.update(reviewer_status="draft", created_by=admin.get("id"))
+    row = (supabase.table("cgpa_conversion_formulas").insert(payload).execute().data or [None])[0]
+    _audit(supabase, admin, "cgpa_formula.create", "cgpa_conversion_formula",
+           str(row["id"]) if row else "unknown", after_payload=row)
+    invalidate_eligibility_rules_cache()
+    return {"formula": row}
+
+
+@router.put("/cgpa-formulas/{formula_id}")
+def update_cgpa_formula(
+    formula_id: UUID,
+    body: FormulaUpdate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("cgpa_conversion_formulas").select(_FORMULA_SELECT)
+        .eq("id", str(formula_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="formula_not_found")
+    current = existing[0]
+    if body.reviewer_status == "verified" and current.get("reviewer_status") != "verified":
+        raise HTTPException(status_code=422, detail=(
+            "Promotion to 'verified' is not allowed via update. Use "
+            "POST /cgpa-formulas/{formula_id}/review (document-gated)."))
+    if body.reviewer_status is not None and body.reviewer_status not in _ALLOWED_REVIEWER_STATUS:
+        raise HTTPException(status_code=422, detail=f"invalid reviewer_status: {body.reviewer_status}")
+    fields = body.model_fields_set
+    for name in ("university_name", "scale_max", "multiplier"):
+        if name in fields and getattr(body, name) is None:
+            raise HTTPException(status_code=422, detail={"error": "invalid_formula", "errors": [{
+                "path": name, "message": "may not be null"}]})
+    _validate_page_locator(
+        body.source_page_start if "source_page_start" in fields else current.get("source_page_start"),
+        body.source_page_end if "source_page_end" in fields else current.get("source_page_end"),
+    )
+    patch = {k: _formula_value(getattr(body, k)) for k in fields if k != "reviewer_status"}
+    if "offset" in patch and patch["offset"] is None:
+        patch["offset"] = "0"
+    material = any(
+        f in patch and not (
+            _same_number(patch[f], current.get(f)) if f in ("scale_max", "multiplier", "offset")
+            else patch[f] == current.get(f)
+        )
+        for f in _FORMULA_MATERIAL_FIELDS
+    )
+    demoted = False
+    if current.get("reviewer_status") == "verified" and material:
+        patch.update(reviewer_status="draft", verified_by=None, verified_at=None)
+        demoted = True
+    elif body.reviewer_status is not None:
+        patch["reviewer_status"] = body.reviewer_status
+        if body.reviewer_status != "verified":
+            patch.update(verified_by=None, verified_at=None)
+    patch["updated_at"] = datetime.now(timezone.utc).isoformat()
+    updated = (
+        supabase.table("cgpa_conversion_formulas").update(patch)
+        .eq("id", str(formula_id)).execute().data
+        or []
+    )
+    after = next((r for r in updated if str(r.get("id")) == str(formula_id)), None) or {**current, **patch}
+    _audit(supabase, admin, "cgpa_formula.demote" if demoted else "cgpa_formula.update",
+           "cgpa_conversion_formula", str(formula_id), before_payload=current, after_payload=after)
+    invalidate_eligibility_rules_cache()
+    return {"formula": after}
+
+
+@router.post("/cgpa-formulas/{formula_id}/review")
+def review_cgpa_formula(
+    formula_id: UUID,
+    body: RuleReview,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Document-gated trust transition (RPC ``review_cgpa_conversion_formula``,
+    migration 315): reviewed document + page locator, reviewer ≠ creator."""
+    if body.status not in _RULE_ALL_TARGET_STATUSES:
+        raise HTTPException(status_code=422,
+                            detail=f"status must be one of {sorted(_RULE_ALL_TARGET_STATUSES)}")
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("cgpa_conversion_formulas").select("id, reviewer_status")
+        .eq("id", str(formula_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="formula_not_found")
+    from_status = existing[0].get("reviewer_status", "draft")
+    allowed = _RULE_ALLOWED_TRANSITIONS.get(from_status, ())
+    if body.status not in allowed:
+        raise HTTPException(status_code=422, detail=(
+            f"Transition '{from_status}' → '{body.status}' is not allowed. "
+            f"Allowed targets from '{from_status}': {list(allowed)}"))
+    try:
+        result = supabase.rpc("review_cgpa_conversion_formula", {
+            "p_formula_id": str(formula_id),
+            "p_expected_status": from_status,
+            "p_target_status": body.status,
+            "p_reason": body.reason,
+            "p_actor_id": admin.get("id"),
+            "p_actor_email": admin.get("email"),
+        }).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise _map_rpc_error(exc, not_found_detail="formula_not_found") from exc
+    invalidate_eligibility_rules_cache()
+    data = result.data
+    return {"ok": True, "audit_id": data["audit_id"], "formula": data["row"]}
+
+
+@router.delete("/cgpa-formulas/{formula_id}")
+def delete_cgpa_formula(
+    formula_id: UUID,
+    hard: bool = Query(default=False),
+    waiver_reason: str | None = Query(default=None),
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    supabase = get_supabase_admin()
+    existing = (
+        supabase.table("cgpa_conversion_formulas").select(_FORMULA_SELECT)
+        .eq("id", str(formula_id)).limit(1).execute().data
+        or []
+    )
+    if not existing:
+        raise HTTPException(status_code=404, detail="formula_not_found")
+    current = existing[0]
+    if hard:
+        # aspirant_education.cgpa_formula_id references it; the FK decides.
+        supabase.table("cgpa_conversion_formulas").delete().eq("id", str(formula_id)).execute()
+        _audit(supabase, admin, "cgpa_formula.delete", "cgpa_conversion_formula",
+               str(formula_id), before_payload=current, metadata=waiver_reason)
+        invalidate_eligibility_rules_cache()
+        return {"deleted": True, "hard": True}
+    _require_trust_provenance(current.get("source_url"), waiver_reason)
+    archive_patch = {"reviewer_status": "archived", "verified_by": None, "verified_at": None,
+                     "updated_at": datetime.now(timezone.utc).isoformat()}
+    supabase.table("cgpa_conversion_formulas").update(archive_patch).eq("id", str(formula_id)).execute()
+    _audit(supabase, admin, "cgpa_formula.archive", "cgpa_conversion_formula", str(formula_id),
+           before_payload=current, after_payload={**current, **archive_patch}, metadata=waiver_reason)
     invalidate_eligibility_rules_cache()
     return {"deleted": True, "hard": False, "archived_by": admin.get("id")}

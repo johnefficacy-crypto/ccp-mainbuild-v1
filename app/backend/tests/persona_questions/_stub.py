@@ -105,6 +105,10 @@ class _Query:
         self.filters.append((key, "neq", val))
         return self
 
+    def ilike(self, key, pattern):
+        self.filters.append((key, "ilike", pattern))
+        return self
+
     def gte(self, key, val):
         self.filters.append((key, "gte", val))
         return self
@@ -275,6 +279,8 @@ class _Query:
             if op == "lte" and not (cell is not None and cell <= val):
                 return False
             if op == "lt" and not (cell is not None and cell < val):
+                return False
+            if op == "ilike" and not self._or_cond_true(row, key, "ilike", val):
                 return False
             if op == "in" and cell not in val:
                 return False
