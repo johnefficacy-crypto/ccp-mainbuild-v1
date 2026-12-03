@@ -5,107 +5,106 @@ Compiled 2026-12-03 from `CYC-DATA-1_cycles.csv` source notes (the documents CYC
 ## Counts
 
 - Cycles: **175** (187 CYC-DATA-1 cycles − 12 excluded under L6).
-- Phase rows: **269**; cycle-level rows with no phase dates (L5): **2**; total CSV rows: **271**.
-- Rows with `NON-OFFICIAL:` prefix: **74**.
+- Phase rows: **241**; cycle-level rows with no phase dates (L5): **20**; total CSV rows: **261**.
+- Rows with `NON-OFFICIAL:` prefix: **69**.
 - Status change vs CYC-DATA-1: SSC CHSL 2026 `closed` → `active` (Tier-I starts 03.12.2026).
 
 ## Validation
 
 - V1 official source_url on every row; phase_start ≤ phase_end; notification_date ≤ earliest phase_start: **pass**.
-- V2 cycle-level columns identical within each cycle: **pass**. Stage overlaps (all expected, noted in source_note): IBPS RRB Officer 2026 Mains / Single Exam (Scale II & III) on 2026-12-20; IBPS RRB Officer 2025 Mains / Single Exam (Scale II & III) on 2025-12-28; IBPS RRB Officer 2024 Mains / Single Exam (Scale II & III) on 2024-09-29; IBPS RRB Officer 2023 Mains / Single Exam (Scale II & III) on 2023-09-10; IBPS RRB Officer 2021 Mains / Single Exam (Scale II & III) on 2021-09-25. NDA & NA 2020 (I) and (II) share 06.09.2020 across cycles (held together).
+- V2 cycle-level columns identical within each cycle: **pass**. Stage overlaps (all expected, noted in source_note): IBPS RRB Officer 2026 Mains / Single exam on 2026-12-20; IBPS RRB Officer 2025 Mains / Single exam on 2025-12-28; IBPS RRB Officer 2024 Mains / Single exam on 2024-09-29; IBPS RRB Officer 2023 Mains / Single exam on 2023-09-10; IBPS RRB Officer 2021 Mains / Single exam on 2021-09-25. NDA & NA 2020 (I) and (II) share 06.09.2020 across cycles (held together).
 - V3 no duplicate (exam_slug, cycle_name, phase_name): **pass**.
-- L3 phase_name match: **PENDING** — `existing_phases.csv` was not present on `origin/data/cyc-data-1` at commit time (head 723bf6c). Every phase_name is therefore listed below as unverified; a follow-up commit re-matches them once the file lands.
+- L3 phase_name match: **done by owner against the production export** (`existing_phases.csv` was not pushed). 81 rows renamed by the owner mapping (table below); 28 rows whose phase name does not exist in the DB moved to `CYC-DATA-2_held_new_phase_names.csv`; 18 cycles left with no phase row keep one cycle-only row. Every remaining phase_name in `CYC-DATA-2_phases.csv` matches production.
 - `upsc-cse-2024` Mains has phase_end blank (calendar gives "from 20.09.2024, 5 days"; last day not read).
 
 ## Coverage grid (exam × year)
 
-P=Prelims, M=Mains, P1/P2=Phase I/II or Paper 1/2, T1–T3=Tier, W=Written Exam, E=Exam, CBE/CBT, C1/C2=CBT 1/2, PT=Personality Test, CT=Coding Test, S23=Scale II/III single exam, ∅=cycle without phase dates, —=no cycle. Multiple cycles in a year are separated by " / ".
+P=Prelims, M=Mains, P1/P2=Phase I/II or Paper 1/2, T1–T3=Tier, W=Written Exam, E=Exam, CBE/CBT, C1/C2=CBT 1/2, PT=Personality Test, CT=Coding Test, S23=Single exam (Scale II/III), APT=Aptitude, ∅=cycle-only row (no phase dates, or all phase rows held), —=no cycle. Multiple cycles in a year are separated by " / ".
 
 | Exam | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|---|
 | `rbi-grade-b` | — | P1+P2 | P1+P2 | P1+P2 | P1+P2 | P1+P2 | P1+P2 |
 | `sebi-grade-a` | P1+P2 | — | P1+P2 | — | P1+P2 | P1+P2 | — |
 | `pfrda-grade-a` | P1 | P1+P2 | P1+P2 | — | — | P1+P2 | P1+P2 |
-| `ifsca-grade-a` | — | — | — | P1+P2 | P1+P2 | P1+P2+CT | — |
+| `ifsca-grade-a` | — | — | — | P1+P2 | P1+P2 | P1+P2 | — |
 | `upsc-cse` | P+M+PT | P+M | P+M+PT | — | P+M | P+M | P+M+PT |
 | `national-nabard-grade-a` | — | — | — | — | P1 | P1+P2 | — |
 | `national-upsc-combined-defence-services-cds` | W / W | W / W | W / W | W / W | W / W | W / W | W / W |
 | `national-upsc-national-defence-academy-naval-academy-nda-na` | W / W | W / W | W / W | W / W | W / W | W / W | W / W |
 | `national-upsc-capf-assistant-commandant` | W | W | W | W | W | W | W |
-| `national-upsc-engineering-services` | P+M+PT | P+M | P+M | P+M | P+M | P+M | P+M |
+| `national-upsc-engineering-services` | P+M+I | P+M | P+M | P+M | P+M | P+M | P+M |
 | `national-upsc-indian-forest-service` | P+M | P+M | P+M | P+M | P+M | P+M | P+M |
-| `national-ssc-combined-graduate-level-cgl` | T1+T2+T3 | T1+T2+T3 | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1 |
+| `national-ssc-combined-graduate-level-cgl` | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1 |
 | `national-ssc-combined-higher-secondary-level-chsl` | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1+T2 | T1 |
 | `national-ssc-cpo-delhi-police-capf-sub-inspector` | P1+P2 | — | P1+P2 | P1+P2 | P1+P2 | P1+P2 | P1 |
-| `national-ssc-gd-constable` | — | CBE | CBE | — | CBE | CBE | CBE |
-| `national-ssc-multi-tasking-staff-mts-havaldar` | P1+P2 | P1+P2 | CBE | CBE | CBE | CBE | — |
+| `national-ssc-gd-constable` | — | CBT | CBT | — | CBT | CBT | CBT |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | ∅ | ∅ | CBT | CBT | CBT | CBT | — |
 | `national-ibps-clerk` | P+M | P+M | P+M | P+M | P+M | P+M | P+M |
 | `national-ibps-rrb-office-assistant` | ∅ | P+M | P+M | M | P+M | P+M | P+M |
 | `national-ibps-rrb-officer-scale-i-ii-iii` | S23+M | M+S23 | S23+M | M+S23 | P+M+S23 | P+M+S23 | P+M+S23 |
 | `national-rbi-assistant` | — | P+M | — | P+M | — | P+M | — |
 | `national-lic-aao-ado` | — | — | — | P+M | — | P+M | — |
 | `national-rrb-group-d-level-1` | — | — | — | — | CBT | CBT | — |
-| `national-rrb-je-alp-technician` | — | — | — | — | C1+C2+CBAT / C1+C2 / CBT | C1+C2 / C1+C2 / CBT | C1 / C1 / CBT |
+| `national-rrb-je-alp-technician` | — | — | — | — | APT / ∅ / ∅ | ∅ / ∅ / ∅ | ∅ / ∅ / ∅ |
 | `national-ugc-net` | CBT | CBT | CBT / CBT | CBT / CBT | CBT / CBT | CBT / CBT | CBT / CBT |
 | `national-csir-ugc-net` | CBT | CBT | CBT | CBT / CBT | CBT / CBT | CBT / CBT | CBT / CBT |
-| `national-ctet-central-teacher-eligibility-test` | — | E / E | E | ∅ | E / E / E | — | E / E |
+| `national-ctet-central-teacher-eligibility-test` | — | ∅ / ∅ | ∅ | ∅ | ∅ / ∅ / ∅ | — | ∅ / ∅ |
 
-## New phase names needed (unverified — L3 file missing)
+## Phase-name renames applied (owner mapping, L3)
 
-| exam_slug | proposed phase_name | rows |
-|---|---|---|
-| `ifsca-grade-a` | Coding Test | 1 |
-| `ifsca-grade-a` | Phase I | 3 |
-| `ifsca-grade-a` | Phase II | 3 |
-| `national-csir-ugc-net` | CBT | 11 |
-| `national-ctet-central-teacher-eligibility-test` | Exam | 8 |
-| `national-ibps-clerk` | Mains | 7 |
-| `national-ibps-clerk` | Prelims | 7 |
-| `national-ibps-rrb-office-assistant` | Mains | 6 |
-| `national-ibps-rrb-office-assistant` | Prelims | 5 |
-| `national-ibps-rrb-officer-scale-i-ii-iii` | Mains | 7 |
-| `national-ibps-rrb-officer-scale-i-ii-iii` | Prelims | 3 |
-| `national-ibps-rrb-officer-scale-i-ii-iii` | Single Exam (Scale II & III) | 7 |
-| `national-lic-aao-ado` | Mains | 2 |
-| `national-lic-aao-ado` | Prelims | 2 |
-| `national-nabard-grade-a` | Phase I | 2 |
-| `national-nabard-grade-a` | Phase II | 1 |
-| `national-rbi-assistant` | Mains | 3 |
-| `national-rbi-assistant` | Prelims | 3 |
-| `national-rrb-group-d-level-1` | CBT | 2 |
-| `national-rrb-je-alp-technician` | CBAT | 1 |
-| `national-rrb-je-alp-technician` | CBT | 3 |
-| `national-rrb-je-alp-technician` | CBT 1 | 6 |
-| `national-rrb-je-alp-technician` | CBT 2 | 4 |
-| `national-ssc-combined-graduate-level-cgl` | Tier 1 | 7 |
-| `national-ssc-combined-graduate-level-cgl` | Tier 2 | 6 |
-| `national-ssc-combined-graduate-level-cgl` | Tier 3 | 2 |
-| `national-ssc-combined-higher-secondary-level-chsl` | Tier 1 | 7 |
-| `national-ssc-combined-higher-secondary-level-chsl` | Tier 2 | 6 |
-| `national-ssc-cpo-delhi-police-capf-sub-inspector` | Paper 1 | 6 |
-| `national-ssc-cpo-delhi-police-capf-sub-inspector` | Paper 2 | 5 |
-| `national-ssc-gd-constable` | CBE | 5 |
-| `national-ssc-multi-tasking-staff-mts-havaldar` | CBE | 4 |
-| `national-ssc-multi-tasking-staff-mts-havaldar` | Paper 1 | 2 |
-| `national-ssc-multi-tasking-staff-mts-havaldar` | Paper 2 | 2 |
-| `national-ugc-net` | CBT | 12 |
-| `national-upsc-capf-assistant-commandant` | Written Exam | 7 |
-| `national-upsc-combined-defence-services-cds` | Written Exam | 14 |
-| `national-upsc-engineering-services` | Mains | 7 |
-| `national-upsc-engineering-services` | Personality Test | 1 |
-| `national-upsc-engineering-services` | Prelims | 7 |
-| `national-upsc-indian-forest-service` | Mains | 7 |
-| `national-upsc-indian-forest-service` | Prelims | 7 |
-| `national-upsc-national-defence-academy-naval-academy-nda-na` | Written Exam | 14 |
-| `pfrda-grade-a` | Phase I | 5 |
-| `pfrda-grade-a` | Phase II | 4 |
-| `rbi-grade-b` | Phase I | 6 |
-| `rbi-grade-b` | Phase II | 6 |
-| `sebi-grade-a` | Phase I | 4 |
-| `sebi-grade-a` | Phase II | 4 |
-| `upsc-cse` | Mains | 6 |
-| `upsc-cse` | Personality Test | 3 |
-| `upsc-cse` | Prelims | 6 |
+| exam_slug | emitted name | production name | rows |
+|---|---|---|---|
+| `national-upsc-capf-assistant-commandant` | Written Exam | Written | 7 |
+| `national-upsc-engineering-services` | Personality Test | Interview | 1 |
+| `national-upsc-indian-forest-service` | Prelims | CSE Prelims | 7 |
+| `national-ssc-combined-graduate-level-cgl` | Tier 1 | Tier I | 7 |
+| `national-ssc-combined-graduate-level-cgl` | Tier 2 | Tier II | 6 |
+| `national-ssc-combined-higher-secondary-level-chsl` | Tier 1 | Tier I | 7 |
+| `national-ssc-combined-higher-secondary-level-chsl` | Tier 2 | Tier II | 6 |
+| `national-ssc-cpo-delhi-police-capf-sub-inspector` | Paper 1 | Paper I | 6 |
+| `national-ssc-cpo-delhi-police-capf-sub-inspector` | Paper 2 | Paper II | 5 |
+| `national-ssc-gd-constable` | CBE | CBT | 5 |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | CBE | CBT | 4 |
+| `national-ibps-rrb-officer-scale-i-ii-iii` | Single Exam (Scale II & III) | Single exam | 7 |
+| `national-rrb-je-alp-technician` | CBAT | Aptitude | 1 |
+| `national-ugc-net` | CBT | CBT Paper I + Paper II | 12 |
+
+## New phase names needed — held rows
+
+28 rows moved to `workbench/cycles/CYC-DATA-2_held_new_phase_names.csv` (same columns). Reason for every row: **phase name not in DB — awaiting PHASE-FIX-1**.
+
+| exam_slug | cycle_name | phase_name | phase_start | phase_end | reason |
+|---|---|---|---|---|---|
+| `ifsca-grade-a` | IFSCA Grade A 2025 | Coding Test | 2026-01-21 | 2026-01-21 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-combined-graduate-level-cgl` | SSC CGL 2021 | Tier 3 | 2022-08-21 | 2022-08-21 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-combined-graduate-level-cgl` | SSC CGL 2020 | Tier 3 | 2022-02-06 | 2022-02-06 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | SSC MTS 2021 | Paper 1 | 2022-07-05 | 2022-07-26 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | SSC MTS 2021 | Paper 2 | 2022-11-06 | 2022-11-06 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | SSC MTS 2020 | Paper 1 | 2021-10-05 | 2021-11-02 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ssc-multi-tasking-staff-mts-havaldar` | SSC MTS 2020 | Paper 2 | 2022-05-08 | 2022-05-08 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB ALP 2026 | CBT 1 | 2026-11-03 | 2026-11-05 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB JE 2026 | CBT 1 | 2026-10-27 | 2026-11-02 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB Technician 2026 | CBT | 2026-10-06 | 2026-10-09 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB ALP 2025 | CBT 1 | 2026-02-13 | 2026-03-11 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB ALP 2025 | CBT 2 | 2026-07-28 | 2026-07-28 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB JE 2025 | CBT 1 | 2026-02-19 | 2026-02-25 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB JE 2025 | CBT 2 | 2026-07-02 | 2026-07-02 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB Technician 2025 | CBT | 2026-03-06 | 2026-03-13 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB ALP 2024 | CBT 1 | 2024-11-25 | 2024-11-29 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB ALP 2024 | CBT 2 | 2025-05-02 | 2025-05-06 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB JE 2024 | CBT 1 | 2024-12-16 | 2024-12-18 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB JE 2024 | CBT 2 | 2025-04-22 | 2025-06-04 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-rrb-je-alp-technician` | RRB Technician 2024 | CBT | 2024-12-19 | 2024-12-30 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2026 (II) | Exam | 2026-12-12 | 2026-12-13 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2026 (I) | Exam | 2026-02-07 | 2026-02-08 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2024 (III) | Exam | 2024-12-14 | 2024-12-15 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2024 (II) | Exam | 2024-07-07 | 2024-07-07 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2024 (I) | Exam | 2024-01-21 | 2024-01-21 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2022 (II) | Exam | 2022-12-28 | 2023-02-07 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2021 (II) | Exam | 2021-12-16 | 2022-01-13 | phase name not in DB — awaiting PHASE-FIX-1 |
+| `national-ctet-central-teacher-eligibility-test` | CTET 2021 (I) | Exam | 2021-01-31 | 2021-01-31 | phase name not in DB — awaiting PHASE-FIX-1 |
+
+Cycles that became cycle-only (blank phase columns) because all their phase rows are held: SSC MTS 2021, SSC MTS 2020, RRB ALP 2026, RRB JE 2026, RRB Technician 2026, RRB ALP 2025, RRB JE 2025, RRB Technician 2025, RRB JE 2024, RRB Technician 2024, CTET 2026 (II), CTET 2026 (I), CTET 2024 (III), CTET 2024 (II), CTET 2024 (I), CTET 2022 (II), CTET 2021 (II), CTET 2021 (I).
 
 ## Excluded cycles (L6 — third-party source_url, no official source reached)
 
