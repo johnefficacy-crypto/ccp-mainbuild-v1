@@ -68,6 +68,15 @@ Owner: Study OS / Essay
 |---|---|---:|---:|---|---|---|---|---|
 | **Migrations 266-267 apply + Essay Builder endpoint live validation**<br>`essay-builder-266-live-validation` | **VALIDATION PENDING** | 2026-08-28 | 2026-09-25T18:00:00Z | — | — | Apply migrations 266 and 267 to the target Supabase database, prove the service-role-only RLS posture over HTTP (including that it covers the columns 267 adds), then run the two-aspirant CRUD, canvas-position and cross-user isolation proofs against the deployed API. | [essay-builder-migration-266-validation.md](../../docs/runbooks/essay-builder-migration-266-validation.md) | — |
 
+## Platform data & security fixes `platform-data-security-fixes`
+
+Owner: Platform
+
+| Gate | Status | Updated | Review by (UTC) | Defects found | Defects fixed | Next action | Runbook | Evidence |
+|---|---|---:|---:|---|---|---|---|---|
+| **REG-FIX-1 registry data fix (migration 312)**<br>`reg-fix-1-registry-data` | **PASSED** | 2026-12-03 | — | `reg-fix-1-out-of-band-apply` 312 (and likely 308–311) were applied outside supabase db push on 2026-12-01, leaving schema_migrations out of step; the next push re-ran them. Harmless here because 312 is idempotent. | `reg-fix-1-out-of-band-apply` db push --remote on 2026-12-03 recorded 308–313 in migration history; the remote now reports up to date. | No remaining REG-FIX-1 action. | — | [2026-12-03 PASSED](../../docs/operator-validation/evidence/2026-12-03-reg-fix-1-registry-data-validation.md) |
+| **SEC-FIX-1 client lockdown (migration 311)**<br>`sec-fix-1-client-lockdown` | **PARTIAL PASS** | 2026-12-03 | 2026-12-17T12:00:00Z | `sec-fix-1-313-mqb-public-read` Migration 313 created mock_question_bank_read_reviewed FOR SELECT with no TO clause (PUBLIC), so the first verified/live row would have been publicly readable with correct_option_id. Zero rows matched in production.<br>`sec-fix-1-135-options-fresh-db-drift` mock_question_options_read (135: FOR SELECT USING (true), no TO clause) is absent on production but created on every fresh/CI/local database.<br>`sec-fix-1-verify-q3-name-only` Verify Query 3 checked one policy name only, so it could not detect 313's differently named policy. | `sec-fix-1-313-mqb-public-read` Dropped on production (SEC-CONTAIN-1); migration 316 in PR #1243 codifies the drop with a self-check and a static test. Migration 316 apply pending.<br>`sec-fix-1-135-options-fresh-db-drift` Migration 316 in PR #1243 drops mock_question_options_read; merge/apply pending.<br>`sec-fix-1-verify-q3-name-only` PR #1243 rewrites Query 3 as mock_question_tables_no_client_read_policy (by effect, both question tables); merge pending. | Merge PR #1243 after migration 315, apply 316, re-run SEC-FIX-1 verify Query 3 and Query 6, append evidence. | — | [2026-12-03 PARTIAL PASS](../../docs/operator-validation/evidence/2026-12-03-sec-fix-1-client-lockdown-validation.md) |
+
 ## Update rule
 
 Do not mirror operator status into per-track checklists. Keep implementation contracts where they are, keep runbooks reusable, append immutable evidence records, record defects in the gate, and change status only in `registry.json`.
