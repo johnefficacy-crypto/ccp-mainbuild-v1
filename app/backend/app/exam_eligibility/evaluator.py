@@ -913,6 +913,17 @@ def _load_streams_by_exam(
     return out
 
 
+from app.exam_eligibility.cycle_selection import (  # noqa: E402
+    CURRENT_CYCLE_STATUSES as _CURRENT_CYCLE_STATUSES,
+    GOVERNING_CYCLE_STATUSES,
+    basis_cycle as _basis_cycle,
+    basis_for_status,
+    compare_rules,
+    previous_cycle,
+    rule_label,
+    select_governing_cycle,
+)
+
 _CYCLE_EMBED = (
     "exam_cycles!inner(id, exam_id, cycle_name, year, status, notification_date, "
     "source_url, reviewed_at, reviewer_status)"
@@ -937,11 +948,17 @@ def _load_cycle_rules(
     with the rules — no separate ``exam_cycles`` round trip:
 
       * ``reviewer_status='verified'`` on the rule AND on the cycle;
-      * the cycle's operational ``status`` in ``_CURRENT_CYCLE_STATUSES``.
+      * the cycle's ``status`` in ``GOVERNING_CYCLE_STATUSES`` — operational
+        (expected / open / active) or ``completed``.
+
+    ELIG-2: ``completed`` cycles ride along in the SAME read so that an exam
+    with no current verified cycle can fall back to its latest notification
+    (:func:`_governing_plan`), and so the previous cycle's rules are at hand
+    for the changed-rule flags. ``cancelled`` / ``closed`` are never read.
 
     The gate is re-checked here (defence in depth), so a rule whose cycle is
-    unverified, historical or absent never reaches a verdict. Read FRESH on
-    every summary (never cached): demoting a cycle takes effect immediately.
+    unverified, cancelled, closed or absent never reaches a verdict. Read FRESH
+    on every summary (never cached): demoting a cycle takes effect immediately.
     """
     rows = _safe(
         lambda: (
@@ -953,7 +970,7 @@ def _load_cycle_rules(
             )
             .eq("reviewer_status", "verified")
             .eq("exam_cycles.reviewer_status", "verified")
-            .in_("exam_cycles.status", list(_CURRENT_CYCLE_STATUSES))
+            .in_("exam_cycles.status", list(GOVERNING_CYCLE_STATUSES))
             .limit(_PER_BATCH_LIMIT)
             .execute()
             .data
@@ -970,7 +987,7 @@ def _load_cycle_rules(
             r.get("reviewer_status") != "verified"
             or not isinstance(cycle, dict)
             or cycle.get("reviewer_status") != "verified"
-            or cycle.get("status") not in _CURRENT_CYCLE_STATUSES
+            or cycle.get("status") not in GOVERNING_CYCLE_STATUSES
             or cycle.get("id") != r.get("exam_cycle_id")
         ):
             continue
@@ -999,11 +1016,63 @@ def _unique_or_none(values: Any) -> Any:
     return next(iter(distinct)) if len(distinct) == 1 else None
 
 
-# A cycle is "current" only in an operational lifecycle state — matches the
-# planner / exam_target_window operational set (migration 210). A verified but
-# cancelled/closed/completed cycle is history, not current-cycle eligibility, so
-# it is excluded from the Compass current-cycle band.
-_CURRENT_CYCLE_STATUSES: tuple[str, ...] = ("expected", "open", "active")
+# A cycle is "current" only in an operational lifecycle state
+# (``_CURRENT_CYCLE_STATUSES`` — the planner / exam_target_window operational
+# set, migration 210). ELIG-2 (ELIG-D12 A'): when an exam has NO current
+# verified cycle, its latest verified ``completed`` cycle governs instead, and
+# every verdict says so (``basis='latest_notification'``). Cancelled / closed
+# cycles never govern.
+
+
+def _governing_plan(
+    cycles_by_id: dict[str, dict[str, Any]],
+) -> tuple[dict[str, dict[str, Any]], dict[Any, dict[str, Any]]]:
+    """``(live_cycles_by_id, plan_by_exam)`` from the cycles one read returned.
+
+    Per exam, ``plan = {"cycle", "basis", "previous"}``
+    (:func:`cycle_selection.select_governing_cycle`). ``live`` keeps, per exam,
+    every current verified cycle when one governs (the band shows them all, as
+    before) or only the governing completed cycle under the fallback. The
+    previous cycle is never live — it only feeds the changed-rule flags.
+    """
+    by_exam: dict[Any, list[dict[str, Any]]] = {}
+    for row in cycles_by_id.values():
+        by_exam.setdefault(row.get("exam_id"), []).append(row)
+    live: dict[str, dict[str, Any]] = {}
+    plan: dict[Any, dict[str, Any]] = {}
+    for exam_id, rows in by_exam.items():
+        cycle, basis = select_governing_cycle(rows)
+        if cycle is None:
+            continue
+        plan[exam_id] = {"cycle": cycle, "basis": basis, "previous": previous_cycle(rows, cycle)}
+        for row in rows:
+            if row["id"] == cycle["id"] or (
+                basis == "current_notification" and row.get("status") in _CURRENT_CYCLE_STATUSES
+            ):
+                live[row["id"]] = row
+    return live, plan
+
+
+def _changed_since_previous(
+    current_rules: list[dict[str, Any]],
+    previous_rules: list[dict[str, Any]],
+    previous: dict[str, Any] | None,
+) -> str | None:
+    """One line naming the rules that differ from the previous verified cycle."""
+    if previous is None:
+        return None
+    diff = compare_rules(current_rules, previous_rules)
+    by_identity = {}
+    from app.exam_eligibility.cycle_selection import rule_identity
+
+    for r in current_rules:
+        by_identity[rule_identity(r)] = r
+    labels = [rule_label(by_identity[k]) for k in diff["changed"]]
+    labels += [f"{rule_label(r)} (removed)" for r in diff["removed"]]
+    labels = sorted(dict.fromkeys(labels))
+    if not labels:
+        return None
+    return f"Changed since {previous.get('cycle_name') or 'the previous notification'}: " + ", ".join(labels)
 
 
 def _cycle_band_for_exam(
@@ -1015,6 +1084,8 @@ def _cycle_band_for_exam(
     exam_id: str | None = None,
     cycle_wide_by_cycle: dict[str, list[dict[str, Any]]] | None = None,
     baseline_rules: list[dict[str, Any]] | None = None,
+    previous: dict[str, Any] | None = None,
+    governing_id: Any = None,
 ) -> dict[str, Any] | None:
     """The cutoff-aware, cycle-scoped provenance band for one exam, or ``None``
     when it carries no VERIFIED cycle signal — mirrors how exams with no baseline
@@ -1089,6 +1160,7 @@ def _cycle_band_for_exam(
             # current-cycle verdict.
             continue
         stream_verdicts: list[dict[str, Any]] = []
+        basis = basis_for_status(cycle_row.get("status"))
         for st, own_rules in stream_rulesets:
             crules = cycle_semantics.merge_cycle_rules(wide.get(cycle_id, []), own_rules)
             verdict = cycle_semantics.evaluate_cycle_stream(
@@ -1096,7 +1168,24 @@ def _cycle_band_for_exam(
                 profile,
                 cycle=cycle_row,
                 baseline_rules=_rules_for_stream(baseline_rules or [], st["id"]),
+                basis=basis,
+                stream_name=st.get("name"),
             )
+            explanations = list(verdict.get("explanations", []))
+            if previous is not None and cycle_id == governing_id:
+                # Uses rows the batched read already returned — no extra query.
+                prev_id = previous.get("id")
+                changed = _changed_since_previous(
+                    crules,
+                    cycle_semantics.merge_cycle_rules(
+                        wide.get(prev_id, []),
+                        [r for r in cycle_rules_by_stream.get(st["id"], [])
+                         if r.get("exam_cycle_id") == prev_id],
+                    ),
+                    previous,
+                )
+                if changed:
+                    explanations.append(changed)
             # Per-stream resolved cut-off (the date age was actually measured on)
             # + per-stream rule provenance — unanimous across THIS stream's rules
             # or None, so a divergent rule never lends its source to the stream.
@@ -1113,8 +1202,12 @@ def _cycle_band_for_exam(
                     "status": verdict["status"],
                     "reasons": verdict["reasons"],
                     "missing_fields": verdict["missing_fields"],
-                    "explanations": verdict.get("explanations", []),
+                    "explanations": explanations,
                     "advantages": verdict.get("advantages", []),
+                    "basis": basis,
+                    "basis_cycle": _basis_cycle(cycle_row),
+                    "eligible_until": verdict.get("eligible_until"),
+                    "eligible_from": verdict.get("eligible_from"),
                     "cutoff_date": st_cutoff,
                     "source_url": _unique_or_none(
                         r.get("source_url") for r in crules if r.get("source_url")
@@ -1144,6 +1237,7 @@ def _cycle_band_for_exam(
                     s["verified_at"] for s in stream_verdicts if s["verified_at"]
                 ),
                 "status": _aggregate_cycle_status(stream_verdicts),
+                "basis": basis,
                 "streams": stream_verdicts,
             }
         )
@@ -1165,6 +1259,7 @@ def _cycle_evaluation_for_exam(
     cycles_by_id: dict[str, dict[str, Any]],
     profile: dict[str, Any],
     baseline_rules: list[dict[str, Any]],
+    previous: dict[str, Any] | None = None,
 ) -> dict[str, Any] | None:
     """Exam-level cycle evaluation for a STREAM-LESS exam (UPSC CSE, NABARD):
     the cycle-wide rules (``stream_id`` NULL) of its verified current cycle,
@@ -1180,19 +1275,33 @@ def _cycle_evaluation_for_exam(
     ]
     if not candidates:
         return None
-    cycle = max(candidates, key=lambda c: (c.get("notification_date") or "", str(c.get("id"))))
+    cycle, basis = select_governing_cycle(candidates)
+    if cycle is None:
+        return None
     verdict = cycle_semantics.evaluate_cycle_stream(
         cycle_wide_by_cycle[cycle["id"]],
         profile,
         cycle=cycle,
         baseline_rules=_rules_for_stream(baseline_rules, None),
+        basis=basis,
     )
+    explanations = list(verdict.get("explanations", []))
+    if previous is not None:
+        changed = _changed_since_previous(
+            cycle_wide_by_cycle[cycle["id"]], cycle_wide_by_cycle.get(previous.get("id"), []), previous
+        )
+        if changed:
+            explanations.append(changed)
     return {
         "status": verdict["status"],
         "reasons": verdict["reasons"],
         "missing_fields": verdict["missing_fields"],
-        "explanations": verdict.get("explanations", []),
+        "explanations": explanations,
         "advantages": verdict.get("advantages", []),
+        "basis": basis,
+        "basis_cycle": _basis_cycle(cycle),
+        "eligible_until": verdict.get("eligible_until"),
+        "eligible_from": verdict.get("eligible_from"),
     }
 
 
@@ -1290,6 +1399,8 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
         rules_by_exam, streams_by_exam = {}, {}
         cycle_rules_by_stream, cycle_wide_by_cycle, cycles_by_id = {}, {}, {}
     profile = _load_user_profile(supabase, user_id)
+    # ELIG-2: which cycle governs each exam (current, else latest completed).
+    live_cycles, plan_by_exam = _governing_plan(cycles_by_id)
 
     buckets: dict[str, list[dict[str, Any]]] = {
         "eligible": [],
@@ -1306,14 +1417,17 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
         # Additive cycle provenance band (Lane R §4): cutoff-aware, cycle-scoped
         # verdicts kept SEPARATE from the baseline verdict. ``None`` when the
         # exam carries no verified cycle rules.
+        plan = plan_by_exam.get(exam["id"]) or {}
         cycle_band = _cycle_band_for_exam(
             exam_streams,
             cycle_rules_by_stream,
-            cycles_by_id,
+            live_cycles,
             profile,
             exam_id=exam["id"],
             cycle_wide_by_cycle=cycle_wide_by_cycle,
             baseline_rules=rules,
+            previous=plan.get("previous"),
+            governing_id=(plan.get("cycle") or {}).get("id"),
         )
         # Stream-less exam (UPSC CSE, NABARD): its cycle-wide rules are judged
         # once, at exam level. Never a pseudo-stream.
@@ -1321,7 +1435,8 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
             None
             if exam_streams
             else _cycle_evaluation_for_exam(
-                exam["id"], cycle_wide_by_cycle, cycles_by_id, profile, rules
+                exam["id"], cycle_wide_by_cycle, live_cycles, profile, rules,
+                previous=plan.get("previous"),
             )
         )
         # Exams with no verified rules (baseline or current-cycle) are omitted
@@ -1361,11 +1476,18 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
                     "missing_fields": st_result["missing_fields"],
                     "explanations": st_result.get("explanations", []),
                     "advantages": [],
+                    "basis": None,
+                    "basis_cycle": None,
                 }
             )
 
         # "Eligible for N of M posts/streams": the current verified cycle when
         # there is one, else the baseline per-stream breakdown.
+        # The item's basis is the governing cycle's — but only when that cycle
+        # actually produced a verdict here (band or exam-level evaluation).
+        governed = cycle_band is not None or cycle_evaluation is not None
+        governs_basis = plan.get("basis") if governed else None
+        governs_cycle = _basis_cycle(plan.get("cycle")) if governed else None
         counted = (
             [st for st in cycle_band["cycles"][0]["streams"] if st.get("stream_id")]
             if cycle_band
@@ -1382,6 +1504,8 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
                 "streams": streams_out,
                 "cycle": cycle_band,
                 "cycle_evaluation": cycle_evaluation,
+                "basis": governs_basis,
+                "basis_cycle": governs_cycle,
                 "stream_unit": _stream_unit(exam_streams),
                 "eligible_stream_count": sum(1 for st in counted if st["status"] == "eligible"),
                 "total_stream_count": len(counted),

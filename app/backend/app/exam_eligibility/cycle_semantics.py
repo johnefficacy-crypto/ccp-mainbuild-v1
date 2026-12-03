@@ -163,33 +163,48 @@ def _holds_qualification(profile: Mapping[str, Any], wanted: str | None) -> bool
     return any(want == _norm(h) or want in (_norm(h) or "").split() for h in haystack)
 
 
-def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dict[str, Any] | None:
-    window_rule = _one(rules, "dob_window")
-    if window_rule is None:
-        return None
-    win = _value(window_rule)
-    after, before = _as_date(win.get("born_on_or_after")), _as_date(win.get("born_on_or_before"))
-    if after is None or before is None:
-        return _component("unknown", ["This cycle's age window could not be read."])
-    # The age cut-off. A validated dob_window always carries it; when it is
-    # missing, whatever depends on it is 'unknown' — never qualification_as_on,
-    # never today.
-    age_as_on = _as_date(win.get("age_as_on"))
-    window_text = f"The notification's age window (General/EWS) is born {_d(after)} to {_d(before)}"
-    window_text += f", with age counted as on {_d(age_as_on)}." if age_as_on else "."
-    dob = _as_date(profile.get("date_of_birth") or profile.get("dob"))
-    if dob is None:
-        return _component("conditional", [], ["date_of_birth"], [window_text])
-    if dob > before:
-        return _component(
-            "not_eligible",
-            [f"Age: you must be born on or before {_d(before)} (you were born {_d(dob)})."],
-            [], [window_text],
-        )
-    if dob >= after:
-        return _component("eligible", [], [], [window_text + " Your date of birth is inside it."])
+def _plus_years(value: date, years: int) -> date:
+    """``value`` + ``years``. A 29 Feb date of birth has its anniversary on
+    28 Feb in a non-leap year (ELIG-2 L2)."""
+    try:
+        return value.replace(year=value.year + years)
+    except ValueError:
+        return value.replace(year=value.year + years, day=28)
 
-    # Older than the unrelaxed window: work out the relaxation.
+
+def _whole_years(later: date, earlier: date) -> int | None:
+    """N when ``earlier`` is exactly ``later`` minus N calendar years, else None."""
+    n = later.year - earlier.year
+    return n if n >= 0 and _minus_years(later, n) == earlier else None
+
+
+def _posts(n: int, label: str) -> str:
+    return f"{n} {label} post" + ("" if n == 1 else "s")
+
+
+def _relaxation(
+    rules: list[dict[str, Any]],
+    profile: Mapping[str, Any],
+    *,
+    after: date,
+    age_as_on: date | None,
+    window_text: str,
+    reservation: str = "actual",
+    cycle_name: str | None = None,
+    stream_name: str | None = None,
+) -> dict[str, Any]:
+    """The age relaxation this aspirant gets under the cycle's rules.
+
+    ``reservation`` decides how a relaxation with ``requires_reserved_posts``
+    is treated:
+
+      * ``actual`` — against this cycle's ``reserved_posts`` (a current
+        notification: the vacancy table is a fact);
+      * ``none`` / ``all`` — never / always granted. Under the
+        latest-notification fallback the last cycle's vacancy table is not a
+        verdict input, so the age check is run both ways and ``facts`` records
+        what the last cycle had.
+    """
     cat = user_category(profile)
     pwbd = is_pwbd(profile)
     esm = bool(profile.get("ex_serviceman"))
@@ -199,11 +214,23 @@ def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dic
     unresolved: list[str] = []
     missing: list[str] = []
     conditional_notes: list[str] = []
+    facts: list[str] = []
+    where = stream_name or "this exam"
 
     def reservation_ok(row: Mapping[str, Any], key: str, label: str) -> bool | None:
         if not row.get("requires_reserved_posts"):
             return True
         n = _reserved_for(reserved, key)
+        if reservation == "none":
+            return False
+        if reservation == "all":
+            if n is not None:
+                fact = f"In {cycle_name or 'the last notification'}, {where} had {_posts(n, label)}."
+                if fact not in facts:
+                    facts.append(fact)
+            elif "" not in facts:
+                facts.append("")
+            return True
         if n is None:
             unresolved.append(f"The vacancy table for {label} posts isn't published, so the "
                               f"{label} relaxation can't be confirmed.")
@@ -258,6 +285,7 @@ def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dic
                        else "(not cumulative; the larger relaxation is used)."))
 
     ceiling_bounds: list[date] = []
+    ceilings: list[int] = []
     for row in relaxations:
         kind = row.get("kind")
         if kind not in ("experience", "qualification", "other"):
@@ -300,6 +328,7 @@ def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dic
                                   "can't be applied.")
                 continue
             ceiling_bounds.append(_minus_years(age_as_on, int(ceiling)) + timedelta(days=1))
+            ceilings.append(int(ceiling))
             text += (f" Overall ceiling: must not have attained {ceiling}, with age counted as on "
                      f"{_d(age_as_on)}.")
         total = total + add if row.get("cumulative_with_category") else max(total, add)
@@ -308,23 +337,168 @@ def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dic
     lower = _minus_years(after, total)
     if ceiling_bounds:
         lower = max(lower, max(ceiling_bounds))
+    return {"total": total, "lower": lower, "notes": notes, "unresolved": unresolved,
+            "missing": missing, "conditional_notes": conditional_notes, "facts": facts,
+            "ceilings": ceilings}
+
+
+def _age_dates(
+    dob: date, after: date, before: date, age_as_on: date | None, relax: Mapping[str, Any],
+    *, cycle_name: str | None,
+) -> tuple[str | None, str | None, list[str]]:
+    """``(eligible_until, eligible_from, explanations)`` (ELIG-2 L2).
+
+    ``eligible_until`` is the last age cut-off date on which this aspirant is
+    still inside the upper age bound of these rules; ``eligible_from`` — only
+    for an aspirant who is too young today — the first cut-off date on which
+    the lower bound is met. Neither is a forecast: the next notification's
+    cut-off date is not known, and nothing is measured against today.
+
+    Whole-year rule: when the relaxed ``born_on_or_after`` is the cut-off minus
+    N years plus a day, the aspirant stays in until the day before turning N
+    (``DOB + N years − 1 day``). Otherwise the window is shifted by the days
+    between the date of birth and the bound. A 29 Feb birthday falls on 28 Feb
+    in a non-leap year.
+    """
+    if age_as_on is None:
+        return None, None, []
+    lower: date = relax["lower"]
+    total: int = relax["total"]
+    rules_of = f"Under the {cycle_name} rules" if cycle_name else "Under these rules"
+    tail = " The next notification's cut-off date is not known."
+    out: list[str] = []
+    until: date | None = None
     if dob >= lower:
-        return _component("eligible", [], [], notes + [
-            f"With {total} years of relaxation you must be born on or after {_d(lower)}; "
-            f"you were born {_d(dob)}."])
-    if unresolved:
-        return _component("unknown", unresolved, missing, notes)
-    if missing:
-        return _component("conditional", [], missing, notes)
-    if conditional_notes:
-        return _component("conditional", conditional_notes, [], notes)
-    refused = [n for n in notes if "not applied" in n]
-    return _component(
-        "not_eligible",
-        [f"Age: with {total} years of relaxation you must be born on or after {_d(lower)} "
-         f"(you were born {_d(dob)})."] + refused,
-        [], notes,
-    )
+        n = _whole_years(age_as_on, lower - timedelta(days=1))
+        until = (_plus_years(dob, n) - timedelta(days=1)) if n is not None \
+            else age_as_on + (dob - lower)
+        for ceiling in relax.get("ceilings") or []:
+            until = min(until, _plus_years(dob, ceiling) - timedelta(days=1))
+        base = _whole_years(age_as_on, after - timedelta(days=1))
+        bits = []
+        if base is not None:
+            bits.append(f"upper limit {base}")
+            if total:
+                bits.append(f"+{total} years relaxation")
+            if relax.get("ceilings"):
+                bits.append(f"ceiling {min(relax['ceilings'])}")
+        limits = f" ({', '.join(bits)})" if bits else ""
+        text = (f"{rules_of}{limits}, you stay within the age limit for any notification whose "
+                f"age cut-off is on or before {_d(until)}.")
+        if relax.get("facts"):
+            text += " This counts a relaxation that applies only if posts are reserved."
+        out.append(text + tail)
+    start: date | None = None
+    if dob > before:
+        m = _whole_years(age_as_on, before)
+        start = _plus_years(dob, m) if m is not None else age_as_on + (dob - before)
+        limits = f" (lower limit {m})" if m is not None else ""
+        out.append(f"{rules_of}{limits}, you reach the minimum age for any notification whose "
+                   f"age cut-off is on or after {_d(start)}." + tail)
+    return (until.isoformat() if until else None, start.isoformat() if start else None, out)
+
+
+def evaluate_age(
+    rules: list[dict[str, Any]],
+    profile: Mapping[str, Any],
+    *,
+    basis: str | None = None,
+    cycle: Mapping[str, Any] | None = None,
+    stream_name: str | None = None,
+) -> dict[str, Any] | None:
+    """The age component, plus ``eligible_until`` / ``eligible_from``.
+
+    Under ``basis='latest_notification'`` (the governing cycle is a completed
+    one) a relaxation that needs reserved posts is not a verdict input: an
+    aspirant who is inside the age limit only with such a relaxation — whether
+    the last cycle reserved posts or not — is ``conditional``, with the last
+    cycle's count as the reason.
+    """
+    window_rule = _one(rules, "dob_window")
+    if window_rule is None:
+        return None
+    win = _value(window_rule)
+    after, before = _as_date(win.get("born_on_or_after")), _as_date(win.get("born_on_or_before"))
+    if after is None or before is None:
+        return _age_component("unknown", ["This cycle's age window could not be read."])
+    # The age cut-off. A validated dob_window always carries it; when it is
+    # missing, whatever depends on it is 'unknown' — never qualification_as_on,
+    # never today.
+    age_as_on = _as_date(win.get("age_as_on"))
+    window_text = f"The notification's age window (General/EWS) is born {_d(after)} to {_d(before)}"
+    window_text += f", with age counted as on {_d(age_as_on)}." if age_as_on else "."
+    dob = _as_date(profile.get("date_of_birth") or profile.get("dob"))
+    if dob is None:
+        return _age_component("conditional", [], ["date_of_birth"], [window_text])
+
+    fallback = basis == "latest_notification"
+    cycle_name = (cycle or {}).get("cycle_name")
+
+    def relax(mode: str) -> dict[str, Any]:
+        return _relaxation(rules, profile, after=after, age_as_on=age_as_on,
+                           window_text=window_text, reservation=mode,
+                           cycle_name=cycle_name, stream_name=stream_name)
+
+    def dated(component: dict[str, Any], r: Mapping[str, Any]) -> dict[str, Any]:
+        until, start, lines = _age_dates(dob, after, before, age_as_on, r, cycle_name=cycle_name)
+        component["eligible_until"], component["eligible_from"] = until, start
+        component["explanations"].extend(lines)
+        return component
+
+    if dob > before:
+        return dated(_age_component(
+            "not_eligible",
+            [f"Age: you must be born on or before {_d(before)} (you were born {_d(dob)})."],
+            [], [window_text],
+        ), relax("all" if fallback else "actual"))
+    if dob >= after:
+        return dated(
+            _age_component("eligible", [], [], [window_text + " Your date of birth is inside it."]),
+            relax("all" if fallback else "actual"))
+
+    # Older than the unrelaxed window: work out the relaxation.
+    def judge(r: Mapping[str, Any]) -> dict[str, Any]:
+        total, lower, notes = r["total"], r["lower"], r["notes"]
+        if dob >= lower:
+            return _age_component("eligible", [], [], notes + [
+                f"With {total} years of relaxation you must be born on or after {_d(lower)}; "
+                f"you were born {_d(dob)}."])
+        if r["unresolved"]:
+            return _age_component("unknown", r["unresolved"], r["missing"], notes)
+        if r["missing"]:
+            return _age_component("conditional", [], r["missing"], notes)
+        if r["conditional_notes"]:
+            return _age_component("conditional", r["conditional_notes"], [], notes)
+        refused = [n for n in notes if "not applied" in n]
+        return _age_component(
+            "not_eligible",
+            [f"Age: with {total} years of relaxation you must be born on or after {_d(lower)} "
+             f"(you were born {_d(dob)})."] + refused,
+            [], notes,
+        )
+
+    if not fallback:
+        r = relax("actual")
+        return dated(judge(r), r)
+
+    firm = relax("none")
+    firm_verdict = judge(firm)
+    hoped = relax("all")
+    if firm_verdict["status"] == "eligible":
+        return dated(firm_verdict, hoped)
+    hoped_verdict = judge(hoped)
+    if hoped_verdict["status"] == "eligible" and hoped["facts"]:
+        seen = " ".join(f for f in hoped["facts"] if f)
+        reason = "Depends on the next notification's reserved posts." + (f" {seen}" if seen else "")
+        return dated(_age_component("conditional", [reason], [], hoped_verdict["explanations"]), hoped)
+    return dated(hoped_verdict, hoped)
+
+
+def _age_component(status: str, reasons=None, missing=None, explanations=None) -> dict[str, Any]:
+    out = _component(status, reasons, missing, explanations)
+    out["eligible_until"] = None
+    out["eligible_from"] = None
+    return out
 
 
 # ── experience requirements ─────────────────────────────────────────────────
@@ -469,8 +643,15 @@ def evaluate_cycle_stream(
     *,
     cycle: Mapping[str, Any] | None,
     baseline_rules: list[dict[str, Any]] | None = None,
+    basis: str | None = None,
+    stream_name: str | None = None,
 ) -> dict[str, Any]:
-    """``{status, reasons, missing_fields, explanations, advantages}``."""
+    """``{status, reasons, missing_fields, explanations, advantages,
+    eligible_until, eligible_from}``.
+
+    ``basis`` is the governing cycle's basis (``cycle_selection``); only
+    ``'latest_notification'`` changes anything — see :func:`evaluate_age`.
+    """
     from app.exam_eligibility import evaluator as ev
 
     semantic = [r for r in cycle_rules if r.get("rule_type") in SEMANTIC_RULE_TYPES]
@@ -564,7 +745,9 @@ def evaluate_cycle_stream(
                         ["result_declared_date"], res.get("explanations"))
         components.append(res)
 
-    age = evaluate_age(semantic, profile)
+    age = evaluate_age(semantic, profile, basis=basis, cycle=cycle, stream_name=stream_name)
+    dates = {"eligible_until": (age or {}).get("eligible_until"),
+             "eligible_from": (age or {}).get("eligible_from")}
     if age is not None:
         components.append(age)
 
@@ -581,7 +764,7 @@ def evaluate_cycle_stream(
     statuses = [c["status"] for c in components if c.get("status")]
     if not statuses:
         return {"status": "unknown", "reasons": [], "missing_fields": [],
-                "explanations": explanations, "advantages": advantages}
+                "explanations": explanations, "advantages": advantages, **dates}
     final = next(s for s in _STATUS_ORDER if s in statuses)
     reasons: list[str] = []
     missing: set[str] = set()
@@ -596,4 +779,5 @@ def evaluate_cycle_stream(
         "missing_fields": sorted(missing) if final in ("conditional", "unknown") else [],
         "explanations": explanations,
         "advantages": advantages,
+        **dates,
     }
