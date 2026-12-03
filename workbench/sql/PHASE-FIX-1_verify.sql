@@ -11,6 +11,7 @@
 --   pass = true  -> the check holds.
 --   pass = false -> `detail` names what is still wrong.
 -- Query 7 lists the audit rows, for the evidence record.
+-- Query 8 is a pass/fail row too (G6: nothing is left on an old slug).
 
 
 -- ── Query 0 ── PRE-APPLY: the state the migration will act on ────────────────
@@ -191,15 +192,38 @@ WHERE a.notes = 'PHASE-FIX-1'
 ORDER BY a.created_at, a.action, a.entity_id;
 
 
--- ── Query 8 ── Follow-up: cycle-bound phases still on a retired slug ─────────
--- The migration changes exam-level templates only. Any row here is a cycle-bound
--- phase that still carries an old slug / name and needs an operator decision.
-SELECT e.slug AS exam_slug, c.cycle_name, p.id AS phase_id, p.phase_name, p.phase_slug, p.status
-FROM public.exam_phases p
-JOIN public.exams e ON e.id = p.exam_id
-JOIN public.exam_cycles c ON c.id = p.exam_cycle_id
-WHERE (e.slug = 'national-ctet-central-teacher-eligibility-test'
-       AND p.phase_slug IN ('paper-i-and', 'or-paper-ii'))
-   OR (e.slug = 'national-rrb-je-alp-technician' AND p.phase_slug = 'cbt-stages')
-   OR (e.slug = 'national-ugc-net' AND p.phase_slug = 'cbt-paper-i-paper-ii')
-ORDER BY e.slug, c.cycle_name, p.phase_slug;
+-- ── Query 8 ── G6: no phase still carries an old slug ────────────────────────
+-- Pass when no phase of the three renamed exams / CTET — exam-level or
+-- cycle-bound — is still on an old slug, except the rows the migration skipped
+-- with a WARNING: a rename whose cycle already had the new slug (it has a
+-- 'registry.phase_fix_1.phase_rename_skipped' audit row), or a referenced
+-- "or-paper-ii" that was cancelled instead of removed. `detail` lists the
+-- offending rows first, then the skipped ones (for the operator to resolve).
+WITH old_slug_phases AS (
+  SELECT e.slug AS exam_slug, p.id, p.phase_slug, p.status, p.exam_cycle_id,
+         coalesce(c.cycle_name, 'exam-level') AS scope,
+         (p.phase_slug = 'or-paper-ii' AND p.status = 'cancelled')
+         OR EXISTS (
+           SELECT 1 FROM public.admin_audit_logs a
+           WHERE a.notes = 'PHASE-FIX-1'
+             AND a.action = 'registry.phase_fix_1.phase_rename_skipped'
+             AND a.entity_id = p.id::text) AS skipped
+  FROM public.exam_phases p
+  JOIN public.exams e ON e.id = p.exam_id
+  LEFT JOIN public.exam_cycles c ON c.id = p.exam_cycle_id
+  WHERE (e.slug = 'national-ctet-central-teacher-eligibility-test'
+         AND p.phase_slug IN ('paper-i-and', 'or-paper-ii'))
+     OR (e.slug = 'national-rrb-je-alp-technician' AND p.phase_slug = 'cbt-stages')
+     OR (e.slug = 'national-ugc-net' AND p.phase_slug = 'cbt-paper-i-paper-ii')
+)
+SELECT
+  'g6_no_old_slugs' AS check_name,
+  count(*) FILTER (WHERE NOT skipped) = 0 AS pass,
+  format('%s on an old slug, not skipped: [%s]; %s skipped with a WARNING: [%s]',
+         count(*) FILTER (WHERE NOT skipped),
+         coalesce(string_agg(exam_slug || '/' || phase_slug || ' @ ' || scope, '; '
+                             ORDER BY exam_slug, scope) FILTER (WHERE NOT skipped), ''),
+         count(*) FILTER (WHERE skipped),
+         coalesce(string_agg(exam_slug || '/' || phase_slug || ' @ ' || scope || ' (' || status || ')', '; '
+                             ORDER BY exam_slug, scope) FILTER (WHERE skipped), '')) AS detail
+FROM old_slug_phases;

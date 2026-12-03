@@ -50,6 +50,14 @@
 --   mode / duration_mins / total_questions / total_marks / negative_marking stay
 --   NULL. Renamed phases keep their existing phase_kind.
 --
+-- G6 Cycle-bound phases follow their template (the importer copies slugs from
+--    it): for every rename in P1 / P2 / P4, every CYCLE-BOUND phase of the same
+--    exam whose phase_slug equals the OLD exam-level slug is renamed to the new
+--    name + slug (id and phase_order unchanged). A row whose cycle already holds
+--    the new slug is skipped with a WARNING and recorded on an audit row
+--    ('…phase_rename_skipped') instead of failing. Cycle-bound "or-paper-ii"
+--    phases follow P1's rule: deleted when unreferenced, cancelled otherwise.
+--
 -- G1 Dependents of a phase to retire are discovered from the live catalog: every
 --    FK in pg_constraint that references public.exam_phases(id). Nothing is
 --    hard-coded. A rename keeps the row id, so it is always allowed.
@@ -193,12 +201,24 @@ BEGIN
          SELECT p.id
          FROM public.exam_phases p
          JOIN _phase_fix_1_exams x ON x.exam_id = p.exam_id
-         JOIN _phase_fix_1_retires r ON r.exam_slug = x.slug AND r.old_slug = p.phase_slug
-         WHERE p.exam_cycle_id IS NULL)
+         JOIN _phase_fix_1_retires r ON r.exam_slug = x.slug AND r.old_slug = p.phase_slug)
        GROUP BY t.%1$I',
       v_fk.col, v_fk.tbl || '.' || v_fk.col, v_fk.tbl);
   END LOOP;
 END $$;
+
+-- G6: cycle-bound phases on an old slug whose cycle already holds the new slug.
+-- They are skipped (WARNING + audit row), never forced.
+CREATE TEMP TABLE _phase_fix_1_rename_skips ON COMMIT DROP AS
+SELECT p.id AS phase_id, x.slug AS exam_slug, p.exam_cycle_id, t.old_slug, t.new_slug, t.new_name
+FROM _phase_fix_1_renames t
+JOIN _phase_fix_1_exams x ON x.slug = t.exam_slug
+JOIN public.exam_phases p
+  ON p.exam_id = x.exam_id AND p.exam_cycle_id IS NOT NULL AND p.phase_slug = t.old_slug
+WHERE EXISTS (
+  SELECT 1 FROM public.exam_phases q
+  WHERE q.exam_id = p.exam_id AND q.exam_cycle_id = p.exam_cycle_id
+    AND q.phase_slug = t.new_slug AND q.id <> p.id);
 
 
 -- ── G. Guards: refuse a registry that does not match the locked decisions ────
@@ -245,14 +265,26 @@ BEGIN
 
   -- A retire target that something references is cancelled, not deleted.
   FOR v_row IN
-    SELECT x.slug, p.phase_slug, string_agg(d.source || ' x' || d.n, ', ' ORDER BY d.source) AS deps
+    SELECT x.slug, p.phase_slug, p.id,
+           coalesce('cycle ' || p.exam_cycle_id::text, 'exam-level') AS scope,
+           string_agg(d.source || ' x' || d.n, ', ' ORDER BY d.source) AS deps
     FROM _phase_fix_1_dependents d
     JOIN public.exam_phases p ON p.id = d.phase_id
     JOIN _phase_fix_1_exams x ON x.exam_id = p.exam_id
-    GROUP BY x.slug, p.phase_slug
+    GROUP BY x.slug, p.phase_slug, p.id, p.exam_cycle_id
   LOOP
-    RAISE WARNING 'phase-fix-1: %/% is referenced (%); it is cancelled instead of deleted',
-      v_row.slug, v_row.phase_slug, v_row.deps;
+    RAISE WARNING 'phase-fix-1: %/% (%, phase %) is referenced (%); it is cancelled instead of deleted',
+      v_row.slug, v_row.phase_slug, v_row.scope, v_row.id, v_row.deps;
+  END LOOP;
+
+  -- G6: a cycle-bound rename whose cycle already holds the new slug is skipped.
+  FOR v_row IN
+    SELECT k.exam_slug, k.old_slug, k.new_slug, k.exam_cycle_id, k.phase_id
+    FROM _phase_fix_1_rename_skips k
+    ORDER BY k.exam_slug, k.exam_cycle_id
+  LOOP
+    RAISE WARNING 'phase-fix-1: %/% on cycle % (phase %) not renamed: the cycle already has a "%" phase; skipped',
+      v_row.exam_slug, v_row.old_slug, v_row.exam_cycle_id, v_row.phase_id, v_row.new_slug;
   END LOOP;
 
   -- A phase matched by slug must carry the name the owner's export showed.
@@ -334,12 +366,28 @@ WHERE p.exam_id = x.exam_id
   AND p.phase_slug = t.old_slug;
 
 
--- ── S2. Retire "or Paper II" (P1): delete when unreferenced, else cancel ─────
+-- ── S1b. Cycle-bound renames (G6) — same exam, old template slug ─────────────
+-- phase_order is left as the cycle has it. Collisions were set aside above.
+UPDATE public.exam_phases p
+SET phase_name = t.new_name,
+    phase_slug = t.new_slug,
+    updated_at = now()
+FROM _phase_fix_1_renames t
+JOIN _phase_fix_1_exams x ON x.slug = t.exam_slug
+WHERE p.exam_id = x.exam_id
+  AND p.exam_cycle_id IS NOT NULL
+  AND p.phase_slug = t.old_slug
+  AND NOT EXISTS (
+    SELECT 1 FROM _phase_fix_1_rename_skips k WHERE k.phase_id = p.id
+  );
+
+
+-- ── S2. Retire "or Paper II" (P1, G6): delete when unreferenced, else cancel ─
+-- Applies to the exam-level phase and to every cycle-bound phase on the slug.
 DELETE FROM public.exam_phases p
 USING _phase_fix_1_retires r
 JOIN _phase_fix_1_exams x ON x.slug = r.exam_slug
 WHERE p.exam_id = x.exam_id
-  AND p.exam_cycle_id IS NULL
   AND p.phase_slug = r.old_slug
   AND NOT EXISTS (
     SELECT 1 FROM _phase_fix_1_dependents d WHERE d.phase_id = p.id
@@ -351,7 +399,6 @@ SET status     = 'cancelled',
 FROM _phase_fix_1_retires r
 JOIN _phase_fix_1_exams x ON x.slug = r.exam_slug
 WHERE p.exam_id = x.exam_id
-  AND p.exam_cycle_id IS NULL
   AND p.phase_slug = r.old_slug
   AND p.status <> 'cancelled'
   AND EXISTS (
@@ -489,6 +536,27 @@ SELECT
 FROM _phase_fix_1_phase_snapshot s
 WHERE NOT EXISTS (SELECT 1 FROM public.exam_phases p WHERE p.id = s.id);
 
+-- G6: a skipped cycle-bound rename is recorded once (guarded, so a re-run that
+-- meets the same collision writes nothing new).
+INSERT INTO public.admin_audit_logs
+  (actor_id, actor_email, action, entity_type, entity_id, old_value, new_value, notes)
+SELECT
+  NULL, 'migration:317_phase_fix_1_phase_templates', 'registry.phase_fix_1.phase_rename_skipped',
+  'exam_phase', k.phase_id::text,
+  jsonb_build_object('exam_slug', k.exam_slug, 'exam_cycle_id', k.exam_cycle_id,
+                     'phase_slug', k.old_slug),
+  jsonb_build_object('skipped', true, 'wanted_phase_name', k.new_name,
+                     'wanted_phase_slug', k.new_slug,
+                     'why', 'the cycle already has a phase on the new slug',
+                     'reason', 'PHASE-FIX-1'),
+  'PHASE-FIX-1'
+FROM _phase_fix_1_rename_skips k
+WHERE NOT EXISTS (
+  SELECT 1 FROM public.admin_audit_logs a
+  WHERE a.notes = 'PHASE-FIX-1'
+    AND a.action = 'registry.phase_fix_1.phase_rename_skipped'
+    AND a.entity_id = k.phase_id::text);
+
 
 -- ── S7. Self-check — any failure raises and rolls the whole migration back ───
 DO $$
@@ -594,12 +662,30 @@ BEGIN
   SELECT count(*) INTO v_n
   FROM _phase_fix_1_phase_snapshot s
   WHERE NOT EXISTS (SELECT 1 FROM public.exam_phases p WHERE p.id = s.id)
-    AND (s.exam_cycle_id IS NOT NULL
-         OR NOT EXISTS (SELECT 1 FROM _phase_fix_1_retires r
+    AND (NOT EXISTS (SELECT 1 FROM _phase_fix_1_retires r
                         WHERE r.exam_slug = s.exam_slug AND r.old_slug = s.phase_slug)
          OR EXISTS (SELECT 1 FROM _phase_fix_1_dependents d WHERE d.phase_id = s.id));
   IF v_n > 0 THEN
     RAISE EXCEPTION 'phase-fix-1 self-check: % phase(s) removed outside the retire rule', v_n;
+  END IF;
+
+  -- 8. G6: no phase of these exams, exam-level or cycle-bound, still carries an
+  --    old slug — unless it was skipped with a WARNING (rename collision) or is
+  --    a referenced retire target that was cancelled instead of deleted.
+  SELECT string_agg(format('%s/%s (%s)', x.slug, p.phase_slug,
+                           coalesce('cycle ' || p.exam_cycle_id::text, 'exam-level')), '; ')
+    INTO v_bad
+  FROM public.exam_phases p
+  JOIN _phase_fix_1_exams x ON x.exam_id = p.exam_id
+  WHERE (EXISTS (SELECT 1 FROM _phase_fix_1_renames t
+                 WHERE t.exam_slug = x.slug AND t.old_slug = p.phase_slug)
+         AND NOT EXISTS (SELECT 1 FROM _phase_fix_1_rename_skips k WHERE k.phase_id = p.id))
+     OR (EXISTS (SELECT 1 FROM _phase_fix_1_retires r
+                 WHERE r.exam_slug = x.slug AND r.old_slug = p.phase_slug)
+         AND NOT (p.status = 'cancelled'
+                  AND EXISTS (SELECT 1 FROM _phase_fix_1_dependents d WHERE d.phase_id = p.id)));
+  IF v_bad IS NOT NULL THEN
+    RAISE EXCEPTION 'phase-fix-1 self-check: phase still on an old slug: %', v_bad;
   END IF;
 
   RAISE NOTICE 'phase-fix-1 self-check: passed';
