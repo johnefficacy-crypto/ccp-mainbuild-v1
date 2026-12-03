@@ -278,12 +278,8 @@ def test_valid_row_passes_all_rules():
     ({"source_url": "http://ssc.gov.in/notice.pdf"}, "must be an https URL"),
     ({"source_url": "https://ssc.gov.in.evil.example/notice.pdf"}, "not an official domain"),
     ({"source_url": "https://upsc.gov.in/notice.pdf"}, "not an official domain"),
-    ({"phase_name": "Tier I", "phase_start": "2025-06-01", "phase_end": "2025-06-02"},
-     "date order: notification_date"),
     ({"phase_name": "Tier I", "phase_start": "2025-09-12", "phase_end": "2025-09-01"},
      "date order: phase_start"),
-    ({"year": "2023", "notification_date": "", "phase_name": "Tier I",
-      "phase_start": "2025-09-12"}, "must be within 2022..2024"),
     ({"planner_activation_enabled": "yes"}, "planner_activation_enabled: must be"),
     ({"cycle_id": "not-a-uuid"}, "cycle_id: must be a UUID"),
     ({"exam_slug": "no-org-exam"}, "no conducting organization"),
@@ -954,8 +950,9 @@ def _pcycle(cid, year, **over):
 
 
 def _pworld(*extra_cycles, phases=()):
-    """PFRDA: verified 2024 (Phase I/II + a PYQ Archive phase), verified 2022 (a
-    different, older structure), draft 2025 (newest, unverified) and a template."""
+    """PFRDA: verified 2024 (Phase I/II + a PYQ Archive phase), verified 2022 (an
+    older structure), draft 2025 (newest, unverified), exam-level phases (one of
+    them a stale Phase I, one cancelled)."""
     w = _world(_pcycle(SRC, 2024), _pcycle(OLD, 2022),
                _pcycle(DRAFT, 2025, reviewer_status="draft"), *extra_cycles)
     w["exams"].append({"id": PFRDA, "slug": "pfrda-grade-a", "name": "PFRDA Grade A",
@@ -970,6 +967,9 @@ def _pworld(*extra_cycles, phases=()):
         _phase("old-1", OLD, "Written Test", 1),
         _phase("draft-1", DRAFT, "Draft Only Phase", 1),
         _phase("tmpl-1", None, "Template Phase", 1),
+        _phase("tmpl-p1", None, "Phase I", 1, duration_mins=45, phase_slug="phase-i"),
+        _phase("tmpl-x", None, "Scrapped Phase", 5, status="cancelled"),
+        _phase("old-x", OLD, "Skill Test", 3, status="cancelled"),
         *[dict(p) for p in phases],
     ]
     return w
@@ -1085,15 +1085,132 @@ def test_exam_start_and_end_are_derived_from_phase_rows():
     assert rep["cycles"][0]["diffs"]["exam_end"] == {"from": None, "to": "2027-02-15"}
 
 
-def test_phase_rows_without_dates_clear_existing_cycle_dates():
+def test_earliest_phase_must_not_precede_notification():
+    plan = _plan(_SB(_pworld()), _pcsv({**_P1, "phase_start": "2026-06-01", "phase_end": "2026-06-01"}))
+    assert "date order: notification_date" in " ".join(plan["rows"][0]["errors"])
+
+
+# C2 amended: derived over ALL of the cycle's phases after the import (stored + file).
+
+U24 = "c0c0c0c0-0000-4000-8000-0000000000c0"
+_UBASE = {
+    "exam_slug": "upsc-cse", "cycle_id": "", "year": "2024", "session": "",
+    "cycle_name": "UPSC CSE 2024", "status": "completed", "notification_date": "2024-02-14",
+    "phase_name": "", "phase_start": "", "phase_end": "",
+    "source_url": "https://upsc.gov.in/notice.pdf", "source_note": "",
+    "planner_activation_enabled": "false",
+}
+
+
+def _uworld(with_cycle=True, reviewer_status="draft"):
+    """UPSC CSE: phases exist ONLY at exam level, as in production. The 2024
+    cycle (when present) already stores Personality Test dates to 2025-04-17."""
+    cycles = [_cycle(U24, exam_id=UPSC, year=2024, cycle_name="UPSC CSE 2024",
+                     notification_date="2024-02-14", exam_start="2025-01-07", exam_end="2025-04-17",
+                     source_url="https://upsc.gov.in/notice.pdf",
+                     reviewer_status=reviewer_status)] if with_cycle else []
+    w = _world(*cycles)
+    w["exam_phases"] = [
+        _phase("u-pre", None, "Prelims", 1, exam_id=UPSC, phase_slug="prelims"),
+        _phase("u-main", None, "Mains", 2, exam_id=UPSC, phase_slug="mains",
+               phase_kind="descriptive_written", duration_mins=180),
+        _phase("u-pt", None, "Personality Test", 3, exam_id=UPSC, phase_slug="personality-test",
+               phase_kind="interview", mode="offline"),
+        _phase("u-arch", None, "PYQ Archive Prelims", 9, exam_id=UPSC, phase_slug="pyq-archive"),
+        _phase("u-dead", None, "Optional Paper Screening", 4, exam_id=UPSC, status="cancelled"),
+    ]
+    if with_cycle:
+        w["exam_phases"].append(
+            _phase("u24-pt", U24, "Personality Test", 3, exam_id=UPSC, phase_slug="personality-test",
+                   phase_kind="interview", phase_start="2025-01-07", phase_end="2025-04-17"))
+    return w
+
+
+_UPRE = {"phase_name": "Prelims", "phase_start": "2024-06-16", "phase_end": "2024-06-16"}
+_UMAIN = {"phase_name": "Mains", "phase_start": "2024-09-20", "phase_end": "2024-09-29"}
+
+
+def _ucsv(*rows):
+    return _csv(*rows, base=_UBASE)
+
+
+def test_derived_dates_span_stored_phases_the_file_does_not_carry():
+    sb = _SB(_uworld())
+    rep = _pcommit(sb, _ucsv(_UPRE, _UMAIN))  # no Personality Test row
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == U24)
+    # min over file rows, max from the stored Personality Test the file omits.
+    assert (row["exam_start"], row["exam_end"]) == ("2024-06-16", "2025-04-17")
+    assert rep["cycles"][0]["diffs"]["exam_start"] == {"from": "2025-01-07", "to": "2024-06-16"}
+    assert "exam_end" not in rep["cycles"][0]["diffs"]
+    pt = next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")
+    assert (pt["phase_start"], pt["phase_end"], pt["status"]) == ("2025-01-07", "2025-04-17", "completed")
+
+
+def test_derived_dates_use_stored_min_when_the_file_only_extends_the_end():
     cyc, phases = _existing_2026(reviewer_status="draft")
     sb = _SB(_pworld(cyc, phases=phases))
-    blank = {"phase_start": "", "phase_end": ""}
-    _pcommit(sb, _pcsv({**_P1, **blank}, {**_P2, **blank}))
+    _pcommit(sb, _pcsv({**_P2, "phase_end": "2027-02-20"}))  # Phase I is not in the file
     row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
-    assert row["exam_start"] is None and row["exam_end"] is None
-    assert [(p["phase_start"], p["phase_end"], p["status"]) for p in _phases_of(sb, P26)] == [
-        (None, None, "expected")] * 2
+    assert (row["exam_start"], row["exam_end"]) == ("2027-01-10", "2027-02-20")
+
+
+def test_verify_compares_cycle_dates_derived_over_all_phases():
+    sb = _SB(_uworld())
+    body = _ucsv(_UPRE, _UMAIN)
+    _pcommit(sb, body)
+    plan = _plan(sb, body, mode="verify", actor=ADMIN_B)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+    # A stored phase the file omits moves afterwards: the cycle's derived end no longer matches.
+    next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")["phase_end"] = "2025-05-01"
+    plan = _plan(sb, body, mode="verify", actor=ADMIN_B)
+    assert plan["rows"][0]["errors"] == ["stored value differs from file: exam_end"]
+
+
+# C8: a blank phase date never overwrites a stored one.
+
+
+def test_blank_phase_dates_never_overwrite_stored_values():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    blank = {"phase_start": "", "phase_end": ""}
+    rep = _pcommit(sb, _pcsv({**_P1, **blank}, {**_P2, **blank}))
+    assert sb.db["exam_phases"] == before
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["exam_start"], row["exam_end"], row["reviewer_status"]) == (
+        "2027-01-10", "2027-02-15", "verified")
+    assert rep["cycles"][0]["action"] == "skip" and rep["totals"]["phase_skip"] == 2
+    assert sb.rpc_calls == []
+
+
+def test_one_blank_phase_date_keeps_the_stored_one_and_writes_the_other():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv({**_P2, "phase_start": "2027-02-10", "phase_end": ""}))
+    p2 = next(p for p in sb.db["exam_phases"] if p["id"] == "p26-2")
+    assert (p2["phase_start"], p2["phase_end"]) == ("2027-02-10", "2027-02-15")
+    assert rep["rows"][0]["diffs"] == {"phase_start": {"from": "2027-02-14", "to": "2027-02-10"}}
+    # The kept stored end still has to be on or after the new start.
+    bad = _plan(sb, _pcsv({**_P2, "phase_start": "2027-03-01", "phase_end": ""}))
+    assert "after keeping the stored value" in bad["rows"][0]["errors"][0]
+
+
+def test_verify_treats_a_blank_file_date_as_not_asserted():
+    cyc, phases = _existing_2026(reviewer_status="reviewed")
+    sb = _SB(_pworld(cyc, phases=phases))
+    plan = _plan(sb, _pcsv({**_P1, "phase_end": ""}, {**_P2, "phase_start": "", "phase_end": ""}),
+                 mode="verify", actor=ADMIN_B)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+
+
+def test_phases_absent_from_the_file_are_never_deleted_or_changed():
+    sb = _SB(_uworld())
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    _pcommit(sb, _ucsv(_UPRE))
+    after = {p["id"]: p for p in sb.db["exam_phases"]}
+    for p in before:  # every pre-existing phase, exam-level ones included, is unchanged
+        assert after[p["id"]] == p
+    assert len(after) == len(before) + 1
 
 
 def test_cycle_only_row_leaves_existing_exam_dates_untouched():
@@ -1149,43 +1266,102 @@ def test_application_dates_are_never_written_or_wiped():
 def test_phase_name_match_is_case_and_space_insensitive(typed):
     plan = _plan(_SB(_pworld()), _pcsv({**_P1, "phase_name": typed}))
     assert plan["ok"], plan["rows"][0]["errors"]
-    assert [p["phase_name"] for p in plan["cycles"][0]["phases"]] == ["Phase I", "Phase II"]
+    assert [p["phase_name"] for p in plan["cycles"][0]["phases"]] == ["Phase I"]
 
 
-@pytest.mark.parametrize("typed", ["Interview", "Written Test", "Template Phase",
-                                   "PYQ Archive Phase I", "Draft Only Phase"])
+@pytest.mark.parametrize("typed", ["Interview", "PYQ Archive Phase I", "Scrapped Phase", "Skill Test"])
 def test_unknown_phase_name_is_a_row_error_naming_the_allowed_names(typed):
     plan = _plan(_SB(_pworld()), _pcsv(_P1, {**_P2, "phase_name": typed}))
     assert plan["ok"] is False
     assert plan["rows"][1]["errors"] == [
-        f"phase_name: '{typed}' is not a phase of this exam; allowed: Phase I, Phase II"]
+        f"phase_name: '{typed}' is not a phase of this exam; allowed: "
+        "Draft Only Phase, Phase I, Template Phase, Written Test, Phase II"]
 
 
-def test_new_cycle_copies_latest_verified_structure_excluding_templates():
+def test_allowed_names_are_exam_level_phases_plus_phases_on_any_cycle():
+    w = _pworld()
+    allowed = svc._allowed_phase_names(w["exam_phases"])
+    # exam-level (Template Phase, Phase I), verified cycles (Phase I/II, Written
+    # Test), an unverified cycle (Draft Only Phase); never PYQ Archive or cancelled.
+    assert sorted(allowed.values()) == [
+        "Draft Only Phase", "Phase I", "Phase II", "Template Phase", "Written Test"]
+
+
+def test_new_phase_copies_latest_verified_cycles_phase_over_the_exam_level_one():
     sb = _SB(_pworld())
-    rep = _pcommit(sb, _pcsv(_P1))  # only Phase I is in the file
+    rep = _pcommit(sb, _pcsv(_P1, _P2))
     new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
     created = _phases_of(sb, new["id"])
-    # Phase I + Phase II from the 2024 verified cycle; not the PYQ Archive phase,
-    # not the template, not the older 2022 structure, not the draft 2025 cycle.
-    assert [p["phase_name"] for p in created] == ["Phase I", "Phase II"]
+    assert [p["phase_name"] for p in created] == ["Phase I", "Phase II"]  # only the file's phases
     src1, src2 = (next(p for p in sb.db["exam_phases"] if p["id"] == i) for i in ("src-1", "src-2"))
     for copy, src in zip(created, (src1, src2)):
         for f in svc.PHASE_COPY_FIELDS:
             assert copy[f] == src[f], f
         assert copy["exam_id"] == PFRDA and copy["id"] != src["id"]
         assert "metadata" not in copy  # stale free-text windows are not copied
-    assert (created[0]["phase_start"], created[0]["phase_end"]) == ("2027-01-10", "2027-01-10")
-    assert (created[1]["phase_start"], created[1]["phase_end"]) == (None, None)
-    assert "copied from verified cycle 'PFRDA Grade A 2024' (2024)" in rep["cycles"][0]["notes"][0]
+    assert created[0]["duration_mins"] == 120  # the 2024 cycle's Phase I, not the exam-level one (45)
+    assert (created[0]["phase_start"], created[1]["phase_end"]) == ("2027-01-10", "2027-02-15")
+    notes = " | ".join(rep["cycles"][0]["notes"])
+    assert "phase 'Phase I' created; structure copied from verified cycle 'PFRDA Grade A 2024' (2024)" in notes
     assert [(p["phase_name"], p["row_num"], p["action"]) for p in rep["cycles"][0]["phases"]] == [
-        ("Phase I", 2, "create"), ("Phase II", None, "create")]
+        ("Phase I", 2, "create"), ("Phase II", 3, "create")]
     assert all(p["phase_id"] for p in rep["cycles"][0]["phases"]) and rep["rows"][0]["phase_id"]
     # Source phases are untouched.
     assert src1["phase_start"] == "2024-09-06" and len(_phases_of(sb, SRC)) == 3
 
 
-def test_existing_cycle_without_phases_gets_the_copied_structure():
+def test_new_phase_falls_back_to_the_exam_level_phase():
+    sb = _SB(_pworld())
+    rep = _pcommit(sb, _pcsv({"phase_name": "template phase", "phase_start": "2027-01-10",
+                              "phase_end": "2027-01-10"}))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    (created,) = _phases_of(sb, new["id"])
+    assert created["phase_name"] == "Template Phase" and created["phase_slug"] == "template-phase"
+    assert "copied from the exam-level phase" in rep["cycles"][0]["notes"][0]
+    tmpl = next(p for p in sb.db["exam_phases"] if p["id"] == "tmpl-1")
+    assert tmpl["exam_cycle_id"] is None and tmpl["phase_start"] is None  # template untouched
+
+
+def test_exam_with_only_exam_level_phases_gets_cycle_phases_from_them():
+    """Production shape: UPSC CSE has no cycle-bound phases at all."""
+    sb = _SB(_uworld(with_cycle=False))
+    pt = {"phase_name": "personality test", "phase_start": "2025-01-07", "phase_end": "2025-04-17"}
+    rep = _pcommit(sb, _ucsv(_UPRE, _UMAIN, pt))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "UPSC CSE 2024")
+    created = _phases_of(sb, new["id"])
+    assert [(p["phase_name"], p["phase_slug"], p["phase_kind"]) for p in created] == [
+        ("Prelims", "prelims", "objective_written"), ("Mains", "mains", "descriptive_written"),
+        ("Personality Test", "personality-test", "interview")]
+    assert created[1]["duration_mins"] == 180 and created[2]["mode"] == "offline"
+    assert (new["exam_start"], new["exam_end"]) == ("2024-06-16", "2025-04-17")
+    assert rep["totals"]["phase_create"] == 3
+    # The five exam-level phases are still exam-level and undated.
+    level = [p for p in sb.db["exam_phases"] if p["exam_cycle_id"] is None]
+    assert len(level) == 5 and all(p["phase_start"] is None for p in level)
+    for typed in ("PYQ Archive Prelims", "Optional Paper Screening", "Viva"):
+        bad = _plan(sb, _ucsv({"phase_name": typed, "phase_start": "2024-06-16"}))
+        assert bad["rows"][0]["errors"] == [
+            f"phase_name: '{typed}' is not a phase of this exam; allowed: Prelims, Mains, Personality Test"]
+
+
+def test_existing_phase_is_updated_and_a_missing_one_is_created_on_the_same_cycle():
+    sb = _SB(_uworld())  # the 2024 cycle stores Personality Test only
+    rep = _pcommit(sb, _ucsv(_UPRE, {"phase_name": "Personality Test", "phase_start": "2025-01-07",
+                                     "phase_end": "2025-04-20"}))
+    assert [(p["phase_name"], p["action"]) for p in rep["cycles"][0]["phases"]] == [
+        ("Prelims", "create"), ("Personality Test", "update")]
+    assert [p["phase_name"] for p in _phases_of(sb, U24)] == ["Prelims", "Personality Test"]
+    assert next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")["phase_end"] == "2025-04-20"
+
+
+def test_copied_slug_colliding_with_another_phase_of_the_cycle_is_a_row_error():
+    w = _uworld()
+    w["exam_phases"].append(_phase("u24-odd", U24, "Preliminary", 1, exam_id=UPSC, phase_slug="prelims"))
+    plan = _plan(_SB(w), _ucsv(_UPRE))
+    assert "would reuse phase_slug 'prelims'" in plan["rows"][0]["errors"][0]
+
+
+def test_existing_cycle_without_phases_gets_the_files_phases():
     cyc = _pcycle(P26, 2026, status="expected", reviewer_status="draft")
     sb = _SB(_pworld(cyc))
     _pcommit(sb, _pcsv(_P1, _P2))
@@ -1194,19 +1370,10 @@ def test_existing_cycle_without_phases_gets_the_copied_structure():
     assert next(c for c in sb.db["exam_cycles"] if c["id"] == P26)["reviewer_status"] == "reviewed"
 
 
-def test_no_verified_structure_to_copy_is_an_error():
+def test_exam_without_any_phase_is_an_error():
     # SSC has no phases anywhere.
     rep = _dry({"phase_name": "Tier I", "phase_start": "2025-09-12", "phase_end": "2025-09-26"})
-    assert "no verified cycle with phases to copy" in rep["rows"][0]["errors"][0]
-
-
-def test_cycle_with_phases_only_accepts_its_own_phase_names():
-    cyc, phases = _existing_2026()
-    sb = _SB(_pworld(cyc, phases=(phases[0],)))  # the cycle has Phase I only
-    plan = _plan(sb, _pcsv(_P1, _P2))
-    assert plan["rows"][1]["errors"] == [
-        "phase_name: 'Phase II' is not a phase of this exam; allowed: Phase I"]
-    assert len(sb.db["exam_phases"]) == 7  # nothing created from a typed name
+    assert "this exam has no phases; create them in the CMS first" in rep["rows"][0]["errors"][0]
 
 
 def test_phase_on_cycle_but_not_in_file_is_left_unchanged():
@@ -1215,7 +1382,8 @@ def test_phase_on_cycle_but_not_in_file_is_left_unchanged():
     rep = _pcommit(sb, _pcsv({**_P1, "phase_start": "2027-01-17", "phase_end": "2027-01-17"}))
     p1, p2 = _phases_of(sb, P26)
     assert p1["phase_start"] == "2027-01-17" and p2["phase_start"] == "2027-02-14"
-    assert "phase 'Phase II' is on the cycle but not in the file" in " ".join(rep["cycles"][0]["notes"])
+    assert [p["phase_name"] for p in rep["cycles"][0]["phases"]] == ["Phase I"]
+    assert len(_phases_of(sb, P26)) == 2  # never deleted
 
 
 # ── C6: phase status ────────────────────────────────────────────────────────
@@ -1443,8 +1611,8 @@ def test_cli_report_shows_cycle_block_phases_and_row_errors():
     out = cli.format_report(ok)
     assert "CYCLE CREATE pfrda-grade-a / PFRDA Grade A 2026  (lines 2)" in out
     assert "exam_start: None -> '2027-01-10'" in out
-    assert "PHASE CREATE Phase I  (line 2)" in out and "PHASE CREATE Phase II  (not in file)" in out
+    assert "PHASE CREATE Phase I  (line 2)" in out and "Phase II" not in out
     bad = svc.public_report(_plan(_SB(_pworld()), _pcsv({**_P1, "phase_name": "Viva"})),
                             mode="dry_run", committed=False)
     out = cli.format_report(bad)
-    assert "line 2: ERROR  pfrda-grade-a / PFRDA Grade A 2026 / Viva" in out and "allowed: Phase I, Phase II" in out
+    assert "line 2: ERROR  pfrda-grade-a / PFRDA Grade A 2026 / Viva" in out and "allowed: Draft Only Phase, Phase I" in out

@@ -1,7 +1,8 @@
 exam_slug,cycle_id,year,session,cycle_name,status,notification_date,phase_name,phase_start,phase_end,source_url,source_note,planner_activation_enabled
 # One row per (cycle, phase). Rows with the same exam_slug + cycle_name are one cycle; every cycle-level column (cycle_id, year, session, status, notification_date, source_url, source_note, planner_activation_enabled) must be identical on all of its rows.
-# The cycle's exam_start / exam_end are DERIVED: earliest phase_start / latest phase_end of its rows. There are no exam_start, exam_end, application_start or application_end columns.
-# phase_name must be a phase the exam already has (case and spaces ignored). If the cycle has no phases yet they are copied from the exam's latest verified cycle. A typed name never creates a phase.
+# The cycle's exam_start / exam_end are DERIVED: earliest phase_start / latest phase_end over ALL of the cycle's phases after the import (stored ones included). There are no exam_start, exam_end, application_start or application_end columns.
+# phase_name must be a phase the exam already has, at exam level or on any of its cycles (case and spaces ignored; not "PYQ Archive" or cancelled phases). If the cycle has that phase it is updated, otherwise it is created by copying the exam's existing phase of that name. A typed name never creates a phase.
+# A blank phase_start / phase_end never overwrites a stored date. Phases on the cycle that the file does not list are left untouched.
 # A row with phase_name, phase_start and phase_end all empty is a cycle-only row: allowed once per cycle, only when the cycle has no phase rows in the file. It leaves the stored exam dates untouched.
 # Phase status is set from the dates (completed / active / expected), or cancelled when the cycle status is cancelled.
 # Two admins, one file: admin A runs --mode commit (cycles land reviewed), admin B runs --mode verify (cycles land verified).

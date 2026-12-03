@@ -5,14 +5,19 @@ CSV grain (CYC-2): one row per (cycle, phase). Rows are grouped into cycles by
 group. A row with phase_name/phase_start/phase_end all blank is a cycle-only row.
 
 * Cycle ``exam_start`` / ``exam_end`` are DERIVED: min(phase_start) /
-  max(phase_end) over the file's phase rows. They are never read from the CSV.
-  A cycle-only row leaves the stored values untouched.
+  max(phase_end) over ALL of the cycle's phases as they stand after the import
+  (stored + file). They are never read from the CSV. A cycle-only row leaves the
+  stored values untouched.
 * ``application_start`` / ``application_end`` are not accepted and never written.
-* ``phase_name`` must match (case/space-insensitive) a phase of the cycle. If the
-  cycle has no phases they are created by copying the structure of the exam's
-  latest verified cycle that has phases; template phases (``exam_cycle_id`` NULL
-  or name containing "PYQ Archive") are never matched or copied. A phase is never
-  created from a typed name.
+* ``phase_name`` must match (case/space-insensitive) one of the exam's phases:
+  its exam-level phases (``exam_cycle_id`` NULL — for most exams the only ones)
+  or a phase on any of its cycles, excluding names containing "PYQ Archive" and
+  phases with status ``cancelled``. If the cycle already has a phase of that
+  name it is updated; otherwise it is created by copying the structure of the
+  latest verified cycle's phase of that name, else the exam-level phase of that
+  name. A phase is never created from a typed name.
+* A blank ``phase_start`` / ``phase_end`` never overwrites a stored value, and
+  phases on the cycle that the file does not mention are left untouched.
 * Phase ``status`` is derived from the dates vs today (``cancelled`` when the
   cycle is cancelled).
 
@@ -99,7 +104,7 @@ DERIVED_FIELDS: tuple[str, ...] = ("exam_start", "exam_end")
 # exam_phases.status CHECK (migration 030).
 PHASE_STATUSES = ("expected", "active", "completed", "cancelled")
 PHASE_DATE_FIELDS: tuple[str, ...] = ("phase_start", "phase_end")
-# Structure copied from the latest verified cycle when a cycle has no phases (C4).
+# Structure copied when a phase is created on a cycle (C4).
 PHASE_COPY_FIELDS: tuple[str, ...] = (
     "phase_name", "phase_slug", "phase_kind", "phase_order", "mode",
     "duration_mins", "total_questions", "total_marks", "negative_marking",
@@ -389,8 +394,13 @@ def _phase_key(value: Any) -> str:
     return "".join(str(value or "").split()).casefold()
 
 
-def _is_template_phase(phase: dict[str, Any]) -> bool:
-    return phase.get("exam_cycle_id") is None or TEMPLATE_PHASE_MARKER in _norm(phase.get("phase_name"))
+def _is_archive_phase(phase: dict[str, Any]) -> bool:
+    return TEMPLATE_PHASE_MARKER in _norm(phase.get("phase_name"))
+
+
+def _is_usable_phase(phase: dict[str, Any]) -> bool:
+    """A phase whose name may be used / whose structure may be copied (C4)."""
+    return not _is_archive_phase(phase) and phase.get("status") != "cancelled"
 
 
 def _has_errors(group: dict[str, Any]) -> bool:
@@ -445,22 +455,7 @@ def _group_rows(row_entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
         parsed = {k: v for k, v in first["parsed"].items()
                   if k not in ("cycle_only", *PHASE_COLUMNS, "_dates_ok")}
         parsed["_derive"] = bool(phase_rows)
-        parsed["exam_start"] = parsed["exam_end"] = None
-        if phase_rows and all(r["parsed"]["_dates_ok"] for r in phase_rows):
-            starts = [r["parsed"]["phase_start"] for r in phase_rows if r["parsed"]["phase_start"]]
-            ends = [r["parsed"]["phase_end"] for r in phase_rows if r["parsed"]["phase_end"]]
-            parsed["exam_start"] = min(starts) if starts else None
-            parsed["exam_end"] = max(ends) if ends else None
-            exam_start, notif, year = parsed["exam_start"], parsed["notification_date"], parsed["year"]
-            if exam_start and notif and notif > exam_start:
-                first["errors"].append(
-                    f"date order: notification_date ({notif}) must be on or before the "
-                    f"earliest phase_start ({exam_start})"
-                )
-            if exam_start and year is not None and not year - 1 <= int(exam_start[:4]) <= year + 1:
-                first["errors"].append(
-                    f"phase_start: earliest year {exam_start[:4]} must be within {year - 1}..{year + 1}"
-                )
+        parsed["exam_start"] = parsed["exam_end"] = None  # set by _derive_cycle_dates
         groups.append({
             "row_num": first["row_num"], "rows": rows, "phase_rows": phase_rows,
             "parsed": parsed, "errors": first["errors"], "notes": [],
@@ -559,7 +554,8 @@ def _desired_state(parsed: dict[str, Any], existing: dict[str, Any] | None) -> d
         "metadata": metadata,
     }
     if parsed["_derive"]:
-        # C2: only a file with phase rows for the cycle sets (or clears) these.
+        # C2: only a file with phase rows for the cycle sets these; the values
+        # cover every phase of the cycle after the import (_derive_cycle_dates).
         for field in DERIVED_FIELDS:
             state[field] = parsed[field]
     return state
@@ -588,30 +584,52 @@ def _is_material(diffs: dict[str, Any]) -> bool:
     return any(k.split(".", 1)[0] in MATERIAL_FIELDS for k in diffs)
 
 
+def _phase_order(phase: dict[str, Any]) -> tuple[Any, str]:
+    return (phase.get("phase_order") or 0, str(phase.get("phase_name") or ""))
+
+
 def _cycle_phases(phases: list[dict[str, Any]], cycle_id: Any) -> list[dict[str, Any]]:
+    """Every phase stored on the cycle except "PYQ Archive" ones."""
     own = [p for p in phases
            if p.get("exam_cycle_id") is not None and str(p["exam_cycle_id"]) == str(cycle_id)
-           and not _is_template_phase(p)]
-    return sorted(own, key=lambda p: (p.get("phase_order") or 0, str(p.get("phase_name") or "")))
+           and not _is_archive_phase(p)]
+    return sorted(own, key=_phase_order)
 
 
-def _source_structure(
-    cycles: list[dict[str, Any]], phases: list[dict[str, Any]], exclude_cycle_id: str | None,
-) -> tuple[dict[str, Any] | None, list[dict[str, Any]]]:
-    """The exam's latest VERIFIED cycle that has non-template phases (C4)."""
-    candidates = []
-    for c in cycles:
-        if (c.get("reviewer_status") or "draft") != "verified" or str(c["id"]) == exclude_cycle_id:
-            continue
-        own = _cycle_phases(phases, c["id"])
-        if own:
-            candidates.append((c, own))
-    if not candidates:
-        return None, []
-    return max(candidates, key=lambda co: (
-        co[0].get("year") or 0, _date_str(co[0].get("exam_start")) or "",
-        str(co[0].get("created_at") or ""),
-    ))
+def _allowed_phase_names(exam_phases: list[dict[str, Any]]) -> dict[str, str]:
+    """``{key: display name}`` over exam-level phases and phases on any cycle (C4)."""
+    allowed: dict[str, str] = {}
+    for p in sorted((p for p in exam_phases if _is_usable_phase(p)), key=_phase_order):
+        allowed.setdefault(_phase_key(p.get("phase_name")), str(p.get("phase_name")))
+    return allowed
+
+
+def _cycle_recency(cycle: dict[str, Any]) -> tuple[Any, str, str]:
+    return (cycle.get("year") or 0, _date_str(cycle.get("exam_start")) or "",
+            str(cycle.get("created_at") or ""))
+
+
+def _copy_source(
+    key: str, exam_cycles: list[dict[str, Any]], exam_phases: list[dict[str, Any]],
+    exclude_cycle_id: str | None,
+) -> tuple[dict[str, Any] | None, str]:
+    """Where a new phase's structure comes from (C4): the latest verified
+    cycle's phase of that name, else the exam-level phase of that name, else
+    (name known only on an unverified cycle) the latest cycle carrying it."""
+    usable = [p for p in exam_phases if _is_usable_phase(p) and _phase_key(p.get("phase_name")) == key]
+    by_cycle = {str(p["exam_cycle_id"]): p for p in usable if p.get("exam_cycle_id") is not None}
+    ranked = sorted((c for c in exam_cycles
+                     if str(c["id"]) in by_cycle and str(c["id"]) != exclude_cycle_id),
+                    key=_cycle_recency, reverse=True)
+    for c in ranked:
+        if (c.get("reviewer_status") or "draft") == "verified":
+            return by_cycle[str(c["id"])], f"verified cycle '{c.get('cycle_name')}' ({c.get('year')})"
+    for p in usable:
+        if p.get("exam_cycle_id") is None:
+            return p, "the exam-level phase"
+    for c in ranked:
+        return by_cycle[str(c["id"])], f"unverified cycle '{c.get('cycle_name')}' ({c.get('year')})"
+    return None, ""
 
 
 def _index_phases(phases: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any]], set[str]]:
@@ -625,21 +643,46 @@ def _index_phases(phases: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any
     return index, ambiguous
 
 
+def _derive_cycle_dates(group: dict[str, Any], dates: list[tuple[str | None, str | None]]) -> None:
+    """C2: exam_start / exam_end over ALL of the cycle's phases after the import."""
+    parsed = group["parsed"]
+    starts = [s for s, _e in dates if s]
+    ends = [e for _s, e in dates if e]
+    parsed["exam_start"] = min(starts) if starts else None
+    parsed["exam_end"] = max(ends) if ends else None
+    exam_start, notif, year = parsed["exam_start"], parsed["notification_date"], parsed["year"]
+    if exam_start and notif and notif > exam_start:
+        group["errors"].append(
+            f"date order: notification_date ({notif}) must be on or before the "
+            f"earliest phase_start ({exam_start})"
+        )
+    if exam_start and year is not None and not year - 1 <= int(exam_start[:4]) <= year + 1:
+        group["errors"].append(
+            f"phase_start: earliest year {exam_start[:4]} must be within {year - 1}..{year + 1}"
+        )
+
+
 def _plan_phases(
     group: dict[str, Any], mode: str, exam_cycles: list[dict[str, Any]],
     exam_phases: list[dict[str, Any]], today: date,
 ) -> None:
-    """Match the group's phase rows to phases (C4) and plan their writes (C5/C6).
-    In verify mode nothing is planned: stored dates must equal the file."""
+    """Match the group's phase rows to phases (C4), plan their writes (C5/C6/C8)
+    and derive the cycle dates (C2). In verify mode nothing is planned: every
+    date the file carries must equal the stored one."""
     existing, phase_rows = group["existing"], group["phase_rows"]
-    if not phase_rows:
+    if not phase_rows or not all(r["parsed"]["_dates_ok"] for r in phase_rows):
         return
     own = _cycle_phases(exam_phases, existing["id"]) if existing is not None else []
+    index, ambiguous = _index_phases(own)
+    # Effective dates of every phase of the cycle after the import, by phase id
+    # (stored phases) or row number (phases to be created).
+    effective: dict[str, tuple[str | None, str | None]] = {
+        str(p["id"]): (_date_str(p.get("phase_start")), _date_str(p.get("phase_end"))) for p in own
+    }
 
     if mode == "verify":
         if existing is None:
             return
-        index, ambiguous = _index_phases(own)
         for r in phase_rows:
             name = r["parsed"]["phase_name"]
             stored = index.get(_phase_key(name))
@@ -648,81 +691,85 @@ def _plan_phases(
                 continue
             r["phase_id"] = str(stored["id"])
             for field in PHASE_DATE_FIELDS:
-                if _date_str(stored.get(field)) != r["parsed"][field]:
+                # C8: a blank in the file asserts nothing about the stored value.
+                if r["parsed"][field] and _date_str(stored.get(field)) != r["parsed"][field]:
                     r["errors"].append(f"stored value differs from file: phase '{name}' {field}")
+        _derive_cycle_dates(group, list(effective.values()))
         return
 
-    creating = not own
-    source: dict[str, Any] | None = None
-    targets = own
-    if creating:
-        source, targets = _source_structure(
-            exam_cycles, exam_phases, str(existing["id"]) if existing is not None else None)
-        if source is None:
-            group["errors"].append(
-                "phase_name: this cycle has no phases and the exam has no verified cycle "
-                "with phases to copy; create the phases in the CMS first"
-            )
-            return
-    index, ambiguous = _index_phases(targets)
-    allowed = ", ".join(str(t.get("phase_name")) for t in targets)
-    matched: dict[str, dict[str, Any]] = {}
+    allowed = _allowed_phase_names(exam_phases)
+    own_slugs = {p.get("phase_slug") for p in own}
+    cancelled = group["parsed"]["status"] == "cancelled"
+    exclude = str(existing["id"]) if existing is not None else None
     for r in phase_rows:
         name = r["parsed"]["phase_name"]
         key = _phase_key(name)
         if not key:
             continue
+        file_start, file_end = r["parsed"]["phase_start"], r["parsed"]["phase_end"]
         if key in ambiguous:
             r["errors"].append(f"phase_name: '{name}' matches more than one phase of the cycle")
-        elif key not in index:
-            r["errors"].append(f"phase_name: '{name}' is not a phase of this exam; allowed: {allowed}")
+            continue
+        stored = index.get(key)
+        if stored is not None:
+            old = effective[str(stored["id"])]
+            # C8: a blank never overwrites a stored date.
+            start, end = file_start or old[0], file_end or old[1]
+            if start and end and start > end:
+                r["errors"].append(
+                    f"date order: phase_start ({start}) must be on or before phase_end ({end}) "
+                    "after keeping the stored value for the blank column"
+                )
+                continue
+            desired = {"phase_start": start, "phase_end": end,
+                       "status": phase_status(start, end, today, cancelled=cancelled)}
+            before = {"phase_start": old[0], "phase_end": old[1], "status": stored.get("status")}
+            diffs = {f: {"from": before[f], "to": desired[f]} for f in desired if before[f] != desired[f]}
+            item = {"action": "update" if diffs else "skip", "phase_name": stored.get("phase_name"),
+                    "phase_id": str(stored["id"]), "existing": dict(stored),
+                    "patch": {f: desired[f] for f in diffs},
+                    "material": any(f in diffs for f in PHASE_DATE_FIELDS), "diffs": diffs}
+            effective[str(stored["id"])] = (start, end)
+        elif key not in allowed:
+            if allowed:
+                r["errors"].append(
+                    f"phase_name: '{name}' is not a phase of this exam; allowed: "
+                    + ", ".join(allowed.values())
+                )
+            else:
+                r["errors"].append(
+                    f"phase_name: '{name}' — this exam has no phases; create them in the CMS first"
+                )
+            continue
         else:
-            matched[str(index[key]["id"])] = r
-    if _has_errors(group):
-        return
-
-    cancelled = group["parsed"]["status"] == "cancelled"
-    if creating:
-        group["notes"].append(
-            f"cycle has no phases; structure copied from verified cycle "
-            f"'{source.get('cycle_name')}' ({source.get('year')})"  # type: ignore[union-attr]
-        )
-    for t in targets:
-        r = matched.get(str(t["id"]))
-        if creating:
-            start = r["parsed"]["phase_start"] if r else None
-            end = r["parsed"]["phase_end"] if r else None
-            payload = {f: t.get(f) for f in PHASE_COPY_FIELDS}
+            source, origin = _copy_source(key, exam_cycles, exam_phases, exclude)
+            if source is None:  # the name exists only on this cycle's own cancelled/ambiguous rows
+                r["errors"].append(f"phase_name: '{name}' has no phase to copy its structure from")
+                continue
+            if source.get("phase_slug") in own_slugs:
+                r["errors"].append(
+                    f"phase_name: '{name}' would reuse phase_slug '{source.get('phase_slug')}', "
+                    "which another phase of this cycle already holds"
+                )
+                continue
+            own_slugs.add(source.get("phase_slug"))
+            payload = {f: source.get(f) for f in PHASE_COPY_FIELDS}
             payload.update({
-                "exam_id": group["exam"]["id"], "phase_start": start, "phase_end": end,
-                "status": phase_status(start, end, today, cancelled=cancelled),
+                "exam_id": group["exam"]["id"], "phase_start": file_start, "phase_end": file_end,
+                "status": phase_status(file_start, file_end, today, cancelled=cancelled),
             })
-            item = {"action": "create", "phase_name": t.get("phase_name"), "phase_id": None,
+            item = {"action": "create", "phase_name": source.get("phase_name"), "phase_id": None,
                     "payload": payload, "material": True,
                     "diffs": {f: {"from": None, "to": payload[f]}
                               for f in (*PHASE_DATE_FIELDS, "status") if payload[f] is not None}}
-        else:
-            if r is None:
-                group["notes"].append(
-                    f"phase '{t.get('phase_name')}' is on the cycle but not in the file; left unchanged"
-                )
-                continue
-            desired = {
-                "phase_start": r["parsed"]["phase_start"], "phase_end": r["parsed"]["phase_end"],
-                "status": phase_status(r["parsed"]["phase_start"], r["parsed"]["phase_end"],
-                                       today, cancelled=cancelled),
-            }
-            stored = {**{f: _date_str(t.get(f)) for f in PHASE_DATE_FIELDS}, "status": t.get("status")}
-            diffs = {f: {"from": stored[f], "to": desired[f]} for f in desired if stored[f] != desired[f]}
-            item = {"action": "update" if diffs else "skip", "phase_name": t.get("phase_name"),
-                    "phase_id": str(t["id"]), "existing": dict(t),
-                    "patch": {f: desired[f] for f in diffs},
-                    "material": any(f in diffs for f in PHASE_DATE_FIELDS), "diffs": diffs}
-        item["row_num"] = r["row_num"] if r else None
+            group["notes"].append(f"phase '{source.get('phase_name')}' created; structure copied from {origin}")
+            effective[f"row-{r['row_num']}"] = (file_start, file_end)
+        item["row_num"] = r["row_num"]
         item["row"] = r
-        if r is not None:
-            r["action"], r["diffs"], r["phase_id"] = item["action"], item["diffs"], item["phase_id"]
+        r["action"], r["diffs"], r["phase_id"] = item["action"], item["diffs"], item["phase_id"]
         group["phase_plan"].append(item)
+    if not _has_errors(group):
+        _derive_cycle_dates(group, list(effective.values()))
 
 
 def build_plan(
