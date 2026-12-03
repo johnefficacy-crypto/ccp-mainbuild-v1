@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import PropTypes from "prop-types";
 import { api } from "../../lib/api";
 import { Pill } from "../../shared/ui/studyos";
-import ExamStreamBreakdown from "./ExamStreamBreakdown";
+import ExamStreamBreakdown, { LATEST_BASIS, basisLine } from "./ExamStreamBreakdown";
 import MarksCalculator from "./MarksCalculator";
 import { RULE_TITLE, formatIsoDate, ruleSummary, sourceLabel } from "./ruleText";
 
@@ -20,16 +20,29 @@ export function findExamVerdict(summary, slug) {
   return null;
 }
 
-function RuleItem({ rule }) {
+function RuleItem({ rule, cycleName = null }) {
   const src = sourceLabel(rule.source);
+  const changed = rule.changed_since_previous === true;
+  // The same rule as the previous notification stated it, in the same words.
+  const before = changed && rule.previous_value ? ruleSummary({ ...rule, ...rule.previous_value }) : null;
   return (
     <li className="border-t border-border pt-2 first:border-0 first:pt-0" data-testid={`rule-${rule.id}`}>
       <div className="flex items-center gap-2 flex-wrap">
         <span className="font-semibold text-sm">{RULE_TITLE[rule.rule_type] || rule.rule_type}</span>
         {rule.is_knockout === false && <Pill tone="outline">Desirable</Pill>}
+        {changed && (
+          <span data-testid={`rule-changed-${rule.id}`}>
+            <Pill tone="amber">Changed in {cycleName || "this notification"}</Pill>
+          </span>
+        )}
         {rule.clause_ref && <span className="text-[11px] text-muted-foreground">{rule.clause_ref}</span>}
       </div>
       <p className="text-sm text-foreground/85">{ruleSummary(rule)}</p>
+      {changed && (
+        <p className="text-[11.5px] text-clay-700" data-testid={`rule-previous-${rule.id}`}>
+          {before ? `Previously: ${before}` : "Not in the previous notification."}
+        </p>
+      )}
       {rule.cutoff_date && <p className="text-[11.5px] text-clay-700">Reckoned on {formatIsoDate(rule.cutoff_date)}.</p>}
       {rule.explainer && <p className="text-[12px] text-clay-700 mt-0.5">{rule.explainer}</p>}
       {rule.worked_example && (
@@ -52,7 +65,7 @@ function RuleItem({ rule }) {
     </li>
   );
 }
-RuleItem.propTypes = { rule: PropTypes.object.isRequired };
+RuleItem.propTypes = { rule: PropTypes.object.isRequired, cycleName: PropTypes.string };
 
 export default function ExamEligibilityRules({ examSlug, apiClient }) {
   const client = apiClient || api;
@@ -85,6 +98,8 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
   const all = [...(rules.cycle_rules || []), ...(rules.baseline || [])];
   const common = all.filter((r) => !r.stream_id);
   const byStream = all.filter((r) => r.stream_id);
+  const cycleName = rules.cycle ? rules.cycle.cycle_name || String(rules.cycle.year || "") : null;
+  const latest = rules.basis === LATEST_BASIS;
   const minPct = all.find((r) => r.rule_type === "min_percentage" && r.value_num != null)?.value_num;
 
   return (
@@ -105,15 +120,18 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
       )}
       <div className="soft-card rounded-2xl p-5 space-y-3">
         <h3 className="font-heading text-lg font-semibold">
-          Published eligibility{rules.cycle ? ` · ${rules.cycle.cycle_name || rules.cycle.year}` : ""}
+          Published eligibility{cycleName ? ` · ${cycleName}` : ""}
         </h3>
-        {common.length > 0 && <ul className="space-y-2" data-testid="rules-common">{common.map((r) => <RuleItem key={r.id} rule={r} />)}</ul>}
+        {latest && (
+          <p className="text-[12px] text-clay-700" data-testid="rules-basis-line">{basisLine(cycleName)}</p>
+        )}
+        {common.length > 0 && <ul className="space-y-2" data-testid="rules-common">{common.map((r) => <RuleItem key={r.id} rule={r} cycleName={cycleName} />)}</ul>}
         {byStream.length > 0 && (
           <div className="space-y-2" data-testid="rules-by-stream">
             {[...new Set(byStream.map((r) => r.stream_id))].map((sid) => (
               <div key={sid}>
                 <div className="num-mono uppercase text-[10px] tracking-[0.18em] text-clay-700 mt-2">{streamName[sid] || "Stream"}</div>
-                <ul className="space-y-2">{byStream.filter((r) => r.stream_id === sid).map((r) => <RuleItem key={r.id} rule={r} />)}</ul>
+                <ul className="space-y-2">{byStream.filter((r) => r.stream_id === sid).map((r) => <RuleItem key={r.id} rule={r} cycleName={cycleName} />)}</ul>
               </div>
             ))}
           </div>
