@@ -43,7 +43,7 @@ insert into public.exam_eligibility_rules
    reviewer_status, verified_by, verified_at, source_document_id, source_page_start, source_page_end)
 values
   ('31400000-0000-0000-0000-0000000000b1'::uuid, '31400000-0000-0000-0000-000000000002'::uuid,
-   'sc', 'age_max', 32, null, 'https://example.test/', 'verified',
+   'sc', 'attempts_max', 32, null, 'https://example.test/', 'verified',
    '31400000-0000-0000-0000-0000000000a1'::uuid, now() - interval '1 day', null, null, null),
   ('31400000-0000-0000-0000-0000000000b2'::uuid, '31400000-0000-0000-0000-000000000002'::uuid,
    'all', 'nationality', null, 'Indian', null, 'draft',
@@ -180,7 +180,7 @@ BEGIN
   END IF;
   IF v_new->>'from_status' <> 'verified' OR v_new->>'to_status' <> 'draft'
      OR v_new->>'reason' <> 'unsourced_verified_rule'
-     OR v_new->>'rule_type' <> 'age_max' OR v_new->>'scope' <> 'sc'
+     OR v_new->>'rule_type' <> 'attempts_max' OR v_new->>'scope' <> 'sc'
      OR (v_new->>'value_num')::numeric <> 32
      OR v_new->>'source_url' <> 'https://example.test/' THEN
     RAISE EXCEPTION 'FAIL[R1 audit payload]: %', v_new;
