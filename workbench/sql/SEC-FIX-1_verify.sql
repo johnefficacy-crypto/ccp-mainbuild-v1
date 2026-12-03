@@ -1,4 +1,5 @@
 -- SEC-FIX-1 — operator verification for migration 311_sec_fix_1_client_lockdown.sql
+-- and 316_sec_fix_1b_drop_mqb_public_read.sql (SEC-FIX-1b, Query 3).
 --
 -- RUN EACH QUERY SEPARATELY. The Supabase SQL editor shows only the last result
 -- of a multi-statement run, so pasting this whole file shows you query 6 and
@@ -51,15 +52,25 @@ WHERE schemaname = 'public'
   AND policyname = 'crv_public_read';
 
 
--- ── Query 3 ── mock_question_bank_read_verified is gone ──────────────────────
+-- ── Query 3 ── no client-readable policy on mock_question_bank ───────────────
+-- Checks by effect, not by name: migration 313 re-created the read under a
+-- different policy name (mock_question_bank_read_reviewed, no TO clause, so
+-- role PUBLIC) and the old name-only check still passed. Migration 316
+-- (SEC-FIX-1b) drops it. mock_question_bank_admin_all is the one allowed
+-- policy; a policy with no TO clause shows roles = {public}.
 SELECT
-  'mock_question_bank_read_verified_absent' AS check_name,
+  'mock_question_bank_no_client_read_policy' AS check_name,
   count(*) = 0 AS pass,
-  coalesce(string_agg(format('%s.%s', tablename, policyname), '; '), 'none') AS detail
+  coalesce(
+    string_agg(format('%s.%s (%s -> %s)', tablename, policyname, cmd, roles::text),
+               '; ' ORDER BY policyname),
+    'none') AS detail
 FROM pg_policies
 WHERE schemaname = 'public'
   AND tablename = 'mock_question_bank'
-  AND policyname = 'mock_question_bank_read_verified';
+  AND policyname <> 'mock_question_bank_admin_all'
+  AND cmd IN ('SELECT', 'ALL')
+  AND roles && ARRAY['public', 'anon', 'authenticated']::name[];
 
 
 -- ── Query 4 ── crv_owner_select exists (when the table does) ─────────────────
