@@ -111,6 +111,91 @@ function streamNote(stream, status, context) {
   return null;
 }
 
+
+const STATUS_HEADLINE = {
+  eligible: "You meet the published eligibility",
+  conditional: "Eligible if the missing details check out",
+  not_eligible: "Not eligible under the published rules",
+  unknown: "Not evaluated yet",
+};
+
+// Explanations (why the verdict is what it is), advantages (relaxations or
+// credit that helped) and a "Why?" disclosure with the engine's reasons.
+// Strings come from the deterministic engine; nothing is generated here.
+export function VerdictDetail({ item, testId }) {
+  const explanations = Array.isArray(item?.explanations) ? item.explanations.filter(Boolean) : [];
+  const advantages = Array.isArray(item?.advantages) ? item.advantages.filter(Boolean) : [];
+  const reasons = Array.isArray(item?.reasons) ? item.reasons.filter(Boolean) : [];
+  if (!explanations.length && !advantages.length && !reasons.length) return null;
+  return (
+    <div className="basis-full pl-1 space-y-1" data-testid={testId}>
+      {advantages.length > 0 && (
+        <ul className="text-[11.5px] text-sage-700 space-y-0.5" data-testid={`${testId}-advantages`}>
+          {advantages.map((a) => <li key={a}>+ {a}</li>)}
+        </ul>
+      )}
+      {(explanations.length > 0 || reasons.length > 0) && (
+        <details className="text-[11.5px] text-clay-700">
+          <summary className="cursor-pointer link-under w-fit">Why?</summary>
+          <ul className="mt-1 space-y-0.5 list-disc pl-4">
+            {[...reasons, ...explanations.filter((e) => !reasons.includes(e))].map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
+  );
+}
+
+VerdictDetail.propTypes = {
+  item: PropTypes.shape({
+    explanations: PropTypes.arrayOf(PropTypes.string),
+    advantages: PropTypes.arrayOf(PropTypes.string),
+    reasons: PropTypes.arrayOf(PropTypes.string),
+  }),
+  testId: PropTypes.string.isRequired,
+};
+
+VerdictDetail.defaultProps = { item: null };
+
+/** "Eligible for N of M posts" when stream_unit is 'post', else "N of M streams". */
+export function eligibleCountLabel(eligibleCount, totalCount, streamUnit) {
+  const total = Number(totalCount) || 0;
+  if (total <= 0) return null;
+  const noun = streamUnit === "post" ? (total === 1 ? "post" : "posts") : (total === 1 ? "stream" : "streams");
+  return `Eligible for ${Number(eligibleCount) || 0} of ${total} ${noun}`;
+}
+
+// Stream-less exam (UPSC CSE, NABARD): the cycle's exam-level verdict. Never
+// rendered as a pseudo-stream.
+function CycleEvaluation({ evaluation }) {
+  const status = evaluation.status || "unknown";
+  return (
+    <section data-testid="cycle-evaluation" aria-label="Current notification eligibility" className="space-y-1.5">
+      <div className="flex items-center gap-2">
+        <Eyebrow>Current notification</Eyebrow>
+        <Pill tone={STATUS_TONE[status] || "outline"}>{STATUS_LABEL[status] || "Not evaluated"}</Pill>
+      </div>
+      <p className="text-[12px] text-clay-900">{STATUS_HEADLINE[status] || STATUS_HEADLINE.unknown}.</p>
+      {status === "conditional" && Array.isArray(evaluation.missing_fields) && evaluation.missing_fields.length > 0 && (
+        <p className="text-[11.5px] text-clay-700">Add {humanFieldList(evaluation.missing_fields)}.</p>
+      )}
+      <VerdictDetail item={evaluation} testId="cycle-evaluation-why" />
+    </section>
+  );
+}
+
+CycleEvaluation.propTypes = {
+  evaluation: PropTypes.shape({
+    status: PropTypes.oneOf(["eligible", "conditional", "not_eligible", "unknown"]),
+    reasons: PropTypes.arrayOf(PropTypes.string),
+    missing_fields: PropTypes.arrayOf(PropTypes.string),
+    explanations: PropTypes.arrayOf(PropTypes.string),
+    advantages: PropTypes.arrayOf(PropTypes.string),
+  }).isRequired,
+};
+
 function StreamGroup({ label, status, streams, context }) {
   if (!streams.length) return null;
   const tone = STATUS_TONE[status] || "outline";
@@ -128,6 +213,7 @@ function StreamGroup({ label, status, streams, context }) {
             >
               <Pill tone={tone}>{streamLabel(s)}</Pill>
               {note && <span className="text-[11.5px] text-clay-700">{note}</span>}
+              <VerdictDetail item={s} testId={`why-${streamKey(s)}`} />
             </li>
           );
         })}
@@ -255,9 +341,22 @@ CycleBand.propTypes = {
   cycle: PropTypes.object,
 };
 
-export default function ExamStreamBreakdown({ streams, examName, examStatus, cycle }) {
+export default function ExamStreamBreakdown({
+  streams, examName, examStatus, cycle, cycleEvaluation, streamUnit, eligibleStreamCount, totalStreamCount,
+}) {
   const list = Array.isArray(streams) ? streams : [];
   const cycleEntries = Array.isArray(cycle?.cycles) ? cycle.cycles : [];
+  const countLabel = eligibleCountLabel(eligibleStreamCount, totalStreamCount, streamUnit);
+
+  // Stream-less exam with a verified current notification: one exam-level
+  // verdict, no stream bands.
+  if (cycleEvaluation && list.length === 0) {
+    return (
+      <div data-testid="exam-stream-breakdown" className="mt-3 pt-3 border-t border-[#E7DECB] space-y-3">
+        <CycleEvaluation evaluation={cycleEvaluation} />
+      </div>
+    );
+  }
 
   // Finding 5 — explicit no-stream-identity state instead of a silent null, so
   // the expanded detail never just vanishes for a streamless exam. Only taken
@@ -282,6 +381,9 @@ export default function ExamStreamBreakdown({ streams, examName, examStatus, cyc
       data-testid="exam-stream-breakdown"
       className="mt-3 pt-3 border-t border-[#E7DECB] space-y-3"
     >
+      {countLabel && (
+        <p className="text-[12.5px] font-semibold text-clay-900" data-testid="eligible-count-label">{countLabel}</p>
+      )}
       {/* Band 1 — Baseline provenance */}
       {list.length > 0 ? (
         <section data-testid="provenance-band-baseline" aria-label="Baseline stream eligibility">
@@ -350,6 +452,8 @@ ExamStreamBreakdown.propTypes = {
       status: PropTypes.oneOf(["eligible", "conditional", "not_eligible", "unknown"]),
       reasons: PropTypes.arrayOf(PropTypes.string),
       missing_fields: PropTypes.arrayOf(PropTypes.string),
+      explanations: PropTypes.arrayOf(PropTypes.string),
+      advantages: PropTypes.arrayOf(PropTypes.string),
       has_stream_specific_rules: PropTypes.bool,
     }),
   ),
@@ -357,6 +461,18 @@ ExamStreamBreakdown.propTypes = {
   // The exam-wide verdict, used to detect stream divergence when the backend
   // omits `has_stream_specific_rules`.
   examStatus: PropTypes.oneOf(["eligible", "conditional", "not_eligible", "unknown"]),
+  // ELIG-1: a stream-less exam's exam-level cycle verdict (null when the exam
+  // has streams or no verified current cycle).
+  cycleEvaluation: PropTypes.shape({
+    status: PropTypes.oneOf(["eligible", "conditional", "not_eligible", "unknown"]),
+    reasons: PropTypes.arrayOf(PropTypes.string),
+    missing_fields: PropTypes.arrayOf(PropTypes.string),
+    explanations: PropTypes.arrayOf(PropTypes.string),
+    advantages: PropTypes.arrayOf(PropTypes.string),
+  }),
+  streamUnit: PropTypes.oneOf(["post", "stream"]),
+  eligibleStreamCount: PropTypes.number,
+  totalStreamCount: PropTypes.number,
   // Additive current-cycle eligibility payload (frozen backend contract). Read
   // ONLY by Band 2; never substituted for baseline `streams`.
   cycle: PropTypes.shape({
@@ -384,6 +500,8 @@ ExamStreamBreakdown.propTypes = {
             status: PropTypes.oneOf(["eligible", "conditional", "not_eligible", "unknown"]),
             reasons: PropTypes.arrayOf(PropTypes.string),
             missing_fields: PropTypes.arrayOf(PropTypes.string),
+            explanations: PropTypes.arrayOf(PropTypes.string),
+            advantages: PropTypes.arrayOf(PropTypes.string),
             cutoff_date: PropTypes.string,
             source_url: PropTypes.string,
             verified_at: PropTypes.string,
@@ -399,4 +517,8 @@ ExamStreamBreakdown.defaultProps = {
   examName: undefined,
   examStatus: undefined,
   cycle: null,
+  cycleEvaluation: null,
+  streamUnit: "stream",
+  eligibleStreamCount: 0,
+  totalStreamCount: 0,
 };

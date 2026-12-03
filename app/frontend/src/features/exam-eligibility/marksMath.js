@@ -1,3 +1,4 @@
+/* global BigInt */
 /**
  * Percentage / CGPA arithmetic for the marks calculator (ELIG-1).
  *

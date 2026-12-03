@@ -1,3 +1,4 @@
+/* global BigInt */
 /**
  * The marks calculator, pinned to the server.
  *

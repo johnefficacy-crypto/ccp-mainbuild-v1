@@ -20,6 +20,7 @@ import ExamDetailAnchorNav from "../features/exams/ExamDetailAnchorNav";
 import PyqExplorerSection from "../features/exams/PyqExplorerSection";
 import ExamDocumentsSection from "../features/exams/ExamDocumentsSection";
 import SubjectBooklistSection from "../features/exams/SubjectBooklistSection";
+import ExamEligibilityRules from "../features/exam-eligibility/ExamEligibilityRules";
 
 // PR11: ExamDetail is now a single scrollable page with a sticky anchor
 // chip strip and IntersectionObserver-driven scroll-spy. The old
@@ -562,6 +563,15 @@ export default function ExamDetail() {
           </div>
         </Section>
         )}
+
+        {/* ─── Eligibility rules (ELIG-1, verified only) ─────────── */}
+        <Section
+          id="eligibility-rules"
+          eyebrow="Eligibility"
+          title="Who can apply"
+        >
+          <ExamEligibilityRules examSlug={examSlug} />
+        </Section>
 
         {/* ─── Important Documents ───────────────────────────────── */}
         <Section
