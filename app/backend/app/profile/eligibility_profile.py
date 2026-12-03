@@ -58,6 +58,10 @@ class EducationRow(_Base):
     # the engine falls back to 10.0 when not set, preserving today's
     # behaviour for rows that pre-date this column.
     cgpa_basis: float | None = None
+    # ELIG-1 (migration 315). NULL on legacy rows.
+    grading_system: str | None = None
+    marks_obtained: float | None = None
+    marks_max: float | None = None
     is_completed: bool = False
 
     @field_validator("percentage")

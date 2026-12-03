@@ -103,7 +103,9 @@ def test_category_relaxations(category, pwbd_status, expected):
     "education,expected_conditional,expected_eligible",
     [
         (_education(completed=False, percentage=None), True, False),
-        (_education(completed=True, percentage=None, cgpa=7.0), False, True),
+        # ELIG-1: a CGPA with no verified university formula is not converted
+        # (was cgpa/basis×100 → eligible); it is conditional on the certificate.
+        (_education(completed=True, percentage=None, cgpa=7.0), True, False),
     ],
 )
 def test_education_mark_availability(education, expected_conditional, expected_eligible):
@@ -848,46 +850,65 @@ def _edu_with_cgpa(cgpa: float, cgpa_basis: float | None = None):
     ]
 
 
-def test_cgpa_default_basis_10_assumed_for_legacy_rows():
-    # Back-compat: a row without cgpa_basis converts as today
-    # (cgpa * 10). 7.0 CGPA → 70%.
-    result = check_eligibility(
+def _cgpa_check(cgpa: float, cgpa_basis: float | None):
+    return check_eligibility(
         _profile(),
-        _edu_with_cgpa(cgpa=7.0, cgpa_basis=None),
+        _edu_with_cgpa(cgpa=cgpa, cgpa_basis=cgpa_basis),
         [UserExamAttempts(recruitment_id="r-1", attempts_used=1)],
         [UserExamCredential(exam_key="gate")],
         _post(),
     )
+
+
+# ELIG-1 (D2): the three tests below replaced ones that asserted the old
+# cgpa/basis×100 conversion (7.0 → 70%, 3.5/4 → 87.5%). Without a verified
+# university formula a CGPA is not converted; the post is conditional on the
+# university's conversion certificate.
+def test_cgpa_without_formula_is_conditional_not_converted_legacy_basis():
+    result = _cgpa_check(7.0, None)
     edu = next(c for c in result.checks if c.rule == "education")
-    assert edu.passed is True
-    assert "70.0%" in edu.detail
+    assert edu.passed is False
+    assert result.is_conditional is True and result.is_eligible is False
+    assert "conversion certificate" in edu.detail
+    assert "70" not in edu.detail
 
 
-def test_cgpa_with_explicit_10_basis_matches_default():
+def test_cgpa_without_formula_is_conditional_explicit_10_basis():
+    result = _cgpa_check(7.0, 10.0)
+    assert result.is_conditional is True and result.is_eligible is False
+
+
+def test_cgpa_on_4_point_scale_is_not_converted_by_ratio():
+    result = _cgpa_check(3.5, 4.0)
+    edu = next(c for c in result.checks if c.rule == "education")
+    assert result.is_conditional is True
+    assert "87.5" not in edu.detail
+
+
+def test_marks_record_is_computed_and_truncated():
+    edu = [UserEducation(level="graduate", degree="B.Tech", stream="CSE", grading_system="marks",
+                         marks_obtained=5999.5, marks_max=10000, is_completed=True)]
     result = check_eligibility(
-        _profile(),
-        _edu_with_cgpa(cgpa=7.0, cgpa_basis=10.0),
+        _profile(), edu,
         [UserExamAttempts(recruitment_id="r-1", attempts_used=1)],
-        [UserExamCredential(exam_key="gate")],
-        _post(),
+        [UserExamCredential(exam_key="gate")], _post(),
     )
-    edu = next(c for c in result.checks if c.rule == "education")
-    assert edu.passed is True
+    edu_check = next(c for c in result.checks if c.rule == "education")
+    assert edu_check.passed is False
+    assert "59.99%" in edu_check.detail and "0.01 below" in edu_check.detail
 
 
-def test_cgpa_on_4_point_scale_converts_correctly():
-    # 3.5/4.0 GPA → 87.5%. The legacy `cgpa * 10` would have given 35%,
-    # failing the 60% bar. The new conversion accepts it.
+def test_percentage_record_output_unchanged_by_elig_1():
+    edu = [UserEducation(level="graduate", degree="B.Tech", stream="CSE",
+                         percentage=59.5, is_completed=True)]
     result = check_eligibility(
-        _profile(),
-        _edu_with_cgpa(cgpa=3.5, cgpa_basis=4.0),
+        _profile(), edu,
         [UserExamAttempts(recruitment_id="r-1", attempts_used=1)],
-        [UserExamCredential(exam_key="gate")],
-        _post(),
+        [UserExamCredential(exam_key="gate")], _post(),
     )
-    edu = next(c for c in result.checks if c.rule == "education")
-    assert edu.passed is True
-    assert "87.5%" in edu.detail
+    edu_check = next(c for c in result.checks if c.rule == "education")
+    assert edu_check.passed is False
+    assert "Score 59.5% is below the required 60.0%." in edu_check.detail
 
 
 def test_cgpa_on_7_point_scale_with_low_value_fails_60_pct_bar():

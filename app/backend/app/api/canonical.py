@@ -22,7 +22,9 @@ from typing import Any
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 from supabase import Client
 
 from app.api.community_seed import (
@@ -553,6 +555,20 @@ class CertificationIn(BaseModel):
     is_active: bool = True
 
 
+ExperienceType = Literal[
+    "lending_credit", "risk_management", "treasury", "audit_compliance", "vc_pe_debt",
+    "retail_lending_only", "legal_law_officer", "advocate_practice", "recovery",
+    "contract_management", "translation_rajbhasha", "it_systems", "ai_ml", "web_app_dev",
+    "rdbms_sql", "it_security", "it_infra_network", "research_teaching", "other",
+]
+RoleLevel = Literal["officer", "clerical", "other"]
+EmploymentBasis = Literal["permanent", "direct_contract", "third_party", "self_employed"]
+OrganisationKind = Literal[
+    "scb", "aifi", "rbi", "sebi", "psu_insurer", "nbfc", "fintech", "mfi", "cpse",
+    "government", "court_tribunal", "private", "startup_dpiit", "other",
+]
+
+
 class ExperienceIn(BaseModel):
     sector: str | None = None
     role: str | None = None
@@ -560,6 +576,76 @@ class ExperienceIn(BaseModel):
     start_date: str | None = None
     end_date: str | None = None
     years_experience: float | None = Field(default=None, ge=0, le=80)
+    # ELIG-1 (migration 315): typed experience, vocabularies mirror its CHECKs.
+    experience_type: ExperienceType | None = None
+    role_level: RoleLevel | None = None
+    employment_basis: EmploymentBasis | None = None
+    organisation_kind: OrganisationKind | None = None
+
+
+_ISO_DATE = r"^\d{4}-\d{2}-\d{2}$"
+
+
+class EducationIn(BaseModel):
+    """One education record (ELIG-1, D1/D4). Only the fields for the chosen
+    grading system are stored; the others are cleared."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    level: str = Field(min_length=1, max_length=40)
+    degree: str | None = Field(default=None, max_length=120)
+    stream: str | None = Field(default=None, max_length=120)
+    institution: str | None = Field(default=None, max_length=200)
+    university_name: str | None = Field(default=None, max_length=200)
+    graduation_year: int | None = Field(default=None, ge=1950, le=2100)
+    grading_system: Literal["marks", "cgpa", "percentage"]
+    marks_obtained: float | None = Field(default=None, ge=0)
+    marks_max: float | None = Field(default=None, gt=0)
+    cgpa: float | None = Field(default=None, ge=0)
+    cgpa_basis: float | None = Field(default=None, gt=0, le=100)
+    cgpa_formula_id: UUID | None = None
+    percentage: float | None = Field(default=None, ge=0, le=100)
+    result_status: Literal["declared", "awaited"] = "declared"
+    result_expected_date: str | None = Field(default=None, pattern=_ISO_DATE)
+    result_declared_date: str | None = Field(default=None, pattern=_ISO_DATE)
+
+    @model_validator(mode="after")
+    def _grading_fields(self) -> "EducationIn":
+        gs = self.grading_system
+        if gs == "marks":
+            if self.marks_obtained is None or self.marks_max is None:
+                raise ValueError("marks_obtained and marks_max are required for grading_system=marks")
+            if self.marks_obtained > self.marks_max:
+                raise ValueError("marks_obtained cannot exceed marks_max")
+        elif gs == "cgpa":
+            if self.cgpa is None:
+                raise ValueError("cgpa is required for grading_system=cgpa")
+            if self.cgpa_basis is None:
+                self.cgpa_basis = 10.0
+            if self.cgpa > self.cgpa_basis:
+                raise ValueError("cgpa cannot exceed cgpa_basis")
+        elif self.percentage is None:
+            raise ValueError("percentage is required for grading_system=percentage")
+        if self.cgpa_formula_id is not None and gs != "cgpa":
+            raise ValueError("cgpa_formula_id applies only to grading_system=cgpa")
+        if self.result_status == "awaited" and self.result_declared_date is not None:
+            raise ValueError("result_declared_date is set only when result_status=declared")
+        if self.result_status == "declared" and self.result_expected_date is not None:
+            raise ValueError("result_expected_date is set only when result_status=awaited")
+        return self
+
+    def to_row(self) -> dict[str, Any]:
+        row = self.model_dump(mode="json")
+        gs = self.grading_system
+        if gs != "marks":
+            row["marks_obtained"] = row["marks_max"] = None
+        if gs != "cgpa":
+            row["cgpa"] = row["cgpa_basis"] = row["cgpa_formula_id"] = None
+        if gs != "percentage":
+            row["percentage"] = None
+        # Legacy readers still use is_completed.
+        row["is_completed"] = self.result_status == "declared"
+        return row
 
 
 class ExamAttemptIn(BaseModel):
@@ -850,6 +936,12 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
         education_payload["percentage"] = patch.get("percentage")
     if patch.get("cgpa") is not None:
         education_payload["cgpa"] = patch.get("cgpa")
+    # ELIG-1: PUT /me still writes the first education record; its grading
+    # system is inferred from the value sent (a typed % wins).
+    if patch.get("percentage") is not None:
+        education_payload["grading_system"] = "percentage"
+    elif patch.get("cgpa") is not None:
+        education_payload["grading_system"] = "cgpa"
     if education_payload:
         education_payload["user_id"] = user["id"]
         education_payload.setdefault("is_completed", True)
@@ -1083,6 +1175,91 @@ async def delete_experience(eid: str, user: dict = Depends(get_current_user)):
     sb.table("aspirant_experience").delete().eq("id", eid).eq("user_id", user["id"]).execute()
     enqueue_eligibility_recompute(sb, user["id"], "profile.experience_removed")
     return {"ok": True}
+
+
+_EDUCATION_COLUMNS = (
+    "id, level, degree, stream, institution, university, university_name, graduation_year, "
+    "grading_system, marks_obtained, marks_max, cgpa, cgpa_basis, cgpa_formula_id, percentage, "
+    "result_status, result_expected_date, result_declared_date, is_completed"
+)
+
+
+def _check_formula(sb: Client, formula_id: Any) -> None:
+    if formula_id is None:
+        return
+    rows = _safe(
+        lambda: sb.table("cgpa_conversion_formulas").select("id")
+        .eq("id", str(formula_id)).eq("reviewer_status", "verified").limit(1).execute().data,
+        default=[],
+    ) or []
+    if not rows:
+        raise HTTPException(status_code=422, detail="cgpa_formula_id must name a verified university formula")
+
+
+@router_profile.get("/education")
+async def list_education(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    rows = _safe(
+        lambda: sb.table("aspirant_education").select(_EDUCATION_COLUMNS)
+        .eq("user_id", user["id"]).order("graduation_year", desc=True).execute().data,
+        default=[],
+    ) or []
+    return {"items": rows}
+
+
+@router_profile.post("/education")
+async def create_education(body: EducationIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    _check_formula(sb, body.cgpa_formula_id)
+    payload = {**body.to_row(), "user_id": user["id"]}
+    row = sb.table("aspirant_education").insert(payload).execute().data
+    enqueue_eligibility_recompute(sb, user["id"], "profile.education_created")
+    return {"item": (row or [payload])[0]}
+
+
+@router_profile.put("/education/{edu_id}")
+async def update_education(edu_id: str, body: EducationIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
+    if not existing:
+        raise HTTPException(status_code=404, detail="Education record not found")
+    _check_formula(sb, body.cgpa_formula_id)
+    row = sb.table("aspirant_education").update(body.to_row()).eq("id", edu_id).eq("user_id", user["id"]).execute().data
+    enqueue_eligibility_recompute(sb, user["id"], "profile.education_updated")
+    return {"item": (row or [{}])[0]}
+
+
+@router_profile.delete("/education/{edu_id}")
+async def delete_education(edu_id: str, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
+    if not existing:
+        raise HTTPException(status_code=404, detail="Education record not found")
+    sb.table("aspirant_education").delete().eq("id", edu_id).eq("user_id", user["id"]).execute()
+    enqueue_eligibility_recompute(sb, user["id"], "profile.education_removed")
+    return {"ok": True}
+
+
+@router_profile.get("/cgpa-formulas")
+async def list_cgpa_formulas(
+    university: str | None = Query(default=None, max_length=200),
+    user: dict = Depends(get_current_user),
+):
+    """Verified university CGPA formulas only (ELIG-1, D2)."""
+    sb = get_supabase_admin()
+
+    def _q():
+        q = (
+            sb.table("cgpa_conversion_formulas")
+            .select("id, university_name, applies_to, scale_max, multiplier, offset, source_url, "
+                    "source_page_start, source_page_end, verified_at")
+            .eq("reviewer_status", "verified")
+        )
+        if university:
+            q = q.ilike("university_name", f"%{university.strip()}%")
+        return q.order("university_name").limit(50).execute().data
+
+    return {"items": _safe(_q, default=[]) or []}
 
 
 @router_profile.get("/exam-attempts")

@@ -91,6 +91,10 @@ class UserEducation(_Base):
     # candidates on 4.0 GPA or other-scale transcripts have their CGPA
     # converted to percentage correctly via (cgpa / cgpa_basis) * 100.
     cgpa_basis: float | None = None
+    # ELIG-1 (migration 315): how the record is graded. NULL on legacy rows.
+    grading_system: str | None = None
+    marks_obtained: float | None = None
+    marks_max: float | None = None
     is_completed: bool = False
 
     @field_validator("percentage")
