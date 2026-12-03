@@ -39,6 +39,26 @@ const GROUPS = [
   { status: "unknown", label: "Not evaluated" },
 ];
 
+// ELIG-2: when no current notification is verified, verdicts are measured on
+// the latest completed one. They are then worded as likelihoods, never as
+// confirmed eligibility for a notification that does not exist yet.
+export const LATEST_BASIS = "latest_notification";
+const LIKELY_LABEL = {
+  eligible: "Likely eligible",
+  conditional: "Needs a check",
+  not_eligible: "Likely not eligible",
+  unknown: "Can't tell yet",
+};
+
+export function verdictLabel(status, basis) {
+  const table = basis === LATEST_BASIS ? LIKELY_LABEL : STATUS_LABEL;
+  return table[status] || table.unknown;
+}
+
+export function basisLine(cycleName) {
+  return `Based on the ${cycleName || "last"} notification (latest). The next notification may change posts, reservation or criteria.`;
+}
+
 const MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
   "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
@@ -126,9 +146,21 @@ export function VerdictDetail({ item, testId }) {
   const explanations = Array.isArray(item?.explanations) ? item.explanations.filter(Boolean) : [];
   const advantages = Array.isArray(item?.advantages) ? item.advantages.filter(Boolean) : [];
   const reasons = Array.isArray(item?.reasons) ? item.reasons.filter(Boolean) : [];
-  if (!explanations.length && !advantages.length && !reasons.length) return null;
+  const until = formatDate(item?.eligible_until);
+  const from = formatDate(item?.eligible_from);
+  if (!explanations.length && !advantages.length && !reasons.length && !until && !from) return null;
   return (
     <div className="basis-full pl-1 space-y-1" data-testid={testId}>
+      {from && (
+        <p className="text-[11.5px] text-clay-700" data-testid={`${testId}-eligible-from`}>
+          Minimum age is met for age cut-off dates from {from}.
+        </p>
+      )}
+      {until && (
+        <p className="text-[11.5px] text-clay-700" data-testid={`${testId}-eligible-until`}>
+          Within the age limit for age cut-off dates up to {until}.
+        </p>
+      )}
       {advantages.length > 0 && (
         <ul className="text-[11.5px] text-sage-700 space-y-0.5" data-testid={`${testId}-advantages`}>
           {advantages.map((a) => <li key={a}>+ {a}</li>)}
@@ -153,6 +185,8 @@ VerdictDetail.propTypes = {
     explanations: PropTypes.arrayOf(PropTypes.string),
     advantages: PropTypes.arrayOf(PropTypes.string),
     reasons: PropTypes.arrayOf(PropTypes.string),
+    eligible_until: PropTypes.string,
+    eligible_from: PropTypes.string,
   }),
   testId: PropTypes.string.isRequired,
 };
@@ -160,24 +194,36 @@ VerdictDetail.propTypes = {
 VerdictDetail.defaultProps = { item: null };
 
 /** "Eligible for N of M posts" when stream_unit is 'post', else "N of M streams". */
-export function eligibleCountLabel(eligibleCount, totalCount, streamUnit) {
+export function eligibleCountLabel(eligibleCount, totalCount, streamUnit, basis) {
   const total = Number(totalCount) || 0;
   if (total <= 0) return null;
   const noun = streamUnit === "post" ? (total === 1 ? "post" : "posts") : (total === 1 ? "stream" : "streams");
-  return `Eligible for ${Number(eligibleCount) || 0} of ${total} ${noun}`;
+  const lead = basis === LATEST_BASIS ? "Likely eligible" : "Eligible";
+  return `${lead} for ${Number(eligibleCount) || 0} of ${total} ${noun}`;
 }
 
 // Stream-less exam (UPSC CSE, NABARD): the cycle's exam-level verdict. Never
 // rendered as a pseudo-stream.
 function CycleEvaluation({ evaluation }) {
   const status = evaluation.status || "unknown";
+  const latest = evaluation.basis === LATEST_BASIS;
   return (
-    <section data-testid="cycle-evaluation" aria-label="Current notification eligibility" className="space-y-1.5">
+    <section
+      data-testid="cycle-evaluation"
+      aria-label={latest ? "Latest notification eligibility" : "Current notification eligibility"}
+      className="space-y-1.5"
+    >
       <div className="flex items-center gap-2">
-        <Eyebrow>Current notification</Eyebrow>
-        <Pill tone={STATUS_TONE[status] || "outline"}>{STATUS_LABEL[status] || "Not evaluated"}</Pill>
+        <Eyebrow>{latest ? "Latest notification" : "Current notification"}</Eyebrow>
+        <Pill tone={STATUS_TONE[status] || "outline"}>{verdictLabel(status, evaluation.basis)}</Pill>
       </div>
-      <p className="text-[12px] text-clay-900">{STATUS_HEADLINE[status] || STATUS_HEADLINE.unknown}.</p>
+      {latest ? (
+        <p className="text-[12px] text-clay-900" data-testid="basis-line">
+          {basisLine(evaluation.basis_cycle?.cycle_name)}
+        </p>
+      ) : (
+        <p className="text-[12px] text-clay-900">{STATUS_HEADLINE[status] || STATUS_HEADLINE.unknown}.</p>
+      )}
       {status === "conditional" && Array.isArray(evaluation.missing_fields) && evaluation.missing_fields.length > 0 && (
         <p className="text-[11.5px] text-clay-700">Add {humanFieldList(evaluation.missing_fields)}.</p>
       )}
@@ -193,6 +239,10 @@ CycleEvaluation.propTypes = {
     missing_fields: PropTypes.arrayOf(PropTypes.string),
     explanations: PropTypes.arrayOf(PropTypes.string),
     advantages: PropTypes.arrayOf(PropTypes.string),
+    basis: PropTypes.string,
+    basis_cycle: PropTypes.shape({ cycle_name: PropTypes.string }),
+    eligible_until: PropTypes.string,
+    eligible_from: PropTypes.string,
   }).isRequired,
 };
 
@@ -242,7 +292,8 @@ function CycleEntry({ cycle }) {
   const cutoff = formatDate(cycle.cutoff_date);
   const verified = formatDate(cycle.verified_at);
   const tone = STATUS_TONE[cycle.status] || "outline";
-  const statusLabel = STATUS_LABEL[cycle.status] || "Not evaluated";
+  const latest = cycle.basis === LATEST_BASIS;
+  const statusLabel = verdictLabel(cycle.status, cycle.basis);
 
   return (
     <div
@@ -256,6 +307,9 @@ function CycleEntry({ cycle }) {
         </span>
         <Pill tone={tone}>{statusLabel}</Pill>
       </div>
+      {latest && (
+        <p className="text-[11.5px] text-clay-900" data-testid="basis-line">{basisLine(title)}</p>
+      )}
 
       <div className="text-[11.5px] text-clay-700 flex flex-wrap gap-x-3 gap-y-0.5">
         {notified || cutoff ? (
@@ -291,7 +345,7 @@ function CycleEntry({ cycle }) {
           {GROUPS.map((g) => (
             <StreamGroup
               key={g.status}
-              label={g.label}
+              label={latest ? verdictLabel(g.status, cycle.basis) : g.label}
               status={g.status}
               streams={streams.filter((s) => s.status === g.status)}
               context="cycle"
@@ -316,10 +370,14 @@ CycleEntry.propTypes = {
 // it NEVER substitutes the baseline streams for current-cycle eligibility.
 function CycleBand({ cycle }) {
   const cycles = Array.isArray(cycle?.cycles) ? cycle.cycles : [];
+  const latest = cycles.length > 0 && cycles.every((c) => c.basis === LATEST_BASIS);
   return (
-    <section data-testid="provenance-band-cycle" aria-label="Current-cycle stream eligibility">
+    <section
+      data-testid="provenance-band-cycle"
+      aria-label={latest ? "Latest-notification stream eligibility" : "Current-cycle stream eligibility"}
+    >
       <div className="flex items-center gap-2">
-        <Eyebrow>Streams · current cycle</Eyebrow>
+        <Eyebrow>{latest ? "Streams · latest notification" : "Streams · current cycle"}</Eyebrow>
         <Pill tone="dusk">Per cycle</Pill>
       </div>
       {cycles.length ? (
@@ -346,7 +404,9 @@ export default function ExamStreamBreakdown({
 }) {
   const list = Array.isArray(streams) ? streams : [];
   const cycleEntries = Array.isArray(cycle?.cycles) ? cycle.cycles : [];
-  const countLabel = eligibleCountLabel(eligibleStreamCount, totalStreamCount, streamUnit);
+  const countLabel = eligibleCountLabel(
+    eligibleStreamCount, totalStreamCount, streamUnit, cycleEntries[0]?.basis,
+  );
 
   // Stream-less exam with a verified current notification: one exam-level
   // verdict, no stream bands.
@@ -485,6 +545,8 @@ ExamStreamBreakdown.propTypes = {
         // Operational lifecycle state (expected/open/active); cycle metadata,
         // distinct from the verdict `status` below.
         cycle_status: PropTypes.string,
+        // ELIG-2: 'current_notification' | 'latest_notification'.
+        basis: PropTypes.string,
         notification_date: PropTypes.string,
         // cutoff/source/verified are lifted to cycle level only when every
         // displayed stream agrees (else null); per-stream values always carried.

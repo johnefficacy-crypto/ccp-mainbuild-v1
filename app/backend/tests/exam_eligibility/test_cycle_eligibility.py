@@ -315,9 +315,11 @@ def test_summarize_cycle_band_is_none_for_unverified_cycle():
 
 
 def test_summarize_cycle_band_excludes_non_current_cycle():
-    # P1: a verified but cancelled/closed/completed cycle is history, NOT
-    # current-cycle eligibility — it must not appear in the band.
-    for terminal in ("cancelled", "closed", "completed"):
+    # P1: a verified but cancelled/closed cycle is history, NOT eligibility —
+    # it must not appear in the band. (ELIG-2 / ELIG-D12: a verified
+    # ``completed`` cycle now governs as the latest notification when no
+    # current one exists — tests/exam_eligibility/test_elig_2_fixtures.py.)
+    for terminal in ("cancelled", "closed"):
         invalidate_eligibility_rules_cache()
         out = summarize_user_eligibility(
             SBStub(_world_with_cycle(operational_status=terminal)), "u1"

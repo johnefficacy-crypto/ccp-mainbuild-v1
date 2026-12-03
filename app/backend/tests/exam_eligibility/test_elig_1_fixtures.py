@@ -486,7 +486,8 @@ def test_upsc_cse_streamless_obc_relaxation():
     bucket, item = _item(_summary(_upsc_world("1991-08-02")), "upsc-cse")
     ev = item["cycle_evaluation"]
     assert ev is not None and ev["status"] == "eligible" and bucket == "eligible"
-    assert set(ev) == {"status", "reasons", "missing_fields", "explanations", "advantages"}
+    assert set(ev) == {"status", "reasons", "missing_fields", "explanations", "advantages",
+                       "basis", "basis_cycle", "eligible_until", "eligible_from"}
     assert any("OBC age relaxation of 3 years" in e for e in ev["explanations"])
     assert item["cycle"] is None and item["streams"] == []
     assert (item["stream_unit"], item["eligible_stream_count"], item["total_stream_count"]) == (

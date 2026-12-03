@@ -5,8 +5,11 @@ import { api } from "../../lib/api";
 import { Eyebrow, Pill, StudyCard } from "../../shared/ui/studyos";
 import { humanFieldList } from "./eligibilityFields";
 import ExamStreamBreakdown, {
+  LATEST_BASIS,
+  basisLine,
   hasStreamLevelOpportunity,
   streamOpportunity,
+  verdictLabel,
 } from "./ExamStreamBreakdown";
 
 /* Honesty rules baked in (per the product brief):
@@ -48,7 +51,15 @@ function ExamRow({ item, tone, expanded, onToggle }) {
     : isConditional
     ? "amber"
     : "sage";
-  const pillLabel = isStreamOnly ? "Stream-level" : isConditional ? "Likely" : "Eligible";
+  // ELIG-2: measured on the latest completed notification, not a current one.
+  const isLatest = item.basis === LATEST_BASIS;
+  const pillLabel = isStreamOnly
+    ? "Stream-level"
+    : isLatest
+    ? verdictLabel(isConditional ? "conditional" : "eligible", item.basis)
+    : isConditional
+    ? "Likely"
+    : "Eligible";
   const iconColor = isStreamOnly
     ? "text-clay-600"
     : isConditional
@@ -79,6 +90,10 @@ function ExamRow({ item, tone, expanded, onToggle }) {
           ) : isConditional && item.missing_fields?.length ? (
             <div className="text-[11.5px] text-amber-800 mt-0.5">
               Add your {humanFieldList(item.missing_fields)} to confirm.
+            </div>
+          ) : isLatest ? (
+            <div className="text-[11.5px] text-clay-700 mt-0.5" data-testid="basis-line">
+              {basisLine(item.basis_cycle?.cycle_name)}
             </div>
           ) : (
             !isConditional && (

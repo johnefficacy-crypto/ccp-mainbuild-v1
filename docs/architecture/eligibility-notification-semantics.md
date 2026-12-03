@@ -25,6 +25,7 @@ encode either version silently.
 | D9 | Only document-backed rules may be verified (migration 257 gate). Verified rows carry verified_by, verified_at and source_document_id. |
 | D10 | Every rule carries a plain-language explainer, the official clause with page locator, and a worked example. There is a %/CGPA calculator. |
 | D11 | All unsourced verified rows (47 in production) move to draft through one reviewed data-fix migration (ELIG-FIX-0). This is the same exception class as REG-FIX-1. |
+| ELIG-D12 (A') | 2026-12-03. Verdicts never go silent between notifications, and never project one. (1) With no current verified cycle (expected / open / active), the most recent verified **completed** cycle (by `notification_date`) governs, and every verdict names its basis: `current_notification` or `latest_notification`. Cancelled and closed cycles never govern. (2) No date is projected: from the date of birth, the DOB window and the relaxations that apply, the engine states **eligible-until** — the last age cut-off date on which the aspirant is still inside the upper bound — and, for an aspirant who is too young, **eligible-from**. The next cut-off date is not known and is never guessed. (3) Under `latest_notification`, a relaxation that depends on reserved posts is a fact about the last cycle, not a verdict input: needing it, or having been refused it for zero posts, is `conditional`, with the last cycle's count as the reason. (4) Rules that differ between the two latest verified cycles are flagged. |
 
 Design locks:
 - **Age is cycle-only.** Baseline `age_min`/`age_max` can no longer be verified, and the evaluator ignores them.
@@ -69,7 +70,19 @@ Design locks:
 
 ## 4. Notification facts (latest cycle per exam)
 
-### RBI Grade B (DR) PY 2025 — Advt RBISB/DA/03/2025-26 dated 10 Sep 2025
+### RBI Grade B 2026 — Advt RBISB/DA/01/2026-27 (29 Apr 2026)
+- Eligibility is reckoned as on 01 Apr 2026: DOB 02 Apr 1996 – 01 Apr 2005 (attained 21, not attained 30).
+- Relaxations: SC/ST +5 and OBC +3, only where posts are reserved for the category. PwBD 10 (Gen/EWS) / 13 (OBC) / 15 (SC/ST). Ex-servicemen +5.
+- M.Phil / PhD raise the upper limit to 32 / 34.
+- Officer experience: completed years, at most 3, with an overall ceiling of 33. DEPR/DSIM: research or teaching experience, at most 3 years.
+- Note-I: relaxations are cumulative only for SC/ST/OBC candidates who are also ex-servicemen or PwBD.
+- Attempts: Gen/EWS 6.
+- Qualifications. General: graduation 60% or PG 55% (50% / pass marks for SC/ST/PwBD). DEPR: Master's 55%. DSIM: Master's 55% or a four-year Bachelor's 60%.
+- CGPA table (10-point): 6.75 = 60, 6.25 = 55, 5.75 = 50.
+- No result-awaited clause.
+- Vacancies (UR / EWS / OBC / SC / ST): General 16 / 4 / 9 / 7 / 4, PwBD categories C and D; DEPR 4 / 1 / 1 / 3 / 1, no PwBD; DSIM 4 / 1 / 4 / 1 / 0, PwBD category A.
+
+### RBI Grade B (DR) PY 2025 — Advt RBISB/DA/03/2025-26 dated 10 Sep 2025 (superseded by the 2026 notification above)
 - Age and qualification are both reckoned on 01 Sep 2025. The candidate must have attained 21 and must not have attained 30, i.e. DOB 02 Sep 1995 – 01 Sep 2004.
 - M.Phil / PhD raise the upper limit to 32 / 34 (General). DEPR/DSIM get +2 / +4 instead, not cumulative with other relaxations.
 - Officer experience in SCBs / PSU insurers / AIFIs / RBI adds completed years, capped at 3, with an overall ceiling of 33. Probation does not count.
@@ -166,5 +179,27 @@ Fixtures test **semantics**. Every fixture name ends `_synthetic` unless every v
 | float_trap_marks | marks 29/50, required 58 | pct exactly 58.00 → pass. Float maths gives 57.999…, which truncates to 57.99 and wrongly fails, so all marks maths must use Decimal (Python) and an exact integer-cents method (JS) |
 | float_trap_formula_synthetic | formula multiplier 7.1 offset 11; CGPA 5.1 | pct exactly 47.21 (float truncation wrongly gives 47.20) |
 | self_reported_flag | grading_system percentage 62 | passes 60, source self_reported |
+
+ELIG-2 (ELIG-D12 A'). Values are from §4, RBI Grade B 2026, unless marked. Tests:
+`tests/exam_eligibility/test_elig_2_fixtures.py`.
+
+| Fixture | Setup | Expected |
+|---|---|---|
+| rbi2026_fallback_completed_cycle | RBI Grade B 2026 is the exam's only verified cycle and its status is `completed`; General, DOB 1999-03-15 | basis `latest_notification` and `basis_cycle` = that cycle on the summary item, every stream verdict and the public rules route; the "Likely" wording data is present; still one cycle-rules read |
+| rbi2026_st_dsim_zero_posts | same completed cycle; ST, DOB 1992-06-01; DSIM reserved_posts st 0 | DSIM → `conditional` (never `not_eligible`), reason "Depends on the next notification's reserved posts. In RBI Grade B 2026, DSIM had 0 ST posts." General (4 ST posts) is `conditional` too. With the cycle `open`, DSIM is `not_eligible` and General `eligible`, as before |
+| eligible_until_obc | window 1996-04-02 … 2005-04-01 as on 2026-04-01; OBC +3; DOB 1999-03-15 | eligible_until 2032-03-14 |
+| eligible_until_general | same window; General; DOB 1999-03-15 | eligible_until 2029-03-14 |
+| eligible_from_young | same window; DOB 2006-01-10 | not_eligible today; eligible_from 2027-01-10 |
+| leap_day_dob | same window; DOB 2000-02-29 | eligible_until 2030-02-27; with a +2 relaxation (synthetic) 2032-02-28; DOB 2008-02-29 → eligible_from 2029-02-28 |
+| changed_rule_flag | 2025 (completed) then 2026 (open), both verified; the DOB window moved, OBC went 3 → 5 (synthetic), SC relaxation added, an EWS relaxation dropped (synthetic) | public route: `changed_since_previous` true with `previous_value` on the window and OBC rows, true with `previous_value` null on SC, false on ST; each stream's explanations end "Changed since RBI Grade B 2025: age relaxation (EWS) (removed), age relaxation (OBC), age relaxation (SC), age window" |
+
+Eligible-until arithmetic. When the relaxed `born_on_or_after` equals the age cut-off minus N years
+plus one day, `eligible_until = DOB + N years − 1 day` (the day before the aspirant turns N);
+otherwise `eligible_until = age_as_on + (DOB − relaxed born_on_or_after)` in days. `eligible_from`
+mirrors it on `born_on_or_before`: `DOB + M years` when that bound is the cut-off minus M years.
+A relaxation's `ceiling_age` caps it (never later than the day before the aspirant attains the
+ceiling). A 29 Feb date of birth has its anniversary on 28 Feb in a non-leap year, so the date can
+be one day earlier than the window arithmetic alone would allow — never later. With no date of
+birth or no `age_as_on`, both are null. Too old already: `eligible_until` is null.
 
 The shared calculator fixture (≥15 cases) must contain at least the five marks/cgpa rows above.

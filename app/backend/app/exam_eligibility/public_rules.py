@@ -4,10 +4,16 @@
 
   * the exam's baseline rules (``exam_eligibility_rules``) with
     ``reviewer_status='verified'``;
-  * the CURRENT verified cycle — the most recent ``exam_cycles`` row with
-    ``reviewer_status='verified'`` and status in expected/open/active, the
-    same choice the evaluator makes — and its verified
-    ``exam_cycle_stream_eligibility`` rows.
+  * the GOVERNING verified cycle — the same choice the evaluator makes
+    (:func:`cycle_selection.select_governing_cycle`): the most recent verified
+    cycle in expected/open/active, else the most recent verified ``completed``
+    cycle (``basis='latest_notification'``) — and its verified
+    ``exam_cycle_stream_eligibility`` rows. Cancelled / closed cycles never
+    govern.
+
+ELIG-2: the response names its ``basis`` and ``basis_cycle``, and every cycle
+rule carries ``changed_since_previous`` (``null`` when the exam has no previous
+verified cycle) with ``previous_value`` when it changed.
 
 Nothing pending, rejected or archived is ever returned. Each row carries its
 explainer, clause reference, worked example and a source block (document
@@ -24,7 +30,16 @@ from urllib.parse import urlparse
 
 logger = logging.getLogger(__name__)
 
-CURRENT_CYCLE_STATUSES: tuple[str, ...] = ("expected", "open", "active")
+from app.exam_eligibility.cycle_selection import (  # noqa: E402
+    CURRENT_CYCLE_STATUSES,
+    GOVERNING_CYCLE_STATUSES,
+    basis_cycle,
+    compare_rules,
+    previous_cycle,
+    rule_identity,
+    rule_value,
+    select_governing_cycle,
+)
 
 _OFFICIAL_SUFFIXES: tuple[str, ...] = (".gov.in", ".nic.in", ".gov", ".ac.in", ".edu.in")
 #: Official hosts outside the government suffixes (exact host or a subdomain).
@@ -115,6 +130,8 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         "exam_id": None, "slug": slug, "verified_only": True, "cycle": None,
         "streams": [], "stream_unit": "stream", "baseline": [], "cycle_rules": [],
         "marks_policy": None, "has_verified_rules": False,
+        "basis": None, "basis_cycle": None, "previous_cycle": None,
+        "removed_since_previous": [],
     }
     exams = _rows(lambda: sb.table("exams").select("id, slug, is_active").eq("slug", slug).limit(1).execute().data)
     if not exams or exams[0].get("is_active") is False:
@@ -129,16 +146,29 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         lambda: sb.table("exam_cycles")
         .select("id, exam_id, cycle_name, year, status, notification_date, source_url, reviewer_status")
         .eq("exam_id", exam_id).eq("reviewer_status", "verified")
-        .in_("status", list(CURRENT_CYCLE_STATUSES)).limit(50).execute().data
+        .in_("status", list(GOVERNING_CYCLE_STATUSES)).limit(50).execute().data
     )
-    cycles = [c for c in cycles if c.get("reviewer_status") == "verified" and c.get("status") in CURRENT_CYCLE_STATUSES]
-    cycle = max(cycles, key=lambda c: (c.get("notification_date") or "", str(c.get("id")))) if cycles else None
-    cycle_rules = _rows(
+    cycles = [c for c in cycles
+              if c.get("reviewer_status") == "verified" and c.get("status") in GOVERNING_CYCLE_STATUSES]
+    # One read for every candidate cycle's verified rules: it settles which
+    # cycle governs AND supplies the previous cycle's rules for the changed
+    # flags (same number of round trips as before ELIG-2).
+    cycle_ids = [c["id"] for c in cycles]
+    all_cycle_rules = _rows(
         lambda: sb.table("exam_cycle_stream_eligibility").select(_CYCLE_COLS)
-        .eq("exam_cycle_id", cycle["id"]).eq("reviewer_status", "verified").limit(1000).execute().data
-    ) if cycle else []
-    # Defense in depth: the stub/DB filter above, and again here.
-    cycle_rules = [r for r in cycle_rules if r.get("exam_cycle_id") == (cycle or {}).get("id")]
+        .in_("exam_cycle_id", cycle_ids).eq("reviewer_status", "verified").limit(5000).execute().data
+    ) if cycle_ids else []
+    rules_by_cycle: dict[Any, list[dict[str, Any]]] = {}
+    for r in all_cycle_rules:
+        if r.get("exam_cycle_id") in cycle_ids:  # defence in depth
+            rules_by_cycle.setdefault(r["exam_cycle_id"], []).append(r)
+    # Like the summary, a cycle governs through its verified rules; a verified
+    # cycle with none yet only governs when no cycle of the exam has any.
+    with_rules = [c for c in cycles if rules_by_cycle.get(c["id"])]
+    cycle, basis = select_governing_cycle(with_rules or cycles)
+    cycle_rules = rules_by_cycle.get(cycle["id"], []) if cycle else []
+    previous = previous_cycle(with_rules, cycle)
+    diff = compare_rules(cycle_rules, rules_by_cycle.get(previous["id"], [])) if previous else None
 
     streams = _rows(
         lambda: sb.table("exam_streams").select("id, stream_key, name, is_active, metadata")
@@ -153,7 +183,19 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
             titles[str(d.get("id"))] = d.get("title")
 
     cycle_url = (cycle or {}).get("source_url")
-    shaped_cycle = sorted((_shape(r, titles, cycle_url) for r in cycle_rules), key=_sort_key)
+    shaped_cycle = []
+    for r in cycle_rules:
+        shaped = _shape(r, titles, cycle_url)
+        if diff is None:
+            shaped["changed_since_previous"] = None
+        else:
+            key = rule_identity(r)
+            shaped["changed_since_previous"] = key in diff["changed"]
+            if key in diff["changed"]:
+                old = diff["changed"][key]
+                shaped["previous_value"] = rule_value(old) if old is not None else None
+        shaped_cycle.append(shaped)
+    shaped_cycle.sort(key=_sort_key)
     marks_policy = next(
         (r["value_json"] for r in shaped_cycle if r["rule_type"] == "marks_policy" and isinstance(r.get("value_json"), dict)),
         None,
@@ -179,4 +221,12 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         "cycle_rules": shaped_cycle,
         "marks_policy": marks_policy,
         "has_verified_rules": bool(shaped_baseline or shaped_cycle),
+        "basis": basis,
+        "basis_cycle": basis_cycle(cycle),
+        "previous_cycle": basis_cycle(previous),
+        "removed_since_previous": [
+            {"stream_id": r.get("stream_id"), "scope": r.get("scope"),
+             "rule_type": r.get("rule_type"), "previous_value": rule_value(r)}
+            for r in (diff["removed"] if diff else [])
+        ],
     }
