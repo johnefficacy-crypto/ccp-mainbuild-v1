@@ -49,7 +49,10 @@ def test_complete_profile_passes_all_rules():
     assert result["missing_fields"] == []
 
 
-def test_missing_dob_is_conditional_not_failure():
+# ELIG-1: the three tests below previously measured age on the BASELINE path
+# (age_min / age_max rows). Age is now cycle-only (design lock), so baseline
+# age rows are ignored and DOB is never asked for here.
+def test_missing_dob_does_not_matter_on_baseline():
     result = evaluate_exam_for_user(
         _upsc_rules(),
         {
@@ -59,11 +62,11 @@ def test_missing_dob_is_conditional_not_failure():
         },
         reference_date=REF,
     )
-    assert result["status"] == "conditional"
-    assert "date_of_birth" in result["missing_fields"]
+    assert result["status"] == "eligible"
+    assert "date_of_birth" not in result["missing_fields"]
 
 
-def test_over_age_general_user_is_not_eligible():
+def test_baseline_age_max_rows_are_ignored():
     result = evaluate_exam_for_user(
         _upsc_rules(),
         {
@@ -74,8 +77,8 @@ def test_over_age_general_user_is_not_eligible():
         },
         reference_date=REF,
     )
-    assert result["status"] == "not_eligible"
-    assert any("at most 32" in r for r in result["reasons"])
+    assert result["status"] == "eligible"
+    assert not any("age" in r.lower() for r in result["reasons"])
 
 
 def test_category_relaxation_picks_obc_scope():
@@ -125,7 +128,7 @@ def test_education_below_required_fails():
     assert any("graduation" in r for r in result["reasons"])
 
 
-def test_under_age_min_fails():
+def test_baseline_age_min_rows_are_ignored():
     result = evaluate_exam_for_user(
         _upsc_rules(),
         {
@@ -136,8 +139,7 @@ def test_under_age_min_fails():
         },
         reference_date=REF,
     )
-    assert result["status"] == "not_eligible"
-    assert any("at least 21" in r for r in result["reasons"])
+    assert result["status"] == "eligible"
 
 
 def test_wrong_nationality_fails():
@@ -182,7 +184,9 @@ def test_unknown_when_no_profile_data_matches_any_rule():
     a field that's missing — not ``unknown`` (we have rules to check)."""
     out = evaluate_exam_for_user(_upsc_rules(), {}, reference_date=REF)
     assert out["status"] == "conditional"
-    assert set(out["missing_fields"]) >= {"date_of_birth", "education_level", "nationality"}
+    # ELIG-1: date_of_birth no longer listed — baseline age rows are ignored.
+    assert set(out["missing_fields"]) >= {"education_level", "nationality"}
+    assert "date_of_birth" not in out["missing_fields"]
 
 
 # ── DB-aware summary ──────────────────────────────────────────────────────
@@ -259,9 +263,10 @@ def test_summary_partial_profile_lands_in_conditional():
     assert out["eligible"] == []
     assert out["not_eligible"] == []
     assert len(out["conditional"]) == 2
-    # Reasons stay empty; missing_fields lists what we'd need.
+    # Reasons stay empty; missing_fields lists what we'd need. ELIG-1: DOB is
+    # not needed by the baseline layer any more (age is cycle-only).
     for item in out["conditional"]:
-        assert "date_of_birth" in item["missing_fields"]
+        assert "date_of_birth" not in item["missing_fields"]
         assert "education_level" in item["missing_fields"]
 
 

@@ -49,7 +49,53 @@ class _Query:
 
     def select(self, *args, count=None, **kwargs):
         self._count = count
+        self._embeds = self._parse_embeds(args[0] if args and isinstance(args[0], str) else "")
         return self
+
+    @staticmethod
+    def _parse_embeds(columns: str) -> list[tuple[str, str, bool]]:
+        """Many-to-one PostgREST resource embeds in a select string —
+        ``exam_cycles!inner(id, status)`` → ``[("exam_cycles", "exam_cycles", True)]``
+        and ``q:mock_question_bank!inner(...)`` → ``[("q", "mock_question_bank", True)]``.
+        The parent row is found through the ``<singular>_id`` column
+        (``exam_cycles`` → ``exam_cycle_id``) and attached under the alias."""
+        import re
+
+        aggregates = {"count", "sum", "avg", "min", "max"}
+        return [(m.group(1) or m.group(2), m.group(2), bool(m.group(3)))
+                for m in re.finditer(r"(?:(\w+):)?(\w+)(!inner)?\s*\(", columns or "")
+                if m.group(2) not in aggregates]
+
+    def _with_embeds(self, rows):
+        """Resolve declared embeds. Conservative: a row that already carries the
+        embed (pre-shaped fixture) or lacks the foreign-key column is returned
+        untouched, so existing fixtures keep their behaviour."""
+        embeds = getattr(self, "_embeds", None)
+        if not embeds:
+            return rows
+        out = []
+        for row in rows:
+            keep = True
+            for alias, table, inner in embeds:
+                fk_col = f"{table[:-1]}_id" if table.endswith("s") else f"{table}_id"
+                if alias in row or fk_col not in row:
+                    continue
+                parent = next(
+                    (r for r in self.db.get(table, []) if r.get("id") == row.get(fk_col)), None
+                )
+                if parent is not None:
+                    prefix = f"{alias}."
+                    probe = _Query(table, self.db)
+                    probe.filters = [(k[len(prefix):], op, v)
+                                     for k, op, v in self.filters if k.startswith(prefix)]
+                    if not probe._matches(parent):
+                        parent = None
+                row = {**row, alias: dict(parent) if parent is not None else None}
+                if inner and parent is None:
+                    keep = False
+            if keep:
+                out.append(row)
+        return out
 
     def eq(self, key, val):
         self.filters.append((key, "eq", val))
@@ -57,6 +103,10 @@ class _Query:
 
     def neq(self, key, val):
         self.filters.append((key, "neq", val))
+        return self
+
+    def ilike(self, key, pattern):
+        self.filters.append((key, "ilike", pattern))
         return self
 
     def gte(self, key, val):
@@ -205,6 +255,14 @@ class _Query:
                 if not any(self._or_cond_true(row, c, o, v) for c, o, v in val):
                     return False
                 continue
+            if (
+                "." in key
+                and "->" not in key
+                and key not in row
+                and key.split(".", 1)[0] in {a for a, _t, _i in getattr(self, "_embeds", None) or []}
+                and isinstance(row.get(key.split(".", 1)[0]), dict) is False
+            ):
+                continue  # declared-embed filter (``alias.col``): applied in _with_embeds
             cell = self._cell(row, key)
             if op == "eq" and cell != val:
                 return False
@@ -221,6 +279,8 @@ class _Query:
             if op == "lte" and not (cell is not None and cell <= val):
                 return False
             if op == "lt" and not (cell is not None and cell < val):
+                return False
+            if op == "ilike" and not self._or_cond_true(row, key, "ilike", val):
                 return False
             if op == "in" and cell not in val:
                 return False
@@ -279,8 +339,8 @@ class _Query:
                 r.update(self._pending_update)
             return _Exec(matching)
 
-        rows = list(matching)
-        total = len(matching) if self._count == "exact" else None
+        rows = self._with_embeds(list(matching))
+        total = len(rows) if self._count == "exact" else None
         if self._order_key:
             rows.sort(
                 key=lambda r: (r.get(self._order_key) if r.get(self._order_key) is not None else ""),

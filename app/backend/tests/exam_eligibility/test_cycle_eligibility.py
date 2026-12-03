@@ -68,9 +68,9 @@ def test_age_evaluated_on_fixed_cutoff_not_today():
     profile = {"date_of_birth": _DOB}
     # On the official cut-off the aspirant is exactly 30 → eligible…
     assert evaluate_cycle_eligibility(rule, profile)["status"] == "eligible"
-    # …whereas the baseline (today-based) path would knock the same user out,
-    # proving the cut-off actually changed the verdict.
-    assert evaluate_exam_for_user(rule, profile)["status"] == "not_eligible"
+    # ELIG-1: the baseline path no longer measures age at all (it used to knock
+    # the same user out on today's date); age is cycle-only.
+    assert evaluate_exam_for_user(rule, profile)["status"] == "unknown"
 
 
 def test_age_evaluated_on_cycle_notification_date_when_authoritative():
@@ -144,11 +144,11 @@ def test_experience_min_years_pass_fail_missing():
 
 
 def test_baseline_path_ignores_cutoff_fields():
-    # A baseline (no cutoff_context) call never reads cutoff fields — age is
-    # measured against the explicit reference_date exactly as before.
+    # ELIG-1: a baseline (no cutoff_context) call ignores age rows entirely
+    # (previously it measured age on reference_date); only rule left → unknown.
     rule = [_age_rule("age_max", 30, basis="fixed_date", cutoff_date="2025-01-01")]
     out = evaluate_exam_for_user(rule, {"date_of_birth": _DOB}, reference_date=date(2025, 1, 1))
-    assert out["status"] == "eligible"  # 30 on the reference date
+    assert out["status"] == "unknown"
 
 
 # ── aggregate fold ──────────────────────────────────────────────────────────

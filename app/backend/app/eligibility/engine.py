@@ -26,6 +26,7 @@ from datetime import datetime, timezone
 
 from .discipline_aliases import disciplines_intersect, word_boundary_match
 from .education_taxonomy import level_rank
+from .marks import SOURCE_SELF_REPORTED, SOURCE_UNCONVERTED, meets_min_percentage
 from .schemas import (
     BatchEligibilityResult,
     EligibilityCheck,
@@ -551,30 +552,45 @@ def check_eligibility(
                 marks_ok = True
                 marks_detail = ""
                 if ec.min_percentage is not None:
-                    # Convert CGPA → percentage using the candidate's actual
-                    # transcript scale. Legacy default is 10.0 (most Indian
-                    # universities) for rows without an explicit basis.
-                    if edu.percentage is not None:
-                        user_pct = edu.percentage
-                    elif edu.cgpa is not None:
-                        cgpa_basis = edu.cgpa_basis if edu.cgpa_basis is not None else 10.0
-                        user_pct = (edu.cgpa / cgpa_basis) * 100.0
-                    else:
-                        user_pct = None
-                    if user_pct is None:
+                    # ELIG-1 (D1–D3): all percentage / CGPA maths goes through
+                    # app.eligibility.marks — marks are computed and truncated,
+                    # a typed % is self-reported, and a CGPA with no verified
+                    # university formula is NOT converted (no cgpa/basis×100).
+                    # Recruitment posts carry no notification CGPA table, so an
+                    # unconverted CGPA is conditional on the university's
+                    # conversion certificate.
+                    pct_check = meets_min_percentage(
+                        edu.model_dump(), ec.min_percentage, None, None
+                    )
+                    if pct_check["result"] == "missing":
                         marks_ok = False
-                        marks_detail = (
-                            f"Minimum {ec.min_percentage}% required but marks not recorded."
-                        )
-                    elif user_pct < ec.min_percentage:
+                        if pct_check["source"] == SOURCE_UNCONVERTED:
+                            is_conditional = True
+                            marks_detail = (
+                                f"Conditionally eligible: minimum {ec.min_percentage}% required "
+                                "and your CGPA has no verified percentage conversion. Upload "
+                                "your university's CGPA-to-percentage conversion certificate."
+                            )
+                        else:
+                            marks_detail = (
+                                f"Minimum {ec.min_percentage}% required but marks not recorded."
+                            )
+                    elif pct_check["source"] == SOURCE_SELF_REPORTED:
+                        # A typed percentage keeps its pre-ELIG-1 wording.
+                        if pct_check["result"] == "fail":
+                            marks_ok = False
+                            marks_detail = (
+                                f"Score {edu.percentage}% is below the required {ec.min_percentage}%."
+                            )
+                        else:
+                            marks_detail = (
+                                f"Score {edu.percentage}% meets the required {ec.min_percentage}%."
+                            )
+                    elif pct_check["result"] == "fail":
                         marks_ok = False
-                        marks_detail = (
-                            f"Score {user_pct}% is below the required {ec.min_percentage}%."
-                        )
+                        marks_detail = pct_check["explanation"]
                     else:
-                        marks_detail = (
-                            f"Score {user_pct}% meets the required {ec.min_percentage}%."
-                        )
+                        marks_detail = pct_check["explanation"]
 
                 discipline_ok = True
                 discipline_detail = ""

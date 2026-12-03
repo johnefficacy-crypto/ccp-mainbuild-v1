@@ -146,12 +146,30 @@ function ExamRow({ item, tone, expanded, onToggle }) {
                 examName={item.name}
                 examStatus={examStatus}
                 cycle={item.cycle}
+                cycleEvaluation={item.cycle_evaluation || null}
+                streamUnit={item.stream_unit === "post" ? "post" : "stream"}
+                eligibleStreamCount={Number(item.eligible_stream_count) || 0}
+                totalStreamCount={Number(item.total_stream_count) || 0}
               />
             </div>
           )}
         </div>
       </div>
     </li>
+  );
+}
+
+function BeingVerifiedView({ variant }) {
+  return (
+    <CardShell variant={variant}>
+      <div data-testid="eligibility-being-verified" className="text-[13px] text-clay-700" role="status">
+        <p className="font-semibold text-clay-900">Eligibility is being verified</p>
+        <p className="mt-1">
+          Eligibility for these exams is being verified against the official notifications. Verdicts appear here once
+          each notification has been checked.
+        </p>
+      </div>
+    </CardShell>
   );
 }
 
@@ -303,6 +321,13 @@ export default function EligibleExamsCard({ variant = "card", initialData } = {}
     return <ErrorStateView variant={variant} onRetry={() => setReloadKey((k) => k + 1)} />;
   }
   if (!data) return <LoadingState variant={variant} />;
+
+  // ELIG-1: no exam has a verified rule yet. Say so plainly instead of
+  // implying the aspirant is ineligible everywhere. Only when the backend
+  // reports coverage (older payloads omit it).
+  if (data.coverage && Number(data.coverage.verified_exam_count) === 0) {
+    return <BeingVerifiedView variant={variant} />;
+  }
 
   const eligible = Array.isArray(data.eligible) ? data.eligible : [];
   const conditional = Array.isArray(data.conditional) ? data.conditional : [];

@@ -113,17 +113,21 @@ def install_cycle_runtime_guards(evaluator: Any) -> None:
     @wraps(original_load_profile)
     def guarded_load_profile(supabase: Any, user_id: str) -> dict[str, Any]:
         profile = original_load_profile(supabase, user_id)
-        rows = evaluator._safe(  # noqa: SLF001
-            lambda: (
-                supabase.table("aspirant_experience")
-                .select("years_experience")
-                .eq("user_id", user_id)
-                .limit(50)
-                .execute()
-                .data
-            ),
-            default=None,
-        )
+        # ELIG-1: the loader already read the typed experience rows (which
+        # include years_experience); reuse them instead of a second read.
+        rows = profile.get("experience_records")
+        if rows is None:
+            rows = evaluator._safe(  # noqa: SLF001
+                lambda: (
+                    supabase.table("aspirant_experience")
+                    .select("years_experience")
+                    .eq("user_id", user_id)
+                    .limit(50)
+                    .execute()
+                    .data
+                ),
+                default=None,
+            )
         if rows is None:
             return profile
 

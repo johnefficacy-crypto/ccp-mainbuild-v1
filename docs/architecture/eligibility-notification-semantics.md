@@ -151,6 +151,7 @@ Fixtures test **semantics**. Every fixture name ends `_synthetic` unless every v
 | sc_esm_cumulative | category sc 5 (no reservation needed), ESM 5 cumulative_with_category true | SC ESM relaxation = 10 |
 | sebi_result_awaited | result_awaited_policy {allowed:true, proof_by:"before_phase_3"}; PG record result_status awaited | conditional; the reason contains "before Phase III" |
 | rbi_result_awaited | result_awaited_policy {allowed:false}; qualification_as_on 2025-09-01; graduation awaited | not_eligible; the reason names 01 Sep 2025 |
+| sidbi_split_cutoffs_synthetic | dob_window age_as_on 2026-11-21; qualification_as_on 2026-12-11; age_relaxation ceiling_age 33 | DOB 1993-11-22 passes the ceiling (32 on 21 Nov 2026); a result declared 2026-12-10 counts, one declared 2026-12-12 does not |
 | sidbi_ca_waiver | experience_requirement knockout 2 yrs, waived_by [{certification:"ca"}]; aspirant CA, 0 experience | requirement satisfied (waived) |
 | sidbi_retail_lending_excluded | same requirement, no waiver; aspirant 3 yrs officer, type retail_lending_only, excluded_types [retail_lending_only] | not_eligible on experience |
 | sebi_desirable_experience | experience_requirement desirable 2 yrs advocate_practice; aspirant has 2 yrs | verdict unaffected; listed in `advantages` |

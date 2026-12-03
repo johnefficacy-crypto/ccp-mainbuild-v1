@@ -1,0 +1,141 @@
+{
+  "_comment": "Shared marks/CGPA calculator cases (ELIG-1). Read by app/backend/tests/eligibility/test_marks.py (app/eligibility/marks.py) and app/frontend/src/features/exam-eligibility/__tests__/marksMath.test.js (marksMath.js). Both must produce exactly `expect`. Names follow docs/architecture/eligibility-notification-semantics.md §5; `_synthetic` marks values not taken from a notification.",
+  "cases": [
+    {
+      "name": "marks_truncation",
+      "record": {"grading_system": "marks", "marks_obtained": "5999.5", "marks_max": "10000"},
+      "required": "60",
+      "expect": {"result": "fail", "pct": "59.99", "source": "computed_from_marks", "method": "percentage", "gap": "0.01", "needs": null}
+    },
+    {
+      "name": "cgpa_equivalence_hit",
+      "record": {"grading_system": "cgpa", "cgpa": "6.80", "cgpa_basis": "10"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.75", "60"], ["6.25", "55"], ["5.75", "50"]]}},
+      "required": "60",
+      "expect": {"result": "pass", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0", "needs": null}
+    },
+    {
+      "name": "cgpa_equivalence_miss",
+      "record": {"grading_system": "cgpa", "cgpa": "7.0", "cgpa_basis": "10"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.75", "60"], ["6.25", "55"], ["5.75", "50"]]}},
+      "required": "65",
+      "expect": {"result": "missing", "pct": null, "source": "cgpa_unconverted", "method": null, "gap": null, "needs": "university_conversion_certificate"}
+    },
+    {
+      "name": "cgpa_scale_normalise",
+      "record": {"grading_system": "cgpa", "cgpa": "2.70", "cgpa_basis": "4"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.75", "60"]]}},
+      "required": "60",
+      "expect": {"result": "pass", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0", "needs": null}
+    },
+    {
+      "name": "university_formula_mumbai_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "6.9", "cgpa_basis": "10"},
+      "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "7.1", "offset": "11"},
+      "required": "60",
+      "expect": {"result": "fail", "pct": "59.99", "source": "university_formula", "method": "percentage", "gap": "0.01", "needs": null}
+    },
+    {
+      "name": "float_trap_marks",
+      "record": {"grading_system": "marks", "marks_obtained": "29", "marks_max": "50"},
+      "required": "58",
+      "expect": {"result": "pass", "pct": "58.00", "source": "computed_from_marks", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "float_trap_formula_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "5.1", "cgpa_basis": "10"},
+      "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "7.1", "offset": "11"},
+      "required": "47.21",
+      "expect": {"result": "pass", "pct": "47.21", "source": "university_formula", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "self_reported_flag",
+      "record": {"grading_system": "percentage", "percentage": "62"},
+      "required": "60",
+      "expect": {"result": "pass", "pct": "62.00", "source": "self_reported", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "marks_exact_boundary_synthetic",
+      "record": {"grading_system": "marks", "marks_obtained": "600", "marks_max": "1000"},
+      "required": "60",
+      "expect": {"result": "pass", "pct": "60.00", "source": "computed_from_marks", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "marks_recurring_third_synthetic",
+      "record": {"grading_system": "marks", "marks_obtained": "1", "marks_max": "3"},
+      "required": "33.33",
+      "expect": {"result": "pass", "pct": "33.33", "source": "computed_from_marks", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "marks_two_thirds_truncates_synthetic",
+      "record": {"grading_system": "marks", "marks_obtained": "2", "marks_max": "3"},
+      "required": "66.67",
+      "expect": {"result": "fail", "pct": "66.66", "source": "computed_from_marks", "method": "percentage", "gap": "0.01", "needs": null}
+    },
+    {
+      "name": "cgpa_without_formula_or_policy_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "8.2", "cgpa_basis": "10"},
+      "required": "60",
+      "expect": {"result": "missing", "pct": null, "source": "cgpa_unconverted", "method": null, "gap": null, "needs": "university_conversion_certificate"}
+    },
+    {
+      "name": "draft_formula_is_ignored_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "8.2", "cgpa_basis": "10"},
+      "formula": {"reviewer_status": "draft", "scale_max": "10", "multiplier": "9.5", "offset": "0"},
+      "required": "60",
+      "expect": {"result": "missing", "pct": null, "source": "cgpa_unconverted", "method": null, "gap": null, "needs": "university_conversion_certificate"}
+    },
+    {
+      "name": "formula_scale_mismatch_falls_back_to_table_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "3.0", "cgpa_basis": "4"},
+      "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "9.5", "offset": "0"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.75", "60"]]}},
+      "required": "60",
+      "expect": {"result": "pass", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0", "needs": null}
+    },
+    {
+      "name": "cgpa_equivalence_short_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "6.70", "cgpa_basis": "10"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.75", "60"]]}},
+      "required": "60",
+      "expect": {"result": "fail", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0.05", "needs": null}
+    },
+    {
+      "name": "vtu_style_negative_offset_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "6.75", "cgpa_basis": "10"},
+      "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "10", "offset": "-7.5"},
+      "required": "60",
+      "expect": {"result": "pass", "pct": "60.00", "source": "university_formula", "method": "percentage", "gap": "0.00", "needs": null}
+    },
+    {
+      "name": "legacy_percentage_truncates_synthetic",
+      "record": {"grading_system": null, "percentage": "59.999"},
+      "required": "60",
+      "expect": {"result": "fail", "pct": "59.99", "source": "self_reported", "method": "percentage", "gap": "0.01", "needs": null}
+    },
+    {
+      "name": "legacy_cgpa_is_unconverted_synthetic",
+      "record": {"grading_system": null, "cgpa": "8"},
+      "required": "60",
+      "expect": {"result": "missing", "pct": null, "source": "cgpa_unconverted", "method": null, "gap": null, "needs": "university_conversion_certificate"}
+    },
+    {
+      "name": "marks_without_maximum_synthetic",
+      "record": {"grading_system": "marks", "marks_obtained": "420"},
+      "required": "60",
+      "expect": {"result": "missing", "pct": null, "source": "computed_from_marks", "method": null, "gap": null, "needs": "marks"}
+    },
+    {
+      "name": "formula_three_place_cgpa_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "5.999", "cgpa_basis": "10"},
+      "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "10", "offset": "0"},
+      "required": "60",
+      "expect": {"result": "fail", "pct": "59.99", "source": "university_formula", "method": "percentage", "gap": "0.01", "needs": null}
+    }
+  ]
+}

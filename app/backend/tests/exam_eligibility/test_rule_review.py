@@ -146,7 +146,10 @@ def _world(*, rule_extra=None, verified_syllabus=True, doc_extra=None,
            pages=(1, 2, 3), rule_status="draft"):
     rule = {
         "id": RULE, "exam_id": EXAM, "stream_id": None, "scope": "all",
-        "rule_type": "age_min", "value_num": 21, "value_text": None, "value_json": None,
+        # ELIG-1: was age_min (21). A verified baseline age row is impossible
+        # after migration 315 (age is cycle-only), so the gate tests review an
+        # attempts_max row instead; see test_verify_baseline_age_is_rejected.
+        "rule_type": "attempts_max", "value_num": 6, "value_text": None, "value_json": None,
         "is_knockout": True, "source_url": None, "source_notes": None,
         "source_document_id": DOC, "source_page_start": 1, "source_page_end": 2,
         "created_by": AUTHOR, "reviewer_status": rule_status,
@@ -333,3 +336,16 @@ def test_short_reason_is_422():
     sb = _ReviewSBStub(_world())
     r = _review(_client(sb), reason="short")
     assert r.status_code == 422, r.text
+
+
+def test_verify_baseline_age_is_rejected():
+    """ELIG-1: verifying a baseline age_min/age_max is refused before the RPC
+    (migration 315's CHECK forbids it; age is evaluated per cycle)."""
+    for rule_type in ("age_min", "age_max"):
+        sb = _ReviewSBStub(_world(rule_extra={"rule_type": rule_type, "value_num": 21}))
+        r = _review(_client(sb))
+        assert r.status_code == 422, r.text
+        assert r.json()["detail"]["error"] == "baseline_age_not_verifiable"
+        assert sb.db["exam_eligibility_rules"][0]["reviewer_status"] == "draft"
+        # Archiving or demoting an age row is still allowed.
+        assert _review(_client(sb), status="archived").status_code == 200

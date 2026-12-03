@@ -9,7 +9,7 @@ export default function useProfileData() {
   const [attemptRows, setAttemptRows] = useState([]);
   const [certRegistry, setCertRegistry] = useState([]);
   const [newCert, setNewCert] = useState({ certification_name: "", issuing_body: "", year_completed: "" });
-  const [newExp, setNewExp] = useState({ sector: "", role: "", organization: "", start_date: "", end_date: "" });
+  const [newExp, setNewExp] = useState({ sector: "", role: "", organization: "", start_date: "", end_date: "", experience_type: "", role_level: "", organisation_kind: "", employment_basis: "" });
   const [newAttempt, setNewAttempt] = useState({ exam_id: "", attempts_used: 0 });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);

@@ -27,6 +27,8 @@ from typing import Any, Iterable
 
 from cachetools import TTLCache
 
+from app.eligibility import marks as marks_mod
+
 logger = logging.getLogger("career_copilot.exam_eligibility.evaluator")
 
 
@@ -252,16 +254,39 @@ def _eval_discipline(required: str | None, profile: dict[str, Any]) -> str:
     return "pass" if any(_discipline_matches(req, f) for f in fields) else "fail"
 
 
+def _highest_record(records: list[dict[str, Any]]) -> dict[str, Any] | None:
+    best: tuple[int, dict[str, Any]] | None = None
+    for rec in records:
+        rank = _education_rank(rec.get("level"))
+        rank = -1 if rank is None else rank
+        if best is None or rank > best[0]:
+            best = (rank, rec)
+    return best[1] if best else None
+
+
+def _min_percentage_check(required: Any, profile: dict[str, Any]) -> dict[str, Any]:
+    """ELIG-1 (D1–D3, design lock): a standalone ``min_percentage`` is checked
+    against the HIGHEST-level record only, through app.eligibility.marks.
+    Inside a qualification_combination the record under test is ``_record``.
+    A profile with no per-record data falls back to its single
+    ``best_percentage`` as a self-reported value."""
+    policy = profile.get("_marks_policy")
+    record = profile.get("_record")
+    if record is None:
+        records = profile.get("education_records")
+        if records:
+            record = _highest_record(records)
+        elif profile.get("best_percentage") is not None:
+            record = {"grading_system": "percentage", "percentage": profile.get("best_percentage")}
+    if record is None:
+        return {"result": "missing", "explanation": "Add your marks to check the minimum percentage."}
+    return marks_mod.meets_min_percentage(record, required, policy)
+
+
 def _eval_min_percentage(required: Any, profile: dict[str, Any]) -> str:
     if required is None:
         return "pass"
-    pct = profile.get("best_percentage")
-    if pct is None:
-        return "missing"
-    try:
-        return "pass" if float(pct) >= float(required) else "fail"
-    except (TypeError, ValueError):
-        return "missing"
+    return _min_percentage_check(required, profile)["result"]
 
 
 def _eval_certification(required: str | None, profile: dict[str, Any]) -> str:
@@ -366,6 +391,7 @@ def _eval_qualification_combination(node: Any, profile: dict[str, Any]) -> str:
             "disciplines": rec.get("disciplines"),
             "best_percentage": rec.get("percentage"),
             "education_level": rec.get("level"),
+            "_record": rec,
         }
         outcomes.append(_eval_qc_tree(node, view))
     if "pass" in outcomes:
@@ -427,8 +453,15 @@ def evaluate_exam_for_user(
     missing: list[str] = []
     any_rule_checked = False
 
+    explanations: list[str] = []
+
+    # ELIG-1 design lock: age is cycle-only. On the baseline path (no
+    # cutoff_context) age_min / age_max rows are ignored completely; the cycle
+    # path keeps its cutoff-aware legacy handling.
+    age_rules = rules if cutoff_context is not None else []
+
     # ── age_min ──
-    rule = _pick_rule(rules, "age_min", scopes)
+    rule = _pick_rule(age_rules, "age_min", scopes)
     if rule:
         user_age, checkable = _age_for_rule(rule)
         if checkable:
@@ -443,7 +476,7 @@ def evaluate_exam_for_user(
                     return _decision("not_eligible", reasons, missing)
 
     # ── age_max ──
-    rule = _pick_rule(rules, "age_max", scopes)
+    rule = _pick_rule(age_rules, "age_max", scopes)
     if rule:
         user_age, checkable = _age_for_rule(rule)
         if checkable:
@@ -502,15 +535,32 @@ def evaluate_exam_for_user(
                 reasons.append(f"Restricted to {required} candidates.")
                 return _decision("not_eligible", reasons, missing)
 
-    # ── attempts_max ──
-    rule = _pick_rule(rules, "attempts_max", scopes)
-    if rule and user_attempts_used is not None:
+    # ── attempts_max — the MOST LENIENT row among the user's scopes wins;
+    #    value_text='unlimited' beats any number (ELIG-1 design lock). ──
+    attempt_rows = [
+        r for r in rules if r.get("rule_type") == "attempts_max" and r.get("scope") in scopes
+    ]
+    if attempt_rows and user_attempts_used is not None:
         any_rule_checked = True
-        if int(user_attempts_used) >= int(rule["value_num"]):
-            reasons.append(
-                f"Already used {user_attempts_used} of {int(rule['value_num'])} attempts."
-            )
-            return _decision("not_eligible", reasons, missing)
+        if any(_normalize_text(r.get("value_text")) == "unlimited" for r in attempt_rows):
+            explanations.append("Attempts: no limit applies to you.")
+        else:
+            limits = []
+            for r in attempt_rows:
+                try:
+                    limits.append(int(r["value_num"]))
+                except (KeyError, TypeError, ValueError):
+                    continue
+            if limits:
+                limit = max(limits)
+                if int(user_attempts_used) >= limit:
+                    reasons.append(
+                        f"Already used {user_attempts_used} of {limit} attempts."
+                    )
+                    return _decision("not_eligible", reasons, missing, explanations)
+                explanations.append(
+                    f"Attempts: {user_attempts_used} used of the {limit} allowed to you."
+                )
 
     # ── discipline / min_percentage / certification (stream-stable facts) ──
     for rule_type, field, fail_msg in (
@@ -524,13 +574,24 @@ def evaluate_exam_for_user(
         rule = _pick_rule(rules, rule_type, scopes)
         if not rule:
             continue
-        res = _eval_atomic(rule_type, rule.get("value_num"), rule.get("value_text"), profile)
+        if rule_type == "min_percentage" and rule.get("value_num") is not None:
+            check = _min_percentage_check(rule.get("value_num"), profile)
+            res = check["result"]
+            if check.get("explanation"):
+                explanations.append(check["explanation"])
+            if res == "missing" and check.get("needs") == marks_mod.NEEDS_CONVERSION_CERT:
+                field = "university_conversion_certificate"
+        else:
+            res = _eval_atomic(rule_type, rule.get("value_num"), rule.get("value_text"), profile)
         if res == "missing":
             missing.append(field)
         elif res == "fail" and rule.get("is_knockout", True):
             detail = rule.get("value_text") or rule.get("value_num")
-            reasons.append(f"{fail_msg} ({detail}).")
-            return _decision("not_eligible", reasons, missing)
+            if rule_type == "min_percentage" and explanations:
+                reasons.append(explanations[-1])
+            else:
+                reasons.append(f"{fail_msg} ({detail}).")
+            return _decision("not_eligible", reasons, missing, explanations)
         elif res == "pass":
             any_rule_checked = True
 
@@ -558,17 +619,20 @@ def evaluate_exam_for_user(
 
     # All known checks passed.
     if missing:
-        return _decision("conditional", reasons, missing)
+        return _decision("conditional", reasons, missing, explanations)
     if not any_rule_checked:
-        return _decision("unknown", reasons, missing)
-    return _decision("eligible", reasons, missing)
+        return _decision("unknown", reasons, missing, explanations)
+    return _decision("eligible", reasons, missing, explanations)
 
 
-def _decision(status: str, reasons: list[str], missing: list[str]) -> dict[str, Any]:
+def _decision(
+    status: str, reasons: list[str], missing: list[str], explanations: list[str] | None = None
+) -> dict[str, Any]:
     return {
         "status": status,
         "reasons": reasons,
         "missing_fields": sorted(set(missing)),
+        "explanations": list(explanations or []),
     }
 
 
@@ -642,12 +706,20 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
     ) or []
     profile: dict[str, Any] = dict(prof_rows[0]) if prof_rows else {}
 
-    # Education level: pick the highest level on file. A user with both 12th
-    # and graduation rows must satisfy a "graduation" rule with the latter.
+    # Every education record, each kept CORRELATED (level + discipline + marks
+    # + result status). ELIG-1: records carry the full marks / CGPA / formula
+    # fields for app.eligibility.marks, and results-awaited records are kept
+    # (flagged) for the cycle layer's result-awaited policy. The baseline view
+    # (``education_records`` / ``education_level`` / ``disciplines``) uses
+    # declared records only, as before.
     edu_rows = _safe(
         lambda: (
             supabase.table("aspirant_education")
-            .select("level, degree, stream, percentage, is_completed")
+            .select(
+                "level, degree, stream, percentage, cgpa, cgpa_basis, cgpa_formula_id, "
+                "grading_system, marks_obtained, marks_max, university_name, result_status, "
+                "result_expected_date, result_declared_date, is_completed"
+            )
             .eq("user_id", user_id)
             .limit(20)
             .execute()
@@ -655,35 +727,61 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
         ),
         default=[],
     ) or []
+    formula_ids = sorted({str(r["cgpa_formula_id"]) for r in edu_rows if r.get("cgpa_formula_id")})
+    formulas: dict[str, dict[str, Any]] = {}
+    if formula_ids:
+        for f in _safe(
+            lambda: (
+                supabase.table("cgpa_conversion_formulas")
+                .select("id, scale_max, multiplier, offset, reviewer_status")
+                .in_("id", formula_ids)
+                .eq("reviewer_status", "verified")
+                .execute()
+                .data
+            ),
+            default=[],
+        ) or []:
+            formulas[str(f["id"])] = f
+
     best_rank = -1
     best_level = None
     disciplines: list[str] = []
     best_percentage: float | None = None
     records: list[dict[str, Any]] = []
+    all_records: list[dict[str, Any]] = []
     for row in edu_rows:
-        if row.get("is_completed") is False:
+        awaited = row.get("result_status") == "awaited" or (
+            row.get("result_status") is None and row.get("is_completed") is False
+        )
+        rec_disc = [
+            row[key] for key in ("degree", "stream")
+            if isinstance(row.get(key), str) and row[key].strip()
+        ]
+        rec_pct: float | None = None
+        if row.get("percentage") is not None:
+            try:
+                rec_pct = float(row["percentage"])
+            except (TypeError, ValueError):
+                rec_pct = None
+        rec = {
+            **row,
+            "disciplines": rec_disc,
+            "percentage": rec_pct,
+            "level": row.get("level"),
+            "awaited": awaited,
+            "cgpa_formula": formulas.get(str(row.get("cgpa_formula_id"))),
+        }
+        all_records.append(rec)
+        if awaited:
             continue
         rank = _education_rank(row.get("level"))
         if rank is not None and rank > best_rank:
             best_rank = rank
             best_level = row.get("level")
-        rec_disc: list[str] = []
-        for key in ("degree", "stream"):
-            val = row.get(key)
-            if isinstance(val, str) and val.strip():
-                disciplines.append(val)
-                rec_disc.append(val)
-        rec_pct: float | None = None
-        pct = row.get("percentage")
-        if pct is not None:
-            try:
-                rec_pct = float(pct)
-                best_percentage = max(best_percentage or float("-inf"), rec_pct)
-            except (TypeError, ValueError):
-                pass
-        # One normalized record: discipline + percentage + level stay CORRELATED
-        # so a combination like "LLB AND 60%" must be satisfied by ONE qualification.
-        records.append({"disciplines": rec_disc, "percentage": rec_pct, "level": row.get("level")})
+        disciplines.extend(rec_disc)
+        if rec_pct is not None:
+            best_percentage = max(best_percentage or float("-inf"), rec_pct)
+        records.append(rec)
     if best_level:
         profile["education_level"] = best_level
     # Keyed presence (empty list, not absent) so the evaluator distinguishes
@@ -691,8 +789,26 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
     if edu_rows:
         profile["disciplines"] = disciplines
         profile["education_records"] = records
+        profile["all_education_records"] = all_records
     if best_percentage is not None:
         profile["best_percentage"] = best_percentage
+
+    exp_rows = _safe(
+        lambda: (
+            supabase.table("aspirant_experience")
+            .select(
+                "experience_type, role_level, employment_basis, organisation_kind, "
+                "start_date, end_date, years_experience"
+            )
+            .eq("user_id", user_id)
+            .limit(50)
+            .execute()
+            .data
+        ),
+        default=None,
+    )
+    if exp_rows is not None:
+        profile["experience_records"] = exp_rows
 
     cert_rows = _safe(
         lambda: (
@@ -779,7 +895,7 @@ def _load_streams_by_exam(
             _safe(
                 lambda b=batch: (
                     supabase.table("exam_streams")
-                    .select("id, exam_id, stream_key, name, is_active")
+                    .select("id, exam_id, stream_key, name, is_active, metadata")
                     .in_("exam_id", b)
                     .limit(_PER_BATCH_LIMIT)
                     .execute()
@@ -797,45 +913,82 @@ def _load_streams_by_exam(
     return out
 
 
-def _load_cycle_rules_by_stream(
-    supabase: Any, stream_ids: list[str]
-) -> dict[str, list[dict[str, Any]]]:
-    """Verified cycle-scoped eligibility rows, keyed by ``stream_id``.
+_CYCLE_EMBED = (
+    "exam_cycles!inner(id, exam_id, cycle_name, year, status, notification_date, "
+    "source_url, reviewed_at, reviewer_status)"
+)
 
-    ``exam_cycle_stream_eligibility`` (migration 248) is keyed on
-    ``(exam_cycle_id, stream_id)`` and every row is stream-scoped. We batch by
-    stream so the dashboard fan-out never trips an unordered per-query cap, and
-    pull the cut-off columns (``cutoff_date_basis`` / ``cutoff_date``) the
-    cutoff-aware evaluator needs. Only ``verified`` rows are read — pending/
-    rejected cycle rules never reach an aspirant.
+
+def _load_cycle_rules(
+    supabase: Any,
+) -> tuple[
+    dict[str, list[dict[str, Any]]],
+    dict[str, list[dict[str, Any]]],
+    dict[str, dict[str, Any]],
+]:
+    """Verified cycle-scoped eligibility rows AND their trust-gated cycles in
+    ONE read: ``(by_stream_id, cycle_wide_by_cycle_id, cycles_by_id)``.
+
+    ``exam_cycle_stream_eligibility`` (migrations 248/315) holds stream rows
+    and, since 315, cycle-wide rows (``stream_id`` NULL — the rules of
+    stream-less exams such as UPSC CSE). The owning ``exam_cycles`` row is
+    embedded (``!inner``) with the trust gate (migration 261) applied as
+    embedded filters, so the cycle metadata and the cycle → exam link arrive
+    with the rules — no separate ``exam_cycles`` round trip:
+
+      * ``reviewer_status='verified'`` on the rule AND on the cycle;
+      * the cycle's operational ``status`` in ``_CURRENT_CYCLE_STATUSES``.
+
+    The gate is re-checked here (defence in depth), so a rule whose cycle is
+    unverified, historical or absent never reaches a verdict. Read FRESH on
+    every summary (never cached): demoting a cycle takes effect immediately.
     """
-    if not stream_ids:
-        return {}
-    rows: list[dict[str, Any]] = []
-    for batch in _chunks(stream_ids, _EXAM_BATCH):
-        rows.extend(
-            _safe(
-                lambda b=batch: (
-                    supabase.table("exam_cycle_stream_eligibility")
-                    .select(
-                        "exam_cycle_id, stream_id, scope, rule_type, value_num, value_text, "
-                        "value_json, cutoff_date_basis, cutoff_date, is_knockout, reviewer_status, "
-                        "source_url, verified_at"
-                    )
-                    .in_("stream_id", b)
-                    .eq("reviewer_status", "verified")
-                    .limit(_PER_BATCH_LIMIT)
-                    .execute()
-                    .data
-                ),
-                default=[],
+    rows = _safe(
+        lambda: (
+            supabase.table("exam_cycle_stream_eligibility")
+            .select(
+                "exam_cycle_id, stream_id, scope, rule_type, value_num, value_text, "
+                "value_json, cutoff_date_basis, cutoff_date, is_knockout, reviewer_status, "
+                "source_url, verified_at, " + _CYCLE_EMBED
             )
-            or []
-        )
-    out: dict[str, list[dict[str, Any]]] = {}
-    for r in rows:
-        out.setdefault(r["stream_id"], []).append(r)
-    return out
+            .eq("reviewer_status", "verified")
+            .eq("exam_cycles.reviewer_status", "verified")
+            .in_("exam_cycles.status", list(_CURRENT_CYCLE_STATUSES))
+            .limit(_PER_BATCH_LIMIT)
+            .execute()
+            .data
+        ),
+        default=[],
+    ) or []
+    by_stream: dict[str, list[dict[str, Any]]] = {}
+    wide: dict[str, list[dict[str, Any]]] = {}
+    cycles_by_id: dict[str, dict[str, Any]] = {}
+    for raw in rows:
+        r = dict(raw)
+        cycle = r.pop("exam_cycles", None)
+        if (
+            r.get("reviewer_status") != "verified"
+            or not isinstance(cycle, dict)
+            or cycle.get("reviewer_status") != "verified"
+            or cycle.get("status") not in _CURRENT_CYCLE_STATUSES
+            or cycle.get("id") != r.get("exam_cycle_id")
+        ):
+            continue
+        cycles_by_id[cycle["id"]] = cycle
+        if r.get("stream_id") is None:
+            wide.setdefault(r["exam_cycle_id"], []).append(r)
+        else:
+            by_stream.setdefault(r["stream_id"], []).append(r)
+    return by_stream, wide, cycles_by_id
+
+
+def _stream_unit(streams: list[dict[str, Any]]) -> str:
+    """'post' when the exam's streams are posts (SSC CGL, D8), else 'stream'."""
+    for st in streams:
+        meta = st.get("metadata") if isinstance(st.get("metadata"), dict) else {}
+        if meta.get("unit") == "post":
+            return "post"
+    return "stream"
 
 
 def _unique_or_none(values: Any) -> Any:
@@ -853,55 +1006,15 @@ def _unique_or_none(values: Any) -> Any:
 _CURRENT_CYCLE_STATUSES: tuple[str, ...] = ("expected", "open", "active")
 
 
-def _load_verified_cycles(
-    supabase: Any, cycle_ids: list[Any]
-) -> dict[str, dict[str, Any]]:
-    """Verified, CURRENT ``exam_cycles`` metadata keyed by id — the trust gate
-    (migration 261) for the Compass current-cycle band.
-
-    Two independent gates (migration 261 keeps them separate):
-      * ``reviewer_status='verified'`` — an unreviewed cycle is never surfaced;
-      * operational ``status`` in ``_CURRENT_CYCLE_STATUSES`` — a cancelled /
-        closed / completed cycle is history, not *current*-cycle eligibility.
-
-    A cycle rule whose authoritative ``exam_cycles`` row fails either gate (or is
-    absent) is dropped by ``_cycle_band_for_exam`` — an unreviewed or historical
-    cycle is never shown, and baseline is never substituted for it.
-    """
-    ids = list({cid for cid in cycle_ids if cid})
-    if not ids:
-        return {}
-    out: dict[str, dict[str, Any]] = {}
-    for batch in _chunks(ids, _EXAM_BATCH):
-        rows = (
-            _safe(
-                lambda b=batch: (
-                    supabase.table("exam_cycles")
-                    .select(
-                        "id, cycle_name, year, status, notification_date, source_url, "
-                        "reviewed_at, reviewer_status"
-                    )
-                    .in_("id", b)
-                    .eq("reviewer_status", "verified")
-                    .in_("status", list(_CURRENT_CYCLE_STATUSES))
-                    .limit(_PER_BATCH_LIMIT)
-                    .execute()
-                    .data
-                ),
-                default=[],
-            )
-            or []
-        )
-        for r in rows:
-            out[r["id"]] = r
-    return out
-
-
 def _cycle_band_for_exam(
     streams: list[dict[str, Any]],
     cycle_rules_by_stream: dict[str, list[dict[str, Any]]],
     cycles_by_id: dict[str, dict[str, Any]],
     profile: dict[str, Any],
+    *,
+    exam_id: str | None = None,
+    cycle_wide_by_cycle: dict[str, list[dict[str, Any]]] | None = None,
+    baseline_rules: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any] | None:
     """The cutoff-aware, cycle-scoped provenance band for one exam, or ``None``
     when it carries no VERIFIED cycle signal — mirrors how exams with no baseline
@@ -934,18 +1047,38 @@ def _cycle_band_for_exam(
             ...
           ]
         }
+
+    ELIG-1: a cycle's rules are its cycle-wide rows (``stream_id`` NULL) merged
+    with each stream's rows (stream overrides), and each stream is judged by
+    :func:`cycle_semantics.evaluate_cycle_stream` — DOB window + relaxations,
+    result-awaited policy, typed experience, with the stream's baseline
+    qualification rules evaluated under the cycle's marks policy. Each stream
+    adds ``explanations`` and ``advantages``.
     """
-    # cycle_id -> [(stream, cycle_rules_for_that_stream), ...]
+    from app.exam_eligibility import cycle_semantics
+
+    wide = cycle_wide_by_cycle or {}
+    # cycle_id -> [(stream, that stream's own cycle rules), ...] in stream order
     per_cycle: dict[Any, list[tuple[dict[str, Any], list[dict[str, Any]]]]] = {}
     for st in streams:
         st_rules = cycle_rules_by_stream.get(st["id"], [])
-        if not st_rules:
-            continue
         by_cycle: dict[Any, list[dict[str, Any]]] = {}
         for r in st_rules:
             by_cycle.setdefault(r.get("exam_cycle_id"), []).append(r)
         for cycle_id, crules in by_cycle.items():
             per_cycle.setdefault(cycle_id, []).append((st, crules))
+    for cycle_id in wide if streams else ():
+        # Stream-less exams are judged at exam level (``cycle_evaluation``).
+        row = cycles_by_id.get(cycle_id)
+        if row is None or row.get("exam_id") != exam_id:
+            continue
+        targets = streams
+        present = {st["id"] for st, _ in per_cycle.get(cycle_id, [])}
+        for st in targets:
+            if st["id"] not in present:
+                per_cycle.setdefault(cycle_id, []).append((st, []))
+        order = {st["id"]: i for i, st in enumerate(targets)}
+        per_cycle[cycle_id].sort(key=lambda pair: order.get(pair[0]["id"], len(order)))
 
     cycle_entries: list[dict[str, Any]] = []
     all_stream_verdicts: list[dict[str, Any]] = []
@@ -956,8 +1089,14 @@ def _cycle_band_for_exam(
             # current-cycle verdict.
             continue
         stream_verdicts: list[dict[str, Any]] = []
-        for st, crules in stream_rulesets:
-            verdict = evaluate_cycle_eligibility(crules, profile, cycle=cycle_row)
+        for st, own_rules in stream_rulesets:
+            crules = cycle_semantics.merge_cycle_rules(wide.get(cycle_id, []), own_rules)
+            verdict = cycle_semantics.evaluate_cycle_stream(
+                crules,
+                profile,
+                cycle=cycle_row,
+                baseline_rules=_rules_for_stream(baseline_rules or [], st["id"]),
+            )
             # Per-stream resolved cut-off (the date age was actually measured on)
             # + per-stream rule provenance — unanimous across THIS stream's rules
             # or None, so a divergent rule never lends its source to the stream.
@@ -974,6 +1113,8 @@ def _cycle_band_for_exam(
                     "status": verdict["status"],
                     "reasons": verdict["reasons"],
                     "missing_fields": verdict["missing_fields"],
+                    "explanations": verdict.get("explanations", []),
+                    "advantages": verdict.get("advantages", []),
                     "cutoff_date": st_cutoff,
                     "source_url": _unique_or_none(
                         r.get("source_url") for r in crules if r.get("source_url")
@@ -1018,6 +1159,78 @@ def _cycle_band_for_exam(
     }
 
 
+def _cycle_evaluation_for_exam(
+    exam_id: Any,
+    cycle_wide_by_cycle: dict[str, list[dict[str, Any]]],
+    cycles_by_id: dict[str, dict[str, Any]],
+    profile: dict[str, Any],
+    baseline_rules: list[dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Exam-level cycle evaluation for a STREAM-LESS exam (UPSC CSE, NABARD):
+    the cycle-wide rules (``stream_id`` NULL) of its verified current cycle,
+    judged once. The most recent notification wins when several are current.
+    ``None`` when the exam has no verified current cycle-wide rules.
+    ``{status, reasons, missing_fields, explanations, advantages}``."""
+    from app.exam_eligibility import cycle_semantics
+
+    candidates = [
+        cycles_by_id[cid]
+        for cid in cycle_wide_by_cycle
+        if cid in cycles_by_id and cycles_by_id[cid].get("exam_id") == exam_id
+    ]
+    if not candidates:
+        return None
+    cycle = max(candidates, key=lambda c: (c.get("notification_date") or "", str(c.get("id"))))
+    verdict = cycle_semantics.evaluate_cycle_stream(
+        cycle_wide_by_cycle[cycle["id"]],
+        profile,
+        cycle=cycle,
+        baseline_rules=_rules_for_stream(baseline_rules, None),
+    )
+    return {
+        "status": verdict["status"],
+        "reasons": verdict["reasons"],
+        "missing_fields": verdict["missing_fields"],
+        "explanations": verdict.get("explanations", []),
+        "advantages": verdict.get("advantages", []),
+    }
+
+
+def _fold_exam_status(baseline: dict[str, Any] | None, cycle_eval: dict[str, Any]) -> dict[str, Any]:
+    """Fold a stream-less exam's cycle evaluation into its overall verdict.
+
+    Both are requirements on the SAME candidature, so they combine as a
+    stream verdict's components do (``cycle_semantics._STATUS_ORDER``:
+    not_eligible > unknown > conditional > eligible). A baseline that checked
+    nothing (``unknown`` with no reasons and no missing fields — e.g. only
+    ignored age rows) carries no signal and does not mask the cycle verdict.
+    """
+    from app.exam_eligibility.cycle_semantics import _STATUS_ORDER
+
+    parts = [cycle_eval]
+    if baseline is not None and not (
+        baseline["status"] == "unknown"
+        and not baseline.get("reasons")
+        and not baseline.get("missing_fields")
+    ):
+        parts.append(baseline)
+    status = next(s for s in _STATUS_ORDER if any(p["status"] == s for p in parts))
+    reasons: list[str] = []
+    missing: list[str] = []
+    explanations: list[str] = []
+    for p in parts:
+        if p["status"] == status:
+            reasons.extend(r for r in p.get("reasons") or [] if r not in reasons)
+        missing.extend(m for m in p.get("missing_fields") or [] if m not in missing)
+        explanations.extend(e for e in p.get("explanations") or [] if e not in explanations)
+    return {
+        "status": status,
+        "reasons": reasons,
+        "missing_fields": missing if status in ("conditional", "unknown") else [],
+        "explanations": explanations,
+    }
+
+
 def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
     """Return the four-bucket summary for the dashboard / onboarding card.
 
@@ -1025,13 +1238,22 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
 
         {
             "eligible":      [{exam_id, slug, name, reasons, missing_fields,
-                               streams, cycle}, ...],
+                               explanations, streams, cycle, cycle_evaluation,
+                               stream_unit, eligible_stream_count,
+                               total_stream_count}, ...],
             "conditional":   [...],
             "not_eligible":  [...],
             "unknown":       [...],
             "evaluated_at":  "<iso>",
-            "rule_count":    int
+            "rule_count":    int,
+            "coverage":      {"verified_exam_count": int}
         }
+
+    ELIG-1: ``cycle_evaluation`` is the exam-level verdict of a STREAM-LESS
+    exam's verified current cycle-wide rules ({status, reasons,
+    missing_fields, explanations, advantages}; ``None`` for exams with
+    streams, whose cycle rules are judged per stream inside ``cycle``). It is
+    folded into the exam's bucket (:func:`_fold_exam_status`).
 
     Each item's baseline verdict places it in a bucket; ``streams`` is the
     additive per-stream *baseline* breakdown, and ``cycle`` is the additive
@@ -1051,17 +1273,22 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
     exam_rows = list_active_exams(supabase, limit=500)
 
     exam_ids = [e["id"] for e in exam_rows]
-    rules_by_exam = _load_rules_by_exam(supabase, exam_ids)
-    streams_by_exam = _load_streams_by_exam(supabase, exam_ids)
-    all_stream_ids = [st["id"] for sts in streams_by_exam.values() for st in sts]
-    cycle_rules_by_stream = _load_cycle_rules_by_stream(supabase, all_stream_ids)
-    # Trust gate (migration 261): only verified exam_cycles feed the cycle band.
-    all_cycle_ids = [
-        r.get("exam_cycle_id")
-        for rules in cycle_rules_by_stream.values()
-        for r in rules
-    ]
-    cycles_by_id = _load_verified_cycles(supabase, all_cycle_ids)
+    # The three exam-scoped reads are independent, so they run concurrently:
+    # the cycle read (rules + embedded trust-gated cycles, one round trip) adds
+    # no step to the summary's critical path.
+    if exam_ids:
+        from concurrent.futures import ThreadPoolExecutor
+
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            f_rules = pool.submit(_load_rules_by_exam, supabase, exam_ids)
+            f_streams = pool.submit(_load_streams_by_exam, supabase, exam_ids)
+            f_cycles = pool.submit(_load_cycle_rules, supabase)
+            rules_by_exam = f_rules.result()
+            streams_by_exam = f_streams.result()
+            cycle_rules_by_stream, cycle_wide_by_cycle, cycles_by_id = f_cycles.result()
+    else:
+        rules_by_exam, streams_by_exam = {}, {}
+        cycle_rules_by_stream, cycle_wide_by_cycle, cycles_by_id = {}, {}, {}
     profile = _load_user_profile(supabase, user_id)
 
     buckets: dict[str, list[dict[str, Any]]] = {
@@ -1071,23 +1298,58 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
         "unknown": [],
     }
     rule_count = 0
+    verified_exam_count = 0
     for exam in exam_rows:
         rules = rules_by_exam.get(exam["id"], [])
         rule_count += len(rules)
-        # Exams with no verified rules are intentionally omitted from
-        # ``unknown`` — they carry no signal to admins yet either.
-        if not rules:
+        exam_streams = streams_by_exam.get(exam["id"], [])
+        # Additive cycle provenance band (Lane R §4): cutoff-aware, cycle-scoped
+        # verdicts kept SEPARATE from the baseline verdict. ``None`` when the
+        # exam carries no verified cycle rules.
+        cycle_band = _cycle_band_for_exam(
+            exam_streams,
+            cycle_rules_by_stream,
+            cycles_by_id,
+            profile,
+            exam_id=exam["id"],
+            cycle_wide_by_cycle=cycle_wide_by_cycle,
+            baseline_rules=rules,
+        )
+        # Stream-less exam (UPSC CSE, NABARD): its cycle-wide rules are judged
+        # once, at exam level. Never a pseudo-stream.
+        cycle_evaluation = (
+            None
+            if exam_streams
+            else _cycle_evaluation_for_exam(
+                exam["id"], cycle_wide_by_cycle, cycles_by_id, profile, rules
+            )
+        )
+        # Exams with no verified rules (baseline or current-cycle) are omitted
+        # from ``unknown`` — they carry no signal to admins yet either.
+        if not rules and cycle_band is None and cycle_evaluation is None:
             continue
-        # Exam-WIDE verdict uses only common (stream_id NULL) rules — unchanged
-        # bucket semantics, so existing consumers are backward-compatible.
-        common_rules = _rules_for_stream(rules, None)
-        result = evaluate_exam_for_user(common_rules, profile)
+        verified_exam_count += 1
+        if cycle_evaluation is not None:
+            baseline = (
+                evaluate_exam_for_user(_rules_for_stream(rules, None), profile) if rules else None
+            )
+            result = _fold_exam_status(baseline, cycle_evaluation)
+        elif rules:
+            # Exam-WIDE verdict uses only common (stream_id NULL) rules —
+            # unchanged bucket semantics for exams with baseline rules.
+            common_rules = _rules_for_stream(rules, None)
+            result = evaluate_exam_for_user(common_rules, profile)
+        else:
+            # ELIG-1: an exam verified only at cycle level is bucketed by its
+            # current-cycle verdict.
+            result = {"status": cycle_band["status"], "reasons": [], "missing_fields": [],
+                      "explanations": []}
 
         # Additive per-stream breakdown: each stream evaluated against common +
         # its own stream-specific rules (stream rules override). Streams with no
         # stream-specific rule simply mirror the common verdict.
         streams_out: list[dict[str, Any]] = []
-        for st in streams_by_exam.get(exam["id"], []):
+        for st in exam_streams if rules else []:
             st_result = evaluate_exam_for_user(_rules_for_stream(rules, st["id"]), profile)
             streams_out.append(
                 {
@@ -1097,16 +1359,18 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
                     "status": st_result["status"],
                     "reasons": st_result["reasons"],
                     "missing_fields": st_result["missing_fields"],
+                    "explanations": st_result.get("explanations", []),
+                    "advantages": [],
                 }
             )
 
-        # Additive cycle provenance band (Lane R §4): cutoff-aware, cycle-scoped
-        # verdicts kept SEPARATE from the baseline verdict above. ``None`` when
-        # the exam carries no verified cycle rules.
-        cycle_band = _cycle_band_for_exam(
-            streams_by_exam.get(exam["id"], []), cycle_rules_by_stream, cycles_by_id, profile
+        # "Eligible for N of M posts/streams": the current verified cycle when
+        # there is one, else the baseline per-stream breakdown.
+        counted = (
+            [st for st in cycle_band["cycles"][0]["streams"] if st.get("stream_id")]
+            if cycle_band
+            else streams_out
         )
-
         buckets[result["status"]].append(
             {
                 "exam_id": exam["id"],
@@ -1114,8 +1378,13 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
                 "name": exam.get("name"),
                 "reasons": result["reasons"],
                 "missing_fields": result["missing_fields"],
+                "explanations": result.get("explanations", []),
                 "streams": streams_out,
                 "cycle": cycle_band,
+                "cycle_evaluation": cycle_evaluation,
+                "stream_unit": _stream_unit(exam_streams),
+                "eligible_stream_count": sum(1 for st in counted if st["status"] == "eligible"),
+                "total_stream_count": len(counted),
             }
         )
 
@@ -1124,4 +1393,5 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
         **buckets,
         "evaluated_at": datetime.now(timezone.utc).isoformat(),
         "rule_count": rule_count,
+        "coverage": {"verified_exam_count": verified_exam_count},
     }
