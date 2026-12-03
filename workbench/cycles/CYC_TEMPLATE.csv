@@ -1,4 +1,6 @@
-cycle_id,exam_slug,year,session,cycle_name,status,notification_date,application_start,application_end,exam_start,exam_end,source_url,source_note,planner_activation_enabled,reviewer_note
+cycle_id,exam_slug,year,session,cycle_name,status,notification_date,application_start,application_end,exam_start,exam_end,source_url,source_note,planner_activation_enabled,reviewer_note,reviewer_status
+# Two admins, one file: admin A runs --mode commit (rows land reviewed), admin B runs --mode verify (rows land verified).
+# reviewer_status is optional (the column may be omitted): empty | reviewed | verified. "verified" is imported as reviewed; only verify mode verifies.
 # Example rows (lines starting with # are ignored by the importer; copy one and drop the leading "# "):
-# ,national-ssc-combined-graduate-level-cgl,2025,,SSC CGL 2025,completed,2025-06-09,2025-06-09,2025-07-04,2025-09-12,2025-09-26,https://ssc.gov.in/example-notice.pdf,Notice dated 2025-06-09,false,Dates checked against the official notice
-# ,national-ugc-net,2025,II,UGC NET December 2025,expected,,,,2025-12-31,2026-01-07,https://ugcnet.nta.ac.in/example-notice.pdf,Session II public notice,false,
+# ,national-ssc-combined-graduate-level-cgl,2025,,SSC CGL 2025,completed,2025-06-09,2025-06-09,2025-07-04,2025-09-12,2025-09-26,https://ssc.gov.in/example-notice.pdf,Notice dated 2025-06-09,false,Dates checked against the official notice,verified
+# ,national-ugc-net,2025,II,UGC NET December 2025,expected,,,,2025-12-31,2026-01-07,https://ugcnet.nta.ac.in/example-notice.pdf,Session II public notice,false,,

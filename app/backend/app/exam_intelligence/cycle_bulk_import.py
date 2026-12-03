@@ -1,38 +1,38 @@
 """CYC-1 — bulk import of ``public.exam_cycles`` from a reviewed CSV.
 
-Two modes over the same plan:
+Two phases, two admins, one CSV:
 
-* ``dry_run`` — parse + validate + match, report every row; writes nothing.
-* ``commit``  — refuses if ANY row has an error; otherwise applies every
-  ``create``/``update`` row and lands it ``reviewer_status='verified'`` through
-  ``review_exam_cycle()`` (migration 261), the same RPC the CMS review endpoint
-  calls. ``skip`` rows (already identical and verified) are not touched, so a
-  re-run of the same file is a no-op.
+* ``commit`` (and its dry-run) — parse + validate + match; refuses if ANY row
+  has an error; otherwise creates/updates cycles and lands them
+  ``reviewer_status='reviewed'`` AT MOST. New rows carry ``created_by`` = the
+  calling admin; ``created_by`` on existing rows is never touched. Commit never
+  promotes to ``verified``.
+* ``verify`` (and its dry-run) — a SECOND admin posts the same CSV and promotes
+  ``reviewed -> verified`` as themselves. It writes no fields: every importable
+  value stored must equal the file, so the verifier attests the file they read is
+  what is stored. ``review_exam_cycle()``'s reviewer-separation rule applies
+  unchanged and is checked at plan time (author unknown or == caller -> row error).
 
-Trust gate — what this module does NOT do
------------------------------------------
-It never writes ``reviewer_status`` to promote a row. Promotion is two RPC
-calls (``draft -> reviewed -> verified``) and the RPC's reviewer-separation rule
-applies unchanged: the calling admin (the reviewer) must differ from the
-cycle's ``created_by``, and a cycle with no ``created_by`` is not promotable.
-A bulk file therefore needs an ``author_id`` — the admin who prepared the CSV —
-which is stamped as ``created_by`` on created rows and on legacy rows whose
-authorship is NULL. An existing non-NULL ``created_by`` is never overwritten.
-Rows that cannot satisfy separation are reported as errors at plan time.
+Review state moves ONLY through ``review_exam_cycle()`` (migration 261). No
+``exam_cycles`` write in this module carries ``reviewer_status``, including the
+rollback.
 
 Atomicity
 ---------
 PostgREST gives no multi-statement transaction and CYC-1 adds no migration, so
 "all rows or none" is: (1) the whole file is validated before the first write,
 and (2) any failure during apply triggers a compensating rollback (AGENTS.md
-pattern 7) — rows created by this run are deleted and updated rows are restored
-to their pre-import snapshot, including the trust state they already held.
-Audit rows written by the RPC during a rolled-back run are left in place (audit
-is append-only) and a ``…bulk_import.rollback`` row records the reversal.
+pattern 7). Created rows are deleted; updated rows get their field values back
+and their status set through the RPC to at most ``reviewed``. A cycle that was
+``verified`` before a failed commit therefore ends ``reviewed`` and is listed as
+"needs re-verify" — the import cannot and does not restore ``verified`` itself.
+Audit rows from a rolled-back run stay (append-only) and a
+``…bulk_import.rollback`` row records the reversal.
 """
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import logging
 import re
@@ -51,6 +51,10 @@ CSV_COLUMNS: tuple[str, ...] = (
     "exam_start", "exam_end", "source_url", "source_note",
     "planner_activation_enabled", "reviewer_note",
 )
+# Optional 16th column. Commit imports `verified` as `reviewed` (A2).
+OPTIONAL_COLUMNS: tuple[str, ...] = ("reviewer_status",)
+FILE_REVIEW_STATES = ("", "reviewed", "verified")
+MODES = ("commit", "verify")
 SESSIONS = ("", "I", "II")
 YEAR_MIN, YEAR_MAX = 2020, 2026
 MAX_ROWS = 2000
@@ -135,10 +139,14 @@ class CycleImportError(ValueError):
 class CycleImportApplyError(RuntimeError):
     """Apply failed after validation; carries the rollback outcome (HTTP 500)."""
 
-    def __init__(self, message: str, *, rolled_back: bool, rollback_errors: list[str]):
+    def __init__(
+        self, message: str, *, rolled_back: bool, rollback_errors: list[str],
+        needs_reverify: list[dict[str, Any]],
+    ):
         super().__init__(message)
         self.rolled_back = rolled_back
         self.rollback_errors = rollback_errors
+        self.needs_reverify = needs_reverify
 
 
 # ── Small helpers ────────────────────────────────────────────────────────────
@@ -182,6 +190,10 @@ def review_reason(reviewer: str) -> str:
     return f"CYC-1 bulk import; CSV reviewed by {reviewer}"
 
 
+def verify_reason(reviewer: str) -> str:
+    return f"CYC-1 bulk verify; CSV reviewed by {reviewer}"
+
+
 # ── CSV parsing (L1) ─────────────────────────────────────────────────────────
 
 
@@ -190,7 +202,7 @@ def parse_csv(content: bytes) -> list[tuple[int, dict[str, str]]]:
 
     Lines whose first cell starts with ``#`` and blank lines are ignored, so the
     template's commented example rows are inert. The header must be exactly
-    ``CSV_COLUMNS`` (names and order).
+    ``CSV_COLUMNS`` (names and order), optionally followed by ``reviewer_status``.
     """
     try:
         text = content.decode("utf-8-sig")
@@ -209,16 +221,19 @@ def parse_csv(content: bytes) -> list[tuple[int, dict[str, str]]]:
                 continue
             if header is None:
                 header = [c.strip() for c in cells]
-                if tuple(header) != CSV_COLUMNS:
+                if tuple(header) not in (CSV_COLUMNS, CSV_COLUMNS + OPTIONAL_COLUMNS):
                     raise CycleImportError(
                         "CSV header must be exactly: " + ",".join(CSV_COLUMNS)
+                        + " (optionally followed by reviewer_status)"
                     )
                 continue
-            if len(cells) != len(CSV_COLUMNS):
+            if len(cells) != len(header):
                 raise CycleImportError(
-                    f"line {line}: expected {len(CSV_COLUMNS)} columns, got {len(cells)}"
+                    f"line {line}: expected {len(header)} columns, got {len(cells)}"
                 )
-            rows.append((line, {k: v.strip() for k, v in zip(CSV_COLUMNS, cells)}))
+            row = dict.fromkeys(OPTIONAL_COLUMNS, "")
+            row.update({k: v.strip() for k, v in zip(header, cells)})
+            rows.append((line, row))
     except csv.Error as exc:
         raise CycleImportError(f"CSV parse failed: {exc}") from exc
 
@@ -310,6 +325,10 @@ def _parse_row(raw: dict[str, str]) -> tuple[dict[str, Any], list[str]]:
     if flag not in ("", "true", "false"):
         errors.append('planner_activation_enabled: must be "true", "false" or empty')
     out["planner_activation_enabled"] = flag == "true"
+
+    if raw["reviewer_status"] not in FILE_REVIEW_STATES:
+        errors.append('reviewer_status: must be "reviewed", "verified" or empty')
+    out["reviewer_status"] = raw["reviewer_status"]
 
     for field in ("source_note", "reviewer_note"):
         if len(raw[field]) > MAX_NOTE_LEN:
@@ -418,20 +437,15 @@ def build_plan(
     content: bytes,
     *,
     reviewer: str,
-    author_id: str | None,
+    mode: str = "commit",
 ) -> dict[str, Any]:
     """Parse, validate and match every row. Performs reads only."""
+    if mode not in MODES:
+        raise CycleImportError(f"mode must be one of {list(MODES)}")
     reviewer = (reviewer or "").strip()
     if not reviewer or len(reviewer) > MAX_REVIEWER_LEN:
         raise CycleImportError(f"reviewer is required (1-{MAX_REVIEWER_LEN} characters)")
-    author_id = (author_id or "").strip() or None
-    if author_id and not _is_uuid(author_id):
-        raise CycleImportError("author_id must be a UUID")
     actor_id = str(actor.get("id") or "")
-    if author_id and author_id == actor_id:
-        raise CycleImportError(
-            "author_id must differ from the importing admin (reviewer separation)"
-        )
 
     raw_rows = parse_csv(content)
     entries: list[dict[str, Any]] = []
@@ -561,46 +575,24 @@ def build_plan(
                     "enabled after this import: " + ", ".join(others)
                 )
 
-    # Action + diffs + reviewer-separation preflight
+    # Action + diffs. ``commit`` plans writes up to `reviewed`; ``verify`` plans
+    # the second admin's reviewed -> verified promotion and writes no fields.
     report_rows: list[dict[str, Any]] = []
     for e in entries:
         p, errs, exam, existing = e["parsed"], e["errors"], e["exam"], e["existing"]
         diffs: dict[str, Any] = {}
+        notes: list[str] = []
         action = "error"
-        needs_review = False
         if not errs and exam is not None:
             desired = _desired_state(p, existing)
-            if existing is None:
-                action, needs_review = "create", True
-                diffs = {k: {"from": None, "to": v} for k, v in desired.items()
-                         if k != "metadata" and v not in (None, False)}
-                for key in METADATA_KEYS:
-                    if desired["metadata"].get(key):
-                        diffs[f"metadata.{key}"] = {"from": None, "to": desired["metadata"][key]}
-                creator = author_id
-            else:
-                diffs = _diff(existing, desired)
-                current = existing.get("reviewer_status") or "draft"
-                needs_review = current != "verified" or _is_material(diffs)
-                if current != "verified":
-                    diffs["reviewer_status"] = {"from": current, "to": "verified"}
-                action = "update" if diffs else "skip"
-                creator = existing.get("created_by") or author_id
-            if needs_review:
-                if not creator:
-                    errs.append(
-                        "reviewer_separation: cycle has no author (created_by); "
-                        "supply author_id — the admin who prepared this CSV"
-                    )
-                elif str(creator) == actor_id:
-                    errs.append(
-                        "reviewer_separation: the importing admin authored this cycle "
-                        "and cannot verify it; a different admin must run the import"
-                    )
             e["desired"] = desired
+            if mode == "verify":
+                action = _plan_verify_row(existing, desired, actor_id, errs, diffs)
+            else:
+                action = _plan_commit_row(p, existing, desired, diffs, notes, errs)
         if errs:
             action = "error"
-        e["action"], e["diffs"], e["needs_review"] = action, diffs, needs_review
+        e["action"], e["diffs"] = action, diffs
         report_rows.append({
             "row_num": e["row_num"],
             "exam_slug": p["exam_slug"],
@@ -608,20 +600,105 @@ def build_plan(
             "cycle_id": str(existing["id"]) if existing else None,
             "action": action,
             "diffs": diffs if action != "error" else {},
+            "notes": notes if action != "error" else [],
             "errors": list(errs),
         })
 
-    totals = {a: sum(1 for r in report_rows if r["action"] == a)
-              for a in ("create", "update", "skip", "error")}
+    actions = ("verify", "skip", "error") if mode == "verify" else ("create", "update", "skip", "error")
+    totals = {a: sum(1 for r in report_rows if r["action"] == a) for a in actions}
     totals["rows"] = len(report_rows)
     return {
         "ok": totals["error"] == 0,
+        "mode": mode,
         "reviewer": reviewer,
-        "author_id": author_id,
+        "file_sha256": hashlib.sha256(content).hexdigest(),
         "totals": totals,
         "rows": report_rows,
         "_entries": entries,
     }
+
+
+def _plan_commit_row(
+    parsed: dict[str, Any],
+    existing: dict[str, Any] | None,
+    desired: dict[str, Any],
+    diffs: dict[str, Any],
+    notes: list[str],
+    errs: list[str],
+) -> str:
+    """Commit never goes past `reviewed` (A2)."""
+    if parsed["reviewer_status"] == "verified":
+        notes.append(
+            "file says reviewer_status=verified; imported as reviewed — "
+            "a second admin must run verify mode"
+        )
+    if existing is None:
+        diffs.update({k: {"from": None, "to": v} for k, v in desired.items()
+                      if k != "metadata" and v not in (None, False)})
+        for key in METADATA_KEYS:
+            if desired["metadata"].get(key):
+                diffs[f"metadata.{key}"] = {"from": None, "to": desired["metadata"][key]}
+        diffs["reviewer_status"] = {"from": None, "to": "reviewed"}
+        return "create"
+
+    diffs.update(_diff(existing, desired))
+    current = existing.get("reviewer_status") or "draft"
+    if current == "draft":
+        diffs["reviewer_status"] = {"from": "draft", "to": "reviewed"}
+    elif current == "verified" and _is_material(diffs):
+        if not existing.get("created_by"):
+            # created_by is never stamped on existing rows (A1), and
+            # review_exam_cycle() refuses -> verified without an author. Demoting
+            # this live cycle would leave no path back to verified.
+            errs.append(
+                "cycle is verified and has no author (created_by); a material edit "
+                "would demote it with no way to re-verify it"
+            )
+            return "error"
+        diffs["reviewer_status"] = {"from": "verified", "to": "reviewed"}
+        notes.append(
+            "cycle is verified; this edit demotes it to reviewed and hides it from "
+            "aspirants until a second admin runs verify mode"
+        )
+    if not diffs:
+        if current == "reviewed":
+            notes.append("already imported; awaiting verify mode by a second admin")
+        return "skip"
+    return "update"
+
+
+def _plan_verify_row(
+    existing: dict[str, Any] | None,
+    desired: dict[str, Any],
+    actor_id: str,
+    errs: list[str],
+    diffs: dict[str, Any],
+) -> str:
+    """Verify writes no fields: the verifier attests the file equals what is stored (A3)."""
+    if existing is None:
+        errs.append("cycle does not exist; run commit mode first")
+        return "error"
+    for field in _diff(existing, desired):
+        errs.append(f"stored value differs from file: {field}")
+    current = existing.get("reviewer_status") or "draft"
+    if current == "verified":
+        return "error" if errs else "skip"
+    if current != "reviewed":
+        errs.append(f"cycle is '{current}', not 'reviewed'; run commit mode first")
+    creator = existing.get("created_by")
+    if not creator:
+        errs.append(
+            "reviewer_separation: cycle has no author (created_by); it cannot be "
+            "verified through the import"
+        )
+    elif str(creator) == actor_id:
+        errs.append(
+            "reviewer_separation: you authored this cycle; a different admin must verify it"
+        )
+    if errs:
+        return "error"
+    diffs["reviewer_status"] = {"from": "reviewed", "to": "verified"}
+    return "verify"
 
 
 def public_report(plan: dict[str, Any], *, mode: str, committed: bool) -> dict[str, Any]:
@@ -630,13 +707,13 @@ def public_report(plan: dict[str, Any], *, mode: str, committed: bool) -> dict[s
         "mode": mode,
         "committed": committed,
         "reviewer": plan["reviewer"],
-        "author_id": plan["author_id"],
+        "file_sha256": plan["file_sha256"],
         "totals": plan["totals"],
         "rows": plan["rows"],
     }
 
 
-# ── Apply (L4) ───────────────────────────────────────────────────────────────
+# ── Apply ────────────────────────────────────────────────────────────────────
 
 
 def _review(supabase: Any, actor: dict, cycle_id: str, expected: str, target: str, reason: str) -> None:
@@ -651,14 +728,6 @@ def _review(supabase: Any, actor: dict, cycle_id: str, expected: str, target: st
             "p_actor_email": actor.get("email"),
         },
     ).execute()
-
-
-def _promote(supabase: Any, actor: dict, cycle_id: str, current: str, reason: str) -> None:
-    if current == "draft":
-        _review(supabase, actor, cycle_id, "draft", "reviewed", reason)
-        current = "reviewed"
-    if current == "reviewed":
-        _review(supabase, actor, cycle_id, "reviewed", "verified", reason)
 
 
 def _audit(supabase: Any, actor: dict, action: str, entity_id: str | None, new_value: dict) -> None:
@@ -678,49 +747,128 @@ def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
+# Field values put back by a rollback. Review-state columns (reviewer_status,
+# reviewed_by, reviewed_at) are deliberately absent: review state moves only
+# through review_exam_cycle().
 _SNAPSHOT_FIELDS = (
     "year", "cycle_name", "status", *DATE_FIELDS, "source_url", "metadata",
-    "planner_activation_enabled", "created_by", "updated_at",
+    "planner_activation_enabled", "updated_at",
 )
 
 
-def _rollback(supabase: Any, undo: list[dict[str, Any]]) -> list[str]:
+def _current_status(supabase: Any, cycle_id: str) -> str:
+    rows = (
+        supabase.table("exam_cycles").select("id, reviewer_status")
+        .eq("id", cycle_id).limit(1).execute().data
+    ) or []
+    if not rows:
+        raise RuntimeError("cycle no longer exists")
+    return rows[0].get("reviewer_status") or "draft"
+
+
+def _rollback(
+    supabase: Any, actor: dict, undo: list[dict[str, Any]], reason: str,
+) -> tuple[list[str], list[dict[str, Any]]]:
+    """Undo applied steps in reverse. Returns ``(errors, needs_reverify)``.
+
+    Review state is restored ONLY through review_exam_cycle() and never past
+    `reviewed`: a cycle that was `verified` before the run ends `reviewed` and is
+    returned in ``needs_reverify`` for a second admin to verify again.
+    """
     errors: list[str] = []
+    needs_reverify: list[dict[str, Any]] = []
     for step in reversed(undo):
+        cycle_id = step["id"]
         try:
             if step["kind"] == "created":
-                supabase.table("exam_cycles").delete().eq("id", step["id"]).execute()
+                supabase.table("exam_cycles").delete().eq("id", cycle_id).execute()
+                continue
+            if step["kind"] == "verified":
+                if _current_status(supabase, cycle_id) == "verified":
+                    _review(supabase, actor, cycle_id, "verified", "reviewed", reason)
                 continue
             snap = step["snapshot"]
-            restore = {f: snap.get(f) for f in _SNAPSHOT_FIELDS}
-            # Step 1 lands draft so the 261 trigger admits the material restore.
-            supabase.table("exam_cycles").update(
-                {**restore, "reviewer_status": "draft", "reviewed_by": None, "reviewed_at": None}
-            ).eq("id", step["id"]).execute()
-            # Step 2 puts back the review state the row held BEFORE this run. It
-            # is a snapshot restore, never a state the row had not already earned.
             prior = snap.get("reviewer_status") or "draft"
-            if prior != "draft":
-                supabase.table("exam_cycles").update({
-                    "reviewer_status": prior,
-                    "reviewed_by": snap.get("reviewed_by"),
-                    "reviewed_at": snap.get("reviewed_at"),
-                    "updated_at": snap.get("updated_at"),
-                }).eq("id", step["id"]).execute()
+            current = _current_status(supabase, cycle_id)
+            if step["material"] and current != "draft":
+                # The 261 trigger admits a material restore only on a draft row.
+                _review(supabase, actor, cycle_id, current, "draft", reason)
+                current = "draft"
+            supabase.table("exam_cycles").update(
+                {f: snap.get(f) for f in _SNAPSHOT_FIELDS}
+            ).eq("id", cycle_id).execute()
+            if current == "draft" and prior in ("reviewed", "verified"):
+                _review(supabase, actor, cycle_id, "draft", "reviewed", reason)
+                current = "reviewed"
+            elif prior == "draft" and current != "draft":
+                _review(supabase, actor, cycle_id, current, "draft", reason)
+            if prior == "verified" and current != "verified":
+                needs_reverify.append({
+                    "cycle_id": cycle_id,
+                    "exam_slug": step["exam_slug"],
+                    "year": snap.get("year"),
+                    "cycle_name": snap.get("cycle_name"),
+                })
         except Exception as exc:  # noqa: BLE001
-            logger.exception("cycle bulk import rollback failed for %s", step.get("id"))
-            errors.append(f"{step.get('id')}: {exc}")
-    return errors
+            logger.exception("cycle bulk import rollback failed for %s", cycle_id)
+            errors.append(f"{cycle_id}: {exc}")
+    return errors, needs_reverify
+
+
+def _fail(
+    supabase: Any, actor: dict, plan: dict[str, Any], undo: list[dict[str, Any]],
+    current_row: int | None, exc: Exception,
+) -> CycleImportApplyError:
+    logger.exception("cycle bulk %s failed at line %s; rolling back", plan["mode"], current_row)
+    reason = f"CYC-1 bulk {plan['mode']} rollback; CSV reviewed by {plan['reviewer']}"
+    rollback_errors, needs_reverify = _rollback(supabase, actor, undo, reason)
+    try:
+        _audit(supabase, actor, AUDIT_ROLLBACK_ACTION, None, {
+            "mode": plan["mode"],
+            "caller_id": actor.get("id"),
+            "file_sha256": plan["file_sha256"],
+            "failed_row_num": current_row,
+            "error": str(exc),
+            "rolled_back_cycle_ids": [s["id"] for s in undo],
+            "rollback_errors": rollback_errors,
+            "needs_reverify": needs_reverify,
+        })
+    except Exception:  # noqa: BLE001
+        logger.exception("cycle bulk import rollback audit failed")
+    return CycleImportApplyError(
+        f"{plan['mode']} failed at line {current_row}: {exc}",
+        rolled_back=not rollback_errors,
+        rollback_errors=rollback_errors,
+        needs_reverify=needs_reverify,
+    )
+
+
+def _audit_row(plan: dict[str, Any], actor: dict, e: dict[str, Any], reason: str) -> dict[str, Any]:
+    return {
+        "mode": plan["mode"],
+        "caller_id": actor.get("id"),
+        "file_sha256": plan["file_sha256"],
+        "action": e["action"],
+        "row_num": e["row_num"],
+        "exam_slug": e["parsed"]["exam_slug"],
+        "diffs": e["diffs"],
+        "reason": reason,
+        "reviewer": plan["reviewer"],
+        "reviewer_note": e["parsed"]["reviewer_note"] or None,
+        "previous": e["existing"],
+    }
 
 
 def apply_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
-    """Apply a fully valid plan. Raises ``CycleImportError`` if any row has an
-    error (nothing written) and ``CycleImportApplyError`` after a rollback."""
+    """Apply a fully valid COMMIT plan: rows land `reviewed` at most. Raises
+    ``CycleImportError`` if any row has an error (nothing written) and
+    ``CycleImportApplyError`` after a rollback."""
     if not plan["ok"]:
         raise CycleImportError("commit refused: the file has rows with errors")
+    if plan["mode"] != "commit":
+        raise CycleImportError("apply_plan takes a commit plan")
 
     reason = review_reason(plan["reviewer"])
-    author_id = plan["author_id"]
     report_by_row = {r["row_num"]: r for r in plan["rows"]}
     undo: list[dict[str, Any]] = []
     current_row: int | None = None
@@ -730,65 +878,66 @@ def apply_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]) -> di
                 continue
             current_row = e["row_num"]
             desired, existing = e["desired"], e["existing"]
-            report = report_by_row[e["row_num"]]
 
             if e["action"] == "create":
                 inserted = (
                     supabase.table("exam_cycles")
-                    .insert({**desired, "exam_id": e["exam"]["id"], "created_by": author_id})
+                    .insert({**desired, "exam_id": e["exam"]["id"], "created_by": actor.get("id")})
                     .execute().data
                 ) or []
                 if not inserted or not inserted[0].get("id"):
                     raise RuntimeError("insert returned no row")
                 cycle_id = str(inserted[0]["id"])
                 undo.append({"kind": "created", "id": cycle_id})
-                _promote(supabase, actor, cycle_id, "draft", reason)
-                report["cycle_id"] = cycle_id
+                _review(supabase, actor, cycle_id, "draft", "reviewed", reason)
+                report_by_row[e["row_num"]]["cycle_id"] = cycle_id
             else:
                 cycle_id = str(existing["id"])
-                undo.append({"kind": "updated", "id": cycle_id, "snapshot": dict(existing)})
+                material = _is_material(e["diffs"])
+                undo.append({"kind": "updated", "id": cycle_id, "snapshot": dict(existing),
+                             "material": material, "exam_slug": e["parsed"]["exam_slug"]})
                 current = existing.get("reviewer_status") or "draft"
                 changed = {k.split(".", 1)[0] for k in e["diffs"]} - {"reviewer_status"}
-                if current != "draft" and _is_material(e["diffs"]):
+                if current != "draft" and material:
                     # Allowed path: verified|reviewed -> draft through the RPC.
                     _review(supabase, actor, cycle_id, current, "draft", reason)
                     current = "draft"
                 patch = {f: desired[f] for f in changed}
-                if e["needs_review"] and not existing.get("created_by"):
-                    patch["created_by"] = author_id
                 if patch:
                     patch["updated_at"] = _now_iso()
                     supabase.table("exam_cycles").update(patch).eq("id", cycle_id).execute()
-                if e["needs_review"]:
-                    _promote(supabase, actor, cycle_id, current, reason)
+                if current == "draft":
+                    _review(supabase, actor, cycle_id, "draft", "reviewed", reason)
 
-            _audit(supabase, actor, AUDIT_ACTION, cycle_id, {
-                "action": e["action"],
-                "row_num": e["row_num"],
-                "exam_slug": e["parsed"]["exam_slug"],
-                "diffs": e["diffs"],
-                "reason": reason,
-                "reviewer": plan["reviewer"],
-                "author_id": author_id,
-                "reviewer_note": e["parsed"]["reviewer_note"] or None,
-                "previous": existing,
-            })
+            _audit(supabase, actor, AUDIT_ACTION, cycle_id, _audit_row(plan, actor, e, reason))
     except Exception as exc:  # noqa: BLE001
-        logger.exception("cycle bulk import failed at line %s; rolling back", current_row)
-        rollback_errors = _rollback(supabase, undo)
-        try:
-            _audit(supabase, actor, AUDIT_ROLLBACK_ACTION, None, {
-                "failed_row_num": current_row,
-                "error": str(exc),
-                "rolled_back_cycle_ids": [s["id"] for s in undo],
-                "rollback_errors": rollback_errors,
-            })
-        except Exception:  # noqa: BLE001
-            logger.exception("cycle bulk import rollback audit failed")
-        raise CycleImportApplyError(
-            f"import failed at line {current_row}: {exc}",
-            rolled_back=not rollback_errors,
-            rollback_errors=rollback_errors,
-        ) from exc
+        raise _fail(supabase, actor, plan, undo, current_row, exc) from exc
 
     return public_report(plan, mode="commit", committed=True)
+
+
+def apply_verify_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
+    """Apply a fully valid VERIFY plan: reviewed -> verified through the RPC, as
+    the calling admin. Writes no cycle fields. A failure demotes every cycle this
+    run promoted back to `reviewed`."""
+    if not plan["ok"]:
+        raise CycleImportError("verify refused: the file has rows with errors")
+    if plan["mode"] != "verify":
+        raise CycleImportError("apply_verify_plan takes a verify plan")
+
+    reason = verify_reason(plan["reviewer"])
+    undo: list[dict[str, Any]] = []
+    current_row: int | None = None
+    try:
+        for e in plan["_entries"]:
+            if e["action"] != "verify":
+                continue
+            current_row = e["row_num"]
+            cycle_id = str(e["existing"]["id"])
+            undo.append({"kind": "verified", "id": cycle_id})
+            _review(supabase, actor, cycle_id, "reviewed", "verified", reason)
+            _audit(supabase, actor, AUDIT_ACTION, cycle_id, _audit_row(plan, actor, e, reason))
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(supabase, actor, plan, undo, current_row, exc) from exc
+
+    return public_report(plan, mode="verify", committed=True)

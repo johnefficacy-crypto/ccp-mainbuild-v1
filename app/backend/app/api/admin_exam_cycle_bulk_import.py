@@ -1,14 +1,22 @@
-"""CYC-1 — admin bulk import of exam cycles (dry-run / commit).
+"""CYC-1 — admin bulk import of exam cycles: commit by one admin, verify by another.
 
 POST /api/admin/exam-intelligence-cms/exam-cycles/bulk-import
-     ?mode=dry_run|commit&reviewer=<name>[&author_id=<admin uuid>]
+     ?mode=dry_run|commit|verify_dry_run|verify&reviewer=<name>
      Content-Type: text/csv   (raw CSV bytes, like the PYQ bulk preflight)
 
-Auth: the caller needs BOTH ``exam_intelligence.cms`` (the permission the CMS
-cycle create/edit endpoints require) and ``exam_intelligence.review`` (the
-permission the CMS cycle review endpoint requires), because a commit both
-writes cycle fields and promotes them through ``review_exam_cycle()``.
-``super_admin`` bypasses both, as everywhere else.
+* ``dry_run`` / ``commit`` — create/update cycles; rows land ``reviewed`` at most.
+* ``verify_dry_run`` / ``verify`` — a second admin posts the same CSV and
+  promotes ``reviewed -> verified`` as themselves.
+
+Auth: every mode requires BOTH ``exam_intelligence.cms`` and
+``exam_intelligence.review`` (``super_admin`` bypasses). Commit needs both
+because it writes fields and calls ``review_exam_cycle()``. Verify only calls
+the RPC, but the route keeps both: the trust-guard allowlist for the service
+module is pinned on this route carrying both permissions
+(tests/exam_intelligence/test_registry_actions.py).
+
+There is no ``author_id``: authorship is always the calling admin. A request
+that still sends it is rejected rather than silently reinterpreted.
 
 All logic lives in ``app.exam_intelligence.cycle_bulk_import``.
 """
@@ -25,61 +33,49 @@ from app.exam_intelligence import cycle_bulk_import as svc
 
 router = APIRouter(prefix="/admin/exam-intelligence-cms", tags=["admin-exam-intelligence-cms"])
 
-_ADMIN_ROLES = ("admin", "super_admin")
-
-
-def _author_is_admin(supabase: Any, author_id: str) -> bool:
-    """True when ``author_id`` is a real admin account (auth app metadata)."""
-    try:
-        resp = supabase.auth.admin.get_user_by_id(author_id)
-    except Exception:  # noqa: BLE001
-        return False
-    user_obj = getattr(resp, "user", None) or resp
-    app_meta = getattr(user_obj, "app_metadata", None) or {}
-    return isinstance(app_meta, dict) and app_meta.get("role") in _ADMIN_ROLES
-
 
 @router.post("/exam-cycles/bulk-import")
 async def bulk_import_exam_cycles(
     request: Request,
-    mode: Literal["dry_run", "commit"] = Query(...),
+    mode: Literal["dry_run", "commit", "verify_dry_run", "verify"] = Query(...),
     reviewer: str = Query(..., min_length=1, max_length=svc.MAX_REVIEWER_LEN,
                           description="Who reviewed the CSV; recorded in every review reason."),
-    author_id: str | None = Query(
-        default=None,
-        description="Admin who prepared the CSV. Stamped as created_by on created "
-                    "cycles and on cycles with no author; must differ from the caller.",
-    ),
     admin: dict = Depends(require_permission(PERM_CMS)),
     _reviewer: dict = Depends(require_permission(PERM_REVIEW)),
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
+    if "author_id" in request.query_params:
+        raise HTTPException(
+            status_code=422,
+            detail="author_id is not supported: authorship is the calling admin; "
+                   "a second admin verifies with mode=verify",
+        )
     body = await request.body()
     if not body:
         raise HTTPException(status_code=422, detail="request body is empty")
 
+    phase = "verify" if mode.startswith("verify") else "commit"
     supabase = get_supabase_admin()
-    if author_id and not _author_is_admin(supabase, author_id):
-        raise HTTPException(status_code=422, detail="author_id does not resolve to an admin account")
-
     try:
-        plan = svc.build_plan(supabase, admin, body, reviewer=reviewer, author_id=author_id)
+        plan = svc.build_plan(supabase, admin, body, reviewer=reviewer, mode=phase)
     except svc.CycleImportError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
 
-    if mode == "dry_run":
-        return svc.public_report(plan, mode="dry_run", committed=False)
+    if mode in ("dry_run", "verify_dry_run"):
+        return svc.public_report(plan, mode=mode, committed=False)
 
     if not plan["ok"]:
-        # Commit refuses if ANY row fails; the body is the same per-row report.
+        # Refuses if ANY row fails; the body is the same per-row report.
         raise HTTPException(
             status_code=422,
             detail={
-                "message": "commit refused: the file has rows with errors; nothing was written",
-                "report": svc.public_report(plan, mode="commit", committed=False),
+                "message": f"{mode} refused: the file has rows with errors; nothing was written",
+                "report": svc.public_report(plan, mode=mode, committed=False),
             },
         )
     try:
+        if phase == "verify":
+            return svc.apply_verify_plan(supabase, admin, plan)
         return svc.apply_plan(supabase, admin, plan)
     except svc.CycleImportApplyError as exc:
         raise HTTPException(
@@ -88,5 +84,6 @@ async def bulk_import_exam_cycles(
                 "message": str(exc),
                 "rolled_back": exc.rolled_back,
                 "rollback_errors": exc.rollback_errors,
+                "needs_reverify": exc.needs_reverify,
             },
         ) from exc
