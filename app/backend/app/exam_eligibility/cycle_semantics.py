@@ -488,11 +488,17 @@ def evaluate_cycle_stream(
     policy = _value(policy_rule) if policy_rule else None
 
     all_records = list(profile.get("all_education_records") or profile.get("education_records") or [])
-    declared, awaited, late = [], [], []
+    # With a qualification cut-off, a declared record counts only when its
+    # result date is on or before it: a later date is ``late``; no date is
+    # ``undated`` (it may or may not be in time, so it can only give 'unknown').
+    declared, awaited, late, undated = [], [], [], []
     for rec in all_records:
+        declared_on = _as_date(rec.get("result_declared_date"))
         if rec.get("awaited"):
             awaited.append(rec)
-        elif as_on and (_as_date(rec.get("result_declared_date")) or date.min) > as_on:
+        elif as_on and declared_on is None:
+            undated.append(rec)
+        elif as_on and declared_on > as_on:
             late.append(rec)
         else:
             declared.append(rec)
@@ -509,7 +515,11 @@ def evaluate_cycle_stream(
     if legacy:
         res = run(declared)
         has_qual = any(r.get("rule_type") in QUALIFICATION_RULE_TYPES for r in legacy)
-        if has_qual and not res["status"] == "eligible" and (awaited or late):
+        # Only records declared in time could satisfy the rule here. When they
+        # leave it unmet (or there are none), the other records decide.
+        no_timely_record_satisfies = res["status"] == "not_eligible" or not declared
+        awaited_accepted = False
+        if has_qual and not res["status"] == "eligible" and (awaited or late or undated):
             if awaited and policy is None:
                 if _better(run(declared + awaited)["status"]):
                     res = _component("unknown", [
@@ -524,6 +534,7 @@ def evaluate_cycle_stream(
                         [f"Your qualifying result is awaited: the notification allows this, but you "
                          f"must submit proof of passing {_proof_text(policy)}."],
                         res2["missing_fields"], res2.get("explanations"))
+                    awaited_accepted = True
                 elif not allowed and _better(run(declared + awaited)["status"]):
                     when = f" on {_d(as_on)}" if as_on else ""
                     res = _component(
@@ -531,11 +542,26 @@ def evaluate_cycle_stream(
                         [f"The notification does not accept results-awaited candidates: the "
                          f"qualification must be held{when}."],
                         [], res.get("explanations"))
-            if late and res["status"] != "conditional" and _better(run(declared + late)["status"]):
-                res = _component(
-                    "not_eligible",
-                    [f"Your qualifying result was declared after {_d(as_on)}, the date the "
-                     "qualification must be held by."], [], res.get("explanations"))
+            if no_timely_record_satisfies and not awaited_accepted:
+                if undated and _better(run(declared + undated)["status"]):
+                    # It may have been declared in time: ask, never assume.
+                    res = _component(
+                        "unknown",
+                        [f"Add the date your result was declared: the qualification must be held "
+                         f"by {_d(as_on)}."],
+                        ["result_declared_date"], res.get("explanations"))
+                elif late and _better(run(declared + late)["status"]):
+                    first = min(_as_date(r.get("result_declared_date")) for r in late)
+                    res = _component(
+                        "not_eligible",
+                        [f"Your result was declared on {_d(first)}, after the {_d(as_on)} "
+                         "qualification cut-off."], [], res.get("explanations"))
+                elif undated and late and _better(run(declared + undated + late)["status"]):
+                    res = _component(
+                        "unknown",
+                        [f"Add the date your result was declared: the qualification must be held "
+                         f"by {_d(as_on)}."],
+                        ["result_declared_date"], res.get("explanations"))
         components.append(res)
 
     age = evaluate_age(semantic, profile)

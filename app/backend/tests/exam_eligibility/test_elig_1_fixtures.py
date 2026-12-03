@@ -163,7 +163,61 @@ def test_sidbi_split_cutoffs_synthetic_result_declared_uses_qualification_as_on(
     assert judge("2026-12-10")["status"] == "eligible"
     late = judge("2026-12-12")
     assert late["status"] == "not_eligible"
-    assert any("declared after 11 Dec 2026" in r for r in late["reasons"])
+    assert late["reasons"] == [_LATE_REASON]
+
+
+_LATE_REASON = ("Your result was declared on 12 Dec 2026, after the 11 Dec 2026 "
+                "qualification cut-off.")
+_GRADUATION_REQUIRED = [_rule("education_min_level", value_text="graduation")]
+
+
+def _judge_records(records, rules=None):
+    profile = {"category": "general", "date_of_birth": "2000-01-01", "education_records": records}
+    return evaluate_cycle_stream(rules or _SIDBI_SPLIT, profile, cycle=_CYCLE,
+                                 baseline_rules=_GRADUATION_REQUIRED)
+
+
+def test_late_only_record_is_not_eligible_not_missing():
+    """The only record that would satisfy the rule was declared after the
+    qualification cut-off: not_eligible, not 'conditional' / education missing."""
+    out = _judge_records([_graduate(result_declared_date="2026-12-12")])
+    assert out["status"] == "not_eligible"
+    assert out["reasons"] == [_LATE_REASON]
+    assert out["missing_fields"] == []
+    # On the cut-off itself it counts.
+    assert _judge_records([_graduate(result_declared_date="2026-12-11")])["status"] == "eligible"
+
+
+def test_declared_record_without_a_date_is_unknown_and_asks_for_it():
+    out = _judge_records([_graduate(result_declared_date=None)])
+    assert out["status"] == "unknown"
+    assert out["missing_fields"] == ["result_declared_date"]
+    assert any("Add the date your result was declared" in r and "11 Dec 2026" in r
+               for r in out["reasons"])
+    # An undated record that could satisfy the rule wins over a late one: it
+    # may have been in time.
+    both = _judge_records([_graduate(result_declared_date=None),
+                           _graduate(result_declared_date="2026-12-12")])
+    assert both["status"] == "unknown"
+
+
+def test_late_record_does_not_override_a_timely_record_still_missing_data():
+    """An in-time record that only lacks a detail keeps 'conditional'; a late
+    record is not allowed to turn that into not_eligible."""
+    rules = _GRADUATION_REQUIRED + [_rule("min_percentage", value_num=60)]
+    profile = {"category": "general", "date_of_birth": "2000-01-01", "education_records": [
+        {"level": "graduation", "grading_system": None, "disciplines": [],
+         "result_declared_date": "2020-06-01"},
+        {"level": "post_graduation", "grading_system": "percentage", "percentage": 70,
+         "disciplines": [], "result_declared_date": "2026-12-12"}]}
+    out = evaluate_cycle_stream(_SIDBI_SPLIT, profile, cycle=_CYCLE, baseline_rules=rules)
+    assert out["status"] == "conditional"
+
+
+def test_no_qualification_cutoff_means_no_date_is_needed():
+    rules = [_window("1996-11-22", "2005-11-21", "2026-11-21")]
+    out = _judge_records([_graduate(result_declared_date=None)], rules)
+    assert out["status"] == "eligible"
 
 
 def test_pfrda_obc_unreserved_synthetic():

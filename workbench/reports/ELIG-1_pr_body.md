@@ -73,6 +73,10 @@ Percentages were also float-rounded (29/50 → 57.99), and CGPA was converted by
   - The test follows §4 and the rbi_age_boundary convention: 02 Aug 1991 is eligible, and 01 Aug 1991 and 31 Jul 1991 are not eligible.
 - **age_relaxation uniqueness:** a separate unique index on (cycle, stream, kind, category, qualification, label).
 - **Experience counted towards an experience age-relaxation is reckoned on `dob_window.age_as_on`** (ELIG-1a). It was reckoned on `qualification_as_on.date` before; since that date now means the qualification and result-declared cut-off only, the age check no longer reads it at all. An `experience_requirement` still uses its own `reckoned_on`.
+- **Qualification cut-off and result dates (ELIG-1b):** when a cycle publishes `qualification_as_on`, a declared record counts only if its `result_declared_date` is on or before it.
+  - Declared later, and no in-time record satisfies the rule: `not_eligible`, with the reason "Your result was declared on 12 Dec 2026, after the 11 Dec 2026 qualification cut-off". This holds when it is the aspirant's only record (it used to read as `conditional`, education missing).
+  - Declared with no date: `unknown`, `missing_fields: ["result_declared_date"]`, and the reason asks for the date. **Behaviour change:** such a record was previously treated as declared in time. `result_declared_date` is a new column, so every existing education row is undated; those aspirants see `unknown` on a cycle with a qualification cut-off until they add the date. Cycles without `qualification_as_on` are unaffected.
+  - An in-time record that only lacks a detail (for example its percentage) keeps `conditional`; a late record does not turn that into `not_eligible`.
 - **Two university columns:** `university_name` was added next to the legacy `university` column (legacy rows are read as a fallback).
 - **New rule types are cycle-only:** the baseline rejects them (400), and verifying a baseline age_min/age_max is rejected with 422 `baseline_age_not_verifiable`.
 - **Triggers watch extra material fields:** explainer, clause_ref and worked_example, plus the cycle and cutoff fields.
@@ -313,10 +317,46 @@ psql -f parity.sql   # migration 315's validator functions on a scratch PG16, al
 #    → SQL result written to value_json_cases.json; test_value_json_parity.py agrees on all 76
 psql -f reg1.sql     # section 1 (validators) of regression_315_elig_1.sql + the dob_window CHECK
 #    → all PASS
-# ⚠️ The full regression_315_elig_1.sql was NOT re-run for ELIG-1a: it needs every migration applied,
-#    and the ELIG-1a environment had no such database. Sections 2–7 are edited (age_as_on added to
-#    every dob_window literal) but unexecuted.
+# ── ELIG-1b (full replay, late-only verdict) ──
+psql -f stub.sql && for f in app/supabase/migrations/*.sql; do psql -v ON_ERROR_STOP=1 -f "$f"; done
+#    → 315 of 315 applied, in order, no error (scratch PG16; see Verification below)
+psql -f app/supabase/tests/regression_315_elig_1.sql
+#    → 51 PASS, "ALL RG315 CHECKS COMPLETE", ROLLBACK
+psql -f app/supabase/tests/regression_314_elig_fix_0.sql
+#    → 4 PASS, "ALL RG314 CHECKS COMPLETE", ROLLBACK
+cd app/backend && python -m pytest -q -p no:cacheprovider
+#    → 9029 passed, 261 skipped, 80 deselected
+cd app/frontend && CI=true npx react-scripts test --watchAll=false
+#    → 239 suites, 2513 tests passed
 ```
+
+### Verification — full migration replay (ELIG-1b)
+Scratch PostgreSQL 16, empty database, then every migration 001–315 from this branch in file order with `ON_ERROR_STOP`: **315 of 315 applied**, nothing skipped and nothing edited to make it apply.
+
+Stand-ins for what Supabase provides (nothing else was stubbed):
+- roles `anon`, `authenticated`, `service_role` (BYPASSRLS), `supabase_admin`, `supabase_auth_admin`, `authenticator`;
+- schema `auth`: a minimal `auth.users` table, and `auth.uid()`, `auth.role()`, `auth.jwt()`, `auth.email()` reading the `request.jwt.*` settings;
+- schema `storage`: minimal `storage.buckets` and `storage.objects`, and `storage.foldername()` / `storage.filename()`;
+- schema `extensions`. `pgcrypto`, `uuid-ossp` and `pg_trgm` are the real extensions.
+
+`regression_315_elig_1.sql`, end to end, 51 PASS notices and no failure:
+
+| Section | Outcome |
+|---|---|
+| 1. Validators (8 functions, then table CHECKs: one good row per rule type, 13 rejections incl. `dob_window` without `age_as_on` and with `age_as_on` not after `born_on_or_before`) | pass |
+| 2. Cycle-wide rows (NULL-stream uniqueness, coexistence with a stream row, real-cycle trigger, stream FK) | pass |
+| 3. `age_relaxation` uniqueness | pass |
+| 4. Verified-material-edit trigger (value, explainer, clause_ref blocked; demote + edit allowed) | pass |
+| 5. `review_exam_cycle_eligibility_rule` (5 refusals, verify, stamps, audit row, cascade demotion + audit, service-role only) | pass |
+| 6. Baseline age cannot be verified | pass |
+| 7. `aspirant_education` CHECKs, defaults, backfill, `cgpa_conversion_formulas` RLS | pass |
+
+Final line: `ALL RG315 CHECKS COMPLETE`. `regression_314_elig_fix_0.sql`: 4 PASS, final line `ALL RG314 CHECKS COMPLETE`.
+
+What the stubs limit:
+- "RPC is service-role only" and "`cgpa_conversion_formulas`: no client access" were checked against the stand-in roles. They prove the grants and policies 315 writes; they do not prove anything about privileges Supabase itself grants by default on a hosted project.
+- No statement in either regression file had to be skipped because of stubbing.
+- `storage` and the JWT helpers are not exercised by these two files, so the replay says nothing about them beyond "the migrations that reference them apply".
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
