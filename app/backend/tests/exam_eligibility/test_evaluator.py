@@ -281,3 +281,25 @@ def test_summary_only_picks_verified_rules():
         for item in out[bucket]
     }
     assert "upsc-cse" not in all_slugs
+
+
+def test_summary_after_elig_fix_0_all_rules_draft_is_empty_not_an_error():
+    """ELIG-FIX-0 (migration 314) demotes every unsourced rule to draft. With no
+    verified rule anywhere the summary is empty buckets + rule_count 0, and the
+    /api/exams overlay falls back to ``not_yet`` for every exam."""
+    from app.api.exams import _build_eligibility_overlay, _shape_exam
+
+    world = _summary_world()
+    for r in world["exam_eligibility_rules"]:
+        r["reviewer_status"] = "draft"
+    sb = SBStub(world)
+
+    out = summarize_user_eligibility(sb, "u-1")
+    for bucket in ("eligible", "conditional", "not_eligible", "unknown"):
+        assert out[bucket] == []
+    assert out["rule_count"] == 0
+
+    overlay = _build_eligibility_overlay(SBStub(world), "u-1")
+    assert overlay == {}
+    shaped = _shape_exam(world["exams"][0], overlay)
+    assert shaped["eligibility"] == {"state": "not_yet", "missing": []}
