@@ -15,6 +15,14 @@ Age is the notification's DOB window plus stacked relaxations (D5/D6); the
 result policy decides whether results-awaited records count (D4); typed
 experience is a knockout, a waivable knockout or desirable-only (D7).
 
+Two cut-off dates, never interchangeable:
+
+  * ``dob_window.age_as_on`` — the age cut-off. Everything in the age check
+    that needs a date (a relaxation's ceiling age, experience counted towards
+    an experience relaxation) is measured on it.
+  * ``qualification_as_on.date`` — the date the qualification must be held and
+    its result declared by. It is used for nothing else.
+
 Four-state contract: ``eligible`` / ``conditional`` / ``not_eligible`` /
 ``unknown``. A date the cycle does not publish makes the dependent check
 ``unknown``; nothing is ever measured against today.
@@ -155,9 +163,7 @@ def _holds_qualification(profile: Mapping[str, Any], wanted: str | None) -> bool
     return any(want == _norm(h) or want in (_norm(h) or "").split() for h in haystack)
 
 
-def evaluate_age(
-    rules: list[dict[str, Any]], profile: Mapping[str, Any], *, reckon: date | None
-) -> dict[str, Any] | None:
+def evaluate_age(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> dict[str, Any] | None:
     window_rule = _one(rules, "dob_window")
     if window_rule is None:
         return None
@@ -165,7 +171,12 @@ def evaluate_age(
     after, before = _as_date(win.get("born_on_or_after")), _as_date(win.get("born_on_or_before"))
     if after is None or before is None:
         return _component("unknown", ["This cycle's age window could not be read."])
-    window_text = f"The notification's age window (General/EWS) is born {_d(after)} to {_d(before)}."
+    # The age cut-off. A validated dob_window always carries it; when it is
+    # missing, whatever depends on it is 'unknown' — never qualification_as_on,
+    # never today.
+    age_as_on = _as_date(win.get("age_as_on"))
+    window_text = f"The notification's age window (General/EWS) is born {_d(after)} to {_d(before)}"
+    window_text += f", with age counted as on {_d(age_as_on)}." if age_as_on else "."
     dob = _as_date(profile.get("date_of_birth") or profile.get("dob"))
     if dob is None:
         return _component("conditional", [], ["date_of_birth"], [window_text])
@@ -253,14 +264,14 @@ def evaluate_age(
             continue
         label = row.get("label") or row.get("qualification") or kind
         if kind == "experience":
-            if reckon is None:
-                unresolved.append("This cycle's reckoning date isn't published, so the experience "
+            if age_as_on is None:
+                unresolved.append("This cycle's age cut-off date isn't published, so the experience "
                                   "relaxation can't be worked out.")
                 continue
             yrs = exp_mod.years_of(
                 profile.get("experience_records") or [],
                 {"experience_types": row.get("experience_types") or []},
-                reckoned_on=reckon,
+                reckoned_on=age_as_on,
             )
             if yrs == exp_mod.MISSING:
                 missing.append("experience_details")
@@ -284,12 +295,13 @@ def evaluate_age(
             continue
         ceiling = row.get("ceiling_age")
         if ceiling is not None:
-            if reckon is None:
-                unresolved.append("This cycle's reckoning date isn't published, so the age ceiling "
+            if age_as_on is None:
+                unresolved.append("This cycle's age cut-off date isn't published, so the age ceiling "
                                   "can't be applied.")
                 continue
-            ceiling_bounds.append(_minus_years(reckon, int(ceiling)) + timedelta(days=1))
-            text += f" Overall ceiling: must not have attained {ceiling} on {_d(reckon)}."
+            ceiling_bounds.append(_minus_years(age_as_on, int(ceiling)) + timedelta(days=1))
+            text += (f" Overall ceiling: must not have attained {ceiling}, with age counted as on "
+                     f"{_d(age_as_on)}.")
         total = total + add if row.get("cumulative_with_category") else max(total, add)
         notes.append(text)
 
@@ -526,7 +538,7 @@ def evaluate_cycle_stream(
                      "qualification must be held by."], [], res.get("explanations"))
         components.append(res)
 
-    age = evaluate_age(semantic, profile, reckon=as_on)
+    age = evaluate_age(semantic, profile)
     if age is not None:
         components.append(age)
 

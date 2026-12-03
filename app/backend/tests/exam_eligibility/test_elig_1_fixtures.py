@@ -33,8 +33,9 @@ def _rule(rule_type, value_json=None, *, scope="all", value_num=None, value_text
     }
 
 
-def _window(after, before):
-    return _rule("dob_window", {"born_on_or_after": after, "born_on_or_before": before})
+def _window(after, before, age_as_on):
+    return _rule("dob_window", {"born_on_or_after": after, "born_on_or_before": before,
+                                "age_as_on": age_as_on})
 
 
 def _as_on(d):
@@ -71,7 +72,7 @@ def _graduate(**extra):
 
 # ── age ─────────────────────────────────────────────────────────────────────
 
-_RBI_RULES = [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01")]
+_RBI_RULES = [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01", "2025-09-01")]
 
 
 def test_rbi_age_boundary():
@@ -94,10 +95,79 @@ def test_rbi_experience_relaxation():
                           "experience_records": five_years})
     assert over["status"] == "not_eligible"
     assert any("33" in e for e in over["explanations"])
+    # Explanations name the age cut-off date.
+    assert any("age counted as on 01 Sep 2025" in e for e in ok["explanations"])
+    assert any("must not have attained 33, with age counted as on 01 Sep 2025" in e
+               for e in ok["explanations"])
+
+
+def test_age_ceiling_is_unknown_without_age_as_on_and_never_uses_qualification_as_on():
+    """A dob_window without age_as_on cannot pass validation; if one is ever
+    read, the ceiling is 'unknown' rather than measured on another date."""
+    window = _rule("dob_window", {"born_on_or_after": "1995-09-02", "born_on_or_before": "2004-09-01"})
+    rules = [_as_on("2025-09-01"), window,
+             _relax("qualification", 5, ceiling_age=33, qualification="phd")]
+    profile = {"category": "general", "date_of_birth": "1992-10-01",
+               "education_records": [{"level": "phd", "disciplines": []}]}
+    out = _judge(rules, profile)
+    assert out["status"] == "unknown"
+    assert any("age cut-off date isn't published" in r for r in out["reasons"])
+    assert not any("01 Sep 2025" in e for e in out["explanations"])
+
+
+# sidbi_split_cutoffs_synthetic: age is reckoned on 21 Nov 2026, qualification on
+# 11 Dec 2026 (§4, SIDBI). Window and relaxation values are synthetic.
+_SIDBI_SPLIT = [
+    _window("1996-11-22", "2005-11-21", "2026-11-21"),
+    _as_on("2026-12-11"),
+    _relax("qualification", 5, ceiling_age=33, qualification="phd"),
+]
+
+
+def test_sidbi_split_cutoffs_synthetic():
+    def profile(dob):
+        return {"category": "general", "date_of_birth": dob, "education_records": [
+            _graduate(),
+            {"level": "phd", "grading_system": None, "disciplines": [],
+             "result_declared_date": "2024-06-01"}]}
+
+    def judge(p):
+        return evaluate_cycle_stream(
+            _SIDBI_SPLIT, p, cycle=_CYCLE,
+            baseline_rules=[_rule("education_min_level", value_text="graduation")])
+
+    # Ceiling 33 on the AGE cut-off: born 22 Nov 1993 is 32 on 21 Nov 2026.
+    ok = judge(profile("1993-11-22"))
+    assert ok["status"] == "eligible"
+    assert any("must not have attained 33, with age counted as on 21 Nov 2026" in e
+               for e in ok["explanations"])
+    # Born a day earlier has attained 33 on 21 Nov 2026.
+    assert judge(profile("1993-11-21"))["status"] == "not_eligible"
+    # Measured on the qualification cut-off (11 Dec 2026) the ceiling would sit
+    # at 12 Dec 1993 and wrongly refuse 22 Nov 1993.
+    assert not any("11 Dec 2026" in e for e in ok["explanations"])
+
+
+def test_sidbi_split_cutoffs_synthetic_result_declared_uses_qualification_as_on():
+    def judge(declared):
+        one_degree = {"category": "general", "date_of_birth": "2000-01-01", "education_records": [
+            {"level": "12th", "grading_system": "percentage", "percentage": 80, "disciplines": [],
+             "result_declared_date": "2018-06-01"},
+            _graduate(result_declared_date=declared)]}
+        return evaluate_cycle_stream(
+            _SIDBI_SPLIT, one_degree, cycle=_CYCLE,
+            baseline_rules=[_rule("education_min_level", value_text="graduation")])
+
+    # Declared after the age cut-off (21 Nov) but before the qualification
+    # cut-off (11 Dec): it counts.
+    assert judge("2026-12-10")["status"] == "eligible"
+    late = judge("2026-12-12")
+    assert late["status"] == "not_eligible"
+    assert any("declared after 11 Dec 2026" in r for r in late["reasons"])
 
 
 def test_pfrda_obc_unreserved_synthetic():
-    cycle_wide = [_as_on("2025-07-31"), _window("1995-08-01", "2004-07-31"),
+    cycle_wide = [_as_on("2025-07-31"), _window("1995-08-01", "2004-07-31", "2025-07-31"),
                   _relax("category", 3, category="obc", requires_reserved_posts=True)]
     research = merge_cycle_rules(cycle_wide, [_reserved(obc=1)])
     it = merge_cycle_rules(cycle_wide, [_reserved(ur=1)])
@@ -110,7 +180,7 @@ def test_pfrda_obc_unreserved_synthetic():
 
 
 def _pwbd_obc_rules():
-    return [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01"),
+    return [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01", "2025-09-01"),
             _relax("category", 3, category="obc"),
             _relax("pwbd", 13, category="obc")]
 
@@ -125,7 +195,7 @@ def test_pwbd_obc_total():
 
 
 def test_sc_esm_cumulative():
-    rules = [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01"),
+    rules = [_as_on("2025-09-01"), _window("1995-09-02", "2004-09-01", "2025-09-01"),
              _relax("category", 5, category="sc"),
              _relax("ex_serviceman", 5, cumulative_with_category=True)]
     profile = {"category": "sc", "ex_serviceman": True}
@@ -199,7 +269,7 @@ def test_sebi_desirable_experience():
                 "organisation_kind": "court_tribunal", "employment_basis": "self_employed",
                 "start_date": "2023-07-01", "end_date": None}]
     profile = {"category": "general", "date_of_birth": "2000-01-01", "experience_records": records}
-    base = [_as_on("2025-08-01"), _window("1995-08-02", "2004-08-01")]
+    base = [_as_on("2025-08-01"), _window("1995-08-02", "2004-08-01", "2025-08-01")]
     without = _judge(base, profile)
     with_desirable = _judge(base + [desirable], profile)
     assert with_desirable["status"] == without["status"] == "eligible"
@@ -248,7 +318,8 @@ def _ssc_world():
     def window(stream_id, after, before):
         return {"exam_cycle_id": _CYC, "stream_id": stream_id, "scope": "all",
                 "rule_type": "dob_window", "value_num": None, "value_text": None,
-                "value_json": {"born_on_or_after": after, "born_on_or_before": before},
+                "value_json": {"born_on_or_after": after, "born_on_or_before": before,
+                               "age_as_on": "2025-08-01"},
                 "cutoff_date_basis": None, "cutoff_date": None, "is_knockout": True,
                 "reviewer_status": "verified", "source_url": None, "verified_at": None}
 
@@ -325,7 +396,8 @@ def _upsc_world(dob):
         "exam_cycle_stream_eligibility": [
             _wide(_UPSC_CYC, "qualification_as_on", {"date": "2026-08-01"}),
             _wide(_UPSC_CYC, "dob_window",
-                  {"born_on_or_after": "1994-08-02", "born_on_or_before": "2005-08-01"}),
+                  {"born_on_or_after": "1994-08-02", "born_on_or_before": "2005-08-01",
+                   "age_as_on": "2026-08-01"}),
             _wide(_UPSC_CYC, "age_relaxation", {
                 "kind": "category", "years": 3, "category": "obc",
                 "requires_reserved_posts": False, "cumulative_with_category": False,

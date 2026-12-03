@@ -1,11 +1,12 @@
 {
- "_comment": "value_json parity cases (ELIG-1 L4). `valid` is migration 315's public.is_valid_<rule_type>(value_json) result, captured on PostgreSQL 16 with 315 applied. app/exam_eligibility/value_json.py must agree on every case (tests/exam_eligibility/test_value_json_parity.py).",
+ "_comment": "value_json parity cases (ELIG-1 L4). `valid` is migration 315's public.is_valid_<rule_type>(value_json) result, captured on PostgreSQL 16 from migration 315's validator functions. app/exam_eligibility/value_json.py must agree on every case (tests/exam_eligibility/test_value_json_parity.py).",
  "cases": [
   {
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "1996-11-21",
-    "born_on_or_before": "2005-11-21"
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-21"
    },
    "valid": true
   },
@@ -13,7 +14,8 @@
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "2005-11-21",
-    "born_on_or_before": "2005-11-21"
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-21"
    },
    "valid": true
   },
@@ -21,7 +23,8 @@
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "2005-11-22",
-    "born_on_or_before": "2005-11-21"
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-21"
    },
    "valid": false
   },
@@ -29,7 +32,8 @@
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "2026-02-29",
-    "born_on_or_before": "2027-01-01"
+    "born_on_or_before": "2027-01-01",
+    "age_as_on": "2028-01-01"
    },
    "valid": false
   },
@@ -37,14 +41,16 @@
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "2024-02-29",
-    "born_on_or_before": "2027-01-01"
+    "born_on_or_before": "2027-01-01",
+    "age_as_on": "2028-01-01"
    },
    "valid": true
   },
   {
    "rule_type": "dob_window",
    "value_json": {
-    "born_on_or_after": "1996-11-21"
+    "born_on_or_after": "1996-11-21",
+    "age_as_on": "2026-11-21"
    },
    "valid": false
   },
@@ -53,6 +59,7 @@
    "value_json": {
     "born_on_or_after": "1996-11-21",
     "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-21",
     "x": 1
    },
    "valid": false
@@ -61,9 +68,81 @@
    "rule_type": "dob_window",
    "value_json": {
     "born_on_or_after": "21-11-1996",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-21"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
     "born_on_or_before": "2005-11-21"
    },
    "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": null
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "21-11-2026"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2026-11-31"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": 20261121
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2005-11-21"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2005-11-20"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "dob_window",
+   "value_json": {
+    "born_on_or_after": "1996-11-21",
+    "born_on_or_before": "2005-11-21",
+    "age_as_on": "2005-11-22"
+   },
+   "valid": true
   },
   {
    "rule_type": "age_relaxation",

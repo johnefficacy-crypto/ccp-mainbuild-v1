@@ -93,7 +93,8 @@ def _audits(sb, action):
     return [a for a in sb.db["admin_audit_logs"] if a["action"] == action]
 
 
-_DOB = {"born_on_or_after": "1996-11-21", "born_on_or_before": "2005-11-21"}
+_DOB = {"born_on_or_after": "1996-11-21", "born_on_or_before": "2005-11-21",
+        "age_as_on": "2026-11-21"}
 
 
 def _relax(**over):
@@ -169,8 +170,14 @@ def test_create_cycle_wide_rule_is_draft_with_creator(cache_drops):
 
 
 @pytest.mark.parametrize("rule_type,value_json,paths", [
-    ("dob_window", {"born_on_or_after": "2026-02-30", "born_on_or_before": "2005-11-21"},
+    ("dob_window", {"born_on_or_after": "2026-02-30", "born_on_or_before": "2005-11-21",
+                    "age_as_on": "2026-11-21"},
      ["value_json.born_on_or_after"]),
+    ("dob_window", {"born_on_or_after": "1996-11-21", "born_on_or_before": "2005-11-21"},
+     ["value_json.age_as_on"]),
+    ("dob_window", {"born_on_or_after": "1996-11-21", "born_on_or_before": "2005-11-21",
+                    "age_as_on": "21 Nov 2026"},
+     ["value_json.age_as_on"]),
     ("age_relaxation", _relax(years=True, extra=1), ["value_json.years", "value_json.extra"]),
     ("marks_policy", {"basis": "aggregate_all_semesters", "rounding": "truncate",
                       "university_formula_first": True,
@@ -279,7 +286,8 @@ def test_material_edit_of_verified_cycle_rule_demotes(cache_drops):
                  json={"reviewer_status": "verified"}).status_code == 422
     bad = c.put(f"{_BASE}/cycle-rules/{RULE_ID}",
                 json={"value_json": {"born_on_or_after": "2005-01-01",
-                                     "born_on_or_before": "1996-01-01"}})
+                                     "born_on_or_before": "1996-01-01",
+                                     "age_as_on": "2026-11-21"}})
     assert bad.status_code == 422 and bad.json()["detail"]["errors"][0]["path"] == "value_json"
 
 

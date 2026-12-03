@@ -31,7 +31,7 @@ export function ruleSummary(rule) {
   switch (rule.rule_type) {
     case "age_min": return `At least ${n} years old.`;
     case "age_max": return `At most ${n} years old.`;
-    case "dob_window": return `Born between ${formatIsoDate(v.born_on_or_after)} and ${formatIsoDate(v.born_on_or_before)} (both inclusive).`;
+    case "dob_window": return `Born between ${formatIsoDate(v.born_on_or_after)} and ${formatIsoDate(v.born_on_or_before)} (both inclusive)${v.age_as_on ? `; age counted as on ${formatIsoDate(v.age_as_on)}` : ""}.`;
     case "age_relaxation": {
       const who = v.kind === "category" ? CAT[v.category] || v.category : v.label || v.kind?.replace(/_/g, " ");
       return `${who}: upper age limit relaxed by ${v.years} year${v.years === 1 ? "" : "s"}${v.max_years ? ` (at most ${v.max_years} in total)` : ""}${v.requires_reserved_posts ? ", only for reserved posts" : ""}.`;

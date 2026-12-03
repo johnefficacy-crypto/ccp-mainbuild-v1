@@ -79,13 +79,22 @@ class _Strict(BaseModel):
 
 
 class DobWindow(_Strict):
+    """``age_as_on`` is the notification's age cut-off date ("age as on ...").
+
+    It is what an age-relaxation ceiling is measured on, and is separate from
+    ``qualification_as_on``, which may be a different date or absent.
+    """
+
     born_on_or_after: IsoDate
     born_on_or_before: IsoDate
+    age_as_on: IsoDate
 
     @model_validator(mode="after")
     def _ordered(self):
         if self.born_on_or_after > self.born_on_or_before:
             raise ValueError("born_on_or_after must be on or before born_on_or_before")
+        if self.born_on_or_before >= self.age_as_on:
+            raise ValueError("age_as_on must be after born_on_or_before")
         return self
 
 

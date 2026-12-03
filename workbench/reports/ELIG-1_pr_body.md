@@ -35,7 +35,7 @@ Percentages were also float-rounded (29/50 → 57.99), and CGPA was converted by
 - [x] Admin writer under `/api/admin/exam-eligibility`:
   - streams, cycle rules and CGPA formulas;
   - draft at birth, review via RPC, audited;
-  - `value_json` errors returned with exact paths, matching SQL (68-case parity fixture).
+  - `value_json` errors returned with exact paths, matching SQL (76-case parity fixture).
 - [x] Public `GET /api/exam-intelligence/exams/{slug}/eligibility-rules`:
   - returns verified baseline rows plus the current verified cycle's verified rows;
   - source URLs on official hosts only (government suffixes plus named regulators); coaching and aggregator hosts are dropped.
@@ -72,7 +72,7 @@ Percentages were also float-rounded (29/50 → 57.99), and CGPA was converted by
   - With OBC +3, the earliest DOB is **02 Aug 1991**, so 01 Aug 1991 **fails**. The redirect said 01 Aug 1991 passes.
   - The test follows §4 and the rbi_age_boundary convention: 02 Aug 1991 is eligible, and 01 Aug 1991 and 31 Jul 1991 are not eligible.
 - **age_relaxation uniqueness:** a separate unique index on (cycle, stream, kind, category, qualification, label).
-- **Ceiling measured on qualification_as_on:** the age-relaxation ceiling ("must not have attained C") is measured on `qualification_as_on.date`.
+- **Experience counted towards an experience age-relaxation is reckoned on `dob_window.age_as_on`** (ELIG-1a). It was reckoned on `qualification_as_on.date` before; since that date now means the qualification and result-declared cut-off only, the age check no longer reads it at all. An `experience_requirement` still uses its own `reckoned_on`.
 - **Two university columns:** `university_name` was added next to the legacy `university` column (legacy rows are read as a fallback).
 - **New rule types are cycle-only:** the baseline rejects them (400), and verifying a baseline age_min/age_max is rejected with 422 `baseline_age_not_verifiable`.
 - **Triggers watch extra material fields:** explainer, clause_ref and worked_example, plus the cycle and cutoff fields.
@@ -226,11 +226,11 @@ All routes need `exam_eligibility.manage`. All are audited and invalidate the el
 ### `value_json` shapes (cycle-only rule types; SQL `is_valid_*` = Pydantic `value_json.py`)
 | rule_type | scope | Shape |
 |---|---|---|
-| `dob_window` | all only | `{born_on_or_after: date, born_on_or_before: date}` (after ≤ before) |
+| `dob_window` | all only | `{born_on_or_after: date, born_on_or_before: date, age_as_on: date}` — all three required; after ≤ before < `age_as_on`. `age_as_on` is the notification's age cut-off ("age as on …"): the age-relaxation ceiling ("must not have attained C") is measured on it, and explanations name it ("age counted as on 01 Sep 2025"). If it is ever absent the ceiling is `unknown`; there is no fallback to `qualification_as_on` or to today. |
 | `age_relaxation` | all only | `{kind: category\|pwbd\|ex_serviceman\|experience\|qualification\|other, years: int≥1, category?: sc\|st\|obc\|ews\|general, requires_reserved_posts: bool, cumulative_with_category: bool, max_years?: int≥1, ceiling_age?: int≥1, experience_types?: [type], qualification?: text, label?: text, method: standard\|service_deduction}` — category requires `category`, experience requires `experience_types`, qualification requires `qualification`, service_deduction only for ex_serviceman |
 | `reserved_posts` | any | `{ur, ews, obc, sc, st, pwbd: int≥0}` |
 | `marks_policy` | any | `{basis: aggregate_all_semesters\|not_stated, rounding: truncate\|not_stated, university_formula_first: bool, cgpa_equivalence?: {scale: 10, points: [[cgpa∈(0,10], pct∈(0,100]], …]}}` |
-| `qualification_as_on` | any | `{date: date}` |
+| `qualification_as_on` | any | `{date: date}` — the date the qualification must be held and its result declared by. Not used for age. |
 | `result_awaited_policy` | any | `{allowed: bool, proof_by?: before_phase_3\|before_joining\|with_mains_application\|by_date, proof_date?: date (required for by_date), exceptions?: [{rule_type: discipline\|certification, value_text}]}` |
 | `experience_requirement` | any | `{kind: knockout\|desirable, min_years: num≥0, experience_types: [type]≥1, role_levels?, organisation_kinds?, employment_bases?, post_qualification: bool, reckoned_on: date, excluded_types?, waived_by?: [{rule_type, value_text}], alternatives?: [same without waived_by/alternatives]}` |
 | `application_limit` | any | `{max_streams?: int≥1, max_posts?: int≥1}` |
@@ -304,6 +304,18 @@ All types reject unknown keys. Integers must be integral JSON numbers, never boo
 # ✅ cd app/frontend && npm run build → Compiled successfully
 # ✅ npm run check:bundle-budget → main.*.js 194.3KB gzip (budget 220.0KB), forbidden-in-initial ok
 # ⚠️ graphify update . — graphify not installed in this environment
+# ── ELIG-1a (age_as_on) ──
+cd app/backend && python -m pytest -q -p no:cacheprovider
+#    → 9025 passed, 261 skipped, 80 deselected (Python 3.13 venv)
+cd app/frontend && CI=true npx react-scripts test --watchAll=false
+#    → 239 suites, 2513 tests passed
+psql -f parity.sql   # migration 315's validator functions on a scratch PG16, all 76 fixture cases
+#    → SQL result written to value_json_cases.json; test_value_json_parity.py agrees on all 76
+psql -f reg1.sql     # section 1 (validators) of regression_315_elig_1.sql + the dob_window CHECK
+#    → all PASS
+# ⚠️ The full regression_315_elig_1.sql was NOT re-run for ELIG-1a: it needs every migration applied,
+#    and the ELIG-1a environment had no such database. Sections 2–7 are edited (age_as_on added to
+#    every dob_window literal) but unexecuted.
 ```
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

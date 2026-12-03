@@ -365,17 +365,23 @@ begin
 end;
 $fn$;
 
--- dob_window: {born_on_or_after, born_on_or_before}; after ≤ before.
+-- dob_window: {born_on_or_after, born_on_or_before, age_as_on}; all three
+-- required; after ≤ before < age_as_on. age_as_on is the notification's age
+-- cut-off date ("age as on ..."): the date an age-relaxation ceiling is
+-- measured on. It is separate from qualification_as_on, which can be a
+-- different date (or absent) in the same notification.
 create or replace function public.is_valid_dob_window(j jsonb)
 returns boolean language plpgsql immutable as $fn$
 begin
   if j is null or jsonb_typeof(j) <> 'object' then return false; end if;
-  if not public._elig_only_keys(j, array['born_on_or_after','born_on_or_before']) then return false; end if;
+  if not public._elig_only_keys(j, array['born_on_or_after','born_on_or_before','age_as_on']) then return false; end if;
   if not public._elig_is_iso_date(j->'born_on_or_after')
-     or not public._elig_is_iso_date(j->'born_on_or_before') then
+     or not public._elig_is_iso_date(j->'born_on_or_before')
+     or not public._elig_is_iso_date(j->'age_as_on') then
     return false;
   end if;
-  return public._elig_iso_date(j->'born_on_or_after') <= public._elig_iso_date(j->'born_on_or_before');
+  return public._elig_iso_date(j->'born_on_or_after') <= public._elig_iso_date(j->'born_on_or_before')
+     and public._elig_iso_date(j->'born_on_or_before') < public._elig_iso_date(j->'age_as_on');
 end;
 $fn$;
 

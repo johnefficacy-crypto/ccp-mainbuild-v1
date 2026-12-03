@@ -143,3 +143,21 @@ describe("EligibleExamsCard being-verified", () => {
     expect(screen.getByTestId("eligibility-being-verified")).toHaveTextContent("being verified against the official notifications");
   });
 });
+
+describe("ruleSummary — dob_window", () => {
+  const { ruleSummary, formatIsoDate } = require("../ruleText");
+
+  test("names the age cut-off date", () => {
+    const text = ruleSummary({
+      rule_type: "dob_window",
+      value_json: {
+        born_on_or_after: "1995-09-02",
+        born_on_or_before: "2004-09-01",
+        age_as_on: "2025-09-01",
+      },
+    });
+    expect(text).toContain(`age counted as on ${formatIsoDate("2025-09-01")}`);
+    expect(text).toContain(formatIsoDate("1995-09-02"));
+    expect(text.endsWith(".")).toBe(true);
+  });
+});

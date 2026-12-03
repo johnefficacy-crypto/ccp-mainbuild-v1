@@ -99,10 +99,17 @@ insert into public.syllabus_documents (id, exam_id, document_type, trust_status,
 
 -- ── 1. Validators ───────────────────────────────────────────────────────────
 select pg_temp._rg315_assert(
-  public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01"}')
-  and not public.is_valid_dob_window('{"born_on_or_after":"2004-09-02","born_on_or_before":"1995-09-01"}')
-  and not public.is_valid_dob_window('{"born_on_or_after":"1995-02-30","born_on_or_before":"2004-09-01"}')
-  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02"}'),
+  public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2025-09-01"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"2004-09-02","born_on_or_before":"1995-09-01","age_as_on":"2025-09-01"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-02-30","born_on_or_before":"2004-09-01","age_as_on":"2025-09-01"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","age_as_on":"2025-09-01"}')
+  -- age_as_on is required, a real YYYY-MM-DD date, and after born_on_or_before.
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":null}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"01-09-2025"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2025-09-31"}')
+  and not public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2004-09-01"}')
+  and public.is_valid_dob_window('{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2004-09-02"}'),
   'dob_window validator');
 
 select pg_temp._rg315_assert(
@@ -156,7 +163,7 @@ select pg_temp._rg315_assert(
 insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json)
 values
   ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'dob_window',
-   '{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01"}'),
+   '{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2025-09-01"}'),
   ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'reserved_posts',
    '{"ur":1,"ews":0,"obc":1,"sc":0,"st":0,"pwbd":0}'),
   ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'marks_policy',
@@ -168,8 +175,10 @@ values
   ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'application_limit', '{"max_streams":2}');
 do $$ begin raise notice 'PASS[good value_json accepted for every new rule_type]'; end $$;
 
-select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','dob_window','{"born_on_or_after":"2004-09-02","born_on_or_before":"1995-09-01"}')$q$, 'bad dob_window');
-select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','obc','dob_window','{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01"}')$q$, 'dob_window scope must be all');
+select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','dob_window','{"born_on_or_after":"2004-09-02","born_on_or_before":"1995-09-01","age_as_on":"2025-09-01"}')$q$, 'bad dob_window');
+select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','obc','dob_window','{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2025-09-01"}')$q$, 'dob_window scope must be all');
+select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','dob_window','{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01"}')$q$, 'dob_window without age_as_on');
+select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','dob_window','{"born_on_or_after":"1995-09-02","born_on_or_before":"2004-09-01","age_as_on":"2004-09-01"}')$q$, 'dob_window age_as_on not after born_on_or_before');
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','age_relaxation','{"kind":"category","years":3}')$q$, 'bad age_relaxation');
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','obc','age_relaxation','{"kind":"category","years":3,"category":"obc","requires_reserved_posts":true,"cumulative_with_category":false,"method":"standard"}')$q$, 'age_relaxation scope must be all');
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','reserved_posts','{"ur":1}')$q$, 'bad reserved_posts');
@@ -181,10 +190,10 @@ select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligib
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1','31500000-0000-0000-0000-0000000005a1','all','bogus_type','{}')$q$, 'unknown rule_type');
 
 -- ── 2. Cycle-wide rows ──────────────────────────────────────────────────────
-select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'dob_window', '{"born_on_or_after":"1996-09-02","born_on_or_before":"2004-09-01"}')$q$, 'duplicate cycle-wide row (NULL stream is not distinct)');
+select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000c1', null, 'all', 'dob_window', '{"born_on_or_after":"1996-09-02","born_on_or_before":"2004-09-01","age_as_on":"2025-09-01"}')$q$, 'duplicate cycle-wide row (NULL stream is not distinct)');
 insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json)
 values ('31500000-0000-0000-0000-0000000000c1', '31500000-0000-0000-0000-0000000005b2', 'all', 'dob_window',
-        '{"born_on_or_after":"1998-08-02","born_on_or_before":"2007-08-01"}');
+        '{"born_on_or_after":"1998-08-02","born_on_or_before":"2007-08-01","age_as_on":"2025-08-01"}');
 do $$ begin raise notice 'PASS[cycle-wide and stream row for the same rule_type coexist]'; end $$;
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_json) values ('31500000-0000-0000-0000-0000000000cf', null, 'all', 'qualification_as_on', '{"date":"2025-09-01"}')$q$, 'cycle-wide row needs a real cycle');
 select pg_temp._rg315_expect_fail($q$insert into public.exam_cycle_stream_eligibility (exam_cycle_id, stream_id, scope, rule_type, value_text) values ('31500000-0000-0000-0000-0000000000c2', '31500000-0000-0000-0000-0000000005a1', 'all', 'discipline', 'LLB')$q$, 'stream row still needs a real (cycle, stream) pair');
