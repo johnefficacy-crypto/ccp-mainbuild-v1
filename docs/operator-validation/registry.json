@@ -523,6 +523,101 @@
           "depends_on": []
         }
       ]
+    },
+    {
+      "id": "platform-data-security-fixes",
+      "name": "Platform data & security fixes",
+      "owner": "Platform",
+      "gates": [
+        {
+          "id": "reg-fix-1-registry-data",
+          "title": "REG-FIX-1 registry data fix (migration 312)",
+          "status": "passed",
+          "summary": "REG-FIX-1 passed on production: every acceptance condition of the verification script holds.",
+          "updated_at": "2026-12-03",
+          "review_by": null,
+          "next_action": "No remaining REG-FIX-1 action.",
+          "implementation_refs": [
+            "app/supabase/migrations/312_reg_fix_1_registry_data.sql",
+            "workbench/sql/REG-FIX-1_verify.sql"
+          ],
+          "runbook": null,
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-03-reg-fix-1-registry-data-validation.md",
+              "recorded_at": "2026-12-03",
+              "result": "passed"
+            }
+          ],
+          "defects_found": [
+            {
+              "id": "reg-fix-1-out-of-band-apply",
+              "summary": "312 (and likely 308–311) were applied outside supabase db push on 2026-12-01, leaving schema_migrations out of step; the next push re-ran them. Harmless here because 312 is idempotent."
+            }
+          ],
+          "defects_fixed": [
+            {
+              "id": "reg-fix-1-out-of-band-apply",
+              "summary": "db push --remote on 2026-12-03 recorded 308–313 in migration history; the remote now reports up to date."
+            }
+          ],
+          "blockers": [],
+          "depends_on": []
+        },
+        {
+          "id": "sec-fix-1-client-lockdown",
+          "title": "SEC-FIX-1 client lockdown (migration 311)",
+          "status": "partial_pass",
+          "summary": "SEC-FIX-1 (migration 311) passed on production and the 313 regression was contained the same day with no data exposure; the gate stays partial_pass until PR #1243 (migration 316) is merged, applied and revalidated.",
+          "updated_at": "2026-12-03",
+          "review_by": "2026-12-17T12:00:00Z",
+          "next_action": "Merge PR #1243 after migration 315, apply 316, re-run SEC-FIX-1 verify Query 3 and Query 6, append evidence.",
+          "implementation_refs": [
+            "app/supabase/migrations/311_sec_fix_1_client_lockdown.sql",
+            "workbench/sql/SEC-FIX-1_verify.sql"
+          ],
+          "runbook": null,
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-03-sec-fix-1-client-lockdown-validation.md",
+              "recorded_at": "2026-12-03",
+              "result": "partial_pass"
+            }
+          ],
+          "defects_found": [
+            {
+              "id": "sec-fix-1-313-mqb-public-read",
+              "summary": "Migration 313 created mock_question_bank_read_reviewed FOR SELECT with no TO clause (PUBLIC), so the first verified/live row would have been publicly readable with correct_option_id. Zero rows matched in production."
+            },
+            {
+              "id": "sec-fix-1-135-options-fresh-db-drift",
+              "summary": "mock_question_options_read (135: FOR SELECT USING (true), no TO clause) is absent on production but created on every fresh/CI/local database."
+            },
+            {
+              "id": "sec-fix-1-verify-q3-name-only",
+              "summary": "Verify Query 3 checked one policy name only, so it could not detect 313's differently named policy."
+            }
+          ],
+          "defects_fixed": [
+            {
+              "id": "sec-fix-1-313-mqb-public-read",
+              "summary": "Dropped on production (SEC-CONTAIN-1); migration 316 in PR #1243 codifies the drop with a self-check and a static test. Migration 316 apply pending."
+            },
+            {
+              "id": "sec-fix-1-135-options-fresh-db-drift",
+              "summary": "Migration 316 in PR #1243 drops mock_question_options_read; merge/apply pending."
+            },
+            {
+              "id": "sec-fix-1-verify-q3-name-only",
+              "summary": "PR #1243 rewrites Query 3 as mock_question_tables_no_client_read_policy (by effect, both question tables); merge pending."
+            }
+          ],
+          "blockers": [
+            "Migration 316 not yet merged/applied."
+          ],
+          "depends_on": []
+        }
+      ]
     }
   ]
 }
