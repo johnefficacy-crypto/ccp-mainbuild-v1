@@ -1,31 +1,16 @@
 import React from "react";
 import { render, screen, within } from "@testing-library/react";
 
-// Recharts needs a measured container, which jsdom never gives it. Stub the
-// responsive wrapper to a fixed box so the SVG actually renders; everything
-// asserted below is either DOM text or a labelled element, never chart geometry.
-jest.mock("recharts", () => {
-  const actual = jest.requireActual("recharts");
-  const mockReact = jest.requireActual("react");
-  return {
-    ...actual,
-    ResponsiveContainer: ({ children }) =>
-      mockReact.createElement(
-        "div",
-        { style: { width: 800, height: 288 } },
-        mockReact.cloneElement(children, { width: 800, height: 288 })
-      ),
-  };
-});
-
-jest.mock("../../lib/api", () => ({ api: { get: jest.fn() } }));
-
 import { api } from "../../lib/api";
 import ReachabilityTrendCard, {
-  endLabelOffsets,
+  axisMax,
+  groupPapersByYear,
   paperAxisLabel,
+  paperRowLabel,
 } from "./ReachabilityTrendCard";
 import { reachabilityCopyFor } from "./reachabilityConfig";
+
+jest.mock("../../lib/api", () => ({ api: { get: jest.fn() } }));
 
 const UPSC = "upsc-cse";
 
@@ -92,49 +77,70 @@ describe("assessed papers", () => {
     );
   });
 
-  it("draws exactly nine points, 2018-2026, with no CSAT paper among them", async () => {
-    // The defect this replaced: CSAT acquired non-uniform observed_difficulty,
-    // three of its papers passed reachability eligibility, and the card read
-    // "12 assessed papers" while plotting two papers at the same x-position —
-    // so the line jumped vertically at 2023 and 2024. The endpoint now pins the
-    // series to GS Paper I and reports what it left out.
+  it("draws exactly nine bars, one per paper, with no CSAT paper among them", async () => {
+    // The endpoint pins the series to GS Paper I and reports what it left out;
+    // a twelfth paper would show up here as a twelfth bar.
     mockGet(payload(NINE_PAPERS, { off_subject: 3 }));
     render(<ReachabilityTrendCard examSlug={UPSC} />);
     const card = await screen.findByTestId("reachability-trend-card");
 
     expect(within(card).getByText(/9 assessed papers/)).toBeInTheDocument();
     expect(within(card).queryByText(/12 assessed papers/)).toBeNull();
-
-    // The x axis carries one tick per plotted paper, so a twelfth paper shows
-    // up here — as a twelfth tick, and as a duplicate of a year already on the
-    // axis. Nine ticks, 2018 through 2026, no repeats.
-    const ticks = Array.from(
-      card.querySelectorAll(".recharts-xAxis .recharts-cartesian-axis-tick-value")
-    ).map((t) => t.textContent);
-    expect(ticks).toEqual([
-      "2018",
-      "2019",
-      "2020",
-      "2021",
-      "2022",
-      "2023",
-      "2024",
-      "2025",
-      "2026",
-    ]);
-    expect(new Set(ticks).size).toBe(ticks.length);
-    // One line per band, no more.
-    expect(card.querySelectorAll(".recharts-line-curve")).toHaveLength(3);
-    expect(within(card).queryByText(/CSAT/i)).toBeNull();
+    expect(within(screen.getByTestId("reachability-chart")).getAllByRole("listitem")).toHaveLength(9);
   });
 
-  it("plots the years in ascending order, so the chart reads as a trend", async () => {
+  it("groups papers under year headings, newest year first", async () => {
+    mockGet(payload(NINE_PAPERS));
+    render(<ReachabilityTrendCard examSlug={UPSC} />);
+    const card = await screen.findByTestId("reachability-trend-card");
+    const headings = within(card)
+      .getAllByRole("heading", { level: 4 })
+      .map((h) => h.textContent);
+    expect(headings).toEqual(["2026", "2025", "2024", "2023", "2022", "2021", "2020", "2019", "2018"]);
+  });
+
+  it("stacks Easy, Medium and Hard counts in one bar per paper", async () => {
+    mockGet(payload(NINE_PAPERS));
+    render(<ReachabilityTrendCard examSlug={UPSC} />);
+    const row = await screen.findByTestId("reachability-row-paper-2026");
+    ["easy", "medium", "hard"].forEach((band) => {
+      expect(within(row).getByTestId(`reachability-segment-${band}`)).toBeInTheDocument();
+    });
+    expect(within(row).getByTestId("reachability-row-counts")).toHaveTextContent(
+      "Easy 10, Medium 56, Hard 34"
+    );
+    expect(within(row).getByRole("img")).toHaveAccessibleName(
+      "Prelims: Easy 10, Medium 56, Hard 34"
+    );
+  });
+
+  it("omits a segment for a band with no questions", async () => {
+    mockGet(payload([{ ...NINE_PAPERS[0], hard: 0 }]));
+    render(<ReachabilityTrendCard examSlug={UPSC} />);
+    const row = await screen.findByTestId("reachability-row-paper-2018");
+    expect(within(row).queryByTestId("reachability-segment-hard")).toBeNull();
+    expect(within(row).getByTestId("reachability-row-counts")).toHaveTextContent("Hard 0");
+  });
+
+  it("carries exactly one legend, and no chart library output", async () => {
+    mockGet(payload(NINE_PAPERS));
+    render(<ReachabilityTrendCard examSlug={UPSC} />);
+    const card = await screen.findByTestId("reachability-trend-card");
+    expect(within(card).getAllByTestId("reachability-legend")).toHaveLength(1);
+    expect(card.querySelector(".recharts-legend-wrapper")).toBeNull();
+    expect(card.querySelector("svg.recharts-surface")).toBeNull();
+  });
+
+  it("scales the axis to the data instead of a fixed maximum", async () => {
     mockGet(payload(NINE_PAPERS));
     render(<ReachabilityTrendCard examSlug={UPSC} />);
     await screen.findByTestId("reachability-trend-card");
-
-    const years = NINE_PAPERS.map((p) => p.year);
-    expect(years).toEqual([...years].sort((a, b) => a - b));
+    // Every UPSC paper holds 100 questions.
+    expect(screen.getByTestId("reachability-axis")).toHaveTextContent("050100");
+    expect(axisMax([{ easy: 12, medium: 30, hard: 8 }])).toBe(50);
+    expect(axisMax([{ easy: 3, medium: 9, hard: 2 }])).toBe(15);
+    expect(axisMax([{ easy: 40, medium: 90, hard: 40 }])).toBe(200);
+    expect(axisMax([])).toBe(10);
   });
 
   it("holds no counts in the frontend config", () => {
@@ -160,7 +166,10 @@ describe("assessed papers", () => {
     render(<ReachabilityTrendCard examSlug={UPSC} />);
     await screen.findByTestId("reachability-trend-card");
     expect(screen.getByTestId("reachability-measure-line")).toBeInTheDocument();
-    expect(screen.getByTestId("reachability-provenance")).toBeInTheDocument();
+    const provenance = screen.getByTestId("reachability-provenance");
+    expect(provenance).toHaveTextContent(/Classified by reading every question/);
+    // The footnote explains the classification; it does not cite a repo path.
+    expect(provenance.textContent).not.toMatch(/docs\/|\.md\b/);
   });
 
   it("flags prose written against a different number of papers", async () => {
@@ -305,58 +314,67 @@ const SHIFT_PAPERS = [
   set_label: null,
 }));
 
-function ticks() {
-  return Array.from(document.querySelectorAll(".recharts-xAxis .recharts-cartesian-axis-tick-value"))
-    .map((n) => n.textContent.trim());
-}
+const NABARD_NAMES = {
+  "nab-0": "Reasoning",
+  "nab-1": "Reasoning",
+  "nab-2": "Reasoning",
+  "nab-3": "Reasoning",
+};
 
 describe("an exam with several papers in one year", () => {
-  it("gives every point its own x category instead of repeating the year", async () => {
+  it("puts both 2022 papers under one 2022 heading", async () => {
     mockGet({ ...payload(SHIFT_PAPERS), exam_slug: NABARD });
-    render(<ReachabilityTrendCard examSlug={NABARD} />);
-    await screen.findByTestId("reachability-trend-card");
-    const labels = ticks();
-    expect(labels).toHaveLength(SHIFT_PAPERS.length);
-    expect(new Set(labels).size).toBe(SHIFT_PAPERS.length);
-    expect(labels.filter((t) => t === "2022")).toHaveLength(0);
+    render(<ReachabilityTrendCard examSlug={NABARD} paperNames={NABARD_NAMES} />);
+    const year = await screen.findByTestId("reachability-year-2022");
+    expect(within(year).getAllByRole("listitem")).toHaveLength(2);
+    expect(screen.getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual([
+      "2023",
+      "2022",
+      "2021",
+    ]);
   });
 
-  it("keeps the year in the label and adds what distinguishes the paper", async () => {
+  it("labels a paper '<Phase> · <paper short name>', never by raw code", async () => {
     mockGet({ ...payload(SHIFT_PAPERS), exam_slug: NABARD });
-    render(<ReachabilityTrendCard examSlug={NABARD} />);
-    await screen.findByTestId("reachability-trend-card");
-    const labels = ticks();
-    expect(labels.every((t) => /^20\d\d/.test(t))).toBe(true);
-    expect(labels.some((t) => /MORNING/i.test(t))).toBe(true);
-    expect(labels.some((t) => /EVENING/i.test(t))).toBe(true);
-  });
-
-  it("leaves the numeric year axis alone when each year holds one paper", async () => {
-    mockGet(payload(NINE_PAPERS));
-    render(<ReachabilityTrendCard examSlug={UPSC} />);
-    await screen.findByTestId("reachability-trend-card");
-    expect(ticks()).toEqual(NINE_PAPERS.map((p) => String(p.year)));
+    render(<ReachabilityTrendCard examSlug={NABARD} paperNames={NABARD_NAMES} />);
+    const card = await screen.findByTestId("reachability-trend-card");
+    expect(within(card).getAllByText("Phase I · Reasoning")).toHaveLength(4);
+    expect(card.textContent).not.toMatch(/NABARD-P1|REASONING-20/);
   });
 });
 
-describe("end labels", () => {
-  it("pushes the lower of two bands that finish on close counts", () => {
-    // medium 31 draws just above easy 30 — about 4px apart at this scale, well
-    // inside an 11px label. The upper band holds its position; the lower one
-    // moves down until the two labels clear each other.
-    const offsets = endLabelOffsets({ easy: 30, medium: 31, hard: 5 });
-    expect(offsets.medium).toBe(0);
-    expect(offsets.easy).toBeGreaterThanOrEqual(9);
-    expect(offsets.hard).toBe(0);
+describe("paper row labels", () => {
+  it("joins phase, paper name and set", () => {
+    const row = { paper_id: "p", phase_name: "Phase II", paper_code: "PFRDA-GA-2021-P2P2-COMM" };
+    expect(paperRowLabel(row, { p: "Commerce" })).toBe("Phase II · Commerce");
+    expect(paperRowLabel({ ...row, set_label: "Set B" }, { p: "Commerce" })).toBe(
+      "Phase II · Commerce · Set B"
+    );
   });
 
-  it("leaves bands that finish far apart where they are", () => {
-    const offsets = endLabelOffsets({ easy: 10, medium: 55, hard: 30 });
-    expect(offsets.medium).toBe(0);
-    expect(offsets.hard).toBe(0);
-    expect(offsets.easy).toBe(0);
+  it("uses the phase alone when no paper name is known", () => {
+    expect(paperRowLabel({ paper_id: "p", phase_name: "Prelims", paper_code: "GS-1" })).toBe(
+      "Prelims"
+    );
   });
 
+  it("falls back to the existing code-derived label only with no phase and no name", () => {
+    expect(paperRowLabel({ paper_id: "p", year: 2022, paper_code: "X-2022-P1-ENG" })).toBe(
+      "P1 ENG"
+    );
+  });
+
+  it("orders undated papers last", () => {
+    const groups = groupPapersByYear([
+      { paper_id: "a", year: null, phase_name: "Phase I" },
+      { paper_id: "b", year: 2020, phase_name: "Phase I" },
+      { paper_id: "c", year: 2024, phase_name: "Phase I" },
+    ]);
+    expect(groups.map((g) => g.heading)).toEqual(["2024", "2020", "Undated"]);
+  });
+});
+
+describe("code-derived fallback label", () => {
   it("labels a paper by its set when the operator typed one", () => {
     expect(paperAxisLabel({ year: 2025, set_label: "Set A" })).toBe("2025 Set A");
   });

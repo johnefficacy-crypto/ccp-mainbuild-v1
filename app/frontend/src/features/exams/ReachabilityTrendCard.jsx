@@ -1,15 +1,4 @@
 import React, { useEffect, useMemo, useState } from "react";
-import {
-  CartesianGrid,
-  LabelList,
-  Legend,
-  Line,
-  LineChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
 import { BarChart3, Info } from "lucide-react";
 import PropTypes from "prop-types";
 
@@ -18,18 +7,15 @@ import {
   BAND_COLOR,
   BAND_LABEL,
   PROVENANCE_LINE,
-  PROVENANCE_SOURCE,
   REACHABILITY_BANDS,
   SHARED_MEASURE_LINE,
-  Y_AXIS_LABEL,
-  Y_AXIS_MAX,
-  Y_AXIS_TICKS,
   reachabilityCopyFor,
 } from "./reachabilityConfig";
 
 /**
  * Reachability trend — how reachable each paper's questions were from standard
- * preparation, per band, per year.
+ * preparation, per band. One stacked horizontal bar per paper (Easy / Medium /
+ * Hard counts), grouped under year headings, newest year first.
  *
  * This is NOT a difficulty curve. No candidate response data exists for this
  * corpus; every question was read and classified against a fixed rubric. The
@@ -49,34 +35,6 @@ import {
  * Easy/Medium/Hard — with no display mapping layer. The Hard copy says
  * "not reachable", never "difficult".
  */
-
-/**
- * Vertical nudges that keep the three end labels legible when two bands finish
- * on close counts.
- *
- * The labels sit at the series' own y, so bands whose last values are near each
- * other collide — at Y_AXIS_MAX 65 over a ~250px plot, roughly 3.7px per
- * question, so anything inside ~4 questions overlaps an 11px label. This ranks
- * the bands by their final value and pushes each one down only as far as the
- * band above it needs, so a chart whose bands finish far apart is untouched.
- */
-export function endLabelOffsets(lastRow, bands = REACHABILITY_BANDS) {
-  const PX_PER_QUESTION = 250 / Y_AXIS_MAX;
-  const MIN_PX = 13;
-  const offsets = {};
-  if (!lastRow) return offsets;
-  const ranked = bands
-    .map((band) => ({ band, value: Number(lastRow[band]) || 0 }))
-    .sort((a, b) => b.value - a.value);
-  let prevY = null;
-  ranked.forEach(({ band, value }) => {
-    const y = (Y_AXIS_MAX - value) * PX_PER_QUESTION;
-    const pushed = prevY === null ? y : Math.max(y, prevY + MIN_PX);
-    offsets[band] = pushed - y;
-    prevY = pushed;
-  });
-  return offsets;
-}
 
 /**
  * A label that identifies one paper, used when a year holds more than one.
@@ -105,26 +63,113 @@ export function paperAxisLabel(row) {
 }
 
 /**
- * Direct end-label for one series. The categorical palette clears the CVD
- * separation floor but not by a wide margin, so identity carries on the label
- * as well as the hue — never on color alone.
+ * The label an aspirant reads for one paper: "<Phase> · <paper short name>".
+ *
+ * The year is not repeated — papers sit under a year heading. The short name is
+ * the paper's subject, supplied by the caller from the exam's paper list (the
+ * reachability payload itself carries a phase name but no paper name). A set
+ * label is appended when the operator typed one, since two sets of one paper
+ * are otherwise indistinguishable. Only when neither a phase nor a name is
+ * known does this fall back to the code-derived label.
  */
-function EndLabel({ x, y, value, index, total, band, offsetY = 0 }) {
-  if (index !== total - 1) return null;
+export function paperRowLabel(row, paperNames = null) {
+  const phase = (row?.phase_name || "").trim();
+  const name = ((paperNames && row?.paper_id && paperNames[row.paper_id]) || "").trim();
+  const set = (row?.set_label || "").trim();
+  const parts = [phase, name, set].filter(Boolean);
+  if (phase || name) return parts.join(" · ");
+  return paperAxisLabel({ ...row, year: null }) || set || "Paper";
+}
+
+/**
+ * Papers grouped under their year, newest year first.
+ *
+ * The endpoint returns papers oldest-first for the trend this card used to
+ * draw. Read as a list, the newest paper is the one an aspirant came for, so
+ * the order is reversed here. Undated papers go last under one heading.
+ */
+export function groupPapersByYear(rows, paperNames = null) {
+  const byYear = new Map();
+  (rows || []).forEach((row) => {
+    const key = row?.year == null ? null : Number(row.year);
+    if (!byYear.has(key)) byYear.set(key, []);
+    byYear.get(key).push({ ...row, label: paperRowLabel(row, paperNames) });
+  });
+  return Array.from(byYear.entries())
+    .sort(([a], [b]) => {
+      if (a === null) return 1;
+      if (b === null) return -1;
+      return b - a;
+    })
+    .map(([year, papers]) => ({
+      year,
+      heading: year === null ? "Undated" : String(year),
+      papers: papers.sort((x, y) => x.label.localeCompare(y.label)),
+    }));
+}
+
+/** A round axis maximum at or above the largest paper, so the scale fits the data. */
+export function axisMax(rows) {
+  const largest = (rows || []).reduce((m, r) => {
+    const total = REACHABILITY_BANDS.reduce((sum, b) => sum + (Number(r?.[b]) || 0), 0);
+    return Math.max(m, total);
+  }, 0);
+  if (largest <= 0) return 10;
+  const step = largest <= 20 ? 5 : largest <= 50 ? 10 : largest <= 120 ? 20 : 50;
+  return Math.ceil(largest / step) * step;
+}
+
+function PaperBar({ paper, max }) {
+  const counts = REACHABILITY_BANDS.map((band) => ({
+    band,
+    value: Number(paper[band]) || 0,
+  }));
+  const summary = counts.map((c) => `${BAND_LABEL[c.band]} ${c.value}`).join(", ");
   return (
-    <text
-      x={x + 8}
-      y={y}
-      dy={4 + offsetY}
-      fontSize={11}
-      fontWeight={600}
-      fill={BAND_COLOR[band]}
-      data-testid={`reachability-end-label-${band}`}
+    <li
+      className="grid grid-cols-1 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] gap-x-3 gap-y-1 items-center"
+      data-testid={`reachability-row-${paper.paper_id}`}
     >
-      {BAND_LABEL[band]} {value}
-    </text>
+      <div className="text-xs font-medium truncate" title={paper.label}>
+        {paper.label}
+      </div>
+      <div>
+        <div
+          className="flex h-4 w-full rounded bg-clay-50 overflow-hidden"
+          role="img"
+          aria-label={`${paper.label}: ${summary}`}
+        >
+          {counts.map((c) =>
+            c.value > 0 ? (
+              <span
+                key={c.band}
+                title={`${BAND_LABEL[c.band]} ${c.value}`}
+                data-testid={`reachability-segment-${c.band}`}
+                className="h-full border-r border-white last:border-r-0"
+                style={{
+                  width: `${(c.value / max) * 100}%`,
+                  backgroundColor: BAND_COLOR[c.band],
+                }}
+              />
+            ) : null
+          )}
+        </div>
+        {/* The counts in words, so identity never rests on hue alone. */}
+        <div
+          className="mt-0.5 text-[11px] text-muted-foreground"
+          data-testid="reachability-row-counts"
+        >
+          {summary}
+        </div>
+      </div>
+    </li>
   );
 }
+
+PaperBar.propTypes = {
+  paper: PropTypes.object.isRequired,
+  max: PropTypes.number.isRequired,
+};
 
 function BandInfo({ band, copy }) {
   const [open, setOpen] = useState(false);
@@ -210,7 +255,11 @@ function emptyReason(excluded) {
   );
 }
 
-export default function ReachabilityTrendCard({ examSlug = null, phaseId = null }) {
+export default function ReachabilityTrendCard({
+  examSlug = null,
+  phaseId = null,
+  paperNames = null,
+}) {
   const [payload, setPayload] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -295,24 +344,9 @@ export default function ReachabilityTrendCard({ examSlug = null, phaseId = null 
     );
   }
 
-  const lastIndex = rows.length - 1;
-  const xDomainStart = rows[0].year;
-  const xDomainEnd = rows[lastIndex].year;
-  // A numeric year axis is only honest while each year holds ONE paper. The
-  // moment two share a year they land on the same x, the series double back on
-  // themselves and the tick strip repeats the year once per paper. Exams with
-  // shifts or phases (NABARD, SEBI, IFSCA, PFRDA) are all in that state; UPSC is
-  // not, because REACHABILITY_SERIES_SUBJECT pins it to one subject. So keep the
-  // numeric axis — and its true spacing across skipped years — only when the
-  // years are distinct, and fall back to one category per paper when they are
-  // not. See the endpoint docstring: this read is per paper by design.
-  const yearsAreUnique =
-    new Set(rows.map((r) => r.year)).size === rows.length &&
-    rows.every((r) => r.year != null);
-  const chartRows = yearsAreUnique
-    ? rows
-    : rows.map((r) => ({ ...r, x: paperAxisLabel(r) }));
-  const endOffsets = endLabelOffsets(rows[lastIndex]);
+  const years = groupPapersByYear(rows, paperNames);
+  const max = axisMax(rows);
+  const axisTicks = [0, max / 2, max];
   // The prose is editorial, written against a corpus of a known size. If the
   // endpoint now returns a different number of papers, say so rather than
   // letting stale sentences sit silently under fresh counts.
@@ -331,91 +365,34 @@ export default function ReachabilityTrendCard({ examSlug = null, phaseId = null 
       </div>
 
       <div className="mt-4 grid lg:grid-cols-[minmax(0,1fr)_15rem] gap-4">
-        <div className="h-72" data-testid="reachability-chart">
-          <ResponsiveContainer width="100%" height="100%">
-            <LineChart
-              data={chartRows}
-              margin={{ top: 8, right: 78, bottom: yearsAreUnique ? 4 : 56, left: 0 }}
-            >
-              <CartesianGrid strokeDasharray="3 3" stroke="#E8DFD3" vertical={false} />
-              {/* Numeric, not categorical. The series can skip a year whenever
-                  a paper is unassessed, and a category axis would draw a
-                  two-year gap the same width as a one-year step, overstating
-                  how fast the trend moved. A number axis puts each paper at its
-                  true distance. */}
-              {yearsAreUnique ? (
-                <XAxis
-                  dataKey="year"
-                  type="number"
-                  domain={[xDomainStart, xDomainEnd]}
-                  ticks={rows.map((r) => r.year)}
-                  allowDecimals={false}
-                  stroke="#7A6A55"
-                  fontSize={11}
-                  tickLine={false}
-                  axisLine={false}
-                />
-              ) : (
-                <XAxis
-                  dataKey="x"
-                  type="category"
-                  interval={0}
-                  angle={-45}
-                  textAnchor="end"
-                  height={56}
-                  stroke="#7A6A55"
-                  fontSize={10}
-                  tickLine={false}
-                  axisLine={false}
-                />
-              )}
-              <YAxis
-                domain={[0, Y_AXIS_MAX]}
-                // Without explicit ticks the 0-65 domain ends on an uneven
-                // 40 → 65 step, which reads as a broken scale.
-                ticks={Y_AXIS_TICKS}
-                stroke="#7A6A55"
-                fontSize={11}
-                tickLine={false}
-                axisLine={false}
-                label={{
-                  value: Y_AXIS_LABEL,
-                  angle: -90,
-                  position: "insideLeft",
-                  style: { fontSize: 11, fill: "#7A6A55" },
-                }}
-              />
-              <Tooltip
-                formatter={(value, key) => [value, BAND_LABEL[key] || key]}
-                labelFormatter={(v) => (yearsAreUnique ? `${v} paper` : String(v))}
-              />
-              <Legend iconSize={8} wrapperStyle={{ fontSize: 11 }} />
-              {REACHABILITY_BANDS.map((band) => (
-                <Line
-                  key={band}
-                  type="monotone"
-                  dataKey={band}
-                  name={BAND_LABEL[band]}
-                  stroke={BAND_COLOR[band]}
-                  strokeWidth={2}
-                  dot={{ r: 3 }}
-                  activeDot={{ r: 5 }}
-                >
-                  <LabelList
-                    dataKey={band}
-                    content={(props) => (
-                      <EndLabel
-                        {...props}
-                        total={lastIndex + 1}
-                        band={band}
-                        offsetY={endOffsets[band] || 0}
-                      />
-                    )}
-                  />
-                </Line>
-              ))}
-            </LineChart>
-          </ResponsiveContainer>
+        <div data-testid="reachability-chart">
+          <div className="space-y-4">
+            {years.map((group) => (
+              <section key={group.heading} data-testid={`reachability-year-${group.heading}`}>
+                <h4 className="text-sm font-semibold">{group.heading}</h4>
+                <ul className="mt-2 space-y-2.5">
+                  {group.papers.map((paper) => (
+                    <PaperBar key={paper.paper_id} paper={paper} max={max} />
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+          <div
+            className="mt-3 grid grid-cols-1 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] gap-x-3"
+            aria-hidden="true"
+            data-testid="reachability-axis"
+          >
+            <div className="hidden sm:block" />
+            <div>
+              <div className="flex justify-between border-t border-clay-200 pt-1 text-[11px] text-muted-foreground">
+                {axisTicks.map((tick) => (
+                  <span key={tick}>{tick}</span>
+                ))}
+              </div>
+              <div className="text-center text-[11px] text-muted-foreground">Questions</div>
+            </div>
+          </div>
         </div>
 
         <div className="space-y-3">
@@ -425,7 +402,7 @@ export default function ReachabilityTrendCard({ examSlug = null, phaseId = null 
           >
             {SHARED_MEASURE_LINE}
           </p>
-          <div className="space-y-2.5 pt-1">
+          <div className="space-y-2.5 pt-1" data-testid="reachability-legend">
             {REACHABILITY_BANDS.map((band) => (
               <BandInfo key={band} band={band} copy={copy.bandCopy[band]} />
             ))}
@@ -466,8 +443,7 @@ export default function ReachabilityTrendCard({ examSlug = null, phaseId = null 
         className="mt-3 text-[11px] leading-relaxed text-muted-foreground"
         data-testid="reachability-provenance"
       >
-        {PROVENANCE_LINE}{" "}
-        <span className="font-mono text-[10px]">{PROVENANCE_SOURCE}</span>
+        {PROVENANCE_LINE}
       </p>
     </div>
   );
@@ -483,4 +459,10 @@ ReachabilityTrendCard.propTypes = {
    * a continuous series.
    */
   phaseId: PropTypes.string,
+  /**
+   * `{paper_id: short name}` for the row labels — the paper's subject, taken
+   * from the exam's paper list. Optional: without it a row is labelled by its
+   * phase alone.
+   */
+  paperNames: PropTypes.objectOf(PropTypes.string),
 };

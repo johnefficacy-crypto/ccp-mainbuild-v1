@@ -38,27 +38,37 @@ beforeEach(() => {
   api.get.mockResolvedValue(payload);
 });
 
-async function renderTeaser() {
+async function renderTab() {
   render(<ExamIntelligenceTab examSlug="upsc-cse" />);
-  return within(await screen.findByTestId("pyq-practice-summary"));
+  return screen.findByTestId("exam-intelligence-tab");
 }
 
-test("teaser carries no number tile, only the jump to the PYQ Explorer", async () => {
-  const box = await renderTeaser();
+test("the Verified PYQ coverage card and its Browse & practice CTA are gone (EI-UX-1 D4)", async () => {
+  const tab = await renderTab();
 
-  expect(box.queryByTestId("verified-question-count")).not.toBeInTheDocument();
-  expect(box.queryByText("Verified questions")).not.toBeInTheDocument();
-  expect(box.queryByText("1,234")).not.toBeInTheDocument();
-  expect(box.queryByText("Verified papers")).not.toBeInTheDocument();
-  expect(box.queryByText("Covered subjects")).not.toBeInTheDocument();
+  expect(screen.queryByTestId("pyq-practice-summary")).not.toBeInTheDocument();
+  expect(screen.queryByTestId("intel-start-pyq-cta")).not.toBeInTheDocument();
+  expect(tab.textContent).not.toMatch(/Verified PYQ coverage/i);
+  expect(within(tab).queryByRole("link", { name: /Browse & practice PYQs/ })).toBeNull();
 });
 
-test("Competition section renders no Past papers card and no reviewed-cycles count, and keeps the explorer link", async () => {
-  render(<ExamIntelligenceTab examSlug="upsc-cse" />);
-  const tab = await screen.findByTestId("exam-intelligence-tab");
+test("the trap drill and the distractor card are not on the exam page (EI-UX-1 D3, D5)", async () => {
+  const tab = await renderTab();
 
-  // The card's heading was "Past papers (N)". Matched as a heading, not as a
-  // bare phrase: the trap-drill launcher's own copy says "verified past papers".
+  expect(screen.queryByTestId("trap-drill-launcher")).not.toBeInTheDocument();
+  expect(screen.queryByTestId("option-insights-card")).not.toBeInTheDocument();
+  expect(screen.queryByTestId("option-insights-loading")).not.toBeInTheDocument();
+  expect(tab.textContent).not.toMatch(/trap-awareness drill/i);
+  expect(tab.textContent).not.toMatch(/Distractors examiners reuse/i);
+  // Neither card's endpoint is read from this page any more.
+  const urls = api.get.mock.calls.map((c) => String(c[0]));
+  expect(urls.some((u) => u.includes("/option-insights"))).toBe(false);
+  expect(urls.some((u) => u.includes("/trap-drill"))).toBe(false);
+});
+
+test("Competition section renders no Past papers card and no reviewed-cycles count", async () => {
+  const tab = await renderTab();
+
   expect(within(tab).queryByText(/^Past papers/i)).not.toBeInTheDocument();
   expect(tab.textContent).not.toMatch(/Past papers \(/i);
   expect(tab.textContent).not.toMatch(/reviewed cycles/i);
@@ -68,15 +78,19 @@ test("Competition section renders no Past papers card and no reviewed-cycles cou
 
   // The Verified-only badge stays in the header.
   expect(within(tab).getByText("Verified-only")).toBeInTheDocument();
-
-  const cta = within(tab).getByRole("link", { name: /Browse & practice PYQs/ });
-  expect(cta).toHaveAttribute("href", "#pyq-explorer");
 });
 
-test("teaser keeps the Browse & practice PYQs CTA pointing at #pyq-explorer", async () => {
-  const box = await renderTeaser();
-
-  const cta = box.getByTestId("intel-start-pyq-cta");
-  expect(cta).toHaveAttribute("href", "#pyq-explorer");
-  expect(cta).toHaveTextContent(/Browse & practice PYQs/);
+test("the paper picker names papers by subject, newest first, not by raw code", async () => {
+  api.get.mockResolvedValue({
+    ...payload,
+    pyq_papers: [
+      { id: "new", year: 2024, phase_name: "Phase II", subject_name: "Commerce", paper_code: "X-2024-P2P2-COMM" },
+      { id: "old", year: 2021, phase_name: "Phase I", subject_name: null, paper_code: "X-2021-P1" },
+    ],
+  });
+  await renderTab();
+  const options = within(screen.getByTestId("paper-composition-picker"))
+    .getAllByRole("option")
+    .map((o) => o.textContent);
+  expect(options).toEqual(["2024 · Phase II · Commerce", "2021 · Phase I · X-2021-P1"]);
 });

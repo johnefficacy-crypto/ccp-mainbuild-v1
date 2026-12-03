@@ -30,8 +30,9 @@ import SubjectBooklistSection from "../features/exams/SubjectBooklistSection";
 // Section design decision (documented for PR body):
 //   The full ExamIntelligenceTab component renders inside #competition.
 //   It already owns its own loading / empty / error states for cutoff
-//   trends, difficulty heatmap, PYQ analysis, option insights, and the
-//   trap-drill launcher. Splitting it across two sections would be
+//   trends, difficulty heatmap, reachability and paper composition. (Option
+//   insights and the trap-drill launcher moved to /app/study/mocks in
+//   EI-UX-1.) Splitting it across two sections would be
 //   invasive surgery on a 425-line component; the spec's chip strip is
 //   exactly 6 chips and the "Competition" chip is the natural home for
 //   the broader "what we know about the exam" view.

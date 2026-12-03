@@ -188,3 +188,68 @@ def test_api_compute_writes_fresh_snapshot():
     r = client.post("/api/study/weekly-review/compute")
     assert r.status_code == 200
     assert len(sb.db["weekly_reviews"]) == 1
+
+
+# ───────────── EI-UX-1 D7: unscored mocks + this-week / history split ─────────
+def _mock_row(mid: str, when: date, scored, total):
+    return {
+        "id": mid,
+        "user_id": "user-1",
+        "test_name": mid.upper(),
+        "scored_marks": scored,
+        "total_marks": total,
+        "attempted_at": when.isoformat(),
+    }
+
+
+def test_unscored_mocks_are_excluded_not_reported_as_zero():
+    monday = _monday_of(date.today())
+    sb = _seed_week(monday, hours_studied_min=60, planned_minutes=300, completed=1, planned_tasks=5, mocks=[])
+    sb.db["mock_tests"] = [
+        _mock_row("scored", monday + timedelta(days=1), 160, 200),
+        _mock_row("null-total", monday + timedelta(days=2), None, None),
+        _mock_row("zero-total", monday + timedelta(days=3), 0, 0),
+    ]
+    out = wr_service.compute_weekly_review(sb, "user-1", monday)
+    # Every attempt still counts as a mock taken ...
+    assert out["mocks_taken"] == 3
+    # ... but only the scored one carries a percentage, in either list.
+    assert [m["percentage"] for m in out["mock_trend"]] == [80.0]
+    assert [m["percentage"] for m in out["mocks_this_week"]] == [80.0]
+    assert all(m["percentage"] != 0 for m in out["mock_trend"])
+
+
+def test_mocks_this_week_is_split_from_longer_history():
+    monday = _monday_of(date.today())
+    sb = _seed_week(monday, hours_studied_min=60, planned_minutes=300, completed=1, planned_tasks=5, mocks=[])
+    sb.db["mock_tests"] = [
+        _mock_row("old-a", monday - timedelta(days=20), 100, 200),
+        _mock_row("old-b", monday - timedelta(days=9), 120, 200),
+        _mock_row("this-a", monday + timedelta(days=1), 160, 200),
+        _mock_row("this-b", monday + timedelta(days=4), 120, 200),
+    ]
+    out = wr_service.compute_weekly_review(sb, "user-1", monday)
+    assert out["mocks_taken"] == 2
+    assert [m["id"] for m in out["mocks_this_week"]] == ["this-a", "this-b"]
+    assert [m["percentage"] for m in out["mocks_this_week"]] == [80.0, 60.0]
+    assert [m["name"] for m in out["mocks_this_week"]] == ["THIS-A", "THIS-B"]
+    # History is the wider window, oldest first, and still includes this week.
+    assert [m["id"] for m in out["mock_trend"]] == ["old-a", "old-b", "this-a", "this-b"]
+
+    # The persisted read returns the same split.
+    again = wr_service.get_weekly_review(sb, "user-1", monday)
+    assert [m["id"] for m in again["mocks_this_week"]] == ["this-a", "this-b"]
+    assert [m["id"] for m in again["mock_trend"]] == ["old-a", "old-b", "this-a", "this-b"]
+
+
+def test_persisted_review_drops_stale_zero_percent_trend_rows():
+    monday = _monday_of(date.today())
+    sb = _seed_week(monday, hours_studied_min=60, planned_minutes=300, completed=1, planned_tasks=5, mocks=[(100, 200)])
+    wr_service.compute_weekly_review(sb, "user-1", monday)
+    # A row written before the exclusion existed still holds a 0% entry.
+    sb.db["weekly_reviews"][0]["mock_trend"] = [
+        {"id": "ghost", "name": "Abandoned", "percentage": 0},
+        {"id": "m-0", "name": "M0", "percentage": 50.0},
+    ]
+    out = wr_service.get_weekly_review(sb, "user-1", monday)
+    assert [m["id"] for m in out["mock_trend"]] == ["m-0"]

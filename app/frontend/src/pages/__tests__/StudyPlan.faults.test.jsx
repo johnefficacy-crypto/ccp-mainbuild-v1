@@ -104,13 +104,15 @@ describe("F1 · Truth Panel mock trend", () => {
   test("the panel renders no [object Object] for the shape that produced it", async () => {
     wire({ review: { hours_studied: 6, mock_trend: MOCK_TREND, mocks_taken: 2, corrections: [] } });
     const { container } = render(<StudyPlan />);
-    // PLAN-UI-03 moved this from a bare value in a dark metric card to a
-    // sentence in "How this week went", so the scores are no longer their own
-    // text node. The fault this test exists for is unchanged: the percentages
-    // are read from the rows, and nothing stringifies an object.
+    // The history is its own "Recent mock scores" line now (EI-UX-1 D7); the
+    // fault this test exists for is unchanged: the percentages are read from
+    // the rows, and nothing stringifies an object.
     await waitFor(() =>
-      expect(screen.getByText(/52\.4% · 61%/)).toBeInTheDocument(),
+      expect(screen.getByTestId("week-truth-mock-history").textContent).toBe(
+        "Recent mock scores: 52.4%, 61%.",
+      ),
     );
+    expect(screen.getByTestId("week-truth-mocks").textContent).toBe("You took 2 mocks this week.");
     expect(container.textContent).not.toContain("[object Object]");
   });
 });

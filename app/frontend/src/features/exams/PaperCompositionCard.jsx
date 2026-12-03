@@ -1,16 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  LabelList,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
-import { ChevronDown, ChevronRight, Layers } from "lucide-react";
+import { Layers } from "lucide-react";
 import PropTypes from "prop-types";
 
 import { api } from "../../lib/api";
@@ -24,68 +13,56 @@ import { api } from "../../lib/api";
  * assessed. As of 2026-09-04 that excludes three of the four CSAT papers and
  * most of Mains, which render the empty state rather than an empty chart.
  *
- * HORIZONTAL BARS, NOT A PIE. A pie with twenty-plus microtopic slices is
- * unreadable, and these are counts of questions — not slices of a designed
- * whole. A paper's topic mix is what happened to be asked, not a budget someone
- * allocated, so nothing here should imply the parts were chosen to sum to one.
+ * A RANKED LIST OF BARS, NOT A PIE. A pie with twenty-plus slices is
+ * unreadable, and these are counts of questions — what happened to be asked,
+ * not a budget someone allocated. Each row carries the topic's name, its
+ * question count and its share of the paper; the ten largest topics are listed
+ * and the remainder collapse into a single "Other topics" row, so a long tail
+ * of one-question topics cannot bury the ones that made up the paper.
  *
  * NO INTERNAL STATE. Tagging coverage, tag roles and the shape of the topic
  * tree are the platform's to-do list, not something an aspirant can act on, so
  * none of it is rendered. A paper whose breakdown covers only part of it says
- * so once, quietly, at the bottom — how many questions the chart is based on,
+ * so once, quietly, at the bottom — how many questions the list is based on,
  * and nothing about what is missing or why.
+ */
+
+const BAR_COLOR = "#54794E";
+const OTHER_COLOR = "#94B28A";
+export const TOP_TOPIC_COUNT = 10;
+
+/**
+ * Topics ranked by question count, cut to the top ten plus one "Other" row.
  *
- * The two-level tree shows itself: microtopics sit indented under the parent
- * they belong to, and a paper tagged only at top level simply has no children
- * to expand. That is the grouping made visible in the chart, which is where it
- * belongs — not in a banner explaining it.
+ * `total` is the paper's question count, so a share reads as "% of paper" even
+ * when only part of the paper has a breakdown. Ties break on name so the order
+ * does not shuffle between reads.
  */
-
-const PARENT_COLOR = "#54794E";
-const CHILD_COLOR = "#94B28A";
-const ROW_HEIGHT = 30;
-const MIN_CHART_HEIGHT = 140;
-
-
-/**
- * Category axes key on the label string, so two topics that happen to share a
- * name would silently merge into one bar. Disambiguate rather than lose a row.
- */
-function uniqueLabels(rows) {
-  const seen = new Map();
-  return rows.map((row) => {
-    const base = row.label;
-    const n = (seen.get(base) || 0) + 1;
-    seen.set(base, n);
-    return n === 1 ? row : { ...row, label: `${base} (${n})` };
-  });
-}
-
-/**
- * Flatten the group tree into the rows the chart currently shows: every parent,
- * plus the children of the parents the reader has expanded.
- */
-function visibleRows(groups, expanded) {
-  const rows = [];
-  groups.forEach((g) => {
-    rows.push({
+export function rankedTopicRows(groups, total, limit = TOP_TOPIC_COUNT) {
+  const ranked = (groups || [])
+    .map((g) => ({
       key: g.topic_id,
       label: g.topic_name || g.topic_id,
-      questions: g.questions,
-      depth: 0,
+      questions: Number(g.questions) || 0,
+    }))
+    .sort((a, b) => b.questions - a.questions || String(a.label).localeCompare(String(b.label)));
+  const top = ranked.slice(0, limit);
+  const rest = ranked.slice(limit);
+  const rows = top.map((r) => ({ ...r, other: false }));
+  if (rest.length > 0) {
+    rows.push({
+      key: "__other__",
+      label: `Other topics (${rest.length})`,
+      questions: rest.reduce((sum, r) => sum + r.questions, 0),
+      other: true,
     });
-    if (expanded.has(g.topic_id)) {
-      (g.children || []).forEach((c) => {
-        rows.push({
-          key: `${g.topic_id}:${c.topic_id}`,
-          label: `› ${c.topic_name || c.topic_id}`,
-          questions: c.questions,
-          depth: 1,
-        });
-      });
-    }
-  });
-  return uniqueLabels(rows);
+  }
+  const sum = ranked.reduce((n, r) => n + r.questions, 0);
+  const denominator = Number(total) > 0 ? Number(total) : sum;
+  return rows.map((r) => ({
+    ...r,
+    percent: denominator > 0 ? Math.round((r.questions / denominator) * 100) : 0,
+  }));
 }
 
 function CardShell({ testId, children }) {
@@ -111,11 +88,9 @@ export default function PaperCompositionCard({ paperId = null, paperLabel = null
   const [payload, setPayload] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [expanded, setExpanded] = useState(() => new Set());
 
   useEffect(() => {
     let cancelled = false;
-    setExpanded(new Set());
     if (!paperId) {
       setPayload(null);
       return undefined;
@@ -143,10 +118,9 @@ export default function PaperCompositionCard({ paperId = null, paperLabel = null
     () => (Array.isArray(payload?.groups) ? payload.groups : []),
     [payload]
   );
-  const rows = useMemo(() => visibleRows(groups, expanded), [groups, expanded]);
-  const expandable = useMemo(
-    () => groups.filter((g) => (g.children || []).length > 0),
-    [groups]
+  const rows = useMemo(
+    () => rankedTopicRows(groups, payload?.total_questions),
+    [groups, payload]
   );
 
   if (!paperId) return null;
@@ -182,133 +156,48 @@ export default function PaperCompositionCard({ paperId = null, paperLabel = null
     );
   }
 
-  const toggle = (id) =>
-    setExpanded((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
-
-  const allExpanded =
-    expandable.length > 0 && expandable.every((g) => expanded.has(g.topic_id));
-
   // Said once, at the bottom, and only when it applies. Never what is missing.
   const partial =
     payload.total_questions > 0 &&
     payload.tagged_questions < payload.total_questions;
 
-  const chartHeight = Math.max(MIN_CHART_HEIGHT, rows.length * ROW_HEIGHT + 32);
-  const maxQuestions = rows.reduce((m, r) => Math.max(m, r.questions), 0);
+  // Bars scale to the largest row, so the list fills its width whatever the
+  // paper's size.
+  const maxQuestions = rows.reduce((m, r) => Math.max(m, r.questions), 0) || 1;
 
   return (
     <CardShell testId="paper-composition-card">
-      <div
-        className="mt-4"
-        style={{ height: chartHeight }}
-        data-testid="paper-composition-chart"
-      >
-        <ResponsiveContainer width="100%" height="100%">
-          <BarChart
-            data={rows}
-            layout="vertical"
-            margin={{ top: 4, right: 36, bottom: 4, left: 8 }}
+      <ol className="mt-4 space-y-2.5" data-testid="paper-composition-chart">
+        {rows.map((r) => (
+          <li
+            key={r.key}
+            data-testid={
+              r.other ? "paper-composition-other" : `paper-composition-row-${r.key}`
+            }
           >
-            <CartesianGrid strokeDasharray="3 3" stroke="#E8DFD3" horizontal={false} />
-            <XAxis
-              type="number"
-              domain={[0, Math.max(1, maxQuestions)]}
-              allowDecimals={false}
-              stroke="#7A6A55"
-              fontSize={11}
-              tickLine={false}
-              axisLine={false}
-            />
-            <YAxis
-              type="category"
-              dataKey="label"
-              width={190}
-              stroke="#7A6A55"
-              fontSize={11}
-              tickLine={false}
-              axisLine={false}
-              interval={0}
-            />
-            <Tooltip formatter={(value) => [value, "Questions"]} />
-            <Bar dataKey="questions" name="Questions" radius={[0, 3, 3, 0]}>
-              {rows.map((r) => (
-                <Cell key={r.key} fill={r.depth === 0 ? PARENT_COLOR : CHILD_COLOR} />
-              ))}
-              <LabelList
-                dataKey="questions"
-                position="right"
-                style={{ fontSize: 11, fill: "#7A6A55" }}
-              />
-            </Bar>
-          </BarChart>
-        </ResponsiveContainer>
-      </div>
-
-      {expandable.length > 0 ? (
-        <div className="mt-3">
-          <div className="flex items-center justify-between">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground font-semibold">
-              Topics
+            <div className="flex items-baseline justify-between gap-3 text-xs">
+              <span
+                className={`min-w-0 truncate ${r.other ? "text-muted-foreground" : "font-medium"}`}
+                title={r.label}
+              >
+                {r.label}
+              </span>
+              <span className="shrink-0 text-muted-foreground">
+                {r.questions} {r.questions === 1 ? "question" : "questions"} · {r.percent}%
+              </span>
             </div>
-            <button
-              type="button"
-              className="text-xs text-clay-700 hover:underline rounded"
-              onClick={() =>
-                setExpanded(
-                  allExpanded ? new Set() : new Set(expandable.map((g) => g.topic_id))
-                )
-              }
-              data-testid="paper-composition-toggle-all"
-            >
-              {allExpanded ? "Collapse all" : "Expand all"}
-            </button>
-          </div>
-          <ul className="mt-1.5 divide-y divide-clay-100">
-            {groups.map((g) => {
-              const children = g.children || [];
-              const isOpen = expanded.has(g.topic_id);
-              const name = g.topic_name || g.topic_id;
-              if (children.length === 0) {
-                return (
-                  <li
-                    key={g.topic_id}
-                    className="py-1.5 text-xs text-muted-foreground flex items-center justify-between gap-3"
-                  >
-                    <span className="truncate">{name}</span>
-                    <span className="shrink-0">{g.questions}</span>
-                  </li>
-                );
-              }
-              return (
-                <li key={g.topic_id} className="py-0.5">
-                  <button
-                    type="button"
-                    onClick={() => toggle(g.topic_id)}
-                    aria-expanded={isOpen}
-                    className="w-full flex items-center justify-between gap-3 py-1 text-xs text-left hover:text-clay-700 rounded"
-                    data-testid={`paper-composition-expand-${g.topic_id}`}
-                  >
-                    <span className="flex items-center gap-1.5 min-w-0">
-                      {isOpen ? (
-                        <ChevronDown className="h-3.5 w-3.5 shrink-0" />
-                      ) : (
-                        <ChevronRight className="h-3.5 w-3.5 shrink-0" />
-                      )}
-                      <span className="truncate font-medium">{name}</span>
-                    </span>
-                    <span className="shrink-0 text-muted-foreground">{g.questions}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      ) : null}
+            <div className="mt-1 h-2 w-full rounded bg-clay-50" aria-hidden="true">
+              <div
+                className="h-full rounded"
+                style={{
+                  width: `${(r.questions / maxQuestions) * 100}%`,
+                  backgroundColor: r.other ? OTHER_COLOR : BAR_COLOR,
+                }}
+              />
+            </div>
+          </li>
+        ))}
+      </ol>
 
       {partial ? (
         <p

@@ -5,9 +5,10 @@ import { api } from "../../lib/api";
 
 /**
  * Aspirant-facing trap-awareness card backed by the materialised
- * option-analytics rollups (admin recompute populates them). Empty
- * states render neutrally rather than hiding so operators get a
- * visible signal that the rollups need a refresh.
+ * option-analytics rollups (admin recompute populates them). By default
+ * empty states render neutrally rather than hiding, so an operator gets a
+ * visible signal that the rollups need a refresh; a learner surface passes
+ * ``hideWhenEmpty`` and gets nothing at all until insights exist.
  *
  * ``topics`` (optional) is the topic_coverage list from the parent's
  * exam-intelligence summary fetch. When supplied, the card renders a
@@ -19,6 +20,7 @@ export default function OptionInsightsCard({
   topicId,
   topics,
   onTopicChange,
+  hideWhenEmpty = false,
 }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
@@ -86,6 +88,11 @@ export default function OptionInsightsCard({
   }, [examSlug, activeTopicId]);
 
   if (!examSlug) return null;
+
+  // Aspirant mounts pass `hideWhenEmpty`: the card exists only when there are
+  // insights to read. No loading frame, no error frame, no "nothing yet" card —
+  // a learner cannot act on any of them.
+  if (hideWhenEmpty && (loading || error || !data?.has_data)) return null;
 
   if (loading) {
     return (

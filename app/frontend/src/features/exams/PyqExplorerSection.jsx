@@ -4,7 +4,6 @@ import { ChevronDown, ChevronUp, Search } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { setAttemptReturnContext } from "../../pages/study/mocks/attemptReturnContext";
-import PyqSummaryCharts from "./PyqSummaryCharts";
 import PyqSubjectTopics from "./PyqSubjectTopics";
 
 // Topic practice launches with the launcher's maximum set size, so a topic
@@ -338,22 +337,14 @@ export default function PyqExplorerSection({ examSlug, examName }) {
 
   return (
     <div className="space-y-6" data-testid="pyq-explorer">
-      {/* ── A. Overview ──────────────────────────────────────────────────── */}
-      <div>
-        <div className="font-heading text-lg font-semibold mb-3">PYQ intelligence</div>
-        {summary ? (
-          <PyqSummaryCharts summary={summary} />
-        ) : (
-          <div className="soft-card rounded-2xl p-6 text-sm text-muted-foreground" data-testid="pyq-summary-loading">
-            Loading PYQ intelligence…
-          </div>
-        )}
-        {showDisclosure ? (
-          <p className="mt-3 text-xs text-muted-foreground" data-testid="pyq-recall-disclosure">
-            {RECALL_DISCLOSURE}
-          </p>
-        ) : null}
-      </div>
+      {/* No stats block here: the PYQ counts by year, phase and subject were
+          removed (EI-UX-1 D6). Only the recall disclosure survives, because it
+          qualifies the practice entry points below. */}
+      {showDisclosure ? (
+        <p className="text-xs text-muted-foreground" data-testid="pyq-recall-disclosure">
+          {RECALL_DISCLOSURE}
+        </p>
+      ) : null}
 
       {practiceError ? (
         <div

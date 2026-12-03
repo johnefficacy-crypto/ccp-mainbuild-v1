@@ -121,20 +121,24 @@ beforeEach(() => {
   });
 });
 
-test("default view is tiles, year/phase bars and subject tabs — not a raw question feed", async () => {
-  renderExplorer();
-  expect(await screen.findByTestId("pyq-summary-charts")).toBeTruthy();
-  expect(screen.getByTestId("summary-tile-pyqs")).toHaveTextContent("12");
-  expect(screen.getByTestId("summary-tile-years")).toHaveTextContent("4");
-  expect(screen.getByTestId("summary-tile-years")).toHaveTextContent("2020–2023");
-  expect(screen.getByTestId("summary-tile-subjects")).toHaveTextContent("2");
-  expect(screen.getByTestId("summary-by-year")).toBeTruthy();
-  expect(screen.getByTestId("summary-by-phase")).toBeTruthy();
+test("default view is subject tabs with no stats block and no raw question feed (EI-UX-1 D6)", async () => {
+  const { container } = renderExplorer();
+  expect(await screen.findByTestId("pyq-subject-topics")).toBeTruthy();
+  // The "PYQ intelligence" stats block is gone: tiles, by-year and by-phase.
+  expect(container.textContent).not.toMatch(/PYQ intelligence/i);
+  expect(screen.queryByTestId("pyq-summary-charts")).toBeNull();
+  expect(screen.queryByTestId("pyq-summary-loading")).toBeNull();
+  expect(screen.queryByTestId("summary-tile-pyqs")).toBeNull();
+  expect(screen.queryByTestId("summary-tile-years")).toBeNull();
+  expect(screen.queryByTestId("summary-tile-subjects")).toBeNull();
+  expect(screen.queryByTestId("summary-by-year")).toBeNull();
+  expect(screen.queryByTestId("summary-by-phase")).toBeNull();
   expect(screen.queryByTestId("summary-by-subject")).toBeNull();
   expect(screen.queryByTestId("summary-by-difficulty")).toBeNull();
   expect(screen.queryByTestId("pyq-paper-cards")).toBeNull();
-  expect(screen.getByTestId("pyq-subject-topics")).toBeTruthy();
   expect(screen.queryByTestId("pyq-question-card")).toBeNull();
+  // The practice entry points survive the removal.
+  expect(screen.getByTestId("pyq-browse-toggle")).toBeTruthy();
 });
 
 test("learner surface never shows internal or placeholder labels", async () => {
@@ -306,23 +310,9 @@ test("charts and tabs never state how much of the corpus they cover", async () =
   expect(container.querySelector('[data-testid$="-basis"]')).toBeNull();
 });
 
-test("phase bars use the group key, so repeated phase names cannot collide", async () => {
-  const spy = jest.spyOn(console, "error").mockImplementation(() => {});
-  summary = makeSummary({
-    by_phase: [
-      { phase_key: "2:st-gen", phase_name: "Phase II — General", questions: 4 },
-      { phase_key: "2:st-legal", phase_name: "Phase II — Legal", questions: 1 },
-    ],
-  });
-  renderExplorer();
-  await screen.findByTestId("summary-by-phase");
-  expect(spy.mock.calls.some((c) => String(c[0]).includes("same key"))).toBe(false);
-  spy.mockRestore();
-});
-
 test("browse is opt-in: initial render hits /pyq-summary but never /pyqs until Browse opens", async () => {
   renderExplorer();
-  await screen.findByTestId("pyq-summary-charts");
+  await screen.findByTestId("pyq-subject-topics");
   const urls = () => api.get.mock.calls.map((c) => c[0]);
   expect(urls().some((u) => u.includes("/pyq-summary"))).toBe(true);
   expect(pyqsCalls()).toHaveLength(0);
