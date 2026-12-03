@@ -6,8 +6,10 @@ group. A row with phase_name/phase_start/phase_end all blank is a cycle-only row
 
 * Cycle ``exam_start`` / ``exam_end`` are DERIVED: min(phase_start) /
   max(phase_end) over ALL of the cycle's phases as they stand after the import
-  (stored + file). They are never read from the CSV. A cycle-only row leaves the
-  stored values untouched.
+  (stored + file), excluding "PYQ Archive" phases and phases whose status is
+  ``cancelled``. They are never read from the CSV. A cycle-only row leaves the
+  stored values untouched, and so does a cycle whose own status is ``cancelled``
+  (all of its phases are cancelled, so there is nothing to derive from).
 * ``application_start`` / ``application_end`` are not accepted and never written.
 * ``phase_name`` must match (case/space-insensitive) one of the exam's phases:
   its exam-level phases (``exam_cycle_id`` NULL — for most exams the only ones)
@@ -26,7 +28,10 @@ Two phases, two admins, one CSV:
 * ``commit`` (and its dry-run) — parse + validate + match; refuses if ANY row
   has an error; otherwise writes phases + cycle and lands the cycle
   ``reviewer_status='reviewed'`` AT MOST. New cycles carry ``created_by`` = the
-  calling admin; ``created_by`` on existing rows is never touched.
+  calling admin. On an existing cycle a non-NULL ``created_by`` is never
+  overwritten; a NULL one is stamped with the caller only when this commit makes
+  a material edit to the cycle (C7), so the cycle has an author a second admin
+  can verify against. A rollback puts the NULL back.
 * ``verify`` (and its dry-run) — a SECOND admin posts the same CSV and promotes
   ``reviewed -> verified`` as themselves. It writes no fields: every importable
   cycle value AND every phase_start/phase_end stored must equal the file.
@@ -125,6 +130,7 @@ METADATA_KEYS: tuple[str, ...] = ("session", "source_note")
 AUDIT_ACTION = "exam_intel.cms.cycle.bulk_import"
 AUDIT_ROLLBACK_ACTION = "exam_intel.cms.cycle.bulk_import.rollback"
 AUDIT_NOTES = "cycle_bulk_import"
+AUTHOR_STAMP_NOTE = "no author on record; you become the author of this edit"
 
 # ── Official-domain allowlist (L3) — the ONE place it lives ──────────────────
 #
@@ -460,6 +466,7 @@ def _group_rows(row_entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
             "row_num": first["row_num"], "rows": rows, "phase_rows": phase_rows,
             "parsed": parsed, "errors": first["errors"], "notes": [],
             "existing": None, "exam": None, "phase_plan": [], "material": False,
+            "stamp_author": False,
         })
     return groups
 
@@ -643,11 +650,16 @@ def _index_phases(phases: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any
     return index, ambiguous
 
 
-def _derive_cycle_dates(group: dict[str, Any], dates: list[tuple[str | None, str | None]]) -> None:
-    """C2: exam_start / exam_end over ALL of the cycle's phases after the import."""
+def _derive_cycle_dates(
+    group: dict[str, Any], dates: list[tuple[str | None, str | None, Any]],
+) -> None:
+    """C2: exam_start / exam_end over ALL of the cycle's phases after the import,
+    excluding phases whose status is `cancelled`."""
     parsed = group["parsed"]
-    starts = [s for s, _e in dates if s]
-    ends = [e for _s, e in dates if e]
+    if not parsed["_derive"]:
+        return
+    starts = [s for s, _e, status in dates if s and status != "cancelled"]
+    ends = [e for _s, e, status in dates if e and status != "cancelled"]
     parsed["exam_start"] = min(starts) if starts else None
     parsed["exam_end"] = max(ends) if ends else None
     exam_start, notif, year = parsed["exam_start"], parsed["notification_date"], parsed["year"]
@@ -676,9 +688,15 @@ def _plan_phases(
     index, ambiguous = _index_phases(own)
     # Effective dates of every phase of the cycle after the import, by phase id
     # (stored phases) or row number (phases to be created).
-    effective: dict[str, tuple[str | None, str | None]] = {
-        str(p["id"]): (_date_str(p.get("phase_start")), _date_str(p.get("phase_end"))) for p in own
+    effective: dict[str, tuple[str | None, str | None, Any]] = {
+        str(p["id"]): (_date_str(p.get("phase_start")), _date_str(p.get("phase_end")), p.get("status"))
+        for p in own
     }
+    cancelled = group["parsed"]["status"] == "cancelled"
+    if cancelled:
+        # Every phase of a cancelled cycle is cancelled: nothing to derive from,
+        # so the stored exam_start / exam_end are left as they are.
+        group["parsed"]["_derive"] = False
 
     if mode == "verify":
         if existing is None:
@@ -699,7 +717,6 @@ def _plan_phases(
 
     allowed = _allowed_phase_names(exam_phases)
     own_slugs = {p.get("phase_slug") for p in own}
-    cancelled = group["parsed"]["status"] == "cancelled"
     exclude = str(existing["id"]) if existing is not None else None
     for r in phase_rows:
         name = r["parsed"]["phase_name"]
@@ -712,7 +729,7 @@ def _plan_phases(
             continue
         stored = index.get(key)
         if stored is not None:
-            old = effective[str(stored["id"])]
+            old = effective[str(stored["id"])][:2]
             # C8: a blank never overwrites a stored date.
             start, end = file_start or old[0], file_end or old[1]
             if start and end and start > end:
@@ -729,7 +746,7 @@ def _plan_phases(
                     "phase_id": str(stored["id"]), "existing": dict(stored),
                     "patch": {f: desired[f] for f in diffs},
                     "material": any(f in diffs for f in PHASE_DATE_FIELDS), "diffs": diffs}
-            effective[str(stored["id"])] = (start, end)
+            effective[str(stored["id"])] = (start, end, desired["status"])
         elif key not in allowed:
             if allowed:
                 r["errors"].append(
@@ -763,7 +780,7 @@ def _plan_phases(
                     "diffs": {f: {"from": None, "to": payload[f]}
                               for f in (*PHASE_DATE_FIELDS, "status") if payload[f] is not None}}
             group["notes"].append(f"phase '{source.get('phase_name')}' created; structure copied from {origin}")
-            effective[f"row-{r['row_num']}"] = (file_start, file_end)
+            effective[f"row-{r['row_num']}"] = (file_start, file_end, payload["status"])
         item["row_num"] = r["row_num"]
         item["row"] = r
         r["action"], r["diffs"], r["phase_id"] = item["action"], item["diffs"], item["phase_id"]
@@ -1000,7 +1017,8 @@ def _plan_commit_row(
     errs: list[str],
 ) -> str:
     """Commit never goes past `reviewed`. A phase date change or phase creation
-    is a material edit of the cycle (C5)."""
+    is a material edit of the cycle (C5). A material edit of a cycle with no
+    author stamps the caller as its author (C7)."""
     existing, notes = group["existing"], group["notes"]
     changed_phases = [i for i in group["phase_plan"] if i["action"] != "skip"]
     phase_material = any(i["material"] for i in changed_phases)
@@ -1018,18 +1036,14 @@ def _plan_commit_row(
     material = _is_material(diffs) or phase_material
     group["material"] = material
     current = existing.get("reviewer_status") or "draft"
+    if material and not existing.get("created_by"):
+        # C7: review_exam_cycle() refuses -> verified without an author, so the
+        # admin making the material edit becomes the author. Only when NULL.
+        group["stamp_author"] = True
+        notes.append(AUTHOR_STAMP_NOTE)
     if current == "draft":
         diffs["reviewer_status"] = {"from": "draft", "to": "reviewed"}
     elif current == "verified" and material:
-        if not existing.get("created_by"):
-            # created_by is never stamped on existing rows, and review_exam_cycle()
-            # refuses -> verified without an author. Demoting this live cycle
-            # would leave no path back to verified.
-            errs.append(
-                "cycle is verified and has no author (created_by); a material edit "
-                "would demote it with no way to re-verify it"
-            )
-            return "error"
         diffs["reviewer_status"] = {"from": "verified", "to": "reviewed"}
         notes.append(
             "cycle is verified; this edit demotes it to reviewed and hides it from "
@@ -1127,7 +1141,7 @@ def _now_iso() -> str:
 # Field values put back by a rollback. Review-state columns (reviewer_status,
 # reviewed_by, reviewed_at) are deliberately absent: review state moves only
 # through review_exam_cycle(). application_* are absent because they are never
-# written.
+# written. created_by is restored only when this run stamped it (C7).
 _SNAPSHOT_FIELDS = (
     "year", "cycle_name", "status", *DATE_FIELDS, "source_url", "metadata",
     "planner_activation_enabled", "updated_at",
@@ -1209,9 +1223,11 @@ def _rollback(
                 _review(supabase, actor, cycle_id, current, "draft", reason)
                 current = "draft"
             _restore_phases(supabase, step)
-            supabase.table("exam_cycles").update(
-                {f: snap.get(f) for f in _SNAPSHOT_FIELDS}
-            ).eq("id", cycle_id).execute()
+            restore = {f: snap.get(f) for f in _SNAPSHOT_FIELDS}
+            if step.get("author_stamped"):
+                # C7: the stamp is undone with the edit — back to no author.
+                restore["created_by"] = snap.get("created_by")
+            supabase.table("exam_cycles").update(restore).eq("id", cycle_id).execute()
             if current == "draft" and prior in ("reviewed", "verified"):
                 _review(supabase, actor, cycle_id, "draft", "reviewed", reason)
                 current = "reviewed"
@@ -1285,6 +1301,7 @@ def _audit_row(plan: dict[str, Any], actor: dict, e: dict[str, Any], reason: str
         ],
         "reason": reason,
         "reviewer": plan["reviewer"],
+        "author_stamped": bool(e.get("stamp_author")),
         "previous": e["existing"],
     }
 
@@ -1333,6 +1350,12 @@ def apply_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]) -> di
                 undo.append(step)
                 current = existing.get("reviewer_status") or "draft"
                 changed = {k.split(".", 1)[0] for k in e["diffs"]} - {"reviewer_status"}
+                if e["stamp_author"]:
+                    # C7: only where created_by IS NULL — never overwrites an author.
+                    step["author_stamped"] = True
+                    supabase.table("exam_cycles").update(
+                        {"created_by": actor.get("id")}
+                    ).eq("id", cycle_id).is_("created_by", None).execute()
                 if current != "draft" and material:
                     # Allowed path: verified|reviewed -> draft through the RPC.
                     _review(supabase, actor, cycle_id, current, "draft", reason)

@@ -447,13 +447,85 @@ def test_create_stamps_caller_as_created_by():
     assert sb.db["exam_cycles"][0]["created_by"] == ACTOR_ID
 
 
-def test_existing_created_by_is_never_touched():
-    for creator in (None, "someone-else", ACTOR_ID):
+def test_existing_non_null_created_by_is_never_touched():
+    for creator in ("someone-else", ACTOR_ID, AUTHOR):
         sb = _SB(_world(_cycle(reviewer_status="draft", reviewed_by=None, reviewed_at=None,
                                created_by=creator)))
         r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
         assert r.status_code == 200, r.text
         assert sb.db["exam_cycles"][0]["created_by"] == creator
+        assert svc.AUTHOR_STAMP_NOTE not in " ".join(r.json()["cycles"][0]["notes"])
+        (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
+        assert audit["new_value"]["author_stamped"] is False
+
+
+# ── C7: a material edit of an authorless cycle stamps the caller ────────────
+
+
+@pytest.mark.parametrize("state", ["verified", "reviewed", "draft"])
+def test_material_edit_of_authorless_cycle_stamps_caller_and_lands_reviewed(state):
+    sb = _SB(_world(_cycle(created_by=None, reviewer_status=state)))
+    body = _csv({"notification_date": "2025-06-01"})
+    dry = _post(_client(sb), body).json()
+    assert dry["ok"] is True and dry["cycles"][0]["action"] == "update"
+    assert "no author on record; you become the author of this edit" in dry["cycles"][0]["notes"]
+    assert sb.db["exam_cycles"][0]["created_by"] is None  # dry-run writes nothing
+
+    r = _post(_client(sb), body, mode="commit")
+    assert r.status_code == 200, r.text
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] == ACTOR_ID and row["reviewer_status"] == "reviewed"
+    assert row["notification_date"] == "2025-06-01"
+    assert not any(p["p_target_status"] == "verified" for p in sb.rpc_calls)
+    assert sb.direct_review_writes == 0
+    (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
+    assert audit["new_value"]["author_stamped"] is True
+    assert audit["new_value"]["previous"]["created_by"] is None
+
+
+def test_non_material_edit_of_authorless_cycle_does_not_stamp():
+    sb = _SB(_world(_cycle(created_by=None)))
+    r = _post(_client(sb), _csv({"status": "closed"}), mode="commit")
+    assert r.status_code == 200, r.text
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] is None and row["reviewer_status"] == "verified"
+    assert r.json()["cycles"][0]["notes"] == []
+
+
+def test_stamped_caller_cannot_verify_but_a_second_admin_can():
+    sb = _SB(_world(_cycle(created_by=None)))
+    body = _csv({"notification_date": "2025-06-01"})
+    assert _post(_client(sb), body, mode="commit").status_code == 200
+    sb.rpc_calls.clear()
+    own = _post(_client(sb), body, mode="verify")
+    assert own.status_code == 422
+    assert "you authored this cycle" in own.json()["detail"]["report"]["rows"][0]["errors"][0]
+    assert sb.rpc_calls == [] and sb.db["exam_cycles"][0]["reviewer_status"] == "reviewed"
+    assert _post(_client(sb, user=ADMIN_B), body, mode="verify").status_code == 200
+    (row,) = sb.db["exam_cycles"]
+    assert row["reviewer_status"] == "verified" and row["created_by"] == ACTOR_ID
+
+
+@pytest.mark.parametrize("state, fail", [("verified", "rpc"), ("draft", "audit"), ("reviewed", "audit")])
+def test_rollback_returns_a_stamped_cycle_to_no_author(state, fail):
+    sb = _SB(_world(_cycle(created_by=None, reviewer_status=state)))
+    if fail == "rpc":
+        sb.fail_rpc_at = 2  # stamped, demoted, written; the promotion fails
+    else:
+        sb.fail_audit = True
+    r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
+    assert r.status_code == 500 and r.json()["detail"]["rolled_back"] is True
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] is None and row["notification_date"] == "2025-06-09"
+    assert row["reviewer_status"] == ("reviewed" if state == "verified" else state)
+    assert sb.direct_review_writes == 0
+
+
+def test_rollback_never_clears_an_author_it_did_not_stamp():
+    sb = _SB(_world(_cycle()))
+    sb.fail_rpc_at = 2
+    assert _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit").status_code == 500
+    assert sb.db["exam_cycles"][0]["created_by"] == AUTHOR
 
 
 # ── A2: commit lands `reviewed` at most ─────────────────────────────────────
@@ -505,14 +577,6 @@ def test_material_edit_of_verified_cycle_demotes_edits_and_lands_reviewed():
     assert "hides it from aspirants" in row["notes"][0]
     (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
     assert audit["new_value"]["previous"]["notification_date"] == "2025-06-09"
-
-
-def test_material_edit_of_verified_cycle_without_author_is_refused():
-    legacy = _cycle(created_by=None)
-    rep = _dry({"notification_date": "2025-06-01"}, cycles=(legacy,))
-    assert "no way to re-verify" in rep["rows"][0]["errors"][0]
-    # A non-material change keeps it verified, so it is allowed.
-    assert _dry({"status": "closed"}, cycles=(legacy,))["ok"] is True
 
 
 def test_non_material_edit_of_verified_cycle_keeps_it_verified():
@@ -1461,10 +1525,59 @@ def test_phase_date_change_on_verified_cycle_demotes_writes_in_draft_and_lands_r
     assert ph["previous"]["phase_start"] == "2027-01-10" and ph["diffs"]["phase_start"]["to"] == "2027-01-17"
 
 
-def test_phase_date_change_on_verified_cycle_without_author_is_refused():
+def test_phase_date_change_on_authorless_verified_cycle_stamps_the_caller():
     cyc, phases = _existing_2026(created_by=None)
-    plan = _plan(_SB(_pworld(cyc, phases=phases)), _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}))
-    assert "no way to re-verify" in plan["rows"][0]["errors"][0]
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}))
+    assert svc.AUTHOR_STAMP_NOTE in rep["cycles"][0]["notes"]
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["created_by"] == ACTOR_ID and row["reviewer_status"] == "reviewed"
+    assert row["exam_end"] == "2027-02-16"
+    # A phase status-only refresh is not material: no stamp.
+    cyc2, phases2 = _existing_2026(created_by=None)
+    sb2 = _SB(_pworld(cyc2, phases=phases2))
+    _pcommit(sb2, _pcsv(_P1, _P2), today=date(2027, 1, 20))
+    assert next(c for c in sb2.db["exam_cycles"] if c["id"] == P26)["created_by"] is None
+
+
+def test_rollback_of_phase_edit_restores_phases_and_the_null_author():
+    cyc, phases = _existing_2026(created_by=None)
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    sb.fail_audit = True
+    r = _post(_client(sb), _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}), mode="commit")
+    assert r.status_code == 500 and [x["cycle_id"] for x in r.json()["detail"]["needs_reverify"]] == [P26]
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["created_by"] is None and row["exam_end"] == "2027-02-15"
+    assert sb.db["exam_phases"] == before
+
+
+# C2 refinement: cancelled phases never define the cycle's dates.
+
+
+def test_cancelled_dated_phase_is_excluded_from_derived_dates():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    scrapped = _phase("p26-x", P26, "Skill Test", 3, status="cancelled",
+                      phase_start="2026-12-20", phase_end="2027-06-30")
+    archive = _phase("p26-a", P26, "PYQ Archive Phase I", 9, status="completed",
+                     phase_start="2020-01-01", phase_end="2030-01-01")
+    sb = _SB(_pworld(cyc, phases=(*phases, scrapped, archive)))
+    _pcommit(sb, _pcsv({**_P1, "phase_start": "2027-01-12", "phase_end": "2027-01-12"}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    # Neither the cancelled Skill Test (earlier start, later end) nor the archive phase counts.
+    assert (row["exam_start"], row["exam_end"]) == ("2027-01-12", "2027-02-15")
+    assert next(p for p in sb.db["exam_phases"] if p["id"] == "p26-x") == scrapped
+
+
+def test_cancelled_cycle_keeps_its_stored_dates():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    cancel = {"status": "cancelled"}
+    rep = _pcommit(sb, _pcsv({**_P1, **cancel}, {**_P2, **cancel}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["status"], row["exam_start"], row["exam_end"]) == ("cancelled", "2027-01-10", "2027-02-15")
+    assert [p["status"] for p in _phases_of(sb, P26)] == ["cancelled", "cancelled"]
+    assert "exam_start" not in rep["cycles"][0]["diffs"]
 
 
 def test_commit_then_verify_with_phases_and_created_by_separation():
