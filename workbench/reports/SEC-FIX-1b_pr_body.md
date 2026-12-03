@@ -74,13 +74,22 @@ Scratch Postgres 16, stub `anon`/`authenticated`/`service_role` roles, stub tabl
 
 ## Commands Run
 ```bash
-# ✅ pytest -q tests/test_sec_fix_1_migration.py            -> 81 passed
-# ⚠️ pytest -q (app/backend, Python 3.13 venv)               -> 8806 passed, 261 skipped, 1 failed
+pytest -q tests/test_sec_fix_1_migration.py
+# ✅ 81 passed
+
+pytest -q   # in app/backend, Python 3.13 venv
+# ⚠️ 8806 passed, 261 skipped, 1 failed
 #    The failure is tests/exam_intelligence/test_registry_actions.py::test_TRUST_GUARD_no_auto_apply_path_exists
 #    (cycle_bulk_import.py writes to exam_cycles). It fails identically on the base commit without this PR.
-# ✅ psql: 135 policy block, then 316 twice, on a scratch Postgres 16 cluster
-# ✅ grep -rnE "supabase\s*\.\s*[a-zA-Z]+" app/frontend/src  -> only supabase.auth (20) and the supabase.js import
-# ✅ grep -rn "get_supabase_public" app/backend              -> definition + tests/test_supabase_client_singleton.py only
+
+psql -f 135_rls_enable.sql -f 135_policy_block.sql && psql -f 316.sql && psql -f 316.sql   # scratch Postgres 16
+# ✅ run 1 drops both policies, run 2 is a no-op, self-check passes both times
+
+grep -rnE "supabase\s*\.\s*[a-zA-Z]+" app/frontend/src
+# ✅ only supabase.auth (20) and the supabase.js import
+
+grep -rn "get_supabase_public" app/backend
+# ✅ definition + tests/test_supabase_client_singleton.py only
 ```
 
 ## Screenshots / Screen Recordings
