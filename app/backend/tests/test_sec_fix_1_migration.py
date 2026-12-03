@@ -14,11 +14,14 @@ What is pinned:
   * the deferred `is_admin` EXECUTE change (SEC-FIX-2) is not in this file.
 
 SEC-FIX-1b (bottom of this file): migration 313 re-created an anon-readable
-read policy on mock_question_bank after 311 dropped one. Migration 316 drops it
-again, and a static scan of every migration above 311 keeps a later migration
-from re-opening mock_question_bank or any of the 11 tables to a client role.
-Migration 313 has no companion test or doc of its own; this is its pointer to
-316, which supersedes its CREATE POLICY.
+read policy on mock_question_bank after 311 dropped one, and migration 135's
+role-less mock_question_options_read was never dropped in this directory
+(production does not have it; fresh databases do). Migration 316 drops both.
+A static scan keeps any migration above 311 from re-opening mock_question_bank
+or any of the 11 tables to a client role, and any migration at all from
+opening mock_question_options. Migrations 313 and 135 have no companion test
+or doc of their own; this is their pointer to 316, which supersedes those two
+CREATE POLICY statements.
 """
 from __future__ import annotations
 
@@ -261,21 +264,33 @@ def test_contains_no_destructive_or_out_of_scope_statement(forbidden):
 # ── SEC-FIX-1b — migration 316 and the no-client-policy scan ─────────────────
 
 MIGRATIONS_DIR = MIGRATION_PATH.parent
-MIGRATION_316 = "316_sec_fix_1b_drop_mqb_public_read.sql"
+MIGRATION_313 = "313_enforce_mock_question_bank_rls_gate.sql"
+MIGRATION_135 = "135_mock_engine_core.sql"
+MIGRATION_316 = "316_sec_fix_1b_mock_question_read_policies.sql"
 
-#: Tables no later migration may open to a client role.
+#: Tables no migration above 311 may open to a client role.
 LOCKED_TABLES = frozenset(WRITE_POLICIES) | {"mock_question_bank"}
+#: Tables scanned across EVERY migration: nothing at or below 311 closes these,
+#: so an old CREATE POLICY is still live on a database built from this directory.
+LOCKED_FROM_START = frozenset({"mock_question_options"})
 CLIENT_ROLES = frozenset({"public", "anon", "authenticated"})
 
-#: Offending migration -> (migration that supersedes it, the policy that one
-#: must drop). Matched on the exact file name, and honoured only while the
-#: superseding file sits in the same directory and still drops the policy.
+DROP_BANK_READ = (
+    "drop policy if exists mock_question_bank_read_reviewed "
+    "on public.mock_question_bank;"
+)
+DROP_OPTIONS_READ = (
+    "drop policy if exists mock_question_options_read "
+    "on public.mock_question_options;"
+)
+
+#: (offending migration, policy) -> (migration that supersedes it, the drop that
+#: one must contain). Matched on the exact file name AND the exact policy name,
+#: and honoured only while the superseding file sits in the same directory and
+#: still drops the policy. Any other policy in an exempt file is still scanned.
 SUPERSEDED = {
-    "313_enforce_mock_question_bank_rls_gate.sql": (
-        MIGRATION_316,
-        "drop policy if exists mock_question_bank_read_reviewed "
-        "on public.mock_question_bank;",
-    ),
+    (MIGRATION_313, "mock_question_bank_read_reviewed"): (MIGRATION_316, DROP_BANK_READ),
+    (MIGRATION_135, "mock_question_options_read"): (MIGRATION_316, DROP_OPTIONS_READ),
 }
 
 _CREATE_POLICY = re.compile(
@@ -291,28 +306,36 @@ def _executable(sql: str) -> str:
     return re.sub(r"\s+", " ", "\n".join(lines)).strip()
 
 
-def _client_policy_violations(migrations_dir: pathlib.Path) -> list[str]:
-    """Every CREATE POLICY above 311 that opens a locked table to a client role.
+def _is_superseded(migrations_dir: pathlib.Path, file_name: str, policy: str) -> bool:
+    entry = SUPERSEDED.get((file_name, policy))
+    if entry is None:
+        return False
+    successor = migrations_dir / entry[0]
+    return successor.is_file() and entry[1] in _executable(
+        successor.read_text(encoding="utf-8")
+    )
 
-    A policy offends when it has no TO clause (which means role PUBLIC, anon
-    included) or when its TO clause names public, anon or authenticated. The
-    command does not matter: SELECT, INSERT, UPDATE, DELETE and ALL all count.
+
+def _client_policy_violations(migrations_dir: pathlib.Path) -> list[str]:
+    """Every CREATE POLICY that opens a locked table to a client role.
+
+    LOCKED_TABLES are scanned in migrations above 311, LOCKED_FROM_START tables
+    in every migration. A policy offends when it has no TO clause (which means
+    role PUBLIC, anon included) or when its TO clause names public, anon or
+    authenticated. The command does not matter: SELECT, INSERT, UPDATE, DELETE
+    and ALL all count.
     """
     found = []
     for path in sorted(migrations_dir.glob("*.sql")):
         prefix = path.name.split("_", 1)[0]
-        if not prefix.isdigit() or int(prefix) <= 311:
+        if not prefix.isdigit():
             continue
-        superseded_by = SUPERSEDED.get(path.name)
-        if superseded_by is not None:
-            successor = migrations_dir / superseded_by[0]
-            if successor.is_file() and superseded_by[1] in _executable(
-                successor.read_text(encoding="utf-8")
-            ):
-                continue
+        tables = LOCKED_FROM_START | (LOCKED_TABLES if int(prefix) > 311 else frozenset())
         body = _executable(path.read_text(encoding="utf-8"))
         for match in _CREATE_POLICY.finditer(body):
-            if match["table"] not in LOCKED_TABLES:
+            if match["table"] not in tables:
+                continue
+            if _is_superseded(migrations_dir, path.name, match["policy"]):
                 continue
             # Role names can only appear before USING / WITH CHECK.
             head = re.split(r"\busing\b|\bwith\s+check\b", match["rest"], maxsplit=1)[0]
@@ -328,8 +351,9 @@ def _client_policy_violations(migrations_dir: pathlib.Path) -> list[str]:
     return found
 
 
-def test_no_migration_above_311_opens_a_locked_table_to_clients():
+def test_no_migration_opens_a_locked_table_to_clients():
     assert len(LOCKED_TABLES) == 12
+    assert LOCKED_FROM_START == {"mock_question_options"}
     assert _client_policy_violations(MIGRATIONS_DIR) == []
 
 
@@ -344,27 +368,67 @@ def _scratch(tmp_path, *names, extra=None):
 
 
 def test_scan_fails_on_313_when_316_is_absent(tmp_path):
-    name_313 = "313_enforce_mock_question_bank_rls_gate.sql"
-    violations = _client_policy_violations(_scratch(tmp_path, name_313))
+    violations = _client_policy_violations(_scratch(tmp_path, MIGRATION_313))
     assert violations == [
-        f"{name_313}: mock_question_bank_read_reviewed on mock_question_bank "
+        f"{MIGRATION_313}: mock_question_bank_read_reviewed on mock_question_bank "
         "has no TO clause (role PUBLIC)"
     ]
 
 
 def test_scan_passes_on_313_when_316_is_present(tmp_path):
-    scratch = _scratch(
-        tmp_path, "313_enforce_mock_question_bank_rls_gate.sql", MIGRATION_316
-    )
+    scratch = _scratch(tmp_path, MIGRATION_313, MIGRATION_316)
     assert _client_policy_violations(scratch) == []
 
 
 def test_313_exemption_is_by_file_name_only(tmp_path):
     """The same SQL under any other name is a violation even with 316 present."""
-    sql_313 = (MIGRATIONS_DIR / "313_enforce_mock_question_bank_rls_gate.sql").read_text(
-        encoding="utf-8"
-    )
+    sql_313 = (MIGRATIONS_DIR / MIGRATION_313).read_text(encoding="utf-8")
     scratch = _scratch(tmp_path, MIGRATION_316, extra={"317_copy_of_313.sql": sql_313})
+    assert len(_client_policy_violations(scratch)) == 1
+
+
+def test_scan_fails_on_135_when_316_is_absent(tmp_path):
+    violations = _client_policy_violations(_scratch(tmp_path, MIGRATION_135))
+    assert violations == [
+        f"{MIGRATION_135}: mock_question_options_read on mock_question_options "
+        "has no TO clause (role PUBLIC)"
+    ]
+
+
+def test_scan_passes_on_135_when_316_is_present(tmp_path):
+    scratch = _scratch(tmp_path, MIGRATION_135, MIGRATION_316)
+    assert _client_policy_violations(scratch) == []
+
+
+def test_scan_fails_on_135_when_316_no_longer_drops_the_options_policy(tmp_path):
+    sql_316 = (MIGRATIONS_DIR / MIGRATION_316).read_text(encoding="utf-8")
+    gutted = sql_316.replace("DROP POLICY IF EXISTS mock_question_options_read", "-- ")
+    assert gutted != sql_316
+    scratch = _scratch(tmp_path, MIGRATION_135, extra={MIGRATION_316: gutted})
+    assert len(_client_policy_violations(scratch)) == 1
+
+
+def test_135_exemption_is_one_policy_in_one_file(tmp_path):
+    """Another options policy in 135, or the same policy elsewhere, still fails."""
+    sql_135 = (MIGRATIONS_DIR / MIGRATION_135).read_text(encoding="utf-8")
+    other = (
+        "\ncreate policy mock_question_options_read_2 "
+        "on public.mock_question_options for select using (true);\n"
+    )
+    scratch = _scratch(tmp_path, MIGRATION_316, extra={MIGRATION_135: sql_135 + other})
+    assert _client_policy_violations(scratch) == [
+        f"{MIGRATION_135}: mock_question_options_read_2 on mock_question_options "
+        "has no TO clause (role PUBLIC)"
+    ]
+    same_policy_elsewhere = (
+        'create policy "mock_question_options_read" '
+        "on public.mock_question_options for select using (true);"
+    )
+    elsewhere = tmp_path / "elsewhere"
+    elsewhere.mkdir()
+    scratch = _scratch(
+        elsewhere, MIGRATION_316, extra={"140_probe.sql": same_policy_elsewhere}
+    )
     assert len(_client_policy_violations(scratch)) == 1
 
 
@@ -385,14 +449,24 @@ def test_313_exemption_is_by_file_name_only(tmp_path):
             True,
         ),
         ("create policy p on public.mentor_session_feedback using (true);", True),
+        ("create policy p on public.mock_question_options for select using (true);", True),
+        (
+            "create policy p on public.mock_question_options for select "
+            "to authenticated using (true);",
+            True,
+        ),
         (
             "create policy p on public.mock_question_bank for all "
             "to service_role using (true) with check (true);",
             False,
         ),
-        # Not one of the 12 tables: out of this scan's scope.
-        ("create policy p on public.mock_question_options for select using (true);", False),
-        # At or below 311 is covered by 311 itself (see file name below).
+        (
+            "create policy p on public.mock_question_options for all "
+            "to service_role using (true) with check (true);",
+            False,
+        ),
+        # Not a locked table: out of this scan's scope.
+        ("create policy p on public.mock_templates for select using (true);", False),
     ],
 )
 def test_scan_classifies_policy_statements(tmp_path, statement, offends):
@@ -400,10 +474,13 @@ def test_scan_classifies_policy_statements(tmp_path, statement, offends):
     assert bool(_client_policy_violations(scratch)) is offends
 
 
-def test_scan_ignores_migrations_at_or_below_311(tmp_path):
-    sql = "create policy p on public.mock_question_bank for select using (true);"
-    scratch = _scratch(tmp_path, extra={"311_probe.sql": sql, "161_probe.sql": sql})
+def test_scan_floor_is_311_except_for_tables_locked_from_the_start(tmp_path):
+    bank = "create policy p on public.mock_question_bank for select using (true);"
+    options = "create policy p on public.mock_question_options for select using (true);"
+    scratch = _scratch(tmp_path, extra={"311_probe.sql": bank, "161_probe.sql": bank})
     assert _client_policy_violations(scratch) == []
+    (tmp_path / "200_probe.sql").write_text(options, encoding="utf-8")
+    assert len(_client_policy_violations(tmp_path)) == 1
 
 
 BODY_316 = _executable((MIGRATIONS_DIR / MIGRATION_316).read_text(encoding="utf-8"))
@@ -415,25 +492,41 @@ def test_316_is_unique_and_leaves_313_314_315_alone():
     assert len(list(MIGRATIONS_DIR.glob("313_*.sql"))) == 1
 
 
-def test_316_drops_the_policy_under_existence_guard_in_one_transaction():
+@pytest.mark.parametrize(
+    ("table", "drop"),
+    [
+        ("mock_question_bank", DROP_BANK_READ),
+        ("mock_question_options", DROP_OPTIONS_READ),
+    ],
+)
+def test_316_drops_each_policy_under_its_own_existence_guard(table, drop):
+    assert BODY_316.count(drop) == 1
+    at = BODY_316.find(drop)
+    preceding = BODY_316[BODY_316.rfind("do $$", 0, at) : at]
+    assert f"if to_regclass('public.{table}') is not null then" in preceding
+    assert "end if;" not in preceding
+
+
+def test_316_runs_in_one_transaction_and_drops_exactly_two_policies():
     assert BODY_316.startswith("begin;") and BODY_316.endswith("commit;")
     assert BODY_316.count("begin;") == 1 and BODY_316.count("commit;") == 1
-    drop = SUPERSEDED["313_enforce_mock_question_bank_rls_gate.sql"][1]
-    assert BODY_316.count(drop) == 1
-    assert len(re.findall(r"drop policy", BODY_316)) == 1
-    preceding = BODY_316[BODY_316.rfind("do $$", 0, BODY_316.find(drop)) : BODY_316.find(drop)]
-    assert "if to_regclass('public.mock_question_bank') is not null then" in preceding
-    assert "end if;" not in preceding
+    assert len(re.findall(r"drop policy", BODY_316)) == 2
 
 
 def test_316_self_check_is_last_and_matches_any_client_readable_policy():
     blocks = re.findall(r"do \$\$.*?end \$\$;", BODY_316)
-    assert len(blocks) == 2
+    assert len(blocks) == 3
     check = blocks[-1]
     assert BODY_316.endswith(check + " commit;")
     assert check.count("raise exception") == 1
-    assert "p.tablename = 'mock_question_bank'" in check
-    assert "p.policyname <> 'mock_question_bank_admin_all'" in check
+    assert "drop policy" not in check
+    # The bank's admin policy is the only exemption; the options table has none.
+    assert (
+        "( (p.tablename = 'mock_question_bank' "
+        "and p.policyname <> 'mock_question_bank_admin_all') "
+        "or p.tablename = 'mock_question_options')" in check
+    )
+    assert check.count("policyname <>") == 1
     assert "p.cmd in ('select', 'all')" in check
     assert "p.roles && array['public', 'anon', 'authenticated']::name[]" in check
     # Offenders are listed in the message.
@@ -454,11 +547,11 @@ def test_316_self_check_is_last_and_matches_any_client_readable_policy():
         "truncate",
     ],
 )
-def test_316_is_a_single_policy_drop_and_nothing_else(forbidden):
+def test_316_is_two_policy_drops_and_nothing_else(forbidden):
     assert forbidden not in BODY_316
 
 
-def test_verify_sql_query_3_checks_by_effect_not_by_name():
+def test_verify_sql_query_3_checks_both_tables_by_effect_not_by_name():
     verify = _executable(
         (_ROOT / "workbench" / "sql" / "SEC-FIX-1_verify.sql").read_text(encoding="utf-8")
     )
@@ -466,9 +559,15 @@ def test_verify_sql_query_3_checks_by_effect_not_by_name():
     query_3 = verify.split("'crv_owner_select_present'")[0].split(
         "'crv_public_read_absent'"
     )[1].split("select", 1)[1]
-    assert "'mock_question_bank_no_client_read_policy' as check_name" in query_3
+    assert "'mock_question_tables_no_client_read_policy' as check_name" in query_3
     assert "count(*) = 0 as pass" in query_3 and " as detail" in query_3
-    assert "policyname <> 'mock_question_bank_admin_all'" in query_3
+    assert query_3.count(" as check_name") == 1  # still one row from one SELECT
+    assert " union " not in query_3
+    assert (
+        "( (tablename = 'mock_question_bank' "
+        "and policyname <> 'mock_question_bank_admin_all') "
+        "or tablename = 'mock_question_options')" in query_3
+    )
     assert "cmd in ('select', 'all')" in query_3
     assert "roles && array['public', 'anon', 'authenticated']::name[]" in query_3
     assert "policyname = '" not in query_3
