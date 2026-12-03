@@ -39,6 +39,13 @@ ELIG-1 (migration 315) adds, all audited and draft-at-birth:
   PUT    /cgpa-formulas/{formula_id}, DELETE /cgpa-formulas/{formula_id}
   POST   /cgpa-formulas/{formula_id}/review (RPC review_cgpa_conversion_formula)
 
+ELIG-2 adds the cycle ↔ stream link (``exam_cycle_streams``), audited:
+
+  GET    /cycles/{cycle_id}/streams
+  POST   /cycles/{cycle_id}/streams
+  PATCH  /cycles/{cycle_id}/streams/{stream_id}   (availability change demotes
+         that stream's verified cycle rules to draft)
+
 The user-facing evaluator (``GET /api/exams/eligibility-summary``)
 already filters to ``reviewer_status='verified'`` only, so a rule
 moves in/out of the live summary purely by status changes here.
@@ -1473,6 +1480,200 @@ def delete_cycle_rule(
            metadata=waiver_reason)
     invalidate_eligibility_rules_cache()
     return {"deleted": True, "hard": False, "archived_by": admin.get("id")}
+
+
+# ── cycle ↔ stream links (exam_cycle_streams) — ELIG-2 L4 ───────────────────
+
+_CYCLE_STREAM_SELECT = (
+    "id, exam_cycle_id, stream_id, availability, vacancy_count, status, metadata, "
+    "created_at, updated_at"
+)
+
+
+class CycleStreamCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    stream_id: UUID
+    availability: str
+    vacancy_count: int | None = Field(default=None, ge=0)
+    metadata: dict[str, Any] | None = None
+
+
+class CycleStreamPatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    availability: str | None = None
+    vacancy_count: int | None = Field(default=None, ge=0)
+    metadata: dict[str, Any] | None = None
+
+
+def _validate_availability(value: str | None) -> None:
+    if value is not None and value not in _STREAM_AVAILABILITY_VALUES:
+        raise HTTPException(status_code=422, detail={"error": "invalid_availability", "errors": [{
+            "path": "availability",
+            "message": "must be 'offered', 'not_offered' or 'expected'"}]})
+
+
+def _cycle_stream_write_error(exc: Exception) -> HTTPException:
+    """Map the 242 guards (P0422 trigger, unique pair) to clean responses."""
+    text = str(exc)
+    if "belong to different exams" in text:
+        return HTTPException(status_code=422, detail={"error": "stream_not_in_exam", "errors": [{
+            "path": "stream_id", "message": "stream does not belong to this cycle's exam"}]})
+    if "phases depend" in text:
+        return HTTPException(status_code=409, detail={
+            "code": "CYCLE_STREAM_HAS_DEPENDENTS",
+            "message": "Phases of this cycle are bound to the stream; it must stay offered or expected."})
+    if "23505" in text or "duplicate key" in text:
+        return HTTPException(status_code=409, detail={
+            "code": "CYCLE_STREAM_EXISTS",
+            "message": "This stream is already linked to the cycle. Edit the existing link."})
+    return HTTPException(status_code=500, detail="cycle_stream_write_failed")
+
+
+@router.get("/cycles/{cycle_id}/streams")
+def list_cycle_streams(
+    cycle_id: UUID,
+    _admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Every stream linked to the cycle, whatever its availability."""
+    supabase = get_supabase_admin()
+    _load_cycle(supabase, str(cycle_id))
+    rows = (
+        supabase.table("exam_cycle_streams").select(_CYCLE_STREAM_SELECT)
+        .eq("exam_cycle_id", str(cycle_id)).limit(500).execute().data
+        or []
+    )
+    return {"items": sorted(rows, key=lambda r: str(r.get("stream_id")))}
+
+
+@router.post("/cycles/{cycle_id}/streams")
+def create_cycle_stream(
+    cycle_id: UUID,
+    body: CycleStreamCreate,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Link one of the exam's streams to a cycle. There is no DELETE: a stream
+    the cycle does not offer is linked with ``availability='not_offered'``."""
+    _validate_availability(body.availability)
+    supabase = get_supabase_admin()
+    cycle = _load_cycle(supabase, str(cycle_id))
+    stream_id = str(body.stream_id)
+    stream = (
+        supabase.table("exam_streams").select("id, exam_id")
+        .eq("id", stream_id).limit(1).execute().data
+        or []
+    )
+    if not stream or str(stream[0].get("exam_id")) != str(cycle.get("exam_id")):
+        raise HTTPException(status_code=422, detail={"error": "stream_not_in_exam", "errors": [{
+            "path": "stream_id", "message": "stream does not belong to this cycle's exam"}]})
+    dup = (
+        supabase.table("exam_cycle_streams").select("id, exam_cycle_id, stream_id")
+        .eq("exam_cycle_id", str(cycle_id)).eq("stream_id", stream_id)
+        .limit(1).execute().data
+        or []
+    )
+    if dup:
+        raise HTTPException(status_code=409, detail={
+            "code": "CYCLE_STREAM_EXISTS", "cycle_stream_id": dup[0].get("id"),
+            "message": "This stream is already linked to the cycle. Edit the existing link."})
+    payload = {
+        "exam_cycle_id": str(cycle_id),
+        "stream_id": stream_id,
+        "availability": body.availability,
+        "vacancy_count": body.vacancy_count,
+        "metadata": body.metadata or {},
+    }
+    try:
+        row = (supabase.table("exam_cycle_streams").insert(payload).execute().data or [None])[0]
+    except HTTPException:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        raise _cycle_stream_write_error(exc) from exc
+    row = row or payload
+    _audit(supabase, admin, "exam_cycle_stream.create", "exam_cycle_stream",
+           str(row.get("id") or f"{cycle_id}:{stream_id}"), after_payload=row)
+    invalidate_eligibility_rules_cache()
+    return {"cycle_stream": row}
+
+
+@router.patch("/cycles/{cycle_id}/streams/{stream_id}")
+def update_cycle_stream(
+    cycle_id: UUID,
+    stream_id: UUID,
+    body: CycleStreamPatch,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """Edit a link's availability, vacancy count or metadata.
+
+    Changing ``availability`` changes what the cycle offers, so every VERIFIED
+    eligibility rule of that (cycle, stream) is demoted to ``draft`` — the same
+    demotion a material edit of the rule itself causes — each with its own
+    audit row. They return to aspirants only through the document-gated review.
+    """
+    _validate_availability(body.availability)
+    fields = body.model_fields_set
+    supabase = get_supabase_admin()
+    _load_cycle(supabase, str(cycle_id))
+    current = (
+        supabase.table("exam_cycle_streams").select(_CYCLE_STREAM_SELECT)
+        .eq("exam_cycle_id", str(cycle_id)).eq("stream_id", str(stream_id))
+        .limit(1).execute().data
+        or []
+    )
+    if not current:
+        raise HTTPException(status_code=404, detail="cycle_stream_not_found")
+    before = current[0]
+    patch: dict[str, Any] = {}
+    if "availability" in fields and body.availability is not None:
+        patch["availability"] = body.availability
+    if "vacancy_count" in fields:
+        patch["vacancy_count"] = body.vacancy_count
+    if "metadata" in fields and body.metadata is not None:
+        patch["metadata"] = body.metadata
+    if not patch:
+        raise HTTPException(
+            status_code=422,
+            detail="no editable field supplied (availability, vacancy_count, metadata)")
+    availability_changed = (
+        "availability" in patch and patch["availability"] != before.get("availability")
+    )
+    now = datetime.now(timezone.utc).isoformat()
+    patch["updated_at"] = now
+    try:
+        updated = (
+            supabase.table("exam_cycle_streams").update(patch)
+            .eq("exam_cycle_id", str(cycle_id)).eq("stream_id", str(stream_id))
+            .execute().data
+            or []
+        )
+    except Exception as exc:  # noqa: BLE001
+        raise _cycle_stream_write_error(exc) from exc
+    after = updated[0] if updated else {**before, **patch}
+    _audit(supabase, admin, "exam_cycle_stream.update", "exam_cycle_stream",
+           str(before.get("id") or f"{cycle_id}:{stream_id}"),
+           before_payload=before, after_payload=after)
+
+    demoted: list[str] = []
+    if availability_changed:
+        verified = (
+            supabase.table("exam_cycle_stream_eligibility").select(_CYCLE_RULE_SELECT)
+            .eq("exam_cycle_id", str(cycle_id)).eq("stream_id", str(stream_id))
+            .eq("reviewer_status", "verified").limit(1000).execute().data
+            or []
+        )
+        demotion = {"reviewer_status": "draft", "verified_by": None, "verified_at": None,
+                    "updated_at": now}
+        for rule in verified:
+            rule = dict(rule)  # snapshot: the audit's "before" must not follow the write
+            supabase.table("exam_cycle_stream_eligibility").update(demotion) \
+                .eq("id", str(rule["id"])).execute()
+            _audit(supabase, admin, "eligibility_cycle_rule.demote",
+                   "exam_cycle_stream_eligibility", str(rule["id"]),
+                   before_payload=rule, after_payload={**rule, **demotion},
+                   metadata=(f"cycle stream availability changed: "
+                             f"{before.get('availability')} -> {patch['availability']}"))
+            demoted.append(str(rule["id"]))
+    invalidate_eligibility_rules_cache()
+    return {"cycle_stream": after, "demoted_rule_ids": demoted}
 
 
 # ── CGPA conversion formulas ────────────────────────────────────────────────
