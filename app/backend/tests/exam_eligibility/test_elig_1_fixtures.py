@@ -296,3 +296,127 @@ def test_ssc_two_posts_synthetic():
     assert by_key["post_b"]["status"] == "eligible"
     for st in by_key.values():
         assert {"status", "reasons", "missing_fields", "explanations", "advantages"} <= set(st)
+
+
+# ── stream-less exams: exam-level cycle evaluation ──────────────────────────
+
+_UPSC, _UPSC_CYC = "e-upsc", "c-upsc"
+
+
+def _wide(cycle_id, rule_type, value_json):
+    return {"exam_cycle_id": cycle_id, "stream_id": None, "scope": "all",
+            "rule_type": rule_type, "value_num": None, "value_text": None,
+            "value_json": value_json, "cutoff_date_basis": None, "cutoff_date": None,
+            "is_knockout": True, "reviewer_status": "verified",
+            "source_url": None, "verified_at": None}
+
+
+def _upsc_world(dob):
+    """UPSC CSE 2026 (§4): born 02 Aug 1994 – 01 Aug 2005, cut-off 01 Aug 2026;
+    OBC +3. Stream-less: zero exam_streams rows."""
+    return {
+        "exams": [{"id": _UPSC, "slug": "upsc-cse", "name": "UPSC CSE", "is_active": True,
+                   "exam_family_id": None}],
+        "exam_streams": [],
+        "exam_cycles": [{"id": _UPSC_CYC, "exam_id": _UPSC, "cycle_name": "CSE 2026",
+                         "year": 2026, "notification_date": "2026-02-04", "source_url": None,
+                         "reviewed_at": None, "reviewer_status": "verified", "status": "open"}],
+        "exam_eligibility_rules": [],
+        "exam_cycle_stream_eligibility": [
+            _wide(_UPSC_CYC, "qualification_as_on", {"date": "2026-08-01"}),
+            _wide(_UPSC_CYC, "dob_window",
+                  {"born_on_or_after": "1994-08-02", "born_on_or_before": "2005-08-01"}),
+            _wide(_UPSC_CYC, "age_relaxation", {
+                "kind": "category", "years": 3, "category": "obc",
+                "requires_reserved_posts": False, "cumulative_with_category": False,
+                "max_years": None, "ceiling_age": None, "experience_types": None,
+                "qualification": None, "label": None, "method": "standard"}),
+        ],
+        "profiles": [{"id": "u1", "date_of_birth": dob, "category": "obc"}],
+        "aspirant_education": [],
+    }
+
+
+def _item(out, slug):
+    found = [(bucket, i) for bucket in ("eligible", "conditional", "not_eligible", "unknown")
+             for i in out[bucket] if i["slug"] == slug]
+    assert len(found) == 1, found
+    return found[0]
+
+
+def _summary(world):
+    invalidate_eligibility_rules_cache()
+    try:
+        return summarize_user_eligibility(SBStub(world), "u1")
+    finally:
+        invalidate_eligibility_rules_cache()
+
+
+def test_upsc_cse_streamless_obc_relaxation():
+    # OBC +3 moves the earliest DOB from 02 Aug 1994 to 02 Aug 1991: born
+    # 02 Aug 1991 is 34 on 01 Aug 2026 (inside 35); born 01 Aug 1991 has
+    # attained 35 on the cut-off and is outside, as 1995-09-01 is in
+    # rbi_age_boundary.
+    bucket, item = _item(_summary(_upsc_world("1991-08-02")), "upsc-cse")
+    ev = item["cycle_evaluation"]
+    assert ev is not None and ev["status"] == "eligible" and bucket == "eligible"
+    assert set(ev) == {"status", "reasons", "missing_fields", "explanations", "advantages"}
+    assert any("OBC age relaxation of 3 years" in e for e in ev["explanations"])
+    assert item["cycle"] is None and item["streams"] == []
+    assert (item["stream_unit"], item["eligible_stream_count"], item["total_stream_count"]) == (
+        "stream", 0, 0)
+
+    for dob in ("1991-08-01", "1991-07-31"):
+        bucket, item = _item(_summary(_upsc_world(dob)), "upsc-cse")
+        assert item["cycle_evaluation"]["status"] == "not_eligible", dob
+        assert bucket == "not_eligible"
+        assert any("born on or after 02 Aug 1991" in r for r in item["reasons"])
+
+
+def test_upsc_cse_streamless_unverified_cycle_gives_no_evaluation():
+    world = _upsc_world("1991-08-02")
+    world["exam_cycles"][0]["reviewer_status"] = "draft"
+    out = _summary(world)
+    assert all(i["slug"] != "upsc-cse" for b in ("eligible", "conditional", "not_eligible",
+                                                  "unknown") for i in out[b])
+    assert out["coverage"] == {"verified_exam_count": 0}
+
+
+def test_streamed_and_streamless_exams_resolve_in_one_summary_without_extra_reads():
+    world = _ssc_world()
+    upsc = _upsc_world("1995-01-01")
+    for table in ("exams", "exam_cycles", "exam_cycle_stream_eligibility"):
+        world[table] = world[table] + upsc[table]
+
+    reads: list[str] = []
+    sb = SBStub(world)
+    real = sb.table
+
+    def counted(name):
+        reads.append(name)
+        return real(name)
+
+    sb.table = counted  # type: ignore[assignment]
+    invalidate_eligibility_rules_cache()
+    out = summarize_user_eligibility(sb, "u1")
+    invalidate_eligibility_rules_cache()
+
+    _, ssc = _item(out, "ssc-cgl")
+    assert (ssc["eligible_stream_count"], ssc["total_stream_count"]) == (1, 2)
+    assert ssc["cycle_evaluation"] is None
+    _, upsc_item = _item(out, "upsc-cse")
+    assert upsc_item["cycle_evaluation"]["status"] == "eligible"
+    assert out["coverage"] == {"verified_exam_count": 2}
+
+    # One cycle-rule read carries both exams' rules and their cycles; the
+    # cycle trust gate is embedded, so exam_cycles is never read separately.
+    assert reads.count("exam_cycle_stream_eligibility") == 1
+    assert "exam_cycles" not in reads
+    # ``exams`` (the shared active-exams lookup, TTL-cached across tests, plus
+    # the rules loader's family lookup) predates ELIG-1; every other table is
+    # read exactly once.
+    others = [r for r in reads if r != "exams"]
+    assert sorted(others) == sorted([
+        "exam_eligibility_rules", "exam_streams", "exam_cycle_stream_eligibility",
+        "profiles", "aspirant_education", "aspirant_experience", "aspirant_certifications",
+    ])
