@@ -1,0 +1,44 @@
+exam_slug,cycle_id,year,cycle_name,status,reviewer_status,notification_date,application_start,application_end,exam_start,exam_end,source_url,planner_activation_enabled
+ifsca-grade-a,dfe7b5b9-e766-4dd0-b3d9-d9da8e7b8baf,2023,IFSCA Grade A 2023,completed,draft,,,,,,,false
+ifsca-grade-a,7f4f4ac7-34fa-404a-9611-dd2e1a79f875,2024,IFSCA Grade A 2024,completed,draft,,,,,,,false
+ifsca-grade-a,7a0b77ed-fe89-4e9b-8495-9860d87bf5ac,2025,IFSCA Grade A 2025,completed,draft,,,,,,,false
+national-csir-ugc-net,f56cc280-24b0-4537-8755-db7a3850a230,,Twice yearly,expected,draft,,,,,,,false
+national-ctet-central-teacher-eligibility-test,b691b777-ac7d-48be-988e-2aef46d8af60,,Once/twice yearly,expected,draft,,,,,,,false
+national-ibps-clerk,728f4d01-9914-4166-b415-22f52bc9e7d5,,Annual,expected,draft,,,,,,,false
+national-ibps-rrb-office-assistant,99aea969-dedd-4f1e-aec4-9c00f1a42cd5,,Annual,expected,draft,,,,,,,false
+national-ibps-rrb-officer-scale-i-ii-iii,e9e84964-a1f0-4a4f-a040-f78cf09d77cb,,Annual,expected,draft,,,,,,,false
+national-lic-aao-ado,67c4d91a-7020-48bf-8bc6-7bceb09a4103,,Periodic,expected,draft,,,,,,,false
+national-nabard-grade-a,8c5fbce4-204f-4b1c-85cf-4560365bcf81,,Annual / periodic,expected,draft,,,,,,,false
+national-rbi-assistant,d8ff33f3-bfe0-4d56-a1fc-fe1e559fc860,,Periodic,expected,draft,,,,,,,false
+national-rrb-group-d-level-1,2835a202-f058-4b62-8a65-8497aaf62082,,Periodic,expected,draft,,,,,,,false
+national-rrb-je-alp-technician,191fb07b-a4e9-44c2-a600-704e69db29e3,,Periodic,expected,draft,,,,,,,false
+national-sbi-clerk-junior-associate,d4a3a93c-63fb-4c09-a73a-b379ebb24e90,,Annual / periodic,expected,draft,,,,,,,false
+national-ssc-combined-graduate-level-cgl,ee501c4a-79b1-4ec2-a98a-145b22c06648,,Annual,expected,draft,,,,,,,false
+national-ssc-combined-graduate-level-cgl,9f1139ef-eead-4008-9c29-1b79e84d049e,2024,SSC CGL 2024,completed,draft,2024-06-24,,2024-07-27,2024-09-09,2025-03-12,https://ssc.gov.in,false
+national-ssc-combined-higher-secondary-level-chsl,695a5d6a-74b8-466c-9e61-ed21a5697d19,,Annual,expected,draft,,,,,,,false
+national-ssc-cpo-delhi-police-capf-sub-inspector,f8a915bd-7560-4e16-85b6-ef47ec73901b,,Annual / periodic,expected,draft,,,,,,,false
+national-ssc-gd-constable,bea9b7c0-370b-4f39-b887-f8e93c8e792a,,Annual / periodic,expected,draft,,,,,,,false
+national-ssc-multi-tasking-staff-mts-havaldar,dc5d0a22-e8d4-4f0d-a66f-2aaa3044636c,,Annual,expected,draft,,,,,,,false
+national-ugc-net,91a174e7-5cae-4bd8-8cad-32d7017a309e,,Twice yearly,expected,draft,,,,,,,false
+national-upsc-capf-assistant-commandant,7de46589-388e-499c-b49c-240355a18212,,Annual,expected,draft,,,,,,,false
+national-upsc-combined-defence-services-cds,66b8ecb6-bac1-4a3c-9c5c-2f39d6f37ac3,,Twice yearly,expected,draft,,,,,,,false
+national-upsc-engineering-services,4ecc30f1-4d40-4bec-b93f-84e0eca38207,,Annual,expected,draft,,,,,,,false
+national-upsc-indian-forest-service,1fc84056-aba0-4600-ab60-47dabeba1bfb,,Annual,expected,draft,,,,,,,false
+national-upsc-national-defence-academy-naval-academy-nda-na,fc9210ad-2170-44e9-99c2-1de1008ef1fe,,Twice yearly,expected,draft,,,,,,,false
+pfrda-grade-a,3c98d5ad-a439-488c-b54f-750be4eac08e,2021,PFRDA Grade A 2021,completed,draft,,,,,,,false
+pfrda-grade-a,92882254-daae-4626-add5-30d2d0105591,2022,PFRDA Grade A 2022,completed,draft,,,,,,,false
+pfrda-grade-a,aaec17b1-91e5-4833-ba51-2c259635c233,2025,PFRDA Grade A 2025,completed,draft,,,,,,,false
+pfrda-grade-a,8327645f-31bf-4d37-8d8d-f42b958762b5,2026,PFRDA Grade A 2026,open,draft,2026-09-03,2026-09-03,2026-09-24,2026-10-15,2026-11-20,https://pfrda.org.in/documents/33652/212847/Recruitment+of+Officer+Grade+A+%28Assistant+Manager%29-2026.pdf,false
+rbi-grade-b,d0a654b9-3ae2-44eb-8e1b-f77940134ebd,2021,RBI Grade B 2021,completed,draft,,,,,,,false
+rbi-grade-b,08c62836-d04a-42c5-b7ff-d68ff34c3c45,2022,RBI Grade B 2022,completed,draft,,,,,,,false
+rbi-grade-b,d4c6ad00-b5ad-4b23-b0a6-c5f50cf71658,2023,RBI Grade B 2023,completed,draft,,,,,,,false
+rbi-grade-b,7bb54132-bee0-43e4-8c98-2c01469d6f78,2024,RBI Grade B 2024,completed,draft,,,,,,,false
+rbi-grade-b,204a31af-bd30-4e04-a50e-835d459ca591,2025,RBI Grade B 2025,completed,draft,,,,,,,false
+rbi-grade-b,0e74fc02-06b0-48fe-9810-47f9dd813fb9,2026,RBI Grade B 2026,expected,draft,,,,,,https://opportunities.rbi.org.in/,false
+sebi-grade-a,1bfe5ae8-f222-4e70-b78d-49d6c3fdf020,2020,SEBI Grade A 2020,completed,draft,,,,,,,false
+sebi-grade-a,1ac140ba-f42f-46c2-b8f4-7ab7b2934d1f,2022,SEBI Grade A 2022,completed,draft,,,,,,,false
+sebi-grade-a,908a07e9-0bb7-470b-a657-17f1a04afef9,2024,SEBI Grade A 2024,completed,draft,,,,,,,false
+sebi-grade-a,92aa39ef-2aa7-43f2-a576-fcb2a900802a,2025,SEBI Grade A 2025,closed,verified,,,,,,,false
+upsc-cse,881832c8-4b70-4b58-adc1-b9584ede75fe,2024,upsc-cse-2024,closed,verified,2024-02-14,2024-02-14,2024-03-05,2024-06-16,,,false
+upsc-cse,5944895e-4024-4d77-a94e-72b405b42b80,2025,upsc-cse-2025,completed,verified,2025-01-22,2025-01-22,2025-02-11,2025-05-25,2025-05-25,,false
+upsc-cse,787b0067-b7c4-4311-a1c0-d488395927b6,2026,UPSC CSE 2026,active,verified,2026-01-14,2026-01-14,2026-02-03,2026-05-24,,https://upsc.gov.in/sites/default/files/Notif-CSP-2026-Engl-060226Rev.pdf,true
