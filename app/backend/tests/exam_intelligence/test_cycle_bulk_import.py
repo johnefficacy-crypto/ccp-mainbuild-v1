@@ -1,4 +1,5 @@
-"""CYC-1 — bulk exam-cycle import: commit by one admin, verify by another.
+"""CYC-1 / CYC-2 — bulk exam-cycle import (one row per cycle-phase): commit by one
+admin, verify by another.
 
 POST /api/admin/exam-intelligence-cms/exam-cycles/bulk-import
      ?mode=dry_run|commit|verify_dry_run|verify
@@ -140,25 +141,26 @@ def _world(*cycles):
             {"id": ORG_OTHER, "name": "Some State Public Service Commission"},
         ],
         "exam_cycles": [dict(c) for c in cycles],
+        "exam_phases": [],
         "admin_audit_logs": [],
     }
 
 
 _BASE_ROW = {
-    "cycle_id": "", "exam_slug": "ssc-cgl", "year": "2025", "session": "",
+    "exam_slug": "ssc-cgl", "cycle_id": "", "year": "2025", "session": "",
     "cycle_name": "SSC CGL 2025", "status": "completed",
-    "notification_date": "2025-06-09", "application_start": "2025-06-09",
-    "application_end": "2025-07-04", "exam_start": "2025-09-12", "exam_end": "2025-09-26",
+    "notification_date": "2025-06-09", "phase_name": "", "phase_start": "", "phase_end": "",
     "source_url": "https://ssc.gov.in/notice.pdf", "source_note": "",
-    "planner_activation_enabled": "false", "reviewer_note": "",
+    "planner_activation_enabled": "false",
 }
 
 
-def _csv(*rows, header=None, optional=False):
-    cols = svc.CSV_COLUMNS + (svc.OPTIONAL_COLUMNS if optional else ())
+def _csv(*rows, header=None, base=None):
+    """Default row = a cycle-only row (phase columns blank)."""
+    cols = svc.CSV_COLUMNS
     lines = [",".join(header or cols)]
     for over in rows:
-        row = {**_BASE_ROW, "reviewer_status": "", **over}
+        row = {**(base or _BASE_ROW), **over}
         lines.append(",".join(row[c] for c in cols))
     return ("\n".join(lines) + "\n").encode("utf-8")
 
@@ -178,9 +180,9 @@ def _post(client, body, mode="dry_run", reviewer="R. Reviewer"):
     return client.post(URL, params=params, content=body, headers={"content-type": "text/csv"})
 
 
-def _dry_errors(*rows, cycles=(), optional=False, **kw):
+def _dry_errors(*rows, cycles=(), **kw):
     sb = _SB(_world(*cycles))
-    r = _post(_client(sb), _csv(*rows, optional=optional), **kw)
+    r = _post(_client(sb), _csv(*rows), **kw)
     assert r.status_code == 200, r.text
     return r.json()
 
@@ -206,7 +208,7 @@ def test_material_fields_match_cms_minus_exam_id():
 def test_template_header_and_commented_examples():
     path = pathlib.Path(__file__).resolve().parents[4] / "workbench/cycles/CYC_TEMPLATE.csv"
     content = path.read_bytes()
-    assert content.decode().splitlines()[0] == ",".join(svc.CSV_COLUMNS + svc.OPTIONAL_COLUMNS)
+    assert content.decode().splitlines()[0] == ",".join(svc.CSV_COLUMNS)
     with pytest.raises(svc.CycleImportError, match="no data rows"):
         svc.parse_csv(content)
 
@@ -216,7 +218,7 @@ def test_template_header_and_commented_examples():
 
 def test_parse_strips_bom_comments_blank_lines_and_keeps_line_numbers():
     body = b"\xef\xbb\xbf" + ",".join(svc.CSV_COLUMNS).encode() + (
-        b"\n# a comment\n\n,ssc-cgl,2025,,\"Name, with comma\",open,,,,,,https://ssc.gov.in/a,,,\n"
+        b"\n# a comment\n\nssc-cgl,,2025,,\"Name, with comma\",open,,,,,https://ssc.gov.in/a,,\n"
     )
     rows = svc.parse_csv(body)
     assert [n for n, _ in rows] == [4]
@@ -226,7 +228,7 @@ def test_parse_strips_bom_comments_blank_lines_and_keeps_line_numbers():
 @pytest.mark.parametrize("body, msg", [
     (b"", "empty"),
     (b"exam_slug,year\nx,2025\n", "header must be exactly"),
-    (",".join(svc.CSV_COLUMNS).encode() + b"\na,b\n", "expected 15 columns"),
+    (",".join(svc.CSV_COLUMNS).encode() + b"\na,b\n", "expected 13 columns"),
     (b"\xff\xfe\x00", "UTF-8"),
 ])
 def test_parse_rejects_malformed_files(body, msg):
@@ -251,7 +253,8 @@ def test_empty_body_422():
 def test_valid_row_passes_all_rules():
     rep = _dry_errors({})
     assert rep["ok"] is True
-    assert rep["rows"][0]["action"] == "create" and rep["rows"][0]["errors"] == []
+    assert rep["cycles"][0]["action"] == "create" and rep["rows"][0]["errors"] == []
+    assert rep["rows"][0]["action"] == "cycle"  # a cycle-only row
 
 
 @pytest.mark.parametrize("over, fragment", [
@@ -265,17 +268,18 @@ def test_valid_row_passes_all_rules():
     ({"cycle_name": ""}, "cycle_name: required"),
     ({"status": "live"}, "status: must be one of"),
     ({"status": ""}, "status: must be one of"),
-    ({"exam_start": "12-09-2025"}, "ISO YYYY-MM-DD"),
-    ({"exam_end": "2025-02-30"}, "not a real calendar date"),
+    ({"notification_date": "09-06-2025"}, "ISO YYYY-MM-DD"),
+    ({"phase_name": "Tier I", "phase_start": "12-09-2025"}, "phase_start: must be ISO"),
+    ({"phase_name": "Tier I", "phase_start": "2025-09-12", "phase_end": "2025-02-30"},
+     "phase_end: not a real calendar date"),
+    ({"phase_start": "2025-09-12"}, "phase_name: required"),
+    ({"phase_name": "Tier I", "phase_end": "2025-09-12"}, "phase_start: required"),
     ({"source_url": ""}, "source_url: required"),
     ({"source_url": "http://ssc.gov.in/notice.pdf"}, "must be an https URL"),
     ({"source_url": "https://ssc.gov.in.evil.example/notice.pdf"}, "not an official domain"),
     ({"source_url": "https://upsc.gov.in/notice.pdf"}, "not an official domain"),
-    ({"notification_date": "2025-06-10"}, "date order: notification_date"),
-    ({"application_end": "2025-06-01"}, "date order: application_start"),
-    ({"exam_start": "2025-07-01"}, "date order: application_end"),
-    ({"exam_end": "2025-09-01"}, "date order: exam_start"),
-    ({"year": "2023"}, "must be within 2022..2024"),
+    ({"phase_name": "Tier I", "phase_start": "2025-09-12", "phase_end": "2025-09-01"},
+     "date order: phase_start"),
     ({"planner_activation_enabled": "yes"}, "planner_activation_enabled: must be"),
     ({"cycle_id": "not-a-uuid"}, "cycle_id: must be a UUID"),
     ({"exam_slug": "no-org-exam"}, "no conducting organization"),
@@ -296,12 +300,7 @@ def test_dry_run_reports_every_failure_on_a_row_and_writes_nothing():
 
 
 @pytest.mark.parametrize("over", [
-    {"year": "2020", "notification_date": "", "application_start": "", "application_end": "",
-     "exam_start": "2021-01-05", "exam_end": ""},                       # exam_start year = year+1
-    {"notification_date": "", "application_start": "", "application_end": "",
-     "exam_start": "", "exam_end": ""},                                 # all dates empty
-    {"notification_date": "2025-06-09", "application_start": "", "application_end": "",
-     "exam_start": "2025-06-09", "exam_end": ""},                       # equal dates, gaps skipped
+    {"notification_date": ""},
     {"session": "II"},
     {"source_url": "https://www.ssc.gov.in/x"},                         # subdomain
     {"source_url": "https://SSC.NIC.IN/x"},                             # host case-insensitive
@@ -324,12 +323,6 @@ def test_allowlist_covers_the_locked_domains():
     assert svc.domains_for_organization("Unknown Board") is None
 
 
-def test_cycle_name_must_be_unique_per_exam_within_file():
-    rep = _dry_errors({}, {"year": "2026", "exam_start": "", "exam_end": ""})
-    assert rep["rows"][0]["errors"] == []
-    assert "duplicate of line 2" in rep["rows"][1]["errors"][0]
-
-
 def test_same_cycle_name_under_different_exams_is_fine():
     rep = _dry_errors({}, {"exam_slug": "upsc-cse", "source_url": "https://upsc.gov.in/n.pdf"})
     assert rep["ok"] is True
@@ -340,8 +333,8 @@ def test_same_cycle_name_under_different_exams_is_fine():
 
 def test_two_enabled_rows_in_file_for_one_exam_fail():
     rep = _dry_errors({"planner_activation_enabled": "true"},
-                      {"cycle_name": "SSC CGL 2026", "year": "2026", "exam_start": "",
-                       "exam_end": "", "planner_activation_enabled": "true"})
+                      {"cycle_name": "SSC CGL 2026", "year": "2026",
+                       "planner_activation_enabled": "true"})
     assert all("at most one cycle per exam" in " ".join(r["errors"]) for r in rep["rows"])
 
 
@@ -359,8 +352,6 @@ def test_flag_can_move_between_cycles_when_file_disables_the_old_one():
     sb = _SB(_world(old))
     body = _csv(
         {"cycle_name": "SSC CGL 2024", "year": "2024", "notification_date": "2024-06-09",
-         "application_start": "2024-06-09", "application_end": "2024-07-04",
-         "exam_start": "2024-09-09", "exam_end": "2024-09-26",
          "planner_activation_enabled": "false"},
         {"planner_activation_enabled": "true"},
     )
@@ -381,21 +372,21 @@ def test_single_enabled_row_passes():
 
 
 def test_no_match_creates():
-    assert _dry_errors({})["rows"][0]["action"] == "create"
+    assert _dry_errors({})["cycles"][0]["action"] == "create"
 
 
 def test_empty_cycle_id_matches_on_exam_and_cycle_name():
-    rep = _dry_errors({"exam_end": "2025-09-27"}, cycles=(_cycle(),))
-    row = rep["rows"][0]
+    rep = _dry_errors({"notification_date": "2025-06-01"}, cycles=(_cycle(),))
+    row = rep["cycles"][0]
     assert row["action"] == "update" and row["cycle_id"] == C1
-    assert row["diffs"] == {"exam_end": {"from": "2025-09-26", "to": "2025-09-27"},
+    assert row["diffs"] == {"notification_date": {"from": "2025-06-09", "to": "2025-06-01"},
                             "reviewer_status": {"from": "verified", "to": "reviewed"}}
 
 
 def test_cycle_id_updates_that_cycle_and_can_rename_it():
     rep = _dry_errors({"cycle_id": C1, "cycle_name": "CGL 2025"}, cycles=(_cycle(),))
-    assert rep["rows"][0]["action"] == "update"
-    assert rep["rows"][0]["diffs"]["cycle_name"] == {"from": "SSC CGL 2025", "to": "CGL 2025"}
+    assert rep["cycles"][0]["action"] == "update"
+    assert rep["cycles"][0]["diffs"]["cycle_name"] == {"from": "SSC CGL 2025", "to": "CGL 2025"}
 
 
 def test_cycle_id_must_exist():
@@ -456,13 +447,85 @@ def test_create_stamps_caller_as_created_by():
     assert sb.db["exam_cycles"][0]["created_by"] == ACTOR_ID
 
 
-def test_existing_created_by_is_never_touched():
-    for creator in (None, "someone-else", ACTOR_ID):
+def test_existing_non_null_created_by_is_never_touched():
+    for creator in ("someone-else", ACTOR_ID, AUTHOR):
         sb = _SB(_world(_cycle(reviewer_status="draft", reviewed_by=None, reviewed_at=None,
                                created_by=creator)))
-        r = _post(_client(sb), _csv({"exam_end": "2025-09-30"}), mode="commit")
+        r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
         assert r.status_code == 200, r.text
         assert sb.db["exam_cycles"][0]["created_by"] == creator
+        assert svc.AUTHOR_STAMP_NOTE not in " ".join(r.json()["cycles"][0]["notes"])
+        (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
+        assert audit["new_value"]["author_stamped"] is False
+
+
+# ── C7: a material edit of an authorless cycle stamps the caller ────────────
+
+
+@pytest.mark.parametrize("state", ["verified", "reviewed", "draft"])
+def test_material_edit_of_authorless_cycle_stamps_caller_and_lands_reviewed(state):
+    sb = _SB(_world(_cycle(created_by=None, reviewer_status=state)))
+    body = _csv({"notification_date": "2025-06-01"})
+    dry = _post(_client(sb), body).json()
+    assert dry["ok"] is True and dry["cycles"][0]["action"] == "update"
+    assert "no author on record; you become the author of this edit" in dry["cycles"][0]["notes"]
+    assert sb.db["exam_cycles"][0]["created_by"] is None  # dry-run writes nothing
+
+    r = _post(_client(sb), body, mode="commit")
+    assert r.status_code == 200, r.text
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] == ACTOR_ID and row["reviewer_status"] == "reviewed"
+    assert row["notification_date"] == "2025-06-01"
+    assert not any(p["p_target_status"] == "verified" for p in sb.rpc_calls)
+    assert sb.direct_review_writes == 0
+    (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
+    assert audit["new_value"]["author_stamped"] is True
+    assert audit["new_value"]["previous"]["created_by"] is None
+
+
+def test_non_material_edit_of_authorless_cycle_does_not_stamp():
+    sb = _SB(_world(_cycle(created_by=None)))
+    r = _post(_client(sb), _csv({"status": "closed"}), mode="commit")
+    assert r.status_code == 200, r.text
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] is None and row["reviewer_status"] == "verified"
+    assert r.json()["cycles"][0]["notes"] == []
+
+
+def test_stamped_caller_cannot_verify_but_a_second_admin_can():
+    sb = _SB(_world(_cycle(created_by=None)))
+    body = _csv({"notification_date": "2025-06-01"})
+    assert _post(_client(sb), body, mode="commit").status_code == 200
+    sb.rpc_calls.clear()
+    own = _post(_client(sb), body, mode="verify")
+    assert own.status_code == 422
+    assert "you authored this cycle" in own.json()["detail"]["report"]["rows"][0]["errors"][0]
+    assert sb.rpc_calls == [] and sb.db["exam_cycles"][0]["reviewer_status"] == "reviewed"
+    assert _post(_client(sb, user=ADMIN_B), body, mode="verify").status_code == 200
+    (row,) = sb.db["exam_cycles"]
+    assert row["reviewer_status"] == "verified" and row["created_by"] == ACTOR_ID
+
+
+@pytest.mark.parametrize("state, fail", [("verified", "rpc"), ("draft", "audit"), ("reviewed", "audit")])
+def test_rollback_returns_a_stamped_cycle_to_no_author(state, fail):
+    sb = _SB(_world(_cycle(created_by=None, reviewer_status=state)))
+    if fail == "rpc":
+        sb.fail_rpc_at = 2  # stamped, demoted, written; the promotion fails
+    else:
+        sb.fail_audit = True
+    r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
+    assert r.status_code == 500 and r.json()["detail"]["rolled_back"] is True
+    (row,) = sb.db["exam_cycles"]
+    assert row["created_by"] is None and row["notification_date"] == "2025-06-09"
+    assert row["reviewer_status"] == ("reviewed" if state == "verified" else state)
+    assert sb.direct_review_writes == 0
+
+
+def test_rollback_never_clears_an_author_it_did_not_stamp():
+    sb = _SB(_world(_cycle()))
+    sb.fail_rpc_at = 2
+    assert _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit").status_code == 500
+    assert sb.db["exam_cycles"][0]["created_by"] == AUTHOR
 
 
 # ── A2: commit lands `reviewed` at most ─────────────────────────────────────
@@ -470,17 +533,17 @@ def test_existing_created_by_is_never_touched():
 
 def test_commit_creates_reviewed_with_metadata_and_audit_fields():
     sb = _SB(_world())
-    body = _csv({"session": "II", "source_note": "Notice 12/2025", "reviewer_note": "checked"})
+    body = _csv({"session": "II", "source_note": "Notice 12/2025"})
     r = _post(_client(sb), body, mode="commit")
     assert r.status_code == 200, r.text
     rep = r.json()
-    assert rep["committed"] is True and rep["totals"]["create"] == 1
+    assert rep["committed"] is True and rep["totals"]["cycle_create"] == 1
     (row,) = sb.db["exam_cycles"]
     assert row["reviewer_status"] == "reviewed" and row["reviewed_by"] == ACTOR_ID
     assert row["exam_id"] == SSC and row["year"] == 2025
     assert row["metadata"] == {"session": "II", "source_note": "Notice 12/2025"}
-    assert rep["rows"][0]["cycle_id"] == row["id"]
-    assert rep["rows"][0]["diffs"]["reviewer_status"] == {"from": None, "to": "reviewed"}
+    assert rep["cycles"][0]["cycle_id"] == row["id"]
+    assert rep["cycles"][0]["diffs"]["reviewer_status"] == {"from": None, "to": "reviewed"}
     assert [(p["p_expected_status"], p["p_target_status"]) for p in sb.rpc_calls] == [
         ("draft", "reviewed")]
     assert sb.rpc_calls[0]["p_reason"] == "CYC-1 bulk import; CSV reviewed by R. Reviewer"
@@ -490,55 +553,30 @@ def test_commit_creates_reviewed_with_metadata_and_audit_fields():
     nv = audit["new_value"]
     assert nv["mode"] == "commit" and nv["caller_id"] == ACTOR_ID
     assert nv["file_sha256"] == hashlib.sha256(body).hexdigest() == rep["file_sha256"]
-    assert nv["reviewer"] == "R. Reviewer" and nv["reviewer_note"] == "checked"
-
-
-@pytest.mark.parametrize("file_state", ["verified", "reviewed", ""])
-def test_file_reviewer_status_never_takes_commit_past_reviewed(file_state):
-    sb = _SB(_world())
-    r = _post(_client(sb), _csv({"reviewer_status": file_state}, optional=True), mode="commit")
-    assert r.status_code == 200, r.text
-    assert sb.db["exam_cycles"][0]["reviewer_status"] == "reviewed"
-    assert not any(p["p_target_status"] == "verified" for p in sb.rpc_calls)
-    notes = " ".join(r.json()["rows"][0]["notes"])
-    assert ("imported as reviewed" in notes) is (file_state == "verified")
-
-
-def test_file_reviewer_status_rejects_other_values():
-    rep = _dry({"reviewer_status": "locked"}, optional=True)
-    assert "reviewer_status: must be" in rep["rows"][0]["errors"][0]
+    assert nv["reviewer"] == "R. Reviewer" and nv["row_nums"] == [2]
 
 
 def test_commit_never_calls_verified_for_any_starting_state():
     for state in ("draft", "reviewed", "verified"):
         sb = _SB(_world(_cycle(reviewer_status=state)))
-        r = _post(_client(sb), _csv({"exam_end": "2025-09-30", "reviewer_status": "verified"},
-                                    optional=True), mode="commit")
+        r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
         assert r.status_code == 200, r.text
         assert sb.db["exam_cycles"][0]["reviewer_status"] == "reviewed"
-        assert sb.db["exam_cycles"][0]["exam_end"] == "2025-09-30"
+        assert sb.db["exam_cycles"][0]["notification_date"] == "2025-06-01"
         assert not any(p["p_target_status"] == "verified" for p in sb.rpc_calls)
 
 
 def test_material_edit_of_verified_cycle_demotes_edits_and_lands_reviewed():
     sb = _SB(_world(_cycle()))
-    r = _post(_client(sb), _csv({"exam_end": "2025-09-30", "status": "closed"}), mode="commit")
+    r = _post(_client(sb), _csv({"notification_date": "2025-06-01", "status": "closed"}), mode="commit")
     assert r.status_code == 200, r.text
     assert [(p["p_expected_status"], p["p_target_status"]) for p in sb.rpc_calls] == [
         ("verified", "draft"), ("draft", "reviewed")]
-    row = r.json()["rows"][0]
+    row = r.json()["cycles"][0]
     assert row["diffs"]["reviewer_status"] == {"from": "verified", "to": "reviewed"}
     assert "hides it from aspirants" in row["notes"][0]
     (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
-    assert audit["new_value"]["previous"]["exam_end"] == "2025-09-26"
-
-
-def test_material_edit_of_verified_cycle_without_author_is_refused():
-    legacy = _cycle(created_by=None)
-    rep = _dry({"exam_end": "2025-09-30"}, cycles=(legacy,))
-    assert "no way to re-verify" in rep["rows"][0]["errors"][0]
-    # A non-material change keeps it verified, so it is allowed.
-    assert _dry({"status": "closed"}, cycles=(legacy,))["ok"] is True
+    assert audit["new_value"]["previous"]["notification_date"] == "2025-06-09"
 
 
 def test_non_material_edit_of_verified_cycle_keeps_it_verified():
@@ -552,14 +590,13 @@ def test_non_material_edit_of_verified_cycle_keeps_it_verified():
 def test_unchanged_draft_cycle_is_promoted_to_reviewed():
     sb = _SB(_world(_cycle(reviewer_status="draft", reviewed_by=None, reviewed_at=None)))
     r = _post(_client(sb), _csv({}), mode="commit")
-    assert r.json()["rows"][0]["diffs"] == {"reviewer_status": {"from": "draft", "to": "reviewed"}}
+    assert r.json()["cycles"][0]["diffs"] == {"reviewer_status": {"from": "draft", "to": "reviewed"}}
     assert sb.db["exam_cycles"][0]["reviewer_status"] == "reviewed"
 
 
 def test_one_audit_row_per_cycle_across_many_rows():
     sb = _SB(_world())
-    body = _csv({}, {"cycle_name": "SSC CGL 2026", "year": "2026", "exam_start": "", "exam_end": "",
-                     "notification_date": "", "application_start": "", "application_end": ""},
+    body = _csv({}, {"cycle_name": "SSC CGL 2026", "year": "2026", "notification_date": ""},
                 {"exam_slug": "upsc-cse", "source_url": "https://upsc.gov.in/n.pdf"})
     assert _post(_client(sb), body, mode="commit").status_code == 200
     imports = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
@@ -570,16 +607,17 @@ def test_rerun_of_same_file_is_all_skip_and_writes_nothing():
     sb = _SB(_world())
     client = _client(sb)
     body = _csv({"session": "I", "source_note": "n"},
-                {"cycle_name": "SSC CGL 2026", "year": "2026", "exam_start": "2026-09-01",
-                 "exam_end": "", "notification_date": "", "application_start": "",
-                 "application_end": "", "planner_activation_enabled": "true"})
+                {"cycle_name": "SSC CGL 2026", "year": "2026", "notification_date": "",
+                 "planner_activation_enabled": "true"})
     assert _post(client, body, mode="commit").status_code == 200
     snapshot = [dict(c) for c in sb.db["exam_cycles"]]
     audits, rpcs = len(sb.db["admin_audit_logs"]), len(sb.rpc_calls)
     r = _post(client, body, mode="commit")
     assert r.status_code == 200, r.text
-    assert r.json()["totals"] == {"create": 0, "update": 0, "skip": 2, "error": 0, "rows": 2}
-    assert all("awaiting verify" in row["notes"][0] for row in r.json()["rows"])
+    assert r.json()["totals"] == {
+        "rows": 2, "error": 0, "cycle_create": 0, "cycle_update": 0, "cycle_skip": 2,
+        "cycle_error": 0, "phase_create": 0, "phase_update": 0, "phase_skip": 0}
+    assert all("awaiting verify" in c["notes"][0] for c in r.json()["cycles"])
     assert sb.db["exam_cycles"] == snapshot
     assert len(sb.db["admin_audit_logs"]) == audits and len(sb.rpc_calls) == rpcs
 
@@ -587,21 +625,21 @@ def test_rerun_of_same_file_is_all_skip_and_writes_nothing():
 def test_commit_refuses_whole_file_on_one_bad_row():
     sb = _SB(_world(_cycle()))
     before = [dict(c) for c in sb.db["exam_cycles"]]
-    r = _post(_client(sb), _csv({"exam_end": "2025-09-30"},
+    r = _post(_client(sb), _csv({"notification_date": "2025-06-01"},
                                 {"cycle_name": "SSC CGL 2026", "year": "2031"}), mode="commit")
     assert r.status_code == 422
     report = r.json()["detail"]["report"]
     assert report["committed"] is False
-    assert [x["action"] for x in report["rows"]] == ["update", "error"]
+    assert [x["action"] for x in report["cycles"]] == ["update", "error"]
+    assert [x["action"] for x in report["rows"]] == ["cycle", "error"]
     assert sb.db["exam_cycles"] == before
     assert sb.db["admin_audit_logs"] == [] and sb.rpc_calls == []
 
 
 # ── A3: verify mode — a second admin ────────────────────────────────────────
 
-_TWO = ({}, {"cycle_name": "SSC CGL 2026", "year": "2026", "exam_start": "2026-09-01",
-             "exam_end": "", "notification_date": "", "application_start": "",
-             "application_end": "", "source_note": "Calendar"})
+_TWO = ({}, {"cycle_name": "SSC CGL 2026", "year": "2026", "notification_date": "",
+             "source_note": "Calendar"})
 
 
 def _committed(*rows):
@@ -616,7 +654,8 @@ def test_verify_happy_path_by_a_different_admin():
     body = _csv(*_TWO)
     dry = _post(_client(sb, user=ADMIN_B), body, mode="verify_dry_run")
     assert dry.status_code == 200 and dry.json()["ok"] is True
-    assert dry.json()["totals"] == {"verify": 2, "skip": 0, "error": 0, "rows": 2}
+    assert dry.json()["totals"] == {
+        "rows": 2, "error": 0, "cycle_verify": 2, "cycle_skip": 0, "cycle_error": 0}
     assert sb.rpc_calls == [] and all(c["reviewer_status"] == "reviewed" for c in sb.db["exam_cycles"])
 
     r = _post(_client(sb, user=ADMIN_B), body, mode="verify", reviewer="B. Admin")
@@ -635,7 +674,8 @@ def test_verify_happy_path_by_a_different_admin():
     assert {a["new_value"]["file_sha256"] for a in audits} == {hashlib.sha256(body).hexdigest()}
 
     again = _post(_client(sb, user=ADMIN_B), body, mode="verify")
-    assert again.json()["totals"] == {"verify": 0, "skip": 2, "error": 0, "rows": 2}
+    assert again.json()["totals"] == {
+        "rows": 2, "error": 0, "cycle_verify": 0, "cycle_skip": 2, "cycle_error": 0}
 
 
 def test_verify_writes_no_cycle_fields():
@@ -675,10 +715,11 @@ def test_verify_null_created_by_is_a_row_error():
 def test_verify_stored_value_mismatch_names_each_field():
     sb = _committed({"source_note": "as imported"})
     r = _post(_client(sb, user=ADMIN_B),
-              _csv({"exam_end": "2025-09-30", "source_note": "edited"}), mode="verify_dry_run")
+              _csv({"notification_date": "2025-06-01", "source_note": "edited"}),
+              mode="verify_dry_run")
     assert sorted(r.json()["rows"][0]["errors"]) == [
-        "stored value differs from file: exam_end",
         "stored value differs from file: metadata.source_note",
+        "stored value differs from file: notification_date",
     ]
 
 
@@ -701,7 +742,7 @@ def test_verify_one_bad_row_means_zero_promotions():
     bad = (_TWO[0], {**_TWO[1], "source_note": "tampered"})
     r = _post(_client(sb, user=ADMIN_B), _csv(*bad), mode="verify")
     assert r.status_code == 422
-    assert [x["action"] for x in r.json()["detail"]["report"]["rows"]] == ["verify", "error"]
+    assert [x["action"] for x in r.json()["detail"]["report"]["cycles"]] == ["verify", "error"]
     assert sb.rpc_calls == []
     assert all(c["reviewer_status"] == "reviewed" for c in sb.db["exam_cycles"])
     assert not any(a["new_value"].get("mode") == "verify" for a in sb.db["admin_audit_logs"])
@@ -729,9 +770,8 @@ def test_failed_commit_leaves_previously_verified_cycle_reviewed_and_listed():
     # Row 1 edits the verified cycle: demote (1) + promote (2). Row 2's create
     # then fails at its promotion (3).
     sb.fail_rpc_at = 3
-    body = _csv({"exam_end": "2025-09-30"},
-                {"cycle_name": "SSC CGL 2026", "year": "2026", "exam_start": "", "exam_end": "",
-                 "notification_date": "", "application_start": "", "application_end": ""})
+    body = _csv({"notification_date": "2025-06-01"},
+                {"cycle_name": "SSC CGL 2026", "year": "2026", "notification_date": ""})
     r = _post(_client(sb), body, mode="commit")
     assert r.status_code == 500
     detail = r.json()["detail"]
@@ -741,7 +781,7 @@ def test_failed_commit_leaves_previously_verified_cycle_reviewed_and_listed():
         {"cycle_id": C1, "exam_slug": "ssc-cgl", "year": 2025, "cycle_name": "SSC CGL 2025"}]
     (row,) = sb.db["exam_cycles"]  # the created row is gone
     assert row["id"] == C1 and row["reviewer_status"] == "reviewed"
-    for f in ("exam_end", "status", "source_url", "metadata", "year", "cycle_name", "created_by"):
+    for f in ("notification_date", "exam_start", "exam_end", "application_start", "status", "source_url", "metadata", "year", "cycle_name", "created_by"):
         assert row[f] == verified[f]
     # Every status move went through the RPC; nothing wrote review state directly.
     assert sb.direct_review_writes == 0
@@ -756,11 +796,11 @@ def test_failed_commit_leaves_previously_verified_cycle_reviewed_and_listed():
 def test_failure_after_demotion_before_promotion_also_ends_reviewed():
     sb = _SB(_world(_cycle()))
     sb.fail_rpc_at = 2  # demoted to draft, fields written, promotion fails
-    r = _post(_client(sb), _csv({"exam_end": "2025-09-30"}), mode="commit")
+    r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
     assert r.status_code == 500
     assert [x["cycle_id"] for x in r.json()["detail"]["needs_reverify"]] == [C1]
     (row,) = sb.db["exam_cycles"]
-    assert row["reviewer_status"] == "reviewed" and row["exam_end"] == "2025-09-26"
+    assert row["reviewer_status"] == "reviewed" and row["notification_date"] == "2025-06-09"
     assert sb.direct_review_writes == 0
 
 
@@ -768,10 +808,10 @@ def test_rollback_restores_draft_and_reviewed_rows_to_their_prior_state():
     for prior in ("draft", "reviewed"):
         sb = _SB(_world(_cycle(reviewer_status=prior)))
         sb.fail_audit = True
-        r = _post(_client(sb), _csv({"exam_end": "2025-09-30"}), mode="commit")
+        r = _post(_client(sb), _csv({"notification_date": "2025-06-01"}), mode="commit")
         assert r.status_code == 500 and r.json()["detail"]["needs_reverify"] == []
         (row,) = sb.db["exam_cycles"]
-        assert row["reviewer_status"] == prior and row["exam_end"] == "2025-09-26"
+        assert row["reviewer_status"] == prior and row["notification_date"] == "2025-06-09"
         assert sb.direct_review_writes == 0
 
 
@@ -891,7 +931,7 @@ def test_cli_full_two_admin_flow(tmp_path, monkeypatch, capsys):
     monkeypatch.setenv("CCP_ADMIN_JWT", "tokA")
     assert cli.main([str(f), "--reviewer", "A. Admin"]) == 1          # default = dry-run
     out = capsys.readouterr().out
-    assert "mode=dry_run" in out and "create=1" in out and "error=1" in out and "ERROR year" in out
+    assert "mode=dry_run" in out and "cycle_create=1" in out and "error=1" in out and "ERROR year" in out
     assert "mode=dry_run" in calls[0] and "reviewer=A.+Admin" in calls[0] and "author" not in calls[0]
 
     assert cli.main([str(f), "--reviewer", "A", "--mode", "commit"]) == 1   # refused
@@ -908,7 +948,7 @@ def test_cli_full_two_admin_flow(tmp_path, monkeypatch, capsys):
 
     monkeypatch.setenv("CCP_ADMIN_JWT", "tokB")
     assert cli.main([str(f), "--reviewer", "B", "--mode", "verify-dry-run"]) == 0
-    assert "verify=1" in capsys.readouterr().out
+    assert "cycle_verify=1" in capsys.readouterr().out
     assert cli.main([str(f), "--reviewer", "B", "--mode", "verify"]) == 0
     assert "mode=verify committed=True" in capsys.readouterr().out
     assert sb.db["exam_cycles"][0]["reviewer_status"] == "verified"
@@ -921,7 +961,7 @@ def test_cli_prints_needs_reverify_list_on_rollback(tmp_path, monkeypatch, capsy
     _wire_cli(cli, monkeypatch, sb, {"tokA": ADMIN})
     monkeypatch.setenv("CCP_ADMIN_JWT", "tokA")
     f = tmp_path / "c.csv"
-    f.write_bytes(_csv({"exam_end": "2025-09-30"}))
+    f.write_bytes(_csv({"notification_date": "2025-06-01"}))
     assert cli.main([str(f), "--reviewer", "A", "--mode", "commit"]) == 1
     err = capsys.readouterr().err
     assert "NEEDS RE-VERIFY (1)" in err and f"{C1}  ssc-cgl  2025  SSC CGL 2025" in err
@@ -937,3 +977,755 @@ def test_cli_rejects_removed_flags_and_requires_env(tmp_path, monkeypatch):
     monkeypatch.delenv("CCP_API_BASE", raising=False)
     monkeypatch.delenv("CCP_ADMIN_JWT", raising=False)
     assert cli.main([str(f), "--reviewer", "R"]) == 2
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# CYC-2 — phase rows, derived cycle dates
+# ════════════════════════════════════════════════════════════════════════════
+
+from datetime import date  # noqa: E402
+
+PFRDA = "12121212-1212-4212-8212-121212121212"
+ORG_PFRDA = "dddddddd-dddd-4ddd-8ddd-dddddddddddd"
+SRC = "a0a0a0a0-0000-4000-8000-0000000000a0"   # verified PFRDA 2024 — the structure source
+OLD = "a0a0a0a0-0000-4000-8000-0000000000a1"   # verified PFRDA 2022 — older structure
+DRAFT = "a0a0a0a0-0000-4000-8000-0000000000a2"  # draft PFRDA 2025 — never a source
+P26 = "a0a0a0a0-0000-4000-8000-0000000000a3"   # PFRDA 2026 with its own phases
+TODAY = date(2026, 12, 3)
+_PFRDA_URL = "https://pfrda.org.in/advt.pdf"
+
+
+def _phase(pid, cycle_id, name, order, exam_id=PFRDA, **over):
+    row = {"id": pid, "exam_id": exam_id, "exam_cycle_id": cycle_id, "phase_name": name,
+           "phase_slug": name.lower().replace(" ", "-"), "phase_order": order,
+           "phase_kind": "objective_written", "mode": "online", "duration_mins": 120,
+           "total_questions": 100, "total_marks": 200, "negative_marking": "0.25",
+           "status": "completed", "metadata": {"phase_window": "old text"},
+           "phase_start": None, "phase_end": None, "updated_at": "2024-01-01T00:00:00+00:00"}
+    row.update(over)
+    return row
+
+
+def _pcycle(cid, year, **over):
+    base = {"exam_id": PFRDA, "year": year, "cycle_name": f"PFRDA Grade A {year}",
+            "notification_date": f"{year}-06-23", "exam_start": f"{year}-09-06",
+            "exam_end": f"{year}-10-06", "source_url": _PFRDA_URL}
+    return _cycle(cid, **{**base, **over})
+
+
+def _pworld(*extra_cycles, phases=()):
+    """PFRDA: verified 2024 (Phase I/II + a PYQ Archive phase), verified 2022 (an
+    older structure), draft 2025 (newest, unverified), exam-level phases (one of
+    them a stale Phase I, one cancelled)."""
+    w = _world(_pcycle(SRC, 2024), _pcycle(OLD, 2022),
+               _pcycle(DRAFT, 2025, reviewer_status="draft"), *extra_cycles)
+    w["exams"].append({"id": PFRDA, "slug": "pfrda-grade-a", "name": "PFRDA Grade A",
+                       "is_active": True, "conducting_organization_id": ORG_PFRDA})
+    w["organizations"].append(
+        {"id": ORG_PFRDA, "name": "Pension Fund Regulatory and Development Authority"})
+    w["exam_phases"] = [
+        _phase("src-1", SRC, "Phase I", 1, phase_start="2024-09-06", phase_end="2024-09-06"),
+        _phase("src-2", SRC, "Phase II", 2, phase_kind="mixed_written", duration_mins=180,
+               phase_start="2024-10-06", phase_end="2024-10-06"),
+        _phase("src-arch", SRC, "PYQ Archive Phase I", 9),
+        _phase("old-1", OLD, "Written Test", 1),
+        _phase("draft-1", DRAFT, "Draft Only Phase", 1),
+        _phase("tmpl-1", None, "Template Phase", 1),
+        _phase("tmpl-p1", None, "Phase I", 1, duration_mins=45, phase_slug="phase-i"),
+        _phase("tmpl-x", None, "Scrapped Phase", 5, status="cancelled"),
+        _phase("old-x", OLD, "Skill Test", 3, status="cancelled"),
+        *[dict(p) for p in phases],
+    ]
+    return w
+
+
+_PBASE = {
+    "exam_slug": "pfrda-grade-a", "cycle_id": "", "year": "2026", "session": "",
+    "cycle_name": "PFRDA Grade A 2026", "status": "expected", "notification_date": "2026-06-23",
+    "phase_name": "", "phase_start": "", "phase_end": "",
+    "source_url": _PFRDA_URL, "source_note": "", "planner_activation_enabled": "false",
+}
+_P1 = {"phase_name": "Phase I", "phase_start": "2027-01-10", "phase_end": "2027-01-10"}
+_P2 = {"phase_name": "Phase II", "phase_start": "2027-02-14", "phase_end": "2027-02-15"}
+
+
+def _pcsv(*rows):
+    return _csv(*rows, base=_PBASE)
+
+
+def _plan(sb, body, mode="commit", actor=ADMIN, today=TODAY):
+    return svc.build_plan(sb, actor, body, reviewer="R. Reviewer", mode=mode, today=today)
+
+
+def _pcommit(sb, body, actor=ADMIN, today=TODAY):
+    plan = _plan(sb, body, actor=actor, today=today)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+    return svc.apply_plan(sb, actor, plan)
+
+
+def _phases_of(sb, cycle_id):
+    return sorted((p for p in sb.db["exam_phases"] if p["exam_cycle_id"] == cycle_id),
+                  key=lambda p: p["phase_order"])
+
+
+def _existing_2026(**over):
+    """A verified PFRDA 2026 cycle that already has its two phases."""
+    cyc = _pcycle(P26, 2026, exam_start="2027-01-10", exam_end="2027-02-15", status="expected", **over)
+    phases = (
+        _phase("p26-1", P26, "Phase I", 1, status="expected",
+               phase_start="2027-01-10", phase_end="2027-01-10"),
+        _phase("p26-2", P26, "Phase II", 2, status="expected",
+               phase_start="2027-02-14", phase_end="2027-02-15"),
+    )
+    return cyc, phases
+
+
+# ── C1: grouping ────────────────────────────────────────────────────────────
+
+
+def test_phase_rows_group_into_one_cycle():
+    plan = _plan(_SB(_pworld()), _pcsv(_P1, _P2))
+    assert plan["ok"] and len(plan["cycles"]) == 1
+    cyc = plan["cycles"][0]
+    assert cyc["action"] == "create" and cyc["row_nums"] == [2, 3]
+    assert plan["totals"]["rows"] == 2 and plan["totals"]["cycle_create"] == 1
+    assert plan["totals"]["phase_create"] == 2
+
+
+@pytest.mark.parametrize("over, column", [
+    ({"year": "2025"}, "year"),
+    ({"status": "open"}, "status"),
+    ({"notification_date": "2026-06-24"}, "notification_date"),
+    ({"source_url": "https://pfrda.org.in/other.pdf"}, "source_url"),
+    ({"source_note": "x"}, "source_note"),
+    ({"session": "I"}, "session"),
+    ({"planner_activation_enabled": "true"}, "planner_activation_enabled"),
+    ({"cycle_id": C2}, "cycle_id"),
+    ({"cycle_name": "pfrda grade a 2026"}, "cycle_name"),
+])
+def test_inconsistent_cycle_columns_within_a_group_are_a_row_error(over, column):
+    plan = _plan(_SB(_pworld()), _pcsv(_P1, {**_P2, **over}))
+    assert plan["ok"] is False
+    bad = plan["rows"][1]
+    assert bad["action"] == "error"
+    assert any(e.startswith(f"{column}: ") and "differs from line 2" in e for e in bad["errors"])
+    # The clean row of the same cycle is blocked, not applied.
+    assert plan["rows"][0]["action"] == "blocked" and plan["cycles"][0]["action"] == "error"
+
+
+def test_duplicate_phase_name_within_a_cycle_is_a_row_error():
+    plan = _plan(_SB(_pworld()), _pcsv(_P1, {**_P1, "phase_name": "phase i"}))
+    assert "phase_name: duplicate of line 2" in plan["rows"][1]["errors"][0]
+
+
+def test_cycle_only_row_rules():
+    # Allowed alone.
+    assert _plan(_SB(_pworld()), _pcsv({}))["ok"] is True
+    # Not alongside phase rows of the same cycle.
+    mixed = _plan(_SB(_pworld()), _pcsv({}, _P1))
+    assert "not allowed when the cycle has phase rows" in mixed["rows"][0]["errors"][0]
+    # Only once per cycle.
+    twice = _plan(_SB(_pworld()), _pcsv({}, {}))
+    assert "allowed once per cycle (already on line 2)" in twice["rows"][1]["errors"][0]
+
+
+def test_cycle_only_row_creates_no_phases_and_leaves_dates_null():
+    sb = _SB(_pworld())
+    _pcommit(sb, _pcsv({}))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert new.get("exam_start") is None and new.get("exam_end") is None
+    assert _phases_of(sb, new["id"]) == []
+
+
+# ── C2: derived cycle dates ─────────────────────────────────────────────────
+
+
+def test_exam_start_and_end_are_derived_from_phase_rows():
+    sb = _SB(_pworld())
+    rep = _pcommit(sb, _pcsv(_P2, _P1))  # file order does not matter
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert (new["exam_start"], new["exam_end"]) == ("2027-01-10", "2027-02-15")
+    assert rep["cycles"][0]["diffs"]["exam_start"] == {"from": None, "to": "2027-01-10"}
+    assert rep["cycles"][0]["diffs"]["exam_end"] == {"from": None, "to": "2027-02-15"}
+
+
+def test_earliest_phase_must_not_precede_notification():
+    plan = _plan(_SB(_pworld()), _pcsv({**_P1, "phase_start": "2026-06-01", "phase_end": "2026-06-01"}))
+    assert "date order: notification_date" in " ".join(plan["rows"][0]["errors"])
+
+
+# C2 amended: derived over ALL of the cycle's phases after the import (stored + file).
+
+U24 = "c0c0c0c0-0000-4000-8000-0000000000c0"
+_UBASE = {
+    "exam_slug": "upsc-cse", "cycle_id": "", "year": "2024", "session": "",
+    "cycle_name": "UPSC CSE 2024", "status": "completed", "notification_date": "2024-02-14",
+    "phase_name": "", "phase_start": "", "phase_end": "",
+    "source_url": "https://upsc.gov.in/notice.pdf", "source_note": "",
+    "planner_activation_enabled": "false",
+}
+
+
+def _uworld(with_cycle=True, reviewer_status="draft"):
+    """UPSC CSE: phases exist ONLY at exam level, as in production. The 2024
+    cycle (when present) already stores Personality Test dates to 2025-04-17."""
+    cycles = [_cycle(U24, exam_id=UPSC, year=2024, cycle_name="UPSC CSE 2024",
+                     notification_date="2024-02-14", exam_start="2025-01-07", exam_end="2025-04-17",
+                     source_url="https://upsc.gov.in/notice.pdf",
+                     reviewer_status=reviewer_status)] if with_cycle else []
+    w = _world(*cycles)
+    w["exam_phases"] = [
+        _phase("u-pre", None, "Prelims", 1, exam_id=UPSC, phase_slug="prelims"),
+        _phase("u-main", None, "Mains", 2, exam_id=UPSC, phase_slug="mains",
+               phase_kind="descriptive_written", duration_mins=180),
+        _phase("u-pt", None, "Personality Test", 3, exam_id=UPSC, phase_slug="personality-test",
+               phase_kind="interview", mode="offline"),
+        _phase("u-arch", None, "PYQ Archive Prelims", 9, exam_id=UPSC, phase_slug="pyq-archive"),
+        _phase("u-dead", None, "Optional Paper Screening", 4, exam_id=UPSC, status="cancelled"),
+    ]
+    if with_cycle:
+        w["exam_phases"].append(
+            _phase("u24-pt", U24, "Personality Test", 3, exam_id=UPSC, phase_slug="personality-test",
+                   phase_kind="interview", phase_start="2025-01-07", phase_end="2025-04-17"))
+    return w
+
+
+_UPRE = {"phase_name": "Prelims", "phase_start": "2024-06-16", "phase_end": "2024-06-16"}
+_UMAIN = {"phase_name": "Mains", "phase_start": "2024-09-20", "phase_end": "2024-09-29"}
+
+
+def _ucsv(*rows):
+    return _csv(*rows, base=_UBASE)
+
+
+def test_derived_dates_span_stored_phases_the_file_does_not_carry():
+    sb = _SB(_uworld())
+    rep = _pcommit(sb, _ucsv(_UPRE, _UMAIN))  # no Personality Test row
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == U24)
+    # min over file rows, max from the stored Personality Test the file omits.
+    assert (row["exam_start"], row["exam_end"]) == ("2024-06-16", "2025-04-17")
+    assert rep["cycles"][0]["diffs"]["exam_start"] == {"from": "2025-01-07", "to": "2024-06-16"}
+    assert "exam_end" not in rep["cycles"][0]["diffs"]
+    pt = next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")
+    assert (pt["phase_start"], pt["phase_end"], pt["status"]) == ("2025-01-07", "2025-04-17", "completed")
+
+
+def test_derived_dates_use_stored_min_when_the_file_only_extends_the_end():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    _pcommit(sb, _pcsv({**_P2, "phase_end": "2027-02-20"}))  # Phase I is not in the file
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["exam_start"], row["exam_end"]) == ("2027-01-10", "2027-02-20")
+
+
+def test_verify_compares_cycle_dates_derived_over_all_phases():
+    sb = _SB(_uworld())
+    body = _ucsv(_UPRE, _UMAIN)
+    _pcommit(sb, body)
+    plan = _plan(sb, body, mode="verify", actor=ADMIN_B)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+    # A stored phase the file omits moves afterwards: the cycle's derived end no longer matches.
+    next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")["phase_end"] = "2025-05-01"
+    plan = _plan(sb, body, mode="verify", actor=ADMIN_B)
+    assert plan["rows"][0]["errors"] == ["stored value differs from file: exam_end"]
+
+
+# C8: a blank phase date never overwrites a stored one.
+
+
+def test_blank_phase_dates_never_overwrite_stored_values():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    blank = {"phase_start": "", "phase_end": ""}
+    rep = _pcommit(sb, _pcsv({**_P1, **blank}, {**_P2, **blank}))
+    assert sb.db["exam_phases"] == before
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["exam_start"], row["exam_end"], row["reviewer_status"]) == (
+        "2027-01-10", "2027-02-15", "verified")
+    assert rep["cycles"][0]["action"] == "skip" and rep["totals"]["phase_skip"] == 2
+    assert sb.rpc_calls == []
+
+
+def test_one_blank_phase_date_keeps_the_stored_one_and_writes_the_other():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv({**_P2, "phase_start": "2027-02-10", "phase_end": ""}))
+    p2 = next(p for p in sb.db["exam_phases"] if p["id"] == "p26-2")
+    assert (p2["phase_start"], p2["phase_end"]) == ("2027-02-10", "2027-02-15")
+    assert rep["rows"][0]["diffs"] == {"phase_start": {"from": "2027-02-14", "to": "2027-02-10"}}
+    # The kept stored end still has to be on or after the new start.
+    bad = _plan(sb, _pcsv({**_P2, "phase_start": "2027-03-01", "phase_end": ""}))
+    assert "after keeping the stored value" in bad["rows"][0]["errors"][0]
+
+
+def test_verify_treats_a_blank_file_date_as_not_asserted():
+    cyc, phases = _existing_2026(reviewer_status="reviewed")
+    sb = _SB(_pworld(cyc, phases=phases))
+    plan = _plan(sb, _pcsv({**_P1, "phase_end": ""}, {**_P2, "phase_start": "", "phase_end": ""}),
+                 mode="verify", actor=ADMIN_B)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+
+
+def test_phases_absent_from_the_file_are_never_deleted_or_changed():
+    sb = _SB(_uworld())
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    _pcommit(sb, _ucsv(_UPRE))
+    after = {p["id"]: p for p in sb.db["exam_phases"]}
+    for p in before:  # every pre-existing phase, exam-level ones included, is unchanged
+        assert after[p["id"]] == p
+    assert len(after) == len(before) + 1
+
+
+def test_cycle_only_row_leaves_existing_exam_dates_untouched():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv({"status": "open"}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["exam_start"], row["exam_end"], row["status"]) == ("2027-01-10", "2027-02-15", "open")
+    assert rep["cycles"][0]["diffs"] == {"status": {"from": "expected", "to": "open"}}
+    assert row["reviewer_status"] == "verified" and sb.rpc_calls == []
+    assert [p["phase_start"] for p in _phases_of(sb, P26)] == ["2027-01-10", "2027-02-14"]
+
+
+def test_earliest_phase_start_must_be_near_the_cycle_year():
+    plan = _plan(_SB(_pworld()), _pcsv({**_P1, "phase_start": "2029-01-10", "phase_end": "2029-01-10"}))
+    assert "must be within 2025..2027" in " ".join(plan["rows"][0]["errors"])
+
+
+# ── C3: application_* (and the other removed columns) ───────────────────────
+
+
+@pytest.mark.parametrize("extra", ["application_start", "application_end", "exam_start",
+                                   "exam_end", "reviewer_note", "reviewer_status"])
+def test_removed_columns_are_rejected_in_the_header(extra):
+    header = list(svc.CSV_COLUMNS) + [extra]
+    body = (",".join(header) + "\n" + ",".join([*(_PBASE[c] for c in svc.CSV_COLUMNS), ""]) + "\n").encode()
+    with pytest.raises(svc.CycleImportError, match=f"no longer accepted: {extra}"):
+        svc.parse_csv(body)
+    r = _post(_client(_SB(_pworld())), body, mode="commit")
+    assert r.status_code == 422 and "application_start/application_end are not imported" in r.json()["detail"]
+
+
+def test_application_dates_are_never_written_or_wiped():
+    cyc, phases = _existing_2026(application_start="2026-06-23", application_end="2026-07-20")
+    sb = _SB(_pworld(cyc, phases=phases))
+    _pcommit(sb, _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["application_start"], row["application_end"]) == ("2026-06-23", "2026-07-20")
+    assert row["exam_end"] == "2027-02-16"
+    # A created cycle never gets them either.
+    sb2 = _SB(_pworld())
+    _pcommit(sb2, _pcsv(_P1))
+    new = next(c for c in sb2.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert "application_start" not in new and "application_end" not in new
+    src = pathlib.Path(svc.__file__).read_text(encoding="utf-8")
+    assert "application_start" not in src.split("def _desired_state", 1)[1]
+
+
+# ── C4: phase-name matching and structure copy ──────────────────────────────
+
+
+@pytest.mark.parametrize("typed", ["phase i", "PHASE   I", "PhaseI", " Phase I "])
+def test_phase_name_match_is_case_and_space_insensitive(typed):
+    plan = _plan(_SB(_pworld()), _pcsv({**_P1, "phase_name": typed}))
+    assert plan["ok"], plan["rows"][0]["errors"]
+    assert [p["phase_name"] for p in plan["cycles"][0]["phases"]] == ["Phase I"]
+
+
+@pytest.mark.parametrize("typed", ["Interview", "PYQ Archive Phase I", "Scrapped Phase", "Skill Test"])
+def test_unknown_phase_name_is_a_row_error_naming_the_allowed_names(typed):
+    plan = _plan(_SB(_pworld()), _pcsv(_P1, {**_P2, "phase_name": typed}))
+    assert plan["ok"] is False
+    assert plan["rows"][1]["errors"] == [
+        f"phase_name: '{typed}' is not a phase of this exam; allowed: "
+        "Draft Only Phase, Phase I, Template Phase, Written Test, Phase II"]
+
+
+def test_allowed_names_are_exam_level_phases_plus_phases_on_any_cycle():
+    w = _pworld()
+    allowed = svc._allowed_phase_names(w["exam_phases"])
+    # exam-level (Template Phase, Phase I), verified cycles (Phase I/II, Written
+    # Test), an unverified cycle (Draft Only Phase); never PYQ Archive or cancelled.
+    assert sorted(allowed.values()) == [
+        "Draft Only Phase", "Phase I", "Phase II", "Template Phase", "Written Test"]
+
+
+def test_new_phase_copies_latest_verified_cycles_phase_over_the_exam_level_one():
+    sb = _SB(_pworld())
+    rep = _pcommit(sb, _pcsv(_P1, _P2))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    created = _phases_of(sb, new["id"])
+    assert [p["phase_name"] for p in created] == ["Phase I", "Phase II"]  # only the file's phases
+    src1, src2 = (next(p for p in sb.db["exam_phases"] if p["id"] == i) for i in ("src-1", "src-2"))
+    for copy, src in zip(created, (src1, src2)):
+        for f in svc.PHASE_COPY_FIELDS:
+            assert copy[f] == src[f], f
+        assert copy["exam_id"] == PFRDA and copy["id"] != src["id"]
+        assert "metadata" not in copy  # stale free-text windows are not copied
+    assert created[0]["duration_mins"] == 120  # the 2024 cycle's Phase I, not the exam-level one (45)
+    assert (created[0]["phase_start"], created[1]["phase_end"]) == ("2027-01-10", "2027-02-15")
+    notes = " | ".join(rep["cycles"][0]["notes"])
+    assert "phase 'Phase I' created; structure copied from verified cycle 'PFRDA Grade A 2024' (2024)" in notes
+    assert [(p["phase_name"], p["row_num"], p["action"]) for p in rep["cycles"][0]["phases"]] == [
+        ("Phase I", 2, "create"), ("Phase II", 3, "create")]
+    assert all(p["phase_id"] for p in rep["cycles"][0]["phases"]) and rep["rows"][0]["phase_id"]
+    # Source phases are untouched.
+    assert src1["phase_start"] == "2024-09-06" and len(_phases_of(sb, SRC)) == 3
+
+
+def test_new_phase_falls_back_to_the_exam_level_phase():
+    sb = _SB(_pworld())
+    rep = _pcommit(sb, _pcsv({"phase_name": "template phase", "phase_start": "2027-01-10",
+                              "phase_end": "2027-01-10"}))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    (created,) = _phases_of(sb, new["id"])
+    assert created["phase_name"] == "Template Phase" and created["phase_slug"] == "template-phase"
+    assert "copied from the exam-level phase" in rep["cycles"][0]["notes"][0]
+    tmpl = next(p for p in sb.db["exam_phases"] if p["id"] == "tmpl-1")
+    assert tmpl["exam_cycle_id"] is None and tmpl["phase_start"] is None  # template untouched
+
+
+def test_exam_with_only_exam_level_phases_gets_cycle_phases_from_them():
+    """Production shape: UPSC CSE has no cycle-bound phases at all."""
+    sb = _SB(_uworld(with_cycle=False))
+    pt = {"phase_name": "personality test", "phase_start": "2025-01-07", "phase_end": "2025-04-17"}
+    rep = _pcommit(sb, _ucsv(_UPRE, _UMAIN, pt))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "UPSC CSE 2024")
+    created = _phases_of(sb, new["id"])
+    assert [(p["phase_name"], p["phase_slug"], p["phase_kind"]) for p in created] == [
+        ("Prelims", "prelims", "objective_written"), ("Mains", "mains", "descriptive_written"),
+        ("Personality Test", "personality-test", "interview")]
+    assert created[1]["duration_mins"] == 180 and created[2]["mode"] == "offline"
+    assert (new["exam_start"], new["exam_end"]) == ("2024-06-16", "2025-04-17")
+    assert rep["totals"]["phase_create"] == 3
+    # The five exam-level phases are still exam-level and undated.
+    level = [p for p in sb.db["exam_phases"] if p["exam_cycle_id"] is None]
+    assert len(level) == 5 and all(p["phase_start"] is None for p in level)
+    for typed in ("PYQ Archive Prelims", "Optional Paper Screening", "Viva"):
+        bad = _plan(sb, _ucsv({"phase_name": typed, "phase_start": "2024-06-16"}))
+        assert bad["rows"][0]["errors"] == [
+            f"phase_name: '{typed}' is not a phase of this exam; allowed: Prelims, Mains, Personality Test"]
+
+
+def test_existing_phase_is_updated_and_a_missing_one_is_created_on_the_same_cycle():
+    sb = _SB(_uworld())  # the 2024 cycle stores Personality Test only
+    rep = _pcommit(sb, _ucsv(_UPRE, {"phase_name": "Personality Test", "phase_start": "2025-01-07",
+                                     "phase_end": "2025-04-20"}))
+    assert [(p["phase_name"], p["action"]) for p in rep["cycles"][0]["phases"]] == [
+        ("Prelims", "create"), ("Personality Test", "update")]
+    assert [p["phase_name"] for p in _phases_of(sb, U24)] == ["Prelims", "Personality Test"]
+    assert next(p for p in sb.db["exam_phases"] if p["id"] == "u24-pt")["phase_end"] == "2025-04-20"
+
+
+def test_copied_slug_colliding_with_another_phase_of_the_cycle_is_a_row_error():
+    w = _uworld()
+    w["exam_phases"].append(_phase("u24-odd", U24, "Preliminary", 1, exam_id=UPSC, phase_slug="prelims"))
+    plan = _plan(_SB(w), _ucsv(_UPRE))
+    assert "would reuse phase_slug 'prelims'" in plan["rows"][0]["errors"][0]
+
+
+def test_existing_cycle_without_phases_gets_the_files_phases():
+    cyc = _pcycle(P26, 2026, status="expected", reviewer_status="draft")
+    sb = _SB(_pworld(cyc))
+    _pcommit(sb, _pcsv(_P1, _P2))
+    assert [(p["phase_name"], p["phase_start"]) for p in _phases_of(sb, P26)] == [
+        ("Phase I", "2027-01-10"), ("Phase II", "2027-02-14")]
+    assert next(c for c in sb.db["exam_cycles"] if c["id"] == P26)["reviewer_status"] == "reviewed"
+
+
+def test_exam_without_any_phase_is_an_error():
+    # SSC has no phases anywhere.
+    rep = _dry({"phase_name": "Tier I", "phase_start": "2025-09-12", "phase_end": "2025-09-26"})
+    assert "this exam has no phases; create them in the CMS first" in rep["rows"][0]["errors"][0]
+
+
+def test_phase_on_cycle_but_not_in_file_is_left_unchanged():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv({**_P1, "phase_start": "2027-01-17", "phase_end": "2027-01-17"}))
+    p1, p2 = _phases_of(sb, P26)
+    assert p1["phase_start"] == "2027-01-17" and p2["phase_start"] == "2027-02-14"
+    assert [p["phase_name"] for p in rep["cycles"][0]["phases"]] == ["Phase I"]
+    assert len(_phases_of(sb, P26)) == 2  # never deleted
+
+
+# ── C6: phase status ────────────────────────────────────────────────────────
+
+
+@pytest.mark.parametrize("start, end, cancelled, expected", [
+    ("2026-11-01", "2026-12-02", False, "completed"),   # phase_end < today
+    ("2026-12-03", "2026-12-03", False, "active"),      # today within
+    ("2026-11-30", "2026-12-10", False, "active"),
+    ("2026-12-04", "2026-12-05", False, "expected"),    # future
+    ("2026-12-01", None, False, "completed"),           # single-day, past
+    ("2026-12-03", None, False, "active"),
+    (None, None, False, "expected"),
+    ("2026-12-03", "2026-12-03", True, "cancelled"),
+    (None, None, True, "cancelled"),
+])
+def test_phase_status_derivation(start, end, cancelled, expected):
+    assert svc.phase_status(start, end, TODAY, cancelled=cancelled) == expected
+    assert expected in svc.PHASE_STATUSES
+
+
+def test_phase_status_is_written_from_dates_and_cancelled_cycle():
+    sb = _SB(_pworld())
+    _pcommit(sb, _pcsv({**_P1, "phase_start": "2026-11-01", "phase_end": "2026-11-01"},
+                       {**_P2, "phase_start": "2026-12-01", "phase_end": "2026-12-05"}))
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert [p["status"] for p in _phases_of(sb, new["id"])] == ["completed", "active"]
+    sb2 = _SB(_pworld())
+    _pcommit(sb2, _pcsv({**_P1, "status": "cancelled"}, {**_P2, "status": "cancelled"}))
+    new2 = next(c for c in sb2.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert [p["status"] for p in _phases_of(sb2, new2["id"])] == ["cancelled", "cancelled"]
+
+
+def test_status_only_refresh_does_not_demote_a_verified_cycle():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    later = date(2027, 1, 20)  # Phase I is over, Phase II still ahead
+    rep = _pcommit(sb, _pcsv(_P1, _P2), today=later)
+    assert [p["status"] for p in _phases_of(sb, P26)] == ["completed", "expected"]
+    assert rep["cycles"][0]["action"] == "update" and rep["cycles"][0]["diffs"] == {}
+    assert rep["totals"]["phase_update"] == 1 and rep["totals"]["phase_skip"] == 1
+    assert sb.rpc_calls == []
+    assert next(c for c in sb.db["exam_cycles"] if c["id"] == P26)["reviewer_status"] == "verified"
+
+
+# ── C5: trust rules with phases ─────────────────────────────────────────────
+
+
+def test_phase_date_change_on_verified_cycle_demotes_writes_in_draft_and_lands_reviewed():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    seen: list[tuple[str, str]] = []
+    orig = _TriggerQuery.execute
+
+    def spy(self):
+        if self.name == "exam_phases" and (self._pending_update is not None or self._pending_insert is not None):
+            seen.append((self.name, next(c for c in sb.db["exam_cycles"] if c["id"] == P26)["reviewer_status"]))
+        return orig(self)
+
+    _TriggerQuery.execute = spy
+    try:
+        # Phase I moves (a middle date: the cycle's own derived dates do not change).
+        rep = _pcommit(sb, _pcsv({**_P1, "phase_start": "2027-01-17", "phase_end": "2027-01-17"},
+                                 {**_P2, "phase_start": "2027-01-10"}))
+    finally:
+        _TriggerQuery.execute = orig
+    assert seen and all(state == "draft" for _n, state in seen)
+    assert [(p["p_expected_status"], p["p_target_status"]) for p in sb.rpc_calls] == [
+        ("verified", "draft"), ("draft", "reviewed")]
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["reviewer_status"] == "reviewed" and sb.direct_review_writes == 0
+    assert rep["cycles"][0]["diffs"] == {"reviewer_status": {"from": "verified", "to": "reviewed"}}
+    (audit,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ACTION]
+    ph = audit["new_value"]["phases"][0]
+    assert ph["previous"]["phase_start"] == "2027-01-10" and ph["diffs"]["phase_start"]["to"] == "2027-01-17"
+
+
+def test_phase_date_change_on_authorless_verified_cycle_stamps_the_caller():
+    cyc, phases = _existing_2026(created_by=None)
+    sb = _SB(_pworld(cyc, phases=phases))
+    rep = _pcommit(sb, _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}))
+    assert svc.AUTHOR_STAMP_NOTE in rep["cycles"][0]["notes"]
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["created_by"] == ACTOR_ID and row["reviewer_status"] == "reviewed"
+    assert row["exam_end"] == "2027-02-16"
+    # A phase status-only refresh is not material: no stamp.
+    cyc2, phases2 = _existing_2026(created_by=None)
+    sb2 = _SB(_pworld(cyc2, phases=phases2))
+    _pcommit(sb2, _pcsv(_P1, _P2), today=date(2027, 1, 20))
+    assert next(c for c in sb2.db["exam_cycles"] if c["id"] == P26)["created_by"] is None
+
+
+def test_rollback_of_phase_edit_restores_phases_and_the_null_author():
+    cyc, phases = _existing_2026(created_by=None)
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    sb.fail_audit = True
+    r = _post(_client(sb), _pcsv(_P1, {**_P2, "phase_end": "2027-02-16"}), mode="commit")
+    assert r.status_code == 500 and [x["cycle_id"] for x in r.json()["detail"]["needs_reverify"]] == [P26]
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["created_by"] is None and row["exam_end"] == "2027-02-15"
+    assert sb.db["exam_phases"] == before
+
+
+# C2 refinement: cancelled phases never define the cycle's dates.
+
+
+def test_cancelled_dated_phase_is_excluded_from_derived_dates():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    scrapped = _phase("p26-x", P26, "Skill Test", 3, status="cancelled",
+                      phase_start="2026-12-20", phase_end="2027-06-30")
+    archive = _phase("p26-a", P26, "PYQ Archive Phase I", 9, status="completed",
+                     phase_start="2020-01-01", phase_end="2030-01-01")
+    sb = _SB(_pworld(cyc, phases=(*phases, scrapped, archive)))
+    _pcommit(sb, _pcsv({**_P1, "phase_start": "2027-01-12", "phase_end": "2027-01-12"}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    # Neither the cancelled Skill Test (earlier start, later end) nor the archive phase counts.
+    assert (row["exam_start"], row["exam_end"]) == ("2027-01-12", "2027-02-15")
+    assert next(p for p in sb.db["exam_phases"] if p["id"] == "p26-x") == scrapped
+
+
+def test_cancelled_cycle_keeps_its_stored_dates():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    cancel = {"status": "cancelled"}
+    rep = _pcommit(sb, _pcsv({**_P1, **cancel}, {**_P2, **cancel}))
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["status"], row["exam_start"], row["exam_end"]) == ("cancelled", "2027-01-10", "2027-02-15")
+    assert [p["status"] for p in _phases_of(sb, P26)] == ["cancelled", "cancelled"]
+    assert "exam_start" not in rep["cycles"][0]["diffs"]
+
+
+def test_commit_then_verify_with_phases_and_created_by_separation():
+    sb = _SB(_pworld())
+    body = _pcsv(_P1, _P2)
+    _pcommit(sb, body)
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert new["reviewer_status"] == "reviewed" and new["created_by"] == ACTOR_ID
+    # The author cannot verify (unchanged rule).
+    own = _plan(sb, body, mode="verify", actor=ADMIN)
+    assert "you authored this cycle" in own["rows"][0]["errors"][0]
+    # A second admin can; verify writes no cycle or phase fields.
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    plan = _plan(sb, body, mode="verify", actor=ADMIN_B)
+    assert plan["ok"] and plan["totals"] == {
+        "rows": 2, "error": 0, "cycle_verify": 1, "cycle_skip": 0, "cycle_error": 0}
+    assert [r["action"] for r in plan["rows"]] == ["verify", "verify"]
+    svc.apply_verify_plan(sb, ADMIN_B, plan)
+    assert new["id"] and next(c for c in sb.db["exam_cycles"] if c["id"] == new["id"])["reviewer_status"] == "verified"
+    assert sb.db["exam_phases"] == before
+    (audit,) = [a for a in sb.db["admin_audit_logs"] if a["new_value"].get("mode") == "verify"]
+    assert [p["phase_start"] for p in audit["new_value"]["phases"]] == ["2027-01-10", "2027-02-14"]
+
+
+def test_verify_phase_mismatch_names_the_phase_and_field():
+    sb = _SB(_pworld())
+    _pcommit(sb, _pcsv(_P1, _P2))
+    # Someone edits a stored phase date after the import.
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    _phases_of(sb, new["id"])[1]["phase_end"] = "2027-02-20"
+    plan = _plan(sb, _pcsv(_P1, _P2), mode="verify", actor=ADMIN_B)
+    assert plan["ok"] is False
+    assert plan["rows"][0]["action"] == "blocked" and plan["rows"][1]["errors"] == [
+        "stored value differs from file: phase 'Phase II' phase_end"]
+    r = _post(_client(sb, user=ADMIN_B), _pcsv(_P1, _P2), mode="verify")
+    assert r.status_code == 422 and sb.rpc_calls[-1]["p_target_status"] != "verified"
+
+
+def test_verify_file_date_differs_from_stored_phase_and_missing_phase():
+    sb = _SB(_pworld())
+    _pcommit(sb, _pcsv(_P1, _P2))
+    plan = _plan(sb, _pcsv({**_P1, "phase_start": "2027-01-09", "phase_end": "2027-01-09"}, _P2),
+                 mode="verify", actor=ADMIN_B)
+    assert sorted(plan["rows"][0]["errors"]) == [
+        "stored value differs from file: phase 'Phase I' phase_end",
+        "stored value differs from file: phase 'Phase I' phase_start"]
+    missing = _plan(sb, _pcsv(_P1, {**_P2, "phase_name": "Interview"}), mode="verify", actor=ADMIN_B)
+    assert missing["rows"][1]["errors"] == [
+        "stored value differs from file: phase 'Interview' is not on the cycle"]
+
+
+# ── rollback restores phases ────────────────────────────────────────────────
+
+
+def test_rollback_deletes_created_cycle_and_its_copied_phases():
+    sb = _SB(_pworld())
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    sb.fail_audit = True
+    r = _post(_client(sb), _pcsv(_P1, _P2), mode="commit")
+    assert r.status_code == 500 and r.json()["detail"]["rolled_back"] is True
+    assert sb.db["exam_phases"] == before
+    assert not any(c["cycle_name"] == "PFRDA Grade A 2026" for c in sb.db["exam_cycles"])
+
+
+def test_rollback_restores_updated_phases_and_lists_needs_reverify():
+    cyc, phases = _existing_2026()
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    sb.fail_rpc_at = 2  # demoted, phases + cycle written, promotion fails
+    r = _post(_client(sb), _pcsv(_P1, {**_P2, "phase_start": "2027-03-01", "phase_end": "2027-03-02"}),
+              mode="commit")
+    assert r.status_code == 500, r.text
+    detail = r.json()["detail"]
+    assert detail["rolled_back"] is True and [x["cycle_id"] for x in detail["needs_reverify"]] == [P26]
+    assert sb.db["exam_phases"] == before
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert (row["exam_start"], row["exam_end"]) == ("2027-01-10", "2027-02-15")
+    assert row["reviewer_status"] == "reviewed" and sb.direct_review_writes == 0
+    (rollback,) = [a for a in sb.db["admin_audit_logs"] if a["action"] == svc.AUDIT_ROLLBACK_ACTION]
+    assert rollback["new_value"]["rolled_back_phase_ids"] == ["p26-2"]
+
+
+def test_rollback_of_copied_phases_on_an_existing_cycle():
+    cyc = _pcycle(P26, 2026, status="expected", reviewer_status="draft")
+    sb = _SB(_pworld(cyc))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    sb.fail_audit = True
+    r = _post(_client(sb), _pcsv(_P1, _P2), mode="commit")
+    assert r.status_code == 500 and r.json()["detail"]["needs_reverify"] == []
+    assert sb.db["exam_phases"] == before
+    row = next(c for c in sb.db["exam_cycles"] if c["id"] == P26)
+    assert row["reviewer_status"] == "draft" and row["exam_start"] == "2026-09-06"
+
+
+def test_failed_phase_write_midway_rolls_back_the_first_phase():
+    cyc, phases = _existing_2026(reviewer_status="draft")
+    sb = _SB(_pworld(cyc, phases=phases))
+    before = [dict(p) for p in sb.db["exam_phases"]]
+    orig, n = _TriggerQuery.execute, {"updates": 0}
+
+    def flaky(self):
+        if self.name == "exam_phases" and self._pending_update is not None:
+            n["updates"] += 1
+            if n["updates"] == 2:
+                raise Exception("boom: phase write failed")
+        return orig(self)
+
+    _TriggerQuery.execute = flaky
+    try:
+        r = _post(_client(sb), _pcsv({**_P1, "phase_start": "2027-01-05", "phase_end": "2027-01-05"},
+                                     {**_P2, "phase_end": "2027-02-20"}), mode="commit")
+    finally:
+        _TriggerQuery.execute = orig
+    assert r.status_code == 500 and r.json()["detail"]["rolled_back"] is True
+    assert sb.db["exam_phases"] == before
+
+
+# ── P4: the derived dates and statuses feed the study-plan target window ────
+
+
+def test_imported_phases_connect_the_target_window_only_after_verify():
+    from app.study_os.exam_target_window import resolve_exam_target_window
+
+    sb = _SB(_pworld())
+    # Retire the old verified cycles from targeting so only the import matters.
+    for c in sb.db["exam_cycles"]:
+        c["status"] = "cancelled"
+    body = _pcsv(_P1, _P2)
+    _pcommit(sb, body)
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == "PFRDA Grade A 2026")
+    assert resolve_exam_target_window(sb, exam_id=PFRDA, today=TODAY)["status"] == "not_connected"
+    svc.apply_verify_plan(sb, ADMIN_B, _plan(sb, body, mode="verify", actor=ADMIN_B))
+    win = resolve_exam_target_window(sb, exam_id=PFRDA, today=TODAY)
+    assert (win["status"], win["reason"], win["cycle_id"]) == ("connected", "next_future_phase", new["id"])
+    assert (win["target_phase_name"], win["target_date"]) == ("Phase I", "2027-01-10")
+
+
+# ── CLI report ──────────────────────────────────────────────────────────────
+
+
+def test_cli_report_shows_cycle_block_phases_and_row_errors():
+    cli = _cli()
+    ok = svc.public_report(_plan(_SB(_pworld()), _pcsv(_P1)), mode="dry_run", committed=False)
+    out = cli.format_report(ok)
+    assert "CYCLE CREATE pfrda-grade-a / PFRDA Grade A 2026  (lines 2)" in out
+    assert "exam_start: None -> '2027-01-10'" in out
+    assert "PHASE CREATE Phase I  (line 2)" in out and "Phase II" not in out
+    bad = svc.public_report(_plan(_SB(_pworld()), _pcsv({**_P1, "phase_name": "Viva"})),
+                            mode="dry_run", committed=False)
+    out = cli.format_report(bad)
+    assert "line 2: ERROR  pfrda-grade-a / PFRDA Grade A 2026 / Viva" in out and "allowed: Draft Only Phase, Phase I" in out

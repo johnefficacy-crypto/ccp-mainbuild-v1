@@ -1,6 +1,15 @@
-cycle_id,exam_slug,year,session,cycle_name,status,notification_date,application_start,application_end,exam_start,exam_end,source_url,source_note,planner_activation_enabled,reviewer_note,reviewer_status
-# Two admins, one file: admin A runs --mode commit (rows land reviewed), admin B runs --mode verify (rows land verified).
-# reviewer_status is optional (the column may be omitted): empty | reviewed | verified. "verified" is imported as reviewed; only verify mode verifies.
-# Example rows (lines starting with # are ignored by the importer; copy one and drop the leading "# "):
-# ,national-ssc-combined-graduate-level-cgl,2025,,SSC CGL 2025,completed,2025-06-09,2025-06-09,2025-07-04,2025-09-12,2025-09-26,https://ssc.gov.in/example-notice.pdf,Notice dated 2025-06-09,false,Dates checked against the official notice,verified
-# ,national-ugc-net,2025,II,UGC NET December 2025,expected,,,,2025-12-31,2026-01-07,https://ugcnet.nta.ac.in/example-notice.pdf,Session II public notice,false,,
+exam_slug,cycle_id,year,session,cycle_name,status,notification_date,phase_name,phase_start,phase_end,source_url,source_note,planner_activation_enabled
+# One row per (cycle, phase). Rows with the same exam_slug + cycle_name are one cycle; every cycle-level column (cycle_id, year, session, status, notification_date, source_url, source_note, planner_activation_enabled) must be identical on all of its rows.
+# The cycle's exam_start / exam_end are DERIVED: earliest phase_start / latest phase_end over ALL of the cycle's phases after the import (stored ones included). There are no exam_start, exam_end, application_start or application_end columns.
+# phase_name must be a phase the exam already has, at exam level or on any of its cycles (case and spaces ignored; not "PYQ Archive" or cancelled phases). If the cycle has that phase it is updated, otherwise it is created by copying the exam's existing phase of that name. A typed name never creates a phase.
+# A blank phase_start / phase_end never overwrites a stored date. Phases on the cycle that the file does not list are left untouched.
+# A row with phase_name, phase_start and phase_end all empty is a cycle-only row: allowed once per cycle, only when the cycle has no phase rows in the file. It leaves the stored exam dates untouched.
+# Phase status is set from the dates (completed / active / expected), or cancelled when the cycle status is cancelled.
+# Two admins, one file: admin A runs --mode commit (cycles land reviewed), admin B runs --mode verify (cycles land verified).
+# Example rows (lines starting with # are ignored by the importer; copy and drop the leading "# "):
+# national-pfrda-grade-a,,2026,,PFRDA Grade A 2026,expected,2026-06-23,Phase I,2026-09-06,2026-09-06,https://pfrda.org.in/example-notice.pdf,Advt dated 2026-06-23,true
+# national-pfrda-grade-a,,2026,,PFRDA Grade A 2026,expected,2026-06-23,Phase II,2026-10-06,2026-10-06,https://pfrda.org.in/example-notice.pdf,Advt dated 2026-06-23,true
+# national-upsc-civil-services,,2026,,UPSC CSE 2026,expected,2026-01-14,Prelims,2026-05-24,2026-05-24,https://upsc.gov.in/example-notice.pdf,Notice 05/2026-CSP,false
+# national-upsc-civil-services,,2026,,UPSC CSE 2026,expected,2026-01-14,Mains,2026-08-21,2026-08-25,https://upsc.gov.in/example-notice.pdf,Notice 05/2026-CSP,false
+# national-upsc-civil-services,,2026,,UPSC CSE 2026,expected,2026-01-14,Interview,,,https://upsc.gov.in/example-notice.pdf,Notice 05/2026-CSP,false
+# national-ugc-net,,2025,II,UGC NET December 2025,expected,,,,,https://ugcnet.nta.ac.in/example-notice.pdf,Session II public notice,false

@@ -1,12 +1,18 @@
-"""CYC-1 — admin bulk import of exam cycles: commit by one admin, verify by another.
+"""CYC-1 / CYC-2 — admin bulk import of exam cycles and their phase dates:
+commit by one admin, verify by another.
 
 POST /api/admin/exam-intelligence-cms/exam-cycles/bulk-import
      ?mode=dry_run|commit|verify_dry_run|verify&reviewer=<name>
      Content-Type: text/csv   (raw CSV bytes, like the PYQ bulk preflight)
 
-* ``dry_run`` / ``commit`` — create/update cycles; rows land ``reviewed`` at most.
+CSV grain: one row per (cycle, phase); the cycle's exam_start / exam_end are
+derived from the phase rows (CYC-2).
+
+* ``dry_run`` / ``commit`` — create/update cycles and their phases; cycles land
+  ``reviewed`` at most.
 * ``verify_dry_run`` / ``verify`` — a second admin posts the same CSV and
-  promotes ``reviewed -> verified`` as themselves.
+  promotes ``reviewed -> verified`` as themselves; stored cycle values and phase
+  dates must equal the file.
 
 Auth: every mode requires BOTH ``exam_intelligence.cms`` and
 ``exam_intelligence.review`` (``super_admin`` bypasses). Commit needs both

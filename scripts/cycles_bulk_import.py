@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""CYC-1 — post an exam-cycle CSV to the bulk-import endpoint and print the report.
+"""CYC-1 / CYC-2 — post an exam-cycle CSV to the bulk-import endpoint and print the report.
+
+One CSV row per (cycle, phase) — see workbench/cycles/CYC_TEMPLATE.csv. The
+cycle's exam_start / exam_end are derived from the phase rows.
 
 Two admins, one CSV. Admin A imports; admin B verifies:
 
@@ -7,11 +10,11 @@ Two admins, one CSV. Admin A imports; admin B verifies:
     export CCP_API_BASE=https://<host>
     export CCP_ADMIN_JWT=<admin A access token>
     python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "A. Admin"                  # dry-run
-    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "A. Admin" --mode commit    # rows -> reviewed
+    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "A. Admin" --mode commit    # cycles -> reviewed
 
     export CCP_ADMIN_JWT=<admin B access token>
     python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "B. Admin" --mode verify-dry-run
-    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "B. Admin" --mode verify    # rows -> verified
+    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "B. Admin" --mode verify    # cycles -> verified
 
     # PowerShell
     $env:CCP_API_BASE = "https://<host>"
@@ -20,7 +23,7 @@ Two admins, one CSV. Admin A imports; admin B verifies:
 
 ``--mode`` is one of dry-run (default) | commit | verify-dry-run | verify.
 Commit never verifies. Verify writes no fields: it fails any row whose stored
-values differ from the file, and any row the caller authored.
+cycle values or phase dates differ from the file, and any cycle the caller authored.
 
 Exit codes: 0 = report clean (and applied, for commit/verify); 1 = rows have
 errors or the server refused/failed; 2 = usage / environment problem.
@@ -95,27 +98,44 @@ def extract_report(status: int, payload: Any) -> tuple[dict[str, Any] | None, st
     return None, str(detail)
 
 
+def _format_diffs(diffs: dict[str, Any] | None, indent: str) -> list[str]:
+    return [f"{indent}{field}: {change.get('from')!r} -> {change.get('to')!r}"
+            for field, change in (diffs or {}).items()]
+
+
 def format_report(report: dict[str, Any]) -> str:
     lines: list[str] = []
     t = report.get("totals", {})
     lines.append(
         f"mode={report.get('mode')} committed={report.get('committed')} "
-        f"reviewer={report.get('reviewer')!r} sha256={report.get('file_sha256')}"
+        f"reviewer={report.get('reviewer')!r} today={report.get('today')} "
+        f"sha256={report.get('file_sha256')}"
     )
-    lines.append("  ".join(
-        f"{k}={t.get(k, 0)}" for k in ("rows", "create", "update", "verify", "skip", "error") if k in t
-    ))
-    for row in report.get("rows", []):
+    lines.append("  ".join(f"{k}={v}" for k, v in t.items()))
+    # One block per cycle: its derived dates and every phase it will touch.
+    for cyc in report.get("cycles", []):
+        if cyc.get("action") == "error":
+            continue
         lines.append(
-            f"line {row.get('row_num')}: {str(row.get('action', '')).upper():6} "
-            f"{row.get('exam_slug')} / {row.get('cycle_name')}"
-            + (f"  [{row['cycle_id']}]" if row.get("cycle_id") else "")
+            f"CYCLE {str(cyc.get('action', '')).upper():6} {cyc.get('exam_slug')} / "
+            f"{cyc.get('cycle_name')}  (lines {', '.join(str(n) for n in cyc.get('row_nums', []))})"
+            + (f"  [{cyc['cycle_id']}]" if cyc.get("cycle_id") else "")
         )
-        for field, change in (row.get("diffs") or {}).items():
-            lines.append(f"    {field}: {change.get('from')!r} -> {change.get('to')!r}")
-        for note in row.get("notes") or []:
+        lines.extend(_format_diffs(cyc.get("diffs"), "    "))
+        for ph in cyc.get("phases") or []:
+            where = f"line {ph['row_num']}" if ph.get("row_num") else "not in file"
+            lines.append(f"    PHASE {str(ph.get('action', '')).upper():6} {ph.get('phase_name')}  ({where})")
+            lines.extend(_format_diffs(ph.get("diffs"), "        "))
+        for note in cyc.get("notes") or []:
             lines.append(f"    NOTE {note}")
-        for err in row.get("errors") or []:
+    for row in report.get("rows", []):
+        if not row.get("errors"):
+            continue
+        lines.append(
+            f"line {row.get('row_num')}: ERROR  {row.get('exam_slug')} / {row.get('cycle_name')}"
+            + (f" / {row['phase_name']}" if row.get("phase_name") else "")
+        )
+        for err in row["errors"]:
             lines.append(f"    ERROR {err}")
     return "\n".join(lines)
 
@@ -167,7 +187,7 @@ def main(argv: list[str] | None = None) -> int:
     if mode == "dry-run":
         print("dry-run only - nothing was written. Re-run with --mode commit to apply.")
     elif mode == "commit":
-        print("committed - rows are 'reviewed'. A second admin must run --mode verify.")
+        print("committed - cycles are 'reviewed'. A second admin must run --mode verify.")
     elif mode == "verify-dry-run":
         print("verify dry-run only - nothing was written. Re-run with --mode verify.")
     return 0
