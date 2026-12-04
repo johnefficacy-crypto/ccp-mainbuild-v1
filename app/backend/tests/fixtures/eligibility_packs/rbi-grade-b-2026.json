@@ -1,0 +1,292 @@
+{
+  "pack_version": 1,
+  "exam_slug": "rbi-grade-b",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "RBI Grade B 2026",
+    "expected_notification_date": "2026-04-29"
+  },
+  "source": {
+    "manifest_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.manifest.json",
+    "text_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.txt",
+    "title": "RBI Grade B 2026 notification (fixture)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 40,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "depr",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DEPR",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "dsim",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DSIM",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob-window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-04-02",
+        "born_on_or_before": "2005-04-01",
+        "age_as_on": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "3(I)",
+      "explainer": "You must be born between 2 April 1996 and 1 April 2005.",
+      "worked_example": "Born 15 August 1998: inside the window."
+    },
+    {
+      "key": "relax-sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Scheduled Caste candidates - by 5 years, only where posts are reserved for them",
+      "clause_ref": "3(I)(i)",
+      "explainer": "SC candidates get 5 more years where posts are reserved for SC.",
+      "worked_example": null
+    },
+    {
+      "key": "relax-st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Scheduled Tribe candidates - by 5 years, only where posts are reserved for them",
+      "clause_ref": "3(I)(ii)",
+      "explainer": "ST candidates get 5 more years where posts are reserved for ST.",
+      "worked_example": null
+    },
+    {
+      "key": "relax-obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Other Backward Classes candidates - by 3 years, only where posts are reserved for them",
+      "clause_ref": "3(I)(iii)",
+      "explainer": "OBC candidates get 3 more years where posts are reserved for OBC.",
+      "worked_example": null
+    },
+    {
+      "key": "marks-policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "not_stated",
+        "university_formula_first": false,
+        "cgpa_equivalence": {
+          "scale": 10,
+          "points": [
+            [
+              6.75,
+              60
+            ],
+            [
+              6.25,
+              55
+            ],
+            [
+              5.75,
+              50
+            ]
+          ]
+        }
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "6.75 shall be treated as 60%, 6.25 as 55% and 5.75 as 50%",
+      "clause_ref": "3(II)",
+      "explainer": "Marks are the aggregate of all semesters; a 10-point CGPA converts by the notification's table.",
+      "worked_example": null
+    },
+    {
+      "key": "attempts-general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "general",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "have already appeared six times for the Phase-I examination are not eligible to apply",
+      "clause_ref": "3(III)",
+      "explainer": "General and EWS candidates may appear at most six times.",
+      "worked_example": null
+    },
+    {
+      "key": "posts-general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 16,
+        "ews": 4,
+        "obc": 9,
+        "sc": 7,
+        "st": 4,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Grade 'B' (DR) - General 16 4 9 7 4 40",
+      "clause_ref": "4",
+      "explainer": "General: 16 unreserved, 4 EWS, 9 OBC, 7 SC and 4 ST posts.",
+      "worked_example": null
+    },
+    {
+      "key": "posts-depr",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 1,
+        "obc": 1,
+        "sc": 3,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Grade 'B' (DR) - DEPR 4 1 1 3 1 10",
+      "clause_ref": "4",
+      "explainer": "DEPR: 4 unreserved, 1 EWS, 1 OBC, 3 SC and 1 ST posts.",
+      "worked_example": null
+    },
+    {
+      "key": "posts-dsim",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 1,
+        "obc": 4,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Grade 'B' (DR) - DSIM 4 1 4 1 0 10",
+      "clause_ref": "4",
+      "explainer": "DSIM: 4 unreserved, 1 EWS, 4 OBC and 1 SC post; none for ST.",
+      "worked_example": null
+    },
+    {
+      "key": "general-min-education",
+      "layer": "baseline",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduate",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Graduation in any discipline with a minimum of 60% marks, or Post-Graduation",
+      "clause_ref": "3(II)",
+      "explainer": "General needs at least a graduation.",
+      "worked_example": null
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Note-I",
+      "page": 2,
+      "summary": "Relaxations are cumulative only for SC/ST/OBC candidates who are also ex-servicemen or PwBD.",
+      "reason": "The fixture carries no PwBD or ex-servicemen relaxation to combine with."
+    }
+  ],
+  "authoring": {
+    "authored_by": "ELIG-3 fixture",
+    "authored_at": "2026-12-04"
+  }
+}

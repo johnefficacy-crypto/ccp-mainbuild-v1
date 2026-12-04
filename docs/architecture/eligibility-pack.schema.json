@@ -1,0 +1,379 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "eligibility-pack.schema.json",
+  "title": "Eligibility rule pack v1",
+  "$defs": {
+    "Authoring": {
+      "additionalProperties": false,
+      "properties": {
+        "authored_by": {
+          "minLength": 1,
+          "title": "Authored By",
+          "type": "string"
+        },
+        "authored_at": {
+          "title": "Authored At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "authored_by",
+        "authored_at"
+      ],
+      "title": "Authoring",
+      "type": "object"
+    },
+    "CreateIfMissing": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "unit": {
+          "enum": [
+            "stream",
+            "post"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "unit"
+      ],
+      "title": "CreateIfMissing",
+      "type": "object"
+    },
+    "NotModelled": {
+      "additionalProperties": false,
+      "properties": {
+        "clause_ref": {
+          "minLength": 1,
+          "title": "Clause Ref",
+          "type": "string"
+        },
+        "page": {
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "summary": {
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "clause_ref",
+        "page",
+        "summary",
+        "reason"
+      ],
+      "title": "NotModelled",
+      "type": "object"
+    },
+    "PackCycle": {
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "title": "Year",
+          "type": "integer"
+        },
+        "cycle_name": {
+          "minLength": 1,
+          "title": "Cycle Name",
+          "type": "string"
+        },
+        "expected_notification_date": {
+          "title": "Expected Notification Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "year",
+        "cycle_name",
+        "expected_notification_date"
+      ],
+      "title": "PackCycle",
+      "type": "object"
+    },
+    "PackRule": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "minLength": 1,
+          "title": "Key",
+          "type": "string"
+        },
+        "layer": {
+          "enum": [
+            "cycle",
+            "baseline"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "stream_key": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stream Key"
+        },
+        "scope": {
+          "title": "Scope",
+          "type": "string"
+        },
+        "rule_type": {
+          "title": "Rule Type",
+          "type": "string"
+        },
+        "value_num": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Num"
+        },
+        "value_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Text"
+        },
+        "value_json": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Json"
+        },
+        "is_knockout": {
+          "title": "Is Knockout",
+          "type": "boolean"
+        },
+        "page_start": {
+          "minimum": 1,
+          "title": "Page Start",
+          "type": "integer"
+        },
+        "page_end": {
+          "minimum": 1,
+          "title": "Page End",
+          "type": "integer"
+        },
+        "evidence_quote": {
+          "title": "Evidence Quote",
+          "type": "string"
+        },
+        "clause_ref": {
+          "minLength": 1,
+          "title": "Clause Ref",
+          "type": "string"
+        },
+        "explainer": {
+          "minLength": 1,
+          "title": "Explainer",
+          "type": "string"
+        },
+        "worked_example": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Worked Example"
+        }
+      },
+      "required": [
+        "key",
+        "layer",
+        "scope",
+        "rule_type",
+        "is_knockout",
+        "page_start",
+        "page_end",
+        "evidence_quote",
+        "clause_ref",
+        "explainer"
+      ],
+      "title": "PackRule",
+      "type": "object"
+    },
+    "PackSource": {
+      "additionalProperties": false,
+      "properties": {
+        "manifest_path": {
+          "minLength": 1,
+          "title": "Manifest Path",
+          "type": "string"
+        },
+        "text_path": {
+          "minLength": 1,
+          "title": "Text Path",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "document_kind": {
+          "enum": [
+            "notification",
+            "corrigendum"
+          ],
+          "title": "Document Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "manifest_path",
+        "text_path",
+        "title",
+        "document_kind"
+      ],
+      "title": "PackSource",
+      "type": "object"
+    },
+    "PackStream": {
+      "additionalProperties": false,
+      "properties": {
+        "stream_key": {
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$",
+          "title": "Stream Key",
+          "type": "string"
+        },
+        "availability": {
+          "enum": [
+            "offered",
+            "not_offered",
+            "expected"
+          ],
+          "title": "Availability",
+          "type": "string"
+        },
+        "vacancy_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Vacancy Count"
+        },
+        "create_if_missing": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CreateIfMissing"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "stream_key",
+        "availability"
+      ],
+      "title": "PackStream",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "pack_version": {
+      "const": 1,
+      "title": "Pack Version",
+      "type": "integer"
+    },
+    "exam_slug": {
+      "minLength": 1,
+      "title": "Exam Slug",
+      "type": "string"
+    },
+    "cycle": {
+      "$ref": "#/$defs/PackCycle"
+    },
+    "source": {
+      "$ref": "#/$defs/PackSource"
+    },
+    "streams": {
+      "items": {
+        "$ref": "#/$defs/PackStream"
+      },
+      "title": "Streams",
+      "type": "array"
+    },
+    "rules": {
+      "items": {
+        "$ref": "#/$defs/PackRule"
+      },
+      "minItems": 1,
+      "title": "Rules",
+      "type": "array"
+    },
+    "not_modelled": {
+      "items": {
+        "$ref": "#/$defs/NotModelled"
+      },
+      "title": "Not Modelled",
+      "type": "array"
+    },
+    "authoring": {
+      "$ref": "#/$defs/Authoring"
+    }
+  },
+  "required": [
+    "pack_version",
+    "exam_slug",
+    "cycle",
+    "source",
+    "streams",
+    "rules",
+    "not_modelled",
+    "authoring"
+  ],
+  "type": "object"
+}
