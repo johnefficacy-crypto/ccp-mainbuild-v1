@@ -139,14 +139,25 @@ FROM (
 GROUP BY n_exams ORDER BY n_exams;
 
 -- A5. Taxonomy rows no exam references at all (orphans of any exam syllabus), by subject.
+--     "Referenced" = in any exam's ancestor-inclusive universe (same definition as A1).
+WITH RECURSIVE
+seed AS (
+    SELECT topic_id FROM public.exam_topic_coverage
+    UNION
+    SELECT topic_id FROM public.syllabus_topic_mentions
+),
+up AS (
+    SELECT s.topic_id, 0 AS hops, ARRAY[s.topic_id] AS path FROM seed s
+    UNION ALL
+    SELECT t.parent_topic_id, u.hops + 1, u.path || t.parent_topic_id
+    FROM up u JOIN public.topics t ON t.id = u.topic_id
+    WHERE t.parent_topic_id IS NOT NULL AND NOT t.parent_topic_id = ANY (u.path) AND u.hops < 10
+),
+referenced AS (SELECT DISTINCT topic_id FROM up)
 SELECT s.slug AS subject_slug, t.level, count(*) AS unreferenced_topics
 FROM public.topics t
 JOIN public.subjects s ON s.id = t.subject_id
-WHERE NOT EXISTS (SELECT 1 FROM public.exam_topic_coverage c WHERE c.topic_id = t.id)
-  AND NOT EXISTS (SELECT 1 FROM public.syllabus_topic_mentions m WHERE m.topic_id = t.id)
-  AND NOT EXISTS (SELECT 1 FROM public.topics ch WHERE ch.parent_topic_id = t.id
-                    AND (EXISTS (SELECT 1 FROM public.exam_topic_coverage c2 WHERE c2.topic_id = ch.id)
-                      OR EXISTS (SELECT 1 FROM public.syllabus_topic_mentions m2 WHERE m2.topic_id = ch.id)))
+WHERE NOT EXISTS (SELECT 1 FROM referenced r WHERE r.topic_id = t.id)
 GROUP BY s.slug, t.level
 ORDER BY s.slug, t.level;
 
@@ -168,11 +179,20 @@ ORDER BY e.is_active DESC, e.slug;
 --    reviewer_status='verified', tag reviewer_status='verified', tag_role='primary').
 --    PYQs are counted against the SAME exam's papers only.
 -- =====================================================================================
-WITH syl AS (
+WITH RECURSIVE
+seed AS (
     SELECT exam_id, topic_id FROM public.exam_topic_coverage
     UNION
     SELECT exam_id, topic_id FROM public.syllabus_topic_mentions
 ),
+up AS (   -- ancestor-inclusive universe, same definition as A1
+    SELECT s.exam_id, s.topic_id, 0 AS hops, ARRAY[s.topic_id] AS path FROM seed s
+    UNION ALL
+    SELECT u.exam_id, t.parent_topic_id, u.hops + 1, u.path || t.parent_topic_id
+    FROM up u JOIN public.topics t ON t.id = u.topic_id
+    WHERE t.parent_topic_id IS NOT NULL AND NOT t.parent_topic_id = ANY (u.path) AND u.hops < 10
+),
+syl AS (SELECT DISTINCT exam_id, topic_id FROM up),
 tagged_any AS (
     SELECT DISTINCT p.exam_id, g.topic_id
     FROM public.pyq_question_topic_tags g
@@ -191,6 +211,8 @@ tagged_verified AS (
 )
 SELECT e.slug,
        count(*)                                         AS syllabus_topics,
+       count(*) FILTER (WHERE EXISTS (SELECT 1 FROM seed d WHERE d.exam_id = s.exam_id
+                                        AND d.topic_id = s.topic_id)) AS directly_referenced,
        count(ta.topic_id)                               AS with_any_pyq_tag,
        count(tv.topic_id)                               AS with_verified_primary_pyq,
        round(100.0 * count(ta.topic_id) / NULLIF(count(*), 0), 1) AS pct_any,
@@ -221,12 +243,21 @@ LEFT JOIN public.exams e ON e.id = m.exam_id
 GROUP BY 1, 2
 ORDER BY 1, 2;
 
--- D2. By syllabus membership (a topic in several exams is counted under each).
-WITH syl AS (
+-- D2. By syllabus membership, ancestor-inclusive (a topic in several exams is counted under each).
+WITH RECURSIVE
+seed AS (
     SELECT exam_id, topic_id FROM public.exam_topic_coverage
     UNION
     SELECT exam_id, topic_id FROM public.syllabus_topic_mentions
-)
+),
+up AS (   -- ancestor-inclusive universe, same definition as A1
+    SELECT s.exam_id, s.topic_id, 0 AS hops, ARRAY[s.topic_id] AS path FROM seed s
+    UNION ALL
+    SELECT u.exam_id, t.parent_topic_id, u.hops + 1, u.path || t.parent_topic_id
+    FROM up u JOIN public.topics t ON t.id = u.topic_id
+    WHERE t.parent_topic_id IS NOT NULL AND NOT t.parent_topic_id = ANY (u.path) AND u.hops < 10
+),
+syl AS (SELECT DISTINCT exam_id, topic_id FROM up)
 SELECT e.slug, t.level,
        count(*)                  AS mastery_rows,
        count(DISTINCT m.user_id) AS users
@@ -259,18 +290,24 @@ GROUP BY t.level, a.reason
 ORDER BY t.level, a.reason;
 
 -- =====================================================================================
--- E. Distinct users with any mastery row; which writer produced them
---    live_rpc_rows      : mastery rows with >=1 audit row for that user+topic
---                         (only apply_mock_mastery_delta writes the audit -- 145:106-109;
---                          reaches 'live' only for allowlisted users, mastery_writer.py:525-562)
---    legacy_rows        : mastery rows with NO audit row for that user+topic
---                         (POST /api/study/mocks/{id}/review -> recompute_topic_mastery,
---                          canonical.py:2627-2628 -- NOT flag-gated)
+-- E. Distinct users with any mastery row; which writer LIKELY produced each row
+--    Row-level writer provenance is not stored. Classification is EVIDENCE, not proof:
+--    rpc_shaped_rows    : exam_id AND exam_phase_id NULL (the only shape apply_mock_mastery_delta
+--                         writes -- 145:84-97) AND >=1 audit row for that user+topic
+--                         (only that RPC writes the audit -- 145:106-109; reaches 'live' only
+--                         for allowlisted users, mastery_writer.py:525-562)
+--    exam_scoped_rows   : exam_id or exam_phase_id NOT NULL -- cannot be RPC rows; written by
+--                         POST /api/study/mocks/{id}/review -> recompute_topic_mastery
+--                         (canonical.py:2627-2628, NOT flag-gated), whether or not an audit
+--                         row exists for the same user+topic
+--    unscoped_unaudited : exam_id NULL, no audit row -- legacy recompute on a mock with no exam
+--    The audit has no exam/phase column, so has_audit is per user+topic, never per row.
 --    shadow_live / shadow_only : mock_mastery_shadow decisions by flag_state.
 --    Compare user_id list against env FF_MOCK_MASTERY_LIVE_USER_IDS (config-only).
 -- =====================================================================================
 WITH m AS (
     SELECT m.user_id, m.topic_id,
+           (m.exam_id IS NULL AND m.exam_phase_id IS NULL) AS unscoped,
            EXISTS (SELECT 1 FROM public.user_topic_mastery_audit a
                    WHERE a.user_id = m.user_id AND a.topic_id = m.topic_id) AS has_audit
     FROM public.user_topic_mastery m
@@ -283,11 +320,12 @@ sh AS (
     GROUP BY user_id
 )
 SELECT m.user_id,
-       count(*)                          AS mastery_rows,
-       count(*) FILTER (WHERE has_audit) AS live_rpc_rows,
-       count(*) FILTER (WHERE NOT has_audit) AS legacy_rows,
-       coalesce(sh.shadow_live, 0)       AS shadow_live_decisions,
-       coalesce(sh.shadow_only, 0)       AS shadow_only_decisions
+       count(*)                                          AS mastery_rows,
+       count(*) FILTER (WHERE unscoped AND has_audit)    AS rpc_shaped_rows,
+       count(*) FILTER (WHERE NOT unscoped)              AS exam_scoped_rows,
+       count(*) FILTER (WHERE unscoped AND NOT has_audit) AS unscoped_unaudited,
+       coalesce(sh.shadow_live, 0)                       AS shadow_live_decisions,
+       coalesce(sh.shadow_only, 0)                       AS shadow_only_decisions
 FROM m
 LEFT JOIN sh ON sh.user_id = m.user_id
 GROUP BY m.user_id, sh.shadow_live, sh.shadow_only

@@ -6,6 +6,22 @@
 - **Companion SQL:** `workbench/sql/INV-SYL-01_census.sql` (read-only, not executed against any Supabase DB; parsed and run against an empty scratch Postgres 16 schema built from the column list below, to prove syntax and the recursive ancestor walk only).
 - **Graph:** `graphify-out/GRAPH_REPORT.md` reports "Built from commit `3af5946f`", which is not resolvable in this shallow clone (`git rev-parse --is-shallow-repository` → `true`; history is grafted at `e7008c9`). The graph is therefore stale relative to HEAD; every claim below was re-read from source at HEAD.
 - **Prior art:** `docs/audits/INV-ROADMAP-01_aspirant_roadmap.md` (K1–K18). Where a K-finding is cited it was re-checked at this HEAD.
+- **Correction 2026-12-05:** finding 9 (security) and the UPSC Mains GS ingest count were corrected with operator live evidence; see the Correction log at the end.
+
+---
+
+## Executive summary
+
+1. **Tree:** subject → topic, with child topics via `parent_topic_id` (`029:29-44`). `level` is a label, not an enforced depth. No migration creates a `concept` row; the aspirant tree reads only `topic`/`microtopic` (`subjects.py:403`).
+2. **Shared across exams:** `topics`/`subjects` have no exam column and no `reviewer_status`. Exam membership is only via `exam_topic_coverage` (aspirant reads gate on `reviewer_status='locked'`) and `syllabus_topic_mentions`. GK and QRE topics are reused across exams (`273`, `277`).
+3. **Ungated tree:** `GET /api/study/subjects/{id}/topics` lists every active topic under a subject without a coverage or user-scope check (`subjects.py:375-411`).
+4. **ROADMAP-01 is shipped on main** (`roadmap.py`, `roadmap_thresholds.py`, `api/study_os.py:1219`, `SyllabusRoadmap.jsx` under `/app/study/progress`). Commit SHA not resolvable in this shallow clone.
+5. **Allowlist gates mock-mastery writes only** (`FF_MOCK_MASTERY_LIVE_USER_IDS`, env, `mastery_writer.py:525-562`); the roadmap read is not allowlisted.
+6. **Two writers of `user_topic_mastery`:** flag-gated capped-delta RPC with audit (W1) and the ungated legacy self-reported mock review (W2, `canonical.py:2627`). Plan-task completion and PYQ practice write no mastery.
+7. **No manual "mark done"** — no ledger, endpoint or control. Completed plan tasks are the only path to "studied".
+8. **Roadmap shows** 3 states + 2 flags at macro level, 2 states at micro; only `pct_mastered` per subject. Plan and syllabus progress are separate meters; the roadmap "Schedule" link is untargeted.
+9. **Security — no client write path to the progress tables (corrected, live evidence 2026-12-05).** On production all five tables (`user_topic_mastery`, `user_topic_mastery_audit`, `mock_mastery_shadow`, `study_plans`, `study_tasks`) have `relrowsecurity = true`; the only policy on any of them is `user_topic_mastery_owner_select` (SELECT, `authenticated`, `auth.uid() = user_id`); none has a write policy. `anon`/`authenticated` still hold the Supabase-default full table grants, which RLS default-deny neutralises; revoking them belongs to the SEC-FIX-1 follow-up "schema-wide anon grant revoke", not this audit. The original finding (owner INSERT/UPDATE on `user_topic_mastery`, no RLS on audit/shadow) read the repo migrations only (`035:121-131`) and did not trace the live state; migration 311 does **not** account for the difference (it touches none of these five tables — see Q5.2). The frontend never writes to Supabase directly.
+10. **UPSC Mains GS:** live = 30 topic / 363 microtopic vs reference file 30 / 426 → **63 microtopics not ingested**. The ingest script writes no `exam_topic_coverage`, so the ingested nodes do not reach the roadmap or Arrange. Banking/regulatory/NABARD/SSC references are flat and corpus-derived.
 
 ---
 
@@ -97,7 +113,7 @@ File: `workbench/sql/INV-SYL-01_census.sql`. Structure:
 | B | exams with zero syllabus rows | no coverage AND no mentions |
 | C | % syllabus topics with ≥1 PYQ | link table **`pyq_question_topic_tags`** (`032:91-108`); raw and learner-gated counts (gate copied from `coverage.py:248-258`) |
 | D1–D4 | mastery rows per exam and per level; audit rows per level | D1 by the row's own `exam_id` (RPC rows are `NULL` — `145:96-97`), D2 by syllabus membership |
-| E | distinct users, classified by writer | see Q4.2; allowlist is **config-only** (`FF_MOCK_MASTERY_LIVE_USER_IDS`, `mastery_writer.py:543`) so the user list must be compared to the env value by the operator |
+| E | distinct users, rows classified by likely writer (evidence, not stored provenance) | see Q4.2; allowlist is **config-only** (`FF_MOCK_MASTERY_LIVE_USER_IDS`, `mastery_writer.py:543`) so the user list must be compared to the env value by the operator |
 | F | live RLS/policy/grant posture for Q5 | `pg_class.relrowsecurity`, `pg_policies`, `information_schema.role_table_grants` |
 
 Session-pooler safe: single `BEGIN TRANSACTION READ ONLY; … ROLLBACK;`, CTEs only, no temp tables, no `SET`.
@@ -220,16 +236,43 @@ How the roadmap turns this into state (`roadmap.py:240-259`, `:354-366`):
 | Self-assessment | `api/study_os.py:1651`, `:1713-1731` | yes |
 | Client-side supabase-js writes | see Q3 (FE sweep) | **none found.** FE uses supabase-js for `supabase.auth.*` only (`FE/lib/authContext.jsx:190-296`, `FE/lib/api.js:19`, `FE/pages/auth/AuthCallback.jsx:45`, `FE/pages/study/mocks/MockAttemptShell.jsx:86`). Patterns: `supabase\s*\.\s*from\(`, `\.from\(` followed by a quote, `\.rpc\(` over `app/frontend/src` excl. tests → 0 hits |
 
-### Q5.2 RLS (from migrations — live proof is census block F)
+### Q5.2 RLS — live evidence supersedes the migration reading (corrected 2026-12-05)
 
-| Table | RLS enabled | Policies | Risk |
-|---|---|---|---|
-| `user_topic_mastery` | yes (`035:32`) | `owner_select` (`035:116-119`), **`owner_insert`** `with check (auth.uid() = user_id)` (`035:121-124`), **`owner_update`** (`035:126-131`); never dropped (grep `user_topic_mastery_owner\|drop policy.*user_topic_mastery`) | **An authenticated client can insert/update its own mastery rows directly through PostgREST**, bypassing W1's cap, allowlist and audit. Self-inflation only (no cross-user). Contradicts SEC-FIX-1 intent at the DB layer even if no FE code does it. |
-| `user_topic_mastery_audit` | **no enable statement in any migration** (grep `user_topic_mastery_audit` × `row level\|policy\|grant\|revoke`) | none | If live matches code: readable by `anon/authenticated` under default Supabase grants (cross-user attempt history). Same pattern 195 fixed for other audit tables (`195_security_rls_hardening.sql:35-40`, `:380-388`). |
-| `mock_mastery_shadow` | **no enable statement** (`144:1-14`) | none | same as above |
-| `user_topic_self_assessment` | yes (`200:39`) | `owner_select` only (`200:48-49`); writes service-role only (`200:40-47`) | correct posture |
-| `study_tasks`, `study_plans` | **not in `app/supabase/migrations/`**. Legacy file `app/supabase/migrations_legacy/020_ai_infrastructure.sql:165-171` has `ENABLE RLS` + `study_tasks_own FOR ALL USING (user_id = auth.uid())` | if legacy applied: clients can write their own tasks (incl. `status='completed'`, which feeds roadmap `studied`) | unknown whether legacy is applied → census F |
-| `user_topic_mastery_evidence` | yes (`205:873`), zero policies; service_role grants (`234:39`); view revoked from authenticated (`205:850-852`) | — | correct posture |
+**Live evidence (operator, production, 2026-12-05):**
+
+| Table | `relrowsecurity` | Policies | Write policies | `anon` / `authenticated` grants |
+|---|---|---|---|---|
+| `user_topic_mastery` | true | `user_topic_mastery_owner_select` — SELECT, `authenticated`, `auth.uid() = user_id` | none | full table privileges (Supabase default) |
+| `user_topic_mastery_audit` | true | none | none | full table privileges |
+| `mock_mastery_shadow` | true | none | none | full table privileges |
+| `study_plans` | true | none | none | full table privileges |
+| `study_tasks` | true | none | none | full table privileges |
+
+Consequence: RLS default-deny blocks every client write to all five tables and every client read except a user's own `user_topic_mastery` rows. The retained `anon`/`authenticated` table grants are inert under RLS; their removal is tracked under the SEC-FIX-1 follow-up "schema-wide anon grant revoke" and is out of scope here. Independent corroboration already in the repo: `workbench/investigations/LPC-1_live_checks.md:13` (production, 2026-12-01) — "`user_topic_mastery` ha[s] owner SELECT only", and SEC-OP-1 Q1 "public tables with RLS OFF" → no rows (`LPC-1_live_checks.md:40-48`).
+
+**Root cause of the original error.** The first version of this section cited `035_exam_intelligence_rls_indexes.sql:121-131` (owner INSERT/UPDATE on `user_topic_mastery`) and the absence of any `enable row level security` for the audit/shadow tables, and concluded a client write path existed. It read repo migrations only and did not check later migrations against live state. Tracing migration 311 (SEC-FIX-1, PR #1228) as instructed:
+
+| Migration 311 statement kind | Lines | Touches any of the 5 tables? |
+|---|---|---|
+| `ENABLE ROW LEVEL SECURITY` | none in file | — |
+| `DROP POLICY` | `:42`, `:46`, `:50-51`, `:55-56`, `:60`, `:64`, `:68-70`, `:74-75`, `:80`, `:84`, `:88`, `:101`, `:143` — tables `study_group_members`, `accountability_group_members`, `accountability_partner_requests`, `study_groups`, `user_trap_drill_attempts`, `mock_score_verification`, `descriptive_attempts`, `descriptive_attempt_pages`, `community_resource_votes`, `community_resource_reports`, `mentor_session_feedback`, `mock_question_bank` | **no** |
+| `REVOKE` | `:122`, `:126`, `:130`, `:134` — views `v_notification_feed`, `kpi_latest_v`, `v_admin_queue_review`, `admin_courses_needing_delivery_review` | **no** |
+| Self-check table list | `:153-165` (the 11 tables above) | **no** |
+
+Migration 311 therefore does not supersede `035:121-131`. Its header records the production premise (`311:6-10`: "Every public table has RLS enabled …", verified 2026-12-01) but changes nothing on these tables. Per table, the live state is explained as follows:
+
+| Table | RLS enablement | Write-policy absence |
+|---|---|---|
+| `user_topic_mastery` | in repo: `035_exam_intelligence_rls_indexes.sql:32` | `user_topic_mastery_owner_insert` / `_owner_update` created at `035:121-131` are absent live; **no repo migration drops them** (grep `user_topic_mastery_owner_(insert|update)` over `*.sql` → only `035:121-127`) → **dropped out-of-band, not in repo migrations** |
+| `user_topic_mastery_audit` | **enabled out-of-band, not in repo migrations** (created `144:16-27`; no `enable row level security` in `migrations/` or `migrations_legacy/`) | never had a policy in repo |
+| `mock_mastery_shadow` | **enabled out-of-band, not in repo migrations** (created `144:1-12`; same grep) | never had a policy in repo |
+| `study_tasks` | not in `migrations/`; `migrations_legacy/020_ai_infrastructure.sql:165` enables it | legacy `study_tasks_own FOR ALL` (`migrations_legacy/020:167-171`) is absent live; no repo file drops it → **removed out-of-band, not in repo migrations** (or legacy 020 never applied as written) |
+| `study_plans` | **enabled out-of-band, not in repo migrations** (no enable in `migrations/` or `migrations_legacy/`) | no policy in repo |
+
+The repo migrations therefore still do not reproduce production for these five tables: a database built from `app/supabase/migrations/` alone would carry the two 035 write policies and no RLS on four of the tables. That drift is the residual finding; it is not a live exposure.
+
+**Unchanged posture (repo and live agree):** `user_topic_self_assessment` — RLS on (`200:39`), `owner_select` only (`200:48-49`); `user_topic_mastery_evidence` — RLS on (`205:873`), zero policies, view revoked from `authenticated` (`205:850-852`).
+
 
 ---
 
@@ -257,7 +300,7 @@ Folders: `docs/reference/syllabus/` (14 files) and `workbench/catalogs/` (21 fil
 
 | Family | Reference depth in repo | Ingest path | Ingested? (code view) |
 |---|---|---|---|
-| UPSC Mains GS | `docs/reference/syllabus/upsc_cse_mains_gs_micro_themes_v2026.3.json`: papers → `syllabus_nodes[]` (macro, official line) → `micro_themes[]`. **4 papers / 30 macro / 426 micro** (GS I 10/166, II 5/84, III 7/109, IV 8/67 — recomputed here with python) | `scripts/ingest_upsc_gs_syllabus.py` (CMS API; topics `is_active:True` `:236`, `:259`; doc + mentions pending `:7-12`, `:355-364`; **writes no `exam_topic_coverage`** — grep `coverage` in script → none) | topics/mentions per script; **not aspirant-visible** in S1/S3 until locked coverage exists; visible in S2 tree if the subject id is requested |
+| UPSC Mains GS | `docs/reference/syllabus/upsc_cse_mains_gs_micro_themes_v2026.3.json`: papers → `syllabus_nodes[]` (macro, official line) → `micro_themes[]`. **4 papers / 30 macro / 426 micro** (GS I 10/166, II 5/84, III 7/109, IV 8/67 — recomputed here with python) | `scripts/ingest_upsc_gs_syllabus.py` (CMS API; topics `is_active:True` `:236`, `:259`; doc + mentions pending `:7-12`, `:355-364`; **writes no `exam_topic_coverage`** — grep `coverage` in script → none) | **partial — live 30 topic / 363 microtopic (operator, 2026-12-05) vs file 30 / 426 → 63 microtopics not ingested.** Not aspirant-visible in S1/S3 until locked coverage exists; visible in S2 tree if the subject id is requested. File history: see Correction log |
 | UPSC Mains optionals | 12 × `upsc_opt_*_p{1,2}_syllabus_v2026.1.json`: 183 macro / 1069 micro total | same script; `scripts/build_syllabus_index.py:1-37` compiles order into `app/backend/app/study_os/syllabus_index.json` (read by `study_os/descriptive.py:34`) | `workbench/catalogs/opt_*_topics.json` micro counts match each file → likely live |
 | UPSC Prelims | no hierarchical reference file; flat root lists `topic_catalog.json` (244), `topic_catalog_csat.json` (6), `csat_microtopic_map.csv`, `microtopics-with-sources.csv` | none; microtopics added corpus-first (`269_gap_microtopics.sql:1-6`) | yes (corpus-derived, not syllabus-derived) |
 | SSC CGL | none (find `*ssc*`/`*cgl*` → only an audit doc) | shared QRE catalogue `workbench/catalogs/topic_catalog_qre.json` (178 flat rows) + migrations `277`, `305`, `306`; `scripts/ssc_cgl_readiness.py` is a PYQ report, not an ingest | QRE only; no SSC-specific syllabus depth |
@@ -286,9 +329,26 @@ Net: the only **hierarchical reference syllabus not yet reaching aspirants** is 
 | O2 | Per-exam depth, reviewer mix, zero-syllabus exams, PYQ-linked %, mastery by level | census A–D |
 | O3 | Are any `concept` rows live? Any microtopic-level mastery rows? | census A1 `lvl_concept`, D3 |
 | O4 | Who has mastery rows, and are they only `FF_MOCK_MASTERY_LIVE_USER_IDS` users? How many rows are legacy (W2, unaudited)? | census E vs Render env value |
-| O5 | Live RLS on `user_topic_mastery_audit`, `mock_mastery_shadow`, `study_tasks`, `study_plans`; are owner insert/update policies on `user_topic_mastery` still present? | census F |
-| O6 | Were `app/supabase/migrations_legacy/*` ever applied (source of `study_tasks_own FOR ALL`)? | census F (`pg_policies`) |
-| O7 | Brief says UPSC Mains GS = 363 micro / 393 mentions; reference file holds 426 micro (30 macro). Which count is live, and why the gap? | census A1/A2 for `upsc-cse`; ingest run log |
+| O5 | ~~Live RLS on the five progress tables; are owner insert/update policies on `user_topic_mastery` still present?~~ **Answered 2026-12-05:** RLS on all five; only `user_topic_mastery_owner_select`; no write policies (Q5.2). Residual: reconcile repo migrations with production (out-of-band drops/enables). | census F (run) |
+| O6 | Were `app/supabase/migrations_legacy/*` ever applied? `study_tasks_own FOR ALL` is absent live, so either never applied as written or removed out-of-band — which one, and where is it recorded? | operator change history |
+| O7 | Live = 30 / 363; file = 30 / 426. **Which 63 microtopics are missing, and was the file extended after the ingest run or did the run skip them?** Repo history cannot answer (Correction log). | ingest run log; diff live microtopic names vs file |
 | O8 | Does the UPSC Mains GS ingest have any `exam_topic_coverage` rows (any status)? Without locked rows it is invisible on S1/S3. | census A2/A3 |
 | O9 | What does a non-allowlisted test account actually see on `/app/study/progress` for a planner-ready exam? | UI walk with one allowlisted + one non-allowlisted account |
 | O10 | Is the ungated Subject Hub tree (`/api/study/subjects/{id}/topics`) reachable today for a pending-only subject? | UI/API call with a GS Mains subject id |
+
+---
+
+## Correction log
+
+### 2026-12-05 — finding 9 and UPSC Mains GS ingest count
+
+- **Finding 9 (security)** rewritten in the Executive summary and Q5.2 from operator live evidence (production, 2026-12-05): RLS on all five progress tables, `user_topic_mastery_owner_select` the only policy, no write policies, Supabase-default grants retained and neutralised by RLS. The previous version's claims — "authenticated client can insert/update its own mastery rows" and "audit/shadow readable by anon/authenticated" — were wrong for production. Cause: it reasoned from `035:121-131` and missing enable statements without verifying later state; migration 311 was checked and does not touch these tables, so the live state comes from out-of-band changes not recorded in repo migrations.
+- **UPSC Mains GS count:** live 30 topic / 363 microtopic (operator) vs `docs/reference/syllabus/upsc_cse_mains_gs_micro_themes_v2026.3.json` 30 / 426 (recomputed with python) → 63 microtopics not ingested.
+- **Reference-file history** — `git log --follow -- docs/reference/syllabus/upsc_cse_mains_gs_micro_themes_v2026.3.json`:
+
+  ```
+  e7008c9 2026-09-24 16:49:45 +0530  Merge pull request #1196 …
+  db3787a 2026-09-24 16:48:58 +0530  chore(sources): RBI Grade B verified MCQ questions …
+  ```
+
+  Both commits are shallow-clone graft boundaries (listed in `.git/shallow`; `db3787a` has no parents), so they show the file arriving with the whole tree, not when it was authored or edited. The blob is identical at `db3787a`, `e7008c9` and HEAD (`cbcbf99c0d00dae6a27884be8f3d6b6afbed2c72`) and `git log e7008c9..HEAD -- <file>` is empty, so **the file has not changed since 2026-09-24**. Whether it changed after the ingest run cannot be determined from this clone: history before the graft is truncated, and `scripts/ingest_upsc_gs_syllabus.py` likewise has no post-graft commits. Answering it needs a full clone or the ingest run log (O7).
