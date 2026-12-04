@@ -1,0 +1,10 @@
+{
+    "exam_slug":  "national-nabard-grade-a",
+    "cycle_year":  2025,
+    "official_url":  "https://www.nabard.org/auth/writereaddata/CareerNotices/0512255230Final Advertisement Grade A (RDBS, Legal, P\u0026SS) 2025 (1).pdf",
+    "pdf_filename":  "nabard-grade-a-2025.pdf",
+    "pdf_sha256":  "587d3894f6c44a12647944f223e95c3d3ae1d535361456a99aa4706a44843520",
+    "page_count":  44,
+    "extracted_with":  "pdftotext -layout -enc UTF-8",
+    "downloaded_on":  "2026-12-04"
+}

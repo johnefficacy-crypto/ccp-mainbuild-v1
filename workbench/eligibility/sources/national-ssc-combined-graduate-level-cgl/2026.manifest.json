@@ -1,0 +1,10 @@
+{
+    "exam_slug":  "national-ssc-combined-graduate-level-cgl",
+    "cycle_year":  2026,
+    "official_url":  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+    "pdf_filename":  "SSC_cgl_2026.pdf",
+    "pdf_sha256":  "54a01dda220cb8836f19983908e1f3fd14ddba8286781765a02765728a89e070",
+    "page_count":  132,
+    "extracted_with":  "pdftotext -layout -enc UTF-8",
+    "downloaded_on":  "2026-12-04"
+}

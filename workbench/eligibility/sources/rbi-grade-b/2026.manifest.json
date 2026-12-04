@@ -1,0 +1,10 @@
+{
+    "exam_slug":  "rbi-grade-b",
+    "cycle_year":  2026,
+    "official_url":  "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4997",
+    "pdf_filename":  "Official-RBI-Grade-B-Notification-2026.pdf",
+    "pdf_sha256":  "375bdeab4fd14443d4dcf5cf6e92b7d0d804c8c038b0e53675507745f3a94c4c",
+    "page_count":  59,
+    "extracted_with":  "pdftotext -layout -enc UTF-8",
+    "downloaded_on":  "2026-12-04"
+}
