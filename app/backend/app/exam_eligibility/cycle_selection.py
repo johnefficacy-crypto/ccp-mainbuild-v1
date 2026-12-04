@@ -47,8 +47,9 @@ def select_governing_cycle(
     cycles: Iterable[Mapping[str, Any]],
 ) -> tuple[dict[str, Any] | None, str | None]:
     """``(cycle, basis)`` for one exam's VERIFIED cycles; ``(None, None)`` when
-    none can govern. Rows that are not verified are ignored (defence in depth)."""
-    verified = [dict(c) for c in cycles if c.get("reviewer_status", "verified") == "verified"]
+    none can govern. Rows that are not verified are ignored (defence in depth);
+    a row with no ``reviewer_status`` is NOT verified."""
+    verified = [dict(c) for c in cycles if c.get("reviewer_status") == "verified"]
     current = [c for c in verified if c.get("status") in CURRENT_CYCLE_STATUSES]
     if current:
         return max(current, key=cycle_order_key), BASIS_CURRENT
@@ -68,7 +69,7 @@ def previous_cycle(
     pivot = cycle_order_key(governing)
     older = [
         dict(c) for c in cycles
-        if c.get("reviewer_status", "verified") == "verified"
+        if c.get("reviewer_status") == "verified"
         and c.get("status") in GOVERNING_CYCLE_STATUSES
         and str(c.get("id")) != str(governing.get("id"))
         and cycle_order_key(c) < pivot

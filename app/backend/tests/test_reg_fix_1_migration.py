@@ -283,10 +283,18 @@ def test_d3_dependents_are_to_regclass_guarded_and_catalog_swept():
 
 
 def test_fk_list_matches_migration_history():
-    """A new FK onto exam_cycles must be added to the migration's list."""
+    """Every FK onto exam_cycles that exists when REG-FIX-1 runs is in its list.
+
+    Tables created by a later migration do not exist when 312 runs (and its
+    catalog sweep covers whatever does), so only migrations up to it count.
+    """
     found = set()
     mig_dir = MIGRATION_PATH.parent
+    own_number = int(MIGRATION_PATH.name.split("_", 1)[0])
     for path in mig_dir.glob("*.sql"):
+        prefix = path.name.split("_", 1)[0]
+        if prefix.isdigit() and int(prefix) > own_number:
+            continue
         lines = path.read_text(encoding="utf-8").lower().splitlines()
         for i, line in enumerate(lines):
             if not re.search(r"references\s+(public\.)?exam_cycles\b", line.split("--", 1)[0]):

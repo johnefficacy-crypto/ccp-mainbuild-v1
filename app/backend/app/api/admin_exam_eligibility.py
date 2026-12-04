@@ -246,7 +246,18 @@ def _validate_rule_shape(
         raise HTTPException(status_code=400, detail=f"invalid_rule_type: {rule_type}")
     if reviewer_status not in _ALLOWED_REVIEWER_STATUS:
         raise HTTPException(status_code=400, detail=f"invalid_reviewer_status: {reviewer_status}")
-    if rule_type in _NUMERIC_RULE_TYPES:
+    if rule_type == "attempts_max":
+        # The evaluator reads value_text 'unlimited' as "no cap" (most lenient
+        # row wins); every other attempts row is a whole number.
+        unlimited = value_num is None and str(value_text or "").strip().lower() == "unlimited"
+        whole = (isinstance(value_num, (int, float)) and not isinstance(value_num, bool)
+                 and float(value_num).is_integer())
+        if not unlimited and not whole:
+            raise HTTPException(
+                status_code=400,
+                detail="attempts_max requires value_num (a whole number) or value_text 'unlimited'",
+            )
+    elif rule_type in _NUMERIC_RULE_TYPES:
         if value_num is None:
             raise HTTPException(
                 status_code=400,

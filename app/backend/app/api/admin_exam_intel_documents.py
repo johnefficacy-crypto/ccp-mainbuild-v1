@@ -394,6 +394,83 @@ def create_document_upload_url(
     }
 
 
+def register_server_upload(
+    sb,
+    admin: dict,
+    *,
+    exam_id: str,
+    exam_cycle_id: str | None,
+    document_kind: str,
+    title: str,
+    filename: str,
+    data: bytes,
+    source_kind: str,
+) -> dict[str, Any]:
+    """Register a PDF the SERVER holds (ELIG-3, decision ELIG-D15) through the
+    same pipeline as a browser upload: an ``uploaded`` admin asset in the same
+    shape ``/upload-url`` writes, the bytes stored at its path, then
+    ``complete_document_upload`` — hash, CAS to ``processing``, text-extract job,
+    synchronous extraction attempt, audit. Returns the document as
+    ``complete-upload`` shapes it; extraction may still be pending or failed.
+    """
+    if document_kind not in ADMIN_DOC_KINDS:
+        raise HTTPException(status_code=422, detail=f"document_kind must be one of {sorted(ADMIN_DOC_KINDS)}")
+    if _extension(filename) != ACCEPTED_UPLOAD_MIMES[_PDF_MIME]:
+        raise HTTPException(status_code=400, detail="filename must be a .pdf")
+    if len(data) > _max_bytes():
+        raise HTTPException(status_code=400, detail={"code": "file_too_large", "max_bytes": _max_bytes()})
+    try:
+        source_kind_val = SourceKind(source_kind).value
+    except ValueError:
+        raise HTTPException(status_code=422, detail=f"source_kind {source_kind!r} is not a valid SourceKind value") from None
+
+    bucket = _bucket()
+    path = _admin_storage_path(exam_id, filename)
+    try:
+        sb.storage.from_(bucket).upload(path, data, {"content-type": _PDF_MIME})
+    except Exception as exc:  # noqa: BLE001
+        logger.exception("admin server-side upload failed")
+        raise HTTPException(status_code=502, detail=f"Storage error: {exc}") from exc
+
+    asset = {
+        "owner_user_id": None,
+        "uploaded_by": admin.get("id"),
+        "scope": "admin_exam_intelligence",
+        "document_kind": document_kind,
+        "title": title,
+        "original_filename": filename,
+        "mime_type": _PDF_MIME,
+        "file_size_bytes": len(data),
+        "storage_bucket": bucket,
+        "storage_path": path,
+        "content_hash": f"pending:{uuid4().hex}",
+        "processing_policy": DEFAULT_PROCESSING_POLICY[_PDF_MIME],
+        "visibility": "admin_only",
+        "status": "uploaded",
+        "exam_identity": ExamIdentity.UNKNOWN.value,
+        "structural_format": StructuralFormat.UNKNOWN.value,
+        "source_kind": source_kind_val,
+        "sanitized_from_document_id": None,
+        "metadata": {
+            "exam_id": exam_id,
+            "exam_cycle_id": exam_cycle_id,
+            "exam_phase_id": None,
+            "title": title,
+        },
+    }
+    inserted = sb.table("document_assets").insert(asset).execute().data or []
+    row = inserted[0] if inserted else asset
+    _audit(
+        sb, admin, "exam_intel.cms.document.server_upload",
+        entity_type="document_asset", entity_id=row.get("id"),
+        new_value={"exam_id": exam_id, "exam_cycle_id": exam_cycle_id, "document_kind": document_kind,
+                   "storage_path": path, "source_kind": source_kind_val},
+    )
+    done = complete_document_upload(
+        DocCompleteUploadRequest(document_id=str(row.get("id"))), admin=admin, __=None)
+    return done["document"]
+
+
 @router.post("/complete-upload")
 def complete_document_upload(
     body: DocCompleteUploadRequest,

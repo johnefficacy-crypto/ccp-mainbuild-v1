@@ -422,3 +422,22 @@ def test_compare_rules_ignores_key_order_and_numeric_type():
     b = [{"stream_id": None, "scope": "all", "rule_type": "age_max", "value_num": 30.0,
           "value_text": "", "value_json": {"b": 2, "a": 1}}]
     assert compare_rules(a, b) == {"changed": {}, "removed": []}
+
+
+# ── ELIG-3 L3f: a missing reviewer_status is not "verified" ─────────────────
+
+def test_a_cycle_without_reviewer_status_never_governs():
+    from app.exam_eligibility.cycle_selection import previous_cycle, select_governing_cycle
+
+    bare = {"id": "c-bare", "status": "open", "notification_date": "2026-11-01"}
+    assert select_governing_cycle([bare]) == (None, None)
+    assert select_governing_cycle([{**bare, "reviewer_status": None}]) == (None, None)
+
+    verified = {"id": "c-ok", "status": "completed", "reviewer_status": "verified",
+                "notification_date": "2026-04-29"}
+    cycle, basis = select_governing_cycle([bare, verified])
+    assert cycle["id"] == "c-ok" and basis == "latest_notification"
+
+    older_bare = {"id": "c-old", "status": "completed", "notification_date": "2025-09-10"}
+    assert previous_cycle([older_bare, verified], verified) is None
+    assert previous_cycle([{**older_bare, "reviewer_status": "verified"}, verified], verified)["id"] == "c-old"

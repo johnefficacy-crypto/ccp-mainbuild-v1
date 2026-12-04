@@ -248,6 +248,44 @@ def test_baseline_writer_points_cycle_only_types_at_cycle_route():
     assert r.status_code == 400 and "cycle-only" in r.json()["detail"]
 
 
+# ── ELIG-3-FIX-1: attempts_max 'unlimited' on both writers ──────────────────
+
+def _post_attempts(writer, sb, **value):
+    url = f"{_BASE}/cycles/{CYCLE}/rules" if writer == "cycle" else f"{_BASE}/exams/{EXAM}/rules"
+    return _client(sb).post(url, json={"rule_type": "attempts_max", "scope": "sc", **value})
+
+
+@pytest.mark.parametrize("writer,table", [("cycle", "exam_cycle_stream_eligibility"),
+                                          ("baseline", "exam_eligibility_rules")])
+@pytest.mark.parametrize("text", ["unlimited", "Unlimited"])
+def test_attempts_max_unlimited_is_accepted(writer, table, text, cache_drops):
+    sb = _RpcStub(_world())
+    r = _post_attempts(writer, sb, value_text=text)
+    assert r.status_code == 200, r.text
+    row = sb.db[table][0]
+    assert row["value_num"] is None and row["value_text"] == text
+
+
+@pytest.mark.parametrize("writer", ["cycle", "baseline"])
+@pytest.mark.parametrize("value", [
+    {},                                        # a bare null
+    {"value_text": "many"},                    # text other than 'unlimited'
+    {"value_text": "  "},
+    {"value_num": 2.5},                        # not a whole number
+])
+def test_attempts_max_other_shapes_are_rejected(writer, value):
+    sb = _RpcStub(_world())
+    r = _post_attempts(writer, sb, **value)
+    assert r.status_code == 400 and "attempts_max requires value_num" in r.json()["detail"]
+    assert not sb.db["exam_cycle_stream_eligibility"] and not sb.db["exam_eligibility_rules"]
+
+
+@pytest.mark.parametrize("writer", ["cycle", "baseline"])
+def test_attempts_max_whole_number_still_accepted(writer, cache_drops):
+    r = _post_attempts(writer, _RpcStub(_world()), value_num=6)
+    assert r.status_code == 200, r.text
+
+
 def test_baseline_display_fields_round_trip():
     sb = _RpcStub(_world())
     r = _client(sb).post(f"{_BASE}/exams/{EXAM}/rules", json={

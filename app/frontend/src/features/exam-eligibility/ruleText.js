@@ -48,7 +48,9 @@ export function ruleSummary(rule) {
     case "experience_min_years": return `At least ${n} years of experience.`;
     case "experience_requirement": return `${v.kind === "desirable" ? "Desirable" : "Required"}: ${v.min_years} years of relevant experience${v.post_qualification ? " after the qualification" : ""}.`;
     case "nationality": return t === "indian" ? "Indian citizens." : t || "";
-    case "attempts_max": return `At most ${n} attempts.`;
+    case "attempts_max":
+      if (n == null && String(t || "").trim().toLowerCase() === "unlimited") return "No limit on the number of attempts.";
+      return `At most ${n} attempt${n === 1 ? "" : "s"}.`;
     case "application_limit": return v.max_posts ? `Apply for at most ${v.max_posts} post(s).` : `Apply for at most ${v.max_streams} stream(s).`;
     default: return t || (n != null ? String(n) : "");
   }

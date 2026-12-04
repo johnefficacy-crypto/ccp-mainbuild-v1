@@ -26,6 +26,14 @@ class Settings:
     # the Study OS section. See docs/engineering/admin-study-os-operations.md.
     ADMIN_STUDY_OS_ENABLED: bool = os.getenv("ADMIN_STUDY_OS_ENABLED", "0").lower() in {"1", "true", "yes", "on"}
 
+    # ELIG-3 (decision ELIG-D13): lets ONE operator verify pack-imported
+    # eligibility content whose evidence quotes the server has machine-checked.
+    # Off by default: with it off, review is exactly the two-person gate.
+    ELIG_SINGLE_OPERATOR_REVIEW: bool = os.getenv("ELIG_SINGLE_OPERATOR_REVIEW", "0").lower() in {"1", "true", "yes", "on"}
+    # Directory the manifest / text paths in a pack are relative to, when the
+    # stage request does not carry those two files itself. Empty = repo root.
+    ELIG_PACK_SOURCES_ROOT: str = os.getenv("ELIG_PACK_SOURCES_ROOT", "")
+
     # Document Assets (PR1) — Supabase Storage bucket holding personal library
     # uploads. Single-bucket default; admin scopes will route into separate
     # buckets in later PRs. Max upload guard is enforced server-side before a

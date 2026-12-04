@@ -24,6 +24,8 @@ const AdminAIPolicy = lazy(() => import("../pages/admin/AIPolicy"));
 const AdminPersona = lazy(() => import("../pages/admin/Persona"));
 const AdminExamIntelligence = lazy(() => import("../pages/admin/ExamIntelligence"));
 const AdminExamEligibility = lazy(() => import("../pages/admin/ExamEligibility"));
+const AdminEligibilityPacks = lazy(() => import("../pages/admin/EligibilityPacks"));
+const AdminEligibilityPackDetail = lazy(() => import("../pages/admin/EligibilityPackDetail"));
 const AdminModerationQueue = lazy(() => import("../pages/admin/ModerationQueue"));
 const AdminKPIs = lazy(() => import("../pages/admin/KPIs"));
 const AdminCopyright = lazy(() => import("../pages/admin/Copyright"));
@@ -110,6 +112,9 @@ export const adminRouteElements = (
       <Route path="/admin/exam-intelligence/workspace/:exam_id" element={<ExamRedirect />} />
       <Route path="/admin/exam-intelligence/workspace/:exam_id/:cycle_id" element={<ExamRedirect />} />
       <Route path="/admin/exam-eligibility" element={<AdminExamEligibility />} />
+      {/* ELIG-3: drill-in pages reached from Exam Eligibility; no sidebar entry. */}
+      <Route path="/admin/eligibility/packs" element={<AdminEligibilityPacks />} />
+      <Route path="/admin/eligibility/packs/:id" element={<AdminEligibilityPackDetail />} />
     </Route>
     <Route path="/admin/moderation" element={<AdminModerationQueue />} />
     <Route path="/admin/kpis" element={<AdminKPIs />} />
