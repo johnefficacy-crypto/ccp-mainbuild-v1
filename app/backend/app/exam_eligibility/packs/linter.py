@@ -17,9 +17,12 @@ Checks, each with a stable ``code``:
   source_path_invalid            a source path that leaves the repository
   manifest_missing / manifest_invalid / manifest_mismatch
   text_missing / page_count_mismatch
+  server_text_missing            the manifest names no ``server_text_path``, or the
+                                 file is absent — never a fallback to the layout text
   page_out_of_bounds             a rule or not-modelled page outside the document
   evidence_quote_length          not 6-40 words
-  evidence_quote_not_found       not on the cited pages after normalisation
+  evidence_quote_not_found       not on the cited pages of the server text
+                                 (``<year>.server.txt``) after normalisation
   unknown_stream_key             a rule names a stream the pack does not list
   stream_unresolved              a listed stream neither exists nor has create_if_missing
   not_modelled_reason_missing    a not-modelled clause without a reason
@@ -54,10 +57,12 @@ _BASELINE_AGE_TYPES = frozenset({"age_min", "age_max"})
 
 @dataclass(frozen=True)
 class SourceFiles:
-    """The manifest and the text a pack cites, as bytes (``None`` = absent)."""
+    """The manifest, the layout text a pack cites and the server text the
+    manifest names, as bytes (``None`` = absent)."""
 
     manifest: bytes | None
     text: bytes | None
+    server_text: bytes | None = None
 
 
 def _issue(code: str, path: str, message: str) -> dict[str, str]:
@@ -89,7 +94,27 @@ def read_sources(pack: Pack, root: Path) -> tuple[SourceFiles, list[dict[str, st
                                  "must be a relative path inside the repository"))
         elif path.is_file():
             out[name] = path.read_bytes()
-    return SourceFiles(**out), errors
+    server_text = None
+    relative = manifest_server_text_path(out["manifest"])
+    if relative:
+        path = safe_repo_path(root, relative)
+        if path is None:
+            errors.append(_issue("source_path_invalid", "manifest.server_text_path",
+                                 "must be a relative path inside the repository"))
+        elif path.is_file():
+            server_text = path.read_bytes()
+    return SourceFiles(server_text=server_text, **out), errors
+
+
+def manifest_server_text_path(manifest: bytes | None) -> str | None:
+    """``server_text_path`` of a manifest, or ``None`` (absent, blank, unreadable)."""
+    if manifest is None:
+        return None
+    try:
+        value = json.loads(manifest.decode("utf-8-sig")).get("server_text_path")
+    except (ValueError, AttributeError):
+        return None
+    return value.strip() or None if isinstance(value, str) else None
 
 
 def rule_shape_errors(rule: PackRule) -> list[dict[str, str]]:
@@ -153,8 +178,8 @@ def lint_pack(
     sources: SourceFiles | None = None,
     known_stream_keys: Iterable[str] | None = None,
 ) -> dict[str, Any]:
-    """Lint one decoded pack. ``sources`` overrides reading the manifest and the
-    text from ``repo_root``; ``known_stream_keys`` (the exam's existing streams)
+    """Lint one decoded pack. ``sources`` overrides reading the manifest, the
+    layout text and the server text from ``repo_root``; ``known_stream_keys`` (the exam's existing streams)
     turns the stream check from a warning into an error."""
     errors: list[dict[str, str]] = []
     warnings: list[dict[str, str]] = []
@@ -244,6 +269,25 @@ def lint_pack(
             errors.append(_issue("page_count_mismatch", "source.text_path",
                                  f"text has {len(pages)} pages, manifest says {manifest.page_count}"))
 
+    # Evidence is checked against the text the server will extract from the
+    # PDF (pypdf), never the layout text: the two differ in tables and columns,
+    # and a quote the server cannot find fails the import.
+    server_pages: list[str] | None = None
+    if manifest is not None and not (manifest.server_text_path or "").strip():
+        errors.append(_issue("server_text_missing", "manifest.server_text_path",
+                             "the manifest names no server text (<year>.server.txt); "
+                             "quotes are not checked against the layout text"))
+    elif sources.server_text is None:
+        if manifest is not None:
+            errors.append(_issue("server_text_missing", "manifest.server_text_path",
+                                 "server text file not found"))
+    else:
+        server_pages = split_pages(sources.server_text.decode("utf-8-sig", errors="replace"))
+        if manifest is not None and len(server_pages) != manifest.page_count:
+            errors.append(_issue("page_count_mismatch", "manifest.server_text_path",
+                                 f"server text has {len(server_pages)} pages, "
+                                 f"manifest says {manifest.page_count}"))
+
     page_count = len(pages) if pages is not None else (manifest.page_count if manifest else None)
     for i, rule in enumerate(pack.rules):
         base = f"rules.{i}"
@@ -256,10 +300,11 @@ def lint_pack(
         if not MIN_QUOTE_WORDS <= words <= MAX_QUOTE_WORDS:
             errors.append(_issue("evidence_quote_length", f"{base}.evidence_quote",
                                  f"{words} words; must be {MIN_QUOTE_WORDS}-{MAX_QUOTE_WORDS}"))
-        elif pages is not None and in_bounds and not quote_on_pages(
-                rule.evidence_quote, pages, rule.page_start, rule.page_end):
+        elif server_pages is not None and in_bounds and not quote_on_pages(
+                rule.evidence_quote, server_pages, rule.page_start, rule.page_end):
             errors.append(_issue("evidence_quote_not_found", f"{base}.evidence_quote",
-                                 f"not found on page(s) {rule.page_start}-{rule.page_end}"))
+                                 f"not found on page(s) {rule.page_start}-{rule.page_end} "
+                                 "of the server text"))
     for i, clause in enumerate(pack.not_modelled):
         if page_count is not None and clause.page > page_count:
             errors.append(_issue("page_out_of_bounds", f"not_modelled.{i}.page",

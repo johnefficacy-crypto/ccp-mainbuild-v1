@@ -3,13 +3,15 @@
 Every route requires ``exam_eligibility.manage`` and is audited.
 
   POST /api/admin/exam-eligibility/packs/stage        multipart: pack, pdf
-       [, manifest, source_text]      -> {import_id, status, report, existing}
+       [, manifest, source_text, server_text] -> {import_id, status, report, existing}
        Lints the pack with the repository linter, requires sha256(pdf) to equal
        the manifest's ``pdf_sha256`` (422 ``pdf_mismatch``), resolves exactly one
        exam and cycle, registers the PDF as an ``official_archive`` document and
-       stores the import as ``awaiting_extraction``. ``manifest`` and
-       ``source_text`` carry the two files the pack cites; without them the
-       server reads the pack's paths under ELIG_PACK_SOURCES_ROOT.
+       stores the import as ``awaiting_extraction``. ``manifest``,
+       ``source_text`` and ``server_text`` carry the files the pack cites (the
+       last is the manifest's ``server_text_path``, the text quotes are linted
+       against); without them the server reads the paths under
+       ELIG_PACK_SOURCES_ROOT.
   GET  /api/admin/exam-eligibility/packs              -> {items}
   GET  /api/admin/exam-eligibility/packs/{import_id}  -> status, report, rules, pages
        Once the server has extracted the PDF, checks every evidence quote
@@ -93,6 +95,7 @@ async def stage_pack(
     pdf: UploadFile = File(...),
     manifest: UploadFile | None = File(default=None),
     source_text: UploadFile | None = File(default=None),
+    server_text: UploadFile | None = File(default=None),
     admin: dict = Depends(require_permission(ADMIN_PERM)),
 ) -> dict[str, Any]:
     from app.api.admin_exam_intel_documents import _max_bytes
@@ -101,13 +104,15 @@ async def stage_pack(
     pdf_bytes = await _read(pdf, _max_bytes(), "pdf")
     manifest_bytes = await _read(manifest, MAX_PACK_BYTES, "manifest")
     text_bytes = await _read(source_text, MAX_SOURCE_TEXT_BYTES, "source_text")
+    server_text_bytes = await _read(server_text, MAX_SOURCE_TEXT_BYTES, "server_text")
     if not pack_bytes or not pdf_bytes:
         raise HTTPException(status_code=422, detail="pack and pdf must not be empty")
     try:
         return importer.stage(
             get_supabase_admin(), admin, pack_bytes=pack_bytes, pdf_bytes=pdf_bytes,
             pdf_filename=pdf.filename or "notification.pdf", manifest_bytes=manifest_bytes,
-            text_bytes=text_bytes, sources_root=_sources_root())
+            text_bytes=text_bytes, server_text_bytes=server_text_bytes,
+            sources_root=_sources_root())
     except importer.PackImportError as exc:
         raise _http(exc) from exc
 

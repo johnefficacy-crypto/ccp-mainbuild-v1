@@ -429,7 +429,7 @@
       "is_knockout": true,
       "page_start": 15,
       "page_end": 15,
-      "evidence_quote": "SC /ST OBC PwBD attempts 09 for GL/EWS/OBC Unlimited 09 Unlimited for SC/ST",
+      "evidence_quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
       "clause_ref": "Para 3(IV)",
       "explainer": "OBC candidates are allowed nine attempts.",
       "worked_example": "An OBC candidate with 8 attempts used can apply; with 9 used, not."
@@ -446,7 +446,7 @@
       "is_knockout": true,
       "page_start": 15,
       "page_end": 15,
-      "evidence_quote": "SC /ST OBC PwBD attempts 09 for GL/EWS/OBC Unlimited 09 Unlimited for SC/ST",
+      "evidence_quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
       "clause_ref": "Para 3(IV)",
       "explainer": "SC candidates have no attempt limit (age limits still apply).",
       "worked_example": "An SC candidate who has used 12 attempts can still apply if within the age limit."
@@ -463,7 +463,7 @@
       "is_knockout": true,
       "page_start": 15,
       "page_end": 15,
-      "evidence_quote": "SC /ST OBC PwBD attempts 09 for GL/EWS/OBC Unlimited 09 Unlimited for SC/ST",
+      "evidence_quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
       "clause_ref": "Para 3(IV)",
       "explainer": "ST candidates have no attempt limit (age limits still apply).",
       "worked_example": "An ST candidate who has used 10 attempts can still apply if within the age limit."
@@ -480,7 +480,7 @@
       "is_knockout": true,
       "page_start": 15,
       "page_end": 15,
-      "evidence_quote": "SC /ST OBC PwBD attempts 09 for GL/EWS/OBC Unlimited 09 Unlimited for SC/ST",
+      "evidence_quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
       "clause_ref": "Para 3(IV)",
       "explainer": "PwBD candidates of General, EWS or OBC category get nine attempts; PwBD candidates who are SC/ST have no limit.",
       "worked_example": "A PwBD-General candidate with 7 attempts used can apply; a PwBD-SC candidate has no limit."
