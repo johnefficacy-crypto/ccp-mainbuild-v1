@@ -199,7 +199,7 @@
       "is_knockout": true,
       "page_start": 6,
       "page_end": 6,
-      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "evidence_quote": "Relaxation of 13 (thirteen) ye ars for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
       "clause_ref": "Age Limit d.",
       "explainer": "OBC PwBD candidates get 13 years in total where the stream has OBC posts; elsewhere they get 10.",
       "worked_example": "A OBC PwBD candidate born 1 August 1983 is eligible for General."
@@ -271,7 +271,7 @@
       "is_knockout": true,
       "page_start": 6,
       "page_end": 6,
-      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "evidence_quote": "Relaxation of 13 (thirteen) ye ars for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
       "clause_ref": "Age Limit d.",
       "explainer": "Research has no OBC posts, so an OBC PwBD candidate gets the 10-year PwBD relaxation here.",
       "worked_example": "An OBC PwBD candidate born 1 August 1986 is eligible for Research; one born 31 July 1986 is not."
@@ -319,7 +319,7 @@
       "is_knockout": true,
       "page_start": 6,
       "page_end": 6,
-      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "evidence_quote": "Relaxation of 13 (thirteen) ye ars for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
       "clause_ref": "Age Limit d.",
       "explainer": "Actuary has no OBC posts, so an OBC PwBD candidate gets the 10-year PwBD relaxation here.",
       "worked_example": "An OBC PwBD candidate born 1 August 1986 is eligible for Actuary; one born 31 July 1986 is not."
@@ -438,7 +438,7 @@
       "is_knockout": true,
       "page_start": 6,
       "page_end": 6,
-      "evidence_quote": "Relaxation of 5 (five) years for Ex-servicemen. Ex-servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
+      "evidence_quote": "Relaxation of 5 (five) years for Ex -servicemen. Ex -servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
       "clause_ref": "Age Limit e.",
       "explainer": "Ex-servicemen, including ECOs/SSCOs with at least five years' continuous service released as the notice describes, get 5 extra years.",
       "worked_example": "Sunil, General, ex-serviceman, born 1 August 1991, is eligible; born 31 July 1991 he is not."
@@ -534,7 +534,7 @@
       "is_knockout": true,
       "page_start": 2,
       "page_end": 2,
-      "evidence_quote": "General 4 2 7 3 9 25 Master's Degree/Post Graduate",
+      "evidence_quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25",
       "clause_ref": "Number of Posts table",
       "explainer": "General: UR 9, EWS 3, OBC 7, SC 4, ST 2, of which 2 PwBD. A category with no posts here gets no age relaxation in this stream.",
       "worked_example": "An SC candidate relying on the 5-year relaxation can use it for General."
@@ -582,7 +582,7 @@
       "is_knockout": true,
       "page_start": 3,
       "page_end": 3,
-      "evidence_quote": "Actuary - - - - 2 - 2 Graduation from a recognized",
+      "evidence_quote": "Actuary - - - - 2 - 2 Graduation from a recogni zed",
       "clause_ref": "Number of Posts table",
       "explainer": "Actuary: UR 2, EWS 0, OBC 0, SC 0, ST 0, of which 0 PwBD. A category with no posts here gets no age relaxation in this stream.",
       "worked_example": "An SC candidate relying on the 5-year relaxation cannot use it for Actuary."
@@ -606,7 +606,7 @@
       "is_knockout": true,
       "page_start": 3,
       "page_end": 3,
-      "evidence_quote": "Official Language - - 1 - - - 1 Master’s Degree in Hindi/ Hindi",
+      "evidence_quote": "Official Language (Rajbhasha) - - 1 - - - 1 Master’s Degree in Hindi/ Hindi Translation",
       "clause_ref": "Number of Posts table",
       "explainer": "Official Language (Rajbhasha): UR 0, EWS 0, OBC 1, SC 0, ST 0, of which 0 PwBD. A category with no posts here gets no age relaxation in this stream.",
       "worked_example": "An SC candidate relying on the 5-year relaxation cannot use it for Official Language (Rajbhasha)."
@@ -625,7 +625,7 @@
       "is_knockout": true,
       "page_start": 2,
       "page_end": 2,
-      "evidence_quote": "Out of Total Educational Qualification Stream which Posts (As on 31.07.2026)",
+      "evidence_quote": "Out of which PwBD* Total Posts Educational Qualification (As on 31.07.2026)",
       "clause_ref": "Number of Posts table (header)",
       "explainer": "You must hold the qualification on 31 July 2026, unless you are a results-awaited candidate covered by Note V.",
       "worked_example": "Kunal's M.Com result was declared on 30 June 2026, so he holds it in time."
@@ -731,7 +731,7 @@
       "is_knockout": true,
       "page_start": 2,
       "page_end": 2,
-      "evidence_quote": "ICMAI (erstwhile AICWA/ FICWA from ICWAI) or CFA from CFA Institute.",
+      "evidence_quote": "ICMAI (erstwhile AICWA/ FICWA from ICWAI ) or CFA from CFA Institute.",
       "clause_ref": "General stream qualification",
       "explainer": "You need any one of: a Master's or two-year PG Diploma in any discipline, an LLB, a Bachelor's in Engineering, ACA/FCA, ACS/FCS, ACMA/FCMA or CFA. A plain Bachelor's degree is not enough.",
       "worked_example": "Nitin has a B.A. only: not eligible. Simran has a B.Com and ACS membership: eligible."

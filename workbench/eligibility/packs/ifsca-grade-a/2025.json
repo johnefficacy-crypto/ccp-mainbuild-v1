@@ -318,7 +318,7 @@
       "is_knockout": true,
       "page_start": 7,
       "page_end": 7,
-      "evidence_quote": "Relaxation of 5 (five) years for Ex-servicemen. Ex-servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
+      "evidence_quote": "Relaxation of 5 (five) years for Ex -servicemen. Ex -servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
       "clause_ref": "Para I.8 Age Limit (vi)",
       "explainer": "Ex-servicemen, including ECOs/SSCOs with at least five years' continuous service released as the notice describes, get 5 extra years.",
       "worked_example": "Sunil, General, ex-serviceman, born 26 September 1990, is eligible; born 25 September 1990 he is not."
@@ -342,7 +342,7 @@
       "is_knockout": true,
       "page_start": 7,
       "page_end": 7,
-      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex - servicemen will be eligible for grant of cumulative age- relaxation.",
       "clause_ref": "Para I.8 Age Limit (vii)",
       "explainer": "An SC ex-serviceman adds the 5 years to the 5-year SC relaxation where the stream has SC posts.",
       "worked_example": "An SC ex-serviceman born 26 September 1985 is eligible for General."
@@ -366,7 +366,7 @@
       "is_knockout": true,
       "page_start": 7,
       "page_end": 7,
-      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex - servicemen will be eligible for grant of cumulative age- relaxation.",
       "clause_ref": "Para I.8 Age Limit (vii)",
       "explainer": "An ST ex-serviceman adds the 5 years to the 5-year ST relaxation where the stream has ST posts.",
       "worked_example": "An ST ex-serviceman born 26 September 1985 is eligible for General."
@@ -390,7 +390,7 @@
       "is_knockout": true,
       "page_start": 7,
       "page_end": 7,
-      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex - servicemen will be eligible for grant of cumulative age- relaxation.",
       "clause_ref": "Para I.8 Age Limit (vii)",
       "explainer": "An OBC ex-serviceman adds the 5 years to the 3-year OBC relaxation where the stream has OBC posts.",
       "worked_example": "An OBC ex-serviceman born 26 September 1987 is eligible for General."
@@ -414,7 +414,7 @@
       "is_knockout": true,
       "page_start": 2,
       "page_end": 2,
-      "evidence_quote": "General 2 1 3 2 4 12 1* - Autism, Master’s Degree with",
+      "evidence_quote": "General 2 1 3 2 4 12 1* - Autism, ID, SLD, MI or Multiple Disabilities",
       "clause_ref": "Para I.5 vacancy table",
       "explainer": "General: UR 4, EWS 2, OBC 3, SC 2, ST 1, of which 1 PwBD. A category with no posts here gets no age or marks relaxation in this stream.",
       "worked_example": "An SC candidate relying on the 5-year relaxation can use it for General."
@@ -462,7 +462,7 @@
       "is_knockout": true,
       "page_start": 3,
       "page_end": 3,
-      "evidence_quote": "Information - 1 1 - 2 4 - Bachelor’s Degree in Information",
+      "evidence_quote": "Information Technology (IT) - 1 1 - 2 4 - Bachelor’s Degree in Information Technology/ Computer Science/Masters",
       "clause_ref": "Para I.5 vacancy table",
       "explainer": "Information Technology (IT): UR 2, EWS 0, OBC 1, SC 0, ST 1, of which 0 PwBD. A category with no posts here gets no age or marks relaxation in this stream.",
       "worked_example": "An SC candidate relying on the 5-year relaxation cannot use it for Information Technology (IT)."
@@ -519,7 +519,7 @@
       "is_knockout": true,
       "page_start": 2,
       "page_end": 2,
-      "evidence_quote": "Stream Posts which (As on 25.09.2025)",
+      "evidence_quote": "Out of which PwBD* Educational Qualification (As on 25.09.2025)",
       "clause_ref": "Para I.5 vacancy table (header)",
       "explainer": "You must hold the qualification on 25 September 2025, unless you are a results-awaited candidate covered by Note V.",
       "worked_example": "Kunal's LLB result was declared on 30 June 2025, so he holds it in time."
