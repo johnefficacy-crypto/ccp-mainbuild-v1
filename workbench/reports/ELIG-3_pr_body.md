@@ -247,7 +247,7 @@ Admin-only surfaces. No learner surface is touched.
 
 ```text
 cd app/backend && python -m pytest -q -p no:cacheprovider
-  -> BACKEND_RESULT
+  -> 9308 passed, 261 skipped, 80 deselected
 cd app/frontend && CI=true npx react-scripts test --watchAll=false
   -> Test Suites: 241 passed; Tests: 2531 passed
 cd app/frontend && npm run build
