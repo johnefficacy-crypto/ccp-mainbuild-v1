@@ -1,0 +1,12 @@
+{
+  "exam_slug": "synthetic-officers",
+  "cycle_year": 2026,
+  "official_url": "https://example.invalid/synthetic-officers-2026-result.pdf",
+  "pdf_filename": "synthetic-officers-2026-fixture.pdf",
+  "pdf_sha256": "54bbe27066ecd635a282f6cfa6f5da2d76e5fde1ecd749635dd12aa481a0abb3",
+  "page_count": 2,
+  "extracted_with": "fixture (hand-written, SYNTHETIC)",
+  "server_text_path": "app/backend/tests/fixtures/competition_packs/synthetic-officers-2026.server.txt",
+  "server_extracted_with": "fixture (hand-written, SYNTHETIC)",
+  "downloaded_on": "2026-12-04"
+}
