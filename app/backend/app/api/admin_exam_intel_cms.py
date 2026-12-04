@@ -39,6 +39,7 @@ from pydantic import BaseModel, Field
 from app.core.auth import require_permission
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
+from app.db.utils import execute_or_raise
 from app.exam_intelligence.diagnostics import (
     find_orphan_questions,
     find_stuck_documents,
@@ -2902,6 +2903,8 @@ _COMPETITION_FIELDS = {
     "competition_pressure_score",
     "source_basis", "confidence_score",
     "reviewer_notes", "metadata",
+    # EI-VC-2: VC-D2 stream scope (NULL = exam-wide), VC-D6 marks basis.
+    "stream_id", "score_basis",
     # applicant_count/cutoff_trend/difficulty_trend/selection_ratio/
     # evidence_count are DEPRECATED — intentionally excluded from the write
     # allowlist. applicant_count is the semantically-overloaded legacy volume
@@ -2916,15 +2919,73 @@ _COMPETITION_FIELDS = {
 _COMPETITION_SOURCE_BASIS = (
     "manual", "official", "reviewed_analysis", "derived", "model_generated"
 )
-_RESERVATION_CATEGORY_CODES = {"general", "ews", "obc", "sc", "st"}
+_COMPETITION_SCORE_BASES = ("raw", "normalised")
+# Scope columns fixed at create; PATCH never moves a row across scopes.
+_COMPETITION_SCOPE_FIELDS = ("exam_id", "exam_cycle_id", "exam_phase_id", "stream_id")
+# VC-D5: the only keys a cutoff_by_category value may carry.
+_CUTOFF_VALUE_KEYS = {"marks", "max_marks", "sections", "qualifying_only"}
 
 
-def _validate_competition_payload(row: dict[str, Any]) -> None:
+def _active_category_codes(supabase, cache: dict | None = None) -> set[str]:
+    """Active ``reservation_categories`` codes (VC-D4). A failed read raises —
+    validation must never pass or fail on a swallowed error."""
+    if cache is not None and "_reservation_category_codes" in cache:
+        return cache["_reservation_category_codes"]
+    rows = execute_or_raise(
+        "reservation_categories.active_codes",
+        lambda: supabase.table("reservation_categories")
+        .select("code")
+        .eq("is_active", True)
+        .execute()
+        .data,
+    ) or []
+    codes = {r["code"] for r in rows if r.get("code")}
+    if cache is not None:
+        cache["_reservation_category_codes"] = codes
+    return codes
+
+
+def _is_number(value: Any) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _validate_cutoff_value(cat: str, val: Any) -> None:
+    """VC-D5: {"marks": number>=0, "max_marks"?: number>0,
+    "sections"?: {"<label>": number>=0}, "qualifying_only"?: boolean}."""
+    where = f"cutoff_by_category[{cat}]"
+    if not isinstance(val, dict) or "marks" not in val:
+        raise HTTPException(
+            status_code=422,
+            detail=f"{where} must be an object {{marks, max_marks?, sections?, qualifying_only?}}, not a bare value",
+        )
+    unknown = sorted(set(val) - _CUTOFF_VALUE_KEYS)
+    if unknown:
+        raise HTTPException(status_code=422, detail=f"{where}: unknown key(s) {unknown}; allowed {sorted(_CUTOFF_VALUE_KEYS)}")
+    if not _is_number(val["marks"]) or val["marks"] < 0:
+        raise HTTPException(status_code=422, detail=f"{where}.marks must be a number >= 0")
+    if "max_marks" in val and (not _is_number(val["max_marks"]) or val["max_marks"] <= 0):
+        raise HTTPException(status_code=422, detail=f"{where}.max_marks must be a number > 0")
+    if "sections" in val:
+        sections = val["sections"]
+        if not isinstance(sections, dict) or not sections:
+            raise HTTPException(status_code=422, detail=f"{where}.sections must be a non-empty object {{label: marks}}")
+        for label, marks in sections.items():
+            if not isinstance(label, str) or not label.strip():
+                raise HTTPException(status_code=422, detail=f"{where}.sections: labels must be non-empty strings")
+            if not _is_number(marks) or marks < 0:
+                raise HTTPException(status_code=422, detail=f"{where}.sections[{label}] must be a number >= 0")
+    if "qualifying_only" in val and not isinstance(val["qualifying_only"], bool):
+        raise HTTPException(status_code=422, detail=f"{where}.qualifying_only must be a boolean")
+
+
+def _validate_competition_payload(supabase, row: dict[str, Any], cache: dict | None = None) -> None:
     if row.get("source_basis") and row["source_basis"] not in _COMPETITION_SOURCE_BASIS:
         raise HTTPException(
             status_code=422,
             detail=f"source_basis must be one of {_COMPETITION_SOURCE_BASIS}",
         )
+    if "score_basis" in row and row["score_basis"] not in _COMPETITION_SCORE_BASES:
+        raise HTTPException(status_code=422, detail=f"score_basis must be one of {_COMPETITION_SCORE_BASES}")
     if row.get("confidence_score") is not None:
         try:
             n = float(row["confidence_score"])
@@ -2939,29 +3000,25 @@ def _validate_competition_payload(row: dict[str, Any]) -> None:
             raise HTTPException(status_code=422, detail="competition_pressure_score must be numeric")
         if not (0 <= n <= 100):
             raise HTTPException(status_code=422, detail="competition_pressure_score must be in [0, 100]")
-    # App-layer fast-path mirror of the DB validation trigger (migration 216
-    # `_ecm_validate_jsonb`) — the DB trigger is the source of truth; this
-    # gives a fast 422 instead of a raw DB error for the common cases.
+    # App-layer mirror of the DB validation trigger (migration 216
+    # `_ecm_validate_jsonb`), stricter where VC-D5 says so: a clean 422
+    # instead of a raw DB error, and unknown value keys are refused here.
     cutoff = row.get("cutoff_by_category")
+    vacancy = row.get("vacancy_by_category")
+    if cutoff or vacancy:
+        codes = _active_category_codes(supabase, cache)
     if cutoff:
         if not isinstance(cutoff, dict):
             raise HTTPException(status_code=422, detail="cutoff_by_category must be an object")
         for cat, val in cutoff.items():
-            if cat not in _RESERVATION_CATEGORY_CODES:
+            if cat not in codes:
                 raise HTTPException(status_code=422, detail=f"cutoff_by_category: unknown category {cat!r}")
-            if not isinstance(val, dict) or "marks" not in val:
-                raise HTTPException(
-                    status_code=422,
-                    detail=f"cutoff_by_category[{cat}] must be an object {{marks, max_marks?}}, not a bare value",
-                )
-            if "stage" in val:
-                raise HTTPException(status_code=422, detail=f"cutoff_by_category[{cat}]: 'stage' is not permitted")
-    vacancy = row.get("vacancy_by_category")
+            _validate_cutoff_value(cat, val)
     if vacancy:
         if not isinstance(vacancy, dict):
             raise HTTPException(status_code=422, detail="vacancy_by_category must be an object")
         for cat, val in vacancy.items():
-            if cat not in _RESERVATION_CATEGORY_CODES:
+            if cat not in codes:
                 raise HTTPException(status_code=422, detail=f"vacancy_by_category: unknown category {cat!r}")
             if not isinstance(val, int) or isinstance(val, bool) or val < 0:
                 raise HTTPException(status_code=422, detail=f"vacancy_by_category[{cat}] must be a non-negative integer")
@@ -2972,6 +3029,65 @@ def _validate_competition_payload(row: dict[str, Any]) -> None:
         basis = difficulty.get("basis") or ""
         if not (8 <= len(basis) <= 500):
             raise HTTPException(status_code=422, detail="difficulty_assessment.basis must be 8-500 characters")
+
+
+def _validate_competition_stream(supabase, row: dict[str, Any]) -> None:
+    """stream_id, when set, must be an exam_streams row of the same exam
+    (mirrors trg_ecm_check_stream, migration 318) — a clean 422, not a DB 500."""
+    stream_id = row.get("stream_id")
+    if not stream_id:
+        return
+    rows = execute_or_raise(
+        "exam_streams.lookup",
+        lambda: supabase.table("exam_streams").select("id, exam_id").eq("id", stream_id).limit(1).execute().data,
+    ) or []
+    if not rows or rows[0].get("exam_id") != row.get("exam_id"):
+        raise HTTPException(status_code=422, detail="stream_id does not belong to exam_id")
+
+
+def _prepare_competition_create(supabase, payload: dict[str, Any], cache: dict | None = None) -> dict[str, Any]:
+    """The single create contract shared by POST /exam-competition-metrics and
+    the /bulk-import entity (VC-D7). Filters to the allowlist, requires the
+    cycle anchor, validates values and stream, derives metric_kind from
+    exam_phase_id, applies field ownership, and forces draft / version 1.
+    Raises HTTPException(422) on any violation."""
+    row = {k: v for k, v in payload.items() if k in _COMPETITION_FIELDS}
+    if not row.get("stream_id"):
+        row.pop("stream_id", None)
+    if not row.get("exam_id"):
+        raise HTTPException(status_code=422, detail="exam_id is required")
+    if not row.get("exam_cycle_id"):
+        raise HTTPException(status_code=422, detail="exam_cycle_id is required (OD-11: every new-model competition row is cycle-anchored)")
+    _validate_competition_payload(supabase, row, cache)
+    _validate_competition_stream(supabase, row)
+
+    # metric_kind + field-ownership (OD-11): derived from exam_phase_id, not
+    # client-supplied. cycle_summary owns vacancy/pressure; phase_cutoff owns
+    # cutoff/difficulty. Mixing either way is a 422, not a silent drop.
+    is_phase_scoped = bool(row.get("exam_phase_id"))
+    row["metric_kind"] = "phase_cutoff" if is_phase_scoped else "cycle_summary"
+    if is_phase_scoped:
+        if any(row.get(f) is not None for f in ("vacancy_total", "applicant_count", "competition_pressure_score")) or row.get("vacancy_by_category"):
+            raise HTTPException(status_code=422, detail="A phase-scoped (exam_phase_id set) row is phase_cutoff and cannot carry vacancy/pressure fields")
+    else:
+        if row.get("cutoff_by_category") or row.get("difficulty_assessment"):
+            raise HTTPException(status_code=422, detail="A cycle-level (no exam_phase_id) row is cycle_summary and cannot carry cutoff/difficulty fields")
+    row["reviewer_status"] = "draft"
+    row["version_no"] = 1
+    return row
+
+
+def _bulk_prepare_competition_row(supabase, row: dict[str, Any], cache: dict) -> tuple[dict | None, str | None]:
+    """/bulk-import hook for exam-competition-metrics: the same contract as the
+    single create, plus a bulk_import provenance marker in metadata (the table
+    has no source_kind column)."""
+    try:
+        prepared = _prepare_competition_create(supabase, row, cache)
+    except HTTPException as exc:
+        return None, str(exc.detail)
+    metadata = prepared.get("metadata") if isinstance(prepared.get("metadata"), dict) else {}
+    prepared["metadata"] = {**metadata, "source_kind": "bulk_import"}
+    return prepared, None
 
 
 @router.post("/exam-competition-metrics")
@@ -2988,28 +3104,9 @@ def create_competition_metric(
     rows are surfaced to aspirants.
     """
     supabase = get_supabase_admin()
-    row = {k: v for k, v in body.payload.items() if k in _COMPETITION_FIELDS}
-    if not row.get("exam_id"):
-        raise HTTPException(status_code=422, detail="exam_id is required")
-    if not row.get("exam_cycle_id"):
-        raise HTTPException(status_code=422, detail="exam_cycle_id is required (OD-11: every new-model competition row is cycle-anchored)")
-    if not _safe_select(supabase, "exams", id=row["exam_id"]):
+    if body.payload.get("exam_id") and not _safe_select(supabase, "exams", id=body.payload["exam_id"]):
         raise HTTPException(status_code=422, detail="exam_id does not resolve")
-    _validate_competition_payload(row)
-
-    # metric_kind + field-ownership (OD-11): derived from exam_phase_id, not
-    # client-supplied. cycle_summary owns vacancy/pressure; phase_cutoff owns
-    # cutoff/difficulty. Mixing either way is a 422, not a silent drop.
-    is_phase_scoped = bool(row.get("exam_phase_id"))
-    row["metric_kind"] = "phase_cutoff" if is_phase_scoped else "cycle_summary"
-    if is_phase_scoped:
-        if any(row.get(f) is not None for f in ("vacancy_total", "applicant_count", "competition_pressure_score")) or row.get("vacancy_by_category"):
-            raise HTTPException(status_code=422, detail="A phase-scoped (exam_phase_id set) row is phase_cutoff and cannot carry vacancy/pressure fields")
-    else:
-        if row.get("cutoff_by_category") or row.get("difficulty_assessment"):
-            raise HTTPException(status_code=422, detail="A cycle-level (no exam_phase_id) row is cycle_summary and cannot carry cutoff/difficulty fields")
-    row["reviewer_status"] = "draft"
-    row["version_no"] = 1
+    row = _prepare_competition_create(supabase, body.payload)
     try:
         inserted = supabase.table("exam_competition_metrics").insert(row).execute().data or []
     except Exception as exc:  # noqa: BLE001
@@ -3051,11 +3148,11 @@ def update_competition_metric(
         raise HTTPException(status_code=404, detail="exam_competition_metric not found")
     patch = {
         k: v for k, v in body.payload.items()
-        if k in _COMPETITION_FIELDS and k not in ("exam_id", "exam_cycle_id", "exam_phase_id")
+        if k in _COMPETITION_FIELDS and k not in _COMPETITION_SCOPE_FIELDS
     }
     if not patch:
         raise HTTPException(status_code=422, detail="No allowed fields in payload")
-    _validate_competition_payload(patch)
+    _validate_competition_payload(supabase, patch)
 
     # Field-ownership (OD-11), same rule create enforces. metric_kind is fixed
     # at create (scope fields are immutable here), so validate the MERGED row
@@ -5022,10 +5119,13 @@ _IMPORT_CONFIG: dict[str, dict[str, Any]] = {
     "exam-competition-metrics": {
         "table": "exam_competition_metrics",
         "allowed": _COMPETITION_FIELDS,
-        "required": ["exam_id"],
+        "required": ["exam_id", "exam_cycle_id"],
         "forced": {"reviewer_status": "draft"},
         "fks": {"exam_id": "exams"},
-        "enums": {"source_basis": _COMPETITION_SOURCE_BASIS},
+        "enums": {"source_basis": _COMPETITION_SOURCE_BASIS, "score_basis": _COMPETITION_SCORE_BASES},
+        # VC-D7: the single-create contract (metric_kind, ownership, values,
+        # stream, draft/version 1) runs on every bulk row.
+        "prepare": _bulk_prepare_competition_row,
         "audit": "exam_intel.cms.competition_metric.bulk_create",
     },
     # Taxonomy entities upsert on their natural key so re-importing the same
@@ -5317,6 +5417,14 @@ def bulk_import(
             results.append({"index": idx, "ok": False, "error": err})
             error_count += 1
             continue
+        # Optional per-entity create contract (EI-VC-2: competition metrics).
+        prepare = cfg.get("prepare")
+        if prepare:
+            cleaned, prep_err = prepare(supabase, cleaned, fk_cache)
+            if prep_err:
+                results.append({"index": idx, "ok": False, "error": prep_err})
+                error_count += 1
+                continue
         # Optional per-entity semantic validator (e.g. EI-CLEAN-09 phase↔cycle).
         row_validator = cfg.get("row_validator")
         if row_validator:

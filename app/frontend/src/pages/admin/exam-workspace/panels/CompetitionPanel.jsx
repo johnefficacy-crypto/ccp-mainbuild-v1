@@ -3,9 +3,9 @@ import { useExamWorkspace } from "../ExamWorkspaceContext";
 import { api } from "../../../../lib/api";
 import CandidateCountsSection from "./CandidateCountsSection";
 
-// Vertical reservation categories, v1 (resolutions §OD-1). Kept in sync with
-// the `reservation_categories` seed in migration 216 — do not add PwBD /
-// ex-servicemen / domicile here (separate horizontal dimension, later).
+// Vertical reservation categories (resolutions §OD-1; seed in migration 216).
+// Horizontal codes (pwbd_1..pwbd_5, esm — migration 318) are accepted by the
+// API but not entered from this quick-entry form; use the CMS or bulk import.
 const CATEGORIES = [
   { code: "general", label: "General" },
   { code: "ews", label: "EWS" },
@@ -28,11 +28,29 @@ function TrustBadge({ status }) {
 
 const EI_BASE = "/api/admin/exam-intelligence";
 const CMS_BASE = "/api/admin/exam-intelligence-cms";
+const STREAMS_BASE = "/api/admin/exam-eligibility/exams";
+
+// EI-VC-2 VC-D6: the basis of every marks value on a cutoff row.
+const SCORE_BASES = [
+  { value: "raw", label: "Raw marks" },
+  { value: "normalised", label: "Normalised marks" },
+];
 
 const emptyCutoffRow = () => ({ marks: "", max_marks: "" });
 const emptyCutoffMap = () =>
   Object.fromEntries(CATEGORIES.map((c) => [c.code, emptyCutoffRow()]));
 const emptyVacancyMap = () => Object.fromEntries(CATEGORIES.map((c) => [c.code, ""]));
+const emptyForm = () => ({
+  exam_phase_id: "",
+  stream_id: "",
+  score_basis: "raw",
+  vacancies: "",
+  vacancy_by_category: emptyVacancyMap(),
+  cutoff_by_category: emptyCutoffMap(),
+  difficulty_level: "stable",
+  difficulty_basis: "",
+  source_url: "",
+});
 
 // Lifecycle actions matching the DB transition matrix (migration 216):
 // draft -> pending_review -> reviewed -> locked, with locked -> reviewed
@@ -240,15 +258,11 @@ export default function CompetitionPanel() {
   const [busyId, setBusyId] = useState(null);
 
   const [adding, setAdding] = useState(false);
-  const [form, setForm] = useState({
-    exam_phase_id: "",
-    vacancies: "",
-    vacancy_by_category: emptyVacancyMap(),
-    cutoff_by_category: emptyCutoffMap(),
-    difficulty_level: "stable",
-    difficulty_basis: "",
-    source_url: "",
-  });
+  const [form, setForm] = useState(emptyForm);
+  // Streams of this exam (RBI DR-General / DEPR, SSC post groups, ...). A row
+  // with no stream is exam-wide. Background read: when it fails the panel
+  // still works, offering exam-wide rows only.
+  const [streams, setStreams] = useState([]);
   const [savingNew, setSavingNew] = useState(false);
   const isPhaseScoped = !!form.exam_phase_id;
   const [reopenNotes, setReopenNotes] = useState({});
@@ -271,6 +285,19 @@ export default function CompetitionPanel() {
   }, [exam?.id, cycle?.id]);
 
   useEffect(() => { load(); }, [load]);
+
+  useEffect(() => {
+    let cancelled = false;
+    setStreams([]);
+    if (!exam?.id) return undefined;
+    api
+      .get(`${STREAMS_BASE}/${encodeURIComponent(exam.id)}/streams`)
+      .then((d) => !cancelled && setStreams(d?.streams || []))
+      .catch(() => !cancelled && setStreams([]));
+    return () => {
+      cancelled = true;
+    };
+  }, [exam?.id]);
 
   async function advanceMetric(metric) {
     const action = NEXT_ACTION[metric.reviewer_status];
@@ -314,8 +341,10 @@ export default function CompetitionPanel() {
         exam_id: exam?.id || null,
         exam_cycle_id: cycle?.id || null,
       };
+      if (form.stream_id) payload.stream_id = form.stream_id;
       if (form.exam_phase_id) {
         payload.exam_phase_id = form.exam_phase_id;
+        payload.score_basis = form.score_basis;
         const cutoff_by_category = {};
         for (const c of CATEGORIES) {
           const row = form.cutoff_by_category[c.code];
@@ -350,11 +379,7 @@ export default function CompetitionPanel() {
         payload,
       });
       setAdding(false);
-      setForm({
-        exam_phase_id: "", vacancies: "",
-        vacancy_by_category: emptyVacancyMap(), cutoff_by_category: emptyCutoffMap(),
-        difficulty_level: "stable", difficulty_basis: "", source_url: "",
-      });
+      setForm(emptyForm());
       await load();
     } catch (e) {
       setError(e?.message || "Failed to save metric");
@@ -440,6 +465,37 @@ export default function CompetitionPanel() {
                 ))}
               </select>
             </div>
+            {streams.length > 0 && (
+              <div className="field">
+                <div className="field-lbl">Stream (leave unset for exam-wide)</div>
+                <select
+                  className="input"
+                  data-testid="competition-stream-select"
+                  value={form.stream_id}
+                  onChange={(e) => setForm((f) => ({ ...f, stream_id: e.target.value }))}
+                >
+                  <option value="">— exam-wide —</option>
+                  {streams.map((s) => (
+                    <option key={s.id} value={s.id}>{s.name || s.stream_key}</option>
+                  ))}
+                </select>
+              </div>
+            )}
+            {isPhaseScoped && (
+              <div className="field">
+                <div className="field-lbl">Marks basis</div>
+                <select
+                  className="input"
+                  data-testid="competition-score-basis-select"
+                  value={form.score_basis}
+                  onChange={(e) => setForm((f) => ({ ...f, score_basis: e.target.value }))}
+                >
+                  {SCORE_BASES.map((b) => (
+                    <option key={b.value} value={b.value}>{b.label}</option>
+                  ))}
+                </select>
+              </div>
+            )}
             <div className="field">
               <div className="field-lbl">Source URL</div>
               <input

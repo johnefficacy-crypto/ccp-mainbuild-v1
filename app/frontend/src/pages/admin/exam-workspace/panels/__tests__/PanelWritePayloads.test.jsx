@@ -369,4 +369,69 @@ describe("CompetitionPanel.saveMetric", () => {
     expect(body.payload.cutoff_by_category).toBeUndefined();
     expect(body.payload.difficulty_assessment).toBeUndefined();
   });
+
+  // EI-VC-2: stream_id (VC-D2) and score_basis (VC-D6) inputs.
+  describe("EI-VC-2 stream + marks basis", () => {
+    const STREAMS = [
+      { id: "st-gen", stream_key: "dr-general", name: "DR General" },
+      { id: "st-depr", stream_key: "dr-depr", name: "DR DEPR" },
+    ];
+    beforeEach(() => {
+      useExamWorkspace.mockReturnValue({
+        exam: { id: "exam-1" },
+        cycle: { id: "cyc-1", cycle_name: "2026" },
+        phases: [{ id: "phase-1", phase_name: "Phase I" }],
+      });
+      api.get.mockImplementation((url) => {
+        const u = String(url);
+        if (u.includes("/exam-eligibility/exams/exam-1/streams")) return Promise.resolve({ streams: STREAMS });
+        if (u.includes("/candidate-counts")) return Promise.resolve({ items: [] });
+        return Promise.resolve(compResponse);
+      });
+    });
+
+    test("phase cutoff sends stream_id and score_basis", async () => {
+      render(<CompetitionPanel />);
+      fireEvent.click(await screen.findByRole("button", { name: "Add competition metric" }));
+      fireEvent.change(await screen.findByTestId("competition-stream-select"), { target: { value: "st-depr" } });
+      fireEvent.change(screen.getByTestId("competition-phase-select"), { target: { value: "phase-1" } });
+      fireEvent.change(screen.getByTestId("competition-score-basis-select"), { target: { value: "normalised" } });
+      fireEvent.change(screen.getByTestId("cutoff-marks-general"), { target: { value: "70" } });
+      fireEvent.click(screen.getByRole("button", { name: "Save as draft" }));
+
+      await waitFor(() => expect(api.post).toHaveBeenCalled());
+      const body = lastPostBody();
+      expect(body.payload.stream_id).toBe("st-depr");
+      expect(body.payload.score_basis).toBe("normalised");
+      expect(body.payload.cutoff_by_category).toEqual({ general: { marks: 70 } });
+    });
+
+    test("cycle-level row sends stream_id, no score_basis; exam-wide sends neither", async () => {
+      render(<CompetitionPanel />);
+      fireEvent.click(await screen.findByRole("button", { name: "Add competition metric" }));
+      expect(screen.queryByTestId("competition-score-basis-select")).not.toBeInTheDocument();
+      fireEvent.change(await screen.findByTestId("competition-stream-select"), { target: { value: "st-gen" } });
+      fireEvent.change(screen.getByTestId("vacancy-general"), { target: { value: "20" } });
+      fireEvent.click(screen.getByRole("button", { name: "Save as draft" }));
+      await waitFor(() => expect(api.post).toHaveBeenCalled());
+      expect(lastPostBody().payload.stream_id).toBe("st-gen");
+      expect(lastPostBody().payload.score_basis).toBeUndefined();
+    });
+
+    test("no stream selector when the exam has no streams or the read fails", async () => {
+      api.get.mockImplementation((url) => {
+        const u = String(url);
+        if (u.includes("/streams")) return Promise.reject(new Error("forbidden"));
+        if (u.includes("/candidate-counts")) return Promise.resolve({ items: [] });
+        return Promise.resolve(compResponse);
+      });
+      render(<CompetitionPanel />);
+      fireEvent.click(await screen.findByRole("button", { name: "Add competition metric" }));
+      expect(screen.queryByTestId("competition-stream-select")).not.toBeInTheDocument();
+      fireEvent.change(screen.getByTestId("vacancy-general"), { target: { value: "20" } });
+      fireEvent.click(screen.getByRole("button", { name: "Save as draft" }));
+      await waitFor(() => expect(api.post).toHaveBeenCalled());
+      expect(lastPostBody().payload.stream_id).toBeUndefined();
+    });
+  });
 });

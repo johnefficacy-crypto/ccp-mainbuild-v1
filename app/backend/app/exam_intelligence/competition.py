@@ -4,9 +4,9 @@ Reads ``exam_competition_metrics`` rows that have cleared review
 (``reviewer_status in ('reviewed', 'locked')``) and shapes them into the
 time series the aspirant-facing Exam Intelligence page consumes:
 
-* ``competition_series``  - one row per (cycle, phase) with vacancy,
-  applicant count, selection ratio and the raw cutoff / difficulty
-  payloads.
+* ``competition_series``  - one row per (cycle, phase, stream) with
+  vacancy, applicant count, selection ratio and the raw cutoff /
+  difficulty payloads. ``stream_id`` NULL = exam-wide (EI-VC-2 VC-D2).
 * ``cutoff_series``       - flattened {category -> [{year, marks, phase}]}
   built from the ``cutoff_trend`` jsonb. Convention for the jsonb shape::
 
@@ -92,12 +92,27 @@ def _load_phases(supabase: Any, exam_id: str) -> dict[str, dict[str, Any]]:
     return {r["id"]: r for r in rows if r.get("id")}
 
 
+def _load_streams(supabase: Any, exam_id: str) -> dict[str, dict[str, Any]]:
+    rows = _safe(
+        lambda: (
+            supabase.table("exam_streams")
+            .select("id, exam_id, stream_key, name")
+            .eq("exam_id", exam_id)
+            .limit(200)
+            .execute()
+            .data
+        ),
+        default=[],
+    ) or []
+    return {r["id"]: r for r in rows if r.get("id")}
+
+
 def _load_metrics(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
     rows = _safe(
         lambda: (
             supabase.table("exam_competition_metrics")
             .select(
-                "id, exam_id, exam_cycle_id, exam_phase_id, "
+                "id, exam_id, exam_cycle_id, exam_phase_id, stream_id, score_basis, "
                 "vacancy_total, vacancy_by_category, applicant_count, "
                 "selection_ratio, cutoff_trend, difficulty_trend, "
                 "cutoff_by_category, difficulty_assessment, metric_kind, "
@@ -148,14 +163,18 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
         return []
     cycles = _load_cycles(supabase, exam_id)
     phases = _load_phases(supabase, exam_id)
+    streams = _load_streams(supabase, exam_id)
 
-    merged: dict[tuple[Any, Any], dict[str, Any]] = {}
+    # Merge key (cycle, phase, stream): two streams of one phase are two
+    # entries, never one (EI-VC-2). stream None = exam-wide.
+    merged: dict[tuple[Any, Any, Any], dict[str, Any]] = {}
 
-    def _entry(cycle_id: Any, phase_id: Any) -> dict[str, Any]:
-        key = (cycle_id, phase_id)
+    def _entry(cycle_id: Any, phase_id: Any, stream_id: Any = None) -> dict[str, Any]:
+        key = (cycle_id, phase_id, stream_id)
         if key not in merged:
             cycle = cycles.get(cycle_id or "")
             phase = phases.get(phase_id or "")
+            stream = streams.get(stream_id or "")
             merged[key] = {
                 "id": None,
                 "cycle_id": cycle_id,
@@ -166,6 +185,10 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
                 "phase_name": (phase or {}).get("phase_name"),
                 "phase_slug": (phase or {}).get("phase_slug"),
                 "phase_order": (phase or {}).get("phase_order"),
+                "stream_id": stream_id,
+                "stream_key": (stream or {}).get("stream_key"),
+                "stream_name": (stream or {}).get("name"),
+                "score_basis": None,
                 "vacancy_total": None,
                 "vacancy_by_category": {},
                 "applicant_count": None,
@@ -191,8 +214,9 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
     for row in metrics:
         kind = row.get("metric_kind")
         cycle_id = row.get("exam_cycle_id")
+        stream_id = row.get("stream_id")
         if kind == "cycle_summary":
-            e = _entry(cycle_id, None)
+            e = _entry(cycle_id, None, stream_id)
             e["id"] = row.get("id")
             e["vacancy_total"] = row.get("vacancy_total")
             e["vacancy_by_category"] = row.get("vacancy_by_category") or {}
@@ -202,17 +226,19 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
             e["source_basis"] = row.get("source_basis")
             e["confidence_score"] = row.get("confidence_score")
             e["reviewer_status"] = row.get("reviewer_status")
-            # Also project onto every phase entry already seen for this cycle
-            # so phase rows keep vacancy visibility (vacancy is cycle-level).
-            for (c_id, p_id), other in merged.items():
-                if c_id == cycle_id and p_id is not None:
+            # Also project onto every phase entry already seen for this
+            # (cycle, stream) so phase rows keep vacancy visibility (vacancy
+            # is cycle-level, per stream).
+            for (c_id, p_id, s_id), other in merged.items():
+                if c_id == cycle_id and p_id is not None and s_id == stream_id:
                     other["vacancy_total"] = e["vacancy_total"]
                     other["vacancy_by_category"] = e["vacancy_by_category"]
                     other["applicant_count"] = e["applicant_count"]
                     other["selection_ratio"] = e["selection_ratio"]
                     other["competition_pressure_score"] = e["competition_pressure_score"]
         elif kind == "phase_cutoff":
-            e = _entry(cycle_id, row.get("exam_phase_id"))
+            e = _entry(cycle_id, row.get("exam_phase_id"), stream_id)
+            e["score_basis"] = row.get("score_basis")
             e["cutoff_trend"] = row.get("cutoff_trend") or {}
             e["difficulty_trend"] = row.get("difficulty_trend") or {}
             e["cutoff_by_category"] = row.get("cutoff_by_category") or {}
@@ -222,8 +248,9 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
                 e["source_basis"] = row.get("source_basis")
                 e["confidence_score"] = row.get("confidence_score")
                 e["reviewer_status"] = row.get("reviewer_status")
-            # Inherit vacancy from an already-merged cycle_summary sibling.
-            sibling = merged.get((cycle_id, None))
+            # Inherit vacancy from an already-merged cycle_summary sibling of
+            # the same stream.
+            sibling = merged.get((cycle_id, None, stream_id))
             if sibling:
                 e["vacancy_total"] = sibling["vacancy_total"]
                 e["vacancy_by_category"] = sibling["vacancy_by_category"]
@@ -269,9 +296,9 @@ def competition_series(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
         e["ratio_denominator"] = denom_label
         e["selection_rate"], e["candidates_per_vacancy"] = derive_rates(e.get("vacancy_total"), denom_value)
 
-    def _sort_key(r: dict[str, Any]) -> tuple[int, str]:
+    def _sort_key(r: dict[str, Any]) -> tuple[int, str, str]:
         year = r.get("cycle_year")
-        return (int(year) if isinstance(year, int) else -1, r.get("phase_slug") or "")
+        return (int(year) if isinstance(year, int) else -1, r.get("phase_slug") or "", r.get("stream_key") or "")
 
     out.sort(key=_sort_key)
     return out
@@ -306,6 +333,10 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
             "phase_slug": phase_slug,
             "phase_name": row.get("phase_name"),
             "phase_order": row.get("phase_order"),
+            "stream_id": row.get("stream_id"),
+            "stream_key": row.get("stream_key"),
+            "stream_name": row.get("stream_name"),
+            "score_basis": row.get("score_basis"),
         }
         by_cat = row.get("cutoff_by_category") or {}
         if isinstance(by_cat, dict) and by_cat:
@@ -319,6 +350,16 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
                 max_marks = _coerce_number(val.get("max_marks"))
                 if max_marks is not None:
                     point["max_marks"] = max_marks
+                sections = val.get("sections")
+                if isinstance(sections, dict):
+                    clean = {
+                        str(label): n
+                        for label, n in ((k, _coerce_number(v)) for k, v in sections.items())
+                        if n is not None
+                    }
+                    if clean:
+                        point["sections"] = clean
+                point["qualifying_only"] = val.get("qualifying_only") is True
                 out.setdefault(str(category).lower(), []).append(point)
             continue
         trend = row.get("cutoff_trend") or {}
@@ -337,7 +378,7 @@ def cutoff_series(series: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]
                 {"year": year, "marks": marks, **phase}
             )
     for points in out.values():
-        points.sort(key=lambda p: (p.get("year") or 0, p.get("phase_slug") or ""))
+        points.sort(key=lambda p: (p.get("year") or 0, p.get("phase_slug") or "", p.get("stream_key") or ""))
     return out
 
 
@@ -382,20 +423,28 @@ def vacancy_series(series: list[dict[str, Any]]) -> dict[str, Any]:
 
     When multiple phases exist for the same cycle we collapse on the
     earliest phase row (vacancy is a cycle-level figure, not a phase-level
-    one — duplicates would double-count).
+    one — duplicates would double-count). Streams are kept apart: one point
+    per (cycle, stream), each carrying ``stream_id``/``stream_key``/
+    ``stream_name`` (None = exam-wide). A cycle with no figure has no point —
+    never a 0.
     """
     seen_cycles: set[Any] = set()
     total_points: list[dict[str, Any]] = []
     by_cat: dict[str, list[dict[str, Any]]] = {}
 
     for row in series:
-        cycle_id = row.get("cycle_id")
+        cycle_key = (row.get("cycle_id"), row.get("stream_id"))
         year = row.get("cycle_year")
-        if year is None or cycle_id in seen_cycles:
+        if year is None or cycle_key in seen_cycles:
             continue
-        seen_cycles.add(cycle_id)
+        seen_cycles.add(cycle_key)
+        stream = {
+            "stream_id": row.get("stream_id"),
+            "stream_key": row.get("stream_key"),
+            "stream_name": row.get("stream_name"),
+        }
         if row.get("vacancy_total") is not None:
-            total_points.append({"year": year, "count": int(row["vacancy_total"])})
+            total_points.append({"year": year, "count": int(row["vacancy_total"]), **stream})
         cat_map = row.get("vacancy_by_category") or {}
         if isinstance(cat_map, dict):
             for category, raw in cat_map.items():
@@ -403,10 +452,10 @@ def vacancy_series(series: list[dict[str, Any]]) -> dict[str, Any]:
                 if count is None:
                     continue
                 by_cat.setdefault(str(category).lower(), []).append(
-                    {"year": year, "count": int(count)}
+                    {"year": year, "count": int(count), **stream}
                 )
 
-    total_points.sort(key=lambda p: p.get("year") or 0)
+    total_points.sort(key=lambda p: (p.get("year") or 0, p.get("stream_key") or ""))
     for points in by_cat.values():
-        points.sort(key=lambda p: p.get("year") or 0)
+        points.sort(key=lambda p: (p.get("year") or 0, p.get("stream_key") or ""))
     return {"total": total_points, "by_category": by_cat}

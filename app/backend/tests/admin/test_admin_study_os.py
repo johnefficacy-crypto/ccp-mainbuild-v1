@@ -2304,6 +2304,11 @@ def _seed_cms_with_pyq_and_competition(sb: ExtSBStub) -> None:
     """Extends ``_seed_cms`` with one pyq paper/question/option + one
     competition_metric row, for PATCH coverage."""
     _seed_cms(sb)
+    # Category codes are validated against the active DB set (EI-VC-2 VC-D4).
+    sb.db.setdefault("reservation_categories", []).extend(
+        {"id": f"rc-{code}", "code": code, "is_active": True}
+        for code in ("general", "ews", "obc", "sc", "st")
+    )
     sb.db.setdefault("exam_competition_metrics", []).append(
         {
             "id": "cm-1",
@@ -2599,16 +2604,22 @@ def test_cms_bulk_import_supports_competition_metrics():
             "reason": "bulk-loading 3 cycles of cutoff history",
             "entity": "exam-competition-metrics",
             "rows": [
-                {"exam_id": "exam-1", "vacancy_total": 100, "cutoff_trend": {"general": 90}},
-                {"exam_id": "exam-1", "vacancy_total": 110, "cutoff_trend": {"general": 92}},
-                {"exam_id": "exam-nope", "vacancy_total": 120},  # bad FK
+                {"exam_id": "exam-1", "exam_cycle_id": "cyc-2024", "vacancy_total": 100},
+                {"exam_id": "exam-1", "exam_cycle_id": "cyc-2023", "vacancy_total": 110},
+                {"exam_id": "exam-nope", "exam_cycle_id": "cyc-2024", "vacancy_total": 120},  # bad FK
+                {"exam_id": "exam-1", "vacancy_total": 130},  # no cycle anchor (OD-11)
             ],
         },
     )
     assert r.status_code == 200
     body = r.json()
     assert body["ok_count"] == 2
-    assert body["error_count"] == 1
+    assert body["error_count"] == 2
+    # EI-VC-2 VC-D7: bulk rows get the single-create contract, never a
+    # metric_kind IS NULL legacy row.
+    imported = [m for m in sb.db["exam_competition_metrics"] if m.get("vacancy_total") in (100, 110)]
+    assert {m["metric_kind"] for m in imported} == {"cycle_summary"}
+    assert all(m["version_no"] == 1 and m["reviewer_status"] == "draft" for m in imported)
 
 
 # ════════════════════════════════════════════════════════════════════════
