@@ -1,0 +1,10 @@
+{
+    "exam_slug":  "sebi-grade-a",
+    "cycle_year":  2025,
+    "official_url":  "https://www.sebi.gov.in/sebi_data/careerfiles/oct-2025/1761782417659.pdf",
+    "pdf_filename":  "sebi_2025_notification.pdf",
+    "pdf_sha256":  "e2c5d6d11baeb12c5bdbd9392423f3670774b2118f4ba082e07aa90dec80cf09",
+    "page_count":  31,
+    "extracted_with":  "pdftotext -layout -enc UTF-8",
+    "downloaded_on":  "2026-12-04"
+}

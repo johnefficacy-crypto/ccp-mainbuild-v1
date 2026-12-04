@@ -1,0 +1,10 @@
+{
+    "exam_slug":  "ifsca-grade-a",
+    "cycle_year":  2025,
+    "official_url":  "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed02201c1f945\u0026fileName=IFSCA_RECRUITMENT_EXERCISE___RECRUITMENT_OF_OFFICER_GRADE_A__ASSISTANT_MANAGER___2025_20250910_1027.pdf",
+    "pdf_filename":  "IFSCA_RECRUITMENT_EXERCISE___RECRUITMENT_OF_OFFICER_GRADE_A__ASSISTANT_MANAGER___2025_20250910_1027.pdf",
+    "pdf_sha256":  "26d09929e43f90de96bc00ab8aac5f9ed1adc594b3303fd11e9b2c1115b39780",
+    "page_count":  32,
+    "extracted_with":  "pdftotext -layout -enc UTF-8",
+    "downloaded_on":  "2026-12-04"
+}
