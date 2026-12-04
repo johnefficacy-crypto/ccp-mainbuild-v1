@@ -3045,12 +3045,15 @@ def _validate_competition_stream(supabase, row: dict[str, Any]) -> None:
         raise HTTPException(status_code=422, detail="stream_id does not belong to exam_id")
 
 
-def _prepare_competition_create(supabase, payload: dict[str, Any], cache: dict | None = None) -> dict[str, Any]:
+def _prepare_competition_create(
+    supabase, payload: dict[str, Any], cache: dict | None = None, *, source_kind: str = "manual",
+) -> dict[str, Any]:
     """The single create contract shared by POST /exam-competition-metrics and
     the /bulk-import entity (VC-D7). Filters to the allowlist, requires the
     cycle anchor, validates values and stream, derives metric_kind from
     exam_phase_id, applies field ownership, and forces draft / version 1.
-    Raises HTTPException(422) on any violation."""
+    source_kind (column from migration 149) is set by the caller, never by the
+    client. Raises HTTPException(422) on any violation."""
     row = {k: v for k, v in payload.items() if k in _COMPETITION_FIELDS}
     if not row.get("stream_id"):
         row.pop("stream_id", None)
@@ -3074,19 +3077,17 @@ def _prepare_competition_create(supabase, payload: dict[str, Any], cache: dict |
             raise HTTPException(status_code=422, detail="A cycle-level (no exam_phase_id) row is cycle_summary and cannot carry cutoff/difficulty fields")
     row["reviewer_status"] = "draft"
     row["version_no"] = 1
+    row["source_kind"] = source_kind
     return row
 
 
 def _bulk_prepare_competition_row(supabase, row: dict[str, Any], cache: dict) -> tuple[dict | None, str | None]:
     """/bulk-import hook for exam-competition-metrics: the same contract as the
-    single create, plus a bulk_import provenance marker in metadata (the table
-    has no source_kind column)."""
+    single create, with source_kind='bulk_import'."""
     try:
-        prepared = _prepare_competition_create(supabase, row, cache)
+        prepared = _prepare_competition_create(supabase, row, cache, source_kind="bulk_import")
     except HTTPException as exc:
         return None, str(exc.detail)
-    metadata = prepared.get("metadata") if isinstance(prepared.get("metadata"), dict) else {}
-    prepared["metadata"] = {**metadata, "source_kind": "bulk_import"}
     return prepared, None
 
 

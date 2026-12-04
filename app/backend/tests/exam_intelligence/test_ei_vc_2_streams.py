@@ -122,6 +122,13 @@ def test_two_streams_of_one_exam_cycle_phase_are_both_accepted():
     assert sorted(r["stream_id"] for r in rows) == ["st-depr", "st-gen"]
     assert {r["metric_kind"] for r in rows} == {"phase_cutoff"}
     assert {r["reviewer_status"] for r in rows} == {"draft"}
+    assert {r["source_kind"] for r in rows} == {"manual"}
+
+
+def test_client_cannot_supply_source_kind():
+    sb = _UniqueSB(_db())
+    assert _create(_client(sb), {**_cutoff_payload("st-gen"), "source_kind": "auto_extracted"}).status_code == 200
+    assert sb.db["exam_competition_metrics"][0]["source_kind"] == "manual"
 
 
 def test_duplicate_working_row_for_same_stream_is_rejected():
@@ -279,7 +286,8 @@ def test_bulk_rows_get_the_single_create_contract():
     rows = sb.db["exam_competition_metrics"]
     assert [r["metric_kind"] for r in rows] == ["phase_cutoff", "phase_cutoff", "cycle_summary"]
     assert all(r["reviewer_status"] == "draft" and r["version_no"] == 1 for r in rows)
-    assert all(r["metadata"]["source_kind"] == "bulk_import" for r in rows)
+    assert all(r["source_kind"] == "bulk_import" for r in rows)
+    assert all("source_kind" not in (r.get("metadata") or {}) for r in rows)
     assert rows[2]["metadata"]["note"] == "official notification"
 
 

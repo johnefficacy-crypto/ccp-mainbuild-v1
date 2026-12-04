@@ -21,7 +21,9 @@
 -- Beyond the stream predicate, two bodies carry one further change each,
 -- both required for correctness once streams and horizontal codes exist:
 --   * reopen-for-edit copies stream_id and score_basis into the draft clone
---     (otherwise a reopened stream row would land in the exam-wide scope);
+--     (otherwise a reopened stream row would land in the exam-wide scope),
+--     and source_kind (149's column, omitted by 216's clone, which reset
+--     every reopened revision to the 'manual' default);
 --   * the review RPC's vacancy-sum rule sums vertical codes only (PwBD/ESM
 --     counts overlap the vertical split and would otherwise trip
 --     vacancy_sum_exceeds_total).
@@ -435,14 +437,14 @@ begin
         vacancy_total, vacancy_by_category, applicant_count, selection_ratio,
         cutoff_trend, difficulty_trend, cutoff_by_category, difficulty_assessment,
         competition_pressure_score, breakdown_complete,
-        source_basis, confidence_score, evidence_count, reviewer_status,
+        source_basis, source_kind, confidence_score, evidence_count, reviewer_status,
         version_no, supersedes_id, metadata
     ) values (
         v_pub.exam_id, v_pub.exam_cycle_id, v_pub.exam_phase_id, v_pub.stream_id, v_pub.score_basis, v_pub.metric_kind,
         v_pub.vacancy_total, v_pub.vacancy_by_category, v_pub.applicant_count, v_pub.selection_ratio,
         v_pub.cutoff_trend, v_pub.difficulty_trend, v_pub.cutoff_by_category, v_pub.difficulty_assessment,
         v_pub.competition_pressure_score, v_pub.breakdown_complete,
-        v_pub.source_basis, v_pub.confidence_score, 0, 'draft',
+        v_pub.source_basis, v_pub.source_kind, v_pub.confidence_score, 0, 'draft',
         v_next_version, v_pub.id, v_pub.metadata || jsonb_build_object('reopen_notes', p_reviewer_notes)
     ) returning * into v_new;
 

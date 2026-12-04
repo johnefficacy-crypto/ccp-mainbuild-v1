@@ -1,18 +1,38 @@
-"""Behavioural integration test for migration 318 (EI-VC-2).
+"""Behavioural integration test for migration 318 (EI-VC-2), on the full chain.
 
-Applies 055 -> 216 -> 318 (and 318 a second time, for idempotency) to a fresh
-Postgres database on top of minimal stub prerequisites, then exercises what
-reading the SQL cannot prove:
+Applies, in numeric order, every migration that touches
+exam_competition_metrics, exam_competition_metric_evidence,
+reservation_categories, exam_streams or exam_cycle_streams (``_CHAIN``, found
+with ``grep -l`` over app/supabase/migrations), then 318 a second time for
+idempotency, to a fresh Postgres database on top of ``_STUB``. Then exercises
+what reading the SQL cannot prove:
 
 * two streams of one (exam, cycle, phase) coexist as working and published
   rows; a second working row for the same stream is a unique violation;
 * a stream of another exam is refused by trg_ecm_check_stream;
 * score_basis outside raw|normalised is refused;
 * the review RPC publishes per stream (both stay current) and reopen-for-edit
-  keeps stream_id/score_basis and chains version_no per stream;
+  keeps stream_id/score_basis/source_kind and chains version_no per stream;
 * published rows freeze stream_id and score_basis;
 * the vacancy sum rule ignores horizontal codes but still enforces the
-  vertical split.
+  vertical split;
+* a row prepared by the CMS bulk path persists source_kind='bulk_import';
+* RLS stays enabled on exam_competition_metrics after the whole chain.
+
+Stubs (_STUB) - only objects the chain references but does not create:
+  roles anon / authenticated / service_role; extension pgcrypto;
+  auth.users, auth.uid();
+  public.tg_set_updated_at();
+  tables profiles, exam_families, organizations, exams, exam_cycles,
+  exam_phases, exam_phase_sections, exam_topic_coverage,
+  exam_topic_score_snapshots, exam_policy_updates, exam_eligibility_rules,
+  pyq_questions, pyq_options, pyq_question_topic_tags,
+  syllabus_topic_mentions, source_registry, document_assets,
+  admin_audit_logs - each with only the columns the chain reads or writes.
+Created by the chain itself (not stubbed): exam_competition_metrics (055),
+extraction_runs (149), is_admin() (151), reservation_categories and
+exam_competition_metric_evidence (216), exam_candidate_counts (219),
+exam_streams and exam_cycle_streams (242).
 
 Runs in CI on the backend job's Postgres service (``EWP_PG_DSN``): it creates
 and drops its own ``ei_vc2_it`` database on that server, so it never touches
@@ -20,6 +40,7 @@ the EWP database. Skips when no database is configured.
 """
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
@@ -28,10 +49,21 @@ from urllib.parse import urlsplit, urlunsplit
 
 import pytest
 
+from app.api import admin_exam_intel_cms as cms_api
+from tests.persona_questions._stub import SBStub
+
 _DSN = os.environ.get("EWP_PG_DSN")
 _PSQL = shutil.which("psql")
 _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _DB = "ei_vc2_it"
+_TABLES = (
+    "exam_competition_metrics", "exam_competition_metric_evidence",
+    "reservation_categories", "exam_streams", "exam_cycle_streams",
+)
+_CHAIN = (
+    "055", "057", "116", "149", "151", "195", "216", "219",
+    "242", "244", "248", "312", "318",
+)
 
 pytestmark = pytest.mark.skipif(
     not (_DSN and _PSQL),
@@ -44,16 +76,27 @@ do $$ begin create role anon; exception when duplicate_object then null; end $$;
 do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
 do $$ begin create role service_role; exception when duplicate_object then null; end $$;
 create schema if not exists auth;
+create table auth.users (id uuid primary key default gen_random_uuid(), raw_app_meta_data jsonb default '{}');
 create or replace function auth.uid() returns uuid language sql as $fn$ select null::uuid $fn$;
 create table public.profiles (id uuid primary key default gen_random_uuid(), is_admin boolean default false);
-create or replace function public.is_admin(uuid) returns boolean language sql as $fn$ select false $fn$;
-create table public.exams (id uuid primary key default gen_random_uuid(), slug text);
-create table public.exam_cycles (id uuid primary key default gen_random_uuid(), exam_id uuid references public.exams(id), year int);
-create table public.exam_streams (id uuid primary key default gen_random_uuid(), exam_id uuid not null references public.exams(id), stream_key text not null, name text not null, is_active boolean default true);
-create table public.exam_phases (id uuid primary key default gen_random_uuid(), exam_id uuid references public.exams(id), exam_cycle_id uuid references public.exam_cycles(id), phase_slug text, stream_id uuid references public.exam_streams(id));
+create table public.exam_families (id uuid primary key default gen_random_uuid(), slug text unique, name text, metadata jsonb not null default '{}');
+create table public.organizations (id uuid primary key default gen_random_uuid(), name text, type text, metadata jsonb not null default '{}', updated_at timestamptz default now());
+create table public.exams (id uuid primary key default gen_random_uuid(), slug text unique, name text, exam_type text, exam_family_id uuid references public.exam_families(id), conducting_organization_id uuid references public.organizations(id), management_mode text, cadence text, is_active boolean default true, description text, metadata jsonb not null default '{}', updated_at timestamptz default now());
+create table public.exam_cycles (id uuid primary key default gen_random_uuid(), exam_id uuid references public.exams(id), year int, cycle_name text, reviewer_status text, reviewed_by uuid, reviewed_at timestamptz, notification_date date, application_start date, application_end date, exam_start date, source_url text, updated_at timestamptz default now());
+create table public.exam_phases (id uuid primary key default gen_random_uuid(), exam_id uuid references public.exams(id), exam_cycle_id uuid references public.exam_cycles(id), phase_slug text);
 create table public.source_registry (id uuid primary key default gen_random_uuid(), is_active boolean, is_verified boolean, discovery_only boolean, source_type text);
 create table public.document_assets (id uuid primary key default gen_random_uuid());
 create table public.admin_audit_logs (id uuid primary key default gen_random_uuid(), actor_id uuid, actor_email text, admin_user_id uuid, action text, entity_type text, entity_id text, old_value jsonb, new_value jsonb, notes text);
+create or replace function public.tg_set_updated_at() returns trigger language plpgsql as $fn$ begin new.updated_at = now(); return new; end $fn$;
+create table public.exam_policy_updates (id uuid primary key default gen_random_uuid(), exam_id uuid, reviewer_status text, source_type text);
+create table public.exam_topic_coverage (id uuid primary key default gen_random_uuid(), exam_id uuid, exam_cycle_id uuid, exam_phase_id uuid, topic_id uuid, section_id uuid, reviewer_status text);
+create table public.exam_topic_score_snapshots (id uuid primary key default gen_random_uuid(), status text);
+create table public.pyq_questions (id uuid primary key default gen_random_uuid());
+create table public.pyq_options (id uuid primary key default gen_random_uuid());
+create table public.pyq_question_topic_tags (id uuid primary key default gen_random_uuid());
+create table public.syllabus_topic_mentions (id uuid primary key default gen_random_uuid());
+create table public.exam_phase_sections (id uuid primary key default gen_random_uuid(), exam_phase_id uuid references public.exam_phases(id), subject_id uuid, section_label text);
+create table public.exam_eligibility_rules (id uuid primary key default gen_random_uuid(), exam_id uuid references public.exams(id), scope text, rule_type text, reviewer_status text);
 """
 
 _E1 = "00000000-0000-0000-0000-0000000000e1"
@@ -77,10 +120,10 @@ insert into exam_streams(id, exam_id, stream_key, name) values
   ('{_S2}', '{_E1}', 'dr-depr', 'DR DEPR'),
   ('{_S3}', '{_E2}', 'x', 'X');
 insert into exam_competition_metrics
-  (id, exam_id, exam_cycle_id, exam_phase_id, stream_id, metric_kind, version_no, cutoff_by_category, source_basis)
+  (id, exam_id, exam_cycle_id, exam_phase_id, stream_id, metric_kind, version_no, cutoff_by_category, source_basis, source_kind)
 values
-  ('{_M1}', '{_E1}', '{_C1}', '{_P1}', '{_S1}', 'phase_cutoff', 1, '{{"general": {{"marks": 1}}}}', 'official'),
-  ('{_M2}', '{_E1}', '{_C1}', '{_P1}', '{_S2}', 'phase_cutoff', 1, '{{"general": {{"marks": 2}}}}', 'official');
+  ('{_M1}', '{_E1}', '{_C1}', '{_P1}', '{_S1}', 'phase_cutoff', 1, '{{"general": {{"marks": 1}}}}', 'official', 'manual'),
+  ('{_M2}', '{_E1}', '{_C1}', '{_P1}', '{_S2}', 'phase_cutoff', 1, '{{"general": {{"marks": 2}}}}', 'official', 'bulk_import');
 insert into exam_competition_metric_evidence
   (metric_id, claim_field, reservation_category_id, evidence_kind, evidence_url, claim_value)
 select m, 'cutoff_by_category', (select id from reservation_categories where code = 'general'),
@@ -124,13 +167,9 @@ def _database():
     _psql(f"drop database if exists {_DB}")
     _psql(f"create database {_DB}")
     _psql(_STUB, db=_DB)
-    for name in (
-        "055_exam_competition_metrics.sql",
-        "216_j3_competition_structure.sql",
-        "318_ei_vc_2_stream_cutoffs.sql",
-        "318_ei_vc_2_stream_cutoffs.sql",  # idempotent second apply
-    ):
-        _psql_file(_MIGRATIONS / name)
+    for number in (*_CHAIN, "318"):  # 318 twice: idempotent second apply
+        (path,) = _MIGRATIONS.glob(f"{number}_*.sql")
+        _psql_file(path)
     _psql(_FIXTURES, db=_DB)
     yield
     _psql(f"drop database if exists {_DB}")
@@ -141,6 +180,21 @@ def _review(metric_id: str, expected: str, new: str) -> str:
         f"select cms_review_competition_metric('{metric_id}', '{expected}', '{new}', null, '{_ACTOR}', 'a')->>'new_status'",
         db=_DB,
     ).stdout.strip()
+
+
+def test_chain_is_every_migration_touching_the_tables():
+    touching = sorted(
+        p.name.split("_", 1)[0] for p in _MIGRATIONS.glob("[0-9]*_*.sql")
+        if any(t in p.read_text() for t in _TABLES)
+    )
+    assert tuple(touching) == _CHAIN
+
+
+def test_rls_enabled_after_full_chain():
+    assert _psql(
+        "select relrowsecurity from pg_class where oid = 'public.exam_competition_metrics'::regclass",
+        db=_DB,
+    ).stdout.strip() == "t"
 
 
 def test_horizontal_categories_seeded():
@@ -200,6 +254,9 @@ def test_publish_per_stream_then_reopen_keeps_stream_and_freezes_published():
         db=_DB,
     ).stdout.strip()
     assert clone == f"{_S2}|raw|2"
+    assert _psql(
+        f"select source_kind from exam_competition_metrics where supersedes_id = '{_M2}'", db=_DB,
+    ).stdout.strip() == "bulk_import"
 
     _fails(f"update exam_competition_metrics set score_basis = 'normalised' where id = '{_M1}'", "published_row_immutable")
     _fails(f"update exam_competition_metrics set stream_id = '{_S2}' where id = '{_M1}'", "published_row_immutable")
@@ -238,3 +295,32 @@ def test_vacancy_sum_rule_still_enforces_vertical_split():
         f"select cms_review_competition_metric('{m}', 'pending_review', 'reviewed', null, '{_ACTOR}', 'a')",
         "vacancy_sum_exceeds_total",
     )
+
+
+def test_bulk_prepared_row_persists_source_kind_bulk_import():
+    rcs = _psql("select id, code, category_axis from reservation_categories where is_active", db=_DB).stdout
+    sb = SBStub({
+        "exams": [{"id": _E1}],
+        "exam_streams": [{"id": _S1, "exam_id": _E1}, {"id": _S2, "exam_id": _E1}],
+        "reservation_categories": [
+            {"id": i, "code": c, "category_axis": a, "is_active": True}
+            for i, c, a in (line.split("|") for line in rcs.splitlines())
+        ],
+    })
+    row, err = cms_api._bulk_prepare_competition_row(sb, {
+        "exam_id": _E1, "exam_cycle_id": _C1, "stream_id": _S2, "vacancy_total": 7,
+        "vacancy_by_category": {"general": 5, "pwbd_1": 1}, "source_basis": "official",
+    }, {})
+    assert err is None, err
+    assert "source_kind" not in (row.get("metadata") or {})
+    # Insert only the keys the API sends (as PostgREST does), so column
+    # defaults apply to everything else.
+    cols = ", ".join(row)
+    payload = json.dumps(row).replace("'", "''")
+    out = _psql(
+        f"insert into exam_competition_metrics ({cols}) "
+        f"select {cols} from jsonb_populate_record(null::exam_competition_metrics, '{payload}'::jsonb) "
+        "returning source_kind || '|' || metric_kind || '|' || reviewer_status",
+        db=_DB,
+    ).stdout.strip()
+    assert out == "bulk_import|cycle_summary|draft"

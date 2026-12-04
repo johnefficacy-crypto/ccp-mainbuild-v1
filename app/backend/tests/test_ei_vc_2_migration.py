@@ -75,11 +75,15 @@ def test_reopen_rpc_only_adds_stream_predicate_and_clone_columns():
     assert removed == {
         "        exam_id, exam_cycle_id, exam_phase_id, metric_kind,",
         "        v_pub.exam_id, v_pub.exam_cycle_id, v_pub.exam_phase_id, v_pub.metric_kind,",
+        "        source_basis, confidence_score, evidence_count, reviewer_status,",
+        "        v_pub.source_basis, v_pub.confidence_score, 0, 'draft',",
     }
     assert added == {
         "      and stream_id is not distinct from v_pub.stream_id",
         "        exam_id, exam_cycle_id, exam_phase_id, stream_id, score_basis, metric_kind,",
         "        v_pub.exam_id, v_pub.exam_cycle_id, v_pub.exam_phase_id, v_pub.stream_id, v_pub.score_basis, v_pub.metric_kind,",
+        "        source_basis, source_kind, confidence_score, evidence_count, reviewer_status,",
+        "        v_pub.source_basis, v_pub.source_kind, v_pub.confidence_score, 0, 'draft',",
     }
 
 
