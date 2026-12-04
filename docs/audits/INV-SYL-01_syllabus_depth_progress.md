@@ -97,7 +97,7 @@ File: `workbench/sql/INV-SYL-01_census.sql`. Structure:
 | B | exams with zero syllabus rows | no coverage AND no mentions |
 | C | % syllabus topics with ≥1 PYQ | link table **`pyq_question_topic_tags`** (`032:91-108`); raw and learner-gated counts (gate copied from `coverage.py:248-258`) |
 | D1–D4 | mastery rows per exam and per level; audit rows per level | D1 by the row's own `exam_id` (RPC rows are `NULL` — `145:96-97`), D2 by syllabus membership |
-| E | distinct users, classified by writer | see Q4.2; allowlist is **config-only** (`FF_MOCK_MASTERY_LIVE_USER_IDS`, `mastery_writer.py:543`) so the user list must be compared to the env value by the operator |
+| E | distinct users, rows classified by likely writer (evidence, not stored provenance) | see Q4.2; allowlist is **config-only** (`FF_MOCK_MASTERY_LIVE_USER_IDS`, `mastery_writer.py:543`) so the user list must be compared to the env value by the operator |
 | F | live RLS/policy/grant posture for Q5 | `pg_class.relrowsecurity`, `pg_policies`, `information_schema.role_table_grants` |
 
 Session-pooler safe: single `BEGIN TRANSACTION READ ONLY; … ROLLBACK;`, CTEs only, no temp tables, no `SET`.
