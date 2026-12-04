@@ -1,0 +1,1469 @@
+{
+  "pack_version": 1,
+  "exam_slug": "rbi-grade-b",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "RBI Grade B 2026",
+    "expected_notification_date": "2026-04-29"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/rbi-grade-b/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/rbi-grade-b/2026.txt",
+    "title": "Advt. No. RBISB/DA/01/2026-27 — Direct Recruitment for Officers in Grade 'B' (DR) (General/DEPR/DSIM), Panel Year 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 40,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "depr",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "dsim",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": null
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-04-02",
+        "born_on_or_before": "2005-04-01",
+        "age_as_on": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "have been born not earlier than April 02, 1996 and not later than April",
+      "clause_ref": "Para 4(a)",
+      "explainer": "You must be at least 21 and under 30 on 1 April 2026, so your date of birth must fall between 2 April 1996 and 1 April 2005, both dates included.",
+      "worked_example": "Asha, General, born 2 April 1996, is eligible (she turns 30 the day after the cut-off); Ravi, born 1 April 1996, turned 30 on 1 April 2026 and is not eligible without a relaxation."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe, if the posts are reserved for them.",
+      "clause_ref": "Para 4(b)(i)",
+      "explainer": "SC candidates get 5 extra years on the upper age limit, but only in a cadre that has posts reserved for SC.",
+      "worked_example": "An SC candidate born 2 April 1991 is eligible for General (which has SC posts)."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe, if the posts are reserved for them.",
+      "clause_ref": "Para 4(b)(i)",
+      "explainer": "ST candidates get 5 extra years on the upper age limit, but only in a cadre that has posts reserved for ST.",
+      "worked_example": "An ST candidate born 2 April 1991 is eligible for General and DEPR, but not DSIM, which has no ST posts."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of",
+      "clause_ref": "Para 4(b)(ii)",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit, but only in a cadre that has posts reserved for OBC.",
+      "worked_example": "An OBC (non-creamy layer) candidate born 2 April 1993 is eligible in all three cadres; one born 1 April 1993 is not."
+    },
+    {
+      "key": "relax_retrenched",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "retrenched bank / government employee",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of five years for ex-employees of banking institutions whose services had to be terminated",
+      "clause_ref": "Para 4(b)(iii)",
+      "explainer": "Ex-employees of banking institutions terminated for economy or liquidation, and retrenched government staff with a year's service who are registered with an Employment Exchange, get up to 5 extra years; check your own case against the notice.",
+      "worked_example": "Meera, General, born 2 April 1991, retrenched from a bank that went into liquidation and registered with an Employment Exchange, can claim up to 5 years; the engine flags this for her to check."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of five years in the case of ex-servicemen including Commissioned Officers and Emergency Commissioned Officers (ECOs)/Short Service Commissioned Officers (SSCOs)",
+      "clause_ref": "Para 4(b)(iv)-(v)",
+      "explainer": "Ex-servicemen (including ECOs/SSCOs) with at least five years of military service as on 1 April 2026 get 5 extra years; it does not apply if you were released at your own request.",
+      "worked_example": "Vikram, General, ex-serviceman with 6 years' service, born 2 April 1991, is eligible; born 1 April 1991 he is not."
+    },
+    {
+      "key": "relax_esm_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "will be eligible for grant of cumulative age-relaxation under both the categories.",
+      "clause_ref": "Para 4(b)(iv) with Note-I",
+      "explainer": "An SC ex-serviceman adds the 5-year ex-servicemen relaxation to the 5-year SC relaxation, where the cadre has SC posts.",
+      "worked_example": "An SC ex-serviceman born 2 April 1986 is eligible for General (5+5 = 10 years of relaxation); born a day earlier he is not."
+    },
+    {
+      "key": "relax_esm_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "will be eligible for grant of cumulative age-relaxation under both the categories.",
+      "clause_ref": "Para 4(b)(iv) with Note-I",
+      "explainer": "An ST ex-serviceman adds the 5-year ex-servicemen relaxation to the 5-year ST relaxation, where the cadre has ST posts.",
+      "worked_example": "An ST ex-serviceman born 2 April 1986 is eligible for General (5+5 = 10 years of relaxation); born a day earlier he is not."
+    },
+    {
+      "key": "relax_esm_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "will be eligible for grant of cumulative age-relaxation under both the categories.",
+      "clause_ref": "Para 4(b)(iv) with Note-I",
+      "explainer": "An OBC ex-serviceman adds the 5-year ex-servicemen relaxation to the 3-year OBC relaxation, where the cadre has OBC posts.",
+      "worked_example": "An OBC ex-serviceman born 2 April 1988 is eligible for General (3+5 = 8 years of relaxation); born a day earlier he is not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of 10 years in the case of Gen/ EWS PwBD candidates.",
+      "clause_ref": "Para 4(b)(vi)",
+      "explainer": "General PwBD candidates get a total of 10 years (already including any category relaxation), only in a cadre with PwBD posts reserved.",
+      "worked_example": "A General PwBD candidate born 2 April 1986 can apply for General or DSIM, which have PwBD posts; DEPR has none, so the relaxation does not apply there."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of 10 years in the case of Gen/ EWS PwBD candidates.",
+      "clause_ref": "Para 4(b)(vi)",
+      "explainer": "EWS PwBD candidates get a total of 10 years (already including any category relaxation), only in a cadre with PwBD posts reserved.",
+      "worked_example": "A EWS PwBD candidate born 2 April 1986 can apply for General or DSIM, which have PwBD posts; DEPR has none, so the relaxation does not apply there."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "For SC/ST PwBD candidates up to a maximum of 15 years and for OBC PwBD candidates up to a maximum of 13 years, subject to reservation of vacancies under the respective post.",
+      "clause_ref": "Para 4(b)(vi)",
+      "explainer": "OBC PwBD candidates get a total of 13 years (already including any category relaxation), only in a cadre with PwBD posts reserved.",
+      "worked_example": "A OBC PwBD candidate born 2 April 1983 can apply for General or DSIM, which have PwBD posts; DEPR has none, so the relaxation does not apply there."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "For SC/ST PwBD candidates up to a maximum of 15 years and for OBC PwBD candidates up to a maximum of 13 years, subject to reservation of vacancies under the respective post.",
+      "clause_ref": "Para 4(b)(vi)",
+      "explainer": "SC PwBD candidates get a total of 15 years (already including any category relaxation), only in a cadre with PwBD posts reserved.",
+      "worked_example": "A SC PwBD candidate born 2 April 1981 can apply for General or DSIM, which have PwBD posts; DEPR has none, so the relaxation does not apply there."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "For SC/ST PwBD candidates up to a maximum of 15 years and for OBC PwBD candidates up to a maximum of 13 years, subject to reservation of vacancies under the respective post.",
+      "clause_ref": "Para 4(b)(vi)",
+      "explainer": "ST PwBD candidates get a total of 15 years (already including any category relaxation), only in a cadre with PwBD posts reserved.",
+      "worked_example": "A ST PwBD candidate born 2 April 1981 can apply for General or DSIM, which have PwBD posts; DEPR has none, so the relaxation does not apply there."
+    },
+    {
+      "key": "relax_mphil",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "qualification",
+        "years": 2,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "qualification": "m.phil",
+        "label": "MPhil",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "For candidates possessing M.Phil. and Ph.D. qualification, upper age limit will be 32 and 34 years respectively.",
+      "clause_ref": "Para 4(b)(vii); DEPR/DSIM Note-II(i)",
+      "explainer": "Holding an MPhil raises the upper age limit to 32; it is not added to category relaxations. For DEPR and DSIM the MPhil must be in the cadre's subjects, which you need to check yourself.",
+      "worked_example": "Neha, General, holds an MPhil and was born 2 April 1994: she is eligible; born 1 April 1994 she is not."
+    },
+    {
+      "key": "relax_phd",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "qualification",
+        "years": 4,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "qualification": "phd",
+        "label": "PhD",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "For candidates possessing M.Phil. and Ph.D. qualification, upper age limit will be 32 and 34 years respectively.",
+      "clause_ref": "Para 4(b)(vii); DEPR/DSIM Note-II(i)",
+      "explainer": "Holding an PhD raises the upper age limit to 34; it is not added to category relaxations. For DEPR and DSIM the PhD must be in the cadre's subjects, which you need to check yourself.",
+      "worked_example": "Neha, General, holds a PhD and was born 2 April 1992: she is eligible; born 1 April 1992 she is not."
+    },
+    {
+      "key": "relax_officer_experience",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "experience",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "max_years": 3,
+        "ceiling_age": 33,
+        "experience_types": [
+          "lending_credit",
+          "risk_management",
+          "treasury",
+          "audit_compliance",
+          "recovery"
+        ],
+        "label": "officer experience (SCB / PSU insurer / AIFI / RBI)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "upper age limit is relaxed to the extent of number of completed years of such experience subject to a maximum of three years. For such candidates, upper age limit should not exceed 33 years including experience.",
+      "clause_ref": "Para 4(b)(viii), Note-IV",
+      "explainer": "Completed years as an officer in a scheduled commercial bank, public-sector insurer, AIFI or the RBI (probation excluded) add up to 3 years, but you must still be under 33 on 1 April 2026.",
+      "worked_example": "Kavya, General, born 2 April 1993 with 3 completed years as a bank officer, is 32 on 1 April 2026 and is eligible; Arjun, born 1 April 1993 with 5 years, turned 33 on the cut-off and is not."
+    },
+    {
+      "key": "relax_research_teaching_depr",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "experience",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "max_years": 3,
+        "experience_types": [
+          "research_teaching"
+        ],
+        "label": "research / teaching experience",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "will be eligible for relaxation in upper age limit to the extent of number of years of such experience subject to a maximum of three years.",
+      "clause_ref": "DEPR Note-II(ii)",
+      "explainer": "For DEPR, completed years of research or teaching at a recognised university or institute (probation excluded) add up to 3 years; it is not added to category relaxations.",
+      "worked_example": "Imran, General, born 2 April 1993 with 3 completed years teaching at a university, is eligible for DEPR; with 2 years he is not."
+    },
+    {
+      "key": "relax_research_teaching_dsim",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "experience",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "max_years": 3,
+        "experience_types": [
+          "research_teaching"
+        ],
+        "label": "research / teaching experience",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "will be eligible for relaxation in upper age limit to the extent of number of years of such experience subject to a maximum of three years.",
+      "clause_ref": "DSIM Note-II(ii)",
+      "explainer": "For DSIM, completed years of research or teaching at a recognised university or institute (probation excluded) add up to 3 years; it is not added to category relaxations.",
+      "worked_example": "Imran, General, born 2 April 1993 with 3 completed years teaching at a university, is eligible for DSIM; with 2 years he is not."
+    },
+    {
+      "key": "reserved_posts_general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 16,
+        "ews": 4,
+        "obc": 9,
+        "sc": 7,
+        "st": 4,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "‘B’ (DR) - General 16 4 9 7 4 40 - - 1 1",
+      "clause_ref": "Vacancy table",
+      "explainer": "General has 40 posts: UR 16, EWS 4, OBC 9, SC 7, ST 4, with 2 PwBD (horizontal). Category relaxations apply only where that category has posts.",
+      "worked_example": "A PwBD-OBC candidate can use the 13-year relaxation for General, which has 2 PwBD posts."
+    },
+    {
+      "key": "reserved_posts_depr",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 1,
+        "obc": 1,
+        "sc": 3,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "‘B’ (DR) – DEPR 4 1 1 3 1 10 - - - -",
+      "clause_ref": "Vacancy table",
+      "explainer": "DEPR has 10 posts: UR 4, EWS 1, OBC 1, SC 3, ST 1, with 0 PwBD (horizontal). Category relaxations apply only where that category has posts.",
+      "worked_example": "An ST candidate relying on the 5-year relaxation can use it for DEPR (1 ST post) but not DSIM (0 ST posts)."
+    },
+    {
+      "key": "reserved_posts_dsim",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 1,
+        "obc": 4,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "‘B’ (DR) – DSIM 4 1 4 1 - 10 1 - - -",
+      "clause_ref": "Vacancy table",
+      "explainer": "DSIM has 10 posts: UR 4, EWS 1, OBC 4, SC 1, ST 0, with 1 PwBD (horizontal). Category relaxations apply only where that category has posts.",
+      "worked_example": "An ST candidate relying on the 5-year relaxation can use it for DEPR (1 ST post) but not DSIM (0 ST posts)."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "not_stated",
+        "university_formula_first": true,
+        "cgpa_equivalence": {
+          "scale": 10,
+          "points": [
+            [
+              6.75,
+              60
+            ],
+            [
+              6.25,
+              55
+            ],
+            [
+              5.75,
+              50
+            ]
+          ]
+        }
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "scale Marks 6.75 60% 6.25 55% 5.75 50%",
+      "clause_ref": "Para 5 Notes II-IV",
+      "explainer": "Marks are the aggregate of all semesters or years; if your university defines a CGPA-to-percentage formula it is used, otherwise 6.75, 6.25 and 5.75 on a 10-point scale count as 60%, 55% and 50%.",
+      "worked_example": "Riya has a CGPA of 6.80/10 and her university gives no conversion: 6.80 is at least 6.75, so she meets the 60% graduation requirement."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Eligibility Conditions (as on April 01, 2026)",
+      "clause_ref": "Detailed Notice, Eligibility Conditions; Para 5",
+      "explainer": "You must hold the required degree, with the required marks, on 1 April 2026; your passing date is the date on your marksheet or provisional certificate.",
+      "worked_example": "Sam's result was declared on 31 March 2026, so he qualifies; Tara's was declared on 2 April 2026, after the cut-off, so she does not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "The date of passing eligibility will be the date appearing on the marksheet or provisional certificate issued by the University/ Institute.",
+      "clause_ref": "Para 5 Note-VI",
+      "explainer": "Final-year or results-awaited candidates cannot apply: no clause permits it, and the qualification must be held on 1 April 2026.",
+      "worked_example": "Dev is in the final semester of his B.Com with the result due in June 2026, so he is not eligible for this cycle."
+    },
+    {
+      "key": "attempts_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "general",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "appeared Six times for Phase-I Examination for this post/s in the past, are not eligible to apply.",
+      "clause_ref": "Para 6",
+      "explainer": "General candidates who have already appeared in Phase-I six times for this post cannot apply.",
+      "worked_example": "Kiran, General, has sat Phase-I five times and can apply; after a sixth sitting she cannot."
+    },
+    {
+      "key": "attempts_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "ews",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "appeared Six times for Phase-I Examination for this post/s in the past, are not eligible to apply.",
+      "clause_ref": "Para 6",
+      "explainer": "EWS candidates who have already appeared in Phase-I six times for this post cannot apply.",
+      "worked_example": "An EWS candidate with 6 Phase-I attempts used is not eligible; with 5 used, they are."
+    },
+    {
+      "key": "attempts_general_sc",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "sc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "SC candidates have no attempt limit for General, because General has 7 SC posts.",
+      "worked_example": "A SC candidate who has already sat Phase-I eight times can still apply for General."
+    },
+    {
+      "key": "attempts_general_st",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "st",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "ST candidates have no attempt limit for General, because General has 4 ST posts.",
+      "worked_example": "A ST candidate who has already sat Phase-I eight times can still apply for General."
+    },
+    {
+      "key": "attempts_general_obc",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "obc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "OBC candidates have no attempt limit for General, because General has 9 OBC posts.",
+      "worked_example": "A OBC candidate who has already sat Phase-I eight times can still apply for General."
+    },
+    {
+      "key": "attempts_general_pwd",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "pwd",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "PwBD candidates have no attempt limit for General, because General has 2 PwBD posts.",
+      "worked_example": "A PwBD candidate who has already sat Phase-I eight times can still apply for General."
+    },
+    {
+      "key": "attempts_depr_sc",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "sc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "SC candidates have no attempt limit for DEPR, because DEPR has 3 SC posts.",
+      "worked_example": "A SC candidate who has already sat Phase-I eight times can still apply for DEPR."
+    },
+    {
+      "key": "attempts_depr_st",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "st",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "ST candidates have no attempt limit for DEPR, because DEPR has 1 ST post.",
+      "worked_example": "A ST candidate who has already sat Phase-I eight times can still apply for DEPR."
+    },
+    {
+      "key": "attempts_depr_obc",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "obc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "OBC candidates have no attempt limit for DEPR, because DEPR has 1 OBC post.",
+      "worked_example": "A OBC candidate who has already sat Phase-I eight times can still apply for DEPR."
+    },
+    {
+      "key": "attempts_depr_pwd",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "pwd",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "DEPR has no PwBD posts, so the attempt exemption does not apply there and the general limit of six Phase-I appearances is used.",
+      "worked_example": "A PwBD candidate with six Phase-I appearances can still apply for General, but not for DEPR."
+    },
+    {
+      "key": "attempts_dsim_sc",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "sc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "SC candidates have no attempt limit for DSIM, because DSIM has 1 SC post.",
+      "worked_example": "A SC candidate who has already sat Phase-I eight times can still apply for DSIM."
+    },
+    {
+      "key": "attempts_dsim_st",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "st",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "DSIM has no ST posts, so the attempt exemption does not apply there and the general limit of six Phase-I appearances is used.",
+      "worked_example": "A ST candidate with six Phase-I appearances can still apply for General, but not for DSIM."
+    },
+    {
+      "key": "attempts_dsim_obc",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "obc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "OBC candidates have no attempt limit for DSIM, because DSIM has 4 OBC posts.",
+      "worked_example": "A OBC candidate who has already sat Phase-I eight times can still apply for DSIM."
+    },
+    {
+      "key": "attempts_dsim_pwd",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "pwd",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "No such restriction applies to candidates belonging to SC/ST/OBC/PwBD, if the posts are reserved for them.",
+      "clause_ref": "Para 6",
+      "explainer": "PwBD candidates have no attempt limit for DSIM, because DSIM has 1 PwBD post.",
+      "worked_example": "A PwBD candidate who has already sat Phase-I eight times can still apply for DSIM."
+    },
+    {
+      "key": "qual_general_all",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "or professional qualification with minimum 60%",
+      "clause_ref": "Para 5 (General)",
+      "explainer": "You need a degree in any discipline with at least 60% aggregate, or a postgraduate degree with at least 55%. The degree must be at least 3 years after Class XII (PG: 2 years after graduation), which you need to check yourself.",
+      "worked_example": "Leena has a B.A. with 59.99% and an M.A. with 56%: the B.A. falls short of 60, but the M.A. meets 55, so she is eligible."
+    },
+    {
+      "key": "qual_general_sc",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "marks (50% for SC/ST/PwBD applicants, if the",
+      "clause_ref": "Para 5 (General), Note-V",
+      "explainer": "SC candidates need 50% in graduation, or only pass marks in a postgraduate degree, because General has SC posts.",
+      "worked_example": "An SC candidate with a B.Sc. at 52% is eligible; one with a B.Sc. at 48% but an M.Sc. passed with 45% is also eligible."
+    },
+    {
+      "key": "qual_general_st",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "marks (50% for SC/ST/PwBD applicants, if the",
+      "clause_ref": "Para 5 (General), Note-V",
+      "explainer": "ST candidates need 50% in graduation, or only pass marks in a postgraduate degree, because General has ST posts.",
+      "worked_example": "An ST candidate with a B.Sc. at 52% is eligible; one with a B.Sc. at 48% but an M.Sc. passed with 45% is also eligible."
+    },
+    {
+      "key": "qual_general_pwd",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "marks (50% for SC/ST/PwBD applicants, if the",
+      "clause_ref": "Para 5 (General), Note-V",
+      "explainer": "PwBD candidates need 50% in graduation, or only pass marks in a postgraduate degree, because General has PwBD posts.",
+      "worked_example": "An PwBD candidate with a B.Sc. at 52% is eligible; one with a B.Sc. at 48% but an M.Sc. passed with 45% is also eligible."
+    },
+    {
+      "key": "qual_depr_all",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "finance"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 55
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "minimum 55 per cent marks or an equivalent grade is required in aggregate of all semesters / years from a recognized Indian or Foreign University / Institute.",
+      "clause_ref": "Para 5 (DEPR) a)-c)",
+      "explainer": "You need an MA/MSc in Economics or Finance (or a listed sub-field) with at least 55% aggregate. Economics or Finance must be at least half the courses, and the degree must be an MA or MSc; check both yourself.",
+      "worked_example": "Omar has an M.A. Economics with 55.00%: eligible. Priya has an M.A. Economics with 54.9%: not eligible."
+    },
+    {
+      "key": "qual_depr_sc",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "finance"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "For SC, ST and PwBD candidates, the minimum marks required in MA/MSc as in items (a) and (b) above is 50% marks",
+      "clause_ref": "Para 5 (DEPR) Note-I",
+      "explainer": "SC candidates need 50% in the MA/MSc, because DEPR has SC posts. PwBD candidates do not get this relaxation in DEPR, which has no PwBD posts.",
+      "worked_example": "An SC candidate with an M.Sc. Financial Economics at 51% is eligible for DEPR."
+    },
+    {
+      "key": "qual_depr_st",
+      "layer": "cycle",
+      "stream_key": "depr",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "finance"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "For SC, ST and PwBD candidates, the minimum marks required in MA/MSc as in items (a) and (b) above is 50% marks",
+      "clause_ref": "Para 5 (DEPR) Note-I",
+      "explainer": "ST candidates need 50% in the MA/MSc, because DEPR has ST posts. PwBD candidates do not get this relaxation in DEPR, which has no PwBD posts.",
+      "worked_example": "An ST candidate with an M.Sc. Financial Economics at 51% is eligible for DEPR."
+    },
+    {
+      "key": "qual_dsim_all",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "quantitative economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "econometrics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "informatics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "data science"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "artificial intelligence"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "machine learning"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "big data analytics"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 55
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Master's Degree with a minimum 55% marks in aggregate of all semesters/ years or an equivalent grade/ CGPA in Statistics",
+      "clause_ref": "Para 5 (DSIM) a-b",
+      "explainer": "You need a Master's in Statistics, Mathematics, Econometrics, Informatics, Data Science, AI, ML or Big Data Analytics (or a related branch) with at least 55%. A four-year Bachelor's with 60% also qualifies but is not checked here, so check it yourself.",
+      "worked_example": "Nikhil has an M.Sc. Statistics with 58%: eligible. Fatima has only a four-year B.Tech in AI with 72%: the engine shows not eligible, but she qualifies under option (c)."
+    },
+    {
+      "key": "qual_dsim_sc",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "quantitative economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "econometrics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "informatics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "data science"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "artificial intelligence"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "machine learning"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "big data analytics"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For SC, ST and PwBD candidates, the minimum marks required in items (a), (b) and (c) above is 50%",
+      "clause_ref": "Para 5 (DSIM) Note-I",
+      "explainer": "SC candidates need 50% in the Master's, because DSIM has SC posts. ST candidates do not get this relaxation in DSIM, which has no ST posts.",
+      "worked_example": "An SC candidate with an M.Sc. Mathematics at 50% is eligible for DSIM."
+    },
+    {
+      "key": "qual_dsim_pwd",
+      "layer": "cycle",
+      "stream_key": "dsim",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "quantitative economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "econometrics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "informatics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "data science"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "artificial intelligence"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "machine learning"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "big data analytics"
+              }
+            ]
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For SC, ST and PwBD candidates, the minimum marks required in items (a), (b) and (c) above is 50%",
+      "clause_ref": "Para 5 (DSIM) Note-I",
+      "explainer": "PwBD candidates need 50% in the Master's, because DSIM has PwBD posts. ST candidates do not get this relaxation in DSIM, which has no ST posts.",
+      "worked_example": "An PwBD candidate with an M.Sc. Mathematics at 50% is eligible for DSIM."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 3",
+      "page": 3,
+      "summary": "Nationality: citizen of India, subject of Nepal or Bhutan, Tibetan refugee (pre-1962) or a person of Indian origin migrated from listed countries, with an eligibility certificate for non-citizens.",
+      "reason": "Not authored: the engine compares nationality as exact text and would fail Nepal/Bhutan/Tibetan candidates."
+    },
+    {
+      "clause_ref": "Para 3 (dates table)",
+      "page": 3,
+      "summary": "Candidates can apply for Grade B (DR) either in DEPR or DSIM, not both.",
+      "reason": "application_limit holds a stream count only; a mutually exclusive pair (DEPR xor DSIM, General allowed alongside) cannot be expressed."
+    },
+    {
+      "clause_ref": "Para 4(b)(ix)",
+      "page": 4,
+      "summary": "Age relaxation for eligible RBI staff candidates per para 5.16 of the RBI Master Circular and circular dated 20 Dec 2013.",
+      "reason": "Years are not stated in the notice (they are in an internal RBI circular)."
+    },
+    {
+      "clause_ref": "Para 4(b)(iv) Note-III",
+      "page": 5,
+      "summary": "Ex-servicemen / commissioned officers released at their own request get no age concession; ESM must have at least 5 years' service and meet the release conditions.",
+      "reason": "The ESM profile flag does not capture length of service or mode of release."
+    },
+    {
+      "clause_ref": "Para 4(b)(viii) Note-IV",
+      "page": 4,
+      "summary": "Officer experience must be as an officer in a scheduled commercial bank, public-sector insurer, AIFI (EXIM, NABARD, NHB, SIDBI, NaBFID) or RBI; probation excluded.",
+      "reason": "age_relaxation of kind experience filters by experience type only, not by organisation kind or role level; the relaxation is authored with banking experience types and the employer condition is left for the aspirant to check."
+    },
+    {
+      "clause_ref": "Para 5 (General) Note",
+      "page": 6,
+      "summary": "Graduation must be a course of at least 3 years after Class XII; post-graduation at least 2 years after graduation.",
+      "reason": "Course duration is not a field the qualification shapes can test."
+    },
+    {
+      "clause_ref": "Para 5 (DEPR) *",
+      "page": 7,
+      "summary": "'Principal constituent': half or more of the courses must be in Economics (or Finance); the degree must be an MA/MSc.",
+      "reason": "The engine cannot test curriculum share or degree type (MA/MSc vs MBA); the discipline match is by name only."
+    },
+    {
+      "clause_ref": "Para 5 (DSIM) c.",
+      "page": 8,
+      "summary": "Four-year Bachelor's Degree with 60% in the listed subjects qualifies for DSIM.",
+      "reason": "Degree duration cannot be expressed; authoring it as graduation would wrongly pass three-year degrees, so option (c) is left out and the explainer tells aspirants to check it."
+    },
+    {
+      "clause_ref": "Para 5 (DSIM) a-b",
+      "page": 8,
+      "summary": "'Any other related branches of these areas' also qualify for DSIM.",
+      "reason": "Open-ended; only the named subjects are matched."
+    },
+    {
+      "clause_ref": "Para 5 (DEPR/DSIM) Desirable",
+      "page": 7,
+      "summary": "Desirable: doctorate, research/teaching experience, publications (DEPR and DSIM).",
+      "reason": "No minimum duration is stated, so experience_requirement (desirable) cannot be authored without inventing min_years; it does not affect the verdict."
+    },
+    {
+      "clause_ref": "Para 8(2)",
+      "page": 11,
+      "summary": "Only the PwBD sub-categories identified as suitable (B, LV, HH, listed locomotor, ASD(M), MI, MD) may apply as PwBD.",
+      "reason": "The profile holds PwBD status, not the disability sub-category."
+    },
+    {
+      "clause_ref": "Para 5 Note-I",
+      "page": 9,
+      "summary": "The degree must be from a university incorporated by an Act, a deemed university, or an AIU-recognised foreign university.",
+      "reason": "Institution recognition is not captured."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-1)",
+    "authored_at": "2026-12-04"
+  }
+}
