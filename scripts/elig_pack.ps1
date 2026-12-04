@@ -117,7 +117,9 @@ function Write-Report($result) {
   $detail = Get-Prop $body 'detail'
   if ($null -ne $detail) {
     if ($detail -is [string]) { Write-Host ("Refused: {0}" -f $detail); return }
-    Write-Host ("Refused: {0}" -f (Get-Prop $detail 'error'))
+    $code = Get-Prop $detail 'code'
+    if ($null -eq $code) { $code = Get-Prop $detail 'error' }
+    Write-Host ("Refused: {0}" -f $code)
     $lint = Get-Prop $detail 'report'
     Write-Issues 'Lint errors' (Get-Prop $lint 'errors')
     Write-Issues 'Lint warnings' (Get-Prop $lint 'warnings')
