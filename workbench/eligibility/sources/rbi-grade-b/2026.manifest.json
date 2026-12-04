@@ -1,10 +1,12 @@
 {
-    "exam_slug":  "rbi-grade-b",
-    "cycle_year":  2026,
-    "official_url":  "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DEPR29042026BE94DEA85E3C4753A82B191EB6A795ED.PDF",
-    "pdf_filename":  "rbi-grade-b-2026.pdf",
-    "pdf_sha256":  "d00fa1284a09987ef0121a078970ea277f1a090c91fc40cf9a7c791185949885",
-    "page_count":  59,
-    "extracted_with":  "pdftotext -layout -enc UTF-8",
-    "downloaded_on":  "2026-12-04"
+  "exam_slug": "rbi-grade-b",
+  "cycle_year": 2026,
+  "official_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DEPR29042026BE94DEA85E3C4753A82B191EB6A795ED.PDF",
+  "pdf_filename": "rbi-grade-b-2026.pdf",
+  "pdf_sha256": "d00fa1284a09987ef0121a078970ea277f1a090c91fc40cf9a7c791185949885",
+  "page_count": 59,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-04",
+  "server_text_path": "workbench/eligibility/sources/rbi-grade-b/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
 }
