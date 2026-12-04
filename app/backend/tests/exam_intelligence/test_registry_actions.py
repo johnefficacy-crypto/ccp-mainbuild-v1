@@ -335,11 +335,25 @@ def test_TRUST_GUARD_no_auto_apply_path_exists():
     #       never writes reviewer_status='verified' into an exam_cycles payload;
     #     * the whole file is validated before any write (apply_plan refuses a
     #       plan with any row error).
+    # - packs/importer (ELIG-3): operator-only eligibility pack import. It
+    #   promotes a cycle, and so is listed here, ONLY while all of these hold,
+    #   each pinned by a test below (section 2c):
+    #     * it is reachable only from the admin route
+    #       api/admin_exam_eligibility_packs.py, every route of which requires
+    #       exam_eligibility.manage; no scraper / runner / gateway imports it;
+    #     * promotion happens only through the four review RPCs (migration 318
+    #       signatures) — it never writes a guarded table, and no payload it
+    #       writes carries reviewer_status or trust_status;
+    #     * rules are written only by the commit_eligibility_pack RPC, from an
+    #       import whose pack was linted in full and whose evidence was checked
+    #       against the server's own extraction (commit refuses any status but
+    #       'ready').
     _ALLOWED_MODULES = {
         "exam_intelligence/registry_action_service.py",
         "api/admin_exam_intel_cms.py",
         "api/admin_exam_intelligence.py",
         "exam_intelligence/cycle_bulk_import.py",
+        "exam_eligibility/packs/importer.py",
     }
 
     for dirpath, _dirnames, filenames in os.walk(backend_root):
@@ -399,6 +413,7 @@ def test_TRUST_GUARD_no_auto_apply_path_exists():
         "outside the operator gate (registry_action_service / admin_exam_intel_cms):\n"
         + "\n".join(violations)
     )
+
 
 
 # ── 2b. CYC-1 allowlist pins — the conditions under which cycle_bulk_import ─
@@ -549,6 +564,147 @@ def test_CYC1_PIN_route_requires_cms_and_review_permissions():
             if isinstance(cell.cell_contents, str):
                 perms.add(cell.cell_contents)
     assert {PERM_CMS, PERM_REVIEW} <= perms, perms
+
+
+# ── 2c. ELIG-3 allowlist pins — the conditions under which packs/importer ──
+#        is on the allowlist of test_TRUST_GUARD_no_auto_apply_path_exists.
+
+_PACK_MODULE = _APP_ROOT / "exam_eligibility" / "packs" / "importer.py"
+_PACK_ROUTE_MODULE = "api/admin_exam_eligibility_packs.py"
+_PACK_REVIEW_RPCS = {
+    "review_syllabus_document", "review_exam_cycle",
+    "review_exam_cycle_eligibility_rule", "review_exam_eligibility_rule",
+}
+
+
+def _pack_tree():
+    import ast
+
+    return ast.parse(_PACK_MODULE.read_text(encoding="utf-8"), filename=str(_PACK_MODULE))
+
+
+def _table_writes(tree):
+    """Yield (table, method, lineno, payload node) for every
+    ``.table("<t>").insert/update/upsert/delete(...)`` call."""
+    import ast
+
+    for node in ast.walk(tree):
+        if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                and node.func.attr in {"insert", "update", "upsert", "delete"}):
+            continue
+        chain = node.func.value
+        while isinstance(chain, ast.Call) and isinstance(chain.func, ast.Attribute):
+            if chain.func.attr == "table" and chain.args:
+                arg = chain.args[0]
+                table = arg.value if isinstance(arg, ast.Constant) else ast.unparse(arg)
+                yield table, node.func.attr, node.lineno, (node.args[0] if node.args else None)
+                break
+            chain = chain.func.value
+
+
+def test_ELIG3_PIN_promotion_only_through_the_review_rpcs():
+    """The importer writes only its own table, stream activation and audit rows;
+    no payload carries a review status; every promotion is a review RPC."""
+    import ast
+
+    tree = _pack_tree()
+    writes = list(_table_writes(tree))
+    tables = {t for t, _m, _l, _p in writes}
+    assert tables == {"TABLE", "admin_audit_logs", "exam_streams"}, tables
+    assert "TABLE = \"eligibility_pack_imports\"" in _PACK_MODULE.read_text(encoding="utf-8")
+    assert not [w for w in writes if w[1] == "delete"]
+
+    problems: list[str] = []
+    for table, method, lineno, payload in writes:
+        for d in ast.walk(payload) if payload is not None else ():
+            if not isinstance(d, ast.Dict):
+                continue
+            for k in d.keys:
+                if isinstance(k, ast.Constant) and k.value in {"reviewer_status", "trust_status",
+                                                               "verified_by", "verified_at"}:
+                    problems.append(f"line {lineno}: {table}.{method} payload carries {k.value}")
+    for node in ast.walk(tree):
+        if (isinstance(node, ast.Subscript) and isinstance(node.ctx, ast.Store)
+                and isinstance(node.slice, ast.Constant)
+                and node.slice.value in {"reviewer_status", "trust_status"}):
+            problems.append(f"line {node.lineno}: assigns [{node.slice.value!r}]")
+    assert not problems, "\n".join(problems)
+
+    # Every rpc() call names one of the review functions (directly, through the
+    # per-layer map, or through _review_call) or the commit function.
+    names: set[str] = set()
+    for node in ast.walk(tree):
+        if (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                and node.func.attr == "rpc" and node.args):
+            arg = node.args[0]
+            names.add(arg.value if isinstance(arg, ast.Constant) else ast.unparse(arg))
+    assert names == {"commit_eligibility_pack", "rpc"}, names
+    from app.exam_eligibility.packs import importer
+
+    assert set(importer._RULE_RPC.values()) | {"review_syllabus_document", "review_exam_cycle"} == _PACK_REVIEW_RPCS
+    literal_rpcs = {
+        n.args[2].value for n in ast.walk(tree)
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == "_review_call"
+        and isinstance(n.args[2], ast.Constant)
+    }
+    assert literal_rpcs == {"review_syllabus_document", "review_exam_cycle"}, literal_rpcs
+
+
+def test_ELIG3_PIN_commit_refuses_anything_but_a_ready_import():
+    import ast
+
+    tree = _pack_tree()
+    commit = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == "commit")
+    body = [s for s in commit.body
+            if not (isinstance(s, ast.Expr) and isinstance(s.value, ast.Constant))]
+    guard = body[1]
+    assert isinstance(guard, ast.If) and isinstance(guard.body[0], ast.Raise), (
+        "commit must refuse an import that is not ready before it plans or writes")
+    assert "!= 'ready'" in ast.unparse(guard.test)
+    refresh = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == "refresh")
+    src = ast.unparse(refresh)
+    assert "_server_pages" in src and "REPO_ROOT" not in src and "read_sources" not in src, (
+        "the evidence check must read the server's extraction, never the repository text")
+
+
+def test_ELIG3_PIN_only_the_admin_route_imports_the_pack_importer():
+    import ast
+
+    importers: set[str] = set()
+    for path in _APP_ROOT.rglob("*.py"):
+        rel = path.relative_to(_APP_ROOT).as_posix()
+        if rel == "exam_eligibility/packs/importer.py":
+            continue
+        src = path.read_text(encoding="utf-8")
+        if "importer" not in src or "packs" not in src:
+            continue
+        for node in ast.walk(ast.parse(src, filename=str(path))):
+            if isinstance(node, ast.ImportFrom):
+                mod = node.module or ""
+                if mod == "app.exam_eligibility.packs.importer" or (
+                        mod == "app.exam_eligibility.packs" and any(a.name == "importer" for a in node.names)):
+                    importers.add(rel)
+            elif isinstance(node, ast.Import):
+                if any(a.name == "app.exam_eligibility.packs.importer" for a in node.names):
+                    importers.add(rel)
+    assert importers == {_PACK_ROUTE_MODULE}, sorted(importers)
+
+
+def test_ELIG3_PIN_every_pack_route_requires_the_eligibility_permission():
+    """Behaviour (403 without the permission) is covered by
+    tests/exam_eligibility/test_pack_importer.py."""
+    from app.api import admin_exam_eligibility_packs as packs_api
+    from app.api.admin_exam_eligibility import ADMIN_PERM
+
+    routes = [r for r in packs_api.router.routes if getattr(r, "path", "")]
+    assert len(routes) == 6
+    for route in routes:
+        perms: set[str] = set()
+        for dep in route.dependant.dependencies:
+            for cell in getattr(dep.call, "__closure__", None) or ():
+                if isinstance(cell.cell_contents, str):
+                    perms.add(cell.cell_contents)
+        assert ADMIN_PERM in perms, (route.path, perms)
 
 
 def test_TRUST_GUARD_every_action_row_carries_report_id():
