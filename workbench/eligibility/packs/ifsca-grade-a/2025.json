@@ -1,0 +1,1349 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "IFSCA Grade A 2025",
+    "expected_notification_date": "2025-09-10"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/ifsca-grade-a/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/ifsca-grade-a/2025.txt",
+    "title": "IFSCA — Recruitment of Officer Grade 'A' (Assistant Manager) 2025 (published 10.09.2025): General, Legal and Information Technology Streams",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 12,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "legal",
+      "availability": "offered",
+      "vacancy_count": 4,
+      "create_if_missing": {
+        "name": "Legal",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "information-technology",
+      "availability": "offered",
+      "vacancy_count": 4,
+      "create_if_missing": {
+        "name": "Information Technology (IT)",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1995-09-26",
+        "born_on_or_before": "2025-09-24",
+        "age_as_on": "2025-09-25"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "A candidate must not have exceeded the age of thirty (30) years as on September 25, 2025.",
+      "clause_ref": "Para I.8 Age Limit (i)",
+      "explainer": "You must be born on or after 26 September 1995 (not over 30 on 25 September 2025). The notice sets no minimum age.",
+      "worked_example": "Aditi, General, born 26 September 1995, is eligible; Varun, born 25 September 1995, is not without a relaxation."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe where the posts are reserved for them;",
+      "clause_ref": "Para I.8 Age Limit (ii)(a)",
+      "explainer": "SC candidates get 5 extra years, but only in a stream with posts reserved for SC. There is no EWS age relaxation.",
+      "worked_example": "An SC candidate born 26 September 1990 is eligible for General or Legal (both have SC posts) but not IT."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe where the posts are reserved for them;",
+      "clause_ref": "Para I.8 Age Limit (ii)(a)",
+      "explainer": "ST candidates get 5 extra years, but only in a stream with posts reserved for ST. There is no EWS age relaxation.",
+      "worked_example": "An ST candidate born 26 September 1990 is eligible for General or IT (both have ST posts) but not Legal."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates where the posts are reserved for them;",
+      "clause_ref": "Para I.8 Age Limit (ii)(b)",
+      "explainer": "OBC candidates get 3 extra years, but only in a stream with posts reserved for OBC. There is no EWS age relaxation.",
+      "worked_example": "An OBC (NCL) candidate born 26 September 1992 is eligible for all three streams, which each have OBC posts."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 10 (ten) years for PwBD candidates shall be applicable whether the post is reserved or not.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "General PwBD candidates get 10 years whether or not the stream has PwBD posts.",
+      "worked_example": "A General PwBD candidate born 26 September 1985 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 10 (ten) years for PwBD candidates shall be applicable whether the post is reserved or not.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "EWS PwBD candidates get 10 years whether or not the stream has PwBD posts.",
+      "worked_example": "A EWS PwBD candidate born 26 September 1985 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "OBC PwBD candidates get 13 years in total where the stream has OBC posts; elsewhere they get 10.",
+      "worked_example": "A OBC PwBD candidate born 26 September 1982 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "SC PwBD candidates get 15 years in total where the stream has SC posts; elsewhere they get 10.",
+      "worked_example": "A SC PwBD candidate born 26 September 1980 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "ST PwBD candidates get 15 years in total where the stream has ST posts; elsewhere they get 10.",
+      "worked_example": "A ST PwBD candidate born 26 September 1980 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_st_legal",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "Legal has no ST posts, so an ST PwBD candidate gets the 10-year PwBD relaxation here.",
+      "worked_example": "An ST PwBD candidate born 26 September 1985 is eligible for Legal; one born 25 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_sc_information-technology",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Para I.8 Age Limit (v)",
+      "explainer": "Information Technology (IT) has no SC posts, so an SC PwBD candidate gets the 10-year PwBD relaxation here.",
+      "worked_example": "An SC PwBD candidate born 26 September 1985 is eligible for Information Technology (IT); one born 25 September 1985 is not."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Relaxation of 5 (five) years for Ex-servicemen. Ex-servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
+      "clause_ref": "Para I.8 Age Limit (vi)",
+      "explainer": "Ex-servicemen, including ECOs/SSCOs with at least five years' continuous service released as the notice describes, get 5 extra years.",
+      "worked_example": "Sunil, General, ex-serviceman, born 26 September 1990, is eligible; born 25 September 1990 he is not."
+    },
+    {
+      "key": "relax_esm_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "clause_ref": "Para I.8 Age Limit (vii)",
+      "explainer": "An SC ex-serviceman adds the 5 years to the 5-year SC relaxation where the stream has SC posts.",
+      "worked_example": "An SC ex-serviceman born 26 September 1985 is eligible for General."
+    },
+    {
+      "key": "relax_esm_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "clause_ref": "Para I.8 Age Limit (vii)",
+      "explainer": "An ST ex-serviceman adds the 5 years to the 5-year ST relaxation where the stream has ST posts.",
+      "worked_example": "An ST ex-serviceman born 26 September 1985 is eligible for General."
+    },
+    {
+      "key": "relax_esm_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex- servicemen will be eligible for grant of cumulative age- relaxation.",
+      "clause_ref": "Para I.8 Age Limit (vii)",
+      "explainer": "An OBC ex-serviceman adds the 5 years to the 3-year OBC relaxation where the stream has OBC posts.",
+      "worked_example": "An OBC ex-serviceman born 26 September 1987 is eligible for General."
+    },
+    {
+      "key": "reserved_posts_general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 2,
+        "obc": 3,
+        "sc": 2,
+        "st": 1,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "General 2 1 3 2 4 12 1* - Autism, Master’s Degree with",
+      "clause_ref": "Para I.5 vacancy table",
+      "explainer": "General: UR 4, EWS 2, OBC 3, SC 2, ST 1, of which 1 PwBD. A category with no posts here gets no age or marks relaxation in this stream.",
+      "worked_example": "An SC candidate relying on the 5-year relaxation can use it for General."
+    },
+    {
+      "key": "reserved_posts_legal",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2,
+        "ews": 0,
+        "obc": 1,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Legal 1 - 1 - 2 4 - Bachelor’s Degree in Law",
+      "clause_ref": "Para I.5 vacancy table",
+      "explainer": "Legal: UR 2, EWS 0, OBC 1, SC 1, ST 0, of which 0 PwBD. A category with no posts here gets no age or marks relaxation in this stream.",
+      "worked_example": "An SC candidate relying on the 5-year relaxation can use it for Legal."
+    },
+    {
+      "key": "reserved_posts_information-technology",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2,
+        "ews": 0,
+        "obc": 1,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Information - 1 1 - 2 4 - Bachelor’s Degree in Information",
+      "clause_ref": "Para I.5 vacancy table",
+      "explainer": "Information Technology (IT): UR 2, EWS 0, OBC 1, SC 0, ST 1, of which 0 PwBD. A category with no posts here gets no age or marks relaxation in this stream.",
+      "worked_example": "An SC candidate relying on the 5-year relaxation cannot use it for Information Technology (IT)."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "not_stated",
+        "university_formula_first": true,
+        "cgpa_equivalence": {
+          "scale": 10,
+          "points": [
+            [
+              6.75,
+              60
+            ],
+            [
+              6.25,
+              55
+            ],
+            [
+              5.75,
+              50
+            ]
+          ]
+        }
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 6,
+      "evidence_quote": "6.75 I (First) 60% 6.25 II (Second) 55% 5.75 II (Second) 50%",
+      "clause_ref": "Para I.7 Note IV (ii)-(iv)",
+      "explainer": "Marks are the aggregate over the whole course; your university's CGPA conversion is used if it has one, otherwise 6.75, 6.25 and 5.75 on a 10-point scale count as 60%, 55% and 50%. Other scales are normalised to 10, which you need to do yourself.",
+      "worked_example": "Riya has a CGPA of 6.80/10 and her university gives no conversion: 6.80 is at least 6.75, so she meets the 60% requirement."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2025-09-25"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Stream Posts which (As on 25.09.2025)",
+      "clause_ref": "Para I.5 vacancy table (header)",
+      "explainer": "You must hold the qualification on 25 September 2025, unless you are a results-awaited candidate covered by Note V.",
+      "worked_example": "Kunal's LLB result was declared on 30 June 2025, so he holds it in time."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "before_joining"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Candidates who have appeared for the final qualifying examinations and awaiting their results are eligible to appear in Phase I, Phase II & Phase III",
+      "clause_ref": "Para I.7 Note V",
+      "explainer": "Results-awaited candidates may take all three phases, but any offer to join depends on proof of the qualification within the time IFSCA grants, with no extension.",
+      "worked_example": "Shreya has sat her final LLB exams and awaits the result: she can apply for Legal and must produce proof before joining."
+    },
+    {
+      "key": "application_limit",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "application_limit",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "max_streams": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Candidates may opt to apply either of Legal/ IT as per the respective streams and/or General stream",
+      "clause_ref": "Para I.5 (v)",
+      "explainer": "You may apply for General and one of Legal or IT, with a separate application and fee for each. Applying for both Legal and IT keeps only the latest one, which is not checked here.",
+      "worked_example": "Rhea, with an LLB at 64%, may apply for Legal and General; a later IT application would cancel her Legal one."
+    },
+    {
+      "key": "qual_general_all",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "statistics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "economics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "finance"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "econometrics"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "commerce"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "certification",
+                    "value_text": "ca"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cfa"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cs"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cma"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "law"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Bachelor’s Degree in Commerce and CA/CFA/CS/ICWA",
+      "clause_ref": "Para I.5 General stream qualification; Note on 60%",
+      "explainer": "You need, with at least 60% in that degree: a Master's in Statistics, Economics, Commerce, Finance (MBA Finance) or Econometrics; a Bachelor's in IT or Computer Science or an MCA/Master's in IT; a B.Com plus CA, CFA, CS or ICWA; or an LLB. A Master's must name the specialisation, so an MBA without Finance does not count.",
+      "worked_example": "Simran has a B.Com at 60% and is a qualified CS: eligible. Nitin has an MBA (HR) at 75%: not eligible."
+    },
+    {
+      "key": "qual_general_sc",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "statistics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "economics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "finance"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "econometrics"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "commerce"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "certification",
+                    "value_text": "ca"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cfa"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cs"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cma"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "law"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "In case of candidates belonging to SC/ST categories, relaxation in educational standards to the extent of 5% marks is allowed at Bachelor’s Degree/Master’s Degree.",
+      "clause_ref": "Para I.7 Note IV (i)",
+      "explainer": "SC candidates need 55% instead of 60% in the qualifying degree for General, which has SC posts. The qualifying subjects are unchanged.",
+      "worked_example": "An SC candidate with the required degree at 56% is eligible for General; at 54% they are not."
+    },
+    {
+      "key": "qual_general_st",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "statistics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "economics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "finance"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "econometrics"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "commerce"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "certification",
+                    "value_text": "ca"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cfa"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cs"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "cma"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "law"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "In case of candidates belonging to SC/ST categories, relaxation in educational standards to the extent of 5% marks is allowed at Bachelor’s Degree/Master’s Degree.",
+      "clause_ref": "Para I.7 Note IV (i)",
+      "explainer": "ST candidates need 55% instead of 60% in the qualifying degree for General, which has ST posts. The qualifying subjects are unchanged.",
+      "worked_example": "An ST candidate with the required degree at 56% is eligible for General; at 54% they are not."
+    },
+    {
+      "key": "qual_legal_all",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "law"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 60
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Legal 1 - 1 - 2 4 - Bachelor’s Degree in Law",
+      "clause_ref": "Para I.5 Legal stream qualification; Note on 60%",
+      "explainer": "You need a Bachelor's degree in Law with at least 60% marks or an equivalent grade.",
+      "worked_example": "Kabir has an LLB at 60%: eligible. Meera has a B.A. at 80% and no law degree: not eligible."
+    },
+    {
+      "key": "qual_legal_sc",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "law"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 55
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "In case of candidates belonging to SC/ST categories, relaxation in educational standards to the extent of 5% marks is allowed at Bachelor’s Degree/Master’s Degree.",
+      "clause_ref": "Para I.7 Note IV (i)",
+      "explainer": "SC candidates need 55% instead of 60% in the qualifying degree for Legal, which has SC posts. The qualifying subjects are unchanged.",
+      "worked_example": "An SC candidate with the required degree at 56% is eligible for Legal; at 54% they are not."
+    },
+    {
+      "key": "qual_information-technology_all",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 60
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Science/Masters in Computers Application/ Information Technology",
+      "clause_ref": "Para I.5 IT stream qualification; Note on 60%",
+      "explainer": "You need a Bachelor's in IT or Computer Science, or an MCA or Master's in IT, with at least 60% marks or an equivalent grade.",
+      "worked_example": "Arjun has a B.Tech Computer Science at 60%: eligible. Neha has a B.Sc. Physics with an M.Sc. Physics: not eligible."
+    },
+    {
+      "key": "qual_information-technology_st",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "In case of candidates belonging to SC/ST categories, relaxation in educational standards to the extent of 5% marks is allowed at Bachelor’s Degree/Master’s Degree.",
+      "clause_ref": "Para I.7 Note IV (i)",
+      "explainer": "ST candidates need 55% instead of 60% in the qualifying degree for Information Technology (IT), which has ST posts. The qualifying subjects are unchanged.",
+      "worked_example": "An ST candidate with the required degree at 56% is eligible for Information Technology (IT); at 54% they are not."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para I.2",
+      "page": 1,
+      "summary": "IFSCA invites applications from Indian citizens.",
+      "reason": "Not authored: nationality is compared as exact text; recorded here instead."
+    },
+    {
+      "clause_ref": "Para I.5 (v)",
+      "page": 3,
+      "summary": "A candidate may apply for General and either Legal or IT; applying for more than one specialisation besides General keeps only the latest application.",
+      "reason": "application_limit holds a stream count only (max 2); the Legal-xor-IT condition cannot be expressed."
+    },
+    {
+      "clause_ref": "Para I.5 General stream, Note",
+      "page": 2,
+      "summary": "'MBA (Finance)' equivalents are admissible; if the certificate does not name the specialisation the applicant must furnish evidence, and IFSCA alone decides equivalence. Master's specialisations also accept 'or its equivalent'.",
+      "reason": "Equivalence is IFSCA's discretion; only Master's records whose discipline names Statistics, Economics, Commerce, Finance or Econometrics pass, so an equivalent qualification under another name shows not eligible."
+    },
+    {
+      "clause_ref": "Para I.8 (viii)",
+      "page": 7,
+      "summary": "Where no vacancy is reserved for the candidate's OBC/SC/ST/EWS category they can still apply but 'will not be eligible for any relaxations'.",
+      "reason": "Category age and marks relaxations are gated on reserved posts. Whether this also removes the PwBD 10-year relaxation is unclear (see ambiguity 2); the pack follows clause (v) and keeps 10 years."
+    },
+    {
+      "clause_ref": "Para I.5 vacancy table (PwBD column)",
+      "page": 2,
+      "summary": "The single PwBD post in General is reserved for category (d)/(e) disabilities (autism, ID, SLD, MI, multiple disabilities).",
+      "reason": "The profile holds PwBD status only, not the disability category; reserved_posts records pwbd=1."
+    },
+    {
+      "clause_ref": "Para I.8 (vi)",
+      "page": 7,
+      "summary": "ESM/ECO/SSCO must have at least five years' continuous service and be released as listed (or within one year of 31 Jul 2025).",
+      "reason": "Service length and release mode are not captured."
+    },
+    {
+      "clause_ref": "Para I.8 Age Limit",
+      "page": 6,
+      "summary": "No minimum age is stated.",
+      "reason": "dob_window's born_on_or_before is set to the day before the cut-off (no effective lower bound)."
+    },
+    {
+      "clause_ref": "Para I.8 (iii)-(iv); Note I",
+      "page": 6,
+      "summary": "OBC creamy-layer candidates must apply as Unreserved; OBC (NCL) and EWS certificates must be issued on or after 01.04.2025.",
+      "reason": "Category is taken from the profile; certificate dates are document checks, not eligibility rules."
+    },
+    {
+      "clause_ref": "Para I.7 Note II",
+      "page": 5,
+      "summary": "The degree must be from a recognised Indian university or an AIU/GoI-recognised foreign university.",
+      "reason": "Institution recognition is not captured."
+    },
+    {
+      "clause_ref": "Para I.7 Note IV (iv)",
+      "page": 6,
+      "summary": "CGPA awarded on a scale other than 10 is normalised to 10 before conversion.",
+      "reason": "marks_policy only accepts a 10-point scale; the profile must hold a percentage or a 10-point CGPA."
+    },
+    {
+      "clause_ref": "Attempts / experience",
+      "page": 1,
+      "summary": "The notice has no attempts limit and no experience requirement.",
+      "reason": "Nothing to author."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-1)",
+    "authored_at": "2026-12-04"
+  }
+}

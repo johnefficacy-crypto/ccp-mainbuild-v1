@@ -1,0 +1,1305 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC CGL 2026",
+    "expected_notification_date": "2026-05-21"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-combined-graduate-level-cgl/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-combined-graduate-level-cgl/2026.txt",
+    "title": "SSC Notice — Combined Graduate Level Examination, 2026 (F. No. HQ-C11018/1/2026-C-1, uploaded 21-05-2026)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "aao-cag-central",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Audit Officer (Central Cadre), IA&AD (C&AG)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aao-cag-state",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Audit Officer (State Cadre), IA&AD (C&AG)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aacco-cag-state",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Accounts Officer (State Cadre), IA&AD (C&AG)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-css",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, Central Secretariat Service",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-ib",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, Intelligence Bureau",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-railways",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, Ministry of Railways",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-mea",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, Ministry of External Affairs",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-afhq",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, AFHQ",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-meity",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, MeitY",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-other-l7",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant / Assistant Section Officer, Other Ministries/Departments (Level 7)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-income-tax",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector of Income Tax, CBDT",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-central-excise",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector (Central Excise), CBIC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-preventive-officer",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector (Preventive Officer), CBIC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-examiner",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector (Examiner), CBIC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aeo-ed",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Enforcement Officer, Directorate of Enforcement",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "si-cbi",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Sub Inspector, CBI",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-posts",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector Posts, Department of Posts",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "inspector-cbn",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Inspector, Central Bureau of Narcotics",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "aso-other-l6",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant / Assistant Section Officer, Other Ministries/Departments (Level 6)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "executive-assistant-cbic",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Executive Assistant, CBIC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "research-assistant-nhrc",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Research Assistant, NHRC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "divisional-accountant-cag",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Divisional Accountant, Offices under C&AG",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "si-nia",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Sub Inspector, NIA",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "si-jio-ncb",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Sub-Inspector / Junior Intelligence Officer, NCB (MHA)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "jso-mospi",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Junior Statistical Officer, MoSPI",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "statistical-investigator-mha",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Statistical Investigator Grade-II, MHA",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "office-superintendent-cbdt",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Office Superintendent, CBDT",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "section-head-dgft",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Section Head, DGFT",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "auditor-cag",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Auditor, Offices under C&AG",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "auditor-cgda",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Auditor, Offices under CGDA",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "auditor-other",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Auditor, Other Ministries/Departments",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "accountant-cag",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Accountant, Offices under C&AG",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "accountant-cga",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Accountant, Controller General of Accounts",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "accountant-jr-accountant-other",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Accountant / Junior Accountant, Other Ministries/Departments",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "postal-sorting-assistant",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Postal Assistant / Sorting Assistant, Department of Posts",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "ssa-udc",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Senior Secretariat Assistant / Upper Division Clerk",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "senior-admin-assistant-mes",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Senior Administrative Assistant, MES",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "tax-assistant-cbdt",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Tax Assistant, CBDT",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "tax-assistant-cbic",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Tax Assistant, CBIC",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "sub-inspector-cbn",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Sub-Inspector, Central Bureau of Narcotics",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob_window_default",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "limit is 18-30 years earlier than 02-08-1996 and not later",
+      "clause_ref": "Para 5.1 (iii)",
+      "explainer": "For posts with an 18-30 limit (the default here), the age limit is 18-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_aso-css",
+      "layer": "cycle",
+      "stream_key": "aso-css",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1996 and not later limit is 20-30 years than 01-08-2006.",
+      "clause_ref": "Para 5.1 (ii)",
+      "explainer": "For Assistant Section Officer, Central Secretariat Service, the age limit is 20-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2006, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_aso-railways",
+      "layer": "cycle",
+      "stream_key": "aso-railways",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1996 and not later limit is 20-30 years than 01-08-2006.",
+      "clause_ref": "Para 5.1 (ii)",
+      "explainer": "For Assistant Section Officer, Ministry of Railways, the age limit is 20-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2006, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_aso-mea",
+      "layer": "cycle",
+      "stream_key": "aso-mea",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1996 and not later limit is 20-30 years than 01-08-2006.",
+      "clause_ref": "Para 5.1 (ii)",
+      "explainer": "For Assistant Section Officer, Ministry of External Affairs, the age limit is 20-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2006, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_aso-afhq",
+      "layer": "cycle",
+      "stream_key": "aso-afhq",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1996 and not later limit is 20-30 years than 01-08-2006.",
+      "clause_ref": "Para 5.1 (ii)",
+      "explainer": "For Assistant Section Officer, AFHQ, the age limit is 20-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2006, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_si-cbi",
+      "layer": "cycle",
+      "stream_key": "si-cbi",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1996 and not later limit is 20-30 years than 01-08-2006.",
+      "clause_ref": "Para 5.1 (ii)",
+      "explainer": "For Sub Inspector, CBI, the age limit is 20-30 years on 1 August 2026: born between 02-08-1996 and 01-08-2006, both included.",
+      "worked_example": "A General candidate born 02-08-1996 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_jso-mospi",
+      "layer": "cycle",
+      "stream_key": "jso-mospi",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "earlier than 02-08-1994 and not later limit is 18-32 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (iv)",
+      "explainer": "For Junior Statistical Officer, MoSPI, the age limit is 18-32 years on 1 August 2026: born between 02-08-1994 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1994 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_auditor-cag",
+      "layer": "cycle",
+      "stream_key": "auditor-cag",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Auditor, Offices under C&AG, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_auditor-cgda",
+      "layer": "cycle",
+      "stream_key": "auditor-cgda",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Auditor, Offices under CGDA, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_auditor-other",
+      "layer": "cycle",
+      "stream_key": "auditor-other",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Auditor, Other Ministries/Departments, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_accountant-cag",
+      "layer": "cycle",
+      "stream_key": "accountant-cag",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Accountant, Offices under C&AG, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_accountant-cga",
+      "layer": "cycle",
+      "stream_key": "accountant-cga",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Accountant, Controller General of Accounts, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_accountant-jr-accountant-other",
+      "layer": "cycle",
+      "stream_key": "accountant-jr-accountant-other",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Accountant / Junior Accountant, Other Ministries/Departments, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_postal-sorting-assistant",
+      "layer": "cycle",
+      "stream_key": "postal-sorting-assistant",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Postal Assistant / Sorting Assistant, Department of Posts, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_ssa-udc",
+      "layer": "cycle",
+      "stream_key": "ssa-udc",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Senior Secretariat Assistant / Upper Division Clerk, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_senior-admin-assistant-mes",
+      "layer": "cycle",
+      "stream_key": "senior-admin-assistant-mes",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Senior Administrative Assistant, MES, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_tax-assistant-cbdt",
+      "layer": "cycle",
+      "stream_key": "tax-assistant-cbdt",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Tax Assistant, CBDT, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_tax-assistant-cbic",
+      "layer": "cycle",
+      "stream_key": "tax-assistant-cbic",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Tax Assistant, CBIC, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "dob_window_sub-inspector-cbn",
+      "layer": "cycle",
+      "stream_key": "sub-inspector-cbn",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "earlier than 02-08-1999 and not later limit is 18-27 years than 01-08-2008.",
+      "clause_ref": "Para 5.1 (i)",
+      "explainer": "For Sub-Inspector, Central Bureau of Narcotics, the age limit is 18-27 years on 1 August 2026: born between 02-08-1999 and 01-08-2008, both included.",
+      "worked_example": "A General candidate born 02-08-1999 is eligible by age; one born the day before is not, unless a relaxation applies."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 01-02)",
+      "explainer": "SC candidates get 5 extra years beyond each post's upper age limit.",
+      "worked_example": "An SC candidate born 02-08-1994 is within age for the 18-27 posts; one born a day earlier is not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 01-02)",
+      "explainer": "ST candidates get 5 extra years beyond each post's upper age limit.",
+      "worked_example": "An ST candidate born 02-08-1994 is within age for the 18-27 posts; one born a day earlier is not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 01-02)",
+      "explainer": "OBC candidates get 3 extra years beyond each post's upper age limit.",
+      "worked_example": "An OBC candidate born 02-08-1996 is within age for the 18-27 posts; one born a day earlier is not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 03-05)",
+      "explainer": "General PwBD candidates get 10 years in total beyond each post's upper age limit.",
+      "worked_example": "A General PwBD candidate born 02-08-1986 is within age for the 18-30 posts."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 03-05)",
+      "explainer": "EWS PwBD candidates get 10 years in total beyond each post's upper age limit.",
+      "worked_example": "A EWS PwBD candidate born 02-08-1986 is within age for the 18-30 posts."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 03-05)",
+      "explainer": "OBC PwBD candidates get 13 years in total beyond each post's upper age limit.",
+      "worked_example": "A OBC PwBD candidate born 02-08-1983 is within age for the 18-30 posts."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 03-05)",
+      "explainer": "SC PwBD candidates get 15 years in total beyond each post's upper age limit.",
+      "worked_example": "A SC PwBD candidate born 02-08-1981 is within age for the 18-30 posts."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ST) 15 years",
+      "clause_ref": "Para 5.2 (codes 03-05)",
+      "explainer": "ST PwBD candidates get 15 years in total beyond each post's upper age limit.",
+      "worked_example": "A ST PwBD candidate born 02-08-1981 is within age for the 18-30 posts."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Ex-Servicemen (ESM) 3 years after deduction of the military service rendered from the actual age as on 01.08.2026",
+      "clause_ref": "Para 5.2 (code 06)",
+      "explainer": "Ex-servicemen deduct their military service from their actual age on 1 August 2026 and then get 3 more years. Sons, daughters and dependants of ex-servicemen do not get this.",
+      "worked_example": "Rakesh, 36 on 1 August 2026 with 8 years' service, counts as 28 after deduction; 28 is within 30 + 3, so he is within age for an 18-30 post."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Defence personnel disabled in operations",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any 3 years",
+      "clause_ref": "Para 5.2 (code 08)",
+      "explainer": "Defence personnel disabled in operations during hostilities or in a disturbed area, and released as a result, get 3 extra years; check your own case.",
+      "worked_example": "A General candidate who meets this condition and was born 02-08-1993 is within age for an 18-30 post."
+    },
+    {
+      "key": "relax_defence_disabled_scst",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Defence personnel disabled in operations (SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "foreign country or in a disturbed area 8 years and released as a consequence thereof (SC/ST).",
+      "clause_ref": "Para 5.2 (code 09)",
+      "explainer": "SC/ST defence personnel disabled in such operations get 8 extra years; check your own case.",
+      "worked_example": "An SC candidate who meets this condition and was born 02-08-1988 is within age for an 18-30 post."
+    },
+    {
+      "key": "relax_defence_disabled_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Defence personnel disabled in operations (SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "foreign country or in a disturbed area 8 years and released as a consequence thereof (SC/ST).",
+      "clause_ref": "Para 5.2 (code 09)",
+      "explainer": "SC/ST defence personnel disabled in such operations get 8 extra years; check your own case.",
+      "worked_example": "An ST candidate who meets this condition and was born 02-08-1988 is within age for an 18-30 post."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "All other Posts: 8.4.1 Bachelor‟s Degree from a recognized University or equivalent.",
+      "clause_ref": "Para 8.1, 8.4",
+      "explainer": "Every post needs a Bachelor's degree from a recognised university. Some posts add a further requirement.",
+      "worked_example": "Pallavi, B.A., can apply for all posts except where a subject is required (JSO, Statistical Investigator)."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Essential Educational Qualifications (As on 01.08.2026):",
+      "clause_ref": "Para 8, 8.8",
+      "explainer": "You must hold the degree, with the result declared, on or before 1 August 2026; processing by the university is not enough.",
+      "worked_example": "Ankit's B.Com result was declared on 31 July 2026: he qualifies. Bhavna's was declared on 5 August 2026: she does not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "The candidates who have appeared in their final year of their graduation can also apply, however they must possess Essential qualification as on 01.08.2026.",
+      "clause_ref": "Para 8.5",
+      "explainer": "Final-year students may apply, but the degree result must be declared by 1 August 2026.",
+      "worked_example": "Divya applied in June 2026 while awaiting her B.Sc. result; it was declared on 20 July 2026, so she meets the requirement."
+    },
+    {
+      "key": "qual_jso",
+      "layer": "cycle",
+      "stream_key": "jso-mospi",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "statistics"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "Bachelor‟s Degree in any subject with Statistics as one of the subjects at degree level.",
+      "clause_ref": "Para 8.2.1",
+      "explainer": "You need a Bachelor's degree with Statistics as a subject, or any Bachelor's with at least 60% in Mathematics in Class 12. Only the Statistics route is checked here; check the Class 12 Mathematics route yourself.",
+      "worked_example": "Faisal has a B.Sc. with Statistics: eligible. Gauri has a B.A. and scored 72% in Class 12 Mathematics: she qualifies, but the engine cannot confirm it."
+    },
+    {
+      "key": "qual_statistical_investigator",
+      "layer": "cycle",
+      "stream_key": "statistical-investigator-mha",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "demography"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "population studies"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "operation research"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "it"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "cs"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "computer engineering"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "computer technology"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "computer application"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "computer applications"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "data science"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "artificial intelligence"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "Bachelor degree in Statistics or Mathematics or Economics or Demography or Population Studies or Operation Research or Information Technology or Computer Science or Computer Engineering",
+      "clause_ref": "Para 8.3.1",
+      "explainer": "You need a Bachelor's degree in Statistics, Mathematics, Economics, Demography, Population Studies, Operation Research, IT, Computer Science/Engineering/Technology/Application, Data Science or AI.",
+      "worked_example": "Harsh has a B.Sc. Mathematics: eligible. Isha has a B.A. History: not eligible for this post (other posts remain open)."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 4",
+      "page": 6,
+      "summary": "Citizen of India, subject of Nepal or Bhutan, or a person of Indian origin migrated from listed countries (with an eligibility certificate).",
+      "reason": "Not authored: nationality is compared as exact text."
+    },
+    {
+      "clause_ref": "Para 4.3",
+      "page": 6,
+      "summary": "Only male candidates are eligible for BRO vacancies (if reported).",
+      "reason": "BRO vacancies are not a separate post in the list; gender is not authored."
+    },
+    {
+      "clause_ref": "Para 5.2 (codes 10-13)",
+      "page": 7,
+      "summary": "Group 'C' posts only: Central Govt civilian employees with 3 years' service up to age 40 (SC/ST 45); widows/divorced/judicially separated women not remarried up to 35 (SC/ST 40).",
+      "reason": "These are absolute age ceilings for Group C posts, not year relaxations; the profile does not hold service or marital status."
+    },
+    {
+      "clause_ref": "Para 5.6-5.9",
+      "page": 8,
+      "summary": "ESM status rules: must acquire ESM status within one year of 22-06-2027; non-graduate ESM need 15 years' service; dependants of ESM get no relaxation.",
+      "reason": "Not captured by the ESM flag."
+    },
+    {
+      "clause_ref": "Para 8.1.2-8.1.3",
+      "page": 15,
+      "summary": "AAO (State Cadre) and AAccO (State Cadre) also need proficiency in the State's regional/official language at matriculation level.",
+      "reason": "Language proficiency is not captured; the explainer of the graduation rule names it."
+    },
+    {
+      "clause_ref": "Para 8.2.1 (first limb)",
+      "page": 16,
+      "summary": "JSO: any Bachelor's with at least 60% marks in Mathematics at 12th standard.",
+      "reason": "Subject-level marks in a different (Class 12) record cannot be expressed; the record's percentage is the aggregate. Left out (fail-closed)."
+    },
+    {
+      "clause_ref": "Para 8.1.1.2",
+      "page": 14,
+      "summary": "Desirable qualifications for AAO/AAccO (CA, CMA, CS, M.Com, MBA Finance, etc.).",
+      "reason": "Desirable only; no verdict effect."
+    },
+    {
+      "clause_ref": "Para 2 Note-II; Annexures XV-XVI",
+      "page": 4,
+      "summary": "Physical and medical standards for Inspector, SI and similar posts.",
+      "reason": "Not an eligibility input the engine evaluates."
+    },
+    {
+      "clause_ref": "Para 3.1",
+      "page": 5,
+      "summary": "About 12,256 vacancies; post-wise and category-wise numbers will be published later.",
+      "reason": "No reserved_posts rows (not published; SSC relaxations do not depend on reserved posts); vacancy_count is null per post."
+    },
+    {
+      "clause_ref": "Para 8.6-8.9",
+      "page": 16,
+      "summary": "Open and Distance Learning degrees need DEB approval; equivalence certificates needed for equivalent qualifications.",
+      "reason": "Institution recognition is not captured."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-1)",
+    "authored_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,1198 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "SEBI Grade A 2025",
+    "expected_notification_date": "2025-10-30"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/sebi-grade-a/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/sebi-grade-a/2025.txt",
+    "title": "SEBI Recruitment of Officer Grade A (Assistant Manager) 2025 — General, Legal, IT, Research, Official Language, Engineering (Electrical) and Engineering (Civil) Streams",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 56,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "legal",
+      "availability": "offered",
+      "vacancy_count": 20,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "information-technology",
+      "availability": "offered",
+      "vacancy_count": 22,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "research",
+      "availability": "offered",
+      "vacancy_count": 4,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "official-language",
+      "availability": "offered",
+      "vacancy_count": 3,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "availability": "offered",
+      "vacancy_count": 2,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "civil-engineering",
+      "availability": "offered",
+      "vacancy_count": 3,
+      "create_if_missing": null
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1995-10-01",
+        "born_on_or_before": "2025-09-29",
+        "age_as_on": "2025-09-30"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "A candidate must not have exceeded the age of 30 years as on September 30, 2025 i.e., candidate must have been born on or after October 01, 1995.",
+      "clause_ref": "Age Limit a.",
+      "explainer": "You must be born on or after 1 October 1995 (not over 30 on 30 September 2025). The notice sets no minimum age, so the window has no real lower age bound.",
+      "worked_example": "Ananya, General, born 1 October 1995, is eligible; Rohit, born 30 September 1995, is not without a relaxation."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe if the posts are reserved for them;",
+      "clause_ref": "Age Limit b.i.",
+      "explainer": "SC candidates get 5 extra years, but only in a stream that has posts reserved for SC.",
+      "worked_example": "An SC candidate born 1 October 1990 is eligible for General (10 SC posts) but not for Engineering (Civil), which has no SC posts."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of five years for candidates belonging to a Scheduled Caste or a Scheduled Tribe if the posts are reserved for them;",
+      "clause_ref": "Age Limit b.i.",
+      "explainer": "ST candidates get 5 extra years, but only in a stream that has posts reserved for ST.",
+      "worked_example": "An ST candidate born 1 October 1990 is eligible for Official Language (1 ST post) but not Research, which has none."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates if the posts are reserved for",
+      "clause_ref": "Age Limit b.ii.",
+      "explainer": "OBC candidates get 3 extra years, but only in a stream that has posts reserved for OBC.",
+      "worked_example": "An OBC (NCL) candidate born 1 October 1992 is eligible for Legal (3 OBC posts) but not Official Language, which has none."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 10 (ten) years for PwBD candidates shall be applicable whether the post is reserved or not.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "General PwBD candidates get 10 years whether or not the stream has PwBD posts.",
+      "worked_example": "A General PwBD candidate born 1 October 1985 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 10 (ten) years for PwBD candidates shall be applicable whether the post is reserved or not.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "EWS PwBD candidates get 10 years whether or not the stream has PwBD posts.",
+      "worked_example": "A EWS PwBD candidate born 1 October 1985 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "OBC PwBD candidates get 13 years in total where the stream has OBC posts; elsewhere they get the 10-year PwBD relaxation.",
+      "worked_example": "A OBC PwBD candidate born 1 October 1982 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "SC PwBD candidates get 15 years in total where the stream has SC posts; elsewhere they get the 10-year PwBD relaxation.",
+      "worked_example": "A SC PwBD candidate born 1 October 1980 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "ST PwBD candidates get 15 years in total where the stream has ST posts; elsewhere they get the 10-year PwBD relaxation.",
+      "worked_example": "A ST PwBD candidate born 1 October 1980 is eligible for General."
+    },
+    {
+      "key": "relax_pwbd_st_research",
+      "layer": "cycle",
+      "stream_key": "research",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Research has no ST posts, so an ST PwBD candidate gets the 10-year PwBD relaxation here, not 15.",
+      "worked_example": "An ST PwBD candidate born 1 October 1985 is eligible for Research; one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_obc_official-language",
+      "layer": "cycle",
+      "stream_key": "official-language",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Official Language has no OBC posts, so an OBC PwBD candidate gets the 10-year PwBD relaxation here, not 13.",
+      "worked_example": "An OBC PwBD candidate born 1 October 1985 is eligible for Official Language; one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_sc_official-language",
+      "layer": "cycle",
+      "stream_key": "official-language",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Official Language has no SC posts, so an SC PwBD candidate gets the 10-year PwBD relaxation here, not 15.",
+      "worked_example": "An SC PwBD candidate born 1 October 1985 is eligible for Official Language; one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_obc_electrical-engineering",
+      "layer": "cycle",
+      "stream_key": "electrical-engineering",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 13 (thirteen) years for PwBD (OBC) candidates where vacancies are reserved for OBC candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Engineering (Electrical) has no OBC posts, so an OBC PwBD candidate gets the 10-year PwBD relaxation here, not 13.",
+      "worked_example": "An OBC PwBD candidate born 1 October 1985 is eligible for Engineering (Electrical); one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_sc_electrical-engineering",
+      "layer": "cycle",
+      "stream_key": "electrical-engineering",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Engineering (Electrical) has no SC posts, so an SC PwBD candidate gets the 10-year PwBD relaxation here, not 15.",
+      "worked_example": "An SC PwBD candidate born 1 October 1985 is eligible for Engineering (Electrical); one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_sc_civil-engineering",
+      "layer": "cycle",
+      "stream_key": "civil-engineering",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Engineering (Civil) has no SC posts, so an SC PwBD candidate gets the 10-year PwBD relaxation here, not 15.",
+      "worked_example": "An SC PwBD candidate born 1 October 1985 is eligible for Engineering (Civil); one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_pwbd_st_civil-engineering",
+      "layer": "cycle",
+      "stream_key": "civil-engineering",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 15 (fifteen) years for PwBD (SC/ST) candidates where vacancies are reserved for SC/ST candidates.",
+      "clause_ref": "Age Limit d.",
+      "explainer": "Engineering (Civil) has no ST posts, so an ST PwBD candidate gets the 10-year PwBD relaxation here, not 15.",
+      "worked_example": "An ST PwBD candidate born 1 October 1985 is eligible for Engineering (Civil); one born 30 September 1985 is not."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Relaxation of 5 (five) years for Ex-servicemen. Ex-servicemen include Emergency Commissioned Officers/Short Service Commissioned Officers,",
+      "clause_ref": "Age Limit e.",
+      "explainer": "Ex-servicemen, including ECOs/SSCOs with at least five years' continuous service released as the notice describes, get 5 extra years.",
+      "worked_example": "Suresh, General, ex-serviceman, born 1 October 1990, is eligible; born 30 September 1990 he is not."
+    },
+    {
+      "key": "relax_esm_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex-servicemen will be eligible for grant of cumulative age-relaxation.",
+      "clause_ref": "Age Limit f.",
+      "explainer": "An SC ex-serviceman adds the 5 years to the 5-year SC relaxation where the stream has SC posts.",
+      "worked_example": "An SC ex-serviceman born 1 October 1985 is eligible for General."
+    },
+    {
+      "key": "relax_esm_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex-servicemen will be eligible for grant of cumulative age-relaxation.",
+      "clause_ref": "Age Limit f.",
+      "explainer": "An ST ex-serviceman adds the 5 years to the 5-year ST relaxation where the stream has ST posts.",
+      "worked_example": "An ST ex-serviceman born 1 October 1985 is eligible for General."
+    },
+    {
+      "key": "relax_esm_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "who are also covered under the category of Persons with Benchmark Disabilities and Ex-servicemen will be eligible for grant of cumulative age-relaxation.",
+      "clause_ref": "Age Limit f.",
+      "explainer": "An OBC ex-serviceman adds the 5 years to the 3-year OBC relaxation where the stream has OBC posts.",
+      "worked_example": "An OBC ex-serviceman born 1 October 1987 is eligible for General."
+    },
+    {
+      "key": "reserved_posts_general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 23,
+        "ews": 5,
+        "obc": 14,
+        "sc": 10,
+        "st": 4,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "General 23 14 10 4 5 56",
+      "clause_ref": "Number of posts table",
+      "explainer": "General: UR 23, EWS 5, OBC 14, SC 10, ST 4, of which 3 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation can use it for General."
+    },
+    {
+      "key": "reserved_posts_legal",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 9,
+        "ews": 2,
+        "obc": 3,
+        "sc": 5,
+        "st": 1,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Legal 9 3 5 1 2 20 1 (D & HH)",
+      "clause_ref": "Number of posts table",
+      "explainer": "Legal: UR 9, EWS 2, OBC 3, SC 5, ST 1, of which 1 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation can use it for Legal."
+    },
+    {
+      "key": "reserved_posts_information-technology",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 9,
+        "ews": 2,
+        "obc": 5,
+        "sc": 4,
+        "st": 2,
+        "pwbd": 4
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Information 1 (B & LV)** 9 5 4 2 2 22",
+      "clause_ref": "Number of posts table",
+      "explainer": "IT: UR 9, EWS 2, OBC 5, SC 4, ST 2, of which 4 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation can use it for IT."
+    },
+    {
+      "key": "reserved_posts_research",
+      "layer": "cycle",
+      "stream_key": "research",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2,
+        "ews": 0,
+        "obc": 1,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Research 2 1 1 - - 4 1 (D & HH)**",
+      "clause_ref": "Number of posts table",
+      "explainer": "Research: UR 2, EWS 0, OBC 1, SC 1, ST 0, of which 1 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation can use it for Research."
+    },
+    {
+      "key": "reserved_posts_official-language",
+      "layer": "cycle",
+      "stream_key": "official-language",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "2 - - 1** - 3 1 (D & HH)",
+      "clause_ref": "Number of posts table",
+      "explainer": "Official Language: UR 2, EWS 0, OBC 0, SC 0, ST 1, of which 1 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation cannot use it for Official Language."
+    },
+    {
+      "key": "reserved_posts_electrical-engineering",
+      "layer": "cycle",
+      "stream_key": "electrical-engineering",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 1,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "1 - - 1 - 2 1 ( HH)** systems, Addressable Security",
+      "clause_ref": "Number of posts table",
+      "explainer": "Engineering (Electrical): UR 1, EWS 0, OBC 0, SC 0, ST 1, of which 1 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation cannot use it for Engineering (Electrical)."
+    },
+    {
+      "key": "reserved_posts_civil-engineering",
+      "layer": "cycle",
+      "stream_key": "civil-engineering",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2,
+        "ews": 0,
+        "obc": 1,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "2 1 - - - 3 1 ( HH)** construction projects in all its",
+      "clause_ref": "Number of posts table",
+      "explainer": "Engineering (Civil): UR 2, EWS 0, OBC 1, SC 0, ST 0, of which 1 PwBD. A category with no posts here gets no age relaxation in this stream.",
+      "worked_example": "An OBC candidate relying on the 3-year relaxation can use it for Engineering (Civil)."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "before_phase_3"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Candidates who have appeared or will appear for the final examinations are eligible to appear for Phase I and Phase II of the selection process.",
+      "clause_ref": "Note 4",
+      "explainer": "Final-year and results-awaited candidates may sit Phases I and II, but must prove they hold the qualification before Phase III (interview).",
+      "worked_example": "Megha's LLB final-year result is due in March 2026: she can apply for Legal and must show her result before the interview."
+    },
+    {
+      "key": "application_limit",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "application_limit",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "max_streams": 2
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Candidates are permitted to apply for maximum of 2 streams only for which he/she is eligible to apply,",
+      "clause_ref": "Note 1",
+      "explainer": "You may apply for at most two streams, with a separate application and fee for each.",
+      "worked_example": "Ishaan, a B.Tech (Electrical) with an MBA, may apply for General and Engineering (Electrical); a third application would void the earlier ones."
+    },
+    {
+      "key": "experience_legal_desirable",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "desirable",
+        "min_years": 2,
+        "experience_types": [
+          "advocate_practice",
+          "legal_law_officer"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2025-11-28"
+      },
+      "is_knockout": false,
+      "page_start": 2,
+      "page_end": 3,
+      "evidence_quote": "Desirable Experience*** - Two years post qualification",
+      "clause_ref": "Legal stream; *** note; Interview c.i",
+      "explainer": "Two years as an advocate (or associate in an advocate's office or law firm) after enrolment is desirable, not required; it earns up to 3.75 interview marks if held by 28 November 2025.",
+      "worked_example": "Farah has an LLB and 2 years 1 month of practice after enrolment by 28 November 2025: she is eligible either way and gets the experience weightage."
+    },
+    {
+      "key": "qual_general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "law"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "ca"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "cfa"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "cs"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "cma"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "Master’s Degree/ Post Graduate Diploma* (minimum two years’ duration) in any discipline/ Bachelor’s Degree in Law/",
+      "clause_ref": "General stream qualification",
+      "explainer": "You need any one of: a Master's or two-year PG Diploma in any discipline, an LLB, a Bachelor's in Engineering, or CA, CFA, CS or Cost Accountant. A plain Bachelor's degree alone is not enough.",
+      "worked_example": "Tanvi has a B.Com only: not eligible for General. Arun has a B.Com and is a qualified CA: eligible."
+    },
+    {
+      "key": "qual_legal",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "law"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Mandatory Educational Qualification - Bachelor’s Degree in Law from a recognized University/ Institute.",
+      "clause_ref": "Legal stream qualification",
+      "explainer": "You need a Bachelor's Degree in Law (LLB).",
+      "worked_example": "Kabir holds an LLB: eligible. Zoya holds a B.A. and a diploma in cyber law: not eligible."
+    },
+    {
+      "key": "qual_it",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cs"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer application"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mca"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Engineering in any branch OR Bachelor’s Degree in any",
+      "clause_ref": "IT stream qualification",
+      "explainer": "You need a Bachelor's in Engineering in any branch, or any Bachelor's plus a two-year postgraduate qualification in computer science, computer applications or IT.",
+      "worked_example": "Rahul has a B.Tech in Mechanical Engineering: eligible. Sana has a B.Sc. and an MCA: eligible. Ved has only a B.Sc. Computer Science: not eligible."
+    },
+    {
+      "key": "qual_research",
+      "layer": "cycle",
+      "stream_key": "research",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "commerce"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "business administration"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mba"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "econometrics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "business analytics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "finance"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "quantitative techniques"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "informatics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "data science"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "artificial intelligence"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "machine learning"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "big data analytics"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Master’s Degree/ Post Graduate Diploma* (minimum two years’ duration) in Economics/ Commerce/ Business Administration/ Econometrics/",
+      "clause_ref": "Research stream qualification",
+      "explainer": "You need a Master's or two-year PG Diploma in economics, commerce, business administration, finance, statistics, data science, AI/ML or a listed related subject. A Master's in Mathematics plus a one-year PG diploma in Statistics also qualifies but is not checked here, so check it yourself.",
+      "worked_example": "Pooja has an M.A. Economics: eligible. Hari has an M.Sc. Physics: not eligible."
+    },
+    {
+      "key": "qual_official_language",
+      "layer": "cycle",
+      "stream_key": "official-language",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "hindi"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "hindi translation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "sanskrit"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "english"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "economics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "commerce"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Master’s Degree in Hindi/ Hindi Translation with English as a subject at the Bachelor’s Degree level; OR",
+      "clause_ref": "Official Language stream qualification",
+      "explainer": "You need a Master's in Hindi or Hindi Translation (with English at Bachelor's level), or in Sanskrit, English, Economics or Commerce (with Hindi at Bachelor's level), or Master's in both English and Hindi. Only the Master's subject is checked here; check the Bachelor's-level subject yourself.",
+      "worked_example": "Nisha has an M.A. Hindi with English as a B.A. subject: eligible. Ajay has an M.A. English but did not study Hindi at B.A. level: not eligible, though the engine cannot tell."
+    },
+    {
+      "key": "qual_electrical",
+      "layer": "cycle",
+      "stream_key": "electrical-engineering",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "electrical"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Qualification - Bachelor’s Degree in Electrical Engineering from a recognized University/ Institute.",
+      "clause_ref": "Engineering (Electrical) stream qualification",
+      "explainer": "You need a Bachelor's Degree in Electrical Engineering.",
+      "worked_example": "Deepak has a B.E. Electrical: eligible. Lata has a B.E. Electronics and Communication: not eligible."
+    },
+    {
+      "key": "qual_civil",
+      "layer": "cycle",
+      "stream_key": "civil-engineering",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Qualification - Bachelor’s Degree in Civil Engineering from a recognized University / Institute",
+      "clause_ref": "Engineering (Civil) stream qualification",
+      "explainer": "You need a Bachelor's Degree in Civil Engineering.",
+      "worked_example": "Mohan has a B.Tech Civil: eligible. Gita has a diploma in Civil Engineering: not eligible."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para I",
+      "page": 1,
+      "summary": "SEBI invites applications from Indian citizens.",
+      "reason": "Not authored: nationality is compared as exact text; recorded here instead."
+    },
+    {
+      "clause_ref": "Qualification tables *",
+      "page": 1,
+      "summary": "Post Graduate Diplomas must be of at least two years' duration and AIU-recognised as equivalent to a Master's.",
+      "reason": "Course duration and AIU equivalence are not fields the qualification shapes can test; a one-year PG diploma recorded as post-graduation would pass."
+    },
+    {
+      "clause_ref": "Research stream",
+      "page": 2,
+      "summary": "Master's in Mathematics plus a one-year PG diploma in Statistics or related subjects qualifies for Research.",
+      "reason": "Needs two different education records together; a combination is checked within one record."
+    },
+    {
+      "clause_ref": "Official Language stream",
+      "page": 3,
+      "summary": "The Bachelor's-level subject (English or Hindi) and 'Master's in both English and Hindi' conditions.",
+      "reason": "Cross-record condition; only the Master's subject is checked, so a candidate lacking the Bachelor's subject can show as eligible."
+    },
+    {
+      "clause_ref": "Engineering streams, Desirable Experience",
+      "page": 3,
+      "summary": "Desirable experience for Electrical/Civil (CCTV, lifts, construction projects, CAD, etc.).",
+      "reason": "No duration is stated and the activities have no matching experience types; desirable only, so the verdict is unaffected."
+    },
+    {
+      "clause_ref": "Age Limit e.",
+      "page": 5,
+      "summary": "ESM must have at least five years' continuous service and be released as listed.",
+      "reason": "The ESM profile flag does not capture service length or mode of release."
+    },
+    {
+      "clause_ref": "Age Limit",
+      "page": 4,
+      "summary": "No minimum age is stated.",
+      "reason": "dob_window needs born_on_or_before; it is set to the day before the cut-off, i.e. no effective lower bound."
+    },
+    {
+      "clause_ref": "Note 5",
+      "page": 4,
+      "summary": "The date of passing is the date on the marksheet or provisional certificate.",
+      "reason": "No qualification cut-off date is stated, so qualification_as_on is not authored; the result-awaited policy covers final-year candidates."
+    },
+    {
+      "clause_ref": "Number of attempts",
+      "page": 1,
+      "summary": "The notice has no attempts clause.",
+      "reason": "Nothing to author."
+    },
+    {
+      "clause_ref": "Section VI.II",
+      "page": 10,
+      "summary": "Only the PwBD categories identified as suitable may apply as PwBD.",
+      "reason": "The profile holds PwBD status, not the disability sub-category."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-1)",
+    "authored_at": "2026-12-04"
+  }
+}
