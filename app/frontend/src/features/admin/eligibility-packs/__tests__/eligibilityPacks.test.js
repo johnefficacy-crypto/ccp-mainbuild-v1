@@ -5,6 +5,7 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import EligibilityPacks from "../../../../pages/admin/EligibilityPacks";
 import EligibilityPackDetail from "../../../../pages/admin/EligibilityPackDetail";
+import { ruleSummary } from "../../../exam-eligibility/ruleText";
 import { SINGLE_OPERATOR_BANNER, evidenceSegments, minReasonLength, pagesLabel } from "../packText";
 
 const mockGet = jest.fn();
@@ -94,6 +95,14 @@ describe("packText", () => {
     expect(pagesLabel(3, 4)).toBe("pp. 3–4");
     expect(minReasonLength("single_operator")).toBe(20);
     expect(minReasonLength("two_person")).toBe(8);
+  });
+});
+
+describe("attempts_max text", () => {
+  test("unlimited reads as no limit; a number reads as a cap", () => {
+    expect(ruleSummary({ rule_type: "attempts_max", value_num: null, value_text: "Unlimited" }))
+      .toBe("No limit on the number of attempts.");
+    expect(ruleSummary({ rule_type: "attempts_max", value_num: 6, value_text: null })).toBe("At most 6 attempts.");
   });
 });
 

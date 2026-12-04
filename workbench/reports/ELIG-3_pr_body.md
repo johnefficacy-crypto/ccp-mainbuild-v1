@@ -51,8 +51,27 @@ A pack ties each rule to an evidence quote and a page range. The server extracts
 8. **Scratch replay was built ad hoc** (all 318 migrations on a local PostgreSQL), as there is no shared replay harness in the repository.
 9. **REG-FIX-1 guard test narrowed** — see "Changed existing tests".
 
+### ELIG-3-FIX-1 — `attempts_max` with `value_text: "unlimited"`
+
+The evaluator reads `attempts_max` with `value_num` null and `value_text` "unlimited" as "no cap". The shared rule-shape check refused that shape, so the linter and both admin writers (baseline and cycle) refused it too. They now accept it, case-insensitively. Every other `attempts_max` row needs a whole-number `value_num`: a bare null, any other text, and a fraction are refused with 400 `attempts_max requires value_num (a whole number) or value_text 'unlimited'` (linter code `invalid_rule`). The rule text shown on the review screen and the public rules list reads "No limit on the number of attempts." for such a row; it previously would have read "At most null attempts."
+
+Linter run over the seven packs on the branch of johnefficacy-crypto/ccp-mainbuild-v1#1254 (`claude/upbeat-albattani-j4aqtj` at `b3c7d79`), with that branch as `--repo-root`:
+
+| Pack | Result | Rules | Streams | Errors | Warnings |
+| :--- | :--- | ---: | ---: | :--- | :--- |
+| `ifsca-grade-a/2025.json` | pass | 29 | 3 | — | `stream_unverified` × 1 |
+| `national-nabard-grade-a/2025.json` | **fail** | — | — | `schema_invalid` at `cycle.expected_notification_date`: the value is `null`; it must be a `YYYY-MM-DD` date | — |
+| `national-ssc-combined-graduate-level-cgl/2026.json` | pass | 36 | 40 | — | — |
+| `pfrda-grade-a/2026.json` | pass | 30 | 4 | — | `stream_unverified` × 4 |
+| `rbi-grade-b/2026.json` | pass | 49 | 3 | — | `stream_unverified` × 3 |
+| `sebi-grade-a/2025.json` | pass | 37 | 7 | — | `stream_unverified` × 7 |
+| `upsc-cse/2026.json` | pass | 22 | 0 | — | — |
+
+The NABARD failure is not about attempts: the pack has no notification date. It is left as is here; the fix belongs to the pack.
+
 ## Files Changed
 
+- `app/backend/app/api/admin_exam_eligibility.py`
 - `app/backend/app/api/admin_exam_eligibility_packs.py` (new)
 - `app/backend/app/api/admin_exam_intel_documents.py`
 - `app/backend/app/core/config.py`
@@ -65,6 +84,7 @@ A pack ties each rule to an evidence quote and a page range. The server extracts
 - `app/backend/app/exam_eligibility/packs/text.py` (new)
 - `app/backend/server.py`
 - `app/backend/tests/exam_eligibility/_pack_stub.py` (new)
+- `app/backend/tests/exam_eligibility/test_admin_elig_1.py`
 - `app/backend/tests/exam_eligibility/test_elig_2_fixtures.py`
 - `app/backend/tests/exam_eligibility/test_pack_importer.py` (new)
 - `app/backend/tests/exam_eligibility/test_pack_linter.py` (new)
@@ -77,6 +97,7 @@ A pack ties each rule to an evidence quote and a page range. The server extracts
 - `app/frontend/src/features/admin/eligibility-packs/__tests__/eligibilityPacks.test.js` (new)
 - `app/frontend/src/features/admin/eligibility-packs/packText.js` (new)
 - `app/frontend/src/features/admin/eligibility-packs/usePackImport.js` (new)
+- `app/frontend/src/features/exam-eligibility/ruleText.js`
 - `app/frontend/src/pages/admin/EligibilityPackDetail.jsx` (new)
 - `app/frontend/src/pages/admin/EligibilityPacks.jsx` (new)
 - `app/frontend/src/pages/admin/ExamEligibility.jsx`
@@ -88,11 +109,13 @@ A pack ties each rule to an evidence quote and a page range. The server extracts
 - `docs/architecture/eligibility-pack.schema.json` (new)
 - `scripts/elig_pack.ps1` (new)
 - `workbench/eligibility/packs/README.md` (new)
+- `workbench/reports/ELIG-3_pr_body.md` (new)
 
 ### Changed existing tests (with justification)
 
 - `app/backend/tests/test_reg_fix_1_migration.py::test_fk_list_matches_migration_history` — it required every table with a foreign key to `exam_cycles`, in any migration, to appear in migration 312's list. Migration 312 is landed and cannot be edited, and a table created by 318 does not exist when 312 runs. The test now counts migrations numbered up to 312. Its assertion is otherwise unchanged.
 - `app/backend/tests/exam_intelligence/test_registry_actions.py` — allowlist entry for `exam_eligibility/packs/importer.py` plus four `test_ELIG3_PIN_*` tests pinning the conditions under which it may write `reviewer_status`.
+- `app/backend/tests/exam_eligibility/test_admin_elig_1.py` — added tests for `attempts_max` on both writers (ELIG-3-FIX-1).
 - `app/backend/tests/exam_eligibility/test_elig_2_fixtures.py` — one added test (missing `reviewer_status`).
 - `app/frontend/src/routes/navContract.test.js` — the two new admin paths.
 
@@ -247,9 +270,9 @@ Admin-only surfaces. No learner surface is touched.
 
 ```text
 cd app/backend && python -m pytest -q -p no:cacheprovider
-  -> 9308 passed, 261 skipped, 80 deselected
+  -> 9327 passed, 261 skipped, 80 deselected
 cd app/frontend && CI=true npx react-scripts test --watchAll=false
-  -> Test Suites: 241 passed; Tests: 2531 passed
+  -> Test Suites: 241 passed; Tests: 2532 passed
 cd app/frontend && npm run build
   -> compiled, exit 0
 cd app/frontend && npm run check:bundle-budget

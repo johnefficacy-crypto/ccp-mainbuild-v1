@@ -91,12 +91,22 @@ def test_invalid_value_json_reports_the_field_path():
 @pytest.mark.parametrize("patch", [
     {"scope": "everyone"},
     {"rule_type": "shoe_size"},
-    {"value_num": None},                       # attempts_max needs value_num
+    {"value_num": None},                       # attempts_max: a bare null
+    {"value_num": None, "value_text": "many"},  # text other than 'unlimited'
+    {"value_num": 2.5},                        # not a whole number
 ])
 def test_invalid_rule(patch):
     pack = _pack()
     _rule(pack, "attempts-general").update(patch)
     assert "invalid_rule" in _codes(_lint(pack))
+
+
+@pytest.mark.parametrize("text", ["unlimited", "Unlimited", " UNLIMITED "])
+def test_attempts_max_unlimited_is_accepted(text):
+    pack = _pack()
+    _rule(pack, "attempts-general").update(value_num=None, value_text=text)
+    report = _lint(pack)
+    assert report["ok"], report["errors"]
 
 
 def test_cycle_only_type_on_baseline():
