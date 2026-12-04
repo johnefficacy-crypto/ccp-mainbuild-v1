@@ -21,6 +21,7 @@ from __future__ import annotations
 import hashlib
 import importlib.util
 import pathlib
+from datetime import date
 
 import pytest
 from fastapi import FastAPI
@@ -261,8 +262,7 @@ def test_valid_row_passes_all_rules():
     ({"exam_slug": "nope"}, "does not exist"),
     ({"exam_slug": "retired-exam"}, "is not active"),
     ({"exam_slug": ""}, "exam_slug: required"),
-    ({"year": "2019"}, "between 2020 and 2026"),
-    ({"year": "2027"}, "between 2020 and 2026"),
+    ({"year": "2019"}, "between 2020 and "),
     ({"year": "20x5"}, "4-digit year"),
     ({"session": "III"}, "session:"),
     ({"cycle_name": ""}, "cycle_name: required"),
@@ -289,6 +289,61 @@ def test_validation_failures(over, fragment):
     rep = _dry_errors(over)
     assert rep["ok"] is False and rep["rows"][0]["action"] == "error"
     assert fragment in " | ".join(rep["rows"][0]["errors"])
+
+
+# ── CYC-YEAR-1: the year bound is the Asia/Kolkata year + 1, read at validation ──
+
+def _freeze_ist(monkeypatch, day):
+    monkeypatch.setattr(svc, "ist_today", lambda: day)
+
+
+def test_year_max_is_ist_year_plus_one():
+    assert svc.YEAR_MIN == 2020
+    assert svc.year_max(date(2026, 12, 4)) == 2027
+    assert svc.year_max(date(2027, 1, 1)) == 2028
+
+
+def test_ist_today_reads_asia_kolkata_not_utc(monkeypatch):
+    # 31 Dec 2026 20:00 UTC is already 1 Jan 2027 01:30 in Asia/Kolkata.
+    class _FrozenDT(svc.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return svc.datetime(2026, 12, 31, 20, 0, tzinfo=svc.timezone.utc).astimezone(tz)
+    monkeypatch.setattr(svc, "datetime", _FrozenDT)
+    assert svc.ist_today() == date(2027, 1, 1)
+    assert svc.year_max() == 2028
+
+
+def test_next_year_is_accepted_today(monkeypatch):
+    _freeze_ist(monkeypatch, date(2026, 12, 4))
+    assert _dry_errors({"year": "2027"})["ok"] is True
+
+
+def test_current_year_plus_two_is_rejected(monkeypatch):
+    _freeze_ist(monkeypatch, date(2026, 12, 4))
+    rep = _dry_errors({"year": "2028"})
+    assert rep["ok"] is False
+    assert "year: must be between 2020 and 2027" in " | ".join(rep["rows"][0]["errors"])
+
+
+def test_real_clock_accepts_next_year_and_rejects_the_one_after():
+    nxt = svc.ist_today().year + 1
+    assert _dry_errors({"year": str(nxt)})["ok"] is True
+    assert _dry_errors({"year": str(nxt + 1)})["ok"] is False
+
+
+def test_frozen_at_2027_01_01_accepts_2028(monkeypatch):
+    _freeze_ist(monkeypatch, date(2027, 1, 1))
+    assert _dry_errors({"year": "2028"})["ok"] is True
+    rep = _dry_errors({"year": "2029"})
+    assert "year: must be between 2020 and 2028" in " | ".join(rep["rows"][0]["errors"])
+
+
+def test_pinned_today_drives_the_bound():
+    sb = _SB(_world())
+    plan = svc.build_plan(sb, ADMIN, _csv({"year": "2028"}), reviewer="R. Reviewer",
+                          mode="commit", today=date(2027, 1, 1))
+    assert plan["rows"][0]["errors"] == []
 
 
 def test_dry_run_reports_every_failure_on_a_row_and_writes_nothing():
@@ -983,7 +1038,6 @@ def test_cli_rejects_removed_flags_and_requires_env(tmp_path, monkeypatch):
 # CYC-2 — phase rows, derived cycle dates
 # ════════════════════════════════════════════════════════════════════════════
 
-from datetime import date  # noqa: E402
 
 PFRDA = "12121212-1212-4212-8212-121212121212"
 ORG_PFRDA = "dddddddd-dddd-4ddd-8ddd-dddddddddddd"
