@@ -25,7 +25,19 @@ const CATEGORY_LABELS = {
   ews: "EWS",
   pwbd: "PwBD",
   ex_serviceman: "Ex-Servicemen",
+  pwbd_1: "PwBD-1",
+  pwbd_2: "PwBD-2",
+  pwbd_3: "PwBD-3",
+  pwbd_4: "PwBD-4",
+  pwbd_5: "PwBD-5",
+  esm: "Ex-Servicemen",
 };
+
+// Horizontal reservation categories (EI-VC-2 VC-D4). They overlap the
+// vertical split, so they start hidden and the learner opts in.
+const HORIZONTAL_ORDER = ["pwbd_1", "pwbd_2", "pwbd_3", "pwbd_4", "pwbd_5", "esm"];
+const HORIZONTAL_CATEGORIES = new Set(HORIZONTAL_ORDER);
+const VERTICAL_ORDER = ["general", "ews", "obc", "sc", "st"];
 
 const CATEGORY_COLORS = {
   general: "#54794E",
@@ -35,7 +47,20 @@ const CATEGORY_COLORS = {
   ews: "#6C5038",
   pwbd: "#8F86A1",
   ex_serviceman: "#94B28A",
+  pwbd_1: "#8F86A1",
+  pwbd_2: "#7A7091",
+  pwbd_3: "#655B80",
+  pwbd_4: "#A49BB4",
+  pwbd_5: "#B9B1C6",
+  esm: "#94B28A",
 };
+
+function categoryOrder(k) {
+  const v = VERTICAL_ORDER.indexOf(k);
+  if (v !== -1) return v;
+  const h = HORIZONTAL_ORDER.indexOf(k);
+  return h !== -1 ? 100 + h : 50;
+}
 
 const DIFFICULTY_LABEL = {
   easy: "Easy",
@@ -83,10 +108,14 @@ export function officialPaperUrl(paper) {
   }
 }
 
-// A cutoff point is identified by (year, phase). Keying by year alone let a
-// second phase of the same year overwrite the first, so each phase gets its
-// own chart. A point with no phase (a cycle-level cutoff) is "Overall".
+// A cutoff point is identified by (year, phase, stream). Keying by year alone
+// let a second phase of the same year overwrite the first, so each phase gets
+// its own chart; two streams of one phase (RBI DR-General vs DR-DEPR, an SSC
+// post group) are separate groups too. A point with no phase (a cycle-level
+// cutoff) is "Overall"; a point with no stream is exam-wide (streamKey null).
 const OVERALL_PHASE_KEY = "__overall__";
+// A qualifying-only threshold is drawn as its own line, never as the merit cutoff.
+export const QUALIFYING_SUFFIX = "__qualifying";
 
 function phaseLabel(point) {
   if (point.phase_slug == null) return "Overall";
@@ -99,32 +128,42 @@ function phaseLabel(point) {
 }
 
 export function cutoffChartPhases(cutoffSeries) {
-  const phases = new Map();
+  const groups = new Map();
   Object.entries(cutoffSeries || {}).forEach(([category, points]) => {
     (points || []).forEach((p) => {
       if (!p || p.year == null) return;
-      const key = p.phase_slug == null ? OVERALL_PHASE_KEY : String(p.phase_slug);
-      if (!phases.has(key)) {
-        phases.set(key, {
+      const phaseKey = p.phase_slug == null ? OVERALL_PHASE_KEY : String(p.phase_slug);
+      const streamKey = p.stream_key == null ? null : String(p.stream_key);
+      const key = streamKey == null ? phaseKey : `${phaseKey}--${streamKey}`;
+      if (!groups.has(key)) {
+        groups.set(key, {
           key,
+          phaseKey,
           label: phaseLabel(p),
+          streamKey,
+          streamLabel: streamKey == null ? null : p.stream_name || streamKey,
           order: null,
           categories: [],
+          qualifyingCategories: [],
+          normalised: false,
           byYear: new Map(),
         });
       }
-      const phase = phases.get(key);
-      if (typeof p.phase_order === "number" && (phase.order == null || p.phase_order > phase.order)) {
-        phase.order = p.phase_order;
+      const group = groups.get(key);
+      if (typeof p.phase_order === "number" && (group.order == null || p.phase_order > group.order)) {
+        group.order = p.phase_order;
       }
-      if (!phase.categories.includes(category)) phase.categories.push(category);
-      if (!phase.byYear.has(p.year)) phase.byYear.set(p.year, { year: p.year });
-      phase.byYear.get(p.year)[category] = p.marks;
+      if (p.score_basis === "normalised") group.normalised = true;
+      const qualifying = p.qualifying_only === true;
+      const list = qualifying ? group.qualifyingCategories : group.categories;
+      if (!list.includes(category)) list.push(category);
+      if (!group.byYear.has(p.year)) group.byYear.set(p.year, { year: p.year });
+      group.byYear.get(p.year)[qualifying ? `${category}${QUALIFYING_SUFFIX}` : category] = p.marks;
     });
   });
-  return Array.from(phases.values())
-    .map(({ byYear, ...phase }) => ({
-      ...phase,
+  return Array.from(groups.values())
+    .map(({ byYear, ...group }) => ({
+      ...group,
       rows: Array.from(byYear.values()).sort((a, b) => a.year - b.year),
     }))
     .sort((a, b) => {
@@ -132,8 +171,43 @@ export function cutoffChartPhases(cutoffSeries) {
       const ao = a.order == null ? -Infinity : a.order;
       const bo = b.order == null ? -Infinity : b.order;
       if (ao !== bo) return ao - bo;
-      return a.label.localeCompare(b.label);
+      return (
+        a.label.localeCompare(b.label) ||
+        (a.streamLabel || "").localeCompare(b.streamLabel || "")
+      );
     });
+}
+
+const EXAM_WIDE = "__exam_wide__";
+
+// The streams a learner can pick between, across cutoffs and vacancies:
+// named streams by name, then exam-wide rows ("All streams") last. Empty
+// when there is at most one option — no selector is shown then.
+export function streamOptions(cutoffSeries, vacancySeries) {
+  const seen = new Map();
+  const add = (p) => {
+    if (!p) return;
+    const value = p.stream_key == null ? EXAM_WIDE : String(p.stream_key);
+    if (!seen.has(value)) {
+      seen.set(value, value === EXAM_WIDE ? "All streams" : p.stream_name || p.stream_key);
+    }
+  };
+  Object.values(cutoffSeries || {}).forEach((pts) => (pts || []).forEach(add));
+  (vacancySeries?.total || []).forEach(add);
+  Object.values(vacancySeries?.by_category || {}).forEach((pts) => (pts || []).forEach(add));
+  const options = Array.from(seen, ([value, label]) => ({ value, label }));
+  options.sort((a, b) => {
+    if (a.value === EXAM_WIDE) return 1;
+    if (b.value === EXAM_WIDE) return -1;
+    return a.label.localeCompare(b.label);
+  });
+  return options.length > 1 ? options : [];
+}
+
+function inStream(point, stream) {
+  if (stream == null) return true;
+  const value = point?.stream_key == null ? EXAM_WIDE : String(point.stream_key);
+  return value === stream;
 }
 
 // ── Exam pattern (EI-UI-1) ───────────────────────────────────────────────────
@@ -302,16 +376,60 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
     };
   }, [examSlug]);
 
-  const cutoffPhases = useMemo(() => cutoffChartPhases(data?.cutoff_series || {}), [data]);
+  const streams = useMemo(
+    () => streamOptions(data?.cutoff_series, data?.vacancy_series),
+    [data]
+  );
+  // No explicit choice -> the first stream by name. null = no selector (one stream).
+  const [streamChoice, setStreamChoice] = useState(null);
+  useEffect(() => setStreamChoice(null), [examSlug]);
+  const activeStream = streams.length
+    ? (streams.find((o) => o.value === streamChoice) || streams[0]).value
+    : null;
+  const cutoffPhases = useMemo(
+    () =>
+      cutoffChartPhases(data?.cutoff_series || {}).filter((g) =>
+        inStream({ stream_key: g.streamKey }, activeStream)
+      ),
+    [data, activeStream]
+  );
   // No explicit choice -> the final stage (highest stage order, sorted last).
   const [cutoffPhaseKey, setCutoffPhaseKey] = useState(null);
   const activeCutoffPhase =
-    cutoffPhases.find((p) => p.key === cutoffPhaseKey) ||
+    cutoffPhases.find((p) => p.phaseKey === cutoffPhaseKey) ||
     cutoffPhases[cutoffPhases.length - 1] ||
     null;
+  const cutoffCategories = useMemo(() => {
+    if (!activeCutoffPhase) return [];
+    const all = [...activeCutoffPhase.categories, ...activeCutoffPhase.qualifyingCategories];
+    return Array.from(new Set(all)).sort((a, b) => categoryOrder(a) - categoryOrder(b) || a.localeCompare(b));
+  }, [activeCutoffPhase]);
+  // null = default selection: every vertical category shown, horizontal ones
+  // (PwBD, ESM) hidden until picked. All shown when there is no vertical one.
+  const [shownCategories, setShownCategories] = useState(null);
+  const visibleCategories = useMemo(() => {
+    if (shownCategories) return cutoffCategories.filter((c) => shownCategories.includes(c));
+    const vertical = cutoffCategories.filter((c) => !HORIZONTAL_CATEGORIES.has(c));
+    return vertical.length ? vertical : cutoffCategories;
+  }, [cutoffCategories, shownCategories]);
+  const toggleCategory = (cat) =>
+    setShownCategories((prev) => {
+      const current = prev || visibleCategories;
+      return current.includes(cat) ? current.filter((c) => c !== cat) : [...current, cat];
+    });
   const vacancyData = useMemo(
-    () => (data?.vacancy_series?.total || []).map((p) => ({ year: p.year, vacancies: p.count })),
-    [data]
+    () =>
+      (data?.vacancy_series?.total || [])
+        .filter((p) => inStream(p, activeStream))
+        .map((p) => ({ year: p.year, vacancies: p.count })),
+    [data, activeStream]
+  );
+  const vacancyByCategory = useMemo(
+    () =>
+      Object.entries(data?.vacancy_series?.by_category || {})
+        .map(([cat, points]) => [cat, (points || []).filter((p) => inStream(p, activeStream))])
+        .filter(([, points]) => points.length > 0),
+    [data, activeStream]
   );
   // pyq_papers arrives newest-first from verified_pyq_papers().
   const compositionPapers = useMemo(
@@ -394,6 +512,29 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
 
       <ExamPatternCard pattern={data.pattern} />
 
+      {streams.length > 0 ? (
+        <div className="flex flex-wrap items-center gap-2 text-sm" data-testid="stream-selector">
+          <label htmlFor="exam-intel-stream" className="text-xs font-semibold text-muted-foreground">
+            Stream
+          </label>
+          <select
+            id="exam-intel-stream"
+            value={activeStream || ""}
+            onChange={(e) => {
+              setStreamChoice(e.target.value);
+              setCutoffPhaseKey(null);
+            }}
+            className="rounded-lg border border-border bg-background px-2 py-1 text-sm"
+          >
+            {streams.map((o) => (
+              <option key={o.value} value={o.value}>
+                {o.label}
+              </option>
+            ))}
+          </select>
+        </div>
+      ) : null}
+
       <div className="grid lg:grid-cols-2 gap-4">
         <div className="soft-card rounded-2xl p-5" data-testid="cutoff-trend-card">
           <div className="flex items-center justify-between">
@@ -422,14 +563,14 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                     aria-selected={selected}
                     aria-controls="cutoff-phase-panel"
                     tabIndex={selected ? 0 : -1}
-                    onClick={() => setCutoffPhaseKey(phase.key)}
+                    onClick={() => setCutoffPhaseKey(phase.phaseKey)}
                     onKeyDown={(e) => {
                       if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
                       e.preventDefault();
                       const i = cutoffPhases.findIndex((p) => p.key === activeCutoffPhase?.key);
                       const step = e.key === "ArrowRight" ? 1 : -1;
                       const next = cutoffPhases[(i + step + cutoffPhases.length) % cutoffPhases.length];
-                      setCutoffPhaseKey(next.key);
+                      setCutoffPhaseKey(next.phaseKey);
                       document.getElementById(`cutoff-phase-tab-${next.key}`)?.focus();
                     }}
                     className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
@@ -443,6 +584,34 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                   </button>
                 );
               })}
+            </div>
+          ) : null}
+          {activeCutoffPhase && cutoffCategories.length > 1 ? (
+            <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Categories shown" data-testid="cutoff-category-selector">
+              {cutoffCategories.map((cat) => {
+                const shown = visibleCategories.includes(cat);
+                return (
+                  <button
+                    key={cat}
+                    type="button"
+                    aria-pressed={shown}
+                    onClick={() => toggleCategory(cat)}
+                    className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition-colors ${
+                      shown
+                        ? "border-foreground bg-foreground text-background"
+                        : "border-border text-muted-foreground hover:text-foreground"
+                    }`}
+                    data-testid={`cutoff-category-${cat}`}
+                  >
+                    {CATEGORY_LABELS[cat] || cat.toUpperCase()}
+                  </button>
+                );
+              })}
+            </div>
+          ) : null}
+          {activeCutoffPhase?.normalised ? (
+            <div className="mt-3 text-xs text-muted-foreground" data-testid="cutoff-normalised-badge">
+              <span className="pill">Normalised marks — compare across years with care</span>
             </div>
           ) : null}
           {!activeCutoffPhase ? (
@@ -465,18 +634,35 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                   <YAxis stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
                   <Tooltip />
                   <Legend iconSize={8} wrapperStyle={{ fontSize: 11 }} />
-                  {activeCutoffPhase.categories.map((cat) => (
-                    <Line
-                      key={cat}
-                      type="monotone"
-                      dataKey={cat}
-                      name={CATEGORY_LABELS[cat] || cat.toUpperCase()}
-                      stroke={CATEGORY_COLORS[cat] || "#7A6A55"}
-                      strokeWidth={2}
-                      dot={{ r: 2 }}
-                      connectNulls
-                    />
-                  ))}
+                  {activeCutoffPhase.categories
+                    .filter((cat) => visibleCategories.includes(cat))
+                    .map((cat) => (
+                      <Line
+                        key={cat}
+                        type="monotone"
+                        dataKey={cat}
+                        name={CATEGORY_LABELS[cat] || cat.toUpperCase()}
+                        stroke={CATEGORY_COLORS[cat] || "#7A6A55"}
+                        strokeWidth={2}
+                        dot={{ r: 2 }}
+                        connectNulls
+                      />
+                    ))}
+                  {activeCutoffPhase.qualifyingCategories
+                    .filter((cat) => visibleCategories.includes(cat))
+                    .map((cat) => (
+                      <Line
+                        key={`${cat}${QUALIFYING_SUFFIX}`}
+                        type="monotone"
+                        dataKey={`${cat}${QUALIFYING_SUFFIX}`}
+                        name={`${CATEGORY_LABELS[cat] || cat.toUpperCase()} · qualifying mark`}
+                        stroke={CATEGORY_COLORS[cat] || "#7A6A55"}
+                        strokeWidth={1.5}
+                        strokeDasharray="4 4"
+                        dot={{ r: 2 }}
+                        connectNulls
+                      />
+                    ))}
                 </LineChart>
               </ResponsiveContainer>
             </div>
@@ -507,9 +693,9 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
               </ResponsiveContainer>
             </div>
           )}
-          {data.vacancy_series?.by_category && Object.keys(data.vacancy_series.by_category).length > 0 && (
-            <div className="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-2">
-              {Object.entries(data.vacancy_series.by_category).map(([cat, points]) => {
+          {vacancyByCategory.length > 0 && (
+            <div className="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-2" data-testid="vacancy-category-tiles">
+              {vacancyByCategory.map(([cat, points]) => {
                 const latest = points[points.length - 1];
                 if (!latest) return null;
                 return (

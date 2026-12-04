@@ -9,6 +9,10 @@ from app.exam_intelligence.competition import (
 from tests.persona_questions._stub import SBStub
 
 
+# EI-VC-2: every cutoff point carries stream identity and score basis;
+# exam-wide rows carry None for all four.
+_NO_STREAM = {"stream_id": None, "stream_key": None, "stream_name": None, "score_basis": None}
+
 _BASE_DB = {
     "exam_cycles": [
         {"id": "cy-2022", "exam_id": "exam-1", "year": 2022, "cycle_name": "CSE 2022", "status": "completed"},
@@ -79,8 +83,8 @@ def test_cutoff_series_pivots_by_category():
     cuts = cutoff_series(series)
     assert sorted(cuts.keys()) == ["general", "obc", "sc", "st"]
     assert cuts["general"] == [
-        {"year": 2022, "marks": 88.22, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1},
-        {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1},
+        {"year": 2022, "marks": 88.22, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1, **_NO_STREAM},
+        {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1, **_NO_STREAM},
     ]
 
 
@@ -91,7 +95,7 @@ def test_cutoff_series_handles_list_payload_takes_last_value():
     ]
     cuts = cutoff_series(series)
     assert cuts["general"] == [
-        {"year": 2023, "marks": 905.0, "phase_slug": "mains", "phase_name": None, "phase_order": None}
+        {"year": 2023, "marks": 905.0, "phase_slug": "mains", "phase_name": None, "phase_order": None, **_NO_STREAM}
     ]
 
 
@@ -103,7 +107,7 @@ def test_cutoff_series_skips_garbage_payloads():
     ]
     cuts = cutoff_series(series)
     assert cuts == {
-        "ews": [{"year": 2024, "marks": 57.1, "phase_slug": "prelims", "phase_name": None, "phase_order": None}]
+        "ews": [{"year": 2024, "marks": 57.1, "phase_slug": "prelims", "phase_name": None, "phase_order": None, **_NO_STREAM}]
     }
 
 
@@ -210,7 +214,7 @@ def test_cutoff_series_prefers_cutoff_by_category_over_legacy_trend():
     cuts = cutoff_series(series)
     assert cuts["general"] == [
         {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": None, "phase_order": None,
-         "max_marks": 200}
+         "max_marks": 200, **_NO_STREAM, "qualifying_only": False}
     ]
 
 
@@ -234,11 +238,11 @@ def test_cutoff_series_keeps_both_phases_of_one_year_with_phase_identity():
     ]
     cuts = cutoff_series(competition_series(SBStub(db), "exam-1"))
     assert cuts["general"] == [
-        {"year": 2022, "marks": 960.0, "phase_slug": None, "phase_name": None, "phase_order": None},
+        {"year": 2022, "marks": 960.0, "phase_slug": None, "phase_name": None, "phase_order": None, **_NO_STREAM},
         {"year": 2023, "marks": 741.0, "phase_slug": "mains", "phase_name": "Mains", "phase_order": 2,
-         "max_marks": 1750.0},
+         "max_marks": 1750.0, **_NO_STREAM, "qualifying_only": False},
         {"year": 2023, "marks": 75.41, "phase_slug": "prelims", "phase_name": "Prelims", "phase_order": 1,
-         "max_marks": 200.0},
+         "max_marks": 200.0, **_NO_STREAM, "qualifying_only": False},
     ]
     for points in cuts.values():
         for point in points:

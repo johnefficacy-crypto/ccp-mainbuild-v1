@@ -17,7 +17,11 @@ jest.mock("recharts", () => {
       </div>
     ),
     Line: ({ dataKey, name }) => <span data-testid={`line-${dataKey}`}>{name}</span>,
-    BarChart: Passthrough,
+    BarChart: ({ data, children }) => (
+      <div data-testid="bar-chart" data-rows={JSON.stringify(data)}>
+        {children}
+      </div>
+    ),
     Bar: Nothing,
     CartesianGrid: Nothing,
     Legend: Nothing,
@@ -27,18 +31,22 @@ jest.mock("recharts", () => {
   };
 });
 const { api } = require("../../lib/api");
-const { default: ExamIntelligenceTab, cutoffChartPhases } = require("./ExamIntelligenceTab");
+const {
+  default: ExamIntelligenceTab,
+  cutoffChartPhases,
+  streamOptions,
+} = require("./ExamIntelligenceTab");
 
 const PRELIMS = { phase_slug: "prelims", phase_name: "Prelims", phase_order: 1 };
 const MAINS = { phase_slug: "mains", phase_name: "Mains", phase_order: 2 };
 const OVERALL = { phase_slug: null, phase_name: null, phase_order: null };
 
-function payload(cutoffSeries) {
+function payload(cutoffSeries, vacancySeries = { total: [], by_category: {} }) {
   return {
     available: true,
     competition_series: [],
     cutoff_series: cutoffSeries,
-    vacancy_series: { total: [], by_category: {} },
+    vacancy_series: vacancySeries,
     topics: [],
     verified_pyq_counts: {},
     pyq_papers: [],
@@ -46,9 +54,9 @@ function payload(cutoffSeries) {
   };
 }
 
-async function renderCard(cutoffSeries) {
+async function renderCard(cutoffSeries, vacancySeries) {
   api.get.mockReset();
-  api.get.mockResolvedValue(payload(cutoffSeries));
+  api.get.mockResolvedValue(payload(cutoffSeries, vacancySeries));
   render(<ExamIntelligenceTab examSlug="upsc-cse" />);
   return within(await screen.findByTestId("cutoff-trend-card"));
 }
@@ -169,5 +177,152 @@ describe("cutoff history card", () => {
     const card = await renderCard({});
     expect(card.getByText("No verified cutoff rows yet.")).toBeInTheDocument();
     expect(card.queryByRole("tablist")).not.toBeInTheDocument();
+  });
+});
+
+// ── EI-VC-2: streams, horizontal categories, qualifying marks, score basis ──
+
+const GEN = { stream_id: "st-gen", stream_key: "dr-general", stream_name: "DR General" };
+const DEPR = { stream_id: "st-depr", stream_key: "dr-depr", stream_name: "DR DEPR" };
+const PHASE_I = { phase_slug: "phase-i", phase_name: "Phase I", phase_order: 1 };
+const PHASE_II = { phase_slug: "phase-ii", phase_name: "Phase II", phase_order: 2 };
+
+// Two streams × two phases, every (phase, stream) present in 2024.
+const TWO_STREAMS_TWO_PHASES = {
+  general: [
+    { year: 2023, marks: 58, ...PHASE_I, ...GEN },
+    { year: 2024, marks: 60, ...PHASE_I, ...GEN },
+    { year: 2024, marks: 150, ...PHASE_II, ...GEN },
+    { year: 2024, marks: 70, ...PHASE_I, ...DEPR },
+    { year: 2024, marks: 160, ...PHASE_II, ...DEPR },
+  ],
+  obc: [
+    { year: 2024, marks: 55, ...PHASE_I, ...GEN },
+    { year: 2024, marks: 65, ...PHASE_I, ...DEPR },
+  ],
+};
+
+describe("cutoffChartPhases with streams", () => {
+  test("groups by (phase, stream): two streams of one phase/year never overwrite", () => {
+    const groups = cutoffChartPhases(TWO_STREAMS_TWO_PHASES);
+    expect(groups.map((g) => [g.phaseKey, g.streamKey])).toEqual([
+      ["phase-i", "dr-depr"],
+      ["phase-i", "dr-general"],
+      ["phase-ii", "dr-depr"],
+      ["phase-ii", "dr-general"],
+    ]);
+    const byKey = Object.fromEntries(groups.map((g) => [g.key, g.rows]));
+    expect(byKey["phase-i--dr-general"]).toEqual([
+      { year: 2023, general: 58 },
+      { year: 2024, general: 60, obc: 55 },
+    ]);
+    expect(byKey["phase-i--dr-depr"]).toEqual([{ year: 2024, general: 70, obc: 65 }]);
+    expect(byKey["phase-ii--dr-general"]).toEqual([{ year: 2024, general: 150 }]);
+    expect(byKey["phase-ii--dr-depr"]).toEqual([{ year: 2024, general: 160 }]);
+    expect(groups[1].streamLabel).toBe("DR General");
+  });
+
+  test("qualifying-only points get their own series key, not the merit one", () => {
+    const [group] = cutoffChartPhases({
+      general: [{ year: 2024, marks: 60, ...PHASE_I }],
+      sc: [{ year: 2024, marks: 33, qualifying_only: true, ...PHASE_I }],
+    });
+    expect(group.categories).toEqual(["general"]);
+    expect(group.qualifyingCategories).toEqual(["sc"]);
+    expect(group.rows).toEqual([{ year: 2024, general: 60, sc__qualifying: 33 }]);
+  });
+
+  test("stream options: named streams by name, exam-wide last; none when only one", () => {
+    expect(streamOptions(TWO_STREAMS_TWO_PHASES, undefined).map((o) => o.label)).toEqual([
+      "DR DEPR",
+      "DR General",
+    ]);
+    expect(
+      streamOptions({ general: [{ year: 2024, marks: 1, ...PHASE_I }] }, {
+        total: [{ year: 2024, count: 5, ...GEN }],
+      }).map((o) => o.label)
+    ).toEqual(["DR General", "All streams"]);
+    expect(streamOptions({ general: [{ year: 2024, marks: 1, ...PHASE_I, ...GEN }] }, undefined)).toEqual([]);
+  });
+});
+
+describe("cutoff history card with streams", () => {
+  test("stream selector defaults to the first stream by name and switches the chart", async () => {
+    const card = await renderCard(TWO_STREAMS_TWO_PHASES);
+    const select = screen.getByLabelText("Stream");
+    expect(select).toHaveValue("dr-depr");
+    // Default phase = final stage of the selected stream.
+    expect(card.getByRole("tab", { name: "Phase II" })).toHaveAttribute("aria-selected", "true");
+    expect(chartRows(card)).toEqual([{ year: 2024, general: 160 }]);
+
+    fireEvent.click(card.getByRole("tab", { name: "Phase I" }));
+    expect(chartRows(card)).toEqual([{ year: 2024, general: 70, obc: 65 }]);
+
+    fireEvent.change(select, { target: { value: "dr-general" } });
+    fireEvent.click(card.getByRole("tab", { name: "Phase I" }));
+    expect(chartRows(card)).toEqual([
+      { year: 2023, general: 58 },
+      { year: 2024, general: 60, obc: 55 },
+    ]);
+  });
+
+  test("no stream selector for a single-stream exam", async () => {
+    await renderCard(TWO_PHASES_SAME_YEAR);
+    expect(screen.queryByTestId("stream-selector")).not.toBeInTheDocument();
+  });
+
+  test("horizontal categories are offered and hidden until picked", async () => {
+    const card = await renderCard({
+      general: [{ year: 2024, marks: 60, ...PRELIMS }],
+      pwbd_1: [{ year: 2024, marks: 40, ...PRELIMS }],
+      esm: [{ year: 2024, marks: 45, ...PRELIMS }],
+    });
+    expect(card.getByTestId("cutoff-category-pwbd_1")).toHaveTextContent("PwBD-1");
+    expect(card.getByTestId("cutoff-category-esm")).toHaveAttribute("aria-pressed", "false");
+    expect(card.queryByTestId("line-pwbd_1")).not.toBeInTheDocument();
+    expect(card.getByTestId("line-general")).toBeInTheDocument();
+
+    fireEvent.click(card.getByTestId("cutoff-category-pwbd_1"));
+    expect(card.getByTestId("line-pwbd_1")).toHaveTextContent("PwBD-1");
+    expect(card.getByTestId("line-general")).toBeInTheDocument();
+  });
+
+  test("a qualifying-only entry renders as a labelled qualifying line", async () => {
+    const card = await renderCard({
+      general: [{ year: 2024, marks: 60, ...PRELIMS }],
+      sc: [{ year: 2024, marks: 33, qualifying_only: true, ...PRELIMS }],
+    });
+    expect(card.queryByTestId("line-sc")).not.toBeInTheDocument();
+    expect(card.getByTestId("line-sc__qualifying")).toHaveTextContent("SC · qualifying mark");
+  });
+
+  test("normalised marks carry the compare-with-care badge; raw marks do not", async () => {
+    let card = await renderCard({
+      general: [{ year: 2024, marks: 150, score_basis: "normalised", ...PRELIMS }],
+    });
+    expect(card.getByTestId("cutoff-normalised-badge")).toHaveTextContent(
+      "Normalised marks — compare across years with care"
+    );
+    document.body.innerHTML = "";
+    card = await renderCard({ general: [{ year: 2024, marks: 150, score_basis: "raw", ...PRELIMS }] });
+    expect(card.queryByTestId("cutoff-normalised-badge")).not.toBeInTheDocument();
+  });
+
+  test("vacancies follow the selected stream", async () => {
+    await renderCard(TWO_STREAMS_TWO_PHASES, {
+      total: [
+        { year: 2024, count: 10, ...DEPR },
+        { year: 2024, count: 40, ...GEN },
+      ],
+      by_category: { general: [{ year: 2024, count: 20, ...GEN }] },
+    });
+    const vacancy = within(screen.getByTestId("vacancy-history-card"));
+    const bars = () => JSON.parse(vacancy.getByTestId("bar-chart").getAttribute("data-rows"));
+    expect(bars()).toEqual([{ year: 2024, vacancies: 10 }]);
+    expect(vacancy.queryByTestId("vacancy-category-tiles")).not.toBeInTheDocument();
+
+    fireEvent.change(screen.getByLabelText("Stream"), { target: { value: "dr-general" } });
+    expect(bars()).toEqual([{ year: 2024, vacancies: 40 }]);
+    expect(vacancy.getByTestId("vacancy-category-tiles")).toHaveTextContent("20");
   });
 });
