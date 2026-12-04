@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { ChevronDown, ChevronRight, GraduationCap, Plus, ShieldCheck, X } from "lucide-react";
+import { Link } from "react-router-dom";
 import { api } from "../../lib/api";
 import { LoadingSkeleton } from "../../shared/ui/core";
 import useApiAction from "../../lib/hooks/useApiAction";
@@ -385,6 +386,10 @@ export default function AdminExamEligibility() {
           The baseline rules that decide which exams a user is shown as eligible for.
           Only <strong>verified</strong> rows feed the user-facing summary.
         </p>
+        <Link to="/admin/eligibility/packs" className="mt-2 inline-block text-sm underline"
+          data-testid="admin-exam-eligibility-packs-link">
+          Rule packs
+        </Link>
       </div>
 
       {error && (

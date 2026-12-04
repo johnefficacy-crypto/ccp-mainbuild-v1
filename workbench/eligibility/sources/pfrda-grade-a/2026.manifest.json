@@ -1,10 +1,12 @@
 {
-    "exam_slug":  "pfrda-grade-a",
-    "cycle_year":  2026,
-    "official_url":  "https://www.pfrda.org.in/documents/33652/212847/Recruitment+of+Officer+Grade+A+%28Assistant+Manager%29-2026.pdf",
-    "pdf_filename":  "PFRDA Grade A (Assistant Manager)-2026.pdf",
-    "pdf_sha256":  "a744cf9e11ec0df7c1aa8d3b00cec54e71b73c00337145f9a35cc5e995f3f9ab",
-    "page_count":  32,
-    "extracted_with":  "pdftotext -layout -enc UTF-8",
-    "downloaded_on":  "2026-12-04"
+  "exam_slug": "pfrda-grade-a",
+  "cycle_year": 2026,
+  "official_url": "https://www.pfrda.org.in/documents/33652/212847/Recruitment+of+Officer+Grade+A+%28Assistant+Manager%29-2026.pdf",
+  "pdf_filename": "PFRDA Grade A (Assistant Manager)-2026.pdf",
+  "pdf_sha256": "a744cf9e11ec0df7c1aa8d3b00cec54e71b73c00337145f9a35cc5e995f3f9ab",
+  "page_count": 32,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-04",
+  "server_text_path": "workbench/eligibility/sources/pfrda-grade-a/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
 }

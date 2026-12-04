@@ -1,0 +1,294 @@
+"""ELIG-3 L1 — pack format and linter. One good and one bad case per check."""
+from __future__ import annotations
+
+import copy
+import json
+from pathlib import Path
+
+import pytest
+
+from app.exam_eligibility.packs import lint as lint_cli
+from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, lint_pack, safe_repo_path
+from app.exam_eligibility.packs.models import pack_json_schema
+from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pages
+
+FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "eligibility_packs"
+PACK_PATH = FIXTURES / "rbi-grade-b-2026.json"
+PACKS_DIR = REPO_ROOT / "workbench" / "eligibility" / "packs"
+
+
+def _pack() -> dict:
+    return json.loads(PACK_PATH.read_text(encoding="utf-8"))
+
+
+def _sources(**over) -> SourceFiles:
+    base = {"manifest": (FIXTURES / "rbi-grade-b-2026.manifest.json").read_bytes(),
+            "text": (FIXTURES / "rbi-grade-b-2026.txt").read_bytes()}
+    base.update(over)
+    return SourceFiles(**base)
+
+
+def _lint(pack, **kw):
+    kw.setdefault("sources", _sources())
+    kw.setdefault("known_stream_keys", ["general"])
+    return lint_pack(pack, **kw)
+
+
+def _codes(report) -> set[str]:
+    return {e["code"] for e in report["errors"]}
+
+
+def _rule(pack, key):
+    return next(r for r in pack["rules"] if r["key"] == key)
+
+
+def test_fixture_pack_is_clean_from_the_repo_files():
+    report = lint_pack(_pack(), known_stream_keys=["general"])
+    assert report["ok"] is True, report["errors"]
+    assert report["warnings"] == []
+    assert report["summary"] == {
+        "rules": 10, "cycle_rules": 9, "baseline_rules": 1, "streams": 3,
+        "streams_to_create_if_missing": 2, "not_modelled": 1, "page_count": 3}
+
+
+@pytest.mark.parametrize("mutate", [
+    lambda p: p.update(pack_version=2),
+    lambda p: p.update(surprise=True),
+    lambda p: p["rules"][0].pop("evidence_quote"),
+    lambda p: p["rules"][0].update(page_start=0),
+    lambda p: p["streams"][0].update(stream_key="Has Spaces"),
+    lambda p: p["cycle"].update(expected_notification_date="29-04-2026"),
+    lambda p: p["source"].update(document_kind="syllabus"),
+    lambda p: p.update(rules=[]),
+])
+def test_schema_invalid(mutate):
+    pack = _pack()
+    mutate(pack)
+    report = _lint(pack)
+    assert report["ok"] is False and _codes(report) == {"schema_invalid"}
+
+
+def test_duplicate_rule_key():
+    pack = _pack()
+    _rule(pack, "relax-st")["key"] = "relax-sc"
+    assert "duplicate_rule_key" in _codes(_lint(pack))
+
+
+def test_duplicate_stream_key():
+    pack = _pack()
+    pack["streams"].append(copy.deepcopy(pack["streams"][1]))
+    assert "duplicate_stream_key" in _codes(_lint(pack))
+
+
+def test_invalid_value_json_reports_the_field_path():
+    pack = _pack()
+    _rule(pack, "dob-window")["value_json"]["born_on_or_after"] = "1996-13-40"
+    report = _lint(pack)
+    err = next(e for e in report["errors"] if e["code"] == "invalid_value_json")
+    assert err["path"] == "rules.0.value_json.born_on_or_after"
+
+
+@pytest.mark.parametrize("patch", [
+    {"scope": "everyone"},
+    {"rule_type": "shoe_size"},
+    {"value_num": None},                       # attempts_max: a bare null
+    {"value_num": None, "value_text": "many"},  # text other than 'unlimited'
+    {"value_num": 2.5},                        # not a whole number
+])
+def test_invalid_rule(patch):
+    pack = _pack()
+    _rule(pack, "attempts-general").update(patch)
+    assert "invalid_rule" in _codes(_lint(pack))
+
+
+@pytest.mark.parametrize("text", ["unlimited", "Unlimited", " UNLIMITED "])
+def test_attempts_max_unlimited_is_accepted(text):
+    pack = _pack()
+    _rule(pack, "attempts-general").update(value_num=None, value_text=text)
+    report = _lint(pack)
+    assert report["ok"], report["errors"]
+
+
+def test_cycle_only_type_on_baseline():
+    pack = _pack()
+    _rule(pack, "relax-obc")["layer"] = "baseline"
+    assert "cycle_only_on_baseline" in _codes(_lint(pack))
+
+
+@pytest.mark.parametrize("rule_type", ["age_min", "age_max"])
+def test_baseline_age_rule(rule_type):
+    pack = _pack()
+    _rule(pack, "general-min-education").update(rule_type=rule_type, value_num=21, value_text=None)
+    assert "baseline_age_rule" in _codes(_lint(pack))
+
+
+def test_duplicate_rule_identity_non_relaxation():
+    pack = _pack()
+    twin = copy.deepcopy(_rule(pack, "posts-depr"))
+    twin["key"] = "posts-depr-again"
+    pack["rules"].append(twin)
+    assert "duplicate_rule_identity" in _codes(_lint(pack))
+
+
+def test_duplicate_rule_identity_age_relaxation_uses_kind_category_qualification_label():
+    pack = _pack()
+    twin = copy.deepcopy(_rule(pack, "relax-sc"))
+    twin["key"] = "relax-sc-again"
+    twin["value_json"]["years"] = 7              # a different value is still the same rule
+    pack["rules"].append(twin)
+    assert "duplicate_rule_identity" in _codes(_lint(pack))
+    twin["value_json"]["label"] = "SC, second clause"   # a different label is a different rule
+    assert "duplicate_rule_identity" not in _codes(_lint(pack))
+
+
+def test_same_rule_on_both_layers_is_not_a_duplicate():
+    pack = _pack()
+    twin = copy.deepcopy(_rule(pack, "general-min-education"))
+    twin.update(key="general-min-education-cycle", layer="cycle")
+    pack["rules"].append(twin)
+    assert _lint(pack)["ok"] is True
+
+
+def test_manifest_missing_and_text_missing():
+    assert "manifest_missing" in _codes(_lint(_pack(), sources=_sources(manifest=None)))
+    assert "text_missing" in _codes(_lint(_pack(), sources=_sources(text=None)))
+
+
+def test_manifest_invalid():
+    assert "manifest_invalid" in _codes(_lint(_pack(), sources=_sources(manifest=b"{not json")))
+    assert "manifest_invalid" in _codes(_lint(_pack(), sources=_sources(manifest=b'{"exam_slug": "x"}')))
+
+
+def test_manifest_mismatch_on_exam_and_year():
+    pack = _pack()
+    pack["exam_slug"] = "sebi-grade-a"
+    pack["cycle"]["year"] = 2025
+    errors = [e for e in _lint(pack)["errors"] if e["code"] == "manifest_mismatch"]
+    assert {e["path"] for e in errors} == {"exam_slug", "cycle.year"}
+
+
+def test_page_count_mismatch():
+    text = (FIXTURES / "rbi-grade-b-2026.txt").read_bytes() + b"a fourth page\f"
+    assert "page_count_mismatch" in _codes(_lint(_pack(), sources=_sources(text=text)))
+
+
+def test_page_out_of_bounds():
+    pack = _pack()
+    _rule(pack, "posts-dsim").update(page_start=3, page_end=4)
+    assert "page_out_of_bounds" in _codes(_lint(pack))
+    pack = _pack()
+    _rule(pack, "posts-dsim").update(page_start=3, page_end=2)
+    assert "page_out_of_bounds" in _codes(_lint(pack))
+    pack = _pack()
+    pack["not_modelled"][0]["page"] = 9
+    assert "page_out_of_bounds" in _codes(_lint(pack))
+
+
+@pytest.mark.parametrize("quote", ["only five words are here", " ".join(["word"] * 41)])
+def test_evidence_quote_length(quote):
+    pack = _pack()
+    _rule(pack, "dob-window")["evidence_quote"] = quote
+    assert "evidence_quote_length" in _codes(_lint(pack))
+
+
+def test_evidence_quote_not_found_on_the_cited_page():
+    pack = _pack()
+    _rule(pack, "dob-window").update(page_start=2, page_end=2)     # the quote is on page 1
+    report = _lint(pack)
+    err = next(e for e in report["errors"] if e["code"] == "evidence_quote_not_found")
+    assert err["path"] == "rules.0.evidence_quote"
+
+
+def test_evidence_quote_may_span_a_page_break_within_the_cited_range():
+    pack = _pack()
+    _rule(pack, "dob-window").update(
+        page_start=1, page_end=2,
+        evidence_quote="not later than 1st April 2005. Relaxation in the upper age limit:")
+    assert _lint(pack)["ok"] is True
+
+
+def test_unknown_stream_key():
+    pack = _pack()
+    _rule(pack, "posts-dsim")["stream_key"] = "dbs"
+    assert "unknown_stream_key" in _codes(_lint(pack))
+
+
+def test_stream_unresolved_and_offline_warning():
+    assert "stream_unresolved" in _codes(_lint(_pack(), known_stream_keys=[]))
+    offline = lint_pack(_pack(), sources=_sources())
+    assert offline["ok"] is True
+    assert [w["code"] for w in offline["warnings"]] == ["stream_unverified"]
+
+
+def test_not_modelled_reason_missing():
+    pack = _pack()
+    pack["not_modelled"][0]["reason"] = "   "
+    assert "not_modelled_reason_missing" in _codes(_lint(pack))
+
+
+def test_source_path_must_stay_inside_the_repository():
+    pack = _pack()
+    pack["source"]["text_path"] = "../outside.txt"
+    assert "source_path_invalid" in _codes(lint_pack(pack, known_stream_keys=["general"]))
+    assert safe_repo_path(REPO_ROOT, "/etc/passwd") is None
+    assert safe_repo_path(REPO_ROOT, "workbench/eligibility") is not None
+
+
+# ── normalisation ───────────────────────────────────────────────────────────
+
+def test_normalise_unifies_case_dashes_quotes_and_whitespace():
+    assert normalise("Grade ‘B’  (DR)\n–\tGeneral") == "grade 'b' (dr) - general"
+    assert normalise("“ﬁxed” date") == '"fixed" date'
+
+
+def test_split_pages_drops_only_the_empty_tail():
+    assert split_pages("a\fb\f") == ["a", "b"]
+    assert split_pages("a\fb") == ["a", "b"]
+    assert split_pages("a\f\fb\f") == ["a", "", "b"]
+
+
+def test_quote_on_pages_accepts_a_page_map_and_fails_on_a_missing_page():
+    pages = {1: "alpha beta", 2: "gamma delta"}
+    assert quote_on_pages("Beta  GAMMA", pages, 1, 2) is True
+    assert quote_on_pages("gamma", pages, 1, 1) is False
+    assert quote_on_pages("gamma", pages, 2, 3) is False
+
+
+# ── CLI, schema, the repo's packs ───────────────────────────────────────────
+
+def test_cli_exit_code_and_report(capsys, tmp_path):
+    assert lint_cli.main([str(PACK_PATH), "--known-streams", "general"]) == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["ok"] is True and len(out["pack_sha256"]) == 64
+    bad = _pack()
+    bad["rules"][0]["evidence_quote"] = "this quote is not anywhere in the text at all"
+    path = tmp_path / "bad.json"
+    path.write_text(json.dumps(bad), encoding="utf-8")
+    assert lint_cli.main([str(path)]) == 1
+    assert json.loads(capsys.readouterr().out)["errors"][0]["code"] == "evidence_quote_not_found"
+    (tmp_path / "garbage.json").write_text("{", encoding="utf-8")
+    assert lint_cli.main([str(tmp_path / "garbage.json")]) == 1
+
+
+def test_published_schema_matches_the_models():
+    published = json.loads((REPO_ROOT / "docs/architecture/eligibility-pack.schema.json").read_text("utf-8"))
+    assert published == pack_json_schema(), (
+        "regenerate: python -m app.exam_eligibility.packs.lint --write-schema "
+        "../../docs/architecture/eligibility-pack.schema.json")
+
+
+def test_fixture_pack_validates_against_the_published_schema():
+    import jsonschema
+
+    jsonschema.validate(_pack(), pack_json_schema())
+
+
+_REPO_PACKS = sorted(PACKS_DIR.rglob("*.json")) if PACKS_DIR.is_dir() else []
+
+
+@pytest.mark.parametrize("path", _REPO_PACKS or [None], ids=lambda p: p.name if p else "no-packs-yet")
+def test_every_pack_in_the_repo_lints_clean(path):
+    if path is None:
+        return
+    report = lint_cli.lint_file(path, repo_root=REPO_ROOT)
+    assert report["ok"] is True, json.dumps(report["errors"], indent=2)
