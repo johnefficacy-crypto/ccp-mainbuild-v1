@@ -4,7 +4,7 @@
   "cycle": {
     "year": 2025,
     "cycle_name": "NABARD Grade A 2025",
-    "expected_notification_date": null
+    "expected_notification_date": "2025-11-08"
   },
   "source": {
     "manifest_path": "workbench/eligibility/sources/national-nabard-grade-a/2025.manifest.json",
