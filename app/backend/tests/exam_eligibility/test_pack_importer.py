@@ -21,6 +21,7 @@ FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "eligibility_packs
 PACK_BYTES = (FIXTURES / "rbi-grade-b-2026.json").read_bytes()
 MANIFEST_BYTES = (FIXTURES / "rbi-grade-b-2026.manifest.json").read_bytes()
 TEXT_BYTES = (FIXTURES / "rbi-grade-b-2026.txt").read_bytes()
+SERVER_TEXT_BYTES = (FIXTURES / "rbi-grade-b-2026.server.txt").read_bytes()
 # No PDF is committed (ELIG-D14): these are the bytes the fixture manifest hashes.
 FAKE_PDF = b"%PDF-1.4 ELIG-3 fixture: RBI Grade B 2026 notification (not a real PDF)\n"
 
@@ -70,6 +71,7 @@ def _stage(ctx, pack: bytes = PACK_BYTES, pdf: bytes = FAKE_PDF, with_sources: b
     if with_sources:
         files["manifest"] = ("m.json", MANIFEST_BYTES, "application/json")
         files["source_text"] = ("t.txt", TEXT_BYTES, "text/plain")
+        files["server_text"] = ("s.txt", SERVER_TEXT_BYTES, "text/plain")
     return ctx.client.post(f"{_BASE}/stage", files=files)
 
 
@@ -484,3 +486,17 @@ def test_list_shows_imports_newest_first(ctx):
     assert [(i["import_id"], i["status"], i["exam_slug"], i["rule_count"], i["cycle_name"])
             for i in body["items"]] == [(import_id, "committed", "rbi-grade-b", 10, "RBI Grade B 2026")]
     assert "pack" not in body["items"][0]
+
+
+def test_stage_refuses_uploaded_sources_without_the_server_text(ctx):
+    # ELIG-PACK-2: an uploaded manifest is never paired with a server text from disk.
+    files = {"pack": ("pack.json", PACK_BYTES, "application/json"),
+             "pdf": ("rbi-grade-b-2026.pdf", FAKE_PDF, "application/pdf"),
+             "manifest": ("m.json", MANIFEST_BYTES, "application/json"),
+             "source_text": ("t.txt", TEXT_BYTES, "text/plain")}
+    r = ctx.client.post(f"{_BASE}/stage", files=files)
+    assert r.status_code == 422, r.text
+    detail = r.json()["detail"]
+    assert detail["error"] == "pack_lint_failed"
+    assert [e["code"] for e in detail["report"]["errors"]] == ["server_text_missing"]
+    assert not ctx.sb.db["eligibility_pack_imports"]

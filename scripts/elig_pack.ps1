@@ -19,8 +19,9 @@
   .\scripts\elig_pack.ps1 commit -ImportId 5b0c... [-Supersede]
 
 .NOTES
-  stage sends the pack, the PDF, and the manifest and source text the pack
-  cites (source.manifest_path / source.text_path, resolved from -RepoRoot), so
+  stage sends the pack, the PDF, the manifest and source text the pack cites
+  (source.manifest_path / source.text_path) and the server text the manifest
+  names (server_text_path), all resolved from -RepoRoot, so
   the server does not need the workbench folder on disk.
   Verification is done in the review screen: /admin/eligibility/packs/<import id>.
 #>
@@ -203,12 +204,20 @@ switch ($Command) {
     }
     $manifestPath = Require-File (Join-Path $RepoRoot $manifestRel) 'Manifest cited by the pack'
     $textPath = Require-File (Join-Path $RepoRoot $textRel) 'Source text cited by the pack'
+    $manifestObject = [IO.File]::ReadAllText($manifestPath, [Text.Encoding]::UTF8) | ConvertFrom-Json
+    $serverRel = Get-Prop $manifestObject 'server_text_path'
+    if ([string]::IsNullOrWhiteSpace($serverRel)) {
+      Write-Error 'The manifest has no server_text_path (<year>.server.txt).'
+      exit 2
+    }
+    $serverPath = Require-File (Join-Path $RepoRoot $serverRel) 'Server text named by the manifest'
 
     $form = New-Object System.Net.Http.MultipartFormDataContent
     Add-FilePart $form 'pack' $packPath 'application/json'
     Add-FilePart $form 'pdf' $pdfPath 'application/pdf'
     Add-FilePart $form 'manifest' $manifestPath 'application/json'
     Add-FilePart $form 'source_text' $textPath 'text/plain'
+    Add-FilePart $form 'server_text' $serverPath 'text/plain'
     $result = Invoke-Pack 'POST' ($root + '/stage') $form
   }
   'status' {

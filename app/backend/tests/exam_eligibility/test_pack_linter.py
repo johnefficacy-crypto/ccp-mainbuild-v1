@@ -23,7 +23,8 @@ def _pack() -> dict:
 
 def _sources(**over) -> SourceFiles:
     base = {"manifest": (FIXTURES / "rbi-grade-b-2026.manifest.json").read_bytes(),
-            "text": (FIXTURES / "rbi-grade-b-2026.txt").read_bytes()}
+            "text": (FIXTURES / "rbi-grade-b-2026.txt").read_bytes(),
+            "server_text": (FIXTURES / "rbi-grade-b-2026.server.txt").read_bytes()}
     base.update(over)
     return SourceFiles(**base)
 
@@ -292,3 +293,114 @@ def test_every_pack_in_the_repo_lints_clean(path):
         return
     report = lint_cli.lint_file(path, repo_root=REPO_ROOT)
     assert report["ok"] is True, json.dumps(report["errors"], indent=2)
+
+
+# ── ELIG-PACK-2: quotes are checked against the server's page text ──────────
+
+def _manifest_without_server_text() -> bytes:
+    manifest = json.loads((FIXTURES / "rbi-grade-b-2026.manifest.json").read_text(encoding="utf-8"))
+    manifest.pop("server_text_path")
+    return json.dumps(manifest).encode("utf-8")
+
+
+def test_manifest_without_server_text_path_is_an_error_not_a_fallback():
+    # The layout text holds every quote, and the server text is even supplied:
+    # with no server_text_path in the manifest the pack still fails.
+    report = _lint(_pack(), sources=_sources(manifest=_manifest_without_server_text()))
+    assert not report["ok"]
+    assert _codes(report) == {"server_text_missing"} and len(report["errors"]) == 1
+    assert report["errors"][0]["path"] == "manifest.server_text_path"
+
+
+def test_server_text_file_absent_is_an_error():
+    report = _lint(_pack(), sources=_sources(server_text=None))
+    assert _codes(report) == {"server_text_missing"} and len(report["errors"]) == 1
+
+
+def test_server_text_page_count_must_match_manifest():
+    server = (FIXTURES / "rbi-grade-b-2026.server.txt").read_text(encoding="utf-8")
+    report = _lint(_pack(), sources=_sources(server_text=(server + "extra page\f").encode("utf-8")))
+    err = next(e for e in report["errors"] if e["code"] == "page_count_mismatch")
+    assert err["path"] == "manifest.server_text_path"
+
+
+def test_quote_in_layout_text_but_not_in_server_text_fails():
+    # pypdf splits a word the layout text keeps whole: "ex-servicemen" -> "ex -servicemen".
+    pack = _pack()
+    rule = _rule(pack, "attempts-general")
+    layout_pages = (FIXTURES / "rbi-grade-b-2026.txt").read_text(encoding="utf-8").split("\f")
+    server_pages = (FIXTURES / "rbi-grade-b-2026.server.txt").read_text(encoding="utf-8").split("\f")
+    quote = "five years in the case of ex-servicemen including Commissioned Officers"
+    layout_pages[rule["page_start"] - 1] += "\nup to a maximum of " + quote + "\n"
+    server_pages[rule["page_start"] - 1] += "\nup to a maximum of " + quote.replace("ex-", "ex -") + "\n"
+    rule["evidence_quote"] = quote
+    sources = _sources(text="\f".join(layout_pages).encode("utf-8"),
+                       server_text="\f".join(server_pages).encode("utf-8"))
+    report = _lint(pack, sources=sources)
+    assert _codes(report) == {"evidence_quote_not_found"} and len(report["errors"]) == 1
+    assert "server text" in report["errors"][0]["message"]
+    # The same clause, copied from the server text, passes.
+    rule["evidence_quote"] = quote.replace("ex-", "ex -")
+    assert _lint(pack, sources=sources)["ok"]
+
+
+def test_quote_only_in_server_text_passes():
+    pack = _pack()
+    rule = _rule(pack, "attempts-general")
+    server_pages = (FIXTURES / "rbi-grade-b-2026.server.txt").read_text(encoding="utf-8").split("\f")
+    server_pages[rule["page_start"] - 1] += "\nOfficers in Grade B (DR) - General Cadre 16 4 9 7 4 40\n"
+    rule["evidence_quote"] = "Officers in Grade B (DR) - General Cadre 16 4 9 7 4 40"
+    assert _lint(pack, sources=_sources(server_text="\f".join(server_pages).encode("utf-8")))["ok"]
+
+
+def test_read_sources_follows_the_manifests_server_text_path():
+    from app.exam_eligibility.packs.linter import read_sources
+    from app.exam_eligibility.packs.models import Pack
+
+    sources, errors = read_sources(Pack.model_validate(_pack()), REPO_ROOT)
+    assert not errors
+    assert sources.server_text == (FIXTURES / "rbi-grade-b-2026.server.txt").read_bytes()
+
+
+# ── parity: the linter's page text is the server's page text ────────────────
+
+PARITY_PDF = FIXTURES / "parity-fixture.pdf"
+
+
+def test_server_text_helper_matches_text_extract_on_a_fixture_pdf():
+    """``<year>.server.txt`` is built by ``server_page_texts``; the server
+    stores ``text_extract``'s pages in ``document_pages``. Same PDF, same text,
+    same answer from ``quote_on_pages``."""
+    pytest.importorskip("pypdf", reason="pypdf is not installed: the parity check needs the "
+                                        "extractor the server uses")
+    import time
+
+    from app.exam_eligibility.packs.server_text import render_server_text, server_page_texts
+    from app.exam_eligibility.packs.text import quote_on_pages, split_pages
+    from app.library import text_extract
+
+    pdf = PARITY_PDF.read_bytes()
+    raw_pages, timed_out = text_extract._extract_with_deadline(pdf, time.monotonic() + 60)
+    rows, truncated, timed_out_rows = text_extract._build_page_rows(
+        raw_pages, deadline=time.monotonic() + 60, page_cap=1000)
+    assert not (timed_out or truncated or timed_out_rows)
+    server = [row["text_content"] for row in rows]
+
+    linter_pages = split_pages(render_server_text(server_page_texts(pdf)))
+    assert len(server) == 3 and server[2] == ""        # an empty page keeps its number
+    assert linter_pages == server
+
+    quotes = [
+        ("must have been born not earlier than 2nd April 1996 and not later than 1st April 2005", 1, 1, True),
+        ("Officers in Grade B (DR) - 16 4 9 7 4 40 General Cadre", 1, 1, True),
+        # How the row reads in a layout extraction; pypdf puts the wrapped label last.
+        ("Officers in Grade B (DR) - General Cadre 16 4 9 7 4 40", 1, 1, False),
+        ("minimum 60% marks Right column: in aggregate for the General stream.", 2, 2, True),
+        ("minimum 60% marks for the General stream.", 2, 2, False),
+        ("and not later than 1st April 2005. Post GEN/UR EWS OBC SC ST Total", 1, 1, True),
+        ("General Cadre Candidates who have already appeared six times", 1, 2, True),
+        ("General Cadre Candidates who have already appeared six times", 1, 1, False),
+    ]
+    for quote, start, end, expected in quotes:
+        assert quote_on_pages(quote, linter_pages, start, end) is expected, quote
+        assert quote_on_pages(quote, server, start, end) is expected, quote

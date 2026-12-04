@@ -6,5 +6,7 @@
   "pdf_sha256": "2e398ada915a647c66d1861c49290436dc1316febf4e7499f1f00e23fd51b6e8",
   "page_count": 3,
   "extracted_with": "fixture (hand-written)",
+  "server_text_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.server.txt",
+  "server_extracted_with": "fixture (hand-written)",
   "downloaded_on": "2026-12-04"
 }

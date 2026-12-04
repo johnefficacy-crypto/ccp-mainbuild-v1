@@ -100,6 +100,10 @@ class Manifest(BaseModel):
     page_count: Annotated[int, Field(ge=1)]
     extracted_with: str | None = None
     downloaded_on: str | None = None
+    #: ``<year>.server.txt`` — the page text as the server extracts it (pypdf).
+    #: Evidence quotes are checked against this file, never the layout text.
+    server_text_path: str | None = None
+    server_extracted_with: str | None = None
 
 
 def pack_json_schema() -> dict[str, Any]:

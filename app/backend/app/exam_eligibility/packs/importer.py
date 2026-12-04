@@ -175,6 +175,7 @@ def stage(
     pdf_filename: str,
     manifest_bytes: bytes | None = None,
     text_bytes: bytes | None = None,
+    server_text_bytes: bytes | None = None,
     sources_root: Path | None = None,
 ) -> dict[str, Any]:
     """Lint, match the PDF to the manifest, register the PDF and store the
@@ -188,18 +189,22 @@ def stage(
     try:
         pack = Pack.model_validate(raw)
     except ValidationError:
-        report = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes))
+        report = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes, server_text_bytes))
         raise PackImportError(422, {"error": "pack_lint_failed", "report": report}) from None
 
     exam, cycle = _resolve_exam_and_cycle(sb, pack)
     exam_id, cycle_id = str(exam["id"]), str(cycle["id"])
     streams = _exam_streams(sb, exam_id)
 
-    if manifest_bytes is None or text_bytes is None:
+    if manifest_bytes is None or text_bytes is None or server_text_bytes is None:
         on_disk, _ = read_sources(pack, sources_root or REPO_ROOT)
+        # The server text on disk belongs to the manifest on disk: only use it
+        # with that manifest, never beside an uploaded one.
+        if server_text_bytes is None and manifest_bytes is None:
+            server_text_bytes = on_disk.server_text
         manifest_bytes = manifest_bytes if manifest_bytes is not None else on_disk.manifest
         text_bytes = text_bytes if text_bytes is not None else on_disk.text
-    lint = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes),
+    lint = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes, server_text_bytes),
                      known_stream_keys=streams.keys())
     if not lint["ok"]:
         raise PackImportError(422, {"error": "pack_lint_failed", "report": lint})

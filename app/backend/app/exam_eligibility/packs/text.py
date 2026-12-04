@@ -33,7 +33,7 @@ def word_count(text: str) -> int:
 
 
 def split_pages(text: str) -> list[str]:
-    """Pages of a ``pdftotext -layout`` file. Every page ends with a form
+    """Pages of a source text file (layout or server). Every page ends with a form
     feed, so the piece after the last one is not a page unless it has text."""
     pages = (text or "").split("\f")
     if pages and not pages[-1].strip():
