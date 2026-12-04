@@ -69,6 +69,7 @@ import uuid
 from datetime import date, datetime, timezone
 from typing import Any
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 logger = logging.getLogger("career_copilot.exam_intelligence.cycle_bulk_import")
 
@@ -92,7 +93,21 @@ CYCLE_LEVEL_COLUMNS: tuple[str, ...] = (
 PHASE_COLUMNS: tuple[str, ...] = ("phase_name", "phase_start", "phase_end")
 MODES = ("commit", "verify")
 SESSIONS = ("", "I", "II")
-YEAR_MIN, YEAR_MAX = 2020, 2026
+YEAR_MIN = 2020
+# The upper bound moves with the calendar: next year's cycles are notified in
+# this year (UPSC notifies NDA/CDS (I) in December), so the bound is the current
+# Asia/Kolkata calendar year + 1, read at validation time (CYC-YEAR-1).
+IST = ZoneInfo("Asia/Kolkata")
+
+
+def ist_today() -> date:
+    """Today's date in Asia/Kolkata (the exams' calendar), not the server's."""
+    return datetime.now(IST).date()
+
+
+def year_max(today: date | None = None) -> int:
+    """Latest accepted cycle year: the current Asia/Kolkata year + 1."""
+    return (today or ist_today()).year + 1
 MAX_ROWS = 2000
 MAX_NOTE_LEN = 500
 MAX_REVIEWER_LEN = 200
@@ -316,7 +331,7 @@ def _parse_date(raw: str, field: str, errors: list[str]) -> date | None:
         return None
 
 
-def _parse_row(raw: dict[str, str]) -> tuple[dict[str, Any], list[str]]:
+def _parse_row(raw: dict[str, str], *, max_year: int) -> tuple[dict[str, Any], list[str]]:
     errors: list[str] = []
     out: dict[str, Any] = {"exam_slug": raw["exam_slug"], "cycle_id": raw["cycle_id"] or None}
 
@@ -330,8 +345,8 @@ def _parse_row(raw: dict[str, str]) -> tuple[dict[str, Any], list[str]]:
         errors.append("year: must be a 4-digit year")
     else:
         year = int(raw["year"])
-        if not YEAR_MIN <= year <= YEAR_MAX:
-            errors.append(f"year: must be between {YEAR_MIN} and {YEAR_MAX}")
+        if not YEAR_MIN <= year <= max_year:
+            errors.append(f"year: must be between {YEAR_MIN} and {max_year}")
     out["year"] = year
 
     if raw["session"] not in SESSIONS:
@@ -805,11 +820,13 @@ def build_plan(
     if not reviewer or len(reviewer) > MAX_REVIEWER_LEN:
         raise CycleImportError(f"reviewer is required (1-{MAX_REVIEWER_LEN} characters)")
     actor_id = str(actor.get("id") or "")
+    # The year bound follows the Asia/Kolkata calendar unless a caller pins today.
+    max_year = year_max(today)
     today = today or date.today()
 
     row_entries: list[dict[str, Any]] = []
     for line, raw in parse_csv(content):
-        parsed, errors = _parse_row(raw)
+        parsed, errors = _parse_row(raw, max_year=max_year)
         row_entries.append({"row_num": line, "raw": raw, "parsed": parsed, "errors": errors,
                             "action": "cycle" if parsed["cycle_only"] else "skip",
                             "diffs": {}, "phase_id": None})
