@@ -178,6 +178,8 @@ const ADMIN_ROUTE_PATHS = new Set([
   "/admin/exam-intelligence/workspace/:exam_id",
   "/admin/exam-intelligence/workspace/:exam_id/:cycle_id",
   "/admin/exam-eligibility",
+  "/admin/eligibility/packs",
+  "/admin/eligibility/packs/:id",
   "/admin/moderation",
   "/admin/kpis",
   "/admin/copyright",
