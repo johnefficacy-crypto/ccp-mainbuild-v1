@@ -5,14 +5,15 @@ Compiled 2026-12-04 from official sources only. Status values are as of 2026-12-
 ## Counts
 
 - New cycles: **6**. 3 are notified and 3 come from the official UPSC 2027 calendar.
-- CSV rows (one per cycle × phase): **9**. No cycle-only rows.
+- Corrections to existing cycles: **1** (NABARD Grade A 2025 `notification_date`, ELIG-PACK-1-FIX-1).
+- CSV rows: **10** (9 phase rows for the new cycles + 1 cycle-only correction row).
 - Status corrections: **0**.
 - Held rows (new phase names needed): **0**, so there is no `CYC-DATA-3_held_new_phase_names.csv`.
 - Rows with a `NON-OFFICIAL:` source: **0**.
 
 ## Operator blocker: year bound
 
-`app/backend/app/exam_intelligence/cycle_bulk_import.py:95` sets `YEAR_MIN, YEAR_MAX = 2020, 2026`. Every row in this file has `year` 2027, so a dry run will reject all 9 rows ("year: must be between 2020 and 2026") until the bound is raised.
+`app/backend/app/exam_intelligence/cycle_bulk_import.py:95` sets `YEAR_MIN, YEAR_MAX = 2020, 2026`. Every new-cycle row in this file has `year` 2027 (the NABARD correction row is 2025 and is unaffected), so a dry run will reject those 9 rows ("year: must be between 2020 and 2026") until the bound is raised.
 
 Raising it is a code change and is out of scope for this data-only PR. The year convention is unchanged from CYC-DATA-1, where the year is the examination year in the cycle name (for example, UPSC ESE 2026 was notified in 2025 and has year 2026).
 
@@ -38,6 +39,33 @@ Notes:
 - **NDA & NA 2027 (II) / CDS 2027 (II):** the calendar gives notification 12.05.2027, after the 2027-03-31 cut-off, so they are not added.
 - **Phase names:** all match production names already used for these exams (CYC-DATA-2): Written Exam, Prelims, Mains, CSE Prelims, Written.
 - **Planner flag:** `planner_activation_enabled` is `false`, the same as these exams' 2026 cycles.
+
+## Corrections to existing cycles
+
+| Exam | Cycle | Field | Old | New | Source |
+|---|---|---|---|---|---|
+| `national-nabard-grade-a` | NABARD Grade A 2025 | `notification_date` | blank (CYC-DATA-1 / CYC-DATA-2) | 2025-11-08 | [advertisement](https://www.nabard.org/auth/writereaddata/CareerNotices/0512255230Final%20Advertisement%20Grade%20A%20(RDBS,%20Legal,%20P&SS)%202025%20(1).pdf), page 1: "Online Application Registration and Payment of Online Fees/Intimation Charges 08 November 2025 to 30 November 2025" |
+
+- **What the row changes:** it is a cycle-only row, so the stored Phase I (2025-12-20) and Phase II (2026-01-25) are untouched. The new date is earlier than both. `status` (`completed`) and `planner_activation_enabled` (`false`) are carried from CYC-DATA-2. `source_url` is the `official_url` in `workbench/eligibility/sources/national-nabard-grade-a/2025.manifest.json`, and it replaces CYC-DATA-2's NON-OFFICIAL note for this cycle.
+- **`cycle_id` is blank:** this cycle's id is not recorded in any workbench file (CYC-DATA-1/2 and CYC-CHK-1 carry it blank, and `existing_cycles.csv` predates it). The importer matches a blank `cycle_id` on (exam, `cycle_name`), so the existing cycle is updated, not duplicated. The operator can paste the id from the dry-run report if preferred.
+- **Why:** the eligibility pack `workbench/eligibility/packs/national-nabard-grade-a/2025.json` (PR #1254) now carries `expected_notification_date` 2025-11-08. The pack importer needs an exact match.
+
+## Pack ↔ registry notification_date check (core 7, PR #1254)
+
+| Exam | Cycle | Pack `expected_notification_date` | CYC-DATA-1 | CYC-DATA-2 | `existing_cycles.csv` (older export) | After CYC-DATA-3 | Match |
+|---|---|---|---|---|---|---|---|
+| `rbi-grade-b` | RBI Grade B 2026 | 2026-04-29 | 2026-04-29 | 2026-04-29 | blank | 2026-04-29 | yes |
+| `sebi-grade-a` | SEBI Grade A 2025 | 2025-10-30 | 2025-10-30 | 2025-10-30 | blank | 2025-10-30 | yes |
+| `pfrda-grade-a` | PFRDA Grade A 2026 | 2026-09-03 | 2026-09-03 | 2026-09-03 | 2026-09-03 | 2026-09-03 | yes |
+| `upsc-cse` | UPSC CSE 2026 | 2026-02-04 | 2026-02-04 | 2026-02-04 | 2026-01-14 | 2026-02-04 | yes |
+| `national-ssc-combined-graduate-level-cgl` | SSC CGL 2026 | 2026-05-21 | 2026-05-21 | 2026-05-21 | not in export | 2026-05-21 | yes |
+| `national-nabard-grade-a` | NABARD Grade A 2025 | 2025-11-08 | blank | blank | not in export | 2025-11-08 | yes |
+| `ifsca-grade-a` | IFSCA Grade A 2025 | 2025-09-10 | 2025-09-10 | 2025-09-10 | blank | 2025-09-10 | yes |
+
+Mismatches:
+- **NABARD Grade A 2025:** the registry value was blank. It is fixed by the correction row above.
+- **UPSC CSE 2026:** the older production export `existing_cycles.csv` has 2026-01-14, the UPSC 2026 calendar date. CYC-DATA-1/2 and the pack have 2026-02-04, the date of the published notice, Notice No. 05/2026-CSE. If the CYC-DATA-1/2 import has been committed, the registry already holds 2026-02-04 and nothing is needed. If not, that import sets it. Either way, the operator should confirm the live value before the pack import. No row is added here.
+- **RBI, SEBI and IFSCA:** `existing_cycles.csv` shows a blank `notification_date`. These are pre-CYC-DATA-1 snapshot values; CYC-DATA-1/2 set them to the pack values. This holds only if the CYC-DATA-1/2 import was committed.
 
 ## Status corrections
 
@@ -74,9 +102,9 @@ Observation, not a correction (it predates 2026-12-03): UPSC CSE 2026 is stored 
 
 Computed by the script that wrote the CSV (kept outside the repo):
 
-- **V1** every row has an official `source_url` (upsc.gov.in): **pass** (9/9).
+- **V1** every row has an official `source_url` (upsc.gov.in, nabard.org): **pass** (10/10).
 - **V2** `notification_date ≤ phase_start ≤ phase_end` where dates are present: **pass** (0 violations).
-- **V3** no duplicate (`exam_slug`, `cycle_name`, `phase_name`): **pass**. No clash with an existing (`exam_slug`, `cycle_name`) in `CYC-DATA-1_cycles.csv`, `CYC-DATA-2_phases.csv`, `CYC-DATA-2_held_new_phase_names.csv` or `existing_cycles.csv`: **pass** (0 clashes).
-- **V4** cycle-level columns are identical within each cycle: **pass** (6/6 cycles).
-- **Phase names:** every `phase_name` exists for its exam in `CYC-DATA-2_phases.csv`: **pass**.
+- **V3** no duplicate (`exam_slug`, `cycle_name`, `phase_name`): **pass**. No new cycle clashes with an existing (`exam_slug`, `cycle_name`) in `CYC-DATA-1_cycles.csv`, `CYC-DATA-2_phases.csv`, `CYC-DATA-2_held_new_phase_names.csv` or `existing_cycles.csv`: **pass** (0 clashes). The correction row targets an existing cycle by design.
+- **V4** cycle-level columns are identical within each cycle: **pass** (7/7 cycles).
+- **Phase names:** every non-blank `phase_name` exists for its exam in `CYC-DATA-2_phases.csv`: **pass**.
 - **`source_note` length:** at most 500 characters (importer limit); maximum 313: **pass**.
