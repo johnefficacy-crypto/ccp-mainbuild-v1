@@ -866,8 +866,7 @@ examinations.
 
                             Closing Date of Receipt of Applications:
 
-                         The Online Applications can be filled up to April 20, 2026 till 06:00
-                         PM.
+                         The Online Applications can be filled up to May 20, 2026 till 06:00 PM.
 15   ‘Edit Window’ for After the closing date for receipt of online applications, candidates will
      Candidates       to be provided for a period of 2 days’ edit window to enable them to
      Modify/     Correct correct/ modify online application form, wherein candidates will be
@@ -886,17 +885,14 @@ examinations.
 
                             For detailed instructions, please refer to Appendix-I.
 
-
-
+                            After the expiry of ‘Edit Window for candidates to Modify/ Correct
+                            Application Form’, no change/modification/correction will be allowed
+                            under any circumstances. No requests in this regard will be entertained.
 
                                                                                                   16
                                                                Reserve Bank of India Services Board
                                                                      Advt. No. RBISB/DA/01/2026-27
 
-
-                          After the expiry of ‘Edit Window for candidates to Modify/ Correct
-                          Application Form’, no change/modification/correction will be allowed
-                          under any circumstances. No requests in this regard will be entertained.
 16   Help Facility        In case of any problem in filling up the form, payment of Fee/Intimation
                           Charges, or in downloading of Admit Card, queries may be made
                           through the link http://cgrs.ibps.in.
@@ -948,13 +944,14 @@ examinations.
                           at its sole discretion, consider granting up to four advance increments.
                           The Board, at its sole discretion, may consider requests for higher
                           emoluments because of higher qualification/special experience of value
+                          to the Bank at the Interview stage only. Such information may be
+                          furnished in the Bio-data Form in the appropriate column. The
+                          maximum number of increments which can be considered will be four.
+
                                                                                                 17
                                                                           Reserve Bank of India Services Board
                                                                                 Advt. No. RBISB/DA/01/2026-27
 
-                           to the Bank at the Interview stage only. Such information may be
-                           furnished in the Bio-data Form in the appropriate column. The
-                           maximum number of increments which can be considered will be four.
                            The Board/Bank will not entertain any request received after the
                            Interview.
 
@@ -1009,21 +1006,21 @@ examinations.
                                              Visakhapatnam,      Eluru,
                                              Ongole, Srikakulam
 
-                            Arunachal        Naharlagun                    Maharashtra   Amravati,   Chhatrapati
+                            Arunachal        Naharlagun                    Maharashtra   Amravati,    Chhatrapati
                             Pradesh                                                      Sambhajinagar, Jalgoan,
                                                                                          Kolhapur, Mumbai/ Navi
                                                                                          Mumbai/Thane/MMR,
                                                                                          Nagpur, Nasik, Pune,
                                                                                          Satara, Sangli, Akola,
+                                                                                         Jalna,      Chandrapur,
+                                                                                         Solapur, Dhule, Nanded,
+                                                                                         Latur, Beed, Parbhani,
+                                                                                         Ahilyanagar
                                                                                                               18
                                                                              Reserve Bank of India Services Board
                                                                                    Advt. No. RBISB/DA/01/2026-27
 
-                                                                                              Jalna,      Chandrapur,
-                                                                                              Solapur, Dhule, Nanded,
-                                                                                              Latur, Beed, Parbhani,
-                                                                                              Ahilyanagar
-                            Assam              Dibrugarh,       Guwahati,     Manipur         Imphal,        Kakching,
+                            Assam              Dibrugarh,       Guwahati,     Manipur         Imphal,       Kakching,
                                                Jorhat, Silchar, Tezpur                        Churachandpur
                             Bihar              Arrah,           Bhagalpur,    Meghalaya       Shillong
                                                Darbhanga, Muzaffarpur,
@@ -1089,13 +1086,12 @@ examinations.
                               Mohali (SAS Nagar), Patiala   Nagpur
                               Chennai, Madurai              New Delhi//Delhi/NCR
                               Guwahati                      Patna
+                              Hyderabad, Guntur/Vijayawada Pune, Kolhapur, Nasik
+                              Jaipur, Udaipur               Thiruvananthapuram
+                              Raipur
                                                                                                                     19
                                                                  Reserve Bank of India Services Board
                                                                        Advt. No. RBISB/DA/01/2026-27
-
-                               Hyderabad, Guntur/Vijayawada        Pune, Kolhapur, Nasik
-                               Jaipur, Udaipur                     Thiruvananthapuram
-                               Raipur
 
 26   Phase-I and Phase-
      II - Grade ‘B’ (DR) –                            Name of the Centres
@@ -1140,22 +1136,22 @@ examinations.
                              d) Interviews: The Interviews will be conducted at any centre as
                                 decided by the Board and the details of the same will be
                                 communicated in the Interview Call Letter.
-                                          How to Apply
+                                           How to Apply
 28   How to Apply            a) Candidates are required to apply only online using the website
                                 www.rbi.org.in and no other means/mode of application will be
                                 accepted. Detailed instructions for filling up online applications are
                                 given at Appendix-I which is available on the Bank’s website
                                 www.rbi.org.in. The applicants are advised to submit a single
                                 application, however, if due to any unavoidable situation, if he/she
+                                submits another/multiple applications, then he/she must ensure
+                                that the application with the higher Registration ID (RID) is complete
+                                in all respects like applicant’s details, examination Centre,
+                                photograph, signature, left thumb impression and handwriting
 
                                                                                                   20
                                        Reserve Bank of India Services Board
                                              Advt. No. RBISB/DA/01/2026-27
 
-    submits another/multiple applications, then he/she must ensure
-    that the application with the higher Registration ID (RID) is complete
-    in all respects like applicant’s details, examination Centre,
-    photograph, signature, left thumb impression and handwriting
     undertaking, fee etc. The applicants who are submitting multiple
     applications should note that only the last completed applications
     with higher RID shall be entertained by the Board and Application
@@ -1207,15 +1203,16 @@ Phase -I, Phase - II or Interview will be purely PROVISIONAL, subject
 to their satisfying the prescribed eligibility conditions. If on verification
 at any time before or after the Examinations and Interview, it is found
 that they do not fulfil any of the eligibility conditions, their candidature
+for the examination will be cancelled by the Board. If any of their claims
+is found to be incorrect, they may render themselves liable to
+disciplinary action by the Board. A candidate who is or has been
+declared by the Board to be guilty of:
 
                                                                          21
                                      Reserve Bank of India Services Board
                                            Advt. No. RBISB/DA/01/2026-27
 
-for the examination will be cancelled by the Board. If any of their claims
-is found to be incorrect, they may render themselves liable to
-disciplinary action by the Board. A candidate who is or has been
-declared by the Board to be guilty of:
+
 
  (i)     Obtaining support for his/her candidature by the following
          means, namely: -
@@ -1268,13 +1265,15 @@ declared by the Board to be guilty of:
          action.
 Provided that no penalty shall be imposed except after (i) giving the
 candidate an opportunity of making such representation, in writing as
+he/she may wish to make in that behalf; and (ii) taking the
+representation, if any, submitted by the candidate within the period
+allowed to him/her into consideration.
+
                                                                       22
                                                                  Reserve Bank of India Services Board
                                                                        Advt. No. RBISB/DA/01/2026-27
 
-                            he/she may wish to make in that behalf; and (ii) taking the
-                            representation, if any, submitted by the candidate within the period
-                            allowed to him/her into consideration.
+
                                       General Instructions
 29   Correspondence         a) The Board will not entertain any correspondence with the candidates
      with the Board         about their candidature except in the following cases:
@@ -1327,12 +1326,12 @@ candidate an opportunity of making such representation, in writing as
                                   of registration) as appearing on the Admit Cards should exactly
                                   match the name as appearing on the photo identity proof/
                                   certificates/mark-sheets etc. Female candidates who have
-                                                                                               23
+                                  changed first/last/middle name post marriage must take special
+                                  note of this.
+
+                                                                                                  23
                                                    Reserve Bank of India Services Board
                                                          Advt. No. RBISB/DA/01/2026-27
-
-                 changed first/last/middle name post marriage must take special
-                 note of this.
 
               (iv) In case of candidates who have changed their name, will be
                    allowed only if they produce original Gazette Notification/their
@@ -1383,14 +1382,15 @@ candidate an opportunity of making such representation, in writing as
                   delayed process of test delivery shall be summarily rejected from
                   the process.
 
+              (f) Candidates are advised to keep their E-mail ID/Mobile Number
+                  active for receiving advices viz. Admit Card/Interview Call Letters,
+
                                                                                     24
                                       Reserve Bank of India Services Board
                                             Advt. No. RBISB/DA/01/2026-27
 
-(f) Candidates are advised to keep their E-mail ID/Mobile Number
-    active for receiving advices viz. Admit Card/Interview Call Letters,
-    etc. Candidates may check e-mails/SMS regularly. The Board does
-    not send any communication through any other mode.
+   etc. Candidates may check e-mails/SMS regularly. The Board does
+   not send any communication through any other mode.
 
 (g) The posts are also open to the employees of RBI (Staff Candidates)
     who satisfy the eligibility criteria separately stipulated by the Bank
@@ -1438,12 +1438,12 @@ candidate an opportunity of making such representation, in writing as
     writes to the Board to change his/her category to a reserved one or
     from reserved to unreserved, such request shall not be entertained
     by the Board. Similar principle will be followed for EWS/PwBD
+    categories also. In case of a candidate unfortunately becoming
+    physically disabled during the course of the examination process,
                                                                        25
                                                          Reserve Bank of India Services Board
                                                                Advt. No. RBISB/DA/01/2026-27
 
-                       categories also. In case of a candidate unfortunately becoming
-                       physically disabled during the course of the examination process,
                        the candidate should produce valid document showing him/her
                        acquiring a disability to the extent of 40% or more as defined under
                        RPwD Act, 2016 to enable him/her to get the benefits of PwBD
