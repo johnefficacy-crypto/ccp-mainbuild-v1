@@ -137,7 +137,11 @@ def test_stage_registers_the_pdf_and_waits_for_extraction(ctx):
     assert plan["evidence_kind"] == "official_result" and plan["occupied_scopes"] == []
 
     doc = ctx.sb.db["document_assets"][0]
-    assert doc["source_kind"] == "official_archive" and doc["document_kind"] == "notification"
+    assert doc["source_kind"] == "official_archive" and doc["document_kind"] == "other"
+    assert doc["metadata"]["competition_doc_kind"] == "cutoff_notice"
+    assert doc["metadata"]["pack_import_id"] == body["import_id"]
+    assert doc["metadata"]["exam_id"] == EXAM and doc["metadata"]["exam_cycle_id"] == CYCLE
+    assert body["report"]["document"] == {"document_id": doc["id"], "reused": False, "document_kind": "other"}
     assert doc["content_hash"] == hashlib.sha256(FAKE_PDF).hexdigest()
     assert ctx.sb.storage.objects[doc["storage_path"]] == FAKE_PDF
     assert _metrics(ctx) == []  # nothing reaches the metric table before commit
@@ -194,6 +198,77 @@ def test_stage_refuses_non_json_and_schema_invalid_packs(ctx):
     r = _stage(ctx, _variant(lambda p: p.update(extra=1)))
     assert r.status_code == 422 and r.json()["detail"]["error"] == "pack_lint_failed"
 
+
+
+# ── document_kind of the registered PDF (EI-VC-3-FIX) ──────────────────────
+
+@pytest.mark.parametrize("pack_kind, asset_kind", [
+    ("cutoff_notice", "other"), ("final_result", "other"), ("marks_notice", "other"),
+    ("vacancy_notice", "notification"), ("notification", "notification"),
+])
+def test_each_pack_kind_maps_to_its_document_kind(ctx, pack_kind, asset_kind):
+    r = _stage(ctx, _variant(lambda p: p["source"].update(document_kind=pack_kind)))
+    assert r.status_code == 200, r.text
+    (doc,) = ctx.sb.db["document_assets"]
+    assert doc["document_kind"] == asset_kind
+    assert doc["metadata"]["pack_import_id"] == r.json()["import_id"]
+    if asset_kind == "other":
+        assert doc["metadata"]["competition_doc_kind"] == pack_kind
+    else:
+        assert "competition_doc_kind" not in doc["metadata"]
+    # The evidence kind still follows the pack kind.
+    expected = "official_result" if asset_kind == "other" else "official_notification"
+    assert r.json()["report"]["plan"]["evidence_kind"] == expected
+
+
+def test_admin_upload_paths_still_refuse_other(ctx):
+    from fastapi import HTTPException
+
+    from app.api.admin_exam_intel_cms import _flag_enabled
+
+    assert "other" not in docs_api.ADMIN_DOC_KINDS
+    with pytest.raises(HTTPException) as exc:
+        docs_api.register_server_upload(
+            ctx.sb, ADMIN, exam_id=EXAM, exam_cycle_id=CYCLE, document_kind="other", title="t",
+            filename="x.pdf", data=FAKE_PDF, source_kind="official_archive")
+    assert exc.value.status_code == 422
+    assert ctx.sb.db["document_assets"] == []
+
+    app = FastAPI()
+    app.include_router(docs_api.router, prefix="/api")
+    app.dependency_overrides[get_current_user] = lambda: {**ADMIN, "role": "super_admin"}
+    app.dependency_overrides[_flag_enabled] = lambda: None
+    r = TestClient(app).post("/api/admin/exam-intelligence-cms/documents/upload-url", json={
+        "exam_id": EXAM, "document_kind": "other", "filename": "x.pdf",
+        "mime_type": "application/pdf", "size_bytes": 10})
+    assert r.status_code == 422 and "document_kind must be one of" in r.text
+
+
+def test_an_existing_document_is_reused_with_its_kind(ctx):
+    ctx.sb.db["document_assets"].append({
+        "id": "doc-existing", "scope": "admin_exam_intelligence", "status": "processed",
+        "content_hash": hashlib.sha256(FAKE_PDF).hexdigest(), "document_kind": "notification",
+        "source_kind": "official_archive", "metadata": {"exam_id": EXAM, "exam_cycle_id": CYCLE}})
+    body = _stage(ctx).json()  # a cutoff_notice pack: would register as 'other'
+    assert body["document_id"] == "doc-existing"
+    assert body["report"]["document"] == {"document_id": "doc-existing", "reused": True,
+                                          "document_kind": "notification",
+                                          "pack_kind_would_register_as": "other"}
+    (doc,) = ctx.sb.db["document_assets"]
+    assert doc["document_kind"] == "notification" and "competition_doc_kind" not in doc["metadata"]
+    assert ctx.sb.storage.objects == {}
+
+
+def test_extraction_starts_for_an_other_document(ctx):
+    body = _stage(ctx).json()
+    (doc,) = ctx.sb.db["document_assets"]
+    assert doc["document_kind"] == "other"
+    jobs = [j for j in ctx.sb.db["document_processing_jobs"] if j["document_id"] == doc["id"]]
+    assert [j["job_type"] for j in jobs] == ["text_extract"]
+    assert doc["status"] != "uploaded"  # complete-upload moved it on and attempted extraction
+    # Once the server's pages exist the evidence check runs as for any kind.
+    _extract(ctx, body["import_id"])
+    assert ctx.client.get(f"{_BASE}/{body['import_id']}").json()["status"] == "ready"
 
 # ── refresh: the server-side evidence check ────────────────────────────────
 

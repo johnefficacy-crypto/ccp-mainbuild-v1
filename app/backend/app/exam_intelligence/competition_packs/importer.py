@@ -52,11 +52,18 @@ TABLE = "competition_pack_imports"
 LIVE_STATUSES = ("staged", "awaiting_extraction", "ready", "committed")
 UNCOMMITTED_STATUSES = ("staged", "awaiting_extraction", "ready", "failed")
 REVIEW_MODES = ("submit", "publish")
-#: ``document_assets.document_kind`` for every pack PDF: the asset CHECK and
-#: ADMIN_DOC_KINDS allow no result-notice kinds. The pack's own
-#: ``source.document_kind`` stays on the import and drives the evidence kind.
-ASSET_DOCUMENT_KIND = "notification"
 RESULT_KINDS = ("cutoff_notice", "final_result", "marks_notice")
+#: ``document_assets.document_kind`` for a pack PDF, by the pack's
+#: ``source.document_kind``. The 111 CHECK has no result-notice kinds, so result
+#: notices are registered as ``other`` (with ``competition_doc_kind`` in the
+#: asset metadata); ``other`` is allowed for this registration only, never on
+#: the admin upload routes (ADMIN_DOC_KINDS is unchanged). Extraction is not
+#: gated by kind. The pack kind also drives the evidence kind (evidence_kind()).
+ASSET_DOCUMENT_KINDS = {
+    "cutoff_notice": "other", "final_result": "other", "marks_notice": "other",
+    "vacancy_notice": "notification", "notification": "notification",
+}
+_REGISTRABLE_KINDS = frozenset(ASSET_DOCUMENT_KINDS.values())
 _IMPORT_SELECT = (
     "id, exam_id, exam_cycle_id, pack_sha256, pdf_sha256, document_id, status, pack, report, "
     "created_by, created_at, updated_at, committed_at"
@@ -169,14 +176,19 @@ def resolve_phase(phases: list[dict[str, Any]], phase_slug: str, stream_id: str 
     return str(matches[0]["id"])
 
 
+def asset_document_kind(document_kind: str) -> str:
+    return ASSET_DOCUMENT_KINDS[document_kind]
+
+
 def _find_document(sb, exam_id: str, cycle_id: str, pdf_sha256: str) -> dict | None:
+    """An already registered copy of this PDF for the exam cycle, whatever its
+    document_kind: it is reused as is (its kind is never changed)."""
     rows = _rows(sb.table("document_assets")
                  .select("id, scope, status, content_hash, document_kind, source_kind, metadata")
                  .eq("content_hash", pdf_sha256).eq("scope", "admin_exam_intelligence").limit(20))
     for row in rows:
         meta = row.get("metadata") or {}
-        if (row.get("status") != "archived" and row.get("document_kind") == ASSET_DOCUMENT_KIND
-                and row.get("source_kind") == "official_archive"
+        if (row.get("status") != "archived" and row.get("source_kind") == "official_archive"
                 and str(meta.get("exam_id")) == exam_id and str(meta.get("exam_cycle_id")) == cycle_id):
             return row
     return None
@@ -246,19 +258,30 @@ def stage(
     # Resolve every phase before anything is stored.
     plan, summary = _plan(sb, pack, exam_id, cycle_id)
 
+    # The import id is fixed up front so the registered asset can name it.
+    import_id = str(uuid4())
+    wanted_kind = asset_document_kind(pack.source.document_kind)
     document = _find_document(sb, exam_id, cycle_id, pdf_sha)
     if document is None:
+        meta = {"pack_import_id": import_id}
+        if wanted_kind == "other":
+            meta["competition_doc_kind"] = pack.source.document_kind
         document = register_server_upload(
             sb, admin, exam_id=exam_id, exam_cycle_id=cycle_id,
-            document_kind=ASSET_DOCUMENT_KIND, title=pack.source.title,
+            document_kind=wanted_kind, title=pack.source.title,
             filename=pdf_filename or "notice.pdf", data=pdf_bytes,
-            source_kind="official_archive")
+            source_kind="official_archive", allowed_kinds=_REGISTRABLE_KINDS,
+            extra_metadata=meta)
+        doc_report = {"document_id": str(document["id"]), "reused": False, "document_kind": wanted_kind}
+    else:
+        doc_report = {"document_id": str(document["id"]), "reused": True,
+                      "document_kind": document.get("document_kind"), "pack_kind_would_register_as": wanted_kind}
 
     row = {
-        "exam_id": exam_id, "exam_cycle_id": cycle_id, "pack_sha256": pack_sha,
+        "id": import_id, "exam_id": exam_id, "exam_cycle_id": cycle_id, "pack_sha256": pack_sha,
         "pdf_sha256": pdf_sha, "document_id": str(document["id"]),
         "status": "awaiting_extraction", "pack": raw, "created_by": admin.get("id"),
-        "report": {"lint": lint, "plan": summary,
+        "report": {"lint": lint, "plan": summary, "document": doc_report,
                    "superseded_imports": [str(r["id"]) for r in older]},
     }
     inserted = _rows(sb.table(TABLE).insert(row))
