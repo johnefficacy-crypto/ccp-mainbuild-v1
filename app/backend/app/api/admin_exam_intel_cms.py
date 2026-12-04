@@ -3033,7 +3033,7 @@ def _validate_competition_payload(supabase, row: dict[str, Any], cache: dict | N
 
 def _validate_competition_stream(supabase, row: dict[str, Any]) -> None:
     """stream_id, when set, must be an exam_streams row of the same exam
-    (mirrors trg_ecm_check_stream, migration 318) — a clean 422, not a DB 500."""
+    (mirrors trg_ecm_check_stream, migration 319) — a clean 422, not a DB 500."""
     stream_id = row.get("stream_id")
     if not stream_id:
         return

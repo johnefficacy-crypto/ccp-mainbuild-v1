@@ -4,7 +4,7 @@ import { api } from "../../../../lib/api";
 import CandidateCountsSection from "./CandidateCountsSection";
 
 // Vertical reservation categories (resolutions §OD-1; seed in migration 216).
-// Horizontal codes (pwbd_1..pwbd_5, esm — migration 318) are accepted by the
+// Horizontal codes (pwbd_1..pwbd_5, esm — migration 319) are accepted by the
 // API but not entered from this quick-entry form; use the CMS or bulk import.
 const CATEGORIES = [
   { code: "general", label: "General" },

@@ -29,7 +29,7 @@ _WORKING = ("draft", "pending_review")
 
 class _UniqueSB(SBStub):
     """SBStub that enforces ecm_working_phase_cutoff_uq the way Postgres does
-    (migration 318): one working row per (exam, cycle, stream, phase)."""
+    (migration 319): one working row per (exam, cycle, stream, phase)."""
 
     def table(self, name):
         q = super().table(name)
