@@ -64,6 +64,9 @@ GOLDEN = {
         8: g("legal", "conditional", person("general", "2002-05-01", ed(GRAD, "LLB", "Law", awaited=True))),
         9: g("information-technology", "eligible", person("general", "1986-01-01", ed(PG, "MCA", "Computer Applications", pct=70), pwbd=True), cutoff="1985-09-26"),
         10: g("general", "not_eligible", person("general", "1999-01-01", ed(PG, "MBA", "HR", pct=75))),
+        # ELIG-PACK-REFRESH (D16–D29)
+        11: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=65), profile={"nationality": None, "nationality_status": "nepal"})),
+        12: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=65), profile={"nationality": None})),
     },
     "national-nabard-grade-a/2025": {
         1: g("rdbs-general", "eligible", person("general", "1995-11-02", ed(GRAD, "B.A.", pct=62)), cutoff="1995-11-02"),

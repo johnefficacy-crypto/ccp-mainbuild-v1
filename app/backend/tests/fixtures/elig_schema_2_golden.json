@@ -1,166 +1,198 @@
 {
  "ifsca-grade-a/2025#10@completed": {
   "requirements": {
-   "general": "b7246a748c72522ee25025f2136b8d218fe3a2b4afe4ee46c9499206a77e8036",
-   "information-technology": "b769084d553c562995669a363ab48e7255daf70bba77b7fd3a20ca0d9df1f17b",
-   "legal": "6b4dd2e301639ca0e9539fc18778a63b01ddc5feb45196e136ca4e1e771c9164"
+   "general": "c4059740de1f081e7c86a85a7e02a6556dc15a46768a8d7710ad54b4d9c3a986",
+   "information-technology": "63f6f77153c04226806487f08e1a37031068f51f498f99ac5ce0d23655f1dc0b",
+   "legal": "095b172d20718430a52ac3c66280694a1c11ff3a08ff445be0127a898b2c765a"
   },
-  "summary": "83350caea292b91b3a3fe7b14253deb3c871f190259485ce3aaa40d4530ab296"
+  "summary": "f2412b8b95584d1023b94922c0ee6a13e6c9c8d18d5453a48e54a125fce6dcc2"
  },
  "ifsca-grade-a/2025#10@open": {
   "requirements": {
-   "general": "af15d91fb94e0ccf16a13e6d58118bf579b2f78a1f00f03aa3eb517aa878f4a2",
-   "information-technology": "b1226d23f67b266c013f3243c094643f25401c7bad5cfee908e29f2d715f352c",
-   "legal": "dcc7cd7fc64af2881a39c57f63fc1ee431609d4138990b3ade149bfcf01ce1df"
+   "general": "ef697555081b5fa9f9faebc35797a06e5d78eab4fb63d1f38ccc46fa20e255d1",
+   "information-technology": "f25c9efcbcc3e621caf1160856c43ae73c7f9d440b545ccacdd5f7761bc2e2ed",
+   "legal": "4cc23711c8af9f75a45f479b5f03dad01379480b46a2b8f303d9e83ac94d5343"
   },
-  "summary": "386b156016d9eae467d051bf3a4f9fb52fe89f26a7fc5bca16c1bb8d00015034"
+  "summary": "b8822fbc8a780e56ecc67d907a5940e6e04a47fe4c11546d29e86af3a74465fa"
+ },
+ "ifsca-grade-a/2025#11@completed": {
+  "requirements": {
+   "general": "9be960d53e994daa1b81c0fc1313459b5bb4743ec954b3fef33bc0ca81fda1c9",
+   "information-technology": "4f9f1781d21f2264435e0a9b6209aab8fca5edfc0fab14ad918884d9b84c3c09",
+   "legal": "18f20ae7d11f4c4f7c7e6ca2e4a462d0bf312d1ba9d81f5c36cb0878df89ad4f"
+  },
+  "summary": "c1c023a6f3aa64812abfcfe4b2bd5c8a2db79bda800e617ac8fbff2ff292467b"
+ },
+ "ifsca-grade-a/2025#11@open": {
+  "requirements": {
+   "general": "0735d4defa756616337169dbb973c79fe3511ff8d7a96a815b64c04f5aa5efae",
+   "information-technology": "985dc9648f116b976720d665141e7c5f4dab7eedd8232c12636052c61ca3349d",
+   "legal": "8cec5c14603b9914ef83203b5ec8e58fb0235c6b44d9cca4942cd6b77a73ac98"
+  },
+  "summary": "e6b208556fec1711ce46d04faf6871f02d2dcf224c835755d471257010950d2e"
+ },
+ "ifsca-grade-a/2025#12@completed": {
+  "requirements": {
+   "general": "a6bca3dd31594f87012e261dd0e0b6e4f63b91a53a8e970ca0028f242c71e191",
+   "information-technology": "048eab741fe89b70bd6e0a0ae37de2bac44255b1017109d0b00338eab28c2b8d",
+   "legal": "58283fa2b238bb813a62f4a0b4ba9cb25a165402da957852d0cbe05fe1a73870"
+  },
+  "summary": "8ed804dfbb6f5c214b5b9e7c6e870ef44790bec32ca05fd433d41e8199c60815"
+ },
+ "ifsca-grade-a/2025#12@open": {
+  "requirements": {
+   "general": "768c2efa24f04ba5fb9ae1f09ff97cb080783246ca562a082f6b1e991e5c65d3",
+   "information-technology": "e89e16f21e153d63faebff48b1ae61f63e3a56af799ae7184afb8e208fc92896",
+   "legal": "f9340248be1086e223e418ee2397f7c6387446bec436654c9be99e3df71f801d"
+  },
+  "summary": "3c40f66369c4a66e8a573f36a2249fa1b982addf5321c8d5274f7691da9a3266"
  },
  "ifsca-grade-a/2025#1@completed": {
   "requirements": {
-   "general": "5a74f00f033108c5e92b5403565c048d8628cefba3bb2e1241fd56b37a772e84",
-   "information-technology": "ff39fda1d2cbb9ae7459172e8edefe26ae6da9fdd2495296fd7e940b230d3374",
-   "legal": "eb0fb8fc28137c67f1a474cb58327048ad5f08838b838ce658cf3458b7d3b2f9"
+   "general": "4f70a14a52eb2b723ce81f32b8e69ea454f2b9d5738d1d849819ae1a10a11d1a",
+   "information-technology": "de42595bbae343a6cbddef23dff64f61dc46638721f246f21b9bb35c55488ac0",
+   "legal": "ac1e309116aab3712c2029a3037433df53daf64b253e9616e5a7c99276e7e308"
   },
-  "summary": "8039afcf4d8133483a1af63e2365a4b9f4993e7b36a8ff19447966ba4b9af9a6"
+  "summary": "aa73c1bab7138bbb13f5f9f8379397341c9d0f90872a8531cad4bea2f006c4fa"
  },
  "ifsca-grade-a/2025#1@open": {
   "requirements": {
-   "general": "87d0f093eab7e5f133e1c54c3fc75a9dfcadfd9d133f74b23182dc4f4e1822e0",
-   "information-technology": "3e660324c63e00003eb981c206a7304be87062bc2460ff5183aaa846f608215e",
-   "legal": "a3a47351d10d41e8e0fbddf6163024a6bb8228ae952f9b1d331f93677edc9a77"
+   "general": "2b56bf07833fa2efbe13fbf81486cac5e85849d06f684868b579cb3ce39b1c94",
+   "information-technology": "c247d8f8e660e5e4e2d4e917b483af75dba1f3d707d9829a2459446762de2ce7",
+   "legal": "b33deaa7bbabc1aacc82161e16e21cdd92f06bc5b2db1c3133fcfd17d9d195f7"
   },
-  "summary": "9cd4c8d132c7f375490ae5b5dbd6a6faa1ed692a4110672aaff20b9365202c8c"
+  "summary": "33ceff95de11cb2463e26be53ef108eae0df5434f811b7675164401f58a32db6"
  },
  "ifsca-grade-a/2025#2@completed": {
   "requirements": {
-   "general": "d52fa0720eb535bf5c47b414c7b2f74e97a0dcf66c40956e03ae4df518680951",
-   "information-technology": "c25b6f13006db3bd83b92bdba409dec72213ade07a8af67cca04f2e53f00960b",
-   "legal": "7835a906a8f48c24ba82a024a25d8b5a20af1abda9d2401844068bb70daebc26"
+   "general": "51658991c35412a4713dd45871133374fa8e81e837417f021e796fad2baf9558",
+   "information-technology": "6fd5c29ca45a7eff60c070ed302100ea3ccb2597134fc477d7a60638525e9b3d",
+   "legal": "445b8f57d145df8ed95cf85bfd4feb8438f44115c4846446e8c61e8921c70635"
   },
-  "summary": "0f25c906cf55a92705c71d92000510164db56ac9b1d361820e4b23d1fd6cb8f4"
+  "summary": "6e21eb8b159529f24d389d3d1b6751e3e42b96642899d41cea875595bfe9db79"
  },
  "ifsca-grade-a/2025#2@open": {
   "requirements": {
-   "general": "70d48f106d7cc529159ed6b57795d8d7c22ad2c311ef2ef0f0cf792d8ca432d0",
-   "information-technology": "ae71a86dab04ada7ba9025b75f936dbd6877230b7c8394455d5c1423e421cf61",
-   "legal": "274e6aa9e2a4594f7f8220ec61e1acb2ddb87230556874aad14b323fb64200d1"
+   "general": "f5cb908ad77d0b59095bd1eed950510c48ce5e8ff63082c2d4524a8dd6e9d364",
+   "information-technology": "0990e59fe5d21b7f7ad0f4823660ee9f8a1168e32a718bb6c07b6f64dbea40c1",
+   "legal": "5156682d74530e41850700848a64bf70187e6c76df9b9b92a26ab9bf4b4d1ba1"
   },
-  "summary": "25d58afdac6a16738f635697094ba8c9f4d04e8e1ad120bdb983d02db5fc96ff"
+  "summary": "6b42d0aa08b832ad89b66d64bb173fa3f531f64eea82b958fbdb5f9a4b4ea21b"
  },
  "ifsca-grade-a/2025#3@completed": {
   "requirements": {
-   "general": "ea4ef915d6cc6f3003097f0d70ab6851110cfa3898d51cb56cec5c6c4df879bd",
-   "information-technology": "ac09c795eda271432686ce568adffbd939bd58fa86b811172008d94bcd8403e6",
-   "legal": "8ab53745d3b29f5cd86c061b215277688ecf91669840f2429c0f373f830af852"
+   "general": "a08d794a63b0cb596c9956444f2e6b7dc28382405f6c38794b7ba1c9cf4c3067",
+   "information-technology": "c2b8eac5f479e2eaf5b75976b5035c9b14ed9bbff8c2ae2a41a618906604aa07",
+   "legal": "39fdfa224f0ad92c299fb73732e1f6091055974f5fe1820e2b5d5b779f207f54"
   },
-  "summary": "c16f24500dc7767848a41f6f6fdc85fb9667dbe9fd87e42c94b9358ac87439e7"
+  "summary": "235a0b3213c0f8a711042e780ac9817fe1a1421ac015ff60074c489d3b35441f"
  },
  "ifsca-grade-a/2025#3@open": {
   "requirements": {
-   "general": "de877f95f76ddbcc71fcd2292b5f6df5a965874097e9fdc5e060e1f48ae48bec",
-   "information-technology": "877ceb9062c5cc20ac5dcc8ace22280f993a2d07b1e1fe2b644c48d5a706143f",
-   "legal": "fb80529ef74a9d9932b30a29523e266bbcd33febbca7d12d49eea6efd0e046cc"
+   "general": "00cc8ec9627405d94c5890e0002aa58d3096670f4009df183ff97d687857bd4a",
+   "information-technology": "b148af4a8e25f8cd56a1fc9a06f894a306e6728d416a186c23cde7f88c9ebf49",
+   "legal": "fa3f5b259e019fa9b4363f1616922dc681b6ce7424722d5ef86191042f6e69f6"
   },
-  "summary": "6a2c8f5ec3942f379fc0402f0dcb55acba6645edf51494f529ceed7bb0f5e40a"
+  "summary": "36ffa88580afc363992f38de43a54e6292fb4552908f4d3e6514e75b0025ac48"
  },
  "ifsca-grade-a/2025#4@completed": {
   "requirements": {
-   "general": "ea4ef915d6cc6f3003097f0d70ab6851110cfa3898d51cb56cec5c6c4df879bd",
-   "information-technology": "ac09c795eda271432686ce568adffbd939bd58fa86b811172008d94bcd8403e6",
-   "legal": "8ab53745d3b29f5cd86c061b215277688ecf91669840f2429c0f373f830af852"
+   "general": "a08d794a63b0cb596c9956444f2e6b7dc28382405f6c38794b7ba1c9cf4c3067",
+   "information-technology": "c2b8eac5f479e2eaf5b75976b5035c9b14ed9bbff8c2ae2a41a618906604aa07",
+   "legal": "39fdfa224f0ad92c299fb73732e1f6091055974f5fe1820e2b5d5b779f207f54"
   },
-  "summary": "c16f24500dc7767848a41f6f6fdc85fb9667dbe9fd87e42c94b9358ac87439e7"
+  "summary": "235a0b3213c0f8a711042e780ac9817fe1a1421ac015ff60074c489d3b35441f"
  },
  "ifsca-grade-a/2025#4@open": {
   "requirements": {
-   "general": "de877f95f76ddbcc71fcd2292b5f6df5a965874097e9fdc5e060e1f48ae48bec",
-   "information-technology": "877ceb9062c5cc20ac5dcc8ace22280f993a2d07b1e1fe2b644c48d5a706143f",
-   "legal": "fb80529ef74a9d9932b30a29523e266bbcd33febbca7d12d49eea6efd0e046cc"
+   "general": "00cc8ec9627405d94c5890e0002aa58d3096670f4009df183ff97d687857bd4a",
+   "information-technology": "b148af4a8e25f8cd56a1fc9a06f894a306e6728d416a186c23cde7f88c9ebf49",
+   "legal": "fa3f5b259e019fa9b4363f1616922dc681b6ce7424722d5ef86191042f6e69f6"
   },
-  "summary": "6a2c8f5ec3942f379fc0402f0dcb55acba6645edf51494f529ceed7bb0f5e40a"
+  "summary": "36ffa88580afc363992f38de43a54e6292fb4552908f4d3e6514e75b0025ac48"
  },
  "ifsca-grade-a/2025#5@completed": {
   "requirements": {
-   "general": "a2c54117232fc27155779a5ffad1d3f290ddbfbcc6ce72624d23cb61f702cbe4",
-   "information-technology": "41bd72f4691fcac18d13872b80571d9928b07bd7eda7a94ca9271fef55eac09a",
-   "legal": "557ae6f94ee352fc485907c21d87c3a895a104861a66e5439c00f2bec1fb8378"
+   "general": "c9a6678ae7d4d8763af49509ba8bd1223a2b9a140e5a5522acd0346f49cd1038",
+   "information-technology": "f28028471788b8afe662d947e10e7f5519c8fa7343a69359fa2b2f4894b5b722",
+   "legal": "49d63f28925ca736382e07ab25c30e0f9896f8d2b5cc13c1bd89cdf95f568793"
   },
-  "summary": "2a9b5eeded39235180bbe57a73760bd115a7d44ff771fc63584d4b855e852395"
+  "summary": "9fc02bd968651e7d8c80c18f5110ed76a7b1646606540ee636cdab1ca10673de"
  },
  "ifsca-grade-a/2025#5@open": {
   "requirements": {
-   "general": "10d188a3f6380806ea6846228b6cdbfd30ecda250a3e698fd42e7f96e32278fe",
-   "information-technology": "8846fdcf9149ae0f26f3bfd1fae612d6b525dd419713a3c68509650eb9cee8c6",
-   "legal": "2ecd7acf8b118f99fdc5b64c48440127e186a57c4eed12a4b7c3a8b4677e034e"
+   "general": "66c4f4cadfbaf4c7dca10c7dfc5150f20bc931c62075391ddac9d1c59f60fa39",
+   "information-technology": "4dfa3e37d0dda605597dd99ea45118ae3fb31ba7a10540d44af0aef85226cc3a",
+   "legal": "34638583acefcddec4e2ca1c1ced7de26e7cda545c0f1e0d0f76a099afbd0ec8"
   },
-  "summary": "531013d337be44c0789a4ca4852a12b2e70a50c611e7cb4251f8220cea804573"
+  "summary": "d81d47c867866b85e7243374edecb0d949871c7e2098c1521f6dc655d22a281c"
  },
  "ifsca-grade-a/2025#6@completed": {
   "requirements": {
-   "general": "a2c54117232fc27155779a5ffad1d3f290ddbfbcc6ce72624d23cb61f702cbe4",
-   "information-technology": "41bd72f4691fcac18d13872b80571d9928b07bd7eda7a94ca9271fef55eac09a",
-   "legal": "557ae6f94ee352fc485907c21d87c3a895a104861a66e5439c00f2bec1fb8378"
+   "general": "c9a6678ae7d4d8763af49509ba8bd1223a2b9a140e5a5522acd0346f49cd1038",
+   "information-technology": "f28028471788b8afe662d947e10e7f5519c8fa7343a69359fa2b2f4894b5b722",
+   "legal": "49d63f28925ca736382e07ab25c30e0f9896f8d2b5cc13c1bd89cdf95f568793"
   },
-  "summary": "2a9b5eeded39235180bbe57a73760bd115a7d44ff771fc63584d4b855e852395"
+  "summary": "9fc02bd968651e7d8c80c18f5110ed76a7b1646606540ee636cdab1ca10673de"
  },
  "ifsca-grade-a/2025#6@open": {
   "requirements": {
-   "general": "10d188a3f6380806ea6846228b6cdbfd30ecda250a3e698fd42e7f96e32278fe",
-   "information-technology": "8846fdcf9149ae0f26f3bfd1fae612d6b525dd419713a3c68509650eb9cee8c6",
-   "legal": "2ecd7acf8b118f99fdc5b64c48440127e186a57c4eed12a4b7c3a8b4677e034e"
+   "general": "66c4f4cadfbaf4c7dca10c7dfc5150f20bc931c62075391ddac9d1c59f60fa39",
+   "information-technology": "4dfa3e37d0dda605597dd99ea45118ae3fb31ba7a10540d44af0aef85226cc3a",
+   "legal": "34638583acefcddec4e2ca1c1ced7de26e7cda545c0f1e0d0f76a099afbd0ec8"
   },
-  "summary": "531013d337be44c0789a4ca4852a12b2e70a50c611e7cb4251f8220cea804573"
+  "summary": "d81d47c867866b85e7243374edecb0d949871c7e2098c1521f6dc655d22a281c"
  },
  "ifsca-grade-a/2025#7@completed": {
   "requirements": {
-   "general": "858141ba4da7a70a45dff5bca9197eaac18ebdcb408fd3fdae4639d59a7da342",
-   "information-technology": "98bb62c128af7afd54d982fb414fc967dbd8357c81026ba5969d7587c62eb2b3",
-   "legal": "b9287e9be5c8c5256c1a3afeb1de71f37e61d870f7ad9cb396e1a78c5aeb8906"
+   "general": "e2882ab7479fa845ea3250433fea922dff89d038a7a8f9b282e444e500616322",
+   "information-technology": "89212554cc7968040c2064cb9cbaab838df5116350b3780b2ac33ffdf6f8068a",
+   "legal": "9b550e64155026085ebcbdafbc6367ea156a1d520d0e00c4ab82c7bb8ca0f401"
   },
-  "summary": "8abcf2df3eef52cb4605b62f27fef557e95a02ec35a7acb83c528b69ef7f8371"
+  "summary": "b78b50fe8f36e4b9b2c954d31deb26ce20285e06b9204e1992e778a8110575d3"
  },
  "ifsca-grade-a/2025#7@open": {
   "requirements": {
-   "general": "36d65d3aa23326106fdf0a05f0d38e8551c28e17bdd989ac5ef0b939142ab98f",
-   "information-technology": "359db50c9c5a9f2899e9f97524893a1b0971dd22d57c4d4ccc239ec3fe582542",
-   "legal": "a33d81351b938472d6b8986ff3a5a8fc6f17ee20caa98248a78b804c97a0ba39"
+   "general": "00a444a14a184df16c1aca76cb1eba74cae7d4ce9bd6dd96d41e65482a643337",
+   "information-technology": "575645c33eb6d4de0d0b08b6b136fea3bd4dd0c8c5ba49b676230afc425db9a4",
+   "legal": "2d556b3870ea4f2beb0685b6446ea3fa610a2f4b2099db5b39608d872f402d3d"
   },
-  "summary": "44757af1277dd85489e04dfe9c96b543d6c76d3d63f037b20a28e881999bb3d5"
+  "summary": "cd08cc313e33a0c46e979ff47c89fcc4641cd946f3deac7f051bc59abf048f95"
  },
  "ifsca-grade-a/2025#8@completed": {
   "requirements": {
-   "general": "9a61a589fde674d1b91f18e713ed18e599ba1f1a87976fef91ebe0f8522e98ea",
-   "information-technology": "350763e936cc15963da7a233244c6b805c9cd88e159ba729208e01e43a9c8dcf",
-   "legal": "ed76000ee4c213065b0abf496dd0b6d4a32da87c50e5123b2871d691cb413ea8"
+   "general": "fa84d8538c0ef22f12f21d3ff99d7c24327b374411ede48b1fc5e4f78269ae1b",
+   "information-technology": "55feb76a3f75173c49d82ef10f5d5ea7a2fbaa9b10a006dd37d1014ee0db4f7f",
+   "legal": "4e694d4f9763cc42f2c6895edde7f3469da61c32cd5d6969349aeb23b309cbdb"
   },
-  "summary": "2c41e18383c04ec100c44fa55de61787be4fef48788ecca6f4bf5fab2a63ec1e"
+  "summary": "ec05f29cb49a394bbde6f3f8e5e9a3a23bd655c6f4ae4b24956a4d08cd258f5b"
  },
  "ifsca-grade-a/2025#8@open": {
   "requirements": {
-   "general": "5108d73fedbdfa483ec2453842814f9ae93dff6cbf8bd1a7f473edf28fed56f5",
-   "information-technology": "75c3202ec2a70bb2d9513031527b4f72866cd23253d2cde4f7d13ce5994be83f",
-   "legal": "af5b626b8fdeed2d2a784134685e35a89c685b369825647635e1ea19b00d6be7"
+   "general": "9c2049f5e5c55cbc90daf97362974b54df4223c6fd328980d290e94a020e03c8",
+   "information-technology": "bffad1690ee114a4095bfe990236723a443d77d87cbf4b5e9b04b6eeffb1f5a3",
+   "legal": "a583f9b4bc564b79e1e8a3a76486ad4bc65193fc4852154cf2b99b33ab36dc05"
   },
-  "summary": "f33dc4304804d337d3aa9af8fd7f812faa030c0293f26a82521d5b8f13e111ca"
+  "summary": "b59fab9f57916b7b573cec780e73faf7feccdc05054c7ba3030ce89ab9f103d8"
  },
  "ifsca-grade-a/2025#9@completed": {
   "requirements": {
-   "general": "5adc4c0e05d41a5d51d20c43b6dfdc4173f75f60f225f512fd2d3c2e0fbbb914",
-   "information-technology": "130bf11f519f15499a1f1efc1ac101be4d5aa3e274a373d5dbc651691d23a033",
-   "legal": "1fdd5a3663958e1a768cbcf5220b18e9e2a9e3a88d1f9d648fa1a91c7372abf6"
+   "general": "ce77eb3ddd5f6e331058b5db5274dba7e305afd32b42af10b31ca759403241ee",
+   "information-technology": "c744d2401a100742a4f3673305bab2e8e68bf802b3eeaf48732317e8a73555ee",
+   "legal": "29454ea48eb4231678f91b697e1b428283d49fdc85e6e68d2656c187529e3d72"
   },
-  "summary": "eecc38d1c1a2817ed66a11dfc72c954570ea2d08e7a0641aa80f0304e24b49eb"
+  "summary": "52459b7ed0457536cf5600c9d55831ba631cf7fc99020d0e9bce35dccc86cd95"
  },
  "ifsca-grade-a/2025#9@open": {
   "requirements": {
-   "general": "1ded9060cf806a8602b9a6a84f37c84146dee2ee08170db77f0a38500ac9900a",
-   "information-technology": "98185d087d13c81734e25277b17edb781936bda6c5dca9ceba3e2e1b934865fe",
-   "legal": "e7b2cc1b26bb224deb6d4c365747edf4787d7a3c6c468eba7ed49d2428b7dcb8"
+   "general": "bbac7250962f0d4fd1fc167dc9996fa3900226dbf69ba2d955fa97264ef0ba06",
+   "information-technology": "2ea6b34b68b5a559592831b7d6cb0a1b00f1fa0ec70ce84b47f94fd27001bbd5",
+   "legal": "3d74a330ec7d9287dba403aff1b6286c8cf8fb5772b79570c8261158097c9e98"
   },
-  "summary": "c0ef8fdcd0869689fa56447d980fd5ee047f078f4a787d9fbacc400b602286ec"
+  "summary": "245986a72befa935cac7b6c0fccca4527efd52e3fba3907d35ee26ea5d9b2313"
  },
- "ifsca-grade-a/2025#public@completed": "5fa0ca561bc3b0ca7f5d716adab5f54db668722af115b2392084df0c6d7ec759",
- "ifsca-grade-a/2025#public@open": "11358f0b69cb8b5c1481f427e51fdb3190dfe44874214d3fe186e5e2ffe7ff3d",
+ "ifsca-grade-a/2025#public@completed": "a90a7b5a845e1bf12a3f9f5b89cd8be2d409a46abadf787bee3e1095923e172a",
+ "ifsca-grade-a/2025#public@open": "3afdd63c25152b68ee05fb3eb7271e00b42ba58861906f4166c8cb7611caf5ba",
  "national-nabard-grade-a/2025#10@completed": {
   "requirements": {
    "legal": "3e16e6f590e2086d1594a761cd1c9047b6abb29fc0cc3042f8c50a6fca632771",
