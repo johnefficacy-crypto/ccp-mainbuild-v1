@@ -29,6 +29,7 @@ from pydantic import ValidationError
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, lint_pack, read_sources
 from app.exam_eligibility.packs.models import Pack
 from app.exam_eligibility.packs.text import quote_on_pages
+from app.exam_eligibility.value_json import rule_discriminator
 
 logger = logging.getLogger("career_copilot.exam_eligibility.packs.importer")
 
@@ -103,15 +104,17 @@ def _pack_of(imp: dict[str, Any]) -> Pack:
 
 def _relaxation_identity(value_json: Any) -> tuple:
     v = value_json if isinstance(value_json, dict) else {}
-    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"), v.get("region"))
 
 
 def _row_identity(layer: str, row: dict[str, Any]) -> tuple:
-    """The database's unique key for an existing rule row (stream by id)."""
+    """The database's unique key for an existing rule row (stream by id).
+    Migration 322 adds a relaxation's region and a cycle rule's discriminator."""
     stream = str(row["stream_id"]) if row.get("stream_id") else None
     if layer == "cycle" and row.get("rule_type") == "age_relaxation":
         return (stream, "age_relaxation", *_relaxation_identity(row.get("value_json")))
-    return (stream, row.get("scope"), row.get("rule_type"))
+    disc = rule_discriminator(row.get("rule_type"), row.get("value_json")) if layer == "cycle" else ""
+    return (stream, row.get("scope"), row.get("rule_type"), disc)
 
 
 def _rule_brief(layer: str, row: dict[str, Any], action: str | None = None) -> dict[str, Any]:

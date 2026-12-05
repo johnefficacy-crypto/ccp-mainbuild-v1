@@ -39,6 +39,14 @@ from app.db.supabase_client import get_supabase_admin
 from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
 from app.profile.eligibility_mapper import build_user_eligibility_profile
+from app.eligibility.experience import (
+    ESM_RELEASE_MODES,
+    LANGUAGE_LEVELS,
+    LANGUAGES,
+    MARITAL_STATUSES,
+    NATIONALITY_STATUSES,
+    SUBJECTS,
+)
 
 logger = logging.getLogger("career_copilot.canonical")
 
@@ -589,6 +597,9 @@ class ExperienceIn(BaseModel):
 _ISO_DATE = r"^\d{4}-\d{2}-\d{2}$"
 
 
+_Subject = Literal[SUBJECTS]  # type: ignore[valid-type]
+
+
 class EducationIn(BaseModel):
     """One education record (ELIG-1, D1/D4). Only the fields for the chosen
     grading system are stored; the others are cleared."""
@@ -611,6 +622,10 @@ class EducationIn(BaseModel):
     result_status: Literal["declared", "awaited"] = "declared"
     result_expected_date: str | None = Field(default=None, pattern=_ISO_DATE)
     result_declared_date: str | None = Field(default=None, pattern=_ISO_DATE)
+    # ELIG-SCHEMA-2 (D17, D27). Written only when sent, so an update that
+    # leaves them out keeps what PUT /education/{id}/subjects stored.
+    subjects: list[_Subject] | None = Field(default=None, max_length=12)
+    duration_years: float | None = Field(default=None, gt=0, le=10)
 
     @model_validator(mode="after")
     def _grading_fields(self) -> "EducationIn":
@@ -639,6 +654,11 @@ class EducationIn(BaseModel):
 
     def to_row(self) -> dict[str, Any]:
         row = self.model_dump(mode="json")
+        for key in ("subjects", "duration_years"):
+            if key not in self.model_fields_set:
+                row.pop(key)
+        if row.get("subjects") is not None:
+            row["subjects"] = sorted(set(row["subjects"]))
         gs = self.grading_system
         if gs != "marks":
             row["marks_obtained"] = row["marks_max"] = None
@@ -1186,7 +1206,7 @@ async def delete_experience(eid: str, user: dict = Depends(get_current_user)):
 _EDUCATION_COLUMNS = (
     "id, level, degree, stream, institution, university, university_name, graduation_year, "
     "grading_system, marks_obtained, marks_max, cgpa, cgpa_basis, cgpa_formula_id, percentage, "
-    "result_status, result_expected_date, result_declared_date, is_completed"
+    "result_status, result_expected_date, result_declared_date, is_completed, subjects, duration_years"
 )
 
 
@@ -1244,6 +1264,201 @@ async def delete_education(edu_id: str, user: dict = Depends(get_current_user)):
     sb.table("aspirant_education").delete().eq("id", edu_id).eq("user_id", user["id"]).execute()
     enqueue_eligibility_recompute(sb, user["id"], "profile.education_removed")
     return {"ok": True}
+
+
+# ── ELIG-SCHEMA-2 L6: the profile facts the new rule types read ─────────────
+# Validation mirrors migration 322's CHECKs. Aspirant data is written only
+# here, on the service role (SEC-FIX-1); clients can read their own rows.
+
+_Marital = Literal[MARITAL_STATUSES]  # type: ignore[valid-type]
+_NationalityStatus = Literal[NATIONALITY_STATUSES]  # type: ignore[valid-type]
+_ReleaseMode = Literal[ESM_RELEASE_MODES]  # type: ignore[valid-type]
+_Language = Literal[LANGUAGES]  # type: ignore[valid-type]
+_LanguageLevel = Literal[LANGUAGE_LEVELS]  # type: ignore[valid-type]
+
+
+class EligibilityDetailsIn(BaseModel):
+    """Only the fields sent are written; ``null`` clears one."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    marital_status: _Marital | None = None
+    nationality_status: _NationalityStatus | None = None
+    esm_service_years: float | None = Field(default=None, ge=0, le=60)
+    esm_release_mode: _ReleaseMode | None = None
+    pwd_type: str | None = Field(default=None, max_length=40)
+
+    @field_validator("pwd_type")
+    @classmethod
+    def _pwd_code(cls, v: str | None) -> str | None:
+        from app.exam_eligibility.schema2 import pwbd_code
+
+        if v is None:
+            return None
+        code = pwbd_code(v)
+        if code is None:
+            raise ValueError("pwd_type must be an RPwD Act category (a–e) or sub-code "
+                             "(B, LV, D, HH, OA, OL, OAL, BL, CP, LC, DW, AAV, ASD(M), SLD, MI, MD)")
+        return code
+
+
+_DETAIL_PROFILE_FIELDS = ("marital_status", "nationality_status")
+_DETAIL_RESERVATION_FIELDS = ("esm_service_years", "esm_release_mode", "pwd_type")
+
+
+@router_profile.get("/eligibility-details")
+async def get_eligibility_details(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    prof = _safe(lambda: sb.table("profiles").select("marital_status, nationality_status")
+                 .eq("id", user["id"]).limit(1).execute().data, default=[]) or [{}]
+    res = _safe(lambda: sb.table("aspirant_reservations").select("esm_service_years, esm_release_mode, pwd_type")
+                .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or [{}]
+    return {"item": {**{k: prof[0].get(k) for k in _DETAIL_PROFILE_FIELDS},
+                     **{k: res[0].get(k) for k in _DETAIL_RESERVATION_FIELDS}}}
+
+
+@router_profile.put("/eligibility-details")
+async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    data = body.model_dump(mode="json")
+    sent = body.model_fields_set
+    prof = {k: data[k] for k in _DETAIL_PROFILE_FIELDS if k in sent}
+    res = {k: data[k] for k in _DETAIL_RESERVATION_FIELDS if k in sent}
+    if res:
+        # aspirant_reservations.category is NOT NULL: a first row takes the
+        # profile's category; with none recorded there is nothing to attach to.
+        has_row = _safe(lambda: sb.table("aspirant_reservations").select("user_id").eq("user_id", user["id"])
+                        .limit(1).execute().data, default=[], treat_error_as_default=False) or []
+        if not has_row:
+            cat = (_safe(lambda: sb.table("profiles").select("category").eq("id", user["id"]).limit(1)
+                         .execute().data, default=[]) or [{}])[0].get("category")
+            if not cat:
+                raise HTTPException(status_code=422, detail={
+                    "error": "category_required",
+                    "message": "Save your category before ex-servicemen or PwBD details."})
+            res = {"category": cat, **res}
+    if prof:
+        _ensure_profile_row(sb, user["id"], user.get("email"))
+        sb.table("profiles").update(prof).eq("id", user["id"]).execute()
+    if res:
+        _upsert_user_scoped_row(sb, "aspirant_reservations", user["id"], res)
+    if prof or res:
+        enqueue_eligibility_recompute(sb, user["id"], "profile.eligibility_details_updated")
+    return {"item": {**prof, **{k: v for k, v in res.items() if k in _DETAIL_RESERVATION_FIELDS}}}
+
+
+class SubjectsIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    subjects: list[_Subject] = Field(max_length=12)
+    duration_years: float | None = Field(default=None, gt=0, le=10)
+
+
+@router_profile.put("/education/{edu_id}/subjects")
+async def update_education_subjects(edu_id: str, body: SubjectsIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id)
+                     .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
+    if not existing:
+        raise HTTPException(status_code=404, detail="Education record not found")
+    patch: dict[str, Any] = {"subjects": sorted(set(body.subjects))}
+    if "duration_years" in body.model_fields_set:
+        patch["duration_years"] = body.duration_years
+    row = sb.table("aspirant_education").update(patch).eq("id", edu_id).eq("user_id", user["id"]).execute().data
+    enqueue_eligibility_recompute(sb, user["id"], "profile.education_subjects_updated")
+    return {"item": (row or [{}])[0]}
+
+
+class PhysicalIn(BaseModel):
+    """D18. Body measurements only; nothing else about health is stored."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    height_cm: float | None = Field(default=None, gt=0, le=250)
+    chest_cm: float | None = Field(default=None, gt=0, le=200)
+    chest_expanded_cm: float | None = Field(default=None, gt=0, le=220)
+    weight_kg: float | None = Field(default=None, gt=0, le=300)
+
+    @model_validator(mode="after")
+    def _chest(self) -> "PhysicalIn":
+        if (self.chest_cm is not None and self.chest_expanded_cm is not None
+                and self.chest_expanded_cm < self.chest_cm):
+            raise ValueError("chest_expanded_cm cannot be less than chest_cm")
+        return self
+
+
+_PHYSICAL_COLUMNS = "height_cm, chest_cm, chest_expanded_cm, weight_kg, updated_at"
+
+
+@router_profile.get("/physical")
+async def get_physical(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    rows = _safe(lambda: sb.table("aspirant_physical").select(_PHYSICAL_COLUMNS)
+                 .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
+    return {"item": rows[0] if rows else None}
+
+
+@router_profile.put("/physical")
+async def update_physical(body: PhysicalIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    payload = {**body.model_dump(), "updated_at": datetime.now(timezone.utc).isoformat()}
+    _upsert_user_scoped_row(sb, "aspirant_physical", user["id"], payload)
+    enqueue_eligibility_recompute(sb, user["id"], "profile.physical_updated")
+    return {"item": payload}
+
+
+class LanguageIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    language: _Language
+    can_read: bool | None = None
+    can_write: bool | None = None
+    can_speak: bool | None = None
+    studied_at_level: _LanguageLevel | None = None
+
+
+class LanguagesIn(BaseModel):
+    """D21. The full list: languages left out are removed."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    items: list[LanguageIn] = Field(max_length=23)
+
+    @model_validator(mode="after")
+    def _unique(self) -> "LanguagesIn":
+        names = [i.language for i in self.items]
+        if len(names) != len(set(names)):
+            raise ValueError("each language may appear once")
+        return self
+
+
+_LANGUAGE_COLUMNS = "language, can_read, can_write, can_speak, studied_at_level"
+
+
+@router_profile.get("/languages")
+async def list_languages(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    rows = _safe(lambda: sb.table("aspirant_languages").select(_LANGUAGE_COLUMNS)
+                 .eq("user_id", user["id"]).order("language").execute().data, default=[]) or []
+    return {"items": rows}
+
+
+@router_profile.put("/languages")
+async def replace_languages(body: LanguagesIn, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    now = datetime.now(timezone.utc).isoformat()
+    rows = [{**i.model_dump(), "user_id": user["id"], "updated_at": now} for i in body.items]
+    keep = [r["language"] for r in rows]
+    if rows:
+        sb.table("aspirant_languages").upsert(rows, on_conflict="user_id,language").execute()
+    stale = _safe(lambda: sb.table("aspirant_languages").select("language")
+                  .eq("user_id", user["id"]).execute().data, default=[]) or []
+    gone = [r["language"] for r in stale if r.get("language") not in keep]
+    if gone:
+        sb.table("aspirant_languages").delete().eq("user_id", user["id"]).in_("language", gone).execute()
+    enqueue_eligibility_recompute(sb, user["id"], "profile.languages_updated")
+    return {"items": [{k: r[k] for k in ("language", "can_read", "can_write", "can_speak", "studied_at_level")}
+                      for r in rows]}
 
 
 @router_profile.get("/cgpa-formulas")

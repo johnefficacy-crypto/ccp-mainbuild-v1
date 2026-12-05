@@ -1,5 +1,5 @@
 {
- "_comment": "value_json parity cases (ELIG-1 L4). `valid` is migration 315's public.is_valid_<rule_type>(value_json) result, captured on PostgreSQL 16 from migration 315's validator functions. app/exam_eligibility/value_json.py must agree on every case (tests/exam_eligibility/test_value_json_parity.py).",
+ "_comment": "value_json parity cases (ELIG-1 L4, ELIG-SCHEMA-2 L2). `valid` is the result of public.is_valid_<rule_type>(value_json) as of migration 322 (validators of 315, replaced or added by 322), captured on PostgreSQL 16. The reserved_posts case with an 'extra' key became valid in 322: per row, SQL now accepts any category code (state schemes, D20); value_json.scheme_errors refuses it against the central scheme. app/exam_eligibility/value_json.py must agree on every case (tests/exam_eligibility/test_value_json_parity.py); regression_322_elig_schema_2.sql replays the 322 cases in SQL.",
  "cases": [
   {
    "rule_type": "dob_window",
@@ -412,7 +412,7 @@
     "pwbd": 0,
     "extra": 0
    },
-   "valid": false
+   "valid": true
   },
   {
    "rule_type": "marks_policy",
@@ -887,6 +887,1018 @@
     "max_posts": 2,
     "max_streams": 1,
     "x": 1
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 10,
+    "ews": 2,
+    "obc": 5,
+    "sc": 3,
+    "st": 1,
+    "pwbd": 1,
+    "region": "BR"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "open": 12,
+    "sc": 3,
+    "st": 2,
+    "vj_a": 1,
+    "nt_b": 1,
+    "nt_c": 1,
+    "nt_d": 0,
+    "sbc": 0,
+    "obc": 5,
+    "sebc": 2,
+    "ews": 2,
+    "pwbd": 1
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "open": 4,
+    "nt_b": 1,
+    "region": "MH"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "region": "BR"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 10,
+    "ews": 2,
+    "obc": 5,
+    "sc": 3,
+    "st": 1,
+    "pwbd": 1,
+    "region": "Bihar"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "open": 4,
+    "NT-B": 1
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "open": 4.5
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "open": true
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "reserved_posts",
+   "value_json": {
+    "ur": 10,
+    "ews": 2,
+    "obc": 5,
+    "sc": 3,
+    "st": 1,
+    "region": "BR"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "nt_b",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "NT-B",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "region": "MH"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "region": "XX"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 5,
+    "category": null,
+    "requires_reserved_posts": false,
+    "cumulative_with_category": true,
+    "method": "standard",
+    "min_service_years": 5,
+    "release_modes": [
+     "completed_term",
+     "medical"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 5,
+    "category": null,
+    "requires_reserved_posts": false,
+    "cumulative_with_category": true,
+    "method": "standard",
+    "min_service_years": 0
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 5,
+    "category": null,
+    "requires_reserved_posts": false,
+    "cumulative_with_category": true,
+    "method": "standard",
+    "release_modes": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 5,
+    "category": null,
+    "requires_reserved_posts": false,
+    "cumulative_with_category": true,
+    "method": "standard",
+    "release_modes": [
+     "resigned"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "min_service_years": 5
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation",
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": true,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "release_modes": [
+     "completed_term"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "max_streams": 2,
+    "exclusive_groups": [
+     [
+      "depr",
+      "dsim"
+     ]
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "exclusive_groups": [
+     [
+      "legal",
+      "it"
+     ],
+     [
+      "a",
+      "b",
+      "c"
+     ]
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "exclusive_groups": [
+     [
+      "depr"
+     ]
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "exclusive_groups": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "exclusive_groups": [
+     [
+      "DEPR",
+      "dsim"
+     ]
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "application_limit",
+   "value_json": {
+    "exclusive_groups": [
+     [
+      "depr",
+      3
+     ]
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "normalise_to_10": true
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "normalise_to_10": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marks_policy",
+   "value_json": {
+    "basis": "aggregate_all_semesters",
+    "rounding": "truncate",
+    "university_formula_first": true,
+    "normalise_to_10": "yes"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "applies_to_genders": [
+     "male"
+    ],
+    "until": "training_completion"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "applies_to_genders": null,
+    "until": null,
+    "accepts": [
+     "widowed",
+     "divorced"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "married"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "applies_to_genders": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "until": "retirement"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "accepts": [
+     "married"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "marital_status",
+   "value_json": {
+    "required": "unmarried",
+    "colour": "blue"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_12",
+    "all_of": [
+     "physics",
+     "mathematics"
+    ],
+    "any_of": null,
+    "min_percentage_in_subjects": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "graduation",
+    "all_of": [],
+    "any_of": [
+     "economics",
+     "statistics"
+    ],
+    "min_percentage_in_subjects": 50
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_12",
+    "all_of": [],
+    "any_of": null
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_10",
+    "all_of": [
+     "physics"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_12",
+    "all_of": [
+     "astrology"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_12",
+    "all_of": [
+     "physics"
+    ],
+    "min_percentage_in_subjects": 101
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "subject_requirement",
+   "value_json": {
+    "level": "class_12",
+    "all_of": [
+     "physics"
+    ],
+    "any_of": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "male",
+      "categories": [
+       "general"
+      ],
+      "regions": null,
+      "min_height_cm": 170,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ],
+    "relaxations_text": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "female",
+      "min_height_cm": 157
+     },
+     {
+      "gender": "male",
+      "categories": null,
+      "regions": [
+       "UT",
+       "HP"
+      ],
+      "min_height_cm": 165,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ],
+    "relaxations_text": "Hill-area candidates: 5 cm less."
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "interview",
+    "rows": [
+     {
+      "gender": "male",
+      "categories": [
+       "general"
+      ],
+      "regions": null,
+      "min_height_cm": 170,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "men",
+      "categories": [
+       "general"
+      ],
+      "regions": null,
+      "min_height_cm": 170,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "male",
+      "categories": [
+       "general"
+      ],
+      "regions": null,
+      "min_height_cm": 0,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "male",
+      "categories": [
+       "general"
+      ],
+      "regions": [
+       "Bihar"
+      ],
+      "min_height_cm": 170,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "male"
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "physical_standard",
+   "value_json": {
+    "stage": "PST",
+    "rows": [
+     {
+      "gender": "male",
+      "categories": [
+       "general"
+      ],
+      "regions": null,
+      "min_height_cm": 170,
+      "min_chest_cm": 80,
+      "chest_expansion_cm": 5,
+      "min_weight_kg": null,
+      "vision": "6/6"
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "medical_standard",
+   "value_json": {
+    "stage": "medical",
+    "categories": [
+     {
+      "code": "SHAPE-1",
+      "label": "Fit",
+      "vision_text": "6/6"
+     }
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "medical_standard",
+   "value_json": {
+    "stage": "medical",
+    "categories": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "medical_standard",
+   "value_json": {
+    "stage": "medical",
+    "categories": [
+     {
+      "code": "",
+      "label": "Fit"
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "medical_standard",
+   "value_json": {
+    "stage": "medical",
+    "categories": [
+     {
+      "code": "A",
+      "label": "Fit",
+      "blood_group": "O+"
+     }
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "required",
+    "states": [
+     "MH"
+    ],
+    "proof": "domicile_certificate"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "vacancy_by_domicile",
+    "states": null,
+    "proof": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "required",
+    "states": null
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "required",
+    "states": [
+     "Maharashtra"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "preferred",
+    "states": [
+     "MH"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "domicile",
+   "value_json": {
+    "mode": "vacancy_by_domicile",
+    "proof": "affidavit"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "central",
+    "state_code": null,
+    "categories": [
+     "sc",
+     "st",
+     "obc",
+     "ews",
+     "general"
+    ],
+    "non_domicile_category": "general"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "state",
+    "state_code": "MH",
+    "categories": [
+     "sc",
+     "st",
+     "vj_a",
+     "nt_b",
+     "nt_c",
+     "nt_d",
+     "sbc",
+     "obc",
+     "sebc",
+     "ews",
+     "open"
+    ],
+    "non_domicile_category": "open"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "state",
+    "state_code": null,
+    "categories": [
+     "open"
+    ],
+    "non_domicile_category": "open"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "central",
+    "state_code": "MH",
+    "categories": [
+     "sc"
+    ],
+    "non_domicile_category": "general"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "central",
+    "categories": [
+     "sc",
+     "open"
+    ],
+    "non_domicile_category": "general"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "state",
+    "state_code": "MH",
+    "categories": [],
+    "non_domicile_category": "open"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "category_scheme",
+   "value_json": {
+    "scheme": "state",
+    "state_code": "MH",
+    "categories": [
+     "open"
+    ],
+    "non_domicile_category": "ur"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "language_requirement",
+   "value_json": {
+    "language": "marathi",
+    "mode": "read_write_speak",
+    "level": null
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "language_requirement",
+   "value_json": {
+    "language": "marathi",
+    "mode": "studied_as_subject",
+    "level": "class_10"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "language_requirement",
+   "value_json": {
+    "language": "klingon",
+    "mode": "read_write_speak"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "language_requirement",
+   "value_json": {
+    "language": "marathi",
+    "mode": "fluent"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "language_requirement",
+   "value_json": {
+    "language": "marathi",
+    "mode": "studied_as_subject",
+    "level": "phd"
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "nationality_set",
+   "value_json": {
+    "allowed": [
+     "indian_citizen",
+     "nepal",
+     "bhutan",
+     "tibetan_refugee_pre_1962",
+     "pio_migrated"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "nationality_set",
+   "value_json": {
+    "allowed": [
+     "indian_citizen"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "nationality_set",
+   "value_json": {
+    "allowed": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "nationality_set",
+   "value_json": {
+    "allowed": [
+     "indian"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "pwbd_suitability",
+   "value_json": {
+    "suitable": [
+     "B",
+     "LV",
+     "HH",
+     "OA",
+     "OL",
+     "ASD(M)",
+     "SLD",
+     "MI"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "pwbd_suitability",
+   "value_json": {
+    "suitable": [
+     "d",
+     "e"
+    ]
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "pwbd_suitability",
+   "value_json": {
+    "suitable": [
+     "blind"
+    ]
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "pwbd_suitability",
+   "value_json": {
+    "suitable": []
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation_policy",
+   "value_json": {
+    "none": true,
+    "clause": "Para 4(b) Note"
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation_policy",
+   "value_json": {
+    "none": true
+   },
+   "valid": true
+  },
+  {
+   "rule_type": "age_relaxation_policy",
+   "value_json": {
+    "none": false
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation_policy",
+   "value_json": {
+    "none": 1
+   },
+   "valid": false
+  },
+  {
+   "rule_type": "age_relaxation_policy",
+   "value_json": {
+    "none": true,
+    "years": 0
    },
    "valid": false
   }

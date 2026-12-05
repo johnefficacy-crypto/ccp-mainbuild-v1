@@ -118,6 +118,10 @@ _JSON_RULE_TYPES = {"qualification_combination"}
 _CYCLE_ONLY_RULE_TYPES = {
     "dob_window", "age_relaxation", "reserved_posts", "marks_policy", "qualification_as_on",
     "result_awaited_policy", "experience_requirement", "application_limit",
+    # Migration 322 (ELIG-SCHEMA-2).
+    "marital_status", "subject_requirement", "physical_standard", "medical_standard", "domicile",
+    "category_scheme", "language_requirement", "nationality_set", "pwbd_suitability",
+    "age_relaxation_policy",
 }
 _DISPLAY_FIELDS = ("explainer", "clause_ref", "worked_example")
 
@@ -127,9 +131,30 @@ _QC_NUM_TYPES = {"min_percentage"}
 _STREAM_AVAILABILITY_VALUES = {"offered", "not_offered", "expected"}
 
 
+def _qc_extras_ok(node: dict) -> bool:
+    """Migration 322's ``_elig_qc_extras_ok``: ``min_duration_years`` (D27) only
+    on an education_min_level / discipline leaf, a number in (0, 10];
+    ``cross_record`` (D28) only on an AND node, a boolean."""
+    if "op" in node:
+        if "min_duration_years" in node:
+            return False
+        return "cross_record" not in node or (
+            isinstance(node["cross_record"], bool) and node.get("op") == "and")
+    if "cross_record" in node:
+        return False
+    if "min_duration_years" not in node:
+        return True
+    years = node["min_duration_years"]
+    return (node.get("rule_type") in ("education_min_level", "discipline")
+            and isinstance(years, (int, float)) and not isinstance(years, bool) and 0 < years <= 10)
+
+
 def _valid_qualification_combination(node: Any) -> bool:
-    """Mirror of migration 248's is_valid_qualification_combination()."""
+    """Mirror of migration 248's is_valid_qualification_combination(), with
+    migration 322's optional keys."""
     if not isinstance(node, dict):
+        return False
+    if not _qc_extras_ok(node):
         return False
     if "op" in node:
         if node.get("op") not in ("and", "or"):
@@ -984,7 +1009,13 @@ from decimal import Decimal  # noqa: E402
 
 from pydantic import ConfigDict  # noqa: E402
 
-from app.exam_eligibility.value_json import SCOPE_ALL_ONLY, value_json_errors  # noqa: E402
+from app.exam_eligibility.value_json import (  # noqa: E402
+    SCOPE_ALL_ONLY,
+    rule_discriminator,
+    scheme_errors,
+    scope_errors,
+    value_json_errors,
+)
 
 _STREAM_KEY_RE = _re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 _STREAM_UNITS = {"post", "stream"}
@@ -1260,7 +1291,9 @@ def _check_stream_in_cycle(supabase, cycle: dict[str, Any], stream_id: str | Non
 
 def _relaxation_identity(value_json: Any) -> tuple:
     v = value_json if isinstance(value_json, dict) else {}
-    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+    identity: tuple = (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+    # Migration 322: a regional relaxation is a different rule.
+    return identity + (v["region"],) if v.get("region") is not None else identity
 
 
 def _cycle_rule_conflict(
@@ -1283,9 +1316,43 @@ def _cycle_rule_conflict(
         if rule_type == "age_relaxation":
             if _relaxation_identity(c.get("value_json")) == _relaxation_identity(value_json):
                 return str(c["id"])
-        elif c.get("scope") == scope:
+        elif c.get("scope") == scope and (
+                rule_discriminator(rule_type, c.get("value_json"))
+                == rule_discriminator(rule_type, value_json)):
+            # Migration 322: per-region posts, per-stage standards, per-language
+            # and per-level requirements are separate rows.
             return str(c["id"])
     return None
+
+
+def _check_cycle_rule_context(
+    supabase, cycle_id: str, stream_id: str | None, rule_type: str, scope: str,
+    value_json: Any, exclude_id: str | None = None,
+) -> None:
+    """ELIG-SCHEMA-2: stream placement (category_scheme is cycle-wide,
+    age_relaxation_policy per stream) and category codes against the cycle's
+    category_scheme (D20). 422 ``invalid_value_json`` like the shape check."""
+    errors = scope_errors(rule_type, scope, cycle_wide=stream_id is None)
+    errors = [e for e in errors if e["path"] != "scope"]  # reported by the shape check
+    if rule_type in ("category_scheme", "age_relaxation", "reserved_posts", "physical_standard"):
+        rows = (
+            supabase.table("exam_cycle_stream_eligibility")
+            .select("id, rule_type, value_json")
+            .eq("exam_cycle_id", cycle_id)
+            .in_("rule_type", ["category_scheme", "age_relaxation", "reserved_posts", "physical_standard"])
+            .limit(5000).execute().data
+            or []
+        )
+        rows = [r for r in rows if exclude_id is None or str(r.get("id")) != exclude_id]
+        rows.append({"rule_type": rule_type, "value_json": value_json, "index": "new"})
+        if rule_type == "category_scheme":
+            # Re-check every existing row against the new scheme.
+            rows = [{**r, "index": r.get("index", "existing")} for r in rows]
+        errors += [{"path": e["path"], "message": e["message"]} for e in scheme_errors(rows)
+                   if e.get("index") in ("new", "existing")]
+    if errors:
+        raise HTTPException(status_code=422, detail={
+            "error": "invalid_value_json", "rule_type": rule_type, "errors": errors})
 
 
 @router.get("/exams/{exam_id}/cycle-rules")
@@ -1341,6 +1408,8 @@ def create_cycle_rule(
     cycle = _load_cycle(supabase, str(cycle_id))
     stream_id = str(body.stream_id) if body.stream_id is not None else None
     _check_stream_in_cycle(supabase, cycle, stream_id)
+    _check_cycle_rule_context(supabase, str(cycle_id), stream_id, body.rule_type, body.scope,
+                              body.value_json)
     dup = _cycle_rule_conflict(supabase, str(cycle_id), stream_id, body.scope,
                                body.rule_type, body.value_json)
     if dup:
@@ -1414,6 +1483,8 @@ def update_cycle_rule(
         else (str(current["stream_id"]) if current.get("stream_id") else None)
     if "stream_id" in fields:
         _check_stream_in_cycle(supabase, cycle, new_stream)
+    _check_cycle_rule_context(supabase, str(current["exam_cycle_id"]), new_stream, merged("rule_type"),
+                              merged("scope"), merged("value_json"), exclude_id=str(rule_id))
     dup = _cycle_rule_conflict(supabase, str(current["exam_cycle_id"]), new_stream,
                                merged("scope"), merged("rule_type"), merged("value_json"),
                                exclude_id=str(rule_id))

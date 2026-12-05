@@ -577,4 +577,6 @@ def test_streamed_and_streamless_exams_resolve_in_one_summary_without_extra_read
     assert sorted(others) == sorted([
         "exam_eligibility_rules", "exam_streams", "exam_cycle_stream_eligibility", "exam_cycles",
         "profiles", "aspirant_education", "aspirant_experience", "aspirant_certifications",
+        # ELIG-SCHEMA-2: one query per profile table the new rule types read.
+        "aspirant_reservations", "aspirant_location", "aspirant_physical", "aspirant_languages",
     ])

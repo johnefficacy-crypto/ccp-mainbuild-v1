@@ -30,6 +30,7 @@ from urllib.parse import urlparse
 
 logger = logging.getLogger(__name__)
 
+from app.exam_eligibility import schema2  # noqa: E402
 from app.exam_eligibility.cycle_selection import (  # noqa: E402
     CURRENT_CYCLE_STATUSES,
     GOVERNING_CYCLE_STATUSES,
@@ -158,6 +159,11 @@ def _shape(row: dict[str, Any], titles: dict[str, str | None], fallback_url: str
     if "cutoff_date" in row:
         out["cutoff_date_basis"] = row.get("cutoff_date_basis")
         out["cutoff_date"] = row.get("cutoff_date")
+    # ELIG-SCHEMA-2 L5: a plain-language line for migration 322's rule types
+    # ("Unmarried men only, until training is completed").
+    plain = schema2.plain_text(row)
+    if plain is not None:
+        out["plain_text"] = plain
     return out
 
 

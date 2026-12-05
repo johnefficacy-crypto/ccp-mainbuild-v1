@@ -373,11 +373,38 @@ def _eval_atomic(rule_type: str, value_num: Any, value_text: Any, profile: dict[
     return "fail"
 
 
+def _duration_check(node: dict[str, Any], view: dict[str, Any], result: str) -> str:
+    """ELIG-SCHEMA-2 D27: a leaf's ``min_duration_years`` against the record's
+    ``duration_years``. Applies only where the rule sets it; a record with no
+    duration on file is ``missing``."""
+    need = node.get("min_duration_years")
+    if need is None or result != "pass":
+        return result
+    have = (view.get("_record") or {}).get("duration_years")
+    if have is None:
+        return "missing"
+    try:
+        return "pass" if float(have) >= float(need) else "fail"
+    except (TypeError, ValueError):
+        return "missing"
+
+
 def _eval_qc_tree(node: Any, view: dict[str, Any]) -> str:
-    """Tri-state evaluation of a {op, clauses} tree against ONE profile view."""
+    """Tri-state evaluation of a {op, clauses} tree against ONE profile view.
+
+    ELIG-SCHEMA-2 D28: an AND node with ``cross_record: true`` lets each clause
+    pick its own education record (each clause is evaluated over every
+    record); without it the whole tree is judged on one record, as before.
+    """
     if not isinstance(node, dict):
         return "fail"
     op = node.get("op")
+    if op == "and" and node.get("cross_record") is True and "_profile" in view:
+        results = [_eval_qualification_combination(c, view["_profile"])
+                   for c in node.get("clauses") or []]
+        if not results or "fail" in results:
+            return "fail"
+        return "missing" if "missing" in results else "pass"
     if op in ("and", "or"):
         results = [_eval_qc_tree(c, view) for c in node.get("clauses") or []]
         if not results:
@@ -394,7 +421,8 @@ def _eval_qc_tree(node: Any, view: dict[str, Any]) -> str:
         if "missing" in results:
             return "missing"
         return "fail"
-    return _eval_atomic(node.get("rule_type"), node.get("value_num"), node.get("value_text"), view)
+    result = _eval_atomic(node.get("rule_type"), node.get("value_num"), node.get("value_text"), view)
+    return _duration_check(node, view, result)
 
 
 def _eval_qualification_combination(node: Any, profile: dict[str, Any]) -> str:
@@ -421,6 +449,7 @@ def _eval_qualification_combination(node: Any, profile: dict[str, Any]) -> str:
             "best_percentage": rec.get("percentage"),
             "education_level": rec.get("level"),
             "_record": rec,
+            "_profile": profile,
         }
         outcomes.append(_eval_qc_tree(node, view))
     if "pass" in outcomes:
@@ -715,7 +744,8 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
             supabase.table("profiles")
             .select(
                 "id, date_of_birth, dob, category, pwbd_status, nationality, "
-                "gender, ex_serviceman, govt_employee"
+                "gender, ex_serviceman, govt_employee, domicile_state, marital_status, "
+                "nationality_status"
             )
             .eq("id", user_id)
             .limit(1)
@@ -738,7 +768,7 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
             .select(
                 "level, degree, stream, percentage, cgpa, cgpa_basis, cgpa_formula_id, "
                 "grading_system, marks_obtained, marks_max, university_name, result_status, "
-                "result_expected_date, result_declared_date, is_completed"
+                "result_expected_date, result_declared_date, is_completed, subjects, duration_years"
             )
             .eq("user_id", user_id)
             .limit(20)
@@ -848,7 +878,62 @@ def _load_user_profile(supabase: Any, user_id: str) -> dict[str, Any]:
             if c.get("is_active") is not False and c.get("certification_name")
         ]
 
+    _load_schema_2_fields(supabase, user_id, profile)
     return profile
+
+
+def _one_row(supabase: Any, table: str, columns: str, user_id: str) -> dict[str, Any] | None:
+    rows = _safe(
+        lambda: supabase.table(table).select(columns).eq("user_id", user_id).limit(1).execute().data,
+        default=None,
+    )
+    return dict(rows[0]) if rows else None
+
+
+def _load_schema_2_fields(supabase: Any, user_id: str, profile: dict[str, Any]) -> None:
+    """ELIG-SCHEMA-2 profile fields, one query per table, each safe on a
+    missing row or table (the key is then absent, which reads as "not
+    entered"): state category, PwBD type and ex-servicemen detail
+    (aspirant_reservations); state of residence (aspirant_location); body
+    measurements (aspirant_physical); languages (aspirant_languages)."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def _langs() -> Any:
+        return _safe(
+            lambda: (
+                supabase.table("aspirant_languages")
+                .select("language, can_read, can_write, can_speak, studied_at_level")
+                .eq("user_id", user_id)
+                .limit(50)
+                .execute()
+                .data
+            ),
+            default=None,
+        )
+
+    # Independent reads: run together so they add one round trip, not four.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        f_res = pool.submit(_one_row, supabase, "aspirant_reservations",
+                            "sub_category, pwd_type, esm_service_years, esm_release_mode", user_id)
+        f_loc = pool.submit(_one_row, supabase, "aspirant_location", "state, domicile_certificate", user_id)
+        f_phys = pool.submit(_one_row, supabase, "aspirant_physical",
+                             "height_cm, chest_cm, chest_expanded_cm, weight_kg", user_id)
+        f_langs = pool.submit(_langs)
+        res, loc, phys, langs = f_res.result(), f_loc.result(), f_phys.result(), f_langs.result()
+    if res:
+        for key in ("sub_category", "pwd_type", "esm_service_years", "esm_release_mode"):
+            if res.get(key) is not None:
+                profile[key] = res[key]
+    if loc:
+        if loc.get("state"):
+            profile["location_state"] = loc["state"]
+        if loc.get("domicile_certificate") is not None:
+            profile["domicile_certificate"] = loc["domicile_certificate"]
+    if phys:
+        profile["physical"] = {k: phys.get(k) for k in ("height_cm", "chest_cm", "chest_expanded_cm",
+                                                        "weight_kg")}
+    if langs:
+        profile["languages"] = [dict(r) for r in langs]
 
 
 # Exams are queried in bounded batches so a single unordered `.limit(...)` can
@@ -1278,6 +1363,9 @@ def _cycle_band_for_exam(
                     "verified_at": _unique_or_none(
                         r.get("verified_at") for r in crules if r.get("verified_at")
                     ),
+                    # ELIG-SCHEMA-2 D18: present only when a published
+                    # standard is not met.
+                    **({"warnings": verdict["warnings"]} if verdict.get("warnings") else {}),
                 }
             )
         all_stream_verdicts.extend(stream_verdicts)
@@ -1365,6 +1453,7 @@ def _cycle_evaluation_for_exam(
         "basis_cycle": _basis_cycle(cycle),
         "eligible_until": verdict.get("eligible_until"),
         "eligible_from": verdict.get("eligible_from"),
+        **({"warnings": verdict["warnings"]} if verdict.get("warnings") else {}),
     }
 
 

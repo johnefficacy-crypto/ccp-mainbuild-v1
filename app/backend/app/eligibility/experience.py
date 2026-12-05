@@ -26,6 +26,55 @@ ORGANISATION_KINDS: tuple[str, ...] = (
 
 MISSING = "missing"
 
+# ── Controlled vocabularies for ELIG-SCHEMA-2 (D16–D24). Each tuple mirrors a
+#    migration-322 SQL function of the same name (``_elig_<name>()``);
+#    tests/exam_eligibility/test_elig_schema_2_vocab.py keeps them equal. ──
+SUBJECTS: tuple[str, ...] = (
+    "physics", "chemistry", "mathematics", "biology", "botany", "zoology", "english",
+    "hindi", "economics", "statistics", "commerce", "accountancy", "business_studies",
+    "computer_science", "information_technology", "electronics", "geography",
+    "history", "political_science", "sociology", "psychology", "agriculture",
+    "home_science", "physical_education",
+)
+LANGUAGES: tuple[str, ...] = (
+    "assamese", "bengali", "bodo", "dogri", "english", "gujarati", "hindi", "kannada",
+    "kashmiri", "konkani", "maithili", "malayalam", "manipuri", "marathi", "nepali", "odia",
+    "punjabi", "sanskrit", "santali", "sindhi", "tamil", "telugu", "urdu",
+)
+#: ISO 3166-2:IN subdivision codes → names.
+STATE_NAMES: dict[str, str] = {
+    "AN": "Andaman and Nicobar Islands", "AP": "Andhra Pradesh", "AR": "Arunachal Pradesh",
+    "AS": "Assam", "BR": "Bihar", "CH": "Chandigarh", "CT": "Chhattisgarh",
+    "DH": "Dadra and Nagar Haveli and Daman and Diu", "DL": "Delhi", "GA": "Goa",
+    "GJ": "Gujarat", "HR": "Haryana", "HP": "Himachal Pradesh", "JK": "Jammu and Kashmir",
+    "JH": "Jharkhand", "KA": "Karnataka", "KL": "Kerala", "LA": "Ladakh", "LD": "Lakshadweep",
+    "MP": "Madhya Pradesh", "MH": "Maharashtra", "MN": "Manipur", "ML": "Meghalaya",
+    "MZ": "Mizoram", "NL": "Nagaland", "OD": "Odisha", "PY": "Puducherry", "PB": "Punjab",
+    "RJ": "Rajasthan", "SK": "Sikkim", "TN": "Tamil Nadu", "TG": "Telangana", "TR": "Tripura",
+    "UP": "Uttar Pradesh", "UT": "Uttarakhand", "WB": "West Bengal",
+}
+STATE_CODES: tuple[str, ...] = tuple(STATE_NAMES)
+#: RPwD Act 2016 categories (a–e) and the sub-codes used in notifications.
+PWBD_CATEGORY_OF: dict[str, str] = {
+    "B": "a", "LV": "a",
+    "D": "b", "HH": "b",
+    "OA": "c", "OL": "c", "OAL": "c", "BL": "c", "CP": "c", "LC": "c", "DW": "c", "AAV": "c",
+    "ASD(M)": "d", "SLD": "d", "MI": "d",
+    "MD": "e",
+}
+PWBD_CODES: tuple[str, ...] = ("a", "b", "c", "d", "e", *PWBD_CATEGORY_OF)
+MARITAL_STATUSES: tuple[str, ...] = ("unmarried", "married", "widowed", "divorced", "separated")
+NATIONALITY_STATUSES: tuple[str, ...] = (
+    "indian_citizen", "nepal", "bhutan", "tibetan_refugee_pre_1962", "pio_migrated",
+)
+ESM_RELEASE_MODES: tuple[str, ...] = ("completed_term", "own_request", "medical", "invalidment", "other")
+GENDERS: tuple[str, ...] = ("male", "female", "transgender")
+LANGUAGE_LEVELS: tuple[str, ...] = ("class_10", "class_12", "graduation")
+CENTRAL_CATEGORIES: tuple[str, ...] = ("sc", "st", "obc", "ews", "general")
+#: A category code of any scheme (central or state), as migration 322's
+#: ``_elig_is_category_code`` checks it.
+CATEGORY_CODE_PATTERN = r"^[a-z][a-z0-9_]{0,23}$"
+
 
 def _as_date(value: Any) -> date | None:
     if value is None:
