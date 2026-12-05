@@ -153,7 +153,7 @@ def _loaded(pack_id: str, key: str | None) -> dict[str, Any]:
         }],
         "aspirant_reservations": [{
             "user_id": USER, "category": "general", "sub_category": None,
-            "pwd_type": _pwd_type(pack_id, key), "esm_service_years": None, "esm_release_mode": None,
+            "pwbd_disability_type": _pwd_type(pack_id, key), "esm_service_years": None, "esm_release_mode": None,
         }],
         "aspirant_education": records,
         "aspirant_experience": _experience(pack_id, key),
@@ -188,7 +188,7 @@ def _person(pack_id: str, key: str | None, who: Who) -> dict[str, Any]:
         else:
             out[field] = value
     if not pwbd:
-        out.pop("pwd_type", None)
+        out.pop("pwbd_disability_type", None)
     return out
 
 
@@ -371,36 +371,15 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
 
 
 # ── findings on current packs (neither the pack nor the engine is changed) ──
-
-def _obc_differs_from_ur(pack_id: str, key: str | None, pwbd: bool, gender: str) -> list[str]:
-    """What an OBC (non-creamy) aspirant gets in this stream that a UR one does not."""
-    obc = _sections(pack_id, key, ("obc", "ncl", pwbd, gender))
-    ur = _sections(pack_id, key, ("general", None, pwbd, gender))
-    out = []
-    if obc["age"] and obc["age"]["born_on_or_after"] != ur["age"]["born_on_or_after"]:
-        out.append(f"age relaxation {obc['age']['relaxation_years']} vs UR {ur['age']['relaxation_years']} years")
-    if any(p["required_pct"] != (_paths(ur).get(k) or {}).get("required_pct") for k, p in _paths(obc).items()):
-        out.append("marks")
-    if _attempts(obc) != _attempts(ur):
-        out.append(f"attempts {_attempts(obc)} vs UR {_attempts(ur)}")
-    return out
+#
+# ``(pack, stream key or None, profile_id) → one-line reason``; each becomes a
+# strict xfail. F1 (OBC creamy layer evaluated as OBC-NCL, 414 cases) was
+# fixed in the engine by ELIG-TEST-1-F1 and is no longer listed.
+FINDINGS: dict[tuple[str, str | None, str], str] = {}
 
 
 def _finding(pack_id: str, key: str | None, profile_id: str) -> str | None:
-    """F1 (engine): ``aspirant_reservations.sub_category = 'creamy_layer'`` is
-    loaded into the profile but never read; ``cycle_semantics.user_category``
-    and ``evaluator._user_scopes`` map any ``obc*`` category to OBC. A creamy-
-    layer OBC aspirant therefore gets every OBC benefit of the stream (I1) and,
-    with PwBD, the OBC PwBD total instead of the UR one (I3). Expected only
-    where the stream treats OBC differently from UR."""
-    category, sub, pwbd, gender = _who(profile_id)
-    if sub != "creamy_layer":
-        return None
-    differs = _obc_differs_from_ur(pack_id, key, pwbd, gender)
-    if not differs:
-        return None
-    return (f"F1 {pack_id} | {key or '(exam)'} | {profile_id}: OBC creamy layer evaluated as OBC-NCL "
-            f"({'; '.join(differs)}); expected UR treatment")
+    return FINDINGS.get((pack_id, key, profile_id))
 
 
 # ── cases ───────────────────────────────────────────────────────────────────

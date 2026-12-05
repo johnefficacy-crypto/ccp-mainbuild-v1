@@ -109,10 +109,20 @@ def _norm(value: Any) -> str | None:
 
 
 def user_category(profile: Mapping[str, Any]) -> str | None:
+    """The category the rules are applied for. An OBC creamy-layer aspirant
+    is General: no OBC relaxation, marks, attempts or posts (ELIG-TEST-1 F1)."""
     # ELIG-SCHEMA-2 D20: under a state category scheme the category was
     # resolved once per cycle (schema2.resolve_scheme); None = not known.
     if "_scheme_category" in profile:
         return profile["_scheme_category"]
+    cat = claimed_category(profile)
+    if cat == "obc" and schema2.is_obc_creamy_layer(profile):
+        return "general"
+    return cat
+
+
+def claimed_category(profile: Mapping[str, Any]) -> str | None:
+    """The category on the profile, as the aspirant entered it."""
     cat = _norm(profile.get("category"))
     if cat is None:
         return None
@@ -306,6 +316,13 @@ def _relaxation(
     category_rows = [r for r in relaxations if r.get("kind") == "category"]
     if cat is None and category_rows:
         missing.extend(profile.get("_scheme_missing") or ["category"])
+    if cat == "general" and "_scheme_category" not in profile and schema2.is_obc_creamy_layer(profile):
+        # ELIG-TEST-1 F1: say why the OBC row is not used.
+        obc_row = next((r for r in category_rows if r.get("category") == "obc"), None)
+        if obc_row is not None:
+            notes.append("OBC age relaxation not applied: it is for the OBC non-creamy layer; "
+                         "your profile says creamy layer, so the General limit applies.")
+            item(obc_row, "OBC", False, "OBC (creamy layer): the General limit applies.")
     cat_row = next((r for r in category_rows if r.get("category") == cat), None)
     if cat_row is not None:
         label = _CATEGORY_LABEL.get(cat) or schema2.category_label(cat)
