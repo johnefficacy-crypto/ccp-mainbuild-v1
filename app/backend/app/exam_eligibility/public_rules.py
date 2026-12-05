@@ -94,8 +94,36 @@ def _rows(fn) -> list[dict[str, Any]]:
         return []
 
 
+#: Added by migration 318. Read when present; a database that has not had 318
+#: applied still serves its verified rules (without quotes).
+_QUOTE_COL = ", evidence_quote, pack_import_id"
+
+
+def _rule_rows(build) -> list[dict[str, Any]]:
+    """``build(cols_suffix)`` returns a query; try it with the quote column,
+    then without."""
+    try:
+        return build(_QUOTE_COL).execute().data or []
+    except Exception:  # noqa: BLE001
+        return _rows(lambda: build("").execute().data)
+
+
+def source_block(row: dict[str, Any], titles: dict[str, str | None], fallback_url: str | None) -> dict[str, Any]:
+    """Where a rule comes from: document, pages, the quoted words and — only on
+    an official host — the URL. ``document_id`` + ``page_start`` + ``quote``
+    are what the in-app notification viewer opens at (ELIG-UI-1)."""
+    doc_id = row.get("source_document_id")
+    return {
+        "document_id": str(doc_id) if doc_id else None,
+        "document_title": titles.get(str(doc_id)) if doc_id else None,
+        "page_start": row.get("source_page_start"),
+        "page_end": row.get("source_page_end"),
+        "quote": row.get("evidence_quote"),
+        "url": official_url(row.get("source_url")) or official_url(fallback_url),
+    }
+
+
 def _shape(row: dict[str, Any], titles: dict[str, str | None], fallback_url: str | None) -> dict[str, Any]:
-    url = official_url(row.get("source_url")) or official_url(fallback_url)
     out = {
         "id": row.get("id"),
         "stream_id": row.get("stream_id"),
@@ -108,12 +136,7 @@ def _shape(row: dict[str, Any], titles: dict[str, str | None], fallback_url: str
         "explainer": row.get("explainer"),
         "clause_ref": row.get("clause_ref"),
         "worked_example": row.get("worked_example"),
-        "source": {
-            "document_title": titles.get(str(row.get("source_document_id"))) if row.get("source_document_id") else None,
-            "page_start": row.get("source_page_start"),
-            "page_end": row.get("source_page_end"),
-            "url": url,
-        },
+        "source": source_block(row, titles, fallback_url),
     }
     if "cutoff_date" in row:
         out["cutoff_date_basis"] = row.get("cutoff_date_basis")
@@ -125,22 +148,22 @@ def _sort_key(row: dict[str, Any]) -> tuple:
     return (row.get("stream_id") is not None, str(row.get("stream_id") or ""), row.get("rule_type") or "", str(row.get("id")))
 
 
-def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
-    empty = {
-        "exam_id": None, "slug": slug, "verified_only": True, "cycle": None,
-        "streams": [], "stream_unit": "stream", "baseline": [], "cycle_rules": [],
-        "marks_policy": None, "has_verified_rules": False,
-        "basis": None, "basis_cycle": None, "previous_cycle": None,
-        "removed_since_previous": [],
-    }
-    exams = _rows(lambda: sb.table("exams").select("id, slug, is_active").eq("slug", slug).limit(1).execute().data)
+def load_verified(sb: Any, slug: str) -> dict[str, Any] | None:
+    """The verified rows behind the public rules of one exam, unshaped:
+    ``{exam, baseline, cycle, basis, cycle_rules, previous, diff, streams,
+    titles}``, or ``None`` when the exam does not exist or is retired.
+
+    One read path for the public rules route and the personal-requirements
+    route (ELIG-UI-1), so both describe the same governing cycle and rows.
+    """
+    exams = _rows(lambda: sb.table("exams").select("id, slug, name, is_active").eq("slug", slug).limit(1).execute().data)
     if not exams or exams[0].get("is_active") is False:
-        return empty
+        return None
     exam_id = exams[0]["id"]
 
-    baseline = _rows(
-        lambda: sb.table("exam_eligibility_rules").select(_BASELINE_COLS)
-        .eq("exam_id", exam_id).eq("reviewer_status", "verified").limit(500).execute().data
+    baseline = _rule_rows(
+        lambda extra: sb.table("exam_eligibility_rules").select(_BASELINE_COLS + extra)
+        .eq("exam_id", exam_id).eq("reviewer_status", "verified").limit(500)
     )
     cycles = _rows(
         lambda: sb.table("exam_cycles")
@@ -154,9 +177,9 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
     # cycle governs AND supplies the previous cycle's rules for the changed
     # flags (same number of round trips as before ELIG-2).
     cycle_ids = [c["id"] for c in cycles]
-    all_cycle_rules = _rows(
-        lambda: sb.table("exam_cycle_stream_eligibility").select(_CYCLE_COLS)
-        .in_("exam_cycle_id", cycle_ids).eq("reviewer_status", "verified").limit(5000).execute().data
+    all_cycle_rules = _rule_rows(
+        lambda extra: sb.table("exam_cycle_stream_eligibility").select(_CYCLE_COLS + extra)
+        .in_("exam_cycle_id", cycle_ids).eq("reviewer_status", "verified").limit(5000)
     ) if cycle_ids else []
     rules_by_cycle: dict[Any, list[dict[str, Any]]] = {}
     for r in all_cycle_rules:
@@ -175,12 +198,89 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         .eq("exam_id", exam_id).eq("is_active", True).limit(200).execute().data
     )
     streams = [s for s in streams if s.get("is_active") is not False]
+    streams.sort(key=lambda s: (s.get("name") or "", str(s.get("id"))))
 
     doc_ids = sorted({str(r["source_document_id"]) for r in [*baseline, *cycle_rules] if r.get("source_document_id")})
     titles: dict[str, str | None] = {}
     if doc_ids:
         for d in _rows(lambda: sb.table("document_assets").select("id, title").in_("id", doc_ids).execute().data):
             titles[str(d.get("id"))] = d.get("title")
+    return {"exam": exams[0], "baseline": baseline, "cycle": cycle, "basis": basis,
+            "cycle_rules": cycle_rules, "previous": previous, "diff": diff,
+            "streams": streams, "titles": titles,
+            "also_check": _also_check(sb, cycle, cycle_rules)}
+
+
+def _also_check(sb: Any, cycle: dict[str, Any] | None, cycle_rules: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Conditions the notification states that are not rules here, in plain
+    words: the ``not_modelled`` list of the committed pack the governing
+    cycle's verified rules came from. Empty when the rules were not imported
+    from a pack. The pack's own note on why an item is not a rule is internal
+    and is not returned."""
+    import_ids = sorted({str(r["pack_import_id"]) for r in cycle_rules if r.get("pack_import_id")})
+    if not cycle or not import_ids:
+        return []
+    imports = _rows(
+        lambda: sb.table("eligibility_pack_imports")
+        .select("id, exam_cycle_id, status, pack, document_id, committed_at")
+        .in_("id", import_ids).eq("exam_cycle_id", cycle["id"]).eq("status", "committed")
+        .order("committed_at", desc=True).limit(1).execute().data
+    )
+    if not imports or imports[0].get("status") != "committed":
+        return []
+    pack = imports[0].get("pack") if isinstance(imports[0].get("pack"), dict) else {}
+    doc_id = imports[0].get("document_id")
+    out = []
+    for item in pack.get("not_modelled") or []:
+        if not isinstance(item, dict) or not item.get("summary"):
+            continue
+        out.append({"clause_ref": item.get("clause_ref"), "page": item.get("page"),
+                    "summary": item.get("summary"),
+                    "document_id": str(doc_id) if doc_id else None})
+    return out
+
+
+def linked_document(sb: Any, document_id: str) -> dict[str, Any] | None:
+    """``{title, original_url}`` when ``document_id`` is the source of at least
+    one VERIFIED eligibility rule (baseline or cycle), else ``None``.
+
+    The gate for the in-app notification viewer (ELIG-UI-1 L2): a document no
+    verified rule cites is never served.
+    """
+    def verified(table: str, extra: str = "") -> list[dict[str, Any]]:
+        return [r for r in _rows(
+            lambda: sb.table(table).select("id, source_url, reviewer_status, source_document_id" + extra)
+            .eq("source_document_id", document_id).eq("reviewer_status", "verified").limit(200).execute().data
+        ) if r.get("reviewer_status") == "verified" and str(r.get("source_document_id")) == str(document_id)]
+
+    cycle_rows = verified("exam_cycle_stream_eligibility", ", exam_cycle_id")
+    rows = cycle_rows + verified("exam_eligibility_rules")
+    if not rows:
+        return None
+    url = next((u for u in (official_url(r.get("source_url")) for r in rows) if u), None)
+    if url is None and cycle_rows:
+        cycle_ids = sorted({str(r["exam_cycle_id"]) for r in cycle_rows if r.get("exam_cycle_id")})
+        for c in _rows(lambda: sb.table("exam_cycles").select("id, source_url, reviewer_status")
+                       .in_("id", cycle_ids).eq("reviewer_status", "verified").execute().data):
+            url = url or official_url(c.get("source_url"))
+    return {"original_url": url}
+
+
+def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
+    empty = {
+        "exam_id": None, "slug": slug, "verified_only": True, "cycle": None,
+        "streams": [], "stream_unit": "stream", "baseline": [], "cycle_rules": [],
+        "marks_policy": None, "has_verified_rules": False,
+        "basis": None, "basis_cycle": None, "previous_cycle": None,
+        "removed_since_previous": [], "also_check": [],
+    }
+    data = load_verified(sb, slug)
+    if data is None:
+        return empty
+    exam_id = data["exam"]["id"]
+    baseline, cycle, basis = data["baseline"], data["cycle"], data["basis"]
+    cycle_rules, previous, diff = data["cycle_rules"], data["previous"], data["diff"]
+    streams, titles = data["streams"], data["titles"]
 
     cycle_url = (cycle or {}).get("source_url")
     shaped_cycle = []
@@ -224,6 +324,7 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         "basis": basis,
         "basis_cycle": basis_cycle(cycle),
         "previous_cycle": basis_cycle(previous),
+        "also_check": data["also_check"],
         "removed_since_previous": [
             {"stream_id": r.get("stream_id"), "scope": r.get("scope"),
              "rule_type": r.get("rule_type"), "previous_value": rule_value(r)}
