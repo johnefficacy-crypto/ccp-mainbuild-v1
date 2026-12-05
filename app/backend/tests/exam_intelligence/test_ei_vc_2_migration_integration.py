@@ -64,7 +64,7 @@ _TABLES = (
 )
 _CHAIN = (
     "055", "057", "116", "149", "151", "195", "216", "219",
-    "242", "244", "248", "312", "318", "319", "321",
+    "242", "244", "248", "312", "318", "319", "321", "323",
 )
 
 pytestmark = pytest.mark.skipif(
@@ -73,7 +73,11 @@ pytestmark = pytest.mark.skipif(
 )
 
 _STUB = r"""
-create extension if not exists pgcrypto;
+-- pgcrypto as Supabase installs it: in schema extensions, which is NOT on
+-- this session's search_path (EI-VC-3-FIX2). digest() is reachable only
+-- where a function pins extensions on its own path (migration 323).
+create schema if not exists extensions;
+create extension if not exists pgcrypto with schema extensions;
 -- Roles are cluster-wide: this suite runs in its own database but on the same
 -- server as the EWP suites, so create them exactly as production has them
 -- (service_role BYPASSRLS). A plain service_role created here used to leak

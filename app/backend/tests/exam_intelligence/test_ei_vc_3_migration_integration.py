@@ -21,7 +21,10 @@ the Python plan and the SQL function are proved against each other. Proves:
 * submit and publish of every pack metric pass through the real
   ``cms_review_competition_metric`` gate (evidence + vacancy sum);
 * RLS is on for competition_pack_imports and only service_role may execute
-  the commit function.
+  the commit function;
+* with pgcrypto installed as Supabase installs it (schema ``extensions``, off
+  the session's search_path), a commit still writes evidence through the
+  digest trigger and the rows submit and publish (EI-VC-3-FIX2, migration 323).
 
 Runs in CI on the backend job's Postgres service (``EWP_PG_DSN``): it creates
 and drops its own ``ei_vc3_it`` database on that server. Skips when no
@@ -53,7 +56,7 @@ _TABLES = (
 )
 _CHAIN = (
     "055", "057", "116", "149", "151", "195", "216", "219",
-    "242", "244", "248", "312", "318", "319", "321",
+    "242", "244", "248", "312", "318", "319", "321", "323",
 )
 
 pytestmark = pytest.mark.skipif(
@@ -62,7 +65,11 @@ pytestmark = pytest.mark.skipif(
 )
 
 _STUB = r"""
-create extension if not exists pgcrypto;
+-- pgcrypto as Supabase installs it: in schema extensions, which is NOT on
+-- this session's search_path (EI-VC-3-FIX2). digest() is reachable only
+-- where a function pins extensions on its own path (migration 323).
+create schema if not exists extensions;
+create extension if not exists pgcrypto with schema extensions;
 -- Roles are cluster-global and shared by every integration harness on the CI
 -- server: create them with the attributes the other harnesses (and production)
 -- use, or a later suite's CREATE ROLE hits duplicate_object and runs with a
@@ -160,16 +167,16 @@ def _database():
     _psql(f"drop database if exists {_DB}")
 
 
-def _new_import(pack: dict) -> str:
+def _new_import(pack: dict, cycle: str = _CYCLE) -> str:
     """A ``ready`` import row, as stage + refresh leave it."""
     import_id = str(uuid.uuid4())
     _q(f"insert into competition_pack_imports(id, exam_id, exam_cycle_id, pack_sha256, pdf_sha256, "
-       f"document_id, status, pack, created_by) values ('{import_id}', '{_EXAM}', '{_CYCLE}', "
+       f"document_id, status, pack, created_by) values ('{import_id}', '{_EXAM}', '{cycle}', "
        f"'{uuid.uuid4().hex * 2}', '{pack['source']['pdf_sha256']}', '{_ASSET}', 'ready', {_lit(pack)}, '{_ACTOR}')")
     return import_id
 
 
-def _plan(import_id: str, pack: dict) -> dict:
+def _plan(import_id: str, pack: dict, cycle: str = _CYCLE) -> dict:
     """The importer's own plan, from the database's current rows."""
     def rows(sql: str) -> list[dict]:
         out = _q(f"select coalesce(json_agg(t), '[]') from ({sql}) t")
@@ -182,7 +189,7 @@ def _plan(import_id: str, pack: dict) -> dict:
             "select id::text, exam_id::text, exam_cycle_id::text, exam_phase_id::text, stream_id::text, "
             "metric_kind, reviewer_status, is_current_published from exam_competition_metrics"),
     })
-    plan, _summary = importer.build_plan(sb, {"id": import_id, "exam_id": _EXAM, "exam_cycle_id": _CYCLE,
+    plan, _summary = importer.build_plan(sb, {"id": import_id, "exam_id": _EXAM, "exam_cycle_id": cycle,
                                               "pack": pack})
     return plan
 
@@ -327,3 +334,47 @@ def test_submit_and_publish_through_the_real_review_gate():
     ids = ", ".join(f"'{m}'" for m in _STATE["metrics"])
     assert _q(f"select count(*) from exam_competition_metrics where id in ({ids}) "
               "and reviewer_status = 'reviewed' and is_current_published") == str(len(_STATE["metrics"]))
+
+
+# ── EI-VC-3-FIX2: pgcrypto only in schema extensions (migration 323) ─────────
+_CYCLE_2027 = "00000000-0000-0000-0000-0000000003c2"
+_PRELIMS_2027 = "00000000-0000-0000-0000-0000000003a2"
+
+
+def test_pgcrypto_is_only_in_extensions_and_off_the_session_path():
+    # The harness must reproduce production, or the tests below prove nothing.
+    assert _q("select string_agg(distinct n.nspname, ',') from pg_proc p join pg_namespace n "
+              "on n.oid = p.pronamespace where p.proname = 'digest'") == "extensions"
+    assert "extensions" not in _q("show search_path")
+    assert _q("select proconfig::text from pg_proc where oid = 'public.commit_competition_pack(text, jsonb, "
+              "text, text, text)'::regprocedure") == "{search_path=public}"
+    for fn in ("_ecme_compute_evidence_key", "_ecce_compute_evidence_key"):
+        assert _q(f"select proconfig::text from pg_proc where oid = 'public.{fn}()'::regprocedure") \
+            == '{"search_path=public, extensions"}'
+
+
+def test_commit_and_publish_with_pgcrypto_only_in_extensions():
+    """commit_competition_pack (definer, search_path=public) inserts evidence
+    whose BEFORE INSERT trigger calls digest(); without 323 this is
+    ``function digest(text, unknown) does not exist``."""
+    _q(f"insert into exam_cycles(id, exam_id, year) values ('{_CYCLE_2027}', '{_EXAM}', 2027); "
+       f"insert into exam_phases(id, exam_id, exam_cycle_id, phase_slug) "
+       f"values ('{_PRELIMS_2027}', '{_EXAM}', '{_CYCLE_2027}', 'prelims')")
+    pack = json.loads(json.dumps(_PACK))
+    pack["cycle"] = {"year": 2027}
+    import_id = _new_import(pack, _CYCLE_2027)
+    proc = _commit(import_id, _plan(import_id, pack, _CYCLE_2027), check=False)
+    assert proc.returncode == 0, proc.stderr
+    commit = json.loads(proc.stdout.strip())["commit"]
+    metric_ids = [m["id"] for m in commit["metrics"]]
+    ids = ", ".join(f"'{m}'" for m in metric_ids)
+    assert _q(f"select count(*) || '|' || bool_and(evidence_key ~ '^[0-9a-f]{{64}}$') "
+              f"from exam_competition_metric_evidence where metric_id in ({ids})") \
+        == f"{commit['evidence_count']}|true"
+    for expected, new in (("draft", "pending_review"), ("pending_review", "reviewed")):
+        for metric_id in metric_ids:
+            proc = _review(metric_id, expected, new)
+            assert proc.returncode == 0, proc.stderr
+            assert proc.stdout.strip() == new
+    assert _q(f"select count(*) from exam_competition_metrics where id in ({ids}) "
+              "and reviewer_status = 'reviewed' and is_current_published") == str(len(metric_ids))
