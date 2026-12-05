@@ -34,7 +34,7 @@ Created by the chain itself (not stubbed): exam_competition_metrics (055),
 extraction_runs (149), is_admin() (151), reservation_categories and
 exam_competition_metric_evidence (216), exam_candidate_counts (219),
 exam_streams and exam_cycle_streams (242), exam_cycle_stream_eligibility
-(248), eligibility_pack_imports (318).
+(248), eligibility_pack_imports (318), competition_pack_imports (321).
 
 Runs in CI on the backend job's Postgres service (``EWP_PG_DSN``): it creates
 and drops its own ``ei_vc2_it`` database on that server, so it never touches
@@ -64,7 +64,7 @@ _TABLES = (
 )
 _CHAIN = (
     "055", "057", "116", "149", "151", "195", "216", "219",
-    "242", "244", "248", "312", "318", "319",
+    "242", "244", "248", "312", "318", "319", "321",
 )
 
 pytestmark = pytest.mark.skipif(

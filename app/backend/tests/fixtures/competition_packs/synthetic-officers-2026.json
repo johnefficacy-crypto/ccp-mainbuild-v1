@@ -1,0 +1,125 @@
+{
+  "pack_version": 1,
+  "exam_slug": "synthetic-officers",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "54bbe27066ecd635a282f6cfa6f5da2d76e5fde1ecd749635dd12aa481a0abb3",
+    "document_kind": "cutoff_notice",
+    "title": "SYNTHETIC - Synthetic Officers Examination 2026 result (fixture)",
+    "manifest_path": "app/backend/tests/fixtures/competition_packs/synthetic-officers-2026.manifest.json",
+    "text_path": "app/backend/tests/fixtures/competition_packs/synthetic-officers-2026.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "technical",
+      "name": "Technical (synthetic)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "vacancy_total": 120,
+      "vacancy_by_category": {
+        "general": 60,
+        "obc": 32,
+        "sc": 18,
+        "st": 10
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 120,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total vacancies: 120"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 60,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR 60, OBC 32"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 32,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "OBC 32, SC 18"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 18,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC 18, ST"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 10,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ST 10"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "technical",
+      "vacancy_total": 15,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 15,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Technical stream vacancies: 15"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "prelims",
+      "stream_key": "general",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 98.5,
+          "max_marks": 200
+        },
+        "obc": {
+          "marks": 91,
+          "max_marks": 200
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 98.5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR 98.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 91,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "OBC 91.00"
+        }
+      ]
+    }
+  ]
+}

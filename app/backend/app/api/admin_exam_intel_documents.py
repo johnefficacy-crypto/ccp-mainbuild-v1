@@ -405,6 +405,8 @@ def register_server_upload(
     filename: str,
     data: bytes,
     source_kind: str,
+    allowed_kinds: frozenset[str] | set[str] | None = None,
+    extra_metadata: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Register a PDF the SERVER holds (ELIG-3, decision ELIG-D15) through the
     same pipeline as a browser upload: an ``uploaded`` admin asset in the same
@@ -412,9 +414,15 @@ def register_server_upload(
     ``complete_document_upload`` — hash, CAS to ``processing``, text-extract job,
     synchronous extraction attempt, audit. Returns the document as
     ``complete-upload`` shapes it; extraction may still be pending or failed.
+
+    ``allowed_kinds`` replaces ADMIN_DOC_KINDS for one server-side caller (the
+    EI-VC-3 competition importer registers result notices as ``other``); the
+    admin upload routes never pass it. ``extra_metadata`` is merged into the
+    asset metadata under the standard keys.
     """
-    if document_kind not in ADMIN_DOC_KINDS:
-        raise HTTPException(status_code=422, detail=f"document_kind must be one of {sorted(ADMIN_DOC_KINDS)}")
+    kinds = ADMIN_DOC_KINDS if allowed_kinds is None else allowed_kinds
+    if document_kind not in kinds:
+        raise HTTPException(status_code=422, detail=f"document_kind must be one of {sorted(kinds)}")
     if _extension(filename) != ACCEPTED_UPLOAD_MIMES[_PDF_MIME]:
         raise HTTPException(status_code=400, detail="filename must be a .pdf")
     if len(data) > _max_bytes():
@@ -452,6 +460,7 @@ def register_server_upload(
         "source_kind": source_kind_val,
         "sanitized_from_document_id": None,
         "metadata": {
+            **(extra_metadata or {}),
             "exam_id": exam_id,
             "exam_cycle_id": exam_cycle_id,
             "exam_phase_id": None,
