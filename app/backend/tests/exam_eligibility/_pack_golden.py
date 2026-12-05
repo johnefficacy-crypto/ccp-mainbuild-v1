@@ -26,6 +26,11 @@ def _officer(start):
             "years_experience": None}
 
 
+
+def _govt_officer(start, end):
+    return {"experience_type": "other", "role_level": "officer", "employment_basis": "regular",
+            "organisation_kind": "government", "start_date": start, "end_date": end, "years_experience": None}
+
 GOLDEN = {
     "rbi-grade-b/2026": {
         1: g("general", "eligible", person("general", "1996-04-02", ed(GRAD, "B.Com", pct=65, declared="2025-06-30"), attempts=0), cutoff="1996-04-02"),
@@ -72,8 +77,19 @@ GOLDEN = {
             {"experience_type": "defence", "role_level": "officer", "employment_basis": "regular",
              "organisation_kind": "armed_forces", "start_date": "2006-01-01", "end_date": "2021-01-01",
              "years_experience": 15},))),
-        9: g("legal", "eligible", person("general", "1990-01-01", ed(GRAD, "LLB", "Law", pct=65), pwbd=True)),
-        10: g("rdbs-economics", "eligible", person("general", "1995-01-01", ed(PG, "M.A.", "Applied Economics", pct=52), pwbd=True), pct="50.00"),
+        # ELIG-PACK-REFRESH: 9 and 10 carry a suitable disability type (OL) since pwbd_suitability (D23) reads it.
+        9: g("legal", "eligible", person("general", "1990-01-01", ed(GRAD, "LLB", "Law", pct=65), pwbd=True, reservations={"pwd_type": "OL"})),
+        10: g("rdbs-economics", "eligible", person("general", "1995-01-01", ed(PG, "M.A.", "Applied Economics", pct=52), pwbd=True, reservations={"pwd_type": "OL"}), pct="50.00"),
+        11: g("rdbs-general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.A.", pct=62), profile={"nationality": None, "nationality_status": "nepal"})),
+        12: g("rdbs-general", "conditional", person("general", "2000-01-01", ed(GRAD, "B.A.", pct=62), profile={"nationality": None})),
+        13: g("protocol-security", "not_eligible", person("sc", "1983-01-01", ed(GRAD, "B.A.", pct=60), pwbd=True, reservations={"pwd_type": "OL"}, experience=(_govt_officer("2006-01-01", "2021-01-01"),)), cutoff="1985-11-02"),
+        14: g("legal", "eligible", person("sc", "1983-01-01", ed(GRAD, "LLB", "Law", pct=60), pwbd=True, reservations={"pwd_type": "OL"})),
+        15: g("rdbs-general", "eligible", person("obc", "1984-01-01", ed(GRAD, "B.A.", pct=62), pwbd=True, reservations={"pwd_type": "OL"})),
+        16: g("rdbs-general", "not_eligible", person("obc", "1984-01-01", ed(GRAD, "B.A.", pct=62), pwbd=True, reservations={"pwd_type": "D"})),
+        17: g("rdbs-general", "conditional", person("obc", "1984-01-01", ed(GRAD, "B.A.", pct=62), pwbd=True)),
+        18: g("legal", "not_eligible", person("general", "1990-01-01", ed(GRAD, "LLB", "Law", pct=65), pwbd=True, reservations={"pwd_type": "CP"})),
+        19: g("protocol-security", "unknown", person("general", "1990-01-01", ed(GRAD, "B.A.", pct=60), pwbd=True, reservations={"pwd_type": "LV"}, experience=(_govt_officer("2006-01-01", "2021-01-01"),))),
+        20: g("protocol-security", "unknown", person("general", "1990-01-01", ed(GRAD, "B.A.", pct=60), pwbd=True, experience=(_govt_officer("2006-01-01", "2021-01-01"),))),
     },
     "national-ssc-combined-graduate-level-cgl/2026": {
         1: g("auditor-cag", "eligible", person("general", "1999-08-02", ed(GRAD, "B.Com", declared="2025-06-01")), cutoff="1999-08-02"),
