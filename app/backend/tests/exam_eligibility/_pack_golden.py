@@ -66,6 +66,7 @@ GOLDEN = {
              "organisation_kind": "armed_forces", "start_date": "2006-01-01", "end_date": "2021-01-01",
              "years_experience": 15},))),
         9: g("legal", "eligible", person("general", "1990-01-01", ed(GRAD, "LLB", "Law", pct=65), pwbd=True)),
+        10: g("rdbs-economics", "eligible", person("general", "1995-01-01", ed(PG, "M.A.", "Applied Economics", pct=52), pwbd=True), pct="50.00"),
     },
     "national-ssc-combined-graduate-level-cgl/2026": {
         1: g("auditor-cag", "eligible", person("general", "1999-08-02", ed(GRAD, "B.Com", declared="2025-06-01")), cutoff="1999-08-02"),
