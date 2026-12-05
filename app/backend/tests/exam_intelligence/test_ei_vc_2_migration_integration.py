@@ -74,9 +74,13 @@ pytestmark = pytest.mark.skipif(
 
 _STUB = r"""
 create extension if not exists pgcrypto;
-do $$ begin create role anon; exception when duplicate_object then null; end $$;
-do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
-do $$ begin create role service_role; exception when duplicate_object then null; end $$;
+-- Roles are cluster-wide: this suite runs in its own database but on the same
+-- server as the EWP suites, so create them exactly as production has them
+-- (service_role BYPASSRLS). A plain service_role created here used to leak
+-- into later suites, whose create-if-missing then kept the wrong shape.
+do $$ begin create role anon login; exception when duplicate_object then null; end $$;
+do $$ begin create role authenticated login; exception when duplicate_object then null; end $$;
+do $$ begin create role service_role login bypassrls; exception when duplicate_object then null; end $$;
 create schema if not exists auth;
 create table auth.users (id uuid primary key default gen_random_uuid(), raw_app_meta_data jsonb default '{}');
 create or replace function auth.uid() returns uuid language sql as $fn$ select null::uuid $fn$;
