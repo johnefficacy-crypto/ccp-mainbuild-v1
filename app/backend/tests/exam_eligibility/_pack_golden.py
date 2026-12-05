@@ -104,6 +104,13 @@ GOLDEN = {
         6: g("inspector-income-tax", "conditional", person("general", "2004-01-01", ed(GRAD, "B.Sc.", awaited=True))),
         7: g("inspector-income-tax", "not_eligible", person("general", "2004-01-01", ed(GRAD, "B.Sc.", declared="2026-08-05"))),
         8: g("aso-css", "not_eligible", person("general", "2007-01-01", ed(GRAD, "B.A."))),
+        # ELIG-PACK-REFRESH (D16–D29). Physical standards never change a verdict (D18).
+        9: g("auditor-cag", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None, "nationality_status": "bhutan"})),
+        10: g("auditor-cag", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None, "nationality_status": "tibetan_refugee_pre_1962"})),
+        11: g("auditor-cag", "conditional", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None})),
+        12: g("inspector-central-excise", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 156})),
+        13: g("inspector-central-excise", "eligible", person("st", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 154, "chest_cm": 80, "chest_expanded_cm": 85})),
+        14: g("si-cbi", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Sc."), profile={"gender": "female"})),
     },
     "pfrda-grade-a/2026": {
         1: g("general", "eligible", person("general", "1996-08-01", ed(PG, "M.Com", "Commerce")), cutoff="1996-08-01"),

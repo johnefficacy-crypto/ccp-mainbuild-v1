@@ -1234,15 +1234,441 @@
       "clause_ref": "Para 8.3.1",
       "explainer": "You need a Bachelor's degree in Statistics, Mathematics, Economics, Demography, Population Studies, Operation Research, IT, Computer Science/Engineering/Technology/Application, Data Science or AI.",
       "worked_example": "Harsh has a B.Sc. Mathematics: eligible. Isha has a B.A. History: not eligible for this post (other posts remain open)."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "4.1.2                    a subject of Nepal, or",
+      "clause_ref": "Para 4",
+      "explainer": "You must be a citizen of India, a subject of Nepal or Bhutan, or a person of Indian origin who migrated from one of the listed countries to settle permanently in India. Everyone except Indian citizens needs a certificate of eligibility from the Government of India before an offer of appointment. Tibetan refugees are not listed.",
+      "worked_example": "Pema, a subject of Bhutan, may sit the examination and is appointed only once her certificate of eligibility is issued; a Tibetan refugee may not apply."
+    },
+    {
+      "key": "physical_standard_inspector-central-excise",
+      "layer": "cycle",
+      "stream_key": "inspector-central-excise",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Height 5 cm (male) or 2.5 cm and weight 2 kg (female) also for Garhwalis, Assamese and Gorkhas."
+      },
+      "is_knockout": false,
+      "page_start": 116,
+      "page_end": 116,
+      "evidence_quote": "Height relaxable by 5 cm in the case of",
+      "clause_ref": "Annexure-XV A",
+      "explainer": "Measured by the department after selection, not at application. Male: height 157.5 cm; chest 81 cm fully expanded with at least 5 cm expansion (the expanded figure is not checked here). Female: height 152 cm, weight 48 kg. ST candidates get 5 cm (male) or 2.5 cm and 2 kg (female); the same relaxation for Garhwalis, Assamese and Gorkhas is not checked here. PwBD candidates must meet the same height, chest and weight.",
+      "worked_example": "Rakesh, General male, 156 cm tall, sees a blocking warning that he is below 157.5 cm; Lalit, ST male, 154 cm, meets the 152.5 cm ST standard."
+    },
+    {
+      "key": "physical_standard_inspector-preventive-officer",
+      "layer": "cycle",
+      "stream_key": "inspector-preventive-officer",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Height 5 cm (male) or 2.5 cm and weight 2 kg (female) also for Garhwalis, Assamese and Gorkhas."
+      },
+      "is_knockout": false,
+      "page_start": 116,
+      "page_end": 116,
+      "evidence_quote": "Height relaxable by 5 cm in the case of",
+      "clause_ref": "Annexure-XV A",
+      "explainer": "Measured by the department after selection, not at application. Male: height 157.5 cm; chest 81 cm fully expanded with at least 5 cm expansion (the expanded figure is not checked here). Female: height 152 cm, weight 48 kg. ST candidates get 5 cm (male) or 2.5 cm and 2 kg (female); the same relaxation for Garhwalis, Assamese and Gorkhas is not checked here. PwBD candidates must meet the same height, chest and weight.",
+      "worked_example": "Rakesh, General male, 156 cm tall, sees a blocking warning that he is below 157.5 cm; Lalit, ST male, 154 cm, meets the 152.5 cm ST standard."
+    },
+    {
+      "key": "physical_standard_inspector-examiner",
+      "layer": "cycle",
+      "stream_key": "inspector-examiner",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Height 5 cm (male) or 2.5 cm and weight 2 kg (female) also for Garhwalis, Assamese and Gorkhas."
+      },
+      "is_knockout": false,
+      "page_start": 116,
+      "page_end": 116,
+      "evidence_quote": "Height relaxable by 5 cm in the case of",
+      "clause_ref": "Annexure-XV A",
+      "explainer": "Measured by the department after selection, not at application. Male: height 157.5 cm; chest 81 cm fully expanded with at least 5 cm expansion (the expanded figure is not checked here). Female: height 152 cm, weight 48 kg. ST candidates get 5 cm (male) or 2.5 cm and 2 kg (female); the same relaxation for Garhwalis, Assamese and Gorkhas is not checked here. PwBD candidates must meet the same height, chest and weight.",
+      "worked_example": "Rakesh, General male, 156 cm tall, sees a blocking warning that he is below 157.5 cm; Lalit, ST male, 154 cm, meets the 152.5 cm ST standard."
+    },
+    {
+      "key": "physical_standard_inspector-cbn",
+      "layer": "cycle",
+      "stream_key": "inspector-cbn",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Height 5 cm (male) or 2.5 cm and weight 2 kg (female) also for Garhwalis, Assamese and Gorkhas."
+      },
+      "is_knockout": false,
+      "page_start": 116,
+      "page_end": 116,
+      "evidence_quote": "Height relaxable by 5 cm in the case of",
+      "clause_ref": "Annexure-XV A",
+      "explainer": "Measured by the department after selection, not at application. Male: height 157.5 cm; chest 81 cm fully expanded with at least 5 cm expansion (the expanded figure is not checked here). Female: height 152 cm, weight 48 kg. ST candidates get 5 cm (male) or 2.5 cm and 2 kg (female); the same relaxation for Garhwalis, Assamese and Gorkhas is not checked here. PwBD candidates must meet the same height, chest and weight.",
+      "worked_example": "Rakesh, General male, 156 cm tall, sees a blocking warning that he is below 157.5 cm; Lalit, ST male, 154 cm, meets the 152.5 cm ST standard."
+    },
+    {
+      "key": "physical_standard_sub-inspector-cbn",
+      "layer": "cycle",
+      "stream_key": "sub-inspector-cbn",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Height 5 cm (male) or 2.5 cm and weight 2 kg (female) also for Garhwalis, Assamese and Gorkhas."
+      },
+      "is_knockout": false,
+      "page_start": 116,
+      "page_end": 116,
+      "evidence_quote": "Height relaxable by 5 cm in the case of",
+      "clause_ref": "Annexure-XV A",
+      "explainer": "Measured by the department after selection, not at application. Male: height 157.5 cm; chest 81 cm fully expanded with at least 5 cm expansion (the expanded figure is not checked here). Female: height 152 cm, weight 48 kg. ST candidates get 5 cm (male) or 2.5 cm and 2 kg (female); the same relaxation for Garhwalis, Assamese and Gorkhas is not checked here. PwBD candidates must meet the same height, chest and weight.",
+      "worked_example": "Rakesh, General male, 156 cm tall, sees a blocking warning that he is below 157.5 cm; Lalit, ST male, 154 cm, meets the 152.5 cm ST standard."
+    },
+    {
+      "key": "physical_standard_si-cbi",
+      "layer": "cycle",
+      "stream_key": "si-cbi",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "min_chest_cm": 76
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 160,
+            "min_chest_cm": 76,
+            "categories": [
+              "st"
+            ]
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 150
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 145
+          }
+        ],
+        "relaxations_text": "Height 5 cm also for hillsmen who are not ST (not checked here)."
+      },
+      "is_knockout": false,
+      "page_start": 117,
+      "page_end": 117,
+      "evidence_quote": "B. Physical standards for the Post of Sub- Inspector in Central Bureau of Investigation:",
+      "clause_ref": "Annexure-XV B",
+      "explainer": "Measured by the department after selection. Height: men 165 cm, women 150 cm; chest (men only) 76 cm with expansion. Tribal candidates (ST) get 5 cm off the height. The eyesight standard is not checked here.",
+      "worked_example": "Sunita, General female, 149 cm tall, sees a blocking warning that she is below 150 cm."
+    },
+    {
+      "key": "physical_standard_si-nia",
+      "layer": "cycle",
+      "stream_key": "si-nia",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 170,
+            "min_chest_cm": 76
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "min_chest_cm": 76,
+            "categories": [
+              "st"
+            ]
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 150
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 145
+          }
+        ],
+        "relaxations_text": "Height 5 cm also for hillsmen who are not ST (not checked here)."
+      },
+      "is_knockout": false,
+      "page_start": 117,
+      "page_end": 117,
+      "evidence_quote": "C. Physical standards for the Post of Sub-Inspector in National Investigation Agency:",
+      "clause_ref": "Annexure-XV C",
+      "explainer": "Measured by the department after selection. Height: men 170 cm, women 150 cm; chest (men only) 76 cm with expansion. Tribal candidates (ST) get 5 cm off the height. The eyesight standard is not checked here.",
+      "worked_example": "Sunita, General female, 149 cm tall, sees a blocking warning that she is below 150 cm."
+    },
+    {
+      "key": "physical_standard_si-jio-ncb",
+      "layer": "cycle",
+      "stream_key": "si-jio-ncb",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 160,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5,
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "AS",
+              "ML",
+              "AR",
+              "MZ",
+              "MN",
+              "NL",
+              "TR",
+              "SK",
+              "LA",
+              "JK",
+              "AN",
+              "LD"
+            ]
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 147,
+            "regions": [
+              "AS",
+              "ML",
+              "AR",
+              "MZ",
+              "MN",
+              "NL",
+              "TR",
+              "SK",
+              "LA",
+              "JK",
+              "AN",
+              "LD"
+            ]
+          }
+        ],
+        "relaxations_text": "Height 5 cm for hillsmen and tribals of the listed states and UTs, and of Lahaul and Spiti and Pangi (Himachal Pradesh), which are not checked here."
+      },
+      "is_knockout": false,
+      "page_start": 117,
+      "page_end": 118,
+      "evidence_quote": "D. Physical standards for the Post of Sub-Inspector/ Junior Intelligence Officer in",
+      "clause_ref": "Annexure-XV D",
+      "explainer": "Measured by the department after selection. Height: men 165 cm, women 152 cm; chest (men only) 76 cm with 5 cm expansion. ST candidates from Assam, Meghalaya, Arunachal Pradesh, Mizoram, Manipur, Nagaland, Tripura, Sikkim, Ladakh, Jammu and Kashmir, Andaman and Nicobar Islands and Lakshadweep get 5 cm off the height. The eyesight standard is not checked here.",
+      "worked_example": "Sunita, General female, 149 cm tall, sees a blocking warning that she is below 152 cm."
     }
   ],
   "not_modelled": [
-    {
-      "clause_ref": "Para 4",
-      "page": 6,
-      "summary": "Citizen of India, subject of Nepal or Bhutan, or a person of Indian origin migrated from listed countries (with an eligibility certificate).",
-      "reason": "Not authored: nationality is compared as exact text."
-    },
     {
       "clause_ref": "Para 4.3",
       "page": 6,
@@ -1253,25 +1679,25 @@
       "clause_ref": "Para 5.2 (codes 10-13)",
       "page": 7,
       "summary": "Group 'C' posts only: Central Govt civilian employees with 3 years' service up to age 40 (SC/ST 45); widows/divorced/judicially separated women not remarried up to 35 (SC/ST 40).",
-      "reason": "These are absolute age ceilings for Group C posts, not year relaxations; the profile does not hold service or marital status."
+      "reason": "These are absolute Group C age ceilings (years of service, or widowed/divorced/judicially separated women not remarried), not year relaxations; age_relaxation holds years, and marital_status (D16) is a requirement, not a relaxation condition."
     },
     {
       "clause_ref": "Para 5.6-5.9",
       "page": 8,
       "summary": "ESM status rules: must acquire ESM status within one year of 22-06-2027; non-graduate ESM need 15 years' service; dependants of ESM get no relaxation.",
-      "reason": "Not captured by the ESM flag."
+      "reason": "Expressible under D24 only by adding a field to an existing verified rule (min_service_years and release_modes on the ESM age_relaxation rows; the 15-year rule for non-graduate ESM and the dependants exclusion stay unexpressible); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para 8.1.2-8.1.3",
       "page": 15,
       "summary": "AAO (State Cadre) and AAccO (State Cadre) also need proficiency in the State's regional/official language at matriculation level.",
-      "reason": "Language proficiency is not captured; the explainer of the graduation rule names it."
+      "reason": "language_requirement (D21) names one language; the State's language depends on the cadre State allotted later, so no fixed language can be authored."
     },
     {
       "clause_ref": "Para 8.2.1 (first limb)",
       "page": 16,
       "summary": "JSO: any Bachelor's with at least 60% marks in Mathematics at 12th standard.",
-      "reason": "Subject-level marks in a different (Class 12) record cannot be expressed; the record's percentage is the aggregate. Left out (fail-closed)."
+      "reason": "subject_requirement (D17) is a separate knockout rule, not a branch of the JSO qualification_combination, so it cannot be one side of the OR; Class 12 subject marks are not stored either."
     },
     {
       "clause_ref": "Para 8.1.1.2",
@@ -1283,7 +1709,7 @@
       "clause_ref": "Para 2 Note-II; Annexures XV-XVI",
       "page": 4,
       "summary": "Physical and medical standards for Inspector, SI and similar posts.",
-      "reason": "Not an eligibility input the engine evaluates."
+      "reason": "ELIG-PACK-REFRESH authors the Annexure-XV height, chest and weight standards as physical_standard (D18) rows on the eight posts. Still not authored: the eyesight standards (Annexure-XV B-D), the CBIC physical tests (walking/cycling) and Annexure-XVI (BRO, not a separate post)."
     },
     {
       "clause_ref": "Para 3.1",
