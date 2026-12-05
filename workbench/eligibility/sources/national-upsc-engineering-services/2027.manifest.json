@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-upsc-engineering-services",
+  "cycle_year": 2027,
+  "official_url": "https://www.upsc.gov.in/uploads/2026/09/Notif-ESEP-2027-Engl-160926.pdf",
+  "pdf_filename": "upsc-ese-2027.pdf",
+  "pdf_sha256": "21ac2a089af079ab4f30c29d26c00e3eb8cd9979ca4d79e2b7cb75595dd94726",
+  "page_count": 62,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-06",
+  "server_text_path": "workbench/eligibility/sources/national-upsc-engineering-services/2027.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

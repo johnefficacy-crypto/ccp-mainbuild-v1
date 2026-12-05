@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-upsc-national-defence-academy-naval-academy-nda-na",
+  "cycle_year": 2027,
+  "official_url": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+  "pdf_filename": "nda-na-2027-i.pdf",
+  "pdf_sha256": "6afd06e833c9482eb091cbf9aa856410db8a34d7bb9c78dba4daf3c6b6324698",
+  "page_count": 42,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-06",
+  "server_text_path": "workbench/eligibility/sources/national-upsc-national-defence-academy-naval-academy-nda-na/2027.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

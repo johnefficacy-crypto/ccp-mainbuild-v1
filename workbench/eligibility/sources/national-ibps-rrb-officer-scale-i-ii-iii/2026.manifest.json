@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ibps-rrb-officer-scale-i-ii-iii",
+  "cycle_year": 2026,
+  "official_url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf",
+  "pdf_filename": "ibps-rrb-2026.pdf",
+  "pdf_sha256": "ae98e1b38b87281940c6ecdfad643f5c73d2656ad7881751253e8730247e269e",
+  "page_count": 76,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-06",
+  "server_text_path": "workbench/eligibility/sources/national-ibps-rrb-officer-scale-i-ii-iii/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
