@@ -1,7 +1,7 @@
 ## Summary
 When a newer notification is out but none of its eligibility rules is verified yet, the eligibility page now says so above the verdict. It names the notification the answer is based on, and the verdict is worded "Likely …". Nothing from the unverified cycle is shown except its name, date and official link.
 
-Stacked on ELIG-FIX-2 (johnefficacy-crypto/ccp-mainbuild-v1#1269), which is stacked on ELIG-UI-1 (johnefficacy-crypto/ccp-mainbuild-v1#1265). The page and the requirements endpoint exist only on those branches, and this PR touches the same evaluator and requirements paths.
+Based on `main`. Its prerequisites ELIG-UI-1 (johnefficacy-crypto/ccp-mainbuild-v1#1265) and ELIG-FIX-2 (johnefficacy-crypto/ccp-mainbuild-v1#1272, a re-land of #1269) are merged.
 
 ## Problem / Gap Addressed
 Between notifications the page answers from the latest verified cycle (ELIG-D12). Once a new notification is out and its rules are not verified, the page kept showing the previous cycle's answer, with no notice, while aspirants were applying.
@@ -22,6 +22,8 @@ Between notifications the page answers from the latest verified cycle (ELIG-D12)
 - [x] No pack data or migration changed. No rule or value from the new cycle is read into a payload.
 
 ## Remaining Work / Intentionally Deferred
+Three decisions were reviewed and accepted: the learner banner shows only for a verified newer cycle; the summary makes one extra cached `exam_cycles` read; and the banner can be up to 10 minutes stale.
+
 - The summary now reads `exam_cycles` once more, concurrently with the other reads. The read is TTL-cached (10 min) like the rules and cleared by `invalidate_eligibility_rules_cache`. That read is needed because the cycle-rule read cannot see a cycle that has no verified rules. The two read-count assertions (ELIG-1 and ELIG-2 fixtures) now expect exactly one `exam_cycles` read instead of none.
 - The cache means a demoted or cancelled new cycle can stay in the banner for up to 10 minutes. Verifying the new cycle's rules takes effect at once, because the cycle-rule read stays fresh.
 - graphify is not installed in this environment, so `graphify update .` was not run. The corpus shape is unchanged.
