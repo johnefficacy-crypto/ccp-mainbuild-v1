@@ -10,7 +10,7 @@ const FIELD_TARGET = {
   gender: ["identity", null],
   category: ["reservation", null],
   pwbd_status: ["reservation", null],
-  nationality: ["reservation", null],
+  nationality: ["eligibility-details", "elig-nationality_status"],
   education: ["education", null],
   education_level: ["education", null],
   education_percentage: ["education", null],

@@ -1,6 +1,7 @@
-"""ELIG-UI-AUDIT — the profile endpoints behind the "Eligibility details"
-section: domicile and state category on /eligibility-details, the controlled
-lists on /eligibility-options, and PUT /me keeping an RPwD Act type."""
+"""ELIG-UI-AUDIT (+ FIX-1) — the profile endpoints behind the "Eligibility
+details" section: domicile and state category on /eligibility-details, the
+controlled lists on /eligibility-options, and the migration-323 columns
+(state_category, pwbd_disability_type) that stop sharing sub_category / pwd_type."""
 from __future__ import annotations
 
 import asyncio
@@ -11,6 +12,9 @@ from pydantic import ValidationError
 
 from app.api import canonical
 from app.eligibility import experience as vocab
+from app.exam_eligibility import evaluator as ev
+from app.exam_eligibility import public_rules, schema2
+from app.exam_eligibility.cycle_semantics import evaluate_cycle_stream
 from tests.persona_questions._stub import SBStub
 
 U = {"id": "u1", "email": "a@example.com"}
@@ -64,19 +68,6 @@ def test_a_legacy_snake_case_domicile_reads_as_its_code(api):
     assert _run(canonical.get_eligibility_details(U))["item"]["domicile_state"] == "UP"
 
 
-def test_state_category_lives_in_sub_category_and_never_clears_an_obc_sub_category(api):
-    sb, _ = api
-    _put(state_category="sebc")
-    assert sb.db["aspirant_reservations"][0]["sub_category"] == "sebc"
-    assert _run(canonical.get_eligibility_details(U))["item"]["state_category"] == "sebc"
-    _put(state_category=None)
-    assert sb.db["aspirant_reservations"][0]["sub_category"] is None
-    sb.db["aspirant_reservations"][0]["sub_category"] = "ncl"
-    assert _run(canonical.get_eligibility_details(U))["item"]["state_category"] is None
-    _put(state_category=None)
-    assert sb.db["aspirant_reservations"][0]["sub_category"] == "ncl"
-
-
 def test_state_category_needs_a_category_first(api):
     with pytest.raises(HTTPException) as exc:
         _put({"id": "u3", "email": "c@example.com"}, state_category="sebc")
@@ -88,12 +79,6 @@ def test_state_category_needs_a_category_first(api):
 def test_bad_domicile_or_state_category_is_rejected(bad):
     with pytest.raises(ValidationError):
         canonical.EligibilityDetailsIn(**bad)
-
-
-def test_a_legacy_pwbd_status_word_is_not_returned_as_a_type(api):
-    sb, _ = api
-    sb.db["aspirant_reservations"].append({"id": "r", "user_id": "u1", "category": "obc", "pwd_type": "orthopedic"})
-    assert _run(canonical.get_eligibility_details(U))["item"]["pwd_type"] is None
 
 
 def test_options_come_from_the_shared_lists(api):
@@ -117,39 +102,7 @@ def test_state_schemes_come_from_verified_state_rules_only(api):
     assert next(c for c in schemes["MH"] if c["value"] == "sebc")["label"] == "SEBC"
 
 
-def test_profile_save_keeps_an_rpwd_type_while_pwbd(api, monkeypatch):
-    sb, _ = api
-    sb.db["aspirant_reservations"].append({"id": "r", "user_id": "u1", "category": "obc", "pwd_type": "OL"})
-    monkeypatch.setattr(canonical, "_ensure_profile_row", lambda *_a, **_k: {})
-    _run(canonical.update_profile(canonical.ProfileUpdate(pwbd_status="orthopedic"), U))
-    row = sb.db["aspirant_reservations"][0]
-    assert row["pwd_type"] == "OL" and row["is_pwd"] is True
-    _run(canonical.update_profile(canonical.ProfileUpdate(pwbd_status="none"), U))
-    assert sb.db["aspirant_reservations"][0]["pwd_type"] == "none"
-
-
-def test_profile_shows_the_chosen_status_not_the_type():
-    out = canonical._assemble_profile_payload({"pwbd_status": "orthopedic"}, {}, {}, {}, {"pwd_type": "OL"})
-    assert out["pwbd_status"] == "orthopedic"
-    out = canonical._assemble_profile_payload({"pwbd_status": "orthopedic"}, {}, {}, {}, {"pwd_type": "visual"})
-    assert out["pwbd_status"] == "visual"
-
-
-def test_profile_save_with_an_empty_obc_sub_category_keeps_a_state_category(api, monkeypatch):
-    sb, _ = api
-    sb.db["aspirant_reservations"].append({"id": "r", "user_id": "u1", "category": "obc", "sub_category": "sebc"})
-    monkeypatch.setattr(canonical, "_ensure_profile_row", lambda *_a, **_k: {})
-    _run(canonical.update_profile(canonical.ProfileUpdate(sub_category=""), U))
-    assert sb.db["aspirant_reservations"][0]["sub_category"] == "sebc"
-    sb.db["aspirant_reservations"][0]["sub_category"] = "ncl"
-    _run(canonical.update_profile(canonical.ProfileUpdate(sub_category=""), U))
-    assert sb.db["aspirant_reservations"][0]["sub_category"] is None
-
-
 # ── U6: display lines the eligibility page shows (never computed there) ─────
-
-from app.exam_eligibility import public_rules, schema2  # noqa: E402
-
 
 def test_exclusive_groups_get_a_plain_line_and_other_limits_keep_theirs():
     rbi = {"rule_type": "application_limit", "value_json": {"max_streams": 2, "exclusive_groups": [["depr", "dsim"]]}}
@@ -169,3 +122,95 @@ def test_course_duration_and_cross_record_notes():
     assert schema2.qualification_notes(plain) == []
     assert public_rules._shape({**qc, "id": "q"}, {}, None)["notes"] == schema2.qualification_notes(qc)
     assert "notes" not in public_rules._shape({**plain, "id": "p"}, {}, None)
+
+
+# ── FIX-1: migration 323 columns ────────────────────────────────────────────
+
+_CYCLE = {"notification_date": "2026-12-01", "status": "open", "reviewer_status": "verified",
+          "cutoff_date": "2026-08-01"}
+
+
+def _rule(rule_type, value_json, **extra):
+    return {"id": rule_type + str(len(str(value_json))), "rule_type": rule_type, "scope": "all", "stream_id": None,
+            "value_json": value_json, "value_num": None, "value_text": None, "is_knockout": True,
+            "clause_ref": "Para 4 (synthetic)", "reviewer_status": "verified", **extra}
+
+
+_WINDOW = _rule("dob_window", {"born_on_or_after": "1997-08-02", "born_on_or_before": "2006-08-01",
+                               "age_as_on": "2026-08-01"})
+_OBC_3 = _rule("age_relaxation", {"kind": "category", "category": "obc", "years": 3,
+                                  "requires_reserved_posts": False, "cumulative_with_category": False,
+                                  "method": "standard"})
+_NTB_5 = _rule("age_relaxation", {"kind": "category", "category": "nt_b", "years": 5,
+                                  "requires_reserved_posts": False, "cumulative_with_category": False,
+                                  "method": "standard"})
+_MH_SCHEME = _rule("category_scheme", {**_MH})
+
+
+def _save_obc_ncl_with_state_category(sb, monkeypatch):
+    monkeypatch.setattr(canonical, "_ensure_profile_row", lambda *_a, **_k: {})
+    _run(canonical.update_profile(canonical.ProfileUpdate(category="obc", sub_category="ncl"), U))
+    _put(domicile_state="MH", state_category="nt_b")
+    # A later profile save (the form sends the OBC sub-category every time).
+    _run(canonical.update_profile(canonical.ProfileUpdate(category="obc", sub_category="ncl"), U))
+
+
+def test_state_category_and_obc_ncl_live_in_their_own_columns(api, monkeypatch):
+    sb, _ = api
+    _save_obc_ncl_with_state_category(sb, monkeypatch)
+    row = sb.db["aspirant_reservations"][0]
+    assert (row["sub_category"], row["state_category"]) == ("ncl", "nt_b")
+    assert _run(canonical.get_eligibility_details(U))["item"]["state_category"] == "nt_b"
+    _put(state_category=None)
+    row = sb.db["aspirant_reservations"][0]
+    assert (row["sub_category"], row["state_category"]) == ("ncl", None)
+
+
+def test_maharashtra_obc_ncl_keeps_both_and_gets_the_obc_relaxation_in_a_central_exam(api, monkeypatch):
+    sb, _ = api
+    _save_obc_ncl_with_state_category(sb, monkeypatch)
+    sb.db["profiles"][0].update({"date_of_birth": "1995-06-01", "gender": "male"})
+    profile = ev._load_user_profile(sb, "u1")
+    assert (profile["sub_category"], profile["state_category"]) == ("ncl", "nt_b")
+    assert profile["category"] == "obc"
+    # Central exam (no category_scheme): born 1995-06-01 needs the OBC +3.
+    central = evaluate_cycle_stream([_WINDOW, _OBC_3], profile, cycle=_CYCLE)
+    assert central["status"] == "eligible", central
+    assert not evaluate_cycle_stream([_WINDOW], profile, cycle=_CYCLE)["status"] == "eligible"
+    # A Maharashtra-scheme exam reads the state category instead.
+    state = evaluate_cycle_stream([_WINDOW, _MH_SCHEME, _NTB_5], profile, cycle=_CYCLE)
+    assert state["status"] == "eligible", state
+    assert any("NT(B)" in e for e in state["explanations"])
+
+
+def test_pwbd_status_survives_saving_a_disability_type(api, monkeypatch):
+    sb, _ = api
+    monkeypatch.setattr(canonical, "_ensure_profile_row", lambda *_a, **_k: {})
+    _run(canonical.update_profile(canonical.ProfileUpdate(pwbd_status="orthopedic"), U))
+    _put(pwd_type="one leg")
+    row = sb.db["aspirant_reservations"][0]
+    assert (row["pwd_type"], row["is_pwd"], row["pwbd_disability_type"]) == ("orthopedic", True, "OL")
+    assert _run(canonical.get_eligibility_details(U))["item"]["pwd_type"] == "OL"
+    assembled = canonical._assemble_profile_payload({}, {}, {}, {}, row)
+    assert assembled["pwbd_status"] == "orthopedic"
+    # The form saves the status again: the type stays.
+    _run(canonical.update_profile(canonical.ProfileUpdate(pwbd_status="orthopedic"), U))
+    assert sb.db["aspirant_reservations"][0]["pwbd_disability_type"] == "OL"
+    # Removing the type leaves the status.
+    _put(pwd_type=None)
+    row = sb.db["aspirant_reservations"][0]
+    assert (row["pwd_type"], row["is_pwd"], row["pwbd_disability_type"]) == ("orthopedic", True, None)
+    # Not PwBD any more: no type is kept.
+    _put(pwd_type="LV")
+    _run(canonical.update_profile(canonical.ProfileUpdate(pwbd_status="none"), U))
+    assert sb.db["aspirant_reservations"][0]["pwbd_disability_type"] is None
+
+
+def test_evaluator_reads_the_disability_type_column(api):
+    sb, _ = api
+    sb.db["aspirant_reservations"].append({"id": "r", "user_id": "u1", "category": "obc", "is_pwd": True,
+                                           "pwd_type": "orthopedic", "pwbd_disability_type": "OL"})
+    profile = ev._load_user_profile(sb, "u1")
+    rule = _rule("pwbd_suitability", {"suitable": ["OA", "OL"]})
+    assert schema2.pwbd_suitability([rule], {**profile, "pwbd_status": "orthopedic"})[0] == "pass"
+    assert schema2.pwbd_suitability([rule], {"pwd_type": "orthopedic"})[0] == "missing"

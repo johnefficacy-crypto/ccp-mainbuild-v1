@@ -158,7 +158,9 @@ def resolve_scheme(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> d
             f"You are not domiciled in {name}, so you are treated as {category_label(nd)} for age "
             f"relaxation and reserved posts{cite(rule)}.")
         return out
-    sub = _norm(profile.get("sub_category"))
+    # Migration 323: aspirant_reservations.state_category, never the OBC
+    # sub-category (sub_category), so an OBC-NCL aspirant keeps both.
+    sub = _norm(profile.get("state_category"))
     if sub in cats:
         out["category"] = sub
         out["explanations"].append(
@@ -228,7 +230,7 @@ _PWBD_WORDS = {
 
 
 def pwbd_code(value: Any) -> str | None:
-    """``aspirant_reservations.pwd_type`` normalised to an RPwD Act sub-code
+    """``aspirant_reservations.pwbd_disability_type`` (or a legacy ``pwd_type``) normalised to an RPwD Act sub-code
     (B, LV, D, HH, OA, …) or a category letter (a–e)."""
     if value is None:
         return None
@@ -256,7 +258,9 @@ def pwbd_suitability(rules: list[dict[str, Any]], profile: Mapping[str, Any]) ->
     rule = rows[0]
     suitable = list(_value(rule).get("suitable") or [])
     listed = ", ".join(suitable)
-    code = pwbd_code(profile.get("pwd_type"))
+    # Migration 323: aspirant_reservations.pwbd_disability_type; a legacy PwBD
+    # status word in pwd_type ("visual") still reads as its category letter.
+    code = pwbd_code(profile.get("pwbd_disability_type")) or pwbd_code(profile.get("pwd_type"))
     if code is None:
         return "missing", (f"Add your disability type: this post is identified as suitable only for "
                            f"{listed}{cite(rule)}.")

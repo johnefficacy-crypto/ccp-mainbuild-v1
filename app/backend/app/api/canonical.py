@@ -801,12 +801,8 @@ def _assemble_profile_payload(
     assembled["state"] = assembled.get("domicile_state")
     assembled["category"] = reservations.get("category") or assembled.get("category")
     assembled["sub_category"] = reservations.get("sub_category")
-    # ELIG-UI-AUDIT: an RPwD Act type (written by PUT /eligibility-details)
-    # is not a PwBD *status*; the status the aspirant chose is shown instead.
-    pwd_type = reservations.get("pwd_type")
     assembled["pwbd_status"] = (
-        (assembled.get("pwbd_status") if _is_rpwd_type(pwd_type) else None)
-        or pwd_type
+        reservations.get("pwd_type")
         or reservations.get("disability_code")
         or assembled.get("pwbd_status")
     )
@@ -945,20 +941,15 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
     if patch.get("category") is not None:
         reservations_payload["category"] = patch.get("category")
     if "sub_category" in patch:
-        sub_category = patch.get("sub_category") or None
-        # ELIG-UI-AUDIT: "" clears the OBC sub-category only. A state
-        # reservation category (PUT /eligibility-details) shares the column
-        # and is not cleared from here.
-        if sub_category is not None or _stored_sub_category(supabase, user["id"]) in (None, *_CENTRAL_SUB_CATEGORIES):
-            reservations_payload["sub_category"] = sub_category
+        reservations_payload["sub_category"] = patch.get("sub_category") or None
     if patch.get("pwbd_status") is not None:
         pwbd_status = patch.get("pwbd_status")
         is_pwd = bool(pwbd_status and pwbd_status != "none")
+        reservations_payload["pwd_type"] = pwbd_status
         reservations_payload["is_pwd"] = is_pwd
-        # ELIG-UI-AUDIT: keep an RPwD Act type saved through
-        # PUT /eligibility-details while the aspirant stays PwBD; "none" clears it.
-        if not (is_pwd and not _is_rpwd_type(pwbd_status) and _is_rpwd_type(_stored_pwd_type(supabase, user["id"]))):
-            reservations_payload["pwd_type"] = pwbd_status
+        if not is_pwd:
+            # Not PwBD: no disability type is kept (migration 323 column).
+            reservations_payload["pwbd_disability_type"] = None
     if patch.get("ex_serviceman") is not None:
         reservations_payload["is_ex_serviceman"] = patch.get("ex_serviceman")
     if reservations_payload:
@@ -1343,11 +1334,17 @@ class EligibilityDetailsIn(BaseModel):
         return v
 
 
-#: aspirant_reservations.sub_category values that are the central OBC
-#: sub-category (PUT /me), not a state reservation category.
+#: The central OBC sub-category values (aspirant_reservations.sub_category,
+#: PUT /me); never a state reservation category.
 _CENTRAL_SUB_CATEGORIES = ("ncl", "creamy_layer")
 _DETAIL_PROFILE_FIELDS = ("marital_status", "nationality_status")
-_DETAIL_RESERVATION_FIELDS = ("esm_service_years", "esm_release_mode", "pwd_type")
+#: API field → aspirant_reservations column. Migration 323 gave the D20 state
+#: category and the D23 disability type their own columns, so sub_category and
+#: pwd_type keep their PUT /me meanings (OBC sub-category, PwBD status).
+_DETAIL_RESERVATION_COLUMNS = {
+    "esm_service_years": "esm_service_years", "esm_release_mode": "esm_release_mode",
+    "pwd_type": "pwbd_disability_type", "state_category": "state_category",
+}
 
 
 def _state_code(value: Any) -> str | None:
@@ -1358,40 +1355,18 @@ def _state_code(value: Any) -> str | None:
     return state_code(str(value).replace("_", " ")) if value is not None else None
 
 
-def _is_rpwd_type(value: Any) -> bool:
-    """An RPwD Act category letter or sub-code, as /eligibility-details stores."""
-    return value in PWBD_CODES
-
-
-def _stored_sub_category(sb: Any, user_id: str) -> Any:
-    rows = _safe(lambda: sb.table("aspirant_reservations").select("sub_category").eq("user_id", user_id)
-                 .limit(1).execute().data, default=[]) or [{}]
-    return rows[0].get("sub_category")
-
-
-def _stored_pwd_type(sb: Any, user_id: str) -> Any:
-    rows = _safe(lambda: sb.table("aspirant_reservations").select("pwd_type").eq("user_id", user_id)
-                 .limit(1).execute().data, default=[]) or [{}]
-    return rows[0].get("pwd_type")
-
-
 @router_profile.get("/eligibility-details")
 async def get_eligibility_details(user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     prof = _safe(lambda: sb.table("profiles").select("marital_status, nationality_status, domicile_state")
                  .eq("id", user["id"]).limit(1).execute().data, default=[]) or [{}]
-    res = _safe(lambda: sb.table("aspirant_reservations")
-                .select("esm_service_years, esm_release_mode, pwd_type, sub_category")
+    res = _safe(lambda: sb.table("aspirant_reservations").select(", ".join(_DETAIL_RESERVATION_COLUMNS.values()))
                 .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or [{}]
     loc = _safe(lambda: sb.table("aspirant_location").select("state").eq("user_id", user["id"])
                 .limit(1).execute().data, default=[]) or [{}]
-    sub = res[0].get("sub_category")
     item = {**{k: prof[0].get(k) for k in _DETAIL_PROFILE_FIELDS},
-            **{k: res[0].get(k) for k in _DETAIL_RESERVATION_FIELDS}}
-    # The legacy PwBD status words ("orthopedic") are not a type.
-    item["pwd_type"] = item["pwd_type"] if _is_rpwd_type(item["pwd_type"]) else None
+            **{k: res[0].get(col) for k, col in _DETAIL_RESERVATION_COLUMNS.items()}}
     item["domicile_state"] = _state_code(loc[0].get("state") or prof[0].get("domicile_state"))
-    item["state_category"] = sub if sub and sub not in _CENTRAL_SUB_CATEGORIES else None
     return {"item": item}
 
 
@@ -1401,15 +1376,9 @@ async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = De
     data = body.model_dump(mode="json")
     sent = body.model_fields_set
     prof = {k: data[k] for k in _DETAIL_PROFILE_FIELDS if k in sent}
-    res = {k: data[k] for k in _DETAIL_RESERVATION_FIELDS if k in sent}
+    res = {col: data[k] for k, col in _DETAIL_RESERVATION_COLUMNS.items() if k in sent}
     if "domicile_state" in sent:
         prof["domicile_state"] = data["domicile_state"]
-    if "state_category" in sent:
-        # Clearing the state category never clears an OBC sub-category.
-        current = _safe(lambda: sb.table("aspirant_reservations").select("sub_category")
-                        .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or [{}]
-        if data["state_category"] is not None or current[0].get("sub_category") not in _CENTRAL_SUB_CATEGORIES:
-            res["sub_category"] = data["state_category"]
     if res:
         # aspirant_reservations.category is NOT NULL: a first row takes the
         # profile's category; with none recorded there is nothing to attach to.
@@ -1433,10 +1402,7 @@ async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = De
         _upsert_user_scoped_row(sb, "aspirant_reservations", user["id"], res)
     if prof or res:
         enqueue_eligibility_recompute(sb, user["id"], "profile.eligibility_details_updated")
-    out = {**prof, **{k: v for k, v in res.items() if k in _DETAIL_RESERVATION_FIELDS}}
-    if "state_category" in sent:
-        out["state_category"] = data["state_category"]
-    return {"item": out}
+    return {"item": {**prof, **{k: data[k] for k in _DETAIL_RESERVATION_COLUMNS if k in sent}}}
 
 
 # ── ELIG-UI-AUDIT U2: the controlled lists the profile forms offer ──────────

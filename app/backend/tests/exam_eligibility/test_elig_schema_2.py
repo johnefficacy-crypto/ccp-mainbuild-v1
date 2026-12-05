@@ -208,7 +208,7 @@ OLD = "1994-01-01"  # needs a relaxation of at least 4 years
 
 def test_d20_non_domicile_is_evaluated_as_open():
     rules = [MH_SCHEME, _relax("category", 5, "obc")]
-    v = _judge(rules, _person(category="obc", sub_category="obc", domicile_state="Karnataka",
+    v = _judge(rules, _person(category="obc", state_category="obc", domicile_state="Karnataka",
                               date_of_birth=OLD))
     assert v["status"] == "not_eligible"
     assert any("treated as Open" in e for e in v["explanations"])
@@ -216,7 +216,7 @@ def test_d20_non_domicile_is_evaluated_as_open():
 
 def test_d20_domiciled_state_category_gets_the_relaxation():
     rules = [MH_SCHEME, _relax("category", 5, "nt_b")]
-    v = _judge(rules, _person(category="obc", sub_category="nt_b", domicile_state="MH", date_of_birth=OLD))
+    v = _judge(rules, _person(category="obc", state_category="nt_b", domicile_state="MH", date_of_birth=OLD))
     assert v["status"] == "eligible"
     assert any("NT(B) age relaxation of 5 years applied." in e for e in v["explanations"])
 
@@ -225,7 +225,7 @@ def test_d20_missing_state_category_or_domicile_makes_the_relaxation_conditional
     rules = [MH_SCHEME, _relax("category", 5, "nt_b")]
     v = _judge(rules, _person(domicile_state="MH", date_of_birth=OLD))
     assert v["status"] == "conditional" and v["missing_fields"] == ["state_category"]
-    w = _judge(rules, _person(sub_category="nt_b", date_of_birth=OLD))
+    w = _judge(rules, _person(state_category="nt_b", date_of_birth=OLD))
     assert w["status"] == "conditional" and w["missing_fields"] == ["domicile_state"]
 
 
@@ -475,7 +475,7 @@ MPSC_RULES = [
 
 
 def test_fixture_mpsc_style():
-    who = {"category": "obc", "sub_category": "obc", "date_of_birth": "1995-06-01", "gender": "female",
+    who = {"category": "obc", "state_category": "obc", "date_of_birth": "1995-06-01", "gender": "female",
            "domicile_state": "Karnataka", "education_records": [_grad()]}
     v = evaluate_cycle_stream(MPSC_RULES, who, cycle=_CYCLE, stream_scoped=True)
     assert v["status"] == "conditional"
