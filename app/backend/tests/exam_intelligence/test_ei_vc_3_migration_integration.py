@@ -63,9 +63,13 @@ pytestmark = pytest.mark.skipif(
 
 _STUB = r"""
 create extension if not exists pgcrypto;
-do $$ begin create role anon; exception when duplicate_object then null; end $$;
-do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
-do $$ begin create role service_role; exception when duplicate_object then null; end $$;
+-- Roles are cluster-global and shared by every integration harness on the CI
+-- server: create them with the attributes the other harnesses (and production)
+-- use, or a later suite's CREATE ROLE hits duplicate_object and runs with a
+-- service_role that cannot bypass RLS (MAIN-FIX-1).
+do $$ begin create role anon login; exception when duplicate_object then null; end $$;
+do $$ begin create role authenticated login; exception when duplicate_object then null; end $$;
+do $$ begin create role service_role login bypassrls; exception when duplicate_object then null; end $$;
 create schema if not exists auth;
 create table auth.users (id uuid primary key default gen_random_uuid(), raw_app_meta_data jsonb default '{}');
 create or replace function auth.uid() returns uuid language sql as $fn$ select null::uuid $fn$;
