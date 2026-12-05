@@ -1,0 +1,12 @@
+{
+  "exam_slug": "upsc-cse",
+  "cycle_year": 2025,
+  "official_url": null,
+  "pdf_filename": "upsc-cse_2025_marks_notice.pdf",
+  "pdf_sha256": "69b197fd750b6c6a68e0c93a4b640a0698f09c0de40f337370055b9cd6c32da0",
+  "page_count": 2,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/upsc-cse/2025-marks-notice.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

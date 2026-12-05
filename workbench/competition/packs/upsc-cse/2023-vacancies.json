@@ -1,0 +1,32 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2023
+  },
+  "source": {
+    "pdf_sha256": "d9811848dfe83c616f5b1600d6e56ff699075fdd1afc7b7c547fd0376e2eb690",
+    "document_kind": "final_result",
+    "title": "PIB press note – Civil Services (Main) Examination, 2023 – reserve list",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2023-reserve-list-press-note.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2023-reserve-list-press-note.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 1143,
+      "breakdown_complete": false,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1143,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Civil Services Examination, 2023 was declared vide Press Note dated 16.04.2024 recommending 1016 candidates in order of merit for appointment to IAS, IFS, IPS and certain other Central Services, Group ‘A’ and Group ‘B’ against 1143 vacancies."
+        }
+      ]
+    }
+  ]
+}

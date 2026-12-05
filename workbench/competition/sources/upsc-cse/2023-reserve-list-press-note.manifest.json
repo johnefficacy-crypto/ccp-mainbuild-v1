@@ -1,0 +1,12 @@
+{
+  "exam_slug": "upsc-cse",
+  "cycle_year": 2023,
+  "official_url": null,
+  "pdf_filename": "upsc-cse_2023_reserve_list_press_note.pdf",
+  "pdf_sha256": "d9811848dfe83c616f5b1600d6e56ff699075fdd1afc7b7c547fd0376e2eb690",
+  "page_count": 6,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/upsc-cse/2023-reserve-list-press-note.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
