@@ -19,7 +19,9 @@ verified cycle's (changed-rule flags).
 from __future__ import annotations
 
 import json
+from datetime import date, datetime
 from typing import Any, Iterable, Mapping
+from zoneinfo import ZoneInfo
 
 CURRENT_CYCLE_STATUSES: tuple[str, ...] = ("expected", "open", "active")
 FALLBACK_CYCLE_STATUS = "completed"
@@ -75,6 +77,65 @@ def previous_cycle(
         and cycle_order_key(c) < pivot
     ]
     return max(older, key=cycle_order_key) if older else None
+
+
+# ── pending newer cycle (ELIG-UI-2) ─────────────────────────────────────────
+
+_IST = ZoneInfo("Asia/Kolkata")
+
+
+def today_ist() -> date:
+    return datetime.now(_IST).date()
+
+
+def _day(value: Any) -> str:
+    return str(value or "")[:10]
+
+
+def _is_newer(cycle: Mapping[str, Any], than: Mapping[str, Any]) -> bool:
+    """Later notification date; the later year when either date is missing."""
+    a, b = _day(cycle.get("notification_date")), _day(than.get("notification_date"))
+    if a and b:
+        return a > b
+    try:
+        return int(cycle.get("year")) > int(than.get("year"))
+    except (TypeError, ValueError):
+        return False
+
+
+def pending_newer_cycle(
+    cycles: Iterable[Mapping[str, Any]],
+    governing: Mapping[str, Any] | None,
+    cycle_ids_with_rules: Iterable[Any],
+    *,
+    today: date | None = None,
+    require_verified_cycle: bool = True,
+) -> dict[str, Any] | None:
+    """The newest notified cycle of the same exam that is newer than
+    ``governing`` and has no verified eligibility rules yet, or ``None``.
+
+    A cycle counts when its status is expected / open / active, its
+    ``notification_date`` is on or before ``today`` (Asia/Kolkata) — a
+    calendar-only cycle with a future date never counts — it is newer than the
+    governing cycle, and none of its eligibility rules is verified. Learner
+    payloads pass only verified cycle rows (``require_verified_cycle``): the
+    cycle's name, date and URL are shown, never any of its rules.
+    """
+    if governing is None:
+        return None
+    cutoff = (today or today_ist()).isoformat()
+    with_rules = {str(c) for c in cycle_ids_with_rules}
+    found = [
+        dict(c) for c in cycles
+        if c.get("status") in CURRENT_CYCLE_STATUSES
+        and (not require_verified_cycle or c.get("reviewer_status") == "verified")
+        and str(c.get("id")) != str(governing.get("id"))
+        and str(c.get("id")) not in with_rules
+        and _day(c.get("notification_date"))
+        and _day(c.get("notification_date")) <= cutoff
+        and _is_newer(c, governing)
+    ]
+    return max(found, key=cycle_order_key) if found else None
 
 
 def basis_cycle(cycle: Mapping[str, Any] | None) -> dict[str, Any] | None:

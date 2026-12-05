@@ -566,14 +566,15 @@ def test_streamed_and_streamless_exams_resolve_in_one_summary_without_extra_read
     assert out["coverage"] == {"verified_exam_count": 2}
 
     # One cycle-rule read carries both exams' rules and their cycles; the
-    # cycle trust gate is embedded, so exam_cycles is never read separately.
+    # cycle trust gate is embedded. exam_cycles is read once, concurrently,
+    # only to spot a newer notification with no verified rules (ELIG-UI-2).
     assert reads.count("exam_cycle_stream_eligibility") == 1
-    assert "exam_cycles" not in reads
+    assert reads.count("exam_cycles") == 1
     # ``exams`` (the shared active-exams lookup, TTL-cached across tests, plus
     # the rules loader's family lookup) predates ELIG-1; every other table is
     # read exactly once.
     others = [r for r in reads if r != "exams"]
     assert sorted(others) == sorted([
-        "exam_eligibility_rules", "exam_streams", "exam_cycle_stream_eligibility",
+        "exam_eligibility_rules", "exam_streams", "exam_cycle_stream_eligibility", "exam_cycles",
         "profiles", "aspirant_education", "aspirant_experience", "aspirant_certifications",
     ])

@@ -178,9 +178,10 @@ def test_rbi2026_fallback_completed_cycle():
         assert st["status"] == "eligible"
         assert (st["basis"], st["basis_cycle"]) == ("latest_notification", basis_cycle)
     assert (item["eligible_stream_count"], item["total_stream_count"]) == (3, 3)
-    # Still one cycle-rule read, and exam_cycles is never read on its own.
+    # Still one cycle-rule read; exam_cycles is read once, only for the
+    # pending-newer-cycle check (ELIG-UI-2).
     assert reads.count("exam_cycle_stream_eligibility") == 1
-    assert "exam_cycles" not in reads
+    assert reads.count("exam_cycles") == 1
 
     body = _public(_rbi_world())
     assert (body["basis"], body["basis_cycle"]) == ("latest_notification", basis_cycle)
@@ -387,7 +388,7 @@ def test_changed_rule_flag():
         assert st["explanations"][-1] == line
     # The comparison rides on the one batched read.
     assert reads.count("exam_cycle_stream_eligibility") == 1
-    assert "exam_cycles" not in reads
+    assert reads.count("exam_cycles") == 1
 
     body = _public(_two_cycle_world())
     assert body["cycle"]["id"] == _C2026

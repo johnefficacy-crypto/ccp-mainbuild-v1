@@ -484,7 +484,43 @@ def list_rules_for_exam(
         .data
         or []
     )
-    return {"exam": exam_row[0], "rules": rules}
+    return {"exam": exam_row[0], "rules": rules,
+            "pending_cycle": _admin_pending_cycle(supabase, str(exam_id))}
+
+
+def _admin_pending_cycle(supabase: Any, exam_id: str) -> dict[str, Any] | None:
+    """ELIG-UI-2 (B6): a newer notified cycle whose eligibility rules are not
+    verified, relative to the cycle that governs the aspirant page. Unlike the
+    learner payloads, a cycle row still in review counts here: the operator
+    needs to import its pack either way. Best-effort — never fails the page."""
+    from app.exam_eligibility.cycle_selection import (
+        GOVERNING_CYCLE_STATUSES, pending_newer_cycle, select_governing_cycle,
+    )
+
+    try:
+        cycles = (
+            supabase.table("exam_cycles")
+            .select("id, exam_id, cycle_name, year, status, notification_date, reviewer_status")
+            .eq("exam_id", exam_id).in_("status", list(GOVERNING_CYCLE_STATUSES))
+            .limit(50).execute().data
+        ) or []
+        ids = [c["id"] for c in cycles]
+        rules = (
+            supabase.table("exam_cycle_stream_eligibility").select("exam_cycle_id")
+            .in_("exam_cycle_id", ids).eq("reviewer_status", "verified")
+            .limit(5000).execute().data
+        ) or [] if ids else []
+    except Exception:  # noqa: BLE001
+        logger.warning("admin pending-cycle read failed for %s", exam_id, exc_info=True)
+        return None
+    with_rules = {r.get("exam_cycle_id") for r in rules}
+    governing, _ = select_governing_cycle(c for c in cycles if c["id"] in with_rules)
+    pending = pending_newer_cycle(cycles, governing, with_rules, require_verified_cycle=False)
+    if pending is None:
+        return None
+    return {"id": pending["id"], "cycle_name": pending.get("cycle_name"),
+            "notification_date": pending.get("notification_date"),
+            "reviewer_status": pending.get("reviewer_status")}
 
 
 # ── Write endpoints ──────────────────────────────────────────────────────

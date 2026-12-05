@@ -35,6 +35,7 @@ from app.exam_eligibility.cycle_selection import (  # noqa: E402
     GOVERNING_CYCLE_STATUSES,
     basis_cycle,
     compare_rules,
+    pending_newer_cycle,
     previous_cycle,
     rule_identity,
     rule_value,
@@ -84,6 +85,22 @@ def official_url(url: Any) -> str | None:
     if any(host == h or host.endswith("." + h) for h in _OFFICIAL_HOSTS):
         return url.strip()
     return None
+
+
+def pending_cycle_view(cycle: dict[str, Any] | None) -> dict[str, Any] | None:
+    """What the page may say about a newer notification whose rules are not
+    verified yet: its name, date and official URL. Never a rule or value."""
+    if cycle is None:
+        return None
+    return {
+        "cycle_name": cycle.get("cycle_name") or (str(cycle["year"]) if cycle.get("year") else None),
+        "notification_date": _day_str(cycle.get("notification_date")),
+        "source_url": official_url(cycle.get("source_url")),
+    }
+
+
+def _day_str(value: Any) -> str | None:
+    return str(value)[:10] if value else None
 
 
 def _rows(fn) -> list[dict[str, Any]]:
@@ -191,6 +208,8 @@ def load_verified(sb: Any, slug: str) -> dict[str, Any] | None:
     cycle, basis = select_governing_cycle(with_rules or cycles)
     cycle_rules = rules_by_cycle.get(cycle["id"], []) if cycle else []
     previous = previous_cycle(with_rules, cycle)
+    # ELIG-UI-2: a newer notification is out but none of its rules is verified.
+    pending = pending_newer_cycle(cycles, cycle, rules_by_cycle) if cycle and cycle_rules else None
     diff = compare_rules(cycle_rules, rules_by_cycle.get(previous["id"], [])) if previous else None
 
     streams = _rows(
@@ -208,7 +227,8 @@ def load_verified(sb: Any, slug: str) -> dict[str, Any] | None:
     return {"exam": exams[0], "baseline": baseline, "cycle": cycle, "basis": basis,
             "cycle_rules": cycle_rules, "previous": previous, "diff": diff,
             "streams": streams, "titles": titles,
-            "also_check": _also_check(sb, cycle, cycle_rules)}
+            "also_check": _also_check(sb, cycle, cycle_rules),
+            "pending_cycle": pending_cycle_view(pending)}
 
 
 def _also_check(sb: Any, cycle: dict[str, Any] | None, cycle_rules: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -272,7 +292,7 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         "streams": [], "stream_unit": "stream", "baseline": [], "cycle_rules": [],
         "marks_policy": None, "has_verified_rules": False,
         "basis": None, "basis_cycle": None, "previous_cycle": None,
-        "removed_since_previous": [], "also_check": [],
+        "removed_since_previous": [], "also_check": [], "pending_cycle": None,
     }
     data = load_verified(sb, slug)
     if data is None:
@@ -325,6 +345,7 @@ def public_eligibility_rules(sb: Any, slug: str) -> dict[str, Any]:
         "basis_cycle": basis_cycle(cycle),
         "previous_cycle": basis_cycle(previous),
         "also_check": data["also_check"],
+        "pending_cycle": data.get("pending_cycle"),
         "removed_since_previous": [
             {"stream_id": r.get("stream_id"), "scope": r.get("scope"),
              "rule_type": r.get("rule_type"), "previous_value": rule_value(r)}

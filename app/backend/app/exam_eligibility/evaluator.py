@@ -39,11 +39,16 @@ logger = logging.getLogger("career_copilot.exam_eligibility.evaluator")
 # :func:`invalidate_eligibility_rules_cache` after they mutate the
 # table.
 _RULES_CACHE: TTLCache = TTLCache(maxsize=128, ttl=600)
+# ELIG-UI-2: notified cycles (for the "a newer notification is out" notice),
+# same TTL and invalidation as the rules. A verified rule of the new cycle is
+# still seen at once — the cycle-rule read stays fresh.
+_NOTIFIED_CYCLES_CACHE: TTLCache = TTLCache(maxsize=128, ttl=600)
 
 
 def invalidate_eligibility_rules_cache() -> None:
     """Drop the verified-rules cache. Call after admin writes."""
     _RULES_CACHE.clear()
+    _NOTIFIED_CYCLES_CACHE.clear()
 
 
 # Ordered enum used by the ``education_min_level`` rule. A user with the
@@ -934,6 +939,7 @@ from app.exam_eligibility.cycle_selection import (  # noqa: E402
     basis_cycle as _basis_cycle,
     basis_for_status,
     compare_rules,
+    pending_newer_cycle,
     previous_cycle,
     rule_label,
     select_governing_cycle,
@@ -1012,6 +1018,47 @@ def _load_cycle_rules(
         else:
             by_stream.setdefault(r["stream_id"], []).append(r)
     return by_stream, wide, cycles_by_id
+
+
+def _load_notified_cycles(supabase: Any, exam_ids: list[Any]) -> dict[Any, list[dict[str, Any]]]:
+    """ELIG-UI-2: every verified expected / open / active cycle of the given
+    exams, by exam — including cycles with no verified rules yet, which the
+    cycle-rule read cannot see. Only names, dates and URLs are used (to say
+    that a newer notification is out); never a rule."""
+    if not exam_ids:
+        return {}
+    cache_key = tuple(sorted(str(e) for e in exam_ids))
+    cached = _NOTIFIED_CYCLES_CACHE.get(cache_key)
+    if cached is not None:
+        return {k: [dict(r) for r in v] for k, v in cached.items()}
+    rows: list[dict[str, Any]] = []
+    for batch in _chunks(list(cache_key), _EXAM_BATCH):
+        rows.extend(_safe(
+            lambda b=batch: (
+                supabase.table("exam_cycles")
+                .select("id, exam_id, cycle_name, year, status, notification_date, source_url, reviewer_status")
+                .in_("exam_id", b)
+                .eq("reviewer_status", "verified")
+                .in_("status", list(_CURRENT_CYCLE_STATUSES))
+                .limit(_PER_BATCH_LIMIT)
+                .execute()
+                .data
+            ),
+            default=[],
+        ) or [])
+    out: dict[Any, list[dict[str, Any]]] = {}
+    for r in rows:
+        if r.get("reviewer_status") == "verified" and r.get("status") in _CURRENT_CYCLE_STATUSES:
+            out.setdefault(r.get("exam_id"), []).append(dict(r))
+    _NOTIFIED_CYCLES_CACHE[cache_key] = {k: [dict(r) for r in v] for k, v in out.items()}
+    return out
+
+
+def pending_cycle_reason(pending: dict[str, Any], governing: dict[str, Any] | None) -> str:
+    name = pending.get("cycle_name") or "A newer"
+    based = (governing or {}).get("cycle_name") or "previous"
+    return (f"{name} notification is out — we're checking it. Until then, this answer is "
+            f"based on the {based} notification.")
 
 
 def _stream_unit(streams: list[dict[str, Any]]) -> str:
@@ -1404,16 +1451,19 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
     if exam_ids:
         from concurrent.futures import ThreadPoolExecutor
 
-        with ThreadPoolExecutor(max_workers=3) as pool:
+        with ThreadPoolExecutor(max_workers=4) as pool:
             f_rules = pool.submit(_load_rules_by_exam, supabase, exam_ids)
             f_streams = pool.submit(_load_streams_by_exam, supabase, exam_ids)
             f_cycles = pool.submit(_load_cycle_rules, supabase)
+            f_notified = pool.submit(_load_notified_cycles, supabase, exam_ids)
             rules_by_exam = f_rules.result()
             streams_by_exam = f_streams.result()
             cycle_rules_by_stream, cycle_wide_by_cycle, cycles_by_id = f_cycles.result()
+            notified_by_exam = f_notified.result()
     else:
         rules_by_exam, streams_by_exam = {}, {}
         cycle_rules_by_stream, cycle_wide_by_cycle, cycles_by_id = {}, {}, {}
+        notified_by_exam = {}
     profile = _load_user_profile(supabase, user_id)
     # ELIG-2: which cycle governs each exam (current, else latest completed).
     live_cycles, plan_by_exam = _governing_plan(cycles_by_id)
@@ -1513,6 +1563,23 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
             if cycle_band
             else streams_out
         )
+        # ELIG-UI-2 (B4): a newer notification is out and none of its rules is
+        # verified — the answer is from the previous one, so it is never a
+        # confirmed "eligible". Every cycle in ``cycles_by_id`` has verified rules.
+        pending = (
+            pending_newer_cycle(notified_by_exam.get(exam["id"], []), plan.get("cycle"), cycles_by_id)
+            if governed else None
+        )
+        pending_view = None
+        if pending is not None:
+            from app.exam_eligibility.public_rules import pending_cycle_view
+
+            pending_view = pending_cycle_view(pending)
+            note = pending_cycle_reason(pending_view, plan.get("cycle"))
+            if result["status"] == "eligible":
+                result = {**result, "status": "conditional", "reasons": [note, *result["reasons"]]}
+            else:
+                result = {**result, "explanations": [*result.get("explanations", []), note]}
         buckets[result["status"]].append(
             {
                 "exam_id": exam["id"],
@@ -1526,6 +1593,7 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
                 "cycle_evaluation": cycle_evaluation,
                 "basis": governs_basis,
                 "basis_cycle": governs_cycle,
+                "pending_cycle": pending_view,
                 "stream_unit": _stream_unit(exam_streams),
                 "eligible_stream_count": sum(1 for st in counted if st["status"] == "eligible"),
                 "total_stream_count": len(counted),
