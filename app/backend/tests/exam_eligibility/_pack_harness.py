@@ -80,7 +80,8 @@ def pack_db(pack: dict[str, Any], *, cycle_status: str = "open") -> dict[str, li
 
 def ed(level: str, degree: str, subject: str | None = None, *, pct: Any = None, cgpa: Any = None,
        scale: Any = 10, declared: str | None = "2020-06-30", awaited: bool = False,
-       university: str | None = None, marks: tuple[Any, Any] | None = None) -> dict[str, Any]:
+       university: str | None = None, marks: tuple[Any, Any] | None = None,
+       subjects: list[str] | None = None, duration: Any = None) -> dict[str, Any]:
     """One ``aspirant_education`` row."""
     row = {
         "user_id": USER, "level": level, "degree": degree, "stream": subject,
@@ -90,6 +91,10 @@ def ed(level: str, degree: str, subject: str | None = None, *, pct: Any = None, 
         "result_expected_date": None, "result_declared_date": None if awaited else declared,
         "is_completed": not awaited,
     }
+    if subjects is not None:
+        row["subjects"] = subjects
+    if duration is not None:
+        row["duration_years"] = duration
     if marks is not None:
         row.update(grading_system="marks", marks_obtained=marks[0], marks_max=marks[1])
     elif cgpa is not None:
@@ -101,14 +106,29 @@ def ed(level: str, degree: str, subject: str | None = None, *, pct: Any = None, 
 
 def person(category: str | None, dob: str | None, *education: dict[str, Any], pwbd: bool | None = False,
            esm: bool = False, attempts: int | None = None, experience: tuple[dict[str, Any], ...] = (),
-           certifications: tuple[str, ...] = ()) -> dict[str, Any]:
+           certifications: tuple[str, ...] = (), profile: dict[str, Any] | None = None,
+           reservations: dict[str, Any] | None = None, languages: tuple[dict[str, Any], ...] = (),
+           physical: dict[str, Any] | None = None) -> dict[str, Any]:
     """The aspirant's rows. ``attempts`` is not a profile column: it is set on
-    the evaluator profile after loading (see ``evaluator_profile``)."""
-    return {
+    the evaluator profile after loading (see ``evaluator_profile``).
+    ELIG-PACK-REFRESH: ``profile`` overrides ``profiles`` columns (nationality,
+    nationality_status, gender, marital_status, domicile_state, …);
+    ``reservations`` is the ``aspirant_reservations`` row (pwd_type,
+    sub_category, esm_service_years, esm_release_mode); ``languages`` and
+    ``physical`` are the D21 / D18 rows."""
+    extra: dict[str, Any] = {}
+    if reservations is not None:
+        extra["aspirant_reservations"] = [{"user_id": USER, "category": category, **reservations}]
+    if languages:
+        extra["aspirant_languages"] = [{"user_id": USER, **lang} for lang in languages]
+    if physical is not None:
+        extra["aspirant_physical"] = [{"user_id": USER, **physical}]
+    return {**extra,
         "profiles": [{
             "id": USER, "date_of_birth": dob, "dob": None, "category": category,
             "pwbd_status": None if pwbd is None else ("yes" if pwbd else "none"),
             "nationality": "indian", "gender": None, "ex_serviceman": esm, "govt_employee": False,
+            **(profile or {}),
         }],
         "aspirant_education": list(education),
         "aspirant_experience": [{"user_id": USER, **e} for e in experience],
