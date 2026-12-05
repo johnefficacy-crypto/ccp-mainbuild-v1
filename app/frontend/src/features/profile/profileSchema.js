@@ -8,6 +8,7 @@ export const profileSchema = z.object({
   gender: z.string().optional(),
   date_of_birth: z.string().optional(),
   category: z.string().optional(),
+  sub_category: z.enum(["", "ncl", "creamy_layer"]).optional(),
   pwbd_status: z.string().optional(),
   state: z.string().optional(),
   nationality: z.string().optional(),

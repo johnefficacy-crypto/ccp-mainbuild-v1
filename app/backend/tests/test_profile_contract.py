@@ -1,3 +1,4 @@
+import pytest
 import asyncio
 
 from app.api import canonical
@@ -354,3 +355,24 @@ def test_dob_write_goes_to_date_of_birth_not_dob(monkeypatch):
     profile_row = sb.db["profiles"][0]
     assert profile_row["date_of_birth"] == "1990-05-15"
     assert "dob" not in profile_row or profile_row.get("dob") is None
+
+
+def test_put_profile_writes_and_clears_sub_category(monkeypatch):
+    """ELIG-UI-1 L5: the OBC sub-category is written via FastAPI to
+    aspirant_reservations and read back on the assembled profile."""
+    sb = _SB()
+    monkeypatch.setattr(canonical, "get_supabase_admin", lambda: sb)
+
+    out = asyncio.run(canonical.update_profile(body=canonical.ProfileUpdate(category="obc", sub_category="ncl"), user=_user()))
+    assert sb.db["aspirant_reservations"][0]["sub_category"] == "ncl"
+    assert out["profile"]["sub_category"] == "ncl"
+
+    out = asyncio.run(canonical.update_profile(body=canonical.ProfileUpdate(sub_category=""), user=_user()))
+    assert sb.db["aspirant_reservations"][0]["sub_category"] is None
+    assert out["profile"]["sub_category"] is None
+
+
+def test_sub_category_rejects_unknown_values():
+    import pydantic
+    with pytest.raises(pydantic.ValidationError):
+        canonical.ProfileUpdate(sub_category="anything")

@@ -162,6 +162,30 @@ def _pick_rule(
     return None
 
 
+def attempts_limit(
+    rules: list[dict[str, Any]], user_scopes: Iterable[str]
+) -> dict[str, Any]:
+    """The attempts limit for one aspirant: ``{rows, unlimited, limit}``.
+
+    The MOST LENIENT ``attempts_max`` row among the user's scopes wins;
+    ``value_text='unlimited'`` beats any number (ELIG-1 design lock).
+    ``limit`` is ``None`` when unlimited or when no row carries a number.
+    Shared by the verdict and the personal-requirements read (ELIG-UI-1), so
+    the number shown is the number judged.
+    """
+    scopes = list(user_scopes)
+    rows = [r for r in rules if r.get("rule_type") == "attempts_max" and r.get("scope") in scopes]
+    if any(_normalize_text(r.get("value_text")) == "unlimited" for r in rows):
+        return {"rows": rows, "unlimited": True, "limit": None}
+    limits = []
+    for r in rows:
+        try:
+            limits.append(int(r["value_num"]))
+        except (KeyError, TypeError, ValueError):
+            continue
+    return {"rows": rows, "unlimited": False, "limit": max(limits) if limits else None}
+
+
 def _rules_for_stream(
     rules: list[dict[str, Any]], stream_id: str | None
 ) -> list[dict[str, Any]]:
@@ -537,30 +561,21 @@ def evaluate_exam_for_user(
 
     # ── attempts_max — the MOST LENIENT row among the user's scopes wins;
     #    value_text='unlimited' beats any number (ELIG-1 design lock). ──
-    attempt_rows = [
-        r for r in rules if r.get("rule_type") == "attempts_max" and r.get("scope") in scopes
-    ]
-    if attempt_rows and user_attempts_used is not None:
+    attempts = attempts_limit(rules, scopes)
+    if attempts["rows"] and user_attempts_used is not None:
         any_rule_checked = True
-        if any(_normalize_text(r.get("value_text")) == "unlimited" for r in attempt_rows):
+        if attempts["unlimited"]:
             explanations.append("Attempts: no limit applies to you.")
-        else:
-            limits = []
-            for r in attempt_rows:
-                try:
-                    limits.append(int(r["value_num"]))
-                except (KeyError, TypeError, ValueError):
-                    continue
-            if limits:
-                limit = max(limits)
-                if int(user_attempts_used) >= limit:
-                    reasons.append(
-                        f"Already used {user_attempts_used} of {limit} attempts."
-                    )
-                    return _decision("not_eligible", reasons, missing, explanations)
-                explanations.append(
-                    f"Attempts: {user_attempts_used} used of the {limit} allowed to you."
+        elif attempts["limit"] is not None:
+            limit = attempts["limit"]
+            if int(user_attempts_used) >= limit:
+                reasons.append(
+                    f"Already used {user_attempts_used} of {limit} attempts."
                 )
+                return _decision("not_eligible", reasons, missing, explanations)
+            explanations.append(
+                f"Attempts: {user_attempts_used} used of the {limit} allowed to you."
+            )
 
     # ── discipline / min_percentage / certification (stream-stable facts) ──
     for rule_type, field, fail_msg in (

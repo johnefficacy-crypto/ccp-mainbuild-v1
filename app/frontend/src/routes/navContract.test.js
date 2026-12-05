@@ -55,6 +55,7 @@ const APP_ROUTE_PATHS = new Set([
   "/app/eligibility/exams/:slug",
   "/app/exam-intelligence",
   "/app/exam-intelligence/exams/:slug",
+  "/app/exams/:slug/notification/:documentId",
   "/app/eligibility/recruitments",
   "/app/eligibility/recruitments/:id",
   "/app/eligibility/tracker",

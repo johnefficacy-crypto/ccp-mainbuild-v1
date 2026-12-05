@@ -26,6 +26,7 @@ const FIELD_TO_SECTION = {
   date_of_birth: "identity",
   email: "identity",
   category: "reservation",
+  sub_category: "reservation",
   pwbd_status: "reservation",
   state: "reservation",
   domicile_state: "reservation",

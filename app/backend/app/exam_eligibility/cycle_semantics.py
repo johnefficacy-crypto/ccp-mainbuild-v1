@@ -210,6 +210,16 @@ def _relaxation(
     esm = bool(profile.get("ex_serviceman"))
     reserved = _value(_one(rules, "reserved_posts")) or None
     relaxations = [_value(r) for r in rules if r.get("rule_type") == "age_relaxation"]
+    # ELIG-UI-1: the same decisions, itemised for display. ``items`` never feeds
+    # the verdict; each entry names the rule row it came from.
+    origin = {id(_value(r)): r for r in rules if r.get("rule_type") == "age_relaxation"}
+    items: list[dict[str, Any]] = []
+
+    def item(row: Mapping[str, Any], label: str, applied: bool | None, reason: str,
+             years: int | None = None) -> None:
+        items.append({"rule": origin.get(id(row)), "kind": row.get("kind"), "label": label,
+                      "years": years, "applied": applied, "reason": reason})
+
     notes: list[str] = [window_text]
     unresolved: list[str] = []
     missing: list[str] = []
@@ -234,11 +244,13 @@ def _relaxation(
         if n is None:
             unresolved.append(f"The vacancy table for {label} posts isn't published, so the "
                               f"{label} relaxation can't be confirmed.")
+            item(row, label, None, unresolved[-1])
             return None
         if n > 0:
             return True
         notes.append(f"{label} age relaxation not applied: no posts are reserved for {label} "
                      "in this stream.")
+        item(row, label, False, f"No {label} posts in {where}, so the General limit applies.")
         return False
 
     r_cat = 0
@@ -251,6 +263,7 @@ def _relaxation(
         if reservation_ok(cat_row, cat, label):
             r_cat = int(cat_row.get("years") or 0)
             notes.append(f"{label} age relaxation of {r_cat} years applied.")
+            item(cat_row, label, True, notes[-1], r_cat)
 
     r_base = r_cat
     if pwbd:
@@ -264,6 +277,7 @@ def _relaxation(
             r_base = max(r_cat, pw_years)
             notes.append(f"PwBD age relaxation of {pw_years} years (total, already including any "
                          f"category relaxation); relaxation used: {r_base} years.")
+            item(pw_row, "PwBD", True, notes[-1], pw_years)
 
     total = r_base
     if esm:
@@ -276,6 +290,7 @@ def _relaxation(
                     "Ex-servicemen relaxation is worked out by deducting your military service "
                     f"from your age and allowing {esm_row.get('years')} years; check it against "
                     "your discharge certificate.")
+                item(esm_row, "Ex-servicemen", None, conditional_notes[-1])
             elif reservation_ok(esm_row, cat or "ur", "ex-servicemen"):
                 years = int(esm_row.get("years") or 0)
                 total = total + years if esm_row.get("cumulative_with_category") else max(total, years)
@@ -283,6 +298,7 @@ def _relaxation(
                     f"Ex-servicemen relaxation of {years} years "
                     + ("added to the category relaxation." if esm_row.get("cumulative_with_category")
                        else "(not cumulative; the larger relaxation is used)."))
+                item(esm_row, "Ex-servicemen", True, notes[-1], years)
 
     ceiling_bounds: list[date] = []
     ceilings: list[int] = []
@@ -318,6 +334,7 @@ def _relaxation(
             text = f"{label} relaxation of {add} years applied."
         else:
             notes.append(f"A further relaxation ({label}) may apply; it isn't checked here.")
+            item(row, str(label), None, notes[-1])
             continue
         if row.get("requires_reserved_posts") and not reservation_ok(row, cat or "ur", str(label)):
             continue
@@ -333,13 +350,14 @@ def _relaxation(
                      f"{_d(age_as_on)}.")
         total = total + add if row.get("cumulative_with_category") else max(total, add)
         notes.append(text)
+        item(row, str(label), True, text, add)
 
     lower = _minus_years(after, total)
     if ceiling_bounds:
         lower = max(lower, max(ceiling_bounds))
     return {"total": total, "lower": lower, "notes": notes, "unresolved": unresolved,
             "missing": missing, "conditional_notes": conditional_notes, "facts": facts,
-            "ceilings": ceilings}
+            "ceilings": ceilings, "items": items}
 
 
 def _age_dates(
@@ -494,6 +512,56 @@ def evaluate_age(
     return dated(hoped_verdict, hoped)
 
 
+def age_requirement(
+    rules: list[dict[str, Any]],
+    profile: Mapping[str, Any],
+    *,
+    basis: str | None = None,
+    cycle: Mapping[str, Any] | None = None,
+    stream_name: str | None = None,
+) -> dict[str, Any] | None:
+    """The age rule as it applies to this aspirant, for display (ELIG-UI-1).
+
+    Built from the SAME pieces :func:`evaluate_age` judges with — the
+    ``dob_window`` row and :func:`_relaxation` — so the cut-off date shown is
+    the one the verdict used. No date of birth is needed. ``None`` when the
+    cycle has no age window.
+
+    ``relaxation`` is the firm one: against this cycle's reserved posts for a
+    current notification, and with no reserved-post relaxation under the
+    latest-notification fallback. ``if_posts_reserved`` (fallback only) is the
+    same calculation with those relaxations granted.
+    """
+    window_rule = _one(rules, "dob_window")
+    if window_rule is None:
+        return None
+    win = _value(window_rule)
+    after, before = _as_date(win.get("born_on_or_after")), _as_date(win.get("born_on_or_before"))
+    if after is None or before is None:
+        return {"window_rule": window_rule, "born_on_or_after": None, "born_on_or_before": None,
+                "age_as_on": None, "relaxation": None, "if_posts_reserved": None,
+                "component": evaluate_age(rules, profile, basis=basis, cycle=cycle,
+                                          stream_name=stream_name)}
+    age_as_on = _as_date(win.get("age_as_on"))
+    cycle_name = (cycle or {}).get("cycle_name")
+    fallback = basis == "latest_notification"
+
+    def relax(mode: str) -> dict[str, Any]:
+        return _relaxation(rules, profile, after=after, age_as_on=age_as_on, window_text="",
+                           reservation=mode, cycle_name=cycle_name, stream_name=stream_name)
+
+    return {
+        "window_rule": window_rule,
+        "born_on_or_after": after,
+        "born_on_or_before": before,
+        "age_as_on": age_as_on,
+        "upper_age": _whole_years(age_as_on, after - timedelta(days=1)) if age_as_on else None,
+        "relaxation": relax("none" if fallback else "actual"),
+        "if_posts_reserved": relax("all") if fallback else None,
+        "component": evaluate_age(rules, profile, basis=basis, cycle=cycle, stream_name=stream_name),
+    }
+
+
 def _age_component(status: str, reasons=None, missing=None, explanations=None) -> dict[str, Any]:
     out = _component(status, reasons, missing, explanations)
     out["eligible_until"] = None
@@ -637,6 +705,47 @@ def _better(status: str) -> bool:
 
 # ── the per-stream verdict ──────────────────────────────────────────────────
 
+def split_rules(
+    cycle_rules: list[dict[str, Any]], baseline_rules: list[dict[str, Any]] | None
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """``(semantic, legacy)``: the cycle's typed rules, and the atomic rules the
+    baseline evaluator judges — the cycle's own plus the baseline qualification
+    rows it does not override."""
+    semantic = [r for r in cycle_rules if r.get("rule_type") in SEMANTIC_RULE_TYPES]
+    legacy = [r for r in cycle_rules if r.get("rule_type") not in SEMANTIC_RULE_TYPES]
+    overridden = {(r.get("rule_type"), r.get("scope")) for r in legacy}
+    legacy += [
+        dict(r) for r in baseline_rules or []
+        if r.get("rule_type") in QUALIFICATION_RULE_TYPES
+        and (r.get("rule_type"), r.get("scope")) not in overridden
+    ]
+    return semantic, legacy
+
+
+def split_records(
+    profile: Mapping[str, Any], as_on: date | None
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    """``(declared, awaited, late, undated)`` education records.
+
+    With a qualification cut-off, a declared record counts only when its
+    result date is on or before it: a later date is ``late``; no date is
+    ``undated`` (it may or may not be in time, so it can only give 'unknown').
+    """
+    all_records = list(profile.get("all_education_records") or profile.get("education_records") or [])
+    declared, awaited, late, undated = [], [], [], []
+    for rec in all_records:
+        declared_on = _as_date(rec.get("result_declared_date"))
+        if rec.get("awaited"):
+            awaited.append(rec)
+        elif as_on and declared_on is None:
+            undated.append(rec)
+        elif as_on and declared_on > as_on:
+            late.append(rec)
+        else:
+            declared.append(rec)
+    return declared, awaited, late, undated
+
+
 def evaluate_cycle_stream(
     cycle_rules: list[dict[str, Any]],
     profile: Mapping[str, Any],
@@ -654,35 +763,14 @@ def evaluate_cycle_stream(
     """
     from app.exam_eligibility import evaluator as ev
 
-    semantic = [r for r in cycle_rules if r.get("rule_type") in SEMANTIC_RULE_TYPES]
-    legacy = [r for r in cycle_rules if r.get("rule_type") not in SEMANTIC_RULE_TYPES]
-    overridden = {(r.get("rule_type"), r.get("scope")) for r in legacy}
-    legacy += [
-        dict(r) for r in baseline_rules or []
-        if r.get("rule_type") in QUALIFICATION_RULE_TYPES
-        and (r.get("rule_type"), r.get("scope")) not in overridden
-    ]
+    semantic, legacy = split_rules(cycle_rules, baseline_rules)
 
     marks_policy = _value(_one(semantic, "marks_policy")) or None
     as_on = _as_date(_value(_one(semantic, "qualification_as_on")).get("date"))
     policy_rule = _one(semantic, "result_awaited_policy")
     policy = _value(policy_rule) if policy_rule else None
 
-    all_records = list(profile.get("all_education_records") or profile.get("education_records") or [])
-    # With a qualification cut-off, a declared record counts only when its
-    # result date is on or before it: a later date is ``late``; no date is
-    # ``undated`` (it may or may not be in time, so it can only give 'unknown').
-    declared, awaited, late, undated = [], [], [], []
-    for rec in all_records:
-        declared_on = _as_date(rec.get("result_declared_date"))
-        if rec.get("awaited"):
-            awaited.append(rec)
-        elif as_on and declared_on is None:
-            undated.append(rec)
-        elif as_on and declared_on > as_on:
-            late.append(rec)
-        else:
-            declared.append(rec)
+    declared, awaited, late, undated = split_records(profile, as_on)
 
     components: list[dict[str, Any]] = []
     explanations: list[str] = []

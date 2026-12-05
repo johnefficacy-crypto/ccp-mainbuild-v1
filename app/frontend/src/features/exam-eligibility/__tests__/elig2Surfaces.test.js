@@ -2,6 +2,7 @@
  * basis line, eligible-until / eligible-from dates and changed-rule tags. */
 import React from "react";
 import { render, screen, waitFor } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import ExamStreamBreakdown, { basisLine, eligibleCountLabel, verdictLabel } from "../ExamStreamBreakdown";
 import ExamEligibilityRules, { BEING_VERIFIED } from "../ExamEligibilityRules";
 
@@ -139,7 +140,7 @@ describe("ExamEligibilityRules (ELIG-2)", () => {
 
   test("changed rules carry a tag and the previous value; unchanged ones do not", async () => {
     mockGet.mockImplementation((url) => Promise.resolve(url.includes("eligibility-rules") ? RULES : null));
-    render(<ExamEligibilityRules examSlug="rbi-grade-b" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="rbi-grade-b" /></MemoryRouter>);
     await waitFor(() => expect(screen.getByTestId("exam-eligibility-rules")).toBeInTheDocument());
     expect(screen.getByTestId("rules-basis-line")).toHaveTextContent(LINE);
     expect(screen.getByTestId("rule-changed-w")).toHaveTextContent("Changed in RBI Grade B 2026");
@@ -157,7 +158,7 @@ describe("ExamEligibilityRules (ELIG-2)", () => {
       cycle_rules: RULES.cycle_rules.map((r) => ({ ...r, changed_since_previous: null, previous_value: undefined })),
     };
     mockGet.mockImplementation((url) => Promise.resolve(url.includes("eligibility-rules") ? rules : null));
-    render(<ExamEligibilityRules examSlug="rbi-grade-b" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="rbi-grade-b" /></MemoryRouter>);
     await waitFor(() => expect(screen.getByTestId("exam-eligibility-rules")).toBeInTheDocument());
     expect(screen.queryByTestId("rules-basis-line")).toBeNull();
     expect(screen.queryByText(/Changed in/)).toBeNull();
@@ -167,7 +168,7 @@ describe("ExamEligibilityRules (ELIG-2)", () => {
     mockGet.mockImplementation((url) => Promise.resolve(
       url.includes("eligibility-rules") ? { has_verified_rules: false, basis: null, basis_cycle: null, cycle: null } : null,
     ));
-    render(<ExamEligibilityRules examSlug="rbi-grade-b" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="rbi-grade-b" /></MemoryRouter>);
     await waitFor(() => expect(screen.getByTestId("eligibility-being-verified")).toHaveTextContent(BEING_VERIFIED));
   });
 });
