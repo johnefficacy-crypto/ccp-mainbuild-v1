@@ -199,6 +199,8 @@ export default function AdminExamEligibility() {
   const [selectedExamId, setSelectedExamId] = useState("");
   const [rules, setRules] = useState([]);
   const [exam, setExam] = useState(null);
+  // ELIG-UI-2 (B6): a newer notified cycle whose rules are not verified yet.
+  const [pendingCycle, setPendingCycle] = useState(null);
   const [form, setForm] = useState(null);
   const [editingId, setEditingId] = useState(null);
   const [error, setError] = useState("");
@@ -233,11 +235,13 @@ export default function AdminExamEligibility() {
     try {
       const d = await api.get(`/api/admin/exam-eligibility/exams/${examId}/rules`);
       setExam(d?.exam || null);
+      setPendingCycle(d?.pending_cycle || null);
       setRules(Array.isArray(d?.rules) ? d.rules : []);
     } catch (e) {
       setError(e?.message || "Failed to load rules");
       setRules([]);
       setExam(null);
+      setPendingCycle(null);
     }
   }
 
@@ -391,6 +395,17 @@ export default function AdminExamEligibility() {
           Rule packs
         </Link>
       </div>
+
+      {pendingCycle && (
+        <div
+          role="status"
+          className="rounded-xl bg-amber-50 border border-amber-300 text-sm px-3 py-2"
+          data-testid="admin-exam-eligibility-pending-cycle"
+        >
+          New cycle {pendingCycle.cycle_name} has no verified rules —{" "}
+          <Link to="/admin/eligibility/packs" className="underline font-medium">import its pack</Link>
+        </div>
+      )}
 
       {error && (
         <div

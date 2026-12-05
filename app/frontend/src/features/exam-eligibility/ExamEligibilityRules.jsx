@@ -9,7 +9,7 @@ import CaseTable from "./CaseTable";
 import SourceLink from "./SourceLink";
 import { RULE_TITLE, formatIsoDate, ruleSummary, sourceLabel } from "./ruleText";
 import {
-  STATUS_LABEL, STATUS_SHORT, STATUS_TONE, attemptsText, categoryLabel, notificationHref, pathTitle, yearsText,
+  PENDING_STATUS_LABEL, PENDING_STATUS_SHORT, STATUS_LABEL, STATUS_SHORT, STATUS_TONE, attemptsText, pendingCycleText, categoryLabel, notificationHref, pathTitle, yearsText,
 } from "./requirementsText";
 
 /* Aspirant eligibility page (ELIG-UI-1 L4).
@@ -172,9 +172,24 @@ function SectionState({ loading, error, empty, testid }) {
 }
 SectionState.propTypes = { loading: PropTypes.bool, error: PropTypes.bool, empty: PropTypes.string, testid: PropTypes.string.isRequired };
 
-function VerdictCard({ req }) {
+function PendingCycleBanner({ pending, governingName }) {
+  return (
+    <div role="status" className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm space-y-1" data-testid="elig-pending-cycle">
+      <p data-testid="elig-pending-cycle-text">{pendingCycleText(pending, governingName)}</p>
+      {pending.source_url && (
+        <a href={pending.source_url} target="_blank" rel="noopener noreferrer" className="link-under font-medium" data-testid="elig-pending-cycle-link">
+          Open the new notification
+        </a>
+      )}
+    </div>
+  );
+}
+PendingCycleBanner.propTypes = { pending: PropTypes.object.isRequired, governingName: PropTypes.string };
+
+function VerdictCard({ req, pending = false }) {
   const v = req.verdict;
   if (!v) return null;
+  const labels = pending ? PENDING_STATUS_LABEL : STATUS_LABEL;
   // An eligible verdict stands without a category: the category can only add
   // relaxations, so it is offered as a note, not as a condition.
   const categoryNote = v.status === "eligible" && (req.missing_inputs || []).some((m) => m.field === "category");
@@ -182,7 +197,7 @@ function VerdictCard({ req }) {
   return (
     <div className="soft-card rounded-2xl p-5 space-y-2" data-testid="elig-verdict-card">
       <div className="flex items-center gap-2 flex-wrap">
-        <h3 className="font-heading text-lg font-semibold" data-testid="elig-verdict">{STATUS_LABEL[v.status] || v.status}</h3>
+        <h3 className="font-heading text-lg font-semibold" data-testid="elig-verdict">{labels[v.status] || v.status}</h3>
         {req.stream?.name && <Pill tone={STATUS_TONE[v.status] || "outline"}>{req.stream.name}</Pill>}
       </div>
       {(v.reasons || []).length > 0 && (
@@ -215,7 +230,7 @@ function VerdictCard({ req }) {
     </div>
   );
 }
-VerdictCard.propTypes = { req: PropTypes.object.isRequired };
+VerdictCard.propTypes = { req: PropTypes.object.isRequired, pending: PropTypes.bool };
 
 function ageFact(req) {
   const age = req?.age;
@@ -315,7 +330,7 @@ function AgeTable({ rules, slug }) {
 }
 AgeTable.propTypes = { rules: PropTypes.array.isRequired, slug: PropTypes.string };
 
-function AgePersonal({ age, slug }) {
+function AgePersonal({ age, slug, basedOn = null }) {
   if (!age) return null;
   const rows = [
     ...(age.applied || []).map((x) => ({ ...x, tag: "applied" })),
@@ -328,6 +343,7 @@ function AgePersonal({ age, slug }) {
         <p className="text-sm">
           Your limit: born on or after <strong>{formatIsoDate(age.born_on_or_after)}</strong>
           {age.relaxation_years ? ` (${yearsText(age.relaxation_years)} relaxation applied)` : ""}.
+          {basedOn && <span className="text-clay-700" data-testid="age-based-on"> Based on the {basedOn} notification.</span>}
         </p>
       )}
       {rows.map((x) => (
@@ -344,7 +360,7 @@ function AgePersonal({ age, slug }) {
     </div>
   );
 }
-AgePersonal.propTypes = { age: PropTypes.object, slug: PropTypes.string };
+AgePersonal.propTypes = { age: PropTypes.object, slug: PropTypes.string, basedOn: PropTypes.string };
 
 function PostsTable({ posts, slug }) {
   if (!posts) return <p className="text-sm text-muted-foreground" data-testid="posts-empty">The notification gives no category split for this.</p>;
@@ -426,13 +442,17 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
   const failed = !req.loading && !r;
   const multi = (r?.streams || []).length > 1;
   const alsoCheck = rules.also_check || [];
+  // ELIG-UI-2: a newer notification is out and its rules are not checked yet.
+  const pendingCycle = rules.pending_cycle || r?.pending_cycle || null;
+  const shortLabels = pendingCycle ? PENDING_STATUS_SHORT : STATUS_SHORT;
 
   return (
     <div className="space-y-4" data-testid="exam-eligibility-rules">
-      {latest && <p className="text-[12px] text-clay-700" data-testid="rules-basis-line">{basisLine(cycleName)}</p>}
+      {pendingCycle && <PendingCycleBanner pending={pendingCycle} governingName={cycleName} />}
+      {latest && !pendingCycle && <p className="text-[12px] text-clay-700" data-testid="rules-basis-line">{basisLine(cycleName)}</p>}
 
       {pending && <SectionState loading testid="elig-verdict" />}
-      {r && r.verdict && <VerdictCard req={r} />}
+      {r && r.verdict && <VerdictCard req={r} pending={Boolean(pendingCycle)} />}
       {failed && verdict && (
         <div className="soft-card rounded-2xl p-5">
           <ExamStreamBreakdown
@@ -461,7 +481,7 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
             data-testid="elig-stream-select"
           >
             {r.streams.map((s) => (
-              <option key={s.stream_key} value={s.stream_key}>{s.name}{STATUS_SHORT[s.status] ? ` — ${STATUS_SHORT[s.status]}` : ""}</option>
+              <option key={s.stream_key} value={s.stream_key}>{s.name}{shortLabels[s.status] ? ` — ${shortLabels[s.status]}` : ""}</option>
             ))}
           </select>
         </div>
@@ -469,7 +489,7 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
 
       <Section id="age" title="Age limit and relaxations" defaultOpen rules={bySection("age")} slug={examSlug} cycleName={cycleName}>
         <SectionState loading={pending} error={failed} testid="age-section" />
-        {r?.age && <AgePersonal age={r.age} slug={examSlug} />}
+        {r?.age && <AgePersonal age={r.age} slug={examSlug} basedOn={pendingCycle ? cycleName : null} />}
         {noCategory && r?.cases?.length > 0 && (
           <CaseTable cases={r.cases} columns={["age"]} caption="Your category is not on your profile, so here is the limit for every case." />
         )}

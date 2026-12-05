@@ -14,6 +14,17 @@ export const STATUS_LABEL = {
 export const STATUS_SHORT = {
   eligible: "Eligible", conditional: "Needs a check", not_eligible: "Not eligible", unknown: "Can't tell yet",
 };
+// ELIG-UI-2 (B4): while a newer notification is out and not yet checked, the
+// answer comes from the previous one and is never stated as plain
+// "eligible" / "not eligible".
+export const PENDING_STATUS_LABEL = { ...STATUS_LABEL, eligible: "Likely eligible", not_eligible: "Likely not eligible" };
+export const PENDING_STATUS_SHORT = { ...STATUS_SHORT, eligible: "Likely eligible", not_eligible: "Likely not eligible" };
+
+export function pendingCycleText(pending, governingName) {
+  const date = pending.notification_date ? ` (${formatIsoDate(pending.notification_date)})` : "";
+  return `${pending.cycle_name || "A new"} notification is out${date}. We're checking it — until then, this answer is based on the ${governingName || "previous"} notification.`;
+}
+
 export const STATUS_TONE = { eligible: "sage", conditional: "amber", not_eligible: "outline", unknown: "outline" };
 
 const LEVEL = {

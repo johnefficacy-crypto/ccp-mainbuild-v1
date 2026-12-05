@@ -219,3 +219,34 @@ test("rule form rejects numeric type with no numeric value", async () => {
   });
   expect(mockPost).not.toHaveBeenCalled();
 });
+
+describe("ELIG-UI-2 pending cycle hint (B6)", () => {
+  async function openExam(pending) {
+    seedListsApi();
+    const base = mockGet.getMockImplementation();
+    mockGet.mockImplementation((path) => {
+      if (path === `/api/admin/exam-eligibility/exams/${EXAM_A}/rules`) {
+        return base(path).then((d) => ({ ...d, pending_cycle: pending }));
+      }
+      return base(path);
+    });
+    await act(async () => {
+      render(<MemoryRouter><AdminExamEligibility /></MemoryRouter>);
+    });
+    await waitFor(() => expect(screen.getByTestId("exam-row-ssc-cgl")).toBeTruthy());
+    await act(async () => { fireEvent.click(screen.getByTestId("exam-row-ssc-cgl")); });
+    await waitFor(() => expect(screen.getByTestId(`rule-row-${RULE_A}`)).toBeTruthy());
+  }
+
+  test("names the new cycle and links to the pack importer", async () => {
+    await openExam({ id: "c27", cycle_name: "SSC CGL 2027", notification_date: "2027-06-01", reviewer_status: "draft" });
+    const hint = screen.getByTestId("admin-exam-eligibility-pending-cycle");
+    expect(hint.textContent).toBe("New cycle SSC CGL 2027 has no verified rules — import its pack");
+    expect(hint.querySelector("a").getAttribute("href")).toBe("/admin/eligibility/packs");
+  });
+
+  test("no hint without a pending cycle", async () => {
+    await openExam(null);
+    expect(screen.queryByTestId("admin-exam-eligibility-pending-cycle")).toBeNull();
+  });
+});
