@@ -50,6 +50,18 @@ def _norm(value: Any) -> str | None:
     return text or None
 
 
+#: ``aspirant_reservations.sub_category`` values for the OBC creamy layer.
+_CREAMY_LAYER = frozenset({"creamy_layer", "creamy-layer", "creamy layer", "creamy"})
+
+
+def is_obc_creamy_layer(profile: Mapping[str, Any]) -> bool:
+    """An OBC aspirant in the creamy layer (``sub_category``, the OBC
+    sub-category since migration 324). Such an aspirant is not entitled to
+    OBC reservation and is evaluated as General (ELIG-TEST-1 F1)."""
+    cat = _norm(profile.get("category"))
+    return bool(cat and cat.startswith("obc")) and _norm(profile.get("sub_category")) in _CREAMY_LAYER
+
+
 def cite(rule: Mapping[str, Any] | None) -> str:
     clause = (rule or {}).get("clause_ref")
     return f" ({clause})" if clause else ""

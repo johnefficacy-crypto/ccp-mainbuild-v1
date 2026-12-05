@@ -583,7 +583,7 @@ def _inputs(profile: Mapping[str, Any]) -> dict[str, Any]:
     records = profile.get("all_education_records") or profile.get("education_records") or []
     return {
         "date_of_birth": profile.get("date_of_birth") or profile.get("dob"),
-        "category": cs.user_category(profile),
+        "category": cs.claimed_category(profile),
         "pwbd": cs.is_pwbd(profile) if profile.get("pwbd_status") is not None else None,
         "ex_serviceman": profile.get("ex_serviceman"),
         "education": [
@@ -651,7 +651,8 @@ def build_requirements(data: Mapping[str, Any], profile: Mapping[str, Any],
     # kept alongside; nothing else about the verdict is altered.
     status = "conditional" if verdict["status"] == "eligible" and blocking else verdict["status"]
     cases = [
-        _case(_sections(ctx, stream, {**profile, "category": c, "pwbd_status": "yes" if p else "none"}), c, p)
+        _case(_sections(ctx, stream, {**profile, "category": c, "sub_category": None,
+                                      "pwbd_status": "yes" if p else "none"}), c, p)
         for c in CATEGORIES for p in (False, True)
     ]
     return {
