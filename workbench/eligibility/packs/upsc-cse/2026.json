@@ -484,15 +484,34 @@
       "clause_ref": "Para 3(IV)",
       "explainer": "PwBD candidates of General, EWS or OBC category get nine attempts; PwBD candidates who are SC/ST have no limit.",
       "worked_example": "A PwBD-General candidate with 7 attempts used can apply; a PwBD-SC candidate has no limit."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "(d) a Tibetan refugee who came over to India before 1st January, 1962",
+      "clause_ref": "Para 3(I)",
+      "explainer": "To sit the examination you must be a citizen of India, a subject of Nepal or Bhutan, a Tibetan refugee who came to India before 1 January 1962, or a person of Indian origin who migrated from one of the listed countries to settle permanently. Everyone except Indian citizens needs a certificate of eligibility before an offer of appointment. The IAS, the IFS and the IPS are open to Indian citizens only; this is not checked here because CSE has no per-service stream.",
+      "worked_example": "Tashi, a subject of Bhutan, may sit CSE and be considered for services other than the IAS, IFS and IPS once her certificate of eligibility is issued."
     }
   ],
   "not_modelled": [
-    {
-      "clause_ref": "Para 3(I)",
-      "page": 12,
-      "summary": "IAS, IFS and IPS need Indian citizenship; other services also admit subjects of Nepal/Bhutan, Tibetan refugees (pre-1962) and persons of Indian origin from listed countries, with an eligibility certificate.",
-      "reason": "Not authored: nationality is compared as exact text and the rule differs by service."
-    },
     {
       "clause_ref": "Para 3(V)",
       "page": 15,
@@ -503,13 +522,13 @@
       "clause_ref": "Para 3(VI)",
       "page": 16,
       "summary": "Candidates must meet the physical/medical standards in Appendix-III.",
-      "reason": "Medical fitness is not an eligibility input."
+      "reason": "medical_standard (D18) is advisory only, and Appendix-III differs by service while CSE has no per-service stream to attach it to; not authored."
     },
     {
       "clause_ref": "Para 3(II)(2) Note-III",
       "page": 13,
       "summary": "ESM definition for CSE includes those retired or relieved at their own request after earning pension.",
-      "reason": "The ESM flag does not record service length or mode of release; the explainer names the conditions."
+      "reason": "Expressible under D24 only by adding a field to an existing verified rule (release_modes (including own request after earning pension) and min_service_years on the ESM age_relaxation rows); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para 3(II)(2) Note-IV",

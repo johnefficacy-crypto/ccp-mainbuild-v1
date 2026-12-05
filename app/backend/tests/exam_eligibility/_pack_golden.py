@@ -154,5 +154,8 @@ GOLDEN = {
         7: g(None, "conditional", person("general", "2004-03-03", ed(GRAD, "B.Sc.", awaited=True))),
         8: g(None, "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.A."), attempts=6)),
         9: g(None, "eligible", person("sc", "1984-08-02", ed(GRAD, "B.A."), esm=True), cutoff="1984-08-02"),
+        # ELIG-PACK-REFRESH (D16–D29)
+        10: g(None, "eligible", person("general", "2000-01-01", ed(GRAD, "B.A."), profile={"nationality": None, "nationality_status": "nepal"})),
+        11: g(None, "conditional", person("general", "2000-01-01", ed(GRAD, "B.A."), profile={"nationality": None})),
     },
 }
