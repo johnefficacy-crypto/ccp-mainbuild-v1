@@ -522,7 +522,11 @@ def _missing_inputs(ctx: _Ctx, stream: Mapping[str, Any] | None, profile: Mappin
     if sections["education"]["paths"] and not (
             profile.get("all_education_records") or profile.get("education_records")):
         fields.append("education")
-    blocking = bool(fields)
+    # A missing category alone never downgrades the evaluator's own verdict:
+    # the evaluator judged on the unrelaxed limits, and a category can only add
+    # relaxations. The page says so instead ("Your category may add
+    # relaxations").
+    blocking = any(f != "category" for f in fields)
     edu = sections["education"]
     needs_certificate = not edu["any_path_passes"] and any(
         p["cgpa_basis"] == "conversion_certificate" for p in edu["paths"])

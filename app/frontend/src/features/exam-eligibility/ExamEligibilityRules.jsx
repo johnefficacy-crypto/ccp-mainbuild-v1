@@ -175,7 +175,10 @@ SectionState.propTypes = { loading: PropTypes.bool, error: PropTypes.bool, empty
 function VerdictCard({ req }) {
   const v = req.verdict;
   if (!v) return null;
-  const missing = req.missing_inputs || [];
+  // An eligible verdict stands without a category: the category can only add
+  // relaxations, so it is offered as a note, not as a condition.
+  const categoryNote = v.status === "eligible" && (req.missing_inputs || []).some((m) => m.field === "category");
+  const missing = (req.missing_inputs || []).filter((m) => !(categoryNote && m.field === "category"));
   return (
     <div className="soft-card rounded-2xl p-5 space-y-2" data-testid="elig-verdict-card">
       <div className="flex items-center gap-2 flex-wrap">
@@ -191,6 +194,11 @@ function VerdictCard({ req }) {
         <ul className="text-[12.5px] text-clay-700 space-y-0.5">
           {v.explanations.map((e) => <li key={e}>{e}</li>)}
         </ul>
+      )}
+      {categoryNote && (
+        <p className="text-sm text-foreground/85" data-testid="elig-category-note">
+          <Link to="/app/profile" className="link-under">Your category may add relaxations — add it to see them.</Link>
+        </p>
       )}
       {missing.length > 0 && (
         <div data-testid="elig-missing-inputs">

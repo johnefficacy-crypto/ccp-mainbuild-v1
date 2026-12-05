@@ -202,7 +202,7 @@ def test_pwbd_total_never_exceeds_the_rules_stated_cap(pack_id):
 
 
 @pytest.mark.parametrize("pack_id", pack_ids())
-def test_missing_category_never_yields_eligible(pack_id):
+def test_missing_category_never_adds_eligible(pack_id):
     pack = load_pack(pack_id)
     ctx = requirements._Ctx(public_rules.load_verified(SBStub(pack_db(pack)), pack["exam_slug"]))  # noqa: SLF001
     seen = 0
@@ -211,7 +211,11 @@ def test_missing_category_never_yields_eligible(pack_id):
         rows["profiles"] = [{**rows["profiles"][0], "category": None}]
         out = requirements_for(pack, rows, entry["stream"])
         fields = [m["field"] for m in out["missing_inputs"]]
-        assert out["verdict"]["status"] != "eligible", (pack_id, entry["stream"])
+        # Eligible only where the evaluator itself says so: a missing category
+        # is asked for but never turns another verdict into "eligible".
+        if out["verdict"]["status"] == "eligible":
+            assert out["verdict"]["evaluator_status"] == "eligible", (pack_id, entry["stream"])
+            assert [f for f in fields if f != "category"] == [], (pack_id, entry["stream"])
         assert len(out["cases"]) == 10
         # Asked for wherever a rule of the stream turns on category.
         stream = next((s for s in ctx.streams if s["stream_key"] == entry["stream"]), None)
@@ -293,12 +297,15 @@ def test_each_missing_input_is_named_and_never_eligible(who, field):
         return
     assert field in fields
     assert all(m["prompt"] for m in out["missing_inputs"])
+    if field == "category":  # only adds relaxations: the evaluator's own verdict stands
+        assert out["verdict"]["status"] == out["verdict"]["evaluator_status"] == "eligible"
+        return
     assert out["verdict"]["status"] != "eligible"
 
 
 def test_missing_category_gives_the_requirement_for_every_case():
     out = _get(RBI, person(None, "1998-05-05", ed(GRAD, "B.Com", pct=65)), "general")
-    assert out["verdict"]["evaluator_status"] == "eligible" and out["verdict"]["status"] == "conditional"
+    assert out["verdict"]["evaluator_status"] == "eligible" and out["verdict"]["status"] == "eligible"
     assert out["missing_inputs"][0] == {"field": "category", "prompt": "Add your category to see your limit."}
     assert out["attempts"]["known"] is False and out["attempts"]["limit"] is None
     assert out["posts"]["your_category"] is None

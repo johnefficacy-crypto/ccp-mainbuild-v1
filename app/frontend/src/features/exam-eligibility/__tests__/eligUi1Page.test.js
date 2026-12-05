@@ -158,14 +158,15 @@ describe("smart marks check (L3)", () => {
     expect(screen.queryByTestId("marks-custom-label")).toBeNull();
   });
 
-  test("no category: conditional verdict, the case table for every category, and no assumed case", async () => {
+  test("no category, evaluator eligible: eligible with a relaxations note, the case table, and no assumed case", async () => {
     mount(requirements({
-      verdict: { status: "conditional", evaluator_status: "eligible", reasons: [], explanations: [] },
+      verdict: { status: "eligible", evaluator_status: "eligible", reasons: [], explanations: [] },
       missing_inputs: [{ field: "category", prompt: "Add your category to see your limit." }],
       inputs: { ...requirements().inputs, category: null },
     }));
-    expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("Eligible if one thing checks out");
-    expect(screen.getByTestId("elig-missing-category")).toHaveTextContent("Add your category to see your limit.");
+    expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("You are eligible");
+    expect(screen.getByTestId("elig-category-note")).toHaveTextContent("Your category may add relaxations — add it to see them.");
+    expect(screen.queryByTestId("elig-missing-category")).toBeNull();
     const table = screen.getByTestId("case-table");
     expect(within(table).getByTestId("case-row-general")).toHaveTextContent("2 Apr 1996");
     expect(within(table).getByTestId("case-row-sc")).toHaveTextContent("2 Apr 1991");
@@ -175,6 +176,22 @@ describe("smart marks check (L3)", () => {
     fireEvent.change(screen.getByTestId("marks-case-select"), { target: { value: "sc:false" } });
     expect(screen.getByTestId("marks-try-label")).toHaveTextContent("Trying another case (SC)");
     expect(screen.getByLabelText("Required %")).toHaveValue("55");
+  });
+});
+
+describe("verdict wording", () => {
+  beforeEach(() => mockGet.mockReset());
+
+  test("a conditional verdict keeps the conditional wording and lists what to add", async () => {
+    mount(requirements({
+      verdict: { status: "conditional", evaluator_status: "conditional", reasons: [], explanations: [] },
+      missing_inputs: [{ field: "category", prompt: "Add your category to see your limit." }, { field: "university_conversion_certificate", prompt: "Get your university's CGPA conversion certificate." }],
+      inputs: { ...requirements().inputs, category: null },
+    }));
+    expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("Eligible if one thing checks out");
+    expect(screen.queryByTestId("elig-category-note")).toBeNull();
+    expect(screen.getByTestId("elig-missing-category")).toHaveTextContent("Add your category to see your limit.");
+    expect(screen.getByTestId("elig-missing-university_conversion_certificate")).toBeInTheDocument();
   });
 });
 

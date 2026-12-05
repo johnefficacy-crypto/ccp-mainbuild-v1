@@ -17,13 +17,13 @@ As a result, an aspirant with no category on file, a CGPA, or a stream with no r
 ## Implemented in This PR
 - [x] **L1:** `GET /api/exam-intelligence/exams/{slug}/eligibility/requirements?stream=<key>`, built from the evaluator's own functions.
   - It returns age, marks paths, attempts, posts, `missing_inputs`, ten category × PwBD `cases`, the profile `inputs` and the verdict.
-  - A blocking missing input turns `eligible` into `conditional`; the evaluator's own status is kept as `evaluator_status`.
+  - A blocking missing input turns `eligible` into `conditional`; the evaluator's own status is kept as `evaluator_status`. A missing category alone is not blocking: it can only add relaxations, so the evaluator's `eligible` stands and the page says "Your category may add relaxations — add it to see them."
   - The helpers `attempts_limit`, `age_requirement`, `split_rules` and `split_records` are extracted from existing code paths. No verdict logic changed.
 - [x] **Golden tests** from every pack report's test profiles: 64 of 65 match. The one disagreement is recorded as a finding; neither side was changed.
 - [x] **Property tests:**
   - a reserved-posts-only relaxation never applies with zero posts;
   - the PwBD total never exceeds its cap;
-  - a missing category is never `eligible`;
+  - a missing category never makes anything `eligible` that the evaluator did not already call `eligible`;
   - "unlimited" attempts beats any number.
 - [x] **L2:** `GET /api/exam-intelligence/eligibility-documents/{document_id}/url`.
   - Authenticated, and the URL lasts at most 600 seconds.
@@ -94,7 +94,7 @@ As a result, an aspirant with no category on file, a CGPA, or a stream with no r
   - `PUT /api/profile/me` accepts `sub_category` (`""`, `ncl` or `creamy_layer`); `GET` returns it.
 
 ## UI States Covered
-- Requirements: loading; error (published rules remain, with a quiet alert); being-verified; complete profile; missing category (conditional verdict, case table, no assumed case); multiple streams; zero-reserved-post notes.
+- Requirements: loading; error (published rules remain, with a quiet alert); being-verified; complete profile; missing category (an eligible verdict keeps "You are eligible" with the relaxations note; a conditional verdict keeps the conditional wording; case table; no assumed case); multiple streams; zero-reserved-post notes.
 - Viewer states: loading, missing (404), error, unreadable PDF, ready.
 - Every section has loading, empty and error copy.
 
@@ -111,7 +111,7 @@ As a result, an aspirant with no category on file, a CGPA, or a stream with no r
 
 ## Manual Test Checklist
 - [ ] Open the RBI Grade B page with a complete profile: "You are eligible" (GENERAL stream). Headline facts show born 2 Apr 1996 – 1 Apr 2005, Graduation 60% (or 1 other path), 6 attempts, and 40 posts with 16 for General.
-- [ ] Remove the category from the profile: "Eligible if one thing checks out", "Add your category to see your limit", a case table for every category, attempts "Depends on your category", and the marks check asks for a case.
+- [ ] Remove the category from the profile: "You are eligible" with "Your category may add relaxations — add it to see them.", a case table for every category, attempts "Depends on your category", and the marks check asks for a case.
 - [ ] Click a clause link: the viewer opens at that page with the quote highlighted.
 - [ ] Set OBC on the profile: the sub-category select appears and saves.
 
