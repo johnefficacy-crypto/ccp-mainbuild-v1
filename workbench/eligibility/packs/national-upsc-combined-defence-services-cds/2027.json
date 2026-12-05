@@ -1,0 +1,711 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-combined-defence-services-cds",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC CDS 2027 (I)",
+    "expected_notification_date": "2026-12-02"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-upsc-combined-defence-services-cds/2027.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-combined-defence-services-cds/2027.txt",
+    "title": "UPSC Examination Notice No. 4/2027-CDS-I — Combined Defence Services Examination (I), 2027 (notified 02.12.2026)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "ima",
+      "availability": "offered",
+      "vacancy_count": 100,
+      "create_if_missing": {
+        "name": "Indian Military Academy, Dehradun (164th DE Course)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "ina",
+      "availability": "offered",
+      "vacancy_count": 26,
+      "create_if_missing": {
+        "name": "Indian Naval Academy, Ezhimala (Executive Branch GS / Hydro)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "afa",
+      "availability": "offered",
+      "vacancy_count": 32,
+      "create_if_missing": {
+        "name": "Air Force Academy, Hyderabad (223 F(P) Course)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "ota-men",
+      "availability": "offered",
+      "vacancy_count": 275,
+      "create_if_missing": {
+        "name": "Officers' Training Academy, Chennai (127th SSC Men NT)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "ota-women",
+      "availability": "offered",
+      "vacancy_count": 18,
+      "create_if_missing": {
+        "name": "Officers' Training Academy, Chennai (127th SSC Women NT)",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(i) a Citizen of India, or (ii) a subject of Nepal, or (iii) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka,",
+      "clause_ref": "Para 3(a)",
+      "explainer": "Indian citizens, subjects of Nepal, and people of Indian origin who migrated from the listed countries to settle in India may apply. Nepal subjects and migrants need a Government of India certificate of eligibility before the result, except Gorkha subjects of Nepal; check this yourself.",
+      "worked_example": "Tenzin, General, a Gorkha subject of Nepal, may apply without a certificate; a subject of Bhutan may not apply."
+    },
+    {
+      "key": "medical_standard",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "armed-forces-officer-entry",
+            "label": "Joint Order Manual of Medical Standards for Entry into Armed Forces (1st Edition)"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 30,
+      "page_end": 30,
+      "evidence_quote": "shall be governed by the “Joint Order Manual of Medical Standards for Entry into Armed Forces (1st Edition) and time to time amendments”.",
+      "clause_ref": "Para 3(d); Appendix-III",
+      "explainer": "After the SSB you are examined against the Joint Order Manual of Medical Standards for Entry into Armed Forces. The notice prints no height or weight figures; check the manual yourself.",
+      "worked_example": "Neel, General, recommended by the SSB, joins only if the Medical Board declares him fit."
+    },
+    {
+      "key": "dob_window_ima",
+      "layer": "cycle",
+      "stream_key": "ima",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2004-01-01",
+        "born_on_or_before": "2009-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(i) For IMA— Age: 19 to 24 years. Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009 only are eligible.",
+      "clause_ref": "Para 3(b)(i)",
+      "explainer": "For IMA you must be born between 1 January 2004 and 1 January 2009, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2004, is within the IMA limit; born 31 December 2003 he is not."
+    },
+    {
+      "key": "dob_window_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2004-01-01",
+        "born_on_or_before": "2009-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(ii) For Indian Naval Academy— Age: 19 to 24 years. Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009",
+      "clause_ref": "Para 3(b)(ii)",
+      "explainer": "For the Indian Naval Academy you must be born between 1 January 2004 and 1 January 2009, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2004, is within the the Indian Naval Academy limit; born 31 December 2003 he is not."
+    },
+    {
+      "key": "dob_window_afa",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2004-01-01",
+        "born_on_or_before": "2008-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Age: 20 to 24 years as on 1st January, 2028 i.e. born not earlier than 1st January, 2004 and not later than 1st January, 2008",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "For the Air Force Academy you must be born between 1 January 2004 and 1 January 2008, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2004, is within the the Air Force Academy limit; born 31 December 2003 he is not."
+    },
+    {
+      "key": "dob_window_ota-men",
+      "layer": "cycle",
+      "stream_key": "ota-men",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2003-01-01",
+        "born_on_or_before": "2009-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Unmarried male candidate born not earlier than 1st January, 2003 and not later than 1st January, 2009 only are eligible.",
+      "clause_ref": "Para 3(b)(iv)",
+      "explainer": "For OTA (SSC men) you must be born between 1 January 2003 and 1 January 2009, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC men) limit; born 31 December 2002 he is not."
+    },
+    {
+      "key": "dob_window_ota-women",
+      "layer": "cycle",
+      "stream_key": "ota-women",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2003-01-01",
+        "born_on_or_before": "2009-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "They should have been born not earlier than 1st January, 2003 and not later than 1st January, 2009.",
+      "clause_ref": "Para 3(b)(v)",
+      "explainer": "For OTA (SSC women) you must be born between 1 January 2003 and 1 January 2009, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC women) limit; born 31 December 2002 he is not."
+    },
+    {
+      "key": "gender_ima",
+      "layer": "cycle",
+      "stream_key": "ima",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(i) For IMA— Age: 19 to 24 years. Unmarried male candidates born not earlier",
+      "clause_ref": "Para 3(b)(i)",
+      "explainer": "IMA is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for IMA; she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For Indian Naval Academy— Age: 19 to 24 years. Unmarried male candidates",
+      "clause_ref": "Para 3(b)(ii)",
+      "explainer": "The Indian Naval Academy is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for the Indian Naval Academy; she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_afa",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Women candidates are being considered only for Short Service Commission at OTA.",
+      "clause_ref": "Para 1 N.B.(I)(b)(ii)",
+      "explainer": "The Air Force Academy is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for the Air Force Academy; she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_ota-men",
+      "layer": "cycle",
+      "stream_key": "ota-men",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "For Officers' Training Academy (SSC Course for men) — Age: 19 to 25 years.",
+      "clause_ref": "Para 3(b)(iv)",
+      "explainer": "OTA (SSC men) is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for OTA (SSC men); she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_ota-women",
+      "layer": "cycle",
+      "stream_key": "ota-women",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "female",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "For Officers' Training Academy (SSC Women Non -Technical Course) — Age: 19 to 25 years.",
+      "clause_ref": "Para 3(b)(v)",
+      "explainer": "The OTA SSC women course is open to women only.",
+      "worked_example": "Riya, General, a woman graduate born in 2004, can apply for OTA (SSC women)."
+    },
+    {
+      "key": "marital_status_ima",
+      "layer": "cycle",
+      "stream_key": "ima",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009 only are eligible.",
+      "clause_ref": "Para 3(b)(i); Note-2; Para 10",
+      "explainer": "For IMA you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried.",
+      "worked_example": "Arjun, General, unmarried, may apply for IMA; a widower may not."
+    },
+    {
+      "key": "marital_status_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009 only are eligible.",
+      "clause_ref": "Para 3(b)(ii); Note-2; Para 10",
+      "explainer": "For the Indian Naval Academy you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried.",
+      "worked_example": "Arjun, General, unmarried, may apply for the Indian Naval Academy; a widower may not."
+    },
+    {
+      "key": "marital_status_afa",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Note: Candidate below 25 years of age must be unmarried. Marriage is not permitted during training.",
+      "clause_ref": "Para 3(b)(iii) Note; Para 10",
+      "explainer": "For the Air Force Academy you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried. A Commercial Pilot Licence holder aged 25 or 26 may be married, but gets no married accommodation in training; check this yourself.",
+      "worked_example": "Arjun, General, unmarried, may apply for the Air Force Academy; a widower may not."
+    },
+    {
+      "key": "marital_status_ota-men",
+      "layer": "cycle",
+      "stream_key": "ota-men",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Male divorcee/widower candidates cannot be treated as unmarried male for the purpose of their admission",
+      "clause_ref": "Para 3(b)(iv); Note-2; Para 10",
+      "explainer": "For OTA (SSC men) you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried.",
+      "worked_example": "Arjun, General, unmarried, may apply for OTA (SSC men); a widower may not."
+    },
+    {
+      "key": "marital_status_ota-women",
+      "layer": "cycle",
+      "stream_key": "ota-women",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion",
+        "accepts": [
+          "widowed",
+          "divorced"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Unmarried women, issueless widows who have not remarried and issueless divorcees (in possession of divorce documents) who have not remarried are eligible.",
+      "clause_ref": "Para 3(b)(v); Para 10",
+      "explainer": "Unmarried women may apply, and so may widows and divorcees who have not remarried and have no children (divorcees need their divorce documents). Having no children is not checked here; check this yourself. You must not marry until training is complete.",
+      "worked_example": "Meera, General, an issueless divorcee who has not remarried, may apply; a married woman may not."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For I.M.A. and Officers’ Training Academy, Chennai — Degree of a recognised University or equivalent.",
+      "clause_ref": "Para 3(c)(i)-(iii)",
+      "explainer": "Every academy needs a degree from a recognised university or an equivalent. The Naval Academy and the Air Force Academy add conditions on the degree and Class 12 subjects.",
+      "worked_example": "Ravi, General, holds a B.A.: he qualifies for IMA and OTA, not for the Naval Academy."
+    },
+    {
+      "key": "qual_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "physics"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For Indian Naval Academy— A degree in Engineering or B.Sc. with Physics as core or elective subject",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Naval Academy you need an engineering degree, or a B.Sc. with Physics as a core or elective subject, and Physics and Mathematics in Class 12.",
+      "worked_example": "Isha's brother Dev, General, holds a B.Tech: he qualifies; with a B.Com he does not."
+    },
+    {
+      "key": "subjects_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "with Physics and Mathematics in 10+2 level",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Naval Academy you also need Physics and Mathematics in Class 12.",
+      "worked_example": "Dev, General, B.Tech, studied Physics, Chemistry and Mathematics in Class 12: he qualifies."
+    },
+    {
+      "key": "subjects_afa",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For Air Force Academy—Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering.",
+      "clause_ref": "Para 3(c)(iii)",
+      "explainer": "For the Air Force Academy you need a degree with Physics and Mathematics in Class 12, or a Bachelor of Engineering. The engine asks for Class 12 Physics and Mathematics in every case; a B.E. holder without them should check this yourself.",
+      "worked_example": "Kabir, General, B.A. with Physics and Mathematics in Class 12: he qualifies; with Commerce in Class 12 he does not."
+    },
+    {
+      "key": "result_awaited_ima",
+      "layer": "cycle",
+      "stream_key": "ima",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For IMA proof of passing must reach the Service HQ by 1 January 2028, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for IMA and must send proof by 1 January 2028."
+    },
+    {
+      "key": "result_awaited_ina",
+      "layer": "cycle",
+      "stream_key": "ina",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For the Indian Naval Academy proof of passing must reach the Service HQ by 1 January 2028, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for the Indian Naval Academy and must send proof by 1 January 2028."
+    },
+    {
+      "key": "result_awaited_afa",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2027-11-13"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For the Air Force Academy proof of passing must reach the Service HQ by 13 November 2027, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for the Air Force Academy and must send proof by 13 November 2027."
+    },
+    {
+      "key": "result_awaited_ota-men",
+      "layer": "cycle",
+      "stream_key": "ota-men",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2028-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to Officers' Training Academy, Chennai on or before 1st April, 2028.",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For OTA (SSC men) proof of passing must reach the Service HQ by 1 April 2028, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for OTA (SSC men) and must send proof by 1 April 2028."
+    },
+    {
+      "key": "result_awaited_ota-women",
+      "layer": "cycle",
+      "stream_key": "ota-women",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2028-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to Officers' Training Academy, Chennai on or before 1st April, 2028.",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For OTA (SSC women) proof of passing must reach the Service HQ by 1 April 2028, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for OTA (SSC women) and must send proof by 1 April 2028."
+    },
+    {
+      "key": "relax_afa_cpl",
+      "layer": "cycle",
+      "stream_key": "afa",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 2,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "valid DGCA Commercial Pilot Licence",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "Holders of a valid, current DGCA Commercial Pilot Licence may be up to 26: born on or after 1 January 2002. The licence is not checked here; check this yourself.",
+      "worked_example": "Vikram, General, born 1 March 2003 and holding a current DGCA CPL, may apply for the Air Force Academy; without the licence he is too old."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 1 vacancy table",
+      "page": 5,
+      "summary": "IMA 100 (13 for NCC 'C' Army Wing), INA 26 (6 for NCC 'C' Naval Wing; 2 Hydro), AFA 32 (3 for NCC 'C' Air Wing), OTA men 275, OTA women 18.",
+      "reason": "NCC 'C' vacancies are not a category; reserved_posts holds category counts only. Each stream's vacancy_count is its total."
+    },
+    {
+      "clause_ref": "Para 1 Note 1",
+      "page": 6,
+      "summary": "NCC 'C' holders compete for the reserved vacancies if they served 3 academic years in the Senior Division and were not discharged more than 24 months earlier.",
+      "reason": "NCC service is not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 1 N.B.(I)(b)-(c)",
+      "page": 5,
+      "summary": "Men competing for OTA and a regular commission must put OTA last; AFA must be the first choice; women may choose only OTA.",
+      "reason": "Preference order is an application step, not eligibility. The women-only-OTA part is modelled as gender rules."
+    },
+    {
+      "clause_ref": "Para 3(a) proviso",
+      "page": 8,
+      "summary": "Nepal subjects and migrants need a certificate of eligibility (not Gorkha subjects of Nepal); they may be admitted provisionally.",
+      "reason": "Advisory only; the Gorkha exemption is not a profile field. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(b)(iii) Note",
+      "page": 9,
+      "summary": "Air Force Academy: married candidates aged 25 or above may apply (no married accommodation in training).",
+      "reason": "Only CPL holders can be 25 or 26 here, and the licence is not in the profile; the stream's marital rule asks every candidate to be unmarried. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(b) Note-1",
+      "page": 9,
+      "summary": "Candidates withdrawn, dismissed, removed or invalided out of a Defence Training Academy are not eligible.",
+      "reason": "Service history is not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 3(c) (equivalents and exceptional cases)",
+      "page": 10,
+      "summary": "Recognised professional/technical equivalents are eligible; the Commission may admit other qualifications of a justifying standard.",
+      "reason": "Discretionary equivalence is not testable."
+    },
+    {
+      "clause_ref": "Para 3(c) Note II",
+      "page": 11,
+      "summary": "Candidates debarred by the Ministry of Defence from holding a commission are not eligible.",
+      "reason": "Not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 7 Note-1",
+      "page": 19,
+      "summary": "Candidates who failed CPSS/PABT or an Indian Navy Selection Board earlier, and those who habitually wear spectacles, are not eligible for the Air Force.",
+      "reason": "Aptitude-test history and spectacle use are not in the profile."
+    },
+    {
+      "clause_ref": "Para 9",
+      "page": 19,
+      "summary": "Candidates removed from an earlier academy course on disciplinary grounds, or withdrawn for lack of officer-like qualities, are not admitted.",
+      "reason": "Earlier-course history is not captured in the profile."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
