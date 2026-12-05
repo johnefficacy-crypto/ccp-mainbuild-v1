@@ -134,3 +134,36 @@ test("renders core profile even when optional sections fail", () => {
   expect(screen.getByTestId("profile-page")).toBeTruthy();
   expect(screen.getByText(/Unable to load saved certifications/i)).toBeTruthy();
 });
+
+const COMPLETE = {
+  identity_profile: { completion_pct: 100, missing_fields: [] },
+  education_profile: { completion_pct: 100, missing_fields: [] },
+  preferences_profile: { completion_pct: 100, missing_fields: [] },
+  study_profile: { completion_pct: 100, missing_fields: [] },
+  application_profile: { completion_pct: 100, missing_fields: [] },
+};
+
+test("ELIG-UI-AUDIT: the Eligibility details section is there, closed by default", () => {
+  setProfileState({ completion: COMPLETE });
+  render(
+    <MemoryRouter initialEntries={["/app/profile"]}>
+      <Profile />
+    </MemoryRouter>,
+  );
+  const section = screen.getByTestId("profile-section-eligibility-details");
+  expect(section.textContent).toMatch(/Eligibility details/);
+  expect(section.hasAttribute("open")).toBe(false);
+  // Domicile moved there: the reservation section no longer asks for it.
+  expect(screen.getByTestId("profile-section-reservation").textContent).not.toMatch(/Domicile state/);
+});
+
+test("ELIG-UI-AUDIT: ?field= deep link opens the section that holds the field", () => {
+  setProfileState({ completion: COMPLETE });
+  render(
+    <MemoryRouter initialEntries={["/app/profile?field=marital_status"]}>
+      <Profile />
+    </MemoryRouter>,
+  );
+  expect(screen.getByTestId("profile-section-eligibility-details").hasAttribute("open")).toBe(true);
+  expect(screen.getByTestId("profile-section-identity").hasAttribute("open")).toBe(false);
+});

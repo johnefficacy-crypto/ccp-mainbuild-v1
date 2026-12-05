@@ -255,7 +255,12 @@ export function meetsMinPercentage(record, requiredPct, marksPolicy = null, form
   }
   if (source === SOURCE_UNCONVERTED) {
     const threshold = equivalenceThreshold(marksPolicy, required);
-    const norm = normalisedCgpa(record);
+    let norm = normalisedCgpa(record);
+    if (norm && marksPolicy && marksPolicy.normalise_to_10 === true) {
+      // ELIG-SCHEMA-2 D29: the notification converts other scales to 10
+      // (cgpa × 10 / scale), truncated like every other figure (D3).
+      norm = truncate2(norm);
+    }
     if (threshold && norm) {
       if (cmp(norm, threshold) >= 0) {
         return { result: "pass", pct: null, source, method: "cgpa_equivalence", gap: "0", needs: null };

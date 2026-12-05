@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { Loader2, Save } from "lucide-react";
 import { FormProvider, useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -7,6 +8,8 @@ import { useAuth } from "../lib/authContext";
 import useProfileData from "../features/profile/hooks/useProfileData";
 import IdentitySection from "../features/profile/components/IdentitySection";
 import ReservationSection from "../features/profile/components/ReservationSection";
+import EligibilityDetailsSection from "../features/profile/components/EligibilityDetailsSection";
+import { profileTarget } from "../features/profile/profileDeepLink";
 import EducationSection from "../features/profile/components/EducationSection";
 import PreferenceSection from "../features/profile/components/PreferenceSection";
 import StudyRhythmSection from "../features/profile/components/StudyRhythmSection";
@@ -28,12 +31,12 @@ const FIELD_TO_SECTION = {
   category: "reservation",
   sub_category: "reservation",
   pwbd_status: "reservation",
-  state: "reservation",
-  domicile_state: "reservation",
-  nationality: "reservation",
+  state: "eligibility-details",
+  domicile_state: "eligibility-details",
+  nationality: "eligibility-details",
   ex_serviceman: "reservation",
   govt_employee: "reservation",
-  service_years: "reservation",
+  service_years: "eligibility-details",
   qualification: "education",
   education_level: "education",
   stream: "education",
@@ -72,6 +75,18 @@ function deriveCompletion(completion) {
   return { overallPct, eligibilityMissing };
 }
 
+/** Open a profile section and bring a field (or the section) into view. */
+export function revealProfileTarget(section, elementId = null) {
+  const el = document.getElementById(`profile-section-${section}`);
+  if (!el) return false;
+  el.setAttribute("open", "");
+  const field = elementId ? document.getElementById(elementId) : null;
+  const target = field || el;
+  if (typeof target.scrollIntoView === "function") target.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (field && typeof field.focus === "function") field.focus({ preventScroll: true });
+  return true;
+}
+
 function SectionCard({ id, title, summary, defaultOpen, children }) {
   return (
     <details
@@ -95,11 +110,22 @@ export default function Profile() {
   const [showAll, setShowAll] = useState(false);
   const state = useProfileData();
   const methods = useForm({ resolver: zodResolver(profileSchema), defaultValues: {} });
+  const location = useLocation();
+  // ELIG-UI-AUDIT U1: /app/profile?field=<missing_inputs field> deep link.
+  const linked = profileTarget(new URLSearchParams(location.search).get("field"));
+  const [exServiceman, pwbdStatus] = methods.watch(["ex_serviceman", "pwbd_status"]);
 
   useEffect(() => {
     methods.reset(state.form || {});
     // eslint-disable-next-line react-hooks/exhaustive-deps -- methods.reset is stable; including methods would re-fire on every render
   }, [state.form]);
+
+  useEffect(() => {
+    if (state.loading || !linked) return undefined;
+    // After the section's own data has loaded (its fields render then).
+    const timer = setTimeout(() => revealProfileTarget(linked.section, linked.elementId), 300);
+    return () => clearTimeout(timer);
+  }, [state.loading, linked?.section, linked?.elementId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const { overallPct, eligibilityMissing } = useMemo(
     () => deriveCompletion(state.completion),
@@ -137,6 +163,7 @@ export default function Profile() {
   // fields" toggle) expands every section.
   const sectionOpen = (id) => {
     if (showAll) return true;
+    if (linked?.section === id) return true;
     if (!isIncomplete) return false;
     return id === firstMissingSection;
   };
@@ -229,6 +256,18 @@ export default function Profile() {
               defaultOpen={sectionOpen("reservation")}
             >
               <ReservationSection />
+            </SectionCard>
+            <SectionCard
+              id="eligibility-details"
+              title="Eligibility details"
+              summary="Only when an exam asks · Edit"
+              defaultOpen={sectionOpen("eligibility-details")}
+            >
+              <EligibilityDetailsSection
+                exServiceman={Boolean(exServiceman)}
+                pwbd={Boolean(pwbdStatus) && pwbdStatus !== "none"}
+                onCategoryRequired={() => revealProfileTarget("reservation")}
+              />
             </SectionCard>
             <SectionCard
               id="education"

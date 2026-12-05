@@ -1,5 +1,15 @@
 import { useCallback, useEffect, useState } from "react";
 import { api } from "../../../lib/api";
+import { PWBD_OPTIONS, SUB_CATEGORY_OPTIONS } from "../../../lib/profileFields";
+
+// ELIG-UI-AUDIT: sub_category also holds a state reservation category and
+// pwd_type an RPwD Act type (both edited under Eligibility details). The main
+// form only carries the central OBC sub-category and the PwBD status, and the
+// domicile state is no longer part of it (so a profile save cannot overwrite
+// what Eligibility details saved).
+const CENTRAL_SUB = new Set(SUB_CATEGORY_OPTIONS.map((o) => o.value));
+export const centralSubCategory = (v) => (CENTRAL_SUB.has(v) ? v : "");
+export const pwbdStatus = (v) => (!v ? "none" : PWBD_OPTIONS.includes(v) ? v : "other");
 
 export default function useProfileData() {
   const [form, setForm] = useState({});
@@ -24,7 +34,7 @@ export default function useProfileData() {
       ]);
       setForm({
         name: u.name || "", email: u.email || "", phone: u.profile?.phone || "", gender: u.profile?.gender || "", date_of_birth: u.profile?.date_of_birth || "",
-        category: u.profile?.category || "", sub_category: u.profile?.sub_category || "", pwbd_status: u.profile?.pwbd_status || "none", state: u.profile?.domicile_state || "", nationality: u.profile?.nationality || "",
+        category: u.profile?.category || "", sub_category: centralSubCategory(u.profile?.sub_category), pwbd_status: pwbdStatus(u.profile?.pwbd_status), nationality: u.profile?.nationality || "",
         ex_serviceman: !!u.profile?.ex_serviceman, service_years: u.profile?.service_years ?? "", govt_employee: !!u.profile?.govt_employee,
         qualification: u.profile?.qualification || "", education_level: u.profile?.education_level || "", stream: u.profile?.stream || "", qualification_year: u.profile?.qualification_year || "",
         percentage: u.profile?.percentage || "", cgpa: u.profile?.cgpa || "", goal_exams: u.profile?.goal_exams || [], preferred_states: u.profile?.preferred_states || [], preferred_sectors: u.profile?.preferred_sectors || [],

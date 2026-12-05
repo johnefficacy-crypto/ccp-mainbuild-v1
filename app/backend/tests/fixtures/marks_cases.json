@@ -136,6 +136,38 @@
       "formula": {"reviewer_status": "verified", "scale_max": "10", "multiplier": "10", "offset": "0"},
       "required": "60",
       "expect": {"result": "fail", "pct": "59.99", "source": "university_formula", "method": "percentage", "gap": "0.01", "needs": null}
+    },
+    {
+      "name": "d29_normalise_off_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "2.703", "cgpa_basis": "4"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.755", "60"]]}},
+      "required": "60",
+      "expect": {"result": "pass", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0", "needs": null}
+    },
+    {
+      "name": "d29_normalise_truncates_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "2.703", "cgpa_basis": "4"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true, "normalise_to_10": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.755", "60"]]}},
+      "required": "60",
+      "expect": {"result": "fail", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0.005", "needs": null}
+    },
+    {
+      "name": "d29_normalise_pass_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "2.71", "cgpa_basis": "4"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true, "normalise_to_10": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.755", "60"]]}},
+      "required": "60",
+      "expect": {"result": "pass", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0", "needs": null}
+    },
+    {
+      "name": "d29_normalise_scale_7_synthetic",
+      "record": {"grading_system": "cgpa", "cgpa": "4.73", "cgpa_basis": "7"},
+      "marks_policy": {"basis": "aggregate_all_semesters", "rounding": "truncate", "university_formula_first": true, "normalise_to_10": true,
+                       "cgpa_equivalence": {"scale": 10, "points": [["6.755", "60"]]}},
+      "required": "60",
+      "expect": {"result": "fail", "pct": null, "source": "cgpa_unconverted", "method": "cgpa_equivalence", "gap": "0.005", "needs": null}
     }
   ]
 }

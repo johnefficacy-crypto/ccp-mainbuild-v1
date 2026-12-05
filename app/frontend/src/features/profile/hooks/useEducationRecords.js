@@ -5,6 +5,7 @@ import { api, getApiErrorMessage } from "../../../lib/api";
  * Data layer for the aspirant's education records (ELIG-1).
  * Components never call the API directly; they use this hook.
  *   GET/POST /api/profile/education, PUT/DELETE /api/profile/education/{id}
+ *   PUT /api/profile/education/{id}/subjects    subjects + course duration
  *   GET /api/profile/cgpa-formulas?university=  (verified formulas only)
  */
 export default function useEducationRecords({ apiClient = api } = {}) {
@@ -39,6 +40,13 @@ export default function useEducationRecords({ apiClient = api } = {}) {
     return res?.item;
   }, [apiClient]);
 
+  // ELIG-UI-AUDIT L2: subjects and course duration (D17/D27).
+  const updateSubjects = useCallback(async (id, body) => {
+    const res = await apiClient.put(`/api/profile/education/${id}/subjects`, body);
+    if (res?.item) setItems((rows) => rows.map((r) => (r.id === id ? { ...r, ...res.item } : r)));
+    return res?.item;
+  }, [apiClient]);
+
   const remove = useCallback(async (id) => {
     await apiClient.delete(`/api/profile/education/${id}`);
     setItems((rows) => rows.filter((r) => r.id !== id));
@@ -50,5 +58,5 @@ export default function useEducationRecords({ apiClient = api } = {}) {
     return res?.items || [];
   }, [apiClient]);
 
-  return { items, loading, error, reload, create, update, remove, searchFormulas };
+  return { items, loading, error, reload, create, update, updateSubjects, remove, searchFormulas };
 }

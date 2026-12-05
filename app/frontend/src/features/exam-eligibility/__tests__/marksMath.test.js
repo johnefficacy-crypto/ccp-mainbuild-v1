@@ -23,6 +23,8 @@ test("the fixture file is loaded and covers the spec's cases", () => {
     "marks_truncation", "cgpa_equivalence_hit", "cgpa_equivalence_miss",
     "cgpa_scale_normalise", "university_formula_mumbai_synthetic", "float_trap_marks",
     "float_trap_formula_synthetic", "self_reported_flag",
+    // ELIG-SCHEMA-2 D29 (ELIG-UI-AUDIT L5).
+    "d29_normalise_off_synthetic", "d29_normalise_truncates_synthetic", "d29_normalise_pass_synthetic",
   ]) {
     expect(names).toContain(required);
   }

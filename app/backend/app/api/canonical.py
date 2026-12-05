@@ -40,11 +40,15 @@ from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
 from app.profile.eligibility_mapper import build_user_eligibility_profile
 from app.eligibility.experience import (
+    CATEGORY_CODE_PATTERN,
     ESM_RELEASE_MODES,
     LANGUAGE_LEVELS,
     LANGUAGES,
     MARITAL_STATUSES,
     NATIONALITY_STATUSES,
+    PWBD_CATEGORY_OF,
+    PWBD_CODES,
+    STATE_NAMES,
     SUBJECTS,
 )
 
@@ -940,8 +944,12 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
         reservations_payload["sub_category"] = patch.get("sub_category") or None
     if patch.get("pwbd_status") is not None:
         pwbd_status = patch.get("pwbd_status")
+        is_pwd = bool(pwbd_status and pwbd_status != "none")
         reservations_payload["pwd_type"] = pwbd_status
-        reservations_payload["is_pwd"] = bool(pwbd_status and pwbd_status != "none")
+        reservations_payload["is_pwd"] = is_pwd
+        if not is_pwd:
+            # Not PwBD: no disability type is kept (migration 324 column).
+            reservations_payload["pwbd_disability_type"] = None
     if patch.get("ex_serviceman") is not None:
         reservations_payload["is_ex_serviceman"] = patch.get("ex_serviceman")
     if reservations_payload:
@@ -1302,20 +1310,64 @@ class EligibilityDetailsIn(BaseModel):
                              "(B, LV, D, HH, OA, OL, OAL, BL, CP, LC, DW, AAV, ASD(M), SLD, MI, MD)")
         return code
 
+    # ELIG-UI-AUDIT L1. Domicile is an ISO 3166-2:IN code (D19); the state
+    # reservation category is stored in aspirant_reservations.sub_category
+    # (D20, migration 322's column comment).
+    domicile_state: str | None = Field(default=None, max_length=60)
+    state_category: str | None = Field(default=None, pattern=CATEGORY_CODE_PATTERN)
 
+    @field_validator("domicile_state")
+    @classmethod
+    def _state(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        code = _state_code(v)
+        if code is None:
+            raise ValueError("domicile_state must be an Indian state or union territory code")
+        return code
+
+    @field_validator("state_category")
+    @classmethod
+    def _state_cat(cls, v: str | None) -> str | None:
+        if v in _CENTRAL_SUB_CATEGORIES:
+            raise ValueError("state_category must be a state reservation category, not an OBC sub-category")
+        return v
+
+
+#: The central OBC sub-category values (aspirant_reservations.sub_category,
+#: PUT /me); never a state reservation category.
+_CENTRAL_SUB_CATEGORIES = ("ncl", "creamy_layer")
 _DETAIL_PROFILE_FIELDS = ("marital_status", "nationality_status")
-_DETAIL_RESERVATION_FIELDS = ("esm_service_years", "esm_release_mode", "pwd_type")
+#: API field → aspirant_reservations column. Migration 324 gave the D20 state
+#: category and the D23 disability type their own columns, so sub_category and
+#: pwd_type keep their PUT /me meanings (OBC sub-category, PwBD status).
+_DETAIL_RESERVATION_COLUMNS = {
+    "esm_service_years": "esm_service_years", "esm_release_mode": "esm_release_mode",
+    "pwd_type": "pwbd_disability_type", "state_category": "state_category",
+}
+
+
+def _state_code(value: Any) -> str | None:
+    """ISO code from a code, a name, or the legacy snake_case name the old
+    profile select stored ("uttar_pradesh")."""
+    from app.exam_eligibility.schema2 import state_code
+
+    return state_code(str(value).replace("_", " ")) if value is not None else None
 
 
 @router_profile.get("/eligibility-details")
 async def get_eligibility_details(user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
-    prof = _safe(lambda: sb.table("profiles").select("marital_status, nationality_status")
+    prof = _safe(lambda: sb.table("profiles").select("marital_status, nationality_status, domicile_state")
                  .eq("id", user["id"]).limit(1).execute().data, default=[]) or [{}]
-    res = _safe(lambda: sb.table("aspirant_reservations").select("esm_service_years, esm_release_mode, pwd_type")
+    res = _safe(lambda: sb.table("aspirant_reservations").select(", ".join(_DETAIL_RESERVATION_COLUMNS.values()))
                 .eq("user_id", user["id"]).limit(1).execute().data, default=[]) or [{}]
-    return {"item": {**{k: prof[0].get(k) for k in _DETAIL_PROFILE_FIELDS},
-                     **{k: res[0].get(k) for k in _DETAIL_RESERVATION_FIELDS}}}
+    loc = _safe(lambda: sb.table("aspirant_location").select("state").eq("user_id", user["id"])
+                .limit(1).execute().data, default=[]) or [{}]
+    item = {**{k: prof[0].get(k) for k in _DETAIL_PROFILE_FIELDS},
+            **{k: res[0].get(col) for k, col in _DETAIL_RESERVATION_COLUMNS.items()}}
+    item["domicile_state"] = _state_code(loc[0].get("state") or prof[0].get("domicile_state"))
+    return {"item": item}
 
 
 @router_profile.put("/eligibility-details")
@@ -1324,7 +1376,9 @@ async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = De
     data = body.model_dump(mode="json")
     sent = body.model_fields_set
     prof = {k: data[k] for k in _DETAIL_PROFILE_FIELDS if k in sent}
-    res = {k: data[k] for k in _DETAIL_RESERVATION_FIELDS if k in sent}
+    res = {col: data[k] for k, col in _DETAIL_RESERVATION_COLUMNS.items() if k in sent}
+    if "domicile_state" in sent:
+        prof["domicile_state"] = data["domicile_state"]
     if res:
         # aspirant_reservations.category is NOT NULL: a first row takes the
         # profile's category; with none recorded there is nothing to attach to.
@@ -1341,11 +1395,81 @@ async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = De
     if prof:
         _ensure_profile_row(sb, user["id"], user.get("email"))
         sb.table("profiles").update(prof).eq("id", user["id"]).execute()
+    if "domicile_state" in prof:
+        # D19 reads aspirant_location.state first: keep both in step.
+        _upsert_user_scoped_row(sb, "aspirant_location", user["id"], {"state": prof["domicile_state"]})
     if res:
         _upsert_user_scoped_row(sb, "aspirant_reservations", user["id"], res)
     if prof or res:
         enqueue_eligibility_recompute(sb, user["id"], "profile.eligibility_details_updated")
-    return {"item": {**prof, **{k: v for k, v in res.items() if k in _DETAIL_RESERVATION_FIELDS}}}
+    return {"item": {**prof, **{k: data[k] for k in _DETAIL_RESERVATION_COLUMNS if k in sent}}}
+
+
+# ── ELIG-UI-AUDIT U2: the controlled lists the profile forms offer ──────────
+# Values come from app.eligibility.experience (the lists migration 322's
+# CHECKs and the schema-2 evaluator use); the client keeps no copy.
+
+_MARITAL_LABEL = {"unmarried": "Unmarried", "married": "Married", "widowed": "Widowed",
+                  "divorced": "Divorced", "separated": "Judicially separated"}
+_NATIONALITY_LABEL = {
+    "indian_citizen": "Citizen of India", "nepal": "Subject of Nepal", "bhutan": "Subject of Bhutan",
+    "tibetan_refugee_pre_1962": "Tibetan refugee who came to India before 1 January 1962",
+    "pio_migrated": "Person of Indian origin who migrated to settle in India",
+}
+_RELEASE_LABEL = {"completed_term": "Completed the term of engagement", "own_request": "Released at own request",
+                  "medical": "Released on medical grounds", "invalidment": "Invalided out",
+                  "other": "Other"}
+_PWBD_LABEL = {
+    "a": "Blindness and low vision", "b": "Deaf and hard of hearing", "c": "Locomotor disability",
+    "d": "Autism, intellectual disability, specific learning disability and mental illness",
+    "e": "Multiple disabilities",
+    "B": "Blindness", "LV": "Low vision", "D": "Deaf", "HH": "Hard of hearing", "OA": "One arm",
+    "OL": "One leg", "OAL": "One arm and one leg", "BL": "Both legs", "CP": "Cerebral palsy",
+    "LC": "Leprosy cured", "DW": "Dwarfism", "AAV": "Acid attack victim",
+    "ASD(M)": "Autism spectrum disorder (mild)", "SLD": "Specific learning disability",
+    "MI": "Mental illness", "MD": "Multiple disabilities",
+}
+_LEVEL_LABEL = {"class_10": "Class 10", "class_12": "Class 12", "graduation": "Graduation"}
+
+
+def _titled(value: str) -> str:
+    return value.replace("_", " ").capitalize()
+
+
+def _state_schemes(sb: Any) -> dict[str, list[dict[str, str]]]:
+    """State code → the categories of its scheme, from VERIFIED category_scheme
+    rules only (U5: the state category is asked only where it matters)."""
+    from app.exam_eligibility.schema2 import category_label
+
+    rows = _safe(lambda: sb.table("exam_cycle_stream_eligibility").select("value_json")
+                 .eq("rule_type", "category_scheme").eq("reviewer_status", "verified")
+                 .limit(500).execute().data, default=[]) or []
+    out: dict[str, list[str]] = {}
+    for row in rows:
+        v = row.get("value_json") if isinstance(row.get("value_json"), dict) else {}
+        state = v.get("state_code")
+        if v.get("scheme") != "state" or state not in STATE_NAMES:
+            continue
+        cats = out.setdefault(state, [])
+        cats.extend(c for c in v.get("categories") or [] if isinstance(c, str) and c not in cats)
+    return {s: [{"value": c, "label": category_label(c)} for c in cats] for s, cats in sorted(out.items())}
+
+
+@router_profile.get("/eligibility-options")
+async def get_eligibility_options(user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    return {
+        "marital_statuses": [{"value": v, "label": _MARITAL_LABEL[v]} for v in MARITAL_STATUSES],
+        "nationality_statuses": [{"value": v, "label": _NATIONALITY_LABEL[v]} for v in NATIONALITY_STATUSES],
+        "esm_release_modes": [{"value": v, "label": _RELEASE_LABEL[v]} for v in ESM_RELEASE_MODES],
+        "pwbd_types": [{"value": v, "label": _PWBD_LABEL[v], "category": PWBD_CATEGORY_OF.get(v, v)}
+                       for v in PWBD_CODES],
+        "states": [{"value": code, "label": name} for code, name in sorted(STATE_NAMES.items(), key=lambda x: x[1])],
+        "subjects": [{"value": v, "label": _titled(v)} for v in SUBJECTS],
+        "languages": [{"value": v, "label": _titled(v)} for v in LANGUAGES],
+        "language_levels": [{"value": v, "label": _LEVEL_LABEL[v]} for v in LANGUAGE_LEVELS],
+        "state_schemes": _state_schemes(sb),
+    }
 
 
 class SubjectsIn(BaseModel):

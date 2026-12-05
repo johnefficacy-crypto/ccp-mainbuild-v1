@@ -158,7 +158,9 @@ def resolve_scheme(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> d
             f"You are not domiciled in {name}, so you are treated as {category_label(nd)} for age "
             f"relaxation and reserved posts{cite(rule)}.")
         return out
-    sub = _norm(profile.get("sub_category"))
+    # Migration 323: aspirant_reservations.state_category, never the OBC
+    # sub-category (sub_category), so an OBC-NCL aspirant keeps both.
+    sub = _norm(profile.get("state_category"))
     if sub in cats:
         out["category"] = sub
         out["explanations"].append(
@@ -228,7 +230,7 @@ _PWBD_WORDS = {
 
 
 def pwbd_code(value: Any) -> str | None:
-    """``aspirant_reservations.pwd_type`` normalised to an RPwD Act sub-code
+    """``aspirant_reservations.pwbd_disability_type`` (or a legacy ``pwd_type``) normalised to an RPwD Act sub-code
     (B, LV, D, HH, OA, …) or a category letter (a–e)."""
     if value is None:
         return None
@@ -256,7 +258,9 @@ def pwbd_suitability(rules: list[dict[str, Any]], profile: Mapping[str, Any]) ->
     rule = rows[0]
     suitable = list(_value(rule).get("suitable") or [])
     listed = ", ".join(suitable)
-    code = pwbd_code(profile.get("pwd_type"))
+    # Migration 323: aspirant_reservations.pwbd_disability_type; a legacy PwBD
+    # status word in pwd_type ("visual") still reads as its category letter.
+    code = pwbd_code(profile.get("pwbd_disability_type")) or pwbd_code(profile.get("pwd_type"))
     if code is None:
         return "missing", (f"Add your disability type: this post is identified as suitable only for "
                            f"{listed}{cite(rule)}.")
@@ -429,7 +433,41 @@ def plain_text(rule: Mapping[str, Any]) -> str | None:
         return "Identified as suitable for persons with benchmark disabilities: " + ", ".join(v.get("suitable") or [])
     if rt == "age_relaxation_policy":
         return "No age relaxation applies to this stream"
+    if rt == "application_limit" and v.get("exclusive_groups"):
+        # D25. Only a limit with exclusive groups gets a line here; the others
+        # keep their existing wording.
+        return "; ".join("Apply for only one of: " + ", ".join(_stream_label(k) for k in group)
+                         for group in v["exclusive_groups"])
     return None
+
+
+_QC_LEVEL = {"10th": "Class 10", "12th": "Class 12", "diploma": "the diploma", "graduation": "the degree",
+             "post_graduation": "the postgraduate degree", "phd": "the PhD"}
+
+
+def qualification_notes(rule: Mapping[str, Any]) -> list[str]:
+    """D27 / D28 display lines for a ``qualification_combination`` tree: the
+    minimum course duration of a leaf and a cross-record AND. Display only;
+    the evaluator decides."""
+    if rule.get("rule_type") != "qualification_combination":
+        return []
+    notes: list[str] = []
+
+    def walk(node: Any) -> None:
+        if not isinstance(node, Mapping):
+            return
+        need = node.get("min_duration_years")
+        if need is not None:
+            what = (_QC_LEVEL.get(node.get("value_text"), "the qualification")
+                    if node.get("rule_type") == "education_min_level" else "the qualification")
+            notes.append(f"The course for {what} must last at least {float(need):g} years")
+        if node.get("op") == "and" and node.get("cross_record") is True:
+            notes.append("Each part may come from a different qualification you hold")
+        for child in node.get("clauses") or []:
+            walk(child)
+
+    walk(_value(rule))
+    return list(dict.fromkeys(notes))
 
 
 # ── evaluation ──────────────────────────────────────────────────────────────

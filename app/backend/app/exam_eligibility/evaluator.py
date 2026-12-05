@@ -914,14 +914,19 @@ def _load_schema_2_fields(supabase: Any, user_id: str, profile: dict[str, Any]) 
     # Independent reads: run together so they add one round trip, not four.
     with ThreadPoolExecutor(max_workers=4) as pool:
         f_res = pool.submit(_one_row, supabase, "aspirant_reservations",
-                            "sub_category, pwd_type, esm_service_years, esm_release_mode", user_id)
+                            "sub_category, pwd_type, state_category, pwbd_disability_type, "
+                            "esm_service_years, esm_release_mode", user_id)
         f_loc = pool.submit(_one_row, supabase, "aspirant_location", "state, domicile_certificate", user_id)
         f_phys = pool.submit(_one_row, supabase, "aspirant_physical",
                              "height_cm, chest_cm, chest_expanded_cm, weight_kg", user_id)
         f_langs = pool.submit(_langs)
         res, loc, phys, langs = f_res.result(), f_loc.result(), f_phys.result(), f_langs.result()
     if res:
-        for key in ("sub_category", "pwd_type", "esm_service_years", "esm_release_mode"):
+        # Migration 323: the D20 state category and the D23 disability type
+        # have their own columns; sub_category / pwd_type keep the OBC
+        # sub-category and the PwBD status.
+        for key in ("sub_category", "pwd_type", "state_category", "pwbd_disability_type",
+                    "esm_service_years", "esm_release_mode"):
             if res.get(key) is not None:
                 profile[key] = res[key]
     if loc:
