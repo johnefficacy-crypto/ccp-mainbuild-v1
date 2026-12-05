@@ -1,0 +1,55 @@
+profile_id,gender,category_claimed,obc_ncl_status,ews_certificate,pwbd,category_posts_reserved_in_stream,effective_category,notes
+M-UR-NOPWD,male,UR,n/a,n/a,no,n/a,UR,Unreserved.
+M-UR-PWD,male,UR,n/a,n/a,yes,n/a,UR,Unreserved. Person with benchmark disability.
+M-EWS-NOPWD,male,EWS,n/a,yes,no,n/a,EWS,EWS with a valid income and asset certificate.
+M-EWS-PWD,male,EWS,n/a,yes,yes,n/a,EWS,EWS with a valid income and asset certificate. Person with benchmark disability.
+M-OBCNCL-R-NOPWD,male,OBC,ncl,n/a,no,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts.
+M-OBCNCL-R-PWD,male,OBC,ncl,n/a,yes,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts. Person with benchmark disability.
+M-OBCNCL-N-NOPWD,male,OBC,ncl,n/a,no,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts.
+M-OBCNCL-N-PWD,male,OBC,ncl,n/a,yes,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts. Person with benchmark disability.
+M-OBCCL-NOPWD,male,OBC,creamy_layer,n/a,no,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR."
+M-OBCCL-PWD,male,OBC,creamy_layer,n/a,yes,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR. Person with benchmark disability."
+M-SC-R-NOPWD,male,SC,n/a,n/a,no,yes,SC,SC; the stream reserves SC posts.
+M-SC-R-PWD,male,SC,n/a,n/a,yes,yes,SC,SC; the stream reserves SC posts. Person with benchmark disability.
+M-SC-N-NOPWD,male,SC,n/a,n/a,no,no,SC,SC; the stream reserves no SC posts.
+M-SC-N-PWD,male,SC,n/a,n/a,yes,no,SC,SC; the stream reserves no SC posts. Person with benchmark disability.
+M-ST-R-NOPWD,male,ST,n/a,n/a,no,yes,ST,ST; the stream reserves ST posts.
+M-ST-R-PWD,male,ST,n/a,n/a,yes,yes,ST,ST; the stream reserves ST posts. Person with benchmark disability.
+M-ST-N-NOPWD,male,ST,n/a,n/a,no,no,ST,ST; the stream reserves no ST posts.
+M-ST-N-PWD,male,ST,n/a,n/a,yes,no,ST,ST; the stream reserves no ST posts. Person with benchmark disability.
+F-UR-NOPWD,female,UR,n/a,n/a,no,n/a,UR,Unreserved.
+F-UR-PWD,female,UR,n/a,n/a,yes,n/a,UR,Unreserved. Person with benchmark disability.
+F-EWS-NOPWD,female,EWS,n/a,yes,no,n/a,EWS,EWS with a valid income and asset certificate.
+F-EWS-PWD,female,EWS,n/a,yes,yes,n/a,EWS,EWS with a valid income and asset certificate. Person with benchmark disability.
+F-OBCNCL-R-NOPWD,female,OBC,ncl,n/a,no,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts.
+F-OBCNCL-R-PWD,female,OBC,ncl,n/a,yes,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts. Person with benchmark disability.
+F-OBCNCL-N-NOPWD,female,OBC,ncl,n/a,no,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts.
+F-OBCNCL-N-PWD,female,OBC,ncl,n/a,yes,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts. Person with benchmark disability.
+F-OBCCL-NOPWD,female,OBC,creamy_layer,n/a,no,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR."
+F-OBCCL-PWD,female,OBC,creamy_layer,n/a,yes,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR. Person with benchmark disability."
+F-SC-R-NOPWD,female,SC,n/a,n/a,no,yes,SC,SC; the stream reserves SC posts.
+F-SC-R-PWD,female,SC,n/a,n/a,yes,yes,SC,SC; the stream reserves SC posts. Person with benchmark disability.
+F-SC-N-NOPWD,female,SC,n/a,n/a,no,no,SC,SC; the stream reserves no SC posts.
+F-SC-N-PWD,female,SC,n/a,n/a,yes,no,SC,SC; the stream reserves no SC posts. Person with benchmark disability.
+F-ST-R-NOPWD,female,ST,n/a,n/a,no,yes,ST,ST; the stream reserves ST posts.
+F-ST-R-PWD,female,ST,n/a,n/a,yes,yes,ST,ST; the stream reserves ST posts. Person with benchmark disability.
+F-ST-N-NOPWD,female,ST,n/a,n/a,no,no,ST,ST; the stream reserves no ST posts.
+F-ST-N-PWD,female,ST,n/a,n/a,yes,no,ST,ST; the stream reserves no ST posts. Person with benchmark disability.
+T-UR-NOPWD,transgender,UR,n/a,n/a,no,n/a,UR,Unreserved.
+T-UR-PWD,transgender,UR,n/a,n/a,yes,n/a,UR,Unreserved. Person with benchmark disability.
+T-EWS-NOPWD,transgender,EWS,n/a,yes,no,n/a,EWS,EWS with a valid income and asset certificate.
+T-EWS-PWD,transgender,EWS,n/a,yes,yes,n/a,EWS,EWS with a valid income and asset certificate. Person with benchmark disability.
+T-OBCNCL-R-NOPWD,transgender,OBC,ncl,n/a,no,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts.
+T-OBCNCL-R-PWD,transgender,OBC,ncl,n/a,yes,yes,OBC,OBC non-creamy layer; the stream reserves OBC posts. Person with benchmark disability.
+T-OBCNCL-N-NOPWD,transgender,OBC,ncl,n/a,no,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts.
+T-OBCNCL-N-PWD,transgender,OBC,ncl,n/a,yes,no,OBC,OBC non-creamy layer; the stream reserves no OBC posts. Person with benchmark disability.
+T-OBCCL-NOPWD,transgender,OBC,creamy_layer,n/a,no,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR."
+T-OBCCL-PWD,transgender,OBC,creamy_layer,n/a,yes,n/a,UR,"OBC creamy layer: not entitled to OBC reservation, treated as UR. Person with benchmark disability."
+T-SC-R-NOPWD,transgender,SC,n/a,n/a,no,yes,SC,SC; the stream reserves SC posts.
+T-SC-R-PWD,transgender,SC,n/a,n/a,yes,yes,SC,SC; the stream reserves SC posts. Person with benchmark disability.
+T-SC-N-NOPWD,transgender,SC,n/a,n/a,no,no,SC,SC; the stream reserves no SC posts.
+T-SC-N-PWD,transgender,SC,n/a,n/a,yes,no,SC,SC; the stream reserves no SC posts. Person with benchmark disability.
+T-ST-R-NOPWD,transgender,ST,n/a,n/a,no,yes,ST,ST; the stream reserves ST posts.
+T-ST-R-PWD,transgender,ST,n/a,n/a,yes,yes,ST,ST; the stream reserves ST posts. Person with benchmark disability.
+T-ST-N-NOPWD,transgender,ST,n/a,n/a,no,no,ST,ST; the stream reserves no ST posts.
+T-ST-N-PWD,transgender,ST,n/a,n/a,yes,no,ST,ST; the stream reserves no ST posts. Person with benchmark disability.
