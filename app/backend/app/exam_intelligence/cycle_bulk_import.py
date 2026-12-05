@@ -36,6 +36,11 @@ Two phases, two admins, one CSV:
   ``reviewed -> verified`` as themselves. It writes no fields: every importable
   cycle value AND every phase_start/phase_end stored must equal the file.
   ``review_exam_cycle()``'s reviewer-separation rule applies unchanged.
+* ``verify`` with ``single_operator`` (CYC-SINGLE-1, migration 325) — the
+  author may verify their own cycle when ELIG_SINGLE_OPERATOR_REVIEW is on (the
+  API checks the flag) and the stored source_url is an https URL on the
+  official-domain allowlist below. Every other verify check still applies; the
+  RPC records ``review_mode='single_operator'`` in the audit row.
 
 Review state moves ONLY through ``review_exam_cycle()`` (migration 261). No
 ``exam_cycles`` write in this module carries ``reviewer_status``, including the
@@ -70,6 +75,15 @@ from datetime import date, datetime, timezone
 from typing import Any
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+
+from app.exam_intelligence.official_domains import (  # noqa: F401 - re-exported
+    OFFICIAL_DOMAINS,
+    REVIEW_MODES,
+    SINGLE_OPERATOR_MIN_REASON,
+    domains_for_organization,
+    host_allowed,
+    single_operator_source_problem,
+)
 
 logger = logging.getLogger("career_copilot.exam_intelligence.cycle_bulk_import")
 
@@ -147,51 +161,6 @@ AUDIT_ROLLBACK_ACTION = "exam_intel.cms.cycle.bulk_import.rollback"
 AUDIT_NOTES = "cycle_bulk_import"
 AUTHOR_STAMP_NOTE = "no author on record; you become the author of this edit"
 
-# ── Official-domain allowlist (L3) — the ONE place it lives ──────────────────
-#
-# Keyed by conducting organization. ``names`` are matched case-insensitively
-# against ``organizations.name`` for the exam's ``conducting_organization_id``.
-# A host is allowed when it equals a listed domain or is a subdomain of one.
-# An exam whose organization is absent from this table fails closed.
-OFFICIAL_DOMAINS: tuple[dict[str, tuple[str, ...]], ...] = (
-    {"names": ("Union Public Service Commission", "UPSC"),
-     "domains": ("upsc.gov.in",)},
-    {"names": ("Staff Selection Commission", "SSC"),
-     "domains": ("ssc.gov.in", "ssc.nic.in")},
-    {"names": ("Institute of Banking Personnel Selection", "IBPS"),
-     "domains": ("ibps.in",)},
-    {"names": ("Reserve Bank of India", "RBI"),
-     "domains": ("rbi.org.in", "opportunities.rbi.org.in")},
-    {"names": ("Securities and Exchange Board of India", "SEBI"),
-     "domains": ("sebi.gov.in",)},
-    {"names": ("Pension Fund Regulatory and Development Authority", "PFRDA"),
-     "domains": ("pfrda.org.in",)},
-    {"names": ("International Financial Services Centres Authority", "IFSCA"),
-     "domains": ("ifsca.gov.in",)},
-    {"names": ("National Bank for Agriculture and Rural Development", "NABARD"),
-     "domains": ("nabard.org",)},
-    {"names": ("State Bank of India", "SBI"),
-     "domains": ("sbi.co.in", "sbi.bank.in")},
-    {"names": ("Life Insurance Corporation of India", "LIC"),
-     "domains": ("licindia.in",)},
-    {"names": ("Railway Recruitment Boards", "Railway Recruitment Board", "RRB"),
-     "domains": (
-         "rrbcdg.gov.in", "rrbahmedabad.gov.in", "rrbajmer.gov.in",
-         "rrbald.gov.in", "rrbbnc.gov.in", "rrbbhopal.gov.in", "rrbbpl.nic.in",
-         "rrbbbs.gov.in", "rrbbilaspur.gov.in", "rrbchennai.gov.in",
-         "rrbgkp.gov.in", "rrbguwahati.gov.in", "rrbjammu.nic.in",
-         "rrbkolkata.gov.in", "rrbmalda.gov.in", "rrbmumbai.gov.in",
-         "rrbmuzaffarpur.gov.in", "rrbpatna.gov.in", "rrbranchi.gov.in",
-         "rrbsecunderabad.gov.in", "rrbsecunderabad.nic.in",
-         "rrbsiliguri.gov.in", "rrbthiruvananthapuram.gov.in",
-         "rrbapply.gov.in", "indianrailways.gov.in",
-     )},
-    {"names": ("National Testing Agency", "NTA"),
-     "domains": ("nta.ac.in", "nta.nic.in")},
-    {"names": ("Central Board of Secondary Education", "CBSE"),
-     "domains": ("cbse.gov.in", "ctet.nic.in")},
-)
-
 _ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -219,21 +188,6 @@ def _norm(value: Any) -> str:
     return " ".join(str(value or "").split()).casefold()
 
 
-def domains_for_organization(org_name: str | None) -> tuple[str, ...] | None:
-    key = _norm(org_name)
-    if not key:
-        return None
-    for entry in OFFICIAL_DOMAINS:
-        if any(_norm(n) == key for n in entry["names"]):
-            return entry["domains"]
-    return None
-
-
-def host_allowed(host: str, domains: tuple[str, ...]) -> bool:
-    host = (host or "").lower().rstrip(".")
-    return any(host == d or host.endswith("." + d) for d in domains)
-
-
 def _is_uuid(value: str) -> bool:
     try:
         uuid.UUID(value)
@@ -247,6 +201,11 @@ def _date_str(value: Any) -> str | None:
     if value in (None, ""):
         return None
     return str(value)[:10]
+
+
+def single_operator_verify_reason(reviewer: str) -> str:
+    return (f"CYC-SINGLE-1 single-operator verify; CSV reviewed by {reviewer}; "
+            "source_url checked against the official notice")
 
 
 def review_reason(reviewer: str) -> str:
@@ -812,10 +771,17 @@ def build_plan(
     reviewer: str,
     mode: str = "commit",
     today: date | None = None,
+    single_operator: bool = False,
 ) -> dict[str, Any]:
-    """Parse, validate, group and match every row. Performs reads only."""
+    """Parse, validate, group and match every row. Performs reads only.
+
+    ``single_operator`` (verify only) lets the caller verify cycles they
+    authored when the stored source_url is official; the caller (the API)
+    has already checked ELIG_SINGLE_OPERATOR_REVIEW."""
     if mode not in MODES:
         raise CycleImportError(f"mode must be one of {list(MODES)}")
+    if single_operator and mode != "verify":
+        raise CycleImportError("single_operator applies to verify mode only")
     reviewer = (reviewer or "").strip()
     if not reviewer or len(reviewer) > MAX_REVIEWER_LEN:
         raise CycleImportError(f"reviewer is required (1-{MAX_REVIEWER_LEN} characters)")
@@ -861,6 +827,9 @@ def build_plan(
             exam = None
         e["exam"] = exam
 
+        if exam is not None:
+            org_id = exam.get("conducting_organization_id")
+            e["org_name"] = org_names.get(str(org_id)) if org_id else None
         if exam is not None and p["_host"]:
             org_id = exam.get("conducting_organization_id")
             org_name = org_names.get(str(org_id)) if org_id else None
@@ -959,7 +928,9 @@ def build_plan(
             desired = _desired_state(p, existing)
             e["desired"] = desired
             if mode == "verify":
-                action = _plan_verify_row(existing, desired, actor_id, errs, diffs)
+                action = _plan_verify_row(existing, desired, actor_id, errs, diffs,
+                                          single_operator=single_operator,
+                                          org_name=e.get("org_name"))
             else:
                 action = _plan_commit_row(e, desired, diffs, errs)
         if _has_errors(e):
@@ -980,6 +951,14 @@ def build_plan(
                 for i in e["phase_plan"]
             ] if ok else [],
         }
+        if single_operator:
+            # Which cycles qualify for single-operator verify, and why not.
+            why_not = [err for r in e["rows"] for err in r["errors"]]
+            report["single_operator"] = {
+                "qualifies": action == "verify",
+                "already_verified": action == "skip",
+                "why_not": why_not,
+            }
         e["report"] = report
         cycle_reports.append(report)
         for r in e["rows"]:
@@ -1017,6 +996,7 @@ def build_plan(
     return {
         "ok": totals["error"] == 0,
         "mode": mode,
+        "review_mode": "single_operator" if single_operator else "two_person",
         "reviewer": reviewer,
         "file_sha256": hashlib.sha256(content).hexdigest(),
         "today": today.isoformat(),
@@ -1079,8 +1059,14 @@ def _plan_verify_row(
     actor_id: str,
     errs: list[str],
     diffs: dict[str, Any],
+    *,
+    single_operator: bool = False,
+    org_name: str | None = None,
 ) -> str:
-    """Verify writes no fields: the verifier attests the file equals what is stored."""
+    """Verify writes no fields: the verifier attests the file equals what is stored.
+
+    In ``single_operator`` mode the author may verify, but only when the stored
+    source_url is an https URL on the official-domain allowlist."""
     if existing is None:
         errs.append("cycle does not exist; run commit mode first")
         return "error"
@@ -1097,6 +1083,10 @@ def _plan_verify_row(
             "reviewer_separation: cycle has no author (created_by); it cannot be "
             "verified through the import"
         )
+    elif single_operator:
+        problem = single_operator_source_problem(existing.get("source_url"), org_name)
+        if problem:
+            errs.append(problem)
     elif str(creator) == actor_id:
         errs.append(
             "reviewer_separation: you authored this cycle; a different admin must verify it"
@@ -1111,6 +1101,7 @@ def public_report(plan: dict[str, Any], *, mode: str, committed: bool) -> dict[s
     return {
         "ok": plan["ok"],
         "mode": mode,
+        "review_mode": plan.get("review_mode", "two_person"),
         "committed": committed,
         "reviewer": plan["reviewer"],
         "file_sha256": plan["file_sha256"],
@@ -1124,18 +1115,19 @@ def public_report(plan: dict[str, Any], *, mode: str, committed: bool) -> dict[s
 # ── Apply ────────────────────────────────────────────────────────────────────
 
 
-def _review(supabase: Any, actor: dict, cycle_id: str, expected: str, target: str, reason: str) -> None:
-    supabase.rpc(
-        "review_exam_cycle",
-        {
-            "p_cycle_id": cycle_id,
-            "p_expected_status": expected,
-            "p_target_status": target,
-            "p_reason": reason,
-            "p_actor_id": actor.get("id"),
-            "p_actor_email": actor.get("email"),
-        },
-    ).execute()
+def _review(supabase: Any, actor: dict, cycle_id: str, expected: str, target: str, reason: str,
+            *, review_mode: str = "two_person") -> None:
+    params = {
+        "p_cycle_id": cycle_id,
+        "p_expected_status": expected,
+        "p_target_status": target,
+        "p_reason": reason,
+        "p_actor_id": actor.get("id"),
+        "p_actor_email": actor.get("email"),
+    }
+    if review_mode != "two_person":
+        params["p_review_mode"] = review_mode
+    supabase.rpc("review_exam_cycle", params).execute()
 
 
 def _audit(supabase: Any, actor: dict, action: str, entity_id: str | None, new_value: dict) -> None:
@@ -1298,6 +1290,7 @@ def _fail(
 def _audit_row(plan: dict[str, Any], actor: dict, e: dict[str, Any], reason: str) -> dict[str, Any]:
     return {
         "mode": plan["mode"],
+        "review_mode": plan.get("review_mode", "two_person"),
         "caller_id": actor.get("id"),
         "file_sha256": plan["file_sha256"],
         "action": e["action"],
@@ -1401,7 +1394,9 @@ def apply_verify_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]
     if plan["mode"] != "verify":
         raise CycleImportError("apply_verify_plan takes a verify plan")
 
-    reason = verify_reason(plan["reviewer"])
+    review_mode = plan.get("review_mode", "two_person")
+    reason = (single_operator_verify_reason(plan["reviewer"]) if review_mode == "single_operator"
+              else verify_reason(plan["reviewer"]))
     undo: list[dict[str, Any]] = []
     current_row: int | None = None
     try:
@@ -1411,7 +1406,8 @@ def apply_verify_plan(supabase: Any, actor: dict[str, Any], plan: dict[str, Any]
             current_row = e["row_num"]
             cycle_id = str(e["existing"]["id"])
             undo.append({"kind": "verified", "id": cycle_id})
-            _review(supabase, actor, cycle_id, "reviewed", "verified", reason)
+            _review(supabase, actor, cycle_id, "reviewed", "verified", reason,
+                    review_mode=review_mode)
             _audit(supabase, actor, AUDIT_ACTION, cycle_id, _audit_row(plan, actor, e, reason))
     except Exception as exc:  # noqa: BLE001
         raise _fail(supabase, actor, plan, undo, current_row, exc) from exc
