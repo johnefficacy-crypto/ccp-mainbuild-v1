@@ -1,4 +1,4 @@
-"""In-memory stand-in for ``commit_competition_pack`` (migration 320).
+"""In-memory stand-in for ``commit_competition_pack`` (migration 321).
 
 ``CompPackSB`` extends the eligibility ``PackSB`` (storage + document upload
 ports) with a Python port of the commit function — only the behaviour the

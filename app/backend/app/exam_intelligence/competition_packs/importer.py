@@ -6,7 +6,7 @@ Trust boundaries:
     routes require ``exam_intelligence.review`` (the competition review
     endpoint's permission);
   * metric rows and their evidence are written only by
-    ``commit_competition_pack`` (migration 320), in one transaction, as drafts;
+    ``commit_competition_pack`` (migration 321), in one transaction, as drafts;
   * nothing here writes a metric's status: submit and publish go through
     ``cms_review_competition_metric`` (216 / 319), which runs the evidence and
     vacancy-sum gates;
@@ -90,7 +90,7 @@ def _sha256(data: bytes) -> str:
 
 
 def evidence_kind(document_kind: str) -> str:
-    """The 216 evidence kind for a pack's source (mirrors migration 320)."""
+    """The 216 evidence kind for a pack's source (mirrors migration 321)."""
     return "official_result" if document_kind in RESULT_KINDS else "official_notification"
 
 

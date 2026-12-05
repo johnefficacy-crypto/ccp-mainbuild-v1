@@ -1,8 +1,8 @@
-"""Behavioural integration test for migration 320 (EI-VC-3), on the full chain.
+"""Behavioural integration test for migration 321 (EI-VC-3), on the full chain.
 
 Applies, in numeric order, every migration that touches the competition
 tables, the stream tables or ``competition_pack_imports`` (``_CHAIN``, found
-with ``grep -l`` over app/supabase/migrations), then 320 a second time for
+with ``grep -l`` over app/supabase/migrations), then 321 a second time for
 idempotency, to a fresh Postgres database on top of ``_STUB`` (the EI-VC-2
 harness stub). The plan sent to ``commit_competition_pack`` is built by the
 importer itself (``importer.build_plan``) from the synthetic fixture pack, so
@@ -53,7 +53,7 @@ _TABLES = (
 )
 _CHAIN = (
     "055", "057", "116", "149", "151", "195", "216", "219",
-    "242", "244", "248", "312", "318", "319", "320",
+    "242", "244", "248", "312", "318", "319", "321",
 )
 
 pytestmark = pytest.mark.skipif(
@@ -152,7 +152,7 @@ def _database():
     _psql(f"drop database if exists {_DB}")
     _psql(f"create database {_DB}")
     _psql(_STUB, db=_DB)
-    for number in (*_CHAIN, "320"):  # 320 twice: idempotent second apply
+    for number in (*_CHAIN, "321"):  # 321 twice: idempotent second apply
         (path,) = _MIGRATIONS.glob(f"{number}_*.sql")
         _psql_file(path)
     _psql(_FIXTURES, db=_DB)
