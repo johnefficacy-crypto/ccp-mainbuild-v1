@@ -1,0 +1,2891 @@
+{
+ "requirements_no_category": {
+  "age": {
+   "applied": [],
+   "born_on_or_after": "1994-08-02",
+   "born_on_or_before": "2005-08-01",
+   "ceilings": [],
+   "eligible_from": null,
+   "eligible_until": "2027-12-31",
+   "if_posts_reserved": null,
+   "not_applied": [],
+   "reasons": [],
+   "relaxation_years": 0,
+   "status": "eligible",
+   "to_check": [
+    {
+     "kind": "other",
+     "label": "Defence Services personnel disabled in operations",
+     "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+     "source": {
+      "clause_ref": "Para 3(II)(2)(c)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 12,
+      "page_start": 12,
+      "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+      "rule_id": "relax_defence_disabled",
+      "url": null
+     },
+     "years": null
+    }
+   ],
+   "window": {
+    "age_as_on": "2026-08-01",
+    "born_on_or_after": "1994-08-02",
+    "born_on_or_before": "2005-08-01",
+    "source": {
+     "clause_ref": "Para 3(II)(1)",
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "the candidate must have been born not earlier than 2nd August, 1994 and not later than 1st August, 2005.",
+     "rule_id": "dob_window",
+     "url": null
+    },
+    "upper_age": 32
+   }
+  },
+  "attempts": {
+   "applies_to": null,
+   "known": false,
+   "limit": null,
+   "not_applied": [],
+   "source": null,
+   "unlimited": false
+  },
+  "basis": "current_notification",
+  "basis_cycle": {
+   "cycle_name": "UPSC CSE 2026",
+   "id": "c0000000-0000-0000-0000-0000000000c1",
+   "notification_date": "2026-02-04",
+   "year": 2026
+  },
+  "cases": [
+   {
+    "age": {
+     "applied": [],
+     "born_on_or_after": "1994-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 0,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 6,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 14,
+      "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+      "rule_id": "attempts_general",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "general",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "General",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 10 years (total, already including any category relaxation); relaxation used: 10 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+        "rule_id": "relax_pwbd_general",
+        "url": null
+       },
+       "years": 10
+      }
+     ],
+     "born_on_or_after": "1984-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 10,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_pwd",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "general",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "General \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [],
+     "born_on_or_after": "1994-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 0,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 6,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 14,
+      "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+      "rule_id": "attempts_ews",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "ews",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "EWS",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 10 years (total, already including any category relaxation); relaxation used: 10 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+        "rule_id": "relax_pwbd_ews",
+        "url": null
+       },
+       "years": 10
+      }
+     ],
+     "born_on_or_after": "1984-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 10,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_pwd",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "ews",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "EWS \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "OBC",
+       "reason": "OBC age relaxation of 3 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(b)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+        "rule_id": "relax_category_obc",
+        "url": null
+       },
+       "years": 3
+      }
+     ],
+     "born_on_or_after": "1991-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 3,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_obc",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "obc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "OBC",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "OBC",
+       "reason": "OBC age relaxation of 3 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(b)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+        "rule_id": "relax_category_obc",
+        "url": null
+       },
+       "years": 3
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 13 years (total, already including any category relaxation); relaxation used: 13 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_obc",
+        "url": null
+       },
+       "years": 13
+      }
+     ],
+     "born_on_or_after": "1981-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 13,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_obc",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "obc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "OBC \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "SC",
+       "reason": "SC age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_sc",
+        "url": null
+       },
+       "years": 5
+      }
+     ],
+     "born_on_or_after": "1989-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 5,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_sc",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "sc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "SC",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "SC",
+       "reason": "SC age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_sc",
+        "url": null
+       },
+       "years": 5
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 15 years (total, already including any category relaxation); relaxation used: 15 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_sc",
+        "url": null
+       },
+       "years": 15
+      }
+     ],
+     "born_on_or_after": "1979-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 15,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_sc",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "sc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "SC \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "ST",
+       "reason": "ST age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_st",
+        "url": null
+       },
+       "years": 5
+      }
+     ],
+     "born_on_or_after": "1989-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 5,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_st",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "st",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "ST",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "ST",
+       "reason": "ST age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_st",
+        "url": null
+       },
+       "years": 5
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 15 years (total, already including any category relaxation); relaxation used: 15 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_st",
+        "url": null
+       },
+       "years": 15
+      }
+     ],
+     "born_on_or_after": "1979-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 15,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_st",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "st",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "ST \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   }
+  ],
+  "education": {
+   "any_path_passes": true,
+   "complex": false,
+   "explainer": null,
+   "marks_policy": null,
+   "not_applied": [],
+   "paths": [
+    {
+     "applies_to": null,
+     "certifications": [],
+     "cgpa_basis": null,
+     "check": null,
+     "disciplines": [],
+     "equivalent_cgpa": null,
+     "key": "path-1",
+     "level": "graduation",
+     "required_pct": null,
+     "result": "pass",
+     "scope": null,
+     "source": {
+      "clause_ref": "Para 3(III)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 14,
+      "page_start": 14,
+      "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+      "rule_id": "education_min_level",
+      "url": null
+     },
+     "unrelaxed_pct": null
+    }
+   ],
+   "qualification_as_on": null,
+   "qualification_checked": true,
+   "result_awaited": {
+    "allowed": true,
+    "has_exceptions": false,
+    "proof": "before Phase III",
+    "source": {
+     "clause_ref": "Para 3(III) Note-I; Para B.3(a)",
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 14,
+     "page_start": 14,
+     "quote": "will also be eligible for admission to the written part of Civil Services Examination, 2026. However, all such candidates, who are declared qualified by the Commission for Interview/Personality Test,",
+     "rule_id": "result_awaited_policy",
+     "url": null
+    },
+    "your_result_is_awaited": false
+   },
+   "rule_source": null
+  },
+  "exam_id": "e0000000-0000-0000-0000-0000000000e1",
+  "exam_name": "UPSC CSE 2026",
+  "has_verified_rules": true,
+  "inputs": {
+   "category": null,
+   "date_of_birth": "1996-01-01",
+   "education": [
+    {
+     "awaited": false,
+     "cgpa": null,
+     "cgpa_basis": null,
+     "cgpa_formula": null,
+     "degree": "B.A.",
+     "grading_system": null,
+     "level": "graduation",
+     "marks_max": null,
+     "marks_obtained": null,
+     "percentage": null,
+     "result_declared_date": "2020-06-30",
+     "result_status": "declared",
+     "stream": null,
+     "university_name": null
+    }
+   ],
+   "ex_serviceman": false,
+   "pwbd": false
+  },
+  "missing_inputs": [
+   {
+    "field": "category",
+    "prompt": "Add your category to see your limit."
+   }
+  ],
+  "pending_cycle": null,
+  "posts": null,
+  "slug": "upsc-cse",
+  "stream": null,
+  "stream_unit": "stream",
+  "streams": [],
+  "unknown_stream": false,
+  "verdict": {
+   "advantages": [],
+   "eligible_from": null,
+   "eligible_until": "2027-12-31",
+   "evaluator_status": "eligible",
+   "explanations": [
+    "The notification's age window (General/EWS) is born 02 Aug 1994 to 01 Aug 2005, with age counted as on 01 Aug 2026. Your date of birth is inside it.",
+    "Under the UPSC CSE 2026 rules (upper limit 32), you stay within the age limit for any notification whose age cut-off is on or before 31 Dec 2027. The next notification's cut-off date is not known.",
+    "Nationality: citizens of India may apply (Para 3(I))."
+   ],
+   "missing_fields": [],
+   "reasons": [],
+   "status": "eligible"
+  },
+  "verified_only": true
+ },
+ "requirements_obc": {
+  "age": {
+   "applied": [
+    {
+     "kind": "category",
+     "label": "OBC",
+     "reason": "OBC age relaxation of 3 years applied.",
+     "source": {
+      "clause_ref": "Para 3(II)(2)(b)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 12,
+      "page_start": 12,
+      "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+      "rule_id": "relax_category_obc",
+      "url": null
+     },
+     "years": 3
+    }
+   ],
+   "born_on_or_after": "1991-08-02",
+   "born_on_or_before": "2005-08-01",
+   "ceilings": [],
+   "eligible_from": null,
+   "eligible_until": "2026-08-01",
+   "if_posts_reserved": null,
+   "not_applied": [],
+   "reasons": [],
+   "relaxation_years": 3,
+   "status": "eligible",
+   "to_check": [
+    {
+     "kind": "other",
+     "label": "Defence Services personnel disabled in operations",
+     "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+     "source": {
+      "clause_ref": "Para 3(II)(2)(c)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 12,
+      "page_start": 12,
+      "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+      "rule_id": "relax_defence_disabled",
+      "url": null
+     },
+     "years": null
+    }
+   ],
+   "window": {
+    "age_as_on": "2026-08-01",
+    "born_on_or_after": "1994-08-02",
+    "born_on_or_before": "2005-08-01",
+    "source": {
+     "clause_ref": "Para 3(II)(1)",
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "the candidate must have been born not earlier than 2nd August, 1994 and not later than 1st August, 2005.",
+     "rule_id": "dob_window",
+     "url": null
+    },
+    "upper_age": 32
+   }
+  },
+  "attempts": {
+   "applies_to": "OBC",
+   "known": true,
+   "limit": 9,
+   "not_applied": [],
+   "source": {
+    "clause_ref": "Para 3(IV)",
+    "document_id": "d0000000-0000-0000-0000-0000000000d1",
+    "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+    "page_end": 15,
+    "page_start": 15,
+    "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+    "rule_id": "attempts_obc",
+    "url": null
+   },
+   "unlimited": false
+  },
+  "basis": "current_notification",
+  "basis_cycle": {
+   "cycle_name": "UPSC CSE 2026",
+   "id": "c0000000-0000-0000-0000-0000000000c1",
+   "notification_date": "2026-02-04",
+   "year": 2026
+  },
+  "cases": [
+   {
+    "age": {
+     "applied": [],
+     "born_on_or_after": "1994-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 0,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 6,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 14,
+      "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+      "rule_id": "attempts_general",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "general",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "General",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 10 years (total, already including any category relaxation); relaxation used: 10 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+        "rule_id": "relax_pwbd_general",
+        "url": null
+       },
+       "years": 10
+      }
+     ],
+     "born_on_or_after": "1984-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 10,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_pwd",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "general",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "General \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [],
+     "born_on_or_after": "1994-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 0,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 6,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 14,
+      "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+      "rule_id": "attempts_ews",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "ews",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "EWS",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 10 years (total, already including any category relaxation); relaxation used: 10 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+        "rule_id": "relax_pwbd_ews",
+        "url": null
+       },
+       "years": 10
+      }
+     ],
+     "born_on_or_after": "1984-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 10,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_pwd",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "ews",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "EWS \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "OBC",
+       "reason": "OBC age relaxation of 3 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(b)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+        "rule_id": "relax_category_obc",
+        "url": null
+       },
+       "years": 3
+      }
+     ],
+     "born_on_or_after": "1991-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 3,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_obc",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "obc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "OBC",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "OBC",
+       "reason": "OBC age relaxation of 3 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(b)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+        "rule_id": "relax_category_obc",
+        "url": null
+       },
+       "years": 3
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 13 years (total, already including any category relaxation); relaxation used: 13 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_obc",
+        "url": null
+       },
+       "years": 13
+      }
+     ],
+     "born_on_or_after": "1981-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 13,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": 9,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_obc",
+      "url": null
+     },
+     "unlimited": false
+    },
+    "category": "obc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "OBC \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "SC",
+       "reason": "SC age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_sc",
+        "url": null
+       },
+       "years": 5
+      }
+     ],
+     "born_on_or_after": "1989-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 5,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_sc",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "sc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "SC",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "SC",
+       "reason": "SC age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_sc",
+        "url": null
+       },
+       "years": 5
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 15 years (total, already including any category relaxation); relaxation used: 15 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_sc",
+        "url": null
+       },
+       "years": 15
+      }
+     ],
+     "born_on_or_after": "1979-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 15,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_sc",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "sc",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "SC \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "ST",
+       "reason": "ST age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_st",
+        "url": null
+       },
+       "years": 5
+      }
+     ],
+     "born_on_or_after": "1989-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 5,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_st",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "st",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "ST",
+    "posts_for_category": null,
+    "pwbd": false
+   },
+   {
+    "age": {
+     "applied": [
+      {
+       "kind": "category",
+       "label": "ST",
+       "reason": "ST age relaxation of 5 years applied.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(a)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+        "rule_id": "relax_category_st",
+        "url": null
+       },
+       "years": 5
+      },
+      {
+       "kind": "pwbd",
+       "label": "PwBD",
+       "reason": "PwBD age relaxation of 15 years (total, already including any category relaxation); relaxation used: 15 years.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(f) with Note-I",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 13,
+        "page_start": 13,
+        "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+        "rule_id": "relax_pwbd_st",
+        "url": null
+       },
+       "years": 15
+      }
+     ],
+     "born_on_or_after": "1979-08-02",
+     "born_on_or_before": "2005-08-01",
+     "if_posts_reserved": null,
+     "not_applied": [],
+     "relaxation_years": 15,
+     "to_check": [
+      {
+       "kind": "other",
+       "label": "Defence Services personnel disabled in operations",
+       "reason": "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+       "source": {
+        "clause_ref": "Para 3(II)(2)(c)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 12,
+        "page_start": 12,
+        "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+        "rule_id": "relax_defence_disabled",
+        "url": null
+       },
+       "years": null
+      }
+     ]
+    },
+    "attempts": {
+     "known": true,
+     "limit": null,
+     "not_applied": [],
+     "source": {
+      "clause_ref": "Para 3(IV)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 15,
+      "page_start": 15,
+      "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+      "rule_id": "attempts_st",
+      "url": null
+     },
+     "unlimited": true
+    },
+    "category": "st",
+    "education": {
+     "not_applied": [],
+     "paths": [
+      {
+       "applies_to": null,
+       "certifications": [],
+       "disciplines": [],
+       "equivalent_cgpa": null,
+       "key": "path-1",
+       "level": "graduation",
+       "required_pct": null,
+       "source": {
+        "clause_ref": "Para 3(III)",
+        "document_id": "d0000000-0000-0000-0000-0000000000d1",
+        "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+        "page_end": 14,
+        "page_start": 14,
+        "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+        "rule_id": "education_min_level",
+        "url": null
+       },
+       "unrelaxed_pct": null
+      }
+     ]
+    },
+    "label": "ST \u00b7 PwBD",
+    "posts_for_category": null,
+    "pwbd": true
+   }
+  ],
+  "education": {
+   "any_path_passes": true,
+   "complex": false,
+   "explainer": null,
+   "marks_policy": null,
+   "not_applied": [],
+   "paths": [
+    {
+     "applies_to": null,
+     "certifications": [],
+     "cgpa_basis": null,
+     "check": null,
+     "disciplines": [],
+     "equivalent_cgpa": null,
+     "key": "path-1",
+     "level": "graduation",
+     "required_pct": null,
+     "result": "pass",
+     "scope": null,
+     "source": {
+      "clause_ref": "Para 3(III)",
+      "document_id": "d0000000-0000-0000-0000-0000000000d1",
+      "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+      "page_end": 14,
+      "page_start": 14,
+      "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+      "rule_id": "education_min_level",
+      "url": null
+     },
+     "unrelaxed_pct": null
+    }
+   ],
+   "qualification_as_on": null,
+   "qualification_checked": true,
+   "result_awaited": {
+    "allowed": true,
+    "has_exceptions": false,
+    "proof": "before Phase III",
+    "source": {
+     "clause_ref": "Para 3(III) Note-I; Para B.3(a)",
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 14,
+     "page_start": 14,
+     "quote": "will also be eligible for admission to the written part of Civil Services Examination, 2026. However, all such candidates, who are declared qualified by the Commission for Interview/Personality Test,",
+     "rule_id": "result_awaited_policy",
+     "url": null
+    },
+    "your_result_is_awaited": false
+   },
+   "rule_source": null
+  },
+  "exam_id": "e0000000-0000-0000-0000-0000000000e1",
+  "exam_name": "UPSC CSE 2026",
+  "has_verified_rules": true,
+  "inputs": {
+   "category": "obc",
+   "date_of_birth": "1991-08-02",
+   "education": [
+    {
+     "awaited": false,
+     "cgpa": null,
+     "cgpa_basis": null,
+     "cgpa_formula": null,
+     "degree": "B.Sc.",
+     "grading_system": null,
+     "level": "graduation",
+     "marks_max": null,
+     "marks_obtained": null,
+     "percentage": null,
+     "result_declared_date": "2020-06-30",
+     "result_status": "declared",
+     "stream": null,
+     "university_name": null
+    }
+   ],
+   "ex_serviceman": false,
+   "pwbd": false
+  },
+  "missing_inputs": [],
+  "pending_cycle": null,
+  "posts": null,
+  "slug": "upsc-cse",
+  "stream": null,
+  "stream_unit": "stream",
+  "streams": [],
+  "unknown_stream": false,
+  "verdict": {
+   "advantages": [],
+   "eligible_from": null,
+   "eligible_until": "2026-08-01",
+   "evaluator_status": "eligible",
+   "explanations": [
+    "Attempts: 8 used of the 9 allowed to you.",
+    "The notification's age window (General/EWS) is born 02 Aug 1994 to 01 Aug 2005, with age counted as on 01 Aug 2026.",
+    "OBC age relaxation of 3 years applied.",
+    "A further relaxation (Defence Services personnel disabled in operations) may apply; it isn't checked here.",
+    "With 3 years of relaxation you must be born on or after 02 Aug 1991; you were born 02 Aug 1991.",
+    "Under the UPSC CSE 2026 rules (upper limit 32, +3 years relaxation), you stay within the age limit for any notification whose age cut-off is on or before 01 Aug 2026. The next notification's cut-off date is not known.",
+    "Nationality: citizens of India may apply (Para 3(I))."
+   ],
+   "missing_fields": [],
+   "reasons": [],
+   "status": "eligible"
+  },
+  "verified_only": true
+ },
+ "rules": {
+  "also_check": [],
+  "baseline": [],
+  "basis": "current_notification",
+  "basis_cycle": {
+   "cycle_name": "UPSC CSE 2026",
+   "id": "c0000000-0000-0000-0000-0000000000c1",
+   "notification_date": "2026-02-04",
+   "year": 2026
+  },
+  "cycle": {
+   "cycle_name": "UPSC CSE 2026",
+   "id": "c0000000-0000-0000-0000-0000000000c1",
+   "notification_date": "2026-02-04",
+   "source_url": null,
+   "status": "open",
+   "year": 2026
+  },
+  "cycle_rules": [
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(b)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "OBC candidates (non-creamy layer) get 3 extra years on the upper age limit.",
+    "id": "relax_category_obc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "obc",
+     "cumulative_with_category": false,
+     "kind": "category",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 3
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An OBC candidate born 2 August 1991 is eligible; one born 1 August 1991 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(a)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "SC candidates get 5 extra years on the upper age limit.",
+    "id": "relax_category_sc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "sc",
+     "cumulative_with_category": false,
+     "kind": "category",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An SC candidate born 2 August 1989 is eligible; one born 1 August 1989 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(a)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "ST candidates get 5 extra years on the upper age limit.",
+    "id": "relax_category_st",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "up to a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe;",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "st",
+     "cumulative_with_category": false,
+     "kind": "category",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An ST candidate born 2 August 1989 is eligible; one born 1 August 1989 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(c)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "Defence Services personnel disabled in operations during hostilities or in a disturbed area, and released as a result, get up to 3 extra years; check your own case.",
+    "id": "relax_defence_disabled",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "up to a maximum of three years in the case of Defence Services Personnel, disabled in operations during hostilities with any foreign country or in a disturbed area",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "cumulative_with_category": false,
+     "kind": "other",
+     "label": "Defence Services personnel disabled in operations",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 3
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "Major R., General, disabled in a disturbed-area operation and released, born 2 August 1991, can claim the 3 years; the engine flags it for him to check."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(d)-(e)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "Ex-servicemen and ECOs/SSCOs with at least five years' military service as on 1 August 2026, released as the notice describes, get 5 extra years.",
+    "id": "relax_esm",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "up to a maximum of five years in the case of ex-servicemen including Commissioned Officers and Emergency Commissioned Officers (ECOs)/ Short Service Commissioned Officers (SSCOs)",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "cumulative_with_category": false,
+     "kind": "ex_serviceman",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "Harpreet, General, ex-serviceman with 5 years' service, born 2 August 1989, is eligible; born 1 August 1989 she is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(d) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "An OBC ex-serviceman gets the 3-year OBC relaxation plus 5 years, 8 in total.",
+    "id": "relax_esm_obc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "obc",
+     "cumulative_with_category": true,
+     "kind": "ex_serviceman",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An OBC ex-serviceman born 2 August 1986 is eligible; one born a day earlier is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(d) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "An SC ex-serviceman gets the 5-year SC relaxation plus 5 years, 10 in total.",
+    "id": "relax_esm_sc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "sc",
+     "cumulative_with_category": true,
+     "kind": "ex_serviceman",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An SC ex-serviceman born 2 August 1984 is eligible; one born a day earlier is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(d) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "An ST ex-serviceman gets the 5-year ST relaxation plus 5 years, 10 in total.",
+    "id": "relax_esm_st",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "st",
+     "cumulative_with_category": true,
+     "kind": "ex_serviceman",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 5
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "An ST ex-serviceman born 2 August 1984 is eligible; one born a day earlier is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(f)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "EWS PwBD candidates get 10 extra years.",
+    "id": "relax_pwbd_ews",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "ews",
+     "cumulative_with_category": false,
+     "kind": "pwbd",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 10
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "A EWS PwBD candidate born 2 August 1984 is eligible; one born 1 August 1984 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(f)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "General PwBD candidates get 10 extra years.",
+    "id": "relax_pwbd_general",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "up to a maximum of 10 years in the case of candidates belonging to Persons with Benchmark Disabilities (PwBD) categories viz.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "general",
+     "cumulative_with_category": false,
+     "kind": "pwbd",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 10
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "A General PwBD candidate born 2 August 1984 is eligible; one born 1 August 1984 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(f) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "OBC PwBD candidates get the 10-year PwBD relaxation plus the 3-year OBC relaxation, 13 years in total.",
+    "id": "relax_pwbd_obc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "obc",
+     "cumulative_with_category": false,
+     "kind": "pwbd",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 13
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "A OBC PwBD candidate born 2 August 1981 is eligible; one born 1 August 1981 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(f) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "SC PwBD candidates get the 10-year PwBD relaxation plus the 5-year SC relaxation, 15 years in total.",
+    "id": "relax_pwbd_sc",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "sc",
+     "cumulative_with_category": false,
+     "kind": "pwbd",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 15
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "A SC PwBD candidate born 2 August 1979 is eligible; one born 1 August 1979 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(2)(f) with Note-I",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "ST PwBD candidates get the 10-year PwBD relaxation plus the 5-year ST relaxation, 15 years in total.",
+    "id": "relax_pwbd_st",
+    "is_knockout": true,
+    "rule_type": "age_relaxation",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 13,
+     "page_start": 13,
+     "quote": "those coming under the category of Ex-servicemen or PwBD, will be eligible for grant of cumulative age-relaxation under both categories.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "category": "st",
+     "cumulative_with_category": false,
+     "kind": "pwbd",
+     "method": "standard",
+     "requires_reserved_posts": false,
+     "years": 15
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "A ST PwBD candidate born 2 August 1979 is eligible; one born 1 August 1979 is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "EWS candidates are allowed six attempts.",
+    "id": "attempts_ews",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "ews",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 14,
+     "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": 6,
+    "value_text": null,
+    "worked_example": "An EWS candidate with 6 attempts used cannot apply."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "General candidates are allowed six attempts.",
+    "id": "attempts_general",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "general",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 14,
+     "quote": "shall be permitted six (6) attempts at the CSE. However, relaxation in the number of attempts will be available to the SC/ST/OBC",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": 6,
+    "value_text": null,
+    "worked_example": "Kriti, General, has used 5 attempts and can apply; with 6 used she cannot."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "OBC candidates are allowed nine attempts.",
+    "id": "attempts_obc",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "obc",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 15,
+     "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": 9,
+    "value_text": null,
+    "worked_example": "An OBC candidate with 8 attempts used can apply; with 9 used, not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "PwBD candidates of General, EWS or OBC category get nine attempts; PwBD candidates who are SC/ST have no limit.",
+    "id": "attempts_pwd",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "pwd",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 15,
+     "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": 9,
+    "value_text": null,
+    "worked_example": "A PwBD-General candidate with 7 attempts used can apply; a PwBD-SC candidate has no limit."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "SC candidates have no attempt limit (age limits still apply).",
+    "id": "attempts_sc",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "sc",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 15,
+     "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": null,
+    "value_text": "unlimited",
+    "worked_example": "An SC candidate who has used 12 attempts can still apply if within the age limit."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(IV)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "ST candidates have no attempt limit (age limits still apply).",
+    "id": "attempts_st",
+    "is_knockout": true,
+    "rule_type": "attempts_max",
+    "scope": "st",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 15,
+     "page_start": 15,
+     "quote": "Number of attempts Category to which the Candidate Belongs SC /ST OBC PwBD Unlimited 09 09 for GL/EWS/OBC Unlimited for SC/ST",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": null,
+    "value_text": "unlimited",
+    "worked_example": "An ST candidate who has used 10 attempts can still apply if within the age limit."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(II)(1)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "You must be at least 21 and under 32 on 1 August 2026, so your date of birth must fall between 2 August 1994 and 1 August 2005, both included.",
+    "id": "dob_window",
+    "is_knockout": true,
+    "rule_type": "dob_window",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "the candidate must have been born not earlier than 2nd August, 1994 and not later than 1st August, 2005.",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "age_as_on": "2026-08-01",
+     "born_on_or_after": "1994-08-02",
+     "born_on_or_before": "2005-08-01"
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "Arnav, General, born 2 August 1994, is eligible; born 1 August 1994 he turned 32 on the cut-off and is not."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(III)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "You need a graduate degree in any subject from a recognised university, or an equivalent qualification.",
+    "id": "education_min_level",
+    "is_knockout": true,
+    "rule_type": "education_min_level",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 14,
+     "page_start": 14,
+     "quote": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": null,
+    "value_num": null,
+    "value_text": "graduation",
+    "worked_example": "Sneha has a B.A. in History: eligible. Rohan has only a three-year diploma after Class X: not eligible."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(I)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "To sit the examination you must be a citizen of India, a subject of Nepal or Bhutan, a Tibetan refugee who came to India before 1 January 1962, or a person of Indian origin who migrated from one of the listed countries to settle permanently. Everyone except Indian citizens needs a certificate of eligibility before an offer of appointment. The IAS, the IFS and the IPS are open to Indian citizens only; this is not checked here because CSE has no per-service stream.",
+    "id": "nationality_set",
+    "is_knockout": true,
+    "plain_text": "Open to citizens of India, subjects of Nepal, subjects of Bhutan, Tibetan refugees who came before 1 January 1962 or persons of Indian origin who migrated from the listed countries",
+    "rule_type": "nationality_set",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 12,
+     "page_start": 12,
+     "quote": "(d) a Tibetan refugee who came over to India before 1st January, 1962",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "allowed": [
+      "indian_citizen",
+      "nepal",
+      "bhutan",
+      "tibetan_refugee_pre_1962",
+      "pio_migrated"
+     ]
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "Tashi, a subject of Bhutan, may sit CSE and be considered for services other than the IAS, IFS and IPS once her certificate of eligibility is issued."
+   },
+   {
+    "changed_since_previous": null,
+    "clause_ref": "Para 3(III) Note-I; Para B.3(a)",
+    "cutoff_date": null,
+    "cutoff_date_basis": null,
+    "explainer": "Final-year and results-awaited candidates may sit the Prelims and Mains, but must upload proof of passing when they qualify for the Interview/Personality Test.",
+    "id": "result_awaited_policy",
+    "is_knockout": true,
+    "rule_type": "result_awaited_policy",
+    "scope": "all",
+    "source": {
+     "document_id": "d0000000-0000-0000-0000-0000000000d1",
+     "document_title": "UPSC Examination Notice \u2014 Civil Services (Preliminary) Examination, 2026 (notification dated 04.02.2026)",
+     "page_end": 14,
+     "page_start": 14,
+     "quote": "will also be eligible for admission to the written part of Civil Services Examination, 2026. However, all such candidates, who are declared qualified by the Commission for Interview/Personality Test,",
+     "url": null
+    },
+    "stream_id": null,
+    "value_json": {
+     "allowed": true,
+     "proof_by": "before_phase_3"
+    },
+    "value_num": null,
+    "value_text": null,
+    "worked_example": "Aman sits his final B.Com exams in May 2026 and applies for CSE 2026; if he clears the Mains he must upload his degree or final marksheet before the interview."
+   }
+  ],
+  "exam_id": "e0000000-0000-0000-0000-0000000000e1",
+  "has_verified_rules": true,
+  "marks_policy": null,
+  "pending_cycle": null,
+  "previous_cycle": null,
+  "removed_since_previous": [],
+  "slug": "upsc-cse",
+  "stream_unit": "stream",
+  "streams": [],
+  "verified_only": true
+ },
+ "slug": "upsc-cse"
+}

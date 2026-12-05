@@ -86,12 +86,16 @@ describe("ExamEligibilityRules", () => {
     mockGet.mockImplementation((url) => Promise.resolve(url.includes("eligibility-rules") ? RULES : { eligible: [{ slug: "sidbi-grade-a", name: "SIDBI", streams: [{ stream_id: "s-it", name: "IT", status: "eligible", reasons: [], explanations: [], advantages: [] }], stream_unit: "post", eligible_stream_count: 1, total_stream_count: 1 }] }));
     render(<MemoryRouter><ExamEligibilityRules examSlug="sidbi-grade-a" /></MemoryRouter>);
     await screen.findByTestId("exam-eligibility-rules");
-    expect(screen.getByText("§3(a)")).toBeInTheDocument();
+    // ELIG-UI-3: one source line per block; explainers and worked examples sit behind toggles.
+    expect(screen.getByTestId("rule-b1")).toHaveTextContent("Indian citizens.");
+    expect(screen.getByTestId("elig-source-other-ref")).toHaveTextContent("§3(a), p. 3");
+    expect(screen.getByTestId("elig-source-education-ref")).toHaveTextContent("§4.2, pp. 5–6");
+    expect(screen.getByTestId("elig-section-education")).toHaveTextContent("At least 60% in the qualifying degree.");
+    expect(screen.queryByText("Only Indian citizens.")).toBeNull();
+    fireEvent.click(screen.getByTestId("elig-wording-other"));
     expect(screen.getByText("Only Indian citizens.")).toBeInTheDocument();
-    expect(screen.getByText("Worked example")).toBeInTheDocument();
-    expect(screen.getByTestId("rule-b1")).toHaveTextContent("Source: Notification 2026, p. 3");
-    expect(screen.getByTestId("rule-r1")).toHaveTextContent("Notification 2026, pp. 5–6");
-    expect(screen.getByTestId("elig-rules-education")).toHaveTextContent("At least 60% in the qualifying degree.");
+    fireEvent.click(screen.getByTestId("elig-example-education"));
+    expect(screen.getByText("1234/2100 = 58.76%")).toBeInTheDocument();
     // No personal requirements payload: the summary breakdown stands in.
     expect(screen.getByTestId("eligible-count-label")).toHaveTextContent("Eligible for 1 of 1 post");
   });

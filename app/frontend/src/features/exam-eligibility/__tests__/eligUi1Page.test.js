@@ -86,39 +86,39 @@ function mount(req) {
 describe("eligibility page (L4)", () => {
   beforeEach(() => mockGet.mockReset());
 
-  test("complete profile: verdict first, four headline facts, grouped sections in order", async () => {
+  test("complete profile: verdict first, then one block per question in order", async () => {
     mount(requirements());
     expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("You are eligible");
-    const facts = screen.getByTestId("elig-headline-facts");
-    expect(within(facts).getByTestId("elig-fact-age")).toHaveTextContent("2 Apr 1996 – 1 Apr 2005");
-    expect(within(facts).getByTestId("elig-fact-education")).toHaveTextContent("Graduation, 60%");
-    expect(within(facts).getByTestId("elig-fact-attempts")).toHaveTextContent("6 attempts");
-    expect(within(facts).getByTestId("elig-fact-posts")).toHaveTextContent("94 posts");
-    expect(within(facts).getByTestId("elig-fact-posts")).toHaveTextContent("40 for General");
+    expect(screen.queryByTestId("elig-headline-facts")).toBeNull();
     const order = screen.getAllByTestId(/^elig-section-/).map((n) => n.getAttribute("data-testid"));
     expect(order).toEqual(["elig-section-age", "elig-section-education", "elig-section-attempts", "elig-section-posts", "elig-section-also-check"]);
+    expect(screen.getByTestId("elig-section-age")).toHaveTextContent("Born between 2 Apr 1996 and 1 Apr 2005");
+    expect(screen.getByTestId("attempts-personal")).toHaveTextContent("6 attempts for General candidates");
+    const posts = screen.getByTestId("posts-table");
+    expect(within(posts).getByTestId("posts-row-ur")).toHaveAttribute("data-you", "true");
+    expect(within(posts).getByTestId("posts-row-ur")).toHaveTextContent("General (UR) · you40");
+    expect(within(posts).getByTestId("posts-row-total")).toHaveTextContent("94");
     expect(screen.getByTestId("elig-section-also-check")).toHaveTextContent("Candidates must be Indian citizens.");
   });
 
-  test("sections toggle with aria-expanded and each quote links to the viewer", async () => {
+  test("Exact wording toggles with aria-expanded and each quote links to the viewer", async () => {
     mount(requirements());
-    const toggle = await screen.findByTestId("elig-toggle-attempts");
-    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    const age = await screen.findByTestId("elig-section-age");
+    expect(within(age).getByTestId("rule-sc")).toHaveTextContent("SC: +5 years, only where posts are reserved");
+    expect(within(age).getByTestId("elig-source-age-ref")).toHaveTextContent("Para 4, p. 3");
+    expect(within(age).getByTestId("elig-source-age-open")).toHaveAttribute("href", "/app/exams/rbi-grade-b/notification/doc1?page=3");
+    const toggle = within(age).getByTestId("elig-wording-age");
     expect(toggle.tagName).toBe("BUTTON");
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    expect(within(age).queryByTestId("rule-quote-w")).toBeNull();
     fireEvent.click(toggle);
     expect(toggle).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByRole("heading", { name: /Attempts/ })).toBeInTheDocument();
-
-    const age = screen.getByTestId("elig-section-age");
-    expect(within(age).getByTestId("age-table")).toHaveTextContent("SC");
-    expect(within(age).getByTestId("age-row-sc")).toHaveTextContent("Only where posts are reserved for this category");
-    fireEvent.click(within(age).getByTestId("elig-quotes-age"));
     const quote = within(age).getByTestId("rule-quote-w");
     expect(quote).toHaveTextContent("born not earlier than 02.04.1996");
     const href = within(quote).getByRole("link").getAttribute("href");
     expect(href).toMatch(/^\/app\/exams\/rbi-grade-b\/notification\/doc1\?page=3&q=/);
     // Every "open" link goes to the in-app viewer, never the raw PDF.
-    screen.getAllByRole("link", { name: /notification viewer/ }).forEach((a) => {
+    screen.getAllByRole("link", { name: /Open notice|See it in the notification/ }).forEach((a) => {
       expect(a.getAttribute("href")).toMatch(/^\/app\/exams\/rbi-grade-b\/notification\//);
     });
   });
@@ -137,7 +137,7 @@ describe("eligibility page (L4)", () => {
     mockGet.mockImplementation((url) => (url.includes("eligibility/requirements") ? Promise.reject(new Error("x")) : Promise.resolve(url.includes("eligibility-rules") ? RULES : null)));
     render(<MemoryRouter><ExamEligibilityRules examSlug="rbi-grade-b" /></MemoryRouter>);
     expect(await screen.findByTestId("age-section-error")).toBeInTheDocument();
-    expect(screen.getByTestId("elig-rules-age")).toHaveTextContent("Born between");
+    expect(screen.getByTestId("elig-section-age")).toHaveTextContent("Born between");
     expect(screen.queryByTestId("elig-verdict-card")).toBeNull();
   });
 });
@@ -158,7 +158,7 @@ describe("smart marks check (L3)", () => {
     expect(screen.queryByTestId("marks-custom-label")).toBeNull();
   });
 
-  test("no category, evaluator eligible: eligible with a relaxations note, the case table, and no assumed case", async () => {
+  test("no category, evaluator eligible: eligible with a relaxations note, no highlighted row, and no assumed case", async () => {
     mount(requirements({
       verdict: { status: "eligible", evaluator_status: "eligible", reasons: [], explanations: [] },
       missing_inputs: [{ field: "category", prompt: "Add your category to see your limit." }],
@@ -167,13 +167,11 @@ describe("smart marks check (L3)", () => {
     expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("You are eligible");
     expect(screen.getByTestId("elig-category-note")).toHaveTextContent("Your category may add relaxations — add it to see them.");
     expect(screen.queryByTestId("elig-missing-category")).toBeNull();
-    const table = screen.getByTestId("case-table");
-    expect(within(table).getByTestId("case-row-general")).toHaveTextContent("2 Apr 1996");
-    expect(within(table).getByTestId("case-row-sc")).toHaveTextContent("2 Apr 1991");
-    expect(within(table).getByTestId("case-row-sc")).toHaveTextContent("2 Apr 1981");
+    expect(screen.queryAllByTestId("elig-you")).toHaveLength(0);
+    expect(screen.getByTestId("elig-add-category-age")).toHaveTextContent("Add your category to see your row");
     expect(screen.getByTestId("marks-add-category")).toBeInTheDocument();
     expect(screen.queryByTestId("marks-paths")).toBeNull();
-    fireEvent.change(screen.getByTestId("marks-case-select"), { target: { value: "sc:false" } });
+    fireEvent.change(screen.getByTestId("marks-case-select"), { target: { value: "sc:none" } });
     expect(screen.getByTestId("marks-try-label")).toHaveTextContent("Trying another case (SC)");
     expect(screen.getByLabelText("Required %")).toHaveValue("55");
   });
@@ -207,7 +205,6 @@ describe("qualification not checked (ELIG-FIX-2)", () => {
     }));
     expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("Can't tell yet");
     expect(screen.getByTestId("elig-verdict-reasons")).toHaveTextContent(reason);
-    expect(screen.getByTestId("elig-fact-education")).toHaveTextContent("Not checked yet");
     expect(screen.getByTestId("education-not-checked")).toHaveTextContent(reason);
   });
 });

@@ -67,11 +67,11 @@ export default function NotificationViewer() {
   const original = state.meta && state.meta.original_url;
 
   return (
-    <div className="max-w-4xl mx-auto px-3 md:px-6 py-4 space-y-3" data-testid="notification-viewer">
+    <div className="elig-scope max-w-4xl mx-auto px-3 md:px-6 py-4 space-y-3" data-testid="notification-viewer">
       <header className="soft-card rounded-2xl p-4 space-y-2 sticky top-0 z-10">
-        <Link to={back} className="text-[12px] link-under">← Back to eligibility</Link>
+        <Link to={back} className="text-[13px] link-under">← Back to eligibility</Link>
         <h1 className="font-heading text-lg font-semibold break-words">{title}</h1>
-        <div className="flex flex-wrap items-center gap-3 text-sm">
+        <div className="flex flex-wrap items-center gap-3 text-[15px]">
           {state.status === "ready" && (
             <>
               <button type="button" className="btn btn-ghost" onClick={() => goTo(page - 1)} disabled={page <= 1} aria-label="Previous page">←</button>
@@ -80,24 +80,24 @@ export default function NotificationViewer() {
             </>
           )}
           {original && (
-            <a href={original} target="_blank" rel="noopener noreferrer" className="link-under text-[12px] ml-auto" data-testid="viewer-open-original">
+            <a href={original} target="_blank" rel="noopener noreferrer" className="link-under text-[13px] ml-auto" data-testid="viewer-open-original">
               Open original
             </a>
           )}
         </div>
         {quote && state.status === "ready" && (
-          <p className="text-[12px] text-clay-700" data-testid="viewer-quote">
+          <p className="text-[13px] text-foreground" data-testid="viewer-quote">
             {highlighted === false ? "The quoted words are on this page: " : "Highlighted: "}
             <q>{quote}</q>
           </p>
         )}
       </header>
 
-      {state.status === "loading" && <p className="text-sm text-muted-foreground" data-testid="viewer-loading">Opening the notification…</p>}
-      {state.status === "missing" && <p className="text-sm text-clay-700" role="alert" data-testid="viewer-missing">This notification is not available here.</p>}
-      {state.status === "error" && <p className="text-sm text-clay-700" role="alert" data-testid="viewer-error">The notification could not be opened right now. Try again in a moment.</p>}
+      {state.status === "loading" && <p className="text-[15px] text-foreground" data-testid="viewer-loading">Opening the notification…</p>}
+      {state.status === "missing" && <p className="text-[15px] text-foreground" role="alert" data-testid="viewer-missing">This notification is not available here.</p>}
+      {state.status === "error" && <p className="text-[15px] text-foreground" role="alert" data-testid="viewer-error">The notification could not be opened right now. Try again in a moment.</p>}
       {state.status === "unreadable" && (
-        <p className="text-sm text-clay-700" role="alert" data-testid="viewer-unreadable">
+        <p className="text-[15px] text-foreground" role="alert" data-testid="viewer-unreadable">
           This file could not be shown here.{original ? " Use “Open original” above." : ""}
         </p>
       )}

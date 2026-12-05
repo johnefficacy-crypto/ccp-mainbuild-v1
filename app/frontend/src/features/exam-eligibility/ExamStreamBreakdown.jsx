@@ -152,22 +152,22 @@ export function VerdictDetail({ item, testId }) {
   return (
     <div className="basis-full pl-1 space-y-1" data-testid={testId}>
       {from && (
-        <p className="text-[11.5px] text-clay-700" data-testid={`${testId}-eligible-from`}>
+        <p className="text-[13px] text-foreground" data-testid={`${testId}-eligible-from`}>
           Minimum age is met for age cut-off dates from {from}.
         </p>
       )}
       {until && (
-        <p className="text-[11.5px] text-clay-700" data-testid={`${testId}-eligible-until`}>
+        <p className="text-[13px] text-foreground" data-testid={`${testId}-eligible-until`}>
           Within the age limit for age cut-off dates up to {until}.
         </p>
       )}
       {advantages.length > 0 && (
-        <ul className="text-[11.5px] text-sage-700 space-y-0.5" data-testid={`${testId}-advantages`}>
+        <ul className="text-[13px] text-foreground space-y-0.5" data-testid={`${testId}-advantages`}>
           {advantages.map((a) => <li key={a}>+ {a}</li>)}
         </ul>
       )}
       {(explanations.length > 0 || reasons.length > 0) && (
-        <details className="text-[11.5px] text-clay-700">
+        <details className="text-[13px] text-foreground">
           <summary className="cursor-pointer link-under w-fit">Why?</summary>
           <ul className="mt-1 space-y-0.5 list-disc pl-4">
             {[...reasons, ...explanations.filter((e) => !reasons.includes(e))].map((line) => (
@@ -218,14 +218,14 @@ function CycleEvaluation({ evaluation }) {
         <Pill tone={STATUS_TONE[status] || "outline"}>{verdictLabel(status, evaluation.basis)}</Pill>
       </div>
       {latest ? (
-        <p className="text-[12px] text-clay-900" data-testid="basis-line">
+        <p className="text-[13px] text-foreground" data-testid="basis-line">
           {basisLine(evaluation.basis_cycle?.cycle_name)}
         </p>
       ) : (
-        <p className="text-[12px] text-clay-900">{STATUS_HEADLINE[status] || STATUS_HEADLINE.unknown}.</p>
+        <p className="text-[13px] text-foreground">{STATUS_HEADLINE[status] || STATUS_HEADLINE.unknown}.</p>
       )}
       {status === "conditional" && Array.isArray(evaluation.missing_fields) && evaluation.missing_fields.length > 0 && (
-        <p className="text-[11.5px] text-clay-700">Add {humanFieldList(evaluation.missing_fields)}.</p>
+        <p className="text-[13px] text-foreground">Add {humanFieldList(evaluation.missing_fields)}.</p>
       )}
       <VerdictDetail item={evaluation} testId="cycle-evaluation-why" />
     </section>
@@ -251,7 +251,7 @@ function StreamGroup({ label, status, streams, context }) {
   const tone = STATUS_TONE[status] || "outline";
   return (
     <div data-testid={`stream-group-${status}`} className="space-y-1.5">
-      <div className="num-mono uppercase text-[9.5px] tracking-[0.18em] text-clay-700">{label}</div>
+      <div className="num-mono uppercase text-[13px] tracking-[0.18em] text-foreground">{label}</div>
       <ul className="space-y-1">
         {streams.map((s) => {
           const note = streamNote(s, status, context);
@@ -262,7 +262,7 @@ function StreamGroup({ label, status, streams, context }) {
               className="flex items-center gap-2 flex-wrap"
             >
               <Pill tone={tone}>{streamLabel(s)}</Pill>
-              {note && <span className="text-[11.5px] text-clay-700">{note}</span>}
+              {note && <span className="text-[13px] text-foreground">{note}</span>}
               <VerdictDetail item={s} testId={`why-${streamKey(s)}`} />
             </li>
           );
@@ -301,17 +301,17 @@ function CycleEntry({ cycle }) {
       className="rounded-lg border border-[#E7DECB] bg-white/55 px-3 py-2.5 space-y-1.5"
     >
       <div className="flex items-center gap-2 flex-wrap">
-        <span className="font-semibold text-[12.5px] text-clay-900">
+        <span className="font-semibold text-[13px] text-foreground">
           {title}
           {cycle.year ? ` ${cycle.year}` : ""}
         </span>
         <Pill tone={tone}>{statusLabel}</Pill>
       </div>
       {latest && (
-        <p className="text-[11.5px] text-clay-900" data-testid="basis-line">{basisLine(title)}</p>
+        <p className="text-[13px] text-foreground" data-testid="basis-line">{basisLine(title)}</p>
       )}
 
-      <div className="text-[11.5px] text-clay-700 flex flex-wrap gap-x-3 gap-y-0.5">
+      <div className="text-[13px] text-foreground flex flex-wrap gap-x-3 gap-y-0.5">
         {notified || cutoff ? (
           <>
             {notified && <span data-testid="cycle-notified">Notified {notified}</span>}
@@ -325,13 +325,13 @@ function CycleEntry({ cycle }) {
       {/* Rule-level provenance (from exam_cycle_stream_eligibility): attests the
           displayed eligibility verdicts, distinct from the cycle notification
           metadata above. Shown only when all displayed streams agree. */}
-      <div className="text-[11.5px] text-clay-700 flex flex-wrap gap-x-3 gap-y-0.5">
+      <div className="text-[13px] text-foreground flex flex-wrap gap-x-3 gap-y-0.5">
         {cycle.source_url && (
           <a
             href={cycle.source_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="link-under text-clay-900 font-semibold"
+            className="link-under text-foreground font-semibold"
             data-testid="cycle-source-link"
           >
             Official source
@@ -353,7 +353,7 @@ function CycleEntry({ cycle }) {
           ))}
         </div>
       ) : (
-        <p className="text-[11.5px] text-clay-600" data-testid="cycle-no-streams">
+        <p className="text-[13px] text-foreground" data-testid="cycle-no-streams">
           No stream verdicts recorded for this cycle.
         </p>
       )}
@@ -387,7 +387,7 @@ function CycleBand({ cycle }) {
           ))}
         </div>
       ) : (
-        <p className="text-[11.5px] text-clay-600 mt-1" data-testid="cycle-band-empty">
+        <p className="text-[13px] text-foreground mt-1" data-testid="cycle-band-empty">
           No verified cycle eligibility available.
         </p>
       )}
@@ -426,7 +426,7 @@ export default function ExamStreamBreakdown({
     return (
       <div
         data-testid="no-stream-identity"
-        className="mt-3 pt-3 border-t border-[#E7DECB] text-[11.5px] text-clay-600"
+        className="mt-3 pt-3 border-t border-[#E7DECB] text-[13px] text-foreground"
       >
         This exam has no separate streams — the exam-wide verdict above applies.
       </div>
@@ -442,7 +442,7 @@ export default function ExamStreamBreakdown({
       className="mt-3 pt-3 border-t border-[#E7DECB] space-y-3"
     >
       {countLabel && (
-        <p className="text-[12.5px] font-semibold text-clay-900" data-testid="eligible-count-label">{countLabel}</p>
+        <p className="text-[13px] font-semibold text-foreground" data-testid="eligible-count-label">{countLabel}</p>
       )}
       {/* Band 1 — Baseline provenance */}
       {list.length > 0 ? (
@@ -451,7 +451,7 @@ export default function ExamStreamBreakdown({
             <Eyebrow>Streams · baseline</Eyebrow>
             <Pill tone="outline">Baseline</Pill>
           </div>
-          <p className="text-[11.5px] text-clay-700 mt-1">
+          <p className="text-[13px] text-foreground mt-1">
             Verdicts below are from each stream's own rules
             {examName ? ` for ${examName}` : ""}. Not confirmed against any cycle.
           </p>
@@ -468,17 +468,17 @@ export default function ExamStreamBreakdown({
               ))}
             </div>
           ) : (
-            <p className="text-[11.5px] text-clay-600 mt-2" data-testid="stream-no-specific">
+            <p className="text-[13px] text-foreground mt-2" data-testid="stream-no-specific">
               No stream diverges from the exam-wide verdict yet.
             </p>
           )}
 
           {matchesBaseline.length > 0 && (
             <div className="mt-2.5" data-testid="stream-inherited">
-              <div className="num-mono uppercase text-[9.5px] tracking-[0.18em] text-clay-700">
+              <div className="num-mono uppercase text-[13px] tracking-[0.18em] text-foreground">
                 Matches the exam-wide baseline
               </div>
-              <p className="text-[11.5px] text-clay-600 mt-1">
+              <p className="text-[13px] text-foreground mt-1">
                 Same as the exam-level verdict (no divergent stream rule):{" "}
                 {matchesBaseline.map(streamLabel).join(", ")}.
               </p>
@@ -491,7 +491,7 @@ export default function ExamStreamBreakdown({
             <Eyebrow>Streams · baseline</Eyebrow>
             <Pill tone="outline">Baseline</Pill>
           </div>
-          <p className="text-[11.5px] text-clay-600 mt-1" data-testid="baseline-no-streams">
+          <p className="text-[13px] text-foreground mt-1" data-testid="baseline-no-streams">
             This exam has no separate streams — the exam-wide verdict above applies.
           </p>
         </section>
