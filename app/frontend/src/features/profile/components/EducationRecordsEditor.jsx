@@ -4,6 +4,7 @@ import { InputField, SelectField, ErrorState, LoadingSkeleton } from "../../../s
 import useEducationRecords from "../hooks/useEducationRecords";
 import { EMPTY_RECORD, GRADING_OPTIONS, LEVEL_OPTIONS, describeRecord, formToPayload, recordToForm } from "../educationRecord";
 import { Grid } from "./shared";
+import SubjectsEditor, { describeSubjects } from "./SubjectsEditor";
 import { getApiErrorMessage } from "../../../lib/api";
 
 function GradingRadio({ value, onChange, name }) {
@@ -138,8 +139,9 @@ EducationRecordForm.propTypes = {
 
 export default function EducationRecordsEditor({ store }) {
   const own = useEducationRecords();
-  const { items, loading, error, reload, create, update, remove, searchFormulas } = store || own;
+  const { items, loading, error, reload, create, update, updateSubjects, remove, searchFormulas } = store || own;
   const [editing, setEditing] = useState(null); // record id or "new"
+  const [subjectsOf, setSubjectsOf] = useState(null); // record id
 
   if (loading) return <LoadingSkeleton />;
   if (error) return <ErrorState message={error} onRetry={reload} />;
@@ -158,11 +160,24 @@ export default function EducationRecordsEditor({ store }) {
           onCancel={() => setEditing(null)}
           onSubmit={async (payload) => { await update(row.id, payload); setEditing(null); }}
         />
+      ) : subjectsOf === row.id ? (
+        <SubjectsEditor
+          key={row.id}
+          record={row}
+          onCancel={() => setSubjectsOf(null)}
+          onSave={async (body) => { await updateSubjects(row.id, body); setSubjectsOf(null); }}
+        />
       ) : (
-        <div key={row.id} className="flex items-center justify-between border rounded-lg px-3 py-2 text-sm">
-          <span>{describeRecord(row)}</span>
+        <div key={row.id} className="flex items-center justify-between gap-3 border rounded-lg px-3 py-2 text-sm">
+          <span>
+            {describeRecord(row)}
+            {describeSubjects(row) && <span className="block text-xs text-muted-foreground" data-testid={`subjects-summary-${row.id}`}>{describeSubjects(row)}</span>}
+          </span>
           <span className="flex gap-3">
             <button type="button" className="text-xs link-under" onClick={() => setEditing(row.id)} aria-label={`Edit ${describeRecord(row)}`}>Edit</button>
+            {updateSubjects && (
+              <button type="button" className="text-xs link-under" onClick={() => setSubjectsOf(row.id)} aria-label={`Subjects and course duration for ${describeRecord(row)}`}>Subjects</button>
+            )}
             <button type="button" className="text-xs link-under" onClick={() => remove(row.id)} aria-label={`Remove ${describeRecord(row)}`}>Remove</button>
           </span>
         </div>

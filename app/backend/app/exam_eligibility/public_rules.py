@@ -164,6 +164,10 @@ def _shape(row: dict[str, Any], titles: dict[str, str | None], fallback_url: str
     plain = schema2.plain_text(row)
     if plain is not None:
         out["plain_text"] = plain
+    # ELIG-UI-AUDIT U6: course duration (D27) and cross-record (D28) lines.
+    notes = schema2.qualification_notes(row)
+    if notes:
+        out["notes"] = notes
     return out
 
 

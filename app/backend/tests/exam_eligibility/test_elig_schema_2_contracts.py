@@ -241,7 +241,8 @@ def test_eligibility_details_round_trip(api):
     _run(canonical.update_eligibility_details(body, U))
     out = _run(canonical.get_eligibility_details(U))["item"]
     assert out == {"marital_status": "unmarried", "nationality_status": "nepal", "esm_service_years": 6.0,
-                   "esm_release_mode": "medical", "pwd_type": "OL"}
+                   "esm_release_mode": "medical", "pwd_type": "OL", "domicile_state": None,
+                   "state_category": None}
     assert events == ["profile.eligibility_details_updated"]
     assert sb.db["aspirant_reservations"][0]["category"] == "obc"  # NOT NULL: taken from the profile
     # Only the fields sent are written.

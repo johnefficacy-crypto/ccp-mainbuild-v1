@@ -429,7 +429,41 @@ def plain_text(rule: Mapping[str, Any]) -> str | None:
         return "Identified as suitable for persons with benchmark disabilities: " + ", ".join(v.get("suitable") or [])
     if rt == "age_relaxation_policy":
         return "No age relaxation applies to this stream"
+    if rt == "application_limit" and v.get("exclusive_groups"):
+        # D25. Only a limit with exclusive groups gets a line here; the others
+        # keep their existing wording.
+        return "; ".join("Apply for only one of: " + ", ".join(_stream_label(k) for k in group)
+                         for group in v["exclusive_groups"])
     return None
+
+
+_QC_LEVEL = {"10th": "Class 10", "12th": "Class 12", "diploma": "the diploma", "graduation": "the degree",
+             "post_graduation": "the postgraduate degree", "phd": "the PhD"}
+
+
+def qualification_notes(rule: Mapping[str, Any]) -> list[str]:
+    """D27 / D28 display lines for a ``qualification_combination`` tree: the
+    minimum course duration of a leaf and a cross-record AND. Display only;
+    the evaluator decides."""
+    if rule.get("rule_type") != "qualification_combination":
+        return []
+    notes: list[str] = []
+
+    def walk(node: Any) -> None:
+        if not isinstance(node, Mapping):
+            return
+        need = node.get("min_duration_years")
+        if need is not None:
+            what = (_QC_LEVEL.get(node.get("value_text"), "the qualification")
+                    if node.get("rule_type") == "education_min_level" else "the qualification")
+            notes.append(f"The course for {what} must last at least {float(need):g} years")
+        if node.get("op") == "and" and node.get("cross_record") is True:
+            notes.append("Each part may come from a different qualification you hold")
+        for child in node.get("clauses") or []:
+            walk(child)
+
+    walk(_value(rule))
+    return list(dict.fromkeys(notes))
 
 
 # ── evaluation ──────────────────────────────────────────────────────────────

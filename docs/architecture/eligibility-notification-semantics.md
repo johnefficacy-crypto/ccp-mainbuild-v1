@@ -290,3 +290,30 @@ All values are synthetic; tests: `app/backend/tests/exam_eligibility/test_elig_s
 | d28_cross_record | AND [discipline Mathematics, discipline Statistics], cross_record | M.Sc. Mathematics + PG Diploma Statistics → pass (fails without the flag) |
 | d29_normalise | CGPA 2.703/4, table 6.755 → 60 | without the flag 6.7575 → pass; with `normalise_to_10` 6.75 → fail |
 | ten_plus_iti_or_nac | AND [10th, OR [certification ITI, certification NAC]] | 10th + NAC → pass; 10th alone → fail |
+
+## 7. Aspirant surfaces for D16–D29 (ELIG-UI-AUDIT)
+
+Profile inputs and eligibility-page displays. The frontend shows values; it never decides a threshold, a physical-standard outcome or a verdict.
+
+| Field | Where in the UI | Endpoint |
+|---|---|---|
+| Marital status, nationality status | Profile → Eligibility details | GET/PUT `/api/profile/eligibility-details` |
+| State of domicile (ISO 3166-2:IN code; writes `profiles.domicile_state` and `aspirant_location.state`) | Profile → Eligibility details (moved from Reservation & domicile) | same |
+| State reservation category (`aspirant_reservations.sub_category`), only when the domicile state has a verified `category_scheme {scheme: state}` | Profile → Eligibility details | same; schemes from GET `/api/profile/eligibility-options` |
+| ESM years of service and release mode, only when ex-serviceman is ticked | Profile → Eligibility details | same (422 `category_required` → "Save your category first") |
+| PwBD type (RPwD Act code), only when PwBD is ticked; "Remove" sends `null` | Profile → Eligibility details | same |
+| Languages (read / write / speak, studied up to) | Profile → Eligibility details | GET/PUT `/api/profile/languages` (whole list) |
+| Height, chest, expanded chest, weight; "Remove" sends all `null` | Profile → Eligibility details | GET/PUT `/api/profile/physical` |
+| Subjects (controlled list, searchable) and course duration (years), per education record | Profile → Education → record → "Subjects" | PUT `/api/profile/education/{id}/subjects` |
+
+Controlled lists (U2) come from GET `/api/profile/eligibility-options`, built from `app/eligibility/experience.py`; the client keeps no copy.
+
+`sub_category` and `pwd_type` are shared columns. `PUT /api/profile/me` keeps a state category when it receives an empty OBC sub-category, and keeps an RPwD type while the aspirant stays PwBD. An OBC aspirant can still hold only one of NCL / creamy layer and a state category.
+
+Eligibility page:
+
+* Each `missing_inputs` prompt links to `/app/profile?field=<field>`; the profile page opens that section and focuses the field.
+* Rules of the new types show the server's `plain_text` with clause and page. Subjects and qualification combinations go under Education, and a combination's D27/D28 `notes` show beneath it. Everything else goes under "Other conditions", including "Apply for only one of: …" (D25).
+* Physical and medical standards sit in their own block, marked "checked later at the physical standard test or the medical examination". The blocking warning appears only when `verdict.warnings` carries one.
+* "You compete for <state> vacancies" is the server's explanation in the verdict card.
+* `marksMath.js` applies D29: when the policy has `normalise_to_10`, the CGPA is normalised to 10 and truncated. Cases `d29_*` in `marks_cases.json` pin the Python/JS parity.

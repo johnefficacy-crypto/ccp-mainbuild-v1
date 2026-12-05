@@ -8,6 +8,7 @@ import MarksCalculator from "./MarksCalculator";
 import CaseTable from "./CaseTable";
 import SourceLink from "./SourceLink";
 import { RULE_TITLE, formatIsoDate, ruleSummary, sourceLabel } from "./ruleText";
+import { profileFieldHref } from "../profile/profileDeepLink";
 import {
   PENDING_STATUS_LABEL, PENDING_STATUS_SHORT, STATUS_LABEL, STATUS_SHORT, STATUS_TONE, attemptsText, pendingCycleText, categoryLabel, notificationHref, pathTitle, yearsText,
 } from "./requirementsText";
@@ -33,11 +34,13 @@ export function findExamVerdict(summary, slug) {
   return null;
 }
 
-const AGE_TYPES = new Set(["age_min", "age_max", "dob_window", "age_relaxation"]);
+const AGE_TYPES = new Set(["age_min", "age_max", "dob_window", "age_relaxation", "age_relaxation_policy"]);
 const EDUCATION_TYPES = new Set([
   "education_min_level", "min_percentage", "marks_policy", "discipline", "certification",
-  "qualification_combination", "qualification_as_on", "result_awaited_policy",
+  "qualification_combination", "qualification_as_on", "result_awaited_policy", "subject_requirement",
 ]);
+// D18: checked later, at the physical standard test / medical examination.
+const STANDARD_TYPES = new Set(["physical_standard", "medical_standard"]);
 const ATTEMPT_TYPES = new Set(["attempts_max"]);
 const POST_TYPES = new Set(["reserved_posts"]);
 
@@ -47,6 +50,7 @@ export function ruleSection(rule) {
   if (EDUCATION_TYPES.has(rule.rule_type)) return "education";
   if (ATTEMPT_TYPES.has(rule.rule_type)) return "attempts";
   if (POST_TYPES.has(rule.rule_type)) return "posts";
+  if (STANDARD_TYPES.has(rule.rule_type)) return "standards";
   return "other";
 }
 
@@ -71,6 +75,11 @@ function RuleItem({ rule, slug, cycleName = null, showQuote = false }) {
         {rule.clause_ref && <span className="text-[11px] text-muted-foreground">{rule.clause_ref}</span>}
       </div>
       <p className="text-sm text-foreground/85">{ruleSummary(rule)}</p>
+      {(rule.notes || []).length > 0 && (
+        <ul className="text-[12.5px] text-foreground/80 list-disc pl-5" data-testid={`rule-notes-${rule.id}`}>
+          {rule.notes.map((n) => <li key={n}>{n}.</li>)}
+        </ul>
+      )}
       {changed && (
         <p className="text-[11.5px] text-clay-700" data-testid={`rule-previous-${rule.id}`}>
           {before ? `Previously: ${before}` : "Not in the previous notification."}
@@ -212,7 +221,7 @@ function VerdictCard({ req, pending = false }) {
       )}
       {categoryNote && (
         <p className="text-sm text-foreground/85" data-testid="elig-category-note">
-          <Link to="/app/profile" className="link-under">Your category may add relaxations — add it to see them.</Link>
+          <Link to={profileFieldHref("category")} className="link-under">Your category may add relaxations — add it to see them.</Link>
         </p>
       )}
       {missing.length > 0 && (
@@ -221,7 +230,7 @@ function VerdictCard({ req, pending = false }) {
           <ul className="text-sm list-disc pl-5">
             {missing.map((m) => (
               <li key={m.field} data-testid={`elig-missing-${m.field}`}>
-                {m.field === "university_conversion_certificate" ? m.prompt : <Link to="/app/profile" className="link-under">{m.prompt}</Link>}
+                {m.field === "university_conversion_certificate" ? m.prompt : <Link to={profileFieldHref(m.field)} className="link-under" data-testid={`elig-missing-link-${m.field}`}>{m.prompt}</Link>}
               </li>
             ))}
           </ul>
@@ -362,6 +371,31 @@ function AgePersonal({ age, slug, basedOn = null }) {
 }
 AgePersonal.propTypes = { age: PropTypes.object, slug: PropTypes.string, basedOn: PropTypes.string };
 
+export const STANDARDS_ADVISORY = "Checked later, at the physical standard test or the medical examination. It does not change whether you can apply.";
+
+/* D18: physical / medical standards. Advisory; the "below the standard"
+ * warning is shown only when the server sends it (never computed here). */
+function StandardsBlock({ warnings, rules, slug }) {
+  return (
+    <div className="space-y-2" data-testid="elig-standards">
+      <p className="text-[12.5px] text-clay-700" data-testid="elig-standards-advisory">{STANDARDS_ADVISORY}</p>
+      {warnings.map((w) => {
+        const rule = rules.find((r) => r.rule_type === w.rule_type && (!w.clause_ref || r.clause_ref === w.clause_ref));
+        return (
+          <p key={w.text} role="alert" className="text-sm rounded-xl border border-amber-300 bg-amber-50 px-3 py-2" data-testid="elig-physical-warning">
+            {w.text}{" "}
+            {rule && <SourceLink slug={slug} source={rule.source ? { ...rule.source, clause_ref: rule.clause_ref } : null} />}
+          </p>
+        );
+      })}
+      <p className="text-[12px] text-muted-foreground">
+        <Link to={profileFieldHref("physical")} className="link-under">Add or update your measurements</Link>
+      </p>
+    </div>
+  );
+}
+StandardsBlock.propTypes = { warnings: PropTypes.array.isRequired, rules: PropTypes.array.isRequired, slug: PropTypes.string };
+
 function PostsTable({ posts, slug }) {
   if (!posts) return <p className="text-sm text-muted-foreground" data-testid="posts-empty">The notification gives no category split for this.</p>;
   return (
@@ -437,6 +471,8 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
   const shown = all.filter((x) => !x.stream_id || !current || x.stream_id === current.id);
   const bySection = (key) => shown.filter((x) => ruleSection(x) === key);
   const other = bySection("other");
+  const standards = bySection("standards");
+  const standardWarnings = ((r?.verdict?.warnings) || []).filter((w) => STANDARD_TYPES.has(w.rule_type));
   const noCategory = Boolean(r) && !r.inputs?.category;
   const pending = req.loading;
   const failed = !req.loading && !r;
@@ -539,6 +575,12 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
         <SectionState loading={pending} error={failed} testid="posts-section" />
         {!pending && <PostsTable posts={r?.posts || null} slug={examSlug} />}
       </Section>
+
+      {(standards.length > 0 || standardWarnings.length > 0) && (
+        <Section id="standards" title="Physical and medical standards" defaultOpen={standardWarnings.length > 0} rules={standards} slug={examSlug} cycleName={cycleName}>
+          <StandardsBlock warnings={standardWarnings} rules={standards} slug={examSlug} />
+        </Section>
+      )}
 
       {other.length > 0 && (
         <Section id="other" title="Other conditions" rules={other} slug={examSlug} cycleName={cycleName} />

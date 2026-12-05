@@ -22,9 +22,18 @@ export const RULE_TITLE = {
   experience_min_years: "Experience", experience_requirement: "Experience",
   nationality: "Nationality", gender: "Gender", attempts_max: "Attempts",
   reserved_posts: "Reserved posts", application_limit: "Applications", stream_availability: "Availability",
+  // ELIG-SCHEMA-2 (D16–D29): their wording comes from the server (plain_text).
+  marital_status: "Marital status", subject_requirement: "Subjects", physical_standard: "Physical standard",
+  medical_standard: "Medical standard", domicile: "Domicile", category_scheme: "Reservation categories",
+  language_requirement: "Language", nationality_set: "Nationality", pwbd_suitability: "Suitable for PwBD",
+  age_relaxation_policy: "Age relaxation",
 };
 
+const sentence = (text) => (/[.!?]$/.test(text) ? text : `${text}.`);
+
 export function ruleSummary(rule) {
+  // The server's own line for the rule types it words (ELIG-SCHEMA-2).
+  if (rule.plain_text) return sentence(rule.plain_text);
   const v = rule.value_json || {};
   const n = rule.value_num;
   const t = rule.value_text;
