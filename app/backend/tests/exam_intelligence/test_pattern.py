@@ -173,7 +173,7 @@ def test_summary_payload_carries_pattern_additively():
     summary = exam_intelligence_summary(SBStub(_upsc_db()), "upsc-cse")
     assert summary["pattern"]["source"] == "cycle"
     # Existing keys are all still present.
-    for key in ("exam", "available", "topics", "verified_pyq_counts", "competition_series",
+    for key in ("exam", "available", "competition_series",
                 "cutoff_series", "vacancy_series", "pyq_papers", "difficulty_heatmap",
                 "verified_only"):
         assert key in summary

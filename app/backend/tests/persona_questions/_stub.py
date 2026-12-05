@@ -369,6 +369,14 @@ class _RpcCall:
         return _RpcExec(self._value)
 
 
+_EXAM_INTEL_AGGREGATES = frozenset({
+    "exam_intel_locked_coverage_count",
+    "exam_intel_pyq_topic_counts",
+    "exam_intel_learner_paper_rows",
+    "exam_intel_difficulty_cells",
+})
+
+
 class SBStub:
     def __init__(self, db: dict[str, list[dict[str, Any]]] | None = None):
         self.db: dict[str, list[dict[str, Any]]] = db or {}
@@ -378,6 +386,8 @@ class SBStub:
 
     def rpc(self, name: str, params: dict[str, Any] | None = None):
         params = params or {}
+        if name in _EXAM_INTEL_AGGREGATES:
+            return _RpcCall(self._exam_intel_aggregate(name, params.get("p_exam_id")))
         # Emulate the atomic counter RPCs by performing the same UPDATE.
         if name == "community_inc_thread_reply_count":
             return _RpcCall(self._inc("community_threads", params.get("p_thread_id"), "reply_count", params.get("p_delta", 0), floor_at_zero=True))
@@ -424,6 +434,31 @@ class SBStub:
         if name == "submit_calc_gym_session":
             return _RpcCall(self._submit_calc_gym_session(params))
         return _RpcCall(None)
+
+    def _exam_intel_aggregate(self, name: str, exam_id: Any) -> Any:
+        """Migration 325's summary aggregates, emulated by the Python helpers
+        they replace (test_ei_perf_1_aggregates_integration proves the SQL
+        returns the same as these helpers on real Postgres)."""
+        from app.exam_intelligence import coverage, pyq_papers  # noqa: PLC0415
+
+        if name == "exam_intel_locked_coverage_count":
+            return len(coverage.locked_topic_coverage_summary(self, exam_id) or [])
+        if name == "exam_intel_pyq_topic_counts":
+            return {"counts": coverage.verified_pyq_topic_counts(self, exam_id) or {}, "ambiguous": 0}
+        if name == "exam_intel_learner_paper_rows":
+            return [
+                {**p, "exam_phase_id": p.get("phase_id"), "metadata": {}}
+                for p in pyq_papers.verified_pyq_papers(self, exam_id)
+            ]
+        heat = pyq_papers.difficulty_heatmap(self, exam_id)
+        cells = [
+            {"subject_id": row["subject_id"], "subject_name": row.get("subject_name"),
+             "subject_slug": row.get("subject_slug"), "observed_difficulty": bucket, "n": n,
+             "first_chunk": 0, "first_question_id": f"{i:08d}"}
+            for i, row in enumerate(heat["rows"])
+            for bucket, n in row["counts"].items() if n
+        ]
+        return {"verified_question_count": heat["verified_question_count"], "cells": cells}
 
 
     @staticmethod

@@ -1121,6 +1121,7 @@ def review_item(
         )
         if not result:
             raise HTTPException(status_code=404, detail="Row not found")
+        invalidate_per_exam_intelligence()
         return result.get("question", result)
 
     patch: dict[str, Any] = {
@@ -1137,6 +1138,9 @@ def review_item(
     )
     if not updated:
         raise HTTPException(status_code=404, detail="Row not found")
+    # A review moves a row in or out of the verified set every learner read
+    # (and the cached exam summary) is built from.
+    invalidate_per_exam_intelligence()
     return updated[0]
 
 

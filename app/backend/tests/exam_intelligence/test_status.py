@@ -8,6 +8,7 @@ from app.exam_intelligence.coverage import (
 from app.exam_intelligence.status import (
     exam_intelligence_status,
     exam_intelligence_summary,
+    invalidate_summary_cache,
 )
 from tests.persona_questions._stub import SBStub
 
@@ -170,22 +171,31 @@ def test_safe_logs_undefined_column_at_error_level(caplog):
 
 
 # ─── summary ───────────────────────────────────────────────────────────────
-def test_summary_includes_verified_topic_coverage_with_pyq_counts():
+def test_summary_is_available_from_verified_coverage_and_pyq_counts():
     sb = SBStub(_seed_verified())
     out = exam_intelligence_summary(sb, "ssc-cgl")
     assert out["exam"]["slug"] == "ssc-cgl"
     assert out["available"] is True
     assert out["verified_only"] is True
-    topic_ids = {t["topic_id"]: t for t in out["topics"]}
-    assert "t1" in topic_ids and topic_ids["t1"]["verified_pyq_count"] == 2
-    assert "t2" in topic_ids and topic_ids["t2"]["verified_pyq_count"] == 0
-    assert out["verified_pyq_counts"]["t1"] == 2
+    # EI-PERF-1: the per-topic lists no consumer read are no longer sent; the
+    # same coverage and PYQ evidence still decides `available`.
+    assert "topics" not in out and "verified_pyq_counts" not in out
+
+
+def test_summary_available_from_locked_coverage_alone():
+    db = _seed_verified()
+    for table in ("pyq_papers", "pyq_questions", "pyq_question_topic_tags", "syllabus_topic_mentions"):
+        db[table] = []
+    assert exam_intelligence_summary(SBStub(db), "ssc-cgl")["available"] is True
+    invalidate_summary_cache()
+    db["exam_topic_coverage"] = [r for r in db["exam_topic_coverage"] if r["reviewer_status"] != "locked"]
+    assert exam_intelligence_summary(SBStub(db), "ssc-cgl")["available"] is False
 
 
 def test_summary_does_not_invent_intelligence_for_unknown_exam():
     sb = SBStub({"exams": []})
     out = exam_intelligence_summary(sb, "ghost-exam")
     assert out["exam"] is None
-    assert out["topics"] == []
+    assert "topics" not in out
     assert out["available"] is False
     assert out["verified_only"] is True
