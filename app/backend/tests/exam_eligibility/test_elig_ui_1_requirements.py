@@ -26,12 +26,9 @@ RBI = "rbi-grade-b/2026"
 
 #: Report expectations the evaluator does not produce. Neither side is changed
 #: here; each is reported as a finding with both values and the clause.
-FINDINGS = {
-    ("pfrda-grade-a/2026", 7): {
-        "report": "unknown", "evaluator": "eligible",
-        "clause": "Advt 03/2026 Actuary stream — no qualification rule authored (pack not_modelled)",
-    },
-}
+# Report expectations the evaluator disagrees with (neither side changed).
+# PFRDA 2026 #7 (Actuary, no qualification rule) was one until ELIG-FIX-2.
+FINDINGS: dict = {}
 
 
 def _client(sb, *, authed=True):

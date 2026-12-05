@@ -68,6 +68,9 @@ def _rbi_2026_rules(cycle_id=_C2026):
         _row(cycle_id, _GEN, "reserved_posts", _posts(16, 4, 9, 7, 4)),
         _row(cycle_id, _DEPR, "reserved_posts", _posts(4, 1, 1, 3, 1)),
         _row(cycle_id, _DSIM, "reserved_posts", _posts(4, 1, 4, 1, 0)),
+        # Cycle-wide graduation requirement (simplified): every stream has a
+        # qualification rule after the stream_id NULL fallback (ELIG-FIX-2).
+        {**_row(cycle_id, None, "education_min_level", None), "value_text": "graduation"},
     ]
 
 
@@ -87,7 +90,9 @@ def _rbi_world(*, dob="1999-03-15", category="general", status="completed"):
         "exam_eligibility_rules": [],
         "exam_cycle_stream_eligibility": _rbi_2026_rules(),
         "profiles": [{"id": "u1", "date_of_birth": dob, "category": category}],
-        "aspirant_education": [],
+        "aspirant_education": [{"user_id": "u1", "level": "graduation", "degree": "B.Com",
+                                "result_status": "declared", "result_declared_date": "2020-06-30",
+                                "is_completed": True}],
         "document_assets": [],
     }
 
@@ -180,7 +185,7 @@ def test_rbi2026_fallback_completed_cycle():
     body = _public(_rbi_world())
     assert (body["basis"], body["basis_cycle"]) == ("latest_notification", basis_cycle)
     assert body["cycle"]["id"] == _C2026 and body["cycle"]["status"] == "completed"
-    assert len(body["cycle_rules"]) == 7
+    assert len(body["cycle_rules"]) == 8  # incl. the cycle-wide graduation row
     assert all(r["changed_since_previous"] is None for r in body["cycle_rules"])
     assert body["previous_cycle"] is None and body["removed_since_previous"] == []
 
