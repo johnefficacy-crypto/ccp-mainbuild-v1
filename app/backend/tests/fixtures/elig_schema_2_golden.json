@@ -2229,224 +2229,392 @@
  },
  "rbi-grade-b/2026#public@completed": "892704105dbbd7e65b12e020b7fa76df0be97d65fca0c5aa76cf713fe3f90669",
  "rbi-grade-b/2026#public@open": "5c1ec58a2a35265544b8a9032d5ec3af51e85fd9c31a65139231f4417c1e9f99",
+ "sebi-grade-a/2025#10@completed": {
+  "requirements": {
+   "civil-engineering": "14a981d882adf9415accdf247312d64bbfc6911708d1611e6ae2d46fe4232b4b",
+   "electrical-engineering": "20d3b297d54330400d4f3223c4cc2d8f1444e5615a9a53b5f0bb07065736885f",
+   "general": "c1aa7af7f3b57a0d717c39c183343e2d8984706c637b68135f2cfcf5ca2f4684",
+   "information-technology": "9facc4f7e217cb27dc41fd9fa78d9c73255707a38c4ad4df50e3eae836179801",
+   "legal": "17e1980148964990af2145615f179af9e72c9b4a02d0502b9fcb842493d014dd",
+   "official-language": "8d2768ace13280d80389e1a248c5b43d1dea8b7b26244b2f942ea89e4c0b9496",
+   "research": "6cb37095553736e7e6cb5dd278e07e72233f1f1c59d55e90aa7467bfbe8dbf9c"
+  },
+  "summary": "7a569bb858c81c0c4c930f28d433f6566ace5163f4485cdea8e279506d40cb5f"
+ },
+ "sebi-grade-a/2025#10@open": {
+  "requirements": {
+   "civil-engineering": "25ecdce1bb261aad40c532d8afea01da08b5a31ecfe20f46f766a227f4d399a6",
+   "electrical-engineering": "1188a54718ff22e0fb6c45005001dcb037a65ccd173e92d776897c0729e39e5e",
+   "general": "6b027890a5d654333542266399385171822d0a36417fe759703bbb6cd19174e1",
+   "information-technology": "248fe7deb37b7e52d7c3bbb2a30d1b32571889e69f12832ebec8880087bc95a5",
+   "legal": "ba9ebeb35287bb51aaa8eb99993478c78aceed18cbde0ad91a2179b355a470a2",
+   "official-language": "f1152872d255241d079a500b6182226f48c3d6fd6580f4394de2af9193611dea",
+   "research": "912fc1c3741d5ca7fcffa5093126fe4dfabcc28df0a7bd16f69a0e085470b0c6"
+  },
+  "summary": "c5720e445fba652afb11559b7e0edba9344881aab0ae13495fb8ec18346aedb0"
+ },
+ "sebi-grade-a/2025#11@completed": {
+  "requirements": {
+   "civil-engineering": "5856b843233368af332c7c97db8be0327fc9818d64b2b3644403c92bf75d3877",
+   "electrical-engineering": "421011c450e488d855c5e447edde13e3749efcc6b3757a05f8c417c62aad8ea0",
+   "general": "c7feef01963d4d53a6d7da8bb4b5152228b8c10d7fa9ff12b8af7114172bc45c",
+   "information-technology": "7a8add3acb8ec25841bbc582a8580c2c8ed7028226547b150f964e9a0e82928e",
+   "legal": "76cea57a7132ebef64c44a01be21ed324e1cd3a07b8ce134e478cb0a73156471",
+   "official-language": "3333e14cd96db053f414e8dcc00a48234dba6624bdb6a015244fd0607d2fd853",
+   "research": "efbe9b58debef5221a71811b05585066d6fe4e279a10041864ec64bfb48d496d"
+  },
+  "summary": "99563b414637fd4ad8cdc6d6f4a35a9ef57af6a66e1ec52175053e62e7e24c7d"
+ },
+ "sebi-grade-a/2025#11@open": {
+  "requirements": {
+   "civil-engineering": "515ceb643255da219cf09c87603279823fb31611a3f48eb27998b98fbed5efb1",
+   "electrical-engineering": "0f6726927ecfa723f82906ea6eabe3595d54b0dd2e0c32ca1f391ce09645b68c",
+   "general": "709416f20d1e5f25c914a083494cb5c0b63a320bf93633dc8e8a0435cfbf6f7d",
+   "information-technology": "d629e3ec8dab13e5bf5720f3cb54d9ac51ead946355a88f097b78c34d399fc80",
+   "legal": "a342452328a8bba55cb5a2debc39db5b2a5d62aaf6de8137b3f81bed8ea6099d",
+   "official-language": "8881356bd41ad71eb7b6f8eba931afdebbd623ad07de79deddf5ff36fa900f7d",
+   "research": "338cfbf42397f77aa7f56cd1d123506970c8853118ffd0127dec24150a127b34"
+  },
+  "summary": "b457730123f5170b7723f2e6f10eac346c8646cb64bff9fc6ede931bb7b83dc2"
+ },
+ "sebi-grade-a/2025#12@completed": {
+  "requirements": {
+   "civil-engineering": "0bc6eb08fceeb665798e4100102cb81801d0d1869746db1a0b1ddc14858ab6b7",
+   "electrical-engineering": "3718af2cc06d72df2eda6037754581bb94beb03e8e7ac59c45e9898df7668c6d",
+   "general": "4408f1873118a2b1c15f7236a9e9fc1196ca3887eedf44c06137a910c45b2837",
+   "information-technology": "2d69af9cfa7921f32ea40234200b144dd42cf2a52c370b88a25bdeef301ffa77",
+   "legal": "3db93a64d37840f0e412ac755d43a678efd1796edf1a195bdb59b30d85dbc23d",
+   "official-language": "c52eb1ed2aa753d7d3c2f60f0e537a90892c625ae7adc90ed146e5c4a0be53e0",
+   "research": "fe7f584ca2eb66e9925178c7a7ff876cbf8a9bfce91972a3bd3932aaf07e8d42"
+  },
+  "summary": "8b2f1e110894d3834e04417cf8500268ea02e72cbaed6dd22b80da0abd592d0e"
+ },
+ "sebi-grade-a/2025#12@open": {
+  "requirements": {
+   "civil-engineering": "790dcd55cb2063f0bde4bb221f291ca80eca60ef5a4b03596a73e0719d5e3048",
+   "electrical-engineering": "cb5e42d33de34b0b9a965c657a7ccf854e834b4d553ec9b1ad5291eaec5a32a5",
+   "general": "01e8f282908d4e7a103600c7641493379fe4f70560984814a0f81b4308b2a6cc",
+   "information-technology": "c7dba1ab2c37fdd5b9995f185e9e203bb308c5f46cb8d9dd3dc279f238ca8153",
+   "legal": "4fdbf8facb4a1a5c3eb3d5b67f6ba12f25a030aa588153ad5b5c7c5eb9fbada5",
+   "official-language": "e037dd62874acd80705a3f2496a5769c36b7b3f2abe9e27ed0b9d367e93fac78",
+   "research": "e08cc6a619c684a9d2f022b5d13c3d2a32083d3e1748ba4b0e565b61d92d9848"
+  },
+  "summary": "05b176a22903f1968df1f3ad8e754319464a0edb46e8c4e8e5cae8281f704dc7"
+ },
+ "sebi-grade-a/2025#13@completed": {
+  "requirements": {
+   "civil-engineering": "cc20d1deff386cca7cf865a4cb043f2b80b96828ce462ec2349783f19f08a9d2",
+   "electrical-engineering": "b6e338fa0f46d2e4394ac8cd9dafb303ec57851dd1cab12f0c13d4ef597e1763",
+   "general": "f53fdb05a8207b3e003b1841b009a1221a385b0632c07cb914e92951b8de2c53",
+   "information-technology": "afb6109076e9c3ed9ab4012e8ac488e26bae74ed34dce5ad0d57ce4b9b78f5fc",
+   "legal": "0c6cedb659e393ed7dba64acbe617031c9f0d92a87438915f398a21fac7d1b3c",
+   "official-language": "162672c49b58135ea1eee0da7a72b812ff78569d8b91d59f4299301346d37b24",
+   "research": "c27e28342619017150fd9ef95bf1d8267362229d4d8e43ca100f54a4cf6a504d"
+  },
+  "summary": "b89c7b99741263e310a633f508bf80f8596d773d714842f6f567bc91beeecda3"
+ },
+ "sebi-grade-a/2025#13@open": {
+  "requirements": {
+   "civil-engineering": "8c1727237fb54ebd587e16b2afbcc068977be453b95e5f3050902d0aab16b90d",
+   "electrical-engineering": "509f32ea1395a3c3153e970a08f9683113864b6c8e56aa87dfdee1844ca34418",
+   "general": "5d59dacbfc924233e017d119504f7fc5985fd2820880c2b6ea448dc4116a1893",
+   "information-technology": "671e084c86358a3a114bec8c1d8f83c54208d0dd5b98c46ac1a316c9ca60559c",
+   "legal": "615a26652a809d01be481b19bbe1294eadd6d80a3ea1cb839bdfabe7db7bfeda",
+   "official-language": "15cc7bde1e2ddaf02f6d94b2f3ea762a5106b1394d984329c33ea7470a67734a",
+   "research": "c85188d32c7398dbefd878e04a68dd809eb8a0b56fbce967b5e860545ee81955"
+  },
+  "summary": "e2311304fe5f70dae7133f0983f2baf383199587a8dddc6a0073fb36af65ea33"
+ },
+ "sebi-grade-a/2025#14@completed": {
+  "requirements": {
+   "civil-engineering": "bd9ce290db4792b5a3b11b249def5c8b9fe7e3bf524e6148162b9f6424c7990a",
+   "electrical-engineering": "c8bc2a6aa3d6a97e3be10c5ac1beefeac4b991dea3ab1766d0b7692a2b167b81",
+   "general": "3f8136580f9bd6ba46a7a9e54eda56c34da7d420ada5b1160c0c734cc7d454c7",
+   "information-technology": "ed503a421ccfc05d4ed05b5b8f271d2bb767aa7d8241af114518712c2d9bb003",
+   "legal": "e5d8a44401c5abaf4f99344e46972af1404b108d56953a4d960a7320d25ae8d1",
+   "official-language": "0e830dd32b01330717df47e64b3379184b7918bd29192a1a8eb93f1cfbc48927",
+   "research": "ea200c3d1cdfc651cac868dd826578d2803285d2e73f80e7da3a68717f7f2da5"
+  },
+  "summary": "8692c5bfa300805ef8e02656ae84658bb26cf73f08410543bbac8cd0af296800"
+ },
+ "sebi-grade-a/2025#14@open": {
+  "requirements": {
+   "civil-engineering": "cc5d0b14b3c3cc45b2829fbc9e23ae3ae56fe0a799aa749395d1075160d73f09",
+   "electrical-engineering": "c2db6ae32bd3d6d1ca2b54886e5f9c57412ee5b5e0a3b3b3176fb5d318d2270c",
+   "general": "25937423fbb3a4f260b343b576e2aa940824d1b6651caf23bcd530af57260883",
+   "information-technology": "6061e3988e992668cad2a927db7ca7fb4168d85cf35b7d7b067dfa648b0da5c3",
+   "legal": "883be0798a0cd8395dda649a1792e0b4cc0634972481ee41f8311873f5e8dbad",
+   "official-language": "fdbc10c5b78d8f2ae50b3d119b473653db683a1621ab3257f6fa84aad06f3ddd",
+   "research": "f39c3e5b5228a355045d74a35b6f785f19608c677fa2e86f3b742c4c614178d4"
+  },
+  "summary": "01f42e4d5cf7c47c00b466103172f8a51ffc14495cb251f423fa6da346602cdf"
+ },
+ "sebi-grade-a/2025#15@completed": {
+  "requirements": {
+   "civil-engineering": "5680b9d1303110da9789b70afcd2110a914feb8d7f5b53eb1f384064c3906c79",
+   "electrical-engineering": "b071f4ec3dca6d612c326906f2e89dc799eff6e3f7015fc81bb20a51091642b5",
+   "general": "295016eec36809b6dbae3c02c1c9f7f5e656b403bddc26095ddb90f5ad2f0565",
+   "information-technology": "969b22b50312f69871b54c558f1da30301b2ff601593fef5204f6057670099ea",
+   "legal": "e9046b8ef629d45f00315bf6d586c0cecfbbcd87835613e0a48b7d34f67e076c",
+   "official-language": "2599bd42b3e7de191a29612bb473186b6f3da10b9e9082cf91f3044e0f38a917",
+   "research": "82af3a495ddafa3cb51154ccb1a16246c28045ec848fd5d169f77c29668c8f3c"
+  },
+  "summary": "8d0b3c0e8b3921523afa9f1ec2fff969a4f74ae157d81dc458a3b379a64cb3a2"
+ },
+ "sebi-grade-a/2025#15@open": {
+  "requirements": {
+   "civil-engineering": "90ab69807d2a0538260a181c538928541200039364e9d6c9aba459968f9a4be5",
+   "electrical-engineering": "c0177678a5e0fb81801182a012ca754dfd1a51b1afb46b50548e8ed34512c176",
+   "general": "8642c37a8e00db01dddf6a310c5a5c0a959b23a5cf634275b17aabe46b9ee500",
+   "information-technology": "f84720738d1fdf3a4eb434ad22773aa7bf2a5dcfc732cdb68e6bf6d36d947a50",
+   "legal": "ca6285a6f6a0f53fe95db0600dce83c0cee705d70ecaf2ccab7844197ccaacdb",
+   "official-language": "00312a02adc3a17dc0ee6ae30d9a9d3398496692813fec462f9dcea93ab0ee76",
+   "research": "16b2d6c295a7535df0332a2a13913ab9b690af62b414bd5ef35175f8d8fe45ff"
+  },
+  "summary": "67fa5909f51ffa36cf6919b8b1b0a795ce2574f791170e96350a90e920f7ec6c"
+ },
+ "sebi-grade-a/2025#16@completed": {
+  "requirements": {
+   "civil-engineering": "8c31165040ce73be90689172b95b6199f25b072ca7f9e79bdc698bcaa71f426c",
+   "electrical-engineering": "c4b58366f41c04edd1026ee5f05b3003237937f887c85fcc36fa0007ac3b578b",
+   "general": "d2071d26475bd98a61c5f066cf7b5ccf55a0bcd0a4fb166ad1de7d74e50d7e4d",
+   "information-technology": "7a212e357b780cb65b1d3a7fd54d2f8ebc31b3f156c846fbf7aaeb965cf81996",
+   "legal": "41ca59e1a498cebcc472997827fe4afd4329d128cdceaf1e2973a75aef818200",
+   "official-language": "8fcdec186a88260d3d0cc3568cf1ce6d2b040f6ecd87b758bb1038fcee8ab3fa",
+   "research": "a13b1344a6ba46d0918695c75acc079cb52bbba39c21a8bb944f19f9efc8de1d"
+  },
+  "summary": "b89c7b99741263e310a633f508bf80f8596d773d714842f6f567bc91beeecda3"
+ },
+ "sebi-grade-a/2025#16@open": {
+  "requirements": {
+   "civil-engineering": "24b76306f422deaaf2ce1a3302d6c46e9bbc5ca8e80f279b54ba9bb7a2cd070c",
+   "electrical-engineering": "58afc07c51707d639693af8b5bc413344850ba4d785b34acfd8977fa91ecc528",
+   "general": "b3b600e1983b1e0e45aadb76267b291a856b1c662cde2751e49db3ab9839429d",
+   "information-technology": "4964fcca2bcce1689242dd2b1a513b2de7ee80e73307508e4b1b9fec59131799",
+   "legal": "ddf25e83ec12b568ba048638243c30b5c56f20cf68435a8d5d52d43feae2dc4f",
+   "official-language": "8c6df3ff268454299e4dcdb6303a7faab1dbb68e0e6e056233904e876de53d6e",
+   "research": "a9055220c1fccaf8ff8e5de8840d18e541beefeddf3eb5c1c3b931c5ccf6fd16"
+  },
+  "summary": "e2311304fe5f70dae7133f0983f2baf383199587a8dddc6a0073fb36af65ea33"
+ },
  "sebi-grade-a/2025#1@completed": {
   "requirements": {
-   "civil-engineering": "e7ff56d9ee3b948d4525602fea3d678893f39ca5d4c01011fd7a0555e2f257eb",
-   "electrical-engineering": "1f083762568df3c02deffcb128060b9b38acbd54a3c71248cba936f490f2baa4",
-   "general": "a53d21d90c41a92474894dcb5a324ffc65bbda8afc0ce5b6e4772d196bff2f24",
-   "information-technology": "f59e2228f78de1883d9c5c12d8bd81b5b922c22faa9b7f87bc20913475d3b457",
-   "legal": "6f5802609c8c744962b31c63569a048608d1afc86218f9f485282ea52c47697f",
-   "official-language": "09918a115036a63b6fa9ad2c2799c386164e72a5c941ddce07bd6ef105551706",
-   "research": "1b6c996ffd94088300c0d35ee8bb182ade700a99453aae290dae13fa3d4197c7"
+   "civil-engineering": "d6fe604b2dc77094ac2e3f5f1fe2f7cf10166e47e7239c6c0874c0586a6437cb",
+   "electrical-engineering": "6a2412415480a000f13c34b3565dc5c1ada2e91cab382cd4bc4a4c6e9baa9623",
+   "general": "6fb818138fb11d9402732dd5a80b033d79c55df0103d0c559e2af4843d9795b5",
+   "information-technology": "b39cfd2ac64b0204fcac3e2f7e31d3cda473a184ed53346f774ec8c4f967de9d",
+   "legal": "2c3d9537fcb7995a13c3f995122ed2990b91c12b0a60ee74dfa832eeb6c92537",
+   "official-language": "98febfffd66c473c97f4c8ba9985f560036dffa31635a705ec14dcbd71e92107",
+   "research": "7627fb75ec0bb273476d2cb204ea3265804358a4534aeef938ca15436834cbe7"
   },
-  "summary": "3f71afeac209ddf30592e8b0a04a0aac420c0de02cf870ab178492e7348682dd"
+  "summary": "603e14f7f21b0ca38297cb800d9cb1c305244b86904dca2a797b67b2be7d82aa"
  },
  "sebi-grade-a/2025#1@open": {
   "requirements": {
-   "civil-engineering": "c8b7d39ca5e437d1978240290f0e25d0680d0d61b6c4afabf7db2a35f2f5a771",
-   "electrical-engineering": "5e4dc3e6dfacc6d7199afb24990fde41752bd4b80dca140b046eca5b6d063359",
-   "general": "767846d1b9e0de36fcc72579986f26aef7e9ea6eb170b1509d58933498ff20ae",
-   "information-technology": "c0e314aa3d516015ad4ae07a1b101b8eca1febf52937da6159ab356f75a84fcb",
-   "legal": "3190d96960ecd06dfeed30aaa95c74a928645687eabe8c5fbbfe314e08555344",
-   "official-language": "7958ebf6bc8ab386749d6a3d47bae086a938d12b83a476a1d6ea47e15695b577",
-   "research": "17421a19e93051e826541266792752c8d23ee1ade5ad7625394575635bd12bed"
+   "civil-engineering": "7476e979184fc09bccf692427e8d0deaf7a73cc44927e733d831bbbcf02c9ed6",
+   "electrical-engineering": "40bcf9e2e434856e0338aad5f689423f5c470bcaf2a9cd2f2781b15dfabd4655",
+   "general": "2a7e920d639f07b9c10a6828d89a9ae230ee6a0a5b8ed38594c83fc216888f69",
+   "information-technology": "c5c5ec048e5aaa8dab3d4c7be7503460f32146d403396b9bb342a19059b94a40",
+   "legal": "6f206cef052d2ffad4225ce9c8094d5b66cc022592e36094152beb0e827f3337",
+   "official-language": "cfe7a740cf0ca24823f8028f0264b63fff3f3d7957093b30a02cec79c929bccd",
+   "research": "bd8b1b549bb14b6e4b27fc5154fb7a49c121f25f2c9d66cf4b3d37035080436d"
   },
-  "summary": "233c96dc9197e4a1dcbf3ecaa566a199e44d6c074d2525bac058412e798bfee4"
+  "summary": "52a7a8a2aae0247fa28b3dd88001f4a527d9db14b0796a6aab1c9406ac0685a1"
  },
  "sebi-grade-a/2025#2@completed": {
   "requirements": {
-   "civil-engineering": "8c19d1bc86cf6d66f72b5f3a8de8e0987e5487a44b8f54882feb677089a07d17",
-   "electrical-engineering": "1f6042d3072db6287b13d34f493454d169adc1929c5347ba31e5d58776a6ad40",
-   "general": "bc275ee14522d80dc24b5f9bbd03d03f5299b0e00629932e3ded45ac9caf0ad1",
-   "information-technology": "25ad9cd7b787c116443c4ed7e8ad06c2548ddc3154b67adbd7b51599aae181a1",
-   "legal": "293ef07b7d1e42064fd1ce51a1175022b0f8a2ab6ed2099d20373a0bdca51bf4",
-   "official-language": "06d52a14cd2efc82bfd63f47eb6f63b3f4a0b2579141cebfd5f32111fdce4146",
-   "research": "702e7bd575009dbf144ace8d15e8c1401cd156a5b5b1929beb7e27b77c291866"
+   "civil-engineering": "218f3ea20c299e7d8b30eb9b7d8031f398bd1106124f3e646a7b041bdd3dae7b",
+   "electrical-engineering": "19319bb0b87a2dd3af94ffcd9768be7dfd5b123414d53471855ed03a850e282f",
+   "general": "a6f8c6f19506b3a27b9a52cd5f310883c4e4b8369435fff9072b6c56dc84e703",
+   "information-technology": "63a02350a17e1d70115a688049c61e8ad18f260542c36278a9923feb26361a69",
+   "legal": "86ef66737ff1b9408bc29d87e62eb43e42f8a3b83016b998642802a912b1a7e4",
+   "official-language": "11aab9f33b3430c3626450e1653c834ae078bc85ab838533a598a4e5a3499696",
+   "research": "71c57ffdbde3494c8d661dddf1a826a64d8d930383cad91bcfc907a9abdbf4a4"
   },
-  "summary": "0b84684aec3b99f6a20b6912b2f0252df328b7d82b6c178b57ec2bd0f0990426"
+  "summary": "6876cd81097da8428d99c87cf13a9fdff05dd720ecc6cf31e0fec1391025dc98"
  },
  "sebi-grade-a/2025#2@open": {
   "requirements": {
-   "civil-engineering": "69486e4bcfa0eef583fe209e344dba7bcf5f16d41e4fab18abe11d49456ee1e1",
-   "electrical-engineering": "24278339c0f23fbe266f16eb075ba94788da4186c29dd68924981a761e1209b9",
-   "general": "e904ca3915078a36ec32f66c1c15db492f5dfce14439c8e6d78bdadc08d1d6d8",
-   "information-technology": "e41ffcf9471d95ca5cf4a025c510f9a7d9271c0f2bbd0088b131bf2b4b31e184",
-   "legal": "26c70d79c920f8b8704d6ef5fc8f87d022e4041831d3f7a10a18def788acbc3c",
-   "official-language": "81f238116e05fd40029dec935dc9fdff564403de46ec835044195ec6cfbcddb4",
-   "research": "c848d0a67758ccbbabe5f43d9d4fe28acc239190345e875547d4c3896a104c84"
+   "civil-engineering": "aa6db0850edc14306aa9a68a7d535323af86a37390368bfac51cafa14b2bfbbc",
+   "electrical-engineering": "968e79a8b4bdb43b65c29f2af7545489822676eb5df3c9b5629de6403aa2f16e",
+   "general": "24a672afa17c63aa114833fce5086021bfc8b8dd37c0e436690d96a0b753d4ce",
+   "information-technology": "821fea78aa713e28327b6871c1ebc01ce9dcd30a6603fdc40481e3fb6404be78",
+   "legal": "3d97d172b38a4a41c0a590a036a0b3a4ab13b66f2a766a9e845fbbf223341dcd",
+   "official-language": "73999d44b2f9123f6d10d4889e6bbbc9826ffc457cebac169c00a5312954e45e",
+   "research": "31630ed99b172f0ea7686c617f26d2f09b5f3e33859df7fd1898cc8507e124f3"
   },
-  "summary": "169d63c8dbae07f4e992d43e2b1bdfb28d16a36de918748f04e16d829c1eb2de"
+  "summary": "b3696739c1ffbd1726e51acb457222731475f97b58e3de9c267a91117ec161d2"
  },
  "sebi-grade-a/2025#3@completed": {
   "requirements": {
-   "civil-engineering": "ef6c07bf97e3bf53d2fd926b8204910f6f9cafac2a7b8f7aa72a24d80165ee80",
-   "electrical-engineering": "c8d6a9bb16be3784d533deef9e293bcdff0a0365018ce61c3d9faaf5bb4e5af0",
-   "general": "ad80bec14622a9dc11bc11fb845d5579237e4e46f947cc080ce56947af6ad111",
-   "information-technology": "84a2d0daae3447ffff591259b7eab7eaf2e506ef067ad7ca55d672b63289ef01",
-   "legal": "2c52b620f823a61cc25fb7f5fb6a665de64126e21987e253f071f14110673101",
-   "official-language": "43480061ac74f9b70ae1df92a8f7d2220b7000087b375ebe9bfe1e1aafa02e23",
-   "research": "b8cfdc761b2e1a32dd1865a44c8853d53bd12e9e04eb12119bf002f20e7b2442"
+   "civil-engineering": "925a3b9d65447fc84f4f44e01d12c2feb6cd6e5c90a58833cd7dd54d1f08fd8b",
+   "electrical-engineering": "d65c2a9ea12ed600fa449119ce26a6e110d45782c0f9ae72b5098ebd832e9ded",
+   "general": "77b4d49b39b026b1bdae742d11521afca9890ad81d97b9be16cd66a4be360403",
+   "information-technology": "86d746ae6a2246498c7ae16bdca82daa1239a5923492bbb34ac1bd2594f3a1aa",
+   "legal": "cbd8f91022571cf2018475d6cb837186abbf47aa791c3ec95e39e5473b048095",
+   "official-language": "b4cd13668ba97207455cc0d6aa8a1c98106283925812f3d9f681c8862afc77d1",
+   "research": "2ab9b54e25b911fc27c8e4ce9d7d80c27909a1330b47a720701f23ddc83f44cb"
   },
-  "summary": "b4f4936e91cd6377eb69e786098983d65c5b14f3380a82d9710fc3eb66b85a18"
+  "summary": "0c769c6d08fd16fc9b616f814ca2cfd4137da4535703fa7577e75f0f87ecd387"
  },
  "sebi-grade-a/2025#3@open": {
   "requirements": {
-   "civil-engineering": "42ea9dcdd7dc79454f0565ee5c7444b5eafdc409ac1c427bbf50e9e18e7a65c6",
-   "electrical-engineering": "86ed15109c52fe7ddc08b2d4bcec0f1f296aa9ef1589abe9baa84581b8f42d6f",
-   "general": "c439d0a2e3fbf0be1dcb45e854c8392e22087a4291923982d840904391533e7e",
-   "information-technology": "93951a4faa379f7f49cfb4f8e6aee1d297303f5d94cc1f7b875e6afcabec4d42",
-   "legal": "a8a87eea9f23976775b7a022f6787293468038e2279326f56f5b9cacff76aae7",
-   "official-language": "27bf3f2d4239ff5912aaa5a427fabfa8c86d3eb3e527a5fbba2321184952dfa4",
-   "research": "73a3478d7b3452c2511956753a0a39fd16436db261410969269ff979f25c25e3"
+   "civil-engineering": "e0330a5c5f354bb4587a510360ac5891193714abd902ba4556ac1551049eb7f0",
+   "electrical-engineering": "64cae8cdbe9cb2f6e8b782bb7153e1050c2cf06d2336d4481613fa00d8e6dc03",
+   "general": "5294fedea5a24cd715326f4e578d9bace962022351d187efb92f17f0a7849e65",
+   "information-technology": "0ec66c2cad55aff23f1c26b01f9393c5075baa989579a0fb00df161358afacf2",
+   "legal": "8084b3a93b8b39213c04229c47023845e0675d901ee1e68939b4f84712b69e1b",
+   "official-language": "4bddd4fe1e64cbe70344d9550f7358ab9a1c41c41fe0f630e9344548c07debc0",
+   "research": "63bc85e4ef76fa92cee8b5a7a11fa57b10e1f4e93d83d26907e4d44d668e6687"
   },
-  "summary": "57dba73518b3b029915bf835689fca3cfe6a3905d9332f16b1b07f6e3c9b737d"
+  "summary": "411673c1762af9cb93d29cb0b2c59c09ccae13d66d459f54919d64f26b11f034"
  },
  "sebi-grade-a/2025#4@completed": {
   "requirements": {
-   "civil-engineering": "d0b34db04e644abf480f24fd4a48b7f8b01be4eb74026abfea63f65d96071437",
-   "electrical-engineering": "6f5830e0590271509a2a2488a416fc934184cabee5d09bb2146bd521a14dbb3c",
-   "general": "0f6a042fbfadd10789a33a4951b66579430e4bb1cf6da598876536c36b2cea31",
-   "information-technology": "38fad844c0c49e96ed47efbca69746e7ca6923789290472289ca6241aeb51dbb",
-   "legal": "9a24867e79642ad942a5413d2bf20f72984aa931f61cd9d0b6ca2aca3a76eb39",
-   "official-language": "c520e9d55b787a27850eb4b523da1dd8ae09f571e9d7f926f96261d79f2c0349",
-   "research": "b4f856d4c05740a8e520794ef16c98bb97536109615cfcc98a4b905fe71afed7"
+   "civil-engineering": "ed3a48b6bd27cf63f3bab3ce6d017e09c3cf223fef87efa58363f359dbffc674",
+   "electrical-engineering": "3dba2dcfda446bdf269f888c0b6c13bc1b6718cfa3dae47a07edc991fed01c8d",
+   "general": "0e2d5f7ab422ca0ea8d26c4c2ed26317819893d6f328e66d6da0c17ddf4be788",
+   "information-technology": "967f2bd17a0f50b46e94f91342e158890e88df0ef2134f3b355e026d9afa4112",
+   "legal": "2ee86562ae5147c11c2d8cb070197eab46976240803c7b4b2841b352562c1c22",
+   "official-language": "6d50c44eff33ec8df97cca852aca96e31fb32c5b13ba42add9aa79acc585671f",
+   "research": "ac25619f61d0c542d64fbc39247e93848aed2ecb167c9d5f5343b82352d15033"
   },
-  "summary": "8571dec0709c93813f7db37770ec53eeac9b9837904321cd7586af6b7d69fe40"
+  "summary": "8128dfee0b40c93a96ac7f2d3bfbf9a4888de5b96266640f1971b3e413ea5d38"
  },
  "sebi-grade-a/2025#4@open": {
   "requirements": {
-   "civil-engineering": "effe3d2b7f9f708d5155c5cd4220f2964bbe4a1ec0e3d7829aa336be8644bd13",
-   "electrical-engineering": "b6693d947a91c5cc404763e3bb0a2674dd9e6e6de7f889a0879aa55658938b4a",
-   "general": "bd5cb9682c25a4ee82e35e009777524308e3e4270ccde6bcaf6f7b206e789759",
-   "information-technology": "9623fd45ac87ef05cebe6d3b8c4b5f2b7597b2d7bc72f8462d191db03ec315fb",
-   "legal": "1d9341565b3bf414a73faa0064b090ed7f02c074146ee4725e6e230246272983",
-   "official-language": "bd96c7be119f2a3cb9b5a8280ec8135651baf34254aeaece6047057ac9ad19f3",
-   "research": "4beaca2b0a4905a3ad9410b910d6ed1f5581f5673901ba9eb33f63893c64bf31"
+   "civil-engineering": "4749cd30f79b1b868ea39deb4eff375e90e2541818e1ab9d31895a3fcfa35d84",
+   "electrical-engineering": "6f37305cd346c2a5293c14734d7a5bd791dd92f46404ba3836db1c5e4e750a0c",
+   "general": "eb5a539beab26c9bcbd6e56d4398b4fe21563a2b0b544603545567e71d3f775a",
+   "information-technology": "bf66136746cd1874de4ae5d690e31b518d32f76c867e266d3295fab8f31e5658",
+   "legal": "635a4803f6a9a02e5cd841c47bda285c97811b9b06a7fa50157b1fce81e610aa",
+   "official-language": "8ff38b7c67d2c7ac21fc12115153d4d6d854d33ac98e373ce08e4eafe72257ff",
+   "research": "00f738565b53e2355886727d30f52618e0171ded89e0a4d5991575591735f5b3"
   },
-  "summary": "9065509eb996d334a19d1852b5a4825f7414cfb8db30c58ca250934ce8770866"
+  "summary": "05eff98b3dcfb32638517a23e2ea87ff854664e671a39fb6dca10419608be972"
  },
  "sebi-grade-a/2025#5@completed": {
   "requirements": {
-   "civil-engineering": "9c1dd4e1708a1c9f2beda89ee8da331aa8a3daf7342f65b17ea8bb33e1106ca0",
-   "electrical-engineering": "aa957cea8c06d8b10e7587a17756d32b5cccc4e05f903fdf25fc887199f875fa",
-   "general": "5a570706adf6e58bb9eb76cd75b1857f21a4b0ff03318ccdccc40b982765c0c2",
-   "information-technology": "9e9b7b4628a5bd597fa6216eaceaf5c08ee022002ef3ce31ed7abfcd2abf3ad4",
-   "legal": "c632a8436e7f0f7b3826bc4cfdc776ae02c97fa3e154eb0e691ad7b1cf6573e7",
-   "official-language": "44d67874bdb879c674d1961e33b4f1e65721f4811851d82b8d479c59581b06a0",
-   "research": "89e76243d3f63ea15bddcad6c60e2f88e1a3258dbab57ada7c0751824ccb1858"
+   "civil-engineering": "51d498cc24c19c91dfbff5deeffda96af6947512b7e87fe7504713a5e3a09389",
+   "electrical-engineering": "185e0934735082d0634081c101969bc338a1a22d559b76759d8934081bd4f93e",
+   "general": "6935256bb6e378d01f84b9a3a37309975c4244b3ee2dfa5e19d2787a471f3900",
+   "information-technology": "5754b956bebe46ff8a32a19d3d8ecd0a2d274c767c7f8b12b09876df1307fc6e",
+   "legal": "ac658fdd6b8fc39f6a113228894b5f95844e02774943e6c7c2bd9d6d9c8e9c00",
+   "official-language": "aeb0d4b30df804978fb6d3102325731ac158198f0b53a62743c7ec672cbf7fd9",
+   "research": "7632ecb1dd35858c8806c7f4f90904c840566766485c11bfa642edb9c41dcba4"
   },
-  "summary": "c75b5ff83485c3e17363a07c52123d0b8f292b06fa3462b4ad13e33af8ad1456"
+  "summary": "d05007620ab86a455e3d27c8711fe9a52461b575655fce74daceb9fac7c214c6"
  },
  "sebi-grade-a/2025#5@open": {
   "requirements": {
-   "civil-engineering": "56dcaeeedda2f34ab65947ac54f434433c4ccc408f4bb13bde602e842bd43ba8",
-   "electrical-engineering": "fafd04b820cb989426b32c54ed4ca69951c7e2cbf8a833a83f91eed7ec1634d0",
-   "general": "4902787b2badc5012ebd2101e8a4ce3ae080d5ed01c7e8dbab5cab53c9dd7be7",
-   "information-technology": "42fd72a4d12018c454e47b9dec9d1e1c4696127d809157f5035204f984d5250d",
-   "legal": "d7963802242a56d33351458ad872c3462acf774fb24538bbceb17bf962574972",
-   "official-language": "013dd7176befd1bfc9da8235c99fb2947a0feacb1c887ac0e66c466865ae879d",
-   "research": "15fcc8bddc2ff35bea931285169db2ad25da26222b4733df45f8e6a3d1ab01ec"
+   "civil-engineering": "a173911da38bc6b3852ef959711103e4b27bcc4e8cf43961e91f4838c3b4dca0",
+   "electrical-engineering": "33c3436d8663c60751a85eefac753eba71bedbfbc36a609882fcebbace9269ff",
+   "general": "551fe3627866275a24e71584266cde51cfdae451f4a37c254611c46b1774a29c",
+   "information-technology": "02915662fa014c33ac41880508f1d009aada5cbeaa3ebc6922ed2007bbb07b4f",
+   "legal": "db5cd46e1d8dac6722bacfcd1e31f908faf7047eb378f056d5c2e5cc2b492f87",
+   "official-language": "0dd756007142fd79dc2a8c4b36bea889a14c5c85beaf96971f40a91086d13a70",
+   "research": "f432bbf820c3d42239ddcd2a9a185214260f171c963cee4cef75c1ee2f80fa7e"
   },
-  "summary": "a7547896fa6838da1e1e94d228432d4e083c6e2f359da0879e32124a9ddc0f2f"
+  "summary": "c4f5c67bd3499300c49b2262e58bb976b754105651c1548d22b58b71bb9957ec"
  },
  "sebi-grade-a/2025#6@completed": {
   "requirements": {
-   "civil-engineering": "b162ec9b7c50fe5da8c0cb2fd62a33d345b965688d31de7568d05b9548a1fb46",
-   "electrical-engineering": "64536cbb57c5916590602215818b9555326b3653e9c0c187389402e132b759a3",
-   "general": "5b4ab9e4d5cff1b96a7b992f9e7ba2f91296783f2e2973684098d16b918c65b3",
-   "information-technology": "49d5d4fdab8921523f57cd0d043523f2eeb6da4a7fdbbc6246e1cd1cbdf28017",
-   "legal": "b55c3ddb1eddc5a4d472948ead1b3392481ffe7d75554452cb59c64620451841",
-   "official-language": "07dbaf7721dc42cd65291ad93710ecaae0a048e396e335f06cf36b7cc76c4f23",
-   "research": "8423102b3345ead2c6784700bdbe5d7f0eba0dbff8726f5bf9fa2b05ecb1c3c5"
+   "civil-engineering": "1ba1ed140cedaa93e0c024bbf715bfed44c94801b555a3a6f5812071d5a4525f",
+   "electrical-engineering": "d4378594c9beae4ab235deb10ae26155eb4315ac7ed6da7f30efe9b7eb759258",
+   "general": "00e6ad9aaae83292ef056410597b8309b9fc37e1682265a06f60d20404857755",
+   "information-technology": "4f69d290da02cb54cb474ca1aafc15d103f6877ec3ab57c18d2a801c1d0ef463",
+   "legal": "1b86bf96d7337524b1eca6095c171c530c884eed1e3f733fc771dfb83d26bb58",
+   "official-language": "97e5d1be5662762d1262eeec6381cc59a3a3fc0f016f05598b40a3624041d1ec",
+   "research": "b7bf073c4211161a4d69d7a6b4411ad4d1a5cb9abda71c1aba59dced0918ba1d"
   },
-  "summary": "7d61a8e5156096acbb3173dcfc5e31e81a6602bed3df3c4711645e1868016e34"
+  "summary": "4c6062f16c254c11504baf76a004579bfcbfbf4225fa05b9aa5ea237533e1a2f"
  },
  "sebi-grade-a/2025#6@open": {
   "requirements": {
-   "civil-engineering": "2cc55be56ce9b24f8b6b498eb3b5576eaeed5c4518f35f67f40993939b6e9ec7",
-   "electrical-engineering": "8344c19a569ef690417cbd7fcab7d7316c1568b2ddcfba433e521763b2c822b1",
-   "general": "8b283c6160d560e02552ced6ffbb552fa41472ac3f97265cee43716536051513",
-   "information-technology": "f255132ead5404dd2a44454bc42bd61886e8d0ffb5c1a0682af9a135574f739f",
-   "legal": "e2733663f98590a4d41a7deb976fc7f0bc0adedf088cbee46bb263a8967b7589",
-   "official-language": "ebd2f32fc07f3e74388f9de884b6bd8472dd5699e12d730f33c5b562b24445a1",
-   "research": "3bf83be9c802f80b039e4e714842b7c7d8cdc8a52f7f2fb8939ea0cdf6c3fed9"
+   "civil-engineering": "8840d34c4d39b250820e1c22982353a385c726d93ddb13d08b20a5e6819e1cde",
+   "electrical-engineering": "e8a0a02761e86f01756b20097cf557af7bf2f3e41514c0f71ff2332ccd0dfab4",
+   "general": "2c6c1033f1b3b44c457aa4cd0b3f262aa68272146c150e2e9b954c40d1394260",
+   "information-technology": "bda549ec1080f9486af3a4e3547d7ed60503e41077fdb19dea455d4d6cf71ec6",
+   "legal": "c1a907fbe6638a55ae07b211e4e96581faa0e4dcf6070d05e9d9b8a79e261a70",
+   "official-language": "10d95c651567b909baa87dbcadcf58f0406d6c8e6ee87870f5ef6172b2ea8542",
+   "research": "22ef3228a0e47040e9b72f9a21a56f4314c008ca10491582d565921212017f2e"
   },
-  "summary": "d3d5dd75909c54dd171f8c36b5c629e6f436e26bb9c4decb0aa812688cd5e131"
+  "summary": "9f61408936c826cab4de817bc64431d141f08f4b846f95f9a5c3dedadddff4d1"
  },
  "sebi-grade-a/2025#7@completed": {
   "requirements": {
-   "civil-engineering": "98cb04e15a3d7867006a4aa6c7ffbf77d9c89c271239c6642a73dd3b827c3106",
-   "electrical-engineering": "a6271ac1eab4aede46a38706374168498b3b9354e226c53ba174d3653458c3e7",
-   "general": "fe210b46f66027d6c3eca815e38d8b7f917eee453a925aa223a72fd80d99cd81",
-   "information-technology": "6e954719fc4d5ea0b6e4f1f3ed20db976e72868413c9db2c99a3aaef4755f4f0",
-   "legal": "5d29ad8de3e5bdc5bef5d37540acf731bdc8bb41754fb7d038f9abb50469ffd9",
-   "official-language": "ea441124efcaa4108b59f69bd7917ba643f15924d9b7e123dffb38e15460aa40",
-   "research": "9f3b92a156ecab39933f6ea39c9ab83f34364ef6defa9c6ef78a9dfc5ba29f4e"
+   "civil-engineering": "d42f9d577ae441df5077e130fdec5211abcfb14a8463696659d057ee04a2bb96",
+   "electrical-engineering": "22155b48ec8723e9c058ed36550d40568fc15640216423ef00dcdd7a2fdda870",
+   "general": "b3241e0efce75732e059e2b0824b9d88bbcb1d360b101615e50d2767cdfc04c9",
+   "information-technology": "e9888af125c989d002a96daecad32e9424c1e5783c276e8e5a04278175573b99",
+   "legal": "029e698233a319c1755fd09db5c02b4ba6953861750e9fb49863148e869003d3",
+   "official-language": "299f9b0ed64e528833021f81bcf350655663c1b318c1e454eb9774d8aae0c34f",
+   "research": "68d0eec960ca5da2fd4b12b00bcd2d52f31c2b2585a04a6a23b0283148b463c3"
   },
-  "summary": "ecf9aa846ae9724e99482a5c5666496e80f7bd74c6c221c4f4ea6ba97a69c24f"
+  "summary": "02543cc2091d615bb766b9f4cc74981d54f039288020bc73b735ec3cf2e555ad"
  },
  "sebi-grade-a/2025#7@open": {
   "requirements": {
-   "civil-engineering": "00e9c7a0e200a8b9a8a2d5889d0c81990011b81f0eba9a735e1c80917b23ffa0",
-   "electrical-engineering": "43eb92728fc0bad15fc1515033fe6c28912e466981a8fc5c87be09beb7ba174d",
-   "general": "34c9ef7403651d54c0742b0ce20215e00193a23b22c5fb9bb043e55a5d4350db",
-   "information-technology": "2dedc01bbdd830604c61657cfa2c0fd9cee1614e33045e565f33e6e3c0eb4226",
-   "legal": "c09b40e046afad0ad0eda919bd0eb8b3fece1854d8efc88e0cc6642224e5ff4a",
-   "official-language": "5add6e8bba795aaefee4d2e2c999f39979e82cb27f4b84ebba130c6c1480688a",
-   "research": "31514c5dcab6b58e83e12bdb92a239079b543a31dcdd93d7978c8fb5fba6b643"
+   "civil-engineering": "478d8b7bb3878bcffefe3e644d298a18754cb63e42b71d8d69b07da539b3a091",
+   "electrical-engineering": "24352adc057d68bec1856e52bee1a05bd74d3ed0df9066c4a2ce15f212a6e176",
+   "general": "4f97c35b4fbbbc4a70638625257fd229929c9f2d4055f676fadce8100e75c972",
+   "information-technology": "c54f5f112dfee235e6deea529ff0942cd6eac1cfb7419f06becd8d4efea93701",
+   "legal": "239f584f4eaafab905adc9d43b8453f56944ad82df661bbc6d038a4ff1fe06ae",
+   "official-language": "c78a52a39d543d7f796df5f67b26c5e0c569f6d231de5fd509e0a5849fda45f4",
+   "research": "9ac0ea36a3356ac3ec51e1d7f82b5c7fb402399855da06684c49242652cd082c"
   },
-  "summary": "68c80a67a14fae5e745c6685a16b81ceb49d256f05202904418e15d646014d9f"
+  "summary": "0d4492edec1ff6e17c354b4557de3b1a3e503c33c4bdb79b43bcf4ea1edbbd0d"
  },
  "sebi-grade-a/2025#8@completed": {
   "requirements": {
-   "civil-engineering": "f6f94e726b8c38a94da858dd2ea8d25aaafe4e13d11101141d4bc4e2b15d612e",
-   "electrical-engineering": "2d53c61b3eca86cd9d6deb74105b7b71abb9c1f4b275ce943323f303b1312494",
-   "general": "9a41b0e43197e653dc378d289154b4a942c23d235509fc878f2b07d4e236de39",
-   "information-technology": "de5b174b43fd1e9c369da0416aadf67c329a7a9217d3c5ecb322d55bb1045ef7",
-   "legal": "fd1cd68cf5f89b07af8b7b4df2190749dbdbadb155db630524cd1c27b307a898",
-   "official-language": "9d795526ad3f97c7182a19714765b7d694ecdb35260335c05a654c4e7f30c527",
-   "research": "428c079c58c6cbe333df5c29b85fdbe6716675d9b4d966bdc77bb0aa8c3e640f"
+   "civil-engineering": "8fb2b90740aa636fa153e6ee53e560ecf1c4096dd65b6db7b9e4ddae7730e80e",
+   "electrical-engineering": "3bd6848bea3fb3a539b8d92bbb2950607a31c2963f1f0b567a541e95ef298d7f",
+   "general": "6b7e3835b42126e6a03f9c7a9a62fd0c20326d605156430e37ca42fbb3ddf481",
+   "information-technology": "fcbbcc510bbf6763b8539c1ba62d8d5c045df692580c2f73ea1bdfc7df484037",
+   "legal": "e360ffebbe6ba3757bdd8818e0f29630251153babe3ad42aab547841691b6624",
+   "official-language": "dd0c70cc3ec81fab9b4523a1359e7233c72748613a11ca20d164f15c37c3d243",
+   "research": "a879c0cb3a915dfc090fb7b19914a783c17f3c4e024155abc0a8c9bcfabc8a63"
   },
-  "summary": "553a487f0e146d7353493ec3aa458476442a23bba374b342ba9cfc630be3ecb4"
+  "summary": "c25a53113bde6378d78f7c802b0a1384091b4c071db45224b0a7de9f83f5041c"
  },
  "sebi-grade-a/2025#8@open": {
   "requirements": {
-   "civil-engineering": "83f8996c844e512f3558d55c5dffe2d0d902ff07bcb3cf51fb2234cff36aa6fb",
-   "electrical-engineering": "ba86acf1b49eee860388ad589289fd293805038667685846c4e5b1f7b22202e9",
-   "general": "675860dcb6374c17fd5fe15e8045512a5d31d599ab5089a2133f9422da3e2453",
-   "information-technology": "9ff6f93a023dde0ac4a94db446a9fe0d6361ef1abbe1e65785c53879706941e1",
-   "legal": "661ec3f2b9c84d3480382fb6d5bcf89443a94b0b0af49305227edd44955e58ae",
-   "official-language": "4feeb1923c854e91bc29f81f4ec7811ff8b18d31a4f28a03e63bf5245c3864dd",
-   "research": "cfacaf8760d3dabb374ff278c27819da9581c7137b8262d3236e5a643aaa395a"
+   "civil-engineering": "bdca133b80f54788775c9441d5f006ca3e55fbcc82daf53b9c989de3826b9b0d",
+   "electrical-engineering": "d8b041d55bb82fb4bd2ef6ed0bad1ff354f2a8798153b688b351f29e40802e07",
+   "general": "8227faf5f63996155db07e001b7651fcd8cffe9c98ee6de86666674bf5b764e3",
+   "information-technology": "169f42668e5a2259f1bf7caa27aa0d644cd572a25e73ed57c6ccf19aa84487cb",
+   "legal": "cdc2df7e01c00ce0121336e156392bc82d8c7f2dfc32e83031f0fd4902f9aefe",
+   "official-language": "eff8da34a9f599935c19aed0f154166ca2cb49b1bafe6d07731099081e35242e",
+   "research": "b128afc78ed4ee2a642ae59ad09abb223a9f0c98ab6db8246cfdd45384fb86d3"
   },
-  "summary": "bc50dba9178af64e9aade359eec55f9dec964a6159e6a52fce6e3bc64ca60da2"
+  "summary": "0433ae97b0cb80027a9e6999905b5158fbb7f25e7d6579913bde46baac083769"
  },
  "sebi-grade-a/2025#9@completed": {
   "requirements": {
-   "civil-engineering": "efec6bac83d230126fd9631250c930bd2e4c53bbb747753428004833ceb4df2b",
-   "electrical-engineering": "9d36d75033014d26cca9badd38db75e393a2cf1b560dc767f5f535ea454c319a",
-   "general": "5eaaee8a8e64d873d68b8016504bcfe89f2b12cd19be4f3e62bab8bb708fed25",
-   "information-technology": "5101018e46775cfe38360998ce6c24e232580cd9ce1ad17c2707fe4cb07ae395",
-   "legal": "3c66eaadae80d33f5d494629390689df6a42334add78075b726dcb092553164f",
-   "official-language": "c63a93ff26165e69e88682526a882c4b0295803e2d55a83d6efa96f9086edf3f",
-   "research": "93a292e61e283f0efdc1cc9f5b53eafe29c192a198780d1bc04e57463044ef06"
+   "civil-engineering": "0bc6eb08fceeb665798e4100102cb81801d0d1869746db1a0b1ddc14858ab6b7",
+   "electrical-engineering": "3718af2cc06d72df2eda6037754581bb94beb03e8e7ac59c45e9898df7668c6d",
+   "general": "4408f1873118a2b1c15f7236a9e9fc1196ca3887eedf44c06137a910c45b2837",
+   "information-technology": "2d69af9cfa7921f32ea40234200b144dd42cf2a52c370b88a25bdeef301ffa77",
+   "legal": "3db93a64d37840f0e412ac755d43a678efd1796edf1a195bdb59b30d85dbc23d",
+   "official-language": "c52eb1ed2aa753d7d3c2f60f0e537a90892c625ae7adc90ed146e5c4a0be53e0",
+   "research": "fe7f584ca2eb66e9925178c7a7ff876cbf8a9bfce91972a3bd3932aaf07e8d42"
   },
-  "summary": "91b04d0eae183970bb77a7abff5e0125344458cc75fd0c634259ce96eee62cb4"
+  "summary": "8b2f1e110894d3834e04417cf8500268ea02e72cbaed6dd22b80da0abd592d0e"
  },
  "sebi-grade-a/2025#9@open": {
   "requirements": {
-   "civil-engineering": "88738a65a06aa233dd4839d81c9a664b230382e83fc532543c0848c28b935e0c",
-   "electrical-engineering": "51fede0ae0afa65d7a0c831cba918bf4ea0950356d51c0aff80629eaa4551ce3",
-   "general": "eac7e04e31d6e16b9852edae0ff76e10ab20f0e58dc607d78d1e017cb4b3c3a1",
-   "information-technology": "e71b0335630c37db98d3c71c5459cea17e4629a6fe58c8c0ec23cab5a42c37b8",
-   "legal": "e643ecdb87cb9a13c38ba3f4fcdec170326af29db5616f4609f7ad21a9b9aad7",
-   "official-language": "feffcdd689fba24d2d2eaec07fcdf5344979df53e0962d9cdd6bc433a2001d2c",
-   "research": "9469d22d5b77dc38cdd64833580c693a654a1e9edd5d1d6b76701550efda7a9e"
+   "civil-engineering": "790dcd55cb2063f0bde4bb221f291ca80eca60ef5a4b03596a73e0719d5e3048",
+   "electrical-engineering": "cb5e42d33de34b0b9a965c657a7ccf854e834b4d553ec9b1ad5291eaec5a32a5",
+   "general": "01e8f282908d4e7a103600c7641493379fe4f70560984814a0f81b4308b2a6cc",
+   "information-technology": "c7dba1ab2c37fdd5b9995f185e9e203bb308c5f46cb8d9dd3dc279f238ca8153",
+   "legal": "4fdbf8facb4a1a5c3eb3d5b67f6ba12f25a030aa588153ad5b5c7c5eb9fbada5",
+   "official-language": "e037dd62874acd80705a3f2496a5769c36b7b3f2abe9e27ed0b9d367e93fac78",
+   "research": "e08cc6a619c684a9d2f022b5d13c3d2a32083d3e1748ba4b0e565b61d92d9848"
   },
-  "summary": "d458bc1b68a7a103c9bc7ff96da0f3dab7ead31aab0b2f7f028fe17595a936d1"
+  "summary": "05b176a22903f1968df1f3ad8e754319464a0edb46e8c4e8e5cae8281f704dc7"
  },
- "sebi-grade-a/2025#public@completed": "cb007f13a8d89cd2e987fa9454d11832c4dc49b5c1b16d87e95f2be2fa97669b",
- "sebi-grade-a/2025#public@open": "304552226438cea7d8b4f76d717a65f20f69bab6cef69517421f4807174a36d4",
+ "sebi-grade-a/2025#public@completed": "90be354185e05df246cf36b012179da33b6c88e7eb31775281010102b6612b95",
+ "sebi-grade-a/2025#public@open": "c05f4cad220f27b00e01a5185de26f19b54c58a8828d1bb46063c4a207179829",
  "upsc-cse/2026#1@completed": {
   "requirements": {
    "None": "e69db9f701a67c27f08384cc2fe3856d53e8fa37870ea1338922fc8a40839848"

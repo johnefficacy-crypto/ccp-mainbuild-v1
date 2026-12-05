@@ -126,8 +126,16 @@ GOLDEN = {
         5: g("general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", "Commerce"))),
         6: g("legal", "conditional", person("general", "2002-02-02", ed(GRAD, "LLB", "Law", awaited=True))),
         7: g("research", "eligible", person("general", "2000-01-01", ed(PG, "M.Sc.", "Statistics", cgpa="6.1"))),
-        8: g("official-language", "not_eligible", person("obc", "1983-01-01", ed(PG, "M.A.", "Hindi"), pwbd=True), cutoff="1985-10-01"),
-        9: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True), cutoff="1982-10-01"),
+        # ELIG-PACK-REFRESH: 8 and 9 carry a suitable disability type (OL) since pwbd_suitability (D23) reads it.
+        8: g("official-language", "not_eligible", person("obc", "1983-01-01", ed(PG, "M.A.", "Hindi"), pwbd=True, reservations={"pwd_type": "OL"}), cutoff="1985-10-01"),
+        9: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "OL"}), cutoff="1982-10-01"),
+        10: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None, "nationality_status": "nepal"})),
+        11: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None})),
+        12: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "SLD"}), cutoff="1982-10-01"),
+        13: g("general", "conditional", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "c"})),
+        14: g("civil-engineering", "eligible", person("sc", "1987-01-01", ed(GRAD, "B.E.", "Civil Engineering"), pwbd=True, reservations={"pwd_type": "HH"}), cutoff="1985-10-01"),
+        15: g("civil-engineering", "not_eligible", person("sc", "1987-01-01", ed(GRAD, "B.E.", "Civil Engineering"), pwbd=True, reservations={"pwd_type": "D"})),
+        16: g("general", "conditional", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True)),
     },
     "upsc-cse/2026": {
         1: g(None, "eligible", person("general", "1994-08-02", ed(GRAD, "B.A."), attempts=0), cutoff="1994-08-02"),
