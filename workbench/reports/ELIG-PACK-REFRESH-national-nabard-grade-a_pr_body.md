@@ -17,7 +17,7 @@ ELIG-PACK-1 authored every age relaxation once per stream, 15 times over, becaus
   - the same list for each of the 14 RDBS streams (Table II);
   - Legal, by sub-code, because its category (c) excludes CP (Table III);
   - Protocol & Security (Table IV). It is explanation only, because that post has no PwBD relaxation.
-- [x] Not modelled 12 → 9: Advertisement (p.1) and Table II-IV are resolved. Section IV b.(ii) and (A)(iv) Finance get a new reason: they need D24/D27 fields on existing rules. Ambiguity 1's reading is updated for D26.
+- [x] Not modelled 12 → 10: Advertisement (p.1) and Table II-IV are resolved. Section IV b.(ii) and (A)(iv) Finance get a new reason: they need D24/D27 fields on existing rules. Ambiguity 1's reading is updated for D26.
 - [x] Golden profiles 11–20 cover pass, fail and missing for each new rule type. Pre-existing profiles 9 and 10 (PwBD) now carry `pwd_type` OL, which D23 reads. Their verdict stays `eligible`, and with that input the full refreshed pack is 1,020/1,020 identical.
 - [x] `elig_schema_2_golden.json` is regenerated.
 
