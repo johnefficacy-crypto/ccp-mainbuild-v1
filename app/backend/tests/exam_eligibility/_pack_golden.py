@@ -159,3 +159,20 @@ GOLDEN = {
         11: g(None, "conditional", person("general", "2000-01-01", ed(GRAD, "B.A."), profile={"nationality": None})),
     },
 }
+
+
+def _load_wave_packs() -> None:
+    """Merge the per-pack modules under ``_golden_packs/`` (ELIG-PACK-WAVE)."""
+    import importlib
+    import pkgutil
+
+    from tests.exam_eligibility import _golden_packs
+
+    for mod in sorted(pkgutil.iter_modules(_golden_packs.__path__), key=lambda m: m.name):
+        GOLDEN.update(importlib.import_module(f"{_golden_packs.__name__}.{mod.name}").GOLDEN)
+
+
+#: The packs pinned by the ELIG-SCHEMA-2 golden snapshot (``_golden_snapshot``);
+#: wave packs are pinned by their own golden profiles.
+CORE_PACKS = frozenset(GOLDEN)
+_load_wave_packs()

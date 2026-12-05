@@ -218,7 +218,9 @@ def test_missing_category_never_adds_eligible(pack_id):
         stream = next((s for s in ctx.streams if s["stream_key"] == entry["stream"]), None)
         assert ("category" in fields) == requirements._category_matters(ctx, stream)[0]  # noqa: SLF001
         seen += "category" in fields
-    assert seen
+    # A pack with no category-dependent rule (UPSC NDA & NA, CDS) never asks for it.
+    assert seen or not any(requirements._category_matters(ctx, s)[0]  # noqa: SLF001
+                           for s in (ctx.streams or [None]))
 
 
 def test_attempts_unlimited_beats_any_number():

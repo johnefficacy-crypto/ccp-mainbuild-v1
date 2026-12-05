@@ -19,7 +19,7 @@ from unittest import mock
 
 from app.exam_eligibility import public_rules
 from app.exam_eligibility.evaluator import invalidate_eligibility_rules_cache, summarize_user_eligibility
-from tests.exam_eligibility._pack_golden import GOLDEN
+from tests.exam_eligibility._pack_golden import CORE_PACKS, GOLDEN
 from tests.exam_eligibility._pack_harness import USER, load_pack, pack_db, requirements_for
 from tests.persona_questions._stub import SBStub
 
@@ -44,7 +44,7 @@ def compute() -> dict[str, Any]:
         fake_date.today.return_value = TODAY
         fake_date.side_effect = lambda *a, **k: date(*a, **k)
         fake_date.fromisoformat = date.fromisoformat
-        for pack_id in sorted(GOLDEN):
+        for pack_id in sorted(CORE_PACKS):
             pack = load_pack(pack_id)
             keys = [s["stream_key"] for s in pack["streams"]] or [None]
             for n in sorted(GOLDEN[pack_id]):
