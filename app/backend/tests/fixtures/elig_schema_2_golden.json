@@ -3155,114 +3155,138 @@
  },
  "sebi-grade-a/2025#public@completed": "90be354185e05df246cf36b012179da33b6c88e7eb31775281010102b6612b95",
  "sebi-grade-a/2025#public@open": "c05f4cad220f27b00e01a5185de26f19b54c58a8828d1bb46063c4a207179829",
+ "upsc-cse/2026#10@completed": {
+  "requirements": {
+   "None": "3faec2cfa6baf372b4ee9912f668817f20a1e6adaddf6b7954b98ddeaeac3b1e"
+  },
+  "summary": "199abf755f76eb43308ee3c02d9c809ef1c662bf46fe0125bd603d4dddc2d460"
+ },
+ "upsc-cse/2026#10@open": {
+  "requirements": {
+   "None": "c0537d8b8378ef5ef05de70c4ceb6e8f5812cdedc7f8d1519cf990872eb51f97"
+  },
+  "summary": "035a82bb7e861f426244f6e14723dc39243d084eb315aa4ba2395cfed9666fa2"
+ },
+ "upsc-cse/2026#11@completed": {
+  "requirements": {
+   "None": "dcd0a55c2932740852729addfaa0a28ca5647c2874debab4193ffbf0ce2a30bd"
+  },
+  "summary": "e1d6d1f2bf68053d5cc06032bfac0b94672eb397233573be76e0efe41455822b"
+ },
+ "upsc-cse/2026#11@open": {
+  "requirements": {
+   "None": "a350026cf8a3e429b54b8fbb8a9cb26347a8471c24816d76e89e97f8b3a6e950"
+  },
+  "summary": "2da7b2d9d1b8eeecf98583c18a2b0c55f8730787f888953367944feae81171eb"
+ },
  "upsc-cse/2026#1@completed": {
   "requirements": {
-   "None": "e69db9f701a67c27f08384cc2fe3856d53e8fa37870ea1338922fc8a40839848"
+   "None": "72ed7a808ed04188c7c769f22b3570c43c80c1698765659fcc1db08e88cf69da"
   },
-  "summary": "2062d55fef17fc19df88ed3240ffc2c761e5dcd16a9986bdf390dfc97c332de9"
+  "summary": "4c1481c6e93b4fd3f21e78b43c326290a30bf9ffcb00b297d8dee989f1c8f953"
  },
  "upsc-cse/2026#1@open": {
   "requirements": {
-   "None": "7e689c3bcb3c14ff9fd5251fa144a16af183cfcb6be7db7fcb17037a71becab8"
+   "None": "e4ad55d902422e10b6f7c1020d14d8a268451fe749c8be022b7270f71e164f21"
   },
-  "summary": "e8ba35c7c701d64b1cb012fbfa496173cf6b2e8cdbbbf0ba01d0ffc939ec8446"
+  "summary": "e68aec4703a57a09bbc2c7515375d5c9b32429d095135cbb20ae5ed80d8c8988"
  },
  "upsc-cse/2026#2@completed": {
   "requirements": {
-   "None": "66f96fb81c439c176d9e941bcc3e09907594b36a13b2b3ac2e6b104cb8ebbc4a"
+   "None": "3597ee3056513c3c5ac34e64178fdfeb30d93896504bc7f3a6a3d204368f692e"
   },
-  "summary": "bcb68974a72321ee08bf2c2f05c393e6747dc96581ff3b2156117f97b8e818ed"
+  "summary": "98b0a6f73ddad351f6906aa9db3e827125e97f061b1cac4c477d455b10877c91"
  },
  "upsc-cse/2026#2@open": {
   "requirements": {
-   "None": "85081f874577b7e4286e54c8823c1409fa7e1636d83d20405876e57a970f69b5"
+   "None": "91fe2136931a528770a2e395f624bf0bff57d7670bc31e15abd9277925dbcf50"
   },
-  "summary": "a061a3ab16cdd280915d4839ff62e581a80c5b909931e35fe8b4695345b27277"
+  "summary": "9a5028ac790129f1c3b0d0f332de6c0f0cc437f11180cd0f8cc74411ce490a3f"
  },
  "upsc-cse/2026#3@completed": {
   "requirements": {
-   "None": "811d6f1f6e22f0da305bcd0a41d3b125a5ed3b9b5f1532c4a7b000bc334d4635"
+   "None": "01d315cdb939d1ab64767d23e76d8893a48ad3a9ed1b950595d38bccf244075f"
   },
-  "summary": "339bf665ec47a193fcf347616a1c96084af106c091e69a59571d889011cc7d7a"
+  "summary": "b1d4afdb71e0c2298344c3149c69217e6b4da7b7b5f1510637e8a639f658c82f"
  },
  "upsc-cse/2026#3@open": {
   "requirements": {
-   "None": "ad28a3cdb72b7a6bd7184789cd8cc2c2f9abe7fd145174cd5b33751aa0382f05"
+   "None": "f3427a96d8ac18dbf68a80b1b087afd013c7faf8322a42011468ab7fc8a40f7c"
   },
-  "summary": "38c179fb4e5cd44abaa65cd90ed808ce6243253f17a9d234333177ed5e61e20e"
+  "summary": "2e16b495cd4fe25fda13d72869eaec0fcfc2fa55ce45732c0ad279ea512c0ef8"
  },
  "upsc-cse/2026#4@completed": {
   "requirements": {
-   "None": "55a00c2ad3d9854b6fbd70adc8f1dabcf0c5804861780422690f855fc8837c92"
+   "None": "1273fa5af17a53216089155a5a06ed64651a00b8d01a553b946cbd1245d4ea4c"
   },
-  "summary": "d382ccbc672d3635dce86f2b4e07b88b8d8f43189cd0e1b630ddc242226a250d"
+  "summary": "c5c5c922ddaf5e301a3c2f99cda31e081b44a969b371b77af29cf9c94edab02c"
  },
  "upsc-cse/2026#4@open": {
   "requirements": {
-   "None": "ea1a148a51c3c66e58afc6536f018c99a1979a4bcacad4e4f9dee870991374c7"
+   "None": "da1ffbeba126390eb31165c121412db56d3d14b02faeaa75057101d35be3e87e"
   },
-  "summary": "90b1f3930e667ab51e69a917c2ff4a8a427ea7d2abff2c434dd534baa03eff20"
+  "summary": "849451009e289aabe4e033d76740e21076aadfd6ddf61b0d1dc3fb8dcf2a6228"
  },
  "upsc-cse/2026#5@completed": {
   "requirements": {
-   "None": "e5f453ba1899e269082d8a0dc4e666931b5aca356c107c5d2deb2cb486d93453"
+   "None": "0cc50204d1a0b1dff9322c6e8a5b5678093e09af843a6c51d595f270c34303a2"
   },
-  "summary": "d6770e044c2e9d1ef1572d14bab28b1304c58220a2367e375c008176b4e2417f"
+  "summary": "ee7db86e8e3da7e30e66bf091ecc3fb48853a6f6efc78919403b6d89c211a741"
  },
  "upsc-cse/2026#5@open": {
   "requirements": {
-   "None": "7ad2f50a2b67c9c9b218194fa6fbba332b533bdb857d367880ee07bfc5d6b1bb"
+   "None": "17932bfa49b57570f6835246fbad615b1e09367d96b270ef11cde339f1c8d61a"
   },
-  "summary": "88cf2908dd651b568c7b9514a8683c109924ee8785124b415699a3689b5fa6ff"
+  "summary": "07767c17a1cd25196e32c74a41bfa267a13d2fcebfcbd3a7bd2db5c4baf690dc"
  },
  "upsc-cse/2026#6@completed": {
   "requirements": {
-   "None": "4c4387ab6d9028d0258d826f74177fe6f776b0794af02b6f11485ef94a618fcb"
+   "None": "d326317e20145f126b798ae7fd3b89976398ab37ba26cc03b428015a07d8ace6"
   },
-  "summary": "9bba8a9b9daaa82054cfcf427c6edb83ac79f5e08d20d6296c73ff3e829c22a8"
+  "summary": "c4aa988ad6f3e1643829fa1af922308380d3eab30bb02fd1b963ef71171af693"
  },
  "upsc-cse/2026#6@open": {
   "requirements": {
-   "None": "e79839be0511abc6ba0cf6360c78e7720ba77a82ba6512f2197db45ce5514c31"
+   "None": "b7c4969cc56e673d39eb53c071130f5c737235aca67c56fb8b586ec987e3c65c"
   },
-  "summary": "318f4e7ef34c1615736dadad533d06535d6fd0aa6779dd1c59cabd7bc61ed95f"
+  "summary": "973812af9c8c202dd3355f049f1208e3d73522b429744d4a224758777c279c4b"
  },
  "upsc-cse/2026#7@completed": {
   "requirements": {
-   "None": "efbb8f99072c7459a60370fd735a70194cb7b72bfecbbdb8f0f26d7d90546362"
+   "None": "5c0ce2a77960b7b8f7d25549c0bb5f57bd7e08db67f941831ff7bdb1b7314091"
   },
-  "summary": "1851b0fc5809400c36753c0b81cac68cb87fbc466eccf23eb00671a7294b28a3"
+  "summary": "1df1539f2556b6e810504916cff3246a881f7ae66ab9d00caf41191b605a8816"
  },
  "upsc-cse/2026#7@open": {
   "requirements": {
-   "None": "b707ce9bb6337469f969b2c48a9b8de2fd75b84817f62b47bffda38f730dff0d"
+   "None": "d04e50a57ab7b0d7b909220b05fffa6a675d27dcf6c5335f865a45bcb8deee29"
   },
-  "summary": "1b6bba91bbd0e058cf9943d87a87d7fb36ef3f6b4b35d4f0abfd9ca9e6a19ccc"
+  "summary": "1a5a719f7a1fc1c80893e529a7ae1ebb42acd341b899b7d16f899ccb90870bd0"
  },
  "upsc-cse/2026#8@completed": {
   "requirements": {
-   "None": "518d82f1de5fff171b12bd8238084ccc5cd30eb995af4ba82eb342cb64654bd3"
+   "None": "0322e99a8f19c4f5be18819ae1845a0b0365d6dc0fc7a0c2e13d3ae0f2213e16"
   },
-  "summary": "9bba8a9b9daaa82054cfcf427c6edb83ac79f5e08d20d6296c73ff3e829c22a8"
+  "summary": "c4aa988ad6f3e1643829fa1af922308380d3eab30bb02fd1b963ef71171af693"
  },
  "upsc-cse/2026#8@open": {
   "requirements": {
-   "None": "919591c855ea234abaafb89f3905b7caaec7d7e8ab243782e8adcca96e9adbb3"
+   "None": "38e31348f50da71fc80de183fe18731ea0b8730d7fdaa6c24a8abe6a512d60b9"
   },
-  "summary": "318f4e7ef34c1615736dadad533d06535d6fd0aa6779dd1c59cabd7bc61ed95f"
+  "summary": "973812af9c8c202dd3355f049f1208e3d73522b429744d4a224758777c279c4b"
  },
  "upsc-cse/2026#9@completed": {
   "requirements": {
-   "None": "d944ef0409223ef70e6bd4465e0eac574e52a84fdc0c8e01c3c619997fa5cc08"
+   "None": "05dbba925ee2aa3cb9309192e0488178419e8a0f5f72de68b49a5ea75fa1ac16"
   },
-  "summary": "7dcd3b85f768a6292d906685198dcdaac5674f8144edce1b8849f8c19ff76c42"
+  "summary": "5381bcd12894a10b1d1a49e6cf25cc3fa675943039307a1f4ce1bcb120649c0a"
  },
  "upsc-cse/2026#9@open": {
   "requirements": {
-   "None": "c1a032b963af9a3998355bfe2310734030a7bbabac6ffeba73cb092f8a801878"
+   "None": "851e36a9f87e42168685d23b02168d0927faaa29e0400300254bc8c2e1bbe845"
   },
-  "summary": "547cf24a2b3721a223e329deee36f19c6fe0f4338bf9ed77559e36b60ecc9cae"
+  "summary": "582a57373820b82a8989b1ddd24f9af11762c6ae82b5f64d6a584ba3cf4d370e"
  },
- "upsc-cse/2026#public@completed": "8f3c674183c4a5cebae9f6bee1244b5b70225cde82477158076fe3715cb3625f",
- "upsc-cse/2026#public@open": "ccb766723a022989f28baa8ddba0c1e69b9ecea3e862255e32c27c9190129e7b"
+ "upsc-cse/2026#public@completed": "a70b04feb4a772992a8cd4e4f51099f728292c91f9b569a04cba6b69e7731330",
+ "upsc-cse/2026#public@open": "be87b45f925f728795faa3de8684dd4b88753ae3f86c2963330da83bc657d3fc"
 }
