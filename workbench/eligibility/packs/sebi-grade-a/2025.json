@@ -1127,32 +1127,264 @@
       "clause_ref": "Engineering (Civil) stream qualification",
       "explainer": "You need a Bachelor's Degree in Civil Engineering.",
       "worked_example": "Mohan has a B.Tech Civil: eligible. Gita has a diploma in Civil Engineering: not eligible."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "SEBI invites applications from Indian citizens",
+      "clause_ref": "Para I",
+      "explainer": "Only Indian citizens may apply.",
+      "worked_example": "Arjun, an Indian citizen, may apply; Karma, a subject of Bhutan, may not."
+    },
+    {
+      "key": "pwbd_suitability_general",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: blindness or low vision; deaf or hard of hearing; one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Both arms affected is not listed. Muscular dystrophy cannot be entered yet, so it shows as to check.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), gets the PwBD age relaxation; Ravi, PwBD with both arms affected, does not."
+    },
+    {
+      "key": "pwbd_suitability_legal",
+      "layer": "cycle",
+      "stream_key": "legal",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: blindness or low vision; deaf or hard of hearing; one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Both arms affected is not listed. Muscular dystrophy cannot be entered yet, so it shows as to check.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), gets the PwBD age relaxation; Ravi, PwBD with both arms affected, does not."
+    },
+    {
+      "key": "pwbd_suitability_information-technology",
+      "layer": "cycle",
+      "stream_key": "information-technology",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: blindness or low vision; deaf or hard of hearing; one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Both arms affected is not listed. Muscular dystrophy cannot be entered yet, so it shows as to check.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), gets the PwBD age relaxation; Ravi, PwBD with both arms affected, does not."
+    },
+    {
+      "key": "pwbd_suitability_research",
+      "layer": "cycle",
+      "stream_key": "research",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: blindness or low vision; deaf or hard of hearing; one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Both arms affected is not listed. Muscular dystrophy cannot be entered yet, so it shows as to check.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), gets the PwBD age relaxation; Ravi, PwBD with both arms affected, does not."
+    },
+    {
+      "key": "pwbd_suitability_official-language",
+      "layer": "cycle",
+      "stream_key": "official-language",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: blindness or low vision; deaf or hard of hearing; one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Both arms affected is not listed. Muscular dystrophy cannot be entered yet, so it shows as to check.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), gets the PwBD age relaxation; Ravi, PwBD with both arms affected, does not."
+    },
+    {
+      "key": "pwbd_suitability_electrical-engineering",
+      "layer": "cycle",
+      "stream_key": "electrical-engineering",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: low vision (not blindness); hard of hearing (not deaf); one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities, which the notice limits to those including low vision or hard of hearing (not checked here).",
+      "worked_example": "Meera, SC PwBD who is hard of hearing (HH), gets the PwBD age relaxation for Civil; Anil, SC PwBD who is deaf (D), does not."
+    },
+    {
+      "key": "pwbd_suitability_civil-engineering",
+      "layer": "cycle",
+      "stream_key": "civil-engineering",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 11,
+      "evidence_quote": "Only following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Section VI.II",
+      "explainer": "Only these disabilities are identified as suitable for this stream: low vision (not blindness); hard of hearing (not deaf); one arm, one leg or both legs affected, cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities, which the notice limits to those including low vision or hard of hearing (not checked here).",
+      "worked_example": "Meera, SC PwBD who is hard of hearing (HH), gets the PwBD age relaxation for Civil; Anil, SC PwBD who is deaf (D), does not."
     }
   ],
   "not_modelled": [
     {
-      "clause_ref": "Para I",
-      "page": 1,
-      "summary": "SEBI invites applications from Indian citizens.",
-      "reason": "Not authored: nationality is compared as exact text; recorded here instead."
-    },
-    {
       "clause_ref": "Qualification tables *",
       "page": 1,
       "summary": "Post Graduate Diplomas must be of at least two years' duration and AIU-recognised as equivalent to a Master's.",
-      "reason": "Course duration and AIU equivalence are not fields the qualification shapes can test; a one-year PG diploma recorded as post-graduation would pass."
+      "reason": "Expressible under D27 only by adding a field to an existing verified rule (min_duration_years 2 on the PG-diploma leaves of the qualification rules; AIU equivalence stays unexpressible); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Research stream",
       "page": 2,
       "summary": "Master's in Mathematics plus a one-year PG diploma in Statistics or related subjects qualifies for Research.",
-      "reason": "Needs two different education records together; a combination is checked within one record."
+      "reason": "Expressible under D28 only by adding a field to an existing verified rule (cross_record on the Research qualification_combination's Master's + PG-diploma branch); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Official Language stream",
       "page": 3,
       "summary": "The Bachelor's-level subject (English or Hindi) and 'Master's in both English and Hindi' conditions.",
-      "reason": "Cross-record condition; only the Master's subject is checked, so a candidate lacking the Bachelor's subject can show as eligible."
+      "reason": "Expressible under D28/D17 only by adding a field to an existing verified rule (the Bachelor's subject depends on which Master's branch is met, so it belongs inside the existing qualification_combination with cross_record; a standalone subject_requirement would wrongly fail the 'Master's in both English and Hindi' branch); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Engineering streams, Desirable Experience",
@@ -1164,7 +1396,7 @@
       "clause_ref": "Age Limit e.",
       "page": 5,
       "summary": "ESM must have at least five years' continuous service and be released as listed.",
-      "reason": "The ESM profile flag does not capture service length or mode of release."
+      "reason": "Expressible under D24 only by adding a field to an existing verified rule (min_service_years 5 and release_modes on the ESM age_relaxation rows); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Age Limit",
@@ -1183,12 +1415,6 @@
       "page": 1,
       "summary": "The notice has no attempts clause.",
       "reason": "Nothing to author."
-    },
-    {
-      "clause_ref": "Section VI.II",
-      "page": 10,
-      "summary": "Only the PwBD categories identified as suitable may apply as PwBD.",
-      "reason": "The profile holds PwBD status, not the disability sub-category."
     }
   ],
   "authoring": {
