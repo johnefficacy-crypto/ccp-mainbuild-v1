@@ -113,27 +113,37 @@ def verified_pyq_papers(supabase: Any, exam_id: str) -> list[dict[str, Any]]:
         logger.warning("pyq_papers read failed: %s", exc)
         return []
 
-    out: list[dict[str, Any]] = []
-    for r in papers:
-        phase = phases.get(r.get("exam_phase_id") or "") or {}
-        out.append(
-            {
-                "id": r.get("id"),
-                "year": r.get("year"),
-                "paper_date": r.get("paper_date"),
-                "shift": r.get("shift"),
-                "paper_code": r.get("paper_code"),
-                "source_url": r.get("source_url"),
-                "source_type": r.get("source_type"),
-                "phase_id": r.get("exam_phase_id"),
-                "phase_name": phase.get("phase_name"),
-                "phase_slug": phase.get("phase_slug"),
-                "subject_name": subject_names.get(paper_subject.get(r.get("id")) or ""),
-            }
+    out = [
+        _paper_entry(
+            r,
+            phases.get(r.get("exam_phase_id") or "") or {},
+            subject_names.get(paper_subject.get(r.get("id")) or ""),
         )
+        for r in papers
+    ]
+    return _newest_first(out)
 
-    out.sort(key=lambda p: (p.get("year") or 0, p.get("paper_date") or "", str(p.get("id"))), reverse=True)
-    return out
+
+def _paper_entry(row: dict[str, Any], phase: dict[str, Any], subject_name: Any) -> dict[str, Any]:
+    """One ``pyq_papers`` entry of the summary payload."""
+    return {
+        "id": row.get("id"),
+        "year": row.get("year"),
+        "paper_date": row.get("paper_date"),
+        "shift": row.get("shift"),
+        "paper_code": row.get("paper_code"),
+        "source_url": row.get("source_url"),
+        "source_type": row.get("source_type"),
+        "phase_id": row.get("exam_phase_id"),
+        "phase_name": phase.get("phase_name"),
+        "phase_slug": phase.get("phase_slug"),
+        "subject_name": subject_name,
+    }
+
+
+def _newest_first(papers: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    papers.sort(key=lambda p: (p.get("year") or 0, p.get("paper_date") or "", str(p.get("id"))), reverse=True)
+    return papers
 
 
 def difficulty_heatmap(supabase: Any, exam_id: str) -> dict[str, Any]:
@@ -312,3 +322,84 @@ def difficulty_heatmap(supabase: Any, exam_id: str) -> dict[str, Any]:
         "rows": rows,
         "verified_question_count": len(difficulty_by_qid),
     }
+
+
+# ── EI-PERF-1: one-call aggregates (migration 325) ──────────────────────────
+# Same sets and rules as the two helpers above, computed in Postgres so the
+# summary makes one call per section instead of paging every verified
+# question and tag. Tests compare old and new on a shared fixture.
+
+
+def _empty_heatmap() -> dict[str, Any]:
+    return {"buckets": list(_DIFFICULTY_BUCKETS), "rows": [], "verified_question_count": 0}
+
+
+def verified_pyq_papers_agg(supabase: Any, exam_id: str) -> list[dict[str, Any]] | None:
+    """``verified_pyq_papers(...)`` in one call. ``None`` when the read failed,
+    so a caller can tell a failed read from an exam with no papers."""
+    if not exam_id:
+        return []
+    from app.study_os.pyq_practice import is_paper_practiceable  # noqa: PLC0415 - see pyq_learner
+
+    rows = _safe(
+        lambda: supabase.rpc("exam_intel_learner_paper_rows", {"p_exam_id": exam_id}).execute().data,
+        default=None,
+    )
+    if not isinstance(rows, list):
+        return None
+    out = [
+        _paper_entry(r, r, r.get("subject_name"))
+        for r in rows
+        if isinstance(r, dict) and r.get("id") and is_paper_practiceable(r.get("metadata"))
+    ]
+    return _newest_first(out)
+
+
+def difficulty_heatmap_agg(supabase: Any, exam_id: str) -> dict[str, Any] | None:
+    """``difficulty_heatmap(...)`` in one call. ``None`` when the read failed.
+
+    Postgres returns (subject, raw ``observed_difficulty``) counts; bucketing
+    stays here in ``_normalize_difficulty`` so the alias list has one home.
+    """
+    if not exam_id:
+        return _empty_heatmap()
+    value = _safe(
+        lambda: supabase.rpc("exam_intel_difficulty_cells", {"p_exam_id": exam_id}).execute().data,
+        default=None,
+    )
+    if not isinstance(value, dict):
+        return None
+    verified_count = int(value.get("verified_question_count") or 0)
+    if not verified_count:
+        return _empty_heatmap()
+
+    subjects: dict[str, dict[str, Any]] = {}
+    for cell in value.get("cells") or []:
+        sid = cell.get("subject_id")
+        if not sid:
+            continue
+        entry = subjects.setdefault(sid, {
+            "subject_id": sid,
+            "subject_name": cell.get("subject_name"),
+            "subject_slug": cell.get("subject_slug"),
+            "counts": {b: 0 for b in _DIFFICULTY_BUCKETS},
+            "_first": (int(cell.get("first_chunk") or 0), str(cell.get("first_question_id") or "")),
+        })
+        bucket = _normalize_difficulty(cell.get("observed_difficulty"))
+        entry["counts"][bucket] += int(cell.get("n") or 0)
+
+    # The Python helper met subjects in question order and kept that order for
+    # equal totals; ``_first`` is where each subject was first met.
+    ordered = sorted(subjects.values(), key=lambda e: e["_first"])
+    rows = [
+        {
+            "subject_id": e["subject_id"],
+            "subject_name": e["subject_name"],
+            "subject_slug": e["subject_slug"],
+            "counts": e["counts"],
+            "total": sum(e["counts"].values()),
+        }
+        for e in ordered
+    ]
+    rows.sort(key=lambda r: r.get("total") or 0, reverse=True)
+    return {"buckets": list(_DIFFICULTY_BUCKETS), "rows": rows, "verified_question_count": verified_count}

@@ -448,3 +448,55 @@ def locked_topic_coverage(supabase: Any, exam_id: str) -> list[dict[str, Any]] |
 
     out.sort(key=_score, reverse=True)
     return out
+
+
+# ── EI-PERF-1: one-call aggregates (migration 325) ──────────────────────────
+# The summary needs only these numbers, not the rows above. Each is ONE RPC
+# that computes in Postgres what the paginated helpers compute in Python; the
+# rules are the same and tests compare the two on a shared fixture.
+
+
+def _rpc_value(supabase: Any, name: str, exam_id: str) -> Any:
+    """``data`` of ``name(p_exam_id)``, or ``None`` when the call failed."""
+    return _safe(
+        lambda: supabase.rpc(name, {"p_exam_id": exam_id}).execute().data,
+        default=None,
+        table=name,
+        operation="rpc",
+    )
+
+
+def locked_coverage_row_count(supabase: Any, exam_id: str) -> int | None:
+    """``len(locked_topic_coverage_summary(...))`` in one call.
+
+    Locked coverage rows whose topic is present and not inactive and whose
+    subject is not inactive. ``None`` when the read failed.
+    """
+    if not exam_id:
+        return 0
+    value = _rpc_value(supabase, "exam_intel_locked_coverage_count", exam_id)
+    if value is None:
+        return None
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def verified_pyq_topic_counts_agg(supabase: Any, exam_id: str) -> dict[str, int] | None:
+    """``verified_pyq_topic_counts(...)`` in one call (same primary-only,
+    ambiguity-excluding contract). ``None`` when the read failed."""
+    if not exam_id:
+        return {}
+    value = _rpc_value(supabase, "exam_intel_pyq_topic_counts", exam_id)
+    if not isinstance(value, dict):
+        return None
+    ambiguous = int(value.get("ambiguous") or 0)
+    if ambiguous:
+        logger.warning(
+            "coverage: %d questions have multiple primary tags — excluded from frequency counts",
+            ambiguous,
+            extra={"exam_id": exam_id},
+        )
+    counts = value.get("counts") or {}
+    return {str(k): int(v) for k, v in counts.items() if v}

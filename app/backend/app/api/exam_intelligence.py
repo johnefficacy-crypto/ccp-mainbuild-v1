@@ -13,7 +13,7 @@ import re
 from typing import Any
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
@@ -34,7 +34,7 @@ from app.exam_intelligence.subject_composition import (
     CSAT_SERIES_BY_EXAM_SLUG,
     subject_composition_series,
 )
-from app.exam_intelligence.status import exam_intelligence_summary
+from app.exam_intelligence.status import exam_intelligence_summary, server_timing_header
 from app.exam_intelligence.trap_drill import (
     build_trap_drill,
     drill_streak,
@@ -145,18 +145,20 @@ def list_exams(
 @router.get("/exams/{slug}")
 def get_exam_summary(
     slug: str,
+    response: Response,
     _user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
+    # `_user` is the auth gate only: the summary is the same for every caller,
+    # which is what lets exam_intelligence_summary cache it per exam.
     sb = get_supabase_admin()
+    timings: dict[str, Any] = {}
     try:
-        return exam_intelligence_summary(sb, slug)
+        return exam_intelligence_summary(sb, slug, timings=timings)
     except Exception as exc:  # noqa: BLE001
         logger.exception("exam_intelligence summary failed for %s", slug)
         return {
             "exam": None,
             "available": False,
-            "topics": [],
-            "verified_pyq_counts": {},
             "verified_syllabus_mentions": 0,
             "competition_series": [],
             "cutoff_series": {},
@@ -166,6 +168,10 @@ def get_exam_summary(
             "verified_only": True,
             "error": str(exc)[:200],
         }
+    finally:
+        header = server_timing_header(timings)
+        if header:
+            response.headers["Server-Timing"] = header
 
 
 @router.get("/exams/{slug}/booklist")

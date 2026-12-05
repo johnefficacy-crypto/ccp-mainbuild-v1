@@ -52,7 +52,7 @@ def test_exam_intelligence_layer_review_to_read_contract():
     before = client.get("/api/exam-intelligence/exams/ssc-cgl")
     assert before.status_code == 200
     assert before.json()["available"] is False
-    assert before.json()["topics"] == []
+    assert "Server-Timing" in before.headers
 
     review = client.patch(
         "/api/admin/exam-intelligence/items/syllabus_topic_mention/m1/review",
