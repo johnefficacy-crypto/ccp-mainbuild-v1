@@ -1,0 +1,236 @@
+{
+  "pack_version": 1,
+  "exam_slug": "rbi-grade-b",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "RBI Grade B 2026",
+    "expected_notification_date": "2026-04-29"
+  },
+  "source": {
+    "manifest_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.manifest.json",
+    "text_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.txt",
+    "title": "RBI Grade B 2026 notification (fixture)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 40,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "depr",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DEPR",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "dsim",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DSIM",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob-window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-04-02",
+        "born_on_or_before": "2005-04-01",
+        "age_as_on": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "3(I)",
+      "explainer": "You must be born between 2 April 1996 and 1 April 2005.",
+      "worked_example": "Born 15 August 1998: inside the window."
+    },
+    {
+      "key": "posts-br",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 10,
+        "ews": 2,
+        "obc": 5,
+        "sc": 3,
+        "st": 1,
+        "pwbd": 1,
+        "region": "BR"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic reserved_posts rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    },
+    {
+      "key": "posts-up",
+      "layer": "cycle",
+      "stream_key": "general",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 12,
+        "ews": 2,
+        "obc": 6,
+        "sc": 4,
+        "st": 0,
+        "pwbd": 1,
+        "region": "UP"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic reserved_posts rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    },
+    {
+      "key": "relax-esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": null,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic age_relaxation rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    },
+    {
+      "key": "limit",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "application_limit",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "max_streams": 2,
+        "exclusive_groups": [
+          [
+            "depr",
+            "dsim"
+          ]
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic application_limit rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    },
+    {
+      "key": "marks",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "truncate",
+        "university_formula_first": true,
+        "normalise_to_10": true,
+        "cgpa_equivalence": {
+          "scale": 10,
+          "points": [
+            [
+              6.75,
+              60
+            ]
+          ]
+        }
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic marks_policy rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    },
+    {
+      "key": "qc-duration",
+      "layer": "baseline",
+      "stream_key": "dsim",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "cross_record": true,
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation",
+            "min_duration_years": 3
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "Statistics"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic qualification_combination rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    }
+  ],
+  "not_modelled": [],
+  "authoring": {
+    "authored_by": "ELIG-SCHEMA-2 synthetic fixture",
+    "authored_at": "2026-12-05"
+  }
+}

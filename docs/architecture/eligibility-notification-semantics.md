@@ -1,6 +1,6 @@
 # Eligibility — notification semantics, locked decisions and test fixtures
 
-Status: ground truth for ELIG-FIX-0 and ELIG-1 (locked 2026-12-02).
+Status: ground truth for ELIG-FIX-0 and ELIG-1 (locked 2026-12-02); D16–D29 and the §4 refresh from the seven ELIG-PACK-1 reports added by ELIG-SCHEMA-2 (2026-12-05).
 Owner: John (operator / product). The prompts reference this file at
 `docs/architecture/eligibility-notification-semantics.md`.
 
@@ -29,6 +29,23 @@ encode either version silently.
 | ELIG-D13 | 2026-12-04. **Single-operator verification for pack-imported content.** Explicit: every review function takes `p_review_mode` (`two_person` default, `single_operator`) and writes it to the audit row. Machine-gated: a rule may be single-operator verified only when it came from a committed pack import and the server found its evidence quote on the cited page of the PDF text the server itself extracted (`evidence_verified_at`; a later material edit clears it). Reversible: the route refuses `single_operator` unless `ELIG_SINGLE_OPERATOR_REVIEW` is on (default off), and with it off behaviour is exactly the two-person gate. Authorship is never faked: pack rows are authored by the operator who committed them. Migration 318; `app/exam_eligibility/packs/`. |
 | ELIG-D14 | 2026-12-04. **No PDFs in the repository.** A pack cites `workbench/eligibility/sources/<exam_slug>/<year>.txt` (pages separated by form feed) and `<year>.manifest.json` (`pdf_sha256`, `page_count`). The PDF is supplied at import and must hash to the manifest. |
 | ELIG-D15 | 2026-12-04. **The importer uploads and registers the PDF itself** as an `official_archive` document on the exam cycle; rules cite that document. Flow: stage (lint + hash + register) → server extraction → evidence check on server pages (`ready` / `failed`) → commit (one transaction, rules as drafts) → review. Format: `docs/architecture/eligibility-pack.schema.json`, `workbench/eligibility/packs/README.md`. |
+
+| ELIG-D16 | 2026-12-05 (ELIG-SCHEMA-2). **marital_status** `{required:"unmarried", applies_to_genders?, until?: training_completion\|appointment, accepts?: [widowed, divorced, separated]}`. Reads `profiles.marital_status`; not entered → `conditional`. A rule limited to genders does not apply to others; gender not entered → `conditional`. |
+| ELIG-D17 | **subject_requirement** `{level: class_12\|graduation, all_of, any_of?, min_percentage_in_subjects?}`; subjects from the controlled vocabulary next to `EXPERIENCE_TYPES`. Reads `aspirant_education.subjects` on the record of that level; not entered → `conditional` (`subjects`); subject marks are not stored, so `min_percentage_in_subjects` is `conditional` (`subject_marks`) once the subjects match. |
+| ELIG-D18 | **physical_standard** `{stage: PST\|PET\|medical, rows: [{gender, categories?, regions?, min_height_cm, min_chest_cm?, chest_expansion_cm?, min_weight_kg?}], relaxations_text?}` and **medical_standard** `{stage, categories: [{code, label, vision_text?}]}`. Never decide eligibility. Below the matching row: verdict unchanged plus a blocking warning "Below the published physical standard (min_height_cm …)". Nothing entered: advisory "Measured at PST: …". Measurements live in `aspirant_physical` (height, chest, expanded chest, weight — nothing else about health). `aspirant_physical` and `aspirant_languages` have RLS on and no client access at all (SEC-FIX-1); FastAPI reads and writes them on the service role. |
+| ELIG-D19 | **domicile** `{mode: required\|vacancy_by_domicile, states?, proof?}`. `required`: domicile must be in `states`; not entered → `conditional`. `vacancy_by_domicile`: never a knockout; "You compete for <state> vacancies: N posts" from the `reserved_posts` row whose optional `region` is the aspirant's state. Domicile falls back to `aspirant_location.state` when `profiles.domicile_state` is empty. |
+| ELIG-D20 | **category_scheme** `{scheme: central\|state, state_code?, categories, non_domicile_category: general\|open}`, one per cycle, cycle-wide only. No row = central (today's behaviour, unchanged). Under a state scheme the aspirant's category is `aspirant_reservations.sub_category`; a non-domicile is evaluated as `non_domicile_category`; category codes on `age_relaxation` / `reserved_posts` / `physical_standard` rows must be in the scheme (admin and linter). Resolved before age relaxation and reserved posts. State category or domicile not entered → the relaxation is `conditional`. |
+| ELIG-D21 | **language_requirement** `{language, mode: read_write_speak\|studied_as_subject, level?}`. Reads `aspirant_languages`; not entered → `conditional`. |
+| ELIG-D22 | **nationality_set** `{allowed: [indian_citizen, nepal, bhutan, tibetan_refugee_pre_1962, pio_migrated]}`. Reads `profiles.nationality_status` (legacy `nationality` = "Indian" counts as `indian_citizen`); not entered → `conditional`. A non-citizen status that is allowed passes with a certificate-of-eligibility advisory. |
+| ELIG-D23 | **pwbd_suitability** `{suitable: [a–e or sub-codes B, LV, D, HH, OA, OL, OAL, BL, CP, LC, DW, AAV, ASD(M), SLD, MI, MD]}`. Reads `aspirant_reservations.pwd_type`, normalised to a code ("one leg" → OL, "low vision" → LV); a sub-code also matches its category letter. Not entered → the PwBD relaxation is `conditional`; not suitable → it is not granted. |
+| ELIG-D24 | **Ex-servicemen detail.** `aspirant_reservations.esm_service_years` and `esm_release_mode` (completed_term, own_request, medical, invalidment, other). The ESM `age_relaxation` gains optional `min_service_years` and `release_modes`. Detail not entered → the relaxation is `conditional`, never granted. |
+| ELIG-D25 | **Mutually exclusive streams.** `application_limit.exclusive_groups: [[stream_key, …], …]` → "Apply for only one of: …". Never a knockout. |
+| ELIG-D26 | **Per-stream relaxation cancel.** A stream row `age_relaxation_policy {none: true, clause?}` drops every cycle-wide `age_relaxation` for that stream; the stream's own relaxations still apply. Per stream only. (NABARD can later replace its duplicated per-stream relaxations with cycle-wide rows plus this cancel; the pack is not changed here.) |
+| ELIG-D27 | **Course duration.** `aspirant_education.duration_years`; `qualification_combination` leaves gain `min_duration_years`. Not entered → `missing` for that leaf. |
+| ELIG-D28 | **Cross-record qualification.** An AND node with `cross_record: true` may satisfy each leaf from a different education record (e.g. Master's in Mathematics + PG Diploma in Statistics). Without the flag, AND stays record-correlated. |
+| ELIG-D29 | **Non-10 CGPA scales.** `marks_policy.normalise_to_10: true` normalises the CGPA to 10 and truncates it to two decimals (D3) before the equivalence table. Without the flag the exact normalised value is used (today's behaviour). |
+
+ELIG-SCHEMA-2 is out of scope for: AIU/DEB recognition, curriculum share, certificate dates, service-membership bars and discretionary equivalence. Gender per stream (`gender` on a stream row) and "10th + ITI OR NAC" (`qualification_combination` OR node) need no new shape; both are covered by fixtures only.
 
 Design locks:
 - **Age is cycle-only.** Baseline `age_min`/`age_max` can no longer be verified, and the evaluator ignores them.
@@ -74,16 +91,18 @@ Design locks:
 ## 4. Notification facts (latest cycle per exam)
 
 ### RBI Grade B 2026 — Advt RBISB/DA/01/2026-27 (29 Apr 2026)
-- Eligibility is reckoned as on 01 Apr 2026: DOB 02 Apr 1996 – 01 Apr 2005 (attained 21, not attained 30).
-- Relaxations: SC/ST +5 and OBC +3, only where posts are reserved for the category. PwBD 10 (Gen/EWS) / 13 (OBC) / 15 (SC/ST). Ex-servicemen +5.
-- M.Phil / PhD raise the upper limit to 32 / 34.
-- Officer experience: completed years, at most 3, with an overall ceiling of 33. DEPR/DSIM: research or teaching experience, at most 3 years.
+- Age and qualification are reckoned on 01 Apr 2026: DOB 02 Apr 1996 – 01 Apr 2005 (attained 21, not attained 30).
+- Relaxations: SC/ST +5 and OBC +3, only where posts are reserved for the category. PwBD 10 (Gen/EWS) / 13 (OBC) / 15 (SC/ST), subject to reservation of vacancies under the post. Ex-servicemen +5. Retrenched bank/government employees +5.
+- M.Phil / PhD raise the upper limit to 32 / 34 (+2 / +4, not cumulative).
+- Officer experience (SCB / PSU insurer / AIFI / RBI): completed years, at most 3, with an overall ceiling of 33. DEPR/DSIM: research or teaching experience, at most 3 years.
 - Note-I: relaxations are cumulative only for SC/ST/OBC candidates who are also ex-servicemen or PwBD.
-- Attempts: Gen/EWS 6.
-- Qualifications. General: graduation 60% or PG 55% (50% / pass marks for SC/ST/PwBD). DEPR: Master's 55%. DSIM: Master's 55% or a four-year Bachelor's 60%.
-- CGPA table (10-point): 6.75 = 60, 6.25 = 55, 5.75 = 50.
-- No result-awaited clause.
-- Vacancies (UR / EWS / OBC / SC / ST): General 16 / 4 / 9 / 7 / 4, PwBD categories C and D; DEPR 4 / 1 / 1 / 3 / 1, no PwBD; DSIM 4 / 1 / 4 / 1 / 0, PwBD category A.
+- Attempts: Gen/EWS 6 (Phase I). SC/ST/OBC/PwBD are exempt only in a cadre with posts reserved for them; otherwise 6 (DEPR PwBD, DSIM ST).
+- Qualifications. General: graduation 60% or PG 55% (graduation 50% / PG pass marks for SC/ST/PwBD where posts are reserved). DEPR: Master's in Economics/Finance 55% (50% SC/ST). DSIM: Master's in Statistics / Mathematics / Quantitative Economics / Econometrics / Informatics / Data Science / AI / ML / Big Data Analytics 55% (50% SC/PwBD), or a four-year Bachelor's 60%.
+- % = aggregate of all semesters; the university's own conversion first; else CGPA table (10-point): 6.75 = 60, 6.25 = 55, 5.75 = 50.
+- No result-awaited clause: the qualification must be held on 01 Apr 2026.
+- Candidates can apply for either DEPR or DSIM, not both.
+- Vacancies (UR / EWS / OBC / SC / ST / PwBD): General 16 / 4 / 9 / 7 / 4 / 2 (categories C and D); DEPR 4 / 1 / 1 / 3 / 1 / 0; DSIM 4 / 1 / 4 / 1 / 0 / 1 (category A).
+- Not modelled (pack report): nationality (Nepal/Bhutan/Tibetan/PIO); DEPR-xor-DSIM; RBI staff relaxation (years in internal circular); ESM service length/release mode; officer-experience employer and role level; course duration (UG ≥ 3 yrs, PG ≥ 2 yrs); DEPR "principal constituent" and MA/MSc degree type; DSIM four-year Bachelor's; DSIM "related branches"; DEPR/DSIM desirable qualifications; PwBD sub-categories; university recognition.
 
 ### RBI Grade B (DR) PY 2025 — Advt RBISB/DA/03/2025-26 dated 10 Sep 2025 (superseded by the 2026 notification above)
 - Age and qualification are both reckoned on 01 Sep 2025. The candidate must have attained 21 and must not have attained 30, i.e. DOB 02 Sep 1995 – 01 Sep 2004.
@@ -97,47 +116,85 @@ Design locks:
 - No result-awaited clause: the qualification must be held on 01 Sep 2025.
 
 ### SEBI Grade A (AM) 2025 — notification 30 Oct 2025
-- Age must not have exceeded 30 on 30 Sep 2025 (born on/after 01 Oct 1995).
-- Relaxations: SC/ST +5 and OBC-NCL +3, only where posts are reserved; PwBD 10/13/15; ESM 5; cumulative for SC/ST/OBC who are PwBD/ESM.
-- General stream: any ONE of Master's / 2-yr PG Diploma (AIU-equivalent) in any discipline, LLB, BE, CA, CFA, CS, CMA. No % requirement.
+- Age must not have exceeded 30 on 30 Sep 2025 (born on/after 01 Oct 1995). No minimum age is stated.
+- Relaxations: SC/ST +5 and OBC-NCL +3, only where posts are reserved. PwBD 10 unconditionally; 13 (OBC) / 15 (SC/ST) only where the stream has posts for that category. ESM 5; cumulative for SC/ST/OBC who are PwBD/ESM.
+- Qualifications by stream (no % requirement in any stream):
+  - General: any ONE of Master's / 2-yr PG Diploma (AIU-equivalent) in any discipline, LLB, BE, CA, CFA, CS, Cost Accountant.
+  - Legal: LLB.
+  - IT: BE in any branch, or a Bachelor's with a 2-yr PG qualification in CS / computer applications / IT.
+  - Research: Master's / 2-yr PG Diploma in Economics / Commerce / Business Administration / Econometrics / Business Analytics / Finance / Quantitative Techniques / Statistics / Informatics / Data Science / AI / ML / Big Data Analytics; or Master's in Mathematics + 1-yr PG Diploma in Statistics.
+  - Official Language: Master's in Hindi / Hindi Translation (English at Bachelor's), or in Sanskrit / English / Economics / Commerce (Hindi at Bachelor's), or in both English and Hindi.
+  - Engineering (Electrical) / (Civil): Bachelor's in Electrical / Civil Engineering.
 - Final-year candidates may sit Phases I & II; proof is required for Phase III. Date of passing = marksheet / provisional certificate date.
 - A candidate may apply for at most 2 streams.
-- Legal/Engineering experience is desirable only (up to 3.75 interview marks, reckoned on 28 Nov 2025) and never a knockout.
+- Legal desirable experience: 2 years post-qualification, reckoned on 28 Nov 2025 (up to 3.75 interview marks); never a knockout.
+- No attempts clause.
+- Vacancies (UR / EWS / OBC / SC / ST / PwBD): General 23 / 5 / 14 / 10 / 4 / 3; Legal 9 / 2 / 3 / 5 / 1 / 1; IT 9 / 2 / 5 / 4 / 2 / 4; Research 2 / 0 / 1 / 1 / 0 / 1; Official Language 2 / 0 / 0 / 0 / 1 / 1; Electrical 1 / 0 / 0 / 0 / 1 / 1; Civil 2 / 1 / 0 / 0 / 0 / 1.
+- Not modelled (pack report): nationality; PG Diploma duration and AIU equivalence; Research Maths + 1-yr PG Diploma route; Official Language Bachelor's-subject condition; Engineering desirable experience; ESM service length/release mode; no minimum age; date of passing (no qualification cut-off stated); no attempts clause; PwBD sub-categories.
 
-### PFRDA Grade A (AM) 2025 — Advt 01/2025
-- Age and qualification reckoned on 31 Jul 2025. Age must not have exceeded 30 (born on/after 01 Aug 1995).
-- Relaxations: SC/ST +5 and OBC-NCL +3, only where posts are reserved; PwBD 10/13/15; ESM 5. No EWS relaxation. A category with no reserved vacancy gets no relaxation.
-- Qualifications by stream:
-  - General: Master's any discipline / LLB / BE / ACA-FCA / ACS-FCS / ACMA-FCMA / CFA.
-  - Finance & Accounts: graduation + CA / CS / CMA / CFA.
-  - IT: BE (listed branches) / MCA / graduate + 2-yr PG in IT.
-  - Research: Master's in Stats / Econ / Commerce / MBA-Finance / Econometrics.
-  - Actuary: graduation + all 7 IAI Core Principles.
-  - Legal: LLB.
-  - Rajbhasha: listed Master's with Hindi/English at UG.
-- No % requirement in any stream.
-- Result-awaited candidates may appear in Phases I–III. The offer is conditional on proof within the time granted, with no extension.
+### PFRDA Grade A (AM) 2026 — Advt 03/2026 (03 Sep 2026)
+- Age and qualification reckoned on 31 Jul 2026. Age must not have exceeded 30 (born on/after 01 Aug 1996). No minimum age is stated.
+- Relaxations: SC/ST +5 and OBC-NCL +3, only where posts are reserved. PwBD 10 unconditionally; 13 (OBC) / 15 (SC/ST) only where the stream has posts for that category. ESM 5; cumulative for SC/ST/OBC who are PwBD/ESM. No EWS relaxation.
+- Qualifications by stream (four streams; no % requirement):
+  - General: Master's / 2-yr PG Diploma (AIU-equivalent) in any discipline / LLB / BE / ACA-FCA / ACS-FCS / ACMA-FCMA / CFA.
+  - Research: Master's / 2-yr PG Diploma in Economics (incl. listed variants) / Commerce / Business Administration / Econometrics / Business Analytics / Finance (incl. listed variants) / Quantitative Techniques / Statistics / Informatics / Data Science / AI / ML / Big Data Analytics; or Master's in Mathematics + 1-yr PG Diploma in Statistics.
+  - Actuary: graduation + pass or exemption in all 7 IAI Core Principles subjects.
+  - Official Language (Rajbhasha): Master's in Hindi / Hindi Translation (English at Bachelor's), or in Sanskrit / English / Economics / Commerce (Hindi at Bachelor's), or in both English and Hindi.
+- Result-awaited candidates may apply. The offer to join is conditional on proof within the time granted.
 - A candidate may apply for at most 2 streams.
+- No attempts clause.
+- Vacancies (UR / EWS / OBC / SC / ST / PwBD): General 9 / 3 / 7 / 4 / 2 / 2; Research 1 / 0 / 0 / 1 / 0 / 0; Actuary 2 / 0 / 0 / 0 / 0 / 0; Official Language 0 / 0 / 1 / 0 / 0 / 0.
+- Not modelled (pack report): nationality; Actuary qualification (whole stream has no qualification rule, so no Actuary verdict); PG Diploma duration and AIU equivalence; Research Maths + 1-yr PG Diploma route; Official Language Bachelor's-subject condition; ESM service length/release mode; no minimum age; no attempts / % clause; PwBD disability definition; university recognition.
 
-### NABARD Grade A 2025 — notification 08 Nov 2025 (official PDF still to be verified)
-- General: bachelor's 60% (55% SC/ST/PwBD) OR PG/MBA/PGDM 55% (50%) OR CA/CS/ICWA OR PhD.
-- CA/CS streams require membership on or before 01 Nov 2025.
-- The % relaxation is stream-specific.
-- CGPA table: 6.75/6.25/5.75/5.25 → 60/55/50/45.
+### NABARD Grade A 2025 — Advt 05/Grade A/2025-26 (applications 08–30 Nov 2025)
+- Age and qualification reckoned on 01 Nov 2025. RDBS / Legal: 21–30 (DOB 02 Nov 1995 – 01 Nov 2004). Protocol & Security: 25–40 (DOB 02 Nov 1985 – 01 Nov 2000), no age relaxation of any kind.
+- Relaxations (RDBS / Legal only): SC/ST +5 only where posts are reserved; OBC +3; PwBD 10 (Gen/EWS) / 13 (OBC) / 15 (SC/ST); ESM 5; children/family of 1984 riot victims 5.
+- Qualifications by stream (relaxed % for SC/ST/PwBD only in disciplines with posts for them; PwBD on UR posts get no % relaxation):
+  - RDBS General: bachelor's 60% (55% SC/ST/PwBD) OR PG/MBA/PGDM 55% (50%) OR CA/CS/ICWA (CMA) OR PhD.
+  - RDBS CA / CS: graduation + ICAI / ICSI membership on or before 01 Nov 2025.
+  - RDBS Finance: BBA/BMS (Finance/Banking) 60% (55%) OR 2-yr full-time MBA/PGDM/MMS (Finance) 55% (50%) OR Bachelor of Financial and Investment Analysis 60% (55%) OR graduation + ICAI / ICMAI membership OR graduation + CFA / FRM.
+  - RDBS Computer/IT: engineering degree in CS / Computer Engg / IT / Electronics / Data Science / AI / ML 60% (55%) OR PG in those 55% (50%).
+  - RDBS technical disciplines (Agriculture Engg, Horticulture, Fisheries, Food Processing/Technology, Soil Science, Civil, Electrical): bachelor's 60% (55%) OR PG 55% (50%) in the discipline.
+  - RDBS Media Specialist: PG in Mass Media / Mass Communication / Journalism 55% (50% PwBD). RDBS Economics: PG in Applied Economics 55% (50% SC/PwBD).
+  - Legal: LLB 60% (aggregate of all semesters/years) OR LLM 55%.
+  - Protocol & Security: 10 years' commissioned service in the Army/Navy/Air Force (5 for PwBD).
+- % = aggregate; fractions ignored (49.99 < 50). University formula first; else CGPA table 6.75/6.25/5.75/5.25 → 60/55/50/45.
+- Result-awaited candidates are NOT eligible: results declared after 01 Nov 2025 do not count.
+- One post/discipline per candidate.
+- No attempts clause.
+- Vacancies (UR / EWS / OBC / SC / ST): RDBS General 20 / 4 / 13 / 7 / 4; CA 2 / 0 / 1 / 1 / 0; CS 1 / 0 / 1 / 0 / 0; Finance 2 / 0 / 1 / 1 / 1; Computer/IT 4 / 1 / 2 / 2 / 1; Agriculture Engg 1 / 0 / 0 / 0 / 0; Horticulture 1 / 0 / 1 / 0 / 0; Fisheries 1 / 0 / 0 / 0 / 1; Food Processing 0 / 1 / 0 / 1 / 0; Soil Science 1 / 0 / 1 / 0 / 0; Civil 0 / 0 / 0 / 1 / 1; Electrical 1 / 1 / 0 / 0 / 0; Media 1 / 0 / 0 / 0 / 0; Economics 0 / 1 / 0 / 1 / 0; Legal 2 / 0 / 0 / 0 / 0; Protocol & Security 3 / 0 / 0 / 0 / 1. PwBD: 7 posts shared across all RDBS disciplines; 0 in Legal and Protocol & Security.
+- Not modelled (pack report): nationality; PwBD applying against UR vs reserved posts; reserved categories with no posts applying as UR; membership dates; Finance MBA/PGDM mode and duration; DOEACC 'B' Level route for Computer/IT; Economics as main subject in all years; discipline named on degree; Protocol & Security armed-forces service and PwBD 5-year variant; ESM service length/release mode; PwBD sub-categories; no attempts clause.
 
-### IFSCA Grade A 2025 — blocked on the official PDF.
+### IFSCA Grade A (AM) 2025 — notice published 10 Sep 2025
+- Age and qualification reckoned on 25 Sep 2025. Age must not have exceeded 30 (born on/after 26 Sep 1995). No minimum age is stated.
+- Relaxations: SC/ST +5 and OBC +3, only where posts are reserved (no vacancy for the category = no relaxations). PwBD 10 whether or not the post is reserved; 13 (OBC) / 15 (SC/ST) only where the stream has posts for that category. ESM 5; cumulative for SC/ST/OBC who are ESM.
+- Qualifications by stream (60% in the qualifying Master's or Bachelor's; 55% for SC/ST where the stream has their posts; no relaxation for OBC/EWS/PwBD):
+  - General: Master's in Statistics / Economics / Commerce / Business Administration (Finance) / Econometrics, OR Bachelor's in IT / CS, OR Master's in Computer Applications / IT, OR B.Com + CA/CFA/CS/ICWA, OR LLB.
+  - Legal: LLB.
+  - IT: Bachelor's in IT / CS, OR Master's in Computer Applications / IT.
+- % = aggregate over the whole course. University formula first; else CGPA table (10-point): 6.75 = 60, 6.25 = 55, 5.75 = 50.
+- Result-awaited candidates may apply. The offer to join is conditional on proof within the time granted.
+- A candidate may apply for General and either Legal or IT (at most 2 streams).
+- No attempts limit and no experience requirement.
+- Vacancies (UR / EWS / OBC / SC / ST / PwBD): General 4 / 2 / 3 / 2 / 1 / 1 (category d/e); Legal 2 / 0 / 1 / 1 / 0 / 0; IT 2 / 0 / 1 / 0 / 1 / 0.
+- Not modelled (pack report): nationality; Legal-xor-IT; MBA (Finance) equivalence (IFSCA discretion); whether "no relaxations" also removes PwBD 10 years; PwBD post's disability category; ESM service length/release mode; no minimum age; OBC/EWS certificate dates; university recognition; non-10-point CGPA scales; no attempts / experience clause.
 
 ### UPSC CSE 2026 — notification 04 Feb 2026
 - Age 21–32 as on 01 Aug 2026 (born 02 Aug 1994 – 01 Aug 2005).
-- Attempts: Gen/EWS 6, OBC 9, SC/ST unlimited, PwBD 9 (Gen/EWS/OBC).
-- Final-year candidates may apply, but proof is due with the Mains application.
-- Category-wise PwBD upper age limits must be taken from the official PDF.
+- Relaxations (no reserved-post condition): SC/ST +5, OBC +3, ESM +5, Defence personnel disabled in operations +3, PwBD 10 (Gen/EWS) / 13 (OBC) / 15 (SC/ST) (PwBD 10 is cumulative with the category relaxation under Note-I).
+- Qualification: a graduate degree; no discipline or % requirement.
+- Final-year candidates may apply; proof is due from those declared qualified for the Interview/Personality Test.
+- Attempts: Gen/EWS 6, OBC 9, SC/ST unlimited, PwBD 9 (Gen/EWS/OBC), SC/ST PwBD unlimited.
+- Vacancies: about 933, including 33 for PwBD; no category-wise split published.
+- Not modelled (pack report): nationality (differs by service); serving IAS/IFS/IPS restrictions; physical/medical standards; ESM definition (pension, own request); PwBD medical standards for allotted services; equivalence / MBBS internship cases; Rule 12 attempts restriction; category-wise vacancies.
 
-### SSC CGL 2025 — notification 09 Jun 2025
-- Age as on 01 Aug 2025, post-wise (18–27 / 20–30 / 18–30 / up to 32).
-- Relaxations: OBC 3, SC/ST 5, PwBD 10/13/15. ESM: 3 years after deducting military service.
-- Final-year candidates may apply but must hold the essential qualification by 01 Aug 2025.
-- JSO: 60% in Class 12 Maths OR Statistics in graduation.
+### SSC CGL 2026 — notice F. No. HQ-C11018/1/2026-C-1 (21 May 2026)
+- Age as on 01 Aug 2026, post-wise: 18–27 (Auditor, Accountant / Jr Accountant, Postal/Sorting Assistant, SSA/UDC, Senior Admin Assistant MES, Tax Assistant, SI CBN); 20–30 (ASO CSS / Railways / MEA / AFHQ, SI CBI); 18–32 (JSO); 18–30 (all other posts).
+- Relaxations (no reserved-post condition): OBC 3, SC/ST 5, PwBD 10/13/15. ESM: 3 years after deducting military service. Defence personnel disabled in operations 3 (SC/ST 8).
+- Qualification: a Bachelor's degree for all posts. JSO: 60% in Class 12 Maths OR Statistics in graduation. Statistical Investigator: graduation with Statistics / Mathematics / Economics / Demography / Population Studies / Operation Research / IT / CS / Computer Engg / Computer Applications / Data Science / AI.
+- Final-year candidates may apply but must hold the essential qualification by 01 Aug 2026.
+- Vacancies: about 12,256; post-wise and category-wise numbers to be published later.
+- Not modelled (pack report): nationality; male-only BRO vacancies; Group C absolute ceilings for central government employees and widows/divorced women; ESM status rules; AAO/AAccO State-language proficiency; JSO Class 12 Maths 60% limb; AAO/AAccO desirable qualifications; physical/medical standards; post- and category-wise vacancies; ODL/DEB and equivalence certificates.
 
 ### SIDBI Grade A & B — Advt No. 8/Grade 'A' and 'B'/2026-27 dated 21 Nov 2026 (reference case; not core 7)
 - Age reckoned on 21 Nov 2026; qualification and experience reckoned on 11 Dec 2026.
@@ -206,3 +263,30 @@ be one day earlier than the window arithmetic alone would allow — never later.
 birth or no `age_as_on`, both are null. Too old already: `eligible_until` is null.
 
 The shared calculator fixture (≥15 cases) must contain at least the five marks/cgpa rows above.
+
+## 6. ELIG-SCHEMA-2 worked fixtures (D16–D29)
+
+All values are synthetic; tests: `app/backend/tests/exam_eligibility/test_elig_schema_2.py`
+(branches), `test_elig_schema_2_contracts.py` (golden, migration, linter, API) and
+`app/supabase/tests/regression_322_elig_schema_2.sql`. Synthetic packs, one per new type:
+`app/backend/tests/fixtures/eligibility_packs/schema2/`.
+
+| Fixture | Setup | Expected |
+|---|---|---|
+| nda_2027_style_synthetic | cycle-wide: DOB window 02 Jul 2008 – 01 Jul 2011 as on 01 Jul 2027, `gender` male, `marital_status {required: unmarried, until: training_completion}`; Army stream: 12th; Air Force stream: 12th + `subject_requirement {level: class_12, all_of: [physics, mathematics]}` (Para 3(c)(ii)). Unmarried male, DOB 2009-05-01, Class 12 passed, no subjects recorded | Army `eligible`. Air Force `conditional`, missing `subjects`, reason "Add your Class 12 subjects: requires Physics and Mathematics in Class 12 (Para 3(c)(ii))." The same aspirant married → `not_eligible`. |
+| ssc_gd_style_synthetic | DOB window 02 Jan 2003 – 01 Jan 2008; 10th; `domicile {mode: vacancy_by_domicile}` (Para 6); `reserved_posts` with `region` BR (2062 posts) and UP; `physical_standard {stage: PST}` men 170 cm, chest 80 (+5) (Para 11). Male, Bihar domicile, DOB 2005-03-03, 10th 61%, no measurements | `eligible`; explanation "You compete for Bihar vacancies: 2062 posts (Para 6). Keep your domicile certificate ready."; advisory "Height measured at PST: 170 cm, chest 80 cm (+5 cm expanded) (men) (Para 11)."; no warning, nothing missing. With height 165 entered: still `eligible`, plus a blocking warning "Below the published physical standard (min_height_cm 170, yours 165 …)". |
+| mpsc_style_synthetic | DOB window 02 Jan 1988 – 01 Jan 2007; graduation; `category_scheme {scheme: state, state_code: MH, non_domicile_category: open}`; OBC +5; `language_requirement {marathi, read_write_speak}` (Para 5.4). OBC (state category obc), Karnataka domicile, DOB 1995-06-01, graduate, no languages | `conditional`, missing `languages`, reason "Requires: Must read, write and speak Marathi (Para 5.4)."; explanation says the aspirant is not domiciled in Maharashtra and is treated as Open. DOB 1986-06-01 → `not_eligible` (no OBC relaxation as Open); the same with MH domicile → `conditional` (relaxation applies, Marathi still missing). |
+| d16_marital | unmarried men only, until training | unmarried → pass; married → `not_eligible`; not entered → `conditional` (`marital_status`); a woman → rule does not apply |
+| d17_subjects_any_of_marks | graduation any_of [economics, statistics], 50% in subjects | statistics → `conditional` (`subject_marks`); history only → `not_eligible` |
+| d18_category_row | rows: general 170, ST 162.5, women 157 | ST man 163 cm → meets the 162.5 row, no warning |
+| d19_required | `domicile {required, states: [MH]}` | Maharashtra / MH / `aspirant_location.state` MH → pass; Karnataka → `not_eligible`; none → `conditional` (`domicile_state`) |
+| d20_state_category | MH scheme, NT(B) +5; DOB needing ≥ 4 years | domiciled NT(B) → `eligible`; state category not entered → `conditional` (`state_category`); domicile not entered → `conditional` (`domicile_state`); an explicit central scheme gives the same verdict as no scheme |
+| d22_nationality | allowed [indian_citizen, nepal, bhutan] | legacy "Indian" → pass; nepal → pass + certificate advisory; pio_migrated → `not_eligible`; none → `conditional` |
+| d23_pwbd | PwBD +10, suitable [OA, OL, LV]; DOB needing the relaxation | "one leg" → `eligible`; HH → `not_eligible`; none → `conditional` (`pwd_type`) |
+| d24_esm | ESM +5, min 5 years, release completed_term / medical | 6 yrs completed_term → `eligible`; own_request or 3 yrs → `not_eligible`; none → `conditional` (`esm_service_details`) |
+| d25_exclusive | `application_limit {max_streams: 2, exclusive_groups: [[depr, dsim]]}` | `eligible`; "Apply for only one of: DEPR, DSIM." |
+| d26_cancel | cycle-wide OBC +3, PwBD +10; Legal stream `age_relaxation_policy {none: true}` | OBC, DOB 1996-01-01: `eligible` elsewhere, `not_eligible` in Legal with "No age relaxation applies to Legal." |
+| d27_duration | qc leaf graduation, min_duration_years 4 | 4 yrs → pass; 3 → fail; not entered → missing |
+| d28_cross_record | AND [discipline Mathematics, discipline Statistics], cross_record | M.Sc. Mathematics + PG Diploma Statistics → pass (fails without the flag) |
+| d29_normalise | CGPA 2.703/4, table 6.755 → 60 | without the flag 6.7575 → pass; with `normalise_to_10` 6.75 → fail |
+| ten_plus_iti_or_nac | AND [10th, OR [certification ITI, certification NAC]] | 10th + NAC → pass; 10th alone → fail |

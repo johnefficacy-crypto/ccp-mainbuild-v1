@@ -14,6 +14,10 @@ Checks, each with a stable ``code``:
   cycle_only_on_baseline         a migration-315 rule type on the baseline layer
   baseline_age_rule              baseline ``age_min`` / ``age_max`` (age is cycle-only)
   duplicate_rule_identity        two rules the database's unique keys would refuse
+  rule_placement                 a cycle-wide-only rule on a stream (category_scheme) or
+                                 a per-stream-only rule without one (age_relaxation_policy)
+  category_not_in_scheme         an age_relaxation / reserved_posts / physical_standard
+                                 category code outside the cycle's category_scheme (D20)
   source_path_invalid            a source path that leaves the repository
   manifest_missing / manifest_invalid / manifest_mismatch
   text_missing / page_count_mismatch
@@ -41,6 +45,7 @@ from typing import Any, Iterable
 from pydantic import ValidationError
 
 from app.exam_eligibility.packs.models import Manifest, Pack, PackRule
+from app.exam_eligibility.value_json import rule_discriminator, scheme_errors, scope_errors
 from app.exam_eligibility.packs.text import (
     MAX_QUOTE_WORDS,
     MIN_QUOTE_WORDS,
@@ -155,8 +160,11 @@ def rule_identity(rule: PackRule) -> tuple:
     if rule.layer == "cycle" and rule.rule_type == "age_relaxation":
         v = rule.value_json or {}
         return ("cycle", rule.stream_key, "age_relaxation", v.get("kind"), v.get("category"),
-                v.get("qualification"), v.get("label"))
-    return (rule.layer, rule.stream_key, rule.scope, rule.rule_type)
+                v.get("qualification"), v.get("label"), v.get("region"))
+    # Migration 322: the discriminator (reserved_posts region, a standard's
+    # stage, a language, a subject level) is part of a cycle rule's identity.
+    disc = rule_discriminator(rule.rule_type, rule.value_json) if rule.layer == "cycle" else ""
+    return (rule.layer, rule.stream_key, rule.scope, rule.rule_type, disc)
 
 
 def _schema_errors(exc: ValidationError) -> list[dict[str, str]]:
@@ -232,6 +240,18 @@ def lint_pack(
                                  "category, qualification and label)"))
         else:
             identities[identity] = rule.key
+
+    # ── ELIG-SCHEMA-2: placement and category scheme ───────────────────────
+    cycle_rules = []
+    for i, rule in enumerate(pack.rules):
+        if rule.layer != "cycle":
+            continue
+        for err in scope_errors(rule.rule_type, rule.scope, cycle_wide=rule.stream_key is None):
+            if err["path"] != "scope":  # the shape check reports scope
+                errors.append(_issue("rule_placement", f"rules.{i}.stream_key", err["message"]))
+        cycle_rules.append({"rule_type": rule.rule_type, "value_json": rule.value_json, "index": i})
+    for err in scheme_errors(cycle_rules):
+        errors.append(_issue("category_not_in_scheme", f"rules.{err['index']}.{err['path']}", err["message"]))
 
     for i, clause in enumerate(pack.not_modelled):
         if not clause.reason.strip():

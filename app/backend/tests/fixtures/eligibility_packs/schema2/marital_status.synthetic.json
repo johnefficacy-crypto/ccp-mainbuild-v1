@@ -1,0 +1,92 @@
+{
+  "pack_version": 1,
+  "exam_slug": "rbi-grade-b",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "RBI Grade B 2026",
+    "expected_notification_date": "2026-04-29"
+  },
+  "source": {
+    "manifest_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.manifest.json",
+    "text_path": "app/backend/tests/fixtures/eligibility_packs/rbi-grade-b-2026.txt",
+    "title": "RBI Grade B 2026 notification (fixture)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "availability": "offered",
+      "vacancy_count": 40,
+      "create_if_missing": null
+    },
+    {
+      "stream_key": "depr",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DEPR",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "dsim",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "DSIM",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob-window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-04-02",
+        "born_on_or_before": "2005-04-01",
+        "age_as_on": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "3(I)",
+      "explainer": "You must be born between 2 April 1996 and 1 April 2005.",
+      "worked_example": "Born 15 August 1998: inside the window."
+    },
+    {
+      "key": "marital",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "applies_to_genders": [
+          "male"
+        ],
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "must have been born not earlier than 2nd April 1996 and not later than 1st April 2005",
+      "clause_ref": "Synthetic clause",
+      "explainer": "Synthetic marital_status rule for the linter tests (ELIG-SCHEMA-2).",
+      "worked_example": null
+    }
+  ],
+  "not_modelled": [],
+  "authoring": {
+    "authored_by": "ELIG-SCHEMA-2 synthetic fixture",
+    "authored_at": "2026-12-05"
+  }
+}

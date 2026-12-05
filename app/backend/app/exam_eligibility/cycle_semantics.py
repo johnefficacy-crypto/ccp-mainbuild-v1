@@ -34,11 +34,13 @@ from typing import Any, Iterable, Mapping
 
 from app.eligibility import experience as exp_mod
 from app.eligibility.marks import fmt, to_decimal
+from app.exam_eligibility import schema2
+from app.exam_eligibility.value_json import SCHEMA_2_RULE_TYPES, rule_discriminator
 
 SEMANTIC_RULE_TYPES = frozenset({
     "dob_window", "age_relaxation", "reserved_posts", "marks_policy", "qualification_as_on",
     "result_awaited_policy", "experience_requirement", "application_limit",
-})
+}) | SCHEMA_2_RULE_TYPES
 QUALIFICATION_RULE_TYPES = frozenset({
     "education_min_level", "discipline", "min_percentage", "certification",
     "qualification_combination",
@@ -107,6 +109,10 @@ def _norm(value: Any) -> str | None:
 
 
 def user_category(profile: Mapping[str, Any]) -> str | None:
+    # ELIG-SCHEMA-2 D20: under a state category scheme the category was
+    # resolved once per cycle (schema2.resolve_scheme); None = not known.
+    if "_scheme_category" in profile:
+        return profile["_scheme_category"]
     cat = _norm(profile.get("category"))
     if cat is None:
         return None
@@ -129,21 +135,33 @@ def _value(rule: Mapping[str, Any] | None) -> dict[str, Any]:
 
 def _relaxation_key(rule: Mapping[str, Any]) -> tuple:
     v = _value(rule)
-    return (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+    key: tuple = (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
+    # Migration 322: a regional relaxation is its own rule.
+    return key + (v["region"],) if v.get("region") is not None else key
 
 
 def merge_cycle_rules(
     cycle_wide: Iterable[Mapping[str, Any]], stream_rules: Iterable[Mapping[str, Any]]
 ) -> list[dict[str, Any]]:
-    """Cycle-wide rows merged with one stream's rows (stream overrides)."""
+    """Cycle-wide rows merged with one stream's rows (stream overrides).
+
+    ELIG-SCHEMA-2: rows of one type that differ by their discriminator (a
+    reserved_posts region, a standard's stage, a language, a subject level)
+    are separate rules; a stream's ``age_relaxation_policy {none: true}``
+    drops every cycle-wide age relaxation for that stream (D26).
+    """
     def key(r: Mapping[str, Any]) -> tuple:
         if r.get("rule_type") == "age_relaxation":
             return ("age_relaxation",) + _relaxation_key(r)
-        return (r.get("rule_type"), r.get("scope"))
+        disc = rule_discriminator(r.get("rule_type"), r.get("value_json"))
+        return (r.get("rule_type"), r.get("scope"), disc) if disc else (r.get("rule_type"), r.get("scope"))
 
     stream_rules = [dict(r) for r in stream_rules]
     override = {key(r) for r in stream_rules}
-    merged = [dict(r) for r in cycle_wide if key(r) not in override]
+    no_relaxation = any(r.get("rule_type") == "age_relaxation_policy" and _value(r).get("none") is True
+                        for r in stream_rules)
+    merged = [dict(r) for r in cycle_wide if key(r) not in override
+              and not (no_relaxation and r.get("rule_type") == "age_relaxation")]
     merged.extend(stream_rules)
     return merged
 
@@ -230,8 +248,12 @@ def _relaxation(
     cat = user_category(profile)
     pwbd = is_pwbd(profile)
     esm = bool(profile.get("ex_serviceman"))
-    reserved = _value(_one(rules, "reserved_posts")) or None
+    # ELIG-SCHEMA-2 D19: the aspirant's own state's vacancy row when the
+    # cycle publishes them per state.
+    reserved_rule, reserved_needs_domicile = schema2.reserved_row(rules, profile)
+    reserved = _value(reserved_rule) or None
     relaxations = [_value(r) for r in rules if r.get("rule_type") == "age_relaxation"]
+    relaxations, regional_needs_domicile = schema2.regional_relaxations(relaxations, profile)
     # ELIG-UI-1: the same decisions, itemised for display. ``items`` never feeds
     # the verdict; each entry names the rule row it came from.
     origin = {id(_value(r)): r for r in rules if r.get("rule_type") == "age_relaxation"}
@@ -244,7 +266,7 @@ def _relaxation(
 
     notes: list[str] = [window_text]
     unresolved: list[str] = []
-    missing: list[str] = []
+    missing: list[str] = ["domicile_state"] if regional_needs_domicile else []
     conditional_notes: list[str] = []
     facts: list[str] = []
     where = stream_name or "this exam"
@@ -263,6 +285,11 @@ def _relaxation(
             elif "" not in facts:
                 facts.append("")
             return True
+        if n is None and reserved_needs_domicile:
+            missing.append("domicile_state")
+            item(row, label, None, f"This cycle's reserved posts are per state: add your domicile state "
+                                   f"to confirm the {label} relaxation.")
+            return None
         if n is None:
             unresolved.append(f"The vacancy table for {label} posts isn't published, so the "
                               f"{label} relaxation can't be confirmed.")
@@ -278,16 +305,28 @@ def _relaxation(
     r_cat = 0
     category_rows = [r for r in relaxations if r.get("kind") == "category"]
     if cat is None and category_rows:
-        missing.append("category")
+        missing.extend(profile.get("_scheme_missing") or ["category"])
     cat_row = next((r for r in category_rows if r.get("category") == cat), None)
     if cat_row is not None:
-        label = _CATEGORY_LABEL.get(cat, cat.upper())
+        label = _CATEGORY_LABEL.get(cat) or schema2.category_label(cat)
         if reservation_ok(cat_row, cat, label):
             r_cat = int(cat_row.get("years") or 0)
             notes.append(f"{label} age relaxation of {r_cat} years applied.")
             item(cat_row, label, True, notes[-1], r_cat)
 
     r_base = r_cat
+    suitability = schema2.pwbd_suitability(rules, profile) if pwbd else None
+    if suitability is not None and any(r.get("kind") == "pwbd" for r in relaxations):
+        # ELIG-SCHEMA-2 D23: only the disabilities identified as suitable.
+        result, text = suitability
+        if result == "missing":
+            missing.append("pwd_type")
+        elif result == "fail":
+            notes.append(text)
+        if result != "pass":
+            pw_row = next((r for r in relaxations if r.get("kind") == "pwbd"), None)
+            item(pw_row, "PwBD", None if result == "missing" else False, text)
+            pwbd = False
     if pwbd:
         pw_rows = [r for r in relaxations if r.get("kind") == "pwbd"]
         pw_row = next((r for r in pw_rows if r.get("category") == cat), None) or next(
@@ -306,6 +345,15 @@ def _relaxation(
         esm_rows = [r for r in relaxations if r.get("kind") == "ex_serviceman"]
         esm_row = next((r for r in esm_rows if r.get("category") == cat), None) or next(
             (r for r in esm_rows if r.get("category") is None), None)
+        detail = schema2.esm_detail(esm_row, profile) if esm_row is not None else None
+        if detail is not None and detail[0] != "pass":
+            # ELIG-SCHEMA-2 D24: service length / mode of release.
+            if detail[0] == "missing":
+                missing.append("esm_service_details")
+            else:
+                notes.append(detail[1])
+            item(esm_row, "Ex-servicemen", None if detail[0] == "missing" else False, detail[1])
+            esm_row = None
         if esm_row is not None:
             if esm_row.get("method") == "service_deduction":
                 conditional_notes.append(
@@ -790,6 +838,10 @@ def evaluate_cycle_stream(
     from app.exam_eligibility import evaluator as ev
 
     semantic, legacy = split_rules(cycle_rules, baseline_rules)
+    # ELIG-SCHEMA-2 D20: the category scheme, resolved once for this cycle,
+    # before age relaxation and reserved posts.
+    scheme = schema2.resolve_scheme(semantic, profile)
+    scheme_profile = schema2.with_scheme(profile, scheme)
 
     marks_policy = _value(_one(semantic, "marks_policy")) or None
     as_on = _as_date(_value(_one(semantic, "qualification_as_on")).get("date"))
@@ -859,7 +911,7 @@ def evaluate_cycle_stream(
                         ["result_declared_date"], res.get("explanations"))
         components.append(res)
 
-    age = evaluate_age(semantic, profile, basis=basis, cycle=cycle, stream_name=stream_name)
+    age = evaluate_age(semantic, scheme_profile, basis=basis, cycle=cycle, stream_name=stream_name)
     dates = {"eligible_until": (age or {}).get("eligible_until"),
              "eligible_from": (age or {}).get("eligible_from")}
     if age is not None:
@@ -875,10 +927,15 @@ def evaluate_cycle_stream(
     if limit.get("max_posts"):
         explanations.append(f"You may apply for at most {limit['max_posts']} post(s).")
 
+    extra = schema2.evaluate(semantic, profile, scheme=scheme, stream_name=stream_name)
+    components.extend(extra["components"])
+    explanations.extend(extra["explanations"])
+    warns = {"warnings": extra["warnings"]} if extra["warnings"] else {}
+
     statuses = [c["status"] for c in components if c.get("status")]
     if not statuses:
         return {"status": "unknown", "reasons": [], "missing_fields": [],
-                "explanations": explanations, "advantages": advantages, **dates}
+                "explanations": explanations, "advantages": advantages, **dates, **warns}
     final = next(s for s in _STATUS_ORDER if s in statuses)
     reasons: list[str] = []
     missing: set[str] = set()
@@ -894,5 +951,6 @@ def evaluate_cycle_stream(
         "explanations": explanations,
         "advantages": advantages,
         **dates,
+        **warns,
     }
     return require_qualification(out, legacy) if stream_scoped else out

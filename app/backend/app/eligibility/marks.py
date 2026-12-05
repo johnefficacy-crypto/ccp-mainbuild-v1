@@ -205,9 +205,16 @@ def meets_min_percentage(
     if source == SOURCE_UNCONVERTED:
         threshold = _equivalence_threshold(marks_policy, required)
         norm = normalised_cgpa(record)
+        truncated = bool(marks_policy and marks_policy.get("normalise_to_10") is True)
+        if truncated and norm is not None:
+            # ELIG-SCHEMA-2 D29: the notification converts other scales to 10
+            # (cgpa × 10 / scale), truncated like every other figure (D3).
+            norm = truncate2(norm).normalize()
         if threshold is not None and norm is not None:
             scale = _scale(record)
-            scale_note = "" if scale == 10 else f" (normalised from {record.get('cgpa')}/{scale})"
+            scale_note = "" if scale == 10 else (
+                f" (normalised from {record.get('cgpa')}/{scale}"
+                + (", truncated to two decimals as the notification requires)" if truncated else ")"))
             if norm >= threshold:
                 return {
                     "result": "pass", "pct": None, "source": source, "needs": None,

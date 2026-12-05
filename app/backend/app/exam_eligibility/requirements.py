@@ -57,6 +57,16 @@ _PROMPT = {
     "experience_details": "Add the type, level, organisation and dates of your experience.",
     "nationality": "Add your nationality.",
     "gender": "Add your gender.",
+    # ELIG-SCHEMA-2 (migration 322).
+    "marital_status": "Add your marital status.",
+    "subjects": "Add the subjects you studied.",
+    "subject_marks": "Check your subject-wise marks on your marksheet.",
+    "domicile_state": "Add your state of domicile.",
+    "state_category": "Add your state reservation category.",
+    "languages": "Add the languages you read, write and speak.",
+    "nationality_status": "Add your nationality status.",
+    "pwd_type": "Add your type of disability.",
+    "esm_service_details": "Add your years of service and how you were released.",
 }
 
 
@@ -469,7 +479,8 @@ def _int(value: Any) -> int | None:
 
 
 def _posts(ctx: _Ctx, semantic: list[dict[str, Any]], profile: Mapping[str, Any]) -> dict[str, Any] | None:
-    rule = cs._one(semantic, "reserved_posts")  # noqa: SLF001
+    # ELIG-SCHEMA-2 D19: the aspirant's own state's row when posts are per state.
+    rule, _ = cs.schema2.reserved_row(semantic, profile)
     if rule is None:
         return None
     reserved = cs._value(rule)  # noqa: SLF001
@@ -654,6 +665,7 @@ def build_requirements(data: Mapping[str, Any], profile: Mapping[str, Any],
             "advantages": list(verdict.get("advantages") or []),
             "eligible_until": verdict.get("eligible_until"),
             "eligible_from": verdict.get("eligible_from"),
+            **({"warnings": list(verdict["warnings"])} if verdict.get("warnings") else {}),
         },
         **sections,
         "missing_inputs": missing_inputs,

@@ -23,6 +23,8 @@ from datetime import date, datetime
 from typing import Any, Iterable, Mapping
 from zoneinfo import ZoneInfo
 
+from app.exam_eligibility.value_json import rule_discriminator
+
 CURRENT_CYCLE_STATUSES: tuple[str, ...] = ("expected", "open", "active")
 FALLBACK_CYCLE_STATUS = "completed"
 #: Every status a governing (or previous, for the changed-rule flags) cycle may have.
@@ -183,10 +185,16 @@ def rule_identity(rule: Mapping[str, Any]) -> tuple:
     category, qualification and label."""
     stream = str(rule["stream_id"]) if rule.get("stream_id") else None
     key: tuple = (stream, rule.get("scope"), rule.get("rule_type"))
+    v = rule.get("value_json") if isinstance(rule.get("value_json"), dict) else {}
     if rule.get("rule_type") == "age_relaxation":
-        v = rule.get("value_json") if isinstance(rule.get("value_json"), dict) else {}
         key += (v.get("kind"), v.get("category"), v.get("qualification"), v.get("label"))
-    return key
+        if v.get("region") is not None:  # migration 322
+            key += (v["region"],)
+        return key
+    # Migration 322: per-region posts, per-stage standards, per-language and
+    # per-level requirements are separate rules.
+    disc = rule_discriminator(rule.get("rule_type"), v)
+    return key + (disc,) if disc else key
 
 
 def _canonical(value: Any) -> str:
