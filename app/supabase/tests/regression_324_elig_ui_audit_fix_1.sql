@@ -1,7 +1,7 @@
--- regression_323_elig_ui_audit_fix_1.sql
+-- regression_324_elig_ui_audit_fix_1.sql
 --
--- Behavioural PostgreSQL regression for migration 323 (ELIG-UI-AUDIT-FIX-1).
--- Assumes migrations up to and including 323 are applied. One rolled-back
+-- Behavioural PostgreSQL regression for migration 324 (ELIG-UI-AUDIT-FIX-1).
+-- Assumes migrations up to and including 324 are applied. One rolled-back
 -- transaction.
 --
 -- Proves:
@@ -12,7 +12,7 @@
 --      codes / disability codes and restores sub_category / pwd_type.
 --   4. No policy on aspirant_reservations names the new columns (SEC-FIX-1).
 --
--- Usage:  psql "$DATABASE_URL" -f regression_323_elig_ui_audit_fix_1.sql
+-- Usage:  psql "$DATABASE_URL" -f regression_324_elig_ui_audit_fix_1.sql
 -- Expected: PASS notices, no errors.
 
 \set ON_ERROR_STOP on

@@ -1,4 +1,4 @@
--- Migration 323: ELIG-UI-AUDIT-FIX-1 — stop sharing aspirant_reservations columns.
+-- Migration 324: ELIG-UI-AUDIT-FIX-1 — stop sharing aspirant_reservations columns.
 --
 -- Migration 322 let two columns carry two meanings each:
 --   * sub_category: the central OBC sub-category (ncl / creamy_layer) AND, under
@@ -70,10 +70,10 @@ update public.aspirant_reservations
 -- ── S3. Comments ────────────────────────────────────────────────────────────
 comment on column public.aspirant_reservations.sub_category is
   'Central OBC sub-category only: ncl / creamy_layer (ELIG-UI-1). The state reservation '
-  'category lives in state_category (migration 323).';
+  'category lives in state_category (migration 324).';
 comment on column public.aspirant_reservations.pwd_type is
   'PwBD status as chosen on the profile (none / orthopedic / visual / …). The RPwD Act '
-  'disability type lives in pwbd_disability_type (migration 323).';
+  'disability type lives in pwbd_disability_type (migration 324).';
 comment on column public.aspirant_reservations.state_category is
   'ELIG-SCHEMA-2 D20. The aspirant''s category under a state reservation scheme '
   '(vj_a, nt_b, sebc, open …). Read only when the cycle''s category_scheme is that state''s.';
@@ -87,11 +87,11 @@ BEGIN
   IF EXISTS (SELECT 1 FROM public.aspirant_reservations
               WHERE sub_category IS NOT NULL AND sub_category NOT IN ('ncl', 'creamy_layer')
                 AND sub_category ~ '^[a-z][a-z0-9_]{0,23}$') THEN
-    RAISE EXCEPTION 'migration 323: a state category is still stored in sub_category';
+    RAISE EXCEPTION 'migration 324: a state category is still stored in sub_category';
   END IF;
   IF EXISTS (SELECT 1 FROM public.aspirant_reservations
               WHERE pwd_type = any(public._elig_pwbd_codes())) THEN
-    RAISE EXCEPTION 'migration 323: a disability code is still stored in pwd_type';
+    RAISE EXCEPTION 'migration 324: a disability code is still stored in pwd_type';
   END IF;
 END $$;
 

@@ -1,6 +1,6 @@
 """ELIG-UI-AUDIT (+ FIX-1) — the profile endpoints behind the "Eligibility
 details" section: domicile and state category on /eligibility-details, the
-controlled lists on /eligibility-options, and the migration-323 columns
+controlled lists on /eligibility-options, and the migration-324 columns
 (state_category, pwbd_disability_type) that stop sharing sub_category / pwd_type."""
 from __future__ import annotations
 
@@ -124,7 +124,7 @@ def test_course_duration_and_cross_record_notes():
     assert "notes" not in public_rules._shape({**plain, "id": "p"}, {}, None)
 
 
-# ── FIX-1: migration 323 columns ────────────────────────────────────────────
+# ── FIX-1: migration 324 columns ────────────────────────────────────────────
 
 _CYCLE = {"notification_date": "2026-12-01", "status": "open", "reviewer_status": "verified",
           "cutoff_date": "2026-08-01"}

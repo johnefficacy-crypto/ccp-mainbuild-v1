@@ -948,7 +948,7 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
         reservations_payload["pwd_type"] = pwbd_status
         reservations_payload["is_pwd"] = is_pwd
         if not is_pwd:
-            # Not PwBD: no disability type is kept (migration 323 column).
+            # Not PwBD: no disability type is kept (migration 324 column).
             reservations_payload["pwbd_disability_type"] = None
     if patch.get("ex_serviceman") is not None:
         reservations_payload["is_ex_serviceman"] = patch.get("ex_serviceman")
@@ -1338,7 +1338,7 @@ class EligibilityDetailsIn(BaseModel):
 #: PUT /me); never a state reservation category.
 _CENTRAL_SUB_CATEGORIES = ("ncl", "creamy_layer")
 _DETAIL_PROFILE_FIELDS = ("marital_status", "nationality_status")
-#: API field → aspirant_reservations column. Migration 323 gave the D20 state
+#: API field → aspirant_reservations column. Migration 324 gave the D20 state
 #: category and the D23 disability type their own columns, so sub_category and
 #: pwd_type keep their PUT /me meanings (OBC sub-category, PwBD status).
 _DETAIL_RESERVATION_COLUMNS = {
