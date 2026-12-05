@@ -10,7 +10,7 @@ The seven ELIG-PACK-1 reports list clauses the engine could not hold: marital st
   - Changed shapes: `reserved_posts.region`; `age_relaxation` `region`, `min_service_years` and `release_modes`; `application_limit.exclusive_groups`; `marks_policy.normalise_to_10`; qc `min_duration_years` and `cross_record`.
   - Unique indexes rebuilt with a per-type discriminator and the relaxation `region`.
   - Profile columns: `profiles.marital_status` and `nationality_status`; `aspirant_education.subjects` and `duration_years`; `aspirant_reservations.esm_service_years` and `esm_release_mode`.
-  - New tables `aspirant_physical` and `aspirant_languages`. Each has RLS on, an owner-only read policy and no client write (SEC-FIX-1). The migration self-checks this.
+  - New tables `aspirant_physical` and `aspirant_languages`. Each has RLS on, no policy and no privilege for anon or authenticated, so there is no client access at all (SEC-FIX-1); service_role keeps full access, and reads go through the GET endpoints. The migration self-checks this.
 - [x] **L2.** Pydantic mirrors for every new and changed shape, plus `scope_errors` and `scheme_errors` (cross-row category-code check). 87 new parity cases in `value_json_cases.json`, with `valid` captured from SQL.
 - [x] **L3, evaluator (`schema2.py`, `cycle_semantics.py`, `evaluator.py`, `marks.py`).**
   - The new profile fields load with one query per table; the four reads run concurrently.
@@ -31,7 +31,7 @@ The seven ELIG-PACK-1 reports list clauses the engine could not hold: marital st
 ## Remaining Work / Intentionally Deferred
 - Migration 322 has not been applied to the live database. Operator application and validation are pending. No live proof is claimed.
 - Frontend (ELIG-UI-AUDIT) must add the profile inputs listed under UI States Covered. `marksMath.js` does not yet apply D29 truncation.
-- The existing aspirant_* tables run live with RLS on and no policies (LPC-1). The two new tables follow the SEC-FIX-1 owner-only read rule as specified, so they differ from those tables by one read policy.
+- The two new tables follow the SEC-FIX-1 house rule: no client access at all (no policy, all privileges revoked from anon and authenticated). The existing aspirant_* tables run live with RLS on and no policies (LPC-1).
 - NABARD can later replace its duplicated per-stream relaxations with cycle-wide rows plus `age_relaxation_policy`. The pack is not changed here.
 - Out of scope: AIU/DEB recognition, curriculum share, certificate dates, service-membership bars and discretionary equivalence.
 - `regression_315_elig_1.sql` stops at its §5 privilege check. That check names the six-argument review function that migration 318 replaced. This failure predates this PR (identical on a 321 replay).
@@ -79,7 +79,7 @@ None. No frontend change, and the verdicts of existing packs are unchanged.
 
 ## Manual Test Checklist
 - [ ] Apply migration 322 to a staging database and run `regression_322_elig_schema_2.sql`.
-- [ ] `PUT /api/profile/physical` as an aspirant, then confirm a direct client insert into `aspirant_physical` is refused.
+- [ ] `PUT` then `GET /api/profile/physical` as an aspirant; confirm a direct client select or insert on `aspirant_physical` is refused.
 
 ## Commands Run
 - `python -m pytest -q -p no:cacheprovider tests/exam_eligibility/test_elig_schema_2.py tests/exam_eligibility/test_elig_schema_2_contracts.py` → 106 passed. Covers:
@@ -92,7 +92,7 @@ None. No frontend change, and the verdicts of existing packs are unchanged.
   - the profile endpoints.
 - `python -m pytest -q -p no:cacheprovider tests` (backend, full) → 9872 passed, 289 skipped, 0 failed (106 new; the CYC-1 trust-guard tests in `tests/exam_intelligence/test_cycle_bulk_import.py` pass). The golden snapshot is byte-identical.
 - `replay.sh` (fresh PostgreSQL 16, migrations 1–322), then:
-  - `regression_322_elig_schema_2.sql` → 236 PASS, ALL RG322 CHECKS COMPLETE;
+  - `regression_322_elig_schema_2.sql` → 235 PASS, ALL RG322 CHECKS COMPLETE;
   - `regression_318_elig_3.sql` → complete;
   - `regression_320_elig_extract_1.sql` → complete.
 - `PR_BODY_FILE=workbench/reports/ELIG-SCHEMA-2_pr_body.md node scripts/validate-pr-body.js`

@@ -73,11 +73,10 @@ def test_placement_is_enforced_in_sql():
 def test_new_aspirant_tables_follow_sec_fix_1():
     for table in ("aspirant_physical", "aspirant_languages"):
         assert f"alter table public.{table} enable row level security;" in SQL
-        assert f"create policy {table}_owner_select on public.{table}\n  for select to authenticated " \
-               f"using (user_id = auth.uid());" in SQL
-        assert f"revoke insert, update, delete, truncate on public.{table} from anon, authenticated;" in SQL
-        assert f"revoke all on public.{table} from anon;" in SQL
-        assert not re.search(rf"create policy \w+ on public\.{table}\s+for (insert|update|delete|all)", SQL)
+        assert f"revoke all on public.{table} from anon, authenticated;" in SQL
+        assert f"grant all on public.{table} to service_role;" in SQL
+        assert not re.search(rf"create policy \w+ on public\.{table}\b", SQL)
+        assert not re.search(rf"grant [^;]* on public\.{table} to [^;]*(anon|authenticated)", SQL)
 
 
 def test_no_health_detail_beyond_the_measurement_columns():

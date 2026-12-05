@@ -1268,7 +1268,8 @@ async def delete_education(edu_id: str, user: dict = Depends(get_current_user)):
 
 # ── ELIG-SCHEMA-2 L6: the profile facts the new rule types read ─────────────
 # Validation mirrors migration 322's CHECKs. Aspirant data is written only
-# here, on the service role (SEC-FIX-1); clients can read their own rows.
+# here, on the service role (SEC-FIX-1); aspirant_physical and
+# aspirant_languages have no client access, so the GET routes are the only read.
 
 _Marital = Literal[MARITAL_STATUSES]  # type: ignore[valid-type]
 _NationalityStatus = Literal[NATIONALITY_STATUSES]  # type: ignore[valid-type]

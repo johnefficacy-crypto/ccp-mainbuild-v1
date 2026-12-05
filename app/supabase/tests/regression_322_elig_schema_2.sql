@@ -17,8 +17,9 @@
 --   5. Unique identity: reserved_posts per region, physical_standard per stage,
 --      age_relaxation per region; the same discriminator twice is refused.
 --   6. Profile columns: vocabularies and ranges enforced.
---   7. aspirant_physical / aspirant_languages: RLS on, owner-only read, no
---      client write (SEC-FIX-1) for anon and authenticated.
+--   7. aspirant_physical / aspirant_languages: RLS on, no policy, and no
+--      privilege at all for anon or authenticated (SEC-FIX-1); service_role
+--      keeps full access.
 --
 -- Usage:  psql "$DATABASE_URL" -f regression_322_elig_schema_2.sql
 -- Expected: PASS notices and a final "ALL RG322 CHECKS COMPLETE".
@@ -312,30 +313,27 @@ select pg_temp._rg322_expect($q$insert into public.aspirant_languages (user_id, 
 select pg_temp._rg322_assert((select bool_and(relrowsecurity) from pg_class c join pg_namespace n on n.oid = c.relnamespace
   where n.nspname = 'public' and c.relname in ('aspirant_physical','aspirant_languages')), 'RLS enabled on both tables');
 select pg_temp._rg322_assert(not exists (select 1 from pg_policies where schemaname = 'public'
-  and tablename in ('aspirant_physical','aspirant_languages') and cmd <> 'SELECT'), 'no client write policy');
-select pg_temp._rg322_assert((select count(*) from pg_policies where schemaname = 'public'
-  and tablename in ('aspirant_physical','aspirant_languages') and cmd = 'SELECT'
-  and roles = '{authenticated}' and qual like '%auth.uid()%') = 2, 'owner-only read policy on both');
-select pg_temp._rg322_assert(not has_table_privilege('anon', 'public.aspirant_physical', 'SELECT')
-  and not has_table_privilege('anon', 'public.aspirant_languages', 'SELECT'), 'anon cannot read');
+  and tablename in ('aspirant_physical','aspirant_languages')), 'no client policy on either table');
+select pg_temp._rg322_assert(not exists (
+  select 1 from unnest(array['anon','authenticated']) r(role),
+                unnest(array['public.aspirant_physical','public.aspirant_languages']) t(tbl),
+                unnest(array['SELECT','INSERT','UPDATE','DELETE','TRUNCATE','REFERENCES','TRIGGER']) p(priv)
+   where has_table_privilege(r.role, t.tbl, p.priv)), 'anon and authenticated hold no privilege on either table');
+select pg_temp._rg322_assert(has_table_privilege('service_role', 'public.aspirant_physical', 'SELECT, INSERT, UPDATE, DELETE')
+  and has_table_privilege('service_role', 'public.aspirant_languages', 'SELECT, INSERT, UPDATE, DELETE'), 'service_role keeps full access');
 
 select null from set_config('request.jwt.claim.sub', '32200000-0000-0000-0000-0000000000a1', true);
 select null from set_config('request.jwt.claims', '{"sub":"32200000-0000-0000-0000-0000000000a1","role":"authenticated"}', true);
 set local role authenticated;
+select pg_temp._rg322_expect($q$select 1 from public.aspirant_physical$q$, '42501', 'authenticated cannot read own physical');
+select pg_temp._rg322_expect($q$select 1 from public.aspirant_languages$q$, '42501', 'authenticated cannot read own languages');
 select pg_temp._rg322_expect($q$insert into public.aspirant_physical (user_id, height_cm) values ('32200000-0000-0000-0000-0000000000a2', 160)$q$, '42501', 'authenticated cannot insert physical');
 select pg_temp._rg322_expect($q$update public.aspirant_physical set height_cm = 190 where user_id = '32200000-0000-0000-0000-0000000000a1'$q$, '42501', 'authenticated cannot update own physical');
 select pg_temp._rg322_expect($q$delete from public.aspirant_physical where user_id = '32200000-0000-0000-0000-0000000000a1'$q$, '42501', 'authenticated cannot delete own physical');
 select pg_temp._rg322_expect($q$insert into public.aspirant_languages (user_id, language) values ('32200000-0000-0000-0000-0000000000a1', 'hindi')$q$, '42501', 'authenticated cannot insert languages');
-select pg_temp._rg322_assert((select count(*) from public.aspirant_physical) = 1, 'authenticated reads own physical row');
-select pg_temp._rg322_assert((select count(*) from public.aspirant_languages) = 1, 'authenticated reads own language row');
-reset role;
-select null from set_config('request.jwt.claim.sub', '32200000-0000-0000-0000-0000000000a2', true);
-select null from set_config('request.jwt.claims', '{"sub":"32200000-0000-0000-0000-0000000000a2","role":"authenticated"}', true);
-set local role authenticated;
-select pg_temp._rg322_assert((select count(*) from public.aspirant_physical) = 0, 'another user sees no physical row');
-select pg_temp._rg322_assert((select count(*) from public.aspirant_languages) = 0, 'another user sees no language row');
 reset role;
 set local role anon;
+select pg_temp._rg322_expect($q$select 1 from public.aspirant_physical$q$, '42501', 'anon cannot read physical');
 select pg_temp._rg322_expect($q$insert into public.aspirant_physical (user_id, height_cm) values ('32200000-0000-0000-0000-0000000000a1', 160)$q$, '42501', 'anon cannot insert physical');
 select pg_temp._rg322_expect($q$select 1 from public.aspirant_languages$q$, '42501', 'anon cannot read languages');
 reset role;

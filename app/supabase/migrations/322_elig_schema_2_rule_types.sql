@@ -30,9 +30,9 @@
 --      tables aspirant_physical and aspirant_languages.
 --
 -- SEC-FIX-1: aspirant data is written only through FastAPI (service role). The
--- new tables have RLS on, no client write policy and an owner-only read
--- policy; INSERT / UPDATE / DELETE / TRUNCATE are revoked from anon and
--- authenticated as well.
+-- new tables have RLS on, no policy and no privilege for anon or
+-- authenticated (no client read or write); reads go through
+-- GET /api/profile/physical and /api/profile/languages.
 --
 -- No row is inserted, updated or deleted. Behavioural proof:
 -- app/supabase/tests/regression_322_elig_schema_2.sql.
@@ -679,7 +679,7 @@ create table if not exists public.aspirant_physical (
 );
 comment on table public.aspirant_physical is
   'ELIG-SCHEMA-2 D18. Self-entered body measurements only — no other health detail. '
-  'Written only through FastAPI; owner-only read.';
+  'Read and written only through FastAPI; no client access.';
 
 create table if not exists public.aspirant_languages (
   user_id          uuid not null references public.profiles(id) on delete cascade,
@@ -694,24 +694,13 @@ create table if not exists public.aspirant_languages (
 );
 comment on table public.aspirant_languages is
   'ELIG-SCHEMA-2 D21. Languages the aspirant reads / writes / speaks and the highest level '
-  'studied as a subject. Written only through FastAPI; owner-only read.';
+  'studied as a subject. Read and written only through FastAPI; no client access.';
 
 alter table public.aspirant_physical enable row level security;
 alter table public.aspirant_languages enable row level security;
 
-drop policy if exists aspirant_physical_owner_select on public.aspirant_physical;
-create policy aspirant_physical_owner_select on public.aspirant_physical
-  for select to authenticated using (user_id = auth.uid());
-drop policy if exists aspirant_languages_owner_select on public.aspirant_languages;
-create policy aspirant_languages_owner_select on public.aspirant_languages
-  for select to authenticated using (user_id = auth.uid());
-
-revoke insert, update, delete, truncate on public.aspirant_physical from anon, authenticated;
-revoke insert, update, delete, truncate on public.aspirant_languages from anon, authenticated;
-revoke all on public.aspirant_physical from anon;
-revoke all on public.aspirant_languages from anon;
-grant select on public.aspirant_physical to authenticated;
-grant select on public.aspirant_languages to authenticated;
+revoke all on public.aspirant_physical from anon, authenticated;
+revoke all on public.aspirant_languages from anon, authenticated;
 grant all on public.aspirant_physical to service_role;
 grant all on public.aspirant_languages to service_role;
 
@@ -723,10 +712,14 @@ begin
     into v_bad
     from pg_policies
    where schemaname = 'public'
-     and tablename in ('aspirant_physical','aspirant_languages')
-     and cmd <> 'SELECT';
+     and tablename in ('aspirant_physical','aspirant_languages');
   if v_bad is not null then
-    raise exception 'elig-schema-2: client write policy present: %', v_bad;
+    raise exception 'elig-schema-2: client policy present: %', v_bad;
+  end if;
+  if exists (select 1 from unnest(array['anon','authenticated']) r(role),
+                           unnest(array['public.aspirant_physical','public.aspirant_languages']) t(tbl)
+              where has_table_privilege(r.role, t.tbl, 'SELECT, INSERT, UPDATE, DELETE, TRUNCATE')) then
+    raise exception 'elig-schema-2: a client role has a privilege on a new aspirant table';
   end if;
   if exists (select 1 from pg_class c join pg_namespace n on n.oid = c.relnamespace
               where n.nspname = 'public' and c.relname in ('aspirant_physical','aspirant_languages')
