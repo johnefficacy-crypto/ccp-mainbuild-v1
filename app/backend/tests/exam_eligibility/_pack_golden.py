@@ -64,6 +64,9 @@ GOLDEN = {
         8: g("legal", "conditional", person("general", "2002-05-01", ed(GRAD, "LLB", "Law", awaited=True))),
         9: g("information-technology", "eligible", person("general", "1986-01-01", ed(PG, "MCA", "Computer Applications", pct=70), pwbd=True), cutoff="1985-09-26"),
         10: g("general", "not_eligible", person("general", "1999-01-01", ed(PG, "MBA", "HR", pct=75))),
+        # ELIG-PACK-REFRESH (D16–D29)
+        11: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=65), profile={"nationality": None, "nationality_status": "nepal"})),
+        12: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=65), profile={"nationality": None})),
     },
     "national-nabard-grade-a/2025": {
         1: g("rdbs-general", "eligible", person("general", "1995-11-02", ed(GRAD, "B.A.", pct=62)), cutoff="1995-11-02"),
@@ -101,6 +104,13 @@ GOLDEN = {
         6: g("inspector-income-tax", "conditional", person("general", "2004-01-01", ed(GRAD, "B.Sc.", awaited=True))),
         7: g("inspector-income-tax", "not_eligible", person("general", "2004-01-01", ed(GRAD, "B.Sc.", declared="2026-08-05"))),
         8: g("aso-css", "not_eligible", person("general", "2007-01-01", ed(GRAD, "B.A."))),
+        # ELIG-PACK-REFRESH (D16–D29). Physical standards never change a verdict (D18).
+        9: g("auditor-cag", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None, "nationality_status": "bhutan"})),
+        10: g("auditor-cag", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None, "nationality_status": "tibetan_refugee_pre_1962"})),
+        11: g("auditor-cag", "conditional", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"nationality": None})),
+        12: g("inspector-central-excise", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 156})),
+        13: g("inspector-central-excise", "eligible", person("st", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 154, "chest_cm": 80, "chest_expanded_cm": 85})),
+        14: g("si-cbi", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Sc."), profile={"gender": "female"})),
     },
     "pfrda-grade-a/2026": {
         1: g("general", "eligible", person("general", "1996-08-01", ed(PG, "M.Com", "Commerce")), cutoff="1996-08-01"),
@@ -111,6 +121,9 @@ GOLDEN = {
         6: g("research-economics-statistics", "conditional", person("general", "2001-01-01", ed(PG, "M.A.", "Economics", awaited=True))),
         7: g("actuarial", "unknown", person("general", "1999-01-01", ed(GRAD, "B.Sc."))),
         8: g("general", "eligible", person("sc", "1982-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True), cutoff="1981-08-01"),
+        # ELIG-PACK-REFRESH (D16–D29)
+        9: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None, "nationality_status": "nepal"})),
+        10: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None})),
     },
     "sebi-grade-a/2025": {
         1: g("general", "eligible", person("general", "1995-10-01", ed(PG, "M.Com", "Commerce")), cutoff="1995-10-01"),
@@ -120,8 +133,16 @@ GOLDEN = {
         5: g("general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", "Commerce"))),
         6: g("legal", "conditional", person("general", "2002-02-02", ed(GRAD, "LLB", "Law", awaited=True))),
         7: g("research", "eligible", person("general", "2000-01-01", ed(PG, "M.Sc.", "Statistics", cgpa="6.1"))),
-        8: g("official-language", "not_eligible", person("obc", "1983-01-01", ed(PG, "M.A.", "Hindi"), pwbd=True), cutoff="1985-10-01"),
-        9: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True), cutoff="1982-10-01"),
+        # ELIG-PACK-REFRESH: 8 and 9 carry a suitable disability type (OL) since pwbd_suitability (D23) reads it.
+        8: g("official-language", "not_eligible", person("obc", "1983-01-01", ed(PG, "M.A.", "Hindi"), pwbd=True, reservations={"pwd_type": "OL"}), cutoff="1985-10-01"),
+        9: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "OL"}), cutoff="1982-10-01"),
+        10: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None, "nationality_status": "nepal"})),
+        11: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None})),
+        12: g("general", "eligible", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "SLD"}), cutoff="1982-10-01"),
+        13: g("general", "conditional", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True, reservations={"pwd_type": "c"})),
+        14: g("civil-engineering", "eligible", person("sc", "1987-01-01", ed(GRAD, "B.E.", "Civil Engineering"), pwbd=True, reservations={"pwd_type": "HH"}), cutoff="1985-10-01"),
+        15: g("civil-engineering", "not_eligible", person("sc", "1987-01-01", ed(GRAD, "B.E.", "Civil Engineering"), pwbd=True, reservations={"pwd_type": "D"})),
+        16: g("general", "conditional", person("obc", "1983-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True)),
     },
     "upsc-cse/2026": {
         1: g(None, "eligible", person("general", "1994-08-02", ed(GRAD, "B.A."), attempts=0), cutoff="1994-08-02"),
