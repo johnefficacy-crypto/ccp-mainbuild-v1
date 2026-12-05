@@ -44,6 +44,28 @@ QUALIFICATION_RULE_TYPES = frozenset({
     "qualification_combination",
 })
 
+QUALIFICATION_NOT_CHECKED = (
+    "This post's qualification isn't checked by Career Copilot yet — see the notification."
+)
+
+
+def require_qualification(result: Mapping[str, Any], rules: Iterable[Mapping[str, Any]]) -> dict[str, Any]:
+    """ELIG-FIX-2: fail closed on a stream with no qualification rule.
+
+    ``rules`` are the rules that apply to the stream after the cycle-wide /
+    common (stream_id NULL) fallback. When none is an education or
+    qualification rule, the stream can never be ``eligible`` (nor
+    ``conditional``): its qualification is simply not checked, so the verdict
+    is ``unknown``. A known failure (``not_eligible``) stands.
+    """
+    out = dict(result)
+    if out.get("status") not in ("eligible", "conditional"):
+        return out
+    if any(r.get("rule_type") in QUALIFICATION_RULE_TYPES for r in rules):
+        return out
+    out.update(status="unknown", reasons=[QUALIFICATION_NOT_CHECKED], missing_fields=[])
+    return out
+
 _STATUS_ORDER = ("not_eligible", "unknown", "conditional", "eligible")
 _CATEGORY_LABEL = {"sc": "SC", "st": "ST", "obc": "OBC", "ews": "EWS", "general": "General"}
 _PROOF_TEXT = {
@@ -754,9 +776,13 @@ def evaluate_cycle_stream(
     baseline_rules: list[dict[str, Any]] | None = None,
     basis: str | None = None,
     stream_name: str | None = None,
+    stream_scoped: bool = False,
 ) -> dict[str, Any]:
     """``{status, reasons, missing_fields, explanations, advantages,
     eligible_until, eligible_from}``.
+
+    ``stream_scoped`` marks a per-stream verdict: a stream with no
+    qualification rule is then never eligible (:func:`require_qualification`).
 
     ``basis`` is the governing cycle's basis (``cycle_selection``); only
     ``'latest_notification'`` changes anything — see :func:`evaluate_age`.
@@ -861,7 +887,7 @@ def evaluate_cycle_stream(
         missing.update(c.get("missing_fields") or [])
         if c["status"] == final or (final == "conditional" and c["status"] == "conditional"):
             reasons.extend(c.get("reasons") or [])
-    return {
+    out = {
         "status": final,
         "reasons": reasons,
         "missing_fields": sorted(missing) if final in ("conditional", "unknown") else [],
@@ -869,3 +895,4 @@ def evaluate_cycle_stream(
         "advantages": advantages,
         **dates,
     }
+    return require_qualification(out, legacy) if stream_scoped else out

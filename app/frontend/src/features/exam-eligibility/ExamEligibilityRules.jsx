@@ -228,8 +228,11 @@ function ageFact(req) {
   return { text, note, source: age.window?.source };
 }
 
+export const QUALIFICATION_NOT_CHECKED = "This post's qualification isn't checked by Career Copilot yet — see the notification.";
+
 function educationFact(req) {
   const paths = req?.education?.paths || [];
+  if (req?.education?.qualification_checked === false) return { text: "Not checked yet", note: "See the notification", source: null };
   if (!paths.length) return null;
   const first = paths[0];
   const text = `${pathTitle(first)}${first.required_pct ? `, ${Number(first.required_pct)}%` : ""}`;
@@ -475,6 +478,9 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
 
       <Section id="education" title="Education and marks" defaultOpen rules={bySection("education")} slug={examSlug} cycleName={cycleName}>
         <SectionState loading={pending} error={failed} testid="education-section" empty={r && !r.education ? "No education requirement is published for this." : undefined} />
+        {r?.education?.qualification_checked === false && (
+          <p className="text-sm text-clay-700" data-testid="education-not-checked">{QUALIFICATION_NOT_CHECKED}</p>
+        )}
         {r?.education?.explainer && <p className="text-[12.5px] text-clay-700" data-testid="education-explainer">{r.education.explainer}</p>}
         {r?.education?.qualification_as_on?.date && (
           <p className="text-[12.5px]">
