@@ -1,0 +1,1723 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ibps-rrb-office-assistant",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "IBPS RRB Office Assistant 2026",
+    "expected_notification_date": "2026-09-01"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ibps-rrb-office-assistant/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ibps-rrb-office-assistant/2026.txt",
+    "title": "IBPS CRP RRBs-XV — Common Recruitment Process for Officers (Scale I, II & III) and Office Assistants (Multipurpose) in Regional Rural Banks",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "andhra-pradesh",
+      "availability": "offered",
+      "vacancy_count": 900,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Andhra Pradesh (Andhra Pradesh Grameena Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "arunachal-pradesh",
+      "availability": "offered",
+      "vacancy_count": 26,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Arunachal Pradesh (Arunachal Pradesh Rural Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "assam",
+      "availability": "offered",
+      "vacancy_count": 181,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Assam (Assam Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "bihar",
+      "availability": "offered",
+      "vacancy_count": 500,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Bihar (Bihar Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "chhattisgarh",
+      "availability": "offered",
+      "vacancy_count": 296,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Chhattisgarh (Chhattisgarh Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "gujarat",
+      "availability": "offered",
+      "vacancy_count": 510,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Gujarat (Gujarat Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "haryana",
+      "availability": "offered",
+      "vacancy_count": 211,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Haryana (Haryana Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "himachal-pradesh",
+      "availability": "offered",
+      "vacancy_count": 51,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Himachal Pradesh (Himachal Pradesh Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jammu-kashmir",
+      "availability": "offered",
+      "vacancy_count": 200,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Jammu & Kashmir (Jammu and Kashmir Grameen Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jharkhand",
+      "availability": "offered",
+      "vacancy_count": 285,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Jharkhand (Jharkhand Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "karnataka",
+      "availability": "offered",
+      "vacancy_count": 279,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Karnataka (Karnataka Grameena Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "kerala",
+      "availability": "offered",
+      "vacancy_count": 350,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Kerala (Kerala Grameena Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "madhya-pradesh",
+      "availability": "offered",
+      "vacancy_count": 484,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Madhya Pradesh (Madhya Pradesh Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "maharashtra",
+      "availability": "offered",
+      "vacancy_count": 300,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Maharashtra (Maharashtra Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "manipur",
+      "availability": "offered",
+      "vacancy_count": 0,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Manipur (Manipur Rural Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "meghalaya",
+      "availability": "offered",
+      "vacancy_count": 26,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Meghalaya (Meghalaya Rural Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "mizoram",
+      "availability": "offered",
+      "vacancy_count": 45,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Mizoram (Mizoram Rural Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "nagaland",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Nagaland (Nagaland Rural Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "odisha",
+      "availability": "offered",
+      "vacancy_count": 600,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Odisha (Odisha Grameen Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "puducherry",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Puducherry (Puducherry Grama Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "punjab",
+      "availability": "offered",
+      "vacancy_count": 85,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Punjab (Punjab Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "rajasthan",
+      "availability": "offered",
+      "vacancy_count": 225,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Rajasthan (Rajasthan Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "tamil-nadu",
+      "availability": "offered",
+      "vacancy_count": 244,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Tamil Nadu (Tamil Nadu Grama Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "telangana",
+      "availability": "offered",
+      "vacancy_count": 750,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Telangana (Telangana Grameena Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "tripura",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Tripura (Tripura Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "uttar-pradesh",
+      "availability": "offered",
+      "vacancy_count": 1200,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Uttar Pradesh (Uttar Pradesh Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "uttarakhand",
+      "availability": "offered",
+      "vacancy_count": 214,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: Uttarakhand (Uttarakhand Gramin Bank)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "west-bengal",
+      "availability": "offered",
+      "vacancy_count": 204,
+      "create_if_missing": {
+        "name": "Office Assistant vacancies: West Bengal (West Bengal Gramin Bank)",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(iv) a Tibetan Refugee who came over to India before 1 st January 1962 with the intention of permanently settling in India",
+      "clause_ref": "Para B.I",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962, and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1998-09-02",
+        "born_on_or_before": "2008-09-01",
+        "age_as_on": "2026-09-01"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "02.09.1998 and later than 01.09.2008 (both dates inclusive)",
+      "clause_ref": "Para B.II, age table (Office Assistants (Multipurpose))",
+      "explainer": "You must be 18 to 28 on 1 September 2026: born from 2 September 1998 to 1 September 2008, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 September 1998, is eligible; born 1 September 1998 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "1 Scheduled Caste (SC) /Scheduled Tribe (ST) 5 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "SC candidates get 5 extra years on the upper age limit, whether or not the RRB has SC vacancies.",
+      "worked_example": "A SC candidate born 2 September 1993 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "1 Scheduled Caste (SC) /Scheduled Tribe (ST) 5 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "ST candidates get 5 extra years on the upper age limit, whether or not the RRB has ST vacancies.",
+      "worked_example": "A ST candidate born 2 September 1993 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "2 Other Backward Classes (OBC - Non-creamy layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit, whether or not the RRB has OBC vacancies.",
+      "worked_example": "A OBC candidate born 2 September 1995 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "candidates is allowed on cumulative basis together with only one of the remaining categories for which age relaxation is permitted",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for General PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A General PwBD candidate born 2 September 1988 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "candidates is allowed on cumulative basis together with only one of the remaining categories for which age relaxation is permitted",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for EWS PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A EWS PwBD candidate born 2 September 1988 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "candidates is allowed on cumulative basis together with only one of the remaining categories for which age relaxation is permitted",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 13 years in all for OBC PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A OBC PwBD candidate born 2 September 1985 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "candidates is allowed on cumulative basis together with only one of the remaining categories for which age relaxation is permitted",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for SC PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A SC PwBD candidate born 2 September 1983 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "candidates is allowed on cumulative basis together with only one of the remaining categories for which age relaxation is permitted",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for ST PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A ST PwBD candidate born 2 September 1983 is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "ceiling_age": 50,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "actual period of service rendered in the defence forces + 3 years (8 years for disabled ex -servicemen belonging to SC/ST) subject to a maximum age limit of 50 years",
+      "clause_ref": "Para B.II, relaxation table item 4 a",
+      "explainer": "Ex-servicemen deduct their actual military service from their age, then get 3 more years (8 for disabled ex-servicemen who are SC/ST), up to an overall age of 50. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 33, served 9 years: 33 minus 9 is 24, within 28 + 3, so he is eligible."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women legally separated who have not remarried",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Age concession upto the age of 35 years for General/EWS, upto 38 years for OBC and upto 40 years SC/ST candidates",
+      "clause_ref": "Para B.II, relaxation table item 5",
+      "explainer": "Widows, divorced women and women legally separated from their husbands who have not remarried may be up to 35 (General/EWS), 38 (OBC) or 40 (SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 September 1991, may apply."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "OA",
+          "OL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "For the post of Office Assistants (Multipurpose): Type of Disability Suitable Category of Benchmark Disabilities",
+      "clause_ref": "Para B.III (Office Assistants)",
+      "explainer": "The post is identified for blindness and low vision; deaf and hard of hearing; locomotor disabilities (one or both arms, one or both legs, cerebral palsy, leprosy cured, dwarfism, acid attack victims, muscular dystrophy, spinal injury), but not one arm and one leg together; autism (mild), specific learning disability, mental illness and intellectual disability; and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 18,
+      "page_end": 18,
+      "evidence_quote": "degree in any discipline from a recognized University or its equivalent (a) Proficiency in local language",
+      "clause_ref": "Para B.VI, qualification table (Office Assistants)",
+      "explainer": "You need a bachelor's degree in any discipline from a recognised university, with no minimum percentage. Working knowledge of computers is desirable.",
+      "worked_example": "Pooja, SC, B.A. with 48%, meets the qualification."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-09-21"
+      },
+      "is_knockout": true,
+      "page_start": 18,
+      "page_end": 18,
+      "evidence_quote": "(as on the last date of Online Registration i.e. 21.09.2026)",
+      "clause_ref": "Para B.VI",
+      "explainer": "Qualifications and experience are reckoned on 21 September 2026, the last day of online registration.",
+      "worked_example": "Farhan's B.Com result was declared on 30 June 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Board recognised by Govt. of India/ approved by Govt. Regulatory Bodies and the result should have been declared on or before 21.09.2026.",
+      "clause_ref": "Para B.VI Note (i)-(ii)",
+      "explainer": "Final-year students whose result is not declared by 21 September 2026 cannot apply. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Nisha's final-year result is declared on 10 October 2026: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_andhra-pradesh",
+      "layer": "cycle",
+      "stream_key": "andhra-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 360,
+        "ews": 90,
+        "obc": 243,
+        "sc": 144,
+        "st": 63,
+        "pwbd": 36
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "1 ANDHRA PRADESH ANDHRA PRADESH GRAMEENA BANK 144 63 243 90 360 900 9 9 9 9 90 41",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 1",
+      "explainer": "Indicative vacancies in Andhra Pradesh (Andhra Pradesh Grameena Bank): SC 144, ST 63, OBC 243, EWS 90, General 360 (total 900), of which PwBD 36 and ex-servicemen 131. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Andhra Pradesh, competes for its 243 OBC vacancies."
+    },
+    {
+      "key": "language_andhra-pradesh",
+      "layer": "cycle",
+      "stream_key": "andhra-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "telugu",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "1 Andhra Pradesh Andhra Pradesh Grameena Bank Amaravati Telugu",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Andhra Pradesh (Andhra Pradesh Grameena Bank) asks for proficiency in Telugu. Having studied Telugu in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Telugu up to Class 10, meets the Andhra Pradesh (Andhra Pradesh Grameena Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_arunachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "arunachal-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 12,
+        "ews": 2,
+        "obc": 0,
+        "sc": 0,
+        "st": 12,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "2 ARUNACHAL PRADESH ARUNACHAL PRADESH RURAL BANK 0 12 0 2 12 26 0 1 0 0 3 1",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 2",
+      "explainer": "Indicative vacancies in Arunachal Pradesh (Arunachal Pradesh Rural Bank): SC 0, ST 12, OBC 0, EWS 2, General 12 (total 26), of which PwBD 1 and ex-servicemen 4. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Arunachal Pradesh, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_arunachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "arunachal-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "english",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "2 Arunachal Pradesh Arunachal Pradesh Rural Bank Naharlagun (Papumpare) English",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Arunachal Pradesh (Arunachal Pradesh Rural Bank) asks for proficiency in English. Having studied English in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied English up to Class 10, meets the Arunachal Pradesh (Arunachal Pradesh Rural Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_assam",
+      "layer": "cycle",
+      "stream_key": "assam",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 73,
+        "ews": 18,
+        "obc": 49,
+        "sc": 27,
+        "st": 14,
+        "pwbd": 7
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "3 ASSAM ASSAM GRAMIN BANK 27 14 49 18 73 181 2 2 2 1 18 8",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 3",
+      "explainer": "Indicative vacancies in Assam (Assam Gramin Bank): SC 27, ST 14, OBC 49, EWS 18, General 73 (total 181), of which PwBD 7 and ex-servicemen 26. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Assam, competes for its 49 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_bihar",
+      "layer": "cycle",
+      "stream_key": "bihar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 202,
+        "ews": 50,
+        "obc": 135,
+        "sc": 75,
+        "st": 38,
+        "pwbd": 20
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "4 BIHAR BIHAR GRAMIN BANK 75 38 135 50 202 500 5 5 5 5 50 20",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 4",
+      "explainer": "Indicative vacancies in Bihar (Bihar Gramin Bank): SC 75, ST 38, OBC 135, EWS 50, General 202 (total 500), of which PwBD 20 and ex-servicemen 70. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Bihar, competes for its 135 OBC vacancies."
+    },
+    {
+      "key": "language_bihar",
+      "layer": "cycle",
+      "stream_key": "bihar",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "4 Bihar Bihar Gramin Bank Patna Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Bihar (Bihar Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Bihar (Bihar Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_chhattisgarh",
+      "layer": "cycle",
+      "stream_key": "chhattisgarh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 148,
+        "ews": 31,
+        "obc": 22,
+        "sc": 46,
+        "st": 49,
+        "pwbd": 12
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "5 CHHATTISGARH CHHATTISGARH GRAMIN BANK 46 49 22 31 148 296 3 3 3 3 31 13",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 5",
+      "explainer": "Indicative vacancies in Chhattisgarh (Chhattisgarh Gramin Bank): SC 46, ST 49, OBC 22, EWS 31, General 148 (total 296), of which PwBD 12 and ex-servicemen 44. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Chhattisgarh, competes for its 22 OBC vacancies."
+    },
+    {
+      "key": "language_chhattisgarh",
+      "layer": "cycle",
+      "stream_key": "chhattisgarh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "5 Chhattisgarh Chhattisgarh Gramin Bank Raipur Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Chhattisgarh (Chhattisgarh Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Chhattisgarh (Chhattisgarh Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_gujarat",
+      "layer": "cycle",
+      "stream_key": "gujarat",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 211,
+        "ews": 51,
+        "obc": 137,
+        "sc": 35,
+        "st": 76,
+        "pwbd": 20
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "6 GUJARAT GUJARAT GRAMIN BANK 35 76 137 51 211 510 6 3 5 6 51 22",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 6",
+      "explainer": "Indicative vacancies in Gujarat (Gujarat Gramin Bank): SC 35, ST 76, OBC 137, EWS 51, General 211 (total 510), of which PwBD 20 and ex-servicemen 73. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Gujarat, competes for its 137 OBC vacancies."
+    },
+    {
+      "key": "language_gujarat",
+      "layer": "cycle",
+      "stream_key": "gujarat",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "gujarati",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "6 Gujarat Gujarat Gramin Bank Vadodara Gujarati",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Gujarat (Gujarat Gramin Bank) asks for proficiency in Gujarati. Having studied Gujarati in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Gujarati up to Class 10, meets the Gujarat (Gujarat Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_haryana",
+      "layer": "cycle",
+      "stream_key": "haryana",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 94,
+        "ews": 21,
+        "obc": 56,
+        "sc": 40,
+        "st": 0,
+        "pwbd": 9
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "7 HARYANA HARYANA GRAMIN BANK 40 0 56 21 94 211 3 2 2 2 21 10",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 7",
+      "explainer": "Indicative vacancies in Haryana (Haryana Gramin Bank): SC 40, ST 0, OBC 56, EWS 21, General 94 (total 211), of which PwBD 9 and ex-servicemen 31. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Haryana, competes for its 56 OBC vacancies."
+    },
+    {
+      "key": "language_haryana",
+      "layer": "cycle",
+      "stream_key": "haryana",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "7 Haryana Haryana Gramin Bank Rohtak Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Haryana (Haryana Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Haryana (Haryana Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_himachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "himachal-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 23,
+        "ews": 5,
+        "obc": 13,
+        "sc": 7,
+        "st": 3,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "8 HIMACHAL PRADESH HIMACHAL PRADESH GRAMIN BANK 7 3 13 5 23 51 0 2 0 0 5 0",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 8",
+      "explainer": "Indicative vacancies in Himachal Pradesh (Himachal Pradesh Gramin Bank): SC 7, ST 3, OBC 13, EWS 5, General 23 (total 51), of which PwBD 2 and ex-servicemen 5. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Himachal Pradesh, competes for its 13 OBC vacancies."
+    },
+    {
+      "key": "language_himachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "himachal-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "8 Himachal Pradesh Himachal Pradesh Gramin Bank Mandi Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Himachal Pradesh (Himachal Pradesh Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Himachal Pradesh (Himachal Pradesh Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_jammu-kashmir",
+      "layer": "cycle",
+      "stream_key": "jammu-kashmir",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 98,
+        "ews": 18,
+        "obc": 61,
+        "sc": 0,
+        "st": 23,
+        "pwbd": 9
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "9 JAMMU & KASHMIR JAMMU AND KASHMIR GRAMEEN BANK 0 23 61 18 98 200 2 2 2 3 19 8",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 9",
+      "explainer": "Indicative vacancies in Jammu & Kashmir (Jammu and Kashmir Grameen Bank): SC 0, ST 23, OBC 61, EWS 18, General 98 (total 200), of which PwBD 9 and ex-servicemen 27. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Jammu & Kashmir, competes for its 61 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_jharkhand",
+      "layer": "cycle",
+      "stream_key": "jharkhand",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 115,
+        "ews": 27,
+        "obc": 76,
+        "sc": 46,
+        "st": 21,
+        "pwbd": 11
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "10 JHARKHAND JHARKHAND GRAMIN BANK 46 21 76 27 115 285 3 3 3 2 27 12",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 10",
+      "explainer": "Indicative vacancies in Jharkhand (Jharkhand Gramin Bank): SC 46, ST 21, OBC 76, EWS 27, General 115 (total 285), of which PwBD 11 and ex-servicemen 39. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Jharkhand, competes for its 76 OBC vacancies."
+    },
+    {
+      "key": "language_jharkhand",
+      "layer": "cycle",
+      "stream_key": "jharkhand",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "10 Jharkhand Jharkhand Gramin Bank Ranchi Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Jharkhand (Jharkhand Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Jharkhand (Jharkhand Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_karnataka",
+      "layer": "cycle",
+      "stream_key": "karnataka",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 112,
+        "ews": 28,
+        "obc": 75,
+        "sc": 45,
+        "st": 19,
+        "pwbd": 11
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "11 KARNATAKA KARNATAKA GRAMEENA BANK 45 19 75 28 112 279 3 3 3 2 28 13",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 11",
+      "explainer": "Indicative vacancies in Karnataka (Karnataka Grameena Bank): SC 45, ST 19, OBC 75, EWS 28, General 112 (total 279), of which PwBD 11 and ex-servicemen 41. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Karnataka, competes for its 75 OBC vacancies."
+    },
+    {
+      "key": "language_karnataka",
+      "layer": "cycle",
+      "stream_key": "karnataka",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "kannada",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "11 Karnataka Karnataka Grameena Bank Ballari Kannada",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Karnataka (Karnataka Grameena Bank) asks for proficiency in Kannada. Having studied Kannada in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Kannada up to Class 10, meets the Karnataka (Karnataka Grameena Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_kerala",
+      "layer": "cycle",
+      "stream_key": "kerala",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 182,
+        "ews": 35,
+        "obc": 94,
+        "sc": 35,
+        "st": 4,
+        "pwbd": 14
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "12 KERALA KERALA GRAMEENA BANK 35 4 94 35 182 350 4 4 3 3 35 15",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 12",
+      "explainer": "Indicative vacancies in Kerala (Kerala Grameena Bank): SC 35, ST 4, OBC 94, EWS 35, General 182 (total 350), of which PwBD 14 and ex-servicemen 50. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Kerala, competes for its 94 OBC vacancies."
+    },
+    {
+      "key": "language_kerala",
+      "layer": "cycle",
+      "stream_key": "kerala",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "malayalam",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "12 Kerala Kerala Grameena Bank Mallapuram Malayalam",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Kerala (Kerala Grameena Bank) asks for proficiency in Malayalam. Having studied Malayalam in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Malayalam up to Class 10, meets the Kerala (Kerala Grameena Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_madhya-pradesh",
+      "layer": "cycle",
+      "stream_key": "madhya-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 170,
+        "ews": 42,
+        "obc": 63,
+        "sc": 63,
+        "st": 146,
+        "pwbd": 16
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "13 MADHYA PRADESH MADHYA PRADESH GRAMIN BANK 63 146 63 42 170 484 4 4 4 4 42 19",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 13",
+      "explainer": "Indicative vacancies in Madhya Pradesh (Madhya Pradesh Gramin Bank): SC 63, ST 146, OBC 63, EWS 42, General 170 (total 484), of which PwBD 16 and ex-servicemen 61. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Madhya Pradesh, competes for its 63 OBC vacancies."
+    },
+    {
+      "key": "language_madhya-pradesh",
+      "layer": "cycle",
+      "stream_key": "madhya-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "13 Madhya Pradesh Madhya Pradesh Gramin Bank Indore Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Madhya Pradesh (Madhya Pradesh Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Madhya Pradesh (Madhya Pradesh Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_maharashtra",
+      "layer": "cycle",
+      "stream_key": "maharashtra",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 122,
+        "ews": 30,
+        "obc": 81,
+        "sc": 45,
+        "st": 22,
+        "pwbd": 12
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "14 MAHARASHTRA MAHARASHTRA GRAMIN BANK 45 22 81 30 122 300 3 3 3 3 30 12",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 14",
+      "explainer": "Indicative vacancies in Maharashtra (Maharashtra Gramin Bank): SC 45, ST 22, OBC 81, EWS 30, General 122 (total 300), of which PwBD 12 and ex-servicemen 42. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Maharashtra, competes for its 81 OBC vacancies."
+    },
+    {
+      "key": "language_maharashtra",
+      "layer": "cycle",
+      "stream_key": "maharashtra",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "marathi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "14 Maharashtra Maharashtra Gramin Bank Chhatrapati Sambhajinagar Marathi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Maharashtra (Maharashtra Gramin Bank) asks for proficiency in Marathi. Having studied Marathi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Marathi up to Class 10, meets the Maharashtra (Maharashtra Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_manipur",
+      "layer": "cycle",
+      "stream_key": "manipur",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "15 MANIPUR MANIPUR RURAL BANK 0 0 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 15",
+      "explainer": "Indicative vacancies in Manipur (Manipur Rural Bank): SC 0, ST 0, OBC 0, EWS 0, General 0 (total 0), of which PwBD 0 and ex-servicemen 0. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Manipur, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_manipur",
+      "layer": "cycle",
+      "stream_key": "manipur",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "manipuri",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "15 Manipur Manipur Rural Bank Imphal Manipuri",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Manipur (Manipur Rural Bank) asks for proficiency in Manipuri. Having studied Manipuri in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Manipuri up to Class 10, meets the Manipur (Manipur Rural Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_meghalaya",
+      "layer": "cycle",
+      "stream_key": "meghalaya",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 12,
+        "ews": 2,
+        "obc": 1,
+        "sc": 0,
+        "st": 11,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "16 MEGHALAYA MEGHALAYA RURAL BANK 0 11 1 2 12 26 0 1 0 0 0 0",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 16",
+      "explainer": "Indicative vacancies in Meghalaya (Meghalaya Rural Bank): SC 0, ST 11, OBC 1, EWS 2, General 12 (total 26), of which PwBD 1 and ex-servicemen 0. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Meghalaya, competes for its 1 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_mizoram",
+      "layer": "cycle",
+      "stream_key": "mizoram",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 25,
+        "ews": 4,
+        "obc": 4,
+        "sc": 0,
+        "st": 12,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "17 MIZORAM MIZORAM RURAL BANK 0 12 4 4 25 45 1 1 0 0 3 1",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 17",
+      "explainer": "Indicative vacancies in Mizoram (Mizoram Rural Bank): SC 0, ST 12, OBC 4, EWS 4, General 25 (total 45), of which PwBD 2 and ex-servicemen 4. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Mizoram, competes for its 4 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_nagaland",
+      "layer": "cycle",
+      "stream_key": "nagaland",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 1,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 5,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "18 NAGALAND NAGALAND RURAL BANK 0 5 0 0 1 6 0 0 0 0 0 0",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 18",
+      "explainer": "Indicative vacancies in Nagaland (Nagaland Rural Bank): SC 0, ST 5, OBC 0, EWS 0, General 1 (total 6), of which PwBD 0 and ex-servicemen 0. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Nagaland, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_nagaland",
+      "layer": "cycle",
+      "stream_key": "nagaland",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "english",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "18 Nagaland Nagaland Rural Bank Kohima English",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Nagaland (Nagaland Rural Bank) asks for proficiency in English. Having studied English in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied English up to Class 10, meets the Nagaland (Nagaland Rural Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_odisha",
+      "layer": "cycle",
+      "stream_key": "odisha",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 240,
+        "ews": 60,
+        "obc": 72,
+        "sc": 96,
+        "st": 132,
+        "pwbd": 24
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "19 ODISHA ODISHA GRAMEEN BANK 96 132 72 60 240 600 6 6 6 6 60 27",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 19",
+      "explainer": "Indicative vacancies in Odisha (Odisha Grameen Bank): SC 96, ST 132, OBC 72, EWS 60, General 240 (total 600), of which PwBD 24 and ex-servicemen 87. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Odisha, competes for its 72 OBC vacancies."
+    },
+    {
+      "key": "language_odisha",
+      "layer": "cycle",
+      "stream_key": "odisha",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "odia",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "19 Odisha Odisha Grameen Bank Bhubaneswar Odia",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Odisha (Odisha Grameen Bank) asks for proficiency in Odia. Having studied Odia in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Odia up to Class 10, meets the Odisha (Odisha Grameen Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_puducherry",
+      "layer": "cycle",
+      "stream_key": "puducherry",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 6,
+        "ews": 1,
+        "obc": 2,
+        "sc": 2,
+        "st": 0,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "20 PUDUCHERRY PUDUCHERRY GRAMA BANK 2 0 2 1 6 11 1 1 0 0 2 0",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 20",
+      "explainer": "Indicative vacancies in Puducherry (Puducherry Grama Bank): SC 2, ST 0, OBC 2, EWS 1, General 6 (total 11), of which PwBD 2 and ex-servicemen 2. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Puducherry, competes for its 2 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_punjab",
+      "layer": "cycle",
+      "stream_key": "punjab",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 36,
+        "ews": 8,
+        "obc": 17,
+        "sc": 24,
+        "st": 0,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "21 PUNJAB PUNJAB GRAMIN BANK 24 0 17 8 36 85 1 1 1 0 8 3",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 21",
+      "explainer": "Indicative vacancies in Punjab (Punjab Gramin Bank): SC 24, ST 0, OBC 17, EWS 8, General 36 (total 85), of which PwBD 3 and ex-servicemen 11. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Punjab, competes for its 17 OBC vacancies."
+    },
+    {
+      "key": "language_punjab",
+      "layer": "cycle",
+      "stream_key": "punjab",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "punjabi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "21 Punjab Punjab Gramin Bank Kapurthala Punjabi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Punjab (Punjab Gramin Bank) asks for proficiency in Punjabi. Having studied Punjabi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Punjabi up to Class 10, meets the Punjab (Punjab Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_rajasthan",
+      "layer": "cycle",
+      "stream_key": "rajasthan",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 109,
+        "ews": 19,
+        "obc": 39,
+        "sc": 33,
+        "st": 25,
+        "pwbd": 38
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "22 RAJASTHAN RAJASTHAN GRAMIN BANK 33 25 39 19 109 225 15 2 5 16 19 9",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 22",
+      "explainer": "Indicative vacancies in Rajasthan (Rajasthan Gramin Bank): SC 33, ST 25, OBC 39, EWS 19, General 109 (total 225), of which PwBD 38 and ex-servicemen 28. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Rajasthan, competes for its 39 OBC vacancies."
+    },
+    {
+      "key": "language_rajasthan",
+      "layer": "cycle",
+      "stream_key": "rajasthan",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "22 Rajasthan Rajasthan Gramin Bank Jaipur Hindi",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Rajasthan (Rajasthan Gramin Bank) asks for proficiency in Hindi. Having studied Hindi in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Hindi up to Class 10, meets the Rajasthan (Rajasthan Gramin Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_tamil-nadu",
+      "layer": "cycle",
+      "stream_key": "tamil-nadu",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 106,
+        "ews": 24,
+        "obc": 65,
+        "sc": 47,
+        "st": 2,
+        "pwbd": 10
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "23 TAMIL NADU TAMIL NADU GRAMA BANK 47 2 65 24 106 244 3 3 2 2 24 10",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 23",
+      "explainer": "Indicative vacancies in Tamil Nadu (Tamil Nadu Grama Bank): SC 47, ST 2, OBC 65, EWS 24, General 106 (total 244), of which PwBD 10 and ex-servicemen 34. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Tamil Nadu, competes for its 65 OBC vacancies."
+    },
+    {
+      "key": "language_tamil-nadu",
+      "layer": "cycle",
+      "stream_key": "tamil-nadu",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "tamil",
+        "mode": "studied_as_subject"
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "23 Tamil Nadu Tamil Nadu Grama Bank Salem Tamil",
+      "clause_ref": "Para A, Table A; Para B.VI (proficiency in local language)",
+      "explainer": "Tamil Nadu (Tamil Nadu Grama Bank) asks for proficiency in Tamil. Having studied Tamil in Standard VIII or above (or holding a certificate to that effect) counts as proficient. If you do not meet it at selection you get six months from joining to acquire it, so it does not bar you from applying.",
+      "worked_example": "Lakshmi, General, who studied Tamil up to Class 10, meets the Tamil Nadu (Tamil Nadu Grama Bank) language condition."
+    },
+    {
+      "key": "reserved_posts_telangana",
+      "layer": "cycle",
+      "stream_key": "telangana",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 301,
+        "ews": 75,
+        "obc": 202,
+        "sc": 120,
+        "st": 52,
+        "pwbd": 30
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "24 TELANGANA TELANGANA GRAMEENA BANK 120 52 202 75 301 750 8 8 7 7 75 33",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 24",
+      "explainer": "Indicative vacancies in Telangana (Telangana Grameena Bank): SC 120, ST 52, OBC 202, EWS 75, General 301 (total 750), of which PwBD 30 and ex-servicemen 108. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Telangana, competes for its 202 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_uttar-pradesh",
+      "layer": "cycle",
+      "stream_key": "uttar-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 492,
+        "ews": 120,
+        "obc": 324,
+        "sc": 252,
+        "st": 12,
+        "pwbd": 48
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "26 UTTAR PRADESH UTTAR PRADESH GRAMIN BANK 252 12 324 120 492 1200 12 12 12 12 120 54",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 26",
+      "explainer": "Indicative vacancies in Uttar Pradesh (Uttar Pradesh Gramin Bank): SC 252, ST 12, OBC 324, EWS 120, General 492 (total 1200), of which PwBD 48 and ex-servicemen 174. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Uttar Pradesh, competes for its 324 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_uttarakhand",
+      "layer": "cycle",
+      "stream_key": "uttarakhand",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 120,
+        "ews": 21,
+        "obc": 28,
+        "sc": 39,
+        "st": 6,
+        "pwbd": 8
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "27 UTTRAKHAND UTTARAKHAND GRAMIN BANK 39 6 28 21 120 214 2 2 2 2 21 10",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 27",
+      "explainer": "Indicative vacancies in Uttarakhand (Uttarakhand Gramin Bank): SC 39, ST 6, OBC 28, EWS 21, General 120 (total 214), of which PwBD 8 and ex-servicemen 31. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in Uttarakhand, competes for its 28 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_west-bengal",
+      "layer": "cycle",
+      "stream_key": "west-bengal",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 82,
+        "ews": 21,
+        "obc": 55,
+        "sc": 31,
+        "st": 15,
+        "pwbd": 8
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "28 WEST BENGAL WEST BENGAL GRAMIN BANK 31 15 55 21 82 204 2 2 2 2 20 9",
+      "clause_ref": "Annexure-I, Office Assistants (Multipurpose), row 28",
+      "explainer": "Indicative vacancies in West Bengal (West Bengal Gramin Bank): SC 31, ST 15, OBC 55, EWS 21, General 82 (total 204), of which PwBD 8 and ex-servicemen 29. You apply for one State/UT. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying in West Bengal, competes for its 55 OBC vacancies."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para A, Table A (multi-language RRBs)",
+      "page": 5,
+      "summary": "Assam, Jammu & Kashmir, Meghalaya, Mizoram, Puducherry, Telangana, Tripura, Uttar Pradesh, Uttarakhand and West Bengal RRBs list several local languages (or Khasi, Garo, Mizo, Kokborok, Gojri, Pahari, Balti, Dardi, Ladakhi, which are outside the language list).",
+      "reason": "language_requirement names one language and rows on a stream are all required, so an either-or cannot be expressed. These streams carry no language rule; the stream name keeps the RRB."
+    },
+    {
+      "clause_ref": "Para B.VI (language: Standard VIII)",
+      "page": 21,
+      "summary": "Proficiency means the State language studied in Standard VIII or above, or a certificate to that effect; otherwise six months from joining to acquire it.",
+      "reason": "The language levels start at Class 10, so the rule carries no level; it is not a knockout because of the six-month window."
+    },
+    {
+      "clause_ref": "Para B.II Note (i)",
+      "page": 8,
+      "summary": "SC/ST/OBC relaxation is cumulative with only one of PwBD, ESM or (Office Assistants) the widow/divorcee concession.",
+      "reason": "PwBD totals are authored per category; ESM and the widow concession are evaluated separately, so no further stacking is modelled."
+    },
+    {
+      "clause_ref": "Para B.II Note (vii); Para B.IV Note 1(ii)-(iii)",
+      "page": 9,
+      "summary": "ESM re-employed in Group C/D keep the age relaxation but not the reservation; serving personnel whose engagement ends on or before 20.09.2027 may apply as ESM.",
+      "reason": "Re-employment and release dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para B.IV (Dependents of Servicemen killed in action)",
+      "page": 17,
+      "summary": "Reservation for dependents of servicemen killed in action (clubbed with DESM); no age or education relaxation for them.",
+      "reason": "Reservation-only; nothing to evaluate."
+    },
+    {
+      "clause_ref": "Para B.II Notes (v)-(vi); Para B.V",
+      "page": 8,
+      "summary": "OBC certificates must carry the non-creamy-layer clause and be issued on or after 01.04.2026; EWS certificates must be valid for 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para B.VI Note (iii)-(iv)",
+      "page": 20,
+      "summary": "Graduation percentage is the aggregate of all subjects in all semesters/years; fractions are ignored; CGPA is converted by the university's own norms.",
+      "reason": "Where a stream has a minimum percentage the marks_policy row carries this; streams with no minimum need nothing."
+    },
+    {
+      "clause_ref": "Para B.II item 4 a (DESM)",
+      "page": 7,
+      "summary": "Disabled ex-servicemen who are SC/ST get 8 years after deducting service; overall ceiling 50.",
+      "reason": "Disabled-in-operations status is not a profile field; the ESM row uses service deduction with the 50-year ceiling, and the explainer states the 8 years."
+    },
+    {
+      "clause_ref": "Para A (Introduction); Para K",
+      "page": 3,
+      "summary": "Office Assistants are allotted to an RRB of the State/UT applied for; candidates take the exam in that State/UT and apply only once for the cadre.",
+      "reason": "Choosing one State/UT is an application step; each RRB is its own stream."
+    },
+    {
+      "clause_ref": "Para B.VI (desirable computer knowledge)",
+      "page": 18,
+      "summary": "Working knowledge of computers is desirable.",
+      "reason": "Desirable only; it does not affect eligibility."
+    },
+    {
+      "clause_ref": "Annexure-I (Tripura; Manipur)",
+      "page": 46,
+      "summary": "Tripura Gramin Bank vacancies are 'NR' (not reported); Manipur Rural Bank reports 0 vacancies.",
+      "reason": "Tripura has no vacancy count and no reserved_posts row; Manipur's counts are kept at 0. Both stay offered, since the counts are indicative."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
