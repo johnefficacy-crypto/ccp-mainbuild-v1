@@ -875,15 +875,30 @@
       "clause_ref": "Official Language (Rajbhasha) stream qualification",
       "explainer": "You need a Master's in Hindi or Hindi Translation (with English at Bachelor's level), or in Sanskrit, English, Economics or Commerce (with Hindi at Bachelor's level), or in both English and Hindi. Only the Master's subject is checked here; check the Bachelor's subject yourself.",
       "worked_example": "Manoj has an M.A. Sanskrit with Hindi as a B.A. subject: eligible. Ritu has an M.Com without Hindi at B.Com level: not eligible, though the engine cannot tell."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "PFRDA hereby invites applications from Indian citizens",
+      "clause_ref": "Recruitment notice (p.1)",
+      "explainer": "Only Indian citizens may apply.",
+      "worked_example": "Sneha, an Indian citizen, may apply; Pasang, a subject of Nepal, may not."
     }
   ],
   "not_modelled": [
-    {
-      "clause_ref": "Recruitment notice (p.1)",
-      "page": 1,
-      "summary": "PFRDA invites applications from Indian citizens.",
-      "reason": "Not authored: nationality is compared as exact text; recorded here instead."
-    },
     {
       "clause_ref": "Actuary stream",
       "page": 3,
@@ -894,25 +909,25 @@
       "clause_ref": "General / Research *",
       "page": 2,
       "summary": "Post Graduate Diplomas must be of at least two years' duration and AIU-recognised as equivalent to a Master's.",
-      "reason": "Course duration and AIU equivalence are not testable."
+      "reason": "Expressible under D27 only by adding a field to an existing verified rule (min_duration_years 2 on the PG-diploma leaves of the qualification rules; AIU equivalence stays unexpressible); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Research stream",
       "page": 2,
       "summary": "Master's in Mathematics plus a one-year PG diploma in Statistics or related subjects qualifies.",
-      "reason": "Needs two education records together; a combination is checked within one record."
+      "reason": "Expressible under D28 only by adding a field to an existing verified rule (cross_record on the Research qualification_combination's Master's + PG-diploma branch); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Official Language stream",
       "page": 3,
       "summary": "The Bachelor's-level subject condition and 'Master's in both English and Hindi'.",
-      "reason": "Cross-record condition; only the Master's subject is checked, so the rule can pass someone without the Bachelor's subject."
+      "reason": "Expressible under D28/D17 only by adding a field to an existing verified rule (the Bachelor's subject depends on which Master's branch is met, so it belongs inside the existing qualification_combination with cross_record; a standalone subject_requirement would wrongly fail the 'Master's in both English and Hindi' branch); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Age Limit e.",
       "page": 6,
       "summary": "ESM must have at least five years' continuous service and be released as listed.",
-      "reason": "Service length and release mode are not captured."
+      "reason": "Expressible under D24 only by adding a field to an existing verified rule (min_service_years 5 and release_modes on the ESM age_relaxation rows); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Age Limit",
@@ -930,7 +945,7 @@
       "clause_ref": "PwBD note b.",
       "page": 4,
       "summary": "PwBD means not less than 40% of a specified disability; only the specified disabilities qualify.",
-      "reason": "The profile holds PwBD status only."
+      "reason": "All five RPwD categories (a–e) are specified for every stream, so pwbd_suitability (D23) would narrow nothing and would only ask PwBD applicants for a disability type; the 40% benchmark is part of PwBD status, not a profile field."
     },
     {
       "clause_ref": "Note III",

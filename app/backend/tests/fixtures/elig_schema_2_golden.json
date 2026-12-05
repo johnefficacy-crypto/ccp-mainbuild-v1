@@ -1757,152 +1757,188 @@
  },
  "national-ssc-combined-graduate-level-cgl/2026#public@completed": "d13665ad2a7c1c55f8aa0ae9e2783560ccc5a7a96e339d7a86f0ebdb7aa41081",
  "national-ssc-combined-graduate-level-cgl/2026#public@open": "ac66f79bab6218afe8524a61349cd5589de209f47abfc8fc947a5b20d94f42a4",
+ "pfrda-grade-a/2026#10@completed": {
+  "requirements": {
+   "actuarial": "0f6a4d207dd9885c5fcd2e97ade306f7465cdc10525c80e2542f91280e8ac92a",
+   "general": "35e730f4df38d1e292e9d8a4ab8fd5bdc436c578e542837debef6139f7d6aea3",
+   "official-language": "6b9557537b9481368473b894bd17aff83743b945a8aebc005dc01a5298c62e86",
+   "research-economics-statistics": "4fcde4778df83b6f4b123102e30aa4a28f76a76d07b468ccce43f6d7b0b79b70"
+  },
+  "summary": "e1f82b80de3c70eb05dd5f2027bf39fbeae2e3f074e0c20ad31c5188877c58ae"
+ },
+ "pfrda-grade-a/2026#10@open": {
+  "requirements": {
+   "actuarial": "fabb9b7f0437def54a9aa7c5198d5fac792dead423120ba95ecba409320e3329",
+   "general": "00d48356749e6cc4abfd57c801df10276c1bf144ff550cc8b0e1e3cd4fe996d8",
+   "official-language": "5ccf7d29f6f05c1d0771c8da3438a7dc8cc5cdb51007a311946f1ea7712c31bf",
+   "research-economics-statistics": "4e9f10428b9496f74ab32515ff3198957d961358f4f1743692025d1e77881d91"
+  },
+  "summary": "446b1b599e524966c558976a6940d03f96dec0642b5becf52decf36293b08f0b"
+ },
  "pfrda-grade-a/2026#1@completed": {
   "requirements": {
-   "actuarial": "fb1e5e6d7db5c2c6e5e21e921a98f3a6d1765d13a862fb79a38b5d620dec2fcf",
-   "general": "e73b94730d723af4017a6d2e32888f1aebfa8dd6bc2d9970ca49d592db491c03",
-   "official-language": "9b527eef1d21b101850cf39215963a06fbe8a0d5945be65205c73a7f54fa1556",
-   "research-economics-statistics": "5b9bfe52f4821a0b2edfd8472f3c2f0933b8e1ede25a510e71d2b5aef3f2d0d1"
+   "actuarial": "2c370b5bccc27db303cf703862937c9c70ef2420d013b3261cbdfe7ebd50d7ea",
+   "general": "b3d9e7daa38706201ffd7d5bcf5bb99b87180f0d10de0a8ef2c70b4bc189437d",
+   "official-language": "132b2d8b1910a6970b3b4a0023843c299a1c23be65e44a6006f7e7814c96cc4f",
+   "research-economics-statistics": "c971506bbc4573ae9c06d516d0b00ed2c833dd7cebd127182cba18c02f126eee"
   },
-  "summary": "0e0a4bb17430e49e139551aa480ac773a914c9685ec51ff78f56010e6e1f5ecf"
+  "summary": "5782be975e1ead13c9b351275a8ed78917d225d4855392b56a59d4b965b81729"
  },
  "pfrda-grade-a/2026#1@open": {
   "requirements": {
-   "actuarial": "19d3d70a0b2d2e363ee7014ecc21547831bd184445704eb072c11b6daada6a73",
-   "general": "3bd97b29e968892e0f8d75453ccd4c259261839f0ba8c14a2babea8f0ba69e9c",
-   "official-language": "abda8859e017fbf8dbf2689c53821bf1be516e73e8d82cd13e795490166539ba",
-   "research-economics-statistics": "4955574b1ee473d802e6bd9439842db83e82bb72166aec963afe7e8901a8f726"
+   "actuarial": "3fdc890a263929adf04b7277c759e9d95c155977f53a96f293d4f0ca37621100",
+   "general": "628238cd057761a0e7f25b7ab3c7a2756c9ba7f3761fec3e7e18f3630d7e5b31",
+   "official-language": "a2ead0742ac149251252431078a7d38f825bfb1c6ca49385a61bc19cb593c0fa",
+   "research-economics-statistics": "5cb0c0371d997e20781e60b8cc784de36506f5340e839eea204dd10dec840256"
   },
-  "summary": "45719d0aac65093e7c390b4142a57a9c60cb8c4ec2bba26882e4357d8b628386"
+  "summary": "8d3c296368f9849b53bd40c71e622c39cee8fd1ec3d22245a74a477b163c95c9"
  },
  "pfrda-grade-a/2026#2@completed": {
   "requirements": {
-   "actuarial": "0c4ed07d384b3aaf62aaff653f8ccbc4684ba8a50fe729058edb9d5fdac6ff5a",
-   "general": "0ab2506bea1bc3a2fb63f85dc00ee4e7c20b95a13df8aaaecf214ee7868878d5",
-   "official-language": "ffdc595c5b0ddb152cd7c8433867ee9d252d8458238fa3d073f87667b6de15d9",
-   "research-economics-statistics": "5e12c9c0be38ea4675189278f488bc71c3f8dd5e91d566f7904b68ea2bc707c1"
+   "actuarial": "e21527003cc292d62100f566e6a158e1a300bd088116d90794a917fb2ae0ad6a",
+   "general": "6805d0227a1817e9fa7dcbc883bbb52427f711873fdc780eec7b026a6ac80c46",
+   "official-language": "e3e1142deae38f276c25d75319579d3c86ce16f56c2c39be159b14d8520c7c41",
+   "research-economics-statistics": "3aab57f3de465c59a641bdaa65fd24102c8a23a987b0d944e6b6889c484c3d2b"
   },
-  "summary": "e665d7323522f30024359debc744e5ad883ef2e15b4d41a51d3609b57dfca5b5"
+  "summary": "241d5548e1f3ee3f001dc8e5390ee64c59075aaa8febad7a5a6e9378fc52f4f1"
  },
  "pfrda-grade-a/2026#2@open": {
   "requirements": {
-   "actuarial": "334c2a44a1736dedf200ff55a08c2c2aecbb01747b0713b2599312a852f6ab54",
-   "general": "3f15ae6404059848a0abe877dab90210ab6e6b4cc93b20764b5b4171ec9769ca",
-   "official-language": "fa9a7b5d762c261dacb40290475377321e5fcf6b923276ec86bf2ec3f01ea336",
-   "research-economics-statistics": "f160c7ed416e208736d8fdabad92f58151fd8dad118c01ee59d637b64d914122"
+   "actuarial": "72e8f589da9e78418def910acf5bf94108f1c2b3197a3e1bc4d2e02d1f8cdfc2",
+   "general": "486b5827c937ba489cacbb6ea40d5d41912a53c8f01e75437b0f832ca3a2ebf1",
+   "official-language": "f6a218b96e123cf17b455232c3376f703efffcf019a0811e68b5b267fdf81edd",
+   "research-economics-statistics": "44fe31b6351761f930d2dc8e6d62e88c884dd18bebb1558702d62798cb680923"
   },
-  "summary": "e56578340f6e54c593c3ea2943d699b35b946dfda52ee3f8c050faa1395fb3f0"
+  "summary": "42bbfd68848402c93a6b6b6a6fc2778624698a455d61f909d7caecdffee7eb39"
  },
  "pfrda-grade-a/2026#3@completed": {
   "requirements": {
-   "actuarial": "f014b13233f9229857cfd21d1fa1b86286cd29d24a4c1a8e3c3f34435af85566",
-   "general": "7b57fd2550ed1cf44660cb24261b43bbddf6a6b69eb95ea74dc6277e792c0b15",
-   "official-language": "e869c43b126257fe6d1519ba2ae165872e89d0510803e7057e948d93556a6f6f",
-   "research-economics-statistics": "83186f3961910b1c6518b715237ea88528fb7467cc21e293e89f66f2853be9f5"
+   "actuarial": "a3b1a3e60c68cddfd3154c620271efad96549fe3832fb15bdb70837d210bf460",
+   "general": "5b433fbc3187e41ab36f8622ae1c2e525baa7b77ce136c99eb0e71aa6c471793",
+   "official-language": "299725adf1315ac8fa8da3df1ae82e7db0923af09e4f988325ee055b1c273f0f",
+   "research-economics-statistics": "3f66c20991a3b862af52c25037bc1c38edc1cdca153cc977cad923ad22e65872"
   },
-  "summary": "1e883217c56d0589c65d4004c02e773d5c05db98508cac428fb5d9fd43c577e6"
+  "summary": "4bf1ed3207d77c41a478c89d74f8661c075165bdb4549a017daf027d4d44a80e"
  },
  "pfrda-grade-a/2026#3@open": {
   "requirements": {
-   "actuarial": "ded7e0fa2cabfde8d42b76174ce6a53f2d26ee2d7f4023e03a4383b9699dcf10",
-   "general": "6c1f87544dd82b892977b5adf1f54be4f180a749380db1385fec5707b7998709",
-   "official-language": "a4e778f970243419d66ac78182238208fa21994915c63c3525ca9983a5081bf3",
-   "research-economics-statistics": "17e9e0394edea41e96b2bd4a5367e1da1d2e8394d1d2c19a4cd67b20d2d4adcc"
+   "actuarial": "b283468e26128524ad223fdb88cb1dab8e66e1ee03e0b63b6ca72fff1e3a6ad7",
+   "general": "e15f2b02fc9f5b8044b24849fc6ed464dd9d1340fc5bb835e93535fd4a7a12bb",
+   "official-language": "b4b9f6dd50f1185398f84acb46e4a48db01ec83564a4629fffa66be966bc2ad9",
+   "research-economics-statistics": "af3cdf35cb0161c5be9ce3cc7dcfb53f54b3428bac1c69853d000ac29772c5f9"
   },
-  "summary": "577b49dee7af22b57799d303140708319341c4f5358c84a6caee2d3fdd960d60"
+  "summary": "464b788f3dfafa1feaf46e320e7349cdbd48ed119494b7e98fa8f46c6996eed4"
  },
  "pfrda-grade-a/2026#4@completed": {
   "requirements": {
-   "actuarial": "f014b13233f9229857cfd21d1fa1b86286cd29d24a4c1a8e3c3f34435af85566",
-   "general": "7b57fd2550ed1cf44660cb24261b43bbddf6a6b69eb95ea74dc6277e792c0b15",
-   "official-language": "e869c43b126257fe6d1519ba2ae165872e89d0510803e7057e948d93556a6f6f",
-   "research-economics-statistics": "83186f3961910b1c6518b715237ea88528fb7467cc21e293e89f66f2853be9f5"
+   "actuarial": "a3b1a3e60c68cddfd3154c620271efad96549fe3832fb15bdb70837d210bf460",
+   "general": "5b433fbc3187e41ab36f8622ae1c2e525baa7b77ce136c99eb0e71aa6c471793",
+   "official-language": "299725adf1315ac8fa8da3df1ae82e7db0923af09e4f988325ee055b1c273f0f",
+   "research-economics-statistics": "3f66c20991a3b862af52c25037bc1c38edc1cdca153cc977cad923ad22e65872"
   },
-  "summary": "1e883217c56d0589c65d4004c02e773d5c05db98508cac428fb5d9fd43c577e6"
+  "summary": "4bf1ed3207d77c41a478c89d74f8661c075165bdb4549a017daf027d4d44a80e"
  },
  "pfrda-grade-a/2026#4@open": {
   "requirements": {
-   "actuarial": "ded7e0fa2cabfde8d42b76174ce6a53f2d26ee2d7f4023e03a4383b9699dcf10",
-   "general": "6c1f87544dd82b892977b5adf1f54be4f180a749380db1385fec5707b7998709",
-   "official-language": "a4e778f970243419d66ac78182238208fa21994915c63c3525ca9983a5081bf3",
-   "research-economics-statistics": "17e9e0394edea41e96b2bd4a5367e1da1d2e8394d1d2c19a4cd67b20d2d4adcc"
+   "actuarial": "b283468e26128524ad223fdb88cb1dab8e66e1ee03e0b63b6ca72fff1e3a6ad7",
+   "general": "e15f2b02fc9f5b8044b24849fc6ed464dd9d1340fc5bb835e93535fd4a7a12bb",
+   "official-language": "b4b9f6dd50f1185398f84acb46e4a48db01ec83564a4629fffa66be966bc2ad9",
+   "research-economics-statistics": "af3cdf35cb0161c5be9ce3cc7dcfb53f54b3428bac1c69853d000ac29772c5f9"
   },
-  "summary": "577b49dee7af22b57799d303140708319341c4f5358c84a6caee2d3fdd960d60"
+  "summary": "464b788f3dfafa1feaf46e320e7349cdbd48ed119494b7e98fa8f46c6996eed4"
  },
  "pfrda-grade-a/2026#5@completed": {
   "requirements": {
-   "actuarial": "67457e3e9b4c212c3bdff765fc1f2295ad642f3b8e9e711b171ff7e2eb0ec79a",
-   "general": "61f8cd2ea63d4071340f8de3b144a2b7f6886b0601f106346345115f7b1857ea",
-   "official-language": "a3328ce97a79933ee4d1ecf190cfce8ff5a1c6689b96293f58cb3c63516e62b9",
-   "research-economics-statistics": "0d43881815f9914a0006b61bb8faa3f5c065b73f729a76ca06cdff23090a2459"
+   "actuarial": "8d4837a9c6d9094aed940c27c594d1947c2d0dc90904b5b058bd472004653d1c",
+   "general": "7694906059d8538292d694e9f75a31f3f549e8152306e022cab528a663f15a90",
+   "official-language": "3ee2bd428a5b9cf0cd7a37d6c33c847ea6b12ec4ff7d4c66e0e127a01aff152e",
+   "research-economics-statistics": "e1e999e30778e14066a4aeb6bc20f42fdc2aac042e203c9f4cc68f82e14184c1"
   },
-  "summary": "8ced0f9f35dbe833cace62adab4c4d51520ded0e2c76e0b4ebb5ebc27c768837"
+  "summary": "f5147b43854188b711c858524d84d68ff53d1a2aac8f5ce092778f86a7bcbfd1"
  },
  "pfrda-grade-a/2026#5@open": {
   "requirements": {
-   "actuarial": "495558d9600c49a224ceb7280430764520bef6e89da0d7f506dd09c36ed14a64",
-   "general": "fd66e34259de43a2d75d907d5f660bc9fe5d2134d0e467c330cb36dd50a8617a",
-   "official-language": "14cceae04c18186c39d6d4c7be01a2750e78868a07f5d1dfcfb2193933b0b02e",
-   "research-economics-statistics": "5d54526dffecb00f2ea3a27ecfc64bcc2b183a7412164b244609f65fc40a333b"
+   "actuarial": "3bea746f893f40e99c293037719d2ca59418d02a107e284efa45adb012e7281d",
+   "general": "4e05fdefd733e8be11c2715a24b8ea555fd6c9c0620f84f294764b90dc57b1a7",
+   "official-language": "d3356ec13548916dfa95501d72e6d0addd06940b75af01604d7ce2ea2cd7f663",
+   "research-economics-statistics": "7a8114d0e20a1144878771c8717c0ae53174b028dd308361c510c457c2ab3148"
   },
-  "summary": "c5f4266da8c158bcb384efc875f1bd2192a88bdddc0e3f457ce2b22bf2d6f183"
+  "summary": "9fcebf657e9bc7eae21565510164c0a159e8e1c80094319de3d9fb012d6608f8"
  },
  "pfrda-grade-a/2026#6@completed": {
   "requirements": {
-   "actuarial": "2b701bfb824470b68370128bbd9500736518036f8beb28dcba1fc6bc7ac276d3",
-   "general": "95e976c7f47ebab10f274da2ae38df5288a0969e54121ac007007bbf57fc9b0f",
-   "official-language": "4690f7ea90aa5dad076574a06b9a5e1d5f635c111fe74f4a276032d0b013fc11",
-   "research-economics-statistics": "da092b52271a6c2259021c30cf0eb2042fd4078475ed09d6d347ed2b610ae4ad"
+   "actuarial": "c8a20ed24ab39917b18106a0974929362ae4a6e3e23464abbc3d418ecb1f6731",
+   "general": "d90bc748bf9ca293bf04751a2f57598ee367d65c09d1da9dbdb9926992e79e99",
+   "official-language": "c27d4abf68e8c1f45733d9833dc99b79b3d1b08b16d43a1a962eafa77512fa09",
+   "research-economics-statistics": "df5a7b3fb2794461e01ca5630ad4c15c81448a095ec07e78a1266cc84f93bb0b"
   },
-  "summary": "ee88ff083213bb39ade827161cc2b06ce2989616ff437d19b449dc99040dd02e"
+  "summary": "1238a1efb9a288ba3109bffb2a4504cae606996a7cf1b900366bf5a8f262577e"
  },
  "pfrda-grade-a/2026#6@open": {
   "requirements": {
-   "actuarial": "433378f1b7bee142f1fd98164f2c4baaf529589a753097e289d919e689b833a2",
-   "general": "3c5bebdda623e7888171dad89574c979bd0462f3b45e0fbba3191807cfe40e27",
-   "official-language": "442e2ec2e0ec9aa673b59e5a70cd6a5d478cc7eb2ab5074fa0bbe444aaeb095d",
-   "research-economics-statistics": "28e2d0cb5124fe43cac9f0392747119be85a6034b35a5b73596e6ba8de71d4f9"
+   "actuarial": "14fd1b4eaff8abf5fa96261a1704c1cd5d6442a231af6b524d9a7f414ae8ba8e",
+   "general": "0b1a0c448281dd77d82fa29b37c78b91a6f4469c2554df3fa8a0f3473b4293cb",
+   "official-language": "0a3a832280ae8161e2712f00eaa35789577aae6e0b00ac796c527edcab177409",
+   "research-economics-statistics": "a990a9f6b3b9db51eeaf9c39fcb6754d080dbfeb0591030ca66a156605fe9152"
   },
-  "summary": "170e5b29ed1c1139126cb0462be8ad3727e374bffb46c740fbfcf6116adc7f4f"
+  "summary": "fd02328e16ab1eeea3c930278ea94e0e3fd544f4e00cc4a47c10ca6d386453ce"
  },
  "pfrda-grade-a/2026#7@completed": {
   "requirements": {
-   "actuarial": "e7a95bb24b809f4664fbb89e449a8e8eb68992686e2522b1c72a0c954693b9a5",
-   "general": "b82f1730297ddc94ebfd2bcad269f7dc93d81ea010e4034417cafa591e7e1dd2",
-   "official-language": "278619d10dfae805ecc5e881162e820abb175ed5440e6538cd836f9c2e69e1b4",
-   "research-economics-statistics": "56c6b694524061628f6fae1147ea33b01016ff50ebe27eddf6a908cb0c2aabee"
+   "actuarial": "08c4404e9a458a8d358c494bd03b8f3f98fab597ccd7116fd5f504f4eb17beed",
+   "general": "3bc097e63e72a56593ee627e0127180fafe92330338e0671e74ebbcc87183c24",
+   "official-language": "30231a6c1b9337f116577ff891a0fbc646ad988dfbb113ce38a375edb969bd4f",
+   "research-economics-statistics": "a422a62041e38b8c33bcc329915c3d915dc8c6a842bed7f6057991f03919fcd9"
   },
-  "summary": "108c78f99e7b0cd9abac3bcd08a5bd933caddf928f8c12260d1e4f8779d1bea5"
+  "summary": "d7b6546a972dcc70a70fbaf90ef12a249156a022d781ffb539c82757cf702e49"
  },
  "pfrda-grade-a/2026#7@open": {
   "requirements": {
-   "actuarial": "06429b294555acb03db2416bf88879eb343b9351f91fd88c28e083a0cd3047f4",
-   "general": "00d692e693416b7a21a1c593f5c62b95c0163266ffa02ebe9860cc8bad177e94",
-   "official-language": "f8592977c7f3cd2f8ce5b1a0fca35d0dead1dd7193cd64603690ffca60344f3c",
-   "research-economics-statistics": "de053de0feff9ef476656beb13249eac3b7682049f7260a5097145436f7349f1"
+   "actuarial": "9d1c8a9d3721e3cd12d6361d186aa3a43353407b37b5c42e4f9d6a1d4129f96d",
+   "general": "a37170e40eb4c316643b3532a4e3d4953541205c8b404b4cca6f7ab3f9d2da66",
+   "official-language": "f29d5f54ee0611fcfc8f7c997a65647aa9d647b1182976cc3109b5f7720b91cf",
+   "research-economics-statistics": "e4826ad589dc0b678132fb6205a0eb8cb06fae846382904daa4402407f70cee1"
   },
-  "summary": "6422e54f58653f75a553b36802a0d7c0e9ae45a9c6386464975843ee843077e6"
+  "summary": "714189b5db567c75961d8106912d093f4b781cd727674aa16cd457844c7b9f91"
  },
  "pfrda-grade-a/2026#8@completed": {
   "requirements": {
-   "actuarial": "2b6a49b1db678bb66bae562c9984deac8f1200436a6a9971ec756106b7a14e6a",
-   "general": "bc788ceb52d0ef59bdf31bfaa1ad0a9c6c6ca44b4b851390805b36ddd9076eaa",
-   "official-language": "6cb5532af4b6c6e4c82862690b8fe7b7518c8f23130db998564d0a76fc38af05",
-   "research-economics-statistics": "98f47280d4592ccdc2e7e04088a3f27762190a233dc24559c12660dd622dde2a"
+   "actuarial": "df4597a4072ba952163e36898b0b58481eec1c47d8aa84b72d5f1c6125558aa7",
+   "general": "85de93ec0c8849a5262271bd6e51a089111d8a2f91968d603b04d03d0022bf3f",
+   "official-language": "38285bb1d4490a574603dad6dd4bdfdb5ca2bcf8cf56213d552b9890099b1553",
+   "research-economics-statistics": "c7153385f9a8270b3ebb8adfd63c97b194ec39e102a8bb59e37e1d6094f7029b"
   },
-  "summary": "3d60a516dc8a28c2265bd1504a0e3961806258bedcb5087ef68cf12c30cc94d5"
+  "summary": "740f777aace191f4a26bd15ba4ce7c2fddcaf71594fda531b82f32e08c1714bd"
  },
  "pfrda-grade-a/2026#8@open": {
   "requirements": {
-   "actuarial": "b4053d1f8bf68750aa94edff136d91dfca182b4de5c6f0260fb903da5854095d",
-   "general": "bf63a2f2ebc5625de10ee371a154fc36cf238120a20a717bc079f8ffe07968b0",
-   "official-language": "70fb4b8afa857cf1e1d0a8f6a98f4b6656ef1f43119a164b857eba6c4e4f3e3b",
-   "research-economics-statistics": "4873173760873a9bc16109a6d1f9a5ff80a436cc807ac9f4e4ca148ccb1a611c"
+   "actuarial": "6c8145dbcebba97435fe1ded36eeb879b2f8c49123c8bfc4be607f5789a3ee5a",
+   "general": "48345115fe2ea6983973cb78fe88bdb784c73537aa1e11dd67ef1fd1fb5dd6ef",
+   "official-language": "a93ccdcb5274e218517c0bcd4d1e98c2a7f873a4c7b6d2d14558adbd37d2d04f",
+   "research-economics-statistics": "ec6bcbbe4530d15a80f1e5b2ec89e5038cff401936e7143780c8b567f113d50a"
   },
-  "summary": "2efbd5163d2fcfae9ec2653fb6b777928247724d38e8e1b599b20c09c73dcb2b"
+  "summary": "72fca783f7e666aa776b37b153c025b6a1277929d1c842db08ce251eab9f975d"
  },
- "pfrda-grade-a/2026#public@completed": "9ffbee6516b5e001225c9a51aa5f907b110879fbe6ae8aeacdc9fbde14307431",
- "pfrda-grade-a/2026#public@open": "e04e8fbb9783a17249111cc5852464e8adf27c34c38ed0508cc95788d5d12847",
+ "pfrda-grade-a/2026#9@completed": {
+  "requirements": {
+   "actuarial": "12f67f5b97a40934b1d0ef6b03fce0237d68a8292692b7a177fd26e32ffd0689",
+   "general": "9776365f1b8f1e64ea870641bf0125a81342568c9ecffeda21244d1ebdecc436",
+   "official-language": "9092f9ea7989f4a38a89be1443b72676c471c8cdb75b050ba6b2345eacc57bce",
+   "research-economics-statistics": "3f95f92419aa60052ae81a01cd465ef35fd85ab3df4714cc0d98cf369e2cdf54"
+  },
+  "summary": "d7f6813c32b944f50357f8bef0f75faaccf1deeb3f7c2bda38f4cb8b485e657a"
+ },
+ "pfrda-grade-a/2026#9@open": {
+  "requirements": {
+   "actuarial": "a177afce39004d6139e26b0f8c802b585963911b8a98092e43be5133f0037082",
+   "general": "463f1753e6e1d0317b665825e13fb804bb7a4cb71a3cea748978e084d7d24c2d",
+   "official-language": "598567a60f15d5d42327a895f248c51061c9559204b2885419a0be301d98a5bf",
+   "research-economics-statistics": "9e4168e68503e51d3028edce816b6ec71104f1565acde5b1853f363bac22e10b"
+  },
+  "summary": "6bc32c9f6ea91f059a2a904427ee131a837504e70f3e39599013e5c1f06621aa"
+ },
+ "pfrda-grade-a/2026#public@completed": "5b0e09e822d5bd6c02b9f275fd9ee37419f9980568740fcfb259eb6ca27f087f",
+ "pfrda-grade-a/2026#public@open": "d4bdc2373b61564151d491ba9a9f80084db2a436550a8b8819c0c60c662dde81",
  "rbi-grade-b/2026#10@completed": {
   "requirements": {
    "depr": "a2490b2e4f7f6d33d979813a1d2318bccb5ea471146e3c74424874381d5bd6cc",
