@@ -71,4 +71,5 @@ workbench/corpus/reg/import/
 workbench/sources/**/*.pdf
 workbench/sources/**/*.docx
 workbench/sources/**/*.doc
+workbench/competition/**/*.pdf
 __pycache__/

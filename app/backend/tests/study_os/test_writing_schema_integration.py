@@ -41,6 +41,13 @@ _BOOTSTRAP = r"""
 DO $$ BEGIN CREATE ROLE authenticated LOGIN; EXCEPTION WHEN duplicate_object THEN NULL; END $$;
 DO $$ BEGIN CREATE ROLE service_role LOGIN BYPASSRLS; EXCEPTION WHEN duplicate_object THEN NULL; END $$;
 DO $$ BEGIN CREATE ROLE anon LOGIN; EXCEPTION WHEN duplicate_object THEN NULL; END $$;
+-- Roles are cluster-wide and other suites on the same server may have created
+-- them first: enforce the production attributes this test relies on instead of
+-- trusting whoever created the role (service_role bypasses RLS; the client
+-- roles do not).
+ALTER ROLE service_role WITH LOGIN BYPASSRLS;
+ALTER ROLE authenticated WITH LOGIN NOBYPASSRLS;
+ALTER ROLE anon WITH LOGIN NOBYPASSRLS;
 GRANT USAGE ON SCHEMA public TO authenticated, service_role, anon;
 CREATE SCHEMA IF NOT EXISTS auth;
 CREATE OR REPLACE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $fn$
@@ -187,6 +194,15 @@ def test_every_immutable_table_rejects_update_and_delete(table):
     # UPDATE/DELETE on an append-only table must fail regardless of contents.
     _psql(f"UPDATE public.{table} SET id=id", expect_ok=False)
     _psql(f"DELETE FROM public.{table} WHERE true", expect_ok=False)
+
+
+def test_runtime_roles_are_production_shaped():
+    # The isolation checks below are only meaningful against production-shaped
+    # roles: service_role bypasses RLS, authenticated/anon never do.
+    assert _scalar(
+        "SELECT string_agg(rolname || '=' || rolbypassrls, ',' ORDER BY rolname) FROM pg_roles "
+        "WHERE rolname IN ('anon','authenticated','service_role')"
+    ) == "anon=false,authenticated=false,service_role=true"
 
 
 def test_effective_view_isolation():

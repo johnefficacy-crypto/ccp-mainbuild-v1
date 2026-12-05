@@ -14,9 +14,10 @@ from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
-from app.core.auth import get_current_user
+from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.exam_eligibility.evaluator import summarize_user_eligibility
+from app.study_os.plan_timeline import get_exam_cycle_timeline
 
 logger = logging.getLogger("career_copilot.api.exams")
 
@@ -208,6 +209,37 @@ async def get_exam_by_slug(slug: str, user: dict = Depends(get_current_user)) ->
     row = rows[0]
     row["_saved"] = bool(slug in saved_slugs)
     return {"exam": _shape_exam(row, overlay)}
+
+
+@router.get("/{slug}/timeline")
+async def get_exam_timeline(
+    slug: str,
+    _user: dict | None = Depends(get_optional_user),
+) -> dict[str, Any]:
+    """CYC-UX-1 B2 — the exam's current verified cycle as a stage timeline.
+
+    Read-only and exam-level: the same cycle and target the Study plan uses
+    (verified cycles only, migration 261), no user data. Login optional.
+    """
+    supabase = get_supabase_admin()
+    rows = (
+        supabase.table("exams")
+        .select("id, slug, name")
+        .eq("slug", slug)
+        .eq("is_active", True)
+        .limit(1)
+        .execute()
+        .data
+        or []
+    )
+    if not rows:
+        raise HTTPException(
+            status_code=404,
+            detail={"code": "exam_not_found", "slug": slug},
+        )
+    exam = rows[0]
+    timeline = get_exam_cycle_timeline(supabase, exam["id"])
+    return {"exam": {"id": exam["id"], "slug": exam.get("slug"), "name": exam.get("name")}, **timeline}
 
 
 __all__ = ["router"]

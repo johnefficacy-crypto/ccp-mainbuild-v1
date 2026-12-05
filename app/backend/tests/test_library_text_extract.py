@@ -19,6 +19,7 @@ from fastapi.testclient import TestClient
 from app.api import library as library_api
 from app.core.auth import get_current_user
 from app.library import text_extract as text_extract_svc
+from tests._extraction_rpc_stub import extraction_rpc
 
 
 USER_A = {
@@ -255,6 +256,8 @@ class _SB:
 
                 return {"ok": True}
             return _RpcCall(_run)
+        if name == "store_document_extraction_pages":
+            return _RpcCall(lambda: extraction_rpc(self.db, name, params))
         return _RpcCall(lambda: None)
 
 
