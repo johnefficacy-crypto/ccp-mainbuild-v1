@@ -114,6 +114,9 @@ GOLDEN = {
         6: g("research-economics-statistics", "conditional", person("general", "2001-01-01", ed(PG, "M.A.", "Economics", awaited=True))),
         7: g("actuarial", "unknown", person("general", "1999-01-01", ed(GRAD, "B.Sc."))),
         8: g("general", "eligible", person("sc", "1982-01-01", ed(PG, "M.Com", "Commerce"), pwbd=True), cutoff="1981-08-01"),
+        # ELIG-PACK-REFRESH (D16–D29)
+        9: g("general", "not_eligible", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None, "nationality_status": "nepal"})),
+        10: g("general", "conditional", person("general", "2000-01-01", ed(PG, "M.Com", "Commerce"), profile={"nationality": None})),
     },
     "sebi-grade-a/2025": {
         1: g("general", "eligible", person("general", "1995-10-01", ed(PG, "M.Com", "Commerce")), cutoff="1995-10-01"),
