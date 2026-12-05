@@ -63,7 +63,7 @@ def test_p1_rbi_2026_verified_cycle_rules_reach_the_public_route_and_the_evaluat
     body = _client(sb).get("/api/exam-intelligence/exams/rbi-grade-b/eligibility-rules").json()
     assert body["has_verified_rules"] is True
     assert body["cycle"]["id"] == CYCLE and body["basis"] == "current_notification"
-    assert len(body["cycle_rules"]) == len(load_pack(RBI)["rules"]) == 49
+    assert len(body["cycle_rules"]) == len(load_pack(RBI)["rules"]) == 52
     dob = next(r for r in body["cycle_rules"] if r["rule_type"] == "dob_window")
     assert dob["source"]["document_id"] == DOC and dob["source"]["page_start"] == 3
     assert dob["source"]["quote"].startswith("have been born not earlier than April 02, 1996")
@@ -301,7 +301,8 @@ def test_each_missing_input_is_named_and_never_eligible(who, field):
 
 
 def test_missing_category_gives_the_requirement_for_every_case():
-    out = _get(RBI, person(None, "1998-05-05", ed(GRAD, "B.Com", pct=65)), "general")
+    # A disability type is given so the PwBD case shows its relaxation (Para 8(2) suitability).
+    out = _get(RBI, person(None, "1998-05-05", ed(GRAD, "B.Com", pct=65), reservations={"pwd_type": "OL"}), "general")
     assert out["verdict"]["evaluator_status"] == "eligible" and out["verdict"]["status"] == "eligible"
     assert out["missing_inputs"][0] == {"field": "category", "prompt": "Add your category to see your limit."}
     assert out["attempts"]["known"] is False and out["attempts"]["limit"] is None
@@ -339,7 +340,8 @@ def test_zero_reserved_posts_stream_applies_the_unrelaxed_value_and_says_why():
     assert general["education"]["not_applied"] == []
     assert general["attempts"]["unlimited"] is True
 
-    depr_pwbd = _get(RBI, person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=60), pwbd=True), "depr")
+    depr_pwbd = _get(RBI, person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=60), pwbd=True,
+                                 reservations={"pwd_type": "OL"}), "depr")
     assert depr_pwbd["attempts"]["limit"] == 6
     assert depr_pwbd["attempts"]["not_applied"][0]["reason"].startswith("No PwBD posts in DEPR")
     assert [a["label"] for a in depr_pwbd["age"]["not_applied"]] == ["PwBD"]
@@ -436,9 +438,9 @@ def test_also_check_comes_from_the_committed_pack_without_internal_reasons():
          "document_id": DOC, "committed_at": "2026-11-01T00:00:00Z"},
     ]
     body = public_rules.public_eligibility_rules(SBStub(db), "rbi-grade-b")
-    assert len(body["also_check"]) == len(pack["not_modelled"]) == 12
+    assert len(body["also_check"]) == len(pack["not_modelled"]) == 9
     first = body["also_check"][0]
     assert set(first) == {"clause_ref", "page", "summary", "document_id"}
-    assert first["clause_ref"] == "Para 3" and first["document_id"] == DOC
+    assert first["clause_ref"] == "Para 4(b)(ix)" and first["document_id"] == DOC
     # Rules not imported from a pack carry no list.
     assert public_rules.public_eligibility_rules(SBStub(pack_db(pack)), "rbi-grade-b")["also_check"] == []
