@@ -1,7 +1,7 @@
 ## Summary
 ELIG-PACK-REFRESH, pack 3 of 7: `ifsca-grade-a` 2025. The pack gains `nationality_set` (Indian citizens only). One not-modelled entry is resolved, and three get a corrected reason. No existing rule changed, and all 240 pre-existing golden entries are identical.
 
-Stacked on johnefficacy-crypto/ccp-mainbuild-v1#1278. Each pack PR regenerates the same golden snapshot, so this branch is based on the previous one. Retarget it to `main` once the PRs below it merge.
+Replaces johnefficacy-crypto/ccp-mainbuild-v1#1279. That PR merged into the NABARD branch after the NABARD branch had already merged, so it never reached `main`. This branch is the same commit, cherry-picked onto `main`.
 
 ## Problem / Gap Addressed
 ELIG-PACK-1 left clauses as not modelled because the engine could not express them. ELIG-SCHEMA-2 (PR #1275) added D16–D29.
