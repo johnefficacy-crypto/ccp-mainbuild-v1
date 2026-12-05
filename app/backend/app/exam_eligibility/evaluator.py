@@ -28,6 +28,7 @@ from typing import Any, Iterable
 from cachetools import TTLCache
 
 from app.eligibility import marks as marks_mod
+from app.exam_eligibility import schema2
 
 logger = logging.getLogger("career_copilot.exam_eligibility.evaluator")
 
@@ -139,6 +140,9 @@ def _user_scopes(profile: dict[str, Any]) -> list[str]:
     if is_pwd:
         scopes.append("pwd")
     cat = _normalize_text(profile.get("category"))
+    if cat == "obc" and schema2.is_obc_creamy_layer(profile):
+        # ELIG-TEST-1 F1: the OBC creamy layer is not entitled to OBC rows.
+        cat = "general"
     if cat in {"general", "obc", "sc", "st", "ews"}:
         scopes.append(cat)
     if profile.get("ex_serviceman"):

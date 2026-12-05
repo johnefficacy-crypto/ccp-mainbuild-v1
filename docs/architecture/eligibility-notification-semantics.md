@@ -49,6 +49,13 @@ encode either version silently.
 ELIG-SCHEMA-2 is out of scope for: AIU/DEB recognition, curriculum share, certificate dates, service-membership bars and discretionary equivalence. Gender per stream (`gender` on a stream row) and "10th + ITI OR NAC" (`qualification_combination` OR node) need no new shape; both are covered by fixtures only.
 
 Design locks:
+- **OBC creamy layer is General** (ELIG-TEST-1 F1, 2026-12-06). An aspirant with category OBC and
+  `aspirant_reservations.sub_category = 'creamy_layer'` is evaluated as General under the central
+  scheme: no OBC age relaxation, marks row, attempts row or posts, and the PwBD total is the General
+  one. The requirements page still shows the entered category, lists the OBC relaxation as not
+  applied ("creamy layer"), and its per-category cases still show the OBC (non-creamy) requirement.
+  OBC with no sub-category entered keeps today's behaviour (OBC). A state category scheme (D20) is
+  unaffected.
 - **Age is cycle-only.** Baseline `age_min`/`age_max` can no longer be verified, and the evaluator ignores them.
 - The baseline table holds stable qualification facts only: level, discipline, certification,
   nationality, attempts, qualification_combination, min_percentage.
