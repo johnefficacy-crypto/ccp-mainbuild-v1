@@ -427,8 +427,11 @@ def test_matrix_fixture_is_the_definition():
 
 
 def test_every_case_is_run_skipped_or_a_finding():
-    assert len(pack_ids()) == 7
+    packs = pack_ids()
+    assert packs, "no pack discovered under workbench/eligibility/packs"
     cases = matrix_cases()
+    # Every discovered pack contributes cases (any new pack joins the matrix).
+    assert {p for p, _ in _streams()} == set(packs)
     assert sum(len(v) for v in cases.values()) == len(_streams()) * len(MATRIX)
     assert cases["run"], "no case ran"
 
