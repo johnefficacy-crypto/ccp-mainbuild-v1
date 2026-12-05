@@ -2,8 +2,8 @@ import React, { useState } from "react";
 import PropTypes from "prop-types";
 import { ChevronRight } from "lucide-react";
 
-import CycleProgressRail from "./CycleProgressRail";
-import PhaseBandTimeline from "./PhaseBandTimeline";
+import ExamTimeline from "./exam-timeline/ExamTimeline";
+import { deriveStages, describeCycle, localTodayIso } from "./exam-timeline/timelineModel";
 
 /**
  * How long is left, in one line — and the whole cycle behind one click.
@@ -15,9 +15,9 @@ import PhaseBandTimeline from "./PhaseBandTimeline";
  * work. The dates still matter — they are just not what you need on every
  * visit. So: one line, and the rest expands in place.
  *
- * Nothing is fetched here. The line and the ladder come from the same
- * `/api/study/plan/timeline` payload the page already loads, so opening the
- * detail costs no request.
+ * Nothing is fetched here. The line and the shared ExamTimeline (CYC-UX-1)
+ * come from the same `/api/study/plan/timeline` payload the page already
+ * loads, so opening the detail costs no request.
  */
 function titleCase(value) {
   const s = String(value || "").replace(/[_-]+/g, " ").trim();
@@ -29,17 +29,25 @@ export default function CycleCountdown({ timeline }) {
 
   const exam = timeline?.exam_context || {};
   const days = exam.days_remaining;
-  const milestones = Array.isArray(timeline?.milestones) ? timeline.milestones : [];
-  const bands = Array.isArray(timeline?.phase_bands) ? timeline.phase_bands : [];
+  const today = localTodayIso();
+  const stages = deriveStages(timeline, today);
+  const tbaHeadline = (() => {
+    if (days != null || !stages.length) return null;
+    const { headline: h } = describeCycle(timeline, stages, today);
+    return h.endsWith("dates to be announced") ? h : null;
+  })();
 
   // No date to count to, no line. A countdown that says "—" is worse than no
   // countdown: it puts a question at the top of the page and answers nothing.
-  if (days == null) return null;
+  // The one exception (U7): every dated stage is done but a stage has no date
+  // yet — then the line says so ("Interview dates to be announced").
+  if (days == null && !tbaHeadline) return null;
 
   const phase = titleCase(exam.phase) || exam.exam_name || "Your exam";
   const dayWord = Math.abs(days) === 1 ? "day" : "days";
-  const headline =
-    days > 0
+  const headline = tbaHeadline
+    ? tbaHeadline
+    : days > 0
       ? `${phase} · ${days} ${dayWord}`
       : days === 0
         ? `${phase} · today`
@@ -69,17 +77,12 @@ export default function CycleCountdown({ timeline }) {
       </button>
 
       {open && (
-        <div
-          data-testid="cycle-countdown-detail"
-          className="mt-3 rounded-xl border border-[#E7DECB] bg-white/60 px-4 py-4"
-        >
-          <CycleProgressRail milestones={milestones} phaseBands={bands} />
-          <div className="mt-5 border-t border-[#E7DECB] pt-5">
-            <PhaseBandTimeline
-              bands={bands}
-              today={milestones.find((m) => m.kind === "today")?.date}
-            />
-          </div>
+        <div data-testid="cycle-countdown-detail" className="mt-3">
+          <ExamTimeline
+            timeline={timeline}
+            examName={exam.exam_name}
+            cycleName={timeline?.cycle_name || exam.cycle}
+          />
         </div>
       )}
     </div>
@@ -93,7 +96,7 @@ CycleCountdown.propTypes = {
       exam_name: PropTypes.string,
       days_remaining: PropTypes.number,
     }),
-    milestones: PropTypes.array,
+    phases: PropTypes.array,
     phase_bands: PropTypes.array,
   }),
 };

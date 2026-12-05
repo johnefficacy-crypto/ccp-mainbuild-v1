@@ -1,0 +1,132 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`U5i — mobile: stacked stage cards and a tap-to-open bottom sheet (snapshot) 1`] = `
+<ul
+  class="xt-table mt-3 mb-4"
+  data-testid="xt-table"
+>
+  <li>
+    <button
+      class="xt-card"
+      data-active="false"
+      data-testid="xt-row"
+      type="button"
+    >
+      <div
+        class="flex items-center justify-between gap-2"
+      >
+        <span
+          class="font-semibold"
+        >
+          <span
+            class="xt-swatch"
+            data-status="done"
+            data-target="false"
+          />
+          Prelims
+        </span>
+        <span
+          class="xt-badge"
+          data-status="done"
+          data-target="false"
+        >
+          Completed
+        </span>
+      </div>
+      <div
+        class="mt-1 xt-mono text-[12px]"
+      >
+        24 May 2026
+         · 1 day
+      </div>
+      <div
+        class="mt-0.5 text-[12px]"
+      >
+        Ended 193 days ago
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="xt-card"
+      data-active="false"
+      data-testid="xt-row"
+      type="button"
+    >
+      <div
+        class="flex items-center justify-between gap-2"
+      >
+        <span
+          class="font-semibold"
+        >
+          <span
+            class="xt-swatch"
+            data-status="done"
+            data-target="false"
+          />
+          Mains
+        </span>
+        <span
+          class="xt-badge"
+          data-status="done"
+          data-target="false"
+        >
+          Completed
+        </span>
+      </div>
+      <div
+        class="mt-1 xt-mono text-[12px]"
+      >
+        21 Aug – 30 Aug 2026
+         · 10 days
+      </div>
+      <div
+        class="mt-0.5 text-[12px]"
+      >
+        Ended 95 days ago
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="xt-card"
+      data-active="false"
+      data-testid="xt-row"
+      type="button"
+    >
+      <div
+        class="flex items-center justify-between gap-2"
+      >
+        <span
+          class="font-semibold"
+        >
+          <span
+            class="xt-swatch"
+            data-status="upcoming"
+            data-target="true"
+          />
+          Personality Test
+        </span>
+        <span
+          class="xt-badge"
+          data-status="upcoming"
+          data-target="true"
+        >
+          Upcoming
+        </span>
+      </div>
+      <div
+        class="mt-1 xt-mono text-[12px]"
+      >
+        7 Dec 2026 – 16 Apr 2027
+         · 131 days
+      </div>
+      <div
+        class="mt-0.5 text-[12px]"
+      >
+        Starts in 4 days
+      </div>
+    </button>
+  </li>
+</ul>
+`;
