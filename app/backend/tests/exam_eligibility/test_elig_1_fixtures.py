@@ -396,11 +396,20 @@ def _ssc_world():
              "value_json": {"date": "2025-08-01"}, "cutoff_date_basis": None,
              "cutoff_date": None, "is_knockout": True, "reviewer_status": "verified",
              "source_url": None, "verified_at": None},
+            # Cycle-wide qualification, as in the SSC CGL notification: every post
+            # inherits it through the stream_id NULL fallback (ELIG-FIX-2).
+            {"exam_cycle_id": _CYC, "stream_id": None, "scope": "all",
+             "rule_type": "education_min_level", "value_num": None, "value_text": "graduation",
+             "value_json": None, "cutoff_date_basis": None, "cutoff_date": None,
+             "is_knockout": True, "reviewer_status": "verified", "source_url": None,
+             "verified_at": None},
             window(_POST_A, "1998-08-02", "2007-08-01"),
             window(_POST_B, "1993-08-02", "2007-08-01"),
         ],
         "profiles": [{"id": "u1", "date_of_birth": "1995-01-01", "category": "general"}],
-        "aspirant_education": [],
+        "aspirant_education": [{"user_id": "u1", "level": "graduation", "degree": "B.A.",
+                                "result_status": "declared", "result_declared_date": "2017-06-30",
+                                "is_completed": True}],
     }
 
 
@@ -421,6 +430,27 @@ def test_ssc_two_posts_synthetic():
     assert by_key["post_b"]["status"] == "eligible"
     for st in by_key.values():
         assert {"status", "reasons", "missing_fields", "explanations", "advantages"} <= set(st)
+
+
+def test_post_without_any_qualification_rule_is_unknown_not_eligible():
+    """ELIG-FIX-2: with the cycle-wide qualification rule removed, neither post
+    has an education rule after the fallback. Post B (DOB inside its window)
+    is ``unknown`` with the not-checked reason, never eligible; Post A's known
+    age failure stands."""
+    world = _ssc_world()
+    world["exam_cycle_stream_eligibility"] = [
+        r for r in world["exam_cycle_stream_eligibility"] if r["rule_type"] != "education_min_level"]
+    invalidate_eligibility_rules_cache()
+    out = summarize_user_eligibility(SBStub(world), "u1")
+    invalidate_eligibility_rules_cache()
+    item = next(i for b in ("eligible", "conditional", "not_eligible", "unknown")
+                for i in out[b] if i["slug"] == "ssc-cgl")
+    by_key = {s["stream_key"]: s for s in item["cycle"]["cycles"][0]["streams"]}
+    assert by_key["post_a"]["status"] == "not_eligible"
+    assert by_key["post_b"]["status"] == "unknown"
+    assert by_key["post_b"]["reasons"] == [
+        "This post's qualification isn't checked by Career Copilot yet — see the notification."]
+    assert item["eligible_stream_count"] == 0
 
 
 # ── stream-less exams: exam-level cycle evaluation ──────────────────────────

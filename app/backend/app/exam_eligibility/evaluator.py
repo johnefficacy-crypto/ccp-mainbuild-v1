@@ -1185,6 +1185,7 @@ def _cycle_band_for_exam(
                 baseline_rules=_rules_for_stream(baseline_rules or [], st["id"]),
                 basis=basis,
                 stream_name=st.get("name"),
+                stream_scoped=True,
             )
             explanations = list(verdict.get("explanations", []))
             if previous is not None and cycle_id == governing_id:
@@ -1480,7 +1481,11 @@ def summarize_user_eligibility(supabase: Any, user_id: str) -> dict[str, Any]:
         # stream-specific rule simply mirror the common verdict.
         streams_out: list[dict[str, Any]] = []
         for st in exam_streams if rules else []:
-            st_result = evaluate_exam_for_user(_rules_for_stream(rules, st["id"]), profile)
+            from app.exam_eligibility import cycle_semantics  # local: cycle_semantics imports this module
+
+            st_rules = _rules_for_stream(rules, st["id"])
+            st_result = cycle_semantics.require_qualification(
+                evaluate_exam_for_user(st_rules, profile), st_rules)
             streams_out.append(
                 {
                     "stream_id": st["id"],

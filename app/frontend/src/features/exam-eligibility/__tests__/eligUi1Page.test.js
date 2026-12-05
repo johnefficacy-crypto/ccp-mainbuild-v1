@@ -195,6 +195,23 @@ describe("verdict wording", () => {
   });
 });
 
+describe("qualification not checked (ELIG-FIX-2)", () => {
+  beforeEach(() => mockGet.mockReset());
+
+  test("a stream with no qualification rule reads as can't tell yet, with the reason", async () => {
+    const reason = "This post's qualification isn't checked by Career Copilot yet — see the notification.";
+    mount(requirements({
+      stream: { stream_key: "dr-depr", name: "DR DEPR", selected_by: "request" },
+      verdict: { status: "unknown", evaluator_status: "unknown", reasons: [reason], explanations: [] },
+      education: { ...requirements().education, paths: [], qualification_checked: false },
+    }));
+    expect(await screen.findByTestId("elig-verdict")).toHaveTextContent("Can't tell yet");
+    expect(screen.getByTestId("elig-verdict-reasons")).toHaveTextContent(reason);
+    expect(screen.getByTestId("elig-fact-education")).toHaveTextContent("Not checked yet");
+    expect(screen.getByTestId("education-not-checked")).toHaveTextContent(reason);
+  });
+});
+
 describe("notification viewer (L2)", () => {
   beforeEach(() => mockGet.mockReset());
 

@@ -107,14 +107,17 @@ class _Ctx:
             verdict = cs.evaluate_cycle_stream(
                 crules, profile, cycle=self.cycle, baseline_rules=baseline, basis=self.basis,
                 stream_name=stream.get("name") if stream else None,
+                stream_scoped=stream is not None,
             )
             if stream is None:
                 base = ev.evaluate_exam_for_user(baseline, profile) if self.baseline else None
                 verdict = {**verdict, **ev._fold_exam_status(base, verdict)}  # noqa: SLF001
             return verdict
         if baseline:
-            return {"advantages": [], "eligible_until": None, "eligible_from": None,
-                    **ev.evaluate_exam_for_user(baseline, profile)}
+            res = ev.evaluate_exam_for_user(baseline, profile)
+            if stream is not None:
+                res = cs.require_qualification(res, baseline)
+            return {"advantages": [], "eligible_until": None, "eligible_from": None, **res}
         return {"status": "unknown", "reasons": [], "missing_fields": [], "explanations": [],
                 "advantages": [], "eligible_until": None, "eligible_from": None}
 
@@ -403,6 +406,9 @@ def _education(ctx: _Ctx, crules: list[dict[str, Any]], semantic: list[dict[str,
     awaited_value = cs._value(awaited_rule) if awaited_rule else None  # noqa: SLF001
     return {
         "paths": paths,
+        # ELIG-FIX-2: false when no education/qualification rule applies to
+        # this stream after the common fallback — the verdict is then unknown.
+        "qualification_checked": any(r.get("rule_type") in cs.QUALIFICATION_RULE_TYPES for r in legacy),
         "any_path_passes": any(p["result"] == "pass" for p in paths) if paths else None,
         "complex": complex_rule,
         "explainer": (combo or {}).get("explainer") if complex_rule else None,
