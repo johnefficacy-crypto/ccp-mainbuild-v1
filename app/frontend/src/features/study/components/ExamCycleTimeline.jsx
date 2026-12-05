@@ -2,15 +2,13 @@ import React, { useEffect, useState } from "react";
 import { api } from "../../../lib/api";
 import {
   Eyebrow,
-  PageHeader,
   Pill,
   SectionHeader,
   StatusDot,
   StudyCard,
 } from "../../../shared/ui/studyos";
-import CycleProgressRail from "./CycleProgressRail";
+import ExamTimeline from "./exam-timeline/ExamTimeline";
 import PlannedVsActualChart from "./PlannedVsActualChart";
-import PhaseBandTimeline from "./PhaseBandTimeline";
 import CycleSubjectProgress from "./CycleSubjectProgress";
 import PlanRiskFlags from "./PlanRiskFlags";
 import { RegenTriggerStrip } from "./PlanChangeLogCard";
@@ -29,26 +27,10 @@ const STATUS_DOT = {
   not_connected: "not-connected",
 };
 
-function fmt(d) {
-  if (!d) return "—";
-  try {
-    return new Date(d).toLocaleDateString(undefined, {
-      year: "numeric",
-      month: "short",
-      day: "numeric",
-    });
-  } catch {
-    return d;
-  }
-}
-
-// ExamCycleTimeline — full exam-cycle view above the weekly cards on the
-// Study Plan page. Wires to GET /api/study/plan/timeline and renders five
-// sub-panels:
-//   • header card (exam, cycle, phase, days remaining, status)
-//   • cycle progress rail with milestones + study phase bands
+// ExamCycleTimeline — the exam-cycle view on Study home. Wires to
+// GET /api/study/plan/timeline and renders:
+//   • the shared ExamTimeline (CYC-UX-1): stages, countdown, study-plan mode
 //   • planned vs actual chart
-//   • phase bands panel
 //   • per-subject cycle progress
 //   • risk flags
 export default function ExamCycleTimeline() {
@@ -102,10 +84,7 @@ export default function ExamCycleTimeline() {
 
   const safe = data || {};
   const exam = safe.exam_context || {};
-  const plan = safe.plan_context || {};
   const progress = safe.cycle_progress || {};
-  const milestones = Array.isArray(safe.milestones) ? safe.milestones : [];
-  const phaseBands = Array.isArray(safe.phase_bands) ? safe.phase_bands : [];
   const series = Array.isArray(safe.series) ? safe.series : [];
   const subjects = Array.isArray(safe.subjects) ? safe.subjects : [];
   const flags = Array.isArray(safe.risk_flags) ? safe.risk_flags : [];
@@ -113,97 +92,37 @@ export default function ExamCycleTimeline() {
   const status = progress.status || "not_connected";
   const tone = STATUS_TONE[status] || STATUS_TONE.not_connected;
 
-  const notConnected = status === "not_connected";
-
   return (
-    <StudyCard padded={false} data-testid="exam-cycle-timeline">
-      <div className="px-7 pt-6 pb-4">
-        <PageHeader
-          eyebrow="Exam cycle timeline"
-          title={
-            notConnected
-              ? "Cycle data is not connected yet."
-              : `${exam.exam_name || "Your exam"} · ${exam.cycle || "cycle"}`
-          }
-          sub={
-            notConnected
-              ? "Once an exam_start is locked, this panel shows the full cycle, your planned-vs-actual curve, study phase bands and per-subject progress."
-              : `${exam.phase ? `${exam.phase} phase · ` : ""}${
-                  exam.exam_start
-                    ? `Exam on ${fmt(exam.exam_start)} · `
-                    : ""
-                }${
-                  progress.total_days
-                    ? `Day ${progress.elapsed_days || 0} of ${progress.total_days}`
-                    : ""
-                }`
-          }
-          right={
-            <div className="flex items-center gap-2 flex-wrap justify-end">
-              <Pill tone={tone.tone}>{tone.label}</Pill>
-              <StatusDot state={STATUS_DOT[status] || "preview"} label="" />
-            </div>
-          }
-        />
-        {!notConnected ? (
-          <div className="mt-2 flex flex-wrap gap-2 text-[11px] text-clay-700">
-            {exam.days_remaining != null ? (
-              <span className="num-mono">
-                {exam.days_remaining}d to D-day
-              </span>
-            ) : null}
-            <span>·</span>
-            <span className="num-mono">
-              planned {progress.planned_progress_pct || 0}% · actual {progress.actual_progress_pct || 0}%
-            </span>
-            {plan.plan_version != null ? (
-              <>
-                <span>·</span>
-                <span className="num-mono">plan v{plan.plan_version}</span>
-              </>
-            ) : null}
-            {plan.planner_version ? (
-              <>
-                <span>·</span>
-                <span className="num-mono">{plan.planner_version}</span>
-              </>
-            ) : null}
-          </div>
-        ) : null}
-      </div>
+    <div className="space-y-4" data-testid="exam-cycle-timeline">
+      <ExamTimeline timeline={safe} examName={exam.exam_name} cycleName={safe.cycle_name || exam.cycle} />
 
-      <div className="hairline mx-7" />
-
-      <div className="px-7 py-5 space-y-5">
-        <RegenTriggerStrip triggers={regenTriggers} />
-        <CycleProgressRail milestones={milestones} phaseBands={phaseBands} />
-
-        <SectionHeader
-          eyebrow="Cumulative progress"
-          title="Planned vs actual"
-          sub="A steady-pace planner curve vs the work you have actually completed so far."
-        />
-        <PlannedVsActualChart
-          series={series}
-          status={status}
-          unit={progress.unit || "minutes"}
-        />
-
-        <div className="rule pt-5">
-          <PhaseBandTimeline
-            bands={phaseBands}
-            today={milestones.find((m) => m.kind === "today")?.date}
+      <StudyCard>
+        <div className="space-y-5">
+          <RegenTriggerStrip triggers={regenTriggers} />
+          <SectionHeader
+            eyebrow="Cumulative progress"
+            title="Planned vs actual"
+            sub="A steady-pace planner curve vs the work you have actually completed so far."
           />
-        </div>
+          <div className="flex items-center gap-2">
+            <Pill tone={tone.tone}>{tone.label}</Pill>
+            <StatusDot state={STATUS_DOT[status] || "preview"} label="" />
+          </div>
+          <PlannedVsActualChart
+            series={series}
+            status={status}
+            unit={progress.unit || "minutes"}
+          />
 
-        <div className="rule pt-5">
-          <CycleSubjectProgress subjects={subjects} />
-        </div>
+          <div className="rule pt-5">
+            <CycleSubjectProgress subjects={subjects} />
+          </div>
 
-        <div className="rule pt-5">
-          <PlanRiskFlags flags={flags} />
+          <div className="rule pt-5">
+            <PlanRiskFlags flags={flags} />
+          </div>
         </div>
-      </div>
-    </StudyCard>
+      </StudyCard>
+    </div>
   );
 }

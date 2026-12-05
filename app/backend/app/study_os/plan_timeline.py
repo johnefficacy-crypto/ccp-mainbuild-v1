@@ -23,6 +23,7 @@ empty state.
 from __future__ import annotations
 
 import logging
+import re
 from datetime import date, datetime, timedelta, timezone
 from typing import Any, Callable
 
@@ -119,6 +120,15 @@ def _empty_payload(extra: dict[str, Any] | None = None) -> dict[str, Any]:
         "subjects": [],
         "risk_flags": [],
         "regen_triggers": [],
+        "cycle_id": None,
+        "cycle_name": None,
+        "cycle_status": None,
+        "notification_date": None,
+        "source_url": None,
+        "application_window": None,
+        "phases": [],
+        "target": None,
+        "today": None,
     }
     if extra:
         base.update(extra)
@@ -171,7 +181,7 @@ def _load_cycle_by_id(supabase: Any, cycle_id: str) -> dict[str, Any] | None:
             supabase.table("exam_cycles")
             .select(
                 "id, cycle_name, status, notification_date, application_start, "
-                "application_end, exam_start, exam_end, year"
+                "application_end, exam_start, exam_end, year, source_url"
             )
             .eq("id", cycle_id)
             .eq("reviewer_status", "verified")  # trust gate (migration 261)
@@ -190,7 +200,9 @@ def _load_phases(supabase: Any, exam_id: str, cycle_id: str | None) -> list[dict
     rows = _safe(
         lambda: (
             supabase.table("exam_phases")
-            .select("id, phase_name, phase_slug, phase_order, status, phase_start, phase_end")
+            .select(
+                "id, phase_name, phase_slug, phase_order, status, phase_start, phase_end, phase_kind"
+            )
             .eq("exam_id", exam_id)
             .eq("exam_cycle_id", cycle_id)
             .order("phase_order")
@@ -329,43 +341,205 @@ def _build_milestones(
     cycle: dict[str, Any] | None,
     phases: list[dict[str, Any]],
     today: date,
+    target: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
+    """Legacy marker list, kept for compatibility (CYC-UX-1 reads ``phases``).
+
+    * U1a — application markers appear only when the window is consistent
+      with the cycle's own dates (see :func:`_application_window`).
+    * U2  — phase markers carry the phase's own name as ``label``.
+    * U3  — the ``exam`` marker is the planning target the header uses
+      (ongoing phase → its end, else next phase → its start), not the
+      cycle's first phase. It is labelled with the target phase's name.
+    """
     items: list[dict[str, Any]] = []
+    shown_phases = _timeline_phases(phases)
     if cycle:
-        for key, kind in (
-            ("notification_date", "notification"),
-            ("application_start", "application_start"),
-            ("application_end", "application_end"),
-        ):
-            d = _to_date(cycle.get(key))
-            if d:
+        d = _to_date(cycle.get("notification_date"))
+        if d:
+            items.append({
+                "kind": "notification",
+                "label": "Notification",
+                "date": _iso(d),
+                "status": "past" if d < today else "upcoming",
+            })
+        window = _application_window(cycle, shown_phases)
+        if window:
+            for key, kind, label in (
+                ("start", "application_start", "Apps open"),
+                ("end", "application_end", "Apps close"),
+            ):
+                d = _to_date(window[key])
                 items.append({
                     "kind": kind,
-                    "label": kind.replace("_", " ").title(),
+                    "label": label,
                     "date": _iso(d),
                     "status": "past" if d < today else "upcoming",
                 })
     items.append({"kind": "today", "label": "Today", "date": _iso(today), "status": "current"})
-    if cycle:
-        exam_start = _to_date(cycle.get("exam_start"))
-        if exam_start:
-            items.append({
-                "kind": "exam",
-                "label": "Exam day",
-                "date": _iso(exam_start),
-                "status": "past" if exam_start < today else "upcoming",
-            })
-    for p in phases:
+    target_date = _to_date((target or {}).get("date"))
+    if target_date:
+        items.append({
+            "kind": "exam",
+            "label": (target or {}).get("phase") or "Exam day",
+            "date": _iso(target_date),
+            "status": "past" if target_date < today else "upcoming",
+        })
+    for p in shown_phases:
         phase_date = _to_date(p.get("phase_start"))
         items.append({
             "kind": "phase",
-            "label": p.get("phase_name") or p.get("phase_slug") or "Phase",
+            "label": p.get("phase_name") or p.get("phase_slug") or "Stage",
             "date": _iso(phase_date),
             "status": ("past" if phase_date < today else "upcoming") if phase_date else "preview",
             "phase_slug": p.get("phase_slug"),
             "phase_order": p.get("phase_order"),
         })
     return items
+
+
+# ───────────────────── CYC-UX-1 shared cycle timeline ───────────────────────
+# Phases never shown on a timeline: the archive bucket is a PYQ container,
+# not a stage of the cycle, and a cancelled phase did not / will not happen.
+_HIDDEN_PHASE_NAMES = frozenset({"pyq archive"})
+_INTERVIEW_NAME = re.compile(r"\b(interview|personality\s+test|viva)\b", re.IGNORECASE)
+
+
+def _timeline_phases(phases: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [
+        p for p in phases or []
+        if (p.get("status") or "").lower() != "cancelled"
+        and (p.get("phase_name") or "").strip().lower() not in _HIDDEN_PHASE_NAMES
+    ]
+
+
+def _phase_kind(p: dict[str, Any]) -> str | None:
+    """phase_kind as stored; an unclassified interview stage is recognised by
+    name (U4) for display only — nothing is written back."""
+    kind = p.get("phase_kind")
+    if kind and kind != "other":
+        return kind
+    if _INTERVIEW_NAME.search(p.get("phase_name") or ""):
+        return "interview"
+    return kind
+
+
+def _phase_status(start: date | None, end: date | None, today: date) -> str:
+    if start is None:
+        return "tba"
+    last = end or start
+    if last < today:
+        return "done"
+    if start <= today:
+        return "ongoing"
+    return "upcoming"
+
+
+def _application_window(
+    cycle: dict[str, Any] | None, phases: list[dict[str, Any]]
+) -> dict[str, str] | None:
+    """U1a — the application window, only when it is internally consistent.
+
+    Shown only when application_start ≥ notification_date (when one is set)
+    and application_end < the earliest dated phase_start (when one is set).
+    application_* are no longer maintained, so anything else is stale data
+    and is never sent.
+    """
+    if not cycle:
+        return None
+    start = _to_date(cycle.get("application_start"))
+    end = _to_date(cycle.get("application_end"))
+    if not start or not end or end < start:
+        return None
+    notification = _to_date(cycle.get("notification_date"))
+    if notification and start < notification:
+        return None
+    starts = [d for d in (_to_date(p.get("phase_start")) for p in phases) if d]
+    if starts and not end < min(starts):
+        return None
+    return {"start": _iso(start), "end": _iso(end)}
+
+
+def build_cycle_timeline(
+    cycle: dict[str, Any] | None,
+    phases: list[dict[str, Any]],
+    resolver_result: dict[str, Any] | None,
+    today: date,
+) -> dict[str, Any]:
+    """Shape shared by the Study plan timeline and the public exam timeline.
+
+    ``phases`` lists every phase of the chosen cycle (undated ones included,
+    "PYQ Archive" and cancelled ones excluded) in phase order. ``target`` is
+    the resolver's target — the same one the header shows (U3).
+    """
+    shown = sorted(
+        _timeline_phases(phases),
+        key=lambda p: (p.get("phase_order") is None, p.get("phase_order") or 0),
+    )
+    target_phase_id = (resolver_result or {}).get("target_phase_id")
+    target_date = _to_date((resolver_result or {}).get("target_date"))
+
+    out_phases: list[dict[str, Any]] = []
+    target_phase: dict[str, Any] | None = None
+    for i, p in enumerate(shown):
+        start = _to_date(p.get("phase_start"))
+        end = _to_date(p.get("phase_end")) or start
+        row = {
+            "id": p.get("id"),
+            "name": p.get("phase_name") or p.get("phase_slug") or f"Stage {i + 1}",
+            "kind": _phase_kind(p),
+            "start": _iso(start),
+            "end": _iso(end),
+            "status": _phase_status(start, end, today),
+            "is_target": bool(target_phase_id) and p.get("id") == target_phase_id,
+            "order": i + 1,
+        }
+        if row["is_target"]:
+            target_phase = row
+        out_phases.append(row)
+
+    target = None
+    if target_date:
+        kind = "start"
+        if target_phase and target_phase["status"] == "ongoing" and target_phase["end"] == _iso(target_date):
+            kind = "end"
+        target = {
+            "phase": target_phase["name"] if target_phase else None,
+            "phase_id": target_phase["id"] if target_phase else None,
+            "phase_kind": target_phase["kind"] if target_phase else None,
+            "date": _iso(target_date),
+            "kind": kind,
+            "days": (target_date - today).days,
+        }
+
+    return {
+        "cycle_id": (cycle or {}).get("id"),
+        "cycle_name": (cycle or {}).get("cycle_name"),
+        "cycle_status": (cycle or {}).get("status"),
+        "notification_date": _iso(_to_date((cycle or {}).get("notification_date"))),
+        "source_url": (cycle or {}).get("source_url") or None,
+        "application_window": _application_window(cycle, shown),
+        "phases": out_phases,
+        "target": target,
+        "today": _iso(today),
+    }
+
+
+def get_exam_cycle_timeline(supabase: Any, exam_id: str) -> dict[str, Any]:
+    """Public, read-only timeline for an exam's current verified cycle (B2).
+
+    Same cycle choice and target as the Study plan (the target-window
+    resolver, verified cycles only); no user data is read.
+    """
+    today = _today()
+    resolver_result = _safe(
+        lambda: resolve_exam_target_window(supabase, exam_id=exam_id, today=today),
+        default=None,
+    )
+    cycle_id = (resolver_result or {}).get("cycle_id")
+    cycle = _load_cycle_by_id(supabase, cycle_id) if cycle_id else None
+    phases = _load_phases(supabase, exam_id, cycle_id) if cycle else []
+    return build_cycle_timeline(cycle, phases, resolver_result if cycle else None, today)
 
 
 def _build_phase_bands(
@@ -629,6 +803,7 @@ def get_plan_timeline(supabase: Any, user_id: str) -> dict[str, Any]:
     cycle = _load_cycle_by_id(supabase, resolver_cycle_id) if resolver_cycle_id else None
     phases = _load_phases(supabase, exam_id, resolver_cycle_id) if exam_id and resolver_cycle_id else []
     primary_phase = next((p for p in phases if p.get("status") in {None, "active"}), phases[0] if phases else None)
+    cycle_timeline = build_cycle_timeline(cycle, phases, resolver_result if cycle else None, today)
 
     # Resolver's target date is the single source of truth for the planning horizon.
     timeline_target_date = _to_date(resolver_result["target_date"]) if resolver_result else None
@@ -666,6 +841,7 @@ def get_plan_timeline(supabase: Any, user_id: str) -> dict[str, Any]:
                 "diagnostic": resolver_result["diagnostic"] if resolver_result else None,
             },
         })
+        empty.update(cycle_timeline)
         empty["risk_flags"] = _build_risk_flags(
             exam_start=None,
             has_connected_target=False,
@@ -736,7 +912,7 @@ def get_plan_timeline(supabase: Any, user_id: str) -> dict[str, Any]:
         locked_subject_ids,
         declined_subject_ids=declined_elective_subject_ids(supabase, user_id, exam_id),
     )
-    milestones = _build_milestones(cycle, phases, today)
+    milestones = _build_milestones(cycle, phases, today, cycle_timeline["target"])
     phase_bands = _build_phase_bands(cycle_start, timeline_target_date)
 
     overdue = _load_overdue_count(supabase, user_id, today)
@@ -810,4 +986,5 @@ def get_plan_timeline(supabase: Any, user_id: str) -> dict[str, Any]:
         "subjects": subjects,
         "risk_flags": risk_flags,
         "regen_triggers": regen_triggers,
+        **cycle_timeline,
     }
