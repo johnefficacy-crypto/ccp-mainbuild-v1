@@ -14,9 +14,18 @@ Every route requires ``exam_eligibility.manage`` and is audited.
        ELIG_PACK_SOURCES_ROOT.
   GET  /api/admin/exam-eligibility/packs              -> {items}
   GET  /api/admin/exam-eligibility/packs/{import_id}  -> status, report, rules, pages
-       Once the server has extracted the PDF, checks every evidence quote
-       against the server's own pages: all found -> ``ready``; any missing ->
-       ``failed`` with the rule keys and pages.
+       While the PDF is being extracted, runs one more resumable extraction
+       step and reports ``report.extraction.progress`` (pages_stored /
+       page_count). Once the server has extracted the PDF, checks every
+       evidence quote against the server's own pages: all found -> ``ready``;
+       any missing -> ``failed`` with the rule keys and pages. A failed
+       extraction -> ``failed`` with failures [{reason: "extraction_failed",
+       error_code, error_message}].
+  POST /api/admin/exam-eligibility/packs/{import_id}/retry-extraction
+       Re-queues the extraction of an import that failed on extraction or is
+       stalled in ``awaiting_extraction``; a failed job resumes where it
+       stopped. -> the import, after one extraction step. 409
+       ``IMPORT_NOT_RETRYABLE`` for any other import.
   POST /api/admin/exam-eligibility/packs/{import_id}/commit   {supersede}
        Only from ``ready``; one transaction (``commit_eligibility_pack``). Rules
        land as drafts authored by the caller. Verified rules in the way ->
@@ -128,6 +137,19 @@ def get_pack(import_id: UUID, _admin: dict = Depends(require_permission(ADMIN_PE
     sb = get_supabase_admin()
     try:
         imp = importer.refresh(sb, importer._load_import(sb, str(import_id)))
+        return importer.detail(sb, imp, single_operator_enabled=_single_operator_enabled())
+    except importer.PackImportError as exc:
+        raise _http(exc) from exc
+
+
+@router.post("/{import_id}/retry-extraction")
+def retry_pack_extraction(
+    import_id: UUID,
+    admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    sb = get_supabase_admin()
+    try:
+        imp = importer.retry_extraction(sb, admin, str(import_id))
         return importer.detail(sb, imp, single_operator_enabled=_single_operator_enabled())
     except importer.PackImportError as exc:
         raise _http(exc) from exc

@@ -1,26 +1,37 @@
-"""Personal-library PDF text extraction (PR2).
+"""Personal-library PDF text extraction (PR2), resumable (ELIG-EXTRACT-1).
 
-Runs synchronously inside the request handler — there is no worker. The
-flow is:
+Runs synchronously inside the request handler (admin documents are also
+picked up by ``text_extract_worker``). The flow is:
 
 1. `enqueue_text_extract_job(sb, document_id)` is called either at
    `complete-upload` time (for PDFs) or lazily from
    `POST /library/items/{id}/process-text`.  Idempotent: returns the
    existing queued/running job when one exists.
 2. `run_text_extract_job(sb, job_id, user_id=...)` atomically claims the
-   queued/failed job, downloads the PDF from storage, extracts page text
-   via `parse_pdf_pages`, swaps the page rows in one transaction
-   (`replace_document_pages` RPC), and flips the parent doc's
-   `status` from `processing` → `processed` / `failed`.
+   queued/failed job, downloads the PDF from storage and extracts page text
+   (pypdf ``page.extract_text()``, stripped) for at most
+   ``EXTRACT_TIMEOUT_SECONDS``.
+   * Whole document in that run: the page rows are swapped and the job and
+     document finalized in one transaction (``finalize_document_extraction``,
+     migration 202) — `processing` → `processed` / `failed`.
+   * Out of time part-way: the pages finished so far are upserted
+     (``store_document_extraction_pages``, migration 320) and the SAME job
+     goes back to ``queued`` with ``metrics.next_page``; the document stays
+     ``processing``. The next run claims it, reopens the PDF, starts at the
+     first page not yet stored and iterates from there; the run that stores
+     the last page finalizes the job and the document.
+   * Out of time before one new page: the job fails ``extract_timeout``
+     (pages from earlier runs are kept, ``likely_needs_ocr`` is false, no
+     OCR hand-off). ``requeue_text_extract`` puts it back in the queue.
 
 Hard rules
 ----------
 * Service re-verifies ownership (defense in depth — API already checks).
 * Single active text_extract job per document is enforced by a partial
   unique index (migration 113); we still treat any conflict as 409.
-* Page rows are written transactionally via the `replace_document_pages`
-  RPC so a parser crash mid-batch never leaves a half-populated table.
-* Hard wall-clock cap (`EXTRACT_TIMEOUT_SECONDS`) and page cap
+* Page rows are written transactionally per batch (RPCs above) so a parser
+  crash mid-batch never leaves a half-written batch.
+* Hard per-run wall-clock cap (`EXTRACT_TIMEOUT_SECONDS`) and page cap
   (`MAX_EXTRACT_PAGES`) — both bounded in-process, no threads, no signals.
 """
 from __future__ import annotations
@@ -183,10 +194,15 @@ def _now_iso() -> str:
 # ─── Page extraction ─────────────────────────────────────────────────────────
 
 
+def _monotonic() -> float:
+    """The wall clock the per-run budget is measured on (patched by tests)."""
+    return time.monotonic()
+
+
 def _count_pdf_pages(raw_bytes: bytes) -> int:
-    """Cheap raw page count; doesn't extract text. Used so we can compute
-    `empty_page_count = page_count - extracted_page_count` even when the
-    text-only parser drops empty pages."""
+    """Cheap raw page count; doesn't extract text. Used on the fallback path
+    so we can compute `empty_page_count = page_count - extracted_page_count`
+    when the text-only parser drops empty pages."""
     try:
         from pypdf import PdfReader  # type: ignore
     except Exception:  # noqa: BLE001
@@ -198,91 +214,181 @@ def _count_pdf_pages(raw_bytes: bytes) -> int:
         return 0
 
 
-def _extract_with_deadline(raw_bytes: bytes, deadline: float) -> tuple[list[str], bool]:
-    """Returns ``(pages_text, timed_out)``.
-
-    Real PDFs: iterate ``PdfReader.pages`` directly so the wall-clock
-    deadline is checked **between every page of the parse itself**, not
-    just after parsing finishes. A pathological page that blocks
-    `extract_text()` can still exceed the budget by one page's worth of
-    work; that's the limit of what's possible without threads/signals
-    (which the spec forbids).
-
-    Fallback: if ``PdfReader`` cannot open the bytes (typical for test
-    fixtures that monkeypatch ``parse_pdf_pages``), defer to the
-    patched helper. The single-shot call may exceed the deadline, but
-    we still record ``timed_out`` so the caller can mark the job failed.
-    """
-    timed_out = False
-    pages: list[str] = []
-
+def _open_pdf_pages(raw_bytes: bytes):
+    """The PDF's page sequence (``PdfReader.pages``, indexable, parsed
+    lazily), or ``None`` when pypdf cannot open the bytes. ``None`` sends the
+    run down the single-shot ``parse_pdf_pages`` fallback (test fixtures that
+    are not real PDFs)."""
     try:
         from pypdf import PdfReader  # type: ignore
-        reader = PdfReader(io.BytesIO(raw_bytes))
-        page_iter = reader.pages
+
+        return PdfReader(io.BytesIO(raw_bytes)).pages
     except Exception:  # noqa: BLE001
-        # Fallback to the documented entrypoint. Tests patch this name.
-        out = parse_pdf_pages(raw_bytes) or []
-        return list(out), time.monotonic() > deadline
-
-    for page in page_iter:
-        if time.monotonic() > deadline:
-            timed_out = True
-            break
-        try:
-            text = page.extract_text() or ""
-        except Exception as exc:  # noqa: BLE001
-            logger.warning("text-extract pdf page extract failed: %s", exc)
-            text = ""
-        pages.append(text)
-    # Final guard: catch the case where the last page itself blew the budget.
-    if not timed_out and time.monotonic() > deadline:
-        timed_out = True
-    return pages, timed_out
+        return None
 
 
-def _build_page_rows(
-    pages: list[str],
-    *,
-    deadline: float,
-    page_cap: int,
-) -> tuple[list[dict[str, Any]], bool, bool]:
-    """Build the JSONB payload for `replace_document_pages`. Stops at
-    ``page_cap`` (sets ``truncated=True``) or when the wall-clock deadline
-    is exceeded (sets ``timed_out=True``). Returns ``(rows, truncated,
-    timed_out)``."""
+def _page_row(page_number: int, text: str | None) -> dict[str, Any]:
+    """One ``document_pages`` row: ``page.extract_text()``, stripped — the
+    same text ``packs/server_text.py`` writes to ``<year>.server.txt``."""
+    cleaned = (text or "").strip()
+    if not cleaned:
+        return {"page_number": page_number, "text_content": "", "char_count": 0,
+                "extraction_status": "empty", "metadata": {}}
+    return {"page_number": page_number, "text_content": cleaned, "char_count": len(cleaned),
+            "extraction_status": "extracted", "metadata": {}}
+
+
+def _extract_pages(pages, *, start_page: int, last_page: int, deadline: float) -> tuple[list[dict[str, Any]], bool]:
+    """Extract pages ``start_page..last_page`` (1-based) in order, opening
+    each page by index so a resumed run never re-parses earlier pages.
+    Returns ``(rows, out_of_time)``: ``out_of_time`` is True when the budget
+    ran out before ``last_page``; every page finished before that is kept.
+
+    The deadline is checked between pages; a page that blocks
+    ``extract_text()`` can still overrun by one page's worth of work (no
+    threads, no signals)."""
     rows: list[dict[str, Any]] = []
-    truncated = False
-    timed_out = False
-    for idx, text in enumerate(pages, start=1):
-        if idx > page_cap:
-            truncated = True
-            break
-        if time.monotonic() > deadline:
-            timed_out = True
-            break
-        cleaned = (text or "").strip()
-        char_count = len(cleaned)
-        if char_count == 0:
-            # ``parse_pdf_pages`` strips empties, but if a patched test
-            # parser returns whitespace-only strings, treat them as empty
-            # rows (status=='empty', char_count=0).
-            rows.append({
-                "page_number": idx,
-                "text_content": "",
-                "char_count": 0,
-                "extraction_status": "empty",
-                "metadata": {},
-            })
-        else:
-            rows.append({
-                "page_number": idx,
-                "text_content": cleaned,
-                "char_count": char_count,
-                "extraction_status": "extracted",
-                "metadata": {},
-            })
-    return rows, truncated, timed_out
+    for number in range(start_page, last_page + 1):
+        if _monotonic() > deadline:
+            return rows, True
+        try:
+            text = pages[number - 1].extract_text() or ""
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("text-extract pdf page %s extract failed: %s", number, exc)
+            text = ""
+        rows.append(_page_row(number, text))
+    return rows, False
+
+
+def _stored_pages(sb, document_id: str) -> list[dict[str, Any]]:
+    return (
+        sb.table("document_pages")
+        .select("page_number, extraction_status, char_count")
+        .eq("document_id", document_id)
+        .limit(10000)
+        .execute()
+        .data
+        or []
+    )
+
+
+def _resume_point(sb, document_id: str, job: dict[str, Any]) -> tuple[int, list[dict[str, Any]]]:
+    """``(start_page, stored_rows)`` for this run.
+
+    A job that an earlier run left part-way carries ``metrics.next_page``;
+    that run's pages are in ``document_pages`` (written in the same
+    transaction as the metrics). The run continues from the first page not
+    yet stored, counting from page 1 — the table, not the marker, decides.
+    Any other job (new upload, re-extract, failed job with no progress)
+    starts at page 1 and replaces the document's pages."""
+    marker = (job.get("metrics") or {}).get("next_page")
+    if not isinstance(marker, int) or marker <= 1:
+        return 1, []
+    stored = _stored_pages(sb, document_id)
+    numbers = {int(r["page_number"]) for r in stored}
+    start = 1
+    while start in numbers:
+        start += 1
+    if start == 1:
+        return 1, []
+    return start, [r for r in stored if int(r["page_number"]) < start]
+
+
+def _page_counts(rows: list[dict[str, Any]]) -> dict[str, int]:
+    return {
+        "stored": len(rows),
+        "extracted": sum(1 for r in rows if r.get("extraction_status") == "extracted"),
+        "empty": sum(1 for r in rows if r.get("extraction_status") == "empty"),
+        "chars": sum(int(r.get("char_count") or 0) for r in rows),
+    }
+
+
+def _carry_progress(job: dict[str, Any]) -> dict[str, Any]:
+    """The resume marker of a job an earlier run left part-way, if any."""
+    metrics = job.get("metrics") or {}
+    marker = metrics.get("next_page")
+    if isinstance(marker, int) and marker > 1:
+        return {"next_page": marker, "runs": int(metrics.get("runs") or 1)}
+    return {}
+
+
+def _ocr_signal(counts: dict[str, int]) -> bool:
+    """Mostly-empty pages among the pages actually read. Never true when no
+    page was read (a timeout before the first page says nothing about OCR)."""
+    return bool(counts["stored"] > 0 and counts["empty"] / counts["stored"] >= 0.5)
+
+
+def _fallback_batch(raw_bytes: bytes, deadline: float) -> dict[str, Any]:
+    """pypdf cannot open the bytes: one ``parse_pdf_pages`` call, all or
+    nothing, as before resumption. ``parse_pdf_pages`` drops empty pages, so
+    the empty count comes from the raw page count."""
+    page_count = _count_pdf_pages(raw_bytes)
+    texts = list(parse_pdf_pages(raw_bytes) or [])
+    timed_out = _monotonic() > deadline
+    truncated = not timed_out and len(texts) > MAX_EXTRACT_PAGES
+    rows = [] if timed_out else [_page_row(n, t) for n, t in enumerate(texts[:MAX_EXTRACT_PAGES], start=1)]
+    counts = _page_counts(rows)
+    empty = max(page_count - counts["extracted"], 0) if page_count else counts["empty"]
+    return {
+        "rows": rows, "single_run": True, "complete": True, "timed_out": timed_out,
+        "stalled": False, "start_page": 1,
+        "metrics": {
+            "page_count": page_count,
+            "stored_page_count": counts["stored"],
+            "extracted_page_count": counts["extracted"],
+            "empty_page_count": empty,
+            "char_count": counts["chars"],
+            "likely_needs_ocr": bool(not timed_out and page_count > 0 and empty / page_count >= 0.5),
+            "truncated": truncated,
+            "page_cap": MAX_EXTRACT_PAGES,
+            "timed_out": timed_out,
+        },
+    }
+
+
+def _resumable_batch(sb, document_id: str, job: dict[str, Any], pdf_pages, deadline: float) -> dict[str, Any]:
+    """One run of a resumable extraction: from the first page not yet stored
+    to the last page (``page_count``, or ``MAX_EXTRACT_PAGES`` — truncated as
+    before), until the budget runs out.
+
+    ``complete``: every page up to the last one is stored after this batch.
+    ``single_run``: complete and started at page 1 — the golden path, finalized
+    by replace-all. ``stalled``: out of time before one new page."""
+    page_count = len(pdf_pages)
+    last_page = min(page_count, MAX_EXTRACT_PAGES)
+    start, before = _resume_point(sb, document_id, job)
+    rows, out_of_time = _extract_pages(pdf_pages, start_page=start, last_page=last_page, deadline=deadline)
+    counts = _page_counts(before + rows)
+    complete = not out_of_time
+    metrics: dict[str, Any] = {
+        "page_count": page_count,
+        "stored_page_count": counts["stored"],
+        "extracted_page_count": counts["extracted"],
+        "empty_page_count": counts["empty"],
+        "char_count": counts["chars"],
+        "likely_needs_ocr": _ocr_signal(counts),
+        "truncated": page_count > MAX_EXTRACT_PAGES,
+        "page_cap": MAX_EXTRACT_PAGES,
+        "timed_out": False,
+    }
+    single_run = complete and start == 1
+    stalled = out_of_time and not rows
+    if not single_run:
+        metrics.update({
+            "runs": int(_carry_progress(job).get("runs") or 0) + 1,
+            "run_start_page": start,
+            "run_stored_page_count": len(rows),
+        })
+        if not complete:
+            metrics["next_page"] = start + len(rows)
+    if stalled:
+        metrics["timed_out"] = True
+        metrics["likely_needs_ocr"] = False
+        if start == 1:
+            metrics.pop("next_page", None)
+            metrics.pop("runs", None)
+    return {"rows": rows, "single_run": single_run, "complete": complete, "timed_out": False,
+            "stalled": stalled, "start_page": start, "metrics": metrics}
 
 
 def _update_job(sb, job_id: str, patch: dict[str, Any], *, guard_running: bool = False) -> None:
@@ -380,94 +486,106 @@ def run_text_extract_job(
 
     _update_doc(sb, document_id, "processing")
 
-    t0 = time.monotonic()
+    t0 = _monotonic()
     deadline = t0 + EXTRACT_TIMEOUT_SECONDS
+    # Progress an earlier run of this job left behind; kept on every failure
+    # below so a retry of the same job resumes instead of starting over.
+    carry = _carry_progress(claimed)
     try:
         raw_bytes = _download_object(sb, doc["storage_bucket"], doc["storage_path"])
     except _ExtractError as exc:
         _fail(sb, job_id=job_id, document_id=document_id,
               code=exc.code, message=exc.message,
-              metrics={"duration_ms": int((time.monotonic() - t0) * 1000)})
+              metrics={"duration_ms": int((_monotonic() - t0) * 1000), **carry})
         raise
 
     bytes_processed = len(raw_bytes)
 
     try:
-        page_count = _count_pdf_pages(raw_bytes)
-        pages, parse_timed_out = _extract_with_deadline(raw_bytes, deadline)
+        pdf_pages = _open_pdf_pages(raw_bytes)
+        if pdf_pages is None:
+            batch = _fallback_batch(raw_bytes, deadline)
+        else:
+            batch = _resumable_batch(sb, document_id, claimed, pdf_pages, deadline)
     except Exception as exc:  # noqa: BLE001  defensive: pypdf can raise
         logger.exception("text-extract parser crashed")
         _fail(sb, job_id=job_id, document_id=document_id,
               code="parser_crash", message=str(exc),
               metrics={
-                  "duration_ms": int((time.monotonic() - t0) * 1000),
+                  "duration_ms": int((_monotonic() - t0) * 1000),
                   "bytes_processed": bytes_processed,
+                  **carry,
               })
         raise _ExtractError("parser_crash", str(exc)) from exc
 
-    rows, truncated, build_timed_out = _build_page_rows(
-        pages, deadline=deadline, page_cap=MAX_EXTRACT_PAGES,
-    )
-    timed_out = parse_timed_out or build_timed_out
+    rows = batch["rows"]
+    duration_ms = int((_monotonic() - t0) * 1000)
+    metrics = {**batch["metrics"], "bytes_processed": bytes_processed, "duration_ms": duration_ms}
+    page_count = metrics.get("page_count", 0)
+    likely_needs_ocr = bool(metrics.get("likely_needs_ocr"))
 
-    stored_page_count = len(rows)
-    extracted_page_count = sum(1 for r in rows if r["extraction_status"] == "extracted")
-    empty_page_count = max(page_count - extracted_page_count, 0) if page_count else (
-        sum(1 for r in rows if r["extraction_status"] == "empty")
-    )
-    char_count = sum(int(r.get("char_count") or 0) for r in rows)
-    duration_ms = int((time.monotonic() - t0) * 1000)
-    likely_needs_ocr = bool(page_count > 0 and (empty_page_count / page_count) >= 0.5)
-
-    metrics = {
-        "page_count": page_count,
-        "stored_page_count": stored_page_count,
-        "extracted_page_count": extracted_page_count,
-        "empty_page_count": empty_page_count,
-        "char_count": char_count,
-        "bytes_processed": bytes_processed,
-        "duration_ms": duration_ms,
-        "likely_needs_ocr": likely_needs_ocr,
-        "truncated": truncated,
-        "page_cap": MAX_EXTRACT_PAGES,
-        "timed_out": timed_out,
-    }
-
-    terminal_status = "failed" if timed_out else "succeeded"
-    error_code = "extract_timeout" if timed_out else None
-    error_message = f"exceeded {EXTRACT_TIMEOUT_SECONDS}s wall-clock cap" if timed_out else None
-
-    # Atomic finalization via migration-202 RPC: page swap + job update +
-    # document status flip all share one transaction, closing the TOCTOU
-    # race where the document could be archived between extraction and write.
-    try:
-        result = sb.rpc(
-            "finalize_document_extraction",
-            {
-                "p_job_id": job_id,
-                "p_document_id": document_id,
-                "p_pages": rows,
-                "p_status": terminal_status,
-                "p_error_code": error_code,
-                "p_error_message": error_message,
-                "p_metrics": metrics,
-                "p_parser_engine": PARSER_ENGINE,
-                "p_parser_version": PARSER_VERSION,
-            },
-        ).execute()
-    except Exception as exc:  # noqa: BLE001
-        logger.exception("text-extract finalize RPC failed")
+    if batch["stalled"]:
+        # Out of time before finishing a single new page: a failure, but not
+        # evidence that the PDF has no text — likely_needs_ocr stays false
+        # and nothing is handed to OCR. Pages from earlier runs are kept.
         _fail(sb, job_id=job_id, document_id=document_id,
-              code="page_write_failed", message=str(exc),
-              metrics={"duration_ms": duration_ms, "bytes_processed": bytes_processed,
-                       "page_count": page_count})
+              code="extract_timeout",
+              message=(f"exceeded {EXTRACT_TIMEOUT_SECONDS}s wall-clock cap before finishing "
+                       f"page {batch['start_page']}"),
+              metrics=metrics)
+        return _final_rows(sb, job_id, document_id)
+
+    terminal_status = "failed" if batch["timed_out"] else "succeeded"
+    error_code = "extract_timeout" if batch["timed_out"] else None
+    error_message = f"exceeded {EXTRACT_TIMEOUT_SECONDS}s wall-clock cap" if batch["timed_out"] else None
+
+    if batch["single_run"]:
+        # The whole document in one run: atomic replace-all finalization via
+        # the migration-202 RPC (page swap + job update + document status
+        # flip in one transaction), exactly as before resumption existed.
+        rpc_name = "finalize_document_extraction"
+        rpc_params = {
+            "p_job_id": job_id,
+            "p_document_id": document_id,
+            "p_pages": rows,
+            "p_status": terminal_status,
+            "p_error_code": error_code,
+            "p_error_message": error_message,
+            "p_metrics": metrics,
+            "p_parser_engine": PARSER_ENGINE,
+            "p_parser_version": PARSER_VERSION,
+        }
+    else:
+        # A run of a multi-run document (migration 320): upsert this batch,
+        # replacing old pages only when the run started at page 1; requeue the
+        # job with its progress, or finalize it on the last batch.
+        rpc_name = "store_document_extraction_pages"
+        rpc_params = {
+            "p_job_id": job_id,
+            "p_document_id": document_id,
+            "p_pages": rows,
+            "p_replace": batch["start_page"] == 1,
+            "p_complete": batch["complete"],
+            "p_status": "succeeded",
+            "p_error_code": None,
+            "p_error_message": None,
+            "p_metrics": metrics,
+            "p_parser_engine": PARSER_ENGINE,
+            "p_parser_version": PARSER_VERSION,
+        }
+    _fail_metrics = {"duration_ms": duration_ms, "bytes_processed": bytes_processed,
+                     "page_count": page_count, **carry}
+    try:
+        result = sb.rpc(rpc_name, rpc_params).execute()
+    except Exception as exc:  # noqa: BLE001
+        logger.exception("text-extract %s RPC failed", rpc_name)
+        _fail(sb, job_id=job_id, document_id=document_id,
+              code="page_write_failed", message=str(exc), metrics=_fail_metrics)
         raise _ExtractError("page_write_failed", str(exc)) from exc
 
     rpc_data = result.data or {}
     if not rpc_data.get("ok"):
         reason = rpc_data.get("reason", "unknown")
-        _fail_metrics = {"duration_ms": duration_ms, "bytes_processed": bytes_processed,
-                         "page_count": page_count}
         if reason == "document_archived":
             _fail(sb, job_id=job_id, document_id=document_id,
                   code="document_archived",
@@ -477,16 +595,17 @@ def run_text_extract_job(
                                  "document was archived while extraction was running")
         _fail(sb, job_id=job_id, document_id=document_id,
               code="finalize_failed",
-              message=f"finalize_document_extraction returned: {rpc_data}",
+              message=f"{rpc_name} returned: {rpc_data}",
               metrics=_fail_metrics)
-        raise _ExtractError("finalize_failed", f"finalize_document_extraction returned: {rpc_data}")
+        raise _ExtractError("finalize_failed", f"{rpc_name} returned: {rpc_data}")
 
     # PR3: if pypdf produced mostly-empty pages, hand the item off to
-    # the OCR control surface. Best-effort: a failure here must never
-    # rewrite the text-extract outcome above. The OCR module's
+    # the OCR control surface — only once the document is complete and
+    # succeeded, never for a partial run or a timeout. Best-effort: a failure
+    # here must never rewrite the text-extract outcome above. The OCR module's
     # `auto_enqueue_from_text_extract` swallows ocr-side errors and
     # returns ``None``; we still wrap in a try/except for paranoia.
-    if likely_needs_ocr and user_id is not None:
+    if batch["complete"] and terminal_status == "succeeded" and likely_needs_ocr and user_id is not None:
         try:
             from app.library.ocr import auto_enqueue_from_text_extract
 
@@ -496,6 +615,10 @@ def run_text_extract_job(
                 "ocr auto-enqueue raised after text-extract success: %s", exc
             )
 
+    return _final_rows(sb, job_id, document_id)
+
+
+def _final_rows(sb, job_id: str, document_id: str) -> dict[str, Any]:
     final_job = (
         sb.table("document_processing_jobs")
         .select("*")
@@ -541,6 +664,55 @@ def run_text_extract_for_document(sb, document_id: str, *, user_id: str | None, 
     else:
         job = enqueue_text_extract_job(sb, document_id)["job"]
     return run_text_extract_job(sb, job["id"], user_id=user_id, admin_scope=admin_scope)
+
+
+def requeue_text_extract(sb, document_id: str) -> dict[str, Any]:
+    """Queue the document's extraction again (ELIG-EXTRACT-1 retry).
+
+    * an active (queued/running) job is returned unchanged;
+    * a latest job that FAILED goes back to ``queued`` as the same job — its
+      ``metrics.next_page`` marker is kept, so the next run resumes from the
+      first page not yet stored instead of page 1;
+    * otherwise (no job, or the latest succeeded) a new job is enqueued.
+
+    The document goes back to ``processing`` (never out of ``archived``) so
+    readers that drive extraction see it as pending.
+    Returns ``{"job": <row>, "requeued": bool}``."""
+    active = _select_active_job(sb, document_id)
+    if active is not None:
+        job, requeued = active, False
+    else:
+        latest = (
+            sb.table("document_processing_jobs")
+            .select("*")
+            .eq("document_id", document_id)
+            .eq("job_type", "text_extract")
+            .order("created_at", desc=True)
+            .limit(1)
+            .execute()
+            .data
+            or []
+        )
+        job = None
+        if latest and latest[0].get("status") == "failed":
+            updated = (
+                sb.table("document_processing_jobs")
+                .update({"status": "queued", "finished_at": None,
+                         "error_code": None, "error_message": None})
+                .eq("id", latest[0]["id"])
+                .eq("status", "failed")
+                .execute()
+                .data
+                or []
+            )
+            job = updated[0] if updated else None
+        if job is None:
+            job = enqueue_text_extract_job(sb, document_id)["job"]
+        requeued = True
+    sb.table("document_assets").update({"status": "processing"}).eq(
+        "id", document_id
+    ).neq("status", "archived").execute()
+    return {"job": job, "requeued": requeued}
 
 
 # ─── HTTPException translation (used by API layer) ───────────────────────────
