@@ -11,10 +11,10 @@ export default function SourceLink({ slug, source, quote = false }) {
   const href = notificationHref(slug, source);
   if (!ref && !href) return null;
   return (
-    <span className="text-[11.5px] text-muted-foreground" data-testid="source-link">
-      {quote && source.quote && <q className="block text-foreground/80 mb-0.5">{source.quote}</q>}
+    <span className="elig-secondary" data-testid="source-link">
+      {quote && source.quote && <q className="block mb-0.5">{source.quote}</q>}
       {href ? (
-        <Link to={href} className="link-under" aria-label={`Open the notification at ${ref || "this rule"}`}>
+        <Link to={href} className="elig-link" aria-label={`Open the notification at ${ref || "this rule"}`}>
           {ref || "Open the notification"}
         </Link>
       ) : ref}

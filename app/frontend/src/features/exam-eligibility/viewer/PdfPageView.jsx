@@ -60,7 +60,7 @@ export default function PdfPageView({ pdfjs, doc, pageNumber, quote, onRendered 
 
   return (
     <div ref={wrapRef} className="w-full" data-testid="pdf-page" data-page={pageNumber}>
-      {failed && <p role="alert" className="text-sm text-clay-700">This page could not be drawn.</p>}
+      {failed && <p role="alert" className="text-[15px] text-foreground">This page could not be drawn.</p>}
       <div className="relative mx-auto" style={{ width: size.width || "100%", height: size.height || undefined }}>
         <canvas
           ref={canvasRef}

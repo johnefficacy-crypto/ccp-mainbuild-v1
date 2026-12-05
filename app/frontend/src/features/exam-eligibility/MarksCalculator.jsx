@@ -5,6 +5,7 @@ import { InputField, SelectField } from "../../shared/ui/core";
 import { meetsMinPercentage, explainResult } from "./marksMath";
 import SourceLink from "./SourceLink";
 import { pathTitle } from "./requirementsText";
+import { profileFieldHref } from "../profile/profileDeepLink";
 
 /* Smart marks check (ELIG-UI-1 L3).
  *
@@ -39,6 +40,11 @@ function pickRecord(education, level) {
   return list.find((r) => r.level === level) || list[0] || null;
 }
 
+/** One option value per case, e.g. "sc:pwbd" / "sc:none". */
+export function caseValue(c) {
+  return `${c.category}:${c.pwbd ? "pwbd" : "none"}`;
+}
+
 const BLANK = { gs: "marks", marks_obtained: "", marks_max: "", cgpa: "", cgpa_basis: "10", percentage: "" };
 
 export default function MarksCalculator({ slug, education, cases, inputs, streamName }) {
@@ -46,7 +52,8 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
   const [caseKey, setCaseKey] = useState(hasOwn ? OWN : "");
   useEffect(() => { setCaseKey(hasOwn ? OWN : ""); }, [hasOwn, streamName]);
 
-  const tryCase = caseKey && caseKey !== OWN ? (cases || []).find((c) => `${c.category}:${c.pwbd}` === caseKey) : null;
+  // ELIG-UI-3 D-E: the label and the result both read this one chosen case.
+  const tryCase = caseKey && caseKey !== OWN ? (cases || []).find((c) => caseValue(c) === caseKey) || null : null;
   const paths = useMemo(() => {
     const src = caseKey === OWN ? education?.paths : tryCase?.education?.paths;
     return (src || []).filter((p) => p.required_pct);
@@ -92,15 +99,14 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
   }
 
   const noMarksNeeded = caseKey && paths.length === 0;
-  const tone = !res ? "text-muted-foreground" : res.result === "pass" ? "text-sage-700" : res.result === "fail" ? "text-clay-700" : "text-dusk-700";
 
   return (
     <div className="rounded-xl border border-border p-4 space-y-3" data-testid="marks-calculator">
-      <h4 className="font-heading text-base font-semibold">Check your percentage</h4>
+      <h5 className="font-heading text-[16px] font-semibold">Check your percentage</h5>
 
       {!hasOwn && (
-        <p className="text-sm text-clay-700" data-testid="marks-add-category">
-          <Link to="/app/profile" className="link-under">Add your category to see your limit.</Link>{" "}
+        <p data-testid="marks-add-category">
+          <Link to={profileFieldHref("category")} className="elig-link">Add your category to see your limit.</Link>{" "}
           Until then, pick a case below to try it.
         </p>
       )}
@@ -113,31 +119,31 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
       >
         {hasOwn ? <option value={OWN}>Your profile{streamName ? ` · ${streamName}` : ""}</option> : <option value="">Choose a category</option>}
         {(cases || []).map((c) => (
-          <option key={`${c.category}:${c.pwbd}`} value={`${c.category}:${c.pwbd}`}>Try another case: {c.label}</option>
+          <option key={caseValue(c)} value={caseValue(c)}>Try another case: {c.label}</option>
         ))}
       </SelectField>
       {tryCase && (
-        <p className="text-[12px] text-dusk-700" data-testid="marks-try-label">
+        <p className="elig-secondary" data-testid="marks-try-label">
           Trying another case ({tryCase.label}). This is not your profile and says nothing about your eligibility.
         </p>
       )}
 
-      {noMarksNeeded && <p className="text-sm text-foreground/80" data-testid="marks-none">No minimum percentage applies here.</p>}
+      {noMarksNeeded && <p data-testid="marks-none">No minimum percentage applies here.</p>}
 
       {paths.length > 0 && (
         <fieldset data-testid="marks-paths">
-          <legend className="text-sm mb-1">{paths.length > 1 ? "Any one of these is enough" : "What the notification asks"}</legend>
+          <legend className="mb-1">{paths.length > 1 ? "Any one of these is enough" : "What the notification asks"}</legend>
           <ul className="space-y-1">
             {paths.map((p) => (
-              <li key={p.key} className="text-sm" data-testid={`marks-path-${p.key}`}>
+              <li key={p.key} data-testid={`marks-path-${p.key}`}>
                 <label className="inline-flex items-start gap-2">
                   {paths.length > 1 && (
                     <input type="radio" name="marks-path" className="mt-1" checked={path && path.key === p.key} onChange={() => setPathKey(p.key)} />
                   )}
                   <span>
                     <span className="font-medium">{pathTitle(p)}: {Number(p.required_pct)}%</span>
-                    {p.unrelaxed_pct && <span className="text-clay-700"> (lowered from {Number(p.unrelaxed_pct)}%{p.applies_to ? ` for ${p.applies_to} candidates` : ""})</span>}
-                    {p.equivalent_cgpa && <span className="text-muted-foreground"> · CGPA {p.equivalent_cgpa} on a 10-point scale counts as {Number(p.required_pct)}%</span>}
+                    {p.unrelaxed_pct && <span> (lowered from {Number(p.unrelaxed_pct)}%{p.applies_to ? ` for ${p.applies_to} candidates` : ""})</span>}
+                    {p.equivalent_cgpa && <span className="elig-secondary"> · CGPA {p.equivalent_cgpa} on a 10-point scale counts as {Number(p.required_pct)}%</span>}
                     <span className="block"><SourceLink slug={slug} source={p.source} /></span>
                   </span>
                 </label>
@@ -145,7 +151,7 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
             ))}
           </ul>
           {((caseKey === OWN ? education?.not_applied : tryCase?.education?.not_applied) || []).map((n) => (
-            <p key={n.reason} className="text-[12px] text-clay-700 mt-1" data-testid="marks-not-applied">{n.reason}</p>
+            <p key={n.reason} className="elig-secondary mt-1" data-testid="marks-not-applied">{n.reason}</p>
           ))}
         </fieldset>
       )}
@@ -153,16 +159,16 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
       {path && (
         <>
           {prefilled && profileRecord && (
-            <p className="text-[12px] text-muted-foreground" data-testid="marks-prefilled">
+            <p className="elig-secondary" data-testid="marks-prefilled">
               From your profile: {[profileRecord.degree, profileRecord.university_name].filter(Boolean).join(", ") || pathTitle(path)}.{" "}
-              <Link to="/app/profile" className="link-under">Edit</Link>
+              <Link to={profileFieldHref("education")} className="elig-link">Edit</Link>
             </p>
           )}
           <fieldset>
-            <legend className="text-sm mb-1">Your result is in</legend>
+            <legend className="mb-1">Your result is in</legend>
             <div className="flex flex-wrap gap-4">
               {[["marks", "Marks"], ["cgpa", "CGPA"], ["percentage", "Percentage"]].map(([v, l]) => (
-                <label key={v} className="inline-flex items-center gap-2 text-sm">
+                <label key={v} className="inline-flex items-center gap-2">
                   <input type="radio" name="calc-grading" value={v} checked={fields.gs === v} onChange={() => setFields((x) => ({ ...x, gs: v }))} />
                   {l}
                 </label>
@@ -194,7 +200,7 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
             />
           </div>
           {fields.gs === "cgpa" && (
-            <p className="text-[12px] text-muted-foreground" data-testid="marks-cgpa-basis">
+            <p className="elig-secondary" data-testid="marks-cgpa-basis">
               {formula
                 ? "Converted with your university's verified formula."
                 : path.equivalent_cgpa
@@ -203,19 +209,19 @@ export default function MarksCalculator({ slug, education, cases, inputs, stream
             </p>
           )}
           {custom && (
-            <p className="text-[12px] text-dusk-700" data-testid="marks-custom-label">
+            <p className="elig-secondary" data-testid="marks-custom-label">
               <strong>Custom check.</strong> You changed the required percentage, so this result does not say whether you are eligible.{" "}
-              <button type="button" className="link-under" onClick={() => setRequired(official)}>Use the notification's {official}%</button>
+              <button type="button" className="elig-link" onClick={() => setRequired(official)}>Use the notification's {official}%</button>
             </p>
           )}
-          <div aria-live="polite" data-testid="marks-calculator-result" className="text-sm">
+          <div aria-live="polite" data-testid="marks-calculator-result">
             {res ? (
-              <p className={tone}>
+              <p className="font-medium">
                 {explainResult(res, required)}
                 {res.needs === "university_conversion_certificate" && " Get your university's conversion certificate."}
               </p>
             ) : (
-              <p className="text-muted-foreground">Enter your marks to check them against {required || "the required"}%.</p>
+              <p>Enter your marks to check them against {required || "the required"}%.</p>
             )}
           </div>
         </>

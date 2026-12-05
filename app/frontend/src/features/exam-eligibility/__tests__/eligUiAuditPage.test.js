@@ -2,7 +2,7 @@
  * D16–D29 rule displays. Every line and warning comes from fixtures shaped like
  * the rules and requirements endpoints; nothing here judges a rule. */
 import React from "react";
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import ExamEligibilityRules, { STANDARDS_ADVISORY, ruleSection } from "../ExamEligibilityRules";
 
@@ -73,14 +73,19 @@ test("a field with no profile target still links to the profile", async () => {
   expect(await screen.findByTestId("elig-missing-link-something_new")).toHaveAttribute("href", "/app/profile");
 });
 
-test.each(NEW_RULES.map((r) => [r.rule_type, r]))("%s renders its plain-language line with its clause and page link", async (_t, r) => {
+test.each(NEW_RULES.map((r) => [r.rule_type, r]))("%s renders its plain-language line; its clause and page link sit behind Exact wording", async (_t, r) => {
   mount(requirements());
   await screen.findByTestId("elig-verdict");
   const item = screen.getByTestId(`rule-${r.id}`);
   if (r.plain_text) expect(item).toHaveTextContent(`${r.plain_text}.`);
-  expect(item).toHaveTextContent(r.clause_ref);
-  const link = item.querySelector("a");
-  expect(link.getAttribute("href")).toBe("/app/exams/ssc-cgl/notification/doc1?page=4");
+  // ELIG-UI-3 D-D: one source line per block; every rule keeps its own page link.
+  const block = item.closest("[data-testid^='elig-section-']:not([data-testid='elig-section-standards'])");
+  const id = block.getAttribute("data-testid").replace("elig-section-", "");
+  expect(within(block).getByTestId(`elig-source-${id}-open`)).toHaveAttribute("href", "/app/exams/ssc-cgl/notification/doc1?page=4");
+  fireEvent.click(within(block).getByTestId(`elig-wording-${id}`));
+  const ref = within(block).getByTestId(`rule-ref-${r.id}`);
+  expect(ref).toHaveTextContent(r.clause_ref);
+  expect(ref.querySelector("a").getAttribute("href")).toBe("/app/exams/ssc-cgl/notification/doc1?page=4");
 });
 
 test("rules land in Education, Other conditions or the standards block", () => {
@@ -126,7 +131,6 @@ test("the blocking physical warning renders when the backend returns it", async 
   expect(shown).toHaveTextContent(warning.text);
   expect(shown).toHaveAttribute("role", "alert");
   expect(shown.querySelector("a").getAttribute("href")).toBe("/app/exams/ssc-cgl/notification/doc1?page=4");
-  expect(screen.getByTestId("elig-toggle-standards")).toHaveAttribute("aria-expanded", "true");
 });
 
 test("'You compete for <state> vacancies' comes from the server's explanation", async () => {

@@ -61,10 +61,10 @@ function ExamRow({ item, tone, expanded, onToggle }) {
     ? "Likely"
     : "Eligible";
   const iconColor = isStreamOnly
-    ? "text-clay-600"
+    ? "text-foreground"
     : isConditional
-    ? "text-amber-700"
-    : "text-sage-700";
+    ? "text-foreground"
+    : "text-foreground";
   return (
     <li
       data-testid={`exam-row-${item.slug}`}
@@ -79,25 +79,25 @@ function ExamRow({ item, tone, expanded, onToggle }) {
       >
         <GraduationCap className={`h-4 w-4 ${iconColor}`} aria-hidden="true" />
         <div className="flex-1 min-w-0">
-          <div className="font-heading text-[15px] text-clay-900 truncate">{item.name}</div>
+          <div className="font-heading text-[15px] text-foreground truncate">{item.name}</div>
           {isStreamOnly ? (
-            <div className="text-[11.5px] text-clay-700 mt-0.5">
+            <div className="text-[13px] text-foreground mt-0.5">
               Exam-wide {EXAM_STATUS_LABEL[item.exam_status] || "not evaluated"} —{" "}
               {streamOnlyEligible
                 ? "eligible in specific streams."
                 : "conditional in specific streams; complete your profile."}
             </div>
           ) : isConditional && item.missing_fields?.length ? (
-            <div className="text-[11.5px] text-amber-800 mt-0.5">
+            <div className="text-[13px] text-foreground mt-0.5">
               Add your {humanFieldList(item.missing_fields)} to confirm.
             </div>
           ) : isLatest ? (
-            <div className="text-[11.5px] text-clay-700 mt-0.5" data-testid="basis-line">
+            <div className="text-[13px] text-foreground mt-0.5" data-testid="basis-line">
               {basisLine(item.basis_cycle?.cycle_name)}
             </div>
           ) : (
             !isConditional && (
-              <div className="text-[11.5px] text-clay-700 mt-0.5">
+              <div className="text-[13px] text-foreground mt-0.5">
                 Baseline rules pass on your current profile.
               </div>
             )
@@ -105,7 +105,7 @@ function ExamRow({ item, tone, expanded, onToggle }) {
         </div>
         <Pill tone={pillTone}>{pillLabel}</Pill>
         <ChevronDown
-          className={`h-3.5 w-3.5 text-clay-700 transition-transform ${
+          className={`h-3.5 w-3.5 text-foreground transition-transform ${
             expanded ? "rotate-180" : ""
           }`}
           aria-hidden="true"
@@ -118,7 +118,7 @@ function ExamRow({ item, tone, expanded, onToggle }) {
       >
         <div className="overflow-hidden border-t border-[#E7DECB] bg-[#FBF6EF]">
           {expanded && (
-            <div className="px-4 py-3 text-[12.5px] text-clay-800 space-y-2">
+            <div className="px-4 py-3 text-[13px] text-foreground space-y-2">
               {isStreamOnly ? (
                 <div>
                   The exam-wide baseline is{" "}
@@ -130,14 +130,14 @@ function ExamRow({ item, tone, expanded, onToggle }) {
               ) : isConditional ? (
                 <>
                   <div>
-                    <span className="num-mono uppercase text-[9.5px] tracking-[0.18em] text-amber-800">
+                    <span className="num-mono uppercase text-[13px] tracking-[0.18em] text-foreground">
                       Needs
                     </span>{" "}
                     <span>{humanFieldList(item.missing_fields)}</span>
                   </div>
                   <Link
                     to="/app/profile"
-                    className="link-under text-[12px] text-clay-900 font-semibold"
+                    className="link-under text-[13px] text-foreground font-semibold"
                   >
                     Complete profile →
                   </Link>
@@ -150,7 +150,7 @@ function ExamRow({ item, tone, expanded, onToggle }) {
                   </div>
                   <Link
                     to={`/app/eligibility/exams/${item.slug}`}
-                    className="link-under text-[12px] text-clay-900 font-semibold"
+                    className="link-under text-[13px] text-foreground font-semibold"
                   >
                     Open exam details →
                   </Link>
@@ -177,8 +177,8 @@ function ExamRow({ item, tone, expanded, onToggle }) {
 function BeingVerifiedView({ variant }) {
   return (
     <CardShell variant={variant}>
-      <div data-testid="eligibility-being-verified" className="text-[13px] text-clay-700" role="status">
-        <p className="font-semibold text-clay-900">Eligibility is being verified</p>
+      <div data-testid="eligibility-being-verified" className="text-[13px] text-foreground" role="status">
+        <p className="font-semibold text-foreground">Eligibility is being verified</p>
         <p className="mt-1">
           Eligibility for these exams is being verified against the official notifications. Verdicts appear here once
           each notification has been checked.
@@ -191,8 +191,8 @@ function BeingVerifiedView({ variant }) {
 function CountTile({ label, value, tone, testId }) {
   const toneCls =
     tone === "sage"
-      ? "border-[#B9CFAF] bg-[#F0F5EF] text-[#33482F]"
-      : "border-[#E2C68F] bg-[#FBF4E4] text-[#7A5C1C]";
+      ? "border-[#B9CFAF] bg-[#F0F5EF] text-foreground"
+      : "border-[#E2C68F] bg-[#FBF4E4] text-foreground";
   return (
     <div
       data-testid={testId}
@@ -209,7 +209,7 @@ function CardShell({ variant, children, footer }) {
     return (
       <section
         data-testid="eligible-exams-panel"
-        className="soft-card grain rounded-3xl p-6 relative overflow-hidden"
+        className="elig-scope soft-card grain rounded-3xl p-6 relative overflow-hidden"
       >
         {children}
         {footer}
@@ -218,8 +218,10 @@ function CardShell({ variant, children, footer }) {
   }
   return (
     <StudyCard padded={false} data-testid="eligible-exams-card">
-      <div className="px-7 py-6">{children}</div>
-      {footer}
+      <div className="elig-scope">
+        <div className="px-7 py-6">{children}</div>
+        {footer}
+      </div>
     </StudyCard>
   );
 }
@@ -244,14 +246,14 @@ function ErrorStateView({ variant, onRetry }) {
   return (
     <CardShell variant={variant}>
       <Eyebrow>Exam eligibility</Eyebrow>
-      <p className="text-sm text-clay-800 mt-2">
+      <p className="text-[15px] text-foreground mt-2">
         We couldn't load your exam eligibility. Nothing has changed — try again.
       </p>
       <button
         type="button"
         onClick={onRetry}
         data-testid="eligible-exams-retry"
-        className="btn btn-ghost mt-3 text-sm"
+        className="btn btn-ghost mt-3 text-[15px]"
       >
         Retry
       </button>
@@ -267,7 +269,7 @@ function EmptyStateView({ variant, eligibleEmpty, conditionalEmpty, hasRules }) 
     return (
       <CardShell variant={variant}>
         <Eyebrow>Exam eligibility</Eyebrow>
-        <p className="text-sm text-clay-800 mt-2">
+        <p className="text-[15px] text-foreground mt-2">
           We haven't published baseline eligibility rules yet. Check back soon — this is on us.
         </p>
       </CardShell>
@@ -276,10 +278,10 @@ function EmptyStateView({ variant, eligibleEmpty, conditionalEmpty, hasRules }) 
   return (
     <CardShell variant={variant}>
       <Eyebrow>Exam eligibility</Eyebrow>
-      <h2 className="font-heading text-[20px] mt-1.5 text-clay-900">
+      <h2 className="font-heading text-[20px] mt-1.5 text-foreground">
         A few details and we'll show your eligible exams.
       </h2>
-      <p className="text-[13px] text-clay-700 mt-1.5">
+      <p className="text-[13px] text-foreground mt-1.5">
         We don't guess. Add your date of birth and highest qualification — we'll
         compute the baseline against the official rules, never invent it.
       </p>
@@ -406,13 +408,13 @@ export default function EligibleExamsCard({ variant = "card", initialData } = {}
     <CardShell
       variant={variant}
       footer={
-        <div className="px-7 pb-5 -mt-1 flex items-center justify-between text-[11.5px] text-clay-700">
+        <div className="px-7 pb-5 -mt-1 flex items-center justify-between text-[13px] text-foreground">
           <span>
             Baseline rules only — recruitment-level checks may still apply per cycle.
           </span>
           <Link
             to="/app/eligibility/exams"
-            className="link-under text-[12px] text-clay-900 font-semibold"
+            className="link-under text-[13px] text-foreground font-semibold"
             data-testid="eligible-exams-view-all"
           >
             Open exams →
@@ -423,19 +425,19 @@ export default function EligibleExamsCard({ variant = "card", initialData } = {}
       <div className="flex items-start justify-between gap-3 flex-wrap">
         <div className="min-w-0">
           <Eyebrow>Exam eligibility</Eyebrow>
-          <h2 className="font-heading text-[22px] mt-1 text-clay-900 leading-tight">
+          <h2 className="font-heading text-[22px] mt-1 text-foreground leading-tight">
             {eligible.length > 0
               ? "Exams open to you today."
               : "We're close — these need a couple more details."}
           </h2>
-          <p className="text-[12.5px] text-clay-700 mt-1.5 max-w-[60ch]">
+          <p className="text-[13px] text-foreground mt-1.5 max-w-[60ch]">
             Computed from each exam's published baseline against your saved profile.
             Recruitment-level eligibility (per vacancy) is computed separately.
           </p>
         </div>
         {eligible.length > 0 && (
           <CheckCircle2
-            className="h-5 w-5 text-sage-600 shrink-0 mt-1"
+            className="h-5 w-5 text-foreground shrink-0 mt-1"
             aria-hidden="true"
           />
         )}
@@ -470,7 +472,7 @@ export default function EligibleExamsCard({ variant = "card", initialData } = {}
       {streamOnly.length > 0 && (
         <div className="mt-5" data-testid="stream-only-section">
           <Eyebrow>Stream-level opportunities</Eyebrow>
-          <p className="text-[11.5px] text-clay-700 mt-1 max-w-[60ch]">
+          <p className="text-[13px] text-foreground mt-1 max-w-[60ch]">
             The exam-wide baseline doesn't clear on your profile, but these have a stream whose own
             rules you meet or could meet.
           </p>

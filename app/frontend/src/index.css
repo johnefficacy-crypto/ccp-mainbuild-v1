@@ -496,3 +496,49 @@ details.faq:last-of-type .faq-body { border-bottom: 0; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes fieldSlideIn { from { transform: translateX(8px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
 .field-surface { background: #FFFFFF; }
+
+/* ── ELIG-UI-3 D-F: eligibility-scoped type and colour ─────────────────────
+ * Body 15 px / 1.6, secondary 13 px / 1.5, all content in the primary text
+ * colour. The theme's --primary fails WCAG AA for small text on cream
+ * (4.4:1), so links and the aspirant's own row use these scoped overrides.
+ * eligibilityContrast.test.js checks every pair against 4.5:1. */
+.elig-scope {
+  --elig-text: var(--foreground);
+  --elig-accent: 24 52% 30%;
+  --elig-you-bg: 40 72% 90%;
+  --elig-notice-bg: 45 90% 94%;
+  --elig-notice-border: 40 55% 68%;
+  font-size: 15px;
+  line-height: 1.6;
+  color: hsl(var(--elig-text));
+}
+.elig-scope .text-muted-foreground { color: hsl(var(--elig-text)); }
+.elig-scope .elig-secondary { font-size: 13px; line-height: 1.5; color: hsl(var(--elig-text)); }
+.elig-scope label,
+.elig-scope legend,
+.elig-scope .pill,
+.elig-scope .eyebrow,
+.elig-scope .text-xs { font-size: 13px; line-height: 1.5; color: hsl(var(--elig-text)); }
+.elig-scope .pill { letter-spacing: 0.02em; text-transform: none; font-weight: 600; }
+.elig-scope .pill-outline { color: hsl(var(--elig-text)); border-color: hsl(var(--elig-notice-border)); }
+.elig-scope .elig-link {
+  color: hsl(var(--elig-accent));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
+.elig-scope .elig-link:hover { text-decoration-thickness: 2px; }
+.elig-scope .elig-you-row { background: hsl(var(--elig-you-bg)); box-shadow: inset 3px 0 0 hsl(var(--elig-accent)); }
+.elig-scope .elig-you-mark { color: hsl(var(--elig-accent)); font-weight: 600; }
+.elig-scope .elig-notice { background: hsl(var(--elig-notice-bg)); border: 1px solid hsl(var(--elig-notice-border)); }
+.elig-scope .elig-table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.elig-scope .elig-table th, .elig-scope .elig-table td { overflow-wrap: anywhere; }
+.elig-scope .elig-table th[scope="row"] { width: 45%; padding-left: 0.5rem; }
+.elig-scope .elig-table thead th:first-child { padding-left: 0.5rem; }
+/* D-G: at 400 px and below a row stacks into the two-column grid it already
+ * is — label above value — so nothing scrolls sideways. */
+@media (max-width: 400px) {
+  .elig-scope .elig-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .elig-scope .elig-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 0.75rem; }
+  .elig-scope .elig-table th[scope="row"] { width: auto; }
+}

@@ -314,6 +314,24 @@ Eligibility page:
 
 * Each `missing_inputs` prompt links to `/app/profile?field=<field>`; the profile page opens that section and focuses the field.
 * Rules of the new types show the server's `plain_text` with clause and page. Subjects and qualification combinations go under Education, and a combination's D27/D28 `notes` show beneath it. Everything else goes under "Other conditions", including "Apply for only one of: …" (D25).
-* Physical and medical standards sit in their own block, marked "checked later at the physical standard test or the medical examination". The blocking warning appears only when `verdict.warnings` carries one.
+* Physical and medical standards sit at the top of "Other conditions" (ELIG-UI-3), marked "checked later at the physical standard test or the medical examination". The blocking warning appears only when `verdict.warnings` carries one.
 * "You compete for <state> vacancies" is the server's explanation in the verdict card.
 * `marksMath.js` applies D29: when the policy has `normalise_to_10`, the CGPA is normalised to 10 and truncated. Cases `d29_*` in `marks_cases.json` pin the Python/JS parity.
+
+## 8. Eligibility page layout (ELIG-UI-3)
+
+The page lays out the rules and requirements payloads; it decides nothing. Code: `ExamEligibilityRules.jsx`, `EligibilityBlock.jsx`, `blocks.js`.
+
+* **Order (D-A).** Verdict → Age → Education & marks → Attempts → Posts → Other conditions → Also check yourself. Each block is one two-column table, or a sentence when it has one value. There are no per-rule cards and no headline-fact tiles.
+* **Row merging (D-B).** `blocks.mergeRows` merges verified rules of the same type that have the same value. It only merges within one kind of group (category, PwBD, ex-servicemen, named other), and the row lists every category. UPSC CSE 2026: six `attempts_max` rules give four rows (General, EWS 6 · OBC 9 · PwBD 9 · SC, ST No limit); thirteen `age_relaxation` rules give eight.
+* **Own row (D-C).** A row is marked "· you" only when it holds a rule whose id the requirements endpoint returns as applied (`age.applied[].source.rule_id`, `attempts.source.rule_id`, `education.paths[].source.rule_id`; for posts, `posts.your_category`). Without a category on the profile no row is marked. Each block with per-category rows then shows "Add your category to see your row", linked to `/app/profile?field=category`.
+* **One source line (D-D).** "<common clause>, <pages> · Open notice · Exact wording", then "· Example" when the block has worked examples.
+  * "Open notice" opens the in-app viewer at the first cited page.
+  * "Exact wording" lists every rule of the block with its verbatim quote (when there is one), its clause and page, and a viewer link. The rules' explainers follow it.
+  * Nothing that was on the page before is removed; it is behind these toggles.
+* **Marks check (D-E).** It renders only when the stream's education paths, or any case's paths, carry a `required_pct`. A "Try a case" option value is `<category>:<pwbd|none>`, and the label and the result both read that one case.
+* **Type and colour (D-F).**
+  * Inside `.elig-scope` (index.css): body text 15 px with line-height 1.6, and secondary text 13 px with line-height 1.5.
+  * All content uses `--foreground`. Links and the own row use the scoped `--elig-accent`, because the theme's `--primary` is 4.4:1 on cream.
+  * `eligibilityContrast.test.js` checks every text/background pair against 4.5:1 and bans brown/amber/hex text classes and sizes under 13 px in the feature.
+* **Mobile (D-G).** At 400 px and below, table rows become a two-column grid with no horizontal scroll.
