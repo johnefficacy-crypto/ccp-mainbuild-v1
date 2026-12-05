@@ -380,11 +380,15 @@ def test_server_text_helper_matches_text_extract_on_a_fixture_pdf():
     from app.library import text_extract
 
     pdf = PARITY_PDF.read_bytes()
-    raw_pages, timed_out = text_extract._extract_with_deadline(pdf, time.monotonic() + 60)
-    rows, truncated, timed_out_rows = text_extract._build_page_rows(
-        raw_pages, deadline=time.monotonic() + 60, page_cap=1000)
-    assert not (timed_out or truncated or timed_out_rows)
+    pdf_pages = text_extract._open_pdf_pages(pdf)
+    rows, out_of_time = text_extract._extract_pages(
+        pdf_pages, start_page=1, last_page=len(pdf_pages), deadline=time.monotonic() + 60)
+    assert not out_of_time
     server = [row["text_content"] for row in rows]
+    # A resumed run reopens the PDF and starts mid-document: same text per page.
+    resumed, _ = text_extract._extract_pages(
+        text_extract._open_pdf_pages(pdf), start_page=2, last_page=3, deadline=time.monotonic() + 60)
+    assert [(r["page_number"], r["text_content"]) for r in resumed] == [(2, server[1]), (3, server[2])]
 
     linter_pages = split_pages(render_server_text(server_page_texts(pdf)))
     assert len(server) == 3 and server[2] == ""        # an empty page keeps its number

@@ -36,6 +36,9 @@ TABLE = "eligibility_pack_imports"
 LIVE_STATUSES = ("staged", "awaiting_extraction", "ready", "committed")
 UNCOMMITTED_STATUSES = ("staged", "awaiting_extraction", "ready", "failed")
 REVIEW_MODES = ("single_operator", "two_person")
+# Extraction job errors that are a stall, not a failed extraction: a timeout
+# before one new page (retry resumes it) and the worker's transient codes.
+STALL_ERROR_CODES = ("extract_timeout",)
 _IMPORT_SELECT = (
     "id, exam_id, exam_cycle_id, pack_sha256, pdf_sha256, document_id, status, pack, report, "
     "created_by, created_at, updated_at, committed_at"
@@ -359,7 +362,7 @@ def _server_pages(sb, document_id: str, numbers: set[int] | None = None) -> dict
 
 def _latest_extract_job(sb, document_id: str) -> dict[str, Any] | None:
     rows = _rows(sb.table("document_processing_jobs")
-                 .select("id, status, error_code, error_message, created_at")
+                 .select("id, status, error_code, error_message, attempt_count, metrics, created_at")
                  .eq("document_id", document_id).eq("job_type", "text_extract")
                  .order("created_at", desc=True).limit(1))
     return rows[0] if rows else None
@@ -379,19 +382,42 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     return failures
 
 
+def _progress(job: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Pages stored so far out of the PDF's page count, from the job's metrics."""
+    metrics = (job or {}).get("metrics") or {}
+    if "page_count" not in metrics:
+        return None
+    return {"pages_stored": int(metrics.get("stored_page_count") or 0),
+            "page_count": int(metrics.get("page_count") or 0)}
+
+
+def _extraction_failed(document: dict[str, Any] | None, job: dict[str, Any] | None) -> bool:
+    """The server's extraction genuinely failed (parse error, unsupported or
+    unreadable file, write failure): not pending, and not a timeout — a
+    timeout is a stall the operator retries, never a reason to fail the pack."""
+    from app.library.text_extract_worker import _TRANSIENT_ERROR_CODES
+
+    if document is None or document.get("status") == "processing":
+        return False
+    stalls = (*STALL_ERROR_CODES, *_TRANSIENT_ERROR_CODES)
+    return bool(job and job.get("status") == "failed" and job.get("error_code") not in stalls)
+
+
 def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     """Move ``awaiting_extraction`` on once the server has extracted the PDF:
     every quote found -> ``ready``; any missing -> ``failed`` with the rule keys
-    and pages. While extraction is not complete the import stays where it is."""
+    and pages; extraction itself failed -> ``failed`` with ``extraction_failed``.
+
+    While the document is ``processing`` each read runs one more resumable
+    extraction step (at most ``EXTRACT_TIMEOUT_SECONDS``) and reports progress
+    (pages stored / page count). A FAILED extraction is not retried on a read:
+    it is reported, and ``retry_extraction`` re-queues it."""
     if imp.get("status") != "awaiting_extraction":
         return imp
     from app.library import text_extract
 
     document_id = str(imp["document_id"])
     document = _document(sb, document_id)
-    # A queued job (the upload's inline attempt did not run) is picked up here.
-    # A FAILED extraction is not retried on every read: it is reported, and the
-    # operator re-runs it from the documents screen.
     if document is not None and document.get("status") == "processing":
         try:
             text_extract.run_text_extract_for_document(
@@ -401,16 +427,59 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
         document = _document(sb, document_id)
     report = dict(imp.get("report") or {})
     if document is None or document.get("status") != "processed":
+        job = _latest_extract_job(sb, document_id)
         report["extraction"] = {"document_status": (document or {}).get("status"), "checked_at": _now(),
-                                "job": _latest_extract_job(sb, document_id)}
+                                "job": job, "progress": _progress(job)}
+        if _extraction_failed(document, job):
+            report["failures"] = [{"reason": "extraction_failed", "error_code": job.get("error_code"),
+                                   "error_message": job.get("error_message")}]
+            return _save_import(sb, imp, {"status": "failed", "report": report})
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
     failures = check_evidence(pack, _server_pages(sb, document_id))
-    report["extraction"] = {"document_status": "processed", "checked_at": _now()}
+    job = _latest_extract_job(sb, document_id)
+    report["extraction"] = {"document_status": "processed", "checked_at": _now(), "progress": _progress(job)}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "rules_checked": len(pack.rules),
                           "source": "server_extraction", "failures": failures}
     return _save_import(sb, imp, {"status": "failed" if failures else "ready", "report": report})
+
+
+def retry_extraction(sb, admin: dict, import_id: str) -> dict[str, Any]:
+    """Re-queue the server's extraction for an import that failed on
+    ``extraction_failed`` or is stalled in ``awaiting_extraction`` (a failed or
+    timed-out job). A failed job is re-queued as the same job, so it resumes
+    from the first page not yet stored. The import goes back to
+    ``awaiting_extraction`` and one extraction step runs at once."""
+    from app.library import text_extract
+
+    imp = _load_import(sb, import_id)
+    report = dict(imp.get("report") or {})
+    status = imp.get("status")
+    extraction_failure = any(f.get("reason") == "extraction_failed" for f in report.get("failures") or [])
+    if not (status == "awaiting_extraction" or (status == "failed" and extraction_failure)):
+        raise PackImportError(409, {
+            "code": "IMPORT_NOT_RETRYABLE", "status": status,
+            "message": "Only an import waiting for extraction, or one whose extraction failed, can be retried."})
+    document_id = str(imp["document_id"])
+    document = _document(sb, document_id)
+    if document is None or document.get("status") == "archived":
+        raise PackImportError(409, {"code": "DOCUMENT_UNAVAILABLE",
+                                    "document_status": (document or {}).get("status"),
+                                    "message": "The import's PDF is archived or missing; stage the pack again."})
+    if document.get("status") == "processed":
+        # Nothing to re-extract: the next read runs the evidence check.
+        queued = {"job": _latest_extract_job(sb, document_id), "requeued": False}
+    else:
+        queued = text_extract.requeue_text_extract(sb, document_id)
+    report.pop("failures", None)
+    report["extraction"] = {**(report.get("extraction") or {}), "retry_requested_at": _now()}
+    imp = _save_import(sb, imp, {"status": "awaiting_extraction", "report": report})
+    job = queued.get("job") or {}
+    _audit(sb, admin, "eligibility_pack.retry_extraction", "eligibility_pack_import", str(imp["id"]),
+           before={"status": status}, after={"status": "awaiting_extraction", "document_id": document_id,
+                                             "job_id": job.get("id"), "requeued": queued.get("requeued")})
+    return refresh(sb, imp)
 
 
 # ── read ────────────────────────────────────────────────────────────────────

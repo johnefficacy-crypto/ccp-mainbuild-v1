@@ -98,7 +98,8 @@ def test_rows_carry_provenance_and_explainers():
     b1 = body["baseline"][0]
     assert b1["explainer"] == "Only Indian citizens may apply."
     assert b1["clause_ref"] == "§3(a)"
-    assert b1["source"] == {"document_title": "SIDBI Grade A notification 2026", "page_start": 3, "page_end": 3,
+    assert b1["source"] == {"document_id": DOC, "quote": None,
+                            "document_title": "SIDBI Grade A notification 2026", "page_start": 3, "page_end": 3,
                             "url": "https://sidbi.in/files/notification.pdf"}
     r2 = next(r for r in body["cycle_rules"] if r["id"] == "r2")
     assert r2["cutoff_date"] == "2026-02-28"

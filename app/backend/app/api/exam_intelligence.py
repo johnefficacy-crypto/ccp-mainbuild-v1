@@ -11,6 +11,7 @@ from __future__ import annotations
 import logging
 import re
 from typing import Any
+from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
@@ -1026,6 +1027,78 @@ def get_exam_eligibility_rules(
     from app.exam_eligibility.public_rules import public_eligibility_rules
 
     return public_eligibility_rules(get_supabase_admin(), slug)
+
+
+@router.get("/exams/{slug}/eligibility/requirements")
+def get_exam_eligibility_requirements(
+    slug: str,
+    stream: str | None = Query(default=None, max_length=120),
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """What this exam asks of the signed-in aspirant (ELIG-UI-1 L1): age window
+    and relaxations, qualification paths with the percentage required of them,
+    attempts, reserved posts, missing profile inputs and the evaluator's
+    verdict for the stream. Verified rules of the governing cycle only."""
+    from app.exam_eligibility.requirements import personal_requirements
+
+    out = personal_requirements(get_supabase_admin(), slug, user["id"], stream)
+    if out is None:
+        raise HTTPException(status_code=404, detail="Exam not found")
+    return out
+
+
+#: The notification viewer's signed URL never outlives ten minutes.
+ELIGIBILITY_DOCUMENT_URL_MAX_TTL_SECONDS = 600
+
+
+@router.get("/eligibility-documents/{document_id}/url")
+def get_eligibility_document_url(
+    document_id: UUID,
+    _user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """A short-lived signed URL for a notification PDF (ELIG-UI-1 L2).
+
+    Served only for a document that is the source of at least one VERIFIED
+    eligibility rule; anything else is 404. The file is never public: the URL
+    expires within ten minutes.
+    """
+    from app.core.config import get_settings
+    from app.exam_eligibility.public_rules import linked_document
+
+    sb = get_supabase_admin()
+    link = linked_document(sb, str(document_id))
+    if link is None:
+        raise HTTPException(status_code=404, detail="Document not found")
+    try:
+        rows = (
+            sb.table("document_assets")
+            .select("id, title, storage_bucket, storage_path, mime_type, page_count")
+            .eq("id", str(document_id)).limit(1).execute().data or []
+        )
+    except Exception:  # noqa: BLE001
+        logger.exception("eligibility document read failed")
+        raise HTTPException(status_code=503, detail="Document is unavailable right now")
+    if not rows or not rows[0].get("storage_bucket") or not rows[0].get("storage_path"):
+        raise HTTPException(status_code=404, detail="Document not found")
+    row = rows[0]
+    ttl = max(60, min(int(get_settings().LIBRARY_DOWNLOAD_URL_TTL_SECONDS),
+                      ELIGIBILITY_DOCUMENT_URL_MAX_TTL_SECONDS))
+    try:
+        signed = sb.storage.from_(row["storage_bucket"]).create_signed_url(row["storage_path"], ttl)
+    except Exception as exc:  # noqa: BLE001
+        logger.exception("create_signed_url failed")
+        raise HTTPException(status_code=502, detail="Storage error") from exc
+    url = signed.get("signed_url") or signed.get("signedUrl") or signed.get("signedURL") or ""
+    if not url:
+        raise HTTPException(status_code=502, detail="Storage did not return a signed URL")
+    return {
+        "document_id": str(document_id),
+        "title": row.get("title"),
+        "page_count": row.get("page_count"),
+        "url": url,
+        "expires_in": ttl,
+        "original_url": link["original_url"],
+    }
 
 
 @router.get("/exams/{slug}/documents")

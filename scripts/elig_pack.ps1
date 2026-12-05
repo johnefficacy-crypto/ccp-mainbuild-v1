@@ -16,6 +16,7 @@
 .EXAMPLE
   .\scripts\elig_pack.ps1 stage -Pack workbench\eligibility\packs\rbi-grade-b-2026.json -Pdf C:\notifications\rbi-2026.pdf
   .\scripts\elig_pack.ps1 status -ImportId 5b0c...
+  .\scripts\elig_pack.ps1 retry -ImportId 5b0c...
   .\scripts\elig_pack.ps1 commit -ImportId 5b0c... [-Supersede]
 
 .NOTES
@@ -23,12 +24,16 @@
   (source.manifest_path / source.text_path) and the server text the manifest
   names (server_text_path), all resolved from -RepoRoot, so
   the server does not need the workbench folder on disk.
+  status runs one more step of the server's text extraction while it is not
+  finished (each step is at most 30 s) and prints "Extraction: <stored>/<total>
+  pages"; run it again until the import is ready. retry re-queues a failed or
+  stalled extraction (it resumes from the first page not yet stored).
   Verification is done in the review screen: /admin/eligibility/packs/<import id>.
 #>
 [CmdletBinding()]
 param(
   [Parameter(Mandatory = $true, Position = 0)]
-  [ValidateSet('stage', 'status', 'commit')]
+  [ValidateSet('stage', 'status', 'retry', 'commit')]
   [string]$Command,
   [string]$Pack,
   [string]$Pdf,
@@ -141,6 +146,25 @@ function Write-Report($result) {
   if ((Get-Prop $body 'existing') -eq $true) { Write-Host 'This pack was already staged for this cycle; showing the existing import.' }
 
   $report = Get-Prop $body 'report'
+  $extraction = Get-Prop $report 'extraction'
+  $progress = Get-Prop $extraction 'progress'
+  if ($null -ne $progress) {
+    Write-Host ("Extraction: {0}/{1} pages" -f (Get-Prop $progress 'pages_stored'), (Get-Prop $progress 'page_count'))
+  }
+  $job = Get-Prop $extraction 'job'
+  $extractionError = $null
+  if ((Get-Prop $job 'status') -eq 'failed') {
+    $extractionError = ("{0}: {1}" -f (Get-Prop $job 'error_code'), (Get-Prop $job 'error_message'))
+  }
+  $extractionFailed = $false
+  foreach ($failure in @(Get-Prop $report 'failures')) {
+    if ($null -ne $failure -and (Get-Prop $failure 'reason') -eq 'extraction_failed') {
+      $extractionFailed = $true
+      $extractionError = ("{0}: {1}" -f (Get-Prop $failure 'error_code'), (Get-Prop $failure 'error_message'))
+    }
+  }
+  if ($null -ne $extractionError) { Write-Host ("Extraction error: {0}" -f $extractionError) }
+
   $lint = Get-Prop $report 'lint'
   Write-Issues 'Lint warnings' (Get-Prop $lint 'warnings')
 
@@ -183,9 +207,15 @@ function Write-Report($result) {
 
   Write-Host ''
   switch ([string](Get-Prop $body 'status')) {
-    'awaiting_extraction' { Write-Host "Next: the server is extracting the PDF. Run: elig_pack.ps1 status -ImportId $id" }
+    'awaiting_extraction' {
+      if ($null -ne $extractionError) { Write-Host "Next: the extraction stopped. Run: elig_pack.ps1 retry -ImportId $id" }
+      else { Write-Host "Next: the server is extracting the PDF. Run: elig_pack.ps1 status -ImportId $id" }
+    }
     'ready'               { Write-Host "Next: elig_pack.ps1 commit -ImportId $id" }
-    'failed'              { Write-Host 'Next: fix the pack (or the cited pages) and stage it again.' }
+    'failed'              {
+      if ($extractionFailed) { Write-Host "Next: the server could not extract the PDF. Run: elig_pack.ps1 retry -ImportId $id" }
+      else { Write-Host 'Next: fix the pack (or the cited pages) and stage it again.' }
+    }
     'committed'           { Write-Host "Next: review and verify at /admin/eligibility/packs/$id" }
   }
 }
@@ -223,6 +253,10 @@ switch ($Command) {
   'status' {
     Require-ImportId
     $result = Invoke-Pack 'GET' ($root + '/' + $ImportId) $null
+  }
+  'retry' {
+    Require-ImportId
+    $result = Invoke-Pack 'POST' ($root + '/' + $ImportId + '/retry-extraction') $null
   }
   'commit' {
     Require-ImportId
