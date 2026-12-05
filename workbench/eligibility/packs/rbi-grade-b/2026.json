@@ -1386,21 +1386,84 @@
       "clause_ref": "Para 5 (DSIM) Note-I",
       "explainer": "PwBD candidates need 50% in the Master's, because DSIM has PwBD posts. ST candidates do not get this relaxation in DSIM, which has no ST posts.",
       "worked_example": "An PwBD candidate with an M.Sc. Mathematics at 50% is eligible for DSIM."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(iv) a Tibetan refugee who came over to India before 1st January, 1962",
+      "clause_ref": "Para 3",
+      "explainer": "You must be a citizen of India, a subject of Nepal or Bhutan, a Tibetan refugee who came to India before 1 January 1962, or a person of Indian origin who migrated from one of the listed countries to settle permanently. Everyone except Indian citizens also needs a certificate of eligibility from the Government of India before an offer of appointment.",
+      "worked_example": "Pema, a subject of Bhutan, may apply and sit the examination; she is offered the post only after the Government of India issues her certificate of eligibility. A citizen of another country may not apply."
+    },
+    {
+      "key": "application_limit_depr_dsim",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "application_limit",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "exclusive_groups": [
+          [
+            "depr",
+            "dsim"
+          ]
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Candidates can apply for Grade ‘B’ (DR) either in DEPR or DSIM.",
+      "clause_ref": "Para 3 (dates table)",
+      "explainer": "You can apply for DEPR or for DSIM, not both. General can be applied for alongside either.",
+      "worked_example": "Rahul, General category, eligible for all three streams, can apply for General and DSIM, or General and DEPR, but not DEPR and DSIM together."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "HH",
+          "c",
+          "ASD(M)",
+          "MI",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "only the following categories of PwBD candidates are, therefore,",
+      "clause_ref": "Para 8(2)",
+      "explainer": "Only these disabilities are identified as suitable for Officer in Grade B (General, DEPR and DSIM): blindness or low vision; hard of hearing; locomotor disabilities (one or both arms or legs, cerebral palsy, leprosy cured, dwarfism, acid attack victims, muscular dystrophy, spinal deformity or injury); autism spectrum disorder (mild) and mental illness; and multiple disabilities involving these. A PwBD candidate with another disability (for example deaf, or specific learning disability) cannot apply as PwBD, so the PwBD age relaxation does not apply.",
+      "worked_example": "Kiran, OBC PwBD with one leg affected (OL), born 2 April 1983, gets the 13-year PwBD relaxation for General; Meera, General PwBD who is deaf (D), gets no PwBD relaxation."
     }
   ],
   "not_modelled": [
-    {
-      "clause_ref": "Para 3",
-      "page": 3,
-      "summary": "Nationality: citizen of India, subject of Nepal or Bhutan, Tibetan refugee (pre-1962) or a person of Indian origin migrated from listed countries, with an eligibility certificate for non-citizens.",
-      "reason": "Not authored: the engine compares nationality as exact text and would fail Nepal/Bhutan/Tibetan candidates."
-    },
-    {
-      "clause_ref": "Para 3 (dates table)",
-      "page": 3,
-      "summary": "Candidates can apply for Grade B (DR) either in DEPR or DSIM, not both.",
-      "reason": "application_limit holds a stream count only; a mutually exclusive pair (DEPR xor DSIM, General allowed alongside) cannot be expressed."
-    },
     {
       "clause_ref": "Para 4(b)(ix)",
       "page": 4,
@@ -1411,7 +1474,7 @@
       "clause_ref": "Para 4(b)(iv) Note-III",
       "page": 5,
       "summary": "Ex-servicemen / commissioned officers released at their own request get no age concession; ESM must have at least 5 years' service and meet the release conditions.",
-      "reason": "The ESM profile flag does not capture length of service or mode of release."
+      "reason": "Expressible under D24/D27 only by adding fields to existing verified rules (min_service_years and release_modes on the relax_esm* rows); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para 4(b)(viii) Note-IV",
@@ -1423,7 +1486,7 @@
       "clause_ref": "Para 5 (General) Note",
       "page": 6,
       "summary": "Graduation must be a course of at least 3 years after Class XII; post-graduation at least 2 years after graduation.",
-      "reason": "Course duration is not a field the qualification shapes can test."
+      "reason": "Expressible under D24/D27 only by adding fields to existing verified rules (min_duration_years on the qual_general_* leaves); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para 5 (DEPR) *",
@@ -1435,7 +1498,7 @@
       "clause_ref": "Para 5 (DSIM) c.",
       "page": 8,
       "summary": "Four-year Bachelor's Degree with 60% in the listed subjects qualifies for DSIM.",
-      "reason": "Degree duration cannot be expressed; authoring it as graduation would wrongly pass three-year degrees, so option (c) is left out and the explainer tells aspirants to check it."
+      "reason": "Expressible under D24/D27 only by adding fields to existing verified rules (a four-year Bachelor's branch with min_duration_years 4 on the qual_dsim_* rules); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para 5 (DSIM) a-b",
@@ -1448,12 +1511,6 @@
       "page": 7,
       "summary": "Desirable: doctorate, research/teaching experience, publications (DEPR and DSIM).",
       "reason": "No minimum duration is stated, so experience_requirement (desirable) cannot be authored without inventing min_years; it does not affect the verdict."
-    },
-    {
-      "clause_ref": "Para 8(2)",
-      "page": 11,
-      "summary": "Only the PwBD sub-categories identified as suitable (B, LV, HH, listed locomotor, ASD(M), MI, MD) may apply as PwBD.",
-      "reason": "The profile holds PwBD status, not the disability sub-category."
     },
     {
       "clause_ref": "Para 5 Note-I",

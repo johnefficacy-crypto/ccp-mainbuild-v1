@@ -40,6 +40,13 @@ GOLDEN = {
         10: g("depr", "eligible", person("sc", "1994-01-01", ed(PG, "M.A.", "Economics", pct=52)), pct="50.00"),
         11: g("general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", pct=65), attempts=6)),
         12: g("depr", "not_eligible", person("general", "2000-01-01", ed(PG, "M.A.", "Economics", pct=60), pwbd=True, attempts=7)),
+        # ELIG-PACK-REFRESH (D16–D29)
+        13: g("general", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", pct=65), profile={"nationality": None, "nationality_status": "bhutan"})),
+        14: g("general", "conditional", person("general", "2000-01-01", ed(GRAD, "B.Com", pct=65), profile={"nationality": None})),
+        15: g("depr", "eligible", person("sc", "1994-01-01", ed(PG, "M.A.", "Economics", pct=52)), pct="50.00"),
+        16: g("general", "eligible", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True, reservations={"pwd_type": "OL"})),
+        17: g("general", "not_eligible", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True, reservations={"pwd_type": "D"})),
+        18: g("general", "conditional", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True)),
     },
     "ifsca-grade-a/2025": {
         1: g("general", "eligible", person("general", "1995-09-26", ed(PG, "M.A.", "Economics", pct=65)), cutoff="1995-09-26"),
