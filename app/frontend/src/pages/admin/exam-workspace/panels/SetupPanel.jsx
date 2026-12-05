@@ -31,6 +31,9 @@ function needsPhaseKindClassification(phase) {
 const CYCLE_STATUSES = ["expected", "open", "active", "closed", "completed", "cancelled"];
 const PHASE_STATUSES = ["expected", "active", "completed", "cancelled"];
 
+const CMS_BASE = "/api/admin/exam-intelligence-cms";
+const SO_MIN_REASON = 20;
+
 export default function SetupPanel({ action = null }) {
   const { exam, cycles, phases, refetch, refetchReadiness } = useExamWorkspace();
 
@@ -83,6 +86,44 @@ export default function SetupPanel({ action = null }) {
   const [editCycle, setEditCycle] = useState({});
   const [editReason, setEditReason] = useState("");
   const { run: runCycleEdit, busy: cycleEditBusy } = useApiAction();
+
+  // ── single-operator verify (CYC-SINGLE-1) ───────────────────────────────
+  // Offered only when the backend reports ELIG_SINGLE_OPERATOR_REVIEW on, and
+  // only on a `reviewed` cycle. The server re-checks the flag, the official
+  // https source_url and the reason length.
+  const [soConfig, setSoConfig] = useState(null);
+  const [soCycleId, setSoCycleId] = useState(null);
+  const [soReason, setSoReason] = useState("");
+  const { run: runSoVerify, busy: soBusy } = useApiAction();
+  const soMinReason = soConfig?.single_operator_min_reason ?? SO_MIN_REASON;
+  const soEnabled = soConfig?.single_operator_enabled === true;
+
+  useEffect(() => {
+    let live = true;
+    Promise.resolve()
+      .then(() => api.get(`${CMS_BASE}/exam-cycles/review-config`))
+      .then((d) => { if (live) setSoConfig(d || null); })
+      .catch(() => { if (live) setSoConfig(null); });
+    return () => { live = false; };
+  }, []);
+
+  function openSoVerify(c) {
+    setSoCycleId(c.id);
+    setSoReason("");
+  }
+
+  async function submitSoVerify(cycleId) {
+    if (soReason.trim().length < soMinReason) return;
+    await runSoVerify({
+      action: () => api.post(`${CMS_BASE}/exam-cycles/${cycleId}/review`, {
+        status: "verified",
+        reason: soReason.trim(),
+        mode: "single_operator",
+      }),
+      successMessage: "Cycle verified",
+      onSuccess: () => { setSoCycleId(null); setSoReason(""); refetch(); },
+    });
+  }
 
   // Open the create-cycle form automatically when action=add-cycle is present.
   useEffect(() => {
@@ -455,6 +496,65 @@ export default function SetupPanel({ action = null }) {
                         >
                           Edit
                         </button>
+                        {soEnabled && c.reviewer_status === "reviewed" && soCycleId !== c.id && (
+                          <button
+                            data-testid={`so-verify-cycle-${c.id}`}
+                            className="btn ghost small"
+                            onClick={() => openSoVerify(c)}
+                          >
+                            Verify (single-operator)
+                          </button>
+                        )}
+                      </td>
+                    </tr>
+                  )}
+                  {soEnabled && soCycleId === c.id && c.reviewer_status === "reviewed" && (
+                    <tr>
+                      <td colSpan={4}>
+                        <div
+                          data-testid={`so-verify-form-${c.id}`}
+                          style={{ display: "flex", flexDirection: "column", gap: 8, padding: "8px 0" }}
+                        >
+                          <div className="t-small">
+                            You are verifying this cycle on your own. It goes live to aspirants.
+                            Its source must be the official notice:{" "}
+                            {c.source_url
+                              ? <a href={c.source_url} target="_blank" rel="noopener noreferrer">{c.source_url}</a>
+                              : <strong>no source URL on this cycle</strong>}
+                          </div>
+                          <label htmlFor={`so-reason-${c.id}`} className="t-small">
+                            Reason (at least {soMinReason} characters)
+                          </label>
+                          <textarea
+                            id={`so-reason-${c.id}`}
+                            data-testid={`so-verify-reason-${c.id}`}
+                            className="input"
+                            rows={2}
+                            value={soReason}
+                            onChange={e => setSoReason(e.target.value)}
+                          />
+                          {soReason.length > 0 && soReason.trim().length < soMinReason && (
+                            <div className="t-small" role="alert" data-testid={`so-verify-reason-error-${c.id}`}>
+                              {soMinReason - soReason.trim().length} more characters needed.
+                            </div>
+                          )}
+                          <div style={{ display: "flex", gap: 8 }}>
+                            <button
+                              data-testid={`so-verify-submit-${c.id}`}
+                              className="btn primary small"
+                              onClick={() => submitSoVerify(c.id)}
+                              disabled={soBusy || soReason.trim().length < soMinReason}
+                            >
+                              {soBusy ? "Verifying…" : "Verify"}
+                            </button>
+                            <button
+                              className="btn ghost small"
+                              onClick={() => { setSoCycleId(null); setSoReason(""); }}
+                            >
+                              Cancel
+                            </button>
+                          </div>
+                        </div>
                       </td>
                     </tr>
                   )}

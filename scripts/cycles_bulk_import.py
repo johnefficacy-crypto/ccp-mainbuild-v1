@@ -16,6 +16,11 @@ Two admins, one CSV. Admin A imports; admin B verifies:
     python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "B. Admin" --mode verify-dry-run
     python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "B. Admin" --mode verify    # cycles -> verified
 
+    # Single operator (CYC-SINGLE-1): one admin verifies cycles they authored when
+    # ELIG_SINGLE_OPERATOR_REVIEW is on and each source_url is an official https URL
+    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "A. Admin" --mode verify-dry-run --single-operator
+    python scripts/cycles_bulk_import.py my_cycles.csv --reviewer "A. Admin" --mode verify --single-operator
+
     # PowerShell
     $env:CCP_API_BASE = "https://<host>"
     $env:CCP_ADMIN_JWT = "<admin access token>"
@@ -23,7 +28,9 @@ Two admins, one CSV. Admin A imports; admin B verifies:
 
 ``--mode`` is one of dry-run (default) | commit | verify-dry-run | verify.
 Commit never verifies. Verify writes no fields: it fails any row whose stored
-cycle values or phase dates differ from the file, and any cycle the caller authored.
+cycle values or phase dates differ from the file, and any cycle the caller authored
+unless ``--single-operator`` is given (verify modes only). The single-operator
+dry-run lists which cycles qualify and why the others do not.
 
 Exit codes: 0 = report clean (and applied, for commit/verify); 1 = rows have
 errors or the server refused/failed; 2 = usage / environment problem.
@@ -48,8 +55,10 @@ DEFAULT_TIMEOUT = 180  # the API cold-starts on an idle free instance
 MODES = ("dry-run", "commit", "verify-dry-run", "verify")
 
 
-def build_url(base: str, *, mode: str, reviewer: str) -> str:
+def build_url(base: str, *, mode: str, reviewer: str, single_operator: bool = False) -> str:
     params = {"mode": mode.replace("-", "_"), "reviewer": reviewer}
+    if single_operator:
+        params["single_operator"] = "true"
     return f"{base.rstrip('/')}{ENDPOINT}?{urllib.parse.urlencode(params)}"
 
 
@@ -112,6 +121,8 @@ def format_report(report: dict[str, Any]) -> str:
         f"sha256={report.get('file_sha256')}"
     )
     lines.append("  ".join(f"{k}={v}" for k, v in t.items()))
+    if report.get("review_mode") == "single_operator":
+        lines.extend(format_single_operator(report))
     # One block per cycle: its derived dates and every phase it will touch.
     for cyc in report.get("cycles", []):
         if cyc.get("action") == "error":
@@ -140,12 +151,36 @@ def format_report(report: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def format_single_operator(report: dict[str, Any]) -> list[str]:
+    """Which cycles qualify for single-operator verify, and why the others do not."""
+    cycles = report.get("cycles", [])
+    so = [(c, c.get("single_operator") or {}) for c in cycles]
+    ok = [c for c, s in so if s.get("qualifies")]
+    done = [c for c, s in so if s.get("already_verified")]
+    lines = [f"SINGLE-OPERATOR: {len(ok)} qualify, {len(done)} already verified, "
+             f"{len(so) - len(ok) - len(done)} do not qualify"]
+    for c, s in so:
+        label = f"{c.get('exam_slug')} / {c.get('cycle_name')}"
+        if s.get("qualifies"):
+            lines.append(f"    QUALIFIES     {label}")
+        elif s.get("already_verified"):
+            lines.append(f"    ALREADY DONE  {label}")
+        else:
+            lines.append(f"    NOT ELIGIBLE  {label}")
+            for why in s.get("why_not") or []:
+                lines.append(f"        - {why}")
+    return lines
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("csv_path", help="CSV file (see workbench/cycles/CYC_TEMPLATE.csv)")
     ap.add_argument("--reviewer", required=True, help="who reviewed the CSV (recorded in the audit trail)")
     ap.add_argument("--mode", choices=MODES, default="dry-run",
                     help="dry-run (default) | commit | verify-dry-run | verify")
+    ap.add_argument("--single-operator", action="store_true",
+                    help="verify modes only: verify cycles you authored (needs "
+                         "ELIG_SINGLE_OPERATOR_REVIEW and an official https source_url)")
     ap.add_argument("--api-base", help="API base URL (default: $CCP_API_BASE)")
     ap.add_argument("--json", action="store_true", help="print the raw JSON response")
     ap.add_argument("--timeout", type=int, default=DEFAULT_TIMEOUT)
@@ -168,7 +203,11 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     mode = args.mode
-    url = build_url(base, mode=mode, reviewer=args.reviewer)
+    if args.single_operator and not mode.startswith("verify"):
+        print("error: --single-operator applies to --mode verify-dry-run / verify only",
+              file=sys.stderr)
+        return 2
+    url = build_url(base, mode=mode, reviewer=args.reviewer, single_operator=args.single_operator)
     try:
         status, payload = post_csv(url, token, content, timeout=args.timeout)
     except (urllib.error.URLError, TimeoutError) as exc:
@@ -189,7 +228,8 @@ def main(argv: list[str] | None = None) -> int:
     elif mode == "commit":
         print("committed - cycles are 'reviewed'. A second admin must run --mode verify.")
     elif mode == "verify-dry-run":
-        print("verify dry-run only - nothing was written. Re-run with --mode verify.")
+        again = " --single-operator" if args.single_operator else ""
+        print(f"verify dry-run only - nothing was written. Re-run with --mode verify{again}.")
     return 0
 
 

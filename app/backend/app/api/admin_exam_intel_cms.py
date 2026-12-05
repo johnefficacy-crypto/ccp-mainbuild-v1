@@ -31,7 +31,7 @@ from __future__ import annotations
 
 import logging
 from datetime import datetime, timezone
-from typing import Any
+from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
@@ -57,6 +57,10 @@ from app.exam_intelligence.difficulty_cap import (
 )
 from app.exam_intelligence.document_policy import CLASSIFIED_PHASE_KINDS
 from app.exam_intelligence.lookup import invalidate_exam_lookup_cache
+from app.exam_intelligence.official_domains import (
+    SINGLE_OPERATOR_MIN_REASON,
+    single_operator_problem_for_cycle,
+)
 from app.exam_intelligence.option_normalize import option_hash, question_hash
 from app.utils.safe import safe_required
 
@@ -577,6 +581,28 @@ def update_cycle(
 class CycleReviewBody(BaseModel):
     status: str = Field(..., description="Target reviewer_status: 'reviewed', 'verified', or 'draft'")
     reason: str = Field(..., min_length=8, max_length=500)
+    mode: Literal["two_person", "single_operator"] = Field(
+        "two_person",
+        description="single_operator (CYC-SINGLE-1): the author may verify their own cycle; "
+                    "needs ELIG_SINGLE_OPERATOR_REVIEW, an official https source_url and a "
+                    "reason of at least 20 characters",
+    )
+
+
+def _cycle_single_operator_enabled() -> bool:
+    return bool(get_settings().ELIG_SINGLE_OPERATOR_REVIEW)
+
+
+@router.get("/exam-cycles/review-config")
+def cycle_review_config(
+    _admin: dict = Depends(require_permission(PERM_REVIEW)),
+    __: None = Depends(_flag_enabled),
+) -> dict[str, Any]:
+    """Which cycle review modes the Setup panel may offer (CYC-SINGLE-1)."""
+    return {
+        "single_operator_enabled": _cycle_single_operator_enabled(),
+        "single_operator_min_reason": SINGLE_OPERATOR_MIN_REASON,
+    }
 
 
 @router.post("/exam-cycles/{cycle_id}/review")
@@ -607,6 +633,26 @@ def review_cycle(
         raise HTTPException(status_code=404, detail="exam_cycle not found")
 
     from_status = existing.get("reviewer_status", "draft")
+    if body.mode == "single_operator":
+        if not _cycle_single_operator_enabled():
+            raise HTTPException(status_code=403, detail={
+                "code": "SINGLE_OPERATOR_REVIEW_DISABLED",
+                "message": "single-operator review is off (ELIG_SINGLE_OPERATOR_REVIEW)",
+            })
+        if body.status != "verified" or from_status != "reviewed":
+            raise HTTPException(
+                status_code=422,
+                detail="single_operator applies only to reviewed -> verified",
+            )
+        if len(body.reason.strip()) < SINGLE_OPERATOR_MIN_REASON:
+            raise HTTPException(
+                status_code=422,
+                detail=f"single_operator review needs a reason of at least "
+                       f"{SINGLE_OPERATOR_MIN_REASON} characters",
+            )
+        problem = single_operator_problem_for_cycle(supabase, existing)
+        if problem:
+            raise HTTPException(status_code=422, detail=problem)
     allowed = _CYCLE_ALLOWED_TRANSITIONS.get(from_status, ())
     if body.status not in allowed:
         raise HTTPException(
@@ -617,18 +663,18 @@ def review_cycle(
             ),
         )
 
+    params = {
+        "p_cycle_id": cycle_id,
+        "p_expected_status": from_status,
+        "p_target_status": body.status,
+        "p_reason": body.reason,
+        "p_actor_id": admin.get("id"),
+        "p_actor_email": admin.get("email"),
+    }
+    if body.mode == "single_operator":
+        params["p_review_mode"] = "single_operator"
     try:
-        result = supabase.rpc(
-            "review_exam_cycle",
-            {
-                "p_cycle_id": cycle_id,
-                "p_expected_status": from_status,
-                "p_target_status": body.status,
-                "p_reason": body.reason,
-                "p_actor_id": admin.get("id"),
-                "p_actor_email": admin.get("email"),
-            },
-        ).execute()
+        result = supabase.rpc("review_exam_cycle", params).execute()
     except Exception as exc:  # noqa: BLE001
         msg = str(exc)
         low = msg.lower()
@@ -641,7 +687,8 @@ def review_cycle(
             raise HTTPException(status_code=404, detail="exam_cycle not found") from exc
         if any(tok in low for tok in (
             "reviewer_is_creator", "creator_missing", "transition_not_allowed",
-            "invalid_reason", "invalid_target_status",
+            "invalid_reason", "invalid_target_status", "invalid_review_mode",
+            "single_operator_not_allowed",
         )):
             raise HTTPException(status_code=422, detail=msg) from exc
         logger.exception("review_exam_cycle RPC failed; no status change recorded")
