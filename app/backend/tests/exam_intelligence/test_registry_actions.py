@@ -697,7 +697,7 @@ def test_ELIG3_PIN_every_pack_route_requires_the_eligibility_permission():
     from app.api.admin_exam_eligibility import ADMIN_PERM
 
     routes = [r for r in packs_api.router.routes if getattr(r, "path", "")]
-    assert len(routes) == 6
+    assert len(routes) == 7  # + retry-extraction (ELIG-EXTRACT-1)
     for route in routes:
         perms: set[str] = set()
         for dep in route.dependant.dependencies:

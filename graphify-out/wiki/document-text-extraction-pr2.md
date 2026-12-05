@@ -118,6 +118,7 @@ State machine:
 ```
 document_assets.status:    uploaded → processing → processed | failed
 document_processing_jobs:  queued → running → succeeded | failed
+                                     running → queued   (ELIG-EXTRACT-1: partial run, resumes)
 ```
 
 Empty PDF (parser returns 0 pages, real `page_count > 0`):
@@ -126,12 +127,22 @@ Empty PDF (parser returns 0 pages, real `page_count > 0`):
 - Job `succeeded`, doc `processed`.
 - `metrics.likely_needs_ocr = true` — PR3 OCR pipeline reads this.
 
-Timeout (wall-clock > `EXTRACT_TIMEOUT_SECONDS`):
+Per-run budget (`EXTRACT_TIMEOUT_SECONDS`), resumable since ELIG-EXTRACT-1
+(migration 320):
 
-- Whatever pages were built so far are persisted via the RPC.
-- Job `failed` with `error_code='extract_timeout'`,
-  `metrics.timed_out=true`, doc `failed`.
-- `duration_ms` always recorded.
+- Whole PDF within one run: replace-all finalize
+  (`finalize_document_extraction`, migration 202), as before.
+- Out of time part-way: the pages finished so far are upserted by
+  `store_document_extraction_pages` (migration 320) and the same job goes back
+  to `queued` with `metrics.next_page`; doc stays `processing`. The next run
+  (process-text again, the admin worker, or a pack-import status read) starts
+  at the first page not yet stored; the last batch finalizes job and doc.
+- Out of time before one new page: job `failed` with
+  `error_code='extract_timeout'`, `metrics.timed_out=true`,
+  `likely_needs_ocr=false` (no OCR hand-off), earlier pages kept;
+  `requeue_text_extract` re-queues the same job.
+- `likely_needs_ocr` counts only pages actually read.
+- `duration_ms` always recorded (per run).
 
 Size recheck (`file_size_bytes > LIBRARY_MAX_UPLOAD_MB * 1024 * 1024`):
 

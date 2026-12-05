@@ -10,6 +10,7 @@ import uuid
 from datetime import datetime, timezone
 from typing import Any
 
+from tests._extraction_rpc_stub import EXTRACTION_RPCS, extraction_rpc
 from tests.persona_questions._stub import SBStub, _RpcCall
 
 
@@ -69,6 +70,9 @@ class PackSB(SBStub):
         if name == "commit_eligibility_pack":
             self.rpc_calls.append((name, params))
             return _RpcCall(self._commit(params))
+        if name in EXTRACTION_RPCS:
+            self.rpc_calls.append((name, params))
+            return _RpcCall(extraction_rpc(self.db, name, params))
         return super().rpc(name, params)
 
     def _review(self, name: str, p: dict) -> dict:

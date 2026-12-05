@@ -15,6 +15,7 @@ from app.api import admin_exam_eligibility_packs as packs_api
 from app.api import admin_exam_intel_documents as docs_api
 from app.core.auth import get_current_user
 from app.exam_eligibility.packs.text import split_pages
+from app.library import text_extract
 from tests.exam_eligibility._pack_stub import PackSB
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "eligibility_packs"
@@ -50,6 +51,10 @@ def _world() -> dict:
     }
 
 
+def _extraction_pending(*_a, **_kw):
+    raise text_extract.ExtractConflict("extraction has not run yet")
+
+
 @pytest.fixture
 def ctx(monkeypatch):
     sb = PackSB(_world())
@@ -58,6 +63,9 @@ def ctx(monkeypatch):
     monkeypatch.setattr(docs_api, "get_supabase_admin", lambda: sb)
     monkeypatch.setattr(packs_api, "_single_operator_enabled", lambda: state.flag)
     monkeypatch.setattr(packs_api, "invalidate_eligibility_rules_cache", lambda: None)
+    # By default the server's extraction never gets to run: the import waits
+    # until a test finishes it with _extract (or uses the `extraction` fixture).
+    monkeypatch.setattr(text_extract, "run_text_extract_job", _extraction_pending)
     app = FastAPI()
     app.include_router(packs_api.router, prefix="/api")
     app.dependency_overrides[get_current_user] = lambda: state.user
@@ -500,3 +508,131 @@ def test_stage_refuses_uploaded_sources_without_the_server_text(ctx):
     assert detail["error"] == "pack_lint_failed"
     assert [e["code"] for e in detail["report"]["errors"]] == ["server_text_missing"]
     assert not ctx.sb.db["eligibility_pack_imports"]
+
+
+# ── resumable server extraction (ELIG-EXTRACT-1) ────────────────────────────
+
+class _Clock:
+    now = 1000.0
+
+    def __call__(self) -> float:
+        return self.now
+
+
+class _Page:
+    def __init__(self, text: str, clock: _Clock, cost: float):
+        self.text, self.clock, self.cost = text, clock, cost
+
+    def extract_text(self) -> str:
+        self.clock.now += self.cost
+        return self.text
+
+
+@pytest.fixture
+def extraction(ctx, monkeypatch):
+    """The real extractor against a fake PDF whose pages are the fixture's
+    server text: ``extraction.cost`` seconds per page on a patched clock."""
+    clock = _Clock()
+    state = SimpleNamespace(cost=31.0, broken=False)
+    pages = split_pages(SERVER_TEXT_BYTES.decode("utf-8"))
+
+    def open_pages(_raw):
+        if state.broken:
+            return None                         # pypdf cannot open it -> fallback parser
+        return [_Page(text, clock, state.cost) for text in pages]
+
+    def broken_parser(_raw):
+        raise ValueError("broken xref table")
+
+    monkeypatch.setattr(text_extract, "run_text_extract_job", _REAL_RUN)
+    monkeypatch.setattr(text_extract, "_monotonic", clock)
+    monkeypatch.setattr(text_extract, "_open_pdf_pages", open_pages)
+    monkeypatch.setattr(text_extract, "parse_pdf_pages", broken_parser)
+    state.pages = pages
+    return state
+
+
+_REAL_RUN = text_extract.run_text_extract_job
+
+
+def _job(ctx) -> dict:
+    (job,) = ctx.sb.db["document_processing_jobs"]
+    return job
+
+
+def test_status_reads_advance_a_long_extraction_to_ready(ctx, extraction):
+    assert len(extraction.pages) == 3
+    staged = _stage(ctx).json()               # the upload's inline run stores page 1
+    import_id = staged["import_id"]
+    assert staged["status"] == "awaiting_extraction"
+    assert _job(ctx)["status"] == "queued" and _job(ctx)["metrics"]["next_page"] == 2
+
+    first = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert first["status"] == "awaiting_extraction"
+    assert first["report"]["extraction"]["progress"] == {"pages_stored": 2, "page_count": 3}
+    assert first["report"]["extraction"]["document_status"] == "processing"
+
+    second = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert second["status"] == "ready", second["report"]
+    assert second["report"]["extraction"]["progress"] == {"pages_stored": 3, "page_count": 3}
+    assert second["report"]["evidence"]["ok"] is True
+    stored = sorted(ctx.sb.db["document_pages"], key=lambda p: p["page_number"])
+    assert [p["text_content"] for p in stored] == extraction.pages   # the server text, unchanged
+    assert _job(ctx)["status"] == "succeeded"
+
+
+def test_a_parse_error_fails_the_import_and_retry_requeues_it(ctx, extraction):
+    extraction.broken = True
+    import_id = _stage(ctx).json()["import_id"]
+    failed_job = dict(_job(ctx))
+    assert failed_job["status"] == "failed" and failed_job["error_code"] == "parser_crash"
+
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["status"] == "failed"
+    assert body["report"]["failures"] == [{"reason": "extraction_failed", "error_code": "parser_crash",
+                                           "error_message": "broken xref table"}]
+    assert "evidence" not in body["report"]
+    r = ctx.client.post(f"{_BASE}/{import_id}/commit", json={"supersede": False})
+    assert r.status_code == 409
+
+    extraction.broken, extraction.cost = False, 1.0
+    retried = ctx.client.post(f"{_BASE}/{import_id}/retry-extraction")
+    assert retried.status_code == 200, retried.text
+    body = retried.json()
+    assert body["status"] == "ready" and "failures" not in body["report"]
+    assert _job(ctx)["id"] == failed_job["id"] and _job(ctx)["status"] == "succeeded"
+    (audit,) = _audits(ctx, "eligibility_pack.retry_extraction")
+    assert audit["old_value"] == {"status": "failed"} and audit["new_value"]["requeued"] is True
+
+
+def test_a_timeout_before_any_page_is_a_stall_not_a_failure(ctx, extraction, monkeypatch):
+    real_download = text_extract._download_object
+
+    def slow_download(*args):
+        text_extract._monotonic.now += 31
+        return real_download(*args)
+
+    monkeypatch.setattr(text_extract, "_download_object", slow_download)
+    import_id = _stage(ctx).json()["import_id"]
+    assert _job(ctx)["error_code"] == "extract_timeout"
+    assert _job(ctx)["metrics"]["likely_needs_ocr"] is False
+
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["status"] == "awaiting_extraction"            # reported, not failed
+    assert body["report"]["extraction"]["job"]["error_code"] == "extract_timeout"
+    assert body["report"]["extraction"]["progress"] == {"pages_stored": 0, "page_count": 3}
+
+    monkeypatch.setattr(text_extract, "_download_object", real_download)
+    extraction.cost = 1.0
+    retried = ctx.client.post(f"{_BASE}/{import_id}/retry-extraction").json()
+    assert retried["status"] == "ready"
+
+
+def test_retry_refuses_an_import_that_failed_on_evidence(ctx):
+    import_id = _stage(ctx).json()["import_id"]
+    _extract(ctx, import_id, split_pages(TEXT_BYTES.decode("utf-8"))[:2])
+    assert ctx.client.get(f"{_BASE}/{import_id}").json()["status"] == "failed"
+    r = ctx.client.post(f"{_BASE}/{import_id}/retry-extraction")
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "IMPORT_NOT_RETRYABLE"
+    ctx.user = {"id": "u-1", "role": "user", "permissions": []}
+    assert ctx.client.post(f"{_BASE}/{import_id}/retry-extraction").status_code == 403
