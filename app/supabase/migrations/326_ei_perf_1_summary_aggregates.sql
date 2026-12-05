@@ -1,4 +1,4 @@
--- 325_ei_perf_1_summary_aggregates.sql
+-- 326_ei_perf_1_summary_aggregates.sql
 --
 -- EI-PERF-1 — database-side aggregates for GET /api/exam-intelligence/exams/{slug}.
 --
