@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ibps-clerk",
+  "cycle_year": 2026,
+  "official_url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+  "pdf_filename": "ibps-clerk-2026.pdf",
+  "pdf_sha256": "1c10773a0e692e0bfd7e0565724420ed4d05756420a88eb5805c684876c0f084",
+  "page_count": 74,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-06",
+  "server_text_path": "workbench/eligibility/sources/national-ibps-clerk/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

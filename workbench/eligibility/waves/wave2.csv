@@ -1,0 +1,13 @@
+order,exam_slug,year,cycle_name,official_url,pdf_filename
+1,national-upsc-national-defence-academy-naval-academy-nda-na,2027,UPSC NDA & NA 2027 (I),https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf,nda-na-2027-i.pdf
+2,national-upsc-combined-defence-services-cds,2027,UPSC CDS 2027 (I),https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf,cds-2027-i.pdf
+3,national-ibps-clerk,2026,IBPS Clerk 2026,https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf,ibps-clerk-2026.pdf
+4,national-ibps-rrb-officer-scale-i-ii-iii,2026,IBPS RRB Officer 2026,https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf,ibps-rrb-2026.pdf
+5,national-ibps-rrb-office-assistant,2026,IBPS RRB Office Assistant 2026,https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf,ibps-rrb-2026.pdf
+6,national-ssc-cpo-delhi-police-capf-sub-inspector,2026,SSC CPO 2026,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf,ssc-cpo-2026.pdf
+7,national-ssc-combined-higher-secondary-level-chsl,2026,SSC CHSL 2026,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf,ssc-chsl-2026.pdf
+8,national-upsc-engineering-services,2027,UPSC ESE 2027,https://www.upsc.gov.in/uploads/2026/09/Notif-ESEP-2027-Engl-160926.pdf,upsc-ese-2027.pdf
+9,national-ssc-gd-constable,2026,SSC GD Constable 2026,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf,ssc-gd-2026.pdf
+10,national-rrb-je-alp-technician,2026,RRB JE 2026,<PDF link from rrbsecunderabad.gov.in CEN 04/2026 page>,rrb-je-2026.pdf
+11,national-rrb-group-d-level-1,2025,RRB Group D 2025,https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf,rrb-group-d-2025.pdf
+12,national-rbi-assistant,2025,RBI Assistant 2025,https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DAASSISTANT2025CCB4E54CEB5542D9987FE6D1EA51D143.PDF,rbi-assistant-2025.pdf

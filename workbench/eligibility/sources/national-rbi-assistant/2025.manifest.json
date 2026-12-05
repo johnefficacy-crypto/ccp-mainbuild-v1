@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rbi-assistant",
+  "cycle_year": 2025,
+  "official_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DAASSISTANT2025CCB4E54CEB5542D9987FE6D1EA51D143.PDF",
+  "pdf_filename": "rbi-assistant-2025.pdf",
+  "pdf_sha256": "0e1d3bd66ed6e212eeea1c835ff8aa0ff25da97677ae80a50fe9862be9e46ce2",
+  "page_count": 45,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-06",
+  "server_text_path": "workbench/eligibility/sources/national-rbi-assistant/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
