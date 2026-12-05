@@ -1272,20 +1272,35 @@
       "clause_ref": "Para I.7 Note IV (i)",
       "explainer": "ST candidates need 55% instead of 60% in the qualifying degree for Information Technology (IT), which has ST posts. The qualifying subjects are unchanged.",
       "worked_example": "An ST candidate with the required degree at 56% is eligible for Information Technology (IT); at 54% they are not."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "IFSCA hereby invites applications from Indian citizens",
+      "clause_ref": "Para I.2",
+      "explainer": "Only Indian citizens may apply.",
+      "worked_example": "Neha, an Indian citizen, may apply; Tenzin, a subject of Nepal, may not."
     }
   ],
   "not_modelled": [
     {
-      "clause_ref": "Para I.2",
-      "page": 1,
-      "summary": "IFSCA invites applications from Indian citizens.",
-      "reason": "Not authored: nationality is compared as exact text; recorded here instead."
-    },
-    {
       "clause_ref": "Para I.5 (v)",
       "page": 3,
       "summary": "A candidate may apply for General and either Legal or IT; applying for more than one specialisation besides General keeps only the latest application.",
-      "reason": "application_limit holds a stream count only (max 2); the Legal-xor-IT condition cannot be expressed."
+      "reason": "Expressible under D25 only by adding a field to an existing verified rule (exclusive_groups [[legal, information-technology]] on the application_limit row; a second application_limit row would share its identity); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para I.5 General stream, Note",
@@ -1309,7 +1324,7 @@
       "clause_ref": "Para I.8 (vi)",
       "page": 7,
       "summary": "ESM/ECO/SSCO must have at least five years' continuous service and be released as listed (or within one year of 31 Jul 2025).",
-      "reason": "Service length and release mode are not captured."
+      "reason": "Expressible under D24 only by adding a field to an existing verified rule (min_service_years 5 and release_modes on the ESM age_relaxation rows); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Para I.8 Age Limit",
@@ -1333,7 +1348,7 @@
       "clause_ref": "Para I.7 Note IV (iv)",
       "page": 6,
       "summary": "CGPA awarded on a scale other than 10 is normalised to 10 before conversion.",
-      "reason": "marks_policy only accepts a 10-point scale; the profile must hold a percentage or a 10-point CGPA."
+      "reason": "Expressible under D29 only by adding a field to an existing verified rule (normalise_to_10 on the marks_policy row); ELIG-PACK-REFRESH adds rules and does not change existing rule values, so this needs a separate reviewed change."
     },
     {
       "clause_ref": "Attempts / experience",
