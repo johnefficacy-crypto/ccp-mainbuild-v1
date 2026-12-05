@@ -77,29 +77,28 @@ describe("ExamEligibilityRules", () => {
 
   test("no verified rules shows the being-verified copy and no calculator", async () => {
     mockGet.mockImplementation((url) => Promise.resolve(url.includes("eligibility-rules") ? { has_verified_rules: false, baseline: [], cycle_rules: [], marks_policy: null } : {}));
-    render(<ExamEligibilityRules examSlug="rbi-grade-b" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="rbi-grade-b" /></MemoryRouter>);
     expect(await screen.findByTestId("eligibility-being-verified")).toHaveTextContent(BEING_VERIFIED);
     expect(screen.queryByTestId("marks-calculator")).toBeNull();
   });
 
-  test("renders verified rules with clause, explainer, worked example and source; calculator from marks_policy", async () => {
+  test("renders verified rules with clause, explainer, worked example and source, grouped by section", async () => {
     mockGet.mockImplementation((url) => Promise.resolve(url.includes("eligibility-rules") ? RULES : { eligible: [{ slug: "sidbi-grade-a", name: "SIDBI", streams: [{ stream_id: "s-it", name: "IT", status: "eligible", reasons: [], explanations: [], advantages: [] }], stream_unit: "post", eligible_stream_count: 1, total_stream_count: 1 }] }));
-    render(<ExamEligibilityRules examSlug="sidbi-grade-a" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="sidbi-grade-a" /></MemoryRouter>);
     await screen.findByTestId("exam-eligibility-rules");
     expect(screen.getByText("§3(a)")).toBeInTheDocument();
     expect(screen.getByText("Only Indian citizens.")).toBeInTheDocument();
     expect(screen.getByText("Worked example")).toBeInTheDocument();
     expect(screen.getByTestId("rule-b1")).toHaveTextContent("Source: Notification 2026, p. 3");
     expect(screen.getByTestId("rule-r1")).toHaveTextContent("Notification 2026, pp. 5–6");
-    expect(screen.getByTestId("rules-by-stream")).toHaveTextContent("IT");
-    expect(screen.getByTestId("marks-calculator")).toBeInTheDocument();
-    expect(screen.getByLabelText("Required %")).toHaveValue("60");
+    expect(screen.getByTestId("elig-rules-education")).toHaveTextContent("At least 60% in the qualifying degree.");
+    // No personal requirements payload: the summary breakdown stands in.
     expect(screen.getByTestId("eligible-count-label")).toHaveTextContent("Eligible for 1 of 1 post");
   });
 
   test("fetch failure is an honest error, not a being-verified claim", async () => {
     mockGet.mockImplementation((url) => (url.includes("eligibility-rules") ? Promise.reject(new Error("x")) : Promise.resolve({})));
-    render(<ExamEligibilityRules examSlug="x" />);
+    render(<MemoryRouter><ExamEligibilityRules examSlug="x" /></MemoryRouter>);
     expect(await screen.findByTestId("eligibility-rules-error")).toBeInTheDocument();
     expect(screen.queryByTestId("eligibility-being-verified")).toBeNull();
   });
@@ -111,13 +110,22 @@ describe("ExamEligibilityRules", () => {
 });
 
 describe("MarksCalculator", () => {
+  const path = (pct) => ({ key: "path-1", level: "graduation", disciplines: [], certifications: [], required_pct: pct, source: null });
+  const calc = (policy, pct) => (
+    <MemoryRouter>
+      <MarksCalculator slug="x" education={{ paths: [path(pct)], marks_policy: { value: policy } }} cases={[]} inputs={{ category: "general", education: [] }} />
+    </MemoryRouter>
+  );
+
   test("29/50 against 58% passes exactly; truncation shows a gap", () => {
-    render(<MarksCalculator marksPolicy={RULES.marks_policy} defaultRequired={58} />);
+    render(calc(RULES.marks_policy, "58.00"));
+    expect(screen.getByLabelText("Required %")).toHaveValue("58");
     fireEvent.change(screen.getByLabelText("Marks obtained"), { target: { value: "29" } });
     fireEvent.change(screen.getByLabelText("Maximum marks"), { target: { value: "50" } });
     expect(screen.getByTestId("marks-calculator-result")).toHaveTextContent("Your 58.00%");
     expect(screen.getByTestId("marks-calculator-result")).toHaveTextContent("meets the required 58.00%");
     fireEvent.change(screen.getByLabelText("Required %"), { target: { value: "60" } });
+    expect(screen.getByTestId("marks-custom-label")).toHaveTextContent("Custom check.");
     fireEvent.change(screen.getByLabelText("Marks obtained"), { target: { value: "1259" } });
     fireEvent.change(screen.getByLabelText("Maximum marks"), { target: { value: "2100" } });
     // 1259/2100 = 59.952… → truncated to 59.95, never rounded to 60.
@@ -127,7 +135,7 @@ describe("MarksCalculator", () => {
 
   test("CGPA without a formula falls back to the notification equivalence", () => {
     const policy = { ...RULES.marks_policy, cgpa_equivalence: { scale: 10, points: [[6.0, 60]] } };
-    render(<MarksCalculator marksPolicy={policy} defaultRequired={60} />);
+    render(calc(policy, "60.00"));
     fireEvent.click(screen.getByRole("radio", { name: "CGPA" }));
     fireEvent.change(screen.getByRole("textbox", { name: "CGPA" }), { target: { value: "6.2" } });
     expect(screen.getByTestId("marks-calculator-result")).toHaveTextContent("meets the notification's CGPA equivalent");

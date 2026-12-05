@@ -516,6 +516,9 @@ class ProfileUpdate(BaseModel):
     phone: str | None = Field(default=None, max_length=20)
     gender: str | None = None
     category: str | None = None
+    # ELIG-UI-1 L5: category sub-category (OBC creamy / non-creamy layer).
+    # "" clears it. Stored on aspirant_reservations only.
+    sub_category: Literal["", "ncl", "creamy_layer"] | None = None
     pwbd_status: str | None = None
     domicile_state: str | None = None
     nationality: str | None = None
@@ -773,6 +776,7 @@ def _assemble_profile_payload(
     assembled["domicile_state"] = location.get("state") or assembled.get("domicile_state")
     assembled["state"] = assembled.get("domicile_state")
     assembled["category"] = reservations.get("category") or assembled.get("category")
+    assembled["sub_category"] = reservations.get("sub_category")
     assembled["pwbd_status"] = (
         reservations.get("pwd_type")
         or reservations.get("disability_code")
@@ -912,6 +916,8 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
     reservations_payload = {}
     if patch.get("category") is not None:
         reservations_payload["category"] = patch.get("category")
+    if "sub_category" in patch:
+        reservations_payload["sub_category"] = patch.get("sub_category") or None
     if patch.get("pwbd_status") is not None:
         pwbd_status = patch.get("pwbd_status")
         reservations_payload["pwd_type"] = pwbd_status
@@ -979,7 +985,7 @@ async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_u
         preferences_payload["user_id"] = user["id"]
         supabase.table("aspirant_preferences").upsert(preferences_payload, on_conflict="user_id").execute()
     changed_reasons: list[str] = []
-    if any(k in patch for k in {"date_of_birth", "category", "pwbd_status", "domicile_state", "nationality", "ex_serviceman", "service_years", "govt_employee"}):
+    if any(k in patch for k in {"date_of_birth", "category", "sub_category", "pwbd_status", "domicile_state", "nationality", "ex_serviceman", "service_years", "govt_employee"}):
         changed_reasons.append("profile.identity_updated")
     if education_payload:
         changed_reasons.append("profile.education_updated")

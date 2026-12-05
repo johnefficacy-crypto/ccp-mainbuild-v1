@@ -1,4 +1,6 @@
 export const CATEGORY_OPTIONS = ["general", "obc", "sc", "st", "ews"];
+// OBC certificates distinguish the non-creamy layer, which most notifications require for OBC relaxations.
+export const SUB_CATEGORY_OPTIONS = [{ value: "ncl", label: "Non-creamy layer" }, { value: "creamy_layer", label: "Creamy layer" }];
 
 export const GENDER_OPTIONS = [
   { value: "", label: "Not provided" },
