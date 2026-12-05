@@ -21,6 +21,7 @@ import PyqExplorerSection from "../features/exams/PyqExplorerSection";
 import ExamDocumentsSection from "../features/exams/ExamDocumentsSection";
 import SubjectBooklistSection from "../features/exams/SubjectBooklistSection";
 import ExamEligibilityRules from "../features/exam-eligibility/ExamEligibilityRules";
+import ExamTimeline from "../features/study/components/exam-timeline/ExamTimeline";
 
 // PR11: ExamDetail is now a single scrollable page with a sticky anchor
 // chip strip and IntersectionObserver-driven scroll-spy. The old
@@ -109,6 +110,8 @@ export default function ExamDetail() {
   // Exam pattern for the compact summary row. It arrives with the
   // exam-intelligence payload the #competition section already loads.
   const [pattern, setPattern] = useState(null);
+  // The exam's current verified cycle as a stage timeline (CYC-UX-1, B2).
+  const [cycleTimeline, setCycleTimeline] = useState(null);
 
   async function load() {
     try {
@@ -157,6 +160,24 @@ export default function ExamDetail() {
   useEffect(() => {
     load();
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug]);
+
+  // Background read, non-blocking: the cycle timeline is an extra panel. A
+  // failure only hides it; the rest of the page never waits on it.
+  useEffect(() => {
+    let cancelled = false;
+    setCycleTimeline(null);
+    Promise.resolve()
+      .then(() => api.get(`/api/exams/${slug}/timeline`))
+      .then((d) => {
+        if (!cancelled) setCycleTimeline(Array.isArray(d?.phases) && d.phases.length ? d : null);
+      })
+      .catch(() => {
+        if (!cancelled) setCycleTimeline(null);
+      });
+    return () => {
+      cancelled = true;
+    };
   }, [slug]);
 
   async function toggleSave() {
@@ -374,13 +395,24 @@ export default function ExamDetail() {
       <ExamDetailAnchorNav sections={visibleSections} ready={Boolean(r || examMeta)} />
 
       <div className="space-y-12 pb-24">
-        {/* ─── About (recruitment-only) ──────────────────────────── */}
-        {r && (
+        {/* ─── About: the cycle timeline + recruitment cards ─────── */}
+        {(r || cycleTimeline) && (
         <Section
           id="about"
-          eyebrow="About this recruitment"
+          eyebrow={r ? "About this recruitment" : "About this exam cycle"}
           title="The cycle at a glance"
         >
+          {cycleTimeline ? (
+            <div className={r ? "mb-4" : ""}>
+              <ExamTimeline
+                timeline={cycleTimeline}
+                examName={examName}
+                showStudyPlan={false}
+                data-testid="exam-detail-timeline"
+              />
+            </div>
+          ) : null}
+          {r && (
           <div className="grid lg:grid-cols-2 gap-4">
             <div className="soft-card rounded-2xl p-5">
               <div className="text-[11px] uppercase tracking-widest text-muted-foreground font-semibold">
@@ -448,6 +480,7 @@ export default function ExamDetail() {
               )}
             </div>
           </div>
+          )}
         </Section>
         )}
 

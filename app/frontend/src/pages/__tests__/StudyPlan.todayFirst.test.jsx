@@ -55,6 +55,11 @@ const TIMELINE = {
     { kind: "today", date: "2026-09-14", label: "Today" },
     { kind: "exam", date: "2026-10-31", label: "Exam day" },
   ],
+  phases: [
+    { id: "p1", name: "Prelims", start: "2026-05-24", end: "2026-05-24", status: "done", is_target: false, order: 1 },
+    { id: "p2", name: "Mains", start: "2026-10-31", end: "2026-11-08", status: "upcoming", is_target: true, order: 2 },
+  ],
+  target: { phase: "Mains", phase_id: "p2", date: "2026-10-31", kind: "start", days: 47 },
   phase_bands: [
     { name: "Revision", start: "2026-08-01", end: "2026-10-01" },
     { name: "Final sprint", start: "2026-10-01", end: "2026-10-31" },
@@ -152,7 +157,10 @@ test("the countdown is one line until it is clicked, then the dates open in plac
 
   expect(toggle).toHaveAttribute("aria-expanded", "true");
   const detail = screen.getByTestId("cycle-countdown-detail");
-  expect(detail.textContent).toContain("Exam day");
+  // The shared exam timeline (CYC-UX-1) opens in place, stages named by phase.
+  expect(detail).toContainElement(screen.getByTestId("exam-timeline"));
+  expect(detail.textContent).toContain("Mains");
+  expect(detail.textContent).not.toContain("Exam day");
   // In place: still inside the countdown, no navigation.
   expect(screen.getByTestId("cycle-countdown")).toContainElement(detail);
 });
