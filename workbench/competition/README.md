@@ -83,3 +83,60 @@ Lint before staging (from `app/backend`):
    pending_review → reviewed through `cms_review_competition_metric` (evidence
    and vacancy-sum gates). Stops at the first refusal and reports it. One
    operator may do both steps (VC-D14).
+
+## Batch loading (EI-VC-4)
+
+Two Python 3 tools (`requests` only; run from the repo root) take a whole
+exam's packs through the flow above. The per-pack rules do not change: the
+batch runs exactly the stage / status / commit / review calls of
+`comp_pack.ps1`, and the server checks everything again.
+
+```
+fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publish
+```
+
+1. **Fetch the official PDFs** — `scripts/fetch_sources.py`. Input CSV columns:
+   `exam_slug, cycle_year, document_kind, url, file_name, notes`.
+
+       python scripts/fetch_sources.py <list.csv> --root workbench/competition/sources
+
+   Each row goes to `<root>/<exam_slug>/results/<file_name>`. Every host
+   (redirects included) must end in `.gov.in` / `.nic.in` or be (a subdomain of)
+   a domain in `sources/official_domains.txt`; the response must be
+   `Content-Type: application/pdf` **and** start with `%PDF-`. An existing file
+   is never overwritten: same bytes → `exists`; different bytes → the download
+   is kept as `<file_name>.conflict` and the row is `conflict`. One request at a
+   time, browser User-Agent, 3 attempts with backoff. Results (status, bytes,
+   sha256) go to `<list.csv>.result.csv`; the exit code is 1 if any row was not
+   downloaded. Add a conducting body to `official_domains.txt` only when it is
+   the official site of the body that conducts the exam.
+2. **Author packs** (manifest, `.txt`, `.server.txt` and pack per PDF) as above.
+3. **Report** — no network:
+
+       python scripts/comp_pack_batch.py report --packs workbench/competition/packs/<exam_slug>
+
+   Prints and writes `packs/reports/<exam_slug>_mapping.md`: every value by
+   metric / phase / stream × category. **DUP** marks two categories of one
+   metric that share a value — often a mis-read column; sometimes genuine. Check
+   each against its quote.
+4. **Run** — with `COMP_PACK_ADMIN_TOKEN` / `COMP_PACK_API_URL` set:
+
+       python scripts/comp_pack_batch.py run --packs workbench/competition/packs/<exam_slug> --pdf-root <dir with the PDFs> --state workbench/competition/<batch>.state.json [--categories general,ews,obc,sc,st]
+
+   For each `*.json` pack in name order: the PDF whose sha256 equals
+   `source.pdf_sha256` must be the only such file under `--pdf-root`; the repo
+   linter runs locally; then stage → status every 15 s (up to 10 min) until
+   `ready` → commit → review `submit` with reason
+   `EI-VC-4 batch <batch>: <pack file>`. The state file (gitignored; holds live
+   import ids) is rewritten after every step. The batch stops at the first
+   failure and prints the server's detail; re-running with the same `--state`
+   resumes where it stopped and never stages a staged pack again. A pack whose
+   import failed the server's evidence check is staged again only after the
+   pack file changes; a pack edited after a successful stage is refused.
+5. **Sign-off** — a person reads the report and the submitted metrics.
+6. **Publish**:
+
+       python scripts/comp_pack_batch.py publish --state workbench/competition/<batch>.state.json --signed-off-by "<name>"
+
+   Review `publish` for every pack at `submitted`, reason
+   `EI-VC-4 batch publish, signed off by <name>`. Stops at the first refusal.
