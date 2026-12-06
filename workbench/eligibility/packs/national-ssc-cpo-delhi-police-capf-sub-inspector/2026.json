@@ -1,0 +1,1130 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-cpo-delhi-police-capf-sub-inspector",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC CPO 2026",
+    "expected_notification_date": "2026-09-10"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-cpo-delhi-police-capf-sub-inspector/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-cpo-delhi-police-capf-sub-inspector/2026.txt",
+    "title": "SSC Notice: Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "dp-si-male",
+      "availability": "offered",
+      "vacancy_count": 205,
+      "create_if_missing": {
+        "name": "Sub-Inspector (Exe.) in Delhi Police — Male",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "dp-si-female",
+      "availability": "offered",
+      "vacancy_count": 112,
+      "create_if_missing": {
+        "name": "Sub-Inspector (Exe.) in Delhi Police — Female",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "capf-si-gd-male",
+      "availability": "offered",
+      "vacancy_count": 1173,
+      "create_if_missing": {
+        "name": "Sub-Inspector (GD) in CAPFs — Male",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "capf-si-gd-female",
+      "availability": "offered",
+      "vacancy_count": 147,
+      "create_if_missing": {
+        "name": "Sub-Inspector (GD) in CAPFs — Female",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "cisf-si-fire-male",
+      "availability": "offered",
+      "vacancy_count": 234,
+      "create_if_missing": {
+        "name": "Sub-Inspector (Fire) in CISF — Male",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "4.1. A candidate must be either: 4.1.1. a citizen of India, or 4.1.2. a subject of Nepal, or 4.1.3. a subject of Bhutan.",
+      "clause_ref": "Para 4",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan with a Government of India certificate of eligibility. Tibetan refugees and migrants of Indian origin are not listed.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 06 Ex-Servicemen (ESM) 3 years",
+      "clause_ref": "Para 5.3, code 01",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Ravi, SC, born 2 August 1996, is within the Delhi Police / CAPF limit (25 + 5)."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 06 Ex-Servicemen (ESM) 3 years",
+      "clause_ref": "Para 5.3, code 01",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Sunita, ST, born 2 August 1996, is within the Delhi Police / CAPF limit (25 + 5)."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ST 5 years 02 OBC 3 years 06 Ex-Servicemen (ESM) 3 years",
+      "clause_ref": "Para 5.3, code 02",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit.",
+      "worked_example": "Arif, OBC, born 2 August 1998, is within the Delhi Police / CAPF limit (25 + 3)."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 3 years after deduction of the military service rendered from the actual age",
+      "clause_ref": "Para 5.3, code 06",
+      "explainer": "Ex-servicemen deduct their military service from their age on the closing date (30 September 2026) and then get 3 more years. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 31, who served 8 years: 31 minus 8 is 23, within 25 + 3, so he is within the limit."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-09-30"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Essential Educational Qualification (as on closing date for receipt of online applications):",
+      "clause_ref": "Para 7; Notice dates (closing date 30.09.2026)",
+      "explainer": "You must hold the qualification on 30 September 2026, the closing date for online applications.",
+      "worked_example": "Farhan's B.Sc. result was declared on 30 June 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "It is reiterated that the result of requisite Educational Qualification (EQ) must have been declared by the Board/University by the specified date.",
+      "clause_ref": "Para 7.5-7.6",
+      "explainer": "Final-year students may apply only if the result is declared by 30 September 2026. Mere processing of the result by then is not enough.",
+      "worked_example": "Nisha's final-year result is declared on 15 October 2026: she cannot apply."
+    },
+    {
+      "key": "medical_standard",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "all-posts",
+            "label": "Medical standard for all posts",
+            "vision_text": "Near vision N6 (better eye) and N9 (worse eye); distant vision 6/6 and 6/9 without glasses or surgery; no knock knee, flat foot, varicose vein or squint; high colour vision."
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "The minimum distant vision should be 6/6 (better eye) and 6/9 (worse eye) of both eyes without any correction like wearing glasses or surgery",
+      "clause_ref": "Para 12.11",
+      "explainer": "At the medical examination you need near vision N6/N9 and distant vision 6/6 and 6/9 without glasses or eye surgery, high colour vision, and no knock knee, flat foot, varicose veins or squint. This is checked later at the medical examination.",
+      "worked_example": "Kiran, who wears glasses for 6/12 vision, would be declared unfit at the medical examination."
+    },
+    {
+      "key": "gender_dp-si-male",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "1.2 Sub-Inspector (Executive) - (Male/Female) in Delhi Police: The post carries",
+      "clause_ref": "Para 1-2 (posts and vacancies)",
+      "explainer": "This stream is for male candidates. Women apply under the female stream.",
+      "worked_example": "Anjali, female, applies under the female stream; Rohit, male, under the male stream."
+    },
+    {
+      "key": "dob_window_dp-si-male",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2001-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Age limit for all posts except SI(FIRE) in CISF is 20-25 years; i.e. Candidate must have been born not earlier than 02.08.2001",
+      "clause_ref": "Para 5.1",
+      "explainer": "You must be 20 to 25 on 1 August 2026: born from 2 August 2001 to 1 August 2006, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 2001, is eligible; born 1 August 2001 he is not."
+    },
+    {
+      "key": "education_dp-si-male",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Educational Qualification for Sub Inspector in Delhi Police and Sub Inspector (GD) in CAPFs is",
+      "clause_ref": "Para 7.1",
+      "explainer": "You need a bachelor's degree in any discipline from a recognised university, with no minimum percentage.",
+      "worked_example": "Pooja, SC, B.A. with 48%, meets the qualification."
+    },
+    {
+      "key": "reserved_posts_dp-si-male",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 87,
+        "ews": 20,
+        "obc": 54,
+        "sc": 30,
+        "st": 14,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "TOTAL VACANCIES 87 54 30 14 20 205",
+      "clause_ref": "Para 2 (tentative vacancies)",
+      "explainer": "Tentative vacancies: General 87, EWS 20, OBC 54, SC 30, ST 14 (total 205). There is no PwBD reservation. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 54 OBC vacancies."
+    },
+    {
+      "key": "physical_dp-si-male",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 170,
+            "min_chest_cm": 80,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "regions": [
+              "UT",
+              "HP",
+              "JK",
+              "LA",
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ],
+            "min_chest_cm": 80,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 162.5,
+            "categories": [
+              "st"
+            ],
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          }
+        ],
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+      },
+      "is_knockout": false,
+      "page_start": 18,
+      "page_end": 18,
+      "evidence_quote": "12.10.1.1 Height norms for SI in Delhi Police- S. No. Category of candidates Height (in cm) Chest (in cm)",
+      "clause_ref": "Para 12.10.1.1",
+      "explainer": "Measured at the Physical Standard Test: height 170 cm and chest 80 cm unexpanded with 5 cm expansion for men (165 cm in hill areas and the North-East, 162.5/77 cm for ST). Weight must be proportionate to height. It is checked later at the PST.",
+      "worked_example": "Rahul, General, 168 cm, from Uttar Pradesh, is below the 170 cm standard."
+    },
+    {
+      "key": "dp_driving_licence",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "certification",
+      "value_num": null,
+      "value_text": "LMV driving licence",
+      "value_json": null,
+      "is_knockout": false,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Male candidates must possess a valid Driving License for LMV (Motorcycle and Car) on the date fixed for Physical Endurance and Measurement Tests",
+      "clause_ref": "Para 7.8",
+      "explainer": "Men applying for SI in Delhi Police need a valid LMV driving licence (motorcycle and car) by the date of the Physical Endurance and Measurement Tests. Without one you are eligible for the CAPF posts only. Check this yourself.",
+      "worked_example": "Rohit, male, with a car licence but none for a motorcycle, is considered for CAPFs only."
+    },
+    {
+      "key": "relax_dp_departmental",
+      "layer": "cycle",
+      "stream_key": "dp-si-male",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "departmental candidates of Delhi Police (Constable, Head Constable, ASI) with 3 years' regular service",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "17 Departmental candidates (UR/ EWS) who have rendered not less than 3 years of regular and continuous service",
+      "clause_ref": "Para 5.3, codes 17-19",
+      "explainer": "Constables, Head Constables and ASIs of Delhi Police with at least 3 years' regular and continuous service by 30 September 2026 may be up to 30 (UR/EWS), 33 (OBC) or 35 (SC/ST), against Delhi Police vacancies only. This is not checked here; check this yourself.",
+      "worked_example": "Constable Rajesh, OBC, 32, with 6 years in Delhi Police, may apply for SI (Exe.) Delhi Police."
+    },
+    {
+      "key": "gender_dp-si-female",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "female",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "1.2 Sub-Inspector (Executive) - (Male/Female) in Delhi Police: The post carries",
+      "clause_ref": "Para 1-2 (posts and vacancies)",
+      "explainer": "This stream is for female candidates. Men apply under the male stream.",
+      "worked_example": "Anjali, female, applies under the female stream; Rohit, male, under the male stream."
+    },
+    {
+      "key": "dob_window_dp-si-female",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2001-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Age limit for all posts except SI(FIRE) in CISF is 20-25 years; i.e. Candidate must have been born not earlier than 02.08.2001",
+      "clause_ref": "Para 5.1",
+      "explainer": "You must be 20 to 25 on 1 August 2026: born from 2 August 2001 to 1 August 2006, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 2001, is eligible; born 1 August 2001 he is not."
+    },
+    {
+      "key": "education_dp-si-female",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Educational Qualification for Sub Inspector in Delhi Police and Sub Inspector (GD) in CAPFs is",
+      "clause_ref": "Para 7.1",
+      "explainer": "You need a bachelor's degree in any discipline from a recognised university, with no minimum percentage.",
+      "worked_example": "Pooja, SC, B.A. with 48%, meets the qualification."
+    },
+    {
+      "key": "reserved_posts_dp-si-female",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 47,
+        "ews": 11,
+        "obc": 30,
+        "sc": 16,
+        "st": 8,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "TOTAL VACANCIES 47 30 16 08 11 112",
+      "clause_ref": "Para 2 (tentative vacancies)",
+      "explainer": "Tentative vacancies: General 47, EWS 11, OBC 30, SC 16, ST 8 (total 112). There is no PwBD reservation. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 30 OBC vacancies."
+    },
+    {
+      "key": "physical_dp-si-female",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "female",
+            "min_height_cm": 157
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 155,
+            "regions": [
+              "UT",
+              "HP",
+              "JK",
+              "LA",
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ]
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 154,
+            "categories": [
+              "st"
+            ]
+          }
+        ],
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+      },
+      "is_knockout": false,
+      "page_start": 18,
+      "page_end": 18,
+      "evidence_quote": "12.10.1.1 Height norms for SI in Delhi Police- S. No. Category of candidates Height (in cm) Chest (in cm)",
+      "clause_ref": "Para 12.10.1.1",
+      "explainer": "Measured at the Physical Standard Test: height 157 cm for women (155 cm in hill areas and the North-East, 154 cm for ST); no chest requirement. Weight must be proportionate to height. It is checked later at the PST.",
+      "worked_example": "Rahul, General, 168 cm, from Uttar Pradesh, is below the 170 cm standard."
+    },
+    {
+      "key": "relax_dp_widows",
+      "layer": "cycle",
+      "stream_key": "dp-si-female",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women judicially separated who have not remarried",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "12 Widows, divorced women and women judicially separated from their husbands and who are not re-married. Up to 35 years of age",
+      "clause_ref": "Para 5.3, codes 12-13",
+      "explainer": "For SI in Delhi Police, widows, divorced women and women judicially separated who have not remarried may be up to 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 August 1991, may apply for SI in Delhi Police."
+    },
+    {
+      "key": "gender_capf-si-gd-male",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-male",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "1.1 Sub-Inspector (GD) in CAPFs: The post carries pay scale of Level-6",
+      "clause_ref": "Para 1-2 (posts and vacancies)",
+      "explainer": "This stream is for male candidates. Women apply under the female stream.",
+      "worked_example": "Anjali, female, applies under the female stream; Rohit, male, under the male stream."
+    },
+    {
+      "key": "dob_window_capf-si-gd-male",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-male",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2001-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Age limit for all posts except SI(FIRE) in CISF is 20-25 years; i.e. Candidate must have been born not earlier than 02.08.2001",
+      "clause_ref": "Para 5.1",
+      "explainer": "You must be 20 to 25 on 1 August 2026: born from 2 August 2001 to 1 August 2006, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 2001, is eligible; born 1 August 2001 he is not."
+    },
+    {
+      "key": "education_capf-si-gd-male",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-male",
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Educational Qualification for Sub Inspector in Delhi Police and Sub Inspector (GD) in CAPFs is",
+      "clause_ref": "Para 7.1",
+      "explainer": "You need a bachelor's degree in any discipline from a recognised university, with no minimum percentage.",
+      "worked_example": "Pooja, SC, B.A. with 48%, meets the qualification."
+    },
+    {
+      "key": "reserved_posts_capf-si-gd-male",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-male",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 542,
+        "ews": 118,
+        "obc": 280,
+        "sc": 163,
+        "st": 70,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Male 542 118 280 163 70 1173",
+      "clause_ref": "Para 2 (tentative vacancies)",
+      "explainer": "Tentative vacancies: General 542, EWS 118, OBC 280, SC 163, ST 70 (total 1173). There is no PwBD reservation. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 280 OBC vacancies."
+    },
+    {
+      "key": "physical_capf-si-gd-male",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-male",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 170,
+            "min_chest_cm": 80,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "regions": [
+              "UT",
+              "HP",
+              "JK",
+              "LA",
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ],
+            "min_chest_cm": 80,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 162.5,
+            "categories": [
+              "st"
+            ],
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 157,
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ],
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          }
+        ],
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside. Male Gorkha candidates: 157 cm."
+      },
+      "is_knockout": false,
+      "page_start": 19,
+      "page_end": 19,
+      "evidence_quote": "12.10.1.2 Height norms for SI in CAPFs: S. No. Category of candidates Height (in cm) Chest (in cm)",
+      "clause_ref": "Para 12.10.1.2",
+      "explainer": "Measured at the Physical Standard Test: height 170 cm and chest 80 cm unexpanded with 5 cm expansion for men (165 cm in hill areas and the North-East, 162.5/77 cm for ST). Weight must be proportionate to height. It is checked later at the PST.",
+      "worked_example": "Rahul, General, 168 cm, from Uttar Pradesh, is below the 170 cm standard."
+    },
+    {
+      "key": "gender_capf-si-gd-female",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-female",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "female",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "1.1 Sub-Inspector (GD) in CAPFs: The post carries pay scale of Level-6",
+      "clause_ref": "Para 1-2 (posts and vacancies)",
+      "explainer": "This stream is for female candidates. Men apply under the male stream.",
+      "worked_example": "Anjali, female, applies under the female stream; Rohit, male, under the male stream."
+    },
+    {
+      "key": "dob_window_capf-si-gd-female",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-female",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2001-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Age limit for all posts except SI(FIRE) in CISF is 20-25 years; i.e. Candidate must have been born not earlier than 02.08.2001",
+      "clause_ref": "Para 5.1",
+      "explainer": "You must be 20 to 25 on 1 August 2026: born from 2 August 2001 to 1 August 2006, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 2001, is eligible; born 1 August 2001 he is not."
+    },
+    {
+      "key": "education_capf-si-gd-female",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-female",
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Educational Qualification for Sub Inspector in Delhi Police and Sub Inspector (GD) in CAPFs is",
+      "clause_ref": "Para 7.1",
+      "explainer": "You need a bachelor's degree in any discipline from a recognised university, with no minimum percentage.",
+      "worked_example": "Pooja, SC, B.A. with 48%, meets the qualification."
+    },
+    {
+      "key": "reserved_posts_capf-si-gd-female",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-female",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 59,
+        "ews": 20,
+        "obc": 39,
+        "sc": 20,
+        "st": 9,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Female 59 20 39 20 9 147",
+      "clause_ref": "Para 2 (tentative vacancies)",
+      "explainer": "Tentative vacancies: General 59, EWS 20, OBC 39, SC 20, ST 9 (total 147). There is no PwBD reservation. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 39 OBC vacancies."
+    },
+    {
+      "key": "physical_capf-si-gd-female",
+      "layer": "cycle",
+      "stream_key": "capf-si-gd-female",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "female",
+            "min_height_cm": 157
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 155,
+            "regions": [
+              "UT",
+              "HP",
+              "JK",
+              "LA",
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ]
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 154,
+            "categories": [
+              "st"
+            ]
+          }
+        ],
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+      },
+      "is_knockout": false,
+      "page_start": 19,
+      "page_end": 19,
+      "evidence_quote": "12.10.1.2 Height norms for SI in CAPFs: S. No. Category of candidates Height (in cm) Chest (in cm)",
+      "clause_ref": "Para 12.10.1.2",
+      "explainer": "Measured at the Physical Standard Test: height 157 cm for women (155 cm in hill areas and the North-East, 154 cm for ST); no chest requirement. Weight must be proportionate to height. It is checked later at the PST.",
+      "worked_example": "Rahul, General, 168 cm, from Uttar Pradesh, is below the 170 cm standard."
+    },
+    {
+      "key": "gender_cisf-si-fire-male",
+      "layer": "cycle",
+      "stream_key": "cisf-si-fire-male",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "1.3 Sub-Inspector (FIRE)- (Male) in CISF: The post carries pay scale",
+      "clause_ref": "Para 1-2 (posts and vacancies)",
+      "explainer": "This stream is for male candidates. SI (Fire) in CISF is for men only.",
+      "worked_example": "Anjali, female, applies under the female stream; Rohit, male, under the male stream."
+    },
+    {
+      "key": "dob_window_cisf-si-fire-male",
+      "layer": "cycle",
+      "stream_key": "cisf-si-fire-male",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Age limit for SI(FIRE) in CISF is 18-30 years; i.e. Candidate must have been born not earlier than",
+      "clause_ref": "Para 5.2",
+      "explainer": "For SI (Fire) you must be 18 to 30 on 1 August 2026: born from 2 August 1996 to 1 August 2008, both days included.",
+      "worked_example": "Vijay, General, born 2 August 1996, is eligible; born 1 August 1996 he is not."
+    },
+    {
+      "key": "qualification_cisf-si-fire-male",
+      "layer": "cycle",
+      "stream_key": "cisf-si-fire-male",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "physics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "chemistry"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "civil"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automobile"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "chemical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mining"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "aeronautical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "telecommunication"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Educational Qualification for Sub Inspector (Fire) is Bachelor’s degree in science with physics, Chemistry and Mathematics",
+      "clause_ref": "Para 7.2",
+      "explainer": "You need either a B.Sc. with Physics, Chemistry and Mathematics, or Matriculation plus a three-year diploma in Mechanical, Civil, Electrical, Automobile, Chemical, Mining, Aeronautical or Telecommunication Engineering. A B.Tech/M.Tech in a relevant field counts only on top of the diploma; check this yourself.",
+      "worked_example": "Mohan, OBC, with a three-year diploma in Mechanical Engineering, meets the qualification."
+    },
+    {
+      "key": "reserved_posts_cisf-si-fire-male",
+      "layer": "cycle",
+      "stream_key": "cisf-si-fire-male",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 74,
+        "ews": 17,
+        "obc": 75,
+        "sc": 52,
+        "st": 16,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "74 75 52 16 17 234 18",
+      "clause_ref": "Para 2 (tentative vacancies)",
+      "explainer": "Tentative vacancies: General 74, EWS 17, OBC 75, SC 52, ST 16 (total 234). There is no PwBD reservation. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 75 OBC vacancies."
+    },
+    {
+      "key": "physical_cisf-si-fire-male",
+      "layer": "cycle",
+      "stream_key": "cisf-si-fire-male",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 170,
+            "min_chest_cm": 81,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "regions": [
+              "UT",
+              "HP",
+              "JK",
+              "LA",
+              "AR",
+              "AS",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "TR",
+              "SK"
+            ],
+            "min_chest_cm": 81,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "min_height_cm": 162.5,
+            "categories": [
+              "st"
+            ],
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          }
+        ],
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+      },
+      "is_knockout": false,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "12.10.2 Height norms for SI(Fire) in CISF: S. No. Category of candidates Height (in cm) Chest (in cm)",
+      "clause_ref": "Para 12.10.2",
+      "explainer": "Measured at the Physical Standard Test: height 170 cm and chest 81 cm with 5 cm expansion (165 cm in hill areas and the North-East, 162.5/77 cm for ST). Weight must be proportionate to height. It is checked later at the PST.",
+      "worked_example": "Rahul, General, 168 cm, from Uttar Pradesh, is below the 170 cm standard."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 5.8 (matriculate ESM)",
+      "page": 6,
+      "summary": "A matriculate ex-serviceman with 15 years' service is eligible, without a degree, only for SI in Delhi Police against ESM vacancies.",
+      "reason": "Service length and the Army Special Certificate are not profile fields; such candidates read as not graduate."
+    },
+    {
+      "clause_ref": "Para 5.7, 5.9 (ESM status)",
+      "page": 5,
+      "summary": "Serving personnel completing their engagement within one year of the closing date may apply as ESM; definitions of ESM.",
+      "reason": "Release dates are not captured; the ESM relaxation uses service deduction (conditional)."
+    },
+    {
+      "clause_ref": "Para 5.5, 5.10",
+      "page": 5,
+      "summary": "ESM already re-employed in Group C/D lose the ESM reservation; dependants of ESM get no relaxation.",
+      "reason": "Re-employment is not a profile field."
+    },
+    {
+      "clause_ref": "Para 3.3 (special ESM categories)",
+      "page": 3,
+      "summary": "Half of the Delhi Police ESM quota is for Special Forces/NSG, commando 'QI' graders and Navy/Air Force commando officers.",
+      "reason": "Reservation-only; nothing to evaluate."
+    },
+    {
+      "clause_ref": "Para 6.1 (GNCTD OBC list)",
+      "page": 7,
+      "summary": "OBCs on the Delhi (GNCTD) list but not the Central list count as OBC only for SI in Delhi Police and as UR/EWS for other posts.",
+      "reason": "The State OBC list is not captured; such candidates should enter their category per post."
+    },
+    {
+      "clause_ref": "Para 6.3-6.4",
+      "page": 7,
+      "summary": "OBC non-creamy-layer status and EWS certificates (valid for 2026-27) as on the closing date.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 12.10.3-12.10.4 (weight; PET)",
+      "page": 20,
+      "summary": "Weight proportionate to height; the PET (100 m, 1.6 km/800 m, long jump, high jump, shot put) for all posts except ESM.",
+      "reason": "Weight has no published figure; PET results are not profile data. Both are stated in the physical-standard explainer."
+    },
+    {
+      "clause_ref": "Para 12.12",
+      "page": 21,
+      "summary": "Selected candidates must pass seven obstacle events during training.",
+      "reason": "Post-appointment condition."
+    },
+    {
+      "clause_ref": "PwBD",
+      "page": 3,
+      "summary": "The notice provides no PwBD reservation or age relaxation for these posts.",
+      "reason": "No PwBD rule is authored; there is nothing to relax."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
