@@ -398,6 +398,20 @@
           },
           {
             "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
             "regions": [
               "AS",
               "HP",
@@ -472,6 +486,18 @@
               "AS"
             ],
             "min_height_cm": 147.5
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 150
           },
           {
             "gender": "female",

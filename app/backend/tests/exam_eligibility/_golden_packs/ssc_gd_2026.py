@@ -59,3 +59,7 @@ GOLDEN = {PACK: {
     30: g("female", "not_eligible", m("general", "2005-01-01")),
     31: g("female", "eligible", f("general", "2005-01-01", profile={"domicile_state": "HP", "height_cm": 156})),
 }}
+GOLDEN[PACK][32] = g("male", "eligible", m("st", "2005-01-01", profile={"domicile_state": "HP"},
+                                          physical={"height_cm": 163, "chest_cm": 77}))
+GOLDEN[PACK][33] = g("female", "eligible", f("st", "2005-01-01", profile={"domicile_state": "HP"},
+                                            physical={"height_cm": 151}))
