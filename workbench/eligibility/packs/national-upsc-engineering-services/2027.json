@@ -301,7 +301,7 @@
         "kind": "ex_serviceman",
         "years": 5,
         "requires_reserved_posts": false,
-        "cumulative_with_category": true,
+        "cumulative_with_category": false,
         "method": "standard",
         "min_service_years": 5,
         "release_modes": [
@@ -314,9 +314,99 @@
       "page_start": 11,
       "page_end": 11,
       "evidence_quote": "who have rendered at least five years Military Service as on 1st January, 2027 and have been released",
-      "clause_ref": "Para 3(II)(c)(iv)-(v); Note I, III",
-      "explainer": "Ex-servicemen, including commissioned officers and ECOs/SSCOs, with at least five years' military service by 1 January 2027 get 5 years if released on completing the assignment (or due within a year), on a disability attributable to service, or on invalidment. ECOs/SSCOs on an extended assignment with a Ministry of Defence certificate also qualify; check this yourself.",
+      "clause_ref": "Para 3(II)(c)(iv)-(v); Note III",
+      "explainer": "Ex-servicemen, including commissioned officers and ECOs/SSCOs, with at least five years' military service by 1 January 2027 get 5 years if released on completing the assignment (or due within a year), on a disability attributable to service, or on invalidment. It is not added to a PwBD relaxation for General or EWS candidates. ECOs/SSCOs on an extended assignment with a Ministry of Defence certificate also qualify; check this yourself.",
       "worked_example": "Captain Rao (retd.), General, an SSCO released after 6 years on completing his assignment, born 2 January 1992, is within the limit."
+    },
+    {
+      "key": "relax_esm_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "those coming under the category of Ex -servicemen or PwBD will be eligible for grant of cumulative relaxation under both the categories.",
+      "clause_ref": "Para 3(II)(c)(iv)-(v); Note I",
+      "explainer": "SC ex-servicemen add the 5 ESM years to the SC relaxation (Note I).",
+      "worked_example": "A SC ex-serviceman with 6 years' service, released on completing the assignment, born 2 January 1987, is within the limit."
+    },
+    {
+      "key": "relax_esm_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "those coming under the category of Ex -servicemen or PwBD will be eligible for grant of cumulative relaxation under both the categories.",
+      "clause_ref": "Para 3(II)(c)(iv)-(v); Note I",
+      "explainer": "ST ex-servicemen add the 5 ESM years to the ST relaxation (Note I).",
+      "worked_example": "A ST ex-serviceman with 6 years' service, released on completing the assignment, born 2 January 1987, is within the limit."
+    },
+    {
+      "key": "relax_esm_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "those coming under the category of Ex -servicemen or PwBD will be eligible for grant of cumulative relaxation under both the categories.",
+      "clause_ref": "Para 3(II)(c)(iv)-(v); Note I",
+      "explainer": "OBC ex-servicemen add the 5 ESM years to the OBC relaxation (Note I).",
+      "worked_example": "A OBC ex-serviceman with 6 years' service, released on completing the assignment, born 2 January 1989, is within the limit."
     },
     {
       "key": "relax_defence_disabled",

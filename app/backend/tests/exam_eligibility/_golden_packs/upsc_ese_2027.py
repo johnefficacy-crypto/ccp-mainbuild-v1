@@ -74,3 +74,9 @@ GOLDEN = {PACK: {
 }}
 GOLDEN[PACK][37] = g(T, "eligible", p("obc", "1999-01-01", BSC, ed("post_graduation", "M.Sc.", "Electronics", declared="2025-06-30")))
 GOLDEN[PACK][38] = g(M, "not_eligible", p("general", "1999-01-01", BSC, ed("post_graduation", "M.Sc.", "Electronics", declared="2025-06-30")))
+_PW_ESM = {"pwd_type": "LV", "esm_service_years": 6, "esm_release_mode": "completed_term"}
+GOLDEN[PACK][39] = g(C, "not_eligible", p("ews", "1982-01-02", pwbd=True, esm=True, reservations=_PW_ESM))
+GOLDEN[PACK][40] = g(C, "eligible", p("ews", "1987-01-02", pwbd=True, esm=True, reservations=_PW_ESM))
+GOLDEN[PACK][41] = g(C, "eligible", esm("sc", "1987-01-02", 6), cutoff="1987-01-02")
+GOLDEN[PACK][42] = g(C, "not_eligible", esm("sc", "1987-01-01", 6))
+GOLDEN[PACK][43] = g(C, "eligible", esm("obc", "1989-01-02", 6), cutoff="1989-01-02")
