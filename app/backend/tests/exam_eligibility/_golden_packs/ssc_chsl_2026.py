@@ -41,7 +41,7 @@ GOLDEN = {PACK: {
     16: g(D, "eligible", p("general", "1989-08-02", pwbd=True, reservations={"pwd_type": "LV"}), cutoff="1989-08-02"),
     17: g(L, "conditional", p("general", "1995-01-01", esm=True)),
     18: g(L, "not_eligible", p("general", "1995-01-01", profile={"gender": "female", "marital_status": "widowed"})),
-    19: g(L, "not_eligible", p("general", "2005-01-01", ed("12th", "Class 12", awaited=True))),
+    19: g(L, "conditional", p("general", "2005-01-01", ed("12th", "Class 12", awaited=True))),
     20: g(L, "not_eligible", p("general", "2005-01-01", ed("12th", "Class 12", declared="2026-10-08"))),
     21: g(L, "eligible", p("general", "2005-01-01", ed("12th", "Class 12", declared="2026-10-07"))),
     22: g(L, "not_eligible", p("general", "2005-01-01", X)),

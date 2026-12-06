@@ -428,14 +428,16 @@
       "value_num": null,
       "value_text": null,
       "value_json": {
-        "allowed": false
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2026-10-07"
       },
       "is_knockout": true,
-      "page_start": 11,
-      "page_end": 11,
-      "evidence_quote": "result of required educational qualification mus t have been declared by the Board/ University by the cut -off date i.e. 07.10.2026.",
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "8.3 The candidates who have appeared in their 12th Standard or equivalent examination can also apply, however they must possess Essential q ualification on or before the cut - off date",
       "clause_ref": "Para 8.3, 8.6",
-      "explainer": "You may apply while awaiting your Class 12 result only if it is declared by 7 October 2026. Mere processing of the result by then is not enough.",
+      "explainer": "You may apply while awaiting your Class 12 result, but it must be declared by 7 October 2026. Mere processing of the result by then is not enough.",
       "worked_example": "Nisha's Class 12 result is declared on 15 October 2026: she cannot apply."
     },
     {
