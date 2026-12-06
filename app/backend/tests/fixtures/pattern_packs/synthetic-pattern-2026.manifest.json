@@ -1,0 +1,12 @@
+{
+  "exam_slug": "synthetic-pattern",
+  "cycle_year": 2026,
+  "official_url": "https://example.invalid/synthetic-pattern-2026.pdf",
+  "pdf_filename": "synthetic-pattern-2026-fixture.pdf",
+  "pdf_sha256": "c2cfc2b7bcf1a255d841c9bb9d81c797b9966f06cb8725ff553f162f9f23ac8e",
+  "page_count": 2,
+  "extracted_with": "fixture (hand-written, SYNTHETIC)",
+  "server_text_path": "app/backend/tests/fixtures/pattern_packs/synthetic-pattern-2026.server.txt",
+  "server_extracted_with": "fixture (hand-written, SYNTHETIC)",
+  "downloaded_on": "2026-12-06"
+}

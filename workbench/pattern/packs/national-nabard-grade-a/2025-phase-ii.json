@@ -1,0 +1,135 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "587d3894f6c44a12647944f223e95c3d3ae1d535361456a99aa4706a44843520",
+    "document_kind": "notification",
+    "title": "NABARD Recruitment of Assistant Manager Grade A 2025 - Notification",
+    "manifest_path": "workbench/eligibility/sources/national-nabard-grade-a/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-nabard-grade-a/2025.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "phase-ii",
+      "answer_mode": "mixed",
+      "sections": [
+        {
+          "section_label": "Paper I: General English",
+          "sort_order": 1,
+          "answer_mode": "descriptive",
+          "question_count": 3,
+          "marks": 100,
+          "duration_mins": 90,
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper II: ESI & ARD (Objective)",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "marks": 50,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "1a874661-957e-4c81-a90f-b0634834d889"
+            },
+            {
+              "subject_id": "dd3d3bf2-9da6-4525-a19f-48bf047adb35"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper II: ESI & ARD (Descriptive)",
+          "sort_order": 3,
+          "answer_mode": "descriptive",
+          "marks": 50,
+          "duration_mins": 90,
+          "subjects": [
+            {
+              "subject_id": "1a874661-957e-4c81-a90f-b0634834d889"
+            },
+            {
+              "subject_id": "dd3d3bf2-9da6-4525-a19f-48bf047adb35"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Descriptive 3 100 90 Minutes Descriptive"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 100,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Descriptive 3 100 90 Minutes Descriptive"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 90,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Descriptive 3 100 90 Minutes Descriptive"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Objective 30** 50 30 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 50,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Objective 30** 50 30 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Objective 30** 50 30 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 50,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "and 2 of 10 marks each] 50 90 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 90,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "and 2 of 10 marks each] 50 90 Minutes"
+    }
+  ]
+}

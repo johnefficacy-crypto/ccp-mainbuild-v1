@@ -1,0 +1,145 @@
+"""Pattern pack format v1 (PATTERN-DATA-1, D9).
+
+Unknown keys are rejected everywhere. Every populated value of a phase
+(``total_questions``, ``total_marks``, ``duration_mins``, ``negative_marking``)
+and of a section (``question_count``, ``marks``, ``duration_mins``,
+``negative_marking``) carries exactly one evidence entry whose ``field_path``
+names it and whose ``claim_value`` is that value. The linter enforces that
+coverage and the arithmetic; the model only fixes the shape.
+
+``phase_slug`` names a phase that already exists on the cycle: a pack never
+creates phases. ``subjects[0]`` of a section is its primary subject — it becomes
+``exam_phase_sections.subject_id``; every listed subject becomes a row of
+``exam_phase_section_subjects``.
+"""
+from __future__ import annotations
+
+from typing import Annotated, Any, Literal, Union
+from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict, Field, model_validator
+
+from app.exam_eligibility.packs.models import Manifest  # noqa: F401 — the same manifest format
+
+PACK_VERSION = 1
+
+NonBlank = Annotated[str, Field(min_length=1)]
+Page = Annotated[int, Field(ge=1)]
+Sha256 = Annotated[str, Field(pattern=r"^[0-9a-fA-F]{64}$")]
+Slug = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9_-]{0,127}$")]
+AnswerMode = Literal["objective", "descriptive", "mixed"]
+
+#: ``negative_marking`` claim values: the fraction ("1/3"), the absolute marks
+#: ("0.50") or the literal "none".
+NONE_CLAIM = "none"
+
+
+class _Strict(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+
+class FractionMarking(_Strict):
+    """A share of the marks of the question ("1/4th of the marks assigned")."""
+
+    form: Literal["fraction"]
+    value: Annotated[str, Field(pattern=r"^\d+/\d+$")]
+
+
+class AbsoluteMarking(_Strict):
+    """A fixed number of marks per wrong answer ("0.50 marks for each wrong answer")."""
+
+    form: Literal["absolute"]
+    value: Annotated[str, Field(pattern=r"^\d+(\.\d+)?$")]
+
+
+class NoMarking(_Strict):
+    form: Literal["none"]
+
+
+NegativeMarking = Annotated[Union[FractionMarking, AbsoluteMarking, NoMarking], Field(discriminator="form")]
+
+
+def marking_claim(marking: FractionMarking | AbsoluteMarking | NoMarking) -> str:
+    """The ``claim_value`` an evidence entry gives for this marking."""
+    return NONE_CLAIM if isinstance(marking, NoMarking) else marking.value
+
+
+class PackCycle(_Strict):
+    year: int
+    cycle_name: NonBlank | None = None
+
+
+class PackSource(_Strict):
+    pdf_sha256: Sha256
+    document_kind: Literal["notification"]
+    title: NonBlank
+    manifest_path: NonBlank
+    text_path: NonBlank
+
+
+class SubjectRef(_Strict):
+    """Exactly one of ``subject_id`` / ``subject_slug``."""
+
+    subject_id: UUID | None = None
+    subject_slug: Slug | None = None
+
+    @model_validator(mode="after")
+    def _exactly_one(self) -> "SubjectRef":
+        if (self.subject_id is None) == (self.subject_slug is None):
+            raise ValueError("give exactly one of subject_id / subject_slug")
+        return self
+
+    def key(self) -> str:
+        return str(self.subject_id) if self.subject_id is not None else f"slug:{self.subject_slug}"
+
+
+class PackSection(_Strict):
+    section_label: Annotated[str, Field(min_length=1, max_length=200)]
+    sort_order: Annotated[int, Field(ge=0)]
+    answer_mode: AnswerMode
+    question_count: Annotated[int, Field(ge=1)] | None = None
+    marks: Annotated[float, Field(gt=0)] | None = None
+    #: NULL when the notification gives only a paper- or phase-level time.
+    duration_mins: Annotated[int, Field(ge=1)] | None = None
+    negative_marking: NegativeMarking | None = None
+    subjects: Annotated[list[SubjectRef], Field(min_length=1)]
+
+
+class PackPhase(_Strict):
+    phase_slug: NonBlank
+    answer_mode: AnswerMode
+    total_questions: Annotated[int, Field(ge=1)] | None = None
+    total_marks: Annotated[float, Field(gt=0)] | None = None
+    duration_mins: Annotated[int, Field(ge=1)] | None = None
+    negative_marking: NegativeMarking | None = None
+    sections: Annotated[list[PackSection], Field(min_length=1)]
+
+
+class PackEvidence(_Strict):
+    #: ``phases.<i>.<field>`` or ``phases.<i>.sections.<j>.<field>``.
+    field_path: Annotated[str, Field(pattern=r"^phases\.\d+\.(sections\.\d+\.)?[a-z_]+$")]
+    #: The value this entry proves: a number, or for negative_marking the
+    #: fraction ("1/3"), the absolute marks ("0.50") or "none".
+    claim_value: float | str
+    page_start: Page
+    page_end: Page
+    quote: NonBlank
+
+
+class Pack(_Strict):
+    pack_version: Literal[1]
+    exam_slug: NonBlank
+    cycle: PackCycle
+    source: PackSource
+    phases: Annotated[list[PackPhase], Field(min_length=1)]
+    evidence: list[PackEvidence]
+
+
+def pack_json_schema() -> dict[str, Any]:
+    schema = Pack.model_json_schema()
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "pattern-pack.schema.json",
+        "title": "Exam pattern pack v1",
+        **{k: v for k, v in schema.items() if k != "title"},
+    }

@@ -1,0 +1,132 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "f68a7de905ff05c6ab76c6bc03ddd5ee2b835e5150f46c8760fd6eb4df82dce2",
+    "document_kind": "notification",
+    "title": "UPSC Civil Services Examination 2026 - Notification",
+    "manifest_path": "workbench/eligibility/sources/upsc-cse/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/upsc-cse/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "mains",
+      "answer_mode": "descriptive",
+      "sections": [
+        {
+          "section_label": "Paper-B: English",
+          "sort_order": 1,
+          "answer_mode": "descriptive",
+          "marks": 300,
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-I: Essay",
+          "sort_order": 2,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_slug": "essay"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-II: General Studies-I",
+          "sort_order": 3,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-III: General Studies-II",
+          "sort_order": 4,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-IV: General Studies-III",
+          "sort_order": 5,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-V: General Studies-IV",
+          "sort_order": 6,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 300,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "Paper-B English 300 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 250,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "Paper-I Essay 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies-I 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies -II 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies -III 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.5.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies -IV 250 Marks"
+    }
+  ]
+}
