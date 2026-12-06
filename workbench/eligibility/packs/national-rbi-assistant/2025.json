@@ -1,0 +1,2313 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-rbi-assistant",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "RBI Assistant 2025",
+    "expected_notification_date": "2026-02-16"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-rbi-assistant/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-rbi-assistant/2025.txt",
+    "title": "Reserve Bank of India: Recruitment for the Post of Assistant - Panel Year 2025",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "ahmedabad",
+      "availability": "offered",
+      "vacancy_count": 20,
+      "create_if_missing": {
+        "name": "Assistant: Ahmedabad Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "bengaluru",
+      "availability": "offered",
+      "vacancy_count": 24,
+      "create_if_missing": {
+        "name": "Assistant: Bengaluru Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "bhopal",
+      "availability": "offered",
+      "vacancy_count": 30,
+      "create_if_missing": {
+        "name": "Assistant: Bhopal Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "bhubaneswar",
+      "availability": "offered",
+      "vacancy_count": 18,
+      "create_if_missing": {
+        "name": "Assistant: Bhubaneswar Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "chandigarh",
+      "availability": "offered",
+      "vacancy_count": 20,
+      "create_if_missing": {
+        "name": "Assistant: Chandigarh Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "chennai",
+      "availability": "offered",
+      "vacancy_count": 53,
+      "create_if_missing": {
+        "name": "Assistant: Chennai Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "guwahati",
+      "availability": "offered",
+      "vacancy_count": 36,
+      "create_if_missing": {
+        "name": "Assistant: Guwahati Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "hyderabad",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "Assistant: Hyderabad Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jaipur",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "Assistant: Jaipur Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jammu",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "Assistant: Jammu Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "kanpur-lucknow",
+      "availability": "offered",
+      "vacancy_count": 50,
+      "create_if_missing": {
+        "name": "Assistant: Kanpur & Lucknow Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "kolkata",
+      "availability": "offered",
+      "vacancy_count": 29,
+      "create_if_missing": {
+        "name": "Assistant: Kolkata Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "mumbai",
+      "availability": "offered",
+      "vacancy_count": 249,
+      "create_if_missing": {
+        "name": "Assistant: Mumbai Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "nagpur",
+      "availability": "offered",
+      "vacancy_count": 17,
+      "create_if_missing": {
+        "name": "Assistant: Nagpur Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "new-delhi",
+      "availability": "offered",
+      "vacancy_count": 49,
+      "create_if_missing": {
+        "name": "Assistant: New Delhi Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "patna",
+      "availability": "offered",
+      "vacancy_count": 17,
+      "create_if_missing": {
+        "name": "Assistant: Patna Regional Office",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "thiruvananthapuram",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "Assistant: Thiruvananthapuram Regional Office",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "iv. a Tibetan refugee who came over to India before 1st January 1962 with the intention of permanently settling in India,",
+      "clause_ref": "Para 2.1",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962 and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility before an offer of appointment.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1998-02-02",
+        "born_on_or_before": "2006-02-01",
+        "age_as_on": "2026-02-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Candidates born not earlier than 02/02/1998 and not later than 01/02/2006 (both days inclusive) are only eligible to apply.",
+      "clause_ref": "Para 2.2",
+      "explainer": "You must be 20 to 28 on 1 February 2026: born from 2 February 1998 to 1 February 2006, both days included. The relaxations raise the upper limit and cannot be combined.",
+      "worked_example": "Anil, General, born 2 February 1998, is eligible; born 1 February 1998 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "i. Scheduled Caste/ Scheduled Tribe (SC/ ST) By 5 years, i.e., up to 33 years",
+      "clause_ref": "Para 2.2 (i)-(ii); 8.1",
+      "explainer": "SC candidates get 5 extra years, but only in an office with SC vacancies. Where none are reserved you may apply against unreserved vacancies at the General age and marks.",
+      "worked_example": "A SC candidate born 2 February 1993 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "i. Scheduled Caste/ Scheduled Tribe (SC/ ST) By 5 years, i.e., up to 33 years",
+      "clause_ref": "Para 2.2 (i)-(ii); 8.1",
+      "explainer": "ST candidates get 5 extra years, but only in an office with ST vacancies. Where none are reserved you may apply against unreserved vacancies at the General age and marks.",
+      "worked_example": "A ST candidate born 2 February 1993 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "ii. Other Backward Classes (OBC) By 3 years, i.e., up to 31 years",
+      "clause_ref": "Para 2.2 (i)-(ii); 8.1",
+      "explainer": "OBC candidates get 3 extra years, but only in an office with OBC vacancies. Where none are reserved you may apply against unreserved vacancies at the General age and marks.",
+      "worked_example": "A OBC candidate born 2 February 1995 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "By 10 years (GEN/ EWS), 13 years (OBC) and 15 years (SC/ ST)",
+      "clause_ref": "Para 2.2 (iii); 8.1",
+      "explainer": "PwBD candidates get 10 years in all as General PwBD, only in an office with PwBD vacancies.",
+      "worked_example": "A General PwBD candidate born 2 February 1988 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "By 10 years (GEN/ EWS), 13 years (OBC) and 15 years (SC/ ST)",
+      "clause_ref": "Para 2.2 (iii); 8.1",
+      "explainer": "PwBD candidates get 10 years in all as EWS PwBD, only in an office with PwBD vacancies.",
+      "worked_example": "A EWS PwBD candidate born 2 February 1988 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "By 10 years (GEN/ EWS), 13 years (OBC) and 15 years (SC/ ST)",
+      "clause_ref": "Para 2.2 (iii); 8.1",
+      "explainer": "PwBD candidates get 13 years in all as OBC PwBD, only in an office with PwBD vacancies.",
+      "worked_example": "A OBC PwBD candidate born 2 February 1985 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "By 10 years (GEN/ EWS), 13 years (OBC) and 15 years (SC/ ST)",
+      "clause_ref": "Para 2.2 (iii); 8.1",
+      "explainer": "PwBD candidates get 15 years in all as SC PwBD, only in an office with PwBD vacancies.",
+      "worked_example": "A SC PwBD candidate born 2 February 1983 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "By 10 years (GEN/ EWS), 13 years (OBC) and 15 years (SC/ ST)",
+      "clause_ref": "Para 2.2 (iii); 8.1",
+      "explainer": "PwBD candidates get 15 years in all as ST PwBD, only in an office with PwBD vacancies.",
+      "worked_example": "A ST PwBD candidate born 2 February 1983 applying in Mumbai is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "ceiling_age": 50,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "To the extent of service rendered by them in Armed Forces plus an additional period of 3 years subject to maximum of 50 years.",
+      "clause_ref": "Para 2.2 (iv); 8.5",
+      "explainer": "Ex-servicemen deduct their armed-forces service from their age, then get 3 more years, up to an overall age of 50. You must be released, or due for release, by 1 March 2027. Dependants of servicemen killed in action get no age relaxation. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 38, who served 15 years: 38 minus 15 is 23, within 28 + 3, so he is within the limit."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "v. Widows/ divorced women/ women judicially s eparated who are not re - married Up to 35 years (40 years for SC/ ST)",
+      "clause_ref": "Para 2.2 (v)",
+      "explainer": "Widows, divorced women and women judicially separated who have not remarried may be up to 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 February 1991, may apply."
+    },
+    {
+      "key": "relax_rbi_experience",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "max_years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "work experience in the Reserve Bank of India (years of experience, up to 3)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "vi. Candidates having work experience in Reserve Bank of India To the extent of number of years of such experience, subject to maximum of 3 years.",
+      "clause_ref": "Para 2.2 (vi)",
+      "explainer": "Work experience in the Reserve Bank raises the limit by the years of experience, up to 3. This is not checked here; check this yourself.",
+      "worked_example": "Ravi, General, with 2 years' contract work at RBI, born 2 February 1996, may apply."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "ASD(M)",
+          "SLD",
+          "MI",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "a) B, LV b) D, HH c) OA, BA, OL, BL, SD/ SI, CP, LC, Dw, AAV, MDy d) ASD (M), ID, SLD, MI e) MD involving (a) to (d) above",
+      "clause_ref": "Para 8.4 (i)",
+      "explainer": "The post is identified for blindness and low vision; deaf and hard of hearing; locomotor disabilities; mild autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities. Intellectual disability is listed but has no code here, so it reads as not entered; check this yourself. You need a permanent disability certificate issued before the closing date.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "truncate",
+        "university_formula_first": true,
+        "cgpa_equivalence": {
+          "scale": 10,
+          "points": [
+            [
+              6.75,
+              60
+            ],
+            [
+              6.25,
+              55
+            ],
+            [
+              5.75,
+              50
+            ]
+          ]
+        },
+        "normalise_to_10": true
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The fraction of percentage so arrived will be ignored i.e., 49.99% will be treated as less than 50%.",
+      "clause_ref": "Para 2.3 Notes (2)-(4)",
+      "explainer": "Your percentage is total marks over maximum marks in all subjects of all semesters, including honours and optional subjects, with the fraction dropped (49.99% counts as below 50%). If your university converts CGPA to a percentage, its formula is used; otherwise 5.75 on 10 counts as 50%, and a CGPA on another scale is first scaled to 10.",
+      "worked_example": "Neha, General, with 49.99% in aggregate, does not meet 50%."
+    },
+    {
+      "key": "qualification_all",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "At least a bachelor’s degree in any discipline with a minimum of 50% marks (pass class for SC/ ST/ PwBD candidates) in the aggregate",
+      "clause_ref": "Para 2.3 (i)",
+      "explainer": "You need a bachelor's degree in any discipline with at least 50% in aggregate, and knowledge of word processing on a PC (not checked here; check this yourself). SC, ST and PwBD candidates need only a pass, in an office with vacancies reserved for them.",
+      "worked_example": "Pooja, General, B.Com with 52%, meets the qualification."
+    },
+    {
+      "key": "qualification_ex_serviceman",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "ex_serviceman",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "education_min_level",
+            "value_text": "10th"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "should either be a graduate from a recognized University or should have passed the matriculation or its equivalent examination of the Armed Forces and rendered at least 15 years of defence service.",
+      "clause_ref": "Para 2.3 (ii)",
+      "explainer": "Ex-servicemen (not their dependants) need either a degree from a recognised university, with no minimum percentage, or matriculation (or the Armed Forces equivalent) with at least 15 years of defence service. The 15 years are not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, Class 10 pass with 17 years' service, meets the qualification."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-02-01"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "2.3 Educational Qualifications/ Experience (as on 01/02/2026)",
+      "clause_ref": "Para 2.3",
+      "explainer": "You must hold the qualification on 1 February 2026. The date of passing is the date on the mark sheet or provisional certificate, or the date the result was posted on the university website.",
+      "worked_example": "Farhan's degree result is dated 15 January 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The date of passing eligibility will be the date appearing on the marksheet or provisional certificate issued by the University/ Institute.",
+      "clause_ref": "Para 2.3 Note (1)",
+      "explainer": "The notice makes no provision for candidates awaiting their result: you must have passed by 1 February 2026.",
+      "worked_example": "Nisha's final-year result is declared in May 2026: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_ahmedabad",
+      "layer": "cycle",
+      "stream_key": "ahmedabad",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 8,
+        "ews": 2,
+        "obc": 6,
+        "sc": 0,
+        "st": 4,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Ahmedabad 0 4 6 2 8 20 1 1(1) 0 1(1) 0 2",
+      "clause_ref": "Para 1.1, Ahmedabad",
+      "explainer": "Vacancies at Ahmedabad: SC 0, ST 4, OBC 6, EWS 2, General 8 (total 20), of which PwBD 3 and ex-servicemen 2. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Ahmedabad, competes for its 6 OBC vacancies."
+    },
+    {
+      "key": "qualification_st_ahmedabad",
+      "layer": "cycle",
+      "stream_key": "ahmedabad",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Ahmedabad need only a pass degree, because Ahmedabad has 4 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Ahmedabad."
+    },
+    {
+      "key": "qualification_pwd_ahmedabad",
+      "layer": "cycle",
+      "stream_key": "ahmedabad",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Ahmedabad need only a pass degree, because Ahmedabad has 3 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Ahmedabad."
+    },
+    {
+      "key": "language_ahmedabad",
+      "layer": "cycle",
+      "stream_key": "ahmedabad",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "gujarati",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Ahmedabad you must read, write, speak and understand Gujarati. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Gujarati, meets the language requirement at Ahmedabad."
+    },
+    {
+      "key": "reserved_posts_bengaluru",
+      "layer": "cycle",
+      "stream_key": "bengaluru",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 10,
+        "ews": 2,
+        "obc": 9,
+        "sc": 0,
+        "st": 3,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Bengaluru 0 3 9 2 10 24 1 0 0 1(1) 1 2",
+      "clause_ref": "Para 1.1, Bengaluru",
+      "explainer": "Vacancies at Bengaluru: SC 0, ST 3, OBC 9, EWS 2, General 10 (total 24), of which PwBD 2 and ex-servicemen 3. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Bengaluru, competes for its 9 OBC vacancies."
+    },
+    {
+      "key": "qualification_st_bengaluru",
+      "layer": "cycle",
+      "stream_key": "bengaluru",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Bengaluru need only a pass degree, because Bengaluru has 3 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Bengaluru."
+    },
+    {
+      "key": "qualification_pwd_bengaluru",
+      "layer": "cycle",
+      "stream_key": "bengaluru",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Bengaluru need only a pass degree, because Bengaluru has 2 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Bengaluru."
+    },
+    {
+      "key": "language_bengaluru",
+      "layer": "cycle",
+      "stream_key": "bengaluru",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "kannada",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Bengaluru you must read, write, speak and understand Kannada. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Kannada, meets the language requirement at Bengaluru."
+    },
+    {
+      "key": "reserved_posts_bhopal",
+      "layer": "cycle",
+      "stream_key": "bhopal",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 21,
+        "ews": 3,
+        "obc": 0,
+        "sc": 1,
+        "st": 5,
+        "pwbd": 4
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Bhopal 1 5 0 3 21 30 1(1) 1(1) 1 1(1) 1 3",
+      "clause_ref": "Para 1.1, Bhopal",
+      "explainer": "Vacancies at Bhopal (includes Raipur (5)): SC 1, ST 5, OBC 0, EWS 3, General 21 (total 30), of which PwBD 4 and ex-servicemen 4. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Bhopal, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_bhopal",
+      "layer": "cycle",
+      "stream_key": "bhopal",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Bhopal need only a pass degree, because Bhopal has 1 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Bhopal."
+    },
+    {
+      "key": "qualification_st_bhopal",
+      "layer": "cycle",
+      "stream_key": "bhopal",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Bhopal need only a pass degree, because Bhopal has 5 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Bhopal."
+    },
+    {
+      "key": "qualification_pwd_bhopal",
+      "layer": "cycle",
+      "stream_key": "bhopal",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Bhopal need only a pass degree, because Bhopal has 4 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Bhopal."
+    },
+    {
+      "key": "language_bhopal",
+      "layer": "cycle",
+      "stream_key": "bhopal",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Bhopal you must read, write, speak and understand Hindi. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Hindi, meets the language requirement at Bhopal."
+    },
+    {
+      "key": "reserved_posts_bhubaneswar",
+      "layer": "cycle",
+      "stream_key": "bhubaneswar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 8,
+        "ews": 1,
+        "obc": 2,
+        "sc": 3,
+        "st": 4,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Bhubaneswar 3 4 2 1 8 18 1(1) 1(1) 0 1(1) 0 1",
+      "clause_ref": "Para 1.1, Bhubaneswar",
+      "explainer": "Vacancies at Bhubaneswar: SC 3, ST 4, OBC 2, EWS 1, General 8 (total 18), of which PwBD 3 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Bhubaneswar, competes for its 2 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_bhubaneswar",
+      "layer": "cycle",
+      "stream_key": "bhubaneswar",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Bhubaneswar need only a pass degree, because Bhubaneswar has 3 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Bhubaneswar."
+    },
+    {
+      "key": "qualification_st_bhubaneswar",
+      "layer": "cycle",
+      "stream_key": "bhubaneswar",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Bhubaneswar need only a pass degree, because Bhubaneswar has 4 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Bhubaneswar."
+    },
+    {
+      "key": "qualification_pwd_bhubaneswar",
+      "layer": "cycle",
+      "stream_key": "bhubaneswar",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Bhubaneswar need only a pass degree, because Bhubaneswar has 3 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Bhubaneswar."
+    },
+    {
+      "key": "language_bhubaneswar",
+      "layer": "cycle",
+      "stream_key": "bhubaneswar",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "odia",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Bhubaneswar you must read, write, speak and understand Odia. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Odia, meets the language requirement at Bhubaneswar."
+    },
+    {
+      "key": "reserved_posts_chandigarh",
+      "layer": "cycle",
+      "stream_key": "chandigarh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 8,
+        "ews": 2,
+        "obc": 5,
+        "sc": 5,
+        "st": 0,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Chandigarh 5 0 5 2 8 20 1 1(1) 0 1(1) 0 2",
+      "clause_ref": "Para 1.1, Chandigarh",
+      "explainer": "Vacancies at Chandigarh: SC 5, ST 0, OBC 5, EWS 2, General 8 (total 20), of which PwBD 3 and ex-servicemen 2. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Chandigarh, competes for its 5 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_chandigarh",
+      "layer": "cycle",
+      "stream_key": "chandigarh",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Chandigarh need only a pass degree, because Chandigarh has 5 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Chandigarh."
+    },
+    {
+      "key": "qualification_pwd_chandigarh",
+      "layer": "cycle",
+      "stream_key": "chandigarh",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Chandigarh need only a pass degree, because Chandigarh has 3 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Chandigarh."
+    },
+    {
+      "key": "reserved_posts_chennai",
+      "layer": "cycle",
+      "stream_key": "chennai",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 22,
+        "ews": 5,
+        "obc": 12,
+        "sc": 13,
+        "st": 1,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Chennai 13 1 12 5 22 53 1 2(1) 0 0 2 5",
+      "clause_ref": "Para 1.1, Chennai",
+      "explainer": "Vacancies at Chennai: SC 13, ST 1, OBC 12, EWS 5, General 22 (total 53), of which PwBD 3 and ex-servicemen 7. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Chennai, competes for its 12 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_chennai",
+      "layer": "cycle",
+      "stream_key": "chennai",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Chennai need only a pass degree, because Chennai has 13 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Chennai."
+    },
+    {
+      "key": "qualification_st_chennai",
+      "layer": "cycle",
+      "stream_key": "chennai",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Chennai need only a pass degree, because Chennai has 1 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Chennai."
+    },
+    {
+      "key": "qualification_pwd_chennai",
+      "layer": "cycle",
+      "stream_key": "chennai",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Chennai need only a pass degree, because Chennai has 3 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Chennai."
+    },
+    {
+      "key": "language_chennai",
+      "layer": "cycle",
+      "stream_key": "chennai",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "tamil",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Chennai you must read, write, speak and understand Tamil. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Tamil, meets the language requirement at Chennai."
+    },
+    {
+      "key": "reserved_posts_guwahati",
+      "layer": "cycle",
+      "stream_key": "guwahati",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 15,
+        "ews": 3,
+        "obc": 7,
+        "sc": 2,
+        "st": 9,
+        "pwbd": 5
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Guwahati 2 9 7 3 15 36 1 1 2(2) 1(1) 1 3",
+      "clause_ref": "Para 1.1, Guwahati",
+      "explainer": "Vacancies at Guwahati (includes Agartala (2), Aizawl (1), Imphal (2) and Shillong (3)): SC 2, ST 9, OBC 7, EWS 3, General 15 (total 36), of which PwBD 5 and ex-servicemen 4. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Guwahati, competes for its 7 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_guwahati",
+      "layer": "cycle",
+      "stream_key": "guwahati",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Guwahati need only a pass degree, because Guwahati has 2 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Guwahati."
+    },
+    {
+      "key": "qualification_st_guwahati",
+      "layer": "cycle",
+      "stream_key": "guwahati",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Guwahati need only a pass degree, because Guwahati has 9 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Guwahati."
+    },
+    {
+      "key": "qualification_pwd_guwahati",
+      "layer": "cycle",
+      "stream_key": "guwahati",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Guwahati need only a pass degree, because Guwahati has 5 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Guwahati."
+    },
+    {
+      "key": "reserved_posts_hyderabad",
+      "layer": "cycle",
+      "stream_key": "hyderabad",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 5,
+        "ews": 1,
+        "obc": 3,
+        "sc": 2,
+        "st": 0,
+        "pwbd": 4
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Hyderabad 2 0 3 1 5 11 0 3(3) 1 0 0 1",
+      "clause_ref": "Para 1.1, Hyderabad",
+      "explainer": "Vacancies at Hyderabad: SC 2, ST 0, OBC 3, EWS 1, General 5 (total 11), of which PwBD 4 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Hyderabad, competes for its 3 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_hyderabad",
+      "layer": "cycle",
+      "stream_key": "hyderabad",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Hyderabad need only a pass degree, because Hyderabad has 2 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Hyderabad."
+    },
+    {
+      "key": "qualification_pwd_hyderabad",
+      "layer": "cycle",
+      "stream_key": "hyderabad",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Hyderabad need only a pass degree, because Hyderabad has 4 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Hyderabad."
+    },
+    {
+      "key": "language_hyderabad",
+      "layer": "cycle",
+      "stream_key": "hyderabad",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "telugu",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Hyderabad you must read, write, speak and understand Telugu. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Telugu, meets the language requirement at Hyderabad."
+    },
+    {
+      "key": "reserved_posts_jaipur",
+      "layer": "cycle",
+      "stream_key": "jaipur",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 5,
+        "ews": 1,
+        "obc": 2,
+        "sc": 2,
+        "st": 1,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Jaipur 2 1 2 1 5 11 0 1(1) 0 0 0 1",
+      "clause_ref": "Para 1.1, Jaipur",
+      "explainer": "Vacancies at Jaipur: SC 2, ST 1, OBC 2, EWS 1, General 5 (total 11), of which PwBD 1 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Jaipur, competes for its 2 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_jaipur",
+      "layer": "cycle",
+      "stream_key": "jaipur",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Jaipur need only a pass degree, because Jaipur has 2 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Jaipur."
+    },
+    {
+      "key": "qualification_st_jaipur",
+      "layer": "cycle",
+      "stream_key": "jaipur",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Jaipur need only a pass degree, because Jaipur has 1 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Jaipur."
+    },
+    {
+      "key": "qualification_pwd_jaipur",
+      "layer": "cycle",
+      "stream_key": "jaipur",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Jaipur need only a pass degree, because Jaipur has 1 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Jaipur."
+    },
+    {
+      "key": "language_jaipur",
+      "layer": "cycle",
+      "stream_key": "jaipur",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Jaipur you must read, write, speak and understand Hindi. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Hindi, meets the language requirement at Jaipur."
+    },
+    {
+      "key": "reserved_posts_jammu",
+      "layer": "cycle",
+      "stream_key": "jammu",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4,
+        "ews": 1,
+        "obc": 4,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Jammu 0 1 4 1 4 10 0 0 0 0 0 1",
+      "clause_ref": "Para 1.1, Jammu",
+      "explainer": "Vacancies at Jammu: SC 0, ST 1, OBC 4, EWS 1, General 4 (total 10), of which PwBD 0 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Jammu, competes for its 4 OBC vacancies."
+    },
+    {
+      "key": "qualification_st_jammu",
+      "layer": "cycle",
+      "stream_key": "jammu",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Jammu need only a pass degree, because Jammu has 1 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Jammu."
+    },
+    {
+      "key": "reserved_posts_kanpur-lucknow",
+      "layer": "cycle",
+      "stream_key": "kanpur-lucknow",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 20,
+        "ews": 5,
+        "obc": 11,
+        "sc": 14,
+        "st": 0,
+        "pwbd": 7
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Kanpur & Lucknow 14 0 11 5 20 50 0 3(3) 1 3(2) 2 5",
+      "clause_ref": "Para 1.1, Kanpur & Lucknow",
+      "explainer": "Vacancies at Kanpur & Lucknow (includes Kanpur (29) and Lucknow (21)): SC 14, ST 0, OBC 11, EWS 5, General 20 (total 50), of which PwBD 7 and ex-servicemen 7. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Kanpur & Lucknow, competes for its 11 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_kanpur-lucknow",
+      "layer": "cycle",
+      "stream_key": "kanpur-lucknow",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Kanpur & Lucknow need only a pass degree, because Kanpur & Lucknow has 14 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Kanpur & Lucknow."
+    },
+    {
+      "key": "qualification_pwd_kanpur-lucknow",
+      "layer": "cycle",
+      "stream_key": "kanpur-lucknow",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Kanpur & Lucknow need only a pass degree, because Kanpur & Lucknow has 7 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Kanpur & Lucknow."
+    },
+    {
+      "key": "language_kanpur-lucknow",
+      "layer": "cycle",
+      "stream_key": "kanpur-lucknow",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Kanpur & Lucknow you must read, write, speak and understand Hindi. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Hindi, meets the language requirement at Kanpur & Lucknow."
+    },
+    {
+      "key": "reserved_posts_kolkata",
+      "layer": "cycle",
+      "stream_key": "kolkata",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 22,
+        "ews": 2,
+        "obc": 0,
+        "sc": 3,
+        "st": 2,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Kolkata 3 2 0 2 22 29 0 1(1) 1 1(1) 1 2",
+      "clause_ref": "Para 1.1, Kolkata",
+      "explainer": "Vacancies at Kolkata (includes Gangtok (1)): SC 3, ST 2, OBC 0, EWS 2, General 22 (total 29), of which PwBD 3 and ex-servicemen 3. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Kolkata, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_kolkata",
+      "layer": "cycle",
+      "stream_key": "kolkata",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Kolkata need only a pass degree, because Kolkata has 3 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Kolkata."
+    },
+    {
+      "key": "qualification_st_kolkata",
+      "layer": "cycle",
+      "stream_key": "kolkata",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Kolkata need only a pass degree, because Kolkata has 2 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Kolkata."
+    },
+    {
+      "key": "qualification_pwd_kolkata",
+      "layer": "cycle",
+      "stream_key": "kolkata",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Kolkata need only a pass degree, because Kolkata has 3 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Kolkata."
+    },
+    {
+      "key": "reserved_posts_mumbai",
+      "layer": "cycle",
+      "stream_key": "mumbai",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 144,
+        "ews": 24,
+        "obc": 25,
+        "sc": 54,
+        "st": 2,
+        "pwbd": 24
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Mumbai 54 2(1) 25 24 144 249 2 8(6) 5(2) 9(6) 11 24",
+      "clause_ref": "Para 1.1, Mumbai",
+      "explainer": "Vacancies at Mumbai (includes Belapur (23) and Panaji (2)): SC 54, ST 2, OBC 25, EWS 24, General 144 (total 249), of which PwBD 24 and ex-servicemen 35. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Mumbai, competes for its 25 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_mumbai",
+      "layer": "cycle",
+      "stream_key": "mumbai",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Mumbai need only a pass degree, because Mumbai has 54 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Mumbai."
+    },
+    {
+      "key": "qualification_st_mumbai",
+      "layer": "cycle",
+      "stream_key": "mumbai",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Mumbai need only a pass degree, because Mumbai has 2 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Mumbai."
+    },
+    {
+      "key": "qualification_pwd_mumbai",
+      "layer": "cycle",
+      "stream_key": "mumbai",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Mumbai need only a pass degree, because Mumbai has 24 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Mumbai."
+    },
+    {
+      "key": "reserved_posts_nagpur",
+      "layer": "cycle",
+      "stream_key": "nagpur",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 8,
+        "ews": 1,
+        "obc": 1,
+        "sc": 2,
+        "st": 5,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Nagpur 2 5 1 1 8 17 0 2(2) 0 0 0 1",
+      "clause_ref": "Para 1.1, Nagpur",
+      "explainer": "Vacancies at Nagpur: SC 2, ST 5, OBC 1, EWS 1, General 8 (total 17), of which PwBD 2 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Nagpur, competes for its 1 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_nagpur",
+      "layer": "cycle",
+      "stream_key": "nagpur",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Nagpur need only a pass degree, because Nagpur has 2 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Nagpur."
+    },
+    {
+      "key": "qualification_st_nagpur",
+      "layer": "cycle",
+      "stream_key": "nagpur",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "ST candidates applying at Nagpur need only a pass degree, because Nagpur has 5 ST vacancies.",
+      "worked_example": "Ramesh, ST, B.A. with 45%, meets the qualification at Nagpur."
+    },
+    {
+      "key": "qualification_pwd_nagpur",
+      "layer": "cycle",
+      "stream_key": "nagpur",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Nagpur need only a pass degree, because Nagpur has 2 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Nagpur."
+    },
+    {
+      "key": "reserved_posts_new-delhi",
+      "layer": "cycle",
+      "stream_key": "new-delhi",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 33,
+        "ews": 4,
+        "obc": 6,
+        "sc": 6,
+        "st": 0,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "New Delhi 6 0 6 4 33 49 0 0 1 1 2 4",
+      "clause_ref": "Para 1.1, New Delhi",
+      "explainer": "Vacancies at New Delhi: SC 6, ST 0, OBC 6, EWS 4, General 33 (total 49), of which PwBD 2 and ex-servicemen 6. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at New Delhi, competes for its 6 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_new-delhi",
+      "layer": "cycle",
+      "stream_key": "new-delhi",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at New Delhi need only a pass degree, because New Delhi has 6 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at New Delhi."
+    },
+    {
+      "key": "qualification_pwd_new-delhi",
+      "layer": "cycle",
+      "stream_key": "new-delhi",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at New Delhi need only a pass degree, because New Delhi has 2 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at New Delhi."
+    },
+    {
+      "key": "language_new-delhi",
+      "layer": "cycle",
+      "stream_key": "new-delhi",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For New Delhi you must read, write, speak and understand Hindi. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Hindi, meets the language requirement at New Delhi."
+    },
+    {
+      "key": "reserved_posts_patna",
+      "layer": "cycle",
+      "stream_key": "patna",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 8,
+        "ews": 1,
+        "obc": 5,
+        "sc": 3,
+        "st": 0,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Patna 3 0 5 1 8 17 0 1(1) 1(1) 0 0 1",
+      "clause_ref": "Para 1.1, Patna",
+      "explainer": "Vacancies at Patna (includes Ranchi (1)): SC 3, ST 0, OBC 5, EWS 1, General 8 (total 17), of which PwBD 2 and ex-servicemen 1. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Patna, competes for its 5 OBC vacancies."
+    },
+    {
+      "key": "qualification_sc_patna",
+      "layer": "cycle",
+      "stream_key": "patna",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "SC candidates applying at Patna need only a pass degree, because Patna has 3 SC vacancies.",
+      "worked_example": "Ramesh, SC, B.A. with 45%, meets the qualification at Patna."
+    },
+    {
+      "key": "qualification_pwd_patna",
+      "layer": "cycle",
+      "stream_key": "patna",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Patna need only a pass degree, because Patna has 2 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Patna."
+    },
+    {
+      "key": "reserved_posts_thiruvananthapuram",
+      "layer": "cycle",
+      "stream_key": "thiruvananthapuram",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 5,
+        "ews": 0,
+        "obc": 1,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Thiruvananthapuram 0 0 1 0 5 6 0 1(1) 0 1(1) 0 0",
+      "clause_ref": "Para 1.1, Thiruvananthapuram",
+      "explainer": "Vacancies at Thiruvananthapuram: SC 0, ST 0, OBC 1, EWS 0, General 5 (total 6), of which PwBD 2 and ex-servicemen 0. Bracketed backlog vacancies are included. Age and marks relaxations apply only to categories with vacancies here.",
+      "worked_example": "Ankit, OBC, applying at Thiruvananthapuram, competes for its 1 OBC vacancies."
+    },
+    {
+      "key": "qualification_pwd_thiruvananthapuram",
+      "layer": "cycle",
+      "stream_key": "thiruvananthapuram",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "The relaxation in minimum educational qualification for SC/ST/PwBD candidates mentioned above is subject to reservation of vacancies in the respective State/Office as notified above.",
+      "clause_ref": "Para 2.3 (i), Note (5)",
+      "explainer": "PwBD candidates applying at Thiruvananthapuram need only a pass degree, because Thiruvananthapuram has 2 PwBD vacancies.",
+      "worked_example": "Ramesh, PwBD, B.A. with 45%, meets the qualification at Thiruvananthapuram."
+    },
+    {
+      "key": "language_thiruvananthapuram",
+      "layer": "cycle",
+      "stream_key": "thiruvananthapuram",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "malayalam",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 27,
+      "page_end": 27,
+      "evidence_quote": "The office wise local languages for Language Proficiency Test are as follows:",
+      "clause_ref": "Para 2.3 (iii); 3.III; Appendix-I",
+      "explainer": "For Thiruvananthapuram you must read, write, speak and understand Malayalam. You take a Language Proficiency Test after the Main examination, and are disqualified if not proficient.",
+      "worked_example": "Lakshmi, General, fluent in Malayalam, meets the language requirement at Thiruvananthapuram."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 2.3 (iii); Appendix-I",
+      "page": 27,
+      "summary": "Chandigarh (Punjabi/Hindi), Guwahati (Assamese/Bengali/Khasi/Manipuri/Bodo/Mizo, English for Nagaland and Arunachal), Jammu (Urdu/Hindi/Kashmiri), Kolkata (Bengali/Nepali), Mumbai (Marathi/Konkani), Nagpur (Marathi/Hindi) and Patna (Hindi/Maithili) accept any one of several languages.",
+      "reason": "A `language_requirement` row names one language and every row applies, so either-or language lists cannot be expressed. Khasi and Mizo are not in the vocabulary."
+    },
+    {
+      "clause_ref": "Para 2.3 (i)",
+      "page": 5,
+      "summary": "Knowledge of word processing on a PC.",
+      "reason": "Not a profile field; stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 2.3 (ii)",
+      "page": 5,
+      "summary": "The ex-serviceman matriculation route needs at least 15 years of defence service.",
+      "reason": "`qualification_combination` cannot test service years; stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 8.5 (iv)",
+      "page": 14,
+      "summary": "Ex-servicemen must be released, or due for release, by 01.03.2027 and join by then.",
+      "reason": "Release date is not captured; stated in the ESM explainer."
+    },
+    {
+      "clause_ref": "Para 8.5 (vi)",
+      "page": 14,
+      "summary": "4.5% of vacancies go to disabled ex-servicemen and dependants of servicemen killed in action (EX 1); dependants get no age or education relaxation.",
+      "reason": "Reservation detail; the EX 1/EX 2 counts are in each office's explainer."
+    },
+    {
+      "clause_ref": "Para 8.2 (ii); 8.3",
+      "page": 10,
+      "summary": "OBC (NCL) certificates for FY 2022-25 issued between 01.04.2025 and 08.03.2026; EWS Income & Asset certificate for FY 2024-25.",
+      "reason": "Certificate dates are not captured."
+    },
+    {
+      "clause_ref": "Para 8.4 Note (a)-(d)",
+      "page": 12,
+      "summary": "PwBD reservation needs a permanent disability certificate, or a temporary one that is not 'likely to improve'.",
+      "reason": "Certificate type is not captured."
+    },
+    {
+      "clause_ref": "Para 3.III; 3(x)",
+      "page": 6,
+      "summary": "Language Proficiency Test after the Main examination; medical fitness under Bank rules.",
+      "reason": "Stages, not eligibility."
+    },
+    {
+      "clause_ref": "Para 4 (iii)",
+      "page": 7,
+      "summary": "The examination centre must correspond to the office applied for.",
+      "reason": "An application step."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
