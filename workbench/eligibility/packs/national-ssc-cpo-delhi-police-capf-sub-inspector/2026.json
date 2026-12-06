@@ -344,7 +344,6 @@
             "regions": [
               "UT",
               "HP",
-              "JK",
               "LA",
               "AR",
               "AS",
@@ -368,7 +367,7 @@
             "chest_expansion_cm": 5
           }
         ],
-        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand and Leh & Ladakh as Ladakh. Kashmir Valley candidates also get the hill-area standard, but the rest of Jammu and Kashmir does not, so it is not applied by State; check this yourself. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
       },
       "is_knockout": false,
       "page_start": 18,
@@ -519,7 +518,6 @@
             "regions": [
               "UT",
               "HP",
-              "JK",
               "LA",
               "AR",
               "AS",
@@ -539,7 +537,7 @@
             ]
           }
         ],
-        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand and Leh & Ladakh as Ladakh. Kashmir Valley candidates also get the hill-area standard, but the rest of Jammu and Kashmir does not, so it is not applied by State; check this yourself. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
       },
       "is_knockout": false,
       "page_start": 18,
@@ -675,7 +673,6 @@
             "regions": [
               "UT",
               "HP",
-              "JK",
               "LA",
               "AR",
               "AS",
@@ -718,7 +715,7 @@
             "chest_expansion_cm": 5
           }
         ],
-        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside. Male Gorkha candidates: 157 cm."
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand and Leh & Ladakh as Ladakh. Kashmir Valley candidates also get the hill-area standard, but the rest of Jammu and Kashmir does not, so it is not applied by State; check this yourself. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside. Male Gorkha candidates: 157 cm."
       },
       "is_knockout": false,
       "page_start": 19,
@@ -828,7 +825,6 @@
             "regions": [
               "UT",
               "HP",
-              "JK",
               "LA",
               "AR",
               "AS",
@@ -848,7 +844,7 @@
             ]
           }
         ],
-        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand and Leh & Ladakh as Ladakh. Kashmir Valley candidates also get the hill-area standard, but the rest of Jammu and Kashmir does not, so it is not applied by State; check this yourself. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
       },
       "is_knockout": false,
       "page_start": 19,
@@ -1032,7 +1028,6 @@
             "regions": [
               "UT",
               "HP",
-              "JK",
               "LA",
               "AR",
               "AS",
@@ -1056,7 +1051,7 @@
             "chest_expansion_cm": 5
           }
         ],
-        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand, Kashmir Valley as Jammu and Kashmir, Leh & Ladakh as Ladakh. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
+        "relaxations_text": "Gorkhas, Dogras and Marathas (communities, not States) get the hill-area height; Garhwal and Kumaon are read as Uttarakhand and Leh & Ladakh as Ladakh. Kashmir Valley candidates also get the hill-area standard, but the rest of Jammu and Kashmir does not, so it is not applied by State; check this yourself. The relaxation needs the Annexure-VIII certificate from the district where you ordinarily reside."
       },
       "is_knockout": false,
       "page_start": 20,
