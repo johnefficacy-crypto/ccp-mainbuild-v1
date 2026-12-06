@@ -54,3 +54,26 @@ GOLDEN = {"national-upsc-combined-defence-services-cds/2027": {
     27: g("ima", "conditional", _cadet("2005-06-01", BA, COM, gender=None)),
     28: g("ina", "conditional", _cadet("2005-06-01", ed(GRAD, "B.Tech", "Electrical Engineering"), _xii())),
 }}
+
+BE = ed(GRAD, "B.E.", "Mechanical Engineering", declared="2025-06-30")
+CPL = ["Commercial Pilot Licence"]
+_AFA_EXTRA = [
+    g("afa-engineering", "eligible", _cadet("2005-06-01", BE, COM)),
+    g("afa-engineering", "not_eligible", _cadet("2005-06-01", BA, PM)),
+    g("afa-engineering", "not_eligible", _cadet("2003-12-31", BE, COM)),
+    g("afa-engineering", "not_eligible", _cadet("2005-06-01", BE, COM, marital="married")),
+    g("afa-cpl-25", "eligible", _cadet("2002-01-01", BA, PM, certifications=CPL), cutoff="2002-01-01"),
+    g("afa-cpl-25", "not_eligible", _cadet("2001-12-31", BA, PM, certifications=CPL)),
+    g("afa-cpl-25", "eligible", _cadet("2003-01-01", BA, PM, certifications=CPL, marital="married")),
+    g("afa-cpl-25", "not_eligible", _cadet("2003-01-02", BA, PM, certifications=CPL)),
+    g("afa-cpl-25", "not_eligible", _cadet("2002-06-01", BA, PM, certifications=[])),
+    g("afa-cpl-25", "not_eligible", _cadet("2002-06-01", BA, COM, certifications=CPL)),
+    g("afa-cpl-24", "eligible", _cadet("2003-01-02", BA, PM, certifications=CPL), cutoff="2003-01-02"),
+    g("afa-cpl-24", "eligible", _cadet("2003-12-31", BA, PM, certifications=CPL)),
+    g("afa-cpl-24", "not_eligible", _cadet("2004-01-01", BA, PM, certifications=CPL)),
+    g("afa-cpl-24", "not_eligible", _cadet("2003-06-01", BA, PM, certifications=CPL, marital="married")),
+    g("afa-cpl-24", "not_eligible", _cadet("2003-06-01", BA, PM, certifications=[])),
+]
+_G = GOLDEN["national-upsc-combined-defence-services-cds/2027"]
+for _i, _e in enumerate(_AFA_EXTRA, start=len(_G) + 1):
+    _G[_i] = _e

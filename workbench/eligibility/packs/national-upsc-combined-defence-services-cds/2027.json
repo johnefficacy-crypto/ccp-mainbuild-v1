@@ -41,6 +41,33 @@
       }
     },
     {
+      "stream_key": "afa-engineering",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Air Force Academy, Hyderabad (223 F(P) Course): Bachelor of Engineering route",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "afa-cpl-25",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Air Force Academy, Hyderabad (223 F(P) Course): CPL holders aged 25-26",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "afa-cpl-24",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Air Force Academy, Hyderabad (223 F(P) Course): CPL holders born in 2003, aged 24",
+        "unit": "stream"
+      }
+    },
+    {
       "stream_key": "ota-men",
       "availability": "offered",
       "vacancy_count": 275,
@@ -127,7 +154,7 @@
       "evidence_quote": "(i) For IMA— Age: 19 to 24 years. Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009 only are eligible.",
       "clause_ref": "Para 3(b)(i)",
       "explainer": "For IMA you must be born between 1 January 2004 and 1 January 2009, both days included. There is no category age relaxation.",
-      "worked_example": "Kabir, General, born 1 January 2004, is within the IMA limit; born 31 December 2003 he is not."
+      "worked_example": "Kabir, General, born 1 January 2004, is within the IMA limit; born a day earlier he is not."
     },
     {
       "key": "dob_window_ina",
@@ -148,7 +175,7 @@
       "evidence_quote": "(ii) For Indian Naval Academy— Age: 19 to 24 years. Unmarried male candidates born not earlier than 1st January, 2004 and not later than 1st January, 2009",
       "clause_ref": "Para 3(b)(ii)",
       "explainer": "For the Indian Naval Academy you must be born between 1 January 2004 and 1 January 2009, both days included. There is no category age relaxation.",
-      "worked_example": "Kabir, General, born 1 January 2004, is within the the Indian Naval Academy limit; born 31 December 2003 he is not."
+      "worked_example": "Kabir, General, born 1 January 2004, is within the the Indian Naval Academy limit; born a day earlier he is not."
     },
     {
       "key": "dob_window_afa",
@@ -169,7 +196,70 @@
       "evidence_quote": "Age: 20 to 24 years as on 1st January, 2028 i.e. born not earlier than 1st January, 2004 and not later than 1st January, 2008",
       "clause_ref": "Para 3(b)(iii)",
       "explainer": "For the Air Force Academy you must be born between 1 January 2004 and 1 January 2008, both days included. There is no category age relaxation.",
-      "worked_example": "Kabir, General, born 1 January 2004, is within the the Air Force Academy limit; born 31 December 2003 he is not."
+      "worked_example": "Kabir, General, born 1 January 2004, is within the the Air Force Academy limit; born a day earlier he is not."
+    },
+    {
+      "key": "dob_window_afa-engineering",
+      "layer": "cycle",
+      "stream_key": "afa-engineering",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2004-01-01",
+        "born_on_or_before": "2008-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Age: 20 to 24 years as on 1st January, 2028 i.e. born not earlier than 1st January, 2004 and not later than 1st January, 2008",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "For the Air Force Academy (B.E. route) you must be born between 1 January 2004 and 1 January 2008, both days included. There is no category age relaxation.",
+      "worked_example": "Kabir, General, born 1 January 2004, is within the the Air Force Academy (B.E. route) limit; born a day earlier he is not."
+    },
+    {
+      "key": "dob_window_afa-cpl-25",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-25",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2002-01-01",
+        "born_on_or_before": "2003-01-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "For the Air Force Academy (CPL holders aged 25-26) you must be born between 1 January 2002 and 1 January 2003, both days included. There is no category age relaxation. This route is for holders of a valid, current DGCA Commercial Pilot Licence who are too old for the 20-24 window; younger CPL holders apply under the main Air Force Academy stream.",
+      "worked_example": "Kabir, General, born 1 January 2002, is within the the Air Force Academy (CPL holders aged 25-26) limit; born a day earlier he is not."
+    },
+    {
+      "key": "dob_window_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2003-01-02",
+        "born_on_or_before": "2003-12-31",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "For the Air Force Academy (CPL holders born in 2003) you must be born between 2 January 2003 and 31 December 2003, both days included. There is no category age relaxation. This route is for holders of a valid, current DGCA Commercial Pilot Licence who are too old for the 20-24 window; younger CPL holders apply under the main Air Force Academy stream.",
+      "worked_example": "Kabir, General, born 2 January 2003, is within the the Air Force Academy (CPL holders born in 2003) limit; born a day earlier he is not."
     },
     {
       "key": "dob_window_ota-men",
@@ -190,7 +280,7 @@
       "evidence_quote": "Unmarried male candidate born not earlier than 1st January, 2003 and not later than 1st January, 2009 only are eligible.",
       "clause_ref": "Para 3(b)(iv)",
       "explainer": "For OTA (SSC men) you must be born between 1 January 2003 and 1 January 2009, both days included. There is no category age relaxation.",
-      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC men) limit; born 31 December 2002 he is not."
+      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC men) limit; born a day earlier he is not."
     },
     {
       "key": "dob_window_ota-women",
@@ -211,7 +301,7 @@
       "evidence_quote": "They should have been born not earlier than 1st January, 2003 and not later than 1st January, 2009.",
       "clause_ref": "Para 3(b)(v)",
       "explainer": "For OTA (SSC women) you must be born between 1 January 2003 and 1 January 2009, both days included. There is no category age relaxation.",
-      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC women) limit; born 31 December 2002 he is not."
+      "worked_example": "Kabir, General, born 1 January 2003, is within the OTA (SSC women) limit; born a day earlier he is not."
     },
     {
       "key": "gender_ima",
@@ -280,6 +370,57 @@
       "clause_ref": "Para 3(b)(iv)",
       "explainer": "OTA (SSC men) is open to men only. Women are considered only for the OTA SSC women course.",
       "worked_example": "Riya, General, a woman graduate, cannot apply for OTA (SSC men); she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_afa-engineering",
+      "layer": "cycle",
+      "stream_key": "afa-engineering",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Women candidates are being considered only for Short Service Commission at OTA.",
+      "clause_ref": "Para 1 N.B.(I)(b)(ii)",
+      "explainer": "The Air Force Academy (B.E. route) is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for the Air Force Academy (B.E. route); she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_afa-cpl-25",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-25",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Women candidates are being considered only for Short Service Commission at OTA.",
+      "clause_ref": "Para 1 N.B.(I)(b)(ii)",
+      "explainer": "The Air Force Academy (CPL holders aged 25-26) is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for the Air Force Academy (CPL holders aged 25-26); she can apply for OTA (SSC women)."
+    },
+    {
+      "key": "gender_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Women candidates are being considered only for Short Service Commission at OTA.",
+      "clause_ref": "Para 1 N.B.(I)(b)(ii)",
+      "explainer": "The Air Force Academy (CPL holders born in 2003) is open to men only. Women are considered only for the OTA SSC women course.",
+      "worked_example": "Riya, General, a woman graduate, cannot apply for the Air Force Academy (CPL holders born in 2003); she can apply for OTA (SSC women)."
     },
     {
       "key": "gender_ota-women",
@@ -355,7 +496,7 @@
       "page_end": 9,
       "evidence_quote": "Note: Candidate below 25 years of age must be unmarried. Marriage is not permitted during training.",
       "clause_ref": "Para 3(b)(iii) Note; Para 10",
-      "explainer": "For the Air Force Academy you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried. A Commercial Pilot Licence holder aged 25 or 26 may be married, but gets no married accommodation in training; check this yourself.",
+      "explainer": "For the Air Force Academy you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried. Only Commercial Pilot Licence holders aged 25 or more may be married (see the CPL aged 25-26 stream).",
       "worked_example": "Arjun, General, unmarried, may apply for the Air Force Academy; a widower may not."
     },
     {
@@ -377,6 +518,46 @@
       "clause_ref": "Para 3(b)(iv); Note-2; Para 10",
       "explainer": "For OTA (SSC men) you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried.",
       "worked_example": "Arjun, General, unmarried, may apply for OTA (SSC men); a widower may not."
+    },
+    {
+      "key": "marital_status_afa-engineering",
+      "layer": "cycle",
+      "stream_key": "afa-engineering",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Note: Candidate below 25 years of age must be unmarried. Marriage is not permitted during training.",
+      "clause_ref": "Para 3(b)(iii) Note; Para 10",
+      "explainer": "For the Air Force Academy (B.E. route) you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried. Only Commercial Pilot Licence holders aged 25 or more may be married (see the CPL aged 25-26 stream).",
+      "worked_example": "Arjun, General, unmarried, may apply for the Air Force Academy (B.E. route); a widower may not."
+    },
+    {
+      "key": "marital_status_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Note: Candidate below 25 years of age must be unmarried. Marriage is not permitted during training.",
+      "clause_ref": "Para 3(b)(iii) Note; Para 10",
+      "explainer": "For the Air Force Academy (CPL holders born in 2003) you must be unmarried and must not marry until training is complete. A divorced or widowed man does not count as unmarried. Only Commercial Pilot Licence holders aged 25 or more may be married (see the CPL aged 25-26 stream).",
+      "worked_example": "Arjun, General, unmarried, may apply for the Air Force Academy (CPL holders born in 2003); a widower may not."
     },
     {
       "key": "marital_status_ota-women",
@@ -509,8 +690,117 @@
       "page_end": 10,
       "evidence_quote": "For Air Force Academy—Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering.",
       "clause_ref": "Para 3(c)(iii)",
-      "explainer": "For the Air Force Academy you need a degree with Physics and Mathematics in Class 12, or a Bachelor of Engineering. The engine asks for Class 12 Physics and Mathematics in every case; a B.E. holder without them should check this yourself.",
+      "explainer": "For the Air Force Academy you need a degree with Physics and Mathematics in Class 12, or a Bachelor of Engineering. A B.E. holder without them applies under the B.E. route stream.",
       "worked_example": "Kabir, General, B.A. with Physics and Mathematics in Class 12: he qualifies; with Commerce in Class 12 he does not."
+    },
+    {
+      "key": "qual_afa-engineering",
+      "layer": "cycle",
+      "stream_key": "afa-engineering",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "eng"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For Air Force Academy—Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering.",
+      "clause_ref": "Para 3(c)(iii)",
+      "explainer": "A Bachelor of Engineering qualifies you for the Air Force Academy without the Class 12 Physics and Mathematics condition.",
+      "worked_example": "Farhan, General, B.E. (Mechanical) after a diploma, with no Class 12, qualifies by this route."
+    },
+    {
+      "key": "subjects_afa-cpl-25",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-25",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For Air Force Academy—Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering.",
+      "clause_ref": "Para 3(c)(iii)",
+      "explainer": "You need a degree with Physics and Mathematics in Class 12, or a Bachelor of Engineering. A B.E. holder without Class 12 Physics and Mathematics is not covered by this stream; check this yourself.",
+      "worked_example": "Vikram, General, B.Sc. with Physics and Mathematics in Class 12 and a current CPL, qualifies."
+    },
+    {
+      "key": "certification_cpl_afa-cpl-25",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-25",
+      "scope": "all",
+      "rule_type": "certification",
+      "value_num": null,
+      "value_text": "commercial pilot licence",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "You must hold a valid and current Commercial Pilot Licence issued by the DGCA (India). Add it to your certifications as \"Commercial Pilot Licence\".",
+      "worked_example": "Vikram, General, born 1 March 2002 with a current DGCA CPL, may apply; without the licence he is too old."
+    },
+    {
+      "key": "subjects_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For Air Force Academy—Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering.",
+      "clause_ref": "Para 3(c)(iii)",
+      "explainer": "You need a degree with Physics and Mathematics in Class 12, or a Bachelor of Engineering. A B.E. holder without Class 12 Physics and Mathematics is not covered by this stream; check this yourself.",
+      "worked_example": "Vikram, General, B.Sc. with Physics and Mathematics in Class 12 and a current CPL, qualifies."
+    },
+    {
+      "key": "certification_cpl_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "certification",
+      "value_num": null,
+      "value_text": "commercial pilot licence",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
+      "clause_ref": "Para 3(b)(iii)",
+      "explainer": "You must hold a valid and current Commercial Pilot Licence issued by the DGCA (India). Add it to your certifications as \"Commercial Pilot Licence\".",
+      "worked_example": "Vikram, General, born 1 March 2002 with a current DGCA CPL, may apply; without the licence he is too old."
     },
     {
       "key": "result_awaited_ima",
@@ -618,28 +908,67 @@
       "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for OTA (SSC women) and must send proof by 1 April 2028."
     },
     {
-      "key": "relax_afa_cpl",
+      "key": "result_awaited_afa-engineering",
       "layer": "cycle",
-      "stream_key": "afa",
+      "stream_key": "afa-engineering",
       "scope": "all",
-      "rule_type": "age_relaxation",
+      "rule_type": "result_awaited_policy",
       "value_num": null,
       "value_text": null,
       "value_json": {
-        "kind": "other",
-        "years": 2,
-        "requires_reserved_posts": false,
-        "cumulative_with_category": false,
-        "label": "valid DGCA Commercial Pilot Licence",
-        "method": "standard"
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2027-11-13"
       },
       "is_knockout": true,
-      "page_start": 9,
-      "page_end": 9,
-      "evidence_quote": "candidates holding valid and current Commercial Pilot Licence issued by DGCA (India) is relaxable upto 26 yrs.",
-      "clause_ref": "Para 3(b)(iii)",
-      "explainer": "Holders of a valid, current DGCA Commercial Pilot Licence may be up to 26: born on or after 1 January 2002. The licence is not checked here; check this yourself.",
-      "worked_example": "Vikram, General, born 1 March 2003 and holding a current DGCA CPL, may apply for the Air Force Academy; without the licence he is too old."
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For the Air Force Academy (B.E. route) proof of passing must reach the Service HQ by 13 November 2027, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for the Air Force Academy (B.E. route) and must send proof by 13 November 2027."
+    },
+    {
+      "key": "result_awaited_afa-cpl-25",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-25",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2027-11-13"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For the Air Force Academy (CPL holders aged 25-26) proof of passing must reach the Service HQ by 13 November 2027, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for the Air Force Academy (CPL holders aged 25-26) and must send proof by 13 November 2027."
+    },
+    {
+      "key": "result_awaited_afa-cpl-24",
+      "layer": "cycle",
+      "stream_key": "afa-cpl-24",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2027-11-13"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "For admission to IMA on or before 1st January, 2028, Indian Naval Academy on or before 1st January, 2028 and Air Force Academy on or before 13th November,",
+      "clause_ref": "Para 3(c) (final-year candidates); Note I",
+      "explainer": "Final-year degree students may apply. For the Air Force Academy (CPL holders born in 2003) proof of passing must reach the Service HQ by 13 November 2027, with no extension. Students below the final year cannot apply.",
+      "worked_example": "Sana's classmate Aman, General, in his final B.Sc. year, may apply for the Air Force Academy (CPL holders born in 2003) and must send proof by 13 November 2027."
     }
   ],
   "not_modelled": [
@@ -670,8 +999,8 @@
     {
       "clause_ref": "Para 3(b)(iii) Note",
       "page": 9,
-      "summary": "Air Force Academy: married candidates aged 25 or above may apply (no married accommodation in training).",
-      "reason": "Only CPL holders can be 25 or 26 here, and the licence is not in the profile; the stream's marital rule asks every candidate to be unmarried. Stated in the explainer."
+      "summary": "Air Force Academy: married candidates aged 25 or above get no married accommodation in training.",
+      "reason": "Accommodation is not eligibility. Married candidates of 25 or more are allowed through the `afa-cpl-25` stream, which has no marital rule."
     },
     {
       "clause_ref": "Para 3(b) Note-1",
