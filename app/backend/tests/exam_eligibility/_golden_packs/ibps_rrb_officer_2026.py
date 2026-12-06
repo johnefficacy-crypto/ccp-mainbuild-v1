@@ -113,4 +113,6 @@ GOLDEN[PACK].update({
     102: g("scale-3", "eligible", person("general", "2005-09-01", BCOM60, experience=(_job("lending_credit", "2020-08-01"),))),
     103: g("scale-3", "not_eligible", person("general", "2005-09-02", BCOM60, experience=(_job("lending_credit", "2020-08-01"),))),
     104: g("scale-3", "not_eligible", person("general", "1990-01-01", BCOM60, experience=(_job("lending_credit", "2022-01-01"),))),
+    105: g(B, "conditional", _s1("general", "1990-01-01", pwbd=True, reservations={"pwd_type": "c"})),
+    106: g(B, "eligible", _s1("general", "1990-01-01", pwbd=True, reservations={"pwd_type": "OL"})),
 })
