@@ -1,0 +1,747 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-higher-secondary-level-chsl",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC CHSL 2026",
+    "expected_notification_date": "2026-09-07"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.txt",
+    "title": "SSC Notice: Combined Higher Secondary (10+2) Level Examination, 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "ldc-jsa",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Lower Division Clerk / Junior Secretariat Assistant (other than BRO)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "ldc-bro",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Lower Division Clerk in Border Roads Organisation (male only)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "deo",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Data Entry Operator / DEO Grade 'A' (other than the departments in Para 8.1)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "deo-science-maths",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Data Entry Operator / DEO Grade 'A' in Consumer Affairs, Food & Public Distribution, SSC and Culture",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(d) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka,",
+      "clause_ref": "Para 4.1-4.2",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan and people of Indian origin who migrated from the listed countries, with a Government of India certificate of eligibility. Tibetan refugees are not listed.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "candidates born not before 02-08-1999 and not later than 01 -08-2008 are eligible to apply.",
+      "clause_ref": "Para 5.1",
+      "explainer": "You must be 18 to 27 on 1 August 2026: born from 2 August 1999 to 1 August 2008, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 1999, is eligible; born 1 August 1999 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A SC candidate born 2 August 1994 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A ST candidate born 2 August 1994 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit.",
+      "worked_example": "A OBC candidate born 2 August 1996 is within the limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (13 for OBC, 15 for SC/ST): 10 years in all for General PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A General PwBD candidate born 2 August 1989 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (13 for OBC, 15 for SC/ST): 10 years in all for EWS PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A EWS PwBD candidate born 2 August 1989 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (13 for OBC, 15 for SC/ST): 13 years in all for OBC PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A OBC PwBD candidate born 2 August 1986 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (13 for OBC, 15 for SC/ST): 15 years in all for SC PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A SC PwBD candidate born 2 August 1984 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (13 for OBC, 15 for SC/ST): 15 years in all for ST PwBD candidates. The disability must be one the post is identified as suitable for.",
+      "worked_example": "A ST PwBD candidate born 2 August 1984 is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 03 years after deduction of the military service rendered from the actual age as on 01.08.2026",
+      "clause_ref": "Para 5.2, code 06",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 33, who served 9 years: 33 minus 9 is 24, within 27 + 3, so he is within the limit."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Defence Personnel disabled in operation during hostilities with any foreign country or",
+      "clause_ref": "Para 5.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations during hostilities or in a disturbed area, and released as a consequence, get 3 years (8 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 August 1996, may apply."
+    },
+    {
+      "key": "relax_central_govt",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Central Government Civilian Employees: Who have rendered not less than 3 years",
+      "clause_ref": "Para 5.2, codes 10-11",
+      "explainer": "Central Government civilian employees with at least 3 years' regular and continuous service by 7 October 2026 may be up to 40 (45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Ramesh, OBC, an MTS in a ministry for 5 years, aged 38, may apply."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Widows/ Divorced Women/ Women judicially separated and who are not remarried.",
+      "clause_ref": "Para 5.2, codes 12-13",
+      "explainer": "Widows, divorced women and women judicially separated who have not remarried may be up to 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 August 1992, may apply."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "12th",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "Candidates must have passed 12th Standard or equivalent examination from a recognized Board or University.",
+      "clause_ref": "Para 8.1-8.2",
+      "explainer": "You must have passed Class 12 (or equivalent) from a recognised board or university.",
+      "worked_example": "Pooja, SC, who passed Class 12 in 2025, meets the qualification."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-10-07"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "8. Essential Educational Qualifications (As on 07-10-2026):",
+      "clause_ref": "Para 8",
+      "explainer": "You must hold the qualification on 7 October 2026, the closing date.",
+      "worked_example": "Farhan's Class 12 result was declared in May 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2026-10-07"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "8.3 The candidates who have appeared in their 12th Standard or equivalent examination can also apply, however they must possess Essential q ualification on or before the cut - off date",
+      "clause_ref": "Para 8.3, 8.6",
+      "explainer": "You may apply while awaiting your Class 12 result, but it must be declared by 7 October 2026. Mere processing of the result by then is not enough.",
+      "worked_example": "Nisha's Class 12 result is declared on 15 October 2026: she cannot apply."
+    },
+    {
+      "key": "subject_requirement_deo-science-maths",
+      "layer": "cycle",
+      "stream_key": "deo-science-maths",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "12th Standard pass in Science stream with Mathematics as a subject from a recognized Board or equivalent.",
+      "clause_ref": "Para 8.1",
+      "explainer": "For DEO posts in the Ministry of Consumer Affairs, Food & Public Distribution, the Staff Selection Commission and the Ministry of Culture you need Class 12 in the Science stream with Mathematics. The Science stream itself is not checked here; check this yourself.",
+      "worked_example": "Arjun, General, Class 12 Science with Physics, Chemistry and Mathematics, meets the condition."
+    },
+    {
+      "key": "gender_ldc-bro",
+      "layer": "cycle",
+      "stream_key": "ldc-bro",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "4.4 Only male candidates are eligible for the vacancy(ies ), if any reported, in the Border Roads Organization (BRO).",
+      "clause_ref": "Para 4.4",
+      "explainer": "Only men may be allotted LDC posts in the Border Roads Organisation.",
+      "worked_example": "Anjali, female, cannot be allotted an LDC post in BRO; she may opt for other LDC/JSA posts."
+    },
+    {
+      "key": "physical_ldc-bro",
+      "layer": "cycle",
+      "stream_key": "ldc-bro",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "regions": [
+              "JK",
+              "HP",
+              "UT",
+              "PB"
+            ],
+            "min_height_cm": 158,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "SK",
+              "NL",
+              "AR",
+              "MN",
+              "TR",
+              "MZ",
+              "ML",
+              "AS",
+              "WB",
+              "AN"
+            ],
+            "min_height_cm": 152,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "PB",
+              "HR",
+              "CH",
+              "DL",
+              "RJ",
+              "UP"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "UP",
+              "BR",
+              "WB",
+              "OD",
+              "JH"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "GJ",
+              "MH",
+              "MP",
+              "DH",
+              "CT"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AP",
+              "KA",
+              "TN",
+              "TG"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          }
+        ],
+        "relaxations_text": "Punjab hills, western UP, eastern UP and the West Bengal hills (Darjeeling, Kalimpong) sit in different regions; where a State is split the most lenient row is shown. Gorkhas (Indian domicile): 152 cm, 75 cm chest, 47.5 kg. Sons of serving/ex-GREF personnel and DD cases: 2 cm height, 1 cm chest, 2 kg less. Kerala, Goa and other States not listed have no published row."
+      },
+      "is_knockout": false,
+      "page_start": 83,
+      "page_end": 83,
+      "evidence_quote": "Schedule-II REGION-WISE PHYSICAL STANDARDS OF PERSONNEL S. No. Region",
+      "clause_ref": "Annexure-XVI, Schedule-II",
+      "explainer": "BRO measures height, chest and weight by region at the Physical Standard Test: 158 cm in the Western Himalaya, 152 cm in the Eastern Himalaya and the North-East, 162.5 cm in the western plains, 157 cm elsewhere listed; chest 75–76 cm with 5 cm expansion; weight 47.5–50 kg. There is also a one-mile run in 10 minutes and the GREF medical standard. Checked later at the PST.",
+      "worked_example": "Rahul, from Rajasthan, 160 cm, is below the 162.5 cm western-plains standard."
+    },
+    {
+      "key": "pwbd_suitability_deo",
+      "layer": "cycle",
+      "stream_key": "deo",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "S, ST, W, MF, RW, SE, H a) LV b) D, HH c) OA, BA, OL, BL, OAL, CP",
+      "clause_ref": "Para 3.3, table row 1",
+      "explainer": "DEO posts are identified for low vision (not blindness), deaf and hard of hearing, locomotor disabilities, autism (mild), intellectual disability, specific learning disability, mental illness and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation for DEO."
+    },
+    {
+      "key": "pwbd_suitability_deo-science-maths",
+      "layer": "cycle",
+      "stream_key": "deo-science-maths",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "S, ST, W, MF, RW, SE, H a) LV b) D, HH c) OA, BA, OL, BL, OAL, CP",
+      "clause_ref": "Para 3.3, table row 1",
+      "explainer": "DEO posts are identified for low vision (not blindness), deaf and hard of hearing, locomotor disabilities, autism (mild), intellectual disability, specific learning disability, mental illness and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation for DEO."
+    },
+    {
+      "key": "pwbd_suitability_ldc-jsa",
+      "layer": "cycle",
+      "stream_key": "ldc-jsa",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Junior Secretariat Assistant (JSA) S, ST, W, BN, RW, SE, H, C, MF a) B, LV b) D, HH",
+      "clause_ref": "Para 3.3, table row 2",
+      "explainer": "LDC/JSA posts are identified for every benchmark-disability group: blindness and low vision, deaf and hard of hearing, locomotor disabilities, autism (mild or moderate), intellectual disability, specific learning disability, mental illness and multiple disabilities.",
+      "worked_example": "Imran, General PwBD who is blind, gets the PwBD relaxation for LDC/JSA."
+    },
+    {
+      "key": "pwbd_suitability_ldc-bro",
+      "layer": "cycle",
+      "stream_key": "ldc-bro",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Junior Secretariat Assistant (JSA) S, ST, W, BN, RW, SE, H, C, MF a) B, LV b) D, HH",
+      "clause_ref": "Para 3.3, table row 2",
+      "explainer": "The notice lists LDC suitability for all benchmark disabilities, but BRO LDCs must also meet the GREF physical and medical standards (Annexure-XVI); check this yourself.",
+      "worked_example": "A PwBD candidate who prefers BRO must still pass the BRO physical standards."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 2.1",
+      "page": 2,
+      "summary": "Approx. 2536 tentative vacancies; post-wise and category-wise figures will be published later.",
+      "reason": "No per-stream breakdown in the notice, so streams carry no vacancy count and no reserved_posts."
+    },
+    {
+      "clause_ref": "Para 5.9 (matriculate ESM)",
+      "page": 5,
+      "summary": "A matriculate ex-serviceman with 15 years' service is eligible against ESM posts.",
+      "reason": "Service length is not a profile field; such candidates read against the Class 12 rule."
+    },
+    {
+      "clause_ref": "Para 5.4, 5.6-5.8, 5.10",
+      "page": 5,
+      "summary": "ESM status, re-employment, release within one year of the closing date (07.10.2026); dependants get no relaxation.",
+      "reason": "Release and re-employment dates are not captured; the ESM relaxation uses service deduction (conditional)."
+    },
+    {
+      "clause_ref": "Para 8.1 (Science stream)",
+      "page": 10,
+      "summary": "DEO posts in the three named departments need Class 12 in the Science stream with Mathematics.",
+      "reason": "subject_requirement checks Mathematics; 'Science stream' is not a subject and is stated in the explainer."
+    },
+    {
+      "clause_ref": "Annexure-XVI, Schedule-I and III (BRO)",
+      "page": 82,
+      "summary": "BRO LDCs must run one mile in 10 minutes at GREF Centre Pune and meet the GREF medical standard (tattoos, vision, etc.).",
+      "reason": "Test results are not profile data; stated in the physical-standard explainer."
+    },
+    {
+      "clause_ref": "Para 13 (skill test)",
+      "page": 20,
+      "summary": "DEO skill test (15,000 key depressions/hour for the Para 8.1 departments, 8,000 elsewhere) and LDC/JSA typing test (35 wpm English / 30 wpm Hindi).",
+      "reason": "Qualifying tests after Tier-I, not eligibility."
+    },
+    {
+      "clause_ref": "Para 6",
+      "page": 6,
+      "summary": "Certificate formats; OBC non-creamy layer and EWS certificates as on the closing date.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 23 (disqualifications)",
+      "page": 32,
+      "summary": "A person who has married someone with a living spouse, or who has a living spouse and marries again, is not eligible unless exempted.",
+      "reason": "Marriage history of this kind is not a profile field."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
