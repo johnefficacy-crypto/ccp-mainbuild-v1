@@ -588,10 +588,6 @@
           {
             "rule_type": "education_min_level",
             "value_text": "graduation"
-          },
-          {
-            "rule_type": "education_min_level",
-            "value_text": "10th"
           }
         ]
       },
@@ -600,8 +596,8 @@
       "page_end": 5,
       "evidence_quote": "should either be a graduate from a recognized University or should have passed the matriculation or its equivalent examination of the Armed Forces and rendered at least 15 years of defence service.",
       "clause_ref": "Para 2.3 (ii)",
-      "explainer": "Ex-servicemen (not their dependants) need either a degree from a recognised university, with no minimum percentage, or matriculation (or the Armed Forces equivalent) with at least 15 years of defence service. The 15 years are not checked here; check this yourself.",
-      "worked_example": "Havildar Singh (retd.), General, Class 10 pass with 17 years' service, meets the qualification."
+      "explainer": "Ex-servicemen (not their dependants) need a degree from a recognised university, with no minimum percentage. The notice also accepts matriculation (or the Armed Forces equivalent) with at least 15 years of defence service, but years of service cannot be checked here, so that route reads not eligible; if you have both, check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, B.A. with 42%, meets the qualification."
     },
     {
       "key": "qualification_as_on",
@@ -2266,8 +2262,8 @@
     {
       "clause_ref": "Para 2.3 (ii)",
       "page": 5,
-      "summary": "The ex-serviceman matriculation route needs at least 15 years of defence service.",
-      "reason": "`qualification_combination` cannot test service years; stated in the explainer."
+      "summary": "Ex-servicemen may also qualify with matriculation (or the Armed Forces equivalent) and at least 15 years of defence service.",
+      "reason": "A `qualification_combination` clause cannot test years of service (`experience_min_years` is not allowed inside one), so the route is left out and fails closed; stated in the explainer."
     },
     {
       "clause_ref": "Para 8.5 (iv)",

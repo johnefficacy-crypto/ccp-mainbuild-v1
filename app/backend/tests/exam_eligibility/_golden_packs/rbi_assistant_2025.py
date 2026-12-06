@@ -76,3 +76,7 @@ for _o in OFFICES:
     _PER_OFFICE.append(g(_o, "eligible", p("general", "2002-01-01", languages=_l)))
     _PER_OFFICE.append(g(_o, "not_eligible", p("general", "1997-01-01", languages=_l)))
 GOLDEN = {PACK: dict(enumerate(_BASE + _PER_OFFICE, start=1))}
+GOLDEN[PACK][67] = g(MU, "not_eligible", p("general", "2000-01-01", ed("10th", "Class 10", declared="2005-03-30"), esm=True,
+                                           reservations={"esm_service_years": 17, "esm_release_mode": "completed_term"}))
+GOLDEN[PACK][68] = g(MU, "eligible", p("general", "2000-01-01", ed(GRAD, "B.A.", "History", pct=42, declared="2024-06-30"), esm=True,
+                                       reservations={"esm_service_years": 17, "esm_release_mode": "completed_term"}))
