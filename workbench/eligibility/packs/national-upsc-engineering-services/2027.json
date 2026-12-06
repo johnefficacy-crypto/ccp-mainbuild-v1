@@ -1,0 +1,685 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-engineering-services",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC ESE 2027",
+    "expected_notification_date": "2026-09-16"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-upsc-engineering-services/2027.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-engineering-services/2027.txt",
+    "title": "UPSC Examination Notice No. 02/2027-Engg.: Engineering Services (Preliminary) Examination, 2027",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Category I: Civil Engineering",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "mechanical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Category II: Mechanical Engineering",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Category III: Electrical Engineering",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "electronics-telecom",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Category IV: Electronics & Telecommunication Engineering",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "(d) a Tibetan refugee who came over to India before the 1st January, 1962 with the intention of",
+      "clause_ref": "Para 3(I)",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962 and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1997-01-02",
+        "born_on_or_before": "2006-01-01",
+        "age_as_on": "2027-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "he/she must have been born not earlier than 2nd January, 1997 and not later than 1st January, 2006",
+      "clause_ref": "Para 3(II)(a)",
+      "explainer": "You must be at least 21 and under 30 on 1 January 2027: born from 2 January 1997 to 1 January 2006, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 January 1997, is eligible; born 1 January 1997 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to maximum of five years if a candidate belongs to Scheduled Caste or Scheduled Tribe.",
+      "clause_ref": "Para 3(II)(c)(i)",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Ravi, SC, born 2 January 1992, is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to maximum of five years if a candidate belongs to Scheduled Caste or Scheduled Tribe.",
+      "clause_ref": "Para 3(II)(c)(i)",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Sunita, ST, born 2 January 1992, is within the limit."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation",
+      "clause_ref": "Para 3(II)(c)(ii)",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit.",
+      "worked_example": "Arif, OBC, born 2 January 1994, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to a maximum of 10 years in the case of candidates belonging to Person with Benchmark Disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note I (page 12)",
+      "explainer": "PwBD candidates (low vision, deaf and hard of hearing, locomotor disability, specific learning disability, mental illness) get 10 years, cumulative with the category relaxation: 10 years in all for General PwBD candidates.",
+      "worked_example": "A General PwBD candidate born 2 January 1987 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to a maximum of 10 years in the case of candidates belonging to Person with Benchmark Disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note I (page 12)",
+      "explainer": "PwBD candidates (low vision, deaf and hard of hearing, locomotor disability, specific learning disability, mental illness) get 10 years, cumulative with the category relaxation: 10 years in all for EWS PwBD candidates.",
+      "worked_example": "A EWS PwBD candidate born 2 January 1987 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to a maximum of 10 years in the case of candidates belonging to Person with Benchmark Disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note I (page 12)",
+      "explainer": "PwBD candidates (low vision, deaf and hard of hearing, locomotor disability, specific learning disability, mental illness) get 10 years, cumulative with the category relaxation: 13 years in all for OBC PwBD candidates.",
+      "worked_example": "A OBC PwBD candidate born 2 January 1984 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to a maximum of 10 years in the case of candidates belonging to Person with Benchmark Disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note I (page 12)",
+      "explainer": "PwBD candidates (low vision, deaf and hard of hearing, locomotor disability, specific learning disability, mental illness) get 10 years, cumulative with the category relaxation: 15 years in all for SC PwBD candidates.",
+      "worked_example": "A SC PwBD candidate born 2 January 1982 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to a maximum of 10 years in the case of candidates belonging to Person with Benchmark Disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note I (page 12)",
+      "explainer": "PwBD candidates (low vision, deaf and hard of hearing, locomotor disability, specific learning disability, mental illness) get 10 years, cumulative with the category relaxation: 15 years in all for ST PwBD candidates.",
+      "worked_example": "A ST PwBD candidate born 2 January 1982 is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "who have rendered at least five years Military Service as on 1st January, 2027 and have been released",
+      "clause_ref": "Para 3(II)(c)(iv)-(v); Note I, III",
+      "explainer": "Ex-servicemen, including commissioned officers and ECOs/SSCOs, with at least five years' military service by 1 January 2027 get 5 years if released on completing the assignment (or due within a year), on a disability attributable to service, or on invalidment. ECOs/SSCOs on an extended assignment with a Ministry of Defence certificate also qualify; check this yourself.",
+      "worked_example": "Captain Rao (retd.), General, an SSCO released after 6 years on completing his assignment, born 2 January 1992, is within the limit."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Defence Services personnel disabled in operations and released as a consequence",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Up to maximum of three years, in the case of Defence Services personnel, disabled in operations",
+      "clause_ref": "Para 3(II)(c)(iii)",
+      "explainer": "Defence Services personnel disabled in operations during hostilities or in a disturbed area, and released as a consequence, get 3 years. This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 January 1994, may apply."
+    },
+    {
+      "key": "relax_govt_servant",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Government servants of the listed departments applying for their own department's services (up to 35)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "The upper age -limit of 30 years will be relaxable upto 35 years in the case of Government servants",
+      "clause_ref": "Para 3(II)(b)",
+      "explainer": "Permanent employees, or temporary employees with 3 years' regular service on 1 January 2027, of the departments listed in Para 3(II)(b) may be up to 35 for that department's services only. This is not checked here; check this yourself.",
+      "worked_example": "Suresh, General, a CPWD Junior Engineer with 4 years' service, aged 34, may apply for C.E.S. Group 'A'."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "b",
+          "c",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "up to a maximum of 10 years in the case of candidates belonging to person with benchmark disability viz. low vision, deaf and hard of hearing, locomotor disability",
+      "clause_ref": "Para 3(II)(c)(vi); Note IV; Annexure-I",
+      "explainer": "The examination is open under PwBD for low vision, deaf and hard of hearing, locomotor disabilities, specific learning disability and mental illness. Blind candidates are advised not to apply, as no vacancy is identified for them. Each service has its own list in Annexure-I; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "before_phase_3"
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "A candidate who has appeared at an examination the passing of which would render him educationally qualified for this examination, but has not been informed of the result, may apply",
+      "clause_ref": "Para 3(III) Note 2",
+      "explainer": "Final-year students may apply. If you qualify for the Personality Test, you must upload proof of passing within the 10-day window after the Main result.",
+      "worked_example": "Nisha, in the final year of B.Tech (Civil), may apply and must show her degree before the interview."
+    },
+    {
+      "key": "qualification_civil",
+      "layer": "cycle",
+      "stream_key": "civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "AMIE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Graduate Membership of IETE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Associate Membership of the Aeronautical Society of India"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "(a) obtained a degree in Engineering from a University incorporated by an Act of the Central or State Legislature in India",
+      "clause_ref": "Para 3(III)",
+      "explainer": "You need a degree in engineering from a recognised university, or Sections A and B of the Institution of Engineers (India) (AMIE), or Graduate Membership of IETE, or Associate Membership of the Aeronautical Society of India, or a recognised foreign engineering degree. IETE and Aeronautical Society qualifications taken after 31.05.2013 are not admissible, and IE(I) admissions after that date await a Government decision; check this yourself. The notice does not tie your degree branch to the category you choose.",
+      "worked_example": "Kunal, OBC, B.Tech in Mechanical Engineering, may apply under Category I: Civil Engineering."
+    },
+    {
+      "key": "qualification_mechanical",
+      "layer": "cycle",
+      "stream_key": "mechanical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "AMIE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Graduate Membership of IETE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Associate Membership of the Aeronautical Society of India"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "(a) obtained a degree in Engineering from a University incorporated by an Act of the Central or State Legislature in India",
+      "clause_ref": "Para 3(III)",
+      "explainer": "You need a degree in engineering from a recognised university, or Sections A and B of the Institution of Engineers (India) (AMIE), or Graduate Membership of IETE, or Associate Membership of the Aeronautical Society of India, or a recognised foreign engineering degree. IETE and Aeronautical Society qualifications taken after 31.05.2013 are not admissible, and IE(I) admissions after that date await a Government decision; check this yourself. The notice does not tie your degree branch to the category you choose.",
+      "worked_example": "Kunal, OBC, B.Tech in Mechanical Engineering, may apply under Category II: Mechanical Engineering."
+    },
+    {
+      "key": "qualification_electrical",
+      "layer": "cycle",
+      "stream_key": "electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "AMIE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Graduate Membership of IETE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Associate Membership of the Aeronautical Society of India"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "(a) obtained a degree in Engineering from a University incorporated by an Act of the Central or State Legislature in India",
+      "clause_ref": "Para 3(III)",
+      "explainer": "You need a degree in engineering from a recognised university, or Sections A and B of the Institution of Engineers (India) (AMIE), or Graduate Membership of IETE, or Associate Membership of the Aeronautical Society of India, or a recognised foreign engineering degree. IETE and Aeronautical Society qualifications taken after 31.05.2013 are not admissible, and IE(I) admissions after that date await a Government decision; check this yourself. The notice does not tie your degree branch to the category you choose.",
+      "worked_example": "Kunal, OBC, B.Tech in Mechanical Engineering, may apply under Category III: Electrical Engineering."
+    },
+    {
+      "key": "qualification_electronics-telecom",
+      "layer": "cycle",
+      "stream_key": "electronics-telecom",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "AMIE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Graduate Membership of IETE"
+          },
+          {
+            "rule_type": "certification",
+            "value_text": "Associate Membership of the Aeronautical Society of India"
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "wireless communication electronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "radio physics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "radio engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "radio communication"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "telecommunication"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "(a) obtained a degree in Engineering from a University incorporated by an Act of the Central or State Legislature in India",
+      "clause_ref": "Para 3(III)",
+      "explainer": "You need a degree in engineering from a recognised university, or Sections A and B of the Institution of Engineers (India) (AMIE), or Graduate Membership of IETE, or Associate Membership of the Aeronautical Society of India, or a recognised foreign engineering degree. IETE and Aeronautical Society qualifications taken after 31.05.2013 are not admissible, and IE(I) admissions after that date await a Government decision; check this yourself. The notice does not tie your degree branch to the category you choose. For Category IV, an M.Sc. with Wireless Communication Electronics, Radio Physics or Radio Engineering also qualifies, as does (for the Indian Radio Regulatory Service only) an M.Sc. with Physics and Radio Communication, Electronics or Telecommunication. This route covers only the Indian Naval Armament Service (Electronics) and the Indian Radio Regulatory Service; check this yourself.",
+      "worked_example": "Kunal, OBC, B.Tech in Mechanical Engineering, may apply under Category IV: Electronics & Telecommunication Engineering."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 2 (vacancies)",
+      "page": 6,
+      "summary": "About 480 vacancies in all, 19 for PwBD; no split by category.",
+      "reason": "No per-stream count, so streams carry no vacancy_count and no reserved_posts."
+    },
+    {
+      "clause_ref": "Para 3(III)(c), (f)",
+      "page": 15,
+      "summary": "A recognised foreign engineering degree/diploma, or Graduate Membership of the IERE London (after November 1959).",
+      "reason": "Foreign recognition is case by case; IERE is historic. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(III) Note 1",
+      "page": 15,
+      "summary": "IETE and Aeronautical Society qualifications taken after 31.05.2013 are not admissible; IE(I) admissions after that date await a Government decision.",
+      "reason": "Admission dates of these memberships are not captured. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(III) Notes 3-4",
+      "page": 16,
+      "summary": "The Commission may admit candidates with other or unrecognised foreign qualifications at its discretion.",
+      "reason": "Discretionary."
+    },
+    {
+      "clause_ref": "Para 3(IV)-(V)",
+      "page": 16,
+      "summary": "Medical examination and physical standards per Appendix-II of the Rules (Gazette, 16.09.2026).",
+      "reason": "The standards are not printed in the notice."
+    },
+    {
+      "clause_ref": "Para 3(II) Notes; EWS/OBC certificates",
+      "page": 13,
+      "summary": "OBC (NCL) and EWS certificates must be issued between 01.04.2026 and 06.10.2026.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 3(II)(b) N.B.",
+      "page": 13,
+      "summary": "Departmental age concession lapses if the candidate resigns or is terminated after applying.",
+      "reason": "Employment events are not captured."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
