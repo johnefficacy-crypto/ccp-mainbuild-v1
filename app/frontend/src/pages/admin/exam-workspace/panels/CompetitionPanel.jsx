@@ -40,17 +40,52 @@ const emptyCutoffRow = () => ({ marks: "", max_marks: "" });
 const emptyCutoffMap = () =>
   Object.fromEntries(CATEGORIES.map((c) => [c.code, emptyCutoffRow()]));
 const emptyVacancyMap = () => Object.fromEntries(CATEGORIES.map((c) => [c.code, ""]));
+// EI-VC-5 (VC-D29 / VC-D30): status keys a cycle-level row carries in metadata.
+const VACANCY_BASES = [
+  { value: "final", label: "Final (result)" },
+  { value: "advertised", label: "Advertised (notification)" },
+];
+export const CUTOFFS_NOTE_MAX = 300;
+
 const emptyForm = () => ({
   exam_phase_id: "",
   stream_id: "",
   score_basis: "raw",
   vacancies: "",
+  vacancy_basis: "final",
   vacancy_by_category: emptyVacancyMap(),
   cutoff_by_category: emptyCutoffMap(),
+  cutoffs_not_published: false,
+  cutoffs_status_note: "",
+  cutoffs_not_published_phases: [],
   difficulty_level: "stable",
   difficulty_basis: "",
   source_url: "",
 });
+
+// The metadata status keys for a cycle-level row (absent keys are not sent).
+// vacancy_basis only accompanies a vacancy figure; the note is required with
+// cutoffs_status; no phase ticked = the whole cycle.
+export function statusMetadata(form, hasVacancy) {
+  const meta = {};
+  if (hasVacancy) meta.vacancy_basis = form.vacancy_basis;
+  if (form.cutoffs_not_published) {
+    meta.cutoffs_status = "not_published";
+    meta.cutoffs_status_note = form.cutoffs_status_note.trim();
+    if (form.cutoffs_not_published_phases.length) {
+      meta.cutoffs_not_published_phases = [...form.cutoffs_not_published_phases];
+    }
+  }
+  return meta;
+}
+
+function distinctPhaseSlugs(phases) {
+  const seen = new Map();
+  (phases || []).forEach((p) => {
+    if (p?.phase_slug && !seen.has(p.phase_slug)) seen.set(p.phase_slug, p.phase_name || p.phase_slug);
+  });
+  return Array.from(seen, ([slug, name]) => ({ slug, name }));
+}
 
 // Lifecycle actions matching the DB transition matrix (migration 216):
 // draft -> pending_review -> reviewed -> locked, with locked -> reviewed
@@ -328,6 +363,10 @@ export default function CompetitionPanel() {
   }
 
   async function saveMetric() {
+    if (!form.exam_phase_id && form.cutoffs_not_published && !form.cutoffs_status_note.trim()) {
+      setError("Say where the cutoffs were searched: the note is required when cutoffs were not published.");
+      return;
+    }
     setSavingNew(true);
     setError("");
     try {
@@ -373,7 +412,13 @@ export default function CompetitionPanel() {
         if (Object.keys(vacancy_by_category).length) payload.vacancy_by_category = vacancy_by_category;
       }
       const sourceUrl = form.source_url.trim();
-      if (sourceUrl) payload.metadata = { source_url: sourceUrl };
+      const metadata = {
+        ...(sourceUrl ? { source_url: sourceUrl } : {}),
+        ...(form.exam_phase_id
+          ? {}
+          : statusMetadata(form, payload.vacancy_total != null || !!payload.vacancy_by_category)),
+      };
+      if (Object.keys(metadata).length) payload.metadata = metadata;
       await api.post(`${CMS_BASE}/exam-competition-metrics`, {
         reason: "Add competition metric via workspace panel",
         payload,
@@ -518,6 +563,20 @@ export default function CompetitionPanel() {
                   onChange={(e) => setForm((f) => ({ ...f, vacancies: e.target.value }))}
                 />
               </div>
+              <div className="field">
+                <label className="field-lbl" htmlFor="competition-vacancy-basis">Vacancy figure</label>
+                <select
+                  id="competition-vacancy-basis"
+                  className="input"
+                  data-testid="competition-vacancy-basis-select"
+                  value={form.vacancy_basis}
+                  onChange={(e) => setForm((f) => ({ ...f, vacancy_basis: e.target.value }))}
+                >
+                  {VACANCY_BASES.map((b) => (
+                    <option key={b.value} value={b.value}>{b.label}</option>
+                  ))}
+                </select>
+              </div>
               <div className="field" style={{ gridColumn: "span 2" }}>
                 <div className="field-lbl">Applicants</div>
                 <div className="text-[11px] text-clay-500" data-testid="applicant-count-deprecated-note">
@@ -543,6 +602,61 @@ export default function CompetitionPanel() {
                     </div>
                   ))}
                 </div>
+              </div>
+              <div className="field" style={{ gridColumn: "span 3" }} data-testid="competition-cutoffs-status">
+                <label className="row" style={{ gap: 6, alignItems: "center" }}>
+                  <input
+                    type="checkbox"
+                    data-testid="competition-cutoffs-not-published"
+                    checked={form.cutoffs_not_published}
+                    onChange={(e) => setForm((f) => ({ ...f, cutoffs_not_published: e.target.checked }))}
+                  />
+                  <span className="field-lbl" style={{ margin: 0 }}>
+                    Cutoffs not published by the conducting body for this cycle
+                  </span>
+                </label>
+                {form.cutoffs_not_published && (
+                  <>
+                    <label className="field-lbl" htmlFor="competition-cutoffs-note" style={{ marginTop: 6 }}>
+                      Where it was searched (required, {CUTOFFS_NOTE_MAX} characters max)
+                    </label>
+                    <textarea
+                      id="competition-cutoffs-note"
+                      className="input"
+                      data-testid="competition-cutoffs-note"
+                      maxLength={CUTOFFS_NOTE_MAX}
+                      rows={2}
+                      placeholder="e.g. Checked the results page and notices archive on 2026-12-01; no cutoff notice."
+                      value={form.cutoffs_status_note}
+                      onChange={(e) => setForm((f) => ({ ...f, cutoffs_status_note: e.target.value }))}
+                    />
+                    {distinctPhaseSlugs(phases).length > 0 && (
+                      <div style={{ marginTop: 6 }}>
+                        <div className="field-lbl">Only these phases (leave all unticked for the whole cycle)</div>
+                        <div className="row" style={{ gap: 10, flexWrap: "wrap" }}>
+                          {distinctPhaseSlugs(phases).map((p) => (
+                            <label key={p.slug} className="row" style={{ gap: 4, alignItems: "center" }}>
+                              <input
+                                type="checkbox"
+                                data-testid={`competition-cutoffs-phase-${p.slug}`}
+                                checked={form.cutoffs_not_published_phases.includes(p.slug)}
+                                onChange={(e) =>
+                                  setForm((f) => ({
+                                    ...f,
+                                    cutoffs_not_published_phases: e.target.checked
+                                      ? [...f.cutoffs_not_published_phases, p.slug]
+                                      : f.cutoffs_not_published_phases.filter((s) => s !== p.slug),
+                                  }))
+                                }
+                              />
+                              <span>{p.name}</span>
+                            </label>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </>
+                )}
               </div>
             </div>
           )}

@@ -210,6 +210,87 @@ function inStream(point, stream) {
   return value === stream;
 }
 
+// ── Advertised vacancies (EI-VC-5, VC-D29) ───────────────────────────────────
+// A vacancy point whose basis is "advertised" is the notification's figure: the
+// final figure was not published. It is its own series so it gets its own
+// style and legend entry; a year has one bar either way.
+export const ADVERTISED_LABEL = "Advertised (notification)";
+export const ADVERTISED_TOOLTIP = "Advertised — final figure not published";
+const VACANCY_COLOR = "#A68057";
+
+export function vacancyBars(points) {
+  return (points || []).map((p) =>
+    p.vacancy_basis === "advertised"
+      ? { year: p.year, advertised: p.count }
+      : { year: p.year, vacancies: p.count }
+  );
+}
+
+export function VacancyTooltip({ active, payload, label }) {
+  const item = active ? (payload || []).find((p) => p && p.value != null) : null;
+  if (!item) return null;
+  return (
+    <div
+      className="rounded-lg border border-border bg-background px-2.5 py-1.5 text-xs shadow-sm"
+      data-testid="vacancy-tooltip"
+    >
+      <div className="font-semibold">{label}</div>
+      <div>{Number(item.value).toLocaleString("en-IN")} vacancies</div>
+      {item.dataKey === "advertised" ? (
+        <div className="text-muted-foreground">{ADVERTISED_TOOLTIP}</div>
+      ) : null}
+    </div>
+  );
+}
+
+// ── Cutoffs not published (EI-VC-5, VC-D30) ─────────────────────────────────
+// A cycle-level competition_series entry may say the conducting body published
+// no cutoff for the cycle (phases empty) or for some of its phases. Such a year
+// is explained in words, never drawn as a zero or left as a silent gap.
+export function cutoffNotices(competitionSeries, stream) {
+  const out = [];
+  (competitionSeries || []).forEach((e) => {
+    const status = e?.cutoffs_status;
+    if (!status || status.status !== "not_published") return;
+    if (e.cycle_year == null || e.phase_slug != null) return;
+    const streamKey = e.stream_key == null ? null : String(e.stream_key);
+    // An exam-wide notice holds for every stream; a stream's only for that stream.
+    if (stream != null && streamKey != null && streamKey !== stream) return;
+    out.push({
+      key: `${e.cycle_id || e.cycle_year}--${streamKey || ""}`,
+      year: e.cycle_year,
+      streamKey,
+      phases: (status.phases || []).filter((p) => p && p.phase_slug),
+      body: status.conducting_body || null,
+    });
+  });
+  return out.sort((a, b) => a.year - b.year);
+}
+
+export function noticeAppliesToPhase(notice, phaseKey) {
+  if (!notice.phases.length) return true;
+  return notice.phases.some((p) => String(p.phase_slug) === phaseKey);
+}
+
+export function cutoffNoticeText(notice) {
+  const sentence = `Not published by ${notice.body || "the conducting body"} for this cycle`;
+  if (!notice.phases.length) return sentence;
+  return `${notice.phases.map(phaseLabel).join(", ")}: ${sentence}`;
+}
+
+function CutoffNotices({ notices }) {
+  if (!notices.length) return null;
+  return (
+    <ul className="mt-3 space-y-1 text-xs text-muted-foreground" data-testid="cutoff-not-published">
+      {notices.map((n) => (
+        <li key={n.key} data-testid={`cutoff-not-published-${n.year}`}>
+          <span className="font-semibold text-foreground">{n.year}</span> · {cutoffNoticeText(n)}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 // ── Exam pattern (EI-UI-1) ───────────────────────────────────────────────────
 // `pattern` comes from the exam-intelligence payload already shaped: one source
 // (current cycle OR typical), absent fields omitted. Nothing is derived here —
@@ -417,13 +498,37 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
       const current = prev || visibleCategories;
       return current.includes(cat) ? current.filter((c) => c !== cat) : [...current, cat];
     });
-  const vacancyData = useMemo(
-    () =>
-      (data?.vacancy_series?.total || [])
-        .filter((p) => inStream(p, activeStream))
-        .map((p) => ({ year: p.year, vacancies: p.count })),
+  const notices = useMemo(
+    () => cutoffNotices(data?.competition_series, activeStream),
     [data, activeStream]
   );
+  // Notices for the tab on screen, plus any naming only phases that have no
+  // tab of their own (so they are never hidden behind a missing tab).
+  const phaseNotices = useMemo(() => {
+    if (!activeCutoffPhase) return notices;
+    const tabbed = new Set(cutoffPhases.map((p) => p.phaseKey));
+    return notices.filter(
+      (n) =>
+        noticeAppliesToPhase(n, activeCutoffPhase.phaseKey) ||
+        (n.phases.length > 0 && !n.phases.some((p) => tabbed.has(String(p.phase_slug))))
+    );
+  }, [notices, activeCutoffPhase, cutoffPhases]);
+  // A not-published year keeps its place on the axis, with no value.
+  const cutoffRows = useMemo(() => {
+    if (!activeCutoffPhase) return [];
+    const rows = [...activeCutoffPhase.rows];
+    notices
+      .filter((n) => noticeAppliesToPhase(n, activeCutoffPhase.phaseKey))
+      .forEach((n) => {
+        if (!rows.some((r) => r.year === n.year)) rows.push({ year: n.year });
+      });
+    return rows.sort((a, b) => a.year - b.year);
+  }, [activeCutoffPhase, notices]);
+  const vacancyData = useMemo(
+    () => vacancyBars((data?.vacancy_series?.total || []).filter((p) => inStream(p, activeStream))),
+    [data, activeStream]
+  );
+  const hasAdvertised = vacancyData.some((row) => row.advertised != null);
   const vacancyByCategory = useMemo(
     () =>
       Object.entries(data?.vacancy_series?.by_category || {})
@@ -615,7 +720,11 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
             </div>
           ) : null}
           {!activeCutoffPhase ? (
-            <div className="mt-4 text-sm text-muted-foreground">No verified cutoff rows yet.</div>
+            notices.length ? (
+              <CutoffNotices notices={notices} />
+            ) : (
+              <div className="mt-4 text-sm text-muted-foreground">No verified cutoff rows yet.</div>
+            )
           ) : (
             <div
               className="h-56 mt-4"
@@ -628,7 +737,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
               data-phase={activeCutoffPhase.label}
             >
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={activeCutoffPhase.rows}>
+                <LineChart data={cutoffRows}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#E8DFD3" vertical={false} />
                   <XAxis dataKey="year" stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
                   <YAxis stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
@@ -667,6 +776,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
               </ResponsiveContainer>
             </div>
           )}
+          {activeCutoffPhase ? <CutoffNotices notices={phaseNotices} /> : null}
         </div>
 
         <div className="soft-card rounded-2xl p-5" data-testid="vacancy-history-card">
@@ -687,8 +797,26 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                   <CartesianGrid strokeDasharray="3 3" stroke="#E8DFD3" vertical={false} />
                   <XAxis dataKey="year" stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} />
                   <YAxis stroke="#7A6A55" fontSize={11} tickLine={false} axisLine={false} allowDecimals={false} />
-                  <Tooltip />
-                  <Bar dataKey="vacancies" fill="#A68057" radius={[6, 6, 0, 0]} />
+                  <Tooltip content={<VacancyTooltip />} />
+                  {hasAdvertised ? <Legend iconSize={8} wrapperStyle={{ fontSize: 11 }} /> : null}
+                  <Bar
+                    dataKey="vacancies"
+                    name="Final"
+                    stackId="vacancy"
+                    fill={VACANCY_COLOR}
+                    radius={[6, 6, 0, 0]}
+                  />
+                  {hasAdvertised ? (
+                    <Bar
+                      dataKey="advertised"
+                      name={ADVERTISED_LABEL}
+                      stackId="vacancy"
+                      fill="#F3E7D7"
+                      stroke={VACANCY_COLOR}
+                      strokeDasharray="4 3"
+                      radius={[6, 6, 0, 0]}
+                    />
+                  ) : null}
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -702,6 +830,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                   <div key={cat} className="rounded-lg bg-clay-50 border border-clay-100 px-3 py-2">
                     <div className="text-[10px] uppercase tracking-wider text-clay-700">
                       <CategoryLabel k={cat} /> · {latest.year}
+                      {latest.vacancy_basis === "advertised" ? " · Advertised" : ""}
                     </div>
                     <div className="font-heading text-lg">{latest.count.toLocaleString("en-IN")}</div>
                   </div>
