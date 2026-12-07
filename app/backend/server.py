@@ -43,6 +43,7 @@ from app.api.content_studio import router as content_studio_router
 from app.api.admin_answer_structures import router as admin_answer_structures_router
 from app.api.admin_exam_intel_documents import router as admin_exam_intel_documents_router
 from app.api.admin_exam_intel_competition_packs import router as admin_exam_intel_competition_packs_router
+from app.exam_intelligence.pattern_packs.routes import router as admin_exam_intel_pattern_packs_router
 from app.api.admin_exam_intel_evidence import router as admin_exam_intel_evidence_router
 from app.api.admin_community_governance import router as admin_community_governance_router
 from app.api.admin_conflicts import router as admin_conflicts_router
@@ -397,6 +398,7 @@ api.include_router(content_studio_router)  # Content Studio — subject-scoped w
 api.include_router(admin_answer_structures_router)  # Content Studio — answer structure review queue (migration 303)
 api.include_router(admin_exam_intel_documents_router)  # admin Exam Intelligence PDF uploads (same flag)
 api.include_router(admin_exam_intel_competition_packs_router)  # EI-VC-3 competition packs
+api.include_router(admin_exam_intel_pattern_packs_router)  # PATTERN-DATA-1 exam pattern packs
 api.include_router(admin_exam_intel_evidence_router)  # D05 document-evidence registration + trust review (PR-4, same flag)
 api.include_router(admin_community_governance_router)  # admin Community / Mentors / Resources governance (§4.1–§4.4)
 api.include_router(study_compare_router)  # Study OS comparison + social + verification

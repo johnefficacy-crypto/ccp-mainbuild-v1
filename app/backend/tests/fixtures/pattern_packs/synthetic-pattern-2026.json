@@ -1,0 +1,186 @@
+{
+  "pack_version": 1,
+  "exam_slug": "synthetic-pattern",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "c2cfc2b7bcf1a255d841c9bb9d81c797b9966f06cb8725ff553f162f9f23ac8e",
+    "document_kind": "notification",
+    "title": "Synthetic Pattern Examination 2026 - Notification (SYNTHETIC)",
+    "manifest_path": "app/backend/tests/fixtures/pattern_packs/synthetic-pattern-2026.manifest.json",
+    "text_path": "app/backend/tests/fixtures/pattern_packs/synthetic-pattern-2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "phase-i",
+      "answer_mode": "objective",
+      "total_questions": 100,
+      "total_marks": 200,
+      "duration_mins": 120,
+      "negative_marking": {
+        "form": "fraction",
+        "value": "1/3"
+      },
+      "sections": [
+        {
+          "section_label": "Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 100,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "a0000000-0000-4000-8000-0000000000b1"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude and Data Interpretation",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 100,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "a0000000-0000-4000-8000-0000000000b2"
+            },
+            {
+              "subject_slug": "data-interpretation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase_slug": "phase-ii",
+      "answer_mode": "descriptive",
+      "duration_mins": 90,
+      "negative_marking": {
+        "form": "none"
+      },
+      "sections": [
+        {
+          "section_label": "Essay and Precis",
+          "sort_order": 1,
+          "answer_mode": "descriptive",
+          "marks": 100,
+          "duration_mins": 90,
+          "subjects": [
+            {
+              "subject_id": "a0000000-0000-4000-8000-0000000000b4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 100,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Total 100 200 Time: 120 minutes"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 200,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Total 100 200 Time: 120 minutes"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Total 100 200 Time: 120 minutes"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "One-third of the marks assigned to a question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 50,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Reasoning 50 100"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 100,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Reasoning 50 100"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "One-third of the marks assigned to a question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 50,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Quantitative Aptitude and Data Interpretation 50 100"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 100,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Quantitative Aptitude and Data Interpretation 50 100"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "One-third of the marks assigned to a question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.1.duration_mins",
+      "claim_value": 90,
+      "page_start": 2,
+      "page_end": 2,
+      "quote": "Essay and Precis 100 marks 90 minutes"
+    },
+    {
+      "field_path": "phases.1.negative_marking",
+      "claim_value": "none",
+      "page_start": 2,
+      "page_end": 2,
+      "quote": "There is no negative marking in Phase II."
+    },
+    {
+      "field_path": "phases.1.sections.0.marks",
+      "claim_value": 100,
+      "page_start": 2,
+      "page_end": 2,
+      "quote": "Essay and Precis 100 marks 90 minutes"
+    },
+    {
+      "field_path": "phases.1.sections.0.duration_mins",
+      "claim_value": 90,
+      "page_start": 2,
+      "page_end": 2,
+      "quote": "Essay and Precis 100 marks 90 minutes"
+    }
+  ]
+}

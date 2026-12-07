@@ -1,0 +1,22 @@
+{
+  "detail": {
+    "blocking": [
+      {
+        "blocking": [
+          {
+            "code": "orphan_referenced",
+            "message": "referenced and absent from the pack: name it in replaces_section_label",
+            "referenced_by": [
+              "exam_topic_coverage"
+            ],
+            "section_id": "5ec00000-0000-4000-8000-000000000002",
+            "section_label": "Quantitative Aptitude",
+            "subject_id": "a0000000-0000-4000-8000-0000000000b2"
+          }
+        ],
+        "phase_slug": "phase-i"
+      }
+    ],
+    "code": "commit_blocked"
+  }
+}

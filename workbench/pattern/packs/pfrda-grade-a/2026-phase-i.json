@@ -1,0 +1,238 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "a744cf9e11ec0df7c1aa8d3b00cec54e71b73c00337145f9a35cc5e995f3f9ab",
+    "document_kind": "notification",
+    "title": "PFRDA Recruitment of Officer Grade A (Assistant Manager) 2026 - Notification",
+    "manifest_path": "workbench/eligibility/sources/pfrda-grade-a/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/pfrda-grade-a/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "phase-i",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "Paper 1: English Language",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: Quantitative Aptitude",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: Test of Reasoning",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: General Awareness",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 2 (General Stream)",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 100,
+          "duration_mins": 40,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "98ae4097-db98-4765-9463-8d84020e837d"
+            },
+            {
+              "subject_id": "4b80764c-9c9e-4c31-be3b-b51a1a818b9c"
+            },
+            {
+              "subject_id": "eb273a33-ea0e-4ca7-ac8f-32afe2be5d48"
+            },
+            {
+              "subject_id": "fad2870e-e0a1-4539-8f3a-166dd22c6fe6"
+            },
+            {
+              "subject_id": "a6947c3f-23c3-459c-af2d-5a139923fac4"
+            },
+            {
+              "subject_id": "ede9de7a-f24e-4b3b-bba2-fdd8d10f3fff"
+            },
+            {
+              "subject_id": "9c58a847-03be-4a7c-bd66-be7e353ec42f"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 20,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "English Language 25 20 60 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 25,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "English Language 25 20 60 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 20,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Quantitative Aptitude 25 20"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 25,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Quantitative Aptitude 25 20"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Test of Reasoning 25 30"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 25,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Test of Reasoning 25 30"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 20,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "General Awareness (including some questions related to Financial Sector) 25 20"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 25,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "General Awareness (including some questions related to Financial Sector) 25 20"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 50,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Costing, Companies Act , Economics and 100 50 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 100,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Costing, Companies Act , Economics and 100 50 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Costing, Companies Act , Economics and 100 50 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    }
+  ]
+}

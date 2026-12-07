@@ -1,0 +1,355 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "587d3894f6c44a12647944f223e95c3d3ae1d535361456a99aa4706a44843520",
+    "document_kind": "notification",
+    "title": "NABARD Recruitment of Assistant Manager Grade A 2025 - Notification",
+    "manifest_path": "workbench/eligibility/sources/national-nabard-grade-a/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-nabard-grade-a/2025.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "phase-i",
+      "answer_mode": "objective",
+      "total_questions": 200,
+      "total_marks": 200,
+      "duration_mins": 120,
+      "negative_marking": {
+        "form": "fraction",
+        "value": "1/4"
+      },
+      "sections": [
+        {
+          "section_label": "Test of Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "English Language",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "marks": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Computer Knowledge",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Decision Making",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 10,
+          "marks": 10,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "1f91467a-69bd-4515-b125-d60c4e7ca4a0"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 6,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "Economic & Social Issues (with focus on Rural India)",
+          "sort_order": 7,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "1a874661-957e-4c81-a90f-b0634834d889"
+            }
+          ]
+        },
+        {
+          "section_label": "Agriculture & Rural Development with Emphasis on Rural India",
+          "sort_order": 8,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "dd3d3bf2-9da6-4525-a19f-48bf047adb35"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 200,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Total 200 200 120 Minutes"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 200,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Total 200 200 120 Minutes"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Total 200 200 120 Minutes"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "1 Test of Reasoning 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "1 Test of Reasoning 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "2 English Language 30 30"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "2 English Language 30 30"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "3 Computer Knowledge 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "3 Computer Knowledge 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "4 Quantitative Aptitude 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "4 Quantitative Aptitude 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 10,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "5 Decision Making 10 10"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 10,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "5 Decision Making 10 10"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.5.question_count",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "6 General Awareness 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.5.marks",
+      "claim_value": 20,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "6 General Awareness 20 20"
+    },
+    {
+      "field_path": "phases.0.sections.5.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.6.question_count",
+      "claim_value": 40,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Eco & Soc. Issues (with focus on Rural India) 40 40"
+    },
+    {
+      "field_path": "phases.0.sections.6.marks",
+      "claim_value": 40,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Eco & Soc. Issues (with focus on Rural India) 40 40"
+    },
+    {
+      "field_path": "phases.0.sections.6.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    },
+    {
+      "field_path": "phases.0.sections.7.question_count",
+      "claim_value": 40,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Development with Emphasis on Rural India 40 40"
+    },
+    {
+      "field_path": "phases.0.sections.7.marks",
+      "claim_value": 40,
+      "page_start": 14,
+      "page_end": 14,
+      "quote": "Development with Emphasis on Rural India 40 40"
+    },
+    {
+      "field_path": "phases.0.sections.7.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "For every wrong answer marked, 1/4th of the marks assigned to that question will be deducted as penalty in Phase-I and Phase-II, both."
+    }
+  ]
+}
