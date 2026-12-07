@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-r"""EI-VC-4 — operator-run downloader for official source PDFs (VC-D22).
+r"""EI-VC-4 — operator-run downloader for official source PDFs (VC-D22, VC-D26).
 
     python scripts/fetch_sources.py <list.csv> --root D:\GovtExamAgent\Resources\Notifications
         [--allowlist workbench/competition/sources/official_domains.txt]
 
-CSV columns: exam_slug, cycle_year, document_kind, url, file_name, notes.
+CSV columns: exam_slug, cycle_year, document_kind, url, file_name, notes, original_url.
 Each row's url is downloaded to <root>/<exam_slug>/results/<file_name>:
 
-  * redirects are followed; every hop's host must end in .gov.in or .nic.in or
-    be (a subdomain of) a domain in the allowlist file;
+  * a direct url's host must end in .gov.in or .nic.in or be (a subdomain of) a
+    domain in the allowlist file; original_url is blank or equals url;
+  * a Wayback copy, https://web.archive.org/web/<timestamp>[id_]/<original-url>
+    (VC-D26), is accepted only when <original-url>'s host passes the same rule,
+    and original_url must equal that embedded <original-url>. It is fetched in
+    the id_ form (the raw archived bytes, no Wayback toolbar). web.archive.org
+    itself is never on the allowlist;
+  * redirects are followed one hop at a time and every hop is checked: a direct
+    row may only reach official hosts; an archive row may also stay on
+    web.archive.org, but only on a /web/<timestamp>[id_]/ URL whose embedded
+    original is official (rewritten to id_ again);
   * the response must be Content-Type application/pdf AND start with %PDF-;
   * an existing file with the same bytes is kept ("exists"); with different
     bytes the download goes to <file_name>.conflict and is reported. An earlier
@@ -16,8 +25,9 @@ Each row's url is downloaded to <root>/<exam_slug>/results/<file_name>:
     <file_name>.conflict.<n>; bytes already kept in a conflict file are reused;
   * one request at a time, browser User-Agent, 3 retries with backoff.
 
-Writes <list.csv>.result.csv: the input columns + status, bytes, sha256, detail.
-Exit 0 when every row is downloaded/exists, else 1.
+Writes <list.csv>.result.csv: the input columns (original_url filled with url
+for a direct row) + fetched_url (the URL that served the bytes), status, bytes,
+sha256, detail. Exit 0 when every row is downloaded/exists, else 1.
 """
 from __future__ import annotations
 
@@ -33,8 +43,8 @@ from urllib.parse import urljoin, urlsplit
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = REPO_ROOT / "workbench" / "competition" / "sources" / "official_domains.txt"
-COLUMNS = ("exam_slug", "cycle_year", "document_kind", "url", "file_name", "notes")
-RESULT_COLUMNS = (*COLUMNS, "status", "bytes", "sha256", "detail")
+COLUMNS = ("exam_slug", "cycle_year", "document_kind", "url", "file_name", "notes", "original_url")
+RESULT_COLUMNS = (*COLUMNS, "fetched_url", "status", "bytes", "sha256", "detail")
 GOV_SUFFIXES = (".gov.in", ".nic.in")
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
@@ -43,6 +53,12 @@ BACKOFF_SECONDS = 2.0
 MAX_REDIRECTS = 10
 TIMEOUT = 120
 _SAFE_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$")
+
+WAYBACK_HOST = "web.archive.org"
+# https://web.archive.org/web/<timestamp>[id_]/<http(s) original url>. Any other
+# Wayback form (if_/im_/js_ modifiers, wildcards, /save/, a scheme-less
+# original) is refused.
+_WAYBACK = re.compile(r"^https?://web\.archive\.org/web/(\d{1,14})(id_)?/(https?://.+)$", re.IGNORECASE)
 
 
 class FetchError(Exception):
@@ -83,6 +99,36 @@ def _check_url(url: str, allowlist: list[str]) -> None:
                                          "or in the official domain allowlist")
 
 
+def is_wayback(url: str) -> bool:
+    try:
+        return (urlsplit(url).hostname or "").lower() == WAYBACK_HOST
+    except ValueError:
+        return False
+
+
+def parse_wayback(url: str, allowlist: list[str]) -> tuple[str, str]:
+    """``(id_ url, embedded original url)`` for a Wayback copy of an official
+    URL; refuses any other Wayback form and any non-official original."""
+    match = _WAYBACK.match(url)
+    if not match:
+        raise FetchError("refused_url", "unsupported Wayback URL; use "
+                                        "https://web.archive.org/web/<timestamp>[id_]/<original-url>")
+    timestamp, _, original = match.groups()
+    try:
+        _check_url(original, allowlist)
+    except FetchError as exc:
+        raise FetchError(exc.status, f"archived original {original!r}: {exc.detail}") from None
+    return f"https://{WAYBACK_HOST}/web/{timestamp}id_/{original}", original
+
+
+def _hop(url: str, allowlist: list[str], archive: bool) -> str:
+    """The URL to request for one hop, after its checks."""
+    if archive and is_wayback(url):
+        return parse_wayback(url, allowlist)[0]
+    _check_url(url, allowlist)
+    return url
+
+
 def _target(root: Path, row: dict[str, str]) -> Path:
     slug, name = (row.get("exam_slug") or "").strip(), (row.get("file_name") or "").strip()
     if not _SAFE_PART.match(slug) or not _SAFE_PART.match(name):
@@ -93,13 +139,31 @@ def _target(root: Path, row: dict[str, str]) -> Path:
     return root / slug / "results" / name
 
 
-def download(session, url: str, allowlist: list[str], *,
-             sleep: Callable[[float], None] = time.sleep) -> bytes:
-    """GET with manual redirects (each hop's host checked) and retries."""
+def resolve_row(row: dict[str, str], allowlist: list[str]) -> tuple[str, str, bool]:
+    """``(url to request, original url, is archive)`` after the row's checks."""
+    url = (row.get("url") or "").strip()
+    given = (row.get("original_url") or "").strip()
+    if is_wayback(url):
+        fetch_url, original = parse_wayback(url, allowlist)
+        if given != original:
+            raise FetchError("refused_row", f"original_url {given or '(blank)'!r} does not equal the "
+                                            f"archived original {original!r}")
+        return fetch_url, original, True
+    _check_url(url, allowlist)
+    if given and given != url:
+        raise FetchError("refused_row", f"original_url {given!r} is set on a direct row and differs "
+                                        "from url (leave it blank or equal to url)")
+    return url, url, False
+
+
+def download(session, url: str, allowlist: list[str], *, archive: bool = False,
+             sleep: Callable[[float], None] = time.sleep) -> tuple[bytes, str]:
+    """GET with manual redirects (each hop checked) and retries.
+    Returns the bytes and the URL that served them."""
     last: FetchError | None = None
     for attempt in range(1, RETRIES + 1):
         try:
-            return _download_once(session, url, allowlist)
+            return _download_once(session, url, allowlist, archive)
         except FetchError as exc:
             if exc.status != "http_error":
                 raise
@@ -110,10 +174,10 @@ def download(session, url: str, allowlist: list[str], *,
     raise last
 
 
-def _download_once(session, url: str, allowlist: list[str]) -> bytes:
+def _download_once(session, url: str, allowlist: list[str], archive: bool) -> tuple[bytes, str]:
     current = url
     for _ in range(MAX_REDIRECTS + 1):
-        _check_url(current, allowlist)
+        current = _hop(current, allowlist, archive)
         try:
             resp = session.get(current, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf,*/*"},
                                timeout=TIMEOUT, allow_redirects=False)
@@ -135,7 +199,7 @@ def _download_once(session, url: str, allowlist: list[str]) -> bytes:
         data = resp.content
         if not data.startswith(b"%PDF-"):
             raise FetchError("not_pdf", "body does not start with %PDF-")
-        return data
+        return data, current
     raise FetchError("http_error", f"more than {MAX_REDIRECTS} redirects")
 
 
@@ -157,16 +221,17 @@ def _keep_conflict(target: Path, data: bytes, sha: str) -> Path:
 
 def fetch_row(session, row: dict[str, str], root: Path, allowlist: list[str], *,
               sleep: Callable[[float], None] = time.sleep) -> dict[str, str]:
-    result = {c: row.get(c, "") for c in COLUMNS}
+    result = {c: row.get(c) or "" for c in COLUMNS}
+    result["fetched_url"] = ""
     try:
         target = _target(root, row)
-        url = (row.get("url") or "").strip()
-        _check_url(url, allowlist)
-        data = download(session, url, allowlist, sleep=sleep)
+        fetch_url, original, archive = resolve_row(row, allowlist)
+        result["original_url"] = original
+        data, served_by = download(session, fetch_url, allowlist, archive=archive, sleep=sleep)
     except FetchError as exc:
         return {**result, "status": exc.status, "bytes": "", "sha256": "", "detail": exc.detail}
     sha = hashlib.sha256(data).hexdigest()
-    out = {**result, "bytes": str(len(data)), "sha256": sha}
+    out = {**result, "fetched_url": served_by, "bytes": str(len(data)), "sha256": sha}
     if target.exists():
         if hashlib.sha256(target.read_bytes()).hexdigest() == sha:
             return {**out, "status": "exists", "detail": str(target)}

@@ -44,9 +44,9 @@ class Session:
         return hit
 
 
-def _row(url, name="n.pdf", slug="upsc-cse"):
+def _row(url, name="n.pdf", slug="upsc-cse", original_url=""):
     return {"exam_slug": slug, "cycle_year": "2024", "document_kind": "cutoff_notice",
-            "url": url, "file_name": name, "notes": ""}
+            "url": url, "file_name": name, "notes": "", "original_url": original_url}
 
 
 def test_downloads_pdf_with_browser_user_agent(tmp_path):
@@ -194,3 +194,137 @@ def test_never_overwrites_an_earlier_conflict_download(tmp_path):
     assert res4["detail"].endswith("n.pdf.conflict.2")
     assert sorted(p.name for p in target.parent.iterdir()) == ["n.pdf", "n.pdf.conflict", "n.pdf.conflict.2"]
     assert target.read_bytes() == b"%PDF-1.0 original"
+
+
+
+# ── Wayback copies (VC-D26) ─────────────────────────────────────────────────
+
+OFFICIAL = "https://upsc.gov.in/sites/default/files/a.pdf?v=2"
+WB = "https://web.archive.org/web/20230115000000/" + OFFICIAL
+WB_ID = "https://web.archive.org/web/20230115000000id_/" + OFFICIAL
+
+
+def test_archive_of_official_url_is_fetched_in_id_form(tmp_path):
+    s = Session({WB_ID: Resp(body=PDF)})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "downloaded"
+    assert [c[0] for c in s.calls] == [WB_ID]
+    assert res["url"] == WB and res["original_url"] == OFFICIAL and res["fetched_url"] == WB_ID
+    assert (tmp_path / "upsc-cse" / "results" / "n.pdf").read_bytes() == PDF
+
+
+def test_archive_already_in_id_form_and_allowlisted_subdomain(tmp_path):
+    original = "https://www.nabard.org/auth/writereaddata/file.pdf"
+    url = "https://web.archive.org/web/2023id_/" + original
+    s = Session({url: Resp(body=PDF)})
+    res = fs.fetch_row(s, _row(url, original_url=original), tmp_path, ALLOW)
+    assert res["status"] == "downloaded" and res["fetched_url"] == url
+
+
+@pytest.mark.parametrize("original", [
+    "https://mirror.example.com/a.pdf",
+    "https://upsc.gov.in.evil.com/a.pdf",
+    "https://upsc.gov.in@evil.com/a.pdf",
+])
+def test_archive_of_non_official_url_is_refused_without_request(tmp_path, original):
+    s = Session({})
+    url = "https://web.archive.org/web/20230115000000/" + original
+    res = fs.fetch_row(s, _row(url, original_url=original), tmp_path, ALLOW)
+    assert res["status"] == "refused_host" and not s.calls
+
+
+@pytest.mark.parametrize("given", ["", "https://upsc.gov.in/sites/default/files/a.pdf",
+                                   "https://upsc.gov.in/other.pdf"])
+def test_archive_with_mismatched_original_url_is_refused(tmp_path, given):
+    s = Session({})
+    res = fs.fetch_row(s, _row(WB, original_url=given), tmp_path, ALLOW)
+    assert res["status"] == "refused_row" and not s.calls
+    assert "does not equal the archived original" in res["detail"]
+
+
+def test_direct_row_original_url_must_be_blank_or_equal(tmp_path):
+    s = Session({OFFICIAL: Resp(body=PDF)})
+    assert fs.fetch_row(s, _row(OFFICIAL, original_url="https://upsc.gov.in/x.pdf"),
+                        tmp_path, ALLOW)["status"] == "refused_row"
+    res = fs.fetch_row(s, _row(OFFICIAL, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "downloaded" and res["original_url"] == OFFICIAL
+
+
+def test_direct_row_result_records_url_as_original(tmp_path):
+    s = Session({OFFICIAL: Resp(body=PDF)})
+    res = fs.fetch_row(s, _row(OFFICIAL), tmp_path, ALLOW)
+    assert res["original_url"] == OFFICIAL and res["fetched_url"] == OFFICIAL
+
+
+@pytest.mark.parametrize("resp", [
+    Resp(body=b"<!DOCTYPE html><html><div id='wm-ipp-base'>Wayback toolbar</div>"
+              b"<iframe src='a.pdf'></iframe></html>", ctype="text/html"),
+    Resp(body=b"<!DOCTYPE html><html><div id='wm-ipp-base'></div></html>", ctype="application/pdf"),
+])
+def test_toolbar_wrapped_html_is_refused(tmp_path, resp):
+    s = Session({WB_ID: resp})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "not_pdf"
+    assert not (tmp_path / "upsc-cse").exists()
+
+
+@pytest.mark.parametrize("url", [
+    "https://web.archive.org/web/20230115000000if_/" + OFFICIAL,
+    "https://web.archive.org/web/2023*/" + OFFICIAL,
+    "https://web.archive.org/save/" + OFFICIAL,
+    "https://web.archive.org/web/20230115000000/upsc.gov.in/a.pdf",
+])
+def test_other_wayback_forms_are_refused(tmp_path, url):
+    s = Session({})
+    res = fs.fetch_row(s, _row(url, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "refused_url" and not s.calls
+
+
+def test_archive_redirect_within_wayback_is_rewritten_to_id_form(tmp_path):
+    nearest = "https://web.archive.org/web/20230116101010/" + OFFICIAL
+    nearest_id = "https://web.archive.org/web/20230116101010id_/" + OFFICIAL
+    s = Session({WB_ID: Resp(302, location=nearest), nearest_id: Resp(body=PDF)})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "downloaded" and res["fetched_url"] == nearest_id
+    assert [c[0] for c in s.calls] == [WB_ID, nearest_id]
+
+
+def test_archive_redirect_to_allowlisted_host_is_followed(tmp_path):
+    s = Session({WB_ID: Resp(302, location=OFFICIAL), OFFICIAL: Resp(body=PDF)})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "downloaded" and res["fetched_url"] == OFFICIAL
+
+
+@pytest.mark.parametrize("location, status", [
+    ("https://cdn.example.com/a.pdf", "refused_host"),
+    ("/web/20230116101010/https://mirror.example.com/a.pdf", "refused_host"),
+    ("/save/https://upsc.gov.in/a.pdf", "refused_url"),
+])
+def test_archive_redirect_off_wayback_or_to_non_official_archive_is_refused(tmp_path, location, status):
+    s = Session({WB_ID: Resp(302, location=location)})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == status and [c[0] for c in s.calls] == [WB_ID]
+
+
+def test_direct_row_may_not_redirect_into_wayback(tmp_path):
+    s = Session({OFFICIAL: Resp(302, location=WB_ID)})
+    res = fs.fetch_row(s, _row(OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "refused_host" and [c[0] for c in s.calls] == [OFFICIAL]
+
+
+def test_wayback_is_not_on_the_committed_allowlist():
+    domains = fs.load_allowlist(fs.DEFAULT_ALLOWLIST)
+    assert not any("archive.org" in d for d in domains)
+    assert not fs.host_allowed("web.archive.org", domains)
+
+
+def test_result_csv_records_archive_and_original_url(tmp_path):
+    csv_path = tmp_path / "list.csv"
+    with csv_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fs.COLUMNS)
+        w.writeheader()
+        w.writerow(_row(WB, original_url=OFFICIAL))
+    s = Session({WB_ID: Resp(body=PDF)})
+    assert fs.run(csv_path, tmp_path / "root", fs.DEFAULT_ALLOWLIST, session=s, out=lambda *_: None) == 0
+    row = next(csv.DictReader((tmp_path / "list.csv.result.csv").open(encoding="utf-8")))
+    assert (row["url"], row["original_url"], row["fetched_url"]) == (WB, OFFICIAL, WB_ID)

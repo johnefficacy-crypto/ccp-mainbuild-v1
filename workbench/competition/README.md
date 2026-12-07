@@ -96,7 +96,7 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
 ```
 
 1. **Fetch the official PDFs** — `scripts/fetch_sources.py`. Input CSV columns:
-   `exam_slug, cycle_year, document_kind, url, file_name, notes`.
+   `exam_slug, cycle_year, document_kind, url, file_name, notes, original_url`.
 
        python scripts/fetch_sources.py <list.csv> --root D:\GovtExamAgent\Resources\Notifications
 
@@ -112,6 +112,19 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
    sha256) go to `<list.csv>.result.csv`; the exit code is 1 if any row was not
    downloaded. Add a conducting body to `official_domains.txt` only when it is
    the official site of the body that conducts the exam.
+
+   **Wayback copies (VC-D26).** When the official site no longer serves a
+   notice, `url` may be `https://web.archive.org/web/<timestamp>[id_]/<original-url>`.
+   It is accepted only when `<original-url>`'s host passes the same rule
+   (`.gov.in` / `.nic.in` / `official_domains.txt`, subdomains included), and
+   `original_url` must equal that embedded `<original-url>` exactly, else the
+   row is refused. The tool fetches the `id_` form (the raw archived bytes, no
+   Wayback toolbar); a redirect may only stay on `web.archive.org` (a
+   `/web/<timestamp>/` copy of an official URL, again fetched as `id_`) or go to
+   an official host. All the checks above still apply. `web.archive.org` is
+   never added to `official_domains.txt`. For a direct row leave
+   `original_url` blank (or equal to `url`). The result CSV records `url`,
+   `original_url` and `fetched_url` (the capture that served the bytes).
 2. **Author packs** (manifest, `.txt`, `.server.txt` and pack per PDF) as above.
 3. **Report** — no network:
 
