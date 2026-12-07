@@ -1,0 +1,9 @@
+order,exam_slug,year,cycle_name,official_url,pdf_filename
+1,national-upsc-indian-forest-service,2026,UPSC IFoS 2026,https://www.upsc.gov.in/uploads/2026/05/Indian-Forest-Service-Preliminary-Examination-2026-through-CSP-Examination-2026-Notice-E.pdf,upsc-ifos-2026.pdf
+2,national-upsc-capf-assistant-commandant,2026,UPSC CAPF AC 2026,https://www.upsc.gov.in/uploads/2026/05/Central-Armed-Police-Forces-ACs-Examination-2026-Notice-E.pdf,upsc-capf-ac-2026.pdf
+3,national-ssc-multi-tasking-staff-mts-havaldar,2025,SSC MTS 2025,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf,ssc-mts-2025.pdf
+4,national-sbi-clerk-junior-associate,2026,SBI Clerk 2026,https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf,sbi-clerk-2026.pdf
+5,national-lic-aao-ado,2025,LIC AAO/ADO 2025,https://licindia.in/documents/d/guest/aao-generalist-notification-2025-final,lic-aao-2025.pdf
+6,national-ugc-net,2026,UGC NET 2026 (II),https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf,ugc-net-2026-ii.pdf
+7,national-csir-ugc-net,2026,CSIR UGC NET 2026 (II),https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf,csir-net-2026-ii.pdf
+8,national-ctet-central-teacher-eligibility-test,2026,CTET 2026 (II),https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf,ctet-2026-ii.pdf

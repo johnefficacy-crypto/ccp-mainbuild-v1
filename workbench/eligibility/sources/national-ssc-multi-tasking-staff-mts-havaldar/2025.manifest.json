@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-multi-tasking-staff-mts-havaldar",
+  "cycle_year": 2025,
+  "official_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+  "pdf_filename": "ssc-mts-2025.pdf",
+  "pdf_sha256": "72d2f8ac950580af62b46bfb343ed7d7c73885f0ea3a0fdd691e7d1777c41a44",
+  "page_count": 87,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-ssc-multi-tasking-staff-mts-havaldar/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
