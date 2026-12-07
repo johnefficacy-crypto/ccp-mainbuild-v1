@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle_year": 2019,
+  "official_url": null,
+  "pdf_filename": "national-ssc-combined-graduate-level-cgl_2019_final_result.pdf",
+  "pdf_sha256": "e535d48852e4a071f1e858f827b0166a45de64aaa004b64415bf14a7516d56c5",
+  "page_count": 10,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2019-final-result.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

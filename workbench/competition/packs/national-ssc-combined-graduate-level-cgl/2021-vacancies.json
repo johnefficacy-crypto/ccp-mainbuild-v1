@@ -1,0 +1,88 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2021
+  },
+  "source": {
+    "pdf_sha256": "ff411e63af869bbd7ca9fc3c47c74ca6dfd97713fb3efada4f3f82336dbc58cf",
+    "document_kind": "final_result",
+    "title": "SSC CGL 2021 – final result (category-wise vacancies)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2021-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2021-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 7621,
+      "vacancy_by_category": {
+        "ews": 885,
+        "sc": 1192,
+        "st": 704,
+        "obc": 1832,
+        "general": 3008,
+        "esm": 387
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 7621,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 885,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1192,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 704,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1832,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3008,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 387,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Category EWS SC ST OBC UR Total ESM OH HH VH PwD- Others Vacancies 885 1192 704 1832 3008 7621 387 98 92 45 55 Candidates recommended"
+        }
+      ]
+    }
+  ]
+}

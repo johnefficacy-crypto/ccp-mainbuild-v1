@@ -1,0 +1,81 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "633009a6af057f0c9f2e873dddf68f2d44891965538d57368919fd5c830c8da6",
+    "document_kind": "cutoff_notice",
+    "title": "SSC CGL 2018 – Tier-II result (List-3: all other posts; Tier-I + Tier-II aggregate)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-cutoff-notice-tier2.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-cutoff-notice-tier2.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "tier-ii",
+      "score_basis": "normalised",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 354.74
+        },
+        "st": {
+          "marks": 327.05
+        },
+        "obc": {
+          "marks": 400.33
+        },
+        "general": {
+          "marks": 433.0
+        },
+        "esm": {
+          "marks": 255.12
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 354.74,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks [(Tier 1+Tier-II (Paper- I+II)] 354.74 327.05 400.33 433.00 255.12 302.50 165.73 280.98 122.58 Candidates Available 8050 4022 15359 17439* 3244 859 777 404 86 50240"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 327.05,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks [(Tier 1+Tier-II (Paper- I+II)] 354.74 327.05 400.33 433.00 255.12 302.50 165.73 280.98 122.58 Candidates Available 8050 4022 15359 17439* 3244 859 777 404 86 50240"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 400.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks [(Tier 1+Tier-II (Paper- I+II)] 354.74 327.05 400.33 433.00 255.12 302.50 165.73 280.98 122.58 Candidates Available 8050 4022 15359 17439* 3244 859 777 404 86 50240"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 433.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks [(Tier 1+Tier-II (Paper- I+II)] 354.74 327.05 400.33 433.00 255.12 302.50 165.73 280.98 122.58 Candidates Available 8050 4022 15359 17439* 3244 859 777 404 86 50240"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "esm",
+          "claim_value": 255.12,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks [(Tier 1+Tier-II (Paper- I+II)] 354.74 327.05 400.33 433.00 255.12 302.50 165.73 280.98 122.58 Candidates Available 8050 4022 15359 17439* 3244 859 777 404 86 50240"
+        }
+      ]
+    }
+  ]
+}

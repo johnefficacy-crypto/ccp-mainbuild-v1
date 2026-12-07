@@ -1,0 +1,88 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2019
+  },
+  "source": {
+    "pdf_sha256": "e535d48852e4a071f1e858f827b0166a45de64aaa004b64415bf14a7516d56c5",
+    "document_kind": "final_result",
+    "title": "SSC CGL 2019 – final result (category-wise vacancies)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2019-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2019-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 8428,
+      "vacancy_by_category": {
+        "ews": 846,
+        "sc": 1215,
+        "st": 674,
+        "obc": 2116,
+        "general": 3577,
+        "esm": 250
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 8428,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 846,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1215,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 674,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2116,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3577,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 250,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS SC ST OBC UR Total ESM OH HH VH PwD- Others s Vacancies 846 1215 674 2116 3577 8428 250 116 103 40 45"
+        }
+      ]
+    }
+  ]
+}

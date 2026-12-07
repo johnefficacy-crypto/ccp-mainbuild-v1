@@ -1,0 +1,92 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2022
+  },
+  "source": {
+    "pdf_sha256": "02e03590c764e98367e09f180647b38bc30ed5f9293a17eefeabaf3edd0503ec",
+    "document_kind": "cutoff_notice",
+    "title": "SSC CGL 2022 – Tier-I result (List-3: posts other than AAO & JSO)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2022-cutoff-notice-tier1.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2022-cutoff-notice-tier1.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "tier-i",
+      "score_basis": "normalised",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 89.08864
+        },
+        "st": {
+          "marks": 77.57858
+        },
+        "obc": {
+          "marks": 114.27651
+        },
+        "ews": {
+          "marks": 102.35275
+        },
+        "general": {
+          "marks": 114.27651
+        },
+        "esm": {
+          "marks": 40.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 89.08864,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC 89.08864 70739"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 77.57858,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ST 77.57858 35769"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 114.27651,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "OBC 114.27651 98518"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 102.35275,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS 102.35275 53277"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 114.27651,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR 114.27651 73065*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "esm",
+          "claim_value": 40.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ESM 40.00000 16444"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "beacc8153c127d859392ba7b640e1ea30b7e89c7c18931d3a1c49c10ae3ceba3",
+    "document_kind": "cutoff_notice",
+    "title": "SSC CGL 2017 – revised Tier-I result (List-III cut-offs, 11.01.2018)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-cutoff-notice-tier1-revised.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-cutoff-notice-tier1-revised.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "tier-i",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 98.0
+        },
+        "st": {
+          "marks": 88.5
+        },
+        "obc": {
+          "marks": 110.0
+        },
+        "esm": {
+          "marks": 69.0
+        },
+        "general": {
+          "marks": 126.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 98.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC Ex.S OH HH VH UR TOTAL REVISED CUT-OFF MARKS 98.00 88.50 110.00 69.00 84.50 38.00 89.50 126.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 88.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC Ex.S OH HH VH UR TOTAL REVISED CUT-OFF MARKS 98.00 88.50 110.00 69.00 84.50 38.00 89.50 126.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 110.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC Ex.S OH HH VH UR TOTAL REVISED CUT-OFF MARKS 98.00 88.50 110.00 69.00 84.50 38.00 89.50 126.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "esm",
+          "claim_value": 69.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC Ex.S OH HH VH UR TOTAL REVISED CUT-OFF MARKS 98.00 88.50 110.00 69.00 84.50 38.00 89.50 126.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 126.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC Ex.S OH HH VH UR TOTAL REVISED CUT-OFF MARKS 98.00 88.50 110.00 69.00 84.50 38.00 89.50 126.50"
+        }
+      ]
+    }
+  ]
+}
