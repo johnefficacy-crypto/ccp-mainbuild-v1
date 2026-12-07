@@ -8,12 +8,14 @@ mocks are tier-strict.
 """
 from __future__ import annotations
 
+import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
 from app.api import mock_engine as mock_engine_api
 from app.api import subject_practice
 from app.core.auth import get_current_user
+from app.core.errors import DatabaseError
 from app.exam_intelligence import authored_scope as scope
 from app.exam_intelligence.diagnostics import authored_pool_rows
 from app.study_os import pyq_practice as svc
@@ -157,7 +159,7 @@ def test_unkeyed_exam_without_agnostic_sections_issues_no_pool_read():
     assert calls == []
 
 
-def test_failed_section_read_fails_closed_without_breaking_keyed_rows():
+def test_failed_section_read_raises_in_the_mock_pool_and_fails_closed_in_topic_practice():
     sb = _db()
     real = sb.table
 
@@ -168,8 +170,9 @@ def test_failed_section_read_fails_closed_without_breaking_keyed_rows():
 
     sb.table = table  # type: ignore[method-assign]
     assert scope.agnostic_subject_ids_for_exam(sb, SSC) == frozenset()
-    # the section-driven (mock) pool fails closed ...
-    assert authored_pool_rows(sb, exam_id=SSC, statuses=["verified"]) == []
+    # the section-driven (mock) pool raises: never a silently empty pool (PATTERN-DATA-1-FIX2) ...
+    with pytest.raises(DatabaseError):
+        authored_pool_rows(sb, exam_id=SSC, statuses=["verified"])
     # ... while topic practice still has SSC's configured shared subjects (REG-CORPUS-05)
     rows = svc.select_practice_rows(sb, mode="topic", exam_id=SSC, target_id=T_QA, limit=50)
     assert {r["id"] for r in rows} == {"qa-f", "qa-untiered"}

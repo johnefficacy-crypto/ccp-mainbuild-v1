@@ -1,0 +1,258 @@
+{
+  "commit": {
+    "committed_by": "admin-1",
+    "phases": [
+      {
+        "deleted": [
+          {
+            "section_id": "5ec00000-0000-4000-8000-000000000003",
+            "section_label": "Obsolete Test",
+            "subject_id": "a0000000-0000-4000-8000-0000000000b1"
+          }
+        ],
+        "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f1",
+        "orphan_elective": [
+          {
+            "section_id": "5ec00000-0000-4000-8000-000000000004",
+            "section_label": "Optional Paper",
+            "subject_id": "a0000000-0000-4000-8000-0000000000b4"
+          }
+        ],
+        "phase_slug": "phase-i",
+        "sections": [
+          {
+            "action": "updated",
+            "key": "phase-i:Reasoning",
+            "section_id": "5ec00000-0000-4000-8000-000000000001"
+          },
+          {
+            "action": "replaced",
+            "key": "phase-i:Quantitative Aptitude and Data Interpretation",
+            "replaced_label": "Quantitative Aptitude",
+            "section_id": "5ec00000-0000-4000-8000-000000000002"
+          }
+        ]
+      },
+      {
+        "deleted": [],
+        "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f2",
+        "orphan_elective": [],
+        "phase_slug": "phase-ii",
+        "sections": [
+          {
+            "action": "inserted",
+            "key": "phase-ii:Essay and Precis",
+            "section_id": "bc8d669b-8805-4364-9834-40958876a95d"
+          }
+        ]
+      }
+    ],
+    "plan_sha256": "01d7f19f78939599fda9b66d2f1e732c06cad90e8164b9d907b864b97433eed5",
+    "reason": "Pattern pack import b434574c-ad1e-4a29-b313-d00a64b67b17"
+  },
+  "committed_at": "2026-12-07T10:53:32.881802+00:00",
+  "created_at": null,
+  "created_by": "admin-1",
+  "document_id": "e343ba78-38ba-4d86-a372-970a3d2665ea",
+  "exam_cycle_id": "c1c1c1c1-0000-4000-8000-0000000000f1",
+  "exam_id": "11111111-1111-4111-8111-1111111111f1",
+  "import_id": "b434574c-ad1e-4a29-b313-d00a64b67b17",
+  "pack_sha256": "5321e86c0572683e3ac3286fc9d5e36df9ed752024eeaf4eab46825a2b2d5757",
+  "pdf_sha256": "c2cfc2b7bcf1a255d841c9bb9d81c797b9966f06cb8725ff553f162f9f23ac8e",
+  "plan_sha256": "01d7f19f78939599fda9b66d2f1e732c06cad90e8164b9d907b864b97433eed5",
+  "report": {
+    "commit": {
+      "committed_by": "admin-1",
+      "phases": [
+        {
+          "deleted": [
+            {
+              "section_id": "5ec00000-0000-4000-8000-000000000003",
+              "section_label": "Obsolete Test",
+              "subject_id": "a0000000-0000-4000-8000-0000000000b1"
+            }
+          ],
+          "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f1",
+          "orphan_elective": [
+            {
+              "section_id": "5ec00000-0000-4000-8000-000000000004",
+              "section_label": "Optional Paper",
+              "subject_id": "a0000000-0000-4000-8000-0000000000b4"
+            }
+          ],
+          "phase_slug": "phase-i",
+          "sections": [
+            {
+              "action": "updated",
+              "key": "phase-i:Reasoning",
+              "section_id": "5ec00000-0000-4000-8000-000000000001"
+            },
+            {
+              "action": "replaced",
+              "key": "phase-i:Quantitative Aptitude and Data Interpretation",
+              "replaced_label": "Quantitative Aptitude",
+              "section_id": "5ec00000-0000-4000-8000-000000000002"
+            }
+          ]
+        },
+        {
+          "deleted": [],
+          "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f2",
+          "orphan_elective": [],
+          "phase_slug": "phase-ii",
+          "sections": [
+            {
+              "action": "inserted",
+              "key": "phase-ii:Essay and Precis",
+              "section_id": "bc8d669b-8805-4364-9834-40958876a95d"
+            }
+          ]
+        }
+      ],
+      "plan_sha256": "01d7f19f78939599fda9b66d2f1e732c06cad90e8164b9d907b864b97433eed5",
+      "reason": "Pattern pack import b434574c-ad1e-4a29-b313-d00a64b67b17"
+    },
+    "document": {
+      "document_id": "e343ba78-38ba-4d86-a372-970a3d2665ea",
+      "reused": false
+    },
+    "evidence": {
+      "checked_at": "2026-12-07T10:53:32.735954+00:00",
+      "entries_checked": 14,
+      "failures": [],
+      "ok": true,
+      "source": "server_extraction"
+    },
+    "extraction": {
+      "checked_at": "2026-12-07T10:53:32.735922+00:00",
+      "document_status": "processed"
+    },
+    "lint": {
+      "cycle": {
+        "cycle_name": null,
+        "year": 2026
+      },
+      "errors": [],
+      "exam_slug": "synthetic-pattern",
+      "manifest": {
+        "official_url": "https://example.invalid/synthetic-pattern-2026.pdf",
+        "page_count": 2,
+        "pdf_filename": "synthetic-pattern-2026-fixture.pdf",
+        "pdf_sha256": "c2cfc2b7bcf1a255d841c9bb9d81c797b9966f06cb8725ff553f162f9f23ac8e"
+      },
+      "ok": true,
+      "pack_version": 1,
+      "summary": {
+        "evidence": 14,
+        "page_count": 2,
+        "phases": 2,
+        "sections": 3
+      },
+      "warnings": []
+    },
+    "plan": {
+      "phases": [
+        {
+          "blocking": [],
+          "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f1",
+          "orphan_elective": [
+            {
+              "section_id": "5ec00000-0000-4000-8000-000000000004",
+              "section_label": "Optional Paper",
+              "subject_id": "a0000000-0000-4000-8000-0000000000b4"
+            }
+          ],
+          "orphan_referenced": [],
+          "phase_name": "Phase I",
+          "phase_slug": "phase-i",
+          "sections": [
+            {
+              "action": "update",
+              "live_pool_size": 3,
+              "marks_per_question_varies": false,
+              "negative_marking": "-0.6667",
+              "question_count": 50,
+              "replaces_section_label": null,
+              "section_id": "5ec00000-0000-4000-8000-000000000001",
+              "section_label": "Reasoning",
+              "subjects": [
+                {
+                  "name": "Reasoning",
+                  "primary": true,
+                  "slug": "reasoning",
+                  "subject_id": "a0000000-0000-4000-8000-0000000000b1"
+                }
+              ]
+            },
+            {
+              "action": "replace",
+              "live_pool_size": 3,
+              "marks_per_question_varies": false,
+              "negative_marking": "-0.6667",
+              "question_count": 50,
+              "replaces_section_label": "Quantitative Aptitude",
+              "section_id": "5ec00000-0000-4000-8000-000000000002",
+              "section_label": "Quantitative Aptitude and Data Interpretation",
+              "subjects": [
+                {
+                  "name": "Quantitative Aptitude",
+                  "primary": true,
+                  "slug": "quantitative-aptitude",
+                  "subject_id": "a0000000-0000-4000-8000-0000000000b2"
+                },
+                {
+                  "name": "Data Interpretation",
+                  "primary": false,
+                  "slug": "data-interpretation",
+                  "subject_id": "a0000000-0000-4000-8000-0000000000b3"
+                }
+              ]
+            }
+          ],
+          "sections_to_delete": [
+            {
+              "section_id": "5ec00000-0000-4000-8000-000000000003",
+              "section_label": "Obsolete Test",
+              "subject_id": "a0000000-0000-4000-8000-0000000000b1"
+            }
+          ],
+          "stream_id": null
+        },
+        {
+          "blocking": [],
+          "exam_phase_id": "a1a1a1a1-0000-4000-8000-0000000000f2",
+          "orphan_elective": [],
+          "orphan_referenced": [],
+          "phase_name": "Phase II",
+          "phase_slug": "phase-ii",
+          "sections": [
+            {
+              "action": "insert",
+              "live_pool_size": null,
+              "marks_per_question_varies": false,
+              "negative_marking": null,
+              "question_count": null,
+              "replaces_section_label": null,
+              "section_id": null,
+              "section_label": "Essay and Precis",
+              "subjects": [
+                {
+                  "name": "Essay",
+                  "primary": true,
+                  "slug": "essay",
+                  "subject_id": "a0000000-0000-4000-8000-0000000000b4"
+                }
+              ]
+            }
+          ],
+          "sections_to_delete": [],
+          "stream_id": null
+        }
+      ]
+    },
+    "plan_checked_at": "2026-12-07T10:53:32.739749+00:00",
+    "superseded_imports": []
+  },
+  "reviewed_at": null,
+  "status": "committed"
+}

@@ -332,6 +332,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
                 "replaces_section_label": section.replaces_section_label,
                 "subjects": [{"subject_id": str(m["id"]), "slug": m.get("slug"), "name": m.get("name"),
                               "primary": k == 0} for k, m in enumerate(mapped)],
+                "question_count": section.question_count,
                 "negative_marking": nm,
                 "marks_per_question_varies": varies,
                 "live_pool_size": sum(1 for r in pool if str(r.get("subject_id")) in wanted)

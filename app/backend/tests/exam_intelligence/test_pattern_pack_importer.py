@@ -244,6 +244,117 @@ def test_a_failed_pool_read_fails_the_check_and_is_never_reported_as_zero(ctx, m
     assert ctx.sb.db["pattern_pack_imports"] == []
 
 
+# ── authored rows (FIX2): mapped subjects, never a silent empty pool ───────
+
+G = "a0000000-0000-4000-8000-0000000000b5"           # english-language: body-agnostic
+AUTHORED_G = "mq-authored-english"
+_POOL_ARGS = dict(selectable_statuses=["published"], verified_status="verified",
+                  min_per_section=1, min_locked_coverage=1)
+
+
+def _authored_row(row_id: str, subject: str, topic: str) -> dict:
+    return {"id": row_id, "exam_id": None, "subject_id": subject, "topic_id": topic, "microtopic_id": None,
+            "reviewer_status": "published", "question_type": "mcq", "source_kind": "authored",
+            "source_type": "authored", "pyq_question_id": None, "metadata": {}, "difficulty": "medium",
+            "is_current": False, "is_current_based": False, "valid_until": None}
+
+
+def _secondary_english(ctx) -> None:
+    """English is ONLY a secondary mapping of the live Reasoning section (no
+    live section has it as its primary subject), with one authored exam_id-NULL
+    row on an unkeyed English topic."""
+    ctx.sb.db["subjects"].append({"id": G, "slug": "english-language", "name": "English Language"})
+    ctx.sb.db["exam_phase_section_subjects"] = [
+        {"section_id": S_KEEP, "subject_id": R, "is_primary": True},
+        {"section_id": S_KEEP, "subject_id": G, "is_primary": False}]
+    ctx.sb.db["topics"] = [{"id": "t-g", "subject_id": G, "metadata": {}}]
+    ctx.sb.db["mock_question_bank"].append(_authored_row(AUTHORED_G, G, "t-g"))
+
+
+def test_an_authored_row_of_a_secondary_mapped_subject_is_in_every_pool(ctx):
+    from app.exam_intelligence.diagnostics import selectable_mcq_depth
+    from app.study_os.mock_blueprint_selection import _exam_base_pool
+
+    _secondary_english(ctx)
+    pool = _exam_base_pool(ctx.sb, exam_id=EXAM, selectable_statuses=["published"], now_iso=importer._now())
+    depth = selectable_mcq_depth(ctx.sb, EXAM, ["published"])
+    # The pack maps English as a secondary subject of Reasoning, as live does.
+    pack = _variant(lambda p: p["phases"][0]["sections"][0]["subjects"].append({"subject_slug": "english-language"}))
+    reasoning = _stage(ctx, pack).json()["report"]["plan"]["phases"][0]["sections"][0]
+
+    assert AUTHORED_G in {r["id"] for r in pool}                                       # selection
+    assert sum(g["count"] for g in depth["base_depth"] if g["subject_id"] == G) == 1   # readiness depth
+    assert reasoning["live_pool_size"] == 4                                            # check: R 3 + English 1
+
+
+def test_without_the_secondary_mapping_the_authored_row_is_in_no_pool(ctx):
+    from app.study_os.mock_blueprint_selection import _exam_base_pool
+
+    _secondary_english(ctx)
+    ctx.sb.db["exam_phase_section_subjects"] = []
+    pool = _exam_base_pool(ctx.sb, exam_id=EXAM, selectable_statuses=["published"], now_iso=importer._now())
+    assert AUTHORED_G not in {r["id"] for r in pool}
+
+
+def _authored_read_down(monkeypatch) -> list:
+    from app.exam_intelligence import diagnostics
+
+    calls = []
+
+    def broken(_query):
+        calls.append(1)
+        raise RuntimeError("canceling statement due to statement timeout")
+    monkeypatch.setattr(diagnostics, "apply_authored_filters", broken)
+    return calls
+
+
+def test_a_failed_authored_read_raises_in_selection_and_readiness_and_fails_the_check(ctx, monkeypatch):
+    from app.core.errors import DatabaseError
+    from app.exam_intelligence.diagnostics import assemble_mock_readiness_report
+    from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
+
+    calls = _authored_read_down(monkeypatch)   # this exam has a body-agnostic (Quant) section
+    with pytest.raises(DatabaseError):
+        build_blueprint_with_selection(ctx.sb, exam_id=EXAM, exam_phase_id=PH1, user_id="u", **_POOL_ARGS)
+    with pytest.raises(DatabaseError):
+        assemble_mock_readiness_report(ctx.sb, exam_id=EXAM, exam_phase_id=PH1, **_POOL_ARGS)
+    r = _stage(ctx)
+    assert r.status_code == 503 and r.json()["detail"]["error"] == "pool_unavailable"
+    assert ctx.sb.db["pattern_pack_imports"] == [] and calls
+
+
+def test_an_exam_with_no_key_and_no_body_agnostic_section_still_reads_no_authored_rows(ctx, monkeypatch):
+    from app.exam_intelligence.diagnostics import authored_pool_rows
+
+    calls = _authored_read_down(monkeypatch)
+    ctx.sb.db["exams"].append({"id": OTHER_EXAM, "slug": "other-pattern", "name": "Other"})
+    ctx.sb.db["exam_phases"].append({"id": "ph-other", "exam_id": OTHER_EXAM, "exam_cycle_id": CYCLE,
+                                     "phase_slug": "phase-i", "phase_name": "Phase I", "stream_id": None})
+    ctx.sb.db["exam_phase_sections"].append({**_section(ctx, S_KEEP), "id": "sec-other", "exam_phase_id": "ph-other"})
+    assert authored_pool_rows(ctx.sb, exam_id=OTHER_EXAM, statuses=["published"]) == []
+    assert calls == []                         # no read issued, so nothing to fail
+
+
+@pytest.mark.parametrize("table", ["exams", "exam_phases", "exam_phase_sections", "exam_phase_section_subjects",
+                                   "subjects", "topics"])
+def test_every_scope_read_of_the_mock_pool_raises(ctx, table):
+    from app.core.errors import DatabaseError
+    from app.exam_intelligence.diagnostics import authored_pool_rows
+
+    ctx.sb.db["topics"] = [{"id": "t-q", "subject_id": Q, "metadata": {}}]
+    ctx.sb.db["mock_question_bank"].append(_authored_row("mq-authored-q", Q, "t-q"))
+    assert [r["id"] for r in authored_pool_rows(ctx.sb, exam_id=EXAM, statuses=["published"])] == ["mq-authored-q"]
+    real = ctx.sb.table
+
+    def table_down(name):
+        if name == table:
+            raise RuntimeError(f"relation {name} is unavailable")
+        return real(name)
+    ctx.sb.table = table_down  # type: ignore[method-assign]
+    with pytest.raises(DatabaseError):
+        authored_pool_rows(ctx.sb, exam_id=EXAM, statuses=["published"])
+
+
 def test_stage_same_pack_returns_the_existing_import(ctx):
     first = _stage(ctx).json()["import_id"]
     again = _stage(ctx).json()

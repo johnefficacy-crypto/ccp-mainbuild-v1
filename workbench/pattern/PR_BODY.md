@@ -14,12 +14,22 @@ PATTERN-DATA-1 (D9, D10): exam pattern packs for the core exams, and a mapping f
   - A referenced section is never left beside its replacement: it is replaced in place or it blocks the commit.
   - The check's pool size equals the selector's pool.
   - The selector and readiness read the section → subject mapping.
+- **FIX2 changes:**
+  - The operator script shows what blocks a commit. Every referenced orphan is listed under `BLOCKS COMMIT` and is never shown as "(kept)". Each section's pool comes from the check report and is marked `SHORT` when it is below the question count. The plan sha is printed. A refusal prints its code and the server's detail and exits non-zero.
+  - Body-agnostic authored rows follow every subject a section draws from, primary and secondary.
+  - The mock pool is never silently empty. A failed authored read raises in selection and readiness, and fails the check with 503 `pool_unavailable`.
+- **Review and CI fixes:**
+  - A fraction claim must match a whole fraction in the cited quote (`1/3` no longer matches `11/30`).
+  - A terminal PDF extraction failure fails the import instead of leaving it waiting; staging the same PDF again requeues the extract job.
+  - A successful commit drops the per-exam intelligence cache, so the exam page shows the new pattern at once.
+  - The branch is merged with `main` (EI-PERF-1 migration glob), and a comment in migration 327 is reworded so the VC-3 chain test passes. The SQL is unchanged.
 
 ## Problem / Gap Addressed
 
 - **Section patterns were incomplete or not traceable to a source.** Phase sections had no structured, sourced pattern (questions, marks, duration, per-question penalty).
 - **A section could hold only one subject.** Mixed sections, such as SSC CGL Tier-II Paper-I Section-I (Mathematical Abilities + Reasoning), could not be represented.
 - **Penalties were stored inconsistently.** `negative_marking` was free text ("1/4", "0.25 marks"…). MOCK-FIX-1 needs a single per-question number.
+- **A failed authored read looked like an empty bank (FIX2).** Selection, readiness and the pack check turned a failed authored read into "no authored questions" without telling anyone. A subject mapped only as a secondary subject never made its authored rows eligible.
 
 ## Implemented in This PR
 
@@ -66,7 +76,21 @@ PATTERN-DATA-1 (D9, D10): exam pattern packs for the core exams, and a mapping f
   - `build_blueprint_with_selection` filters its pool on the mapped ids.
   - `readiness_verdict` sums the base depth over them.
   - Only the subject filter changes. An unmapped section reads byte-for-byte as before (golden snapshot).
-- [x] **`scripts/pattern_pack.ps1`:** compatible with PowerShell 5.1. It reads the token from `PATTERN_PACK_ADMIN_TOKEN` and never prints it.
+- [x] **`scripts/pattern_pack.ps1` (FIX2 G1):** compatible with PowerShell 5.1. It reads the token from `PATTERN_PACK_ADMIN_TOKEN` and never prints it.
+  - The check output prints, per phase: the counts of planned inserts, updates and replaces, deletes, `orphan_elective` and blockers; each section with its question count, subjects, penalty and pool (`SHORT (needs N)` when the pool is below the question count); and a separate `BLOCKS COMMIT` block. That block lists every `orphan_referenced` section (label, section_id, `referenced_by`) and every other `blocking` entry.
+  - It prints the first 12 characters of `plan_sha256` on the check and on commit.
+  - On `plan_drift`, `commit_blocked` or `pool_unavailable` it prints the code, the next step and the server's detail, and exits 1. A successful commit prints each phase's inserted, updated, replaced, deleted and `orphan_elective` sections.
+  - `-RenderFile <saved response.json> [-RenderStatus <http status>]` prints a saved response without a token or a server.
+  - `-RepoRoot` now defaults inside the script body, because PowerShell 5.1 leaves `$PSScriptRoot` empty in `param()` defaults under `powershell.exe -File`.
+- [x] **Authored rows follow mapped subjects (FIX2 G2):** the subjects that make an exam's body-agnostic authored rows eligible are the union of `section_subject_ids` over the exam's sections, primary and secondary (`authored_scope.agnostic_subject_ids_for_exam`). It makes one mapping read per call, which raises on failure. The tier-strict rule is unchanged.
+- [x] **No silent empty pool (FIX2 G3):** `diagnostics.authored_pool_rows` calls `authored_rows_for_exam(strict=True)`. Any failed read in the authored path (exam slug, phases, sections, mapping, subjects, pool, topics) raises `DatabaseError` through `execute_or_raise`.
+  - This covers selection (`_exam_base_pool`), readiness (`selectable_mcq_depth`, and so the EI console, the readiness CLI and the blueprint) and the pack check, which gives 503 `pool_unavailable`.
+  - An exam with no topic-exam key and no body-agnostic section still gets `[]` with no read: no rows, not a failure.
+  - Topic practice (`pyq_practice._authored_rows_for_targets`) is the only other caller. It keeps the default `strict=False`, so its behaviour is unchanged.
+- [x] **Review fixes:**
+  - `linter.claim_in_quote` matches a fraction only as a whole value (not preceded by a digit, `.` or `/`, not followed by a digit, `/` or `.digit`).
+  - The check (`GET`) marks an import `failed` with `report.extraction` (error code, message, next step) when its document's extraction failed or the document is gone. Staging the same PDF again requeues the failed extract job.
+  - `POST …/commit` calls `mission_control.invalidate_per_exam_intelligence()` after a successful commit only.
 - [x] **Nine packs** under `workbench/pattern/packs/`, all lint-clean:
   - SSC CGL 2026: tier-i, and tier-ii with Statistics dropped (phase totals stay null)
   - PFRDA 2026: phase-i, phase-ii
@@ -78,13 +102,15 @@ PATTERN-DATA-1 (D9, D10): exam pattern packs for the core exams, and a mapping f
 
 - `app/backend/app/exam_intelligence/pattern_packs/` (new): `models.py`, `normalise.py`, `linter.py`, `lint.py`, `importer.py`, `routes.py`
 - `app/backend/app/study_os/mock_blueprint_selection.py`: the section pool filters on the mapped subject ids (FIX1 F8).
-- `app/backend/app/exam_intelligence/diagnostics.py`: `section_subject_ids`; the verdict's base pool sums over the mapped subjects. This is the subject filter only (FIX1 F8).
+- `app/backend/app/exam_intelligence/diagnostics.py`: `section_subject_ids`; the verdict's base pool sums over the mapped subjects (FIX1 F8). `authored_pool_rows` reads strictly (FIX2 G3).
+- `app/backend/app/exam_intelligence/authored_scope.py`: every read takes `strict`. Body-agnostic subjects come from the section → subject mapping (FIX2 G2, G3).
 - `app/backend/server.py`: mounts the router (2 lines)
 - `app/supabase/migrations/327_pattern_data_1_section_subjects.sql` (new)
-- `scripts/pattern_pack.ps1` (new)
+- `scripts/pattern_pack.ps1` (new; FIX2 output and `-RenderFile`)
 - `workbench/pattern/README.md`, `workbench/pattern/packs/**` (new)
 - `app/backend/tests/fixtures/pattern_packs/**` (new; a synthetic fixture with no real PDF)
 - `app/backend/tests/fixtures/mock_selection/cgl_unmapped_snapshot.json` (new): the selector and readiness output on the CGL fixture, taken from the code before the mapping.
+- `app/backend/tests/fixtures/pattern_pack_script/*.json` (new): importer responses recorded from the in-memory stub (a check with a referenced orphan, `commit_blocked`, `plan_drift`, `pool_unavailable`, a commit).
 - Tests (new):
   - `tests/study_os/test_mock_selection_section_subjects.py`
   - `tests/exam_intelligence/test_pattern_pack_linter.py`
@@ -92,12 +118,16 @@ PATTERN-DATA-1 (D9, D10): exam pattern packs for the core exams, and a mapping f
   - `tests/exam_intelligence/_pattern_pack_stub.py`
   - `tests/exam_intelligence/test_pattern_data_1_migration_integration.py`
   - `tests/test_pattern_data_1_migration.py`
+  - `tests/exam_intelligence/test_pattern_pack_script.py`
+- Tests changed: `tests/study_os/test_authored_body_agnostic_tier.py`. A failed section read now raises in the mock pool; topic practice still fails closed, unchanged.
 
 ## Files Changed
 
-See **Changes**. Two changes outside the pattern-pack code:
+See **Changes**. Four changes outside the pattern-pack code:
 - the selector's subject filter;
-- the readiness verdict's base-pool sum.
+- the readiness verdict's base-pool sum;
+- body-agnostic authored eligibility from the mapped subjects;
+- strict authored reads in the mock pool.
 
 No scoring, competition-pack, eligibility-pack or frontend code is touched.
 
@@ -118,6 +148,11 @@ New, admin-only, permission `exam_intelligence.review`:
 New stored contract for MOCK-FIX-1: `exam_phase_sections.negative_marking` written by a pack is a signed per-question string with 4 dp, such as `-0.6667`, `-0.5000` or `0`. It is NULL for a section with `metadata.marks_per_question_varies = true`; read `metadata.negative_marking_source` and the question's own marks there.
 
 Read contract change: the generated-mock selector and the readiness verdict count a section's pool over its `exam_phase_section_subjects` rows. An unmapped section still counts its own `subject_id` only.
+
+FIX2 contract changes:
+- Body-agnostic authored rows are eligible for an exam through any subject its sections draw from, primary or secondary (selection, readiness, the check and topic practice).
+- A failed authored read is now an error in selection, readiness (including the EI console's mock readiness) and the check (503 `pool_unavailable`), not an empty pool.
+- The check's summary sections gain `question_count`.
 
 ## UI States Covered
 
@@ -180,14 +215,41 @@ None. The PR adds no frontend and changes no existing route.
   - **replace keeps the row, its coverage and its PYQ reference** with no duplicate;
   - varying marks are stored as NULL plus the metadata flag, and cleared later;
   - RLS and grants: authenticated is denied execute; the old signature is gone.
+- Authored rows (FIX2), on the importer fixture:
+  - **an authored exam_id-NULL row whose subject is only a secondary mapping of a section** is in the selector's base pool, the readiness depth and the check's pool (one fixture, three asserts). Without the mapping it is in none of them.
+  - **a failed authored read raises** in selection and readiness, and fails the check with 503 `pool_unavailable`. Nothing is staged.
+  - an exam with no key and no body-agnostic section still gets `[]`, with no read issued;
+  - every scope read of the mock pool (exams, phases, sections, mapping, subjects, topics) raises when it fails.
+- Operator script (FIX2; PowerShell 5.1 locally, skipped where no PowerShell is installed):
+  - it parses clean under the PS 5.1 parser and is ASCII;
+  - `$token` is used only for the Authorization header;
+  - **a recorded check with one referenced orphan renders it under `BLOCKS COMMIT`** with its label, section_id and `referenced_by`, and with no "(kept)";
+  - the pool column shows `SHORT (needs 50)`, and the plan sha is printed;
+  - `commit_blocked`, `plan_drift` and `pool_unavailable` print their code and the server's detail and exit 1;
+  - a commit prints each phase's sections and the plan sha;
+  - render needs no token and never prints one;
+  - each recorded fixture has the shape of the importer's current response.
+- Review fixes:
+  - `claim_in_quote` rejects `1/3` in `11/30`, `1/4` in `11/40`, `1/3` in `1/30` and in `1/3.5`, and accepts `(1/3)` and `1/3rd`;
+  - a failed extraction fails the import, and staging the same PDF again requeues its extract job;
+  - only a successful commit drops the exam caches.
+
+## Deploy order
+
+**Apply migration 327 to the live database BEFORE this PR merges.**
+
+- The generated-mock selector, the readiness report and the EI console's mock readiness read `exam_phase_section_subjects`.
+- They raise if the table is missing, and the authored mock pool now raises on any failed read.
+- Merging first would turn every generated mock and readiness read into an error until the migration lands.
+- Topic practice also reads the mapping, but it fails closed (no body-agnostic rows from sections) rather than raising.
 
 ## Manual Test Checklist
 
 - [ ] For each ready pack, run `pattern_pack.ps1 stage` and then `status`, and read the plan:
   - `[insert]`/`[update]`/`[replace]`;
   - deletions and orphans;
-  - `blocking`, which must be empty;
-  - live pool sizes.
+  - `BLOCKS COMMIT`, which must be absent;
+  - live pool sizes, and any `SHORT` section.
 - [ ] Commit (a `plan_drift` means run `status` again and re-read the plan), then `review -Reason '…'`.
 
 ## Commands Run
@@ -198,6 +260,12 @@ python -m pytest tests/study_os/test_mock_blueprint_selection.py tests/study_os/
 EWP_PG_DSN=<local disposable postgres 18> python -m pytest tests/exam_intelligence/test_pattern_data_1_migration_integration.py
 python -m pytest tests   (full backend suite, run in this tree and in a clean c791a86 worktree, failure sets compared)
 python -m app.exam_intelligence.pattern_packs.lint <each pack> --repo-root ../..
+# FIX2
+python -m pytest tests/exam_intelligence/test_pattern_pack_importer.py tests/exam_intelligence/test_pattern_pack_script.py tests/study_os/test_authored_body_agnostic_tier.py
+python -m pytest <every test touching authored scope, selection, readiness or topic practice>   (30 files)
+powershell -NoProfile -Command "[System.Management.Automation.Language.Parser]::ParseFile(...)"   (PS 5.1: 0 errors)
+EWP_PG_DSN=<local disposable postgres 18> python -m pytest tests/exam_intelligence/test_ei_vc_3_migration_integration.py tests/exam_intelligence/test_ei_perf_1_aggregates_integration.py tests/exam_intelligence/test_pattern_data_1_migration_integration.py tests/exam_intelligence/test_ei_vc_2_migration_integration.py
+python -m pytest tests   (full backend suite, run in this tree and in a clean 7d3315b worktree, failure sets compared)
 ```
 
 Results:
@@ -209,19 +277,23 @@ Results:
   - this tree: 125 failed, 9986 passed, 330 skipped, 9 errors;
   - clean c791a86: 125 failed, 9948 passed, 326 skipped, 9 errors;
   - identical failure sets, so no failure is introduced.
+- FIX2, on the branch tip (main merge + review fixes + FIX2):
+  - importer + script + body-agnostic tests: 83 passed; with the linter: 160 passed;
+  - authored scope / selection / readiness / topic practice (30 files): 529 passed, 2 failed. Both also fail at 7d3315b (`test_route_is_registered_once_without_double_prefix`, `test_server_lifespan_runs_the_drift_check`);
+  - Postgres integration (VC-2, VC-3, EI-PERF-1, PATTERN-DATA-1): 39 passed.
+- FIX2 full backend suite, on 7d3315b + FIX2 (before the main merge):
+  - this tree: 124 failed, 10010 passed, 330 skipped, 9 errors;
+  - clean 7d3315b: 125 failed, 9986 passed, 330 skipped, 9 errors;
+  - no new failure. The one extra 7d3315b failure, `test_mission_control.py::test_async_mission_control_runs_independent_loaders_concurrently`, is timing-dependent: it passed 1 of 3 reruns at 7d3315b.
 
 ## Remaining Work / Intentionally Deferred
 
 - No live stage or commit has been run. The operator runs it, and the gate stays `operator_pending` until live proof is captured.
 - MOCK-FIX-1 consumes the normalised `negative_marking` (4 dp; NULL plus `marks_per_question_varies` for mixed-mark sections); no scoring code changes here.
-- `scripts/pattern_pack.ps1` was outside FIX1's scope, so it is unchanged:
-  - It still labels `orphan_referenced` as "(kept)" and does not print the `blocking` list.
-  - The `[replace]` action prints as-is.
-  - A 409 `commit_blocked` or `plan_drift` prints its JSON detail.
-  - A follow-up should print `blocking`.
-- Body-agnostic authored rows are made eligible by an exam's **primary** section subjects (`authored_scope.agnostic_subject_ids_for_exam`). A body-agnostic subject that is only a secondary mapping of a section is not yet made eligible by that rule.
+- Topic practice keeps failing closed on a failed authored read. This is deliberate: a call-site `try/except` returning `[]` would also drop its keyed and configured rows when one scope read fails, and two tests pin that behaviour. It opts out through the default `strict=False` instead.
+- A subject that the pack adds as a new secondary mapping counts its authored rows in the check's pool only after the commit, because the check reads the live mapping. The pool shown before the first commit is the live pool.
 - Two sections that map the same subject can draw the same question. This is pre-existing behaviour for sections sharing a primary subject, and nothing de-duplicates it.
-- Deploy order: migration 327 before this code. The selector and readiness now read `exam_phase_section_subjects` and raise if it is missing.
+- Deploy order: see **Deploy order**.
 - BLOCKED-SOURCE (the named document is needed):
   - **UPSC prelims:** no question counts, so the one-third penalty cannot be normalised. Needs the question-paper or admit-card instructions.
   - **RBI Grade B 2026 phase-i and phase-ii:** the notification gives no penalty and no Phase I per-test counts. Needs the RBI Information Handout.
@@ -235,7 +307,7 @@ Results:
    - `0f2ac69b…` as Computer Knowledge for the SSC CKT;
    - `cf18392b…` as General Awareness in NABARD and PFRDA. SSC Tier-I is confirmed.
    - The UPSC mains ids (Essay `cb2e0c7a…`, GS-I `eb068a46…`, GS-II `da0d2e05…`, GS-III `7375df42…`, GS-IV `dad98c7b…`) were given by the operator.
-3. **Read `blocking` before each commit.** A live section that is referenced (coverage, PYQs, mock bank) and that the pack does not list blocks the commit. Add `replaces_section_label: "<live label>"` to the pack section that supersedes it, then stage again. Watch especially for live labels that differ from the pack's (UPSC mains: the old single General Studies section).
+3. **Read `BLOCKS COMMIT` before each commit.** `pattern_pack.ps1 status` prints it per phase. A live section that is referenced (coverage, PYQs, mock bank) and that the pack does not list blocks the commit. Add `replaces_section_label: "<live label>"` to the pack section that supersedes it, then stage again. Watch especially for live labels that differ from the pack's (UPSC mains: the old single General Studies section).
 4. **Stream scope.** Paper 2 of PFRDA and IFSCA is modelled as the General Stream only. The specialist streams and the NABARD Specialist mains are not covered.
 5. **NABARD Phase II Paper II** mixes 1-mark and 2-mark questions. Its penalty is stored as NULL with the ¼ source and `marks_per_question_varies`; MOCK-FIX-1 must apply ¼ of each question's own marks.
 6. **SSC Tier-II Paper-II (Statistics)** is dropped. Re-add it only once a Statistics subject exists.

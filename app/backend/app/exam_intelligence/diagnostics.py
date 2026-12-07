@@ -181,9 +181,16 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
     The base pool reads ``.eq("exam_id", exam_id)``; authored rows keep
     ``exam_id`` NULL and are scoped by their primary topic's
     ``metadata.exams`` instead (``authored_scope``). Shared by this depth count
-    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness.
-    Same status / type / fixture filters as the base read; ``[]`` for an exam
-    with no topic-exam key and no body-agnostic section, and on any read failure.
+    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness
+    (and the pattern-pack check, which reads that pool). Same status / type /
+    fixture filters as the base read; ``[]`` for an exam with no topic-exam key
+    and no body-agnostic section (no rows — no read is issued).
+
+    Strict (PATTERN-DATA-1-FIX2): a failed read anywhere in the authored path
+    (scope, mapping, pool, topics) RAISES ``DatabaseError``. A silently empty
+    authored pool would read as "this exam has no authored questions".
+    Body-agnostic eligibility counts every subject a section draws from
+    (``exam_phase_section_subjects``, primary and secondary).
 
     Tier-strict (REG-CORPUS-04): a generated mock serves only authored rows of
     the exam's own tier (``authored_scope.EXAM_TIERS``) plus untiered rows, so an
@@ -210,6 +217,7 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
             )
         ),
         same_tier_only=True,
+        strict=True,
     )
 
 
