@@ -297,6 +297,8 @@ def _build_attempt_payload(
                 f"({meta.get('marking_reasons') or 'marks not resolved'})"
             )
         section_name = sel.get("section_label") or meta.get("section_label") or "General"
+        # TIER-1: ids the selector drew from the other tier to fill a short section.
+        tier_fallback = {str(i) for i in (sel.get("tier_fallback_ids") or [])}
 
         section_ids_loaded: list[str] = []
         for qid in sec_ids:
@@ -318,6 +320,8 @@ def _build_attempt_payload(
             # a correct_option_id frozen, or the scorer cannot mark it.
             if not snapshot.get("options") or not snapshot.get("correct_option_id"):
                 bad_snapshot_ids.append(qid)
+            if str(qid) in tier_fallback:
+                snapshot["tier_fallback"] = True
             response_rows.append(
                 {
                     "question_id": qid,

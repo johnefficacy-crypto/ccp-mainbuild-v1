@@ -44,6 +44,9 @@ Tier (REG-CORPUS-04). An authored row may carry ``metadata.exam_tier``
 tier in one place. Tier never affects eligibility; topic practice asks for
 same-tier rows by default (``same_tier_only``) and may include the other tier.
 A row with no tier, or an exam with no tier, is never tier-filtered.
+The generated-mock pool (TIER-1) reads BOTH tiers and tags each other-tier row
+with :data:`OTHER_TIER_KEY` (``tag_other_tier``): selection draws same-tier
+rows first and fills a short section from the tagged rows.
 
 No new table and no junction: ``topics.metadata.exams`` is already the
 catalogue's exam tag (``workbench/catalogs/topic_catalog_regulatory.json``).
@@ -389,6 +392,16 @@ def row_exam_tier(row: dict) -> str | None:
     return tier if tier in EXAM_TIER_VALUES else None
 
 
+#: Key set to True on a pool row whose ``metadata.exam_tier`` is the OTHER tier
+#: of the exam (``authored_rows_for_exam(tag_other_tier=True)``, TIER-1).
+OTHER_TIER_KEY = "other_tier"
+
+
+def is_other_tier_row(row: dict) -> bool:
+    """True for a pool row tagged other-tier by ``tag_other_tier``."""
+    return bool(row.get(OTHER_TIER_KEY))
+
+
 def apply_authored_filters(q: Any) -> Any:
     """Narrow a ``mock_question_bank`` query to multi-exam authored rows."""
     return (
@@ -404,6 +417,7 @@ def authored_rows_for_exam(
     fetch: Callable[[], list[dict]],
     *,
     same_tier_only: bool = False,
+    tag_other_tier: bool = False,
     include_configured_subjects: bool = False,
     strict: bool = False,
 ) -> list[dict]:
@@ -418,6 +432,11 @@ def authored_rows_for_exam(
 
     ``same_tier_only`` drops rows whose ``metadata.exam_tier`` differs from the
     exam's tier; untiered rows, and every row for an untiered exam, are kept.
+
+    ``tag_other_tier`` (TIER-1, generated-mock pool; ignored with
+    ``same_tier_only``) keeps the other-tier rows and returns each one as a copy
+    with :data:`OTHER_TIER_KEY` set to True. Same-tier rows, untiered rows and
+    every row of an untiered exam are returned untagged.
 
     ``include_configured_subjects`` adds :data:`EXAM_AGNOSTIC_SUBJECTS` to the
     exam's section subjects — topic practice passes True; generated mocks and
@@ -446,4 +465,10 @@ def authored_rows_for_exam(
     if not rows:
         return []
     allowed = eligible_topic_ids(sb, scope, (row_topic_id(r) for r in rows), strict=strict)
-    return [r for r in rows if row_topic_id(r) in allowed]
+    rows = [r for r in rows if row_topic_id(r) in allowed]
+    if tag_other_tier and not same_tier_only and scope.tier:
+        rows = [
+            {**r, OTHER_TIER_KEY: True} if row_exam_tier(r) not in (None, scope.tier) else r
+            for r in rows
+        ]
+    return rows

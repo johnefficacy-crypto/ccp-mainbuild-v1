@@ -18,6 +18,10 @@ WHAT IT DOES
      else its own subject_id — the same subjects the verdict sums). The
      selection pool is therefore EQUAL to the pool the A-PR1 verdict was computed
      over (pinned by the pool-match guard test).
+  1a. TIER-1: the pool also carries the OTHER tier's authored rows (tagged
+     ``authored_scope.OTHER_TIER_KEY``). They are drawn only when the section's
+     same-tier set is smaller than its ``question_count``, and never more than
+     the shortfall; their ids are recorded per section in ``tier_fallback_ids``.
   2. Fills up to the section's AUTHORED ``question_count`` (the structural target,
      NOT ``min_per_section`` which is the readiness threshold), reusing the
      difficulty-apportionment (largest-remainder) + thin-bucket backfill BEHAVIOR
@@ -51,6 +55,7 @@ from __future__ import annotations
 
 import logging
 
+from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import (
     authored_pool_rows,
     _E2E_FIXTURE_SOURCE_TYPE,
@@ -238,7 +243,9 @@ def _exam_base_pool(sb, *, exam_id: str, selectable_statuses, now_iso: str) -> l
     )
     # REG-CORPUS-02: multi-exam authored rows (exam_id NULL) whose primary topic
     # carries this exam's topic-exam key. Same predicate as selectable_mcq_depth.
-    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses)
+    # TIER-1: both tiers are read; other-tier rows come back tagged
+    # (authored_scope.OTHER_TIER_KEY) and only fill a short section.
+    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses, include_other_tier=True)
 
     # Active-lineage guard: pyq-derived questions are only selectable when a
     # corresponding active projection exists. The invalidation trigger already
@@ -534,6 +541,10 @@ def build_blueprint_with_selection(
         else []
     )
 
+    # TIER-1: tier keys appear in the selector snapshot only when the exam's
+    # pool holds other-tier rows, so every other exam's snapshot is unchanged.
+    report_tiers = any(is_other_tier_row(r) for r in base_pool)
+
     # The subjects each section draws from: one read of the mapping per phase.
     subjects_by_section = section_subject_ids(sb, sections) if sections else {}
 
@@ -568,13 +579,36 @@ def build_blueprint_with_selection(
             )
             mix_source = "db_policy" if resolved_mix else "none"
 
+        # TIER-1. Step 1: today's eligible set — exam-owned rows, untiered and
+        # same-tier authored rows. Step 2, only when that set is smaller than the
+        # section's count: fill exactly the shortfall from the other tier's rows
+        # of the same subjects, through the same ladder (difficulty/source mix).
+        same_tier = [r for r in eligible if not is_other_tier_row(r)]
+        other_tier = [r for r in eligible if is_other_tier_row(r)]
         chosen_ids, rungs = _select_section(
-            eligible,
+            same_tier,
             target,
             source_mix=resolved_mix,
             source_mix_constraints=resolved_constraints,
             difficulty_mix=sec.get("difficulty_mix"),
         )
+        tier_fallback_ids: list[str] = []
+        step1_blocked = any(r.get("status") == "blocked_min_ratio_unmet" for r in rungs)
+        if len(same_tier) < target and other_tier and not step1_blocked:
+            tier_fallback_ids, fallback_rungs = _select_section(
+                other_tier,
+                target - len(chosen_ids),
+                source_mix=resolved_mix,
+                source_mix_constraints=resolved_constraints,
+                difficulty_mix=sec.get("difficulty_mix"),
+            )
+            rungs.append({
+                "rung": "tier_fallback",
+                "status": "applied" if tier_fallback_ids else "no_rows",
+                "relaxed": bool(tier_fallback_ids),
+                "rungs": fallback_rungs,
+            })
+            chosen_ids = chosen_ids + tier_fallback_ids
         selected_count = len(chosen_ids)
         shortfall = max(0, target - selected_count)
         if shortfall > 0:
@@ -594,7 +628,7 @@ def build_blueprint_with_selection(
                 "subject_id": subject_id,
                 "section_label": sec.get("section_label"),
                 "question_count": target,           # authored structural target
-                "eligible_pool_count": len(eligible),  # == readiness base_depth(subject)
+                "eligible_pool_count": len(same_tier),  # == readiness base_depth(subject)
                 "selected_count": selected_count,
                 "shortfall": shortfall,
                 "relaxed_rungs": relaxed_rungs,
@@ -608,6 +642,10 @@ def build_blueprint_with_selection(
                 "source_mix_policy_meta": policy_meta,
             }
         )
+        if report_tiers:
+            # TIER-1: other-tier rows available / drawn (fallback only).
+            selector_sections[-1]["other_tier_pool_count"] = len(other_tier)
+            selector_sections[-1]["tier_fallback_ids"] = tier_fallback_ids
         all_question_ids.extend(chosen_ids)
 
     # Fill the two A-PR1 slots.

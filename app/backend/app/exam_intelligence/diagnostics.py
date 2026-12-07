@@ -36,7 +36,11 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
 from app.db.utils import execute_or_raise
-from app.exam_intelligence.authored_scope import apply_authored_filters, authored_rows_for_exam
+from app.exam_intelligence.authored_scope import (
+    apply_authored_filters,
+    authored_rows_for_exam,
+    is_other_tier_row,
+)
 
 logger = logging.getLogger("career_copilot.exam_intelligence.diagnostics")
 
@@ -175,7 +179,24 @@ def find_stuck_text_extract_jobs(
 # ─────────────────────────────────────────────────────────────────────────────
 
 
-def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
+def usable_pool(same_tier: int, other_tier: int, count) -> int:
+    """Rows a generated-mock section can actually draw (TIER-1).
+
+    Same-tier rows always count. Other-tier rows only fill the shortfall up to
+    the section's required ``count``: ``min(count, same_tier + other_tier)``
+    when same-tier alone is short, else ``same_tier``. With no other-tier rows
+    (every untiered exam) this is exactly ``same_tier`` — today's pool.
+    """
+    same_tier = int(same_tier or 0)
+    other_tier = int(other_tier or 0)
+    try:
+        target = int(count) if count not in (None, "") else 0
+    except (TypeError, ValueError):
+        target = 0
+    return same_tier + min(other_tier, max(0, target - same_tier))
+
+
+def authored_pool_rows(sb, *, exam_id: str, statuses, include_other_tier: bool = False) -> list[dict]:
     """Multi-exam authored bank rows eligible for ``exam_id`` (REG-CORPUS-02).
 
     The base pool reads ``.eq("exam_id", exam_id)``; authored rows keep
@@ -194,8 +215,13 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
 
     Tier-strict (REG-CORPUS-04): a generated mock serves only authored rows of
     the exam's own tier (``authored_scope.EXAM_TIERS``) plus untiered rows, so an
-    SSC CGL mock never draws an officer-tier row. There is no include-other
-    option here; readiness counts the same tier-filtered pool.
+    SSC CGL mock never draws an officer-tier row.
+
+    ``include_other_tier`` (TIER-1, the generated-mock base pool and readiness
+    depth): the other tier's rows are returned too, each tagged
+    ``authored_scope.OTHER_TIER_KEY``. They only ever fill a section whose
+    same-tier pool is short of its count (``mock_blueprint_selection``;
+    ``usable_pool``).
     """
     statuses = list(statuses or [])
     if not statuses:
@@ -216,7 +242,8 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
                 .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
             )
         ),
-        same_tier_only=True,
+        same_tier_only=not include_other_tier,
+        tag_other_tier=include_other_tier,
         strict=True,
     )
 
@@ -527,7 +554,7 @@ def selectable_mcq_depth(
         .in_("question_type", list(_SELECTABLE_QUESTION_TYPES))
         .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
     )
-    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses)
+    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses, include_other_tier=True)
 
     # Active-lineage guard (belt-and-suspenders): pyq-derived questions must
     # have an active projection even if reviewer_status was not downgraded.
@@ -551,8 +578,10 @@ def selectable_mcq_depth(
 
     base_groups: dict = defaultdict(int)
     current_groups: dict = defaultdict(int)
+    other_groups: dict = defaultdict(int)
     base_total = 0
     current_total = 0
+    other_total = 0
     for r in rows:
         if not _not_expired(r.get("valid_until"), now_iso):
             continue
@@ -564,6 +593,9 @@ def selectable_mcq_depth(
         if is_current:
             current_groups[gkey] += 1
             current_total += 1
+        elif is_other_tier_row(r):
+            other_groups[gkey] += 1
+            other_total += 1
         else:
             base_groups[gkey] += 1
             base_total += 1
@@ -585,6 +617,12 @@ def selectable_mcq_depth(
     base["current_depth"] = _emit(current_groups)
     base["base_total"] = base_total
     base["current_total"] = current_total
+    if other_total:
+        # TIER-1: other-tier authored rows (fallback only), kept OUT of
+        # base_depth. Present only when the exam has such rows, so every other
+        # exam's depth reads exactly as before.
+        base["base_other_tier_depth"] = _emit(other_groups)
+        base["base_other_tier_total"] = other_total
     return base
 
 
@@ -820,6 +858,13 @@ def readiness_verdict(
     emitted ``pool_scope: "subject"`` records that the base pool is subject-
     level, NOT section-selector level (the bank has no phase/section column).
 
+    TIER-1: per section ``same_tier`` (today's pool: exam-owned rows, untiered
+    and same-tier authored rows), ``other_tier`` (the other tier's authored
+    rows) and ``usable`` = ``usable_pool(same_tier, other_tier, question_count)``.
+    ``base_pool`` is ``usable``, and the thin check runs on it. The three keys
+    are emitted when the depth carries ``base_other_tier_depth`` (the exam has
+    other-tier rows); otherwise ``base_pool`` is today's pool unchanged.
+
     Locked coverage is counted as section-attributed rows PLUS phase-level
     (section_id NULL) rows: phase/topic-level coverage applies to every section
     in the phase, so a section is not blocked for ``no_locked_coverage`` when
@@ -871,6 +916,11 @@ def readiness_verdict(
     pool_by_subject: dict = defaultdict(int)
     for grp in mcq_depth.get("base_depth") or []:
         pool_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    # TIER-1: other-tier authored rows fill only a short section (usable_pool).
+    other_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        other_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    report_tiers = "base_other_tier_depth" in mcq_depth
 
     coverage_by_section = coverage.get("by_section") or {}
     # Phase-level (section_id NULL) locked coverage applies to every section.
@@ -892,7 +942,9 @@ def readiness_verdict(
         section_id = s.get("section_id")
         subject_id = s.get("subject_id")
         mapped_subjects = (section_subjects or {}).get(section_id) or [subject_id]
-        base_pool = sum(pool_by_subject.get(sid, 0) for sid in mapped_subjects)
+        same_tier = sum(pool_by_subject.get(sid, 0) for sid in mapped_subjects)
+        other_tier = sum(other_by_subject.get(sid, 0) for sid in mapped_subjects)
+        base_pool = usable_pool(same_tier, other_tier, s.get("question_count"))
         locked = (coverage_by_section.get(section_id) or {}).get(
             _COVERAGE_LOCKED_STATUS, 0
         ) + phase_level_locked
@@ -933,19 +985,20 @@ def readiness_verdict(
             verdict = "ready"
         summary[verdict] += 1
 
-        results.append(
-            {
-                "section_id": section_id,
-                "subject_id": subject_id,
-                "section_label": s.get("section_label"),
-                "verdict": verdict,
-                "reasons": reasons,
-                "base_pool": base_pool,
-                "locked_coverage": locked,
-                "marks_per_correct": marking["marks_per_correct"],
-                "marks_per_wrong": marking["marks_per_wrong"],
-            }
-        )
+        entry = {
+            "section_id": section_id,
+            "subject_id": subject_id,
+            "section_label": s.get("section_label"),
+            "verdict": verdict,
+            "reasons": reasons,
+            "base_pool": base_pool,
+            "locked_coverage": locked,
+            "marks_per_correct": marking["marks_per_correct"],
+            "marks_per_wrong": marking["marks_per_wrong"],
+        }
+        if report_tiers:
+            entry.update({"same_tier": same_tier, "other_tier": other_tier, "usable": base_pool})
+        results.append(entry)
 
     return {
         "exam_id": exam_id,
