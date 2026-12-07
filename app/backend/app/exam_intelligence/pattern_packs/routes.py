@@ -51,6 +51,15 @@ def _http(exc: importer.PackImportError) -> HTTPException:
     return HTTPException(status_code=exc.status, detail=exc.detail)
 
 
+def _invalidate() -> None:
+    """A commit rewrites phase and section patterns: drop the cached exam
+    summaries (``exam_pattern``) and per-exam intelligence, as competition
+    packs do, so learners never read the previous pattern for up to the TTL."""
+    from app.study_os.mission_control import invalidate_per_exam_intelligence
+
+    invalidate_per_exam_intelligence()
+
+
 async def _read(upload: UploadFile | None, limit: int, name: str) -> bytes | None:
     if upload is None:
         return None
@@ -110,9 +119,11 @@ def get_pack(import_id: UUID, _admin: dict = Depends(require_permission(ADMIN_PE
 @router.post("/{import_id}/commit")
 def commit_pack(import_id: UUID, admin: dict = Depends(require_permission(ADMIN_PERM))) -> dict[str, Any]:
     try:
-        return importer.commit(get_supabase_admin(), admin, str(import_id))
+        result = importer.commit(get_supabase_admin(), admin, str(import_id))
     except importer.PackImportError as exc:
         raise _http(exc) from exc
+    _invalidate()
+    return result
 
 
 @router.post("/{import_id}/review")

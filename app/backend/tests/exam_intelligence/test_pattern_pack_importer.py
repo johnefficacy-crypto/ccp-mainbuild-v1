@@ -323,6 +323,31 @@ def test_a_missing_quote_fails_with_the_entry(ctx):
                                                   "phases.0.sections.0.marks"}
 
 
+def test_a_failed_extraction_fails_the_import_and_staging_again_retries_it(ctx):
+    first = _stage(ctx).json()["import_id"]
+    doc = next(d for d in ctx.sb.db["document_assets"] if d["id"] == _imp(ctx, first)["document_id"])
+    doc["status"] = "failed"
+    ctx.sb.db["document_processing_jobs"].append({
+        "id": "job-1", "document_id": doc["id"], "job_type": "text_extract", "status": "failed",
+        "error_code": "pdf_parse_error", "error_message": "could not parse the PDF",
+        "created_at": "2999-01-01T00:00:00+00:00"})
+    body = ctx.client.get(f"{_BASE}/{first}").json()
+    assert body["status"] == "failed"                       # never left awaiting_extraction
+    extraction = body["report"]["extraction"]
+    assert (extraction["document_status"], extraction["failed"], extraction["error_code"]) == (
+        "failed", True, "pdf_parse_error")
+
+    again = _stage(ctx).json()
+    assert again["existing"] is False and again["status"] == "awaiting_extraction"
+    assert again["report"]["document"] == {"document_id": doc["id"], "reused": True, "extraction_requeued": True}
+    assert doc["status"] == "processing"
+    job = next(j for j in ctx.sb.db["document_processing_jobs"] if j["id"] == "job-1")
+    assert job["status"] == "queued" and job["error_code"] is None    # the failed job itself, re-queued
+    assert _imp(ctx, first)["status"] == "superseded"
+    _extract(ctx, again["import_id"])
+    assert ctx.client.get(f"{_BASE}/{again['import_id']}").json()["status"] == "ready"
+
+
 def test_a_page_the_server_did_not_extract_fails(ctx):
     import_id = _stage(ctx).json()["import_id"]
     _extract(ctx, import_id, split_pages(SERVER_TEXT_BYTES.decode("utf-8"))[:1])
@@ -434,6 +459,19 @@ def test_commit_refuses_a_plan_that_drifted_since_the_check(ctx):
     assert stray["id"] in [d["section_id"] for d in body["report"]["plan"]["phases"][0]["sections_to_delete"]]
     assert ctx.client.post(f"{_BASE}/{import_id}/commit").status_code == 200
     assert _section(ctx, stray["id"]) is None
+
+
+def test_only_a_successful_commit_drops_the_exam_caches(ctx, monkeypatch):
+    from app.study_os import mission_control
+
+    calls = []
+    monkeypatch.setattr(mission_control, "invalidate_per_exam_intelligence", lambda target=None: calls.append(target))
+    refused = _ready(ctx)                                    # referenced orphan: commit_blocked
+    assert ctx.client.post(f"{_BASE}/{refused}/commit").status_code == 409
+    assert calls == []
+    import_id = _ready(ctx, REPLACE_PACK)
+    assert ctx.client.post(f"{_BASE}/{import_id}/commit").status_code == 200
+    assert calls == [None]
 
 
 def test_commit_refuses_an_import_with_no_stored_plan(ctx):

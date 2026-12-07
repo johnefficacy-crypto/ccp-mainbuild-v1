@@ -48,6 +48,7 @@ cycle).
 from __future__ import annotations
 
 import json
+import re
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any, Iterable
@@ -83,6 +84,12 @@ _FRACTION_WORDS = {
     "1/5": ("one-fifth", "one fifth"),
 }
 _NO_PENALTY = ("no negative", "no penalty", "not be any negative", "no deduction", "no marks will be deducted")
+
+
+def _fraction_in_text(claim: str, text: str) -> bool:
+    """``claim`` (e.g. ``1/3``) as a whole fraction in ``text``: found in
+    "1/3rd" or "(1/3)", never inside another number such as "11/30" or "1/30"."""
+    return re.search(rf"(?<![\d./]){re.escape(claim)}(?![\d/]|\.\d)", text) is not None
 
 
 def _issue(code: str, path: str, message: str) -> dict[str, str]:
@@ -130,7 +137,7 @@ def claim_in_quote(field_path: str, value: Any, quote: str) -> bool:
         if claim == NONE_CLAIM:
             return any(p in text for p in _NO_PENALTY)
         if "/" in claim:
-            return claim in text or any(w in text for w in _FRACTION_WORDS.get(claim, ()))
+            return _fraction_in_text(claim, text) or any(w in text for w in _FRACTION_WORDS.get(claim, ()))
         return number_in_quote(claim, quote)
     if number_in_quote(value, quote):
         return True

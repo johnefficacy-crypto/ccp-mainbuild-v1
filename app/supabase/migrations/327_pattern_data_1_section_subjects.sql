@@ -10,8 +10,8 @@
 --      no client writes. Backfilled with one primary row per existing section,
 --      and kept in step with exam_phase_sections.subject_id by a trigger so a
 --      section written by any other path still has exactly one primary row.
---   B. pattern_pack_imports — one row per staged pack, mirroring
---      competition_pack_imports (321 §A), plus the 'reviewed' status and the
+--   B. pattern_pack_imports — one row per staged pack, mirroring the
+--      competition-pack import table (321 §A), plus the 'reviewed' status and the
 --      stored plan (plan, plan_sha256) the evidence check built.
 --   C. commit_pattern_pack() — applies a ready import's STORED plan in one
 --      transaction: phase pattern fields, sections upserted by (exam_phase_id,

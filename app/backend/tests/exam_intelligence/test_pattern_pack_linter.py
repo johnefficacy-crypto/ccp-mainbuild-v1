@@ -220,6 +220,13 @@ def test_quotes_are_checked_against_the_server_text():
     ("phases.0.negative_marking", "1/3", "one-third of the marks", True),
     ("phases.0.negative_marking", "1/4", "1/4th of marks assigned", True),
     ("phases.0.negative_marking", "1/4", "one-third of the marks", False),
+    # A fraction is matched whole, never inside another number (PR #1306 review).
+    ("phases.0.negative_marking", "1/3", "deduction of 11/30 marks", False),
+    ("phases.0.negative_marking", "1/4", "deduction of 11/40 marks", False),
+    ("phases.0.negative_marking", "1/3", "deduction of 1/30 marks", False),
+    ("phases.0.negative_marking", "1/3", "a penalty of 1/3.5 marks", False),
+    ("phases.0.negative_marking", "1/3", "a penalty of (1/3) of the marks.", True),
+    ("phases.0.negative_marking", "1/3", "1/3rd marks will be deducted", True),
     ("phases.0.negative_marking", "none", "There is no negative marking", True),
     ("phases.0.negative_marking", "0.50", "negative marking of 0.50 marks", True),
     ("phases.0.duration_mins", 120, "Total 200 2 hours", True),

@@ -463,6 +463,13 @@ def stage(
         doc_report = {"document_id": str(document["id"]), "reused": False}
     else:
         doc_report = {"document_id": str(document["id"]), "reused": True}
+        if document.get("status") == "failed":
+            # Staging again is the retry: the failed extraction is queued again
+            # and resumes from the first page not yet stored.
+            from app.library import text_extract
+
+            text_extract.requeue_text_extract(sb, str(document["id"]))
+            doc_report["extraction_requeued"] = True
 
     row = {
         "id": import_id, "exam_id": exam_id, "exam_cycle_id": cycle_id, "pack_sha256": pack_sha,
@@ -521,10 +528,20 @@ def _store_plan(sb, imp: dict[str, Any], report: dict[str, Any], patch: dict[str
     return _save_import(sb, imp, {**patch, "report": report, "plan": plan, "plan_sha256": plan_sha256(plan)})
 
 
+def _latest_extract_job(sb, document_id: str) -> dict[str, Any] | None:
+    rows = _rows(sb.table("document_processing_jobs")
+                 .select("id, status, error_code, error_message, created_at")
+                 .eq("document_id", document_id).eq("job_type", "text_extract")
+                 .order("created_at", desc=True).limit(1))
+    return rows[0] if rows else None
+
+
 def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     """Move ``awaiting_extraction`` on once the server has extracted the PDF:
     every quote found -> ``ready`` with the plan built and stored; any failure
-    -> ``failed``. While extraction is pending the import stays. A ``ready``
+    -> ``failed``. While extraction is pending the import stays. An extraction
+    that ended (document ``failed``, ``archived`` or gone) fails the import
+    with the job's error; staging the pack again retries it. A ``ready``
     import has its plan rebuilt and re-stored on every check, so the plan a
     commit is bound to is the one last shown."""
     if imp.get("status") == "ready":
@@ -545,6 +562,13 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     report = dict(imp.get("report") or {})
     if document is None or document.get("status") != "processed":
         report["extraction"] = {"document_status": (document or {}).get("status"), "checked_at": _now()}
+        if document is None or document.get("status") in ("failed", "archived"):
+            job = _latest_extract_job(sb, document_id) or {}
+            report["extraction"].update({
+                "failed": True, "error_code": job.get("error_code"), "error_message": job.get("error_message"),
+                "next": "Stage the pack again: a failed extraction is queued again; an archived or missing "
+                        "PDF is registered again."})
+            return _save_import(sb, imp, {"status": "failed", "report": report})
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
