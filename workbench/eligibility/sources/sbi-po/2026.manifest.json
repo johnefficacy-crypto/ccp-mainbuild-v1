@@ -1,0 +1,12 @@
+{
+  "exam_slug": "sbi-po",
+  "cycle_year": 2026,
+  "official_url": "https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf",
+  "pdf_filename": "sbi-po-2026.pdf",
+  "pdf_sha256": "22dd33b5141eeb8214937dd4af5121d715bdf85f4a05a2cffdecda3ffe7b509b",
+  "page_count": 16,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/sbi-po/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
