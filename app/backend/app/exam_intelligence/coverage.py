@@ -450,7 +450,7 @@ def locked_topic_coverage(supabase: Any, exam_id: str) -> list[dict[str, Any]] |
     return out
 
 
-# ── EI-PERF-1: one-call aggregates (migration 325) ──────────────────────────
+# ── EI-PERF-1: one-call aggregates (migration 326) ──────────────────────────
 # The summary needs only these numbers, not the rows above. Each is ONE RPC
 # that computes in Postgres what the paginated helpers compute in Python; the
 # rules are the same and tests compare the two on a shared fixture.

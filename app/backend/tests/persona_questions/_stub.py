@@ -436,7 +436,7 @@ class SBStub:
         return _RpcCall(None)
 
     def _exam_intel_aggregate(self, name: str, exam_id: Any) -> Any:
-        """Migration 325's summary aggregates, emulated by the Python helpers
+        """Migration 326's summary aggregates, emulated by the Python helpers
         they replace (test_ei_perf_1_aggregates_integration proves the SQL
         returns the same as these helpers on real Postgres)."""
         from app.exam_intelligence import coverage, pyq_papers  # noqa: PLC0415
