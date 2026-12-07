@@ -1,11 +1,20 @@
 """Generated-mock attempt API (A-PR3, clean redo).
 
 POST /api/study/mocks/generated/start
-  Authed. Body carries ONLY exam_id, exam_phase_id, source — any client-supplied
-  threshold fields are ignored (the service fixes them server-side). On a ready
-  outcome it returns {blueprint_id, attempt_id, question_count, outcome,
-  expires_at, selector_snapshot}; on a non-ready readiness verdict it returns 409
-  with the verdict payload and writes nothing.
+  Authed. Body: exam_id, exam_phase_id, source, and the MOCK-FIX-2 mode fields —
+  mode ("full" | "short" | "topic", default "full"), and for a topic mock
+  section_id, topic_ids (0-10) and question_count (10 | 20 | 30). Any other field
+  (e.g. client-supplied thresholds) is ignored (the service fixes them
+  server-side). A mode request that does not fit the phase is 422. On a ready
+  outcome it returns {blueprint_id, attempt_id, question_count, outcome, mode,
+  time_limit_mins, expires_at, selector_snapshot}; on a non-ready readiness
+  verdict it returns 409 with the verdict payload (plus a per-section
+  {section_id, target, usable, reasons} list) and writes nothing.
+
+GET /api/study/mocks/generated/options?exam_id=...
+  Authed, read-only. Per phase of the exam's current cycle: the full / short
+  modes (ready, question_count, time_limit_mins, reasons) and the sections a
+  topic mock can draw from.
 
   Lives under the same /study/mocks/* family as the existing mock-engine routes
   (mock_engine.router), so submit/answer/result/review for a generated attempt go
@@ -14,14 +23,15 @@ POST /api/study/mocks/generated/start
 from __future__ import annotations
 
 import logging
-from typing import Any
+from typing import Any, Literal
 
-from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel
+from fastapi import APIRouter, Depends, HTTPException, Query
+from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
-from app.study_os.generated_mock_attempt import persist_and_start
+from app.study_os.generated_mock_attempt import build_mode_options, persist_and_start
+from app.study_os.mock_modes import MAX_TOPIC_IDS
 
 logger = logging.getLogger("career_copilot.api.generated_mock")
 
@@ -32,6 +42,13 @@ class GeneratedStartBody(BaseModel):
     exam_id: str
     exam_phase_id: str
     source: str = "exam_realistic"
+    # MOCK-FIX-2 (D2): which generated mock. An unknown mode is a 422.
+    mode: Literal["full", "short", "topic"] = "full"
+    # Topic mock only (ignored otherwise); validated against the phase in the
+    # service (objective section, topics of its mapped subjects, 10/20/30).
+    section_id: str | None = None
+    topic_ids: list[str] = Field(default_factory=list, max_length=MAX_TOPIC_IDS)
+    question_count: int | None = None
     # Extra fields (e.g. client-supplied thresholds) are ignored by default —
     # thresholds are fixed server-side in persist_and_start and cannot be
     # weakened by the caller.
@@ -50,9 +67,14 @@ async def start_generated(
             exam_id=body.exam_id,
             exam_phase_id=body.exam_phase_id,
             source=body.source,
+            mode=body.mode,
+            section_id=body.section_id,
+            topic_ids=body.topic_ids,
+            question_count=body.question_count,
         )
     except ValueError as exc:
-        # Unsupported source (e.g. 'personalized' is A-PR5).
+        # Unsupported source (e.g. 'personalized' is A-PR5), or mode fields that
+        # do not fit the phase (mock_modes.ModeRequestInvalid).
         raise HTTPException(status_code=422, detail=str(exc))
     except RuntimeError:
         logger.exception(
@@ -70,6 +92,17 @@ async def start_generated(
         "attempt_id": result["attempt_id"],
         "question_count": result["question_count"],
         "outcome": result["outcome"],
+        "mode": result["mode"],
+        "time_limit_mins": result["time_limit_mins"],
         "expires_at": result["expires_at"],
         "selector_snapshot": result["selector_snapshot"],
     }
+
+
+@router.get("/options")
+async def generated_options(
+    exam_id: str = Query(..., min_length=1),
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """Which generated mocks each phase of the exam's current cycle can start."""
+    return build_mode_options(get_supabase_admin(), exam_id=exam_id)
