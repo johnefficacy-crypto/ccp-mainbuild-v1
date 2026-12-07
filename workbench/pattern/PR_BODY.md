@@ -300,6 +300,8 @@ Results:
   - **SEBI Grade A 2025 phase-i and phase-ii:** no question counts. Needs the SEBI Information Handout.
 - Corpus readiness: this PR adds structure (sections and mappings) only after an operator commit. There is no DB access here, so `docs/status/corpus-readiness.md` is **stale** until the operator commits and regenerates it.
 
+corpus-readiness: not regenerated (no DB access in this PR; sections and mappings exist only after the operator's pack commit, and the operator regenerates the doc then, per Operator follow-up step 7)
+
 ## Operator follow-up
 
 1. **Confirm phase slugs.** SSC `tier-i` and `tier-ii`, and PFRDA/IFSCA/NABARD `phase-i` and `phase-ii`, are assumed. Stage refuses an unknown slug.
