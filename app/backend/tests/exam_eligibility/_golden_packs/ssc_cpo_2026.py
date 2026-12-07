@@ -31,14 +31,14 @@ def f(category, dob, *edu, **kw):
 DPM, DPF, CM, CF, FIRE = "dp-si-male", "dp-si-female", "capf-si-gd-male", "capf-si-gd-female", "cisf-si-fire-male"
 GOLDEN = {PACK: {
     1: g(DPM, "eligible", m("general", "2001-08-02"), cutoff="2001-08-02"),
-    2: g(DPM, "not_eligible", m("general", "2001-08-01")),
+    2: g(DPM, "conditional", m("general", "2001-08-01")),
     3: g(DPM, "eligible", m("general", "2006-08-01")),
     4: g(DPM, "not_eligible", m("general", "2006-08-02")),
     5: g(DPM, "not_eligible", f("general", "2003-01-01")),
     6: g(DPF, "eligible", f("general", "2001-08-02"), cutoff="2001-08-02"),
-    7: g(DPF, "not_eligible", f("general", "2001-08-01")),
+    7: g(DPF, "conditional", f("general", "2001-08-01")),
     8: g(DPF, "not_eligible", m("general", "2003-01-01")),
-    9: g(DPF, "not_eligible", f("general", "1995-01-01", profile={"marital_status": "widowed"})),
+    9: g(DPF, "conditional", f("general", "1995-01-01", profile={"marital_status": "widowed"})),
     10: g(CM, "eligible", m("general", "2001-08-02"), cutoff="2001-08-02"),
     11: g(CM, "not_eligible", m("general", "2001-08-01")),
     12: g(CM, "eligible", m("obc", "1998-08-02"), cutoff="1998-08-02"),

@@ -38,16 +38,16 @@ def b(pct):
 MU = "mumbai"
 _BASE = [
     g(MU, "eligible", p("general", "1998-02-02"), cutoff="1998-02-02"),
-    g(MU, "not_eligible", p("general", "1998-02-01")),
+    g(MU, "conditional", p("general", "1998-02-01")),
     g(MU, "eligible", p("general", "2006-02-01")),
     g(MU, "not_eligible", p("general", "2006-02-02")),
-    g(MU, "not_eligible", p("ews", "1998-02-01")),
+    g(MU, "conditional", p("ews", "1998-02-01")),
     g(MU, "eligible", p("obc", "1995-02-02"), cutoff="1995-02-02"),
-    g(MU, "not_eligible", p("obc", "1995-02-01")),
+    g(MU, "conditional", p("obc", "1995-02-01")),
     g(MU, "eligible", p("sc", "1993-02-02"), cutoff="1993-02-02"),
-    g(MU, "not_eligible", p("st", "1993-02-01")),
-    g("ahmedabad", "not_eligible", p("sc", "1993-02-02", languages=speaks("gujarati"))),
-    g("chandigarh", "not_eligible", p("st", "1993-02-02")),
+    g(MU, "conditional", p("st", "1993-02-01")),
+    g("ahmedabad", "conditional", p("sc", "1993-02-02", languages=speaks("gujarati"))),
+    g("chandigarh", "conditional", p("st", "1993-02-02")),
     g(MU, "eligible", pw("general", "1988-02-02"), cutoff="1988-02-02"),
     g(MU, "not_eligible", pw("general", "1988-02-01")),
     g(MU, "eligible", pw("ews", "1988-02-02", "OL"), cutoff="1988-02-02"),
@@ -74,7 +74,7 @@ _PER_OFFICE = []
 for _o in OFFICES:
     _l = speaks(LANG[_o]) if _o in LANG else None
     _PER_OFFICE.append(g(_o, "eligible", p("general", "2002-01-01", languages=_l)))
-    _PER_OFFICE.append(g(_o, "not_eligible", p("general", "1997-01-01", languages=_l)))
+    _PER_OFFICE.append(g(_o, "conditional", p("general", "1997-01-01", languages=_l)))
 GOLDEN = {PACK: dict(enumerate(_BASE + _PER_OFFICE, start=1))}
 GOLDEN[PACK][67] = g(MU, "not_eligible", p("general", "2000-01-01", ed("10th", "Class 10", declared="2005-03-30"), esm=True,
                                            reservations={"esm_service_years": 17, "esm_release_mode": "completed_term"}))

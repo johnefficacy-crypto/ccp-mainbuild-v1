@@ -277,6 +277,54 @@
       "worked_example": "A SC candidate with a four-year B.S. at 70% qualifies; one with an M.Sc. at 49% does not."
     },
     {
+      "key": "qual_jrf_transgender",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "transgender",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "Persons with Disability (PwD/PwBD)/ Third gender category candidates who have secured at least 50% marks (without rounding off) in Master’s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1.1 (a), (g)",
+      "explainer": "Third gender candidates need a Master's degree or equivalent with at least 50% marks, or a four-year (8-semester) bachelor's degree with at least 70% in aggregate. The four-year bachelor's route leads to JRF and Ph.D. admission only.",
+      "worked_example": "Kiran, a General candidate whose gender is transgender, with an M.Sc. at 52%, meets the 50% requirement."
+    },
+    {
       "key": "qual_jrf_st",
       "layer": "cycle",
       "stream_key": "jrf",
@@ -565,6 +613,54 @@
       "worked_example": "A SC candidate with a four-year B.S. at 70% qualifies; one with an M.Sc. at 49% does not."
     },
     {
+      "key": "qual_phd-admission_transgender",
+      "layer": "cycle",
+      "stream_key": "phd-admission",
+      "scope": "transgender",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "Persons with Disability (PwD/PwBD)/ Third gender category candidates who have secured at least 50% marks (without rounding off) in Master’s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1.1 (a), (g)",
+      "explainer": "Third gender candidates need a Master's degree or equivalent with at least 50% marks, or a four-year (8-semester) bachelor's degree with at least 70% in aggregate. The four-year bachelor's route is open for Ph.D. admission.",
+      "worked_example": "Kiran, a General candidate whose gender is transgender, with an M.Sc. at 52%, meets the 50% requirement."
+    },
+    {
       "key": "qual_phd-admission_st",
       "layer": "cycle",
       "stream_key": "phd-admission",
@@ -746,6 +842,35 @@
       "clause_ref": "Para 2.1.1 (a)",
       "explainer": "For Assistant Professor, SC candidates need a Master's degree or equivalent with at least 50% marks. A four-year bachelor's degree does not qualify for Assistant Professor.",
       "worked_example": "A SC candidate with an M.Sc. at 50% qualifies; a four-year B.S. at 80% does not qualify for Assistant Professor."
+    },
+    {
+      "key": "qual_assistant-professor_transgender",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "transgender",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "Persons with Disability (PwD/PwBD)/ Third gender category candidates who have secured at least 50% marks (without rounding off) in Master’s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1.1 (a)",
+      "explainer": "For Assistant Professor, third gender candidates need a Master's degree or equivalent with at least 50% marks. A four-year bachelor's degree does not qualify for Assistant Professor.",
+      "worked_example": "Kiran, a General candidate whose gender is transgender, with an M.Sc. at 52%, meets the 50% requirement."
     },
     {
       "key": "qual_assistant-professor_st",
@@ -987,19 +1112,22 @@
       "value_num": null,
       "value_text": null,
       "value_json": {
-        "kind": "other",
+        "kind": "gender",
         "years": 5,
         "label": "women applicants",
         "requires_reserved_posts": false,
         "cumulative_with_category": false,
-        "method": "standard"
+        "method": "standard",
+        "genders": [
+          "female"
+        ]
       },
       "is_knockout": true,
       "page_start": 17,
       "page_end": 17,
       "evidence_quote": "A relaxation of upto 5 years is provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD /PwBD /Third gender categories and to women applicants.",
       "clause_ref": "Para 2.1.2 (a)",
-      "explainer": "Women applicants get up to 5 more years for JRF (born on or after 2 December 1990). This is not checked from your profile; check it yourself. The total on all grounds is at most 5 years.",
+      "explainer": "For JRF, women applicants get up to 5 years more (born on or after 2 December 1990). It applies when your profile gives your gender as female. The total on all grounds is at most 5 years.",
       "worked_example": "Priya, General, born 1 June 1992, is 34 on 1 December 2026 and may apply for JRF as a woman applicant."
     },
     {
@@ -1011,19 +1139,22 @@
       "value_num": null,
       "value_text": null,
       "value_json": {
-        "kind": "other",
+        "kind": "gender",
         "years": 5,
         "label": "third gender candidates",
         "requires_reserved_posts": false,
         "cumulative_with_category": false,
-        "method": "standard"
+        "method": "standard",
+        "genders": [
+          "transgender"
+        ]
       },
       "is_knockout": true,
       "page_start": 17,
       "page_end": 17,
       "evidence_quote": "A relaxation of upto 5 years is provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD /PwBD /Third gender categories and to women applicants.",
       "clause_ref": "Para 2.1.2 (a)",
-      "explainer": "Third gender candidates get up to 5 more years for JRF. This is not checked from your profile; check it yourself. The total on all grounds is at most 5 years.",
+      "explainer": "For JRF, third gender candidates get up to 5 years more (born on or after 2 December 1990). It applies when your profile gives your gender as transgender. The total on all grounds is at most 5 years.",
       "worked_example": "A third gender candidate born 2 December 1990 may apply for JRF."
     },
     {

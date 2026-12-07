@@ -31,7 +31,7 @@ def deg(degree, subject):
 
 GOLDEN = {PACK: {
     1: g(None, "eligible", p("general", "1994-08-02"), cutoff="1994-08-02"),
-    2: g(None, "not_eligible", p("general", "1994-08-01")),
+    2: g(None, "conditional", p("general", "1994-08-01")),
     3: g(None, "eligible", p("general", "2005-08-01")),
     4: g(None, "not_eligible", p("general", "2005-08-02")),
     5: g(None, "eligible", p("general", "2000-01-01", deg("B.Sc.", "Geology"))),
@@ -43,7 +43,7 @@ GOLDEN = {PACK: {
     11: g(None, "not_eligible", p("general", "2000-01-01", deg("B.A.", "Economics"))),
     12: g(None, "not_eligible", p("general", "2000-01-01", deg("B.Com", "Commerce"))),
     13: g(None, "conditional", p("general", "2004-03-03", ed(GRAD, "B.Sc.", "Physics", awaited=True))),
-    14: g(None, "not_eligible", p("ews", "1994-08-01")),
+    14: g(None, "conditional", p("ews", "1994-08-01")),
     15: g(None, "eligible", p("obc", "1991-08-02"), cutoff="1991-08-02"),
     16: g(None, "not_eligible", p("obc", "1991-08-01")),
     17: g(None, "eligible", p("sc", "1989-08-02"), cutoff="1989-08-02"),

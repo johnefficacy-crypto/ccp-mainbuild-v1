@@ -274,6 +274,38 @@ def _relaxation(
         items.append({"rule": origin.get(id(row)), "kind": row.get("kind"), "label": label,
                       "years": years, "applied": applied, "reason": reason})
 
+    # ELIG-FIX-3: relaxations the profile cannot settle. They never feed the
+    # firm total; :func:`evaluate_age` turns a fail they would rescue into
+    # ``conditional`` (``pending`` entries name the condition).
+    pending: list[dict[str, Any]] = []
+
+    def pend(row: Mapping[str, Any], label: str, field: str | None, reason: str) -> None:
+        clause = (origin.get(id(row)) or {}).get("clause_ref")
+        pending.append({"label": label, "years": int(row.get("years") or 0),
+                        "cumulative": bool(row.get("cumulative_with_category")),
+                        "field": field, "clause": clause})
+        item(row, label, None, reason)
+
+    # ELIG-FIX-3: a relaxation with ``genders`` is for those genders only,
+    # read from ``profiles.gender``. Kind ``gender`` is applied on a match;
+    # kind ``other`` keeps its unchecked condition and stays pending.
+    gender_now = schema2.gender(profile)
+    keyed: list[dict[str, Any]] = []
+    for row in relaxations:
+        genders = row.get("genders")
+        if not genders:
+            keyed.append(row)
+            continue
+        label = str(row.get("label") or row.get("kind"))
+        who = schema2.genders_text(genders)
+        if gender_now is None:
+            pend(row, label, "gender", f"The {label} relaxation is for {who}: add your gender.")
+        elif gender_now in genders:
+            keyed.append(row)
+        else:
+            item(row, label, False, f"The {label} relaxation is for {who} only.")
+    relaxations = keyed
+
     notes: list[str] = [window_text]
     unresolved: list[str] = []
     missing: list[str] = ["domicile_state"] if regional_needs_domicile else []
@@ -391,7 +423,7 @@ def _relaxation(
     ceilings: list[int] = []
     for row in relaxations:
         kind = row.get("kind")
-        if kind not in ("experience", "qualification", "other"):
+        if kind not in ("experience", "qualification", "gender", "other"):
             continue
         label = row.get("label") or row.get("qualification") or kind
         if kind == "experience":
@@ -419,9 +451,15 @@ def _relaxation(
                 continue
             add = int(row.get("years") or 0)
             text = f"{label} relaxation of {add} years applied."
+        elif kind == "gender":
+            # ELIG-FIX-3: keyed on gender alone, and the aspirant's gender
+            # matched above. An ``other`` row with ``genders`` still needs a
+            # fact the profile can't show (widowhood), so it stays pending.
+            add = int(row.get("years") or 0)
+            text = f"{label} relaxation of {add} years applied."
         else:
             notes.append(f"A further relaxation ({label}) may apply; it isn't checked here.")
-            item(row, str(label), None, notes[-1])
+            pend(row, str(label), None, notes[-1])
             continue
         if row.get("requires_reserved_posts") and not reservation_ok(row, cat or "ur", str(label)):
             continue
@@ -442,9 +480,39 @@ def _relaxation(
     lower = _minus_years(after, total)
     if ceiling_bounds:
         lower = max(lower, max(ceiling_bounds))
+    # ELIG-FIX-3: the bound with each pending relaxation alone, and with all.
+    def bound(years: int) -> date:
+        b = _minus_years(after, years)
+        return max(b, max(ceiling_bounds)) if ceiling_bounds else b
+
+    # A pending row stacks on the category (and PwBD) relaxation only, as
+    # ``cumulative_with_category`` says, never on ex-servicemen or another
+    # relaxation: an unchecked fact must not be over-granted (CAPF caps all
+    # Government-service relaxation at 5 years).
+    hoped = total
+    for p in pending:
+        alone = max(total, r_base + p["years"] if p["cumulative"] else p["years"])
+        p["lower"] = bound(alone)
+        hoped = max(hoped, alone)
+    pending_lower = bound(hoped) if pending and hoped > total else None
     return {"total": total, "lower": lower, "notes": notes, "unresolved": unresolved,
             "missing": missing, "conditional_notes": conditional_notes, "facts": facts,
-            "ceilings": ceilings, "items": items}
+            "ceilings": ceilings, "items": items, "pending": pending,
+            "pending_lower": pending_lower}
+
+
+def _pending_reasons(pending: list[Mapping[str, Any]]) -> list[str]:
+    """ELIG-FIX-3: one basis line per relaxation the verdict depends on."""
+    out = []
+    for p in pending:
+        where = f" ({p['clause']})" if p.get("clause") else ""
+        if p.get("field") == "gender":
+            tail = "add your gender to confirm it."
+        else:
+            tail = "your profile can't show this, so check it yourself."
+        out.append(f"Within the age limit only with the {p['label']} relaxation "
+                   f"(+{p['years']} years){where}: {tail}")
+    return out
 
 
 def _age_dates(
@@ -574,6 +642,14 @@ def evaluate_age(
             return _age_component("conditional", [], r["missing"], notes)
         if r["conditional_notes"]:
             return _age_component("conditional", r["conditional_notes"], [], notes)
+        if r.get("pending_lower") is not None and dob >= r["pending_lower"]:
+            # ELIG-FIX-3: never not_eligible when an unverifiable relaxation
+            # would pass; never eligible on one either.
+            # Name the relaxations that reach this date of birth on their own;
+            # only when none does alone, all of them.
+            needed = [p for p in r["pending"] if dob >= p["lower"]] or r["pending"]
+            fields = sorted({p["field"] for p in needed if p.get("field")})
+            return _age_component("conditional", _pending_reasons(needed), fields, notes)
         refused = [n for n in notes if "not applied" in n]
         return _age_component(
             "not_eligible",

@@ -23,7 +23,10 @@ Invariants (independent of each pack's numbers):
   I3  A PwBD total never exceeds the pack's stated value for that category;
       PwBD is never worse than the same category without PwBD.
   I4  A missing category never yields eligible when the outcome depends on it.
-  I5  The four DOB edges give fail / pass / pass / fail exactly.
+  I5  The four DOB edges give fail / pass / pass / fail exactly. ELIG-FIX-3: the
+      first edge is ``conditional`` instead when a relaxation the profile cannot
+      settle (an unchecked ``other`` row, a gender row with no gender) would
+      cover it; the age reason then names that relaxation.
   I6  For each marks scope, the lowest applicable percentage wins and is never
       applied to a category it does not name.
   I7  A stream with no qualification rule never returns eligible.
@@ -52,7 +55,7 @@ _RESERVED_KEY = {"general": "ur", "ews": "ews", "obc": "obc", "sc": "sc", "st": 
 #: The engine's qualification rule types, restated so I7 does not lean on the engine.
 _QUALIFICATION_TYPES = {"education_min_level", "discipline", "min_percentage", "certification",
                         "qualification_combination"}
-_FAIL, _PASS = "not_eligible", "eligible"
+_FAIL, _PASS, _CONDITIONAL = "not_eligible", "eligible", "conditional"
 
 
 # ── packs ───────────────────────────────────────────────────────────────────
@@ -214,6 +217,18 @@ def _age_status(pack_id: str, key: str | None, profile: dict[str, Any]) -> str |
     return (age or {}).get("status")
 
 
+def _pending_first_edge(pack_id: str, key: str | None, profile: dict[str, Any], edge: date) -> str:
+    """ELIG-FIX-3: what the day before the earliest allowed DOB should give —
+    ``conditional`` when a relaxation the profile cannot settle would reach it."""
+    ctx = _ctx(pack_id)
+    _, semantic, _ = _rules(pack_id, key)
+    stream = _stream(pack_id, key)
+    req = cs.age_requirement(semantic, _dob(profile, edge), basis=ctx.basis, cycle=ctx.cycle,
+                             stream_name=stream.get("name") if stream else None)
+    lower = ((req or {}).get("relaxation") or {}).get("pending_lower")
+    return _CONDITIONAL if lower is not None and edge >= lower else _FAIL
+
+
 def _verdict(pack_id: str, key: str | None, profile: dict[str, Any]) -> dict[str, Any]:
     return _ctx(pack_id).judge(_stream(pack_id, key), profile)
 
@@ -266,14 +281,25 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
         edges = [earliest - timedelta(days=1), earliest, latest, latest + timedelta(days=1)]
 
         # I5 — the four edges, on the age component and on the whole verdict.
+        # ELIG-FIX-3: below the firm bound, a pending relaxation that covers
+        # the date gives conditional, never not_eligible.
+        first = _pending_first_edge(pack_id, key, base, edges[0])
+        expected = [first, _PASS, _PASS, _FAIL]
         statuses = [_age_status(pack_id, key, _dob(base, d)) for d in edges]
-        if statuses != [_FAIL, _PASS, _PASS, _FAIL]:
-            out.append(("I5", f"age {[_FAIL, _PASS, _PASS, _FAIL]} at {[_iso(d) for d in edges]}",
+        if statuses != expected:
+            out.append(("I5", f"age {expected} at {[_iso(d) for d in edges]}",
                         f"age {statuses}"))
-        for d in (edges[0], edges[3]):
+        for d, want in ((edges[0], first), (edges[3], _FAIL)):
             v = _verdict(pack_id, key, _dob(base, d))
-            if v["status"] != _FAIL:
-                out.append(("I5", f"verdict not_eligible at {_iso(d)}", f"verdict {v['status']}"))
+            # A pending age is conditional at most: another component (a
+            # gender-restricted stream, a qualification) may still fail it.
+            ok = {_CONDITIONAL, _FAIL} if want == _CONDITIONAL else {want}
+            if v["status"] not in ok:
+                out.append(("I5", f"verdict {want} at {_iso(d)}", f"verdict {v['status']}"))
+            if v["status"] == _CONDITIONAL and want == _CONDITIONAL and not any(
+                    "relaxation" in r for r in v.get("reasons") or []):
+                out.append(("I5", f"a reason naming the pending relaxation at {_iso(d)}",
+                            str(v.get("reasons"))))
         for d in (edges[1], edges[2]):
             v = _verdict(pack_id, key, _dob(base, d))
             age_reasons = [r for r in v.get("reasons") or [] if r.startswith("Age:")]
@@ -324,7 +350,8 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
 
     # I6 — marks: the row applied names this aspirant, and the lowest applicable wins.
     paths = _paths(sec)
-    allowed = {"all", effective} | ({"pwd"} if pwbd else set()) | ({"women"} if gender == "female" else set())
+    allowed = ({"all", effective} | ({"pwd"} if pwbd else set()) | ({"women"} if gender == "female" else set())
+               | ({"transgender"} if gender == "transgender" else set()))  # ELIG-FIX-3
     for p in paths.values():
         if p["scope"] is not None and p["scope"] not in allowed:
             out.append(("I6", f"marks row scoped to one of {sorted(allowed)}",
@@ -375,7 +402,15 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
 # ``(pack, stream key or None, profile_id) → one-line reason``; each becomes a
 # strict xfail. F1 (OBC creamy layer evaluated as OBC-NCL, 414 cases) was
 # fixed in the engine by ELIG-TEST-1-F1 and is no longer listed.
-FINDINGS: dict[tuple[str, str | None, str], str] = {}
+_I6_EWS_THIRD_GENDER = ("I6 (out of scope for ELIG-FIX-3): an EWS third gender candidate gets the ews row "
+                        "(55%), not the transgender row (50%): the category scope is picked before the gender "
+                        "scope, and lowest-marks-wins is not in the engine yet.")
+FINDINGS: dict[tuple[str, str | None, str], str] = {
+    ("national-csir-ugc-net/2026", "jrf", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
+    ("national-csir-ugc-net/2026", "phd-admission", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
+    ("national-ugc-net/2026", "jrf", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
+    ("national-ugc-net/2026", "phd-only", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
+}
 
 
 def _finding(pack_id: str, key: str | None, profile_id: str) -> str | None:

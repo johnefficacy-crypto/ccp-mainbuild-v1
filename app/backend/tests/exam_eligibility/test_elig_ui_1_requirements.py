@@ -322,7 +322,9 @@ def test_missing_category_gives_the_requirement_for_every_case():
 
 
 def test_zero_reserved_posts_stream_applies_the_unrelaxed_value_and_says_why():
-    who = person("st", "1992-06-01", ed(PG, "M.Sc.", "Statistics", pct=60))
+    # Born 1990: past 30 + 5, so the unchecked retrenched-employee relaxation
+    # cannot make it conditional (ELIG-FIX-3).
+    who = person("st", "1990-06-01", ed(PG, "M.Sc.", "Statistics", pct=60))
     dsim = _get(RBI, who, "dsim")
     assert dsim["posts"]["your_category"] == {"category": "st", "label": "ST", "count": 0}
     assert dsim["age"]["relaxation_years"] == 0 and dsim["age"]["born_on_or_after"] == "1996-04-02"
