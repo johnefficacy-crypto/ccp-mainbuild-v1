@@ -28,7 +28,7 @@
           ]
         },
         {
-          "section_label": "Paper-I: Essay",
+          "section_label": "Essay",
           "sort_order": 2,
           "answer_mode": "descriptive",
           "marks": 250,
@@ -39,7 +39,7 @@
           ]
         },
         {
-          "section_label": "Paper-II: General Studies-I",
+          "section_label": "General Studies I",
           "sort_order": 3,
           "answer_mode": "descriptive",
           "marks": 250,
@@ -50,7 +50,7 @@
           ]
         },
         {
-          "section_label": "Paper-III: General Studies-II",
+          "section_label": "General Studies II",
           "sort_order": 4,
           "answer_mode": "descriptive",
           "marks": 250,
@@ -61,7 +61,7 @@
           ]
         },
         {
-          "section_label": "Paper-IV: General Studies-III",
+          "section_label": "General Studies III",
           "sort_order": 5,
           "answer_mode": "descriptive",
           "marks": 250,
@@ -72,13 +72,145 @@
           ]
         },
         {
-          "section_label": "Paper-V: General Studies-IV",
+          "section_label": "General Studies IV (Ethics)",
           "sort_order": 6,
           "answer_mode": "descriptive",
           "marks": 250,
           "subjects": [
             {
               "subject_id": "dad98c7b-e20d-4ebf-aa27-2969286675ea"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: PSIR Paper-1",
+          "sort_order": 7,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "0d0aead8-e03b-4bf4-92ed-cbd5af664266"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: PSIR Paper-2",
+          "sort_order": 8,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "132b4208-06e9-471f-8f03-ce6a955d09f1"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Public Administration Paper-1",
+          "sort_order": 9,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "c22d6fad-0e88-46c9-93ea-c6f27f77407d"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Public Administration Paper-2",
+          "sort_order": 10,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "232e73a2-d0c2-4dd9-b03c-dfaa3f1e9c64"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Sociology Paper-1",
+          "sort_order": 11,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "15fd8b1e-8cda-44dd-a72d-db455ddadec1"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Sociology Paper-2",
+          "sort_order": 12,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "627a36a9-ec86-42ec-9b13-93c464659087"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Anthropology Paper-1",
+          "sort_order": 13,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "9f01fd26-c387-41ff-99e2-a492136f5ac5"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Anthropology Paper-2",
+          "sort_order": 14,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "afae1e20-fc5e-4e97-94a1-29acbd18c5e2"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: History Paper-1",
+          "sort_order": 15,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "99abb799-d368-47ca-a8d6-5a045f2086a1"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: History Paper-2",
+          "sort_order": 16,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "865db4f2-c0b8-4751-a32a-8231b17ff640"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Geography Paper-1",
+          "sort_order": 17,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "f1e7a374-d59e-4584-9db1-aeacf0af95b1"
+            }
+          ]
+        },
+        {
+          "section_label": "Optional: Geography Paper-2",
+          "sort_order": 18,
+          "answer_mode": "descriptive",
+          "marks": 250,
+          "subjects": [
+            {
+              "subject_id": "787407d5-0100-4bde-89ba-60709afbf5e2"
             }
           ]
         }
@@ -127,6 +259,90 @@
       "page_start": 27,
       "page_end": 27,
       "quote": "General Studies -IV 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.6.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.7.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.8.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.9.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.10.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.11.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.12.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.13.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.14.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.15.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.16.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 1 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.17.marks",
+      "claim_value": 250,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "Optional Subject - Paper 2 250 Marks"
     }
   ]
 }
