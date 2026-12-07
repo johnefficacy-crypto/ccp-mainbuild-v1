@@ -1,0 +1,152 @@
+# SYL-1 (rev 3): syllabus depth, self-mark, % covered, gated topic tree
+
+- **Branch:** `feat/SYL-1`. Committed locally, not pushed.
+- **Base:** `db33a5c` (`origin/main` is an ancestor, checked with local `git merge-base --is-ancestor`).
+- **Locked decisions:** L1–L9 (project doc `claude/syllabus-progress-decisions.md`, not in this repo; the rev-3 prompt states them). Where two of them conflict, see "Reconciliations" below.
+- **Migration:** `app/supabase/migrations/333_syl_1_user_topic_self_marks.sql`.
+
+---
+
+## Preflight
+
+| Gate | Result | Evidence |
+|---|---|---|
+| P1: clean tree, descends from main | PASS | `git status --short` empty before work; `git merge-base --is-ancestor origin/main HEAD` returned 0 |
+| P2: mastery writers | Known and accepted (SPINE-2). This PR adds and changes **no** code path that writes `user_topic_mastery` or `user_topic_mastery_audit` | W2 call site: `app/backend/app/api/canonical.py:2975-2981` in `review_mock` (`:2813-2814`) calls `recompute_topic_mastery` (`app/backend/app/study_os/mastery.py:155`), which writes through `_upsert(supabase, "user_topic_mastery", …)` (`mastery.py:213`, helper `:90`). `canonical.py`, `mastery.py` and `mastery_writer.py` are not in this diff |
+| P3: attempt storage and topic linkage | PASS | See below |
+| P4: REV-1 due-queue | **No.** `grep -rn "REV-1\|due_for_revision\|due_queue\|due-queue"` across `app/backend/app`, `app/frontend/src` and `docs` returns nothing. Weak/Revise logic is unchanged (`roadmap.py` `is_weak`, `is_revise`, `macro_state` are byte-identical) | — |
+| P5: Arrange topic filter | **Absent at base.** The tab was local state, `useState("plan")` (`StudyPlan.jsx:141` at base), and the board was mounted with no props, `<PlannerBoard />` (`:704`). `PlannerBoard()` took no arguments (`PlannerBoard.jsx:31`). The only search was the palette search (`TopicPalette.jsx`), which filters candidates, not tasks. So S5 adds the `topic_id` param | — |
+| P6: migration number | Highest was `332_spine_1_mastery_outcome_last_practiced.sql`, so the new one is **333** | — |
+
+### P3 detail
+
+- **Attempts:** PYQ practice (paper, section and topic modes) and generated mocks are all rows in `public.mock_attempts` (`135_mock_engine_core.sql:93`). Each row points to its blueprint through `mock_attempts.generated_blueprint_id` (`175_mock_attempts_generated_blueprint.sql:22-23`).
+- **Mode column:** `mock_generated_blueprints.source` (`174_mock_generated_blueprints.sql:46-47`, extended by `231_mock_practice_blueprint_source.sql:23-31`). Values:
+  - `pyq_practice_paper`, `pyq_practice_section`, `pyq_practice_topic` → the `pyq` source
+  - `exam_realistic`, `personalized` → the `mock` source
+- **Responses:** `public.mock_attempt_responses` (`135:116-129`). A response counts as answered when it has any of:
+  - `selected_option_id` (MCQ)
+  - `numeric_answer` (`250_integer_numeric_answer.sql:20`)
+  - non-blank `answer_text` (`177_…descriptive_columns.sql:25`)
+- **Topic linkage:** the frozen `question_snapshot.topic_id` and `question_snapshot.microtopic_id`, written by `_question_snapshot` (`app/backend/app/study_os/mock_engine.py:268`, keys at `:311-312`). The mastery writer uses the same frozen key (`mastery_writer.py:266-284`). No read goes to the live bank.
+
+---
+
+## What changed
+
+**S1 — Self-mark ledger (L2)**
+- Migration 333 creates `user_topic_self_marks` exactly as specified:
+  - columns `user_id`, `topic_id → topics(id)`, `marked_at default now()`, with primary key `(user_id, topic_id)`
+  - an index on `user_id`
+  - row-level security on, with no policies
+  - `REVOKE ALL FROM anon, authenticated`
+- New routes `PUT` and `DELETE /api/study/roadmap/topics/{topic_id}/self-mark` (`api/study_os.py`). Both require auth and write with the service role.
+  - Both are idempotent. PUT upserts with `ignore_duplicates`, so `marked_at` is kept. DELETE of a mark that doesn't exist is a no-op.
+  - They answer 404 `topic_not_in_plan_coverage` when there is no locked coverage for an exam on the user's active plans, 503 on a failed read or write, and 422 when the id isn't a UUID.
+- The only writer is `roadmap.set_self_mark` / `clear_self_mark`. It never touches mastery, and tests assert that.
+
+**S2 — Studied derivation (L3)**, in `roadmap.py`, computed at read time:
+- New `load_practice_sources` reads attempts, then each attempt's blueprint `source`, then its answered responses. It keeps only topic ids inside the roadmap universe.
+- A node's `studied_sources` is drawn from `task`, `pyq`, `mock` and `self`, always listed in that order. `studied` is true when that list is non-empty; `self_marked` is true when it includes `self`.
+- A signal counts only for the node it is tagged to: nothing is pushed down to children or up to parents.
+- On a macro, any source makes it "studied". Only score plus audited attempts make it "mastered" — the same `macro_state` as before.
+
+**S3 — Depth (L1)**
+- The loader now walks:
+  - **ancestors** fully (it used to go up one level)
+  - **descendants of covered nodes**, any depth, active topics only, within the coverage subjects, bounded by `_MAX_DEPTH = 10`
+- The payload renames `macros[].micros[]` (flat) to `macros[].children[]` (recursive). Every node now carries `level`, the studied fields and `children`.
+- Deeper nodes carry no score, attempts or flags.
+- The frontend renders the tree recursively with expand/collapse at every level. Each node gets a state chip, a "Self-marked" badge and a "Mark studied"/"Unmark" toggle. The toggle uses `aria-pressed` and goes through `useApiAction`: it updates optimistically, rolls back on failure, then quietly refetches so the backend recomputes state and Covered.
+
+**S4 — % covered (L4)**
+- The countable unit is each leaf under a macro, or the macro itself when it has no children.
+- A childless macro is covered when its state is studied or mastered. A leaf is covered when `studied` is true.
+- `pct_covered` is now on each subject's `rollup`. There is a new exam-level `rollup: {pct_covered, pct_mastered}`; exam `pct_mastered` is mastered macros over all macros.
+- The frontend labels them "Covered N% · Mastered N%" for the exam and for each subject.
+
+**S5 — Topic-filtered Arrange link (L5)**
+- "Schedule" now links to `/app/study/plan?tab=arrange&topic_id=<id>`.
+- `StudyPlan` reads `?tab=arrange[&topic_id=]` once at mount from `window.location`. Seven existing StudyPlan test files render without a router, so it can't use `useSearchParams`.
+- `PlannerBoard` takes `topicId` and `onClearTopic`. It shows each day's tasks filtered to that topic, with a "Show all blocks" control.
+  - Pointer and keyboard moves are translated from the filtered position to the full-board position (`boardModel.viewIndexToBoardIndex`) before they are written.
+  - While filtered, the "N of max" count is hidden, because a filtered day doesn't show its real load.
+- No other Arrange behaviour changed.
+
+**S6 — Gated Subject Hub tree (L6)**
+- `subject_topic_tree` now returns only topics with locked, user-scoped coverage (`load_scoped_coverage`) for an exam on the user's active plans, plus the ancestors needed to show their path.
+  - No active plan → `topics: []`.
+  - An explicit `?exam_id` narrows the gate to that exam, and only if it is on a plan. It can never widen it.
+  - Priority comes from the explicit exam, else the target exam if it is on a plan, else the first plan exam.
+  - A failed plan read raises (route answers 500) instead of falling open to the whole topic table.
+- Frontend: the empty state reads "No topics from this subject are on your study plan yet." with a link to `/app/eligibility`. Nothing else was removed.
+
+---
+
+## Reconciliations (where the locked decisions meet)
+
+1. **Self-mark 404 vs. toggle on every node.** S1 says to return 404 unless the topic is in locked coverage. S3 shows a toggle on every node, including descendants that have no coverage row of their own. Resolution: the scope check accepts the topic **or any ancestor** (≤ 10 hops) with locked coverage for an active-plan exam. That matches exactly the set of nodes the roadmap can show. Tests: `test_descendant_of_covered_node_can_be_marked` and `test_404_outside_plan_coverage`.
+2. **Roadmap universe vs. Subject Hub.** L1 adds descendants of covered nodes to the roadmap. L6 limits the Subject Hub to covered nodes plus ancestors, with no uncovered descendants. Both are implemented as written.
+3. **Macro `studied` vs. `state`.** On a macro, `studied` reflects the four sources only. `state` can still be "studied" from audited attempts with no source, as before (ROADMAP-01). Coverage for a childless macro uses `state`, so a mastered or attempted macro counts as covered.
+4. **Migration FK.** `references public.topics(id)` has no `on delete` clause, exactly as specified.
+5. **CLAUDE.md "every new table needs an RLS policy".** The rev-3 invariant overrides it: no client policies, writes through the service role, as SEC-FIX-1 does. Production reads and writes go through FastAPI only.
+
+---
+
+## Verification
+
+| Check | Command | Result |
+|---|---|---|
+| New SYL-1 backend tests | `pytest tests/study_os/test_syl1_roadmap.py tests/study_os/test_syl1_self_marks_migration.py` | 39 + 3 passed |
+| Updated backend tests | `pytest tests/study_os/test_roadmap.py tests/study_os/test_subject_topic_tree.py` | 30 + 13 passed |
+| Mutation check | Removing the "answered" filter in `load_practice_sources` | 2 SYL-1 tests fail (empty attempt, blank text), as expected |
+| Full backend suite | `pytest -q` (Python 3.12 venv, `requirements.txt`) | 12485 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed (6m40s) |
+| Safe-write lint | `python scripts/lint_safe_writes.py app/backend` | OK |
+| Migration, scratch Postgres 16 | Applied 333 twice on PG 16 after creating stub `topics`, `anon`, `authenticated`, `service_role`, plus default privileges that grant all to `anon`/`authenticated` (as Supabase does) | Applied twice with no error (NOTICE "already exists, skipping"); `relrowsecurity = t`; 0 policies; 0 rows in `role_table_grants` for `anon`/`authenticated`; `SET ROLE authenticated; SELECT …` → permission denied; `SET ROLE anon; INSERT …` → permission denied; indexes `user_topic_self_marks_pkey`, `idx_user_topic_self_marks_user` |
+| Full frontend suite | `CI=true npx react-scripts test --watchAll=false` | 257 suites / 2741 tests passed (before the last two lint-only comment edits; the affected files were re-run green) |
+| Frontend lint (changed files) | `eslint` with the CRA config | clean (`import/first` disables in two test files follow `PlannerBoard.test.jsx`). `src/pages/study/Subjects.test.js:42-43` `import/first` errors are pre-existing and untouched |
+| Build + bundle budget | `npm run build && npm run check:bundle-budget` | `main` 194.9 KB gzip (budget 220 KB), passed |
+| Study copy | `npm run check:study-copy` | passed |
+| graphify | `graphify update .` | **not run**: `graphify` is not installed in this container |
+
+---
+
+## Files changed
+
+Backend
+- `app/supabase/migrations/333_syl_1_user_topic_self_marks.sql` (new)
+- `app/backend/app/study_os/roadmap.py`: descendant/ancestor walk, studied sources, recursive tree, `pct_covered`, exam rollup, self-mark scope and writer
+- `app/backend/app/api/study_os.py`: PUT/DELETE self-mark routes
+- `app/backend/app/study_os/subjects.py`: plan-gated `subject_topic_tree`
+- `app/backend/tests/study_os/test_syl1_roadmap.py` (new), `test_syl1_self_marks_migration.py` (new)
+- `app/backend/tests/study_os/test_roadmap.py`, `test_subject_topic_tree.py`: updated for `children` and the gated contract
+
+Frontend
+- `app/frontend/src/pages/study/components/roadmap/SyllabusRoadmap.jsx` and its test
+- `app/frontend/src/pages/StudyPlan.jsx`: Arrange deep link, needed for S5
+- `app/frontend/src/features/study/components/planner-board/PlannerBoard.jsx`, `boardModel.js`, plus tests (`PlannerBoard.test.jsx`, new `boardModel.test.js`)
+- `app/frontend/src/features/study/components/SubjectTopicTree.jsx`: empty state and eligibility link
+- `app/frontend/src/pages/study/Subjects.test.js`: empty-state test
+- `app/frontend/src/pages/__tests__/StudyPlan.arrangeLink.test.jsx` (new)
+
+Docs
+- `docs/audits/SYL-1_notes.md` (this file)
+
+No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host, and S5's query param has to be read there.
+
+---
+
+## Deferred / not done
+
+- **Template (non-generated) mock attempts** have no `generated_blueprint_id`, so they are not a studied source. The decision names "generated-mock attempt" only. Including them is a one-line change to `_BLUEPRINT_SOURCE` and the attempt mapping if wanted.
+- **`pyq_practice_section`** is counted as PYQ practice. It is a PYQ-practice blueprint source (migration 231) alongside paper and topic mode.
+- **Operator:** migration 333 is not applied anywhere (no live DB in this pass). Live checks to run after apply:
+  ```sql
+  SELECT * FROM pg_policies WHERE tablename = 'user_topic_self_marks';  -- expect 0 rows
+  SELECT grantee, privilege_type FROM information_schema.role_table_grants
+   WHERE table_name = 'user_topic_self_marks' AND grantee IN ('anon','authenticated');  -- expect 0 rows
+  ```
+  Keep this `validation_pending` until there is live proof. No operator-registry gate was created in this pass.
+- `graphify update .` was not run because the tool isn't installed here.
+- `docs/status/corpus-readiness.md` doesn't apply: no corpus-shape change.
+- Out of scope, untouched: SPINE-2 (the W2 writer at `canonical.py:2975`), REV-1, PYQ/practice deep links, UPSC GS ingest and coverage writes, `estimated_hours`, the anon grant revoke, feature flags.

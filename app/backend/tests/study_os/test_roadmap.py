@@ -190,9 +190,10 @@ def test_micro_never_carries_score_attempts_or_flags():
     nodes = [_node("M"), _node("c1", parent="M")]
     out = _derive(nodes, mastery=[_mastery("c1", 90)], audit=_audit("c1", 5),
                   tasks=[{"id": "k", "topic_id": "c1"}])
-    [micro] = _macro(out, "M")["micros"]
-    assert set(micro) == {"topic_id", "name", "state", "completed_tasks",
-                          "is_high_yield", "predictability_band"}
+    [micro] = _macro(out, "M")["children"]
+    assert set(micro) == {"topic_id", "name", "level", "state", "studied", "studied_sources",
+                          "self_marked", "completed_tasks", "is_high_yield",
+                          "predictability_band", "children"}
     assert micro["state"] == "studied" and micro["completed_tasks"] == 1
 
 
@@ -222,6 +223,8 @@ def test_rollup_counts_and_pct_mastered():
     assert subj["rollup"] == {
         "not_started": 1, "studied": 1, "mastered": 2,
         "weak_count": 1, "revise_count": 1, "pct_mastered": 50.0,
+        # SYL-1: m1, m2 mastered + w studied (audited attempts) of 4 childless macros.
+        "pct_covered": 75.0,
     }
 
 
@@ -308,8 +311,11 @@ def _all_topic_ids(body: dict) -> set[str]:
     ids = set()
     for s in body["subjects"]:
         for m in s["macros"]:
-            ids.add(m["topic_id"])
-            ids.update(x["topic_id"] for x in m["micros"])
+            stack = [m]
+            while stack:
+                n = stack.pop()
+                ids.add(n["topic_id"])
+                stack.extend(n["children"])
     return ids
 
 
@@ -326,9 +332,9 @@ def test_endpoint_builds_the_scoped_tree():
     # another exam and still counts.
     assert macro["topic_id"] == "t-macro" and macro["score"] == 54.71
     assert macro["state"] == "studied" and macro["attempts"] == 1
-    assert [m["topic_id"] for m in macro["micros"]] == ["t-micro"]
-    assert macro["micros"][0]["is_high_yield"] is True
-    assert macro["micros"][0]["predictability_band"] == "high"
+    assert [m["topic_id"] for m in macro["children"]] == ["t-micro"]
+    assert macro["children"][0]["is_high_yield"] is True
+    assert macro["children"][0]["predictability_band"] == "high"
 
 
 def test_inactive_and_uncovered_topics_are_excluded():
@@ -357,7 +363,7 @@ def test_completed_tasks_are_counted_per_topic():
         {"id": "k2", "user_id": "u-1", "topic_id": "t-micro", "subject_id": "sub-gs", "status": "planned"},
     ])
     body = _client(SBStub(seed)).get(f"/api/study/progress/roadmap?exam_id={_EXAM}").json()
-    micro = body["subjects"][0]["macros"][0]["micros"][0]
+    micro = body["subjects"][0]["macros"][0]["children"][0]
     assert micro["completed_tasks"] == 1 and micro["state"] == "studied"
 
 

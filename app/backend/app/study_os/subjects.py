@@ -20,6 +20,7 @@ from app.study_os.planner import (  # type: ignore  # private helpers reused int
     resolve_target_exam_or_none,
 )
 from app.exam_intelligence.coverage import verified_pyq_topic_counts
+from app.study_os.roadmap import active_plan_exam_ids
 from app.current_affairs.bundles import resolve_eligible_bundle
 from app.study_os.pyq_practice import practiceable_topic_ids
 from app.study_os.subject_runtime_policy import (
@@ -341,28 +342,26 @@ def subject_topic_tree(
     *,
     exam_id: str | None = None,
 ) -> dict[str, Any] | None:
-    """Topic → microtopic tree for one subject, with locked-coverage priority.
+    """Topic → microtopic tree for one subject, GATED to the user's plan (SYL-1 L6).
 
-    Read-only. The ``topics`` table is the source of truth for STRUCTURE — every
-    ``level='topic'`` (macro) row for the subject is returned, each with its
-    ``level='microtopic'`` children nested underneath — so a topic appears even
-    when it has no locked coverage yet (that is a legitimate not-yet-scored
-    state, not an omission).
+    Read-only. Only topics with a LOCKED ``exam_topic_coverage`` row for an exam
+    on the user's ACTIVE study plans are returned (elective scoping via
+    ``load_scoped_coverage``), plus the ancestors needed to render their path.
+    A ``topics`` row with no such coverage — e.g. a pending syllabus ingest —
+    never appears. No active plan ⇒ an empty ``topics`` list. An explicit
+    ``exam_id`` narrows the gate to that exam and only if it is on an active
+    plan; it can never widen it.
 
-    Coverage priority (``exam_priority_score``, ``is_high_yield``) is attached
-    only where a LOCKED ``exam_topic_coverage`` row exists for the caller's
-    resolved exam; otherwise ``coverage`` is ``null``. ``evidence_count`` is the
+    Coverage priority (``exam_priority_score``, ``is_high_yield``) comes from
+    the priority exam: the explicit ``exam_id``, else the target exam when it is
+    on an active plan, else the first plan exam. ``evidence_count`` is the
     verified-primary PYQ tag count for the topic (0 when none).
 
     0-evidence rollup nodes are FLAGGED (``is_rollup_zero_evidence``) and sunk
-    in the default order — the same guard PR #1030 applied to Score Snapshots:
-    a topic that carries a locked coverage row but has zero verified primary
-    tags exists only via coverage seeding (a rollup/header node), never a real
-    evidence-backed leaf, and must not rank as one. It stays visible, never
-    silently dropped.
+    in the default order — the same guard PR #1030 applied to Score Snapshots.
 
     Returns ``None`` when ``subject_id`` does not exist (the route maps that to
-    404). A real subject with no topics returns an empty ``topics`` list.
+    404). A real subject with nothing in scope returns an empty ``topics`` list.
 
     User-specific mastery (``user_topic_mastery``) is intentionally NOT joined
     here — this endpoint is structure + coverage priority only.
@@ -388,14 +387,52 @@ def subject_topic_tree(
         return None
     subject = subject_rows[0]
 
-    # Resolve the exam whose locked coverage prioritises these topics: an
-    # explicit override, else the caller's target exam. No exam ⇒ structure with
-    # coverage null throughout (still a valid tree).
-    if not exam_id:
-        target = resolve_target_exam_or_none(supabase, user_id, surface="subject_tree")
-        exam_id = target.get("id") if target else None
+    # GATE — exams on the user's active plans. A failed read raises (the route
+    # answers 500) rather than falling open to the whole taxonomy.
+    plan_exams = active_plan_exam_ids(supabase, user_id)
+    if exam_id:
+        gate_exams = sorted({str(exam_id)} & plan_exams)
+    else:
+        gate_exams = sorted(plan_exams)
+    priority_exam: str | None = None
+    if gate_exams:
+        if not exam_id:
+            target = resolve_target_exam_or_none(supabase, user_id, surface="subject_tree")
+            target_id = str(target.get("id")) if target and target.get("id") else None
+            priority_exam = target_id if target_id in gate_exams else gate_exams[0]
+        else:
+            priority_exam = gate_exams[0]
 
-    # STRUCTURE — every macro + microtopic row under the subject, from topics.
+    def _empty() -> dict[str, Any]:
+        return {
+            "subject_id": subject.get("id"),
+            "subject": subject.get("name") or subject.get("slug"),
+            "subject_group": subject.get("subject_group"),
+            "exam_id": priority_exam,
+            "trust_status": "locked",
+            "topics": [],
+        }
+
+    if not gate_exams:
+        return _empty()
+
+    # COVERAGE — locked, user-scoped, this subject only. ``in_scope`` is the
+    # gate (any plan exam); ``coverage_by_topic`` the priority exam's rows.
+    in_scope: set[str] = set()
+    coverage_by_topic: dict[str, dict[str, Any]] = {}
+    for gate_exam in gate_exams:
+        for c in load_scoped_coverage(supabase, user_id, gate_exam) or []:
+            tid = c.get("topic_id")
+            if not tid or str(c.get("subject_id")) != str(subject_id):
+                continue
+            in_scope.add(str(tid))
+            if gate_exam == priority_exam:
+                coverage_by_topic[tid] = c
+    if not in_scope:
+        return _empty()
+
+    # STRUCTURE — macro + microtopic rows under the subject, from topics, kept
+    # only when in scope or an ancestor of an in-scope topic.
     topic_rows = _safe(
         lambda: (
             supabase.table("topics")
@@ -409,18 +446,19 @@ def subject_topic_tree(
         default=[],
     ) or []
     topic_rows = [t for t in topic_rows if t.get("is_active") is not False]
+    by_id = {str(t["id"]): t for t in topic_rows if t.get("id")}
+    keep: set[str] = set()
+    for tid in in_scope:
+        cur: str | None = tid
+        while cur and cur in by_id and cur not in keep:
+            keep.add(cur)
+            parent = by_id[cur].get("parent_topic_id")
+            cur = str(parent) if parent else None
+    topic_rows = [t for t in topic_rows if str(t.get("id")) in keep]
 
-    # COVERAGE — locked priority indexed by topic_id (LEFT-join semantics).
-    coverage_by_topic: dict[str, dict[str, Any]] = {}
-    evidence_by_topic: dict[str, int] = {}
-    if exam_id:
-        for c in load_scoped_coverage(supabase, user_id, exam_id) or []:
-            tid = c.get("topic_id")
-            if tid and str(c.get("subject_id")) == str(subject_id):
-                coverage_by_topic[tid] = c
-        evidence_by_topic = _safe(
-            lambda: verified_pyq_topic_counts(supabase, exam_id), default={}
-        ) or {}
+    evidence_by_topic: dict[str, int] = _safe(
+        lambda: verified_pyq_topic_counts(supabase, priority_exam), default={}
+    ) or {}
 
     def _node(t: dict[str, Any]) -> dict[str, Any]:
         tid = t.get("id")
@@ -473,7 +511,7 @@ def subject_topic_tree(
         "subject_id": subject.get("id"),
         "subject": subject.get("name") or subject.get("slug"),
         "subject_group": subject.get("subject_group"),
-        "exam_id": exam_id,
+        "exam_id": priority_exam,
         "trust_status": "locked",
         "topics": _sort_topic_nodes(roots),
     }

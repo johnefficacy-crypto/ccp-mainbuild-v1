@@ -3,12 +3,46 @@ import { MemoryRouter } from "react-router-dom";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 const mockGet = jest.fn();
+const mockPut = jest.fn();
+const mockDel = jest.fn();
+const mockErrorToast = jest.fn();
 jest.mock("../../../../../lib/api", () => ({
   __esModule: true,
-  api: { get: (...args) => mockGet(...args) },
+  api: {
+    get: (...args) => mockGet(...args),
+    put: (...args) => mockPut(...args),
+    del: (...args) => mockDel(...args),
+  },
 }));
 
-import SyllabusRoadmap, { Sparkline, SyllabusRoadmapView } from "../SyllabusRoadmap";
+// Faithful re-implementation of useApiAction so the optimistic → request →
+// rollback flow runs without the ToastProvider (same as PlannerBoard tests).
+jest.mock("../../../../../lib/hooks/useApiAction", () => ({
+  __esModule: true,
+  default: () => ({
+    busy: false,
+    run: async ({ action, optimistic, rollback, onSuccess, errorMessage }) => {
+      if (optimistic) optimistic();
+      try {
+        const data = await action();
+        if (onSuccess) onSuccess(data);
+        return { ok: true, data };
+      } catch (e) {
+        if (rollback) rollback();
+        mockErrorToast(errorMessage);
+        return { ok: false, error: e };
+      }
+    },
+  }),
+}));
+
+// eslint-disable-next-line import/first
+import SyllabusRoadmap, {
+  Sparkline,
+  SyllabusRoadmapView,
+  arrangeHref,
+  withSelfMark,
+} from "../SyllabusRoadmap";
 
 const EXAM = "11111111-1111-1111-1111-111111111111";
 
@@ -18,29 +52,42 @@ const FIXTURE = {
   exam_id: EXAM,
   generated_at: "2026-09-22T12:00:00+00:00",
   thresholds: THRESHOLDS,
+  rollup: { pct_covered: 42.9, pct_mastered: 33.3 },
   subjects: [
     {
       subject_id: "sub-1",
       name: "Reasoning",
-      rollup: { not_started: 1, studied: 1, mastered: 1, weak_count: 1, revise_count: 1, pct_mastered: 33.3 },
+      rollup: {
+        not_started: 1, studied: 1, mastered: 1, weak_count: 1, revise_count: 1,
+        pct_mastered: 33.3, pct_covered: 66.7,
+      },
       macros: [
         {
           topic_id: "m-1", name: "Puzzles", state: "mastered", score: 88.4, attempts: 4,
           last_practiced: "2026-09-01T00:00:00+00:00", weak: false, revise: true,
           history: [{ at: "2026-08-01", score: 60 }, { at: "2026-09-01", score: 88.4 }],
-          completed_tasks: 2,
-          micros: [
-            { topic_id: "u-1", name: "Seating", state: "studied", completed_tasks: 1,
-              is_high_yield: true, predictability_band: "high" },
+          completed_tasks: 2, studied: true, studied_sources: ["task"], self_marked: false,
+          children: [
+            { topic_id: "u-1", name: "Seating", level: "microtopic", state: "studied",
+              studied: true, studied_sources: ["task"], self_marked: false, completed_tasks: 1,
+              is_high_yield: true, predictability_band: "high",
+              children: [
+                { topic_id: "c-1", name: "Circular seating", level: "concept",
+                  state: "studied", studied: true, studied_sources: ["self"], self_marked: true,
+                  completed_tasks: 0, is_high_yield: false, predictability_band: null,
+                  children: [] },
+              ] },
           ],
         },
         {
           topic_id: "m-2", name: "Syllogism", state: "studied", score: 35, attempts: 3,
-          last_practiced: null, weak: true, revise: false, history: [], completed_tasks: 0, micros: [],
+          last_practiced: null, weak: true, revise: false, history: [], completed_tasks: 0,
+          studied: false, studied_sources: [], self_marked: false, children: [],
         },
         {
           topic_id: "m-3", name: "Coding", state: "not_started", score: null, attempts: 0,
-          last_practiced: null, weak: false, revise: false, history: [], completed_tasks: 0, micros: [],
+          last_practiced: null, weak: false, revise: false, history: [], completed_tasks: 0,
+          studied: false, studied_sources: [], self_marked: false, children: [],
         },
       ],
     },
@@ -57,7 +104,12 @@ function apiError(status) {
   return e;
 }
 
-beforeEach(() => mockGet.mockReset());
+beforeEach(() => {
+  mockGet.mockReset();
+  mockPut.mockReset();
+  mockDel.mockReset();
+  mockErrorToast.mockReset();
+});
 
 test("renders state chips, badges and legend from the payload", () => {
   renderIt(<SyllabusRoadmapView data={FIXTURE} />);
@@ -76,12 +128,130 @@ test("renders state chips, badges and legend from the payload", () => {
   expect(screen.queryByTestId("roadmap-empty")).toBeNull();
 
   // Expanding a macro shows its micros with the high-yield marker.
-  fireEvent.click(screen.getByRole("button", { name: /Puzzles/ }));
-  expect(screen.getByTestId("roadmap-micro-row").textContent).toContain("Seating");
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  expect(screen.getByTestId("roadmap-node-row").textContent).toContain("Seating");
   expect(screen.getByTestId("roadmap-high-yield")).toBeTruthy();
-  for (const link of screen.getAllByTestId("roadmap-schedule-link")) {
-    expect(link.getAttribute("href")).toBe("/app/study/plan");
-  }
+});
+
+test("renders the tree recursively with expand/collapse at every depth", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  expect(screen.queryByText("Seating")).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  const micro = screen.getByRole("button", { name: "Seating" });
+  expect(micro.getAttribute("aria-expanded")).toBe("false");
+  expect(screen.queryByText("Circular seating")).toBeNull();
+  fireEvent.click(micro);
+  expect(micro.getAttribute("aria-expanded")).toBe("true");
+  const rows = screen.getAllByTestId("roadmap-node-row");
+  expect(rows.map((r) => r.getAttribute("data-level"))).toEqual(["microtopic", "concept"]);
+  // The concept is self-marked: badge + pressed toggle; no score at depth.
+  const concept = rows[1];
+  expect(concept.textContent).toContain("Circular seating");
+  expect(concept.querySelector('[data-testid="roadmap-self-marked-badge"]')).toBeTruthy();
+  expect(
+    concept.querySelector('[data-testid="roadmap-self-mark-toggle"]').getAttribute("aria-pressed"),
+  ).toBe("true");
+  expect(concept.querySelector('[data-testid="roadmap-score"]')).toBeNull();
+  // Collapsing hides the deeper level again.
+  fireEvent.click(micro);
+  expect(screen.queryByText("Circular seating")).toBeNull();
+});
+
+test("every node gets a toggle; macros keep their state chips and flags", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  // 3 macros, each with a toggle.
+  expect(screen.getAllByTestId("roadmap-self-mark-toggle")).toHaveLength(3);
+  expect(screen.getAllByTestId("roadmap-weak-badge")).toHaveLength(1);
+});
+
+test("labels Covered and Mastered for the exam and each subject", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  expect(screen.getByTestId("roadmap-exam-percentages").textContent).toBe(
+    "Covered 43% · Mastered 33%",
+  );
+  expect(screen.getByTestId("roadmap-subject-percentages").textContent).toBe(
+    "Covered 67% · Mastered 33%",
+  );
+});
+
+test("Schedule links open Arrange filtered to that topic", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  const hrefs = screen.getAllByTestId("roadmap-schedule-link").map((l) => l.getAttribute("href"));
+  expect(hrefs).toEqual(
+    expect.arrayContaining([
+      "/app/study/plan?tab=arrange&topic_id=m-1",
+      "/app/study/plan?tab=arrange&topic_id=u-1",
+    ]),
+  );
+  expect(arrangeHref("a b")).toBe("/app/study/plan?tab=arrange&topic_id=a%20b");
+});
+
+test("withSelfMark flips one node without touching its neighbours", () => {
+  const next = withSelfMark(FIXTURE, "m-3", true);
+  const [, , m3] = next.subjects[0].macros;
+  expect(m3).toMatchObject({ self_marked: true, studied: true, studied_sources: ["self"], state: "studied" });
+  expect(next.subjects[0].macros[0]).toEqual(FIXTURE.subjects[0].macros[0]);
+  const off = withSelfMark(FIXTURE, "c-1", false);
+  const concept = off.subjects[0].macros[0].children[0].children[0];
+  expect(concept).toMatchObject({ self_marked: false, studied: false, state: "not_started" });
+});
+
+function loadWith(sequence) {
+  let roadmapCalls = 0;
+  mockGet.mockImplementation((path) => {
+    if (path === "/api/study/target-exam") return Promise.resolve({ selected_exam: { id: EXAM } });
+    const body = sequence[Math.min(roadmapCalls, sequence.length - 1)];
+    roadmapCalls += 1;
+    return Promise.resolve(body);
+  });
+  return () => roadmapCalls;
+}
+
+test("toggle self-marks via PUT, then refetches the roadmap", async () => {
+  const marked = withSelfMark(FIXTURE, "m-3", true);
+  const calls = loadWith([FIXTURE, marked]);
+  mockPut.mockResolvedValue({ topic_id: "m-3", self_marked: true });
+  renderIt(<SyllabusRoadmap />);
+  await waitFor(() => expect(screen.getByTestId("roadmap-legend")).toBeTruthy());
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Mark Coding as studied" }));
+  await waitFor(() => expect(calls()).toBe(2));
+  expect(mockPut).toHaveBeenCalledWith("/api/study/roadmap/topics/m-3/self-mark", {});
+  expect(mockDel).not.toHaveBeenCalled();
+  expect(screen.getByRole("button", { name: "Unmark Coding as studied" }).getAttribute("aria-pressed")).toBe("true");
+});
+
+test("toggle on a self-marked node unmarks via DELETE", async () => {
+  loadWith([FIXTURE, withSelfMark(FIXTURE, "c-1", false)]);
+  mockDel.mockResolvedValue({ topic_id: "c-1", self_marked: false });
+  renderIt(<SyllabusRoadmap />);
+  await waitFor(() => expect(screen.getByTestId("roadmap-legend")).toBeTruthy());
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  fireEvent.click(screen.getByRole("button", { name: "Seating" }));
+  fireEvent.click(screen.getByRole("button", { name: "Unmark Circular seating as studied" }));
+  await waitFor(() =>
+    expect(mockDel).toHaveBeenCalledWith("/api/study/roadmap/topics/c-1/self-mark"),
+  );
+  await waitFor(() =>
+    expect(screen.getByRole("button", { name: "Mark Circular seating as studied" })).toBeTruthy(),
+  );
+});
+
+test("a failed toggle rolls back and says so", async () => {
+  const calls = loadWith([FIXTURE]);
+  mockPut.mockRejectedValue(apiError(503));
+  renderIt(<SyllabusRoadmap />);
+  await waitFor(() => expect(screen.getByTestId("roadmap-legend")).toBeTruthy());
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Mark Coding as studied" }));
+  await waitFor(() => expect(mockErrorToast).toHaveBeenCalled());
+  expect(screen.getByRole("button", { name: "Mark Coding as studied" }).getAttribute("aria-pressed")).toBe("false");
+  expect(calls()).toBe(1);
 });
 
 test("empty roadmap shows the practice line and all not_started", () => {

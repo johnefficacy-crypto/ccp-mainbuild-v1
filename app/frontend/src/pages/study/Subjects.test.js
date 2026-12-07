@@ -389,3 +389,14 @@ test("the current-affairs card has no topic drill-down", async () => {
   // Real subjects do have it.
   expect(screen.getByTestId("subject-topics-toggle-sub-english")).toBeTruthy();
 });
+
+test("an empty (plan-gated) topic tree shows a CTA to eligibility", async () => {
+  routeGet(async () => ({ subject_id: "sub-english", topics: [] }));
+  renderPage();
+
+  fireEvent.click(await screen.findByTestId("subject-topics-toggle-sub-english"));
+  const empty = await screen.findByTestId("topic-tree-empty");
+  expect(empty.textContent).toMatch(/on your study plan yet/);
+  expect(screen.getByTestId("topic-tree-empty-cta").getAttribute("href")).toBe("/app/eligibility");
+  expect(screen.queryByTestId("topic-tree")).toBeNull();
+});

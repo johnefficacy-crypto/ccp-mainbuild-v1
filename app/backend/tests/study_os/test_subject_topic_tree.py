@@ -2,8 +2,9 @@
 topic → microtopic tree with locked-coverage priority (Topic Study Hub step 1).
 
 Contract invariants:
-  - structure comes from the ``topics`` table, so a topic with NO locked
-    coverage still appears (coverage null), never omitted;
+  - SYL-1 (L6): only topics with LOCKED coverage for an exam on the user's
+    ACTIVE study plans appear, plus the ancestors needed to render their path;
+    no active plan ⇒ empty list; an explicit exam_id never widens the gate;
   - locked ``exam_topic_coverage`` supplies priority where it exists;
   - a 0-evidence rollup node (locked coverage + 0 verified primary tags) is
     flagged and sunk in order (PR #1030 guard), never silently reintroduced;
@@ -44,6 +45,9 @@ def _seed() -> dict:
             # a second macro with a 0-evidence locked-coverage row (rollup)
             {"id": "t-rollup", "name": "General mental ability", "subject_id": "s1",
              "level": "topic", "parent_topic_id": None, "is_active": True},
+        ],
+        "study_plans": [
+            {"id": "plan-1", "user_id": "u-1", "exam_id": "exam-1", "status": "active"},
         ],
         "exam_topic_coverage": [
             # locked coverage on one microtopic (real leaf, has evidence)
@@ -93,23 +97,29 @@ def test_returns_nested_tree_with_priority_only_where_locked():
 
     macro = roots["t-macro"]
     kids = {c["topic_id"]: c for c in macro["children"]}
-    assert set(kids) == {"t-micro-a", "t-micro-b"}  # microtopics nested under macro
+    # Only the locked microtopic; its uncovered macro parent is kept as path.
+    assert set(kids) == {"t-micro-a"}
+    assert macro["coverage"] is None
 
     # Locked coverage attaches only to the locked microtopic.
     assert kids["t-micro-a"]["coverage"]["exam_priority_score"] == 82.0
     assert kids["t-micro-a"]["coverage"]["is_high_yield"] is True
-    # The draft-coverage microtopic gets NO coverage (draft never attaches).
-    assert kids["t-micro-b"]["coverage"] is None
 
 
-def test_topic_without_locked_coverage_still_appears_with_null_coverage():
+def test_topic_without_locked_coverage_is_hidden():
     body = _client(SBStub(_seed())).get("/api/study/subjects/s1/topics").json()
-    macro = next(n for n in body["topics"] if n["topic_id"] == "t-macro")
-    kids = {c["topic_id"]: c for c in macro["children"]}
-    # t-micro-b has no locked coverage — present, coverage null, not omitted.
-    assert "t-micro-b" in kids
-    assert kids["t-micro-b"]["coverage"] is None
-    assert kids["t-micro-b"]["is_rollup_zero_evidence"] is False  # no coverage ⇒ not a rollup
+    ids = {n["topic_id"] for n in body["topics"]}
+    ids |= {c["topic_id"] for n in body["topics"] for c in n["children"]}
+    # t-micro-b has only a draft coverage row — never shown (SYL-1 L6).
+    assert "t-micro-b" not in ids
+
+
+def test_pending_only_topic_is_never_listed():
+    seed = _seed()
+    seed["topics"].append({"id": "t-pending", "name": "Ingested, unreviewed", "subject_id": "s1",
+                           "level": "topic", "parent_topic_id": None, "is_active": True})
+    body = _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()
+    assert "t-pending" not in {n["topic_id"] for n in body["topics"]}
 
 
 def test_zero_evidence_rollup_node_is_flagged_and_sunk_not_dropped():
@@ -141,12 +151,72 @@ def test_real_subject_with_no_topics_returns_empty_tree_not_404():
     assert r.json()["topics"] == []
 
 
-def test_no_target_exam_returns_structure_with_null_coverage():
+def test_no_active_plan_returns_empty_list():
+    seed = _seed()
+    seed["study_plans"] = []
+    r = _client(SBStub(seed)).get("/api/study/subjects/s1/topics")
+    assert r.status_code == 200
+    assert r.json()["topics"] == [] and r.json()["exam_id"] is None
+
+
+def test_archived_plan_does_not_open_the_gate():
+    seed = _seed()
+    seed["study_plans"] = [{"id": "plan-1", "user_id": "u-1", "exam_id": "exam-1",
+                            "status": "archived"}]
+    assert _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()["topics"] == []
+
+
+def test_another_users_plan_does_not_open_the_gate():
+    seed = _seed()
+    seed["study_plans"] = [{"id": "plan-x", "user_id": "u-2", "exam_id": "exam-1",
+                            "status": "active"}]
+    assert _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()["topics"] == []
+
+
+def test_no_target_exam_still_uses_the_plan_exam():
     seed = _seed()
     seed["profiles"] = [{"id": "u-1", "target_exam": None}]
     body = _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()
-    assert body["exam_id"] is None
-    # Structure still returned; nothing scored.
-    macro = next(n for n in body["topics"] if n["topic_id"] == "t-macro")
-    assert all(c["coverage"] is None for c in macro["children"])
-    assert all(not n["is_rollup_zero_evidence"] for n in body["topics"])
+    assert body["exam_id"] == "exam-1"
+    assert {n["topic_id"] for n in body["topics"]} == {"t-macro", "t-rollup"}
+
+
+def _two_exam_seed() -> dict:
+    seed = _seed()
+    seed["exams"].append({"id": "exam-2", "slug": "other", "name": "Other",
+                          "exam_type": "recruitment", "is_active": True})
+    # exam-2 locks ONLY t-micro-b; exam-1 locks t-micro-a and t-rollup.
+    seed["exam_topic_coverage"].append(
+        {"id": "cov-x", "exam_id": "exam-2", "topic_id": "t-micro-b",
+         "exam_priority_score": 50, "is_high_yield": False,
+         "confidence_score": 0.5, "reviewer_status": "locked"})
+    return seed
+
+
+def _ids(body: dict) -> set[str]:
+    out = set()
+    for n in body["topics"]:
+        out.add(n["topic_id"])
+        out |= {c["topic_id"] for c in n["children"]}
+    return out
+
+
+def test_cross_exam_coverage_does_not_leak_into_the_plan_exam():
+    # Plan is on exam-1 only: exam-2's locked row for t-micro-b must not surface.
+    body = _client(SBStub(_two_exam_seed())).get("/api/study/subjects/s1/topics").json()
+    assert "t-micro-b" not in _ids(body)
+
+
+def test_explicit_exam_off_plan_cannot_widen_the_gate():
+    r = _client(SBStub(_two_exam_seed())).get("/api/study/subjects/s1/topics?exam_id=exam-2")
+    assert r.status_code == 200
+    assert r.json()["topics"] == []
+
+
+def test_plan_on_other_exam_shows_only_that_exams_topics():
+    seed = _two_exam_seed()
+    seed["study_plans"] = [{"id": "plan-2", "user_id": "u-1", "exam_id": "exam-2",
+                            "status": "active"}]
+    body = _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()
+    assert body["exam_id"] == "exam-2"
+    assert _ids(body) == {"t-macro", "t-micro-b"}
