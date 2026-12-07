@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-csir-ugc-net",
+  "cycle_year": 2026,
+  "official_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf",
+  "pdf_filename": "csir-net-2026-ii.pdf",
+  "pdf_sha256": "08d0b5ea54162abc8d4a1df3ee259584493dcefe4065b63ed0572ee5eb3e74c2",
+  "page_count": 86,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-csir-ugc-net/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

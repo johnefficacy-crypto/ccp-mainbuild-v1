@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-upsc-capf-assistant-commandant",
+  "cycle_year": 2026,
+  "official_url": "https://www.upsc.gov.in/uploads/2026/05/Central-Armed-Police-Forces-ACs-Examination-2026-Notice-E.pdf",
+  "pdf_filename": "upsc-capf-ac-2026.pdf",
+  "pdf_sha256": "3eb12de7f6f63bd80bc643427617f21cbd069946c96a71f1aeb85648aed953d7",
+  "page_count": 24,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-upsc-capf-assistant-commandant/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
