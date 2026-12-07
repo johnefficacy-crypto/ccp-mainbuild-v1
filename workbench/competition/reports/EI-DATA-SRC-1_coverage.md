@@ -14,7 +14,7 @@
 | rule | how it shows in the CSV |
 |---|---|
 | VC-D19 official only | Every `url` (or Wayback `original_url`) is on `.gov.in`, `.nic.in` or `official_domains.txt`. Coaching/news sites were used only to learn that a document existed; the non-official domains seen are listed per exam. |
-| VC-D26 Wayback | 33 rows: `url = https://web.archive.org/web/<ts>id_/<original>`, `original_url = <original>` (official host). Used only where the official URL is dead (UPSC's old `/sites/default/files/`, `ssc.nic.in`, one PFRDA file). |
+| VC-D26 Wayback | 26 rows: `url = https://web.archive.org/web/<ts>id_/<original>`, `original_url = <original>` (official host). Fallback only: used where no live official copy exists (UPSC final-result and reserve-list notes 2016–2022 and the superseded 2016 cut-off, `ssc.nic.in`, one PFRDA file). Live copies replace Wayback rows wherever the official site still hosts the document. |
 | VC-D25 gaps | Reported below; nothing estimated. |
 | VC-D28 RBI | 40 score-card rows point at the HTML pages on `www.rbi.org.in`; notes start "HTML — operator saves as PDF from official page". 11 `rbidocs.rbi.org.in` advertisement rows served a real `%PDF` on 2026-12-07, so they carry no bot-check note (operator decision 2026-12-07). |
 | VC-D29 vacancies | `notification` rows (notes "advertised") appear only for cycles with no final/revised figure. |
@@ -34,6 +34,9 @@ repo. Each row's result is the last part of its `notes` (`verified 2026-12-07: �
 - **rbidocs (11):** curl gets a bot-check page, but Python `requests` (the library `fetch_sources.py` uses)
   received the real PDF for all 11 on 2026-12-07. The "bot-check — browser download" note and v1's undated
   "not machine-verifiable" remark were removed; v1's dated 2026-12-06 check stays in notes as history.
+- **UPSC cut-offs 2016–2022 (7, live):** each live `upsc.gov.in/uploads/2026/07/civil-services-examination-<year>-1.pdf`
+  returned `application/pdf` + `%PDF-`, page 1 names "Civil Services Examination, <year>", and the file is
+  byte-identical (SHA-256) to the Wayback copy it replaces.
 - **v1 non-RBI rows (43 carried):** not re-verified, as instructed; their v1 check (2026-12-06) is kept in notes.
 
 ## Summary
@@ -42,12 +45,12 @@ repo. Each row's result is the last part of its `notes` (`verified 2026-12-07: �
 |---|---|---|---|---|---|---|---|
 | rbi-grade-b | 2026, 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 2016 | 51 | 11 | 0 | 40 | FOUND (HTML) all 10 | APPROXIMATE (advertised) all 10 |
 | national-ssc-combined-graduate-level-cgl | 2025 – 2016 | 61 | 50 | 11 | 0 | FOUND all 10 (2016 Tier-III NOT FOUND) | FINAL all 10 |
-| upsc-cse | 2022 – 2016 (2023–2025 already packed) | 21 | 0 | 21 | 0 | FOUND all 7 | FINAL all 7 |
+| upsc-cse | 2022 – 2016 (2023–2025 already packed) | 21 | 7 | 14 | 0 | FOUND all 7 | FINAL all 7 |
 | sebi-grade-a | 2025, 2024, 2023 (Legal only), 2022, 2020, 2018, 2017 (only 7 main recruitments) | 27 | 27 | 0 | 0 | FOUND all 7 (2017 final NOT PUBLISHED) | FINAL 6, APPROXIMATE 1 |
 | national-nabard-grade-a | 2025 – 2016 | 46 | 46 | 0 | 0 | FOUND all 10 (2021 final, 2016 Rajbhasha NOT FOUND) | APPROXIMATE (advertised) all 10 |
 | pfrda-grade-a | 2025, 2022, 2021, 2020, 2017 (only 5 completed) + 2026 in progress | 10 | 9 | 1 | 0 | FOUND 4 (2017 NOT FOUND) | FINAL 2, APPROXIMATE 3; 2026 APPROXIMATE (advertised) |
 | ifsca-grade-a | 2025, 2024, 2023, 2021, 2020 (only 5 held) | 10 | 10 | 0 | 0 | FOUND 3, partial (Phase I NOT PUBLISHED); 2020–2021 NOT PUBLISHED | FINAL 1, APPROXIMATE 4 |
-| **total** | | **226** | **153** | **33** | **40** | | |
+| **total** | | **226** | **160** | **26** | **40** | | |
 
 ## Changes to v1 rows
 
@@ -167,20 +170,25 @@ Cycle year = year in the exam name (CGL 2018 Tier-I was held in June 2019). Live
 
 ## upsc-cse — UPSC Civil Services Examination (2016–2022)
 
-2023–2025 are already packed (`workbench/competition/packs/upsc-cse`) and were not repeated. **All 21 rows
-are Wayback copies**: every original `upsc.gov.in/sites/default/files/…` URL now returns 404 (probed
-2026-12-07), and the new site lists only CSE 2024+. Cut-offs use `marks_notice`; vacancies use
-`final_result`, matching the existing packs.
+2023–2025 are already packed (`workbench/competition/packs/upsc-cse`) and were not repeated. Every original
+`upsc.gov.in/sites/default/files/…` URL now returns 404 (probed 2026-12-07). **Cut-offs are live (7 rows):**
+UPSC's previous-exam-details listing (`/previous-exam-details/`, data from `/api/exam-resources/remaining`)
+serves the CSE cut-off PDFs at `www.upsc.gov.in/uploads/2026/07/civil-services-examination-<year>-1.pdf`.
+**Vacancies stay on Wayback (14 rows):** for 2016–2022 the listing carries only cut-offs and marks of
+recommended candidates (not used, VC-D31), not the final-result or reserve-list press notes, and the same
+file names under `/uploads/2026/05/` and `/uploads/2026/07/` return 403 (503 for one). The superseded 2016
+original cut-off is also archive-only. Cut-offs use `marks_notice`; vacancies use `final_result`, matching
+the existing packs.
 
 | cycle | cut-offs (marks notice: Prelims / Main / Final) | vacancies (final result press note) |
 |---|---|---|
-| 2022 | FOUND (archive) | FINAL 1,022; reserve-list note 01.11.2023 |
-| 2021 | FOUND (archive) | FINAL 749; reserve-list note 10.10.2022 |
-| 2020 | FOUND (archive) | FINAL 836; reserve-list note 31.12.2021 |
-| 2019 | FOUND (archive) | FINAL 927; reserve-list note 04.01.2021 |
-| 2018 | FOUND (archive): only the revised "-R" notice ("Recommendation Details and Cut-off Marks"); the April 2019 original was never archived | FINAL 812; reserve-list note |
-| 2017 | FOUND (archive) | FINAL 1,058; reserve-list note |
-| 2016 | FOUND (archive): re-issue 04.07.2017 (primary); original kept "superseded by upsc-cse_2016_marks_notice.pdf" | FINAL 1,209; reserve-list note **NOT FOUND** |
+| 2022 | FOUND (live) | FINAL 1,022 (archive); reserve-list note 01.11.2023 |
+| 2021 | FOUND (live) | FINAL 749 (archive); reserve-list note 10.10.2022 |
+| 2020 | FOUND (live) | FINAL 836 (archive); reserve-list note 31.12.2021 |
+| 2019 | FOUND (live) | FINAL 927 (archive); reserve-list note 04.01.2021 |
+| 2018 | FOUND (live): only the revised "-R" notice ("Recommendation Details and Cut-off Marks"); the April 2019 original was never archived and is not on the live site | FINAL 812 (archive); reserve-list note |
+| 2017 | FOUND (live) | FINAL 1,058 (archive); reserve-list note |
+| 2016 | FOUND (live): re-issue 04.07.2017 (primary); original (archive) kept "superseded by upsc-cse_2016_marks_notice.pdf" | FINAL 1,209 (archive); reserve-list note **NOT FOUND** |
 
 - **NOT FOUND:** the 2016 reserve-list press note (Dec 2017). Wayback CDX prefixes tried under `upsc.gov.in/sites/default/files/`: `RL`, `Res*`/`Reserv*`, `Rsrv`, `Consol`, `CSM*`, `CSE*`, `CS-RL`, `Press*`/`PressNote`. This does not affect the 2016 vacancy figure.
 - **Not archived:** the original 2018 notice `CutOff-CSM-2018-Engl.pdf` (only 404 captures).
@@ -198,7 +206,7 @@ PwD-only drives are special drives and are not loaded (operator decision 2026-12
 therefore have fewer than 10 cycles. No advertisement in 2019 or 2021; the 2020 cycle's exams were held in
 2021. SEBI's `careerdetail.jsp` pages begin at careerId 9 (Feb 2016): careerId 1–8 return HTTP 530
 (checked 2026-12-07). Earlier years were not searched. 2023 had a single Legal-stream-only recruitment; it is
-counted as that year's main recruitment.
+counted as that year's main recruitment (operator confirmed 2026-12-07).
 
 | cycle | cut-offs | vacancies |
 |---|---|---|
@@ -312,5 +320,8 @@ follow the notice year (2021 could also be read as 2022 from its result date).
    which returned a real `%PDF` on 2026-12-07. VC-D28 "save as PDF" stays only on the 40 `www.rbi.org.in` HTML score cards.
 5. **PFRDA:** the latest completed cycle is 2025. For 2026 only the advertised-vacancy notification is listed
    (1 row added, verified 2026-12-07); the cycles CSV gets no 2026 rows.
+6. **UPSC live over archive:** the 7 CSE cut-off rows (2016–2022) now use the live `upsc.gov.in` copies
+   (`original_url` blank). Wayback stays only for the 14 UPSC rows with no live copy.
+7. **SEBI 2023** (Legal stream only) stays as that year's main recruitment.
 
-Net change: sources 232 → 226 rows (−7 SEBI special-drive rows, +1 PFRDA 2026 notification); the cycles CSV is unchanged (48 rows, 23 cycles).
+Net change: sources 232 → 226 rows (−7 SEBI special-drive rows, +1 PFRDA 2026 notification); archive rows 33 → 26 (7 UPSC cut-offs now live); the cycles CSV is unchanged (48 rows, 23 cycles).
