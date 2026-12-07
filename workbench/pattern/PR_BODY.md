@@ -129,6 +129,8 @@ See **Changes**. Four changes outside the pattern-pack code:
 - body-agnostic authored eligibility from the mapped subjects;
 - strict authored reads in the mock pool.
 
+Also a CI fix: `scripts/ci/check-corpus-readiness.js` returned the unset `PR_BODY_FILE` placeholder object as the PR body, so the `corpus-readiness: not regenerated` opt-out could never match in CI. It now falls through to `PR_BODY`, with a self-test of the CI shape (`scripts/__tests__/check-corpus-readiness.test.js`).
+
 No scoring, competition-pack, eligibility-pack or frontend code is touched.
 
 ## API Contracts Touched
