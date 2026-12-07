@@ -118,3 +118,9 @@ def test_unparseable_penalty_is_negative_marking_invalid():
 def test_legacy_fraction_scales_by_per_question_marks():
     out = resolve_section_marking(_sec(negative_marking="1/4"))
     assert out == {"marks_per_correct": 2.0, "marks_per_wrong": 0.5, "reasons": []}
+
+
+def test_a_mixed_section_is_refused():
+    out = resolve_section_marking(_sec(answer_mode="mixed"))
+    assert out == {"marks_per_correct": None, "marks_per_wrong": None,
+                   "reasons": ["mixed_section_unsupported"]}

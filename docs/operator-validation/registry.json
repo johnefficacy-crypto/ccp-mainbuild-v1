@@ -645,6 +645,48 @@
           "depends_on": []
         }
       ]
+    },
+    {
+      "id": "generated-mock-marking",
+      "name": "Generated-mock pattern-driven marking",
+      "owner": "Study OS / mock engine",
+      "gates": [
+        {
+          "id": "mock-fix-1-live-phase-readiness",
+          "title": "MOCK-FIX-1 generated-mock readiness and marking on the 8 live phases",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-1 (PR #1318) takes negative marking from the live pattern, refuses unresolved marking, excludes descriptive sections and freezes section names into snapshots. The per-phase outcomes were derived from the committed pattern packs, not live data. The live readiness, the 409 reasons and the frozen marks for the 8 live phases are unproven until revalidated after deploy.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "After PR #1318 is deployed, run docs/runbooks/mock-fix-1-generated-mock-readiness.md for SSC CGL tier-i, UPSC mains, PFRDA, IFSCA and NABARD phase 1 and 2, and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/marking.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/exam_intelligence/diagnostics.py"
+          ],
+          "runbook": "docs/runbooks/mock-fix-1-generated-mock-readiness.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-1-default-penalty",
+              "summary": "Generated and template mocks fell back to a 0.25 wrong-answer penalty when marking was missing, and an authored 0 became 0.25 through `or 0.25`."
+            },
+            {
+              "id": "mock-fix-1-descriptive-as-mcq",
+              "summary": "Descriptive sections were treated as MCQ sections in generated-mock readiness."
+            },
+            {
+              "id": "mock-fix-1-general-section-breakdown",
+              "summary": "Every attempt's section breakdown read 'General' because no start path froze section fields into the snapshot."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs the deployed backend and a test learner plus admin credentials against the live environment."
+          ],
+          "depends_on": []
+        }
+      ]
     }
   ]
 }

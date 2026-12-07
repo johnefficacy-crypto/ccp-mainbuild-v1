@@ -117,6 +117,12 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
         # Per-question marks resolved from the live pattern — the SAME resolver
         # the readiness verdict gates on, so a ready phase always freezes these.
         marking = resolve_section_marking(s)
+        # Structural gaps for THIS mock: a section ``marks`` resolved from the
+        # phase totals is not a gap (mirrors readiness_verdict).
+        missing = [
+            f for f in (s.get("missing") or [])
+            if f != "marks" or marking["marks_per_correct"] is None
+        ]
         sections.append(
             {
                 "section_id": s.get("section_id"),
@@ -136,8 +142,8 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
                 "weightage_percent": extra.get("weightage_percent"),
                 "difficulty_level": extra.get("difficulty_level"),
                 "sort_order": extra.get("sort_order"),
-                "structure_complete": s.get("complete"),
-                "missing": s.get("missing"),
+                "structure_complete": not missing,
+                "missing": missing,
             }
         )
     sections.sort(key=lambda r: (r.get("sort_order") if r.get("sort_order") is not None else 0))
@@ -150,7 +156,11 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
         # docstring. A human canary-prep gate owns that judgement.
         "authored_structure_scope": True,
         "authored_section_count": structure.get("section_count", 0),
-        "sections_missing_structure": structure.get("sections_missing_structure", 0),
+        # Objective sections of this mock with a structural gap (descriptive
+        # sections and phase-resolved marks excluded — the same view the verdict
+        # takes). The raw authored count is kept alongside.
+        "sections_missing_structure": sum(1 for s in sections if s["missing"]),
+        "authored_sections_missing_structure": structure.get("sections_missing_structure", 0),
         "sections": sections,
         "excluded_descriptive_sections": excluded_descriptive,
     }
