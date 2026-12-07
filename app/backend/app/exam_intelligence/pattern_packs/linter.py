@@ -20,6 +20,10 @@ Checks, each with a stable ``code``:
                                its pattern)
   negative_marking_unnormalisable  a fraction whose per-question marks cannot be
                                computed (marks or question_count missing)
+  marks_varies_absolute        marks_per_question_varies with an absolute penalty:
+                               an absolute penalty is already per question, so
+                               nothing varies and nothing may be discarded
+  duplicate_replace_target     two sections of a phase replace the same live label
   question_count_sum_mismatch  sections' question_count sum != phase total_questions
   marks_sum_mismatch           sections' marks sum != phase total_marks
   evidence_missing / evidence_duplicate / evidence_value_mismatch / evidence_unclaimed
@@ -56,6 +60,7 @@ from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pag
 from app.exam_intelligence.competition_packs.linter import number_in_quote
 from app.exam_intelligence.pattern_packs.models import (
     NONE_CLAIM,
+    AbsoluteMarking,
     FractionMarking,
     Pack,
     marking_claim,
@@ -182,6 +187,7 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                                  f"the cycle has no phase '{phase.phase_slug}'; packs never create phases"))
 
         seen_section: dict[tuple[str, str], int] = {}
+        seen_replace: dict[str, int] = {}
         for j, section in enumerate(phase.sections):
             sbase = f"{base}.sections.{j}"
             key = (section.subjects[0].key(), section.section_label.strip().lower())
@@ -189,6 +195,12 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                 errors.append(_issue("duplicate_section", sbase,
                                      f"same primary subject and label as sections.{seen_section[key]}"))
             seen_section.setdefault(key, j)
+            if section.replaces_section_label is not None:
+                target = section.replaces_section_label.strip().lower()
+                if target in seen_replace:
+                    errors.append(_issue("duplicate_replace_target", f"{sbase}.replaces_section_label",
+                                         f"sections.{seen_replace[target]} replaces the same live section"))
+                seen_replace.setdefault(target, j)
             keys = [s.key() for s in section.subjects]
             if len(set(keys)) != len(keys):
                 errors.append(_issue("duplicate_subject", f"{sbase}.subjects", "a subject is listed twice"))
@@ -201,7 +213,8 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                                      f"an {section.answer_mode} section needs negative_marking "
                                      "({form: fraction|absolute|none})"))
             errors.extend(_marking_errors(section.negative_marking, section.marks, section.question_count,
-                                          f"{sbase}.negative_marking"))
+                                          f"{sbase}.negative_marking",
+                                          varies=section.marks_per_question_varies))
         errors.extend(_marking_errors(phase.negative_marking, phase.total_marks, phase.total_questions,
                                       f"{base}.negative_marking"))
 
@@ -218,11 +231,17 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
     return errors
 
 
-def _marking_errors(marking, marks, count, path: str) -> list[dict[str, str]]:
+def _marking_errors(marking, marks, count, path: str, *, varies: bool = False) -> list[dict[str, str]]:
+    if varies and isinstance(marking, AbsoluteMarking):
+        return [_issue("marks_varies_absolute", path,
+                       "an absolute penalty is already per question; drop marks_per_question_varies")]
     if not isinstance(marking, FractionMarking):
         return []
     if not fraction_in_range(marking.value):
         return [_issue("negative_marking_invalid", path, f"fraction {marking.value} must be 0 < f <= 1")]
+    if varies:
+        # Stored as NULL (never averaged): the per-question marks are not needed.
+        return []
     try:
         per_question_penalty(marking, marks, count)
     except NotNormalisable as exc:

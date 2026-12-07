@@ -11,6 +11,18 @@ coverage and the arithmetic; the model only fixes the shape.
 creates phases. ``subjects[0]`` of a section is its primary subject — it becomes
 ``exam_phase_sections.subject_id``; every listed subject becomes a row of
 ``exam_phase_section_subjects``.
+
+Two optional section fields steer the commit (PATTERN-DATA-1-FIX1):
+
+  ``marks_per_question_varies``  the section mixes questions of different marks
+                                 (NABARD Phase II Paper II: 1- and 2-mark
+                                 questions). Its per-question penalty is then not
+                                 one number, so it is stored as NULL with the
+                                 source kept in metadata; it is never averaged.
+  ``replaces_section_label``     the label of the live section this one replaces.
+                                 The commit updates that row in place (label,
+                                 primary subject and every field) instead of
+                                 inserting a second section beside it.
 """
 from __future__ import annotations
 
@@ -102,6 +114,11 @@ class PackSection(_Strict):
     #: NULL when the notification gives only a paper- or phase-level time.
     duration_mins: Annotated[int, Field(ge=1)] | None = None
     negative_marking: NegativeMarking | None = None
+    #: The section mixes questions of different marks: no single per-question
+    #: penalty exists, so ``negative_marking`` is stored as NULL (never averaged).
+    marks_per_question_varies: bool = False
+    #: The live section (same phase and stream) this one replaces in place.
+    replaces_section_label: Annotated[str, Field(min_length=1, max_length=200)] | None = None
     subjects: Annotated[list[SubjectRef], Field(min_length=1)]
 
 

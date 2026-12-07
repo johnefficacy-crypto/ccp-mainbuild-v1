@@ -40,6 +40,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "marks_per_question_varies": true,
           "subjects": [
             {
               "subject_id": "1a874661-957e-4c81-a90f-b0634834d889"

@@ -1,24 +1,29 @@
-"""Behavioural integration test for migration 327 (PATTERN-DATA-1) on Postgres.
+"""Behavioural integration test for migration 327 (PATTERN-DATA-1, FIX1) on Postgres.
 
 Applies 327 twice (idempotency) on top of ``_STUB``: the tables 327 reads or
 writes, in their live shape (030 sections and phases with the 242 stream and
-287 elective columns; the four tables whose FK references a section). The plan
-sent to ``commit_pattern_pack`` is built by the importer itself
-(``importer.build_plan``) from the synthetic fixture pack, so the Python plan
-and the SQL function are proved against each other. Proves:
+287 elective columns; the four tables whose FK references a section). Each
+commit's plan is built by the importer itself (``importer.build_plan``) and
+STORED on the import with its sha256, exactly as the evidence check does; the
+RPC reads that stored plan. So the Python plan and the SQL function are proved
+against each other. Proves:
 
 * the backfill gives every existing section exactly one primary mapping row,
   and the trigger keeps it so for sections written by any other path;
-* a commit updates the matched section, inserts the new one with its mapping
-  rows (primary first), writes the normalised negative marking and keeps the
-  source object in metadata;
-* a section absent from the pack is deleted only when nothing references it:
-  one with exam_topic_coverage (whose FK cascades), pyq or mock-bank rows is
-  kept and reported orphan_referenced, and its coverage survives; an elective
-  section is kept and reported orphan_elective;
-* a phase outside the import's cycle refuses the whole commit, leaving nothing;
+* no stored plan -> 'plan_missing'; a live row that differs from the stored
+  plan -> 'plan_drift'; a phase outside the import's cycle -> refused;
+* a referenced section absent from the pack ABORTS the whole commit
+  ('orphan_referenced_blocks_commit') with nothing written — earlier phases'
+  and sections' updates included;
+* replaces_section_label updates the referenced row IN PLACE (label, primary
+  subject, every field): it keeps its id and its coverage, and no duplicate
+  section is left beside it; a missing target refuses the commit;
+* only an unreferenced compulsory section the plan lists is deleted; an
+  elective is kept and reported orphan_elective;
+* a section whose marks per question vary stores no penalty number and flags
+  it in metadata;
 * RLS and grants: authenticated may only read the mapping; only service_role
-  may execute the commit.
+  may execute the commit, whose old (plan-taking) signature is gone.
 
 Runs in CI on the backend job's Postgres service (``EWP_PG_DSN``): it creates
 and drops its own ``pattern_data_1_it`` database. Skips when no database is
@@ -26,6 +31,7 @@ configured.
 """
 from __future__ import annotations
 
+import copy
 import json
 import os
 import shutil
@@ -168,15 +174,32 @@ def _database():
     _psql(f"drop database if exists {_DB}")
 
 
-def _new_import(cycle: str = _CYCLE) -> str:
+def _new_import(cycle: str = _CYCLE, pack: dict | None = None) -> str:
     import_id = str(uuid.uuid4())
     _q(f"insert into pattern_pack_imports(id, exam_id, exam_cycle_id, pack_sha256, pdf_sha256, document_id, "
        f"status, pack, created_by) values ('{import_id}', '{_EXAM}', '{cycle}', '{uuid.uuid4().hex * 2}', "
-       f"'{_PACK['source']['pdf_sha256']}', '{_ASSET}', 'ready', {_lit(_PACK)}, '{_ACTOR}')")
+       f"'{_PACK['source']['pdf_sha256']}', '{_ASSET}', 'ready', {_lit(pack or _PACK)}, '{_ACTOR}')")
     return import_id
 
 
-def _plan(import_id: str, cycle: str = _CYCLE) -> tuple[dict, dict]:
+def _pack(edit=None) -> dict:
+    pack = copy.deepcopy(_PACK)
+    if edit:
+        edit(pack)
+    return pack
+
+
+def _replace(pack: dict) -> None:
+    """Quant + DI replaces the referenced "Quantitative Aptitude" row; the
+    referenced "Data Interpretation" row is listed as itself."""
+    sections = pack["phases"][0]["sections"]
+    sections[1]["replaces_section_label"] = "Quantitative Aptitude"
+    sections.append({**copy.deepcopy(sections[1]), "section_label": "Data Interpretation", "sort_order": 3,
+                     "subjects": [{"subject_id": D}]})
+    del sections[2]["replaces_section_label"]
+
+
+def _plan(import_id: str, cycle: str = _CYCLE, pack: dict | None = None) -> tuple[dict, dict]:
     sb = SBStub({
         "exam_phases": _rows("select id::text, exam_id::text, exam_cycle_id::text, phase_slug, phase_name, "
                              "stream_id::text from exam_phases"),
@@ -189,12 +212,35 @@ def _plan(import_id: str, cycle: str = _CYCLE) -> tuple[dict, dict]:
         "mock_question_bank": _rows("select id::text, exam_id::text, subject_id::text, reviewer_status, "
                                     "question_type, section_id::text from mock_question_bank"),
     })
-    return importer.build_plan(sb, {"id": import_id, "exam_id": _EXAM, "exam_cycle_id": cycle, "pack": _PACK})
+    return importer.build_plan(sb, {"id": import_id, "exam_id": _EXAM, "exam_cycle_id": cycle,
+                                    "pack": pack or _PACK}, with_pool=False)
 
 
-def _commit(import_id: str, plan: dict, *, check: bool = True) -> subprocess.CompletedProcess:
-    return _psql(f"select commit_pattern_pack('{import_id}', {_lit(plan)}, 'PATTERN-DATA-1 integration test', "
+def _store(import_id: str, plan: dict) -> None:
+    """What the evidence check does: store the plan and its canonical sha."""
+    _q(f"update pattern_pack_imports set plan = {_lit(plan)}, plan_sha256 = '{importer.plan_sha256(plan)}' "
+       f"where id = '{import_id}'")
+
+
+def _checked(pack: dict | None = None, cycle: str = _CYCLE) -> tuple[str, dict, dict]:
+    import_id = _new_import(cycle, pack)
+    plan, summary = _plan(import_id, cycle, pack)
+    _store(import_id, plan)
+    return import_id, plan, summary
+
+
+def _commit(import_id: str, *, check: bool = True) -> subprocess.CompletedProcess:
+    return _psql(f"select commit_pattern_pack('{import_id}', 'PATTERN-DATA-1 integration test', "
                  f"'{_ACTOR}', 'op@example.invalid')", db=_DB, check=check)
+
+
+def _refused(import_id: str, code: str) -> None:
+    before = _state()
+    proc = _commit(import_id, check=False)
+    assert proc.returncode != 0 and code in proc.stderr, proc.stderr
+    assert _state() == before
+    assert _q(f"select status from pattern_pack_imports where id = '{import_id}'") == "ready"
+    _q(f"update pattern_pack_imports set status = 'failed' where id = '{import_id}'")
 
 
 def _primaries() -> dict[str, int]:
@@ -206,7 +252,10 @@ def _primaries() -> dict[str, int]:
 def _state() -> str:
     return _q("select (select count(*) from exam_phase_sections) || '|' || "
               "(select count(*) from exam_phase_section_subjects) || '|' || "
-              "(select coalesce(string_agg(negative_marking, ',' order by id), '') from exam_phase_sections)")
+              "(select coalesce(string_agg(id || ':' || section_label || ':' || subject_id || ':' || "
+              "coalesce(negative_marking, '-'), ',' order by id), '') from exam_phase_sections) || '|' || "
+              "(select coalesce(string_agg(id || ':' || coalesce(negative_marking, '-'), ',' order by id), '') "
+              "from exam_phases) || '|' || (select count(*) from admin_audit_logs)")
 
 
 def test_rls_and_grants():
@@ -216,7 +265,8 @@ def test_rls_and_grants():
     for priv in ("insert", "update", "delete"):
         assert _q(f"select has_table_privilege('authenticated', 'public.exam_phase_section_subjects', '{priv}')") == "f"
     assert _q("select has_table_privilege('authenticated', 'public.pattern_pack_imports', 'select')") == "f"
-    sig = "public.commit_pattern_pack(text, jsonb, text, text, text)"
+    sig = "public.commit_pattern_pack(text, text, text, text)"
+    assert _q("select to_regprocedure('public.commit_pattern_pack(text, jsonb, text, text, text)') is null") == "t"
     assert _q(f"select has_function_privilege('authenticated', '{sig}', 'execute')") == "f"
     assert _q(f"select has_function_privilege('anon', '{sig}', 'execute')") == "f"
     assert _q(f"select has_function_privilege('service_role', '{sig}', 'execute')") == "t"
@@ -244,67 +294,123 @@ def test_trigger_keeps_the_primary_for_other_write_paths():
     assert _q(f"select count(*) from exam_phase_section_subjects where section_id = '{sid}'") == "0"
 
 
+def test_no_stored_plan_refuses_the_commit():
+    _refused(_new_import(), "plan_missing")
+
+
 def test_a_phase_outside_the_cycle_refuses_the_whole_commit():
-    import_id = _new_import()
-    plan, _ = _plan(import_id)
+    pack = _pack(_replace)                               # phase-i itself would commit
+    import_id = _new_import(pack=pack)
+    plan, _ = _plan(import_id, pack=pack)
     plan["phases"][1]["exam_phase_id"] = _PH_OTHER       # phase-ii swapped for another cycle's phase
-    before = _state()
-    proc = _commit(import_id, plan, check=False)
-    assert proc.returncode != 0 and "phase_not_in_cycle" in proc.stderr
-    assert _state() == before
-    assert _q(f"select status from pattern_pack_imports where id = '{import_id}'") == "ready"
-    _q(f"update pattern_pack_imports set status = 'failed' where id = '{import_id}'")
+    _store(import_id, plan)
+    _refused(import_id, "phase_not_in_cycle")
 
 
-def test_commit_never_deletes_a_referenced_section():
-    import_id = _new_import()
-    plan, summary = _plan(import_id)
+def test_a_referenced_orphan_aborts_the_whole_commit():
+    import_id, _plan_, summary = _checked()
     p1 = summary["phases"][0]
     assert [s["section_id"] for s in p1["sections_to_delete"]] == [S_OLD]
     assert sorted(s["section_id"] for s in p1["orphan_referenced"]) == sorted([S_COV, S_PYQ])
-    assert [s["section_id"] for s in p1["orphan_elective"]] == [S_ELEC]
+    assert sorted(b["section_id"] for b in p1["blocking"]) == sorted([S_COV, S_PYQ])
+    # Phase-i's own updates (phase fields, S_KEEP, the new section) roll back too.
+    _refused(import_id, "orphan_referenced_blocks_commit")
+    assert _q(f"select negative_marking from exam_phase_sections where id = '{S_KEEP}'") == "1/4"
+    assert _q(f"select count(*) from exam_phase_sections where id = '{S_OLD}'") == "1"
 
-    out = json.loads(_commit(import_id, plan).stdout.strip())
+
+def test_a_missing_replace_target_refuses_the_commit():
+    import_id, _plan_, summary = _checked(_pack(lambda p: (
+        _replace(p), p["phases"][0]["sections"][1].update(replaces_section_label="Nope"))))
+    assert "replace_target_missing" in {b["code"] for b in summary["phases"][0]["blocking"]}
+    _refused(import_id, "replace_target_missing")
+
+
+def test_a_live_row_that_changed_after_the_check_is_drift():
+    # A new unreferenced section the stored plan does not list for deletion.
+    import_id, _plan_, _summary = _checked(_pack(_replace))
+    stray = _q(f"insert into exam_phase_sections(exam_phase_id, subject_id, section_label) "
+               f"values ('{_PH1}', '{R}', 'Added after the check') returning id")
+    _refused(import_id, "plan_drift")
+    _q(f"delete from exam_phase_sections where id = '{stray}'")
+    # A matched row relabelled after the check: the plan names it, the RPC no longer finds it.
+    import_id, _plan_, _summary = _checked(_pack(_replace))
+    _q(f"update exam_phase_sections set section_label = 'Reasoning (renamed)' where id = '{S_KEEP}'")
+    _refused(import_id, "plan_drift")
+    _q(f"update exam_phase_sections set section_label = 'Reasoning' where id = '{S_KEEP}'")
+
+
+def test_replace_updates_the_referenced_section_in_place():
+    import_id, _plan_, summary = _checked(_pack(_replace))
+    p1 = summary["phases"][0]
+    assert p1["blocking"] == [] and p1["orphan_referenced"] == []
+    assert [(s["action"], s["section_id"]) for s in p1["sections"]] == [
+        ("update", S_KEEP), ("replace", S_COV), ("update", S_PYQ)]
+
+    out = json.loads(_commit(import_id).stdout.strip())
     commit = out["commit"]["phases"][0]
+    assert [(s["section_id"], s["action"]) for s in commit["sections"]] == [
+        (S_KEEP, "updated"), (S_COV, "replaced"), (S_PYQ, "updated")]
+    assert commit["sections"][1]["replaced_label"] == "Quantitative Aptitude"
     assert [d["section_id"] for d in commit["deleted"]] == [S_OLD]
-    assert {o["section_id"]: o["referenced_by"] for o in commit["orphan_referenced"]} == {
-        S_COV: ["exam_topic_coverage"], S_PYQ: ["pyq_questions"]}
     assert [o["section_id"] for o in commit["orphan_elective"]] == [S_ELEC]
+    assert "orphan_referenced" not in commit
+    assert out["commit"]["plan_sha256"] == _q(f"select plan_sha256 from pattern_pack_imports "
+                                              f"where id = '{import_id}'")
 
-    ids = set(_q("select string_agg(id::text, ',') from exam_phase_sections").split(","))
-    assert {S_KEEP, S_COV, S_PYQ, S_ELEC} <= ids and S_OLD not in ids
+    # The replaced row keeps its id — and so its coverage — under the new label.
+    cov = _rows(f"select section_label, subject_id::text, question_count, negative_marking "
+                f"from exam_phase_sections where id = '{S_COV}'")[0]
+    assert cov == {"section_label": "Quantitative Aptitude and Data Interpretation", "subject_id": Q,
+                   "question_count": 50, "negative_marking": "-0.6667"}
     assert _q(f"select count(*) from exam_topic_coverage where section_id = '{S_COV}'") == "1"
     assert _q(f"select count(*) from pyq_questions where section_id = '{S_PYQ}'") == "1"
+    assert _q(f"select string_agg(subject_id || ':' || is_primary, ',' order by is_primary desc) "
+              f"from exam_phase_section_subjects where section_id = '{S_COV}'") == f"{Q}:true,{D}:false"
+    # No duplicate beside it: the pack's three sections and the elective.
+    assert sorted(_q(f"select string_agg(id::text, ',') from exam_phase_sections "
+                     f"where exam_phase_id = '{_PH1}'").split(",")) == sorted([S_KEEP, S_COV, S_PYQ, S_ELEC])
 
     keep = _rows(f"select question_count, marks::text, negative_marking, metadata from exam_phase_sections "
                  f"where id = '{S_KEEP}'")[0]
-    assert (keep["question_count"], keep["marks"], keep["negative_marking"]) == (50, "100", "-0.67")
+    assert (keep["question_count"], keep["marks"], keep["negative_marking"]) == (50, "100", "-0.6667")
     assert keep["metadata"]["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
     assert keep["metadata"]["legacy"] is True
-
-    new = _q("select id from exam_phase_sections where section_label = "
-             "'Quantitative Aptitude and Data Interpretation'")
-    assert _q(f"select string_agg(subject_id || ':' || is_primary, ',' order by is_primary desc) "
-              f"from exam_phase_section_subjects where section_id = '{new}'") == f"{Q}:true,{D}:false"
     assert set(_primaries().values()) == {1}
     assert _q(f"select negative_marking || '|' || total_questions || '|' || total_marks::int "
-              f"from exam_phases where id = '{_PH1}'") == "-0.67|100|200"
+              f"from exam_phases where id = '{_PH1}'") == "-0.6667|100|200"
     assert _q(f"select negative_marking from exam_phases where id = '{_PH2}'") == "0"
     assert _q(f"select status from pattern_pack_imports where id = '{import_id}'") == "committed"
     assert _q(f"select count(*) from admin_audit_logs where action = 'pattern_pack.commit' "
               f"and entity_id = '{import_id}'") == "1"
 
     # Committed once: the same import cannot be committed again.
-    proc = _commit(import_id, plan, check=False)
+    proc = _commit(import_id, check=False)
     assert proc.returncode != 0 and "import_not_ready" in proc.stderr
 
 
-def test_a_second_commit_is_a_no_op_on_the_same_rows():
-    import_id = _new_import()
-    plan, summary = _plan(import_id)
-    assert summary["phases"][0]["sections_to_delete"] == []
+def _after_replace(pack: dict) -> None:
+    """The pack as it reads once the replace has landed: no replace needed."""
+    _replace(pack)
+    del pack["phases"][0]["sections"][1]["replaces_section_label"]
+
+
+def test_a_second_commit_updates_the_same_rows_and_stores_varying_marks_as_null():
+    pack = _pack(lambda p: (_after_replace(p),
+                            p["phases"][0]["sections"][0].update(marks_per_question_varies=True)))
+    import_id, _plan_, summary = _checked(pack)
+    assert summary["phases"][0]["sections_to_delete"] == [] and summary["phases"][0]["blocking"] == []
     assert {s["action"] for p in summary["phases"] for s in p["sections"]} == {"update"}
     before = _q("select count(*) from exam_phase_sections")
-    _commit(import_id, plan)
+    _commit(import_id)
     assert _q("select count(*) from exam_phase_sections") == before
     assert set(_primaries().values()) == {1}
+    keep = _rows(f"select negative_marking, metadata from exam_phase_sections where id = '{S_KEEP}'")[0]
+    assert keep["negative_marking"] is None
+    assert keep["metadata"]["marks_per_question_varies"] is True
+    assert keep["metadata"]["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
+    # The flag is cleared when a later pack no longer sets it.
+    import_id, _plan_, _summary = _checked(_pack(_after_replace))
+    _commit(import_id)
+    keep = _rows(f"select negative_marking, metadata from exam_phase_sections where id = '{S_KEEP}'")[0]
+    assert keep["negative_marking"] == "-0.6667" and "marks_per_question_varies" not in keep["metadata"]

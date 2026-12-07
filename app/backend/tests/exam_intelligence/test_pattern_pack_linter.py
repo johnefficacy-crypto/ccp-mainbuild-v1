@@ -32,18 +32,29 @@ def _codes(raw, **kw) -> list[str]:
 # ── normalisation table (§C) ───────────────────────────────────────────────
 
 @pytest.mark.parametrize("marking, marks, count, expected", [
-    ({"form": "fraction", "value": "1/3"}, 2, 1, "-0.67"),
-    ({"form": "fraction", "value": "1/4"}, 1, 1, "-0.25"),
-    ({"form": "absolute", "value": "0.50"}, None, None, "-0.50"),
+    ({"form": "fraction", "value": "1/3"}, 2, 1, "-0.6667"),
+    ({"form": "fraction", "value": "1/4"}, 1, 1, "-0.2500"),
+    ({"form": "absolute", "value": "0.50"}, None, None, "-0.5000"),
     ({"form": "none"}, None, None, "0"),
-    ({"form": "fraction", "value": "1/3"}, 200, 100, "-0.67"),   # 2 marks per question
-    ({"form": "fraction", "value": "1/4"}, 25, 20, "-0.31"),     # 1.25 per question, ROUND_HALF_UP
-    ({"form": "fraction", "value": "1/4"}, 50, 30, "-0.42"),
-    ({"form": "absolute", "value": "1"}, None, None, "-1.00"),
+    ({"form": "fraction", "value": "1/3"}, 200, 100, "-0.6667"),  # 2 marks per question
+    ({"form": "fraction", "value": "1/4"}, 25, 20, "-0.3125"),    # 1.25 per question: exact at 4 dp
+    ({"form": "fraction", "value": "1/4"}, 25, 30, "-0.2083"),
+    ({"form": "fraction", "value": "1/4"}, 50, 30, "-0.4167"),
+    ({"form": "absolute", "value": "0.12345"}, None, None, "-0.1235"),  # ROUND_HALF_UP, not to even
+    ({"form": "absolute", "value": "1"}, None, None, "-1.0000"),
     ({"form": "absolute", "value": "0"}, None, None, "0"),
 ])
 def test_normalisation_table(marking, marks, count, expected):
     assert per_question_penalty(marking, marks, count) == expected
+
+
+@pytest.mark.parametrize("marking, marks, count", [
+    ({"form": "fraction", "value": "1/4"}, 50, 30),
+    ({"form": "fraction", "value": "1/4"}, None, None),   # no marks needed: nothing is computed
+    ({"form": "none"}, None, None),
+])
+def test_varying_marks_per_question_give_no_penalty_number(marking, marks, count):
+    assert per_question_penalty(marking, marks, count, varies=True) is None
 
 
 @pytest.mark.parametrize("marks, count", [(None, 10), (20, None), (None, None)])
@@ -129,6 +140,38 @@ def test_fraction_without_count_is_unnormalisable():
         del p["phases"][0]["sections"][0]["question_count"]
         del p["evidence"][4]
     assert "negative_marking_unnormalisable" in _codes(_pack(edit))
+
+
+def test_varying_marks_with_an_absolute_penalty_is_an_error():
+    def edit(p):
+        p["phases"][0]["sections"][0]["marks_per_question_varies"] = True
+        p["phases"][0]["sections"][0]["negative_marking"] = {"form": "absolute", "value": "0.25"}
+        p["evidence"][6]["claim_value"] = "0.25"
+    assert "marks_varies_absolute" in _codes(_pack(edit))
+
+
+def test_varying_marks_with_a_fraction_needs_no_per_question_marks():
+    def edit(p):
+        p["phases"][0]["sections"][0]["marks_per_question_varies"] = True
+        del p["phases"][0]["sections"][0]["question_count"]
+        del p["evidence"][4]
+    codes = _codes(_pack(edit))
+    assert "negative_marking_unnormalisable" not in codes
+    assert "marks_varies_absolute" not in codes
+
+
+def test_two_sections_may_not_replace_the_same_live_section():
+    def edit(p):
+        for section in p["phases"][0]["sections"]:
+            section["replaces_section_label"] = "Old Paper"
+    assert "duplicate_replace_target" in _codes(_pack(edit))
+    one = _pack(lambda p: p["phases"][0]["sections"][0].update(replaces_section_label="Old Paper"))
+    assert "duplicate_replace_target" not in _codes(one)
+
+
+def test_replaces_section_label_must_not_be_blank():
+    with pytest.raises(ValidationError):
+        Pack.model_validate(_pack(lambda p: p["phases"][0]["sections"][0].update(replaces_section_label="")))
 
 
 def test_objective_section_needs_negative_marking():
@@ -230,8 +273,50 @@ def test_authored_pack_lints_clean(path):
     assert path.stem == f"{pack.cycle.year}-{pack.phases[0].phase_slug}"
 
 
+def _authored(name: str) -> dict:
+    return json.loads((WORKBENCH / name).read_text(encoding="utf-8"))
+
+
 def test_upsc_mains_lists_exactly_one_gs_i_section():
-    pack = json.loads((WORKBENCH / "upsc-cse" / "2026-mains.json").read_text(encoding="utf-8"))
+    pack = _authored("upsc-cse/2026-mains.json")
     labels = [s["section_label"] for s in pack["phases"][0]["sections"]]
     assert sum(1 for label in labels if label.endswith("General Studies-I")) == 1
     assert len(labels) == len(set(labels))
+
+
+def test_upsc_mains_papers_map_to_their_own_subjects():
+    pack = _authored("upsc-cse/2026-mains.json")
+    subjects = {s["section_label"]: [ref.get("subject_id") for ref in s["subjects"]]
+                for s in pack["phases"][0]["sections"]}
+    assert subjects["Paper-I: Essay"] == ["cb2e0c7a-3bd9-498f-b7bd-2ac8f83b4f2a"]
+    assert subjects["Paper-II: General Studies-I"] == ["eb068a46-a983-43d6-8ca7-73f640007681"]
+    assert subjects["Paper-III: General Studies-II"] == ["da0d2e05-d3d2-4af6-bb09-4d0b7b46b3ce"]
+    assert subjects["Paper-IV: General Studies-III"] == ["7375df42-408e-4d2a-b7db-6de493fa106a"]
+    assert subjects["Paper-V: General Studies-IV"] == ["dad98c7b-e20d-4ebf-aa27-2969286675ea"]
+    text = json.dumps(pack)
+    assert "09db7afb" not in text and "subject_slug" not in text
+
+
+def test_ssc_tier_ii_has_no_statistics_paper_and_no_phase_totals():
+    pack = _authored("national-ssc-combined-graduate-level-cgl/2026-tier-ii.json")
+    phase = pack["phases"][0]
+    assert not any("statistics" in s["section_label"].lower() for s in phase["sections"])
+    assert not any("statistics" in e["quote"].lower() for e in pack["evidence"])
+    assert phase.get("total_questions") is None and phase.get("total_marks") is None
+
+
+def test_nabard_phase_ii_objective_paper_is_never_averaged():
+    pack = _authored("national-nabard-grade-a/2025-phase-ii.json")
+    objective = next(s for s in pack["phases"][0]["sections"] if s["answer_mode"] == "objective")
+    assert objective["section_label"] == "Paper II: ESI & ARD (Objective)"
+    assert objective["marks_per_question_varies"] is True
+    assert per_question_penalty(objective["negative_marking"], objective["marks"], objective["question_count"],
+                                varies=True) is None
+    varying = [s["section_label"] for p in (_authored(f"{a.parent.name}/{a.name}") for a in _AUTHORED)
+               for ph in p["phases"] for s in ph["sections"] if s.get("marks_per_question_varies")]
+    assert varying == ["Paper II: ESI & ARD (Objective)"]
+
+
+def test_no_authored_pack_names_a_subject_by_slug():
+    for path in _AUTHORED:
+        assert "subject_slug" not in path.read_text(encoding="utf-8"), path.name

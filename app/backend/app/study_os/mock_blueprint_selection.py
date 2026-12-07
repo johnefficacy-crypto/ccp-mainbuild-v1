@@ -13,7 +13,9 @@ WHAT IT DOES
      selectable set, MCQ only (``_SELECTABLE_QUESTION_TYPES``; 'msq'/'integer'
      are NOT generated-selectable while scoring is single-option — §4a / D1),
      is_current/is_current_based EXCLUDED, e2e_fixture excluded (#683) / NULL
-     provenance retained, not-expired — scoped to the section's subject_id. The
+     provenance retained, not-expired — scoped to the section's subjects
+     (``diagnostics.section_subject_ids``: its exam_phase_section_subjects rows,
+     else its own subject_id — the same subjects the verdict sums). The
      selection pool is therefore EQUAL to the pool the A-PR1 verdict was computed
      over (pinned by the pool-match guard test).
   2. Fills up to the section's AUTHORED ``question_count`` (the structural target,
@@ -55,6 +57,7 @@ from app.exam_intelligence.diagnostics import (
     _SELECTABLE_QUESTION_TYPES,
     _fetch_all,
     _not_expired,
+    section_subject_ids,
     selectable_mcq_depth,  # re-exported for callers/tests that pin pool ≡ readiness
 )
 from app.study_os.mock_blueprint import build_blueprint_payload
@@ -531,12 +534,16 @@ def build_blueprint_with_selection(
         else []
     )
 
+    # The subjects each section draws from: one read of the mapping per phase.
+    subjects_by_section = section_subject_ids(sb, sections) if sections else {}
+
     for sec in sections:
         subject_id = sec.get("subject_id")
         target_raw = sec.get("question_count")
         target = int(target_raw) if target_raw not in (None, "") else 0
 
-        eligible = [r for r in base_pool if r.get("subject_id") == subject_id]
+        mapped_subjects = set(subjects_by_section.get(sec.get("section_id")) or [subject_id])
+        eligible = [r for r in base_pool if r.get("subject_id") in mapped_subjects]
 
         # Resolve source-mix: envelope wins if explicitly set, else DB policy.
         # topic_id is None here because sections are subject-scoped and may span

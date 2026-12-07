@@ -1,8 +1,13 @@
 """PATTERN-DATA-1 — pattern pack routes: stage, evidence check, commit, review.
 
 Against the in-memory ``PatternPackSB``. The SQL of ``commit_pattern_pack``
-(deletion rule, mapping rows, backfill) is in
+(deletion rule, replace-by-label, orphan block, mapping rows, backfill) is in
 ``test_pattern_data_1_migration_integration.py``.
+
+The world has a coverage-referenced live section (S_REF, "Quantitative
+Aptitude") that the fixture pack does not list: the fixture pack is therefore
+BLOCKED (FIX1 F6), and ``REPLACE_PACK`` — the same pack naming S_REF's label
+in ``replaces_section_label`` — is the one that commits.
 """
 from __future__ import annotations
 
@@ -140,6 +145,12 @@ def _variant(edit) -> bytes:
     return json.dumps(pack).encode()
 
 
+#: The fixture pack with its Quant + DI section replacing the live, referenced
+#: "Quantitative Aptitude" section in place.
+REPLACE_PACK = _variant(lambda p: p["phases"][0]["sections"][1].update(
+    replaces_section_label="Quantitative Aptitude"))
+
+
 def _commits(ctx) -> list[dict]:
     return [params for name, params in ctx.sb.rpc_calls if name == "commit_pattern_pack"]
 
@@ -162,7 +173,7 @@ def test_stage_registers_the_pdf_and_reports_the_live_plan(ctx):
     assert p1["exam_phase_id"] == PH1 and p1["phase_name"] == "Phase I"
     reasoning, quant = p1["sections"]
     assert reasoning["action"] == "update" and reasoning["section_id"] == S_KEEP
-    assert reasoning["negative_marking"] == "-0.67"
+    assert reasoning["negative_marking"] == "-0.6667"
     assert reasoning["live_pool_size"] == 3            # published MCQ, this exam, subject R
     assert quant["action"] == "insert"
     assert [(s["name"], s["primary"]) for s in quant["subjects"]] == [
@@ -172,11 +183,65 @@ def test_stage_registers_the_pdf_and_reports_the_live_plan(ctx):
     assert [(s["section_id"], s["referenced_by"]) for s in p1["orphan_referenced"]] == [
         (S_REF, ["exam_topic_coverage"])]
     assert [s["section_id"] for s in p1["orphan_elective"]] == [S_ELEC]
+    # The referenced orphan is reported as blocking before any commit.
+    assert [(b["code"], b["section_id"]) for b in p1["blocking"]] == [("orphan_referenced", S_REF)]
+    assert plan[1]["blocking"] == []
     essay = plan[1]["sections"][0]
     assert essay["negative_marking"] is None and essay["live_pool_size"] is None
     # Nothing outside the import, the document and the audit was written.
     assert _section(ctx, S_OLD) is not None and ctx.sb.db["exam_phase_section_subjects"] == []
     assert [a["action"] for a in ctx.sb.db["admin_audit_logs"]][-1] == "pattern_pack.stage"
+
+
+def test_replace_reports_the_live_section_it_updates_in_place(ctx):
+    r = _stage(ctx, REPLACE_PACK)
+    assert r.status_code == 200, r.text
+    p1 = r.json()["report"]["plan"]["phases"][0]
+    quant = p1["sections"][1]
+    assert (quant["action"], quant["section_id"], quant["replaces_section_label"]) == (
+        "replace", S_REF, "Quantitative Aptitude")
+    assert p1["orphan_referenced"] == [] and p1["blocking"] == []
+    assert [s["section_id"] for s in p1["sections_to_delete"]] == [S_OLD]
+
+
+def test_a_missing_or_ambiguous_replace_target_is_reported_as_blocking(ctx):
+    r = _stage(ctx, _variant(lambda p: p["phases"][0]["sections"][1].update(replaces_section_label="Nope")))
+    blocking = r.json()["report"]["plan"]["phases"][0]["blocking"]
+    assert {b["code"] for b in blocking} == {"replace_target_missing", "orphan_referenced"}
+    ctx.sb.db["exam_phase_sections"].append({**_section(ctx, S_OLD), "id": "5ec00000-0000-4000-8000-0000000000aa",
+                                             "subject_id": Q})
+    r = _stage(ctx, _variant(lambda p: p["phases"][0]["sections"][1].update(replaces_section_label="Obsolete Test")))
+    blocking = r.json()["report"]["plan"]["phases"][0]["blocking"]
+    assert "replace_target_ambiguous" in {b["code"] for b in blocking}
+
+
+# ── live pool (F7: the selector's base pool) ───────────────────────────────
+
+def test_the_live_pool_counts_authored_exam_less_rows_of_a_mapped_subject(ctx):
+    # Q (quantitative-aptitude) is body-agnostic and a section subject of this
+    # exam, so an authored exam_id-NULL row on a Q topic is in the selector's
+    # base pool — and so in the check's pool size.
+    ctx.sb.db["topics"] = [{"id": "t-q", "subject_id": Q, "metadata": {}}]
+    ctx.sb.db["mock_question_bank"].append({
+        "id": "mq-authored-1", "exam_id": None, "subject_id": Q, "topic_id": "t-q", "microtopic_id": None,
+        "reviewer_status": "published", "question_type": "mcq", "source_kind": "authored",
+        "source_type": "authored", "pyq_question_id": None, "metadata": {}})
+    quant = _stage(ctx).json()["report"]["plan"]["phases"][0]["sections"][1]
+    assert quant["live_pool_size"] == 4                # Q 2 + D 1 + the authored Q row
+
+
+@pytest.mark.parametrize("failure", ["raise", "none"])
+def test_a_failed_pool_read_fails_the_check_and_is_never_reported_as_zero(ctx, monkeypatch, failure):
+    from app.study_os import mock_blueprint_selection
+
+    def broken(*_a, **_k):
+        if failure == "raise":
+            raise RuntimeError("statement timeout")
+        return None
+    monkeypatch.setattr(mock_blueprint_selection, "_exam_base_pool", broken)
+    r = _stage(ctx)
+    assert r.status_code == 503 and r.json()["detail"]["error"] == "pool_unavailable"
+    assert ctx.sb.db["pattern_pack_imports"] == []
 
 
 def test_stage_same_pack_returns_the_existing_import(ctx):
@@ -275,45 +340,144 @@ def test_commit_refuses_an_import_that_is_not_ready(ctx):
     assert _commits(ctx) == []
 
 
-def test_commit_applies_the_plan_and_keeps_referenced_sections(ctx):
+def test_the_check_stores_the_plan_and_its_canonical_sha(ctx):
+    import_id = _ready(ctx, REPLACE_PACK)
+    imp = _imp(ctx, import_id)
+    canonical = json.dumps(imp["plan"], sort_keys=True, separators=(",", ":")).encode("utf-8")
+    assert imp["plan_sha256"] == importer._sha256(canonical) == importer.plan_sha256(imp["plan"])
+    assert ctx.client.get(f"{_BASE}/{import_id}").json()["plan_sha256"] == imp["plan_sha256"]
+    # Pool sizes live in the summary only: the commit's pool-less rebuild is the same plan.
+    assert importer.build_plan(ctx.sb, imp, with_pool=False)[0] == imp["plan"]
+    p1 = imp["plan"]["phases"][0]
+    assert p1["delete_section_ids"] == [S_OLD]
+    assert p1["sections"][1]["section_id"] == S_REF
+    assert p1["sections"][1]["replaces_section_label"] == "Quantitative Aptitude"
+
+
+def test_commit_refuses_a_referenced_orphan_before_the_rpc(ctx):
     import_id = _ready(ctx)
+    r = ctx.client.post(f"{_BASE}/{import_id}/commit")
+    assert r.status_code == 409
+    detail = r.json()["detail"]
+    assert detail["code"] == "commit_blocked"
+    (phase,) = detail["blocking"]
+    assert phase["phase_slug"] == "phase-i" and phase["blocking"][0]["section_id"] == S_REF
+    assert _commits(ctx) == [] and _section(ctx, S_OLD) is not None
+    assert _imp(ctx, import_id)["status"] == "ready"
+
+
+def test_commit_applies_the_stored_plan_and_replaces_in_place(ctx):
+    import_id = _ready(ctx, REPLACE_PACK)
     r = ctx.client.post(f"{_BASE}/{import_id}/commit")
     assert r.status_code == 200, r.text
     assert r.json()["status"] == "committed"
     (params,) = _commits(ctx)
+    # The RPC reads the stored plan: none is passed.
+    assert set(params) == {"p_import_id", "p_reason", "p_actor_id", "p_actor_email"}
     assert params["p_actor_id"] == "admin-1"
-    p1, p2 = params["p_plan"]["phases"]
-    assert (p1["negative_marking"], p1["total_questions"], p1["total_marks"]) == ("-0.67", 100, 200)
+    p1, p2 = _imp(ctx, import_id)["plan"]["phases"]
+    assert (p1["negative_marking"], p1["total_questions"], p1["total_marks"]) == ("-0.6667", 100, 200)
     assert p1["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
     assert p2["negative_marking"] == "0" and p2["negative_marking_source"] == {"form": "none"}
     assert p1["sections"][1]["subject_ids"] == [Q, D] and p1["sections"][1]["primary_subject_id"] == Q
 
     keep = _section(ctx, S_KEEP)
-    assert (keep["question_count"], keep["marks"], keep["negative_marking"]) == (50, 100, "-0.67")
+    assert (keep["question_count"], keep["marks"], keep["negative_marking"]) == (50, 100, "-0.6667")
     assert keep["metadata"]["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
     assert keep["metadata"]["legacy"] is True
-    assert _section(ctx, S_OLD) is None                    # unreferenced, absent: deleted
-    assert _section(ctx, S_REF) is not None                # coverage references it: kept
-    assert _section(ctx, S_ELEC) is not None               # elective: kept
-    new = next(s for s in ctx.sb.db["exam_phase_sections"]
-               if s["section_label"] == "Quantitative Aptitude and Data Interpretation")
+    replaced = _section(ctx, S_REF)                        # same id: its coverage still points at it
+    assert replaced["section_label"] == "Quantitative Aptitude and Data Interpretation"
+    assert (replaced["subject_id"], replaced["question_count"], replaced["negative_marking"]) == (Q, 50, "-0.6667")
+    assert ctx.sb.db["exam_topic_coverage"][0]["section_id"] == S_REF
     assert sorted((m["subject_id"], m["is_primary"]) for m in ctx.sb.db["exam_phase_section_subjects"]
-                  if m["section_id"] == new["id"]) == [(Q, True), (D, False)]
+                  if m["section_id"] == S_REF) == [(Q, True), (D, False)]
+    assert _section(ctx, S_OLD) is None                    # unreferenced, absent: deleted
+    assert _section(ctx, S_ELEC) is not None               # elective: kept
+    # No duplicate: the phase holds the pack's two sections and the elective.
+    assert sorted(s["id"] for s in ctx.sb.db["exam_phase_sections"] if s["exam_phase_id"] == PH1) == sorted(
+        [S_KEEP, S_REF, S_ELEC])
     phase = next(p for p in ctx.sb.db["exam_phases"] if p["id"] == PH1)
-    assert phase["negative_marking"] == "-0.67"
-    commit = _imp(ctx, import_id)["report"]["commit"]["phases"][0]
-    assert [o["section_id"] for o in commit["orphan_referenced"]] == [S_REF]
+    assert phase["negative_marking"] == "-0.6667"
+    commit = _imp(ctx, import_id)["report"]["commit"]
+    assert commit["plan_sha256"] == _imp(ctx, import_id)["plan_sha256"]
+    assert [(x["section_id"], x["action"]) for x in commit["phases"][0]["sections"]] == [
+        (S_KEEP, "updated"), (S_REF, "replaced")]
     assert any(a["action"] == "pattern_pack.commit" for a in ctx.sb.db["admin_audit_logs"])
 
 
-def test_commit_maps_rpc_refusals(ctx, monkeypatch):
+def test_a_section_with_varying_marks_stores_no_penalty_number(ctx):
+    pack = _variant(lambda p: (p["phases"][0]["sections"][1].update(replaces_section_label="Quantitative Aptitude"),
+                               p["phases"][0]["sections"][0].update(marks_per_question_varies=True)))
+    import_id = _ready(ctx, pack)
+    section = _imp(ctx, import_id)["plan"]["phases"][0]["sections"][0]
+    assert section["negative_marking"] is None and section["marks_per_question_varies"] is True
+    assert section["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
+    assert ctx.client.post(f"{_BASE}/{import_id}/commit").status_code == 200
+    keep = _section(ctx, S_KEEP)
+    assert keep["negative_marking"] is None
+    assert keep["metadata"]["marks_per_question_varies"] is True
+    assert keep["metadata"]["negative_marking_source"] == {"form": "fraction", "value": "1/3"}
+
+
+def test_commit_refuses_a_plan_that_drifted_since_the_check(ctx):
+    import_id = _ready(ctx, REPLACE_PACK)
+    stray = {**_section(ctx, S_OLD), "id": "5ec00000-0000-4000-8000-0000000000bb", "section_label": "Added Later"}
+    ctx.sb.db["exam_phase_sections"].append(stray)
+    r = ctx.client.post(f"{_BASE}/{import_id}/commit")
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "plan_drift"
+    assert _commits(ctx) == [] and _section(ctx, stray["id"]) is not None
+    # Re-running the check stores the new plan (the operator sees the extra
+    # deletion); the commit then applies it.
+    before = _imp(ctx, import_id)["plan_sha256"]
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["plan_sha256"] != before
+    assert stray["id"] in [d["section_id"] for d in body["report"]["plan"]["phases"][0]["sections_to_delete"]]
+    assert ctx.client.post(f"{_BASE}/{import_id}/commit").status_code == 200
+    assert _section(ctx, stray["id"]) is None
+
+
+def test_commit_refuses_an_import_with_no_stored_plan(ctx):
+    import_id = _ready(ctx, REPLACE_PACK)
+    _imp(ctx, import_id)["plan"] = None
+    r = ctx.client.post(f"{_BASE}/{import_id}/commit")
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "plan_missing"
+    assert _commits(ctx) == []
+
+
+def test_the_rpc_rolls_back_a_referenced_orphan_whole(ctx):
+    # The SQL port refuses on its own, whatever the importer checked: a stored
+    # plan that leaves S_REF behind aborts with nothing written.
     import_id = _ready(ctx)
+    before = json.dumps({t: ctx.sb.db[t] for t in ("exam_phases", "exam_phase_sections",
+                                                     "exam_phase_section_subjects")}, sort_keys=True, default=str)
+    with pytest.raises(RuntimeError, match="orphan_referenced_blocks_commit"):
+        ctx.sb.rpc("commit_pattern_pack", {"p_import_id": import_id, "p_reason": REASON,
+                                           "p_actor_id": "admin-1", "p_actor_email": None}).execute()
+    after = json.dumps({t: ctx.sb.db[t] for t in ("exam_phases", "exam_phase_sections",
+                                                    "exam_phase_section_subjects")}, sort_keys=True, default=str)
+    assert after == before and _imp(ctx, import_id)["status"] == "ready"
+
+
+@pytest.mark.parametrize("message, status, code", [
+    ("phase_not_in_cycle: phase-i", 409, "STALE_PLAN"),
+    ("plan_missing: run the evidence check", 409, "plan_missing"),
+    ("plan_drift: section phase-i:Reasoning resolves to a new row", 409, "plan_drift"),
+    ("replace_target_missing: section x replaces \"y\"", 409, "replace_target_missing"),
+    ("replace_target_ambiguous: 2 live sections", 409, "replace_target_ambiguous"),
+    ("orphan_referenced_blocks_commit: phase phase-i would keep ...", 409, "orphan_referenced_blocks_commit"),
+])
+def test_commit_maps_rpc_refusals(ctx, monkeypatch, message, status, code):
+    import_id = _ready(ctx, REPLACE_PACK)
 
     def boom(_name, _params=None):
-        raise RuntimeError("phase_not_in_cycle: phase-i")
+        raise RuntimeError(message)
     monkeypatch.setattr(ctx.sb, "rpc", boom)
     r = ctx.client.post(f"{_BASE}/{import_id}/commit")
-    assert r.status_code == 409 and r.json()["detail"]["code"] == "STALE_PLAN"
+    assert r.status_code == status and r.json()["detail"]["code"] == code
+
+
+def test_an_unexpected_rpc_failure_is_a_500(ctx, monkeypatch):
+    import_id = _ready(ctx, REPLACE_PACK)
 
     def other(_name, _params=None):
         raise RuntimeError("connection reset")
@@ -324,7 +488,7 @@ def test_commit_maps_rpc_refusals(ctx, monkeypatch):
 # ── review, list, permissions ───────────────────────────────────────────────
 
 def test_review_records_the_operator_check(ctx):
-    import_id = _ready(ctx)
+    import_id = _ready(ctx, REPLACE_PACK)
     assert ctx.client.post(f"{_BASE}/{import_id}/review", json={"reason": REASON}).status_code == 409
     assert ctx.client.post(f"{_BASE}/{import_id}/commit").status_code == 200
     assert ctx.client.post(f"{_BASE}/{import_id}/review", json={"reason": "short"}).status_code == 422

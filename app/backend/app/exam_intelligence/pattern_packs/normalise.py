@@ -1,15 +1,21 @@
 """Negative marking → stored string (PATTERN-DATA-1 §C, shared contract with MOCK-FIX-1).
 
 ``exam_phase_sections.negative_marking`` and ``exam_phases.negative_marking``
-are written as a SIGNED ABSOLUTE PER-QUESTION penalty with two decimals:
+are written as a SIGNED ABSOLUTE PER-QUESTION penalty with four decimals
+(ROUND_HALF_UP):
 
-  fraction  "1/3" on a 2-mark question  → "-0.67"   (−(f × marks ÷ question_count))
-  absolute  "0.50"                      → "-0.50"
+  fraction  "1/3" on a 2-mark question  → "-0.6667"   (−(f × marks ÷ question_count))
+  fraction  "1/4" on a 1.25-mark question → "-0.3125"
+  absolute  "0.50"                      → "-0.5000"
   none                                  → "0"
 
 The original object is kept in ``metadata.negative_marking_source``. A fraction
 needs the per-question marks; when marks or the question count is missing it
 cannot be normalised and the linter refuses the pack.
+
+A section whose questions carry different marks (``marks_per_question_varies``)
+has no single per-question penalty: it is stored as NULL, never averaged, and
+the source stays in ``metadata.negative_marking_source``.
 """
 from __future__ import annotations
 
@@ -19,7 +25,8 @@ from typing import Any
 
 from app.exam_intelligence.pattern_packs.models import AbsoluteMarking, FractionMarking, NoMarking
 
-_CENT = Decimal("0.01")
+#: Four decimals: "-0.3125", "-0.2083", "-0.6667", "-0.5000".
+_QUANTUM = Decimal("0.0001")
 
 
 class NotNormalisable(ValueError):
@@ -44,14 +51,22 @@ def fraction_in_range(value: str) -> bool:
 
 
 def _signed(amount: Decimal) -> str:
-    q = amount.quantize(_CENT, rounding=ROUND_HALF_UP)
+    q = amount.quantize(_QUANTUM, rounding=ROUND_HALF_UP)
     return "0" if q == 0 else f"-{q}"
 
 
-def per_question_penalty(marking: Any, marks: float | None, question_count: int | None) -> str:
-    """The signed absolute per-question penalty string for one section/phase."""
+def per_question_penalty(
+    marking: Any, marks: float | None, question_count: int | None, *, varies: bool = False,
+) -> str | None:
+    """The signed absolute per-question penalty string for one section/phase.
+
+    ``varies`` (``marks_per_question_varies``) → ``None``: the section has no
+    single per-question penalty, and an average would be a number the
+    notification never states."""
     if marking is None:
         raise ValueError("no negative marking given")
+    if varies:
+        return None
     if isinstance(marking, dict):
         form = marking.get("form")
         marking = {"fraction": FractionMarking, "absolute": AbsoluteMarking, "none": NoMarking}[form] \

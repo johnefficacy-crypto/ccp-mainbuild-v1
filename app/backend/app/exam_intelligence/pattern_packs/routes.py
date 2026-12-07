@@ -14,12 +14,17 @@ permission) and is audited. No admin page: the operator drives these with
   GET  /api/admin/exam-intelligence/pattern-packs              -> {items}
   GET  /api/admin/exam-intelligence/pattern-packs/{import_id}  -> status, report
        Once the server has extracted the PDF, checks every evidence quote and
-       its value against the server's pages: all pass -> ``ready`` with the live
-       resolution report (phase ids, subject names, per-section live pool size,
-       sections to delete, orphan_referenced, orphan_elective); any failure ->
-       ``failed`` with the failing entries.
+       its value against the server's pages: all pass -> ``ready`` with the plan
+       built and stored (``plan_sha256``) and the live resolution report (phase
+       ids, subject names, per-section live pool size, sections to delete,
+       orphan_referenced, orphan_elective and the per-phase ``blocking`` list);
+       any failure -> ``failed`` with the failing entries. On a ``ready`` import
+       every call rebuilds and re-stores the plan.
   POST /api/admin/exam-intelligence/pattern-packs/{import_id}/commit
-       Only from ``ready``; one transaction (``commit_pattern_pack``).
+       Only from ``ready``; 409 ``plan_missing`` / ``plan_drift`` (the rebuilt
+       plan's sha256 differs from the stored one: re-run the GET) /
+       ``commit_blocked``; one transaction (``commit_pattern_pack``) applying
+       the stored plan.
   POST /api/admin/exam-intelligence/pattern-packs/{import_id}/review   {reason}
        Records the operator's check of a committed import (committed -> reviewed).
 """

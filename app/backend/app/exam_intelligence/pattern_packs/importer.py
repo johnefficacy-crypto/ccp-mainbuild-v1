@@ -17,13 +17,27 @@ The only tables this module writes directly are ``pattern_pack_imports`` and
 ``admin_audit_logs``. Every read and write raises on failure: there is no
 ``_safe()`` default on any path here.
 
-Section rule (the RPC enforces it; the plan here reports it before commit):
-the pack is authoritative for the phases it lists. A live section of such a
-phase that the pack does not list is DELETED only when nothing references it;
-a section referenced by exam_topic_coverage (whose FK cascades), pyq_questions,
-pyq_stimuli or mock_question_bank (whose FKs null out) is left in place and
-reported ``orphan_referenced``; an elective section (migration 287) is left in
-place and reported ``orphan_elective``.
+Plan binding (PATTERN-DATA-1-FIX1): the evidence check builds the plan from
+the pack and the live rows and STORES it on the import with the sha256 of its
+canonical JSON; the operator reads that plan's summary. The commit rebuilds
+the plan and refuses with 409 ``plan_drift`` when the sha differs, so what is
+committed is exactly what was shown; ``commit_pattern_pack`` reads the stored
+plan, never one passed by a caller.
+
+Section rule (the RPC enforces it; the check reports it per phase under
+``blocking`` before commit): the pack is authoritative for the phases it lists.
+A live section of such a phase that the pack does not list is DELETED only when
+nothing references it; a section referenced by exam_topic_coverage (whose FK
+cascades), pyq_questions, pyq_stimuli or mock_question_bank (whose FKs null
+out) BLOCKS the commit (``orphan_referenced``) — it would sit beside the pack's
+section as a duplicate — until the pack names it in ``replaces_section_label``,
+which updates that row in place; an elective section (migration 287) is left
+in place and reported ``orphan_elective``.
+
+The live pool size per section is the generated-mock selector's base pool
+(``mock_blueprint_selection._exam_base_pool``, authored exam_id-NULL rows
+included) read once per exam and filtered to the section's mapped subjects. A
+pool read that fails fails the check: it is never reported as 0.
 """
 from __future__ import annotations
 
@@ -55,12 +69,12 @@ UNCOMMITTED_STATUSES = ("staged", "awaiting_extraction", "ready", "failed")
 ASSET_DOCUMENT_KIND = "notification"
 _IMPORT_SELECT = (
     "id, exam_id, exam_cycle_id, pack_sha256, pdf_sha256, document_id, status, pack, report, "
-    "created_by, created_at, updated_at, committed_at, reviewed_at"
+    "plan, plan_sha256, created_by, created_at, updated_at, committed_at, reviewed_at"
 )
 #: Tables whose rows reference a section (FK on exam_phase_sections.id).
 SECTION_REFERENCES = ("exam_topic_coverage", "pyq_questions", "pyq_stimuli", "mock_question_bank")
-POOL_STATUS = "published"
-POOL_QUESTION_TYPE = "mcq"
+#: The generated-mock selector's statuses (generated_mock_attempt._SELECTABLE_STATUSES).
+POOL_STATUSES = ("published",)
 
 
 class PackImportError(Exception):
@@ -78,6 +92,11 @@ def _now() -> str:
 
 def _sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
+
+
+def plan_sha256(plan: dict[str, Any]) -> str:
+    """sha256 of the plan's canonical JSON (sorted keys, no whitespace)."""
+    return _sha256(json.dumps(plan, sort_keys=True, separators=(",", ":")).encode("utf-8"))
 
 
 def _audit(sb, admin: dict, action: str, entity_id: str, *, after: Any = None) -> None:
@@ -195,14 +214,20 @@ def _section_key(phase_slug: str, label: str) -> str:
     return f"{phase_slug}:{label}"
 
 
-def _pool_size(sb, exam_id: str, subject_ids: list[str]) -> int:
-    """Published MCQ rows of ``mock_question_bank`` for the exam across the
-    section's mapped subjects (the generated-mock selector's base pool)."""
-    res = (sb.table("mock_question_bank").select("id", count="exact")
-           .eq("exam_id", exam_id).eq("reviewer_status", POOL_STATUS)
-           .eq("question_type", POOL_QUESTION_TYPE).in_("subject_id", subject_ids)
-           .limit(1).execute())
-    return int(res.count or 0)
+def _base_pool(sb, exam_id: str) -> list[dict[str, Any]]:
+    """The generated-mock selector's base pool for the exam, read once per
+    check. A failed read fails the check (503 ``pool_unavailable``): a pool size
+    is never reported as 0 because the read did not happen."""
+    from app.study_os.mock_blueprint_selection import _exam_base_pool
+
+    try:
+        pool = _exam_base_pool(sb, exam_id=exam_id, selectable_statuses=list(POOL_STATUSES), now_iso=_now())
+    except Exception as exc:  # noqa: BLE001 — surfaced, never defaulted
+        logger.exception("pattern pack check: base pool read failed for exam %s", exam_id)
+        raise PackImportError(503, {"error": "pool_unavailable", "message": str(exc)}) from exc
+    if pool is None:
+        raise PackImportError(503, {"error": "pool_unavailable", "message": "the base pool read returned nothing"})
+    return pool
 
 
 def _live_sections(sb, phase_id: str) -> list[dict[str, Any]]:
@@ -225,9 +250,28 @@ def _references(sb, section_ids: list[str]) -> dict[str, list[str]]:
     return out
 
 
-def _plan(sb, pack: Pack, exam_id: str, cycle_id: str) -> tuple[dict[str, Any], dict[str, Any]]:
+def _match_section(live: list[dict[str, Any]], section, primary: str) -> tuple[dict | None, dict | None]:
+    """``(live row, blocking entry)`` for one pack section: the live row named
+    by ``replaces_section_label``, else the one with the same primary subject
+    and label (``None`` → insert)."""
+    if section.replaces_section_label is None:
+        return next((s for s in live if str(s["subject_id"]) == primary
+                     and s["section_label"] == section.section_label), None), None
+    targets = [s for s in live if s["section_label"] == section.replaces_section_label]
+    if len(targets) == 1:
+        return targets[0], None
+    return None, {"code": "replace_target_ambiguous" if targets else "replace_target_missing",
+                  "section_label": section.section_label,
+                  "replaces_section_label": section.replaces_section_label, "matches": len(targets)}
+
+
+def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
+          with_pool: bool = True) -> tuple[dict[str, Any], dict[str, Any]]:
     phases_live = _cycle_phases(sb, exam_id, cycle_id)
     subjects = _resolve_subjects(sb, pack)
+    needs_pool = with_pool and any(sec.answer_mode in ("objective", "mixed")
+                                   for p in pack.phases for sec in p.sections)
+    pool = _base_pool(sb, exam_id) if needs_pool else []
     plan_phases: list[dict[str, Any]] = []
     summary_phases: list[dict[str, Any]] = []
     for phase in pack.phases:
@@ -237,35 +281,61 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str) -> tuple[dict[str, Any], 
         live = [s for s in _live_sections(sb, phase_id)
                 if (str(s["stream_id"]) if s.get("stream_id") else None) == stream_id]
         planned_sections: list[dict[str, Any]] = []
-        kept: set[str] = set()
+        kept: dict[str, str] = {}
+        blocking: list[dict[str, Any]] = []
         summary_sections: list[dict[str, Any]] = []
         for section in phase.sections:
             mapped = [subjects[s.key()] for s in section.subjects]
             primary = str(mapped[0]["id"])
-            match = next((s for s in live if str(s["subject_id"]) == primary
-                          and s["section_label"] == section.section_label), None)
+            match, block = _match_section(live, section, primary)
+            if block is not None:
+                blocking.append(block)
             if match is not None:
-                kept.add(str(match["id"]))
-            nm = (per_question_penalty(section.negative_marking, section.marks, section.question_count)
+                if str(match["id"]) in kept:
+                    blocking.append({"code": "replace_target_taken", "section_label": section.section_label,
+                                     "section_id": str(match["id"]),
+                                     "claimed_by": kept[str(match["id"])]})
+                kept.setdefault(str(match["id"]), section.section_label)
+                if section.replaces_section_label is not None:
+                    clash = next((s for s in live if s is not match and str(s["subject_id"]) == primary
+                                  and s["section_label"] == section.section_label), None)
+                    if clash is not None:
+                        blocking.append({"code": "replace_label_taken", "section_label": section.section_label,
+                                         "section_id": str(clash["id"]),
+                                         "message": "another live section already has this primary subject "
+                                                    "and label"})
+            varies = section.marks_per_question_varies
+            nm = (per_question_penalty(section.negative_marking, section.marks, section.question_count,
+                                       varies=varies)
                   if section.negative_marking is not None else None)
             subject_ids = [str(m["id"]) for m in mapped]
             planned_sections.append({
                 "key": _section_key(phase.phase_slug, section.section_label),
                 "section_id": str(match["id"]) if match else None,
-                "section_label": section.section_label, "sort_order": section.sort_order,
+                "section_label": section.section_label,
+                "replaces_section_label": section.replaces_section_label,
+                "sort_order": section.sort_order,
                 "answer_mode": section.answer_mode, "question_count": section.question_count,
                 "marks": _num(section.marks), "duration_mins": section.duration_mins,
                 "negative_marking": nm, "negative_marking_source": marking_source(section.negative_marking),
+                "marks_per_question_varies": varies,
                 "primary_subject_id": primary, "subject_ids": subject_ids,
             })
+            if match is None:
+                action = "insert"
+            else:
+                action = "replace" if section.replaces_section_label is not None else "update"
+            wanted = set(subject_ids)
             summary_sections.append({
-                "section_label": section.section_label, "action": "update" if match else "insert",
+                "section_label": section.section_label, "action": action,
                 "section_id": str(match["id"]) if match else None,
+                "replaces_section_label": section.replaces_section_label,
                 "subjects": [{"subject_id": str(m["id"]), "slug": m.get("slug"), "name": m.get("name"),
                               "primary": k == 0} for k, m in enumerate(mapped)],
                 "negative_marking": nm,
-                "live_pool_size": _pool_size(sb, exam_id, subject_ids)
-                if section.answer_mode in ("objective", "mixed") else None,
+                "marks_per_question_varies": varies,
+                "live_pool_size": sum(1 for r in pool if str(r.get("subject_id")) in wanted)
+                if needs_pool and section.answer_mode in ("objective", "mixed") else None,
             })
         absent = [s for s in live if str(s["id"]) not in kept]
         refs = _references(sb, [str(s["id"]) for s in absent])
@@ -275,6 +345,9 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str) -> tuple[dict[str, Any], 
                      "subject_id": str(s.get("subject_id"))}
             if refs.get(str(s["id"])):
                 orphans_ref.append({**entry, "referenced_by": refs[str(s["id"])]})
+                blocking.append({"code": "orphan_referenced", **entry, "referenced_by": refs[str(s["id"])],
+                                 "message": "referenced and absent from the pack: name it in "
+                                            "replaces_section_label"})
             elif s.get("selection_kind") == "elective":
                 orphans_elective.append(entry)
             else:
@@ -286,21 +359,28 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str) -> tuple[dict[str, Any], 
             "total_questions": phase.total_questions, "total_marks": _num(phase.total_marks),
             "duration_mins": phase.duration_mins, "negative_marking": phase_nm,
             "negative_marking_source": marking_source(phase.negative_marking),
+            "delete_section_ids": sorted(d["section_id"] for d in deletes),
             "sections": planned_sections,
         })
         summary_phases.append({
             "phase_slug": phase.phase_slug, "exam_phase_id": phase_id, "phase_name": row.get("phase_name"),
             "stream_id": stream_id, "sections": summary_sections,
             "sections_to_delete": deletes, "orphan_referenced": orphans_ref,
-            "orphan_elective": orphans_elective,
+            "orphan_elective": orphans_elective, "blocking": blocking,
         })
     return {"phases": plan_phases}, {"phases": summary_phases}
 
 
-def build_plan(sb, imp: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any]]:
+def _blocking(summary: dict[str, Any]) -> list[dict[str, Any]]:
+    return [{"phase_slug": p["phase_slug"], "blocking": p["blocking"]}
+            for p in summary.get("phases") or [] if p.get("blocking")]
+
+
+def build_plan(sb, imp: dict[str, Any], *, with_pool: bool = True) -> tuple[dict[str, Any], dict[str, Any]]:
     """``(plan, summary)`` against the live rows: ``plan`` is what
-    ``commit_pattern_pack`` applies; ``summary`` is the dry-run report."""
-    return _plan(sb, _pack_of(imp), str(imp["exam_id"]), str(imp["exam_cycle_id"]))
+    ``commit_pattern_pack`` applies once stored; ``summary`` is the dry-run
+    report (with live pool sizes unless ``with_pool`` is False)."""
+    return _plan(sb, _pack_of(imp), str(imp["exam_id"]), str(imp["exam_cycle_id"]), with_pool=with_pool)
 
 
 # ── stage ───────────────────────────────────────────────────────────────────
@@ -432,10 +512,23 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     return failures
 
 
+def _store_plan(sb, imp: dict[str, Any], report: dict[str, Any], patch: dict[str, Any]) -> dict[str, Any]:
+    """Build the plan against the live rows and store it, its sha256 and its
+    summary on the import (the plan a later commit is bound to)."""
+    plan, summary = build_plan(sb, imp)
+    report["plan"] = summary
+    report["plan_checked_at"] = _now()
+    return _save_import(sb, imp, {**patch, "report": report, "plan": plan, "plan_sha256": plan_sha256(plan)})
+
+
 def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     """Move ``awaiting_extraction`` on once the server has extracted the PDF:
-    every quote found -> ``ready`` (with a fresh live resolution report);
-    any failure -> ``failed``. While extraction is pending the import stays."""
+    every quote found -> ``ready`` with the plan built and stored; any failure
+    -> ``failed``. While extraction is pending the import stays. A ``ready``
+    import has its plan rebuilt and re-stored on every check, so the plan a
+    commit is bound to is the one last shown."""
+    if imp.get("status") == "ready":
+        return _store_plan(sb, imp, dict(imp.get("report") or {}), {})
     if imp.get("status") != "awaiting_extraction":
         return imp
     from app.library import text_extract
@@ -459,9 +552,9 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
                           "entries_checked": len(pack.evidence), "failures": failures}
-    if not failures:
-        _plan_unused, report["plan"] = build_plan(sb, imp)
-    return _save_import(sb, imp, {"status": "failed" if failures else "ready", "report": report})
+    if failures:
+        return _save_import(sb, imp, {"status": "failed", "report": report})
+    return _store_plan(sb, imp, report, {"status": "ready"})
 
 
 # ── read ────────────────────────────────────────────────────────────────────
@@ -471,6 +564,7 @@ def view(imp: dict[str, Any]) -> dict[str, Any]:
         "import_id": str(imp.get("id")), "status": imp.get("status"), "report": imp.get("report") or {},
         "exam_id": imp.get("exam_id"), "exam_cycle_id": imp.get("exam_cycle_id"),
         "pack_sha256": imp.get("pack_sha256"), "pdf_sha256": imp.get("pdf_sha256"),
+        "plan_sha256": imp.get("plan_sha256"),
         "document_id": imp.get("document_id"), "created_by": imp.get("created_by"),
         "created_at": imp.get("created_at"), "committed_at": imp.get("committed_at"),
         "reviewed_at": imp.get("reviewed_at"),
@@ -497,9 +591,17 @@ def list_imports(sb, *, limit: int = 100) -> list[dict[str, Any]]:
 
 # ── commit ──────────────────────────────────────────────────────────────────
 
+#: RPC refusals that name a state the operator must resolve (409, code as raised).
+_RPC_CONFLICTS = ("plan_missing", "plan_drift", "replace_target_missing", "replace_target_ambiguous",
+                  "replace_target_taken", "orphan_referenced_blocks_commit")
+
+
 def _commit_error(exc: Exception) -> PackImportError:
     text = str(exc)
     low = text.lower()
+    for code in _RPC_CONFLICTS:
+        if code in low:
+            return PackImportError(409, {"code": code, "message": text})
     if "import_not_ready" in low:
         return PackImportError(409, {"code": "IMPORT_NOT_READY", "message": text})
     if "phase_not_in_cycle" in low or "subject_not_found" in low:
@@ -518,10 +620,20 @@ def commit(sb, admin: dict, import_id: str) -> dict[str, Any]:
     if imp.get("status") != "ready":
         raise PackImportError(409, {"code": "IMPORT_NOT_READY", "status": imp.get("status"),
                                     "message": "Only an import whose evidence check passed can be committed."})
-    plan, _summary = build_plan(sb, imp)
+    if not imp.get("plan") or not imp.get("plan_sha256"):
+        raise PackImportError(409, {"code": "plan_missing",
+                                    "message": "Run the check (GET the import) to build and store the plan."})
+    plan, summary = build_plan(sb, imp, with_pool=False)
+    if plan_sha256(plan) != imp["plan_sha256"]:
+        raise PackImportError(409, {"code": "plan_drift",
+                                    "message": "The live sections changed since the check; run the check "
+                                               "again and read the new plan before committing."})
+    blocked = _blocking(summary)
+    if blocked:
+        raise PackImportError(409, {"code": "commit_blocked", "blocking": blocked})
     try:
         result = sb.rpc("commit_pattern_pack", {
-            "p_import_id": str(imp["id"]), "p_plan": plan,
+            "p_import_id": str(imp["id"]),
             "p_reason": f"Pattern pack import {imp['id']}",
             "p_actor_id": admin.get("id"), "p_actor_email": admin.get("email"),
         }).execute()

@@ -1,7 +1,7 @@
 """PATTERN-DATA-1 — static contract of migration 327 (no database needed).
 
-The behaviour (backfill, the RPC's deletion rule, mapping rows) is proved on
-Postgres by ``tests/exam_intelligence/test_pattern_data_1_migration_integration.py``.
+The behaviour (backfill, the stored plan, replace-by-label, the orphan block,
+the RPC's deletion rule, mapping rows) is proved on Postgres by ``tests/exam_intelligence/test_pattern_data_1_migration_integration.py``.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ _CODE = "\n".join(line.split("--", 1)[0] for line in SQL.splitlines())
 
 
 def _fn(name: str) -> str:
-    start = _CODE.index(f"function public.{name}(")
+    start = _CODE.index(f"create or replace function public.{name}(")
     return _CODE[start:_CODE.index("$$;", start)]
 
 
@@ -64,10 +64,23 @@ def test_imports_table_mirrors_competition_packs():
     assert "where status in ('staged','awaiting_extraction','ready','committed','reviewed');" in _CODE
 
 
+def test_imports_store_the_plan_and_its_sha():
+    assert re.search(r"plan\s+jsonb,\s+plan_sha256\s+text check \(plan_sha256 is null or "
+                     r"plan_sha256 ~ '\^\[0-9a-f\]\{64\}\$'\)", _CODE)
+    assert "alter table public.pattern_pack_imports add column if not exists plan jsonb;" in _CODE
+    assert "alter table public.pattern_pack_imports add column if not exists plan_sha256 text" in _CODE
+
+
 def test_commit_rpc_is_security_definer_and_service_role_only():
     fn = _fn("commit_pattern_pack")
     assert "security definer" in fn and "set search_path = public" in fn
-    sig = "public.commit_pattern_pack(text, jsonb, text, text, text)"
+    sig = "public.commit_pattern_pack(text, text, text, text)"
+    # The PATTERN-DATA-1 signature that took a caller's plan is dropped.
+    assert "drop function if exists public.commit_pattern_pack(text, jsonb, text, text, text);" in _CODE
+    assert "commit_pattern_pack(text, jsonb" not in _CODE.replace(
+        "drop function if exists public.commit_pattern_pack(text, jsonb, text, text, text);", "")
+    assert re.search(r"create or replace function public\.commit_pattern_pack\(\s+p_import_id\s+text,\s+"
+                     r"p_reason\s+text,\s+p_actor_id\s+text,\s+p_actor_email text\s+\)", _CODE)
     for role in ("public", "anon", "authenticated"):
         assert f"revoke execute on function {sig} from {role};" in _CODE
     assert f"grant  execute on function {sig} to service_role;" in _CODE
@@ -80,9 +93,36 @@ def test_commit_rpc_never_deletes_a_referenced_or_elective_section():
         assert f"select 1 from public.{table} where section_id = v_row.id" in fn
     ref = fn.index("if cardinality(v_refs) > 0 then")
     elective = fn.index("elsif v_row.selection_kind = 'elective' then")
-    delete = fn.index("delete from public.exam_phase_sections where id = v_row.id;")
-    assert ref < elective < delete
+    listed = fn.index("if not (coalesce(v_phase->'delete_section_ids', '[]'::jsonb) ? v_row.id::text) then")
+    block = fn.index("raise exception 'orphan_referenced_blocks_commit:")
+    delete = fn.index("delete from public.exam_phase_sections where id = any(v_to_delete);")
+    # Classify every absent section, refuse on a referenced one, and only then delete.
+    assert ref < elective < listed < block < delete
     assert fn.count("delete from public.exam_phase_sections") == 1
+
+
+def test_commit_rpc_reads_the_stored_plan_only():
+    fn = _fn("commit_pattern_pack")
+    assert "p_plan" not in fn
+    assert "v_plan := v_imp.plan;" in fn
+    assert "if v_plan is null or v_imp.plan_sha256 is null then" in fn
+    assert "raise exception 'plan_missing:" in fn
+    # A section resolving to a row other than the one the plan names is drift.
+    assert "if (v_sec->>'section_id') is distinct from v_section_id::text then" in fn
+    assert fn.count("raise exception 'plan_drift:") == 2
+
+
+def test_commit_rpc_replaces_by_label_in_place():
+    fn = _fn("commit_pattern_pack")
+    assert "v_replaces := nullif(v_sec->>'replaces_section_label', '');" in fn
+    assert re.search(r"where exam_phase_id = v_phase_id and section_label = v_replaces\s+"
+                     r"and stream_id is not distinct from v_phase_stream", fn)
+    for code in ("replace_target_missing", "replace_target_ambiguous", "replace_target_taken"):
+        assert f"raise exception '{code}:" in fn
+    update = fn[fn.index("update public.exam_phase_sections"):]
+    assert "set section_label    = v_sec->>'section_label'," in update
+    assert "subject_id       = v_primary," in update
+    assert "'marks_per_question_varies'" in fn
 
 
 def test_commit_rpc_matches_and_writes_what_the_contract_says():

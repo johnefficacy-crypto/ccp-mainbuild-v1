@@ -74,25 +74,8 @@
           ]
         },
         {
-          "section_label": "Paper-II: Statistics",
-          "sort_order": 4,
-          "answer_mode": "objective",
-          "question_count": 100,
-          "marks": 200,
-          "duration_mins": 120,
-          "negative_marking": {
-            "form": "absolute",
-            "value": "0.50"
-          },
-          "subjects": [
-            {
-              "subject_slug": "statistics"
-            }
-          ]
-        },
-        {
           "section_label": "Paper-III: General Studies (Finance and Economics)",
-          "sort_order": 5,
+          "sort_order": 4,
           "answer_mode": "objective",
           "question_count": 100,
           "marks": 200,
@@ -203,52 +186,24 @@
       "claim_value": 100,
       "page_start": 27,
       "page_end": 27,
-      "quote": "Paper-II Statistics 100 100*2 = 200 2 hours"
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
     },
     {
       "field_path": "phases.0.sections.3.marks",
       "claim_value": 200,
       "page_start": 27,
       "page_end": 27,
-      "quote": "Paper-II Statistics 100 100*2 = 200 2 hours"
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
     },
     {
       "field_path": "phases.0.sections.3.duration_mins",
       "claim_value": 120,
       "page_start": 27,
       "page_end": 27,
-      "quote": "Paper-II Statistics 100 100*2 = 200 2 hours"
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
     },
     {
       "field_path": "phases.0.sections.3.negative_marking",
-      "claim_value": "0.50",
-      "page_start": 29,
-      "page_end": 29,
-      "quote": "of 0.50 marks for each wrong answer in Paper-II and Paper-III."
-    },
-    {
-      "field_path": "phases.0.sections.4.question_count",
-      "claim_value": 100,
-      "page_start": 27,
-      "page_end": 27,
-      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
-    },
-    {
-      "field_path": "phases.0.sections.4.marks",
-      "claim_value": 200,
-      "page_start": 27,
-      "page_end": 27,
-      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
-    },
-    {
-      "field_path": "phases.0.sections.4.duration_mins",
-      "claim_value": 120,
-      "page_start": 27,
-      "page_end": 27,
-      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
-    },
-    {
-      "field_path": "phases.0.sections.4.negative_marking",
       "claim_value": "0.50",
       "page_start": 29,
       "page_end": 29,
