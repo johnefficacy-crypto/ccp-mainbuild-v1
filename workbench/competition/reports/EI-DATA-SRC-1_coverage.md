@@ -17,7 +17,7 @@
 | VC-D25 gaps | Reported below; nothing estimated. |
 | VC-D28 RBI | 40 score-card rows point at the HTML pages on `www.rbi.org.in`; notes start "HTML — operator saves as PDF from official page". 11 `rbidocs.rbi.org.in` rows; notes start "bot-check — browser download". |
 | VC-D29 vacancies | `notification` rows (notes "advertised") appear only for cycles with no final/revised figure. |
-| VC-D30 NOT PUBLISHED | Recorded per exam below, with where searched. **See the SEBI conflict under "Open items".** |
+| VC-D30 NOT PUBLISHED | Recorded per exam below, with where searched. SEBI 2024/2025 rows kept by operator decision (2026-12-07); see the SEBI section. |
 | VC-D31 no derived values | No roll-number-only select/wait lists and no marks lists. Corrected notices are the primary rows; originals stay with notes "superseded by <file_name>". |
 
 ## Verification (2026-12-07)
@@ -207,7 +207,7 @@ the 2020 cycle's exams were held in 2021.
 | 2017 IT-only (Sep) | FOUND: on-line exam cut-off (111). Final **NOT PUBLISHED** (careerId 117 has no attachment) | APPROXIMATE (advertised) |
 | 2016 (PwD special drive) | **NOT PUBLISHED:** careerId 9, 13, 15, 19, 22, 27, 28, 35, 36 hold the advertisement, roll lists, call letters and a marks link to a non-official IBPS host (not used) | APPROXIMATE (advertised) |
 
-- **2024 / 2025 contradict v1 and VC-D30.** v1 recorded SEBI 2024/2025 cut-offs as NOT PUBLISHED because the `AboutAction.do?doResults=yes` index does not list them. The cut-off and selected-number tables are on `careerdetail.jsp` pages missing from that index. v2 lists them; see "Open items".
+- **2024 / 2025 contradict v1 and VC-D30.** v1 recorded SEBI 2024/2025 cut-offs as NOT PUBLISHED because the `AboutAction.do?doResults=yes` index does not list them. The cut-off and selected-number tables are on `careerdetail.jsp` pages missing from that index. v2 lists them. **Operator decision 2026-12-07: keep the SEBI 2024/2025 cut-off and final-selection rows; VC-D30's SEBI 2024/2025 NOT PUBLISHED example does not apply.**
 - **Streams as printed:** 2025 "General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream" (Phase I upper case); 2024 the same without Civil; 2023 "Legal Stream"; 2022 Phase I "GENERAL, LEGAL, INFORMATION TECHNOLOGY, RESEARCH, OFFICIAL LANGUAGE", finals "… Stream"; 2020 Phase I adds "ENGINEERING (CIVIL), ENGINEERING (ELECTRICAL)", finals "Engineering Stream - Civil / – Electrical"; 2018 "General, Legal, Information Technology, Civil Engineering, Electrical Engineering"; 2017 "General, Research, Legal, Information Technology, Official Language"; 2017 IT-only "Grade A (IT Stream)".
 - **Format changes:** 2016–2017 a single 200-mark on-line exam + interview, no EWS. 2018 three phases (Phase I 5×40; Phase II 3 papers /300; final = Phase II 85% + interview 15%), PwBD HH / LD-AU-MD-OD / VH. 2020 adds EWS; Phase I becomes 2 papers (P1 ≥30, P2 ≥40, aggregate ≥80/200, no 10× cap); Phase II weighted 1/3 + 2/3. 2022 Phase II aggregate cut-off rises to 50%. The final cut-off is "minimum marks secured by the last selected candidate" from 2018. No ESM.
 - **Pages with no document:** careerId 96, 108, 112, 117, 133, 137, 140, 170, 185, 191, 217, 239, 241, 264, 284, 285 (2016–2022); 406, 439, 441 (2025), 366, 384 (2024), 312, 332, 334 (2023).
@@ -289,12 +289,9 @@ follow the notice year (2021 could also be read as 2022 from its result date).
 
 ## Open items for the operator
 
-1. **SEBI vs VC-D30.** VC-D30 names "SEBI 2024/2025" as NOT PUBLISHED. Official cut-off tables and final
-   selected-number tables exist for both (careerId 354/379 and 405/435, read 2026-12-07). v2 lists them and
-   does not record SEBI 2024/2025 as NOT PUBLISHED. Confirm, or revise VC-D30.
-2. **YEAR_MIN = 2020** blocks 39 of 48 cycle rows (all 2016–2019 cycles).
-3. **SEBI IT-only exercises** (Jul-2022, Sep-2017) share cycle_year with the main exercise; packing them
+1. **YEAR_MIN = 2020** blocks 39 of 48 cycle rows (all 2016–2019 cycles).
+2. **SEBI IT-only exercises** (Jul-2022, Sep-2017) share cycle_year with the main exercise; packing them
    under one repo cycle would mix two recruitments. The **2016 PwD-only drive** is counted as the 10th SEBI
    cycle; confirm it belongs.
-4. **rbidocs** served real PDFs to Python `requests` on 2026-12-07; the VC-D28 "bot-check" note may no longer hold.
-5. **PFRDA 2026** is `completed` in the repo, but its final result is not published.
+3. **rbidocs** served real PDFs to Python `requests` on 2026-12-07; the VC-D28 "bot-check" note may no longer hold.
+4. **PFRDA 2026** is `completed` in the repo, but its final result is not published.
