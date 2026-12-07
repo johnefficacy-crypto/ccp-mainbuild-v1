@@ -364,3 +364,48 @@ def test_analytics_zero_penalty_does_not_fall_through_to_template_value():
         {"template_snapshot": {"marks_per_wrong": 0.25}}, responses, {}
     )
     assert float(summary["score_raw"]) == 0.0
+
+
+# ── Checkpost follow-ups ─────────────────────────────────────────────────────
+
+def test_a_section_level_mixed_answer_mode_is_not_ready():
+    sections = [_section("s-a", "subj-a", "Paper II (mixed)", 0, mode="mixed")]
+    sb = _sb(sections)
+    res = _start(sb)
+    assert res["outcome"] == "blocked"
+    assert _reasons(res) == {"Paper II (mixed)": ["mixed_section_unsupported"]}
+    assert sb.db["mock_attempts"] == [] and sb.db["mock_generated_blueprints"] == []
+
+
+def test_a_mixed_phase_does_not_make_its_unlabelled_sections_mixed():
+    section = _section("s-a", "subj-a", "A", 0)
+    section["metadata"] = {}  # no section-level answer mode
+    sb = _sb([section], phase={"metadata": {"answer_mode": "mixed"}})
+    assert _start(sb)["outcome"] == "ready"
+
+
+def test_envelope_counts_only_objective_structural_gaps():
+    from app.study_os.mock_blueprint import _structural_envelope
+
+    sections = [
+        _section("s-desc", "subj-eng", "Paper 1: English (Descriptive Test)", 0,
+                 mode="descriptive", qc=None, marks=100, neg=None),
+        _section("s-obj", "subj-gen", "Paper 2", 1, marks=None),
+    ]
+    sb = _sb(sections, phase={"total_marks": 50, "total_questions": 25})
+    env = _structural_envelope(sb, exam_id=EXAM, exam_phase_id=PHASE)
+    assert env["authored_sections_missing_structure"] == 2
+    assert env["sections_missing_structure"] == 0
+    (obj,) = env["sections"]
+    assert obj["missing"] == [] and obj["structure_complete"] is True
+    assert obj["marks_per_correct"] == 2.0
+
+
+def test_template_null_marking_with_an_active_attempt_still_answers_conflict():
+    sb, _questions = _template_sb(marks_per_wrong=None)
+    sb.db["mock_attempts"].append({
+        "id": "att-live", "user_id": USER, "template_id": "tmpl-1",
+        "status": "in_progress", "expires_at": "2999-01-01T00:00:00+00:00",
+    })
+    with pytest.raises(engine.ConflictError):
+        engine.start_attempt(sb, USER, "tmpl")

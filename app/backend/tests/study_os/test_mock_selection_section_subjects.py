@@ -48,7 +48,7 @@ _MOCK_FIX_1_KEYS = {
     "answer_mode", "marks_per_question_varies", "marks_per_correct", "marks_per_wrong",
     "marking_reasons", "excluded_descriptive_sections", "section_reasons",
     "negative_marking", "phase_total_marks", "phase_total_questions",
-    "phase_negative_marking",
+    "phase_negative_marking", "authored_sections_missing_structure",
 }
 
 
@@ -80,6 +80,19 @@ def test_unmapped_sections_read_exactly_as_before_the_mapping():
     }
     assert _canonical(actual) == expected
     assert expected["blueprint_stocked"]["outcome"] == "ready"
+    # The stripped MOCK-FIX-1 keys are pinned here instead of in the golden file.
+    stocked = actual["blueprint_stocked"]
+    for sec in stocked["section_snapshot"]:
+        assert (sec["answer_mode"], sec["marks_per_question_varies"]) == (None, False)
+        assert (sec["marks_per_correct"], sec["marks_per_wrong"], sec["marking_reasons"]) == (2.0, 0.5, [])
+    assert stocked["section_reasons"] == []
+    env = stocked["structural_envelope"]
+    assert env["excluded_descriptive_sections"] == []
+    assert env["authored_sections_missing_structure"] == env["sections_missing_structure"] == 0
+    for vs in stocked["readiness_snapshot"]["verdict"]["sections"]:
+        assert (vs["marks_per_correct"], vs["marks_per_wrong"]) == (2.0, 0.5)
+    thin_reasons = {r["section_id"]: r["reasons"] for r in actual["blueprint_thin"]["section_reasons"]}
+    assert thin_reasons and all("thin_mcq_pool" in r for r in thin_reasons.values())
     assert expected["blueprint_thin"]["outcome"] == "thin_bank"
 
 

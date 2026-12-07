@@ -746,8 +746,6 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
     if not templates:
         raise LookupError(f"template '{template_slug}' not found")
     template = templates[0]
-    # Refuse before any read-heavy selection or write when marking is unset.
-    tmpl_marks, tmpl_neg_marks = _template_marks(template)
 
     existing = _safe(
         lambda: supabase.table("mock_attempts")
@@ -761,6 +759,10 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
     )
     if (getattr(existing, "data", None) or []):
         raise ConflictError("active attempt already exists for this template")
+
+    # Refuse before selection or any write when marking is unset (after the
+    # active-attempt check, so an in-progress attempt still answers 409).
+    tmpl_marks, tmpl_neg_marks = _template_marks(template)
 
     questions = select_questions_for_template(supabase, template["id"], user_id)
     if not questions:

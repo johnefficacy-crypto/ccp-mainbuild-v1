@@ -26,8 +26,12 @@ REASON_MARKS_MISSING = "marks_missing"
 REASON_NEGATIVE_MARKING_MISSING = "negative_marking_missing"
 REASON_MARKS_PER_QUESTION_VARIES = "marks_per_question_varies"
 REASON_NEGATIVE_MARKING_INVALID = "negative_marking_invalid"
+# A SECTION whose own answer mode is "mixed" holds both MCQ and descriptive items;
+# a generated MCQ mock cannot fill only its objective share, so it is refused.
+REASON_MIXED_SECTION_UNSUPPORTED = "mixed_section_unsupported"
 
 MARKING_REASONS = (
+    REASON_MIXED_SECTION_UNSUPPORTED,
     REASON_MARKS_MISSING,
     REASON_NEGATIVE_MARKING_MISSING,
     REASON_MARKS_PER_QUESTION_VARIES,
@@ -35,6 +39,7 @@ MARKING_REASONS = (
 )
 
 ANSWER_MODE_DESCRIPTIVE = "descriptive"
+ANSWER_MODE_MIXED = "mixed"
 
 _ZERO_WORDS = {"nil", "none", "no"}
 _DECIMAL = re.compile(r"^[+-]?(\d+(\.\d*)?|\.\d+)$")
@@ -85,6 +90,10 @@ def is_descriptive(answer_mode) -> bool:
     return isinstance(answer_mode, str) and answer_mode.strip().lower() == ANSWER_MODE_DESCRIPTIVE
 
 
+def is_mixed(answer_mode) -> bool:
+    return isinstance(answer_mode, str) and answer_mode.strip().lower() == ANSWER_MODE_MIXED
+
+
 def _per_question_marks(marks, count) -> float | None:
     try:
         if marks is None or count is None or int(count) <= 0:
@@ -109,6 +118,12 @@ def resolve_section_marking(section: dict) -> dict:
     Returns ``{"marks_per_correct", "marks_per_wrong", "reasons"}``. ``reasons`` is
     empty only when both marks resolved; otherwise the unresolved value is None.
     """
+    if is_mixed(section.get("answer_mode")):
+        return {
+            "marks_per_correct": None,
+            "marks_per_wrong": None,
+            "reasons": [REASON_MIXED_SECTION_UNSUPPORTED],
+        }
     if section.get("marks_per_question_varies") is True:
         return {
             "marks_per_correct": None,

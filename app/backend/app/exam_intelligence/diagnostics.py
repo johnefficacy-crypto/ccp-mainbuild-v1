@@ -436,14 +436,19 @@ def section_structure_completeness(
         subj = subj_by_id.get(s.get("subject_id")) or {}
         # MOCK-FIX-1: the live pattern's answer mode and marking, with the
         # phase-level fallbacks the marking resolver needs. answer_mode is the
-        # section's (metadata.answer_mode, written by commit_pattern_pack), else
-        # the phase's; absent on legacy rows (treated as objective).
+        # section's own (metadata.answer_mode, written by commit_pattern_pack);
+        # a section without one inherits the phase's only when the phase is
+        # single-mode (objective / descriptive) — a "mixed" phase says nothing
+        # about any one section. Absent on legacy rows (treated as objective).
         sec_meta = s.get("metadata") if isinstance(s.get("metadata"), dict) else {}
         phase = phase_by_id.get(s.get("exam_phase_id")) or {}
         phase_meta = phase.get("metadata") if isinstance(phase.get("metadata"), dict) else {}
+        phase_mode = phase_meta.get("answer_mode")
+        if phase_mode not in ("objective", "descriptive"):
+            phase_mode = None
         out_sections.append(
             {
-                "answer_mode": sec_meta.get("answer_mode") or phase_meta.get("answer_mode"),
+                "answer_mode": sec_meta.get("answer_mode") or phase_mode,
                 "negative_marking": s.get("negative_marking"),
                 "marks_per_question_varies": sec_meta.get("marks_per_question_varies") is True,
                 "phase_total_questions": phase.get("total_questions"),
@@ -794,8 +799,9 @@ def readiness_verdict(
     Thresholds are PARAMETERS — there is deliberately no default in the body.
     Emits one verdict per (exam, section):
       - blocked: no_sections | no_objective_sections | missing_structure |
-        no_locked_coverage | marks_missing | negative_marking_missing |
-        marks_per_question_varies | negative_marking_invalid
+        no_locked_coverage | mixed_section_unsupported | marks_missing |
+        negative_marking_missing | marks_per_question_varies |
+        negative_marking_invalid
         (MOCK-FIX-1: descriptive sections are EXCLUDED — they are never part of
         a generated MCQ mock, so they emit no verdict at all. The marking codes
         come from ``study_os.marking.resolve_section_marking`` over the live
