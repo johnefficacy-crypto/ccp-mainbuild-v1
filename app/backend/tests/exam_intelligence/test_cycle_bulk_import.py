@@ -262,7 +262,7 @@ def test_valid_row_passes_all_rules():
     ({"exam_slug": "nope"}, "does not exist"),
     ({"exam_slug": "retired-exam"}, "is not active"),
     ({"exam_slug": ""}, "exam_slug: required"),
-    ({"year": "2019"}, "between 2020 and "),
+    ({"year": "2014"}, "between 2015 and "),
     ({"year": "20x5"}, "4-digit year"),
     ({"session": "III"}, "session:"),
     ({"cycle_name": ""}, "cycle_name: required"),
@@ -298,9 +298,48 @@ def _freeze_ist(monkeypatch, day):
 
 
 def test_year_max_is_ist_year_plus_one():
-    assert svc.YEAR_MIN == 2020
     assert svc.year_max(date(2026, 12, 4)) == 2027
     assert svc.year_max(date(2027, 1, 1)) == 2028
+
+
+# ── EI-CYC-RANGE-1: the floor is 2015; the upper bound is unchanged ──────────
+
+def test_year_min_is_2015():
+    assert svc.YEAR_MIN == 2015
+
+
+def test_year_2015_is_accepted(monkeypatch):
+    _freeze_ist(monkeypatch, date(2026, 12, 4))
+    rep = _dry_errors({"year": "2015", "cycle_name": "SSC CGL 2015",
+                       "notification_date": "2015-04-25"})
+    assert rep["ok"] is True and rep["rows"][0]["errors"] == []
+
+
+def test_year_2015_with_phase_dates_is_accepted():
+    # Phase rows need an exam with phases: the PFRDA world (helpers below).
+    cyc = {"year": "2015", "cycle_name": "PFRDA Grade A 2015", "notification_date": "2015-06-23"}
+    plan = _plan(_SB(_pworld()), _pcsv(
+        {**_P1, **cyc, "phase_start": "2015-09-06", "phase_end": "2015-09-06"},
+        {**_P2, **cyc, "phase_start": "2015-10-06", "phase_end": "2015-10-07"}))
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+    assert plan["cycles"][0]["action"] == "create"
+
+
+def test_year_2014_is_rejected(monkeypatch):
+    _freeze_ist(monkeypatch, date(2026, 12, 4))
+    rep = _dry_errors({"year": "2014", "cycle_name": "SSC CGL 2014",
+                       "notification_date": "2014-04-25"})
+    assert rep["ok"] is False
+    assert "year: must be between 2015 and 2027" in " | ".join(rep["rows"][0]["errors"])
+
+
+def test_upper_bound_unchanged_by_lower_floor(monkeypatch):
+    _freeze_ist(monkeypatch, date(2026, 12, 4))
+    assert svc.year_max(date(2026, 12, 4)) == 2027
+    assert _dry_errors({"year": "2027"})["ok"] is True
+    rep = _dry_errors({"year": "2028"})
+    assert rep["ok"] is False
+    assert "year: must be between 2015 and 2027" in " | ".join(rep["rows"][0]["errors"])
 
 
 def test_ist_today_reads_asia_kolkata_not_utc(monkeypatch):
@@ -323,7 +362,7 @@ def test_current_year_plus_two_is_rejected(monkeypatch):
     _freeze_ist(monkeypatch, date(2026, 12, 4))
     rep = _dry_errors({"year": "2028"})
     assert rep["ok"] is False
-    assert "year: must be between 2020 and 2027" in " | ".join(rep["rows"][0]["errors"])
+    assert "year: must be between 2015 and 2027" in " | ".join(rep["rows"][0]["errors"])
 
 
 def test_real_clock_accepts_next_year_and_rejects_the_one_after():
@@ -336,7 +375,7 @@ def test_frozen_at_2027_01_01_accepts_2028(monkeypatch):
     _freeze_ist(monkeypatch, date(2027, 1, 1))
     assert _dry_errors({"year": "2028"})["ok"] is True
     rep = _dry_errors({"year": "2029"})
-    assert "year: must be between 2020 and 2028" in " | ".join(rep["rows"][0]["errors"])
+    assert "year: must be between 2015 and 2028" in " | ".join(rep["rows"][0]["errors"])
 
 
 def test_pinned_today_drives_the_bound():

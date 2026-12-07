@@ -107,7 +107,8 @@ CYCLE_LEVEL_COLUMNS: tuple[str, ...] = (
 PHASE_COLUMNS: tuple[str, ...] = ("phase_name", "phase_start", "phase_end")
 MODES = ("commit", "verify")
 SESSIONS = ("", "I", "II")
-YEAR_MIN = 2020
+# Historic cycles back to 2015 are importable (EI-CYC-RANGE-1).
+YEAR_MIN = 2015
 # The upper bound moves with the calendar: next year's cycles are notified in
 # this year (UPSC notifies NDA/CDS (I) in December), so the bound is the current
 # Asia/Kolkata calendar year + 1, read at validation time (CYC-YEAR-1).

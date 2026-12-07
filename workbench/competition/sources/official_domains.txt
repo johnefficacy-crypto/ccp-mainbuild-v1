@@ -1,0 +1,12 @@
+# Official domains scripts/fetch_sources.py may download from, besides any
+# host ending in .gov.in or .nic.in (always allowed). One domain per line;
+# subdomains of a listed domain are allowed. Conducting bodies only.
+rbi.org.in
+opportunities.rbi.org.in
+sebi.gov.in
+pfrda.org.in
+ifsca.gov.in
+nabard.org
+ssc.gov.in
+upsc.gov.in
+pib.gov.in

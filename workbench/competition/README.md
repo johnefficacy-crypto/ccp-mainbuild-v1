@@ -83,3 +83,77 @@ Lint before staging (from `app/backend`):
    pending_review → reviewed through `cms_review_competition_metric` (evidence
    and vacancy-sum gates). Stops at the first refusal and reports it. One
    operator may do both steps (VC-D14).
+
+## Batch loading (EI-VC-4)
+
+Two Python 3 tools (`requests` only; run from the repo root) take a whole
+exam's packs through the flow above. The per-pack rules do not change: the
+batch runs exactly the stage / status / commit / review calls of
+`comp_pack.ps1`, and the server checks everything again.
+
+```
+fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publish
+```
+
+1. **Fetch the official PDFs** — `scripts/fetch_sources.py`. Input CSV columns:
+   `exam_slug, cycle_year, document_kind, url, file_name, notes, original_url`.
+
+       python scripts/fetch_sources.py <list.csv> --root D:\GovtExamAgent\Resources\Notifications
+
+   Each row goes to `<root>/<exam_slug>/results/<file_name>`. The root is
+   outside the repository: PDFs never live in the repo. Every host
+   (redirects included) must end in `.gov.in` / `.nic.in` or be (a subdomain of)
+   a domain in `sources/official_domains.txt`; the response must be
+   `Content-Type: application/pdf` **and** start with `%PDF-`. An existing file
+   is never overwritten: same bytes → `exists`; different bytes → the download
+   is kept as `<file_name>.conflict` and the row is `conflict`; an earlier
+   conflict file is never replaced (new bytes go to `<file_name>.conflict.<n>`). One request at a
+   time, browser User-Agent, 3 attempts with backoff. Results (status, bytes,
+   sha256) go to `<list.csv>.result.csv`; the exit code is 1 if any row was not
+   downloaded. Add a conducting body to `official_domains.txt` only when it is
+   the official site of the body that conducts the exam.
+
+   **Wayback copies (VC-D26).** When the official site no longer serves a
+   notice, `url` may be `https://web.archive.org/web/<timestamp>[id_]/<original-url>`.
+   It is accepted only when `<original-url>`'s host passes the same rule
+   (`.gov.in` / `.nic.in` / `official_domains.txt`, subdomains included), and
+   `original_url` must equal that embedded `<original-url>` exactly, else the
+   row is refused. The tool fetches the `id_` form (the raw archived bytes, no
+   Wayback toolbar); a redirect may only stay on `web.archive.org` (a
+   `/web/<timestamp>/` copy of an official URL, again fetched as `id_`) or go to
+   an official host. All the checks above still apply. `web.archive.org` is
+   never added to `official_domains.txt`. For a direct row leave
+   `original_url` blank (or equal to `url`). The result CSV records `url`,
+   `original_url` and `fetched_url` (the capture that served the bytes).
+2. **Author packs** (manifest, `.txt`, `.server.txt` and pack per PDF) as above.
+3. **Report** — no network:
+
+       python scripts/comp_pack_batch.py report --packs workbench/competition/packs/<exam_slug>
+
+   Prints and writes `packs/reports/<exam_slug>_mapping.md`: every value by
+   metric / phase / stream × category. **DUP** marks two categories of one
+   metric that share a value — often a mis-read column; sometimes genuine. Check
+   each against its quote.
+4. **Run** — with `COMP_PACK_ADMIN_TOKEN` / `COMP_PACK_API_URL` set:
+
+       python scripts/comp_pack_batch.py run --packs workbench/competition/packs/<exam_slug> --pdf-root D:\GovtExamAgent\Resources\Notifications --state workbench/competition/<batch>.state.json
+
+   For each `*.json` pack in name order: the PDF whose sha256 equals
+   `source.pdf_sha256` must be the only such file under `--pdf-root`; the repo
+   linter runs locally and offline (category codes are checked for shape only;
+   which codes are active, horizontal `pwbd_*` / `esm` included, is the
+   server's check at stage); the pack file is sent unchanged; then stage → status every 15 s (up to 10 min) until
+   `ready` → commit → review `submit` with reason
+   `EI-VC-4 batch <batch>: <pack file>`. The state file (gitignored; holds live
+   import ids) is rewritten after every step. The batch stops at the first
+   failure and prints the server's detail; re-running with the same `--state`
+   resumes where it stopped and never stages a staged pack again. A pack whose
+   import failed the server's evidence check is staged again only after the
+   pack file changes; a pack edited after a successful stage is refused.
+5. **Sign-off** — a person reads the report and the submitted metrics.
+6. **Publish**:
+
+       python scripts/comp_pack_batch.py publish --state workbench/competition/<batch>.state.json --signed-off-by "<name>"
+
+   Review `publish` for every pack at `submitted`, reason
+   `EI-VC-4 batch publish, signed off by <name>`. Stops at the first refusal.
