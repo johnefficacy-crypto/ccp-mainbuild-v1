@@ -1,0 +1,380 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-national-defence-academy-naval-academy-nda-na",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC NDA & NA 2027 (I)",
+    "expected_notification_date": "2026-12-02"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-upsc-national-defence-academy-naval-academy-nda-na/2027.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt",
+    "title": "UPSC Examination Notice No. 3/2027 NDA-I — National Defence Academy and Naval Academy Examination (I), 2027 (notified 02.12.2026)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "army",
+      "availability": "offered",
+      "vacancy_count": 208,
+      "create_if_missing": {
+        "name": "NDA Army wing",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "navy",
+      "availability": "offered",
+      "vacancy_count": 42,
+      "create_if_missing": {
+        "name": "NDA Navy wing (Executive branch)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "air-force-flying",
+      "availability": "offered",
+      "vacancy_count": 92,
+      "create_if_missing": {
+        "name": "NDA Air Force wing (Flying)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "air-force-ground-tech",
+      "availability": "offered",
+      "vacancy_count": 18,
+      "create_if_missing": {
+        "name": "NDA Air Force wing (Ground Duties - Technical)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "air-force-ground-non-tech",
+      "availability": "offered",
+      "vacancy_count": 10,
+      "create_if_missing": {
+        "name": "NDA Air Force wing (Ground Duties - Non-Technical)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "naval-academy",
+      "availability": "offered",
+      "vacancy_count": 24,
+      "create_if_missing": {
+        "name": "Indian Naval Academy (10+2 Cadet Entry Scheme)",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2008-07-01",
+        "born_on_or_before": "2011-07-01",
+        "age_as_on": "2028-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Only unmarried male/female candidates born not earlier than 01st July, 2008 and not later than 01st July, 2011 are eligible.",
+      "clause_ref": "Para 3(b)",
+      "explainer": "You must be born between 1 July 2008 and 1 July 2011, both days included. There is no age relaxation for any category.",
+      "worked_example": "Arjun, General, born 1 July 2008, is eligible; born 30 June 2008 he is not. Meera, born 1 July 2011, is eligible; born 2 July 2011 she is not."
+    },
+    {
+      "key": "marital_status",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marital_status",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "required": "unmarried",
+        "until": "training_completion"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 8,
+      "evidence_quote": "Candidates must undertake not to marry until they complete their full training.",
+      "clause_ref": "Para 3(a), 3(b), Note 5",
+      "explainer": "Men and women must be unmarried and must stay unmarried until they finish their full training. Marrying after applying means you will not be selected; marrying during training means discharge and repaying the cost.",
+      "worked_example": "Kabir, General, unmarried, can apply; a married candidate cannot."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) a citizen of India, or (ii) a subject of Nepal, or (iii) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka",
+      "clause_ref": "Para 3(a)",
+      "explainer": "Indian citizens, subjects of Nepal, and people of Indian origin who migrated from the listed countries to settle in India may apply. Nepal subjects and migrants need a Government of India certificate of eligibility, except Gorkha subjects of Nepal; check this yourself.",
+      "worked_example": "Tenzin, a Gorkha subject of Nepal, may apply without a certificate of eligibility; a subject of Bhutan may not apply."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "12th",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For Army Wing of National Defence Academy: - 12th Class pass of the 10+2 pattern of School Education or equivalent examination",
+      "clause_ref": "Para 3(c)(i)-(ii)",
+      "explainer": "Every wing needs a Class 12 pass (10+2 pattern) from a State Education Board or a University, or an equivalent examination. The Air Force wing, the Navy wing and the Naval Academy also need Physics, Chemistry and Mathematics in Class 12.",
+      "worked_example": "Ravi, General, passed Class 12 in Commerce: he qualifies for the Army wing only."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "by_date",
+        "proof_date": "2027-12-24"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 9,
+      "evidence_quote": "They are required to submit proof of passing the 12th class or equivalent examination by the prescribed date (i.e. 24th December, 2027)",
+      "clause_ref": "Para 3(c), Note 2",
+      "explainer": "Students now in Class 12 may apply. Proof of passing Class 12 must reach the Army or Naval Headquarters by 24 December 2027, with no extension. Students in Class 11 cannot apply.",
+      "worked_example": "Sana, General, is in Class 12 and sits her board exams in March 2027: she may apply and must send her pass certificate by 24 December 2027."
+    },
+    {
+      "key": "medical_standard",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "armed-forces-officer-entry",
+            "label": "Joint Order Manual of Medical Standards for Entry into Armed Forces (1st Edition)"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 31,
+      "page_end": 31,
+      "evidence_quote": "shall be governed by the “Joint Order Manual of Medical Standards for Entry into Armed Forces (1st Edition)”.",
+      "clause_ref": "Para 3(d); Appendix-III para 4",
+      "explainer": "After the SSB, a Board of Service Medical Officers examines you against the Joint Order Manual of Medical Standards for Entry into Armed Forces. The notice prints no height or weight figures; check the manual yourself. Tattoos are allowed only on the inner forearm and the back of the hand.",
+      "worked_example": "Neel, General, recommended by the SSB, is admitted only if the Medical Board declares him fit."
+    },
+    {
+      "key": "subjects_navy",
+      "layer": "cycle",
+      "stream_key": "navy",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "chemistry",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "12th Class pass with Physics, Chemistry and Mathematics of the 10+2 pattern of School Education",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the NDA Navy wing you need Class 12 with Physics, Chemistry and Mathematics.",
+      "worked_example": "Isha, General, passed Class 12 with Physics, Chemistry and Mathematics: she qualifies for the NDA Navy wing; with Physics, Chemistry and Biology she does not."
+    },
+    {
+      "key": "subjects_air-force-flying",
+      "layer": "cycle",
+      "stream_key": "air-force-flying",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "chemistry",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "12th Class pass with Physics, Chemistry and Mathematics of the 10+2 pattern of School Education",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Air Force wing (Flying) you need Class 12 with Physics, Chemistry and Mathematics.",
+      "worked_example": "Isha, General, passed Class 12 with Physics, Chemistry and Mathematics: she qualifies for the Air Force wing (Flying); with Physics, Chemistry and Biology she does not."
+    },
+    {
+      "key": "subjects_air-force-ground-tech",
+      "layer": "cycle",
+      "stream_key": "air-force-ground-tech",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "chemistry",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "12th Class pass with Physics, Chemistry and Mathematics of the 10+2 pattern of School Education",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Air Force wing (Ground Duties - Technical) you need Class 12 with Physics, Chemistry and Mathematics.",
+      "worked_example": "Isha, General, passed Class 12 with Physics, Chemistry and Mathematics: she qualifies for the Air Force wing (Ground Duties - Technical); with Physics, Chemistry and Biology she does not."
+    },
+    {
+      "key": "subjects_air-force-ground-non-tech",
+      "layer": "cycle",
+      "stream_key": "air-force-ground-non-tech",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "chemistry",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "12th Class pass with Physics, Chemistry and Mathematics of the 10+2 pattern of School Education",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Air Force wing (Ground Duties - Non-Technical) you need Class 12 with Physics, Chemistry and Mathematics.",
+      "worked_example": "Isha, General, passed Class 12 with Physics, Chemistry and Mathematics: she qualifies for the Air Force wing (Ground Duties - Non-Technical); with Physics, Chemistry and Biology she does not."
+    },
+    {
+      "key": "subjects_naval-academy",
+      "layer": "cycle",
+      "stream_key": "naval-academy",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "class_12",
+        "all_of": [
+          "physics",
+          "chemistry",
+          "mathematics"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "12th Class pass with Physics, Chemistry and Mathematics of the 10+2 pattern of School Education",
+      "clause_ref": "Para 3(c)(ii)",
+      "explainer": "For the Indian Naval Academy 10+2 Cadet Entry Scheme you need Class 12 with Physics, Chemistry and Mathematics.",
+      "worked_example": "Isha, General, passed Class 12 with Physics, Chemistry and Mathematics: she qualifies for the Indian Naval Academy 10+2 Cadet Entry Scheme; with Physics, Chemistry and Biology she does not."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 1 vacancy table",
+      "page": 5,
+      "summary": "Vacancies are split by gender in every wing (e.g. Army 198 men / 10 women) and men and women are selected separately.",
+      "reason": "reserved_posts holds category counts only; there is no gender split. Each stream's vacancy_count is the total for men and women."
+    },
+    {
+      "clause_ref": "Para 3(a) proviso",
+      "page": 7,
+      "summary": "Subjects of Nepal and migrants of Indian origin need a Government of India certificate of eligibility; Gorkha subjects of Nepal do not.",
+      "reason": "nationality_set gives a certificate advisory for every allowed non-citizen status; the Gorkha exemption is not a profile field. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(c) (exceptional cases)",
+      "page": 9,
+      "summary": "The Commission may treat a candidate without the prescribed qualification as qualified if the standard of another qualification justifies it.",
+      "reason": "Discretionary equivalence is not testable."
+    },
+    {
+      "clause_ref": "Para 3(c) Note 1",
+      "page": 9,
+      "summary": "Candidates appearing in the Class 11 examination are not eligible.",
+      "reason": "Covered by education_min_level 12th with the result-awaited policy; a Class 11 record never reaches the 12th level."
+    },
+    {
+      "clause_ref": "Para 3(c) Note 3; Para 3(e)",
+      "page": 9,
+      "summary": "Candidates debarred by the Ministry of Defence from holding a commission, or who resigned or were withdrawn on disciplinary grounds from an Armed Forces training academy, are not eligible.",
+      "reason": "Service and disciplinary history is not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 3(c) Note 4",
+      "page": 9,
+      "summary": "Candidates who failed CPSS/PABT earlier are eligible for Air Force Ground Duty branches if they state their willingness.",
+      "reason": "Pilot aptitude history is not captured; it does not change eligibility for the Ground Duty streams."
+    },
+    {
+      "clause_ref": "Para 12",
+      "page": 19,
+      "summary": "Candidates removed from an earlier NDA or INA course for lack of officer-like qualities or on disciplinary grounds are not admitted.",
+      "reason": "Earlier-course history is not captured in the profile."
+    },
+    {
+      "clause_ref": "Appendix-III",
+      "page": 30,
+      "summary": "Physical fitness per the Joint Order Manual; permanent tattoos only on the inner forearm and back of the hand; common minor defects should be rectified.",
+      "reason": "The notice prints no measurable standard, so no physical_standard rows. The advisory medical_standard rule points to the manual."
+    },
+    {
+      "clause_ref": "Para 3 (no PwBD or category relaxation)",
+      "page": 7,
+      "summary": "The notice gives no age relaxation, no reservation and no PwBD provision for any category.",
+      "reason": "Nothing to model: the DOB window applies to every candidate."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}

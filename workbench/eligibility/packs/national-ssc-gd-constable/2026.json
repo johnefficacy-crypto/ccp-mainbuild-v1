@@ -1,0 +1,597 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-gd-constable",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC GD Constable 2026",
+    "expected_notification_date": "2025-12-01"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-gd-constable/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-gd-constable/2026.txt",
+    "title": "SSC Notice: Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "male",
+      "availability": "offered",
+      "vacancy_count": 23467,
+      "create_if_missing": {
+        "name": "Constable (GD) / Rifleman (GD), male",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "female",
+      "availability": "offered",
+      "vacancy_count": 2020,
+      "create_if_missing": {
+        "name": "Constable (GD) / Rifleman (GD), female",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "4 Nationality/ Citizenship: Candidate must be a citizen of India.",
+      "clause_ref": "Para 4",
+      "explainer": "Only citizens of India may apply.",
+      "worked_example": "Pema, General, a subject of Nepal, cannot apply."
+    },
+    {
+      "key": "domicile",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "domicile",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "mode": "vacancy_by_domicile",
+        "proof": "domicile_certificate"
+      },
+      "is_knockout": false,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Vacancies in CAPFs & AR are State/UT/area wise; hence a candidate must s ubmit a domicile certificate/ PRC against his domiciled state/ UT.",
+      "clause_ref": "Para 3.3, 4, 6.9-6.11",
+      "explainer": "Vacancies (except SSF, which is All-India) are allotted by State/UT, and you compete for the State/UT you choose in the form. Its Domicile or Permanent Resident Certificate is checked at the medical and document verification; a certificate from another State/UT cancels your candidature. Assam residents need no certificate, and West Pakistani Refugees in J&K and Ladakh submit a nativity certificate instead. The state-wise vacancies are on the SSC website, not in the notice; check this yourself.",
+      "worked_example": "Ramesh, OBC, domiciled in Bihar, competes for the Bihar vacancies and must show a Bihar domicile certificate."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2003-01-02",
+        "born_on_or_before": "2008-01-01",
+        "age_as_on": "2026-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "candidates born not before 02-01-2003 and not later than 01-01-2008).",
+      "clause_ref": "Para 5",
+      "explainer": "You must be 18 to 23 on 1 January 2026: born from 2 January 2003 to 1 January 2008, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 January 2003, is eligible; born 1 January 2003 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Code No Category Age-Relaxation Permissible beyond the upper age limit 1 SC/ ST 5 years",
+      "clause_ref": "Para 5.1, code 1",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Ravi, SC, born 2 January 1998, is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Code No Category Age-Relaxation Permissible beyond the upper age limit 1 SC/ ST 5 years",
+      "clause_ref": "Para 5.1, code 1",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "Sunita, ST, born 2 January 1998, is within the limit."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Code No Category Age-Relaxation Permissible beyond the upper age limit 1 SC/ ST 5 years 2 OBC 3 years",
+      "clause_ref": "Para 5.1, code 2",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit.",
+      "worked_example": "Arif, OBC, born 2 January 2000, is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "3 Ex-Servicemen 3 years after deduction of the military service rendered from the actual age as on the date of reckoning.",
+      "clause_ref": "Para 5.1, code 3; 5.3-5.8",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 January 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself. Serving personnel may apply within a year of completing their term. Children and dependants of ex-servicemen get no concession.",
+      "worked_example": "Suresh, General, 30, who served 9 years: 30 minus 9 is 21, within 23 + 3, so he is within the limit."
+    },
+    {
+      "key": "relax_1984_riots",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "children and dependants of victims killed in the 1984 riots (5 years General/EWS, 8 OBC, 10 SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "4 Children and dependents of victims killed in the 1984 riots (Unreserved/ EWS) 5 years",
+      "clause_ref": "Para 5.1, codes 4-6; 5.9-5.10",
+      "explainer": "Children and dependants of victims killed in the 1984 riots get 5 years (General/EWS), 8 (OBC) or 10 (SC/ST) in all, with a District Magistrate's certificate. This is not checked here; check this yourself.",
+      "worked_example": "Gurpreet, General, the son of a 1984 riots victim, with the certificate, born 2 January 1998, may apply."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "10th",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The candidates must have passed the Matriculation or 10th Class Examination from a recognized Board/ University as on or before the cut-off date i.e., 01-01-2026.",
+      "clause_ref": "Para 7.1",
+      "explainer": "You must have passed Class 10 (Matriculation) from a recognised board.",
+      "worked_example": "Pooja, SC, who passed Class 10 in 2023, meets the qualification."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Candidates, who have not acquired the essential educational qualification as on the stipulated date (i.e., 01-01-2026) will not be eligible",
+      "clause_ref": "Para 7.2",
+      "explainer": "You must have passed Class 10 by 1 January 2026.",
+      "worked_example": "Farhan passed Class 10 in 2025, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "It is reiterated that the result of the requisite educational qualification must have been declared by the Board/ Institute/ University by the specified date.",
+      "clause_ref": "Para 7.4",
+      "explainer": "Your Class 10 result must have been declared by 1 January 2026. Mere processing by the board is not enough.",
+      "worked_example": "Nisha's Class 10 result is declared in May 2026: she cannot apply."
+    },
+    {
+      "key": "gender_male",
+      "layer": "cycle",
+      "stream_key": "male",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Force Male Total Female Total Grand Total SC ST OBC EWS UR SC ST OBC EWS UR",
+      "clause_ref": "Para 3 (vacancy table)",
+      "explainer": "Vacancies are split into male and female; this stream is for male candidates. The notice offers no transgender option.",
+      "worked_example": "A male candidate applies against the male vacancies."
+    },
+    {
+      "key": "reserved_posts_male",
+      "layer": "cycle",
+      "stream_key": "male",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 10198,
+        "ews": 2416,
+        "obc": 5329,
+        "sc": 3433,
+        "st": 2091,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Total 3433 2091 5329 2416 10198 23467 269 222 436 189 904 2020 25487",
+      "clause_ref": "Para 3 (vacancy table, total row); 3.2",
+      "explainer": "Tentative male vacancies, all forces: SC 3433, ST 2091, OBC 5329, EWS 2416, General 10198 (total 23467). 10% are earmarked for ex-servicemen. There is no PwBD reservation. State-wise and force-wise counts are on the SSC website.",
+      "worked_example": "Ankit, OBC, competes for the 5329 male OBC vacancies, within his State/UT."
+    },
+    {
+      "key": "gender_female",
+      "layer": "cycle",
+      "stream_key": "female",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "female",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Force Male Total Female Total Grand Total SC ST OBC EWS UR SC ST OBC EWS UR",
+      "clause_ref": "Para 3 (vacancy table)",
+      "explainer": "Vacancies are split into male and female; this stream is for female candidates. The notice offers no transgender option.",
+      "worked_example": "A female candidate applies against the female vacancies."
+    },
+    {
+      "key": "reserved_posts_female",
+      "layer": "cycle",
+      "stream_key": "female",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 904,
+        "ews": 189,
+        "obc": 436,
+        "sc": 269,
+        "st": 222,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Total 3433 2091 5329 2416 10198 23467 269 222 436 189 904 2020 25487",
+      "clause_ref": "Para 3 (vacancy table, total row); 3.2",
+      "explainer": "Tentative female vacancies, all forces: SC 269, ST 222, OBC 436, EWS 189, General 904 (total 2020). 10% are earmarked for ex-servicemen. There is no PwBD reservation. State-wise and force-wise counts are on the SSC website.",
+      "worked_example": "Ankit, OBC, competes for the 436 female OBC vacancies, within his State/UT."
+    },
+    {
+      "key": "physical_male",
+      "layer": "cycle",
+      "stream_key": "male",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 170,
+            "min_chest_cm": 80,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "AR",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "SK",
+              "TR",
+              "AS"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AS",
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 165,
+            "min_chest_cm": 78,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AR",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "SK",
+              "TR"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          }
+        ],
+        "relaxations_text": "Garhwalis, Kumaonis, Dogras and Marathas (communities, not States) get the Assam/Himachal/J&K/Ladakh standard; ST candidates of Left-Wing Extremism affected districts get 160 cm (men) or 147.5 cm (women); candidates from the Gorkha Territorial Administration (Darjeeling, Kalimpong, Kurseong and the listed mouzas) get 157 cm / 152.5 cm and chest 77 (+5). Relaxations other than ST need the Annexure-IX certificate at the PET/PST."
+      },
+      "is_knockout": false,
+      "page_start": 18,
+      "page_end": 19,
+      "evidence_quote": "12.5.1 Height: 12.5.1.1 Male: 170 cms 12.5.1.2 Female: 157 cms",
+      "clause_ref": "Para 12.5.1-12.5.2",
+      "explainer": "Measured at the PST: height 170 cm and chest 80 cm with 5 cm expansion. ST candidates need 162.5 cm and chest 76 cm (157 cm for ST of the North-Eastern States); Assam, Himachal Pradesh, J&K and Ladakh 165 cm, chest 78 cm; Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura 162.5 cm, chest 77 cm. Weight must be proportionate to height and age. Ex-servicemen are measured but exempt. This does not decide eligibility to apply.",
+      "worked_example": "Karma, ST from Sikkim, 158 cm, meets the 157 cm height standard at the PST."
+    },
+    {
+      "key": "physical_female",
+      "layer": "cycle",
+      "stream_key": "female",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "female",
+            "min_height_cm": 157
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 150
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "AR",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "SK",
+              "TR",
+              "AS"
+            ],
+            "min_height_cm": 147.5
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "regions": [
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 150
+          },
+          {
+            "gender": "female",
+            "regions": [
+              "AS",
+              "HP",
+              "JK",
+              "LA"
+            ],
+            "min_height_cm": 155
+          },
+          {
+            "gender": "female",
+            "regions": [
+              "AR",
+              "MN",
+              "ML",
+              "MZ",
+              "NL",
+              "SK",
+              "TR"
+            ],
+            "min_height_cm": 152.5
+          }
+        ],
+        "relaxations_text": "Garhwalis, Kumaonis, Dogras and Marathas (communities, not States) get the Assam/Himachal/J&K/Ladakh standard; ST candidates of Left-Wing Extremism affected districts get 160 cm (men) or 147.5 cm (women); candidates from the Gorkha Territorial Administration (Darjeeling, Kalimpong, Kurseong and the listed mouzas) get 157 cm / 152.5 cm and chest 77 (+5). Relaxations other than ST need the Annexure-IX certificate at the PET/PST."
+      },
+      "is_knockout": false,
+      "page_start": 18,
+      "page_end": 18,
+      "evidence_quote": "12.5.1 Height: 12.5.1.1 Male: 170 cms 12.5.1.2 Female: 157 cms",
+      "clause_ref": "Para 12.5.1, 12.5.2.4",
+      "explainer": "Measured at the PST: height 157 cm. ST candidates need 150 cm (147.5 cm for ST of the North-Eastern States); Assam, Himachal Pradesh, J&K and Ladakh 155 cm; Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura 152.5 cm. Chest is not measured for women. This does not decide eligibility to apply.",
+      "worked_example": "Meena, General from Himachal Pradesh, 156 cm, meets the 155 cm height standard at the PST."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 12.4",
+      "page": 17,
+      "summary": "PET race: men 5 km in 24 minutes, women 1.6 km in 8.5 minutes; Ladakh region men 1.6 km in 7 minutes, women 800 m in 5 minutes. Ex-servicemen are exempt.",
+      "reason": "PET is a qualifying test at a stage, not an eligibility condition, and has no rule type."
+    },
+    {
+      "clause_ref": "Para 12.5.1.3 (c), (f)",
+      "page": 18,
+      "summary": "Height relaxations for ST candidates of Left-Wing Extremism affected districts and for the Gorkha Territorial Administration.",
+      "reason": "District-level areas are not State codes; stated in `relaxations_text`."
+    },
+    {
+      "clause_ref": "Para 1.6-1.7; Annexures XI-XII",
+      "page": 2,
+      "summary": "Vacancies earmarked for Border Guarding Districts and Militancy/Naxal affected districts, for candidates of those districts only.",
+      "reason": "The profile has no district of domicile."
+    },
+    {
+      "clause_ref": "Para 3.1",
+      "page": 3,
+      "summary": "State-wise, force-wise and area-wise vacancies are published on the SSC website, not in the notice.",
+      "reason": "Not in the source, so no per-state `reserved_posts` rows; streams carry the all-force totals."
+    },
+    {
+      "clause_ref": "Para 6.2-6.4",
+      "page": 6,
+      "summary": "Migrated SC/ST/OBC candidates choose between reservation in the State of origin and competing as Unreserved in the State of domicile.",
+      "reason": "An application choice; the profile has no State of origin."
+    },
+    {
+      "clause_ref": "Para 7.5; 14.3",
+      "page": 8,
+      "summary": "NCC certificate holders get bonus marks: C 5%, B 3%, A 2% of the maximum marks.",
+      "reason": "Bonus marks affect merit, not eligibility."
+    },
+    {
+      "clause_ref": "Para 12.4.1",
+      "page": 17,
+      "summary": "A pregnant female candidate is declared temporarily unfit and re-examined six weeks after confinement.",
+      "reason": "A stage outcome, not eligibility."
+    },
+    {
+      "clause_ref": "Para 12.5.3; 12.6",
+      "page": 19,
+      "summary": "Weight proportionate to height and age, and the detailed medical examination standards.",
+      "reason": "Not printed in the notice as measurable thresholds."
+    },
+    {
+      "clause_ref": "Para 5.3",
+      "page": 4,
+      "summary": "Ex-servicemen already re-employed on a regular civil post using ESM reservation lose ESM reservation, unless they gave the self-declaration on joining.",
+      "reason": "Re-employment history is not captured."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
