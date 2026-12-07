@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import { useNavigate } from "react-router-dom";
 import { api } from "../../../lib/api";
 import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
+import useGeneratedMockStart from "./useGeneratedMockStart";
 
 // MOCK-FIX-2 — learner entry to the three generated mocks of a tracked exam:
 // full, short and topic practice. Readiness, sizes and times come from
@@ -11,8 +12,6 @@ import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
 
 const TOPIC_COUNTS = [10, 20, 30];
 const MAX_TOPICS = 10;
-const ACTIVE_ATTEMPT_MESSAGE =
-  "You already have an active attempt for this mock. Please complete or abandon it first.";
 
 // Reason codes → what the learner can understand. No internal state: no pool
 // counts, coverage or review status — only that the mock is not available yet.
@@ -36,15 +35,6 @@ export function reasonWords(reasons) {
     if (!out.includes(words)) out.push(words);
   });
   return out;
-}
-
-function reasonsFrom409(detail) {
-  if (!detail || typeof detail !== "object") return [];
-  const codes = [];
-  (detail.sections || []).forEach((s) => codes.push(...(s.reasons || [])));
-  (detail.section_reasons || []).forEach((s) => codes.push(...(s.reasons || [])));
-  codes.push(...(detail.time_reasons || []));
-  return codes.length ? codes : ["pattern_not_ready"];
 }
 
 function fmtMins(mins) {
@@ -135,10 +125,8 @@ function TopicCard({ sections, starting, onStart }) {
     setTopicIds((prev) =>
       prev.includes(id) ? prev.filter((t) => t !== id) : prev.length < MAX_TOPICS ? [...prev, id] : prev,
     );
-  const minsFor = (n) =>
-    section.time_per_question_secs == null
-      ? null
-      : Math.ceil((section.time_per_question_secs * n) / 60 - 1e-9);
+  // The server's exact limit for each size; never recomputed here.
+  const minsFor = (n) => section.time_limit_mins_by_count?.[String(n)] ?? null;
 
   return (
     <StudyCard data-testid="mock-mode-topic">
@@ -233,6 +221,7 @@ TopicCard.propTypes = {
       reasons: PropTypes.arrayOf(PropTypes.string),
       question_counts: PropTypes.arrayOf(PropTypes.number),
       time_per_question_secs: PropTypes.number,
+      time_limit_mins_by_count: PropTypes.objectOf(PropTypes.number),
       topics: PropTypes.arrayOf(PropTypes.shape({ id: PropTypes.string, name: PropTypes.string })),
     }),
   ).isRequired,
@@ -247,7 +236,7 @@ export default function GeneratedMockLauncher() {
   const [options, setOptions] = useState(null);
   const [phaseId, setPhaseId] = useState("");
   const [loadingOptions, setLoadingOptions] = useState(false);
-  const [starting, setStarting] = useState("");
+  const { start: startMock, starting } = useGeneratedMockStart();
   const [err, setErr] = useState("");
   const [startReasons, setStartReasons] = useState([]);
 
@@ -257,7 +246,8 @@ export default function GeneratedMockLauncher() {
       .get("/api/study/tracked-exams")
       .then((d) => {
         if (cancelled) return;
-        const items = Array.isArray(d?.items) ? d.items : [];
+        // Retire ≠ Archive: a retired exam is hidden from aspirants.
+        const items = (Array.isArray(d?.items) ? d.items : []).filter((x) => x?.is_active !== false);
         setExams(items);
         setExamId((prev) => prev || items[0]?.id || "");
       })
@@ -302,30 +292,15 @@ export default function GeneratedMockLauncher() {
 
   async function start(mode, extra = {}) {
     if (!phase) return;
-    setStarting(mode);
     setErr("");
     setStartReasons([]);
-    try {
-      const data = await api.post("/api/study/mocks/generated/start", {
-        exam_id: examId,
-        exam_phase_id: phase.phase_id,
-        mode,
-        ...extra,
-      });
-      navigate(`/app/study/mocks/attempts/${data.attempt_id}`);
-    } catch (e) {
-      const detail = e?.data?.detail ?? e?.detail;
-      if (typeof detail === "string" && detail.toLowerCase().includes("active attempt")) {
-        setErr(ACTIVE_ATTEMPT_MESSAGE);
-      } else if (e?.status === 409 && detail && typeof detail === "object") {
-        setErr("This mock can't start right now.");
-        setStartReasons(reasonsFrom409(detail));
-      } else {
-        setErr("Could not start mock. Please try again.");
-      }
-    } finally {
-      setStarting("");
+    const out = await startMock({ exam_id: examId, exam_phase_id: phase.phase_id, mode, ...extra });
+    if (out.ok) {
+      navigate(`/app/study/mocks/attempts/${out.data.attempt_id}`);
+      return;
     }
+    setErr(out.error.message);
+    setStartReasons(out.error.reasons);
   }
 
   if (exams === null) return null;

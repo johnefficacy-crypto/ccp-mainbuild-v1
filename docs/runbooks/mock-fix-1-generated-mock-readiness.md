@@ -17,6 +17,8 @@ Code-side expectations (from the committed pattern packs). These are not live pr
 
 The content gates (base MCQ pool ≥ 30 per section, locked coverage, duration) still apply, so a phase whose marking resolves can still come back `thin_bank` or `blocked`.
 
+Since MOCK-FIX-2 (PR #1322), a full mock is also timed from the pattern: a phase whose objective sections lack their own durations and that excludes a descriptive paper (PFRDA phase 2 without a Paper 2 duration) now returns `duration_missing`. Mode-by-mode checks are in `docs/runbooks/mock-fix-2-generated-mock-modes.md`.
+
 1. Confirm the deployed backend SHA contains the MOCK-FIX-1 merge.
 2. For each of the 8 phases, run the mock readiness report (`GET /api/admin/exam-intelligence/exams/{exam_id}/mock-readiness?exam_phase_id=…` with the server-side thresholds) and record each section's verdict, reasons, `marks_per_correct` and `marks_per_wrong`. Descriptive sections must not appear.
 3. As a test learner, call `POST /api/study/mocks/generated/start` for each phase:

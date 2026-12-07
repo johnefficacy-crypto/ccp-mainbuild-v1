@@ -39,6 +39,7 @@ const SSC_OPTIONS = {
           subject_ids: ["subj-quant"],
           usable: 120,
           time_per_question_secs: 36,
+          time_limit_mins_by_count: { 10: 6, 20: 12, 30: 18 },
           question_counts: [10, 20, 30],
           ready: true,
           reasons: [],
@@ -221,4 +222,46 @@ test("reasonWords maps unknown codes to one plain fallback", () => {
   expect(reasonWords(["no_locked_coverage", "missing_structure"])).toEqual([
     "This paper's pattern isn't ready for a mock yet.",
   ]);
+});
+
+test("a retired tracked exam is not offered", async () => {
+  wire({
+    tracked: {
+      items: [
+        { id: "exam-old", slug: "old-exam", name: "Retired Exam", is_active: false },
+        ...TRACKED.items,
+      ],
+      primary_exam_id: "exam-old",
+    },
+  });
+  renderLauncher();
+
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.getByTestId("generated-mock-exam")).toHaveValue("exam-ssc");
+  expect(screen.queryByText("Retired Exam")).toBeNull();
+  expect(api.get).not.toHaveBeenCalledWith("/api/study/mocks/generated/options?exam_id=exam-old");
+});
+
+test("the topic card shows the server's limit for each size, not a client estimate", async () => {
+  wire({
+    options: {
+      "exam-ssc": {
+        ...SSC_OPTIONS,
+        phases: [
+          {
+            ...SSC_OPTIONS.phases[0],
+            topic_sections: [
+              // 0.1 s rounding would put 30 × 42.9 s at 22 min; the server says 21.
+              { ...SSC_OPTIONS.phases[0].topic_sections[0], time_per_question_secs: 42.9,
+                time_limit_mins_by_count: { 10: 8, 20: 15, 30: 21 } },
+            ],
+          },
+        ],
+      },
+    },
+  });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  fireEvent.click(screen.getByLabelText("30"));
+  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("30 questions · 21 min");
 });

@@ -406,6 +406,17 @@ def _phase_duration_mins(sb, exam_phase_id: str):
     return (rows[0] if rows else {}).get("duration_mins")
 
 
+def _exam_is_retired(sb, exam_id: str) -> bool:
+    """``exams.is_active = false`` hides an exam from aspirants (Retire ≠ Archive):
+    no generated mock is offered or started for it. An exam row that is absent
+    or carries no flag is not treated as retired."""
+    rows = execute_or_raise(
+        "exams.select_is_active",
+        lambda: sb.table("exams").select("id, is_active").eq("id", exam_id).execute().data or [],
+    )
+    return bool(rows) and rows[0].get("is_active") is False
+
+
 def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
     """Every topic id must be a topic of the section's mapped subjects (→ 422)."""
     mapped = set(section_subject_ids(sb, [section]).get(section.get("section_id")) or [])
@@ -456,6 +467,8 @@ def persist_and_start(
     """
     if mode not in mock_modes.MODES:
         raise mock_modes.ModeRequestInvalid(f"unknown mode {mode!r}")
+    if _exam_is_retired(sb, exam_id):
+        raise mock_modes.ModeRequestInvalid("this exam is retired; no generated mock can start")
     topic_ids = [str(t) for t in (topic_ids or [])] if mode == mock_modes.MODE_TOPIC else []
     if len(topic_ids) > mock_modes.MAX_TOPIC_IDS:
         raise mock_modes.ModeRequestInvalid(
@@ -535,14 +548,51 @@ def persist_and_start(
         if selector_sections
         else payload.get("outcome")
     )
+    section_list = [
+        {k: st[k] for k in ("section_id", "target", "usable", "reasons")} for st in statuses
+    ]
+    # The verdict this attempt starts (or is refused) on. Persisted with the
+    # blueprint's readiness_snapshot next to the full-pattern verdict, which for
+    # a short / topic mock is context only (its ≥30/section floor does not apply).
+    readiness = dict(payload.get("readiness_snapshot") or {})
+    readiness["mode"] = {
+        "mode": mode,
+        "outcome": outcome,
+        "sections": section_list,
+        "time_limit_mins": timing["time_limit_mins"],
+        "time_reasons": timing["reasons"],
+    }
+    payload["readiness_snapshot"] = readiness
+    if mode == mock_modes.MODE_FULL:
+        section_shortfall = payload.get("section_shortfall") or []
+    else:
+        # The mode's own shortfall: target vs the usable pool / selection.
+        by_id = {s.get("section_id"): s for s in selector_sections}
+        section_shortfall = [
+            {
+                "section_id": st["section_id"],
+                "section_label": st["section_label"],
+                "target": st["target"],
+                "usable": st["usable"],
+                "selected_count": by_id.get(st["section_id"], {}).get("selected_count", 0),
+                "shortfall": max(
+                    0, st["target"] - by_id.get(st["section_id"], {}).get("selected_count", 0)
+                ),
+                "reasons": st["reasons"],
+            }
+            for st in statuses
+            if st["target"] > by_id.get(st["section_id"], {}).get("selected_count", 0)
+        ]
 
     if outcome != "ready":
         # READY-GATE: start nothing, write nothing. Surface the verdict.
         return {
             "outcome": outcome,
             "mode": mode,
-            "readiness": payload.get("readiness_snapshot"),
-            "section_shortfall": payload.get("section_shortfall") or [],
+            # readiness_snapshot.mode is this mode's verdict; .verdict / .summary
+            # are the full-pattern diagnostic it was derived from.
+            "readiness": readiness,
+            "section_shortfall": section_shortfall,
             "thresholds": payload.get("thresholds"),
             # MOCK-FIX-1: per-section reason codes (marking / answer mode /
             # coverage / pool) for every section that is not ready.
@@ -561,10 +611,7 @@ def persist_and_start(
                 ]
             ),
             # MOCK-FIX-2: every targeted section's target vs usable pool.
-            "sections": [
-                {k: st[k] for k in ("section_id", "target", "usable", "reasons")}
-                for st in statuses
-            ],
+            "sections": section_list,
             "time_reasons": timing["reasons"],
         }
 
@@ -757,6 +804,10 @@ def build_mode_options(sb, *, exam_id: str) -> dict:
         "cycle_id": (cycle or {}).get("id"),
         "phases": [],
     }
+    if _exam_is_retired(sb, exam_id):
+        # Retire ≠ Archive: a retired exam offers no mocks at all.
+        out["retired"] = True
+        return out
     if not phase_rows:
         return out
     phase_ids = [p["id"] for p in phase_rows]
@@ -850,6 +901,15 @@ def build_mode_options(sb, *, exam_id: str) -> dict:
                 "subject_ids": subject_ids_s,
                 "usable": usable_pool(same, other, max_count),
                 "time_per_question_secs": mock_modes.time_per_question_secs(tpq),
+                # The exact limit start will use for each size (mock_modes.time_limit).
+                "time_limit_mins_by_count": {
+                    str(n): mock_modes.time_limit(
+                        mock_modes.MODE_TOPIC, objective, {s.get("section_id"): n},
+                        phase_duration_mins=kw["phase_duration_mins"],
+                        has_excluded_sections=has_excluded,
+                    )["time_limit_mins"]
+                    for n in mock_modes.TOPIC_QUESTION_COUNTS
+                },
                 "question_counts": [
                     n for n in mock_modes.TOPIC_QUESTION_COUNTS if usable_pool(same, other, n) >= n
                 ],

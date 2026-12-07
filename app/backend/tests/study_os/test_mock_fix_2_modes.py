@@ -259,6 +259,26 @@ def test_a_non_ready_mode_lists_target_and_usable_per_section():
                                  "reasons": ["pool_below_target"]}
     assert by_id["s-quant"]["reasons"] == []
     assert not sb.db["mock_attempts"]
+    # The shortfall is the mode's (target 7), not the full mock's ≥30 floor.
+    assert res["section_shortfall"] == [{
+        "section_id": "s-reason", "section_label": "General Intelligence and Reasoning",
+        "target": 7, "usable": 6, "selected_count": 6, "shortfall": 1,
+        "reasons": ["pool_below_target"],
+    }]
+    assert res["readiness"]["mode"]["outcome"] == "thin_bank"
+    assert res["readiness"]["mode"]["sections"] == res["sections"]
+
+
+def test_a_started_short_mock_persists_the_verdict_it_started_on():
+    sb = _sb(per_subject=10)  # full verdict: thin_bank; short: ready
+    res = _start(sb, mode="short")
+    assert res["outcome"] == "ready"
+    (bp,) = sb.db["mock_generated_blueprints"]
+    mode = bp["readiness_snapshot"]["mode"]
+    assert mode["mode"] == "short" and mode["outcome"] == "ready"
+    assert mode["time_limit_mins"] == 16 and mode["time_reasons"] == []
+    assert [s["target"] for s in mode["sections"]] == [7, 6, 6, 6]
+    assert all(s["reasons"] == [] for s in mode["sections"])
 
 
 def test_topic_mock_draws_only_from_the_chosen_topics():
@@ -379,7 +399,9 @@ def test_options_shape_for_a_ready_phase():
     quant = phase["topic_sections"][2]
     assert quant == {
         "section_id": "s-quant", "label": "Quantitative Aptitude", "subject_ids": ["subj-quant"],
-        "usable": 35, "time_per_question_secs": 36.0, "question_counts": [10, 20, 30],
+        "usable": 35, "time_per_question_secs": 36.0,
+        "time_limit_mins_by_count": {"10": 6, "20": 12, "30": 18},
+        "question_counts": [10, 20, 30],
         "ready": True, "reasons": [],
         "topics": [{"id": "t-pct", "name": "Percentages"}, {"id": "t-ratio", "name": "Ratio"}],
     }
@@ -438,3 +460,29 @@ def test_options_query_count_does_not_grow_with_phases_or_sections():
     # Shared helpers re-read exam_phases / exam_phase_sections once each; every
     # other table is read once.
     assert max(three.reads.values()) <= 2
+
+
+# ── Retire ≠ Archive ─────────────────────────────────────────────────────────
+
+def _retired(sb):
+    sb.db["exams"] = [{"id": EXAM, "slug": "ssc-cgl", "name": "SSC CGL", "is_active": False}]
+    return sb
+
+
+def test_a_retired_exam_offers_no_mocks():
+    out = _options(_retired(_sb()))
+    assert out["phases"] == [] and out["retired"] is True
+
+
+def test_a_retired_exam_cannot_start_a_mock():
+    sb = _retired(_sb())
+    with pytest.raises(mm.ModeRequestInvalid):
+        _start(sb)
+    assert _post(sb, mode="short").status_code == 422
+    assert not sb.db["mock_attempts"]
+
+
+def test_an_active_exam_row_still_starts():
+    sb = _sb()
+    sb.db["exams"] = [{"id": EXAM, "slug": "ssc-cgl", "name": "SSC CGL", "is_active": True}]
+    assert _start(sb)["outcome"] == "ready"
