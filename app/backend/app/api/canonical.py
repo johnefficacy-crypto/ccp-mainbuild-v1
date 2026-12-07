@@ -35,7 +35,9 @@ from app.api.community_seed import (
     COMMUNITY_USERS as _COMMUNITY_USERS_SNAPSHOT,
 )
 from app.core.auth import get_current_user, get_optional_user
+from app.core.errors import DatabaseError
 from app.db.supabase_client import get_supabase_admin
+from app.db.utils import execute_or_raise
 from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
 from app.profile.eligibility_mapper import build_user_eligibility_profile
@@ -2971,7 +2973,23 @@ async def review_mock(
                 lambda: supabase.table("mock_topic_breakdowns").insert(rows).execute()
             )  # safe-write-ok: analytics cache; recomputed on next breakdown request
         from app.study_os.mastery import recompute_topic_mastery
-        _safe(lambda: recompute_topic_mastery(supabase, user["id"]))
+        # SPINE-1: mastery recompute is correctness-critical — a reviewed mock
+        # whose mastery silently failed to recompute must not return 200.
+        try:
+            execute_or_raise(
+                "mock_review.recompute_topic_mastery",
+                lambda: recompute_topic_mastery(supabase, user["id"]),
+            )
+        except DatabaseError as exc:
+            logger.error(
+                "mock review mastery recompute failed mock_id=%s user_id=%s",
+                mock_id, user["id"],
+            )
+            raise HTTPException(
+                status_code=503,
+                detail={"error": "mastery_recompute_failed",
+                        "detail": "Mock review saved but mastery could not be recomputed."},
+            ) from exc
         from app.study_os.regen import regenerate_on_signal
         _safe(
             lambda: regenerate_on_signal(
