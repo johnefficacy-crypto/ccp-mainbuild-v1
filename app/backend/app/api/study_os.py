@@ -1201,12 +1201,19 @@ async def reports_plan_timeline(days: int = 90, user: dict = Depends(get_current
 @router.get("/reports/topic-recovery")
 async def reports_topic_recovery(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
     sb = get_supabase_admin(); user_id = user.get("id")
-    rows = (sb.table("user_topic_mastery_audit").select("topic_id, topic_name, created_at, mastery_db").eq("user_id", user_id).order("created_at", desc=False).limit(5000).execute().data or [])
+    # SPINE-1: read the audit table's real columns (at, after_mastery_db — see
+    # migration 144) and resolve names from topics in one batched read.
+    rows = (sb.table("user_topic_mastery_audit").select("topic_id, at, after_mastery_db").eq("user_id", user_id).order("at", desc=False).limit(5000).execute().data or [])
+    topic_ids = sorted({r.get("topic_id") for r in rows if r.get("topic_id")})
+    names: dict[str, Any] = {}
+    if topic_ids:
+        topic_rows = sb.table("topics").select("id, name").in_("id", topic_ids).execute().data or []
+        names = {t.get("id"): t.get("name") for t in topic_rows}
     by = {}
     for r in rows:
         t = r.get("topic_id")
-        o = by.setdefault(t,{"topic_id":t,"name":r.get("topic_name"),"mastery_history":[]})
-        o["mastery_history"].append({"at":r.get("created_at"),"mastery_db":r.get("mastery_db")})
+        o = by.setdefault(t,{"topic_id":t,"name":names.get(t),"mastery_history":[]})
+        o["mastery_history"].append({"at":r.get("at"),"mastery_db":r.get("after_mastery_db")})
     return {"items": list(by.values())}
 
 @router.get("/reports/subject-mastery")

@@ -7,6 +7,7 @@ from decimal import Decimal, ROUND_HALF_UP
 from typing import Any, Literal
 from uuid import uuid4
 
+from app.db.utils import execute_or_raise
 from app.study_os.attempt_classification_readiness import check_classification_readiness
 from app.study_os.attempt_evidence import load_mock_attempt_evidence
 from app.study_os.mastery_engine import derive_from_analytics
@@ -73,6 +74,27 @@ MIN_ANSWERED_QUESTIONS_PER_TOPIC = 2
 # attempt id, user id and answered count.
 mastery_gate_metrics: Counter = Counter()
 
+# ── Job outcome (SPINE-1) ─────────────────────────────────────────────────────
+#
+# Every mastery_retry run that finishes records ONE outcome object on its
+# mock_attempt_jobs row (``outcome`` jsonb, migration 332), so "why did this
+# attempt write nothing?" is answerable from the row instead of from logs:
+#
+#   {result: "written" | "refused",
+#    reason: null | "empty_attempt" | "attempt_floor" | "no_topics" | "topic_floor",
+#    answered, topics_written, topics_below_floor, flag_state}
+#
+# ``answered`` is the raw count of responses with a selected option (what the
+# user did), ``topics_written`` the number of topic deltas that survived both
+# floors, ``topics_below_floor`` the topic ids the topic floor refused (also
+# listed on a "written" outcome when some siblings were skipped).
+OUTCOME_WRITTEN = "written"
+OUTCOME_REFUSED = "refused"
+REASON_EMPTY_ATTEMPT = "empty_attempt"
+REASON_ATTEMPT_FLOOR = "attempt_floor"
+REASON_NO_TOPICS = "no_topics"
+REASON_TOPIC_FLOOR = "topic_floor"
+
 
 def _answered_question_count(analytics: DerivedAttemptAnalytics) -> int:
     """How many questions in this attempt the user actually answered.
@@ -111,6 +133,33 @@ class MasteryWriter:
         if self.flag_state == "off":
             return
 
+        # TOPIC-LESS REFUSAL (SPINE-1 / ed665628) — terminal, first run. When the
+        # user answered questions but none of them carries a topic_id, there is
+        # nothing mastery could ever attach a delta to: the evidence loader drops
+        # topic-less rows, so derivation yields no deltas, no error patterns and
+        # no correction drafts for them. Waiting on classifications cannot change
+        # that, so this sits BEFORE the readiness gate: no analytics re-enqueue,
+        # no MasteryClassificationNotReady, no retry — the job completes refused.
+        raw_answered, answered_with_topic = self._raw_answered_counts(attempt_id)
+        if raw_answered > 0 and answered_with_topic == 0:
+            mastery_gate_metrics["no_topics_refused"] += 1
+            logger.info(
+                "mastery refused (no topics): attempt=%s answered=%d flag=%s — "
+                "no answered question carries a topic_id; terminal, no retry",
+                attempt_id,
+                raw_answered,
+                self.flag_state,
+            )
+            self._record_outcome(
+                attempt_id,
+                result=OUTCOME_REFUSED,
+                reason=REASON_NO_TOPICS,
+                answered=raw_answered,
+                topics_written=0,
+                topics_below_floor=[],
+            )
+            return
+
         readiness = check_classification_readiness(self.supabase, attempt_id)
         if not readiness.ready:
             # Classifications not yet populated — analytics_retry hasn't run yet
@@ -134,6 +183,7 @@ class MasteryWriter:
         result = derive_from_analytics(
             analytics, current_mastery, existing_error_topics, source_trust=trust_level
         )
+        below_floor: list[str] = []
 
         # ATTEMPT FLOOR — the whole delta set is dropped, but derivation still
         # ran, so the corrections and error patterns derived from the same
@@ -177,6 +227,10 @@ class MasteryWriter:
             deltas = self._apply_topic_floor(
                 attempt_id, analytics.user_id, result.mastery_deltas
             )
+            kept_ids = {d.topic_id for d in deltas}
+            below_floor = sorted(
+                {str(d.topic_id) for d in result.mastery_deltas if d.topic_id not in kept_ids}
+            )
 
         self._write_shadow(attempt_id, deltas, self.flag_state, trust_level)
 
@@ -186,6 +240,87 @@ class MasteryWriter:
             # it is the only one for its topic, or the only one in the attempt.
             self._apply_error_patterns(result.error_signals)
             self._draft_correction_tasks(attempt_id, result.correction_task_drafts)
+
+        # Recorded last, after every write above succeeded: an exception before
+        # this point leaves the job to the existing retry path with no outcome.
+        if deltas:
+            outcome_result, reason = OUTCOME_WRITTEN, None
+        elif raw_answered == 0:
+            outcome_result, reason = OUTCOME_REFUSED, REASON_EMPTY_ATTEMPT
+        elif answered < MIN_ANSWERED_QUESTIONS_PER_ATTEMPT:
+            outcome_result, reason = OUTCOME_REFUSED, REASON_ATTEMPT_FLOOR
+        elif below_floor:
+            outcome_result, reason = OUTCOME_REFUSED, REASON_TOPIC_FLOOR
+        else:
+            # Answered enough, yet no topic produced a delta at all.
+            outcome_result, reason = OUTCOME_REFUSED, REASON_NO_TOPICS
+        self._record_outcome(
+            attempt_id,
+            result=outcome_result,
+            reason=reason,
+            answered=raw_answered,
+            topics_written=len(deltas),
+            topics_below_floor=below_floor,
+        )
+
+    def _raw_answered_counts(self, attempt_id: str) -> tuple[int, int]:
+        """(answered, answered-with-topic) straight from mock_attempt_responses.
+
+        Answered-ness is ``selected_option_id is not null`` (DEFECT-001); the
+        topic is the frozen ``question_snapshot.topic_id`` the evidence loader
+        reads. Counted before the readiness gate, so it never depends on
+        classifications.
+        """
+        rows = (
+            self.supabase.table("mock_attempt_responses")
+            .select("selected_option_id,question_snapshot")
+            .eq("attempt_id", attempt_id)
+            .execute()
+            .data
+            or []
+        )
+        answered = [r for r in rows if r.get("selected_option_id") is not None]
+        with_topic = sum(1 for r in answered if (r.get("question_snapshot") or {}).get("topic_id"))
+        return len(answered), with_topic
+
+    def _record_outcome(
+        self,
+        attempt_id: str,
+        *,
+        result: str,
+        reason: str | None,
+        answered: int,
+        topics_written: int,
+        topics_below_floor: list[str],
+    ) -> dict:
+        """Write the outcome object onto this attempt's active mastery_retry job.
+
+        Targets the pending/running row for (attempt, flag_state) — the row both
+        the submit route (claimed as running) and the sweeper (marked running)
+        complete right after this method returns — so the job runner itself
+        needs no change. Idempotent: a re-run overwrites the same object.
+        Failure raises (execute_or_raise), so the job is retried rather than
+        completed without its outcome.
+        """
+        outcome = {
+            "result": result,
+            "reason": reason,
+            "answered": answered,
+            "topics_written": topics_written,
+            "topics_below_floor": list(topics_below_floor),
+            "flag_state": self.flag_state,
+        }
+        execute_or_raise(
+            "mock_attempt_jobs.mastery_outcome",
+            lambda: self.supabase.table("mock_attempt_jobs")
+            .update({"outcome": outcome})
+            .eq("job_kind", "mastery_retry")
+            .eq("attempt_id", attempt_id)
+            .eq("mastery_flag_state", self.flag_state)
+            .in_("status", ["pending", "running"])
+            .execute(),
+        )
+        return outcome
 
     def _apply_topic_floor(
         self, attempt_id: str, user_id: str, deltas: list[Any]
