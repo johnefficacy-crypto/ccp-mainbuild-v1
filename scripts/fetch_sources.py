@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""EI-VC-4 — operator-run downloader for official source PDFs (VC-D22).
+r"""EI-VC-4 — operator-run downloader for official source PDFs (VC-D22).
 
-    python scripts/fetch_sources.py <list.csv> --root workbench/competition/sources
+    python scripts/fetch_sources.py <list.csv> --root D:\GovtExamAgent\Resources\Notifications
         [--allowlist workbench/competition/sources/official_domains.txt]
 
 CSV columns: exam_slug, cycle_year, document_kind, url, file_name, notes.

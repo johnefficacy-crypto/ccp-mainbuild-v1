@@ -98,9 +98,10 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
 1. **Fetch the official PDFs** — `scripts/fetch_sources.py`. Input CSV columns:
    `exam_slug, cycle_year, document_kind, url, file_name, notes`.
 
-       python scripts/fetch_sources.py <list.csv> --root workbench/competition/sources
+       python scripts/fetch_sources.py <list.csv> --root D:\GovtExamAgent\Resources\Notifications
 
-   Each row goes to `<root>/<exam_slug>/results/<file_name>`. Every host
+   Each row goes to `<root>/<exam_slug>/results/<file_name>`. The root is
+   outside the repository: PDFs never live in the repo. Every host
    (redirects included) must end in `.gov.in` / `.nic.in` or be (a subdomain of)
    a domain in `sources/official_domains.txt`; the response must be
    `Content-Type: application/pdf` **and** start with `%PDF-`. An existing file
@@ -121,11 +122,13 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
    each against its quote.
 4. **Run** — with `COMP_PACK_ADMIN_TOKEN` / `COMP_PACK_API_URL` set:
 
-       python scripts/comp_pack_batch.py run --packs workbench/competition/packs/<exam_slug> --pdf-root <dir with the PDFs> --state workbench/competition/<batch>.state.json [--categories general,ews,obc,sc,st]
+       python scripts/comp_pack_batch.py run --packs workbench/competition/packs/<exam_slug> --pdf-root D:\GovtExamAgent\Resources\Notifications --state workbench/competition/<batch>.state.json
 
    For each `*.json` pack in name order: the PDF whose sha256 equals
    `source.pdf_sha256` must be the only such file under `--pdf-root`; the repo
-   linter runs locally; then stage → status every 15 s (up to 10 min) until
+   linter runs locally and offline (category codes are checked for shape only;
+   which codes are active, horizontal `pwbd_*` / `esm` included, is the
+   server's check at stage); the pack file is sent unchanged; then stage → status every 15 s (up to 10 min) until
    `ready` → commit → review `submit` with reason
    `EI-VC-4 batch <batch>: <pack file>`. The state file (gitignored; holds live
    import ids) is rewritten after every step. The batch stops at the first

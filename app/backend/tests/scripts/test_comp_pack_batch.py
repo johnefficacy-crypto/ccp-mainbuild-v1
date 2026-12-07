@@ -104,7 +104,7 @@ class FakeApi:
         return [c for c in self.calls if c[0] == kind]
 
 
-def _ok_linter(pack_path, repo_root, categories):
+def _ok_linter(pack_path, repo_root):
     return {"ok": True, "errors": [], "warnings": []}
 
 
@@ -426,3 +426,71 @@ def test_stage_files_follow_comp_pack_ps1_contract(env):
     pack["source"].pop("text_path")
     with pytest.raises(cpb.BatchError):
         cpb.stage_files(pack, env["repo"])
+
+
+def test_run_has_no_categories_flag(capsys):
+    with pytest.raises(SystemExit):
+        cpb.main(["run", "--packs", "p", "--pdf-root", "r", "--state", "s", "--categories", "general"])
+    assert "--categories" in capsys.readouterr().err
+
+
+def test_local_lint_is_offline_and_passes_no_category_list(monkeypatch, tmp_path):
+    seen = {}
+
+    class Proc:
+        returncode = 0
+        stdout = json.dumps({"ok": True, "errors": [], "warnings": [{"code": "category_unverified"}]})
+        stderr = ""
+
+    def fake_run(cmd, **kwargs):
+        seen["cmd"] = cmd
+        return Proc()
+
+    monkeypatch.setattr(cpb.subprocess, "run", fake_run)
+    assert cpb.run_linter(tmp_path / "p.json", tmp_path)["ok"] is True
+    assert "--categories" not in seen["cmd"]
+
+
+def test_stage_sends_the_pack_file_unchanged(env):
+    (env["packs"] / "b.json").unlink()
+    original = (env["packs"] / "a.json").read_bytes()
+    sent = {}
+
+    class Resp:
+        status_code = 200
+
+        def __init__(self, body):
+            self._body = body
+
+        def json(self):
+            return self._body
+
+    class Session:
+        def request(self, method, url, headers=None, files=None, **kwargs):
+            if url.endswith("/stage"):
+                sent["pack"] = files["pack"][1]
+                return Resp({"import_id": "i1", "status": "awaiting_extraction"})
+            if url.endswith("/commit"):
+                return Resp({"import_id": "i1", "status": "committed"})
+            if url.endswith("/review"):
+                return Resp({"import_id": "i1", "review": {"ok": True, "steps": []}})
+            return Resp({"import_id": "i1", "status": "ready"})
+
+    api = cpb.Api("http://h", "t", session=Session())
+    assert _runner(env, api).run(env["packs"], env["pdfs"]) == 0
+    assert sent["pack"] == original
+
+
+def test_report_dup_covers_horizontal_categories(tmp_path):
+    packs = tmp_path / "packs" / "demo"
+    packs.mkdir(parents=True)
+    pack = {"exam_slug": "demo", "cycle": {"year": 2024}, "source": {"document_kind": "cutoff_notice"},
+            "metrics": [{"kind": "phase_cutoff", "phase_slug": "prelims",
+                         "cutoff_by_category": {"general": {"marks": 90}, "pwbd_3": {"marks": 40.66},
+                                                "pwbd_5": {"marks": 40.66}, "esm": {"marks": 70}}}]}
+    (packs / "x.json").write_text(json.dumps(pack), encoding="utf-8")
+    _, target = cpb.report(packs, out=lambda *_: None)
+    text = target.read_text(encoding="utf-8")
+    assert "| pwbd_3 | 40.66 | DUP with pwbd_5 |" in text
+    assert "| pwbd_5 | 40.66 | DUP with pwbd_3 |" in text
+    assert "| esm | 70 |  |" in text

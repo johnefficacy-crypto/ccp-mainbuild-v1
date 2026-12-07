@@ -3,7 +3,7 @@
 
 Drives the same API as ``scripts/comp_pack.ps1`` over a directory of packs:
 
-  run      --packs <dir> --pdf-root <dir> --state <file> [--categories a,b,...]
+  run      --packs <dir> --pdf-root <dir> --state <file>
            For each ``*.json`` pack (sorted): find its PDF under --pdf-root by
            ``source.pdf_sha256`` (exactly one match), lint it locally with the
            repo linter, stage (same multipart contract as comp_pack.ps1), poll
@@ -171,12 +171,13 @@ def stage_files(pack: dict[str, Any], repo_root: Path) -> dict[str, tuple[Path, 
 
 # ── local lint ──────────────────────────────────────────────────────────────
 
-def run_linter(pack_path: Path, repo_root: Path, categories: str | None) -> dict[str, Any]:
-    """The repo linter (``python -m app.exam_intelligence.competition_packs.lint``)."""
+def run_linter(pack_path: Path, repo_root: Path) -> dict[str, Any]:
+    """The repo linter (``python -m app.exam_intelligence.competition_packs.lint``),
+    offline: category codes are checked for shape only (``category_unverified``
+    warning). Whether a code is an active reservation category -- horizontal
+    pwbd_* / esm included -- is the server's check at stage, not the client's."""
     cmd = [sys.executable, "-m", "app.exam_intelligence.competition_packs.lint",
            str(pack_path.resolve()), "--repo-root", str(repo_root)]
-    if categories:
-        cmd += ["--categories", categories]
     proc = subprocess.run(cmd, cwd=str(repo_root / "app" / "backend"), capture_output=True,
                           text=True, encoding="utf-8", check=False)
     try:
@@ -252,11 +253,11 @@ def _review_failure(mode: str, body: dict[str, Any]) -> BatchError:
 
 class Runner:
     def __init__(self, api: Api, state_path: Path, *, repo_root: Path = REPO_ROOT,
-                 linter: Callable[..., dict[str, Any]] = run_linter, categories: str | None = None,
+                 linter: Callable[..., dict[str, Any]] = run_linter,
                  sleep: Callable[[float], None] = time.sleep, clock: Callable[[], float] = time.monotonic,
                  out=print):
         self.api, self.state_path, self.repo_root = api, state_path, repo_root
-        self.linter, self.categories = linter, categories
+        self.linter = linter
         self.sleep, self.clock, self.out = sleep, clock, out
         self.state = load_state(state_path)
 
@@ -311,7 +312,7 @@ class Runner:
             pack = read_pack(pack_path)
             pdf_path = index.find(str((pack.get("source") or {}).get("pdf_sha256") or ""))
             extra = stage_files(pack, self.repo_root)
-            report = self.linter(pack_path, self.repo_root, self.categories)
+            report = self.linter(pack_path, self.repo_root)
             if not report.get("ok"):
                 raise BatchError(_lint_failure(report))
             entry = self._mark(key, step="linted", pdf=str(pdf_path))
@@ -498,8 +499,6 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--packs", type=Path, required=True)
     p_run.add_argument("--pdf-root", type=Path, required=True)
     p_run.add_argument("--state", type=Path, required=True)
-    p_run.add_argument("--categories", default=None,
-                       help="active reservation category codes for the local lint (comma-separated)")
     p_pub = sub.add_parser("publish", help="publish every submitted pack in a state file")
     p_pub.add_argument("--state", type=Path, required=True)
     p_pub.add_argument("--signed-off-by", required=True)
@@ -513,7 +512,7 @@ def main(argv: list[str] | None = None) -> int:
             return report(args.packs, args.batch)[0]
         api = _api_from_env()
         if args.command == "run":
-            return Runner(api, args.state, categories=args.categories).run(args.packs, args.pdf_root)
+            return Runner(api, args.state).run(args.packs, args.pdf_root)
         return publish(api, args.state, args.signed_off_by)
     except UsageError as exc:
         print(f"error: {exc}", file=sys.stderr)
