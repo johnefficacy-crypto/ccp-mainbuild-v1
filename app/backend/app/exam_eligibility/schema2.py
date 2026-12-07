@@ -124,6 +124,11 @@ def gender(profile: Mapping[str, Any]) -> str | None:
     return _GENDER.get(_norm(profile.get("gender")) or "")
 
 
+def genders_text(genders: Iterable[str]) -> str:
+    """"women", "women and transgender persons" (ELIG-FIX-3)."""
+    return _join([_GENDER_PLURAL.get(g, g) for g in genders], "and")
+
+
 # ── categories (D20) ────────────────────────────────────────────────────────
 
 CATEGORY_LABEL = {

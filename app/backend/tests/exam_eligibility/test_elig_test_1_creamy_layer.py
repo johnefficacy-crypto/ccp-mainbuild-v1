@@ -49,7 +49,9 @@ def _creamy(dob: str, *, pwbd: bool = False, sub: str = "creamy_layer"):
 
 def test_rbi_creamy_layer_gets_the_general_age_limit_and_attempts():
     pack = load_pack(RBI)
-    out = requirements_for(pack, _creamy("1994-01-01"), "general")
+    # Born 1990: past 30 + 5, so the unchecked retrenched-employee relaxation
+    # cannot make it conditional (ELIG-FIX-3).
+    out = requirements_for(pack, _creamy("1990-01-01"), "general")
     age = out["age"]
     assert age["relaxation_years"] == 0
     assert age["born_on_or_after"] == age["window"]["born_on_or_after"] == "1996-04-02"

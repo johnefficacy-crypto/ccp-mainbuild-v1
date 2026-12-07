@@ -31,7 +31,7 @@ def _research(start):
 
 GOLDEN = {PACK: {
     1: g("jrf", "eligible", person("general", "1995-12-02", MA60), cutoff="1995-12-02"),
-    2: g("jrf", "not_eligible", person("general", "1995-12-01", MA60)),
+    2: g("jrf", "conditional", person("general", "1995-12-01", MA60)),
     3: g("assistant-professor", "eligible", person("general", "1970-01-01", MA60)),
     4: g("phd-only", "eligible", person("general", "1970-01-01", MA60)),
     5: g("jrf", "eligible", person("obc", "1990-12-02", MA52), cutoff="1990-12-02", pct="50.00"),
@@ -50,9 +50,9 @@ GOLDEN = {PACK: {
     17: g("jrf", "eligible", person("ews", "2004-01-01", UG4_72), pct="70.00"),
     18: g("jrf", "not_eligible", person("general", "2004-01-01", UG3_80)),
     19: g("jrf", "conditional", person("general", "2004-01-01", UG_80)),
-    20: g("jrf", "not_eligible", person("general", "1993-01-01", MA60, profile={"gender": "female"})),
+    20: g("jrf", "eligible", person("general", "1993-01-01", MA60, profile={"gender": "female"})),
     21: g("jrf", "eligible", person("general", "1993-06-01", LLM), cutoff="1992-12-02"),
-    22: g("jrf", "not_eligible", person("general", "1992-06-01", LLM)),
+    22: g("jrf", "conditional", person("general", "1992-06-01", LLM)),
     23: g("jrf", "eligible", person("general", "1991-06-01", MA60, esm=True, reservations=ESM6)),
     24: g("jrf", "conditional", person("general", "1991-06-01", MA60, esm=True)),
     25: g("jrf", "eligible", person("general", "1992-01-01", MA60, experience=(_research("2022-11-01"),))),
@@ -62,6 +62,13 @@ GOLDEN = {PACK: {
     28: g("assistant-professor", "conditional", person("general", "1990-01-01", MA60, profile={"nationality": None})),
     29: g("assistant-professor", "not_eligible", person("obc", "1990-01-01", MA52,
                                                      reservations={"sub_category": "creamy_layer"})),
-    30: g("assistant-professor", "not_eligible", person("general", "1990-01-01", MA52,
-                                                     profile={"gender": "transgender"})),
+    30: g("assistant-professor", "eligible", person("general", "1990-01-01", MA52,
+                                                 profile={"gender": "transgender"}), pct="50.00"),
+    # ELIG-FIX-3: gender-keyed relaxations.
+    31: g("jrf", "eligible", person("general", "1990-12-02", MA60, profile={"gender": "female"}), cutoff="1990-12-02"),
+    32: g("jrf", "not_eligible", person("general", "1990-12-01", MA60, profile={"gender": "female"})),
+    33: g("jrf", "eligible", person("general", "1993-01-01", MA60, profile={"gender": "transgender"})),
+    34: g("jrf", "not_eligible", person("general", "1993-01-01", MA60, profile={"gender": "male"})),
+    35: g("assistant-professor", "not_eligible", person("general", "1990-01-01", ed(PG, "M.A.", "History", pct="49.99"),
+                                                     profile={"gender": "transgender"}), pct="50.00"),
 }}

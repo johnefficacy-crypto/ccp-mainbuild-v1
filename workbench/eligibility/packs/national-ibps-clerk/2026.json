@@ -623,7 +623,10 @@
         "requires_reserved_posts": false,
         "cumulative_with_category": false,
         "label": "widows, divorced women and women legally separated who have not remarried",
-        "method": "standard"
+        "method": "standard",
+        "genders": [
+          "female"
+        ]
       },
       "is_knockout": true,
       "page_start": 6,

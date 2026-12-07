@@ -56,6 +56,20 @@ Design locks:
   applied ("creamy layer"), and its per-category cases still show the OBC (non-creamy) requirement.
   OBC with no sub-category entered keeps today's behaviour (OBC). A state category scheme (D20) is
   unaffected.
+- **Gender-keyed relaxations and unverifiable relaxations** (ELIG-FIX-3, 2026-12-07; migration 330).
+  `age_relaxation` takes `kind: "gender"` with `genders` (`female` / `male` / `transgender`, required for
+  that kind): applied when `profiles.gender` matches, refused (shown as not applied) when it does not.
+  `genders` on a `kind: "other"` row (widows, divorced women) only narrows who it can reach; the row
+  stays unchecked. Marks relaxations for third gender candidates use the qualification scope
+  `transgender`, picked after `women` and before `all`. A relaxation the profile cannot settle (an
+  `other` row, or a gender row with no gender entered) never yields `not_eligible` when the relaxed
+  limit would pass: the age component is `conditional`, with one basis line per relaxation that alone
+  reaches the DOB ("Within the age limit only with the … relaxation (+N years) (clause): …"). Such a
+  pending row stacks on the category (and PwBD) relaxation only, never on ex-servicemen or another
+  relaxation, so a shared cap (CAPF: Government service at most 5 years) is not over-granted. When the
+  verdict does not depend on it, eligible / not_eligible are unchanged. Not yet: lowest-marks-wins
+  across scopes (an EWS third gender candidate gets the `ews` row), and `profiles.govt_employee` is not
+  read by any rule.
 - **Age is cycle-only.** Baseline `age_min`/`age_max` can no longer be verified, and the evaluator ignores them.
 - The baseline table holds stable qualification facts only: level, discipline, certification,
   nationality, attempts, qualification_combination, min_percentage.

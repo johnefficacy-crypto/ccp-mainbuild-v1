@@ -35,7 +35,7 @@ from app.exam_eligibility.cycle_selection import basis_cycle
 
 CATEGORIES: tuple[str, ...] = ("general", "ews", "obc", "sc", "st")
 _LABEL = {"general": "General", "ews": "EWS", "obc": "OBC", "sc": "SC", "st": "ST",
-          "pwd": "PwBD", "all": "General"}
+          "pwd": "PwBD", "all": "General", "transgender": "Third gender"}
 #: An evaluator scope → its key in a ``reserved_posts`` row.
 _RESERVED_KEY = {"general": "ur", "ews": "ews", "obc": "obc", "sc": "sc", "st": "st", "pwd": "pwbd"}
 _GROUP_SCOPES = ("pwd", "sc", "st", "obc", "ews")

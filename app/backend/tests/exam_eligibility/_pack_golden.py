@@ -34,8 +34,8 @@ def _govt_officer(start, end):
 GOLDEN = {
     "rbi-grade-b/2026": {
         1: g("general", "eligible", person("general", "1996-04-02", ed(GRAD, "B.Com", pct=65, declared="2025-06-30"), attempts=0), cutoff="1996-04-02"),
-        2: g("general", "not_eligible", person("general", "1996-04-01", ed(GRAD, "B.Com", pct=65))),
-        3: g("dsim", "not_eligible", person("st", "1992-06-01", ed(PG, "M.Sc.", "Statistics", pct=60))),
+        2: g("general", "conditional", person("general", "1996-04-01", ed(GRAD, "B.Com", pct=65))),
+        3: g("dsim", "conditional", person("st", "1992-06-01", ed(PG, "M.Sc.", "Statistics", pct=60))),
         4: g("general", "eligible", person("st", "1992-06-01", ed(GRAD, "B.A.", pct=55)), cutoff="1991-04-02", pct="50.00"),
         5: g("general", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Tech", cgpa="6.80")), pct="60.00"),
         6: g("general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Tech", cgpa="6.70")), pct="60.00"),
@@ -70,8 +70,8 @@ GOLDEN = {
     },
     "national-nabard-grade-a/2025": {
         1: g("rdbs-general", "eligible", person("general", "1995-11-02", ed(GRAD, "B.A.", pct=62)), cutoff="1995-11-02"),
-        2: g("rdbs-general", "not_eligible", person("general", "1995-11-01", ed(GRAD, "B.A.", pct=62))),
-        3: g("rdbs-electrical-engineering", "not_eligible", person("sc", "1991-06-01", ed(GRAD, "B.E.", "Electrical Engineering", pct=70))),
+        2: g("rdbs-general", "conditional", person("general", "1995-11-01", ed(GRAD, "B.A.", pct=62))),
+        3: g("rdbs-electrical-engineering", "conditional", person("sc", "1991-06-01", ed(GRAD, "B.E.", "Electrical Engineering", pct=70))),
         4: g("rdbs-civil-engineering", "eligible", person("sc", "1991-06-01", ed(GRAD, "B.E.", "Civil Engineering", pct=56)), cutoff="1990-11-02", pct="55.00"),
         5: g("rdbs-general", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", cgpa="6.80")), pct="60.00"),
         6: g("rdbs-general", "not_eligible", person("general", "2000-01-01", ed(GRAD, "B.Com", pct="59.99")), pct="60.00"),
@@ -97,7 +97,7 @@ GOLDEN = {
     "national-ssc-combined-graduate-level-cgl/2026": {
         1: g("auditor-cag", "eligible", person("general", "1999-08-02", ed(GRAD, "B.Com", declared="2025-06-01")), cutoff="1999-08-02"),
         # The report names the whole 18-27 band; auditor-cag is one of its posts.
-        2: g("auditor-cag", "not_eligible", person("general", "1999-08-01", ed(GRAD, "B.Com"))),
+        2: g("auditor-cag", "conditional", person("general", "1999-08-01", ed(GRAD, "B.Com"))),
         3: g("jso-mospi", "eligible", person("general", "1994-08-02", ed(GRAD, "B.Sc.", "Statistics")), cutoff="1994-08-02"),
         4: g("aso-css", "eligible", person("obc", "1993-08-02", ed(GRAD, "B.A.")), cutoff="1993-08-02"),
         5: g("tax-assistant-cbic", "eligible", person("general", "2004-01-01", ed(GRAD, "B.Com", cgpa="5.1"))),
@@ -146,7 +146,7 @@ GOLDEN = {
     },
     "upsc-cse/2026": {
         1: g(None, "eligible", person("general", "1994-08-02", ed(GRAD, "B.A."), attempts=0), cutoff="1994-08-02"),
-        2: g(None, "not_eligible", person("general", "1994-08-01", ed(GRAD, "B.A."))),
+        2: g(None, "conditional", person("general", "1994-08-01", ed(GRAD, "B.A."))),
         3: g(None, "eligible", person("obc", "1991-08-02", ed(GRAD, "B.Sc."), attempts=8), cutoff="1991-08-02"),
         4: g(None, "eligible", person("sc", "1990-01-01", ed(GRAD, "B.Com"), attempts=12)),
         5: g(None, "eligible", person("general", "1990-01-01", ed(GRAD, "B.Tech"), pwbd=True, attempts=7)),
