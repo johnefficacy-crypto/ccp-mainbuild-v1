@@ -1,12 +1,13 @@
 # EI-DATA-SRC-1 v2 — Official sources: cut-offs and vacancies, last 10 cycles (core 7)
 
-- Source list: [`../sources/EI-DATA-SRC-1.csv`](../sources/EI-DATA-SRC-1.csv) — **232 rows**, columns
+- Source list: [`../sources/EI-DATA-SRC-1.csv`](../sources/EI-DATA-SRC-1.csv) — **226 rows**, columns
   `exam_slug, cycle_year, document_kind, url, original_url, file_name, notes` (the `fetch_sources.py`
   contract on `feat/ei-vc-4-batch`, `original_url` included).
 - Missing cycles/phases: [`../../cycles/EI-DATA-SRC-1_cycles.csv`](../../cycles/EI-DATA-SRC-1_cycles.csv) —
   **48 rows, 23 cycles** in the CYC_TEMPLATE format.
 - Built from v1 (`data/ei-data-src-1-v1`, 90 rows, 3 cycles per exam, no UPSC). The v1 rows were carried
   forward and the v2 rules were applied to them; v2 extends each exam to 10 completed cycles and adds `upsc-cse`.
+- Operator decisions of 2026-12-07 are applied; see "Operator decisions" at the end.
 
 ## Rules applied
 
@@ -15,7 +16,7 @@
 | VC-D19 official only | Every `url` (or Wayback `original_url`) is on `.gov.in`, `.nic.in` or `official_domains.txt`. Coaching/news sites were used only to learn that a document existed; the non-official domains seen are listed per exam. |
 | VC-D26 Wayback | 33 rows: `url = https://web.archive.org/web/<ts>id_/<original>`, `original_url = <original>` (official host). Used only where the official URL is dead (UPSC's old `/sites/default/files/`, `ssc.nic.in`, one PFRDA file). |
 | VC-D25 gaps | Reported below; nothing estimated. |
-| VC-D28 RBI | 40 score-card rows point at the HTML pages on `www.rbi.org.in`; notes start "HTML — operator saves as PDF from official page". 11 `rbidocs.rbi.org.in` rows; notes start "bot-check — browser download". |
+| VC-D28 RBI | 40 score-card rows point at the HTML pages on `www.rbi.org.in`; notes start "HTML — operator saves as PDF from official page". 11 `rbidocs.rbi.org.in` advertisement rows served a real `%PDF` on 2026-12-07, so they carry no bot-check note (operator decision 2026-12-07). |
 | VC-D29 vacancies | `notification` rows (notes "advertised") appear only for cycles with no final/revised figure. |
 | VC-D30 NOT PUBLISHED | Recorded per exam below, with where searched. SEBI 2024/2025 rows kept by operator decision (2026-12-07); see the SEBI section. |
 | VC-D31 no derived values | No roll-number-only select/wait lists and no marks lists. Corrected notices are the primary rows; originals stay with notes "superseded by <file_name>". |
@@ -31,7 +32,8 @@ repo. Each row's result is the last part of its `notes` (`verified 2026-12-07: �
   (HTTP 429); those rows were retried slowly until they passed.
 - **RBI HTML score cards (40):** served as `text/html` (expected under VC-D28; `fetch_sources.py` will refuse them).
 - **rbidocs (11):** curl gets a bot-check page, but Python `requests` (the library `fetch_sources.py` uses)
-  received the real PDF for all 11 on 2026-12-07. The VC-D28 note is kept; a batch fetch may succeed.
+  received the real PDF for all 11 on 2026-12-07. The "bot-check — browser download" note and v1's undated
+  "not machine-verifiable" remark were removed; v1's dated 2026-12-06 check stays in notes as history.
 - **v1 non-RBI rows (43 carried):** not re-verified, as instructed; their v1 check (2026-12-06) is kept in notes.
 
 ## Summary
@@ -41,11 +43,11 @@ repo. Each row's result is the last part of its `notes` (`verified 2026-12-07: �
 | rbi-grade-b | 2026, 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 2016 | 51 | 11 | 0 | 40 | FOUND (HTML) all 10 | APPROXIMATE (advertised) all 10 |
 | national-ssc-combined-graduate-level-cgl | 2025 – 2016 | 61 | 50 | 11 | 0 | FOUND all 10 (2016 Tier-III NOT FOUND) | FINAL all 10 |
 | upsc-cse | 2022 – 2016 (2023–2025 already packed) | 21 | 0 | 21 | 0 | FOUND all 7 | FINAL all 7 |
-| sebi-grade-a | 2025, 2024, 2023, 2022 (+ IT-only Jul-2022), 2020, 2018, 2017 (+ IT-only Sep-2017), 2016 | 34 | 34 | 0 | 0 | FOUND 9 of 10 (2016 NOT PUBLISHED; 2017 finals NOT PUBLISHED) | FINAL 7, APPROXIMATE 3 |
+| sebi-grade-a | 2025, 2024, 2023 (Legal only), 2022, 2020, 2018, 2017 (only 7 main recruitments) | 27 | 27 | 0 | 0 | FOUND all 7 (2017 final NOT PUBLISHED) | FINAL 6, APPROXIMATE 1 |
 | national-nabard-grade-a | 2025 – 2016 | 46 | 46 | 0 | 0 | FOUND all 10 (2021 final, 2016 Rajbhasha NOT FOUND) | APPROXIMATE (advertised) all 10 |
-| pfrda-grade-a | 2025, 2022, 2021, 2020, 2017 (only 5 held) | 9 | 8 | 1 | 0 | FOUND 4 (2017 NOT FOUND) | FINAL 2, APPROXIMATE 3 |
+| pfrda-grade-a | 2025, 2022, 2021, 2020, 2017 (only 5 completed) + 2026 in progress | 10 | 9 | 1 | 0 | FOUND 4 (2017 NOT FOUND) | FINAL 2, APPROXIMATE 3; 2026 APPROXIMATE (advertised) |
 | ifsca-grade-a | 2025, 2024, 2023, 2021, 2020 (only 5 held) | 10 | 10 | 0 | 0 | FOUND 3, partial (Phase I NOT PUBLISHED); 2020–2021 NOT PUBLISHED | FINAL 1, APPROXIMATE 4 |
-| **total** | | **232** | **159** | **33** | **40** | | |
+| **total** | | **226** | **153** | **33** | **40** | | |
 
 ## Changes to v1 rows
 
@@ -94,10 +96,11 @@ imported is not recorded: **operator to confirm**. DB access was out of scope.
 | pfrda-grade-a | 2017 (new) | 1 |
 
 - Only cycle-years with at least one row in the sources CSV are included. Phase names are existing ones only.
-- **Importer blocker:** `cycle_bulk_import.py` has `YEAR_MIN = 2020`. **39 of 48 rows** (every 2016–2019
-  cycle) will be rejected until the bound is lowered. That is a code change, out of scope here.
+- **Importer floor:** `cycle_bulk_import.py` has `YEAR_MIN = 2020`, so **39 of 48 rows** (every 2016–2019
+  cycle) are rejected today. The rows stay: a separate change, EI-CYC-RANGE-1, will lower the floor to 2015
+  (operator decision 2026-12-07). The importer is not edited here.
 - **Phases left out (no existing phase name):** interviews (RBI, SEBI, NABARD, PFRDA), SSC Tier III
-  (2016–2021) and Tier IV (2016–2019), SEBI 2016/2017 single on-line exams, IFSCA 2020/2021 (CSE-based
+  (2016–2021) and Tier IV (2016–2019), SEBI 2017 single on-line exam, IFSCA 2020/2021 (CSE-based
   shortlisting + interview, no exam), PFRDA 2020 "Phase II" (group discussion + interview on 30–31 Dec 2020;
   the repo's PFRDA Phase II is an online exam).
 - NABARD 2020–2023 rows carry the official advertisement as `source_url`. The repo's current sources for those
@@ -190,9 +193,12 @@ are Wayback copies**: every original `upsc.gov.in/sites/default/files/…` URL n
 
 ## sebi-grade-a — SEBI Officer Grade A (Assistant Manager)
 
-10 recruitments in the window. Two IT-only exercises share a cycle year with the main exercise (Jul-2022,
-Sep-2017); their file names carry `it-jul2022-advt` / `it-sep2017-advt`. No advertisement in 2019 or 2021;
-the 2020 cycle's exams were held in 2021.
+**Only 7 main recruitments since 2016.** Only the main recruitment of each year counts as a cycle; IT-only and
+PwD-only drives are special drives and are not loaded (operator decision 2026-12-07; see below). SEBI may
+therefore have fewer than 10 cycles. No advertisement in 2019 or 2021; the 2020 cycle's exams were held in
+2021. SEBI's `careerdetail.jsp` pages begin at careerId 9 (Feb 2016): careerId 1–8 return HTTP 530
+(checked 2026-12-07). Earlier years were not searched. 2023 had a single Legal-stream-only recruitment; it is
+counted as that year's main recruitment.
 
 | cycle | cut-offs | vacancies |
 |---|---|---|
@@ -200,18 +206,23 @@ the 2020 cycle's exams were held in 2021.
 | 2024 | **FOUND:** Phase I (354), Phase II (379), last-selected (379) | FINAL: number selected by category (379) |
 | 2023 (Legal only) | FOUND: Phase I (306), Phase II (328), last-selected (327) | FINAL: selected category-wise (325) |
 | 2022 | FOUND: Phase I (212), Phase II (247), last-selected (242) | FINAL: selected by stream (243) |
-| 2022 IT-only (Jul) | FOUND: Phase I (278), Phase II (280), last-selected (281) | FINAL (283) |
 | 2020 | FOUND: Phase I (166), Phase II (182), last-selected (184; Legal table superseded by revised 187) | FINAL (192) |
 | 2018 | FOUND: Phase I (134), Phase II (138), last-selected (139) | FINAL (141) |
 | 2017 | FOUND: on-line exam cut-off (97). Final **NOT PUBLISHED** (careerId 108 "Final marks…" has no attachment) | APPROXIMATE (advertised) |
-| 2017 IT-only (Sep) | FOUND: on-line exam cut-off (111). Final **NOT PUBLISHED** (careerId 117 has no attachment) | APPROXIMATE (advertised) |
-| 2016 (PwD special drive) | **NOT PUBLISHED:** careerId 9, 13, 15, 19, 22, 27, 28, 35, 36 hold the advertisement, roll lists, call letters and a marks link to a non-official IBPS host (not used) | APPROXIMATE (advertised) |
+
+**Special drives — not loaded** (no rows in either CSV; the official documents found are recorded here only):
+
+| drive | official pages | what exists |
+|---|---|---|
+| 2022 IT-only (advt 14-Jul-2022, careerId 248) | 278, 280, 281, 283 | Phase I, Phase II and last-selected cut-offs; final selected numbers |
+| 2017 IT-only (advt 09-Sep-2017, careerId 98) | 111, 117 | on-line exam cut-off (111); final marks **NOT PUBLISHED** (117 has no attachment) |
+| 2016 PwD special drive (advt 01-Feb-2016, careerId 9) | 13, 15, 19, 22, 27, 28, 35, 36 | roll lists and call letters; cut-offs **NOT PUBLISHED** (a marks link points to a non-official IBPS host, not used) |
 
 - **2024 / 2025 contradict v1 and VC-D30.** v1 recorded SEBI 2024/2025 cut-offs as NOT PUBLISHED because the `AboutAction.do?doResults=yes` index does not list them. The cut-off and selected-number tables are on `careerdetail.jsp` pages missing from that index. v2 lists them. **Operator decision 2026-12-07: keep the SEBI 2024/2025 cut-off and final-selection rows; VC-D30's SEBI 2024/2025 NOT PUBLISHED example does not apply.**
-- **Streams as printed:** 2025 "General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream" (Phase I upper case); 2024 the same without Civil; 2023 "Legal Stream"; 2022 Phase I "GENERAL, LEGAL, INFORMATION TECHNOLOGY, RESEARCH, OFFICIAL LANGUAGE", finals "… Stream"; 2020 Phase I adds "ENGINEERING (CIVIL), ENGINEERING (ELECTRICAL)", finals "Engineering Stream - Civil / – Electrical"; 2018 "General, Legal, Information Technology, Civil Engineering, Electrical Engineering"; 2017 "General, Research, Legal, Information Technology, Official Language"; 2017 IT-only "Grade A (IT Stream)".
-- **Format changes:** 2016–2017 a single 200-mark on-line exam + interview, no EWS. 2018 three phases (Phase I 5×40; Phase II 3 papers /300; final = Phase II 85% + interview 15%), PwBD HH / LD-AU-MD-OD / VH. 2020 adds EWS; Phase I becomes 2 papers (P1 ≥30, P2 ≥40, aggregate ≥80/200, no 10× cap); Phase II weighted 1/3 + 2/3. 2022 Phase II aggregate cut-off rises to 50%. The final cut-off is "minimum marks secured by the last selected candidate" from 2018. No ESM.
+- **Streams as printed:** 2025 "General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream" (Phase I upper case); 2024 the same without Civil; 2023 "Legal Stream"; 2022 Phase I "GENERAL, LEGAL, INFORMATION TECHNOLOGY, RESEARCH, OFFICIAL LANGUAGE", finals "… Stream"; 2020 Phase I adds "ENGINEERING (CIVIL), ENGINEERING (ELECTRICAL)", finals "Engineering Stream - Civil / – Electrical"; 2018 "General, Legal, Information Technology, Civil Engineering, Electrical Engineering"; 2017 "General, Research, Legal, Information Technology, Official Language".
+- **Format changes:** 2017 a single 200-mark on-line exam + interview, no EWS. 2018 three phases (Phase I 5×40; Phase II 3 papers /300; final = Phase II 85% + interview 15%), PwBD HH / LD-AU-MD-OD / VH. 2020 adds EWS; Phase I becomes 2 papers (P1 ≥30, P2 ≥40, aggregate ≥80/200, no 10× cap); Phase II weighted 1/3 + 2/3. 2022 Phase II aggregate cut-off rises to 50%. The final cut-off is "minimum marks secured by the last selected candidate" from 2018. No ESM.
 - **Pages with no document:** careerId 96, 108, 112, 117, 133, 137, 140, 170, 185, 191, 217, 239, 241, 264, 284, 285 (2016–2022); 406, 439, 441 (2025), 366, 384 (2024), 312, 332, 334 (2023).
-- **Where searched:** `sebi.gov.in` `AboutAction.do?doResults=yes` and every `careerdetail.jsp?careerId=` in the window; `site:sebi.gov.in` searches.
+- **Where searched:** `sebi.gov.in` `AboutAction.do?doResults=yes` and every `careerdetail.jsp?careerId=` in the window (careerId 1–8: HTTP 530); `site:sebi.gov.in` searches.
 - **Discovery only:** none.
 
 ## national-nabard-grade-a — NABARD Assistant Manager Grade A
@@ -249,11 +260,13 @@ financial year (2018 = Advt No.4/Grade A/2017-18). Files from 2016 and earlier w
 **Only 5 completed exam cycles exist: 2017, 2020, 2021, 2022 and 2025.** The vacancies listing
 (`/get-to-know/careers/vacancies?delta=200`, back to 2015) shows Grade A only in 2017, 2019-20, 2020, 2021,
 2022, 2025 and 2026. The 2019-20 advertisement (30-11-2019; 5 posts) has no result or cancellation notice;
-the 2020 notice re-advertised the same 5 posts, so 2019-20 is not counted. 2026 is in progress.
+the 2020 notice re-advertised the same 5 posts, so 2019-20 is not counted. **The latest completed cycle for
+this round is 2025** (operator decision 2026-12-07). 2026 is in progress: only its advertised-vacancy
+notification is listed (VC-D29), and the cycles CSV has no 2026 rows.
 
 | cycle | cut-offs | vacancies |
 |---|---|---|
-| 2026 | NOT PUBLISHED yet (only the Phase-I result of 04-11-2026) | NOT PUBLISHED yet |
+| 2026 (in progress) | NOT PUBLISHED yet (only the Phase-I result of 04-11-2026) | APPROXIMATE (advertised) 30: Advt No. 03/2026 of 03.09.2026; no corrigendum on the vacancies listing |
 | 2025 | FOUND: Phase-I, Phase-II, final (stream × category, PwBD) | APPROXIMATE (advertised) 40 |
 | 2022 | **FOUND (archive), v1 open item 1:** cut-off notice, Wayback 20250602194223 of `www.pfrda.org.in/WriteReadData/Links/cut%20offsfcb3b021-3c01-47ae-b572-f91c3044b15f.pdf` (live: 404) | FINAL 22 (stated in the final result) |
 | 2021 | FOUND | FINAL 14 (stated in the final result) |
@@ -263,7 +276,7 @@ the 2020 notice re-advertised the same 5 posts, so 2019-20 is not counted. 2026 
 - **NOT FOUND (2017 cut-offs):** searched the results listing (`/get-to-know/careers/results?delta=60`), the vacancies listing and Wayback CDX of `www.pfrda.org.in/writereaddata/*`, `www.pfrda.org.in/WriteReadData/Links/*`, `pfrda.org.in/*` and `oldwebsite.pfrda.org.in/WriteReadData/Links/*`. The GD shortlist and final result (scanned) list names without marks.
 - **Streams as printed:** 2025 General, Legal, Finance & Accounts, Information Technology, Official Language (Rajbhasha), Research (Statistics), Actuary, Research (Economics); 2021 "Actuarial"; 2020 General and Legal; finals add "… Stream".
 - **Format changes:** 2017 a single online exam then GD + interview; 2020 Phase I online exam, Phase II GD + interview, category rows OBC / PwBD (D&HH) / combined "Unreserved"; from 2021 Phase I and Phase II are online exams and the interview is Phase III, with Paper 1 / Paper 2 / TWS cut-offs. EWS from 2020. No ESM.
-- **Repo discrepancies (not fixed):** 2026 is `completed` in the repo, but its final result is not out. 2017 is missing (added).
+- **Repo discrepancies (not fixed):** 2026 is `completed` in the repo, but its final result is not out; its repo rows are left as they are. 2017 is missing (added).
 - **Discovery only:** as listed for NABARD.
 
 ## ifsca-grade-a — IFSCA Officer Grade A (Assistant Manager)
@@ -287,11 +300,17 @@ follow the notice year (2021 could also be read as 2022 from its result date).
 
 ---
 
-## Open items for the operator
+## Operator decisions (2026-12-07)
 
-1. **YEAR_MIN = 2020** blocks 39 of 48 cycle rows (all 2016–2019 cycles).
-2. **SEBI IT-only exercises** (Jul-2022, Sep-2017) share cycle_year with the main exercise; packing them
-   under one repo cycle would mix two recruitments. The **2016 PwD-only drive** is counted as the 10th SEBI
-   cycle; confirm it belongs.
-3. **rbidocs** served real PDFs to Python `requests` on 2026-12-07; the VC-D28 "bot-check" note may no longer hold.
-4. **PFRDA 2026** is `completed` in the repo, but its final result is not published.
+1. **SEBI 2024/2025:** the cut-off and final-selection rows are kept; VC-D30's SEBI 2024/2025 example does not apply.
+2. **Pre-2020 cycles:** the 2016–2019 rows are kept. EI-CYC-RANGE-1 will lower the importer floor from 2020 to
+   2015; the importer is not edited here.
+3. **SEBI special drives:** only the main recruitment of each year is a cycle. The IT-only drives (Jul-2022,
+   Sep-2017) and the 2016 PwD-only drive are "special drive — not loaded": 7 source rows removed, none in the
+   cycles CSV. SEBI has 7 cycles.
+4. **rbidocs:** the "bot-check — browser download" note is removed from the 11 `rbidocs.rbi.org.in` rows, all of
+   which returned a real `%PDF` on 2026-12-07. VC-D28 "save as PDF" stays only on the 40 `www.rbi.org.in` HTML score cards.
+5. **PFRDA:** the latest completed cycle is 2025. For 2026 only the advertised-vacancy notification is listed
+   (1 row added, verified 2026-12-07); the cycles CSV gets no 2026 rows.
+
+Net change: sources 232 → 226 rows (−7 SEBI special-drive rows, +1 PFRDA 2026 notification); the cycles CSV is unchanged (48 rows, 23 cycles).
