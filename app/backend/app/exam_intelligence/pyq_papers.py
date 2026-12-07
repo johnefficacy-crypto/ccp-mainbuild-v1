@@ -324,7 +324,7 @@ def difficulty_heatmap(supabase: Any, exam_id: str) -> dict[str, Any]:
     }
 
 
-# ── EI-PERF-1: one-call aggregates (migration 325) ──────────────────────────
+# ── EI-PERF-1: one-call aggregates (migration 326) ──────────────────────────
 # Same sets and rules as the two helpers above, computed in Postgres so the
 # summary makes one call per section instead of paging every verified
 # question and tag. Tests compare old and new on a shared fixture.
