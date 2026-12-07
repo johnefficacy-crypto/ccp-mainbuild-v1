@@ -277,7 +277,19 @@ def test_authored_pack_lints_clean(path):
     assert report["ok"], report["errors"]
     pack = Pack.model_validate(json.loads(path.read_text(encoding="utf-8")))
     assert path.parent.name == pack.exam_slug
-    assert path.stem == f"{pack.cycle.year}-{pack.phases[0].phase_slug}"
+    assert pack.phases[0].phase_slug == _LIVE_PHASE_SLUGS.get(f"{path.parent.name}/{path.name}", path.stem.split("-", 1)[1])
+    assert path.stem.startswith(f"{pack.cycle.year}-")
+
+
+#: Packs whose live phase slug differs from the file name (operator-confirmed live values).
+_LIVE_PHASE_SLUGS = {
+    "pfrda-grade-a/2026-phase-i.json": "pfrda-grade-a-phase-1-2025",
+    "pfrda-grade-a/2026-phase-ii.json": "pfrda-grade-a-phase-2-2025",
+    "ifsca-grade-a/2025-phase-i.json": "ifsca-grade-a-phase-1-2025",
+    "ifsca-grade-a/2025-phase-ii.json": "ifsca-grade-a-phase-2-2025",
+    "national-nabard-grade-a/2025-phase-i.json": "phase-1",
+    "national-nabard-grade-a/2025-phase-ii.json": "phase-2",
+}
 
 
 def _authored(name: str) -> dict:
@@ -287,7 +299,7 @@ def _authored(name: str) -> dict:
 def test_upsc_mains_lists_exactly_one_gs_i_section():
     pack = _authored("upsc-cse/2026-mains.json")
     labels = [s["section_label"] for s in pack["phases"][0]["sections"]]
-    assert sum(1 for label in labels if label.endswith("General Studies-I")) == 1
+    assert labels.count("General Studies I") == 1
     assert len(labels) == len(set(labels))
 
 
@@ -295,11 +307,11 @@ def test_upsc_mains_papers_map_to_their_own_subjects():
     pack = _authored("upsc-cse/2026-mains.json")
     subjects = {s["section_label"]: [ref.get("subject_id") for ref in s["subjects"]]
                 for s in pack["phases"][0]["sections"]}
-    assert subjects["Paper-I: Essay"] == ["cb2e0c7a-3bd9-498f-b7bd-2ac8f83b4f2a"]
-    assert subjects["Paper-II: General Studies-I"] == ["eb068a46-a983-43d6-8ca7-73f640007681"]
-    assert subjects["Paper-III: General Studies-II"] == ["da0d2e05-d3d2-4af6-bb09-4d0b7b46b3ce"]
-    assert subjects["Paper-IV: General Studies-III"] == ["7375df42-408e-4d2a-b7db-6de493fa106a"]
-    assert subjects["Paper-V: General Studies-IV"] == ["dad98c7b-e20d-4ebf-aa27-2969286675ea"]
+    assert subjects["Essay"] == ["cb2e0c7a-3bd9-498f-b7bd-2ac8f83b4f2a"]
+    assert subjects["General Studies I"] == ["eb068a46-a983-43d6-8ca7-73f640007681"]
+    assert subjects["General Studies II"] == ["da0d2e05-d3d2-4af6-bb09-4d0b7b46b3ce"]
+    assert subjects["General Studies III"] == ["7375df42-408e-4d2a-b7db-6de493fa106a"]
+    assert subjects["General Studies IV (Ethics)"] == ["dad98c7b-e20d-4ebf-aa27-2969286675ea"]
     text = json.dumps(pack)
     assert "09db7afb" not in text and "subject_slug" not in text
 

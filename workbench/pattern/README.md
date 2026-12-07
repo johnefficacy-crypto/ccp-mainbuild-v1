@@ -94,7 +94,25 @@ already per question.
 | IFSCA 2025 | phase-ii | Paper 1 English descriptive -/100/60; Paper 2 (General) 50/100/60 | -; -0.5000 |
 | NABARD 2025 | phase-i | 8 tests, 200 q / 200 marks / 120 min composite | -0.2500 |
 | NABARD 2025 | phase-ii | Paper I English descriptive 3/100/90; Paper II objective 30/50/30 (marks vary); Paper II descriptive -/50/90 | -; NULL (source 1/4 kept); - |
-| UPSC CSE 2026 | mains | Paper-B English 300; Essay 250; GS-I…GS-IV 250 each, each paper its own subject | - (descriptive) |
+| UPSC CSE 2026 | mains | Paper-B English 300; Essay 250; GS I…GS IV 250 each, each paper its own subject; 12 optional papers (PSIR, Public Administration, Sociology, Anthropology, History, Geography; Paper-1 and Paper-2) 250 each | - (descriptive) |
+
+Live status:
+
+- SSC CGL 2026 `2026-tier-i.json`: loaded live 2026-12-07 (import `42de50a9…`, reviewed).
+- SSC CGL 2026 `2026-tier-ii.json`: **BLOCKED-PHASE**: the 2026 cycle has no tier-ii phase; load after the phase exists.
+
+Phase slugs are the live values (operator-confirmed 2026-12-07), so for PFRDA,
+IFSCA and NABARD they differ from the file name: PFRDA
+`pfrda-grade-a-phase-1-2025` / `pfrda-grade-a-phase-2-2025`, IFSCA
+`ifsca-grade-a-phase-1-2025` / `ifsca-grade-a-phase-2-2025`, NABARD `phase-1` /
+`phase-2`.
+
+UPSC mains section labels are the live labels byte for byte (`Essay`,
+`General Studies I` … `General Studies IV (Ethics)`, `Optional: <subject>
+Paper-<n>`), so each matches its live section on (phase, primary subject,
+label) and updates in place; `Paper-B: English` is a new insert. The optional
+papers carry marks only: the notification states duration only as "three
+hours" in words, which the linter cannot check, so `duration_mins` is null.
 
 SSC Tier-II Paper-II (Statistics) is left out of the pack by operator decision:
 no Statistics subject exists. The phase therefore carries no `total_questions`
@@ -112,19 +130,19 @@ or `total_marks`.
 
 These are values the notification fixes but whose mapping or scope it does not.
 
-- **Phase slugs.** Confirmed in earlier packs: UPSC `prelims`, `mains`, `personality-test`; SSC `tier-iii`. Assumed: SSC `tier-i` and `tier-ii`; PFRDA, IFSCA and NABARD `phase-i` and `phase-ii`. Stage refuses an unknown slug.
+- **Phase slugs.** Confirmed: UPSC `prelims`, `mains`, `personality-test`; SSC `tier-i`, `tier-iii`; PFRDA, IFSCA and NABARD live slugs above (2026-12-07). SSC `tier-ii` has no live phase yet (BLOCKED-PHASE). Stage refuses an unknown slug.
 - **Subject ids:**
   - UPSC mains has one subject per paper:
     - Essay `cb2e0c7a…`
-    - GS-I `eb068a46…`
-    - GS-II `da0d2e05…`
-    - GS-III `7375df42…`
-    - GS-IV `dad98c7b…`
+    - General Studies I `eb068a46…`
+    - General Studies II `da0d2e05…`
+    - General Studies III `7375df42…`
+    - General Studies IV (Ethics) `dad98c7b…`
+    - Optional papers: one subject per paper (PSIR, Public Administration, Sociology, Anthropology, History, Geography; Paper-1 and Paper-2 each).
     - The old shared General Studies subject `09db7afb…` is not used.
-  - `cf18392b…` (general-knowledge) is General Awareness in SSC (confirmed for Tier-I), NABARD and PFRDA.
-  - `0f2ac69b…` (Computer Knowledge, migration 275) is the SSC CKT (inferred).
+  - Confirmed (2026-12-07): `cf18392b…` General Knowledge (General Awareness in SSC, NABARD and PFRDA); `0f2ac69b…` Computer Knowledge (the SSC CKT); `05ab8348…` Financial Awareness.
 - **Stream-specific papers.** Paper 2 of PFRDA and IFSCA is modelled as the General Stream only. The specialist streams and the NABARD Specialist mains differ and are not in these packs.
 - **Topics without a subject.** PFRDA Paper 2 lists AI, Media and Marketing topics that have no subject; they are not mapped.
 - **Mixed-mark papers.** NABARD Phase II Paper II objective mixes 1-mark and 2-mark questions. It carries `marks_per_question_varies: true`, so its stored penalty is NULL with the ¼ source kept. MOCK-FIX-1 must read the per-question marks to apply ¼ of each.
 - **Live labels before the first commit.** If a live section the pack does not list is referenced (coverage, PYQs, mock bank), `status` shows it under `blocking`. Add `replaces_section_label: "<live label>"` to the pack section that supersedes it.
-- **Excluded from the packs.** UPSC Paper-A (Indian language: no subject) and the Optional papers (elective sections, never touched). SSC Section-IV DEST (a skill test, not questions).
+- **Excluded from the packs.** UPSC Paper-A (Indian language: no subject). SSC Section-IV DEST (a skill test, not questions).

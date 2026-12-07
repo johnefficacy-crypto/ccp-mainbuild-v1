@@ -13,7 +13,7 @@
   },
   "phases": [
     {
-      "phase_slug": "phase-i",
+      "phase_slug": "phase-1",
       "answer_mode": "objective",
       "total_questions": 200,
       "total_marks": 200,
