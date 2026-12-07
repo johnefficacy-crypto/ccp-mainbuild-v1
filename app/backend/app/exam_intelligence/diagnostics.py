@@ -35,6 +35,7 @@ import logging
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
+from app.db.utils import execute_or_raise
 from app.exam_intelligence.authored_scope import apply_authored_filters, authored_rows_for_exam
 
 logger = logging.getLogger("career_copilot.exam_intelligence.diagnostics")
@@ -180,9 +181,16 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
     The base pool reads ``.eq("exam_id", exam_id)``; authored rows keep
     ``exam_id`` NULL and are scoped by their primary topic's
     ``metadata.exams`` instead (``authored_scope``). Shared by this depth count
-    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness.
-    Same status / type / fixture filters as the base read; ``[]`` for an exam
-    with no topic-exam key and no body-agnostic section, and on any read failure.
+    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness
+    (and the pattern-pack check, which reads that pool). Same status / type /
+    fixture filters as the base read; ``[]`` for an exam with no topic-exam key
+    and no body-agnostic section (no rows — no read is issued).
+
+    Strict (PATTERN-DATA-1-FIX2): a failed read anywhere in the authored path
+    (scope, mapping, pool, topics) RAISES ``DatabaseError``. A silently empty
+    authored pool would read as "this exam has no authored questions".
+    Body-agnostic eligibility counts every subject a section draws from
+    (``exam_phase_section_subjects``, primary and secondary).
 
     Tier-strict (REG-CORPUS-04): a generated mock serves only authored rows of
     the exam's own tier (``authored_scope.EXAM_TIERS``) plus untiered rows, so an
@@ -209,6 +217,7 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
             )
         ),
         same_tier_only=True,
+        strict=True,
     )
 
 
@@ -237,6 +246,39 @@ def _fetch_all(make_query, *, page_size: int = 1000) -> list[dict]:
             break
         start += page_size
     return rows
+
+
+def section_subject_ids(sb, sections: list[dict]) -> dict:
+    """``{section_id: [subject_id, ...]}`` — the subjects each section draws
+    from (PATTERN-DATA-1 ``exam_phase_section_subjects``), primary first.
+
+    One paged read for the given sections (callers pass one phase's sections).
+    A section with no mapping rows falls back to ``[section.subject_id]``, so an
+    unmapped section reads exactly as before the mapping existed. A failed read
+    RAISES (``DatabaseError``): a silently empty mapping would narrow every
+    mixed section to its primary subject.
+    """
+    section_ids = sorted({str(s["section_id"]) for s in sections if s.get("section_id")})
+    rows: list[dict] = []
+    for chunk in _chunked(section_ids):
+        rows.extend(execute_or_raise(
+            "exam_phase_section_subjects.select",
+            lambda chunk=chunk: _fetch_all(
+                lambda: sb.table("exam_phase_section_subjects")
+                .select("section_id, subject_id, is_primary")
+                .in_("section_id", chunk)
+            ),
+        ))
+    mapped: dict = defaultdict(list)
+    for r in sorted(rows, key=lambda r: (not r.get("is_primary"), str(r.get("subject_id")))):
+        mapped[str(r.get("section_id"))].append(r.get("subject_id"))
+    out: dict = {}
+    for s in sections:
+        sid = s.get("section_id")
+        if sid is None:
+            continue
+        out[sid] = mapped.get(str(sid)) or [s.get("subject_id")]
+    return out
 
 
 def _chunked(items: list, size: int = 500) -> list[list]:
@@ -727,6 +769,7 @@ def readiness_verdict(
     *,
     min_per_section: int,
     min_locked_coverage: int,
+    section_subjects: dict | None = None,
 ) -> dict:
     """Pure verdict over the structure/depth/coverage signals.
 
@@ -745,8 +788,10 @@ def readiness_verdict(
         current-affairs path, not here.
       - ready: none of the above
 
-    Pool depth is attributed to a section by its subject_id (the only link
-    between exam_phase_sections and mock_question_bank), using the BASE pool —
+    Pool depth is attributed to a section by its subjects — the
+    ``section_subjects`` mapping (``section_subject_ids``: a section drawing
+    from several subjects sums their depth) or, for a section the mapping does
+    not name, its own subject_id — using the BASE pool —
     current-affairs items are excluded from the durable readiness check. The
     emitted ``pool_scope: "subject"`` records that the base pool is subject-
     level, NOT section-selector level (the bank has no phase/section column).
@@ -809,7 +854,8 @@ def readiness_verdict(
     for s in sections:
         section_id = s.get("section_id")
         subject_id = s.get("subject_id")
-        base_pool = pool_by_subject.get(subject_id, 0)
+        mapped_subjects = (section_subjects or {}).get(section_id) or [subject_id]
+        base_pool = sum(pool_by_subject.get(sid, 0) for sid in mapped_subjects)
         locked = (coverage_by_section.get(section_id) or {}).get(
             _COVERAGE_LOCKED_STATUS, 0
         ) + phase_level_locked
@@ -960,6 +1006,9 @@ def assemble_mock_readiness_report(
                 block["locked_coverage"],
                 min_per_section=min_per_section,
                 min_locked_coverage=min_locked_coverage,
+                section_subjects=section_subject_ids(
+                    sb, block["section_structure"].get("sections") or []
+                ),
             )
         report["phases"].append(block)
 

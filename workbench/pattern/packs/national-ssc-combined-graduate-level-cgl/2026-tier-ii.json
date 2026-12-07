@@ -1,0 +1,213 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "54a01dda220cb8836f19983908e1f3fd14ddba8286781765a02765728a89e070",
+    "document_kind": "notification",
+    "title": "SSC Combined Graduate Level Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-combined-graduate-level-cgl/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-combined-graduate-level-cgl/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "tier-ii",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "Paper-I Section-I: Mathematical Abilities and Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 60,
+          "marks": 180,
+          "duration_mins": 60,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-I Section-II: English Language and General Awareness",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 70,
+          "marks": 210,
+          "duration_mins": 60,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            },
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-I Section-III: Computer Knowledge Test",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 60,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "subjects": [
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper-III: General Studies (Finance and Economics)",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 200,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "eb273a33-ea0e-4ca7-ac8f-32afe2be5d48"
+            },
+            {
+              "subject_id": "ede9de7a-f24e-4b3b-bba2-fdd8d10f3fff"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 60,
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "Reasoning and General Intelligence. 30 30 Total = 60 60*3 = 180"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 180,
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "Reasoning and General Intelligence. 30 30 Total = 60 60*3 = 180"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 28,
+      "page_end": 28,
+      "quote": "The candidates will get one hour to complete this section."
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1",
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section -I, Section -II and Section-III of Paper -I"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 70,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "B: General Awareness 45 25 Total = 70 70*3 = 210"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 210,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "B: General Awareness 45 25 Total = 70 70*3 = 210"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 60,
+      "page_start": 28,
+      "page_end": 28,
+      "quote": "Section -II will also be for one hour"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1",
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section -I, Section -II and Section-III of Paper -I"
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 20,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "Section-III: Computer Knowledge Test 20 20*3 = 60"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 60,
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "Section-III: Computer Knowledge Test 20 20*3 = 60"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 15,
+      "page_start": 28,
+      "page_end": 28,
+      "quote": "Computer Knowledge Test will commence immediately after completion of Section -II and will be for duration of 15 minutes."
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1",
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section -I, Section -II and Section-III of Paper -I"
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 100,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 200,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 120,
+      "page_start": 27,
+      "page_end": 27,
+      "quote": "General Studies (Finance and Economics) 100 100*2 = 200 2 hours"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "of 0.50 marks for each wrong answer in Paper-II and Paper-III."
+    }
+  ]
+}

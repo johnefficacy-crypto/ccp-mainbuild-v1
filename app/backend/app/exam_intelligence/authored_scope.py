@@ -27,8 +27,10 @@ English / static GK trees: their topics carry no ``metadata.exams`` key by
 design (migration 305) because every banking, SSC and regulator exam sits the
 same syllabus. Which of them an exam examines comes from two sources:
 
-* its own ``exam_phase_sections`` — used everywhere (topic practice, readiness,
-  generated mocks, diagnostics);
+* its own ``exam_phase_sections`` — every subject a section draws from, the
+  primary AND any secondary subject of ``exam_phase_section_subjects``
+  (PATTERN-DATA-1-FIX2; an unmapped section counts its own ``subject_id``) —
+  used everywhere (topic practice, readiness, generated mocks, diagnostics);
 * :data:`EXAM_AGNOSTIC_SUBJECTS` (REG-CORPUS-05) — an explicit per-exam list,
   UNIONed in for TOPIC PRACTICE ONLY (``include_configured_subjects``). Most
   live exams have no sections for the shared subjects yet (operator check
@@ -45,12 +47,27 @@ A row with no tier, or an exam with no tier, is never tier-filtered.
 
 No new table and no junction: ``topics.metadata.exams`` is already the
 catalogue's exam tag (``workbench/catalogs/topic_catalog_regulatory.json``).
+
+Read failures (PATTERN-DATA-1-FIX2). Every read here takes ``strict``:
+
+* ``strict=True`` — the generated-mock pool (selection, readiness, the
+  pattern-pack check, all through ``diagnostics.authored_pool_rows``): a failed
+  read RAISES ``DatabaseError``. A silently empty scope is a silently empty
+  pool, which reads as "this exam has no authored questions".
+* ``strict=False`` (default) — topic practice: a failed read is logged and
+  fails closed (no authored rows from that read), so PYQ practice and the
+  keyed path keep working while one read is down.
+
+Either way an exam with no topic-exam key and no body-agnostic section gets
+``[]`` with no pool read: that is "no rows", not a failure.
 """
 from __future__ import annotations
 
 import logging
 from dataclasses import dataclass
 from typing import Any, Callable, Iterable
+
+from app.db.utils import execute_or_raise
 
 logger = logging.getLogger("career_copilot.exam_intelligence.authored_scope")
 
@@ -177,14 +194,27 @@ def exam_tier_for_slug(slug: str | None) -> str | None:
     return EXAM_TIERS.get(_norm_slug(slug))
 
 
-def _exam_slug(sb: Any, exam_id: str | None) -> str | None:
+def _scope_read(operation: str, call: Callable[[], Any], *, strict: bool, default: Any, context: Any) -> Any:
+    """Run one scope read. ``strict``: a failure raises ``DatabaseError``
+    (``execute_or_raise``). Otherwise it is logged and yields ``default``
+    (fail closed). See the module docstring."""
+    if strict:
+        return execute_or_raise(f"authored_scope.{operation}", call)
+    try:
+        return call()
+    except Exception:  # noqa: BLE001 — authored inclusion is additive; never break the PYQ pool
+        logger.warning("authored_scope: %s read failed (%s)", operation, context, exc_info=True)
+        return default
+
+
+def _exam_slug(sb: Any, exam_id: str | None, *, strict: bool = False) -> str | None:
     if not exam_id:
         return None
-    try:
-        rows = sb.table("exams").select("id,slug").eq("id", exam_id).limit(1).execute().data or []
-    except Exception:  # noqa: BLE001 — authored inclusion is additive; never break the PYQ pool
-        logger.warning("authored_scope: exam slug read failed exam=%s", exam_id, exc_info=True)
-        return None
+    rows = _scope_read(
+        "exam slug",
+        lambda: sb.table("exams").select("id,slug").eq("id", exam_id).limit(1).execute().data or [],
+        strict=strict, default=[], context=f"exam={exam_id}",
+    )
     return rows[0].get("slug") if rows else None
 
 
@@ -235,61 +265,70 @@ def _chunked_in(sb: Any, table: str, cols: str, col: str, ids: list[str]) -> lis
     return out
 
 
-def configured_subject_ids(sb: Any, slug: str | None) -> frozenset[str]:
-    """Subject ids for :func:`configured_agnostic_subjects`. Fail closed: a
-    failed read grants nothing."""
+def configured_subject_ids(sb: Any, slug: str | None, *, strict: bool = False) -> frozenset[str]:
+    """Subject ids for :func:`configured_agnostic_subjects`. A failed read
+    grants nothing, or raises when ``strict``."""
     slugs = sorted(configured_agnostic_subjects(slug))
     if not slugs:
         return frozenset()
-    try:
-        rows = sb.table("subjects").select("id,slug").in_("slug", slugs).execute().data or []
-    except Exception:  # noqa: BLE001
-        logger.warning("authored_scope: configured subjects read failed exam=%s", slug, exc_info=True)
-        return frozenset()
+    rows = _scope_read(
+        "configured subjects",
+        lambda: sb.table("subjects").select("id,slug").in_("slug", slugs).execute().data or [],
+        strict=strict, default=[], context=f"exam={slug}",
+    )
     return frozenset(str(r["id"]) for r in rows if r.get("id") and _norm_slug(r.get("slug")) in slugs)
 
 
-def agnostic_subject_ids_for_exam(sb: Any, exam_id: str | None) -> frozenset[str]:
-    """Body-agnostic subjects the exam's phase sections examine.
+def agnostic_subject_ids_for_exam(sb: Any, exam_id: str | None, *, strict: bool = False) -> frozenset[str]:
+    """Body-agnostic subjects the exam's phase sections examine: every subject
+    a section draws from — primary and secondary, ``section_subject_ids`` (one
+    mapping read for all the exam's sections) — not only its ``subject_id``.
 
-    Fail closed: any failed read yields the empty set (no body-agnostic rows);
-    the keyed path is unaffected."""
+    A failed read (exam phases, sections, the mapping, subjects) yields the
+    empty set (no body-agnostic rows; the keyed path is unaffected), or raises
+    when ``strict``."""
     if not exam_id:
         return frozenset()
-    try:
+
+    def read() -> frozenset[str]:
+        # Lazy: diagnostics imports this module.
+        from app.exam_intelligence.diagnostics import section_subject_ids
+
         phases = sb.table("exam_phases").select("id").eq("exam_id", exam_id).execute().data or []
         phase_ids = sorted({str(p["id"]) for p in phases if p.get("id")})
         if not phase_ids:
             return frozenset()
-        sections = _chunked_in(sb, "exam_phase_sections", "exam_phase_id,subject_id", "exam_phase_id", phase_ids)
-        subject_ids = sorted({str(s["subject_id"]) for s in sections if s.get("subject_id")})
+        sections = _chunked_in(sb, "exam_phase_sections", "id,exam_phase_id,subject_id", "exam_phase_id", phase_ids)
+        mapped = section_subject_ids(
+            sb, [{"section_id": s["id"], "subject_id": s.get("subject_id")} for s in sections if s.get("id")]
+        )
+        subject_ids = sorted({str(x) for ids in mapped.values() for x in ids if x})
         if not subject_ids:
             return frozenset()
         subjects = _chunked_in(sb, "subjects", "id,slug", "id", subject_ids)
-    except Exception:  # noqa: BLE001
-        logger.warning("authored_scope: section subjects read failed exam=%s", exam_id, exc_info=True)
-        return frozenset()
-    return frozenset(
-        str(s["id"]) for s in subjects
-        if s.get("id") and _norm_slug(s.get("slug")) in BODY_AGNOSTIC_SUBJECTS
-    )
+        return frozenset(
+            str(s["id"]) for s in subjects
+            if s.get("id") and _norm_slug(s.get("slug")) in BODY_AGNOSTIC_SUBJECTS
+        )
+
+    return _scope_read("section subjects", read, strict=strict, default=frozenset(), context=f"exam={exam_id}")
 
 
 def resolve_exam_scope(
-    sb: Any, exam_id: str | None, *, include_configured_subjects: bool = False
+    sb: Any, exam_id: str | None, *, include_configured_subjects: bool = False, strict: bool = False
 ) -> ExamAuthoredScope:
-    """Key, body-agnostic subjects and tier for ``exam_id``. Empty on no exam
-    or a failed slug read.
+    """Key, body-agnostic subjects and tier for ``exam_id``. Empty on no exam,
+    or on a failed slug read unless ``strict`` (which raises).
 
     Body-agnostic subjects are the exam's phase-section subjects, UNIONed with
     :data:`EXAM_AGNOSTIC_SUBJECTS` when ``include_configured_subjects`` (topic
     practice only)."""
-    slug = _exam_slug(sb, exam_id)
+    slug = _exam_slug(sb, exam_id, strict=strict)
     if not slug:
         return ExamAuthoredScope(None, frozenset(), None)
-    agnostic = agnostic_subject_ids_for_exam(sb, exam_id)
+    agnostic = agnostic_subject_ids_for_exam(sb, exam_id, strict=strict)
     if include_configured_subjects:
-        agnostic = agnostic | configured_subject_ids(sb, slug)
+        agnostic = agnostic | configured_subject_ids(sb, slug, strict=strict)
     tier = exam_tier_for_slug(slug)
     if agnostic and tier is None and _norm_slug(slug) not in _WARNED_UNTIERED:
         _WARNED_UNTIERED.add(_norm_slug(slug))
@@ -317,22 +356,24 @@ def eligible_topic_ids(
     sb: Any,
     key: "str | ExamAuthoredScope | None",
     topic_ids: Iterable[str],
+    *,
+    strict: bool = False,
 ) -> set[str]:
     """The subset of ``topic_ids`` eligible under ``key`` (a bare topic-exam
     key, keyed rule only) or a full :class:`ExamAuthoredScope`.
 
-    Fail closed: a failed topics read yields no eligible topics (and so no
-    authored rows), never an unfiltered set.
+    A failed topics read yields no eligible topics (and so no authored rows),
+    never an unfiltered set — or raises when ``strict``.
     """
     scope = key if isinstance(key, ExamAuthoredScope) else ExamAuthoredScope(key, frozenset(), None)
     ids = sorted({str(t) for t in topic_ids if t})
     if scope.empty or not ids:
         return set()
-    try:
-        rows = _chunked_in(sb, "topics", "id,metadata,subject_id", "id", ids)
-    except Exception:  # noqa: BLE001
-        logger.warning("authored_scope: topics read failed", exc_info=True)
-        return set()
+    rows = _scope_read(
+        "topics",
+        lambda: _chunked_in(sb, "topics", "id,metadata,subject_id", "id", ids),
+        strict=strict, default=[], context=f"{len(ids)} topics",
+    )
     return {str(r["id"]) for r in rows if r.get("id") and topic_is_eligible(r, scope)}
 
 
@@ -364,6 +405,7 @@ def authored_rows_for_exam(
     *,
     same_tier_only: bool = False,
     include_configured_subjects: bool = False,
+    strict: bool = False,
 ) -> list[dict]:
     """Authored rows eligible for ``exam_id``, from a caller-built read.
 
@@ -380,15 +422,19 @@ def authored_rows_for_exam(
     ``include_configured_subjects`` adds :data:`EXAM_AGNOSTIC_SUBJECTS` to the
     exam's section subjects — topic practice passes True; generated mocks and
     diagnostics do not.
+
+    ``strict`` (the generated-mock pool): any failed read — the scope reads,
+    ``fetch()``, the topics read — raises ``DatabaseError`` instead of
+    returning ``[]``. Otherwise (topic practice) each fails closed.
     """
-    scope = resolve_exam_scope(sb, exam_id, include_configured_subjects=include_configured_subjects)
+    scope = resolve_exam_scope(
+        sb, exam_id, include_configured_subjects=include_configured_subjects, strict=strict
+    )
     if scope.empty:
         return []
-    try:
-        rows = fetch() or []
-    except Exception:  # noqa: BLE001 — fail closed to "no authored rows"
-        logger.warning("authored_scope: authored pool read failed exam=%s", exam_id, exc_info=True)
-        return []
+    rows = _scope_read(
+        "authored pool", lambda: fetch() or [], strict=strict, default=[], context=f"exam={exam_id}"
+    )
     rows = [
         r for r in rows
         if r.get("source_kind") == AUTHORED_SOURCE_KIND
@@ -399,5 +445,5 @@ def authored_rows_for_exam(
         rows = [r for r in rows if row_exam_tier(r) in (None, scope.tier)]
     if not rows:
         return []
-    allowed = eligible_topic_ids(sb, scope, (row_topic_id(r) for r in rows))
+    allowed = eligible_topic_ids(sb, scope, (row_topic_id(r) for r in rows), strict=strict)
     return [r for r in rows if row_topic_id(r) in allowed]

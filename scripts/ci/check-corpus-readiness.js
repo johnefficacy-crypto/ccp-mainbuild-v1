@@ -52,7 +52,9 @@ const OPT_OUT = /^corpus-readiness: not regenerated (.+)$/m;
 function readFirst(...candidates) {
   for (const c of candidates) {
     if (c === undefined || c === null) continue;
-    if (typeof c === 'object' && c.file) {
+    // A file candidate whose path is unset (e.g. PR_BODY_FILE in CI) is
+    // skipped, never returned: returning it made the body "[object Object]".
+    if (typeof c === 'object') {
       if (c.file && fs.existsSync(c.file)) return fs.readFileSync(c.file, 'utf8');
       continue;
     }
@@ -131,6 +133,6 @@ function main() {
   return 1;
 }
 
-module.exports = { check, triggersFor, TRIGGERS, OPT_OUT, DOC };
+module.exports = { check, readFirst, triggersFor, TRIGGERS, OPT_OUT, DOC };
 
 if (require.main === module) process.exit(main());
