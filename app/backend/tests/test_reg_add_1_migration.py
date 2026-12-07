@@ -115,7 +115,12 @@ def test_phase_templates_are_exam_level_and_only_on_new_exams():
     phase_insert = BODY.split("insert into public.exam_phases", 1)[1].split(";", 1)[0]
     assert "select e.id, null," in phase_insert
     assert "where e.metadata->>'created_by' = 'reg-add-1'" in phase_insert
-    assert "on conflict (exam_id, phase_slug) where exam_cycle_id is null do nothing" in phase_insert
+    # 242 replaced 030's template index with a stream-aware one, so no
+    # ON CONFLICT target: idempotency comes from a NOT EXISTS guard.
+    assert "on conflict" not in phase_insert
+    assert ("and not exists (select 1 from public.exam_phases x where x.exam_id = e.id "
+            "and x.exam_cycle_id is null and x.stream_id is null "
+            "and x.phase_slug = s.phase_slug)") in phase_insert
     for slug, names in TEMPLATES.items():
         found = re.findall(rf"\('{re.escape(slug)}',\s*'([^']+)',\s*'([a-z0-9-]+)',\s*(\d+)", MIGRATION)
         assert [n for n, _, _ in found] == names, slug

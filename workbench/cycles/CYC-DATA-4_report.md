@@ -159,7 +159,7 @@ These checks were computed by the script that wrote the CSVs, plus `app/backend/
 - **V4 cycle-level consistency:** cycle-level columns are identical within each cycle. **pass**
 - **Importer parser:** `cycle_bulk_import.parse_csv` + `_parse_row` (year bound 2027 as of 2026-12-07) report 0 row errors for both files.
 - **Phase names:** every new-exam `phase_name` is one of migration 329's templates. NDA/CDS rows use `Written Exam` (production name, CYC-DATA-2). **pass**
-- **Migration 329 local run:** applied to a scratch PostgreSQL 16 with the relevant tables (exams, exam_phases with its partial unique indexes, organizations, admin_audit_logs).
+- **Migration 329 local run:** applied to a scratch PostgreSQL 16 with the relevant tables (exams; exam_phases with 242's stream-aware `NULLS NOT DISTINCT` unique indexes; organizations; admin_audit_logs). Template inserts are guarded by `NOT EXISTS`, not `ON CONFLICT`, because 242 dropped 030's template index.
   - Inserts 3 exams, 7 templates, 2 orgs and 12 audit rows.
   - A second apply inserts nothing.
   - With a pre-existing slug and a same-name exam seeded, it skips both with a WARNING and leaves them unchanged.

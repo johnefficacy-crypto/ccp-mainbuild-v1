@@ -166,7 +166,11 @@ ins AS (
   FROM spec s
   JOIN public.exams e ON e.slug = s.exam_slug
   WHERE e.metadata->>'created_by' = 'REG-ADD-1'
-  ON CONFLICT (exam_id, phase_slug) WHERE exam_cycle_id IS NULL DO NOTHING
+    -- Guarded by NOT EXISTS rather than ON CONFLICT: 242 replaced 030's
+    -- template index with the stream-aware exam_phases_exam_stream_slug_no_cycle_uidx.
+    AND NOT EXISTS (SELECT 1 FROM public.exam_phases x
+                    WHERE x.exam_id = e.id AND x.exam_cycle_id IS NULL
+                      AND x.stream_id IS NULL AND x.phase_slug = s.phase_slug)
   RETURNING id
 )
 INSERT INTO _reg_add_1_new_phases SELECT id FROM ins;
