@@ -33,6 +33,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable, Iterable
 
+from app.core.errors import DatabaseError
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.pyq_readiness import aggregate_pyq_evidence_batch
 
@@ -157,15 +158,60 @@ def _batch_paged(sb, table: str, key: str, ids: list[str], columns: str) -> list
 
 # ── Aggregation (reads scale with tables × id-chunks × pages, never per-exam) ─
 
+_SLOT_KEYS = (
+    "phase_count",
+    "locked_coverage_count",
+    "total_pyq_count",
+    "verified_pyq_count",
+    "pending_review_count",
+    "stale_review_count",
+)
+
+
 def aggregate(sb, exams: list[dict[str, Any]], *, include_details: bool = False) -> dict[str, dict[str, Any]]:
     """Aggregate per-exam signals for the candidate ``exams``. Returns
     ``{exam_id: aggregate_dict}``.
 
-    ``include_details=False`` (default) is the list/summary path — output
-    unchanged. ``include_details=True`` additionally records, per exam, a
-    ``pending_by_area`` map with each pending area's ``pending_count``,
-    ``stale_count``, and TYPED ``evidence_refs`` ({kind,row_id}) — so a
-    ``needs_action`` verdict can always be explained by a matching area."""
+    ``include_details=False`` (default) is the list/summary path: ONE call to
+    ``exam_intel_console_aggregate`` (migration 331) computes the six counts in
+    SQL. ``include_details=True`` keeps the paged Python reads and additionally
+    records, per exam, a ``pending_by_area`` map with each pending area's
+    ``pending_count``, ``stale_count``, and TYPED ``evidence_refs``
+    ({kind,row_id}) — so a ``needs_action`` verdict can always be explained by
+    a matching area."""
+    if include_details:
+        return _aggregate_in_python(sb, exams, include_details=True)
+    return _aggregate_rpc(sb, exams)
+
+
+def _aggregate_rpc(sb, exams: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """The list/summary aggregate from one SQL call. Same slot shape as
+    ``_aggregate_in_python(include_details=False)``. Fails closed: a failed
+    call, or a result missing any requested exam (e.g. a row cap), raises
+    ``DatabaseError`` — never zero-filled truth."""
+    exam_ids = [e["id"] for e in exams if e.get("id")]
+    if not exam_ids:
+        return {}
+    wanted = sorted(set(exam_ids))
+    rows = execute_or_raise(
+        "console.aggregate",
+        lambda: sb.rpc("exam_intel_console_aggregate", {"p_exam_ids": wanted}).execute().data,
+    ) or []
+    agg: dict[str, dict[str, Any]] = {}
+    for r in rows:
+        agg[str(r["exam_id"])] = {k: int(r.get(k) or 0) for k in _SLOT_KEYS}
+    if set(agg) != set(wanted):
+        raise DatabaseError(
+            f"console.aggregate returned {len(agg)} of {len(wanted)} exams"
+        )
+    return {eid: agg[eid] for eid in exam_ids}
+
+
+def _aggregate_in_python(sb, exams: list[dict[str, Any]], *,
+                         include_details: bool) -> dict[str, dict[str, Any]]:
+    """Paged Python aggregation (the pre-EI-PERF-2 implementation). Serves the
+    ``include_details=True`` path; with ``include_details=False`` it is the
+    reference the SQL function is parity-tested against."""
     exam_ids = [e["id"] for e in exams if e.get("id")]
     stale_cutoff = (_now() - timedelta(days=STALE_REVIEW_DAYS)).isoformat()
 
