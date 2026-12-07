@@ -1,0 +1,708 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-multi-tasking-staff-mts-havaldar",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "SSC MTS 2025",
+    "expected_notification_date": "2025-06-26"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-multi-tasking-staff-mts-havaldar/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-multi-tasking-staff-mts-havaldar/2025.txt",
+    "title": "SSC Notice: Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination, 2025 (F.No. E/15/2025-C-2, 26.06.2025)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "mts-18-25",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Multi-Tasking (Non-Technical) Staff, age group 18-25",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "mts-18-27",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Multi-Tasking (Non-Technical) Staff, age group 18-27 (a few posts in some departments)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "havaldar",
+      "availability": "offered",
+      "vacancy_count": 1075,
+      "create_if_missing": {
+        "name": "Havaldar in CBIC and CBN",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "5.1 A candidate must be either: (a) a citizen of India, or (b) a subject of Nepal, or (c) a subject of Bhutan, or",
+      "clause_ref": "Para 5.1-5.3",
+      "explainer": "Indian citizens, subjects of Nepal or Bhutan, and people of Indian origin who migrated from the listed countries to settle in India may apply. Nepal and Bhutan subjects and migrants need a Government of India certificate of eligibility before the offer of appointment; check this yourself.",
+      "worked_example": "Pema, General, a subject of Bhutan, may sit the examination; a Tibetan refugee may not apply."
+    },
+    {
+      "key": "dob_window_mts-18-25",
+      "layer": "cycle",
+      "stream_key": "mts-18-25",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "2000-08-02",
+        "born_on_or_before": "2007-08-01",
+        "age_as_on": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "6.1.1 18-25 years (i.e. candidates born not before 02.08.2000 and not later than 01.08.2007) for MTS.",
+      "clause_ref": "Para 6.1, 6.1.1",
+      "explainer": "For most MTS posts you must be 18 to 25 on 1 August 2025: born from 2 August 2000 to 1 August 2007, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 2000, is eligible; born 1 August 2000 he is not."
+    },
+    {
+      "key": "dob_window_mts-18-27",
+      "layer": "cycle",
+      "stream_key": "mts-18-27",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1998-08-02",
+        "born_on_or_before": "2007-08-01",
+        "age_as_on": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "6.1.2 18-27 years (i.e. candidates born not before 02.08.1998 and not later than 01.08.2007) for Havaldar in CBIC and CBN,",
+      "clause_ref": "Para 6.1, 6.1.2",
+      "explainer": "A few MTS posts in some departments take candidates aged 18 to 27 on 1 August 2025: born from 2 August 1998 to 1 August 2007. The notice does not name these departments; the vacancy list on the SSC website does. The relaxations raise the upper limit.",
+      "worked_example": "Meena, General, born 2 August 1998, is too old for the 18-25 MTS posts but may be selected for the 18-27 MTS posts."
+    },
+    {
+      "key": "dob_window_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1998-08-02",
+        "born_on_or_before": "2007-08-01",
+        "age_as_on": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "6.1.2 18-27 years (i.e. candidates born not before 02.08.1998 and not later than 01.08.2007) for Havaldar in CBIC and CBN,",
+      "clause_ref": "Para 6.1, 6.1.2",
+      "explainer": "For Havaldar in CBIC and CBN you must be 18 to 27 on 1 August 2025: born from 2 August 1998 to 1 August 2007, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Ravi, General, born 2 August 1998, is eligible; born 1 August 1998 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Category Age-relaxation permissible beyond the upper age limit 01 SC/ ST 5 years 02 OBC 3 years",
+      "clause_ref": "Para 6.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit of every post.",
+      "worked_example": "Ravi, SC, born 2 August 1995, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Category Age-relaxation permissible beyond the upper age limit 01 SC/ ST 5 years 02 OBC 3 years",
+      "clause_ref": "Para 6.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit of every post.",
+      "worked_example": "Sunita, ST, born 2 August 1995, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "Category Age-relaxation permissible beyond the upper age limit 01 SC/ ST 5 years 02 OBC 3 years",
+      "clause_ref": "Para 6.2, codes 01-02",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit of every post.",
+      "worked_example": "Arif, OBC, born 2 August 1997, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 6.2, codes 03-05",
+      "explainer": "Persons with benchmark disabilities (General) get 10 years in all, already including any category relaxation, if their disability is one identified as suitable for the post.",
+      "worked_example": "Kiran, General, with a benchmark disability suitable for MTS, born 2 August 1990, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 6.2, codes 03-05",
+      "explainer": "Persons with benchmark disabilities (EWS) get 10 years in all, already including any category relaxation, if their disability is one identified as suitable for the post.",
+      "worked_example": "Kiran, EWS, with a benchmark disability suitable for MTS, born 2 August 1990, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 6.2, codes 03-05",
+      "explainer": "Persons with benchmark disabilities (OBC) get 13 years in all, already including any category relaxation, if their disability is one identified as suitable for the post.",
+      "worked_example": "Kiran, OBC, with a benchmark disability suitable for MTS, born 2 August 1987, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 6.2, codes 03-05",
+      "explainer": "Persons with benchmark disabilities (SC) get 15 years in all, already including any category relaxation, if their disability is one identified as suitable for the post.",
+      "worked_example": "Kiran, SC, with a benchmark disability suitable for MTS, born 2 August 1985, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 6.2, codes 03-05",
+      "explainer": "Persons with benchmark disabilities (ST) get 15 years in all, already including any category relaxation, if their disability is one identified as suitable for the post.",
+      "worked_example": "Kiran, ST, with a benchmark disability suitable for MTS, born 2 August 1985, is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 03 years after deduction of the military service rendered from the actual age.",
+      "clause_ref": "Para 6.2, code 06; 6.4-6.8",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2025, then get 3 more years. Work this out from your discharge certificate; check this yourself. Serving personnel may apply if they complete their term within a year of the closing date. Children and dependants of ex-servicemen get no concession.",
+      "worked_example": "Suresh, General, 30, who served 9 years: 30 minus 9 is 21, within 25 + 3, so he is within the MTS 18-25 limit."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any foreign country or in a disturbed area and released as a consequence thereof. 03 years",
+      "clause_ref": "Para 6.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations in hostilities or a disturbed area, and released as a consequence, get 3 years (8 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Harpreet, General, released after being disabled in operations, gets 3 extra years."
+    },
+    {
+      "key": "relax_central_govt",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "Central Government Civilian Employees: Who have rendered not less than 3 years regular and continuous service as on closing date for receipt of online applications. Up to 40 years of age.",
+      "clause_ref": "Para 6.2, codes 10-11",
+      "explainer": "Central Government civilian employees with at least 3 years' regular and continuous service on 24 July 2025 may apply up to age 40 (45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Deepak, General, 38, a Central Government employee with 5 years' regular service, may apply."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "12 Widows/ Divorced Women/ Women judicially separated and who are not remarried. Up to 35 years of age.",
+      "clause_ref": "Para 6.2, codes 12-13",
+      "explainer": "Widows, divorced women and women judicially separated who have not remarried may apply up to age 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Lata, General, 33, a widow who has not remarried, may apply."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "10th",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "9.1 The candidates must have passed Matriculation Examination or equivalent from a recognized Board as on or before the cut-off date i.e. 01-08-2025.",
+      "clause_ref": "Para 9.1, 9.5",
+      "explainer": "You must have passed Class 10 (Matriculation) or an equivalent examination from a recognised board. Equivalent qualifications need an equivalence certificate at document verification.",
+      "worked_example": "Pooja, SC, who passed Class 10 in 2023, meets the qualification."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "9 Essential Educational Qualifications (As on 01-08-2025): 9.1 The candidates must have passed Matriculation Examination",
+      "clause_ref": "Para 9, 9.1",
+      "explainer": "You must have passed Class 10 by 1 August 2025.",
+      "worked_example": "Farhan passed Class 10 in May 2025, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "It is reiterated that the result of required educational qualification must have been declared by the Board by the specified date.",
+      "clause_ref": "Para 9.4",
+      "explainer": "Your Class 10 result must have been declared by 1 August 2025. Mere processing of the result by the board is not enough.",
+      "worked_example": "Nisha's Class 10 result is declared on 2 August 2025: she cannot apply."
+    },
+    {
+      "key": "pwbd_suitability_mts-18-25",
+      "layer": "cycle",
+      "stream_key": "mts-18-25",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(a) B, LV (b) D, HH (c) OA, BA, OL, BL, OAL, CP, LC, Dw,",
+      "clause_ref": "Para 4.1",
+      "explainer": "All five categories of benchmark disability are identified as suitable for MTS: (a) blindness and low vision, (b) deaf and hard of hearing, (c) locomotor disabilities including dwarfism, acid attack victims, muscular dystrophy and spinal deformity/injury without neurological or limb dysfunction, (d) autism (mild, moderate), intellectual disability, specific learning disability and mental illness, (e) multiple disabilities among these.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for MTS."
+    },
+    {
+      "key": "pwbd_suitability_mts-18-27",
+      "layer": "cycle",
+      "stream_key": "mts-18-27",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(a) B, LV (b) D, HH (c) OA, BA, OL, BL, OAL, CP, LC, Dw,",
+      "clause_ref": "Para 4.1",
+      "explainer": "All five categories of benchmark disability are identified as suitable for MTS: (a) blindness and low vision, (b) deaf and hard of hearing, (c) locomotor disabilities including dwarfism, acid attack victims, muscular dystrophy and spinal deformity/injury without neurological or limb dysfunction, (d) autism (mild, moderate), intellectual disability, specific learning disability and mental illness, (e) multiple disabilities among these.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for MTS."
+    },
+    {
+      "key": "pwbd_suitability_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "LC",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(a) HH (b) OA, OL, OAL, LC, AAV, SD (Spinal deformity) and SI (Spinal Injury)",
+      "clause_ref": "Para 4.2",
+      "explainer": "Only these benchmark disabilities are identified as suitable for Havaldar: hard of hearing; one arm, one leg, or one arm and one leg affected; leprosy cured; acid attack victims; spinal deformity or injury without neurological or limb dysfunction; and multiple disabilities among these. Blindness, low vision, deafness and the other categories are not. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Asha, General, with one leg affected, gets the PwBD age relaxation for Havaldar; Ramesh, who has low vision, does not."
+    },
+    {
+      "key": "reserved_posts_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 447,
+        "ews": 134,
+        "obc": 267,
+        "sc": 137,
+        "st": 90,
+        "pwbd": 40
+      },
+      "is_knockout": true,
+      "page_start": 87,
+      "page_end": 87,
+      "evidence_quote": "TOTAL 447 137 90 267 134 1075 15 13 0 12 107",
+      "clause_ref": "Para 2.1; Annexure-XVII (total row)",
+      "explainer": "Tentative Havaldar vacancies across all CBIC and CBN Cadre Controlling Authorities: General 447, SC 137, ST 90, OBC 267, EWS 134 (total 1075). Of these, 40 are for PwBD (15 OH, 13 HH, 12 other) and 107 for ex-servicemen. Vacancies are filled CCA by CCA, from the preferences you give.",
+      "worked_example": "Arif, OBC, competes for the 267 OBC Havaldar vacancies in the CCAs he prefers."
+    },
+    {
+      "key": "physical_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 157.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 152.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AS"
+            ],
+            "min_height_cm": 152.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 152,
+            "min_weight_kg": 48
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          },
+          {
+            "gender": "female",
+            "regions": [
+              "AS"
+            ],
+            "min_height_cm": 149.5,
+            "min_weight_kg": 46
+          }
+        ],
+        "relaxations_text": "Chest is 81 cm fully expanded with at least 5 cm expansion (76 cm unexpanded). Garhwalis and Gorkhas (communities, not States) get the same relaxation as ST and Assamese candidates: 5 cm in height for men; 2.5 cm in height and 2 kg in weight for women. Documents for a PST relaxation must be carried to the PET/PST. The PET is walking: men 1600 m in 15 minutes, women 1 km in 20 minutes; OL, OAL and LC candidates may be exempted from walking."
+      },
+      "is_knockout": false,
+      "page_start": 22,
+      "page_end": 22,
+      "evidence_quote": "157.5 cms. (relaxable by 5 cms. in the case of Garhwalis, Assamese, Gorkhas and members of Schedule Tribes)",
+      "clause_ref": "Para 14.7.3",
+      "explainer": "Measured at the PET/PST for Havaldar only: men 157.5 cm in height and chest 81 cm fully expanded (at least 5 cm expansion); women 152 cm and 48 kg. ST, Assamese, Garhwali and Gorkha candidates get 5 cm (men) or 2.5 cm and 2 kg (women) less. Failing the PET/PST ends the Havaldar candidature only; you stay in the running for MTS. This does not decide eligibility to apply.",
+      "worked_example": "Tenzing, ST, 153 cm with chest 77/82 cm, meets the 152.5 cm standard at the PST."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 2.1",
+      "page": 2,
+      "summary": "MTS vacancies are still being collected; updated State/UT-wise and category-wise vacancies are published on the SSC website.",
+      "reason": "Not in the source, so the MTS streams have no vacancy count and no `reserved_posts` row."
+    },
+    {
+      "clause_ref": "Para 6.1.2",
+      "page": 4,
+      "summary": "The 18-27 age limit applies to 'a few posts of MTS in various departments', which the notice does not name.",
+      "reason": "The posts are not listed; the `mts-18-27` stream carries the age window only (ambiguity 2)."
+    },
+    {
+      "clause_ref": "Para 17; 18.11-18.12; Annexure-XVI",
+      "page": 27,
+      "summary": "One application with preferences of Post-cum-State/UT/CCA; MTS vacancies by State/UT and Havaldar by CCA; candidates eligible for both MTS age groups are filled first in 18-25.",
+      "reason": "Allocation and preference rules, not eligibility; there is no domicile condition."
+    },
+    {
+      "clause_ref": "Annexure-XVII",
+      "page": 87,
+      "summary": "Havaldar vacancies by Cadre Controlling Authority (26 zones, commissionerates and directorates).",
+      "reason": "CCAs are not State codes; the stream carries the all-CCA total."
+    },
+    {
+      "clause_ref": "Para 14.7.1-14.7.2",
+      "page": 21,
+      "summary": "Havaldar PET: walking, men 1600 m in 15 minutes, women 1 km in 20 minutes; a woman found 12 weeks or more pregnant is declared temporarily unfit and re-tested six weeks after confinement.",
+      "reason": "PET is a qualifying test at a stage, not an eligibility condition; stated in `relaxations_text`."
+    },
+    {
+      "clause_ref": "Para 14.7.5-14.7.6",
+      "page": 22,
+      "summary": "PwBD Havaldar candidates with OL, OAL or LC may be exempted from walking, on a Government medical certificate.",
+      "reason": "A stage exemption, not eligibility."
+    },
+    {
+      "clause_ref": "Para 6.4",
+      "page": 5,
+      "summary": "Ex-servicemen already re-employed in Group C/D posts using ESM reservation lose ESM reservation and fee concession, unless they gave the self-declaration on joining.",
+      "reason": "Re-employment history is not captured."
+    },
+    {
+      "clause_ref": "Para 6.6",
+      "page": 5,
+      "summary": "Serving personnel may claim ESM benefits if they will complete their term within one year of the closing date.",
+      "reason": "Release date is not captured; the ESM relaxation is already `conditional` (service deduction)."
+    },
+    {
+      "clause_ref": "Para 9.2",
+      "page": 11,
+      "summary": "Open and Distance Learning qualifications count only if approved by the UGC Distance Education Bureau for the relevant period.",
+      "reason": "Recognition of the board/university is not captured."
+    },
+    {
+      "clause_ref": "Para 18.20",
+      "page": 31,
+      "summary": "Selected candidates may have to acquire proficiency in the local language of the allotted State/UT/CCA before confirmation.",
+      "reason": "A post-appointment condition, not eligibility to apply."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 3)",
+    "authored_at": "2026-12-07"
+  }
+}
