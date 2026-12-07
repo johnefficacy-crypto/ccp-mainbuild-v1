@@ -1,0 +1,2051 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ibps-clerk",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "IBPS Clerk 2026",
+    "expected_notification_date": "2026-08-01"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ibps-clerk/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ibps-clerk/2026.txt",
+    "title": "IBPS Notification CRP CSA-XVI — Common Recruitment Process for Customer Service Associates in Participating Banks (vacancies 2027-28)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "andaman-nicobar",
+      "availability": "offered",
+      "vacancy_count": 18,
+      "create_if_missing": {
+        "name": "CSA vacancies: Andaman & Nicobar Islands",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "andhra-pradesh",
+      "availability": "offered",
+      "vacancy_count": 186,
+      "create_if_missing": {
+        "name": "CSA vacancies: Andhra Pradesh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "arunachal-pradesh",
+      "availability": "offered",
+      "vacancy_count": 45,
+      "create_if_missing": {
+        "name": "CSA vacancies: Arunachal Pradesh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "assam",
+      "availability": "offered",
+      "vacancy_count": 349,
+      "create_if_missing": {
+        "name": "CSA vacancies: Assam",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "bihar",
+      "availability": "offered",
+      "vacancy_count": 491,
+      "create_if_missing": {
+        "name": "CSA vacancies: Bihar",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "chandigarh",
+      "availability": "offered",
+      "vacancy_count": 20,
+      "create_if_missing": {
+        "name": "CSA vacancies: Chandigarh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "chhattisgarh",
+      "availability": "offered",
+      "vacancy_count": 265,
+      "create_if_missing": {
+        "name": "CSA vacancies: Chhattisgarh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "dadra-nagar-haveli",
+      "availability": "offered",
+      "vacancy_count": 18,
+      "create_if_missing": {
+        "name": "CSA vacancies: Dadra & Nagar Haveli",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "daman-diu",
+      "availability": "offered",
+      "vacancy_count": 7,
+      "create_if_missing": {
+        "name": "CSA vacancies: Daman & Diu",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "delhi",
+      "availability": "offered",
+      "vacancy_count": 415,
+      "create_if_missing": {
+        "name": "CSA vacancies: Delhi",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "goa",
+      "availability": "offered",
+      "vacancy_count": 61,
+      "create_if_missing": {
+        "name": "CSA vacancies: Goa",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "gujarat",
+      "availability": "offered",
+      "vacancy_count": 698,
+      "create_if_missing": {
+        "name": "CSA vacancies: Gujarat",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "haryana",
+      "availability": "offered",
+      "vacancy_count": 196,
+      "create_if_missing": {
+        "name": "CSA vacancies: Haryana",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "himachal-pradesh",
+      "availability": "offered",
+      "vacancy_count": 97,
+      "create_if_missing": {
+        "name": "CSA vacancies: Himachal Pradesh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jammu-kashmir",
+      "availability": "offered",
+      "vacancy_count": 67,
+      "create_if_missing": {
+        "name": "CSA vacancies: Jammu & Kashmir",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "jharkhand",
+      "availability": "offered",
+      "vacancy_count": 182,
+      "create_if_missing": {
+        "name": "CSA vacancies: Jharkhand",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "karnataka",
+      "availability": "offered",
+      "vacancy_count": 1414,
+      "create_if_missing": {
+        "name": "CSA vacancies: Karnataka",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "kerala",
+      "availability": "offered",
+      "vacancy_count": 108,
+      "create_if_missing": {
+        "name": "CSA vacancies: Kerala",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "ladakh",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "CSA vacancies: Ladakh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "lakshadweep",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "CSA vacancies: Lakshadweep",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "madhya-pradesh",
+      "availability": "offered",
+      "vacancy_count": 570,
+      "create_if_missing": {
+        "name": "CSA vacancies: Madhya Pradesh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "maharashtra",
+      "availability": "offered",
+      "vacancy_count": 1051,
+      "create_if_missing": {
+        "name": "CSA vacancies: Maharashtra",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "manipur",
+      "availability": "offered",
+      "vacancy_count": 42,
+      "create_if_missing": {
+        "name": "CSA vacancies: Manipur",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "meghalaya",
+      "availability": "offered",
+      "vacancy_count": 22,
+      "create_if_missing": {
+        "name": "CSA vacancies: Meghalaya",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "mizoram",
+      "availability": "offered",
+      "vacancy_count": 17,
+      "create_if_missing": {
+        "name": "CSA vacancies: Mizoram",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "nagaland",
+      "availability": "offered",
+      "vacancy_count": 31,
+      "create_if_missing": {
+        "name": "CSA vacancies: Nagaland",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "odisha",
+      "availability": "offered",
+      "vacancy_count": 337,
+      "create_if_missing": {
+        "name": "CSA vacancies: Odisha",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "puducherry",
+      "availability": "offered",
+      "vacancy_count": 26,
+      "create_if_missing": {
+        "name": "CSA vacancies: Puducherry",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "punjab",
+      "availability": "offered",
+      "vacancy_count": 481,
+      "create_if_missing": {
+        "name": "CSA vacancies: Punjab",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "rajasthan",
+      "availability": "offered",
+      "vacancy_count": 392,
+      "create_if_missing": {
+        "name": "CSA vacancies: Rajasthan",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "sikkim",
+      "availability": "offered",
+      "vacancy_count": 28,
+      "create_if_missing": {
+        "name": "CSA vacancies: Sikkim",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "tamil-nadu",
+      "availability": "offered",
+      "vacancy_count": 675,
+      "create_if_missing": {
+        "name": "CSA vacancies: Tamil Nadu",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "telangana",
+      "availability": "offered",
+      "vacancy_count": 191,
+      "create_if_missing": {
+        "name": "CSA vacancies: Telangana",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "tripura",
+      "availability": "offered",
+      "vacancy_count": 64,
+      "create_if_missing": {
+        "name": "CSA vacancies: Tripura",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "uttar-pradesh",
+      "availability": "offered",
+      "vacancy_count": 1731,
+      "create_if_missing": {
+        "name": "CSA vacancies: Uttar Pradesh",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "uttarakhand",
+      "availability": "offered",
+      "vacancy_count": 145,
+      "create_if_missing": {
+        "name": "CSA vacancies: Uttarakhand",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "west-bengal",
+      "availability": "offered",
+      "vacancy_count": 946,
+      "create_if_missing": {
+        "name": "CSA vacancies: West Bengal",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(iv) a Tibetan R efugee who came over to India before 1 st January 1962 with the intention of",
+      "clause_ref": "Para B.I",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962, and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1998-08-02",
+        "born_on_or_before": "2006-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "A candidate must have been born not earlier than 02.08.1998 and not later than 01.08.2006 (both",
+      "clause_ref": "Para B.II",
+      "explainer": "You must be 20 to 28 on 1 August 2026: born from 2 August 1998 to 1 August 2006, both days included. The relaxations below raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 1998, is eligible; born 1 August 1998 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "SC candidates get 5 extra years, whether or not the State has SC vacancies.",
+      "worked_example": "A SC candidate born 2 August 1993 is eligible; born 1 August 1993 is not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "ST candidates get 5 extra years, whether or not the State has ST vacancies.",
+      "worked_example": "A ST candidate born 2 August 1993 is eligible; born 1 August 1993 is not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "2 Other Backward Classes (Non-Creamy Layer) 3 years 3 Persons With Benchmark Disabilities as",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years, whether or not the State has OBC vacancies.",
+      "worked_example": "A OBC candidate born 2 August 1995 is eligible; born 1 August 1995 is not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for General PwBD candidates.",
+      "worked_example": "A General PwBD candidate born 2 August 1988 is eligible."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for EWS PwBD candidates.",
+      "worked_example": "A EWS PwBD candidate born 2 August 1988 is eligible."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 13 years in all for OBC PwBD candidates.",
+      "worked_example": "A OBC PwBD candidate born 2 August 1985 is eligible."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for SC PwBD candidates.",
+      "worked_example": "A SC PwBD candidate born 2 August 1983 is eligible."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for ST PwBD candidates.",
+      "worked_example": "A ST PwBD candidate born 2 August 1983 is eligible."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "actual period of service rendered in the defence forces + 3 years (8 years for",
+      "clause_ref": "Para B.II, relaxation table item 4",
+      "explainer": "Ex-servicemen deduct their actual military service from their age, then get 3 more years (8 for disabled ex-servicemen who are SC/ST), up to an overall age of 50. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 33, served 9 years: 33 minus 9 is 24, within 28 + 3, so he is eligible."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "widows, divorced women and women legally separated who have not remarried",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Age concession upto the age of 35 years for General/EWS, 38 years for OBC and",
+      "clause_ref": "Para B.II, relaxation table item 5",
+      "explainer": "Widows, divorced women and women legally separated from their husbands who have not remarried may be up to 35 (General/EWS), 38 (OBC) or 40 (SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 August 1991, may apply."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "benchmark disabilities are eligible for Reservation. The post is identified suitable for",
+      "clause_ref": "Para B.III",
+      "explainer": "The post suits every benchmark-disability group: blindness and low vision, deaf and hard of hearing, locomotor disabilities, autism, intellectual disability, specific learning disability and mental illness, and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "A Degree (Graduation) in any discipline from a University recognised by the Govt. Of India",
+      "clause_ref": "Para B.VI",
+      "explainer": "You need a degree in any discipline from a recognised university, with no minimum percentage. You also need computer literacy (a certificate, diploma or degree in computer operations, or computers or IT studied as a subject at school or college); check this yourself.",
+      "worked_example": "Pooja, General, B.A. with 48% and computers studied in Class 12, is eligible."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-08-21"
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "VI. Educational Qualifications (As on 21.08.2026):",
+      "clause_ref": "Para B.VI; Note (1)",
+      "explainer": "You must be a graduate on 21 August 2026, with the result declared by then.",
+      "worked_example": "Farhan's B.Com result was declared on 30 June 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 16,
+      "page_end": 16,
+      "evidence_quote": "have been declared on or before 21.08.2026.",
+      "clause_ref": "Para B.VI Note (1)-(2)",
+      "explainer": "Final-year students whose result is not declared by 21 August 2026 cannot apply. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Nisha's final-year result is declared on 10 September 2026: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_andaman-nicobar",
+      "layer": "cycle",
+      "stream_key": "andaman-nicobar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 11,
+        "ews": 1,
+        "obc": 5,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "TOTAL 0 1 5 1 11 18 0 0 0 0 1 0",
+      "clause_ref": "Annexure-I, Andaman & Nicobar Islands (TOTAL row)",
+      "explainer": "Indicative vacancies in Andaman & Nicobar Islands: SC 0, ST 1, OBC 5, EWS 1, UR 11 (total 18), of which PwBD 0 and ex-servicemen 1. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Andaman & Nicobar Islands, competes for its 5 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_andhra-pradesh",
+      "layer": "cycle",
+      "stream_key": "andhra-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 75,
+        "ews": 14,
+        "obc": 53,
+        "sc": 33,
+        "st": 11,
+        "pwbd": 6
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "TOTAL 33 11 53 14 75 186 1 3 2 0 16 5",
+      "clause_ref": "Annexure-I, Andhra Pradesh (TOTAL row)",
+      "explainer": "Indicative vacancies in Andhra Pradesh: SC 33, ST 11, OBC 53, EWS 14, UR 75 (total 186), of which PwBD 6 and ex-servicemen 21. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Andhra Pradesh, competes for its 53 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_arunachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "arunachal-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 22,
+        "ews": 4,
+        "obc": 0,
+        "sc": 0,
+        "st": 19,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 40,
+      "page_end": 40,
+      "evidence_quote": "TOTAL 0 19 0 4 22 45 0 1 0 1 3 1",
+      "clause_ref": "Annexure-I, Arunachal Pradesh (TOTAL row)",
+      "explainer": "Indicative vacancies in Arunachal Pradesh: SC 0, ST 19, OBC 0, EWS 4, UR 22 (total 45), of which PwBD 2 and ex-servicemen 4. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Arunachal Pradesh, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_arunachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "arunachal-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "english",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "3 Arunachal Pradesh English 21 Maharashtra Marathi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Arunachal Pradesh you must read, write, speak and understand English. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks English, meets the Arunachal Pradesh language condition."
+    },
+    {
+      "key": "reserved_posts_assam",
+      "layer": "cycle",
+      "stream_key": "assam",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 155,
+        "ews": 30,
+        "obc": 97,
+        "sc": 26,
+        "st": 41,
+        "pwbd": 13
+      },
+      "is_knockout": true,
+      "page_start": 40,
+      "page_end": 40,
+      "evidence_quote": "TOTAL 26 41 97 30 155 349 5 4 3 1 32 11",
+      "clause_ref": "Annexure-I, Assam (TOTAL row)",
+      "explainer": "Indicative vacancies in Assam: SC 26, ST 41, OBC 97, EWS 30, UR 155 (total 349), of which PwBD 13 and ex-servicemen 43. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Assam, competes for its 97 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_bihar",
+      "layer": "cycle",
+      "stream_key": "bihar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 213,
+        "ews": 42,
+        "obc": 146,
+        "sc": 89,
+        "st": 1,
+        "pwbd": 17
+      },
+      "is_knockout": true,
+      "page_start": 40,
+      "page_end": 40,
+      "evidence_quote": "TOTAL 89 1 146 42 213 491 4 7 4 2 41 19",
+      "clause_ref": "Annexure-I, Bihar (TOTAL row)",
+      "explainer": "Indicative vacancies in Bihar: SC 89, ST 1, OBC 146, EWS 42, UR 213 (total 491), of which PwBD 17 and ex-servicemen 60. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Bihar, competes for its 146 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_chandigarh",
+      "layer": "cycle",
+      "stream_key": "chandigarh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 11,
+        "ews": 1,
+        "obc": 4,
+        "sc": 4,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "TOTAL 4 0 4 1 11 20 0 1 0 0 1 1",
+      "clause_ref": "Annexure-I, Chandigarh (TOTAL row)",
+      "explainer": "Indicative vacancies in Chandigarh: SC 4, ST 0, OBC 4, EWS 1, UR 11 (total 20), of which PwBD 1 and ex-servicemen 2. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Chandigarh, competes for its 4 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_chhattisgarh",
+      "layer": "cycle",
+      "stream_key": "chhattisgarh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 114,
+        "ews": 23,
+        "obc": 13,
+        "sc": 33,
+        "st": 82,
+        "pwbd": 9
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "TOTAL 33 82 13 23 114 265 3 1 2 3 24 7",
+      "clause_ref": "Annexure-I, Chhattisgarh (TOTAL row)",
+      "explainer": "Indicative vacancies in Chhattisgarh: SC 33, ST 82, OBC 13, EWS 23, UR 114 (total 265), of which PwBD 9 and ex-servicemen 31. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Chhattisgarh, competes for its 13 OBC vacancies."
+    },
+    {
+      "key": "language_chhattisgarh",
+      "layer": "cycle",
+      "stream_key": "chhattisgarh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "7 Chhattisgarh Hindi 25 Nagaland English",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Chhattisgarh you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Chhattisgarh language condition."
+    },
+    {
+      "key": "reserved_posts_dadra-nagar-haveli",
+      "layer": "cycle",
+      "stream_key": "dadra-nagar-haveli",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 10,
+        "ews": 1,
+        "obc": 1,
+        "sc": 0,
+        "st": 6,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "TOTAL 0 6 1 1 10 18 0 1 0 0 1 0",
+      "clause_ref": "Annexure-I, Dadra & Nagar Haveli (TOTAL row)",
+      "explainer": "Indicative vacancies in Dadra & Nagar Haveli: SC 0, ST 6, OBC 1, EWS 1, UR 10 (total 18), of which PwBD 1 and ex-servicemen 1. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Dadra & Nagar Haveli, competes for its 1 OBC vacancies."
+    },
+    {
+      "key": "language_dadra-nagar-haveli",
+      "layer": "cycle",
+      "stream_key": "dadra-nagar-haveli",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "gujarati",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "Haveli and Daman & Diu Gujarati 26 Odisha Odia",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Dadra & Nagar Haveli you must read, write, speak and understand Gujarati. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Gujarati, meets the Dadra & Nagar Haveli language condition."
+    },
+    {
+      "key": "reserved_posts_daman-diu",
+      "layer": "cycle",
+      "stream_key": "daman-diu",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 6,
+        "ews": 0,
+        "obc": 1,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 42,
+      "page_end": 42,
+      "evidence_quote": "TOTAL 0 0 1 0 6 7 0 1 0 0 0 0",
+      "clause_ref": "Annexure-I, Daman & Diu (TOTAL row)",
+      "explainer": "Indicative vacancies in Daman & Diu: SC 0, ST 0, OBC 1, EWS 0, UR 6 (total 7), of which PwBD 1 and ex-servicemen 0. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Daman & Diu, competes for its 1 OBC vacancies."
+    },
+    {
+      "key": "language_daman-diu",
+      "layer": "cycle",
+      "stream_key": "daman-diu",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "gujarati",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "Haveli and Daman & Diu Gujarati 26 Odisha Odia",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Daman & Diu you must read, write, speak and understand Gujarati. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Gujarati, meets the Daman & Diu language condition."
+    },
+    {
+      "key": "reserved_posts_delhi",
+      "layer": "cycle",
+      "stream_key": "delhi",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 156,
+        "ews": 36,
+        "obc": 123,
+        "sc": 65,
+        "st": 35,
+        "pwbd": 15
+      },
+      "is_knockout": true,
+      "page_start": 42,
+      "page_end": 42,
+      "evidence_quote": "TOTAL 65 35 123 36 156 415 4 5 3 3 37 16",
+      "clause_ref": "Annexure-I, Delhi (TOTAL row)",
+      "explainer": "Indicative vacancies in Delhi: SC 65, ST 35, OBC 123, EWS 36, UR 156 (total 415), of which PwBD 15 and ex-servicemen 53. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Delhi, competes for its 123 OBC vacancies."
+    },
+    {
+      "key": "language_delhi",
+      "layer": "cycle",
+      "stream_key": "delhi",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "9 Delhi Hindi 27 Puducherry Tamil",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Delhi you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Delhi language condition."
+    },
+    {
+      "key": "reserved_posts_goa",
+      "layer": "cycle",
+      "stream_key": "goa",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 41,
+        "ews": 5,
+        "obc": 10,
+        "sc": 0,
+        "st": 5,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 42,
+      "page_end": 42,
+      "evidence_quote": "TOTAL 0 5 10 5 41 61 0 0 1 0 5 2",
+      "clause_ref": "Annexure-I, Goa (TOTAL row)",
+      "explainer": "Indicative vacancies in Goa: SC 0, ST 5, OBC 10, EWS 5, UR 41 (total 61), of which PwBD 1 and ex-servicemen 7. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Goa, competes for its 10 OBC vacancies."
+    },
+    {
+      "key": "language_goa",
+      "layer": "cycle",
+      "stream_key": "goa",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "konkani",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "10 Goa Konkani 28 Punjab Punjabi/ Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Goa you must read, write, speak and understand Konkani. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Konkani, meets the Goa language condition."
+    },
+    {
+      "key": "reserved_posts_gujarat",
+      "layer": "cycle",
+      "stream_key": "gujarat",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 288,
+        "ews": 63,
+        "obc": 194,
+        "sc": 50,
+        "st": 103,
+        "pwbd": 27
+      },
+      "is_knockout": true,
+      "page_start": 43,
+      "page_end": 43,
+      "evidence_quote": "TOTAL 50 103 194 63 288 698 8 7 6 6 68 26",
+      "clause_ref": "Annexure-I, Gujarat (TOTAL row)",
+      "explainer": "Indicative vacancies in Gujarat: SC 50, ST 103, OBC 194, EWS 63, UR 288 (total 698), of which PwBD 27 and ex-servicemen 94. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Gujarat, competes for its 194 OBC vacancies."
+    },
+    {
+      "key": "language_gujarat",
+      "layer": "cycle",
+      "stream_key": "gujarat",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "gujarati",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "11 Gujarat Gujarati 29 Rajasthan Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Gujarat you must read, write, speak and understand Gujarati. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Gujarati, meets the Gujarat language condition."
+    },
+    {
+      "key": "reserved_posts_haryana",
+      "layer": "cycle",
+      "stream_key": "haryana",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 86,
+        "ews": 15,
+        "obc": 56,
+        "sc": 39,
+        "st": 0,
+        "pwbd": 8
+      },
+      "is_knockout": true,
+      "page_start": 43,
+      "page_end": 43,
+      "evidence_quote": "TOTAL 39 0 56 15 86 196 1 2 4 1 16 5",
+      "clause_ref": "Annexure-I, Haryana (TOTAL row)",
+      "explainer": "Indicative vacancies in Haryana: SC 39, ST 0, OBC 56, EWS 15, UR 86 (total 196), of which PwBD 8 and ex-servicemen 21. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Haryana, competes for its 56 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_himachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "himachal-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 42,
+        "ews": 8,
+        "obc": 18,
+        "sc": 25,
+        "st": 4,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 43,
+      "page_end": 43,
+      "evidence_quote": "TOTAL 25 4 18 8 42 97 0 0 2 0 9 1",
+      "clause_ref": "Annexure-I, Himachal Pradesh (TOTAL row)",
+      "explainer": "Indicative vacancies in Himachal Pradesh: SC 25, ST 4, OBC 18, EWS 8, UR 42 (total 97), of which PwBD 2 and ex-servicemen 10. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Himachal Pradesh, competes for its 18 OBC vacancies."
+    },
+    {
+      "key": "language_himachal-pradesh",
+      "layer": "cycle",
+      "stream_key": "himachal-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "13 Himachal Pradesh Hindi 31 Tamil Nadu Tamil",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Himachal Pradesh you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Himachal Pradesh language condition."
+    },
+    {
+      "key": "reserved_posts_jammu-kashmir",
+      "layer": "cycle",
+      "stream_key": "jammu-kashmir",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 38,
+        "ews": 4,
+        "obc": 17,
+        "sc": 2,
+        "st": 6,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 44,
+      "page_end": 44,
+      "evidence_quote": "TOTAL 2 6 17 4 38 67 0 0 2 1 5 2",
+      "clause_ref": "Annexure-I, Jammu & Kashmir (TOTAL row)",
+      "explainer": "Indicative vacancies in Jammu & Kashmir: SC 2, ST 6, OBC 17, EWS 4, UR 38 (total 67), of which PwBD 3 and ex-servicemen 7. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Jammu & Kashmir, competes for its 17 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_jharkhand",
+      "layer": "cycle",
+      "stream_key": "jharkhand",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 83,
+        "ews": 14,
+        "obc": 21,
+        "sc": 19,
+        "st": 45,
+        "pwbd": 6
+      },
+      "is_knockout": true,
+      "page_start": 44,
+      "page_end": 44,
+      "evidence_quote": "TOTAL 19 45 21 14 83 182 3 0 2 1 18 4",
+      "clause_ref": "Annexure-I, Jharkhand (TOTAL row)",
+      "explainer": "Indicative vacancies in Jharkhand: SC 19, ST 45, OBC 21, EWS 14, UR 83 (total 182), of which PwBD 6 and ex-servicemen 22. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Jharkhand, competes for its 21 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_karnataka",
+      "layer": "cycle",
+      "stream_key": "karnataka",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 567,
+        "ews": 136,
+        "obc": 386,
+        "sc": 224,
+        "st": 101,
+        "pwbd": 57
+      },
+      "is_knockout": true,
+      "page_start": 44,
+      "page_end": 44,
+      "evidence_quote": "TOTAL 224 101 386 136 567 1414 15 13 14 15 137 59",
+      "clause_ref": "Annexure-I, Karnataka (TOTAL row)",
+      "explainer": "Indicative vacancies in Karnataka: SC 224, ST 101, OBC 386, EWS 136, UR 567 (total 1414), of which PwBD 57 and ex-servicemen 196. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Karnataka, competes for its 386 OBC vacancies."
+    },
+    {
+      "key": "language_karnataka",
+      "layer": "cycle",
+      "stream_key": "karnataka",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "kannada",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "16 Karnataka Kannada 34 Uttar Pradesh Hindi/ Urdu",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Karnataka you must read, write, speak and understand Kannada. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Kannada, meets the Karnataka language condition."
+    },
+    {
+      "key": "reserved_posts_kerala",
+      "layer": "cycle",
+      "stream_key": "kerala",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 62,
+        "ews": 8,
+        "obc": 29,
+        "sc": 9,
+        "st": 0,
+        "pwbd": 4
+      },
+      "is_knockout": true,
+      "page_start": 45,
+      "page_end": 45,
+      "evidence_quote": "TOTAL 9 0 29 8 62 108 1 1 1 1 10 2",
+      "clause_ref": "Annexure-I, Kerala (TOTAL row)",
+      "explainer": "Indicative vacancies in Kerala: SC 9, ST 0, OBC 29, EWS 8, UR 62 (total 108), of which PwBD 4 and ex-servicemen 12. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Kerala, competes for its 29 OBC vacancies."
+    },
+    {
+      "key": "language_kerala",
+      "layer": "cycle",
+      "stream_key": "kerala",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "malayalam",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "17 Kerala Malayalam 35 Uttarakhand Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Kerala you must read, write, speak and understand Malayalam. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Malayalam, meets the Kerala language condition."
+    },
+    {
+      "key": "reserved_posts_ladakh",
+      "layer": "cycle",
+      "stream_key": "ladakh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 6,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 45,
+      "page_end": 45,
+      "evidence_quote": "TOTAL 0 0 0 0 6 6 0 0 0 0 0 0",
+      "clause_ref": "Annexure-I, Ladakh (TOTAL row)",
+      "explainer": "Indicative vacancies in Ladakh: SC 0, ST 0, OBC 0, EWS 0, UR 6 (total 6), of which PwBD 0 and ex-servicemen 0. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Ladakh, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_lakshadweep",
+      "layer": "cycle",
+      "stream_key": "lakshadweep",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 6,
+        "ews": 1,
+        "obc": 0,
+        "sc": 0,
+        "st": 4,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 45,
+      "page_end": 45,
+      "evidence_quote": "TOTAL 0 4 0 1 6 11 0 0 0 0 2 0",
+      "clause_ref": "Annexure-I, Lakshadweep (TOTAL row)",
+      "explainer": "Indicative vacancies in Lakshadweep: SC 0, ST 4, OBC 0, EWS 1, UR 6 (total 11), of which PwBD 0 and ex-servicemen 2. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Lakshadweep, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_lakshadweep",
+      "layer": "cycle",
+      "stream_key": "lakshadweep",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "malayalam",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "Islands Hindi/ English 19 Lakshadweep Malayalam",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Lakshadweep you must read, write, speak and understand Malayalam. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Malayalam, meets the Lakshadweep language condition."
+    },
+    {
+      "key": "reserved_posts_madhya-pradesh",
+      "layer": "cycle",
+      "stream_key": "madhya-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 218,
+        "ews": 49,
+        "obc": 98,
+        "sc": 91,
+        "st": 114,
+        "pwbd": 25
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "TOTAL 91 114 98 49 218 570 10 6 6 3 50 21",
+      "clause_ref": "Annexure-I, Madhya Pradesh (TOTAL row)",
+      "explainer": "Indicative vacancies in Madhya Pradesh: SC 91, ST 114, OBC 98, EWS 49, UR 218 (total 570), of which PwBD 25 and ex-servicemen 71. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Madhya Pradesh, competes for its 98 OBC vacancies."
+    },
+    {
+      "key": "language_madhya-pradesh",
+      "layer": "cycle",
+      "stream_key": "madhya-pradesh",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "2 Andhra Pradesh Telugu/ Urdu 20 Madhya Pradesh Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Madhya Pradesh you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Madhya Pradesh language condition."
+    },
+    {
+      "key": "reserved_posts_maharashtra",
+      "layer": "cycle",
+      "stream_key": "maharashtra",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 452,
+        "ews": 95,
+        "obc": 291,
+        "sc": 117,
+        "st": 96,
+        "pwbd": 45
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "TOTAL 117 96 291 95 452 1051 13 10 14 8 103 42",
+      "clause_ref": "Annexure-I, Maharashtra (TOTAL row)",
+      "explainer": "Indicative vacancies in Maharashtra: SC 117, ST 96, OBC 291, EWS 95, UR 452 (total 1051), of which PwBD 45 and ex-servicemen 145. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Maharashtra, competes for its 291 OBC vacancies."
+    },
+    {
+      "key": "language_maharashtra",
+      "layer": "cycle",
+      "stream_key": "maharashtra",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "marathi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "3 Arunachal Pradesh English 21 Maharashtra Marathi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Maharashtra you must read, write, speak and understand Marathi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Marathi, meets the Maharashtra language condition."
+    },
+    {
+      "key": "reserved_posts_manipur",
+      "layer": "cycle",
+      "stream_key": "manipur",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 24,
+        "ews": 3,
+        "obc": 3,
+        "sc": 0,
+        "st": 12,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 46,
+      "page_end": 46,
+      "evidence_quote": "TOTAL 0 12 3 3 24 42 0 1 1 1 4 1",
+      "clause_ref": "Annexure-I, Manipur (TOTAL row)",
+      "explainer": "Indicative vacancies in Manipur: SC 0, ST 12, OBC 3, EWS 3, UR 24 (total 42), of which PwBD 3 and ex-servicemen 5. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Manipur, competes for its 3 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_meghalaya",
+      "layer": "cycle",
+      "stream_key": "meghalaya",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 17,
+        "ews": 1,
+        "obc": 0,
+        "sc": 0,
+        "st": 4,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 47,
+      "page_end": 47,
+      "evidence_quote": "TOTAL 0 4 0 1 17 22 0 1 1 0 1 0",
+      "clause_ref": "Annexure-I, Meghalaya (TOTAL row)",
+      "explainer": "Indicative vacancies in Meghalaya: SC 0, ST 4, OBC 0, EWS 1, UR 17 (total 22), of which PwBD 2 and ex-servicemen 1. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Meghalaya, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_mizoram",
+      "layer": "cycle",
+      "stream_key": "mizoram",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 11,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 6,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 47,
+      "page_end": 47,
+      "evidence_quote": "TOTAL 0 6 0 0 11 17 0 1 1 0 1 0",
+      "clause_ref": "Annexure-I, Mizoram (TOTAL row)",
+      "explainer": "Indicative vacancies in Mizoram: SC 0, ST 6, OBC 0, EWS 0, UR 11 (total 17), of which PwBD 2 and ex-servicemen 1. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Mizoram, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_nagaland",
+      "layer": "cycle",
+      "stream_key": "nagaland",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 18,
+        "ews": 2,
+        "obc": 0,
+        "sc": 0,
+        "st": 11,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 47,
+      "page_end": 47,
+      "evidence_quote": "TOTAL 0 11 0 2 18 31 0 1 1 0 3 0",
+      "clause_ref": "Annexure-I, Nagaland (TOTAL row)",
+      "explainer": "Indicative vacancies in Nagaland: SC 0, ST 11, OBC 0, EWS 2, UR 18 (total 31), of which PwBD 2 and ex-servicemen 3. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Nagaland, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "language_nagaland",
+      "layer": "cycle",
+      "stream_key": "nagaland",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "english",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "7 Chhattisgarh Hindi 25 Nagaland English",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Nagaland you must read, write, speak and understand English. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks English, meets the Nagaland language condition."
+    },
+    {
+      "key": "reserved_posts_odisha",
+      "layer": "cycle",
+      "stream_key": "odisha",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 143,
+        "ews": 29,
+        "obc": 40,
+        "sc": 55,
+        "st": 70,
+        "pwbd": 15
+      },
+      "is_knockout": true,
+      "page_start": 48,
+      "page_end": 48,
+      "evidence_quote": "TOTAL 55 70 40 29 143 337 5 5 2 3 31 11",
+      "clause_ref": "Annexure-I, Odisha (TOTAL row)",
+      "explainer": "Indicative vacancies in Odisha: SC 55, ST 70, OBC 40, EWS 29, UR 143 (total 337), of which PwBD 15 and ex-servicemen 42. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Odisha, competes for its 40 OBC vacancies."
+    },
+    {
+      "key": "language_odisha",
+      "layer": "cycle",
+      "stream_key": "odisha",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "odia",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "Haveli and Daman & Diu Gujarati 26 Odisha Odia",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Odisha you must read, write, speak and understand Odia. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Odia, meets the Odisha language condition."
+    },
+    {
+      "key": "reserved_posts_puducherry",
+      "layer": "cycle",
+      "stream_key": "puducherry",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 19,
+        "ews": 1,
+        "obc": 5,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 48,
+      "page_end": 48,
+      "evidence_quote": "TOTAL 1 0 5 1 19 26 1 1 0 0 2 0",
+      "clause_ref": "Annexure-I, Puducherry (TOTAL row)",
+      "explainer": "Indicative vacancies in Puducherry: SC 1, ST 0, OBC 5, EWS 1, UR 19 (total 26), of which PwBD 2 and ex-servicemen 2. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Puducherry, competes for its 5 OBC vacancies."
+    },
+    {
+      "key": "language_puducherry",
+      "layer": "cycle",
+      "stream_key": "puducherry",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "tamil",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "9 Delhi Hindi 27 Puducherry Tamil",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Puducherry you must read, write, speak and understand Tamil. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Tamil, meets the Puducherry language condition."
+    },
+    {
+      "key": "reserved_posts_punjab",
+      "layer": "cycle",
+      "stream_key": "punjab",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 185,
+        "ews": 40,
+        "obc": 106,
+        "sc": 150,
+        "st": 0,
+        "pwbd": 34
+      },
+      "is_knockout": true,
+      "page_start": 48,
+      "page_end": 48,
+      "evidence_quote": "TOTAL 150 0 106 40 185 481 18 7 5 4 41 14",
+      "clause_ref": "Annexure-I, Punjab (TOTAL row)",
+      "explainer": "Indicative vacancies in Punjab: SC 150, ST 0, OBC 106, EWS 40, UR 185 (total 481), of which PwBD 34 and ex-servicemen 55. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Punjab, competes for its 106 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_rajasthan",
+      "layer": "cycle",
+      "stream_key": "rajasthan",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 153,
+        "ews": 35,
+        "obc": 84,
+        "sc": 67,
+        "st": 53,
+        "pwbd": 14
+      },
+      "is_knockout": true,
+      "page_start": 49,
+      "page_end": 49,
+      "evidence_quote": "TOTAL 67 53 84 35 153 392 4 3 5 2 35 12",
+      "clause_ref": "Annexure-I, Rajasthan (TOTAL row)",
+      "explainer": "Indicative vacancies in Rajasthan: SC 67, ST 53, OBC 84, EWS 35, UR 153 (total 392), of which PwBD 14 and ex-servicemen 47. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Rajasthan, competes for its 84 OBC vacancies."
+    },
+    {
+      "key": "language_rajasthan",
+      "layer": "cycle",
+      "stream_key": "rajasthan",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "11 Gujarat Gujarati 29 Rajasthan Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Rajasthan you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Rajasthan language condition."
+    },
+    {
+      "key": "reserved_posts_sikkim",
+      "layer": "cycle",
+      "stream_key": "sikkim",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 17,
+        "ews": 3,
+        "obc": 4,
+        "sc": 0,
+        "st": 4,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 49,
+      "page_end": 49,
+      "evidence_quote": "TOTAL 0 4 4 3 17 28 0 1 1 0 2 0",
+      "clause_ref": "Annexure-I, Sikkim (TOTAL row)",
+      "explainer": "Indicative vacancies in Sikkim: SC 0, ST 4, OBC 4, EWS 3, UR 17 (total 28), of which PwBD 2 and ex-servicemen 2. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Sikkim, competes for its 4 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_tamil-nadu",
+      "layer": "cycle",
+      "stream_key": "tamil-nadu",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 262,
+        "ews": 58,
+        "obc": 213,
+        "sc": 137,
+        "st": 5,
+        "pwbd": 26
+      },
+      "is_knockout": true,
+      "page_start": 49,
+      "page_end": 49,
+      "evidence_quote": "TOTAL 137 5 213 58 262 675 10 6 5 5 64 24",
+      "clause_ref": "Annexure-I, Tamil Nadu (TOTAL row)",
+      "explainer": "Indicative vacancies in Tamil Nadu: SC 137, ST 5, OBC 213, EWS 58, UR 262 (total 675), of which PwBD 26 and ex-servicemen 88. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Tamil Nadu, competes for its 213 OBC vacancies."
+    },
+    {
+      "key": "language_tamil-nadu",
+      "layer": "cycle",
+      "stream_key": "tamil-nadu",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "tamil",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "13 Himachal Pradesh Hindi 31 Tamil Nadu Tamil",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Tamil Nadu you must read, write, speak and understand Tamil. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Tamil, meets the Tamil Nadu language condition."
+    },
+    {
+      "key": "reserved_posts_telangana",
+      "layer": "cycle",
+      "stream_key": "telangana",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 80,
+        "ews": 16,
+        "obc": 48,
+        "sc": 29,
+        "st": 18,
+        "pwbd": 7
+      },
+      "is_knockout": true,
+      "page_start": 50,
+      "page_end": 50,
+      "evidence_quote": "TOTAL 29 18 48 16 80 191 0 2 2 3 17 6",
+      "clause_ref": "Annexure-I, Telangana (TOTAL row)",
+      "explainer": "Indicative vacancies in Telangana: SC 29, ST 18, OBC 48, EWS 16, UR 80 (total 191), of which PwBD 7 and ex-servicemen 23. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Telangana, competes for its 48 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_tripura",
+      "layer": "cycle",
+      "stream_key": "tripura",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 32,
+        "ews": 5,
+        "obc": 0,
+        "sc": 10,
+        "st": 17,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 50,
+      "page_end": 50,
+      "evidence_quote": "TOTAL 10 17 0 5 32 64 1 2 0 0 7 2",
+      "clause_ref": "Annexure-I, Tripura (TOTAL row)",
+      "explainer": "Indicative vacancies in Tripura: SC 10, ST 17, OBC 0, EWS 5, UR 32 (total 64), of which PwBD 3 and ex-servicemen 9. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Tripura, competes for its 0 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_uttar-pradesh",
+      "layer": "cycle",
+      "stream_key": "uttar-pradesh",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 672,
+        "ews": 159,
+        "obc": 508,
+        "sc": 375,
+        "st": 17,
+        "pwbd": 75
+      },
+      "is_knockout": true,
+      "page_start": 50,
+      "page_end": 50,
+      "evidence_quote": "TOTAL 375 17 508 159 672 1731 21 16 19 19 163 72",
+      "clause_ref": "Annexure-I, Uttar Pradesh (TOTAL row)",
+      "explainer": "Indicative vacancies in Uttar Pradesh: SC 375, ST 17, OBC 508, EWS 159, UR 672 (total 1731), of which PwBD 75 and ex-servicemen 235. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Uttar Pradesh, competes for its 508 OBC vacancies."
+    },
+    {
+      "key": "reserved_posts_uttarakhand",
+      "layer": "cycle",
+      "stream_key": "uttarakhand",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 91,
+        "ews": 11,
+        "obc": 17,
+        "sc": 24,
+        "st": 2,
+        "pwbd": 5
+      },
+      "is_knockout": true,
+      "page_start": 51,
+      "page_end": 51,
+      "evidence_quote": "TOTAL 24 2 17 11 91 145 1 1 3 0 13 3",
+      "clause_ref": "Annexure-I, Uttarakhand (TOTAL row)",
+      "explainer": "Indicative vacancies in Uttarakhand: SC 24, ST 2, OBC 17, EWS 11, UR 91 (total 145), of which PwBD 5 and ex-servicemen 16. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for Uttarakhand, competes for its 17 OBC vacancies."
+    },
+    {
+      "key": "language_uttarakhand",
+      "layer": "cycle",
+      "stream_key": "uttarakhand",
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "hindi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 54,
+      "page_end": 54,
+      "evidence_quote": "17 Kerala Malayalam 35 Uttarakhand Hindi",
+      "clause_ref": "Para B.VI; Clause H (LLPT); Annexure III",
+      "explainer": "For Uttarakhand you must read, write, speak and understand Hindi. A Class 10 or higher mark sheet showing you studied it exempts you from the language test; otherwise you take the test before joining.",
+      "worked_example": "Lakshmi, General, who reads, writes and speaks Hindi, meets the Uttarakhand language condition."
+    },
+    {
+      "key": "reserved_posts_west-bengal",
+      "layer": "cycle",
+      "stream_key": "west-bengal",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 354,
+        "ews": 83,
+        "obc": 224,
+        "sc": 236,
+        "st": 49,
+        "pwbd": 37
+      },
+      "is_knockout": true,
+      "page_start": 51,
+      "page_end": 51,
+      "evidence_quote": "TOTAL 236 49 224 83 354 946 8 10 9 10 88 38",
+      "clause_ref": "Annexure-I, West Bengal (TOTAL row)",
+      "explainer": "Indicative vacancies in West Bengal: SC 236, ST 49, OBC 224, EWS 83, UR 354 (total 946), of which PwBD 37 and ex-servicemen 126. You apply for one State/UT only. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying for West Bengal, competes for its 224 OBC vacancies."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para B.VI (computer literacy)",
+      "page": 15,
+      "summary": "Computer literacy is mandatory: a certificate, diploma or degree in computer operations or a language, or computers/IT studied as a subject at school or college.",
+      "reason": "The alternatives span a certification, a degree discipline and a school subject on different records; subject_requirement cannot sit inside an OR, so any encoding would refuse qualified candidates. Stated in the education explainer."
+    },
+    {
+      "clause_ref": "Annexure III (multi-language States/UTs)",
+      "page": 54,
+      "summary": "In Andaman & Nicobar Islands, Andhra Pradesh, Assam, Bihar, Chandigarh, Haryana, Jammu & Kashmir, Jharkhand, Ladakh, Manipur, Meghalaya, Mizoram, Punjab, Sikkim, Telangana, Tripura, Uttar Pradesh, West Bengal the candidate opts for one of several languages (e.g. Andaman & Nicobar Islands: Hindi or English; Andhra Pradesh: Telugu or Urdu; Assam: Assamese, Bengali or Bodo).",
+      "reason": "language_requirement names one language and rows on a stream are all required, so an either-or cannot be expressed; Mizo, Garo, Khasi, Kokborok, Ladakhi and Bhoti are not in the language list. These streams carry no language rule."
+    },
+    {
+      "clause_ref": "Clause H (LLPT exemption)",
+      "page": 20,
+      "summary": "Candidates whose Class 10 or higher mark sheet shows the language studied are exempt from the language test.",
+      "reason": "The rule asks for proficiency (read_write_speak), which such candidates have; the exemption is about the test, not eligibility."
+    },
+    {
+      "clause_ref": "Para B.II Note (i)",
+      "page": 6,
+      "summary": "SC/ST/OBC relaxation is cumulative with only one of PwBD, ESM or the widow/divorcee concession.",
+      "reason": "PwBD totals are authored per category (10/13/15); ESM uses service deduction (conditional), and the widow concession is advisory, so no stacking beyond that is modelled."
+    },
+    {
+      "clause_ref": "Para B.II item 4 (DESM)",
+      "page": 6,
+      "summary": "Disabled ex-servicemen who are SC/ST get 8 years after deducting service; overall ceiling 50.",
+      "reason": "Disabled-in-operations status is not a profile field; the ESM row uses service deduction and the explainer states the 8-year and 50-year figures."
+    },
+    {
+      "clause_ref": "Para B.II Note (vi); Para B.IV Note 1",
+      "page": 7,
+      "summary": "ESM already re-employed in Group C/D keep the age relaxation but not the reservation; serving personnel whose engagement ends by 20.08.2027 may apply as ESM.",
+      "reason": "Re-employment and release dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para B.VI (ESM alternative qualification)",
+      "page": 15,
+      "summary": "Matriculate ex-servicemen with the Army Special Certificate of Education (or Navy/Air Force equivalent) after 15 years' service by 21.08.2026 qualify without a degree.",
+      "reason": "The service certificate is not captured; such candidates read as not graduate."
+    },
+    {
+      "clause_ref": "Para B.IV (Dependents of Servicemen killed in action)",
+      "page": 11,
+      "summary": "Reservation for dependents of servicemen killed in action; no age or education relaxation for them.",
+      "reason": "Reservation-only; nothing to evaluate."
+    },
+    {
+      "clause_ref": "Para B.II Note (v); Para B.V",
+      "page": 7,
+      "summary": "OBC certificates must carry the non-creamy-layer clause and be issued on or after 01.04.2026; EWS certificates must be valid for 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Introduction; Para A",
+      "page": 5,
+      "summary": "Candidates may apply for vacancies in one State/UT only; allotment is to a participating bank by merit and preference.",
+      "reason": "Choosing one State is an application step; each State is its own stream."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 2)",
+    "authored_at": "2026-12-06"
+  }
+}
