@@ -57,6 +57,7 @@ from __future__ import annotations
 
 import logging
 
+from app.study_os.marking import is_descriptive, resolve_section_marking
 from app.exam_intelligence.diagnostics import (
     _fetch_all,
     assemble_mock_readiness_report,
@@ -104,8 +105,18 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
     extra_by_id = {r.get("id"): r for r in extra_rows}
 
     sections = []
+    excluded_descriptive = []
     for s in structure.get("sections") or []:
+        # MOCK-FIX-1: a descriptive section is never part of a generated MCQ mock.
+        if is_descriptive(s.get("answer_mode")):
+            excluded_descriptive.append(
+                {"section_id": s.get("section_id"), "section_label": s.get("section_label")}
+            )
+            continue
         extra = extra_by_id.get(s.get("section_id"), {})
+        # Per-question marks resolved from the live pattern — the SAME resolver
+        # the readiness verdict gates on, so a ready phase always freezes these.
+        marking = resolve_section_marking(s)
         sections.append(
             {
                 "section_id": s.get("section_id"),
@@ -114,7 +125,12 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
                 "section_label": s.get("section_label"),
                 "question_count": s.get("question_count"),
                 "marks": s.get("marks"),
-                "negative_marking": extra.get("negative_marking"),
+                "negative_marking": s.get("negative_marking", extra.get("negative_marking")),
+                "answer_mode": s.get("answer_mode"),
+                "marks_per_question_varies": s.get("marks_per_question_varies") is True,
+                "marks_per_correct": marking["marks_per_correct"],
+                "marks_per_wrong": marking["marks_per_wrong"],
+                "marking_reasons": marking["reasons"],
                 "duration_mins": s.get("duration_mins"),
                 "duration_source": s.get("duration_source"),
                 "weightage_percent": extra.get("weightage_percent"),
@@ -136,6 +152,7 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
         "authored_section_count": structure.get("section_count", 0),
         "sections_missing_structure": structure.get("sections_missing_structure", 0),
         "sections": sections,
+        "excluded_descriptive_sections": excluded_descriptive,
     }
 
 
@@ -196,6 +213,20 @@ def _section_shortfall(verdict_sections: list, envelope_sections: list, *, min_p
             }
         )
     return out
+
+
+def _section_reasons(verdict_sections: list) -> list:
+    """``[{section_id, section_label, verdict, reasons}]`` for non-ready sections."""
+    return [
+        {
+            "section_id": vs.get("section_id"),
+            "section_label": vs.get("section_label"),
+            "verdict": vs.get("verdict"),
+            "reasons": list(vs.get("reasons") or []),
+        }
+        for vs in verdict_sections or []
+        if vs.get("verdict") not in ("ready", "structural_only")
+    ]
 
 
 def build_blueprint_payload(
@@ -359,6 +390,9 @@ def build_blueprint_payload(
         },
         # Convenience view for the envelope (absent/partial for blocked).
         "structural_envelope": envelope if has_sections else None,
+        # Per-section reasons for every non-ready section (MOCK-FIX-1): the
+        # marking / answer-mode codes surface here and on the 409.
+        "section_reasons": _section_reasons(verdict.get("sections")),
         # Per-section shortfall is meaningful for thin_bank.
         "section_shortfall": _section_shortfall(
             verdict.get("sections"),

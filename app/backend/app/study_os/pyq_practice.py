@@ -826,6 +826,29 @@ def _resolve_exam_phase(sb, mode: str, target_id: str, rows: list[dict]) -> str 
     return next(iter(phases)) if len(phases) == 1 else None
 
 
+def _load_subject_names(sb, subject_ids: list) -> dict[str, str]:
+    """``{subject_id: name}`` for the section breakdown labels (D5).
+
+    Display-only READ: a failed read returns ``{}`` (logged) and the sections
+    read "General" instead of blocking the launch."""
+    ids = sorted({str(i) for i in subject_ids if i})
+    out: dict[str, str] = {}
+    for chunk in _chunks(ids, _ID_BATCH):
+        rows = safe_required(
+            lambda c=chunk: sb.table("subjects").select("id,name").in_("id", c).execute(),
+            op="pyq_practice.subject_names",
+            log=logger,
+            allow_empty=True,
+        )
+        if rows is None:
+            logger.warning("subject names unavailable; practice sections read 'General'")
+            return {}
+        for row in rows:
+            if row.get("id") and row.get("name"):
+                out[str(row["id"])] = row["name"]
+    return out
+
+
 def _build_practice_payload(
     ids: list[str],
     questions_by_id: dict[str, dict],
@@ -836,10 +859,18 @@ def _build_practice_payload(
     mode: str,
     target_id: str,
     duration_sec: int | None = None,
+    subject_names: dict[str, str] | None = None,
 ) -> tuple[dict, list[dict], list[str]]:
     """Freeze the attempt payload. Fail-closed (mirrors generated attempts): every
     selected id must resolve to a usable MCQ snapshot and the frozen set must
-    equal the selection exactly — a projected set never persists shrunk."""
+    equal the selection exactly — a projected set never persists shrunk.
+
+    D5 (MOCK-FIX-1): each snapshot's section is the question's SUBJECT —
+    ``section_name`` the subject name (``subject_names``; "General" when the
+    question has no subject or its name is unknown), ``section_index`` the order
+    in which that subject first appears in the attempt."""
+    names = subject_names or {}
+    section_index_of: dict = {}
     response_rows: list[dict] = []
     ordered_ids: list[str] = []
     missing_ids: list[str] = []
@@ -849,7 +880,15 @@ def _build_practice_payload(
         if q is None:
             missing_ids.append(qid)
             continue
-        snap = _question_snapshot(q, marks_per_correct=_MARKS_PER_CORRECT, marks_per_wrong=_MARKS_PER_WRONG)
+        subject_id = q.get("subject_id")
+        sec_idx = section_index_of.setdefault(subject_id, len(section_index_of))
+        snap = _question_snapshot(
+            q,
+            marks_per_correct=_MARKS_PER_CORRECT,
+            marks_per_wrong=_MARKS_PER_WRONG,
+            section_index=sec_idx,
+            section_name=(names.get(str(subject_id)) if subject_id else None) or "General",
+        )
         if not snap.get("options") or not snap.get("correct_option_id"):
             bad_snapshot_ids.append(qid)
         response_rows.append({"question_id": qid, "question_snapshot": snap})
@@ -988,6 +1027,9 @@ def start_pyq_practice(
 
     # _load_questions fails closed if the projected passage read fails.
     questions_by_id = _load_questions(sb, ids)
+    subject_names = _load_subject_names(
+        sb, [q.get("subject_id") for q in questions_by_id.values()]
+    )
     template_snapshot, response_rows, ordered_ids = _build_practice_payload(
         ids,
         questions_by_id,
@@ -997,6 +1039,7 @@ def start_pyq_practice(
         mode=mode,
         target_id=target_id,
         duration_sec=duration_sec,
+        subject_names=subject_names,
     )
 
     blueprint_for_rpc = {

@@ -265,12 +265,24 @@ def _numeric_answer_spec(q: dict) -> dict | None:
     return {"value": value, "tolerance": tol}
 
 
-def _question_snapshot(q: dict, *, marks_per_correct: float = 1.0, marks_per_wrong: float = 0.25) -> dict:
+def _question_snapshot(
+    q: dict,
+    *,
+    marks_per_correct: float,
+    marks_per_wrong: float,
+    section_index: int | None = None,
+    section_name: str | None = None,
+) -> dict:
     """Frozen copy of a question + its options, stored in mock_attempt_responses.
 
     PR2: marks are template-bound (not question-bound), so they are passed in
     from the template config rather than read from the question row.
     Existing snapshots already have marks frozen; this only affects new attempts.
+    MOCK-FIX-1: marks are REQUIRED — there is no default penalty; every caller
+    resolves its own (template, live pattern, or a no-negative practice mode).
+
+    ``section_index`` / ``section_name`` (MOCK-FIX-1, D5) drive the result and
+    analytics section breakdown. Older snapshots lack them and read "General".
 
     Migration 183 provenance fields (pyq_year, pyq_question_id, pyq_paper_id,
     exam_id, subject_id, source_kind) are frozen here so mastery write-back and
@@ -283,6 +295,8 @@ def _question_snapshot(q: dict, *, marks_per_correct: float = 1.0, marks_per_wro
         "question_type": q["question_type"],
         "marks": marks_per_correct,
         "negative_marks": marks_per_wrong,
+        "section_index": section_index,
+        "section_name": section_name,
         "correct_option_id": q.get("correct_option_id"),
         # Integer/numerical questions carry no options — the correct answer is a
         # value + tolerance, frozen here for integer type only (NULL otherwise)
@@ -548,14 +562,23 @@ def select_questions_for_template(supabase: Any, template_id: str, user_id: str)
     # already allocated by prior criteria sections (criteria_selected), so no
     # question ID can appear in more than one section regardless of order.
     criteria_selected: set[str] = set()
+    # D5: the template section (index, name) each selected id belongs to, frozen
+    # into the snapshot for the result/analytics section breakdown.
+    section_of: dict[str, tuple[int, str]] = {}
 
-    for sec in sec_rows:
+    for pos, sec in enumerate(sec_rows):
         selector = sec.get("selector") or {}
         mode = selector.get("mode")
+        sec_key = (
+            int(sec["section_index"]) if sec.get("section_index") is not None else pos,
+            sec.get("name") or "General",
+        )
         if mode == "fixed":
             ids = list(selector.get("question_ids") or [])
             ordered.extend(ids)
             fixed_required.update(ids)
+            for qid in ids:
+                section_of.setdefault(qid, sec_key)
         elif mode == "criteria":
             requested = int(sec.get("question_count") or 0)
             section_ids = _select_criteria_question_ids(
@@ -565,6 +588,8 @@ def select_questions_for_template(supabase: Any, template_id: str, user_id: str)
             )
             ordered.extend(section_ids)
             criteria_selected.update(section_ids)
+            for qid in section_ids:
+                section_of.setdefault(qid, sec_key)
             if requested > 0:
                 criteria_requirements.append((requested, frozenset(section_ids)))
     if not ordered:
@@ -651,7 +676,51 @@ def select_questions_for_template(supabase: Any, template_id: str, user_id: str)
     opts_by_q: dict[str, list[dict]] = {}
     for o in (getattr(opt_rows, "data", None) or []):
         opts_by_q.setdefault(o["question_id"], []).append(o)
-    return [{**by_id[qid], "options": opts_by_q.get(qid, [])} for qid in ordered if qid in by_id]
+    return [
+        {
+            **by_id[qid],
+            "options": opts_by_q.get(qid, []),
+            "template_section_index": section_of[qid][0],
+            "template_section_name": section_of[qid][1],
+        }
+        for qid in ordered
+        if qid in by_id
+    ]
+
+
+def _legacy_template_sections(template: dict) -> dict[str, tuple[int, str]]:
+    """``{question_id: (section_index, section_name)}`` from a legacy template's
+    ``config.sections`` (each carrying ``question_ids``). Empty when the template
+    has no sections — its questions then form one "General" section."""
+    out: dict[str, tuple[int, str]] = {}
+    for pos, sec in enumerate((template.get("config") or {}).get("sections") or []):
+        if not isinstance(sec, dict):
+            continue
+        idx = sec.get("section_index")
+        key = (
+            int(idx) if idx is not None else pos,
+            sec.get("name") or sec.get("section_label") or sec.get("label") or "General",
+        )
+        for qid in sec.get("question_ids") or []:
+            out.setdefault(qid, key)
+    return out
+
+
+def _template_marks(template: dict) -> tuple[float, float]:
+    """The template's (marks_per_correct, marks_per_wrong), explicit ``is None``
+    handling: an authored 0 stays 0. NULL → the template refuses to start."""
+    per_correct = template.get("marks_per_correct")
+    per_wrong = template.get("marks_per_wrong")
+    if per_correct is None or per_wrong is None:
+        missing = [
+            name for name, v in (("marks_per_correct", per_correct), ("marks_per_wrong", per_wrong))
+            if v is None
+        ]
+        raise LookupError(
+            f"template '{template.get('slug')}' has no {', '.join(missing)}; "
+            "it cannot start without explicit marking"
+        )
+    return float(per_correct), float(per_wrong)
 
 
 # ── public API ─────────────────────────────────────────────────────────────────
@@ -677,6 +746,8 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
     if not templates:
         raise LookupError(f"template '{template_slug}' not found")
     template = templates[0]
+    # Refuse before any read-heavy selection or write when marking is unset.
+    tmpl_marks, tmpl_neg_marks = _template_marks(template)
 
     existing = _safe(
         lambda: supabase.table("mock_attempts")
@@ -707,8 +778,8 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
         "total_questions": template.get("total_questions"),
         "duration_sec": template.get("duration_sec"),
         "negative_marking": template.get("negative_marking"),
-        "marks_per_correct": float(template.get("marks_per_correct") or 1),
-        "marks_per_wrong": float(template.get("marks_per_wrong") or 0.25),
+        "marks_per_correct": tmpl_marks,
+        "marks_per_wrong": tmpl_neg_marks,
         "question_ids": [q["id"] for q in questions],
         "interface_mode": (template.get("config") or {}).get("interface_mode", "simple"),
         "sections": (template.get("config") or {}).get("sections") or [],
@@ -731,8 +802,13 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
     attempt = attempt_rows[0]
     attempt_id = attempt["id"]
 
-    tmpl_marks     = float(template.get("marks_per_correct") or 1)
-    tmpl_neg_marks = float(template.get("marks_per_wrong") or 0.25)
+    legacy_sections = _legacy_template_sections(template)
+
+    def _section(q: dict) -> tuple[int, str]:
+        if q.get("template_section_index") is not None:
+            return int(q["template_section_index"]), q.get("template_section_name") or "General"
+        return legacy_sections.get(q["id"], (0, "General"))
+
     response_rows = [
         {
             "attempt_id": attempt_id,
@@ -741,6 +817,8 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
                 q,
                 marks_per_correct=tmpl_marks,
                 marks_per_wrong=tmpl_neg_marks,
+                section_index=_section(q)[0],
+                section_name=_section(q)[1],
             ),
             "is_visited": False,
             "is_marked_for_review": False,
@@ -764,7 +842,12 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
         "expires_at": expires_at.isoformat(),
         "current_section_index": 0,
         "section_locks_enabled": not bool((template.get("config") or {}).get("allow_switching", True)),
-        "questions": [_serialise_question_for_attempt(q) for q in questions],
+        "questions": [
+            _serialise_question_for_attempt(
+                q, marks_per_correct=tmpl_marks, marks_per_wrong=tmpl_neg_marks
+            )
+            for q in questions
+        ],
     }
 
 
@@ -1350,7 +1433,7 @@ def _practice_aware_time_remaining_sec(attempt: dict, snapshot: dict) -> int | N
     return _time_remaining_sec(attempt)
 
 
-def _serialise_question_for_attempt(q: dict, *, marks_per_correct: float = 1.0, marks_per_wrong: float = 0.25) -> dict:
+def _serialise_question_for_attempt(q: dict, *, marks_per_correct: float, marks_per_wrong: float) -> dict:
     """Serialise a question for the attempt GET response.
 
     PR2: marks come from the frozen question_snapshot (which was written at
@@ -1362,8 +1445,11 @@ def _serialise_question_for_attempt(q: dict, *, marks_per_correct: float = 1.0, 
         "question_id": q["id"],
         "question_text": q["question_text"],
         "question_type": q["question_type"],
-        "marks": float(q.get("marks") or marks_per_correct),
-        "negative_marks": float(q.get("negative_marks") or marks_per_wrong),
+        # Explicit ``is None``: a frozen 0 penalty must stay 0 (MOCK-FIX-1).
+        "marks": float(q["marks"] if q.get("marks") is not None else marks_per_correct),
+        "negative_marks": float(
+            q["negative_marks"] if q.get("negative_marks") is not None else marks_per_wrong
+        ),
         "stimuli": q.get("stimuli") or [],
         "section_id": q.get("section_id"),
         "options": [

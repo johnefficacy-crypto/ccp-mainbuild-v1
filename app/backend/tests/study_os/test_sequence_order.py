@@ -134,7 +134,7 @@ def _db(record):
 def test_load_questions_freezes_sequence_and_get_attempt_redacts_it():
     sb = SBStub(_db(_record()))
     q = gma._load_questions(sb, ["mq-1"])["mq-1"]
-    snap = engine._question_snapshot(q)
+    snap = engine._question_snapshot(q, marks_per_correct=1.0, marks_per_wrong=0.0)
     assert snap["sequence"]["correct_order"] == ["B", "A", "D", "C", "E"]
 
     sb.db["mock_attempts"] = [{
@@ -154,4 +154,4 @@ def test_load_questions_freezes_sequence_and_get_attempt_redacts_it():
 def test_question_without_record_stays_plain_mcq():
     sb = SBStub(_db(None))
     q = gma._load_questions(sb, ["mq-1"])["mq-1"]
-    assert engine._question_snapshot(q)["sequence"] is None
+    assert engine._question_snapshot(q, marks_per_correct=1.0, marks_per_wrong=0.0)["sequence"] is None
