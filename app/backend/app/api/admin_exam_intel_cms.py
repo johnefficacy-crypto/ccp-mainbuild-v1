@@ -2971,6 +2971,15 @@ _COMPETITION_SCORE_BASES = ("raw", "normalised")
 _COMPETITION_SCOPE_FIELDS = ("exam_id", "exam_cycle_id", "exam_phase_id", "stream_id")
 # VC-D5: the only keys a cutoff_by_category value may carry.
 _CUTOFF_VALUE_KEYS = {"marks", "max_marks", "sections", "qualifying_only"}
+# EI-VC-5 (VC-D29, VC-D30): status claims a cycle_summary row may carry in
+# ``metadata``. They need no evidence row; the review gate is unchanged. An
+# absent vacancy_basis on a row with vacancy_total reads as "final".
+_COMPETITION_STATUS_KEYS = (
+    "vacancy_basis", "cutoffs_status", "cutoffs_status_note", "cutoffs_not_published_phases",
+)
+_VACANCY_BASES = ("final", "advertised")
+_CUTOFFS_STATUSES = ("not_published",)
+_CUTOFFS_STATUS_NOTE_MAX = 300
 
 
 def _active_category_codes(supabase, cache: dict | None = None) -> set[str]:
@@ -3078,6 +3087,96 @@ def _validate_competition_payload(supabase, row: dict[str, Any], cache: dict | N
             raise HTTPException(status_code=422, detail="difficulty_assessment.basis must be 8-500 characters")
 
 
+def _cycle_phase_slugs(supabase, exam_id: Any, cycle_id: Any, cache: dict | None = None) -> set[str] | None:
+    """Phase slugs of one exam cycle (``exam_phases.exam_cycle_id``, as the pack
+    importer resolves phases). A cached None means "not checked" (an offline
+    pack lint). A failed read raises."""
+    key = f"_cycle_phase_slugs:{cycle_id}"
+    if cache is not None and key in cache:
+        return cache[key]
+    rows = execute_or_raise(
+        "exam_phases.cycle_slugs",
+        lambda: supabase.table("exam_phases")
+        .select("phase_slug")
+        .eq("exam_id", exam_id)
+        .eq("exam_cycle_id", cycle_id)
+        .limit(500)
+        .execute()
+        .data,
+    ) or []
+    slugs = {r["phase_slug"] for r in rows if r.get("phase_slug")}
+    if cache is not None:
+        cache[key] = slugs
+    return slugs
+
+
+def _validate_competition_status_metadata(
+    supabase,
+    metadata: Any,
+    *,
+    metric_kind: str | None,
+    has_vacancy: bool,
+    exam_id: Any,
+    cycle_id: Any,
+    cache: dict | None = None,
+) -> None:
+    """VC-D29 / VC-D30 on ``metadata``: ``vacancy_basis`` in final|advertised
+    (only on a row that carries vacancies); ``cutoffs_status`` = not_published
+    with a 1-300 character ``cutoffs_status_note`` and optional
+    ``cutoffs_not_published_phases`` (distinct phase slugs of this cycle). All
+    four belong to a cycle_summary row. A null value counts as absent."""
+    if metadata is None:
+        return
+    if not isinstance(metadata, dict):
+        raise HTTPException(status_code=422, detail="metadata must be an object")
+    present = [k for k in _COMPETITION_STATUS_KEYS if metadata.get(k) is not None]
+    if not present:
+        return
+    if metric_kind != "cycle_summary":
+        raise HTTPException(
+            status_code=422,
+            detail=f"metadata.{present[0]} belongs to a cycle_summary row (no exam_phase_id), not this row",
+        )
+    basis = metadata.get("vacancy_basis")
+    if basis is not None:
+        if basis not in _VACANCY_BASES:
+            raise HTTPException(status_code=422, detail=f"metadata.vacancy_basis must be one of {_VACANCY_BASES}")
+        if not has_vacancy:
+            raise HTTPException(status_code=422, detail="metadata.vacancy_basis describes vacancies; the row carries none")
+    status = metadata.get("cutoffs_status")
+    note = metadata.get("cutoffs_status_note")
+    phases = metadata.get("cutoffs_not_published_phases")
+    if status is None:
+        if note is not None or phases is not None:
+            raise HTTPException(
+                status_code=422,
+                detail="metadata.cutoffs_status_note and cutoffs_not_published_phases need metadata.cutoffs_status",
+            )
+        return
+    if status not in _CUTOFFS_STATUSES:
+        raise HTTPException(status_code=422, detail=f"metadata.cutoffs_status must be one of {_CUTOFFS_STATUSES}")
+    if not isinstance(note, str) or not note.strip() or len(note) > _CUTOFFS_STATUS_NOTE_MAX:
+        raise HTTPException(
+            status_code=422,
+            detail=f"metadata.cutoffs_status_note is required: 1-{_CUTOFFS_STATUS_NOTE_MAX} characters on where it was searched",
+        )
+    if phases is None:
+        return
+    if (not isinstance(phases, list) or not phases
+            or any(not isinstance(p, str) or not p.strip() for p in phases)):
+        raise HTTPException(status_code=422, detail="metadata.cutoffs_not_published_phases must be a non-empty list of phase slugs")
+    if len(set(phases)) != len(phases):
+        raise HTTPException(status_code=422, detail="metadata.cutoffs_not_published_phases lists a phase twice")
+    known = _cycle_phase_slugs(supabase, exam_id, cycle_id, cache)
+    if known is not None:
+        unknown = sorted(set(phases) - known)
+        if unknown:
+            raise HTTPException(
+                status_code=422,
+                detail=f"metadata.cutoffs_not_published_phases: {unknown} are not phases of this cycle",
+            )
+
+
 def _validate_competition_stream(supabase, row: dict[str, Any]) -> None:
     """stream_id, when set, must be an exam_streams row of the same exam
     (mirrors trg_ecm_check_stream, migration 319) — a clean 422, not a DB 500."""
@@ -3122,6 +3221,11 @@ def _prepare_competition_create(
     else:
         if row.get("cutoff_by_category") or row.get("difficulty_assessment"):
             raise HTTPException(status_code=422, detail="A cycle-level (no exam_phase_id) row is cycle_summary and cannot carry cutoff/difficulty fields")
+    _validate_competition_status_metadata(
+        supabase, row.get("metadata"), metric_kind=row["metric_kind"],
+        has_vacancy=row.get("vacancy_total") is not None or bool(row.get("vacancy_by_category")),
+        exam_id=row["exam_id"], cycle_id=row["exam_cycle_id"], cache=cache,
+    )
     row["reviewer_status"] = "draft"
     row["version_no"] = 1
     row["source_kind"] = source_kind
@@ -3220,6 +3324,14 @@ def update_competition_metric(
     elif metric_kind == "cycle_summary":
         if _merged("cutoff_by_category") or _merged("difficulty_assessment"):
             raise HTTPException(status_code=422, detail="A cycle_summary row cannot carry cutoff/difficulty fields (field-ownership, OD-11)")
+    # EI-VC-5 status keys, on the merged row (a PATCH replaces metadata whole;
+    # clearing vacancy_total must not leave a vacancy_basis behind).
+    if "metadata" in patch or "vacancy_total" in patch or "vacancy_by_category" in patch:
+        _validate_competition_status_metadata(
+            supabase, _merged("metadata"), metric_kind=metric_kind,
+            has_vacancy=_merged("vacancy_total") is not None or bool(_merged("vacancy_by_category")),
+            exam_id=existing.get("exam_id"), cycle_id=existing.get("exam_cycle_id"),
+        )
 
     patch["updated_at"] = _now_iso()
     try:

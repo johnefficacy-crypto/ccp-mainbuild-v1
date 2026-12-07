@@ -397,5 +397,6 @@ def test_vacancy_series_is_per_stream():
         (2024, "dr-depr", 10), (2024, "dr-general", 40),
     ]
     assert vac["by_category"]["pwbd_1"] == [
-        {"year": 2024, "count": 2, "stream_id": "st-gen", "stream_key": "dr-general", "stream_name": "DR General"},
+        {"year": 2024, "count": 2, "stream_id": "st-gen", "stream_key": "dr-general", "stream_name": "DR General",
+         "vacancy_basis": "final"},
     ]

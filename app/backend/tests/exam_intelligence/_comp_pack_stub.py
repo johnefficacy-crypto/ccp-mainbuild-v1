@@ -1,4 +1,5 @@
-"""In-memory stand-in for ``commit_competition_pack`` (migration 321).
+"""In-memory stand-in for ``commit_competition_pack`` (migration 321, as
+re-created by 328 to copy the EI-VC-5 status keys into metadata).
 
 ``CompPackSB`` extends the eligibility ``PackSB`` (storage + document upload
 ports) with a Python port of the commit function — only the behaviour the
@@ -14,6 +15,8 @@ from datetime import datetime, timezone
 
 from tests.exam_eligibility._pack_stub import PackSB
 from tests.persona_questions._stub import _RpcCall
+
+_STATUS_KEYS = ("vacancy_basis", "cutoffs_status", "cutoffs_status_note", "cutoffs_not_published_phases")
 
 
 def _now() -> str:
@@ -93,8 +96,12 @@ class CompPackSB(PackSB):
                 "breakdown_complete": bool(m.get("breakdown_complete")),
                 "cutoff_by_category": m.get("cutoff_by_category") or {},
                 "source_basis": "official", "source_kind": "bulk_import", "source_document_id": asset["id"],
-                "source_page": min(e["page_start"] for e in m["evidence"]), "reviewer_status": "draft",
+                "source_page": min((e["page_start"] for e in m["evidence"]), default=None),
+                "reviewer_status": "draft",
                 "version_no": 1, "is_current_published": False, "pack_import_id": str(imp["id"]),
+                # 328: the pack keys plus each EI-VC-5 status key the plan carries (nulls dropped).
+                "metadata": {"pack_import_id": str(imp["id"]), "pack_key": m["key"],
+                             **{k: m[k] for k in _STATUS_KEYS if m.get(k) is not None}},
             }
             metrics.append(row)
             for ev in m["evidence"]:
