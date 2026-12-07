@@ -1,18 +1,18 @@
--- regression_329_elig_fix_3.sql
+-- regression_330_elig_fix_3.sql
 --
--- Behavioural PostgreSQL regression for migration 329 (ELIG-FIX-3).
--- Assumes migrations up to and including 329 are applied. Read-only checks.
+-- Behavioural PostgreSQL regression for migration 330 (ELIG-FIX-3).
+-- Assumes migrations up to and including 330 are applied. Read-only checks.
 --
 -- Proves:
 --   1. is_valid_age_relaxation accepts an optional "genders" array of
 --      male / female / transgender, and refuses an empty array, an unknown
 --      gender and a non-array; kind "gender" requires "genders".
---   2. A row without "genders" (every row written before 329) is still valid.
+--   2. A row without "genders" (every row written before 330) is still valid.
 --   3. The scope CHECK of exam_eligibility_rules and
 --      exam_cycle_stream_eligibility admits 'transgender' and still refuses an
 --      unknown scope.
 --
--- Usage:  psql "$DATABASE_URL" -f regression_329_elig_fix_3.sql
+-- Usage:  psql "$DATABASE_URL" -f regression_330_elig_fix_3.sql
 -- Expected: PASS notices, no errors.
 
 \set ON_ERROR_STOP on

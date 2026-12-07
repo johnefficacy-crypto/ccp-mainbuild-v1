@@ -97,7 +97,7 @@ router = APIRouter(prefix="/admin/exam-eligibility", tags=["admin-exam-eligibili
 # ── Validation ───────────────────────────────────────────────────────────
 
 
-# ELIG-FIX-3 (migration 329): "transgender" scopes a row to third gender candidates.
+# ELIG-FIX-3 (migration 330): "transgender" scopes a row to third gender candidates.
 _ALLOWED_SCOPES = {"all", "general", "obc", "sc", "st", "ews", "pwd", "ex_serviceman", "women",
                    "transgender"}
 # Baseline rule_types mirror migration 248's CHECK. experience_min_years is

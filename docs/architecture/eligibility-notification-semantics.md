@@ -56,7 +56,7 @@ Design locks:
   applied ("creamy layer"), and its per-category cases still show the OBC (non-creamy) requirement.
   OBC with no sub-category entered keeps today's behaviour (OBC). A state category scheme (D20) is
   unaffected.
-- **Gender-keyed relaxations and unverifiable relaxations** (ELIG-FIX-3, 2026-12-07; migration 329).
+- **Gender-keyed relaxations and unverifiable relaxations** (ELIG-FIX-3, 2026-12-07; migration 330).
   `age_relaxation` takes `kind: "gender"` with `genders` (`female` / `male` / `transgender`, required for
   that kind): applied when `profiles.gender` matches, refused (shown as not applied) when it does not.
   `genders` on a `kind: "other"` row (widows, divorced women) only narrows who it can reach; the row
