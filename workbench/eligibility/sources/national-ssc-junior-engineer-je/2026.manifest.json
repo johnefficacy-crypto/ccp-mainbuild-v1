@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-junior-engineer-je",
+  "cycle_year": 2026,
+  "official_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+  "pdf_filename": "ssc-je-2026.pdf",
+  "pdf_sha256": "3efcdd945ddbd6b72d84ae5124ed5e4e3571e81d93c0910c51b5ad6119e0156d",
+  "page_count": 97,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-ssc-junior-engineer-je/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
