@@ -1,0 +1,462 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ibps-po",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "IBPS PO 2026",
+    "expected_notification_date": "2026-07-01"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/ibps-po/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/ibps-po/2026.txt",
+    "title": "IBPS Notification CRP PO/MT-XVI — Common Recruitment Process for Probationary Officers/Management Trainees in Participating Banks (vacancies 2027-28)",
+    "document_kind": "notification"
+  },
+  "streams": [],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(iv) a Tibetan Refugee who came over to India before 1 st January 1962 with the intention of",
+      "clause_ref": "Para B.I",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962, and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-07-02",
+        "born_on_or_before": "2006-07-01",
+        "age_as_on": "2026-07-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "A candidate must have been born not earlier than 02 .07.1996 and not later than 01 .07.2006",
+      "clause_ref": "Para B.II",
+      "explainer": "You must be 20 to 30 on 1 July 2026: born from 2 July 1996 to 1 July 2006, both days included. The relaxations below raise the upper limit.",
+      "worked_example": "Anil, General, born 2 July 1996, is eligible; born 1 July 1996 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table items 1-2",
+      "explainer": "SC candidates get 5 extra years. The notice does not tie this to reserved vacancies.",
+      "worked_example": "A SC candidate born 2 July 1991 is eligible; born 1 July 1991 is not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table items 1-2",
+      "explainer": "ST candidates get 5 extra years. The notice does not tie this to reserved vacancies.",
+      "worked_example": "A ST candidate born 2 July 1991 is eligible; born 1 July 1991 is not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table items 1-2",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years. The notice does not tie this to reserved vacancies.",
+      "worked_example": "A OBC candidate born 2 July 1993 is eligible; born 1 July 1993 is not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for GENERAL PwBD candidates.",
+      "worked_example": "A GENERAL PwBD candidate born 2 July 1986 is eligible."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for EWS PwBD candidates.",
+      "worked_example": "A EWS PwBD candidate born 2 July 1986 is eligible."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 13 years in all for OBC PwBD candidates.",
+      "worked_example": "A OBC PwBD candidate born 2 July 1983 is eligible."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for SC PwBD candidates.",
+      "worked_example": "A SC PwBD candidate born 2 July 1981 is eligible."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for ST PwBD candidates.",
+      "worked_example": "A ST PwBD candidate born 2 July 1981 is eligible."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Officers (SSCOs) who have rendered at least 5 years military service and have been released on completion of assignment",
+      "clause_ref": "Para B.II, relaxation table item 4 and Note (i)",
+      "explainer": "Ex-servicemen and commissioned officers (including ECOs and SSCOs) with at least 5 years' military service, released on completing their assignment (or due to complete it within one year), get 5 years on top of the category relaxation: 5 (General/EWS), 8 (OBC), 10 (SC/ST). Release by dismissal, for misconduct or inefficiency, on physical disability attributable to service or on invalidment does not count. There is no ex-servicemen reservation in the officers' cadre; only the age relaxation applies.",
+      "worked_example": "Vikram, SC, released after 10 years on completing his assignment, born 2 July 1986, is within the limit (30 + 10)."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "benchmark disabilities are eligible for Reservation. The post is identified suitable for the",
+      "clause_ref": "Para B.III",
+      "explainer": "The post suits every benchmark-disability group: blindness and low vision, deaf and hard of hearing, locomotor disabilities, autism, intellectual disability, specific learning disability and mental illness, and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "A Degree (Graduation) in any discipline from a University recognised by the Govt. Of India or any equivalent qualification recognized as such by the Central Government.",
+      "clause_ref": "Para B.V",
+      "explainer": "You need a degree in any discipline from a recognised university, or an equivalent qualification recognised by the Central Government. There is no minimum percentage, but you must state your graduation percentage when you register.",
+      "worked_example": "Pooja, General, B.A. with 48%, is eligible."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-07-21"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "graduate on the day he / she registers and indicate the percentage of marks obtained in",
+      "clause_ref": "Para B.V (As on 21.07.2026)",
+      "explainer": "You must already be a graduate on the day you register, and in any case by 21 July 2026, the last day of registration. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Farhan's B.Com result was declared on 30 June 2026 and he registered on 5 July 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "approved by Govt. Regulatory Bodies and the final result should have been declared on or before 21.07.2026.",
+      "clause_ref": "Para B.V Note (1)-(2)",
+      "explainer": "Final-year students whose result is not declared by 21 July 2026 cannot apply. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Nisha's final-year result is declared on 10 August 2026: she cannot apply."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "truncate",
+        "university_formula_first": true
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "The fraction of percentage so arrived will be ignored i.e. 59.99% will be treated as less than 60%",
+      "clause_ref": "Para B.V Note (3)-(4)",
+      "explainer": "The graduation percentage you enter is the aggregate of all subjects in all semesters or years, to two decimals, with fractions of a percent dropped (59.99% is below 60%). A CGPA is converted by your university's own rule. No minimum percentage applies to eligibility.",
+      "worked_example": "Ravi's aggregate is 59.99%; he enters it as such, and it counts as below 60%."
+    },
+    {
+      "key": "reserved_posts",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2719,
+        "ews": 669,
+        "obc": 1816,
+        "sc": 1009,
+        "st": 502,
+        "pwbd": 287
+      },
+      "is_knockout": true,
+      "page_start": 36,
+      "page_end": 36,
+      "evidence_quote": "TOTAL 1009 502 1816 669 2719 6715 73 70 67 77",
+      "clause_ref": "Annexure I (TOTAL row)",
+      "explainer": "Indicative PO/MT vacancies across the participating banks: SC 1009, ST 502, OBC 1816, EWS 669, UR 2719 (total 6715), of which PwBD 287 (HI 73, OC 70, VI 67, ID 77). Indian Bank, UCO Bank and Union Bank of India did not report. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, competes for the 1816 OBC vacancies."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para B.V",
+      "page": 13,
+      "summary": "The candidate must be a graduate on the day he/she registers online (registration 01.07.2026 to 21.07.2026).",
+      "reason": "The registration date is not captured in the profile. The rule uses 21.07.2026, the last day of registration, so a result declared between the candidate's own registration day and 21.07.2026 reads as eligible; the explainer says to be a graduate on the day you register."
+    },
+    {
+      "clause_ref": "Para B.V; Note (3)",
+      "page": 13,
+      "summary": "The percentage obtained in graduation must be entered to two decimals at registration.",
+      "reason": "An application step, not an eligibility condition: no minimum percentage applies. Truncation is recorded in marks_policy."
+    },
+    {
+      "clause_ref": "Para B.II Note (i)",
+      "page": 7,
+      "summary": "SC/ST/OBC relaxation is cumulative with only one of PwBD or ESM.",
+      "reason": "PwBD totals are authored per category (10/13/15) and ESM is cumulative with the category; a PwBD ex-serviceman is not prevented from stacking both by the engine (it adds ESM to the larger of the category and PwBD relaxations)."
+    },
+    {
+      "clause_ref": "Para B.II item 4 (commissioned rank, release due within one year, ceiling)",
+      "page": 6,
+      "summary": "The ESM relaxation names commissioned officers including ECOs/SSCOs, includes those whose assignment is due to end within one year of the last date (printed as 20.07.2027), and is subject to a ceiling as per Government guidelines.",
+      "reason": "Commissioned rank, an expected release date and the Government ceiling are not profile fields; the row requires 5 years' service and release on completing the term."
+    },
+    {
+      "clause_ref": "Para B.II Note (vi)",
+      "page": 7,
+      "summary": "ESM reservation carry-over to later civil employment; no reservation for ex-servicemen in the officers' cadre.",
+      "reason": "Reservation-only; nothing to evaluate."
+    },
+    {
+      "clause_ref": "Para B.III NOTE (ii)",
+      "page": 12,
+      "summary": "PwBD candidates with a temporary disability certificate ('likely to improve') are not eligible for reservation.",
+      "reason": "The certificate's permanence is not captured in the profile."
+    },
+    {
+      "clause_ref": "Para B.II Note (v); Para B.IV",
+      "page": 7,
+      "summary": "OBC certificates must carry the non-creamy-layer clause and be issued on or after 01.04.2026; EWS certificates must be valid for 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para K",
+      "page": 21,
+      "summary": "Shortlisted candidates are allotted to a participating bank on merit-cum-preference; vacancies are per bank and indicative.",
+      "reason": "Allotment is not an eligibility condition; the pack carries the all-bank TOTAL row."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 4)",
+    "authored_at": "2026-12-07"
+  }
+}
