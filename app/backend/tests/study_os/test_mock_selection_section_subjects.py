@@ -42,8 +42,32 @@ def _blueprint(sb) -> dict:
     return build_blueprint_with_selection(sb, exam_id=EXAM, exam_phase_id=PHASE, user_id="u", **_THRESHOLDS)
 
 
+# MOCK-FIX-1 added these keys (answer mode + resolved marking). They are purely
+# additive: the golden snapshot pins everything else byte-for-byte.
+_MOCK_FIX_1_KEYS = {
+    "answer_mode", "marks_per_question_varies", "marks_per_correct", "marks_per_wrong",
+    "marking_reasons", "excluded_descriptive_sections", "section_reasons",
+    "negative_marking", "phase_total_marks", "phase_total_questions",
+    "phase_negative_marking",
+}
+
+
+def _strip_mock_fix_1(value, *, inside_structure=False):
+    if isinstance(value, dict):
+        return {
+            k: _strip_mock_fix_1(v, inside_structure=inside_structure or k == "section_structure")
+            for k, v in value.items()
+            # negative_marking was already on the envelope; strip it only where
+            # MOCK-FIX-1 added it (the diagnostics section_structure).
+            if not (k in _MOCK_FIX_1_KEYS and (k != "negative_marking" or inside_structure))
+        }
+    if isinstance(value, list):
+        return [_strip_mock_fix_1(v, inside_structure=inside_structure) for v in value]
+    return value
+
+
 def _canonical(value) -> object:
-    return json.loads(json.dumps(value, sort_keys=True, default=str))
+    return _strip_mock_fix_1(json.loads(json.dumps(value, sort_keys=True, default=str)))
 
 
 def test_unmapped_sections_read_exactly_as_before_the_mapping():

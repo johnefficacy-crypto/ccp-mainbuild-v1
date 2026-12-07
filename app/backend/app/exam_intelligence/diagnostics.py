@@ -368,13 +368,17 @@ def section_structure_completeness(
     """
     phases = _fetch_all(
         lambda: sb.table("exam_phases")
-        .select("id, exam_id, phase_name, phase_slug, duration_mins")
+        .select(
+            "id, exam_id, phase_name, phase_slug, duration_mins, "
+            "total_questions, total_marks, negative_marking, metadata"
+        )
         .eq("exam_id", exam_id)
     )
     if exam_phase_id:
         phases = [p for p in phases if p.get("id") == exam_phase_id]
     phase_ids = [p["id"] for p in phases]
     phase_duration = {p["id"]: p.get("duration_mins") for p in phases}
+    phase_by_id = {p["id"]: p for p in phases}
     if not phase_ids:
         return {
             "exam_id": exam_id,
@@ -389,7 +393,8 @@ def section_structure_completeness(
         lambda: sb.table("exam_phase_sections")
         .select(
             "id, exam_phase_id, subject_id, section_label, "
-            "question_count, marks, duration_mins, sort_order"
+            "question_count, marks, duration_mins, sort_order, "
+            "negative_marking, metadata"
         )
         .in_("exam_phase_id", phase_ids)
     )
@@ -429,8 +434,21 @@ def section_structure_completeness(
         if missing:
             missing_total += 1
         subj = subj_by_id.get(s.get("subject_id")) or {}
+        # MOCK-FIX-1: the live pattern's answer mode and marking, with the
+        # phase-level fallbacks the marking resolver needs. answer_mode is the
+        # section's (metadata.answer_mode, written by commit_pattern_pack), else
+        # the phase's; absent on legacy rows (treated as objective).
+        sec_meta = s.get("metadata") if isinstance(s.get("metadata"), dict) else {}
+        phase = phase_by_id.get(s.get("exam_phase_id")) or {}
+        phase_meta = phase.get("metadata") if isinstance(phase.get("metadata"), dict) else {}
         out_sections.append(
             {
+                "answer_mode": sec_meta.get("answer_mode") or phase_meta.get("answer_mode"),
+                "negative_marking": s.get("negative_marking"),
+                "marks_per_question_varies": sec_meta.get("marks_per_question_varies") is True,
+                "phase_total_questions": phase.get("total_questions"),
+                "phase_total_marks": phase.get("total_marks"),
+                "phase_negative_marking": phase.get("negative_marking"),
                 "section_id": s.get("id"),
                 "exam_phase_id": s.get("exam_phase_id"),
                 "subject_id": s.get("subject_id"),
@@ -775,7 +793,13 @@ def readiness_verdict(
 
     Thresholds are PARAMETERS — there is deliberately no default in the body.
     Emits one verdict per (exam, section):
-      - blocked: no_sections | missing_structure | no_locked_coverage
+      - blocked: no_sections | no_objective_sections | missing_structure |
+        no_locked_coverage | marks_missing | negative_marking_missing |
+        marks_per_question_varies | negative_marking_invalid
+        (MOCK-FIX-1: descriptive sections are EXCLUDED — they are never part of
+        a generated MCQ mock, so they emit no verdict at all. The marking codes
+        come from ``study_os.marking.resolve_section_marking`` over the live
+        pattern; there is no default penalty.)
       - thin_bank: thin_mcq_pool (structure + coverage OK, pool too shallow)
       - structural_only: a bundle-driven General Awareness section (the
         ``general_awareness`` SubjectRuntimePolicy family). GA content is sourced
@@ -803,9 +827,20 @@ def readiness_verdict(
     is expected to be phase-scoped (as the assembler provides), so its NULL
     bucket is this phase's phase-level coverage.
     """
+    # Local import (leaf module, stdlib-only), same pattern as the GA policy below.
+    from app.study_os.marking import (
+        REASON_NO_OBJECTIVE_SECTIONS,
+        MARKING_REASONS,
+        is_descriptive,
+        resolve_section_marking,
+    )
+
     exam_id = structure.get("exam_id")
     exam_phase_id = structure.get("exam_phase_id")
-    sections = structure.get("sections") or []
+    all_sections = structure.get("sections") or []
+    # Descriptive sections never enter a generated MCQ mock: excluded here and
+    # from every marking check.
+    sections = [s for s in all_sections if not is_descriptive(s.get("answer_mode"))]
 
     if not sections:
         return {
@@ -822,7 +857,9 @@ def readiness_verdict(
                     "subject_id": None,
                     "section_label": None,
                     "verdict": "blocked",
-                    "reasons": ["no_sections"],
+                    "reasons": [
+                        REASON_NO_OBJECTIVE_SECTIONS if all_sections else "no_sections"
+                    ],
                     "base_pool": 0,
                     "locked_coverage": 0,
                 }
@@ -872,15 +909,19 @@ def readiness_verdict(
         )
 
         reasons = []
-        if s.get("missing"):
+        # Section marks have a phase fallback (resolve_section_marking), so a
+        # missing section ``marks`` is judged there (marks_missing), not here.
+        if [f for f in (s.get("missing") or []) if f != "marks"]:
             reasons.append("missing_structure")
+        marking = resolve_section_marking(s)
+        reasons.extend(marking["reasons"])
         if not is_bundle_ga:
             if locked < min_locked_coverage:
                 reasons.append("no_locked_coverage")
             if base_pool < min_per_section:
                 reasons.append("thin_mcq_pool")
 
-        blocking = {"missing_structure", "no_locked_coverage"}
+        blocking = {"missing_structure", "no_locked_coverage", *MARKING_REASONS}
         if blocking & set(reasons):
             verdict = "blocked"
         elif "thin_mcq_pool" in reasons:
@@ -901,6 +942,8 @@ def readiness_verdict(
                 "reasons": reasons,
                 "base_pool": base_pool,
                 "locked_coverage": locked,
+                "marks_per_correct": marking["marks_per_correct"],
+                "marks_per_wrong": marking["marks_per_wrong"],
             }
         )
 

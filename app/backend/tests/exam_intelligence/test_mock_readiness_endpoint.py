@@ -62,7 +62,8 @@ def _seed(*, n_questions: int = 40, two_phases: bool = False) -> dict:
         "exam_phases": phases,
         "exam_phase_sections": [
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ, "section_label": "A",
-             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
         "mock_question_bank": [_mcq(i) for i in range(n_questions)],
         "exam_topic_coverage": [

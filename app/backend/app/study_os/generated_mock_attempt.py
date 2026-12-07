@@ -62,12 +62,11 @@ _ID_BATCH = 250
 # one response.
 _PAGE = 1000
 
-# Fallbacks when a section's authored marks/negative_marking are absent. Marks are
-# section-bound for generated attempts (each section carries total marks +
-# negative_marking); per-question marks are derived from them and frozen into the
-# question_snapshot, exactly like template attempts freeze template-level marks.
-_DEFAULT_MARKS_PER_CORRECT = 1.0
-_DEFAULT_MARKS_PER_WRONG = 0.25
+# MOCK-FIX-1: there are NO marking defaults. Per-question marks come from the
+# live pattern (study_os.marking.resolve_section_marking, carried on each envelope
+# section); the readiness gate refuses a phase whose marking does not resolve, so
+# a ready payload always carries both values. They are frozen into every
+# question_snapshot and into the snapshot's per-section entry.
 
 
 def _chunks(items: list, n: int) -> list[list]:
@@ -86,18 +85,6 @@ def _read_paged(build, *, op: str) -> list[dict] | None:
         operation=op,
     )
     return walk.rows if walk.complete else None
-
-
-def _parse_negative_marking(value) -> float:
-    """Per-question wrong-answer penalty (absolute) from an authored value.
-
-    Authored ``negative_marking`` is stored as a signed string (e.g. '-0.50').
-    Coerce to a non-negative float; fall back to the default on absence/garbage.
-    """
-    try:
-        return abs(float(value))
-    except (TypeError, ValueError):
-        return _DEFAULT_MARKS_PER_WRONG
 
 
 def _load_paper_source_types(sb, paper_ids: list) -> dict[str, str]:
@@ -300,13 +287,16 @@ def _build_attempt_payload(
         cursor += count
 
         meta = section_meta.get(sel.get("section_id"), {})
-        authored_count = int(sel.get("question_count") or len(sec_ids) or 0)
-        sec_marks = meta.get("marks")
-        if sec_marks is not None and authored_count > 0:
-            per_q_correct = float(sec_marks) / authored_count
-        else:
-            per_q_correct = _DEFAULT_MARKS_PER_CORRECT
-        per_q_wrong = _parse_negative_marking(meta.get("negative_marking"))
+        per_q_correct = meta.get("marks_per_correct")
+        per_q_wrong = meta.get("marks_per_wrong")
+        if per_q_correct is None or per_q_wrong is None:
+            # Unreachable behind the readiness gate; fail closed, never default.
+            raise RuntimeError(
+                "generated attempt freeze aborted: section "
+                f"{sel.get('section_label')!r} has unresolved marking "
+                f"({meta.get('marking_reasons') or 'marks not resolved'})"
+            )
+        section_name = sel.get("section_label") or meta.get("section_label") or "General"
 
         section_ids_loaded: list[str] = []
         for qid in sec_ids:
@@ -321,6 +311,8 @@ def _build_attempt_payload(
                 q,
                 marks_per_correct=per_q_correct,
                 marks_per_wrong=per_q_wrong,
+                section_index=idx,
+                section_name=section_name,
             )
             # MCQ integrity: a scoreable single-option item needs both options and
             # a correct_option_id frozen, or the scorer cannot mark it.
@@ -382,11 +374,11 @@ def _build_attempt_payload(
         "sections": snapshot_sections,
         "interface_mode": "simple",
         "allow_switching": True,
-        # negative_marking governs the scoring path; per-question marks are frozen
-        # per question_snapshot above. Section locks are off for generated attempts.
+        # negative_marking governs the scoring path; the resolved per-question
+        # marks are frozen per question_snapshot and per section above (a 0
+        # penalty deducts nothing). No phase-level default exists, so none is
+        # written here. Section locks are off for generated attempts.
         "negative_marking": True,
-        "marks_per_correct": _DEFAULT_MARKS_PER_CORRECT,
-        "marks_per_wrong": _DEFAULT_MARKS_PER_WRONG,
         "total_questions": len(ordered_ids),
         "section_locks_enabled": False,
     }
@@ -433,6 +425,9 @@ def persist_and_start(
             "readiness": payload.get("readiness_snapshot"),
             "section_shortfall": payload.get("section_shortfall") or [],
             "thresholds": payload.get("thresholds"),
+            # MOCK-FIX-1: per-section reason codes (marking / answer mode /
+            # coverage / pool) for every section that is not ready.
+            "section_reasons": payload.get("section_reasons") or [],
         }
 
     # 2. Load the selected questions + options and freeze the attempt payload.
