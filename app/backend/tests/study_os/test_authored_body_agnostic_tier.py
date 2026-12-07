@@ -4,7 +4,9 @@ P1: a topic with NO ``metadata.exams`` key, in a body-agnostic subject, serves
 every exam whose phase sections examine that subject. Keyed topics are
 unchanged. P2: topic practice serves the learner's exam tier
 (``metadata.exam_tier``) by default and can include the other tier; generated
-mocks are tier-strict.
+mocks draw the exam's own tier (an officer section that is short may be filled
+with foundation rows — TIER-1, ``tests/study_os/test_tier_1_fallback.py``; a
+foundation exam stays tier-strict).
 """
 from __future__ import annotations
 

@@ -18,10 +18,12 @@ WHAT IT DOES
      else its own subject_id — the same subjects the verdict sums). The
      selection pool is therefore EQUAL to the pool the A-PR1 verdict was computed
      over (pinned by the pool-match guard test).
-  1a. TIER-1: the pool also carries the OTHER tier's authored rows (tagged
-     ``authored_scope.OTHER_TIER_KEY``). They are drawn only when the section's
+  1a. TIER-1: for an officer exam the pool also carries foundation-tier
+     authored rows (tagged ``authored_scope.OTHER_TIER_KEY``;
+     ``authored_scope.TIER_FALLBACK``). They are drawn only when the section's
      same-tier set is smaller than its ``question_count``, and never more than
-     the shortfall; their ids are recorded per section in ``tier_fallback_ids``.
+     that shortfall; a source-mix policy is applied once to the combined
+     selection. Their ids are recorded per section in ``tier_fallback_ids``.
   2. Fills up to the section's AUTHORED ``question_count`` (the structural target,
      NOT ``min_per_section`` which is the readiness threshold), reusing the
      difficulty-apportionment (largest-remainder) + thin-bucket backfill BEHAVIOR
@@ -322,56 +324,24 @@ def _apportion_order(rows: list[dict], target: int, mix: dict, key: str, *, defa
     return chosen, relaxed
 
 
-def _select_section(
+def _enforce_source_mix_constraints(
+    chosen_ids: list[str],
     pool: list[dict],
     target: int,
+    source_mix_constraints: dict | None,
+    rungs: list[dict],
     *,
-    source_mix: dict | None,
-    source_mix_constraints: dict | None = None,
-    difficulty_mix: dict | None,
-):
-    """Run the relaxation ladder over one section's eligible pool.
+    limited_ids: set | None = None,
+    limit: int = 0,
+) -> list[str] | None:
+    """Apply a policy's max/min source ratios to ``chosen_ids`` (drawn from
+    ``pool``). Appends constraint rungs to ``rungs``. Returns the adjusted ids,
+    or None when a minimum with ``fallback_policy='block'`` is unmet.
 
-    Returns ``(question_ids, rungs)``. ``rungs`` lists every ladder rung in fixed
-    order with its status + whether it relaxed — so the snapshot reflects exactly
-    what happened, including the inert A-PR4/A-PR5 rungs.
-
-    ``source_mix_constraints`` is ``{source_kind: {"min": float, "max": float,
-    "fallback": str}}`` from ``_resolve_source_mix_policy``. When provided,
-    minimum_ratio is enforced after apportionment: if the selected proportion of
-    a source_kind is below its minimum and fallback_policy is 'block', the
-    section returns no questions and a blocking rung status.
+    ``limited_ids`` / ``limit`` (TIER-1): the max-cap backfill may add at most
+    ``limit`` rows from ``limited_ids`` in total, so a combined same-tier +
+    fallback selection never takes more other-tier rows than the shortfall.
     """
-    rungs: list[dict] = [
-        {"rung": "exposure_cooldown", "status": "inert_a_pr4_not_implemented", "relaxed": False},
-        {"rung": "personalization", "status": "inert_a_pr5_not_implemented", "relaxed": False},
-    ]
-
-    if target <= 0:
-        rungs.append({"rung": "source_mix", "status": "skipped_zero_target", "relaxed": False})
-        rungs.append({"rung": "difficulty_mix", "status": "skipped_zero_target", "relaxed": False})
-        return [], rungs
-
-    candidates = list(pool)  # already deterministically ordered by id
-
-    # ── source-mix rung — only when the envelope carries mix targets (Wave 5) ──
-    if source_mix:
-        candidates, src_relaxed = _apportion_order(candidates, target, source_mix, "source_kind")
-        rungs.append({"rung": "source_mix", "status": "applied", "relaxed": src_relaxed})
-    else:
-        rungs.append({"rung": "source_mix", "status": "not_applicable_no_targets", "relaxed": False})
-
-    # ── difficulty-mix rung — apportion when configured, else straight fill ──
-    if difficulty_mix:
-        ordered, diff_relaxed = _apportion_order(
-            candidates, target, difficulty_mix, "difficulty", default="medium"
-        )
-        chosen_ids = [r["id"] for r in ordered[:target]]
-        rungs.append({"rung": "difficulty_mix", "status": "applied", "relaxed": diff_relaxed})
-    else:
-        chosen_ids = [r["id"] for r in candidates[:target]]
-        rungs.append({"rung": "difficulty_mix", "status": "applied_no_mix", "relaxed": False})
-
     # ── min/max constraint enforcement ────────────────────────────────────────
     if source_mix_constraints and chosen_ids and target > 0:
         pool_by_id = {r["id"]: r for r in pool}
@@ -419,6 +389,12 @@ def _select_section(
                         break
                     if r["id"] in already:
                         continue
+                    if (
+                        limited_ids is not None
+                        and r["id"] in limited_ids
+                        and sum(1 for q in new_chosen if q in limited_ids) >= limit
+                    ):
+                        continue  # TIER-1: never more fallback rows than allowed
                     sk2 = _src(r)
                     if sk2 in active_caps and caps_left.get(sk2, 0) <= 0:
                         continue  # would exceed this source's cap
@@ -475,7 +451,7 @@ def _select_section(
                         "minimum_ratio": min_ratio,
                         "relaxed": False,
                     })
-                    return [], rungs
+                    return None
                 else:
                     logger.warning(
                         "source_mix minimum_ratio not met but fallback=relax_to_available: "
@@ -483,6 +459,64 @@ def _select_section(
                         sk, actual_ratio, min_ratio,
                     )
 
+    return chosen_ids
+
+
+def _select_section(
+    pool: list[dict],
+    target: int,
+    *,
+    source_mix: dict | None,
+    source_mix_constraints: dict | None = None,
+    difficulty_mix: dict | None,
+):
+    """Run the relaxation ladder over one section's eligible pool.
+
+    Returns ``(question_ids, rungs)``. ``rungs`` lists every ladder rung in fixed
+    order with its status + whether it relaxed — so the snapshot reflects exactly
+    what happened, including the inert A-PR4/A-PR5 rungs.
+
+    ``source_mix_constraints`` is ``{source_kind: {"min": float, "max": float,
+    "fallback": str}}`` from ``_resolve_source_mix_policy``. When provided,
+    minimum_ratio is enforced after apportionment: if the selected proportion of
+    a source_kind is below its minimum and fallback_policy is 'block', the
+    section returns no questions and a blocking rung status.
+    """
+    rungs: list[dict] = [
+        {"rung": "exposure_cooldown", "status": "inert_a_pr4_not_implemented", "relaxed": False},
+        {"rung": "personalization", "status": "inert_a_pr5_not_implemented", "relaxed": False},
+    ]
+
+    if target <= 0:
+        rungs.append({"rung": "source_mix", "status": "skipped_zero_target", "relaxed": False})
+        rungs.append({"rung": "difficulty_mix", "status": "skipped_zero_target", "relaxed": False})
+        return [], rungs
+
+    candidates = list(pool)  # already deterministically ordered by id
+
+    # ── source-mix rung — only when the envelope carries mix targets (Wave 5) ──
+    if source_mix:
+        candidates, src_relaxed = _apportion_order(candidates, target, source_mix, "source_kind")
+        rungs.append({"rung": "source_mix", "status": "applied", "relaxed": src_relaxed})
+    else:
+        rungs.append({"rung": "source_mix", "status": "not_applicable_no_targets", "relaxed": False})
+
+    # ── difficulty-mix rung — apportion when configured, else straight fill ──
+    if difficulty_mix:
+        ordered, diff_relaxed = _apportion_order(
+            candidates, target, difficulty_mix, "difficulty", default="medium"
+        )
+        chosen_ids = [r["id"] for r in ordered[:target]]
+        rungs.append({"rung": "difficulty_mix", "status": "applied", "relaxed": diff_relaxed})
+    else:
+        chosen_ids = [r["id"] for r in candidates[:target]]
+        rungs.append({"rung": "difficulty_mix", "status": "applied_no_mix", "relaxed": False})
+
+    chosen_ids = _enforce_source_mix_constraints(
+        chosen_ids, pool, target, source_mix_constraints, rungs
+    )
+    if chosen_ids is None:
+        return [], rungs
     return chosen_ids, rungs
 
 
@@ -582,33 +616,49 @@ def build_blueprint_with_selection(
         # TIER-1. Step 1: today's eligible set — exam-owned rows, untiered and
         # same-tier authored rows. Step 2, only when that set is smaller than the
         # section's count: fill exactly the shortfall from the other tier's rows
-        # of the same subjects, through the same ladder (difficulty/source mix).
+        # of the same subjects (officer exams only — authored_scope.TIER_FALLBACK),
+        # through the same ladder (difficulty/source mix).
         same_tier = [r for r in eligible if not is_other_tier_row(r)]
         other_tier = [r for r in eligible if is_other_tier_row(r)]
-        chosen_ids, rungs = _select_section(
-            same_tier,
-            target,
-            source_mix=resolved_mix,
-            source_mix_constraints=resolved_constraints,
-            difficulty_mix=sec.get("difficulty_mix"),
-        )
         tier_fallback_ids: list[str] = []
-        step1_blocked = any(r.get("status") == "blocked_min_ratio_unmet" for r in rungs)
-        if len(same_tier) < target and other_tier and not step1_blocked:
-            tier_fallback_ids, fallback_rungs = _select_section(
-                other_tier,
-                target - len(chosen_ids),
+        if len(same_tier) < target and other_tier:
+            # Source-mix ratios are a property of the whole section, so each
+            # step runs the ladder without them and the policy's caps/minimums
+            # are applied once, to the combined selection.
+            step1_ids, rungs = _select_section(
+                same_tier, target, source_mix=resolved_mix,
+                source_mix_constraints=None, difficulty_mix=sec.get("difficulty_mix"),
+            )
+            allowed = target - len(same_tier)
+            step2_ids, fallback_rungs = _select_section(
+                other_tier, target - len(step1_ids), source_mix=resolved_mix,
+                source_mix_constraints=None, difficulty_mix=sec.get("difficulty_mix"),
+            )
+            other_ids = {r["id"] for r in other_tier}
+            combined = _enforce_source_mix_constraints(
+                step1_ids + step2_ids[:allowed], same_tier + other_tier, target,
+                resolved_constraints, rungs, limited_ids=other_ids, limit=allowed,
+            )
+            if combined is None:
+                chosen_ids, status = [], "blocked_min_ratio_unmet"
+            else:
+                chosen_ids = combined
+                tier_fallback_ids = [i for i in chosen_ids if i in other_ids]
+                status = "applied" if tier_fallback_ids else "no_rows"
+            rungs.append({
+                "rung": "tier_fallback",
+                "status": status,
+                "relaxed": bool(tier_fallback_ids),
+                "rungs": fallback_rungs,
+            })
+        else:
+            chosen_ids, rungs = _select_section(
+                same_tier,
+                target,
                 source_mix=resolved_mix,
                 source_mix_constraints=resolved_constraints,
                 difficulty_mix=sec.get("difficulty_mix"),
             )
-            rungs.append({
-                "rung": "tier_fallback",
-                "status": "applied" if tier_fallback_ids else "no_rows",
-                "relaxed": bool(tier_fallback_ids),
-                "rungs": fallback_rungs,
-            })
-            chosen_ids = chosen_ids + tier_fallback_ids
         selected_count = len(chosen_ids)
         shortfall = max(0, target - selected_count)
         if shortfall > 0:

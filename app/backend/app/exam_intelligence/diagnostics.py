@@ -213,15 +213,14 @@ def authored_pool_rows(sb, *, exam_id: str, statuses, include_other_tier: bool =
     Body-agnostic eligibility counts every subject a section draws from
     (``exam_phase_section_subjects``, primary and secondary).
 
-    Tier-strict (REG-CORPUS-04): a generated mock serves only authored rows of
-    the exam's own tier (``authored_scope.EXAM_TIERS``) plus untiered rows, so an
-    SSC CGL mock never draws an officer-tier row.
-
-    ``include_other_tier`` (TIER-1, the generated-mock base pool and readiness
-    depth): the other tier's rows are returned too, each tagged
-    ``authored_scope.OTHER_TIER_KEY``. They only ever fill a section whose
-    same-tier pool is short of its count (``mock_blueprint_selection``;
-    ``usable_pool``).
+    Tier (REG-CORPUS-04, TIER-1): by default only authored rows of the exam's
+    own tier (``authored_scope.EXAM_TIERS``) plus untiered rows are returned.
+    ``include_other_tier`` (the generated-mock base pool and readiness depth)
+    adds the rows of the exam's fallback tier (``authored_scope.TIER_FALLBACK``:
+    officer → foundation only), each tagged ``authored_scope.OTHER_TIER_KEY``.
+    They only ever fill a section whose same-tier pool is short of its count
+    (``mock_blueprint_selection``; ``usable_pool``). A foundation exam gets no
+    officer rows either way, so an SSC CGL mock never draws an officer-tier row.
     """
     statuses = list(statuses or [])
     if not statuses:

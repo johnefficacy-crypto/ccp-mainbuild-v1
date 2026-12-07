@@ -1,11 +1,12 @@
-"""TIER-1 — a generated mock draws the exam's own tier first and fills a short
-section from the other tier.
+"""TIER-1 — an officer exam's generated mock draws the officer tier first and
+fills a short section from the foundation tier (one way: a foundation exam
+never draws officer rows).
 
 Pins: the fill is exactly the shortfall and never happens when the same tier
-reaches the count; fallback questions are flagged ``tier_fallback`` in the
-frozen snapshot; readiness and the pattern-pack check report same_tier /
-other_tier / usable; a foundation exam with enough foundation rows, untiered
-rows and untiered exams read exactly as before.
+reaches the count; a source-mix policy holds over the combined selection;
+fallback questions are flagged ``tier_fallback`` in the frozen snapshot;
+readiness and the pattern-pack check report same_tier / other_tier / usable;
+foundation exams, untiered rows and untiered exams read exactly as before.
 """
 from __future__ import annotations
 
@@ -137,6 +138,63 @@ def test_foundation_exam_with_enough_foundation_rows_is_unchanged():
     assert _strip_tier_keys(with_officer)["question_ids"] == alone["question_ids"]
     assert with_officer["selector_snapshot"] == alone["selector_snapshot"]
     assert with_officer["outcome"] == alone["outcome"] == "ready"
+
+
+def test_foundation_exam_short_section_is_never_filled_from_the_officer_tier():
+    sb = _sb(SSC, SSC_SLUG, _rows("foundation", 5, "f") + _rows("officer", 600, "o"))
+    payload = _build(sb, SSC)
+    assert sorted(payload["question_ids"]) == [f"f-{i:03d}" for i in range(5)]
+    assert payload["outcome"] == "thin_bank"
+    [sec] = payload["selector_snapshot"]["sections"]
+    assert sec["shortfall"] == 15 and "tier_fallback_ids" not in sec
+    section = _readiness_section(sb, SSC)
+    assert section["verdict"] == "thin_bank" and section["base_pool"] == 5
+    assert "other_tier" not in section
+
+
+def _exam_owned(n: int, prefix: str, kind: str) -> list[dict]:
+    rows = _rows(None, n, prefix)
+    for r in rows:
+        r.update(exam_id=SEBI, source_kind=kind)
+    return rows
+
+
+def _policy(sb: SBStub, **ratios) -> None:
+    sb.db["mock_source_mix_policies"] = [
+        {"id": f"pol-{kind}", "exam_id": SEBI, "exam_phase_id": None, "subject_id": None, "topic_id": None,
+         "source_kind": kind, "target_ratio": 0.5, "minimum_ratio": lo, "maximum_ratio": hi,
+         "fallback_policy": fb, "is_active": True}
+        for kind, (lo, hi, fb) in ratios.items()
+    ]
+
+
+def test_a_source_mix_maximum_holds_over_the_combined_selection():
+    # same tier: 5 officer authored + 5 exam-owned manual; fallback: 600 authored.
+    bank = _rows("officer", 5, "o") + _exam_owned(5, "m", "manual") + _rows("foundation", 600, "f")
+    sb = _sb(SEBI, "sebi-grade-a", bank)
+    _policy(sb, authored=(0.0, 0.5, "relax_to_available"))
+    payload = _build(sb, SEBI)
+    ids = payload["question_ids"]
+    authored = [i for i in ids if not i.startswith("m-")]
+    # The cap is int(0.5 * 20) = 10 over the section's 20 seats: 5 officer + 5 fallback.
+    assert len(authored) == NEEDS // 2 and len(ids) == 15
+    [sec] = payload["selector_snapshot"]["sections"]
+    assert sec["tier_fallback_ids"] == [i for i in ids if i.startswith("f-")]
+    assert len(sec["tier_fallback_ids"]) == 5
+    assert any(r["rung"] == "source_mix_max_constraint" for r in sec["rungs"])
+
+
+def test_a_blocking_source_mix_minimum_is_judged_on_the_combined_selection():
+    # Same tier alone is 8/13 manual (meets 0.5); with the 7 fallback rows the
+    # section is 8/20 manual, so the blocking minimum blocks the section.
+    bank = _rows("officer", 5, "o") + _exam_owned(8, "m", "manual") + _rows("foundation", 600, "f")
+    sb = _sb(SEBI, "sebi-grade-a", bank)
+    _policy(sb, manual=(0.5, 1.0, "block"))
+    payload = _build(sb, SEBI)
+    [sec] = payload["selector_snapshot"]["sections"]
+    assert payload["question_ids"] == [] and sec["selected_count"] == 0
+    [fallback] = [r for r in sec["rungs"] if r["rung"] == "tier_fallback"]
+    assert fallback["status"] == "blocked_min_ratio_unmet"
 
 
 def test_exam_without_a_tier_is_not_split():

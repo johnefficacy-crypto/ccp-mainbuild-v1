@@ -44,9 +44,11 @@ Tier (REG-CORPUS-04). An authored row may carry ``metadata.exam_tier``
 tier in one place. Tier never affects eligibility; topic practice asks for
 same-tier rows by default (``same_tier_only``) and may include the other tier.
 A row with no tier, or an exam with no tier, is never tier-filtered.
-The generated-mock pool (TIER-1) reads BOTH tiers and tags each other-tier row
-with :data:`OTHER_TIER_KEY` (``tag_other_tier``): selection draws same-tier
-rows first and fills a short section from the tagged rows.
+The generated-mock pool (TIER-1) of an exam whose tier has a fallback tier in
+:data:`TIER_FALLBACK` (officer → foundation, one way) also reads the fallback
+tier's rows, tagged with :data:`OTHER_TIER_KEY` (``tag_other_tier``):
+selection draws same-tier rows first and fills a short section from the
+tagged rows. A foundation exam's generated mocks stay tier-strict.
 
 No new table and no junction: ``topics.metadata.exams`` is already the
 catalogue's exam tag (``workbench/catalogs/topic_catalog_regulatory.json``).
@@ -392,9 +394,14 @@ def row_exam_tier(row: dict) -> str | None:
     return tier if tier in EXAM_TIER_VALUES else None
 
 
-#: Key set to True on a pool row whose ``metadata.exam_tier`` is the OTHER tier
-#: of the exam (``authored_rows_for_exam(tag_other_tier=True)``, TIER-1).
+#: Key set to True on a pool row of the exam's fallback tier
+#: (``authored_rows_for_exam(tag_other_tier=True)``, TIER-1).
 OTHER_TIER_KEY = "other_tier"
+
+#: exam tier -> the tier whose authored rows may fill a short generated-mock
+#: section (TIER-1). One way: an officer section may be filled with foundation
+#: rows; a foundation exam never draws officer rows.
+TIER_FALLBACK: dict[str, str] = {"officer": "foundation"}
 
 
 def is_other_tier_row(row: dict) -> bool:
@@ -434,9 +441,11 @@ def authored_rows_for_exam(
     exam's tier; untiered rows, and every row for an untiered exam, are kept.
 
     ``tag_other_tier`` (TIER-1, generated-mock pool; ignored with
-    ``same_tier_only``) keeps the other-tier rows and returns each one as a copy
-    with :data:`OTHER_TIER_KEY` set to True. Same-tier rows, untiered rows and
-    every row of an untiered exam are returned untagged.
+    ``same_tier_only``) keeps the rows of the exam's fallback tier
+    (:data:`TIER_FALLBACK`) and returns each one as a copy with
+    :data:`OTHER_TIER_KEY` set to True; any other tier's rows are dropped, as
+    with ``same_tier_only``. Same-tier rows, untiered rows and every row of an
+    untiered exam are returned untagged.
 
     ``include_configured_subjects`` adds :data:`EXAM_AGNOSTIC_SUBJECTS` to the
     exam's section subjects — topic practice passes True; generated mocks and
@@ -460,8 +469,11 @@ def authored_rows_for_exam(
         and not r.get("pyq_question_id")
         and not r.get("exam_id")
     ]
-    if same_tier_only and scope.tier:
-        rows = [r for r in rows if row_exam_tier(r) in (None, scope.tier)]
+    if scope.tier and (same_tier_only or tag_other_tier):
+        keep = {None, scope.tier}
+        if tag_other_tier and not same_tier_only and TIER_FALLBACK.get(scope.tier):
+            keep.add(TIER_FALLBACK[scope.tier])
+        rows = [r for r in rows if row_exam_tier(r) in keep]
     if not rows:
         return []
     allowed = eligible_topic_ids(sb, scope, (row_topic_id(r) for r in rows), strict=strict)
@@ -470,5 +482,5 @@ def authored_rows_for_exam(
         rows = [
             {**r, OTHER_TIER_KEY: True} if row_exam_tier(r) not in (None, scope.tier) else r
             for r in rows
-        ]
+        ]  # only fallback-tier rows remain other than same-tier / untiered
     return rows

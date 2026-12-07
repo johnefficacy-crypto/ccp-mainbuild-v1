@@ -33,11 +33,12 @@
   before commit:
     [insert] / [update] / [replace]  what each pack section does
     pool                             the generated-mock pool of the section's
-                                     subjects; "5 + 600 fallback" when the
-                                     other tier's rows can fill it; SHORT when
-                                     the usable pool (same tier, plus the other
-                                     tier up to the count) is below the
-                                     section's question count
+                                     subjects; "5 + 600 fallback" when an
+                                     officer section's own tier is short and
+                                     foundation rows can fill it; SHORT when
+                                     the usable pool (same tier, plus the
+                                     fallback tier up to the count) is below
+                                     the section's question count
     delete on commit                 live sections the pack does not list and
                                      that nothing references
     orphan_elective                  elective sections the pack does not list;
@@ -160,17 +161,20 @@ function Write-SectionList([string]$title, $items) {
 
 # "<pool>", "<same> + <other> fallback", either with " SHORT (needs <count>)",
 # or "-" (no objective pool). SHORT is judged on live_pool_size, the usable pool
-# (same-tier rows plus other-tier rows up to the section's count, TIER-1).
+# (same-tier rows plus fallback-tier rows up to the section's count, TIER-1).
+# The fallback is shown only when the section's own tier is short of its count:
+# otherwise no fallback row would be drawn.
 function Format-Pool($section) {
   $pool = Get-Prop $section 'live_pool_size'
   if ($null -eq $pool) { return '-' }
   $same = Get-Prop $section 'live_pool_same_tier'
   $other = Get-Prop $section 'live_pool_other_tier'
+  $count = Get-Prop $section 'question_count'
   $text = [string]$pool
-  if ($null -ne $same -and $null -ne $other -and [int]$other -gt 0) {
+  if ($null -ne $same -and $null -ne $other -and [int]$other -gt 0 -and
+      ($null -eq $count -or [int]$same -lt [int]$count)) {
     $text = ("{0} + {1} fallback" -f $same, $other)
   }
-  $count = Get-Prop $section 'question_count'
   if ($null -ne $count -and [int]$pool -lt [int]$count) { return ("{0} SHORT (needs {1})" -f $text, $count) }
   return $text
 }
