@@ -565,6 +565,33 @@
           "depends_on": []
         },
         {
+          "id": "reg-add-1-national-exam-identities",
+          "title": "REG-ADD-1 national exam identities (migration 329) and CYC-DATA-4 cycles",
+          "status": "operator_pending",
+          "summary": "Migration 329 adds IBPS SO, SSC JE and SSC Stenographer exam rows with phase templates; CYC-DATA-4 adds 12 cycles. Code and data landed; neither has been applied or imported on production.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "Run REG-ADD-1_verify.sql Query 0, apply 329, run Queries 1-4, then dry-run, commit and verify CYC-DATA-4_cycles.csv per workbench/cycles/CYC-DATA-4_report.md and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/329_reg_add_1_national_exam_identities.sql",
+            "workbench/sql/REG-ADD-1_verify.sql",
+            "workbench/cycles/CYC-DATA-4_cycles.csv",
+            "workbench/cycles/CYC-DATA-4_held_existing_exam_phases.csv",
+            "workbench/cycles/CYC-DATA-4_report.md"
+          ],
+          "runbook": "workbench/cycles/CYC-DATA-4_report.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 329 and the CYC-DATA-4 import are operator-only.",
+            "sbi-po / ibps-po production phase names are not recorded in the repo; the held phase file needs Query 6 before import."
+          ],
+          "depends_on": [
+            "reg-fix-1-registry-data"
+          ]
+        },
+        {
           "id": "sec-fix-1-client-lockdown",
           "title": "SEC-FIX-1 client lockdown (migration 311)",
           "status": "partial_pass",
