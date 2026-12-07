@@ -72,4 +72,10 @@ workbench/sources/**/*.pdf
 workbench/sources/**/*.docx
 workbench/sources/**/*.doc
 workbench/competition/**/*.pdf
+# EI-VC-4 batch state (live import ids) and downloader leftovers - operator-local
+workbench/competition/**/*.state.json
+workbench/competition/**/*.state.json.tmp
+workbench/competition/**/*.pdf.conflict
+workbench/competition/**/*.pdf.conflict.*
+workbench/competition/**/*.pdf.part
 __pycache__/
