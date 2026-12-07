@@ -1,0 +1,1171 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ugc-net",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "UGC NET 2026 (II)",
+    "expected_notification_date": "2026-10-08"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ugc-net/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ugc-net/2026.txt",
+    "title": "NTA Information Bulletin \u2014 UGC-NET December 2026 (online registration 08.10.2026 to 28.10.2026)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "jrf",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Junior Research Fellowship and Assistant Professor (Category-1)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "assistant-professor",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Assistant Professor and admission to Ph.D. (Category-2)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "phd-only",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Admission to Ph.D. only (Category-3)",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 36,
+      "page_end": 36,
+      "evidence_quote": "UGC-NET is a test to determine the eligibility of Indian nationals for \u2018award of Junior Research Fellowship and appointment as Assistant Professor\u2019",
+      "clause_ref": "Para 1.3(a)",
+      "explainer": "UGC-NET is for Indian nationals only. Subjects of Nepal or Bhutan and other non-citizens cannot take it.",
+      "worked_example": "Asha, an Indian citizen, may apply; a subject of Nepal may not."
+    },
+    {
+      "key": "dob_window_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1995-12-02",
+        "born_on_or_before": "2026-11-30",
+        "age_as_on": "2026-12-01"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "JRF: Not more than 30 years as on 01st day of the month in which the examination is concluded i.e. 01.12.2026.",
+      "clause_ref": "Para 2.4(i)",
+      "explainer": "For the Junior Research Fellowship you must not be more than 30 on 1 December 2026, so you must be born on or after 2 December 1995. No minimum age is stated. There is no upper age limit for Assistant Professor or for Ph.D. admission only.",
+      "worked_example": "Ravi, General, born 2 December 1995, is 30 on 1 December 2026 and is within the JRF limit; born 1 December 1995, he is 31 and is not."
+    },
+    {
+      "key": "relax_category_obc_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a)",
+      "explainer": "For JRF, OBC (non-creamy layer, Central list), SC and ST candidates get up to 5 years more: born on or after 2 December 1990. All relaxations together never exceed 5 years.",
+      "worked_example": "Meena, OBC-NCL, born 2 December 1990, is within the JRF limit with the 5-year relaxation."
+    },
+    {
+      "key": "relax_category_sc_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a)",
+      "explainer": "For JRF, OBC (non-creamy layer, Central list), SC and ST candidates get up to 5 years more: born on or after 2 December 1990. All relaxations together never exceed 5 years.",
+      "worked_example": "Meena, SC, born 2 December 1990, is within the JRF limit with the 5-year relaxation."
+    },
+    {
+      "key": "relax_category_st_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a)",
+      "explainer": "For JRF, OBC (non-creamy layer, Central list), SC and ST candidates get up to 5 years more: born on or after 2 December 1990. All relaxations together never exceed 5 years.",
+      "worked_example": "Meena, ST, born 2 December 1990, is within the JRF limit with the 5-year relaxation."
+    },
+    {
+      "key": "relax_pwbd_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a)",
+      "explainer": "For JRF, PwD/PwBD candidates get up to 5 years more, in any category. It is not added to a category relaxation: the total never exceeds 5 years.",
+      "worked_example": "Arjun, SC and PwBD, born 2 December 1990, is within the limit; born 1 December 1990 he is not, because the total stays at 5 years."
+    },
+    {
+      "key": "relax_women_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "label": "women applicants",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a)",
+      "explainer": "For JRF, women applicants get up to 5 years more (born on or after 2 December 1990). This is not checked here; check this yourself.",
+      "worked_example": "Priya, General, born 1 January 1993, may apply for JRF with the women's relaxation; check this yourself."
+    },
+    {
+      "key": "relax_third_gender_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "label": "third gender candidates",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "provided to the candidates belonging to OBC-NCL (as per the Central list of OBC available on website: www.ncbc.nic.in) /SC/ST/PwD/PwBD/Third gender categories and to women applicants.",
+      "clause_ref": "Para 2.4(i)(a); Para 2.1(c)",
+      "explainer": "For JRF, third gender candidates get up to 5 years more (born on or after 2 December 1990). This is not checked here; check this yourself.",
+      "worked_example": null
+    },
+    {
+      "key": "relax_research_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "experience",
+        "years": 5,
+        "max_years": 5,
+        "experience_types": [
+          "research_teaching"
+        ],
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "Relaxation will also be provided to the candidates with research experience, limited to the period spent on research in the relevant / related subject",
+      "clause_ref": "Para 2.4(i)(b)",
+      "explainer": "For JRF, research experience in the subject of your post-graduation (or a related subject) adds the time spent on research, up to 5 years. Research done towards a degree does not count, and you need a certificate from a recognised university, Institute of National Importance, PSU or State Government.",
+      "worked_example": "Kiran, General, born 1 January 1992, with 4 years of research by 1 December 2026, is within the JRF limit."
+    },
+    {
+      "key": "relax_llm_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "qualification",
+        "years": 3,
+        "qualification": "LL.M.",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "Three years\u2019 relaxation in age will be permissible to the candidates with L.L.M. degree.",
+      "clause_ref": "Para 2.4(i)(c)",
+      "explainer": "For JRF, candidates with an LL.M. degree get 3 years more: born on or after 2 December 1992.",
+      "worked_example": "Neha, General, with an LL.M., born 1 June 1993, is within the JRF limit; born 1 June 1992, she is not."
+    },
+    {
+      "key": "relax_esm_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "min_service_years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 42,
+      "page_end": 42,
+      "evidence_quote": "A relaxation of up to 5 years is provided to the candidates who have served in the armed forces subject to the length of service in the armed forces",
+      "clause_ref": "Para 2.4(i) (armed forces)",
+      "explainer": "For JRF, those who served in the armed forces get as many years as they served up to 1 December 2026, at most 5. Here the full 5 years are given only with at least 5 years of service; with shorter service, check this yourself. All relaxations together never exceed 5 years.",
+      "worked_example": "Vikram, General, 6 years in the Army, born 1 June 1991, is within the JRF limit."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "not_stated",
+        "rounding": "truncate",
+        "university_formula_first": true
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "candidates who have secured at least 55% marks (without rounding off) in Master\u2019s Degree or equivalent examination",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "Percentages are not rounded off: 54.99% does not meet 55%. The bulletin gives no CGPA conversion table, so a CGPA needs your university's own conversion.",
+      "worked_example": "Sana has 54.99% in her M.A.: she does not meet the 55% requirement."
+    },
+    {
+      "key": "result_awaited_jrf",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 40,
+      "evidence_quote": "Candidates who are pursuing their Master\u2019s degree or equivalent course or candidates who have appeared for their qualifying Master\u2019s degree (final year) examination and whose result is still awaited",
+      "clause_ref": "Para 2.1(b); Para 2.1(f)",
+      "explainer": "Final-year students and those awaiting their Master's (or final-year four-year bachelor's) result may apply provisionally. You must pass with the required percentage within two years of the NET result, or you are disqualified.",
+      "worked_example": "Dev, in the final year of his M.Sc., may apply and must show his result with the required marks later."
+    },
+    {
+      "key": "result_awaited_assistant-professor",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 40,
+      "evidence_quote": "Candidates who are pursuing their Master\u2019s degree or equivalent course or candidates who have appeared for their qualifying Master\u2019s degree (final year) examination and whose result is still awaited",
+      "clause_ref": "Para 2.1(b); Para 2.1(f)",
+      "explainer": "Final-year students and those awaiting their Master's (or final-year four-year bachelor's) result may apply provisionally. You must pass with the required percentage within two years of the NET result, or you are disqualified.",
+      "worked_example": "Dev, in the final year of his M.Sc., may apply and must show his result with the required marks later."
+    },
+    {
+      "key": "result_awaited_phd-only",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 40,
+      "evidence_quote": "Candidates who are pursuing their Master\u2019s degree or equivalent course or candidates who have appeared for their qualifying Master\u2019s degree (final year) examination and whose result is still awaited",
+      "clause_ref": "Para 2.1(b); Para 2.1(f)",
+      "explainer": "Final-year students and those awaiting their Master's (or final-year four-year bachelor's) result may apply provisionally. You must pass with the required percentage within one year of the NET result, or you are disqualified.",
+      "worked_example": "Dev, in the final year of his M.Sc., may apply and must show his result with the required marks later."
+    },
+    {
+      "key": "qual_jrf_all",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 75
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "General/Unreserved/General-EWS candidates who have secured at least 55% marks (without rounding off) in Master\u2019s Degree or equivalent examination",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF: a Master's degree or equivalent with at least 55%, or a four-year (8-semester) bachelor's degree with at least 75% in aggregate. No subject is prescribed, but you should take the NET subject of your post-graduation.",
+      "worked_example": "Rahul, General, M.Com with 58%, qualifies; with a four-year B.Sc. he needs 75%."
+    },
+    {
+      "key": "qual_jrf_obc",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "obc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF, OBC (non-creamy layer) candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, OBC (non-creamy layer), M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_jrf_sc",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF, SC candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, SC, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_jrf_st",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF, ST candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, ST, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_jrf_pwd",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF, PwD/PwBD candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, PwD/PwBD, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_jrf_ews",
+      "layer": "cycle",
+      "stream_key": "jrf",
+      "scope": "ews",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "A relaxation of 5% marks or its equivalent grade may be allowed for those belonging to SC/ST/OBC (non-creamy layer)/Differently-Abled, Economically Weaker Section (EWS)",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For the JRF, EWS candidates need a Master's degree or equivalent with at least 55% (no relaxation at Master's level), or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Omar, EWS, four-year B.Sc. with 72%, qualifies; with an M.Sc. at 52% he does not."
+    },
+    {
+      "key": "qual_phd-only_all",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 75
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "General/Unreserved/General-EWS candidates who have secured at least 55% marks (without rounding off) in Master\u2019s Degree or equivalent examination",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only: a Master's degree or equivalent with at least 55%, or a four-year (8-semester) bachelor's degree with at least 75% in aggregate. No subject is prescribed, but you should take the NET subject of your post-graduation.",
+      "worked_example": "Rahul, General, M.Com with 58%, qualifies; with a four-year B.Sc. he needs 75%."
+    },
+    {
+      "key": "qual_phd-only_obc",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "obc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only, OBC (non-creamy layer) candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, OBC (non-creamy layer), M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_phd-only_sc",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only, SC candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, SC, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_phd-only_st",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only, ST candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, ST, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_phd-only_pwd",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 50
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only, PwD/PwBD candidates need a Master's degree or equivalent with at least 50%, or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Lata, PwD/PwBD, M.A. with 52%, qualifies."
+    },
+    {
+      "key": "qual_phd-only_ews",
+      "layer": "cycle",
+      "stream_key": "phd-only",
+      "scope": "ews",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 70
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "A relaxation of 5% marks or its equivalent grade may be allowed for those belonging to SC/ST/OBC (non-creamy layer)/Differently-Abled, Economically Weaker Section (EWS)",
+      "clause_ref": "Para 2.1(a), (f)",
+      "explainer": "For Ph.D. admission only, EWS candidates need a Master's degree or equivalent with at least 55% (no relaxation at Master's level), or a four-year bachelor's degree with at least 70% (75% less the 5% relaxation).",
+      "worked_example": "Omar, EWS, four-year B.Sc. with 72%, qualifies; with an M.Sc. at 52% he does not."
+    },
+    {
+      "key": "qual_assistant-professor_all",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 55
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "General/Unreserved/General-EWS candidates who have secured at least 55% marks (without rounding off) in Master\u2019s Degree or equivalent examination",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "For Assistant Professor: a Master's degree or equivalent with at least 55%. A four-year bachelor's degree does not qualify for Assistant Professor. There is no upper age limit.",
+      "worked_example": "Rahul, General, M.Com with 54.99%, does not qualify; with 55% he does."
+    },
+    {
+      "key": "qual_assistant-professor_obc",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "obc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "For Assistant Professor, OBC (non-creamy layer) candidates need a Master's degree or equivalent with at least 50%.",
+      "worked_example": "Lata, OBC (non-creamy layer), M.A. with 50%, qualifies."
+    },
+    {
+      "key": "qual_assistant-professor_sc",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "sc",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "For Assistant Professor, SC candidates need a Master's degree or equivalent with at least 50%.",
+      "worked_example": "Lata, SC, M.A. with 50%, qualifies."
+    },
+    {
+      "key": "qual_assistant-professor_st",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "st",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "For Assistant Professor, ST candidates need a Master's degree or equivalent with at least 50%.",
+      "worked_example": "Lata, ST, M.A. with 50%, qualifies."
+    },
+    {
+      "key": "qual_assistant-professor_pwd",
+      "layer": "cycle",
+      "stream_key": "assistant-professor",
+      "scope": "pwd",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "rule_type": "min_percentage",
+            "value_num": 50
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "Persons with Benchmark Disability (PwBD)/Third gender category candidates who have secured at least 50% marks (without rounding off) in Master\u2019s degree or equivalent examination are eligible for this Test.",
+      "clause_ref": "Para 2.1(a)",
+      "explainer": "For Assistant Professor, PwD/PwBD candidates need a Master's degree or equivalent with at least 50%.",
+      "worked_example": "Lata, PwD/PwBD, M.A. with 50%, qualifies."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 2.1(c)",
+      "page": 39,
+      "summary": "Third gender candidates get the same relaxation in fee, age and eligibility criteria as SC/ST/PwD/PwBD (50% at Master's level, 5 years of age for JRF).",
+      "reason": "Qualification rows are chosen by category or PwBD, not by gender, so the 50% row cannot be given to third gender candidates; the age relaxation is an advisory 'other' relaxation. See ambiguity 3."
+    },
+    {
+      "clause_ref": "Para 2.1(d)",
+      "page": 39,
+      "summary": "Ph.D. holders whose Master's examination was completed by 19 September 1991 need 50% instead of 55%.",
+      "reason": "The profile does not store when a Master's examination was completed."
+    },
+    {
+      "clause_ref": "Para 2.1(e), (g)",
+      "page": 39,
+      "summary": "Candidates should take the NET subject of their post-graduation (or a related subject); four-year bachelor's candidates may take the subject they want to pursue a Ph.D. in.",
+      "reason": "A subject choice at application, not an eligibility condition; NET subjects are not streams."
+    },
+    {
+      "clause_ref": "Para 2.1(h)",
+      "page": 40,
+      "summary": "Foreign qualifications need UGC equivalence; PG diplomas need AIU equivalence with a Master's degree.",
+      "reason": "Equivalence is decided case by case by UGC/AIU; the profile has no equivalence status."
+    },
+    {
+      "clause_ref": "Para 2.1(f)",
+      "page": 40,
+      "summary": "Those who qualify on a four-year bachelor's degree are eligible for JRF and Ph.D. admission only, never for Assistant Professor; final-year four-year students are admitted provisionally.",
+      "reason": "Modelled by leaving the four-year route out of the Assistant Professor stream; the 'other categories as decided by the Commission' in the 5% relaxation are not listed and are not modelled."
+    },
+    {
+      "clause_ref": "Para 2.3",
+      "page": 41,
+      "summary": "Exemptions from NET for Assistant Professor (UGC regulations, UGC/CSIR JRF before 1989, SET before 1 December 2002).",
+      "reason": "Exemption from taking the test, not eligibility to take it."
+    },
+    {
+      "clause_ref": "Para 2.4(i) (total)",
+      "page": 42,
+      "summary": "Total age relaxation on all grounds shall not exceed five years.",
+      "reason": "No separate rule: every JRF relaxation is 5 years or less and none is cumulative, so the largest single relaxation is used and the total never exceeds 5."
+    },
+    {
+      "clause_ref": "Para 2.4(i) (armed forces)",
+      "page": 42,
+      "summary": "The armed-forces relaxation equals the length of service up to 01.12.2026, at most 5 years.",
+      "reason": "The rule grants 5 years only with at least 5 years of service (D24 min_service_years); a shorter service would earn fewer years, which the relaxation cannot express, so it is not granted and the aspirant checks it."
+    },
+    {
+      "clause_ref": "Para 4.1",
+      "page": 47,
+      "summary": "Reservation of seats in Central Universities: SC 15%, ST 7.5%, OBC-NCL 27%, EWS 10%, PwBD 5%.",
+      "reason": "Seat reservation at universities, not vacancies of this test; no reserved_posts."
+    },
+    {
+      "clause_ref": "Para 1.3(b)",
+      "page": 37,
+      "summary": "NFSC, NFOBC and NFPwD fellowships are selected through the Ministry of Social Justice and Empowerment.",
+      "reason": "Fellowship selection, governed by the Ministry's own guidelines."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 3)",
+    "authored_at": "2026-12-07"
+  }
+}
