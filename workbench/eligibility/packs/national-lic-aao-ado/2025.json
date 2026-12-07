@@ -1,0 +1,473 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-lic-aao-ado",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "LIC AAO/ADO 2025",
+    "expected_notification_date": "2025-08-16"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-lic-aao-ado/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-lic-aao-ado/2025.txt",
+    "title": "LIC of India: Recruitment of Assistant Administrative Officers (AAO) Generalist, 32nd Batch (dated 16.08.2025)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "aao-generalist",
+      "availability": "offered",
+      "vacancy_count": 350,
+      "create_if_missing": {
+        "name": "Assistant Administrative Officer (Generalist), 32nd Batch",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "Life Insurance Corporation of India (LIC) invites onlin e applications from eligible Indian Citizens for appoi ntment to the post of",
+      "clause_ref": "Preamble",
+      "explainer": "Only Indian citizens may apply. The notice makes no provision for subjects of Nepal or Bhutan, Tibetan refugees or migrants of Indian origin.",
+      "worked_example": "Pema, General, a subject of Bhutan, cannot apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1995-08-02",
+        "born_on_or_before": "2004-08-01",
+        "age_as_on": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Maximum age shall not be more than 30 years as on 01.08.2025 (Candida tes born not earlier than 02.08.1995 and not later than 01.08.2004 both days inclusive only are eligible )",
+      "clause_ref": "Para 3, Age",
+      "explainer": "You must be 21 to 30 on 1 August 2025: born between 2 August 1995 and 1 August 2004, both days included. Relaxations below raise the upper limit only.",
+      "worked_example": "Anjali, General, born 2 August 1995, is within the limit; born 1 August 1995 she is one day too old."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A SC candidate born 2 August 1990 is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A ST candidate born 2 August 1990 is within the limit."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit. Only the OBC non-creamy layer: an OBC candidate in the creamy layer applies as Unreserved.",
+      "worked_example": "A OBC candidate born 2 August 1992 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "General PwBD candidates get 10 years in all, already including any category relaxation.",
+      "worked_example": "A General PwBD candidate born 2 August 1985 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "EWS PwBD candidates get 10 years in all, already including any category relaxation. The notice prints PwBD(Gen) only; EWS PwBD candidates are read as PwBD(Gen).",
+      "worked_example": "A EWS PwBD candidate born 2 August 1985 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "OBC PwBD candidates get 13 years in all, already including any category relaxation.",
+      "worked_example": "A OBC PwBD candidate born 2 August 1982 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "SC PwBD candidates get 15 years in all, already including any category relaxation.",
+      "worked_example": "A SC PwBD candidate born 2 August 1980 is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "SC/ST 5 YEARS OBC 3 YEARS PwBD(Gen) 10 YEARS PwBD(SC/ST) 15 YEARS PwBD(OBC) 13 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "ST PwBD candidates get 15 years in all, already including any category relaxation.",
+      "worked_example": "A ST PwBD candidate born 2 August 1980 is within the limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Ex-servicemen, Commissioned officers including Eme rgency Commissioned Officers (ECOs)/ Short Service Commissioned Officers (SSCO's) who have rendered 5 years military service and have been released on completion of assignment",
+      "clause_ref": "Para 3, Age (relaxations) and NOTE",
+      "explainer": "Ex-servicemen and commissioned officers (including ECOs and SSCOs) get 5 years on top of the category relaxation: 5 (General/EWS), 8 (OBC), 10 (SC/ST). You need 5 years of military service and release on completion of assignment (or due within 6 months of 16 August 2025), not by dismissal, misconduct, inefficiency, physical disability or invalidment.",
+      "worked_example": "Vikram, SC, released after 10 years on completing his assignment, born 2 August 1985, is within the limit (30 + 10)."
+    },
+    {
+      "key": "relax_lic_employees",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "confirmed LIC employees (a further 5 years)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Confirmed LIC employees Further Relaxation of 5 YEARS",
+      "clause_ref": "Para 3, Age (relaxations)",
+      "explainer": "Confirmed LIC employees get a further 5 years on top of their other relaxations. Employment with LIC is not on the profile, so this is not checked here; check this yourself.",
+      "worked_example": "Meena, General, a confirmed LIC employee born 2 August 1990, may apply."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "MI",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "The persons with under mentioned categories of disabilities may apply: A. Locomotor Disability (LD):",
+      "clause_ref": "Para 1, Reservation for Persons with Benchmark disability",
+      "explainer": "The post is open to locomotor disability (including leprosy cured, cerebral palsy, dwarfism, muscular dystrophy and acid attack victims), visual impairment, hearing impairment, mental illness (listed under the Intellectual Disability heading) and multiple disabilities. For one or both arms or legs, independent mobility must not be affected. You need a benchmark disability certificate (40% or more).",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation; a candidate with specific learning disability does not."
+    },
+    {
+      "key": "qualification_all",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "For AAO (Generalist): \"Bachelor's Degree in any discipline from a recognized Indian University/Institution\".",
+      "clause_ref": "Para 3, Educational Qualification",
+      "explainer": "A Bachelor's degree in any discipline from a recognised Indian university or institution. There is no minimum percentage. LIC does not accept equivalent qualifications.",
+      "worked_example": "Farhan, with a B.Com. passed in 2024, qualifies."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2025-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "the r esult should have been declared on or before 01.08.2025.",
+      "clause_ref": "Para 3, Note",
+      "explainer": "Your degree result must be declared on or before 1 August 2025. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Farhan's result is dated 15 July 2025, so he qualifies; a result dated 2 August 2025 does not count."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Proper documents from Board / University fo r having declared the result on or before 01.08.2025 have to be submitted at the time of interview.",
+      "clause_ref": "Para 3, Note",
+      "explainer": "The notice makes no provision for candidates awaiting their result: it must be declared by 1 August 2025.",
+      "worked_example": "Nisha's final-year result is declared in September 2025: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_aao-generalist",
+      "layer": "cycle",
+      "stream_key": "aao-generalist",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 142,
+        "ews": 38,
+        "obc": 91,
+        "sc": 51,
+        "st": 28,
+        "pwbd": 20
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "Total 51 28 91 38 142 350 4 4 6 6",
+      "clause_ref": "Para 1, Total no. of vacancies",
+      "explainer": "350 posts (backlog included): SC 51, ST 28, OBC 91, EWS 38, UR 142. PwBD (horizontal): locomotor 4, visual 4, hearing 6, intellectual/multiple 6. The numbers are provisional.",
+      "worked_example": "An ST candidate competes for 28 ST posts, 6 of them backlog."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 1, Note",
+      "page": 1,
+      "summary": "Apply for one post only among the AAO Generalist, AAO Specialist and Assistant Engineer posts notified on 16.08.2025; the latest valid application is kept.",
+      "reason": "The Specialist and Assistant Engineer posts are in a separate notification that is not this source, so they are not streams here and no application_limit can name them."
+    },
+    {
+      "clause_ref": "Para 3, Age (relaxations)",
+      "page": 2,
+      "summary": "Confirmed LIC employees get a further 5 years.",
+      "reason": "LIC employment is not a profile field; authored as an advisory `other` relaxation that is never applied by the engine."
+    },
+    {
+      "clause_ref": "Para 3, NOTE",
+      "page": 2,
+      "summary": "Ex-servicemen whose assignment is due to be completed within 6 months of the notification date also qualify.",
+      "reason": "The profile has no expected release date; an ex-serviceman not yet released enters no release mode and reads `conditional`."
+    },
+    {
+      "clause_ref": "Para 3, Note",
+      "page": 3,
+      "summary": "Qualification from a university recognised by the Government of India; no equivalent qualification is accepted.",
+      "reason": "University recognition and equivalence are not profile fields; stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 9, Pre-Recruitment Medical Examination",
+      "page": 7,
+      "summary": "Selected candidates must be found medically fit in a pre-recruitment medical examination.",
+      "reason": "No measurable standard is printed, so no medical_standard row."
+    },
+    {
+      "clause_ref": "Para 15 (xiii)",
+      "page": 14,
+      "summary": "Candidates serving in Government or PSUs must produce a No Objection Certificate at the interview.",
+      "reason": "A document at a stage, not an eligibility condition."
+    },
+    {
+      "clause_ref": "Para 15 (vii)-(ix)",
+      "page": 14,
+      "summary": "OBC non-creamy layer certificate issued on or after 1 April 2025; EWS Income & Asset certificate for FY 2024-25.",
+      "reason": "Certificate dates are not profile fields; the creamy-layer rule itself is the engine's design lock (creamy layer is General)."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 3)",
+    "authored_at": "2026-12-07"
+  }
+}
