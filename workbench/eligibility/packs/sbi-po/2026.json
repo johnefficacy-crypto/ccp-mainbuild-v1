@@ -1,0 +1,564 @@
+{
+ "pack_version": 1,
+ "exam_slug": "sbi-po",
+ "cycle": {
+  "year": 2026,
+  "cycle_name": "SBI PO 2026",
+  "expected_notification_date": "2026-06-18"
+ },
+ "source": {
+  "manifest_path": "workbench/eligibility/sources/sbi-po/2026.manifest.json",
+  "text_path": "workbench/eligibility/sources/sbi-po/2026.txt",
+  "title": "SBI Advertisement No. CRPD/PO/2026-27/09 — Recruitment of Probationary Officers (registration 18.06.2026 to 08.07.2026)",
+  "document_kind": "notification"
+ },
+ "streams": [
+  {
+   "stream_key": "probationary-officer",
+   "availability": "offered",
+   "vacancy_count": 1500,
+   "create_if_missing": {
+    "name": "Probationary Officer",
+    "unit": "stream"
+   }
+  }
+ ],
+ "rules": [
+  {
+   "key": "nationality_set",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "nationality_set",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "allowed": [
+     "indian_citizen"
+    ]
+   },
+   "is_knockout": true,
+   "page_start": 3,
+   "page_end": 3,
+   "evidence_quote": "State Bank of India invites online application from eligible Indian citizens for appointment as Probationary Officers.",
+   "clause_ref": "Introduction",
+   "explainer": "Only Indian citizens may apply. The advertisement makes no provision for subjects of Nepal or Bhutan, Tibetan refugees or migrants of Indian origin.",
+   "worked_example": "Pema, a subject of Bhutan, may not apply."
+  },
+  {
+   "key": "dob_window",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "dob_window",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "born_on_or_after": "1996-04-02",
+    "born_on_or_before": "2005-04-01",
+    "age_as_on": "2026-04-01"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "candidates must have been born not later than 01.04.2005 and not earlier than 02.04.1996 (both days inclusive).",
+   "clause_ref": "Para 1.A",
+   "explainer": "You must be 21 to 30 on 1 April 2026: born from 2 April 1996 to 1 April 2005, both days included. The relaxations below raise only the upper limit.",
+   "worked_example": "Anil, UR, born 2 April 1996, is eligible; born 1 April 1996 he is not."
+  },
+  {
+   "key": "relax_category_sc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "category",
+    "years": 5,
+    "category": "sc",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "b) Scheduled Castes/ Scheduled Tribes (SC/ ST) 5",
+   "clause_ref": "Para 1.A, relaxation table item b",
+   "explainer": "SC candidates get 5 extra years on the upper age limit of 30. The advertisement does not tie this to reserved posts.",
+   "worked_example": "Sunita, SC, born 2 April 1991, is eligible; born 1 April 1991 she is not."
+  },
+  {
+   "key": "relax_category_st",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "category",
+    "years": 5,
+    "category": "st",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "b) Scheduled Castes/ Scheduled Tribes (SC/ ST) 5",
+   "clause_ref": "Para 1.A, relaxation table item b",
+   "explainer": "ST candidates get 5 extra years on the upper age limit of 30. The advertisement does not tie this to reserved posts.",
+   "worked_example": "Biren, ST, born 2 April 1991, is eligible; born 1 April 1991 he is not."
+  },
+  {
+   "key": "relax_category_obc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "category",
+    "years": 3,
+    "category": "obc",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "a) Other Backward Classes (OBC) (Non-Creamy Layer) 3",
+   "clause_ref": "Para 1.A, relaxation table item a",
+   "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit of 30. The advertisement does not tie this to reserved posts. OBC candidates in the creamy layer get no OBC relaxation and apply as UR.",
+   "worked_example": "Rahul, OBC (non-creamy layer), born 2 April 1993, is eligible; born 1 April 1993 he is not."
+  },
+  {
+   "key": "relax_pwbd_general",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "pwbd",
+    "years": 10,
+    "category": "general",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "- PwBD (UR/ EWS) 10 - PwBD (OBC) 13 - PwBD (SC/ ST) 15",
+   "clause_ref": "Para 1.A, relaxation table item c",
+   "explainer": "PwBD candidates who are UR get 10 years in all; this already includes any category relaxation. Only the disabilities the post is identified for qualify (Para 2).",
+   "worked_example": "A UR PwBD candidate with one leg affected, born 2 April 1986, is eligible."
+  },
+  {
+   "key": "relax_pwbd_ews",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "pwbd",
+    "years": 10,
+    "category": "ews",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "- PwBD (UR/ EWS) 10 - PwBD (OBC) 13 - PwBD (SC/ ST) 15",
+   "clause_ref": "Para 1.A, relaxation table item c",
+   "explainer": "PwBD candidates who are EWS get 10 years in all; this already includes any category relaxation. Only the disabilities the post is identified for qualify (Para 2).",
+   "worked_example": "A EWS PwBD candidate with one leg affected, born 2 April 1986, is eligible."
+  },
+  {
+   "key": "relax_pwbd_obc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "pwbd",
+    "years": 13,
+    "category": "obc",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "- PwBD (UR/ EWS) 10 - PwBD (OBC) 13 - PwBD (SC/ ST) 15",
+   "clause_ref": "Para 1.A, relaxation table item c",
+   "explainer": "PwBD candidates who are OBC get 13 years in all; this already includes any category relaxation. Only the disabilities the post is identified for qualify (Para 2).",
+   "worked_example": "A OBC PwBD candidate with one leg affected, born 2 April 1983, is eligible."
+  },
+  {
+   "key": "relax_pwbd_sc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "pwbd",
+    "years": 15,
+    "category": "sc",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "- PwBD (UR/ EWS) 10 - PwBD (OBC) 13 - PwBD (SC/ ST) 15",
+   "clause_ref": "Para 1.A, relaxation table item c",
+   "explainer": "PwBD candidates who are SC get 15 years in all; this already includes any category relaxation. Only the disabilities the post is identified for qualify (Para 2).",
+   "worked_example": "A SC PwBD candidate with one leg affected, born 2 April 1981, is eligible."
+  },
+  {
+   "key": "relax_pwbd_st",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "pwbd",
+    "years": 15,
+    "category": "st",
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "- PwBD (UR/ EWS) 10 - PwBD (OBC) 13 - PwBD (SC/ ST) 15",
+   "clause_ref": "Para 1.A, relaxation table item c",
+   "explainer": "PwBD candidates who are ST get 15 years in all; this already includes any category relaxation. Only the disabilities the post is identified for qualify (Para 2).",
+   "worked_example": "A ST PwBD candidate with one leg affected, born 2 April 1981, is eligible."
+  },
+  {
+   "key": "relax_esm",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "age_relaxation",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "kind": "ex_serviceman",
+    "years": 5,
+    "requires_reserved_posts": false,
+    "cumulative_with_category": false,
+    "method": "standard",
+    "min_service_years": 5,
+    "release_modes": [
+     "completed_term"
+    ]
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "d) Ex Servicemen, Commissioned officers including Emergency Commissioned Officers (ECOs)/ Short Service Commissioned Officers (SSCOs) who have rendered 5 years military service and have been released on completion of assignment",
+   "clause_ref": "Para 1.A, relaxation table item d; Note",
+   "explainer": "Ex-servicemen, including ECOs and SSCOs, who rendered 5 years of military service and were released on completion of assignment get 5 years. Relaxations do not add up: an SC or OBC ex-serviceman gets the larger single relaxation, not the sum. Release by dismissal, misconduct, inefficiency, physical disability or invalidment does not qualify. Add your years of service and release mode so this can be checked.",
+   "worked_example": "Vikram, UR, 6 years' service, released on completion of assignment, born 2 April 1991, is eligible."
+  },
+  {
+   "key": "pwbd_suitability",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "pwbd_suitability",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "suitable": [
+     "a",
+     "HH",
+     "c",
+     "ASD(M)",
+     "MI",
+     "e"
+    ]
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "The post is identified suitable for the Persons with undernoted categories of disabil ities as defined in the Schedule of RPWD Act 2016",
+   "clause_ref": "Para 2",
+   "explainer": "The post suits blindness and low vision, hard of hearing, locomotor disabilities (including cerebral palsy, leprosy cured, dwarfism, acid attack victims and spine conditions), mild autism, mental illness and multiple disabilities among these. Deafness and specific learning disability are not listed. Add your disability type so the PwBD relaxation can be confirmed.",
+   "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation; a deaf candidate does not."
+  },
+  {
+   "key": "education_min_level",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "education_min_level",
+   "value_num": null,
+   "value_text": "graduation",
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "Graduation in any discipline from a recognized University or any equivalent qualification recognized as such by the Central Government.",
+   "clause_ref": "Para 1.B",
+   "explainer": "You need a degree in any discipline from a recognised university, or an equivalent qualification recognised by the Central Government, with no minimum percentage.",
+   "worked_example": "Pooja, UR, B.A. with 48%, is eligible."
+  },
+  {
+   "key": "qualification_as_on",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "qualification_as_on",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "date": "2026-09-30"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "(B) Essential Academic Qualifications (as on 30.09.2026): Graduation in any discipline from a recognized University",
+   "clause_ref": "Para 1.B; Note",
+   "explainer": "You must be a graduate by 30 September 2026. The date of passing is the date on the mark sheet or provisional certificate, or the date the university posted the result on its website. For an Integrated Dual Degree, the IDD must be passed by the same date.",
+   "worked_example": "Farhan's B.Com result is dated 30 September 2026, so he qualifies; dated 1 October 2026 he does not."
+  },
+  {
+   "key": "result_awaited_policy",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "all",
+   "rule_type": "result_awaited_policy",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "allowed": true,
+    "proof_by": "by_date",
+    "proof_date": "2026-09-30"
+   },
+   "is_knockout": true,
+   "page_start": 4,
+   "page_end": 4,
+   "evidence_quote": "Those who are in the Final Year/ Semester of their Graduation may also apply provisionally subject to the condition that, if called for interview,",
+   "clause_ref": "Para 1.B",
+   "explainer": "Final-year or final-semester students may apply provisionally. If called for interview, they must prove they passed graduation on or before 30 September 2026.",
+   "worked_example": "Nisha's final-semester result is awaited: she may apply, and must show a pass dated by 30 September 2026 if called for interview."
+  },
+  {
+   "key": "attempts_general",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "general",
+   "rule_type": "attempts_max",
+   "value_num": 6,
+   "value_text": null,
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "UR candidates may appear in the Main examination at most 6 times. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "Kriti, UR, has appeared in 5 Main examinations and can apply; with 6 she cannot."
+  },
+  {
+   "key": "attempts_ews",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "ews",
+   "rule_type": "attempts_max",
+   "value_num": 6,
+   "value_text": null,
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "EWS candidates may appear in the Main examination at most 6 times. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "An EWS candidate who has appeared in 6 Main examinations cannot apply."
+  },
+  {
+   "key": "attempts_obc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "obc",
+   "rule_type": "attempts_max",
+   "value_num": 9,
+   "value_text": null,
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "OBC candidates may appear in the Main examination at most 9 times. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "An OBC candidate with 8 Main examinations can apply; with 9, not."
+  },
+  {
+   "key": "attempts_pwd",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "pwd",
+   "rule_type": "attempts_max",
+   "value_num": 9,
+   "value_text": null,
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "PwBD candidates who are UR, EWS or OBC may appear in the Main examination at most 9 times; SC/ST PwBD candidates have no limit. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "A UR PwBD candidate with 8 Main examinations can apply; with 9, not."
+  },
+  {
+   "key": "attempts_sc",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "sc",
+   "rule_type": "attempts_max",
+   "value_num": null,
+   "value_text": "unlimited",
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "SC candidates (including SC PwBD) have no limit on chances; the age limit still applies. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "An SC candidate who has appeared in 12 Main examinations can still apply if within the age limit."
+  },
+  {
+   "key": "attempts_st",
+   "layer": "cycle",
+   "stream_key": null,
+   "scope": "st",
+   "rule_type": "attempts_max",
+   "value_num": null,
+   "value_text": "unlimited",
+   "value_json": null,
+   "is_knockout": true,
+   "page_start": 6,
+   "page_end": 6,
+   "evidence_quote": "UR / EWS 6 UR (PwBD) / EWS (PwBD) / OBC / OBC (PwBD) 9 SC / SC (PwBD)/ ST / ST (PwBD) No Restriction",
+   "clause_ref": "Para 4 (Number of chances)",
+   "explainer": "ST candidates (including ST PwBD) have no limit on chances; the age limit still applies. Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary); the Preliminary does not count. Candidates who have used every chance may not apply.",
+   "worked_example": "An ST candidate who has appeared in 12 Main examinations can still apply if within the age limit."
+  },
+  {
+   "key": "reserved_posts_probationary-officer",
+   "layer": "cycle",
+   "stream_key": "probationary-officer",
+   "scope": "all",
+   "rule_type": "reserved_posts",
+   "value_num": null,
+   "value_text": null,
+   "value_json": {
+    "ur": 588,
+    "ews": 144,
+    "obc": 390,
+    "sc": 234,
+    "st": 144,
+    "pwbd": 61
+   },
+   "is_knockout": true,
+   "page_start": 3,
+   "page_end": 3,
+   "evidence_quote": "Total Vacancies 234 144 390 144 588 1500 15 16 14 16",
+   "clause_ref": "Vacancy table (Total Vacancies)",
+   "explainer": "1,500 vacancies: SC 234, ST 144, OBC 390, EWS 144, UR 588 (regular plus backlog), of which PwBD 61 (VI 15, HI 16, LD 14, d&e 16) horizontally. The vacancies are provisional. The age relaxations do not depend on these counts.",
+   "worked_example": "Ankit, OBC, competes for the 390 OBC vacancies."
+  }
+ ],
+ "not_modelled": [
+  {
+   "clause_ref": "Para 1.B",
+   "page": 4,
+   "summary": "Candidates with qualifications such as Medical, Engineering, Chartered Accountant or Cost Accountant are also eligible.",
+   "reason": "Medical and engineering degrees are graduations and pass the rule; a CA or Cost Accountant without a degree is not recognised by education_min_level and reads as not graduate."
+  },
+  {
+   "clause_ref": "Para 1.B",
+   "page": 4,
+   "summary": "Graduation includes any equivalent qualification recognised by the Central Government, from a recognised University.",
+   "reason": "University recognition and Central Government equivalence are not captured in the profile."
+  },
+  {
+   "clause_ref": "Para 1.A, relaxation table item d",
+   "page": 4,
+   "summary": "Serving personnel whose assignment is due to be completed within one year from the last date of receipt of application count as ex-servicemen.",
+   "reason": "The assignment end date of serving personnel is not captured; the profile's ex-serviceman flag and release mode stand in."
+  },
+  {
+   "clause_ref": "Para 1.A Note; Vacancy table notes (*, ^, #); Paras 33-40 of Important Instructions",
+   "page": 3,
+   "summary": "OBC (non-creamy layer) certificates must be issued from 01.04.2026; EWS Income & Asset Certificates must be for FY 2025-26 and valid for 2026-27; PwBD certificates must be dated by the last date of registration; relaxation certificates are produced at Group exercise/interview.",
+   "reason": "Certificate dates are not captured in the profile."
+  },
+  {
+   "clause_ref": "Para 2, Guidelines for PwBD candidates with temporary disability",
+   "page": 5,
+   "summary": "PwBD candidates whose certificate shows a temporary disability 'likely to improve' are not eligible for reservation; benchmark disability means at least 40%.",
+   "reason": "Certificate condition and disability percentage are not captured; pwbd_status stands in."
+  },
+  {
+   "clause_ref": "Para 4 (Number of chances)",
+   "page": 6,
+   "summary": "Only appearing in the Main examination counts as a chance (or the single written examination in years without a Preliminary).",
+   "reason": "attempts_used is a single count; the aspirant must count Main examinations only. Stated in the explainers."
+  },
+  {
+   "clause_ref": "Para 5 (CIBIL); Important Instructions 32",
+   "page": 6,
+   "summary": "Candidates with defaults or adverse CIBIL reports must regularise dues by the date of joining or are not eligible for appointment.",
+   "reason": "Credit history is not a profile field and is a condition of appointment, not of applying."
+  },
+  {
+   "clause_ref": "Important Instructions 15",
+   "page": 12,
+   "summary": "Candidates with an adverse report on character and antecedents or moral turpitude are not eligible to apply.",
+   "reason": "Not a profile field; decided by the Bank."
+  },
+  {
+   "clause_ref": "Important Instructions 25",
+   "page": 12,
+   "summary": "Appointment is subject to being declared medically fit as per the requirement of the Bank.",
+   "reason": "No published medical standard to model."
+  },
+  {
+   "clause_ref": "Important Instructions 28",
+   "page": 12,
+   "summary": "Candidates serving in Government, PSUs, nationalised banks and financial institutions must produce a No Objection Certificate at interview.",
+   "reason": "An application formality; profiles.govt_employee is not read by any rule."
+  }
+ ],
+ "authoring": {
+  "authored_by": "claude-code (ELIG-PACK-WAVE wave 4)",
+  "authored_at": "2026-12-07"
+ }
+}
