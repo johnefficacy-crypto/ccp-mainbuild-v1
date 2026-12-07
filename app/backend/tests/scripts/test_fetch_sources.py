@@ -173,3 +173,24 @@ def test_committed_allowlist_seeds_core_bodies():
     for d in ("rbi.org.in", "opportunities.rbi.org.in", "sebi.gov.in", "pfrda.org.in", "ifsca.gov.in",
               "nabard.org", "ssc.gov.in", "upsc.gov.in", "pib.gov.in"):
         assert d in domains
+
+
+def test_never_overwrites_an_earlier_conflict_download(tmp_path):
+    target = tmp_path / "upsc-cse" / "results" / "n.pdf"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(b"%PDF-1.0 original")
+    first, second = b"%PDF-1.7 first", b"%PDF-1.7 second"
+    url = "https://upsc.gov.in/a.pdf"
+    s = Session({url: [Resp(body=first), Resp(body=second), Resp(body=first), Resp(body=second)]})
+    res1 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    res2 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    assert res1["status"] == res2["status"] == "conflict"
+    assert (target.parent / "n.pdf.conflict").read_bytes() == first
+    assert (target.parent / "n.pdf.conflict.2").read_bytes() == second
+    # Bytes already kept are reused, not written again.
+    res3 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    res4 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    assert res3["detail"].endswith("n.pdf.conflict")
+    assert res4["detail"].endswith("n.pdf.conflict.2")
+    assert sorted(p.name for p in target.parent.iterdir()) == ["n.pdf", "n.pdf.conflict", "n.pdf.conflict.2"]
+    assert target.read_bytes() == b"%PDF-1.0 original"

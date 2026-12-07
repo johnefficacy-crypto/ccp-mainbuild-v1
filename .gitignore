@@ -76,5 +76,6 @@ workbench/competition/**/*.pdf
 workbench/competition/**/*.state.json
 workbench/competition/**/*.state.json.tmp
 workbench/competition/**/*.pdf.conflict
+workbench/competition/**/*.pdf.conflict.*
 workbench/competition/**/*.pdf.part
 __pycache__/

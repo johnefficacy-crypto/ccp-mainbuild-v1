@@ -11,7 +11,9 @@ Each row's url is downloaded to <root>/<exam_slug>/results/<file_name>:
     be (a subdomain of) a domain in the allowlist file;
   * the response must be Content-Type application/pdf AND start with %PDF-;
   * an existing file with the same bytes is kept ("exists"); with different
-    bytes the download goes to <file_name>.conflict and is reported;
+    bytes the download goes to <file_name>.conflict and is reported. An earlier
+    conflict download is never replaced: different bytes go to the next free
+    <file_name>.conflict.<n>; bytes already kept in a conflict file are reused;
   * one request at a time, browser User-Agent, 3 retries with backoff.
 
 Writes <list.csv>.result.csv: the input columns + status, bytes, sha256, detail.
@@ -137,6 +139,22 @@ def _download_once(session, url: str, allowlist: list[str]) -> bytes:
     raise FetchError("http_error", f"more than {MAX_REDIRECTS} redirects")
 
 
+def _keep_conflict(target: Path, data: bytes, sha: str) -> Path:
+    """Write ``data`` beside ``target`` without replacing any earlier conflict
+    download: ``<name>.conflict``, then ``<name>.conflict.2``, ``.3``, ...
+    A conflict file that already holds these bytes is reused."""
+    n = 1
+    while True:
+        suffix = ".conflict" if n == 1 else f".conflict.{n}"
+        candidate = target.with_name(target.name + suffix)
+        if not candidate.exists():
+            candidate.write_bytes(data)
+            return candidate
+        if hashlib.sha256(candidate.read_bytes()).hexdigest() == sha:
+            return candidate
+        n += 1
+
+
 def fetch_row(session, row: dict[str, str], root: Path, allowlist: list[str], *,
               sleep: Callable[[float], None] = time.sleep) -> dict[str, str]:
     result = {c: row.get(c, "") for c in COLUMNS}
@@ -152,8 +170,7 @@ def fetch_row(session, row: dict[str, str], root: Path, allowlist: list[str], *,
     if target.exists():
         if hashlib.sha256(target.read_bytes()).hexdigest() == sha:
             return {**out, "status": "exists", "detail": str(target)}
-        conflict = target.with_name(target.name + ".conflict")
-        conflict.write_bytes(data)
+        conflict = _keep_conflict(target, data, sha)
         return {**out, "status": "conflict",
                 "detail": f"{target} has different bytes; download kept as {conflict}"}
     target.parent.mkdir(parents=True, exist_ok=True)

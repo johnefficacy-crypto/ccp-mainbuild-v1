@@ -106,7 +106,8 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
    a domain in `sources/official_domains.txt`; the response must be
    `Content-Type: application/pdf` **and** start with `%PDF-`. An existing file
    is never overwritten: same bytes → `exists`; different bytes → the download
-   is kept as `<file_name>.conflict` and the row is `conflict`. One request at a
+   is kept as `<file_name>.conflict` and the row is `conflict`; an earlier
+   conflict file is never replaced (new bytes go to `<file_name>.conflict.<n>`). One request at a
    time, browser User-Agent, 3 attempts with backoff. Results (status, bytes,
    sha256) go to `<list.csv>.result.csv`; the exit code is 1 if any row was not
    downloaded. Add a conducting body to `official_domains.txt` only when it is
