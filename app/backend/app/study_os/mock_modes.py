@@ -7,9 +7,10 @@ sections are never part of a generated MCQ mock — MOCK-FIX-1, D3):
 * ``short`` — total = round(25% × the objective sections' pattern total), split
   across the sections in proportion to their pattern counts by largest
   remainder (ties → the larger section, then pattern order); every section gets
-  at least 1. Time = pattern time × (selected ÷ pattern count) at PHASE level:
-  that share scales each section's duration (sectional phase) or the phase
-  duration. SSC tier-i: 25/100 of 15 min = 3.75 → 4 per section, 16 in all.
+  at least 1. Time = pattern time × (selected ÷ pattern count), PER SECTION
+  when every objective section has its own duration (each rounded up, min 1),
+  else for the phase. SSC tier-i: 15 × 7/25 = 4.2 → 5, 15 × 6/25 = 3.6 → 4,
+  so 5 + 4 + 4 + 4 = 17 min.
 * ``topic`` — one objective section, ``question_count`` ∈ {10, 20, 30}, the pool
   optionally narrowed to up to 10 topic / microtopic ids of that section's
   mapped subjects (the narrowing itself lives in ``mock_blueprint_selection``).
@@ -208,26 +209,28 @@ def time_limit(
         return {"time_limit_mins": mins, "section_time_mins": per, "reasons": []}
 
     if mode == MODE_SHORT:
-        # The share kept is the PHASE's (selected ÷ pattern total, 25 of 100 for
-        # SSC tier-i), applied to each section's own duration when the phase is
-        # sectional, else to the phase base; each value rounded up, min 1 min.
+        # Sectional phase: each section's duration × (its selected ÷ its
+        # pattern count), rounded up per section, min 1 min. Otherwise the
+        # phase base × (selected ÷ pattern total), rounded up.
         pattern_total = sum(_int(s.get("question_count")) for s in sections)
         selected = sum(_int(v) for v in targets.values())
         if not pattern_total:
             return unresolved
-        share = Fraction(selected, pattern_total)
         if _sectional(sections):
-            per = {
-                s.get("section_id"): _ceil_mins(Fraction(_int(s.get("duration_mins"))) * share)
-                for s in sections
-                if _int(targets.get(s.get("section_id")))
-            }
+            per = {}
+            for s in sections:
+                count = _int(s.get("question_count"))
+                sel = _int(targets.get(s.get("section_id")))
+                if count and sel:
+                    per[s.get("section_id")] = _ceil_mins(
+                        Fraction(_int(s.get("duration_mins"))) * sel / count
+                    )
             return {"time_limit_mins": sum(per.values()), "section_time_mins": per, "reasons": []}
         base = _phase_base(phase_duration_mins, has_excluded_sections)
         if not base:
             return unresolved
         return {
-            "time_limit_mins": _ceil_mins(base * share),
+            "time_limit_mins": _ceil_mins(base * Fraction(selected, pattern_total)),
             "section_time_mins": {},
             "reasons": [],
         }

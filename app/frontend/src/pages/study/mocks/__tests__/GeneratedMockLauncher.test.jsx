@@ -30,7 +30,7 @@ const SSC_OPTIONS = {
       phase_name: "Tier I",
       modes: {
         full: { ...READY, question_count: 100, time_limit_mins: 60 },
-        short: { ...READY, question_count: 25, time_limit_mins: 16 },
+        short: { ...READY, question_count: 25, time_limit_mins: 17 },
       },
       topic_sections: [
         {
@@ -117,7 +117,7 @@ test("the first tracked exam's mock options render", async () => {
   const full = await screen.findByTestId("mock-mode-full");
   expect(api.get).toHaveBeenCalledWith("/api/study/mocks/generated/options?exam_id=exam-ssc");
   expect(within(full).getByTestId("mock-mode-full-facts")).toHaveTextContent("100 questions · 1 h");
-  expect(screen.getByTestId("mock-mode-short-facts")).toHaveTextContent("25 questions · 16 min");
+  expect(screen.getByTestId("mock-mode-short-facts")).toHaveTextContent("25 questions · 17 min");
   expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("10 questions · 6 min");
   expect(screen.getByTestId("generated-mock-exam")).toHaveValue("exam-ssc");
 });

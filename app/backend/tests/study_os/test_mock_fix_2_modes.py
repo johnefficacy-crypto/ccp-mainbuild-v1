@@ -170,11 +170,12 @@ def test_ssc_full_time_is_60_minutes():
     assert out["section_time_mins"] == {"s0": 15, "s1": 15, "s2": 15, "s3": 15}
 
 
-def test_ssc_short_time_is_4_4_4_4_16_minutes():
+def test_ssc_short_time_is_5_4_4_4_17_minutes():
+    # Per section, rounded up: 15 × 7/25 = 4.2 → 5; 15 × 6/25 = 3.6 → 4.
     out = mm.time_limit("short", SSC_SECS, mm.short_targets(SSC_SECS),
                         phase_duration_mins=60, has_excluded_sections=False)
-    assert out["section_time_mins"] == {"s0": 4, "s1": 4, "s2": 4, "s3": 4}
-    assert out["time_limit_mins"] == 16
+    assert out["section_time_mins"] == {"s0": 5, "s1": 4, "s2": 4, "s3": 4}
+    assert out["time_limit_mins"] == 17
 
 
 def test_non_sectional_phase_uses_the_phase_duration():
@@ -229,11 +230,11 @@ def test_short_mock_selects_the_targets_and_times_them():
     sb = _sb()
     res = _start(sb, mode="short")
     assert res["outcome"] == "ready" and res["question_count"] == 25
-    assert res["time_limit_mins"] == 16
-    assert 15 < _minutes_until(res["expires_at"]) <= 16
+    assert res["time_limit_mins"] == 17
+    assert 16 < _minutes_until(res["expires_at"]) <= 17
     snap = sb.db["mock_attempts"][0]["template_snapshot"]
     assert [(s["section_label"], s["question_count"], s["time_limit_mins"]) for s in snap["sections"]] == [
-        ("General Intelligence and Reasoning", 7, 4),
+        ("General Intelligence and Reasoning", 7, 5),
         ("General Awareness", 6, 4),
         ("Quantitative Aptitude", 6, 4),
         ("English Comprehension", 6, 4),
@@ -276,7 +277,7 @@ def test_a_started_short_mock_persists_the_verdict_it_started_on():
     (bp,) = sb.db["mock_generated_blueprints"]
     mode = bp["readiness_snapshot"]["mode"]
     assert mode["mode"] == "short" and mode["outcome"] == "ready"
-    assert mode["time_limit_mins"] == 16 and mode["time_reasons"] == []
+    assert mode["time_limit_mins"] == 17 and mode["time_reasons"] == []
     assert [s["target"] for s in mode["sections"]] == [7, 6, 6, 6]
     assert all(s["reasons"] == [] for s in mode["sections"])
 
@@ -366,7 +367,7 @@ def test_short_start_via_api_returns_mode_and_time():
     r = _post(_sb(), mode="short")
     assert r.status_code == 200
     body = r.json()
-    assert body["mode"] == "short" and body["question_count"] == 25 and body["time_limit_mins"] == 16
+    assert body["mode"] == "short" and body["question_count"] == 25 and body["time_limit_mins"] == 17
 
 
 def test_non_ready_via_api_is_409_with_the_section_list():
@@ -392,7 +393,7 @@ def test_options_shape_for_a_ready_phase():
     assert phase["phase_id"] == PHASE and phase["phase_name"] == f"Phase {PHASE}"
     full, short = phase["modes"]["full"], phase["modes"]["short"]
     assert (full["ready"], full["question_count"], full["time_limit_mins"], full["reasons"]) == (True, 100, 60, [])
-    assert (short["ready"], short["question_count"], short["time_limit_mins"], short["reasons"]) == (True, 25, 16, [])
+    assert (short["ready"], short["question_count"], short["time_limit_mins"], short["reasons"]) == (True, 25, 17, [])
     labels = [s["label"] for s in phase["topic_sections"]]
     assert labels == ["General Intelligence and Reasoning", "General Awareness",
                       "Quantitative Aptitude", "English Comprehension"]
