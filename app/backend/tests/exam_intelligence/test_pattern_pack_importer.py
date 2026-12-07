@@ -230,6 +230,36 @@ def test_the_live_pool_counts_authored_exam_less_rows_of_a_mapped_subject(ctx):
     assert quant["live_pool_size"] == 4                # Q 2 + D 1 + the authored Q row
 
 
+def _tiered_quant_rows(ctx, monkeypatch, exam_tier: str) -> None:
+    """The synthetic exam gets ``exam_tier``; Q gets 1 officer and 60
+    foundation authored rows on an unkeyed topic (TIER-1)."""
+    from app.exam_intelligence import authored_scope
+
+    monkeypatch.setitem(authored_scope.EXAM_TIERS, "synthetic-pattern", exam_tier)
+    ctx.sb.db["topics"] = [{"id": "t-q", "subject_id": Q, "metadata": {}}]
+    for tier, n in (("officer", 1), ("foundation", 60)):
+        for k in range(n):
+            row = _authored_row(f"mq-{tier}-{k:02d}", Q, "t-q")
+            row["metadata"] = {"exam_tier": tier}
+            ctx.sb.db["mock_question_bank"].append(row)
+
+
+def test_an_officer_exam_check_reports_the_foundation_fallback(ctx, monkeypatch):
+    _tiered_quant_rows(ctx, monkeypatch, "officer")
+    reasoning, quant = _stage(ctx).json()["report"]["plan"]["phases"][0]["sections"]
+    # Q 2 + D 1 + 1 officer row; 60 foundation rows fill the 50-question section.
+    assert (quant["live_pool_same_tier"], quant["live_pool_other_tier"]) == (4, 60)
+    assert quant["live_pool_size"] == 50 and quant["question_count"] == 50
+    assert (reasoning["live_pool_same_tier"], reasoning["live_pool_other_tier"], reasoning["live_pool_size"]) == (3, 0, 3)
+
+
+def test_a_foundation_exam_check_never_counts_officer_rows(ctx, monkeypatch):
+    _tiered_quant_rows(ctx, monkeypatch, "foundation")
+    quant = _stage(ctx).json()["report"]["plan"]["phases"][0]["sections"][1]
+    assert quant["live_pool_size"] == 63               # Q 2 + D 1 + 60 foundation; the officer row is out
+    assert "live_pool_same_tier" not in quant and "live_pool_other_tier" not in quant
+
+
 @pytest.mark.parametrize("failure", ["raise", "none"])
 def test_a_failed_pool_read_fails_the_check_and_is_never_reported_as_zero(ctx, monkeypatch, failure):
     from app.study_os import mock_blueprint_selection

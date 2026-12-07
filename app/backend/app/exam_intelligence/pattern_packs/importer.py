@@ -38,6 +38,10 @@ The live pool size per section is the generated-mock selector's base pool
 (``mock_blueprint_selection._exam_base_pool``, authored exam_id-NULL rows
 included) read once per exam and filtered to the section's mapped subjects. A
 pool read that fails fails the check: it is never reported as 0.
+TIER-1: when the exam's pool holds other-tier rows, each section also reports
+``live_pool_same_tier`` and ``live_pool_other_tier`` (the other tier's authored rows, which only fill a
+short section); ``live_pool_size`` is the usable pool
+(``diagnostics.usable_pool``) and is what SHORT is judged on.
 """
 from __future__ import annotations
 
@@ -51,6 +55,8 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.exam_intelligence.authored_scope import is_other_tier_row
+from app.exam_intelligence.diagnostics import usable_pool
 from app.exam_intelligence.pattern_packs.linter import (
     REPO_ROOT,
     SourceFiles,
@@ -265,6 +271,27 @@ def _match_section(live: list[dict[str, Any]], section, primary: str) -> tuple[d
                   "replaces_section_label": section.replaces_section_label, "matches": len(targets)}
 
 
+def _pool_split(pool: list[dict[str, Any]], wanted: set[str], count: Any, objective: bool,
+                split: bool) -> dict[str, Any]:
+    """A section's live pool. ``live_pool_size`` is the usable pool
+    (``diagnostics.usable_pool``), which the SHORT flag reads; None for a
+    section with no objective pool. With ``split`` (the exam's pool holds
+    other-tier rows, TIER-1) it also reports ``live_pool_same_tier`` (today's
+    eligible rows) and ``live_pool_other_tier`` (fallback only)."""
+    out: dict[str, Any] = {"live_pool_size": None}
+    if split:
+        out.update({"live_pool_same_tier": None, "live_pool_other_tier": None})
+    if not objective:
+        return out
+    rows = [r for r in pool if str(r.get("subject_id")) in wanted]
+    other = sum(1 for r in rows if is_other_tier_row(r))
+    same = len(rows) - other
+    out["live_pool_size"] = usable_pool(same, other, count)
+    if split:
+        out.update({"live_pool_same_tier": same, "live_pool_other_tier": other})
+    return out
+
+
 def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
           with_pool: bool = True) -> tuple[dict[str, Any], dict[str, Any]]:
     phases_live = _cycle_phases(sb, exam_id, cycle_id)
@@ -272,6 +299,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
     needs_pool = with_pool and any(sec.answer_mode in ("objective", "mixed")
                                    for p in pack.phases for sec in p.sections)
     pool = _base_pool(sb, exam_id) if needs_pool else []
+    split = any(is_other_tier_row(r) for r in pool)
     plan_phases: list[dict[str, Any]] = []
     summary_phases: list[dict[str, Any]] = []
     for phase in pack.phases:
@@ -335,8 +363,8 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
                 "question_count": section.question_count,
                 "negative_marking": nm,
                 "marks_per_question_varies": varies,
-                "live_pool_size": sum(1 for r in pool if str(r.get("subject_id")) in wanted)
-                if needs_pool and section.answer_mode in ("objective", "mixed") else None,
+                **_pool_split(pool, wanted, section.question_count,
+                              needs_pool and section.answer_mode in ("objective", "mixed"), split),
             })
         absent = [s for s in live if str(s["id"]) not in kept]
         refs = _references(sb, [str(s["id"]) for s in absent])

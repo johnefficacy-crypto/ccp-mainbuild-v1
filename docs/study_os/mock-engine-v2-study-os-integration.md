@@ -294,6 +294,25 @@ readiness, A-PR1 envelope, and A-PR2 selection (the selection unit becomes
 Close Loop C on the SSC CGL **text-MCQ** canary and validate it in **shadow**
 *before* widening to Track C. Depth before breadth.
 
+### D5 — TIER-1: officer sections may be filled from the foundation tier
+
+Authored rows carry `metadata.exam_tier` (`authored_scope.EXAM_TIERS`). A
+generated mock for an **officer** exam draws, per section:
+
+1. today's eligible set — exam-owned rows, untiered rows and officer rows;
+2. only when that set is smaller than the section's `question_count`, exactly
+   the shortfall from **foundation** rows of the same mapped subjects, through
+   the same ladder. A source-mix policy is applied once, to the combined
+   selection.
+
+One way only (`authored_scope.TIER_FALLBACK = {"officer": "foundation"}`): a
+foundation exam's mocks never draw officer rows. Fallback ids are recorded per
+section (`selector_snapshot.sections[].tier_fallback_ids`) and frozen as
+`tier_fallback: true` on the question snapshot. Readiness and the pattern-pack
+check report `same_tier` / `other_tier` / `usable` (`diagnostics.usable_pool`)
+when the exam has fallback rows, and judge thin / SHORT on `usable`. Topic
+practice (`include_other_tier`) is unchanged.
+
 ---
 
 ## 6. Implementation plan (ordered)
