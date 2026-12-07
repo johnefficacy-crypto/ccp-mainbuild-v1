@@ -388,6 +388,8 @@ class SBStub:
         params = params or {}
         if name in _EXAM_INTEL_AGGREGATES:
             return _RpcCall(self._exam_intel_aggregate(name, params.get("p_exam_id")))
+        if name == "exam_intel_console_aggregate":
+            return _RpcCall(self._exam_intel_console_aggregate(params.get("p_exam_ids") or []))
         # Emulate the atomic counter RPCs by performing the same UPDATE.
         if name == "community_inc_thread_reply_count":
             return _RpcCall(self._inc("community_threads", params.get("p_thread_id"), "reply_count", params.get("p_delta", 0), floor_at_zero=True))
@@ -434,6 +436,16 @@ class SBStub:
         if name == "submit_calc_gym_session":
             return _RpcCall(self._submit_calc_gym_session(params))
         return _RpcCall(None)
+
+    def _exam_intel_console_aggregate(self, exam_ids: list[str]) -> list[dict[str, Any]]:
+        """Migration 331's console aggregate, emulated by the Python path it
+        replaces (test_ei_perf_2_console_aggregate_integration proves the SQL
+        returns the same on real Postgres)."""
+        from app.exam_intelligence import work_queue  # noqa: PLC0415
+
+        ids = sorted({i for i in exam_ids if i})
+        agg = work_queue._aggregate_in_python(self, [{"id": i} for i in ids], include_details=False)
+        return [{"exam_id": i, **agg[i]} for i in ids]
 
     def _exam_intel_aggregate(self, name: str, exam_id: Any) -> Any:
         """Migration 326's summary aggregates, emulated by the Python helpers
