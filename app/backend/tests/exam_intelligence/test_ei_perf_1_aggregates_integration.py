@@ -1,4 +1,4 @@
-"""Migration 325 (EI-PERF-1) aggregates == the Python helpers they replace.
+"""Migration 326 (EI-PERF-1) aggregates == the Python helpers they replace.
 
 Builds one fixture in a fresh Postgres database (``EWP_PG_DSN``) — several
 subjects (one inactive), topics (one inactive), locked and unlocked coverage,
@@ -222,7 +222,7 @@ def rows() -> dict[str, list[dict]]:
     _psql(f"drop database if exists {_DB}")
     _psql(f"create database {_DB}")
     _psql(_STUB, db=_DB)
-    (migration,) = _MIGRATIONS.glob("325_*.sql")
+    (migration,) = _MIGRATIONS.glob("326_*.sql")
     _psql_file(migration)
     _psql_file(migration)  # idempotent second apply
     for table in _ORDER:
