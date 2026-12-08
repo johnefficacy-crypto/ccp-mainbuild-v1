@@ -14,6 +14,9 @@ sections are never part of a generated MCQ mock — MOCK-FIX-1, D3):
 * ``topic`` — one objective section, ``question_count`` ∈ {10, 20, 30}, the pool
   optionally narrowed to up to 10 topic / microtopic ids of that section's
   mapped subjects (the narrowing itself lives in ``mock_blueprint_selection``).
+* ``adaptive`` (ADAPT-1) — the SHORT shell exactly (targets, time, marking,
+  section order, readiness); only the topic mix inside each adaptable section
+  differs (``adaptive_mix``, via the selection's personalization rung).
 
 Time sources, in order (PAPER-TIME-1, PATTERN-DATA-3), per objective section:
   1. the section's own ``duration_mins``;
@@ -49,7 +52,10 @@ from fractions import Fraction
 MODE_FULL = "full"
 MODE_SHORT = "short"
 MODE_TOPIC = "topic"
-MODES = (MODE_FULL, MODE_SHORT, MODE_TOPIC)
+# ADAPT-1: the SHORT shell (targets, time, marking, section order, readiness)
+# with a per-aspirant topic mix inside each adaptable section.
+MODE_ADAPTIVE = "adaptive"
+MODES = (MODE_FULL, MODE_SHORT, MODE_TOPIC, MODE_ADAPTIVE)
 
 TOPIC_QUESTION_COUNTS = (10, 20, 30)
 MAX_TOPIC_IDS = 10
@@ -135,7 +141,7 @@ def section_targets(
     """
     if mode == MODE_FULL:
         return {s.get("section_id"): _int(s.get("question_count")) for s in sections}
-    if mode == MODE_SHORT:
+    if mode in (MODE_SHORT, MODE_ADAPTIVE):
         return short_targets(sections)
     if mode == MODE_TOPIC:
         if question_count not in TOPIC_QUESTION_COUNTS:
@@ -254,6 +260,8 @@ def time_limit(
     ``duration_missing`` when no time resolves.
     """
     unresolved = {"time_limit_mins": None, "section_time_mins": {}, "reasons": [REASON_DURATION_MISSING]}
+    if mode == MODE_ADAPTIVE:
+        mode = MODE_SHORT  # ADAPT-1 A2: the short mock's scaled time, exactly.
     if mode == MODE_FULL:
         mins = full_time_limit(
             sections, phase_duration_mins=phase_duration_mins,

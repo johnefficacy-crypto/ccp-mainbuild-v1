@@ -69,6 +69,10 @@ logger = logging.getLogger("career_copilot.study_os.mock_blueprint")
 # A-PR1 only builds the exam-realistic blueprint. 'personalized' (the other
 # value allowed by the migration-174 source CHECK) is A-PR5 and out of scope.
 _EXAM_REALISTIC = "exam_realistic"
+# ADAPT-1: the adaptive mock's blueprint source (already allowed by the
+# migration-174/231 source CHECK). Only the adaptive start path passes it.
+PERSONALIZED = "personalized"
+_SUPPORTED_SOURCES = (_EXAM_REALISTIC, PERSONALIZED)
 
 # Section verdict the diagnostic emits for a too-shallow base MCQ pool. Indexed
 # (not redefined) here so the per-section shortfall list mirrors exactly what
@@ -259,7 +263,8 @@ def build_blueprint_payload(
     Inputs:
       * exam_id / exam_phase_id — the phase to blueprint.
       * user_id — carried for A-PR3's later persist; A-PR1 writes it NOWHERE.
-      * source — must be 'exam_realistic' (personalized is A-PR5).
+      * source — 'exam_realistic', or 'personalized' for the ADAPT-1 adaptive
+        mock (same envelope and verdict; the personalisation is in selection).
       * selectable_statuses / verified_status / min_per_section /
         min_locked_coverage — threshold/vocabulary PARAMETERS, no defaults.
 
@@ -276,11 +281,10 @@ def build_blueprint_payload(
       * blocked / no_sections → verdict + reason; envelope absent (no sections)
         or partial (structure present but incomplete).
     """
-    if source != _EXAM_REALISTIC:
-        # A-PR1 is the exam-realistic service only. 'personalized' is A-PR5.
+    if source not in _SUPPORTED_SOURCES:
         raise ValueError(
             f"mock_blueprint.build_blueprint_payload only supports "
-            f"source='{_EXAM_REALISTIC}' (got {source!r}); personalized is A-PR5"
+            f"source in {list(_SUPPORTED_SOURCES)} (got {source!r})"
         )
 
     # Hard-validate the readiness inputs up front so a SKIPPED verdict can never

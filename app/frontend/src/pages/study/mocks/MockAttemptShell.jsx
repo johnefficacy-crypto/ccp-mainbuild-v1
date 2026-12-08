@@ -6,6 +6,7 @@ import { BACKEND_URL } from "../../../shared/config/env";
 import { eventBus } from "./attemptEventBus";
 import useAnswerSync, { SYNC } from "./useAnswerSync";
 import AnswerSyncIndicator from "./AnswerSyncIndicator";
+import WhyTheseTopics from "./WhyTheseTopics";
 import QuestionStem from "./components/questions/shared/QuestionStem";
 import QuestionStimuli from "./components/questions/shared/QuestionStimuli";
 import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLabel";
@@ -665,6 +666,9 @@ export default function MockAttemptShell() {
             <Link to={returnCtx.return_to} data-testid="attempt-back-source" style={styles.backLink}>
               ← {returnCtx.source_label}
             </Link>
+          ) : null}
+          {attempt.mode === "adaptive" ? (
+            <WhyTheseTopics plan={attempt.adaptive_plan} className="mb-3" />
           ) : null}
 
           {/* Question body */}

@@ -925,6 +925,10 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
         "template_interface_mode": snapshot.get("interface_mode") or "simple",
         "template_config": {"interface_mode": snapshot.get("interface_mode"), "allow_switching": snapshot.get("allow_switching")},
         "sections": _get_section_states(supabase, attempt_id),
+        # ADAPT-1: the generated mode, and for an adaptive mock the topics it
+        # picked and why (frozen at start; read-only here).
+        "mode": attempt_mode(snapshot),
+        "adaptive_plan": snapshot.get("adaptive_plan"),
     }
 
 
@@ -1577,6 +1581,9 @@ def _build_result(
         "avg_time_per_q_sec": avg_time_per_q_sec,
         "section_breakdown": getattr(section_rows, "data", None) or [],
         "per_question": per_question,
+        # ADAPT-1: mode + "why these topics" for an adaptive mock.
+        "mode": attempt_mode(snap),
+        "adaptive_plan": snap.get("adaptive_plan"),
     }
 
 

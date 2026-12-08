@@ -35,7 +35,8 @@ from datetime import datetime, timedelta, timezone
 from app.common.pagination import paginate
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.diagnostics import section_subject_ids
-from app.study_os import mock_exposure, mock_modes
+from app.study_os import adaptive_signals, mock_exposure, mock_modes
+from app.study_os.mock_blueprint import PERSONALIZED
 from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
 from app.study_os.mock_engine import _question_snapshot
 from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
@@ -435,6 +436,62 @@ def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
         )
 
 
+# ADAPT-1 non-ready reasons (409 / options), learner wording in the FE.
+REASON_ADAPTIVE_COLD_START = "adaptive_cold_start"
+REASON_ADAPTIVE_NO_ELIGIBLE_SECTION = "adaptive_no_eligible_section"
+_ADAPTIVE_MESSAGES = {
+    REASON_ADAPTIVE_NO_ELIGIBLE_SECTION: "Not enough questions per topic for this exam yet",
+}
+
+
+def adaptive_message(reason: str, answers_needed: int = 0) -> str:
+    if reason == REASON_ADAPTIVE_COLD_START:
+        return f"Answer {answers_needed} more questions on this exam (a Short mock is a good start)"
+    return _ADAPTIVE_MESSAGES.get(reason, "")
+
+
+def _adaptive_not_offered(reason: str, *, answers_needed: int = 0) -> dict:
+    """A refused adaptive start: nothing selected or written (→ 409)."""
+    return {
+        "outcome": "blocked",
+        "mode": mock_modes.MODE_ADAPTIVE,
+        "reasons": [reason],
+        "answers_needed": answers_needed,
+        "message": adaptive_message(reason, answers_needed),
+        "sections": [],
+        "section_reasons": [],
+        "section_shortfall": [],
+        "time_reasons": [],
+    }
+
+
+def _adaptive_plan(sb, selector_sections: list[dict], signals) -> list[dict]:
+    """``template_snapshot.adaptive_plan``: one record per targeted section.
+
+    Topic names come from the roadmap; any it does not name are read in one
+    batch from ``topics`` (fail-open: a missing name stays None).
+    """
+    plan = []
+    for sel in selector_sections:
+        rec = dict(sel.get("adaptive") or {"eligible": False, "topics": []})
+        rec["section_id"] = sel.get("section_id")
+        rec["section_label"] = sel.get("section_label")
+        plan.append(rec)
+    missing = sorted({t["topic_id"] for p in plan for t in p.get("topics") or [] if not t.get("topic_name")})
+    if missing:
+        try:
+            rows = sb.table("topics").select("id, name").in_("id", missing).execute().data or []
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("adaptive plan topic names unavailable: %s", exc)
+            rows = []
+        names = {str(r.get("id")): r.get("name") for r in rows}
+        for p in plan:
+            for t in p.get("topics") or []:
+                if not t.get("topic_name"):
+                    t["topic_name"] = names.get(str(t["topic_id"]))
+    return plan
+
+
 def persist_and_start(
     sb,
     *,
@@ -470,6 +527,12 @@ def persist_and_start(
         raise mock_modes.ModeRequestInvalid(f"unknown mode {mode!r}")
     if _exam_is_retired(sb, exam_id):
         raise mock_modes.ModeRequestInvalid("this exam is retired; no generated mock can start")
+    # ADAPT-1: the adaptive mock is the only 'personalized' blueprint; the
+    # source is set here, never taken from the caller for any other mode.
+    if mode == mock_modes.MODE_ADAPTIVE:
+        source = PERSONALIZED
+    elif source == PERSONALIZED:
+        raise mock_modes.ModeRequestInvalid("source 'personalized' is only the adaptive mock")
     topic_ids = [str(t) for t in (topic_ids or [])] if mode == mock_modes.MODE_TOPIC else []
     if len(topic_ids) > mock_modes.MAX_TOPIC_IDS:
         raise mock_modes.ModeRequestInvalid(
@@ -501,6 +564,16 @@ def persist_and_start(
     blueprint_id = str(uuid.uuid4())
     seen = mock_exposure.load_seen_set(sb, user_id)
 
+    # ADAPT-1: the aspirant's signals, read once. A5 cold start → not offered
+    # (nothing selected, nothing written; the caller is pointed at the short mock).
+    signals = None
+    if mode == mock_modes.MODE_ADAPTIVE:
+        signals = adaptive_signals.load_signals(sb, user_id, exam_id)
+        if signals.cold_start:
+            return _adaptive_not_offered(
+                REASON_ADAPTIVE_COLD_START, answers_needed=signals.answers_needed,
+            )
+
     # 1. Assemble the blueprint with SERVER-SIDE thresholds. Non-mutating. The
     #    full mock keeps the authored counts (no targets callback).
     payload = build_blueprint_with_selection(
@@ -517,6 +590,7 @@ def persist_and_start(
         topic_ids=topic_ids or None,
         seen=seen,
         seed=blueprint_id,
+        adaptive=signals,
     )
     objective_sections = objective.get("sections")
     if objective_sections is None:
@@ -595,6 +669,12 @@ def persist_and_start(
             if st["target"] > by_id.get(st["section_id"], {}).get("selected_count", 0)
         ]
 
+    adaptive_plan = None
+    if signals is not None:
+        adaptive_plan = _adaptive_plan(sb, selector_sections, signals)
+        if outcome == "ready" and not any(p["eligible"] for p in adaptive_plan):
+            return _adaptive_not_offered(REASON_ADAPTIVE_NO_ELIGIBLE_SECTION)
+
     if outcome != "ready":
         # READY-GATE: start nothing, write nothing. Surface the verdict.
         return {
@@ -644,6 +724,9 @@ def persist_and_start(
             else None
         ),
     }
+    if adaptive_plan is not None:
+        # ADAPT-1: per section, the topics picked and why (A6 chips).
+        mode_record["adaptive_plan"] = adaptive_plan
     template_snapshot.update(mode_record)
     cooldown_by_section = {
         s.get("section_id"): {
@@ -779,7 +862,36 @@ def _mode_option(mode, objective, verdict_by_section, *, phase_duration_mins, ha
     }
 
 
-def build_mode_options(sb, *, exam_id: str) -> dict:
+def _adaptive_option(short_option: dict, *, signals, section_pools: dict) -> dict:
+    """ADAPT-1 S5: offered when the short mock is ready, the user has answered
+    ≥ ADAPT_COLD_START_MIN_ANSWERED questions on the exam and ≥ 1 section passes
+    A10. Otherwise ``ready`` is False with one plain reason."""
+    from app.study_os import adaptive_mix
+
+    opt = dict(short_option)
+    opt["sections"] = [dict(s) for s in short_option.get("sections") or []]
+    opt["answers_needed"] = signals.answers_needed if signals is not None else adaptive_signals.ADAPT_COLD_START_MIN_ANSWERED
+    opt["message"] = ""
+    if not short_option.get("ready"):
+        return opt
+    reason = None
+    if signals is None or signals.cold_start:
+        reason = REASON_ADAPTIVE_COLD_START
+    else:
+        for st in opt["sections"]:
+            st["adaptable"] = adaptive_mix.section_eligibility(
+                section_pools.get(st.get("section_id")) or [], signals
+            )["eligible"]
+        if not any(st.get("adaptable") for st in opt["sections"]):
+            reason = REASON_ADAPTIVE_NO_ELIGIBLE_SECTION
+    if reason:
+        opt["ready"] = False
+        opt["reasons"] = [reason]
+        opt["message"] = adaptive_message(reason, opt["answers_needed"])
+    return opt
+
+
+def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
     """Per phase of the exam's current cycle, which generated-mock modes can
     start and with what size / time (MOCK-FIX-2, F). READ-ONLY.
 
@@ -880,6 +992,43 @@ def build_mode_options(sb, *, exam_id: str) -> dict:
             {"id": t.get("id"), "name": t.get("name")}
         )
 
+    # ADAPT-1: the user's signals (no roadmap: options only needs the answered
+    # count, and topic nodes are the bank's top-level topic_id since migration
+    # 270) and the exam's selection pool — each read at most once, lazily, and
+    # only when some phase's short mock is ready.
+    cache: dict = {}
+
+    def _signals():
+        if "signals" not in cache:
+            cache["signals"] = (
+                adaptive_signals.load_signals(sb, user_id, exam_id, with_roadmap=False)
+                if user_id else None
+            )
+        return cache["signals"]
+
+    def _pools(objective_sections: list[dict]) -> dict:
+        sig = _signals()
+        if sig is None or sig.cold_start:
+            return {}
+        if "pool" not in cache:
+            from app.exam_intelligence.authored_scope import is_other_tier_row
+            from app.study_os.mock_blueprint_selection import _exam_base_pool
+
+            pool = _exam_base_pool(
+                sb, exam_id=exam_id, selectable_statuses=_SELECTABLE_STATUSES,
+                now_iso=datetime.now(timezone.utc).isoformat(),
+            )
+            cache["pool"] = [r for r in pool if not is_other_tier_row(r)]
+        return {
+            s.get("section_id"): [
+                r for r in cache["pool"]
+                if r.get("subject_id") in set(subjects.get(s.get("section_id")) or [s.get("subject_id")])
+            ]
+            for s in objective_sections
+        }
+
+    adaptive_state = {"signals": _signals, "pools": _pools}
+
     for ph in phase_rows:
         pid = ph["id"]
         sections = [s for s in all_sections if s.get("exam_phase_id") == pid]
@@ -939,12 +1088,20 @@ def build_mode_options(sb, *, exam_id: str) -> dict:
                 "topics": [t for sid in subject_ids_s for t in topics_by_subject.get(str(sid), [])],
             })
 
+        short_option = _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw)
+        short_ready = bool(short_option.get("ready"))
+        adaptive_option = _adaptive_option(
+            _mode_option(mock_modes.MODE_ADAPTIVE, objective, verdict_by_section, **kw),
+            signals=adaptive_state["signals"]() if short_ready else None,
+            section_pools=adaptive_state["pools"](objective) if short_ready else {},
+        )
         out["phases"].append({
             "phase_id": pid,
             "phase_name": ph.get("phase_name"),
             "modes": {
                 mock_modes.MODE_FULL: _mode_option(mock_modes.MODE_FULL, objective, verdict_by_section, **kw),
-                mock_modes.MODE_SHORT: _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw),
+                mock_modes.MODE_SHORT: short_option,
+                mock_modes.MODE_ADAPTIVE: adaptive_option,
             },
             "topic_sections": topic_sections,
         })

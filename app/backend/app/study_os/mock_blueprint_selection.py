@@ -566,6 +566,109 @@ def _select_section(
     return chosen_ids, rungs
 
 
+def _not_adaptable(rungs: list[dict], detail: str) -> dict:
+    from app.study_os.adaptive_mix import REASON_SECTION_NOT_ADAPTABLE
+
+    for r in rungs:
+        if r.get("rung") == "personalization":
+            r.update({"status": "not_adaptable", "detail": detail})
+    return {
+        "eligible": False,
+        "reason": REASON_SECTION_NOT_ADAPTABLE,
+        "detail": detail,
+        "topics": [],
+        "exploration_count": 0,
+        "shortfall_filled": 0,
+    }
+
+
+def _select_adaptive_section(
+    pool: list[dict],
+    target: int,
+    *,
+    adaptive,
+    source_mix,
+    source_mix_constraints,
+    difficulty_mix,
+    seen,
+    seed,
+    now,
+):
+    """ADAPT-1 personalization rung for one section → ``(ids, rungs, record)``.
+
+    Without ``adaptive`` this is exactly ``_select_section`` (record None). A
+    section that fails A10 selects exactly as SHORT (same seed, same history)
+    with the rung marked ``not_adaptable``. An eligible section takes the
+    adaptive picks (``adaptive_mix.plan_section``) and fills any shortfall with
+    the SHORT ladder over the rest of the pool (no duplicates); a source-mix
+    policy is applied once to the combined selection.
+    """
+    kw = dict(source_mix=source_mix, difficulty_mix=difficulty_mix, seen=seen, seed=seed, now=now)
+    if adaptive is None:
+        ids, rungs = _select_section(pool, target, source_mix_constraints=source_mix_constraints, **kw)
+        return ids, rungs, None
+
+    from app.study_os import adaptive_mix
+
+    verdict = adaptive_mix.section_eligibility(pool, adaptive)
+    if not verdict["eligible"] or target <= 0:
+        ids, rungs = _select_section(pool, target, source_mix_constraints=source_mix_constraints, **kw)
+        record = _not_adaptable(rungs, "topic_depth" if target > 0 else "zero_target")
+        record.update(topics_in_section=verdict["topics"], topics_deep=verdict["topics_deep"])
+        return ids, rungs, record
+
+    from datetime import datetime, timezone
+
+    now = now or datetime.now(timezone.utc)
+    picked, plan, exploration = adaptive_mix.plan_section(
+        pool, target, signals=adaptive, seen=seen, seed=seed, now=now,
+    )
+    picked_set = set(picked)
+    rest = [r for r in pool if r["id"] not in picked_set]
+    fill_ids, rungs = _select_section(rest, target - len(picked), source_mix_constraints=None, **kw)
+    if seed is not None:
+        ordered_pool = mock_exposure.seeded_order(pool, seed)
+    else:
+        ordered_pool = list(pool)
+    chosen = _enforce_source_mix_constraints(
+        picked + fill_ids, ordered_pool, target, source_mix_constraints, rungs
+    )
+    if chosen is None:
+        return [], rungs, _not_adaptable(rungs, "source_mix_blocked")
+    final = set(chosen)
+    kept = [i for i in picked if i in final]
+    if len(kept) != len(picked):
+        # A source-mix cap trimmed adaptive picks: recount the plan honestly.
+        by_id = {r["id"]: r for r in pool}
+        counts: dict = {}
+        for i in kept:
+            node = adaptive_mix.row_node(by_id[i], adaptive)
+            counts[node] = counts.get(node, 0) + 1
+        plan = [dict(p, count=counts.get(p["topic_id"], 0)) for p in plan if counts.get(p["topic_id"])]
+    for r in rungs:
+        if r.get("rung") == "exposure_cooldown" and seen is not None:
+            r["cooldown_excluded"] = sum(
+                1 for row in pool if mock_exposure.is_cooling(seen.get(str(row["id"])), now)
+            )
+        if r.get("rung") == "personalization":
+            r.update({
+                "status": "applied_adaptive",
+                "relaxed": len(kept) < target,
+                "adaptive_picks": len(kept),
+                "shortfall_filled": len(chosen) - len(kept),
+            })
+    record = {
+        "eligible": True,
+        "topics": plan,
+        "exploration_count": min(exploration, len(kept)),
+        "adaptive_count": len(kept),
+        "shortfall_filled": len(chosen) - len(kept),
+        "topics_in_section": verdict["topics"],
+        "topics_deep": verdict["topics_deep"],
+    }
+    return chosen, rungs, record
+
+
 def build_blueprint_with_selection(
     sb,
     *,
@@ -581,6 +684,7 @@ def build_blueprint_with_selection(
     topic_ids=None,
     seen=None,
     seed: str | None = None,
+    adaptive=None,
 ) -> dict:
     """A-PR1 envelope + A-PR2 section-wise selection, non-mutating.
 
@@ -608,6 +712,11 @@ def build_blueprint_with_selection(
     (``mock_exposure.load_seen_set``) activates the exposure-cooldown rung. Each
     section records ``cooldown_excluded`` / ``cooldown_refill``. Neither touches
     the readiness verdict (built above, before selection) or the section counts.
+
+    ADAPT-1: ``adaptive`` (``adaptive_signals.AdaptiveSignals``) fills the
+    personalization rung for each section that does not need the TIER-1
+    fallback and passes A10 (``_select_adaptive_section``); every other section,
+    and every call without ``adaptive``, selects exactly as before.
     """
     from datetime import datetime, timezone
 
@@ -732,15 +841,18 @@ def build_blueprint_with_selection(
                 "rungs": fallback_rungs,
             })
         else:
-            chosen_ids, rungs = _select_section(
+            chosen_ids, rungs, adaptive_record = _select_adaptive_section(
                 same_tier,
                 target,
+                adaptive=adaptive,
                 source_mix=resolved_mix,
                 source_mix_constraints=resolved_constraints,
                 difficulty_mix=sec.get("difficulty_mix"),
                 seen=seen, seed=seed, now=now,
             )
             fallback_rungs = []
+        if adaptive is not None and len(same_tier) < target and other_tier:
+            adaptive_record = _not_adaptable(rungs, "tier_fallback")
         selected_count = len(chosen_ids)
         shortfall = max(0, target - selected_count)
         if shortfall > 0:
@@ -776,6 +888,8 @@ def build_blueprint_with_selection(
         )
         if targets is not None:
             selector_sections[-1]["pattern_question_count"] = pattern_count
+        if adaptive is not None:
+            selector_sections[-1]["adaptive"] = adaptive_record
         if seen is not None:
             # EXPO-1: same-tier + fallback-tier rows held back / drawn back.
             cd = [r for r in rungs + fallback_rungs if r.get("rung") == "exposure_cooldown"]
