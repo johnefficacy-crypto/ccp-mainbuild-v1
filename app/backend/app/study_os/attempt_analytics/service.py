@@ -1,9 +1,12 @@
 from __future__ import annotations
 
 import logging
+from datetime import datetime
 from typing import Any
 
 from fastapi import HTTPException
+
+from app.study_os.attempt_event_types import ATTEMPT_AUTO_SUBMITTED
 
 from .classifier import classify_response
 from .scoring import compute_scoring
@@ -14,8 +17,65 @@ from .topic_breakdown import compute_topic_breakdown
 logger = logging.getLogger("career_copilot.study_os.attempt_analytics")
 
 
+# CORR-1: share of the time limit that must be used for a manual submit to
+# count as running out of time.
+RAN_OUT_OF_TIME_SHARE = 0.95
+
+
+def _parse_ts(value: Any) -> datetime | None:
+    if not value:
+        return None
+    try:
+        return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def _time_limit_sec(snapshot: dict) -> int:
+    """The attempt's time limit in seconds: the generated-mock pattern limit
+    (MOCK-FIX-2 ``time_limit_mins``) or, for template attempts, ``duration_sec``.
+    0 when the attempt has no timer (e.g. untimed practice)."""
+    mins = snapshot.get("time_limit_mins")
+    try:
+        if mins is not None and float(mins) > 0:
+            return int(float(mins) * 60)
+    except (TypeError, ValueError):
+        pass
+    try:
+        return max(0, int(snapshot.get("duration_sec") or 0))
+    except (TypeError, ValueError):
+        return 0
+
+
+def ran_out_of_time(attempt: dict, events: list[dict]) -> bool:
+    """One attempt-level fact: did this attempt run out of time?
+
+    True when the attempt was auto-submitted at ``expires_at`` (the sweeper's
+    ``attempt.auto_submitted`` event, or ``submitted_at`` stamped at/after
+    ``expires_at``), or when it was submitted with >= 95% of its time limit
+    used. An untimed attempt (no limit) never ran out of time — its
+    ``expires_at`` is an abandonment TTL, not a timer.
+    """
+    snapshot = attempt.get("template_snapshot") or {}
+    limit_sec = _time_limit_sec(snapshot)
+    if limit_sec <= 0:
+        return False
+    if any((e or {}).get("event_type") == ATTEMPT_AUTO_SUBMITTED for e in events or []):
+        return True
+    submitted = _parse_ts(attempt.get("submitted_at"))
+    expires = _parse_ts(attempt.get("expires_at"))
+    if submitted and expires and submitted >= expires:
+        return True
+    started = _parse_ts(attempt.get("started_at"))
+    if submitted and started:
+        used = (submitted - started).total_seconds()
+        return used >= RAN_OUT_OF_TIME_SHARE * limit_sec
+    return False
+
+
 def derive_attempt_analytics(attempt: dict, responses: list[dict], events: list[dict]) -> DerivedAttemptAnalytics:
     dwell_by_q, warnings, quality = compute_dwell_times(responses, events, attempt.get("submitted_at"))
+    out_of_time = ran_out_of_time(attempt, events)
     summary, sections = compute_scoring(attempt, responses, dwell_by_q)
     topics = compute_topic_breakdown(responses, dwell_by_q)
 
@@ -33,6 +93,7 @@ def derive_attempt_analytics(attempt: dict, responses: list[dict], events: list[
             "difficulty": q.get("difficulty") or "medium",
             "subject": q.get("subject") or q.get("subject_name"),
             "option_tags": q.get("option_tags") or {},
+            "ran_out_of_time": out_of_time,
         }
         et, signals = classify_response(row)
         classifications.append({"question_id": r["question_id"], "error_type": et, "signals": signals})

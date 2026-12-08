@@ -203,7 +203,21 @@ def get_mock(supabase: Any, user_id: str, mock_id: str) -> dict[str, Any] | None
     return _serialise_mock(row, getattr(breakdowns, "data", None) or [])
 
 
+def _evidence_entry(row: dict[str, Any], mock_id: str) -> dict[str, Any] | None:
+    """This mock's entry in ``metadata.evidence`` (CORR-1, migration 334), if any."""
+    for entry in ((row.get("metadata") or {}).get("evidence") or []):
+        if isinstance(entry, dict) and str(entry.get("mock_test_id")) == str(mock_id):
+            return entry
+    return None
+
+
 def list_correction_tasks(supabase: Any, user_id: str, mock_id: str) -> list[dict[str, Any]]:
+    """Corrections this mock created, plus open drafts it added evidence to.
+
+    CORR-1: one open correction per user × topic × category, so a mock whose
+    correction merged into an older open draft finds it through that draft's
+    ``metadata.evidence`` rather than its own ``mock_test_id``.
+    """
     rows = _safe(
         lambda: (
             supabase.table("mock_correction_tasks")
@@ -215,7 +229,122 @@ def list_correction_tasks(supabase: Any, user_id: str, mock_id: str) -> list[dic
         ),
         default=None,
     )
-    return [_serialise_correction(r) for r in (getattr(rows, "data", None) or [])]
+    merged = _safe(
+        lambda: (
+            supabase.table("mock_correction_tasks")
+            .select("*")
+            .eq("user_id", user_id)
+            .eq("state", "drafted")
+            .contains("metadata", {"evidence": [{"mock_test_id": mock_id}]})
+            .execute()
+        ),
+        default=None,
+    )
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for r in (getattr(rows, "data", None) or []) + (getattr(merged, "data", None) or []):
+        if r.get("state") == "superseded" or r.get("id") in seen:
+            continue
+        seen.add(r.get("id"))
+        out.append(_serialise_correction(r))
+    return out
+
+
+_UUID_LEN = 36
+
+
+def _looks_like_uuid(value: Any) -> bool:
+    text = str(value or "")
+    return len(text) == _UUID_LEN and text.count("-") == 4
+
+
+def list_attempt_correction_drafts(
+    supabase: Any,
+    user_id: str,
+    attempt_id: str,
+) -> list[dict[str, Any]]:
+    """The open correction drafts a platform attempt created or added evidence to.
+
+    Raises ``LookupError`` when the attempt is not the caller's. Returns ``[]``
+    while the attempt's mock_tests compat row is not written yet (corrections
+    are keyed on it). Reads: attempt ownership, the compat row, the caller's
+    open drafts (one batched read, filtered here), and topic names.
+    """
+    attempts = _safe(
+        lambda: (
+            supabase.table("mock_attempts")
+            .select("id")
+            .eq("id", attempt_id)
+            .eq("user_id", user_id)
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    if not (getattr(attempts, "data", None) or []):
+        raise LookupError("attempt not found")
+
+    compat = _safe(
+        lambda: (
+            supabase.table("mock_tests")
+            .select("id")
+            .eq("mock_attempt_id", attempt_id)
+            .eq("user_id", user_id)
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    compat_rows = getattr(compat, "data", None) or []
+    if not compat_rows:
+        return []
+    mock_id = str(compat_rows[0].get("id"))
+
+    drafts = _safe(
+        lambda: (
+            supabase.table("mock_correction_tasks")
+            .select("*")
+            .eq("user_id", user_id)
+            .eq("state", "drafted")
+            .order("created_at")
+            .execute()
+        ),
+        default=None,
+    )
+    touched: list[tuple[dict[str, Any], dict[str, Any] | None]] = []
+    for row in getattr(drafts, "data", None) or []:
+        entry = _evidence_entry(row, mock_id)
+        if str(row.get("mock_test_id")) == mock_id or entry is not None:
+            touched.append((row, entry))
+    if not touched:
+        return []
+
+    topic_ids = sorted({str(r.get("topic")) for r, _ in touched if _looks_like_uuid(r.get("topic"))})
+    names: dict[str, str] = {}
+    if topic_ids:
+        name_rows = _safe(
+            lambda: supabase.table("topics").select("id, name").in_("id", topic_ids).execute(),
+            default=None,
+        )
+        names = {str(r.get("id")): r.get("name") for r in (getattr(name_rows, "data", None) or [])}
+
+    out: list[dict[str, Any]] = []
+    for row, entry in touched:
+        topic = row.get("topic")
+        # A topic id resolves to its name; a manual label is already a name; an
+        # unresolved id is never shown to the learner.
+        topic_name = names.get(str(topic)) if _looks_like_uuid(topic) else topic
+        questions = (entry or {}).get("source_questions") if entry else row.get("source_questions")
+        out.append({
+            "id": row.get("id"),
+            "category": row.get("category"),
+            "title": row.get("title"),
+            "topic_name": topic_name or None,
+            "question_count": len(list(questions or [])),
+            "state": row.get("state") or "drafted",
+            "created_by_attempt": str(row.get("mock_test_id")) == mock_id,
+        })
+    return out
 
 
 def mock_trend(mocks: list[dict[str, Any]]) -> list[dict[str, Any]]:

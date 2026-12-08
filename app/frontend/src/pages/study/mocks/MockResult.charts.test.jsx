@@ -4,6 +4,8 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import MockResult from "./MockResult";
 
 jest.mock("../../../lib/api", () => ({ api: { get: jest.fn() } }));
+// MockResult → useAttemptCorrections → useApiCollection reads shared/config/env.
+jest.mock("../../../shared/config/env", () => ({ ENABLE_DEMO_DATA: false }));
 
 // Capture the props the distribution charts receive so we can assert they are
 // fed real data (heatmap cells / dwell buckets), not the old empty placeholders.

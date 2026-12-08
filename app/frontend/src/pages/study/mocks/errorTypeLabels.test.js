@@ -9,6 +9,7 @@ test("maps every classifier code to a learner-friendly label", () => {
   expect(errorTypeLabel("calc_error")).toBe("Calculation error");
   expect(errorTypeLabel("marked_unanswered")).toBe("Marked but unanswered");
   expect(errorTypeLabel("correct")).toBe("Correct");
+  expect(errorTypeLabel("skipped")).toBe("Skipped");
 });
 
 test("never leaks a raw machine code for unknown or missing values", () => {

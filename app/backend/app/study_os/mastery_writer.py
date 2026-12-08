@@ -59,8 +59,11 @@ def _weighted_delta(base_delta: Decimal, trust_level: str) -> Decimal:
 # 0.2 still moves mastery for no reason and makes the stored number harder to
 # reason about later; zero observations of sufficient weight means zero change.
 #
-# MASTERY ONLY. Both floors drop deltas; neither suppresses error patterns or
-# correction drafts. An error is evidence at n=1 — a rate estimate is not — and
+# Both floors drop deltas; neither suppresses error patterns. CORR-1: the
+# attempt floor ALSO applies to correction drafts, enforced inside
+# mastery_engine.correction_tasks (MIN_ANSWERED_FOR_CORRECTIONS, pinned equal
+# to MIN_ANSWERED_QUESTIONS_PER_ATTEMPT) — a 4-question attempt is too thin to
+# open a correction. An error is evidence at n=1 — a rate estimate is not — and
 # ``error_signal`` is a flat 10.0 in the planner's _score_topic, wider than the
 # current top-eight score spread, so suppressing error patterns on a short
 # attempt would move the plan further than the mastery gate it rode in on.
@@ -186,10 +189,11 @@ class MasteryWriter:
         below_floor: list[str] = []
 
         # ATTEMPT FLOOR — the whole delta set is dropped, but derivation still
-        # ran, so the corrections and error patterns derived from the same
-        # analytics survive. The floor sits here rather than before
-        # derive_from_analytics because those two are NOT rate estimates: an
-        # error is evidence at n=1. Placing it earlier would also suppress them,
+        # ran, so the error patterns derived from the same analytics survive
+        # (correction drafts apply the same floor themselves — CORR-1). The
+        # floor sits here rather than before derive_from_analytics because
+        # error patterns are NOT rate estimates: an error is evidence at n=1.
+        # Placing it earlier would also suppress them,
         # and ``error_signal`` is a flat 10.0 in the planner's _score_topic —
         # wider than the current top-eight score spread — so that placement
         # would change plan output more than the mastery gate itself.
@@ -205,7 +209,7 @@ class MasteryWriter:
             logger.info(
                 "mastery refused (attempt floor): attempt=%s user=%s answered=%d "
                 "minimum=%d questions=%d flag=%s — %d delta(s) dropped, no shadow "
-                "row; corrections and error patterns unaffected",
+                "row; error patterns unaffected, no correction drafts",
                 attempt_id,
                 analytics.user_id,
                 answered,
@@ -350,10 +354,10 @@ class MasteryWriter:
         Called by the mock_tests-retry sweeper hook so a transient missing-row
         miss in :meth:`_draft_correction_tasks` is recovered, not lost. Only
         meaningful at FF=live (corrections are a live-only write); shadow/off
-        return without touching anything. Idempotent: the partial unique indexes
-        from migration 181 and ON CONFLICT DO NOTHING inside the
-        ensure_mock_correction_draft RPC ensure re-running inserts each
-        correction at most once.
+        return without touching anything. Idempotent: the per-user open-draft
+        unique indexes (migration 334) make ensure_mock_correction_drafts merge
+        into the existing open draft, and its evidence entry is keyed by
+        mock_test_id, so re-running adds nothing new.
         """
         if self.flag_state != "live":
             return
@@ -511,8 +515,10 @@ class MasteryWriter:
         duration_minutes/source_attempt_id, and never mock_test_id=None.
         All unique (category, topic) keys are persisted in ONE call to the
         ensure_mock_correction_drafts RPC — the full correction set is atomic:
-        either all new rows land or none do. ON CONFLICT DO NOTHING handles
-        concurrent races per key inside the same transaction.
+        either all new rows land or none do. CORR-1 (migration 334): a key that
+        already has an open draft for this user (from any attempt) is merged
+        into it — source question ids unioned, this attempt appended to
+        metadata.evidence — instead of opening a second draft.
         When the mock_tests compat row is not present yet, corrections are
         deferred with an observable signal and recovered by the mock_tests-retry
         sweeper hook.
@@ -559,7 +565,7 @@ class MasteryWriter:
             return
 
         # Single RPC call — all desired keys in one DB transaction.
-        # Any error propagates; ON CONFLICT DO NOTHING handles existing rows per key.
+        # Any error propagates; ON CONFLICT merges into the user's open draft.
         self.supabase.rpc(
             "ensure_mock_correction_drafts",
             {

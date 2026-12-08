@@ -1,10 +1,13 @@
 import React, { lazy, Suspense, useEffect, useMemo, useState } from "react";
+import PropTypes from "prop-types";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import AttemptSummaryCard from "../components/reports/AttemptSummaryCard";
+import CorrectionTaskCard from "../components/reports/CorrectionTaskCard";
 import SectionBreakdownBars from "../components/reports/SectionBreakdownBars";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { errorTypeLabel } from "./errorTypeLabels";
+import useAttemptCorrections, { correctionWhy } from "./useAttemptCorrections";
 const AccuracyHeatmap = lazy(() => import("../components/reports/AccuracyHeatmap"));
 const TimeDistributionChart = lazy(() => import("../components/reports/TimeDistributionChart"));
 const ErrorTypeDonut = lazy(() => import("../components/reports/ErrorTypeDonut"));
@@ -35,6 +38,38 @@ function StatTile({ label, value, testId }) {
     </div>
   );
 }
+
+// CORR-1: corrections this attempt opened or added evidence to. Renders
+// nothing until there is at least one.
+function AttemptCorrections({ attemptId }) {
+  const { items, status, busy, apply, dismiss } = useAttemptCorrections(attemptId);
+  if (status !== "live" || items.length === 0) return null;
+  return (
+    <section className="space-y-2" data-testid="result-corrections" aria-labelledby="result-corrections-heading">
+      <h3 id="result-corrections-heading" className="font-heading text-base font-semibold">
+        What to fix next
+      </h3>
+      <div className="grid gap-2 sm:grid-cols-2">
+        {items.map((c) => (
+          <CorrectionTaskCard
+            key={c.id}
+            title={c.title}
+            why={correctionWhy(c)}
+            acceptLabel="Add to plan"
+            accepted={c.state === "applied"}
+            busy={busy}
+            onAccept={() => apply(c.id)}
+            onDismiss={() => dismiss(c.id)}
+          />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+AttemptCorrections.propTypes = {
+  attemptId: PropTypes.string.isRequired,
+};
 
 export default function MockResult() {
   const { attemptId } = useParams();
@@ -147,6 +182,8 @@ export default function MockResult() {
           unattempted: s.unattempted,
         }))}
       />
+
+      <AttemptCorrections attemptId={attemptId} />
 
       {/* Segmented control (title-case labels). */}
       <div

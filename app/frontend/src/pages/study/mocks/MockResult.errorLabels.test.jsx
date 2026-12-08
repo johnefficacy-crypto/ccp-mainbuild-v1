@@ -4,6 +4,8 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import MockResult from "./MockResult";
 
 jest.mock("../../../lib/api", () => ({ api: { get: jest.fn() } }));
+// MockResult → useAttemptCorrections → useApiCollection reads shared/config/env.
+jest.mock("../../../shared/config/env", () => ({ ENABLE_DEMO_DATA: false }));
 
 // Capture what the error donut is asked to render so we can assert the labels
 // were mapped (no raw classifier code reaches the chart/tooltip).

@@ -29,6 +29,7 @@ from app.study_os.mocks import VALID_CORRECTION_CATEGORIES
 from tests.persona_questions._stub import SBStub
 
 TOPIC = "t1"
+PAD_TOPIC = "t-pad"
 USER = "u-1"
 ATTEMPT = "11111111-1111-1111-1111-111111111111"
 _BASE = {
@@ -122,6 +123,13 @@ def _analytics(error_types, *, source_type="authored"):
         for i, et in enumerate(error_types)
     ]
     topics = [AttemptTopicAnalytics(topic_id=TOPIC, attempted=len(qs), correct=0, accuracy_pct=Decimal("0"))]
+    # CORR-1: corrections need >= 5 answered questions in the attempt. Pad with
+    # correct answers in a separate topic (no error evidence → no drafts there).
+    qs += [
+        AttemptQuestionAnalytics(question_id=f"pad{i}", topic_id=PAD_TOPIC, is_correct=True, error_type="correct")
+        for i in range(5)
+    ]
+    topics.append(AttemptTopicAnalytics(topic_id=PAD_TOPIC, attempted=5, correct=5, accuracy_pct=Decimal("100")))
     return DerivedAttemptAnalytics(attempt_id=ATTEMPT, user_id=USER, questions=qs, topics=topics)
 
 
@@ -286,10 +294,20 @@ def _seed_generated(sb, error_types):
              "is_correct": False, "time_spent_sec": 5,
              "question_snapshot": {"topic_id": TOPIC, "difficulty": "medium", "source_type": "authored"}}
             for i, et in enumerate(error_types)
+        ] + [
+            # CORR-1 attempt floor: pad to >= 5 answered with correct answers in
+            # a separate topic (no error evidence → no drafts there).
+            {"attempt_id": ATTEMPT, "question_id": f"pad{i}", "selected_option_id": f"pad-opt-{i}",
+             "is_correct": True, "time_spent_sec": 30,
+             "question_snapshot": {"topic_id": PAD_TOPIC, "difficulty": "medium", "source_type": "authored"}}
+            for i in range(5)
         ],
         "mock_attempt_response_classification": [
             {"attempt_id": ATTEMPT, "question_id": f"q{i}", "error_type": et}
             for i, et in enumerate(error_types)
+        ] + [
+            {"attempt_id": ATTEMPT, "question_id": f"pad{i}", "error_type": "correct"}
+            for i in range(5)
         ],
         "mock_tests": [{"id": "mt-1", "mock_attempt_id": ATTEMPT, "trust_level": "platform_verified", "user_id": USER, "source_type": "platform_attempt"}],
         "mock_correction_tasks": [], "user_topic_mastery": [], "user_topic_mastery_audit": [],

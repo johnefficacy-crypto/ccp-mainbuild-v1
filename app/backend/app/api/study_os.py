@@ -1929,6 +1929,21 @@ async def draft_correction_tasks(
     return {"items": items}
 
 
+@router.get("/mocks/attempts/{attempt_id}/correction-tasks")
+async def attempt_correction_tasks(
+    attempt_id: str, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    """CORR-1: the open correction drafts this platform attempt created or added
+    evidence to, for the mock result page. Own attempts only (404 otherwise)."""
+    try:
+        items = mocks_service.list_attempt_correction_drafts(
+            get_supabase_admin(), user.get("id"), attempt_id
+        )
+    except LookupError:
+        raise HTTPException(status_code=404, detail="Attempt not found.")
+    return {"items": items}
+
+
 @router.post("/mocks/correction-tasks/{correction_id}/apply")
 async def apply_correction_task(
     correction_id: str, user: dict = Depends(get_current_user)
