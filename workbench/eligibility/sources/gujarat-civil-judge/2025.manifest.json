@@ -1,0 +1,12 @@
+{
+  "exam_slug": "gujarat-civil-judge",
+  "cycle_year": 2025,
+  "official_url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2025_1_30_567.pdf",
+  "pdf_filename": "gujarat-civil-judge-2025.pdf",
+  "pdf_sha256": "473b4580312b3e07e8d0cf06402e060e7055df906858e0921f0f4f152f713b5c",
+  "page_count": 13,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/gujarat-civil-judge/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

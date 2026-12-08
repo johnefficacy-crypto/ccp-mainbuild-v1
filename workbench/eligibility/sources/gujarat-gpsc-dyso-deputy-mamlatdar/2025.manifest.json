@@ -1,0 +1,12 @@
+{
+  "exam_slug": "gujarat-gpsc-dyso-deputy-mamlatdar",
+  "cycle_year": 2025,
+  "official_url": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/DA-08-202526.pdf",
+  "pdf_filename": "gpsc-dyso-2025.pdf",
+  "pdf_sha256": "79e695b04f760f5249f4a171afa4e8d7954a0aa7bb4857cc01cec946269c064d",
+  "page_count": 19,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/gujarat-gpsc-dyso-deputy-mamlatdar/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

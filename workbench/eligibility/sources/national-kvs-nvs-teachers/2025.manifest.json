@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-kvs-nvs-teachers",
+  "cycle_year": 2025,
+  "official_url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2025/11/2025111348.pdf",
+  "pdf_filename": "kvs-teachers-2025.pdf",
+  "pdf_sha256": "15affe0a438cb493d4d15c893a4cdd2414495de63471d5cab82d18d457d5cdb9",
+  "page_count": 52,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-kvs-nvs-teachers/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
