@@ -1,0 +1,12 @@
+{
+  "exam_slug": "sebi-grade-a",
+  "cycle_year": 2025,
+  "official_url": "https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770879184074.pdf",
+  "pdf_filename": "sebi-grade-a-2025-phase2-handout.pdf",
+  "pdf_sha256": "161b3d4b1dd9e1c4e24b60678b93104cca2ef91be74ab3aeaa3df2f5d6b684e6",
+  "page_count": 10,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/pattern/sources/sebi-grade-a/sebi-grade-a-2025-phase2-handout.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

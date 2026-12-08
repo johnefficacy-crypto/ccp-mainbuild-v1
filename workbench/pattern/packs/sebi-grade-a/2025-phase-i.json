@@ -1,0 +1,235 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "adbe68d237257a764137e5385a9199643bac4f6f86078dd5400ed6581c2d6aed",
+    "document_kind": "notification",
+    "title": "SEBI Officer Grade A (Assistant Manager) 2025 - Phase I Information Handout",
+    "manifest_path": "workbench/pattern/sources/sebi-grade-a/sebi-grade-a-2025-phase1-handout.manifest.json",
+    "text_path": "workbench/pattern/sources/sebi-grade-a/sebi-grade-a-2025-phase1-handout.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "sebi-grade-a-phase-1-2025",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "Paper 1: General Awareness",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: English Language",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: Quantitative Aptitude",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 1: Test of Reasoning",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper 2 (General Stream)",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 100,
+          "duration_mins": 40,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "98ae4097-db98-4765-9463-8d84020e837d"
+            },
+            {
+              "subject_id": "4b80764c-9c9e-4c31-be3b-b51a1a818b9c"
+            },
+            {
+              "subject_id": "eb273a33-ea0e-4ca7-ac8f-32afe2be5d48"
+            },
+            {
+              "subject_id": "fad2870e-e0a1-4539-8f3a-166dd22c6fe6"
+            },
+            {
+              "subject_id": "a6947c3f-23c3-459c-af2d-5a139923fac4"
+            },
+            {
+              "subject_id": "ede9de7a-f24e-4b3b-bba2-fdd8d10f3fff"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 20,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "moderate difficulty level) 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 25,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "moderate difficulty level) 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 20,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "English Language 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 25,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "English Language 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 20,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Quantitative Aptitude 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 25,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Quantitative Aptitude 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 20,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Test of Reasoning 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 25,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "Test of Reasoning 20 25"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 50,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "and Economics 50 100 40 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 100,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "and Economics 50 100 40 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 40,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "and Economics 50 100 40 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    }
+  ]
+}

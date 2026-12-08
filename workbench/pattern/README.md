@@ -94,6 +94,8 @@ already per question.
 | IFSCA 2025 | phase-ii | Paper 1 English descriptive -/100/60; Paper 2 (General) 50/100/60 | -; -0.5000 |
 | NABARD 2025 | phase-i | 8 tests, 200 q / 200 marks / 120 min composite | -0.2500 |
 | NABARD 2025 | phase-ii | Paper I English descriptive 3/100/90; Paper II objective 30/50/30 (marks vary); Paper II descriptive -/50/90 | -; NULL (source 1/4 kept); - |
+| SEBI 2025 | phase-i | Paper 1: GA, English, QA, Reasoning 20/25 each (paper time 60 min, not per section); Paper 2 (General) 50/100/40 | -0.3125 each; -0.5000 |
+| SEBI 2025 | phase-ii | Paper 1 English descriptive 3/100/60; Paper 2 (General) 100/100/90 | -; -0.2500 |
 | UPSC CSE 2026 | mains | Paper-B English 300; Essay 250; GS I…GS IV 250 each, each paper its own subject; 12 optional papers (PSIR, Public Administration, Sociology, Anthropology, History, Geography; Paper-1 and Paper-2) 250 each | - (descriptive) |
 
 Live status:
@@ -107,6 +109,9 @@ IFSCA and NABARD they differ from the file name: PFRDA
 `ifsca-grade-a-phase-1-2025` / `ifsca-grade-a-phase-2-2025`, NABARD `phase-1` /
 `phase-2`.
 
+SEBI phases are `sebi-grade-a-phase-1-2025` / `sebi-grade-a-phase-2-2025`. Both
+have no live sections yet, so every section is an insert.
+
 UPSC mains section labels are the live labels byte for byte (`Essay`,
 `General Studies I` … `General Studies IV (Ethics)`, `Optional: <subject>
 Paper-<n>`), so each matches its live section on (phase, primary subject,
@@ -118,13 +123,39 @@ SSC Tier-II Paper-II (Statistics) is left out of the pack by operator decision:
 no Statistics subject exists. The phase therefore carries no `total_questions`
 or `total_marks`.
 
+## Sources (PATTERN-DATA-2)
+
+Documents that are not notifications live under `sources/<exam>/<doc-stem>.*`,
+never under `workbench/eligibility/sources` (that path holds notifications, and
+`sebi-grade-a/2025` there is the notification). Produce them with
+`scripts/elig_source.ps1 -Exam <exam> -Year <year> -Pdf <pdf> -Url <official url>
+-OutDir workbench/pattern/sources/<exam> -Name <doc-stem>`. The PDFs themselves
+are never committed.
+
+| Doc stem | Official URL | Status |
+|---|---|---|
+| `sebi-grade-a-2025-phase1-handout` | https://www.sebi.gov.in/sebi_data/careerfiles/jan-2026/1767434070033.pdf | in `sources/sebi-grade-a`, cited by `sebi-grade-a/2025-phase-i.json` |
+| `sebi-grade-a-2025-phase2-handout` | https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770879184074.pdf | in `sources/sebi-grade-a`, cited by `sebi-grade-a/2025-phase-ii.json` |
+| `upsc-cse-2026-prelims-gs1-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf | scanned, BLOCKED-SOURCE |
+| `upsc-cse-2026-prelims-csat-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf | scanned, BLOCKED-SOURCE |
+| `rbi-grade-b-2025-phase1-handout` | https://website.rbi.org.in/documents/d/rbi/information-handout-for-grade-b-general-cadre-english | download refused, BLOCKED-SOURCE |
+| `rbi-grade-b-2025-appendix2` | https://website.rbi.org.in/documents/d/rbi/appen09092025_ap2 | download refused, BLOCKED-SOURCE |
+
+The handouts' `source.document_kind` is `notification`, the only kind pack v1
+accepts; the manifest's `official_url` names the handout.
+
+When the RBI sources land: the Phase II objective sections (Economic & Social
+Issues, Finance & Management) carry `marks_per_question_varies: true`, so their
+penalty is stored NULL and they are **not mock-ready**, by design.
+
 ## BLOCKED-SOURCE
 
 | Exam | Phase | Why | Document needed |
 |---|---|---|---|
 | UPSC CSE 2026 | prelims | The notification gives 200 marks and 2 hours per paper but no question counts, so the "one-third" penalty cannot be normalised per question | Prelims question paper / e-admit card instructions with the number of questions per paper |
 | RBI Grade B 2026 | phase-i, phase-ii | No negative-marking rule, and no per-test question counts or marks for Phase I | RBI Information Handout for the 2026 Grade B examination |
-| SEBI Grade A 2025 | phase-i, phase-ii | No question counts, so the 1/4 penalty cannot be normalised | SEBI Information Handout for the 2025 Grade A examination |
+| UPSC CSE 2026 | prelims (PATTERN-DATA-2) | The official GS-I and CSAT question papers (`/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf`, `…PAPER-II…`) are scanned images: no extractable text, so no quote can be checked. Not OCR'd | A text-layer copy of the booklets, or an operator decision to OCR |
+| RBI Grade B 2025 | phase-i, phase-ii (PATTERN-DATA-2) | `website.rbi.org.in` refuses automated downloads ("Unauthorised Access") | The Phase I Information Handout and Appendix II PDFs, downloaded by an operator |
 
 ## Operator to confirm
 
