@@ -29,12 +29,13 @@ the operator live-canary smoke (a separate post-merge step).
 from __future__ import annotations
 
 import logging
+import uuid
 from datetime import datetime, timedelta, timezone
 
 from app.common.pagination import paginate
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.diagnostics import section_subject_ids
-from app.study_os import mock_modes
+from app.study_os import mock_exposure, mock_modes
 from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
 from app.study_os.mock_engine import _question_snapshot
 from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
@@ -491,9 +492,17 @@ def persist_and_start(
             )
         return targets
 
+    # EXPO-1: the blueprint id is minted HERE (not by the RPC) so it can seed the
+    # question order before selection. A blueprint backs exactly one attempt
+    # (the RPC returns the existing in_progress attempt for a reused id), so it
+    # is the attempt's seed: same id → same selection. The seen-set (every
+    # submitted answer across generated / template mocks and PYQ practice) is
+    # read once per start and drives the exposure-cooldown rung.
+    blueprint_id = str(uuid.uuid4())
+    seen = mock_exposure.load_seen_set(sb, user_id)
+
     # 1. Assemble the blueprint with SERVER-SIDE thresholds. Non-mutating. The
-    #    full mock keeps the authored counts (no targets callback → selection is
-    #    byte-identical to the pre-mode path).
+    #    full mock keeps the authored counts (no targets callback).
     payload = build_blueprint_with_selection(
         sb,
         exam_id=exam_id,
@@ -506,6 +515,8 @@ def persist_and_start(
         min_locked_coverage=_MIN_LOCKED_COVERAGE,
         targets_for=None if mode == mock_modes.MODE_FULL else _targets_for,
         topic_ids=topic_ids or None,
+        seen=seen,
+        seed=blueprint_id,
     )
     objective_sections = objective.get("sections")
     if objective_sections is None:
@@ -634,14 +645,24 @@ def persist_and_start(
         ),
     }
     template_snapshot.update(mode_record)
+    cooldown_by_section = {
+        s.get("section_id"): {
+            "cooldown_excluded": s.get("cooldown_excluded", 0),
+            "cooldown_refill": s.get("cooldown_refill", 0),
+        }
+        for s in selector_sections
+    }
     for sec in template_snapshot.get("sections") or []:
         sec["target"] = targets.get(sec.get("section_id"))
         sec["time_limit_mins"] = timing["section_time_mins"].get(sec.get("section_id"))
+        # EXPO-1: rows held back by the exposure cooldown / drawn back to fill.
+        sec.update(cooldown_by_section.get(sec.get("section_id"), {}))
     if isinstance(payload.get("template_snapshot"), dict):
         payload["template_snapshot"].update(mode_record)
 
     # 3. The blueprint content columns the RPC persists into mock_generated_blueprints.
     blueprint_for_rpc = {
+        "id": blueprint_id,
         "source": payload.get("source"),
         "template_snapshot": payload.get("template_snapshot"),
         "section_snapshot": payload.get("section_snapshot"),
