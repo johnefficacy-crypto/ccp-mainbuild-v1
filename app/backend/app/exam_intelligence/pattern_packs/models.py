@@ -23,9 +23,23 @@ Two optional section fields steer the commit (PATTERN-DATA-1-FIX1):
                                  The commit updates that row in place (label,
                                  primary subject and every field) instead of
                                  inserting a second section beside it.
+
+PATTERN-DATA-3 adds, all optional (packs without them read exactly as before):
+
+  evidence ``kind``      ``pdf`` (the default: a quote on the pack's source
+                         document's pages) or ``secondary_web``: a value the
+                         official document does not state machine-readably,
+                         taken from an authoritative web page (``url``,
+                         ``retrieved_on``, ``publisher``, ``quote``). Recorded
+                         internally only; never shown to aspirants. The linter
+                         checks its shape, not the page.
+  phase ``papers``       ``[{label, duration_mins}]``: a paper whose time is
+                         stated for the paper, not per section (PAPER-TIME-1).
+  section ``paper``      the label of the phase paper the section belongs to.
 """
 from __future__ import annotations
 
+from datetime import date
 from typing import Annotated, Any, Literal, Union
 from uuid import UUID
 
@@ -105,6 +119,14 @@ class SubjectRef(_Strict):
         return str(self.subject_id) if self.subject_id is not None else f"slug:{self.subject_slug}"
 
 
+class PackPaper(_Strict):
+    """A paper of a phase whose time is stated for the paper (PAPER-TIME-1):
+    its sections share ``duration_mins``."""
+
+    label: Annotated[str, Field(min_length=1, max_length=200)]
+    duration_mins: Annotated[int, Field(ge=1)] | None = None
+
+
 class PackSection(_Strict):
     section_label: Annotated[str, Field(min_length=1, max_length=200)]
     sort_order: Annotated[int, Field(ge=0)]
@@ -119,6 +141,8 @@ class PackSection(_Strict):
     marks_per_question_varies: bool = False
     #: The live section (same phase and stream) this one replaces in place.
     replaces_section_label: Annotated[str, Field(min_length=1, max_length=200)] | None = None
+    #: The label of the phase paper (``PackPhase.papers``) this section belongs to.
+    paper: Annotated[str, Field(min_length=1, max_length=200)] | None = None
     subjects: Annotated[list[SubjectRef], Field(min_length=1)]
 
 
@@ -129,18 +153,50 @@ class PackPhase(_Strict):
     total_marks: Annotated[float, Field(gt=0)] | None = None
     duration_mins: Annotated[int, Field(ge=1)] | None = None
     negative_marking: NegativeMarking | None = None
+    #: Papers whose time is stated per paper (PAPER-TIME-1). Optional.
+    papers: list[PackPaper] = Field(default_factory=list)
     sections: Annotated[list[PackSection], Field(min_length=1)]
 
 
+EVIDENCE_PDF = "pdf"
+EVIDENCE_SECONDARY_WEB = "secondary_web"
+
+
 class PackEvidence(_Strict):
-    #: ``phases.<i>.<field>`` or ``phases.<i>.sections.<j>.<field>``.
-    field_path: Annotated[str, Field(pattern=r"^phases\.\d+\.(sections\.\d+\.)?[a-z_]+$")]
+    #: ``phases.<i>.<field>``, ``phases.<i>.sections.<j>.<field>`` or
+    #: ``phases.<i>.papers.<k>.duration_mins``.
+    field_path: Annotated[str, Field(pattern=r"^phases\.\d+\.((sections|papers)\.\d+\.)?[a-z_]+$")]
     #: The value this entry proves: a number, or for negative_marking the
     #: fraction ("1/3"), the absolute marks ("0.50") or "none".
     claim_value: float | str
-    page_start: Page
-    page_end: Page
+    #: ``pdf`` (default): the quote is on ``page_start``-``page_end`` of the
+    #: pack's source text. ``secondary_web``: the quote is from ``url``
+    #: (internal record only, never shown to aspirants).
+    kind: Literal["pdf", "secondary_web"] = EVIDENCE_PDF
+    page_start: Page | None = None
+    page_end: Page | None = None
+    url: NonBlank | None = None
+    retrieved_on: date | None = None
+    publisher: NonBlank | None = None
     quote: NonBlank
+
+    @model_validator(mode="after")
+    def _fields_of_kind(self) -> "PackEvidence":
+        if self.kind == EVIDENCE_PDF:
+            if self.page_start is None or self.page_end is None:
+                raise ValueError("pdf evidence needs page_start and page_end")
+            if self.url is not None or self.retrieved_on is not None or self.publisher is not None:
+                raise ValueError("url / retrieved_on / publisher belong to secondary_web evidence only")
+        else:
+            if self.url is None or self.retrieved_on is None or self.publisher is None:
+                raise ValueError("secondary_web evidence needs url, retrieved_on and publisher")
+            if self.page_start is not None or self.page_end is not None:
+                raise ValueError("secondary_web evidence has no pages")
+        return self
+
+    @property
+    def is_secondary(self) -> bool:
+        return self.kind == EVIDENCE_SECONDARY_WEB
 
 
 class Pack(_Strict):

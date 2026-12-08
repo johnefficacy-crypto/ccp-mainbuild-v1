@@ -25,8 +25,10 @@ permission) and is audited. No admin page: the operator drives these with
        plan's sha256 differs from the stored one: re-run the GET) /
        ``commit_blocked``; one transaction (``commit_pattern_pack``) applying
        the stored plan.
-  POST /api/admin/exam-intelligence/pattern-packs/{import_id}/review   {reason}
+  POST /api/admin/exam-intelligence/pattern-packs/{import_id}/review   {reason, confirm_secondary}
        Records the operator's check of a committed import (committed -> reviewed).
+       A pack with secondary_web values (PATTERN-DATA-3) needs
+       ``confirm_secondary: true`` (409 ``secondary_unconfirmed`` otherwise).
 """
 from __future__ import annotations
 
@@ -73,6 +75,9 @@ async def _read(upload: UploadFile | None, limit: int, name: str) -> bytes | Non
 class ReviewBody(BaseModel):
     model_config = ConfigDict(extra="forbid")
     reason: str = Field(..., min_length=8, max_length=500)
+    #: Required (true) when the pack carries secondary_web evidence: the operator
+    #: confirms they checked the values that were not machine-verified.
+    confirm_secondary: bool = False
 
 
 @router.post("/stage")
@@ -133,6 +138,7 @@ def review_pack(
     admin: dict = Depends(require_permission(ADMIN_PERM)),
 ) -> dict[str, Any]:
     try:
-        return importer.review(get_supabase_admin(), admin, str(import_id), reason=body.reason)
+        return importer.review(get_supabase_admin(), admin, str(import_id), reason=body.reason,
+                               confirm_secondary=body.confirm_secondary)
     except importer.PackImportError as exc:
         raise _http(exc) from exc

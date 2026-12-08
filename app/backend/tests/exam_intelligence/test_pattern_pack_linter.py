@@ -268,7 +268,7 @@ def test_the_authored_packs_are_the_expected_set():
         "national-ssc-combined-graduate-level-cgl/2026-tier-ii.json",
         "pfrda-grade-a/2026-phase-i.json", "pfrda-grade-a/2026-phase-ii.json",
         "sebi-grade-a/2025-phase-i.json", "sebi-grade-a/2025-phase-ii.json",
-        "upsc-cse/2026-mains.json",
+        "upsc-cse/2026-mains.json", "upsc-cse/2026-prelims.json",
     ]
 
 

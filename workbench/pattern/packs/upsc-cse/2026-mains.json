@@ -21,6 +21,7 @@
           "sort_order": 1,
           "answer_mode": "descriptive",
           "marks": 300,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555552"
@@ -32,6 +33,7 @@
           "sort_order": 2,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "cb2e0c7a-3bd9-498f-b7bd-2ac8f83b4f2a"
@@ -43,6 +45,7 @@
           "sort_order": 3,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "eb068a46-a983-43d6-8ca7-73f640007681"
@@ -54,6 +57,7 @@
           "sort_order": 4,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "da0d2e05-d3d2-4af6-bb09-4d0b7b46b3ce"
@@ -65,6 +69,7 @@
           "sort_order": 5,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "7375df42-408e-4d2a-b7db-6de493fa106a"
@@ -76,6 +81,7 @@
           "sort_order": 6,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "dad98c7b-e20d-4ebf-aa27-2969286675ea"
@@ -87,6 +93,7 @@
           "sort_order": 7,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "0d0aead8-e03b-4bf4-92ed-cbd5af664266"
@@ -98,6 +105,7 @@
           "sort_order": 8,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "132b4208-06e9-471f-8f03-ce6a955d09f1"
@@ -109,6 +117,7 @@
           "sort_order": 9,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "c22d6fad-0e88-46c9-93ea-c6f27f77407d"
@@ -120,6 +129,7 @@
           "sort_order": 10,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "232e73a2-d0c2-4dd9-b03c-dfaa3f1e9c64"
@@ -131,6 +141,7 @@
           "sort_order": 11,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "15fd8b1e-8cda-44dd-a72d-db455ddadec1"
@@ -142,6 +153,7 @@
           "sort_order": 12,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "627a36a9-ec86-42ec-9b13-93c464659087"
@@ -153,6 +165,7 @@
           "sort_order": 13,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "9f01fd26-c387-41ff-99e2-a492136f5ac5"
@@ -164,6 +177,7 @@
           "sort_order": 14,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "afae1e20-fc5e-4e97-94a1-29acbd18c5e2"
@@ -175,6 +189,7 @@
           "sort_order": 15,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "99abb799-d368-47ca-a8d6-5a045f2086a1"
@@ -186,6 +201,7 @@
           "sort_order": 16,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "865db4f2-c0b8-4751-a32a-8231b17ff640"
@@ -197,6 +213,7 @@
           "sort_order": 17,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "f1e7a374-d59e-4584-9db1-aeacf0af95b1"
@@ -208,6 +225,7 @@
           "sort_order": 18,
           "answer_mode": "descriptive",
           "marks": 250,
+          "duration_mins": 180,
           "subjects": [
             {
               "subject_id": "787407d5-0100-4bde-89ba-60709afbf5e2"
@@ -343,6 +361,132 @@
       "page_start": 27,
       "page_end": 27,
       "quote": "Paper-VII Optional Subject - Paper 2 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.5.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.6.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.7.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.8.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.9.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.10.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.11.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.12.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.13.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.14.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.15.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.16.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
+    },
+    {
+      "field_path": "phases.0.sections.17.duration_mins",
+      "claim_value": 180,
+      "page_start": 29,
+      "page_end": 29,
+      "quote": "(ii) Each paper will be of three hours duration."
     }
   ]
 }
