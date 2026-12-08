@@ -3,8 +3,77 @@
 One JSON file per exam phase: `packs/<exam_slug>/<year>-<phase_slug>.json`, pack
 format v1 (`app/backend/app/exam_intelligence/pattern_packs/models.py`). Every
 value comes from the notification text the pack cites (`source.text_path`;
-quotes are checked against `<year>.server.txt`, the backend's own extraction).
-Nothing is filled from memory or from other years.
+quotes are checked against `<year>.server.txt`, the backend's own extraction),
+or, where the official text does not state it, from a recorded secondary source
+(see [Evidence kinds](#evidence-kinds-pattern-data-3)). Nothing is filled from
+memory or from other years.
+
+## Evidence kinds (PATTERN-DATA-3)
+
+Each `evidence` entry has a `kind`:
+
+- `pdf` (the default, and every entry written before PATTERN-DATA-3): `page_start`
+  / `page_end` and a `quote` that the evidence check finds in the server's own
+  extraction of the cited PDF.
+- `secondary_web`: `url` (https), `retrieved_on` (date), `publisher` and a verbatim
+  `quote`, with no pages. The linter checks only the shape: an https URL, a
+  non-empty quote, and the claimed value present in the quote. Nothing fetches
+  the URL, so the value is **not machine-verified**.
+
+Rules:
+
+- **Official text always wins.** Use `secondary_web` only for a value the
+  official document does not state in extractable text. One field may not carry
+  both kinds (`evidence_kind_conflict`). When official text appears, replace the
+  secondary entry with a `pdf` one.
+- **Internal only, never shown to aspirants.** The URL, publisher and quote stay
+  in the pack and the import report. No aspirant endpoint returns evidence or a
+  source URL (tested in `tests/study_os/test_pattern_data_3_paper_time.py`).
+- `stage` and `status` list secondary entries under **SECONDARY (not
+  machine-verified)**. `review` refuses with 409 `secondary_unconfirmed` until you
+  pass `-ConfirmSecondary` (API: `"confirm_secondary": true`), after reading each
+  quote at its URL:
+
+  ```powershell
+  .\scripts\pattern_pack.ps1 review -ImportId <id> -Reason 'Checked' -ConfirmSecondary
+  ```
+
+Packs carrying secondary values: **UPSC CSE 2026 prelims**, question counts only
+(GS Paper I 100, CSAT 80), from Vajiram & Ravi
+(`https://vajiramandravi.com/upsc-exam/upsc-exam-pattern/`, retrieved
+2026-12-08). The quotes are the page's table rows with cells joined by ` | `.
+The table is headed "UPSC Prelims Exam Pattern 2027". It is used for 2026
+because its marks and time per paper match the 2026 notification. Marks, time and penalty come from the 2026 notification (`pdf`).
+
+## Number words
+
+Quotes may state durations and counts in words. The linter accepts "one" …
+"twenty", "thirty" … "ninety" by tens, "hundred", "two hundred", and "half an
+hour". "Two hours" checks 120, "three hours" 180, "half an hour" 30.
+
+## Paper-level time (PAPER-TIME-1)
+
+Some notifications give one time for a paper of several sections ("Paper 1 – 60
+Minutes"). A phase lists such papers once:
+
+```json
+"papers": [{"label": "Paper 1", "duration_mins": 60}],
+"sections": [{"section_label": "Paper 1: English Language", "paper": "Paper 1", ...}]
+```
+
+The paper's `duration_mins` needs evidence (`phases.<i>.papers.<k>.duration_mins`).
+Every `paper` must name a listed paper, and every listed paper must be used. At
+commit the section's metadata gets `paper_label` and `paper_duration_mins`
+(migration 333). These are part of the plan, so `plan_sha256` and drift
+detection cover them. A section without a paper gets neither key, and an
+update clears them.
+
+Mock time (`mock_modes`) uses, per section: its own `duration_mins`, else its
+paper's time shared in proportion to question counts, else the phase's. A full
+mock counts each paper's time once. A short mock scales each section's share by
+its short count and rounds up. A topic test uses the paper's per-question rate.
+SEBI 2025 Phase I gives: full 60 + 40 = 100 min; short 4 + 4 + 4 + 4 + 11 = 27
+min.
 
 ## Lint
 
@@ -88,15 +157,16 @@ already per question.
 |---|---|---|---|
 | SSC CGL 2026 | tier-i | 4 × (25 q, 50 marks, 15 min) | -0.5000 |
 | SSC CGL 2026 | tier-ii | P-I S-I 60/180/60, S-II 70/210/60, S-III CKT 20/60/15; P-III GS(F&E) 100/200/120 | -1.0000 (Paper-I), -0.5000 (III) |
-| PFRDA 2026 | phase-i | Paper 1: English 20/25, QA 20/25, Reasoning 30/25, GA 20/25; Paper 2 (General) 50/100/40 | -0.3125, -0.3125, -0.2083, -0.3125; -0.5000 |
+| PFRDA 2026 | phase-i | Paper 1 (60 min shared): English 20/25, QA 20/25, Reasoning 30/25, GA 20/25; Paper 2 (General) 50/100/40 | -0.3125, -0.3125, -0.2083, -0.3125; -0.5000 |
 | PFRDA 2026 | phase-ii | Paper 1 English descriptive 3/100/60; Paper 2 (General) 50/100/40 | -; -0.5000 |
-| IFSCA 2025 | phase-i | Paper 1: GA (fin.), English, QA, Reasoning 25/25 each; Paper 2 (General) 50/100/60 | -0.2500; -0.5000 |
+| IFSCA 2025 | phase-i | Paper 1 (60 min shared): GA (fin.), English, QA, Reasoning 25/25 each; Paper 2 (General) 50/100/60 | -0.2500; -0.5000 |
 | IFSCA 2025 | phase-ii | Paper 1 English descriptive -/100/60; Paper 2 (General) 50/100/60 | -; -0.5000 |
 | NABARD 2025 | phase-i | 8 tests, 200 q / 200 marks / 120 min composite | -0.2500 |
 | NABARD 2025 | phase-ii | Paper I English descriptive 3/100/90; Paper II objective 30/50/30 (marks vary); Paper II descriptive -/50/90 | -; NULL (source 1/4 kept); - |
-| SEBI 2025 | phase-i | Paper 1: GA, English, QA, Reasoning 20/25 each (paper time 60 min, not per section); Paper 2 (General) 50/100/40 | -0.3125 each; -0.5000 |
+| SEBI 2025 | phase-i | Paper 1 (60 min shared): GA, English, QA, Reasoning 20/25 each; Paper 2 (General) 50/100/40 | -0.3125 each; -0.5000 |
 | SEBI 2025 | phase-ii | Paper 1 English descriptive 3/100/60; Paper 2 (General) 100/100/90 | -; -0.2500 |
-| UPSC CSE 2026 | mains | Paper-B English 300; Essay 250; GS I…GS IV 250 each, each paper its own subject; 12 optional papers (PSIR, Public Administration, Sociology, Anthropology, History, Geography; Paper-1 and Paper-2) 250 each | - (descriptive) |
+| UPSC CSE 2026 | prelims | General Studies Paper I 100/200/120; General Studies Paper II / CSAT 80/200/120 (question counts: secondary source) | -0.6667; -0.8333 |
+| UPSC CSE 2026 | mains | Paper-B English 300; Essay 250; GS I…GS IV 250 each, each paper its own subject; 12 optional papers (PSIR, Public Administration, Sociology, Anthropology, History, Geography; Paper-1 and Paper-2) 250 each; 180 min each | - (descriptive) |
 
 Live status:
 
@@ -115,9 +185,14 @@ have no live sections yet, so every section is an insert.
 UPSC mains section labels are the live labels byte for byte (`Essay`,
 `General Studies I` … `General Studies IV (Ethics)`, `Optional: <subject>
 Paper-<n>`), so each matches its live section on (phase, primary subject,
-label) and updates in place; `Paper-B: English` is a new insert. The optional
-papers carry marks only: the notification states duration only as "three
-hours" in words, which the linter cannot check, so `duration_mins` is null.
+label) and updates in place; `Paper-B: English` is a new insert. Every paper
+is 180 min: the notification says "Each paper will be of three hours
+duration", checked through number words (PATTERN-DATA-3).
+
+UPSC prelims sections are `General Studies Paper I` (subject `09db7afb…`) and
+`General Studies Paper II / CSAT` (primary `ce8d97ee…`, plus `…551`, `…552`,
+`…553`). The one-third penalty is normalised per question from 200 marks and
+the secondary-source question counts.
 
 SSC Tier-II Paper-II (Statistics) is left out of the pack by operator decision:
 no Statistics subject exists. The phase therefore carries no `total_questions`
@@ -136,8 +211,8 @@ are never committed.
 |---|---|---|
 | `sebi-grade-a-2025-phase1-handout` | https://www.sebi.gov.in/sebi_data/careerfiles/jan-2026/1767434070033.pdf | in `sources/sebi-grade-a`, cited by `sebi-grade-a/2025-phase-i.json` |
 | `sebi-grade-a-2025-phase2-handout` | https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770879184074.pdf | in `sources/sebi-grade-a`, cited by `sebi-grade-a/2025-phase-ii.json` |
-| `upsc-cse-2026-prelims-gs1-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf | scanned, BLOCKED-SOURCE |
-| `upsc-cse-2026-prelims-csat-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf | scanned, BLOCKED-SOURCE |
+| `upsc-cse-2026-prelims-gs1-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf | scanned, not used. The prelims question counts are secondary-source (PATTERN-DATA-3); a text-layer copy would replace them |
+| `upsc-cse-2026-prelims-csat-qp` | https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf | scanned, not used (as above) |
 | `rbi-grade-b-2025-phase1-handout` | https://website.rbi.org.in/documents/d/rbi/information-handout-for-grade-b-general-cadre-english | download refused, BLOCKED-SOURCE |
 | `rbi-grade-b-2025-appendix2` | https://website.rbi.org.in/documents/d/rbi/appen09092025_ap2 | download refused, BLOCKED-SOURCE |
 
@@ -152,9 +227,7 @@ penalty is stored NULL and they are **not mock-ready**, by design.
 
 | Exam | Phase | Why | Document needed |
 |---|---|---|---|
-| UPSC CSE 2026 | prelims | The notification gives 200 marks and 2 hours per paper but no question counts, so the "one-third" penalty cannot be normalised per question | Prelims question paper / e-admit card instructions with the number of questions per paper |
 | RBI Grade B 2026 | phase-i, phase-ii | No negative-marking rule, and no per-test question counts or marks for Phase I | RBI Information Handout for the 2026 Grade B examination |
-| UPSC CSE 2026 | prelims (PATTERN-DATA-2) | The official GS-I and CSAT question papers (`/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf`, `…PAPER-II…`) are scanned images: no extractable text, so no quote can be checked. Not OCR'd | A text-layer copy of the booklets, or an operator decision to OCR |
 | RBI Grade B 2025 | phase-i, phase-ii (PATTERN-DATA-2) | `website.rbi.org.in` refuses automated downloads ("Unauthorised Access") | The Phase I Information Handout and Appendix II PDFs, downloaded by an operator |
 
 ## Operator to confirm

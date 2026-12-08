@@ -15,6 +15,12 @@
     {
       "phase_slug": "ifsca-grade-a-phase-1-2025",
       "answer_mode": "objective",
+      "papers": [
+        {
+          "label": "Paper 1",
+          "duration_mins": 60
+        }
+      ],
       "sections": [
         {
           "section_label": "Paper 1: General Awareness (Financial Sector)",
@@ -26,6 +32,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
@@ -45,6 +52,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555552"
@@ -61,6 +69,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555551"
@@ -77,6 +86,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555553"
@@ -230,6 +240,13 @@
       "page_start": 8,
       "page_end": 8,
       "quote": "There shall be negative marking (1/4th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.papers.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "Test of Reasoning- 25 questions X 1 mark each 100 60 minutes 30%"
     }
   ]
 }

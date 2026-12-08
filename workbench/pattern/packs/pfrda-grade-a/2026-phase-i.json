@@ -15,6 +15,12 @@
     {
       "phase_slug": "pfrda-grade-a-phase-1-2025",
       "answer_mode": "objective",
+      "papers": [
+        {
+          "label": "Paper 1",
+          "duration_mins": 60
+        }
+      ],
       "sections": [
         {
           "section_label": "Paper 1: English Language",
@@ -26,6 +32,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555552"
@@ -42,6 +49,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555551"
@@ -58,6 +66,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555553"
@@ -74,6 +83,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
@@ -233,6 +243,13 @@
       "page_start": 7,
       "page_end": 7,
       "quote": "There shall be negative marking (1/4 th of marks assigned to the question) for the Paper 1 and Paper 2 in Phase I."
+    },
+    {
+      "field_path": "phases.0.papers.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "English Language 25 20 60 minutes"
     }
   ]
 }

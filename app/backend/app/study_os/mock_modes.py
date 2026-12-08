@@ -15,6 +15,21 @@ sections are never part of a generated MCQ mock — MOCK-FIX-1, D3):
   optionally narrowed to up to 10 topic / microtopic ids of that section's
   mapped subjects (the narrowing itself lives in ``mock_blueprint_selection``).
 
+Time sources, in order (PAPER-TIME-1, PATTERN-DATA-3), per objective section:
+  1. the section's own ``duration_mins``;
+  2. its paper's time (``paper_duration_mins``, ``paper_label``: a paper whose
+     time is stated for the paper, e.g. SEBI Phase I Paper 1, 60 min for four
+     20-question tests). The paper's time is shared across that paper's
+     objective sections in proportion to their pattern counts: full → the
+     paper's whole time, once; short → each section's share × (selected ÷
+     pattern count), i.e. paper time × selected ÷ the paper's pattern total,
+     rounded up per section; topic → paper time ÷ the paper's pattern total
+     per question;
+  3. the phase duration (only when no section was excluded and some section
+     resolves neither of the above).
+SEBI Phase I: Paper 1 (4 × 20 q, 60 min) + Paper 2 (50 q, 40 min) → full
+100 min; short (5, 5, 5, 5 + 13) → 4 + 4 + 4 + 4 + 11 = 27 min.
+
 Marks and negative marking are the same in every mode (``study_os.marking``);
 nothing here touches them.
 
@@ -141,8 +156,42 @@ def _ceil_mins(value: Fraction) -> int:
     return max(1, math.ceil(value))
 
 
+def _paper_key(section: dict):
+    label = section.get("paper_label")
+    return str(label).strip().lower() if label else ("section", section.get("section_id"))
+
+
+def _paper_totals(sections: list[dict]) -> dict:
+    """Pattern question total per paper, over the sections timed by their paper."""
+    totals: dict = {}
+    for s in sections:
+        if s.get("duration_mins") is None and s.get("paper_duration_mins") is not None:
+            key = _paper_key(s)
+            totals[key] = totals.get(key, 0) + _int(s.get("question_count"))
+    return totals
+
+
+def _paper_rate(section: dict, sections: list[dict]) -> Fraction | None:
+    """Minutes per question of a section timed by its paper, else ``None``."""
+    if section.get("duration_mins") is not None or section.get("paper_duration_mins") is None:
+        return None
+    total = _paper_totals(sections).get(_paper_key(section))
+    if not total:
+        return None
+    return Fraction(_int(section.get("paper_duration_mins")), total)
+
+
+def _section_share(section: dict, sections: list[dict]) -> Fraction | None:
+    """The section's own minutes, or its share of its paper's time."""
+    if section.get("duration_mins") is not None:
+        return Fraction(_int(section.get("duration_mins")))
+    rate = _paper_rate(section, sections)
+    return None if rate is None else rate * _int(section.get("question_count"))
+
+
 def _sectional(sections: list[dict]) -> bool:
-    return bool(sections) and all(s.get("duration_mins") is not None for s in sections)
+    """Every objective section has its own time or its paper's."""
+    return bool(sections) and all(_section_share(s, sections) is not None for s in sections)
 
 
 def _phase_base(phase_duration_mins, has_excluded_sections: bool):
@@ -157,7 +206,12 @@ def full_time_limit(sections, *, phase_duration_mins, has_excluded_sections) -> 
     """Sum of the objective sections' durations, else the phase duration (only
     when nothing was excluded), else ``None`` (``duration_missing``)."""
     if _sectional(sections):
-        return sum(_int(s.get("duration_mins")) for s in sections)
+        own = sum(_int(s.get("duration_mins")) for s in sections if s.get("duration_mins") is not None)
+        papers = {}
+        for s in sections:
+            if s.get("duration_mins") is None:
+                papers[_paper_key(s)] = _int(s.get("paper_duration_mins"))
+        return own + sum(papers.values())
     base = _phase_base(phase_duration_mins, has_excluded_sections)
     return int(base) if base else None
 
@@ -171,6 +225,9 @@ def time_per_question(section, sections, *, phase_duration_mins, has_excluded_se
     count = _int(section.get("question_count"))
     if section.get("duration_mins") is not None and count:
         return Fraction(_int(section.get("duration_mins")), count)
+    rate = _paper_rate(section, sections)
+    if rate is not None:
+        return rate
     base = _phase_base(phase_duration_mins, has_excluded_sections)
     objective_total = sum(_int(s.get("question_count")) for s in sections)
     if base and objective_total:
@@ -191,7 +248,9 @@ def time_limit(
     ``sections`` are ALL the phase's objective sections (pattern order);
     ``targets`` the mode's per-section counts. ``section_time_mins`` is per
     section id when the phase is sectional (every objective section has its own
-    duration), else ``{}``. ``time_limit_mins`` is ``None`` with reason
+    duration or its paper's), else ``{}``; a section timed by its paper shows its
+    share of the paper's time, rounded up (the full mock's total counts the
+    paper's time once, exactly). ``time_limit_mins`` is ``None`` with reason
     ``duration_missing`` when no time resolves.
     """
     unresolved = {"time_limit_mins": None, "section_time_mins": {}, "reasons": [REASON_DURATION_MISSING]}
@@ -203,7 +262,7 @@ def time_limit(
         if mins is None:
             return unresolved
         per = (
-            {s.get("section_id"): _int(s.get("duration_mins")) for s in sections}
+            {s.get("section_id"): _ceil_mins(_section_share(s, sections)) for s in sections}
             if _sectional(sections) else {}
         )
         return {"time_limit_mins": mins, "section_time_mins": per, "reasons": []}
@@ -222,9 +281,7 @@ def time_limit(
                 count = _int(s.get("question_count"))
                 sel = _int(targets.get(s.get("section_id")))
                 if count and sel:
-                    per[s.get("section_id")] = _ceil_mins(
-                        Fraction(_int(s.get("duration_mins"))) * sel / count
-                    )
+                    per[s.get("section_id")] = _ceil_mins(_section_share(s, sections) * sel / count)
             return {"time_limit_mins": sum(per.values()), "section_time_mins": per, "reasons": []}
         base = _phase_base(phase_duration_mins, has_excluded_sections)
         if not base:

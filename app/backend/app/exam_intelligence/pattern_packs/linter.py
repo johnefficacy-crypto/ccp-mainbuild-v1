@@ -38,6 +38,23 @@ Checks, each with a stable ``code``:
                                its word form; "none" needs a no-penalty phrase)
   evidence_quote_not_found     not on the cited pages of the server text
 
+PATTERN-DATA-3 (all backward compatible: packs without these lint as before):
+
+  evidence_kind_conflict       a field has both a pdf and a secondary_web entry
+                               (official text wins: drop the secondary one)
+  secondary_url_invalid        secondary_web evidence whose url is not https
+  duplicate_paper              two papers of a phase share a label
+  paper_unknown                a section names a paper its phase does not list
+  paper_unused                 a listed paper no section belongs to
+
+Number words: a count or a duration also matches its written form ("one" …
+"twenty", "thirty" … "ninety" by tens, "hundred", "two hundred"; for durations
+"two hours", "three hours", "half an hour").
+
+Secondary evidence (``kind: secondary_web``) is checked for shape only — https
+url, 2-40 word quote, the claimed value in the quote — never against a page.
+The report lists it under ``secondary`` ("SECONDARY (not machine-verified)").
+
 The sums are checked only when both sides are present. Phase-level
 ``negative_marking`` is optional: a phase whose papers carry different penalties
 (SSC CGL Tier-II: 1 mark vs 0.50) records them per section.
@@ -69,13 +86,27 @@ from app.exam_intelligence.pattern_packs.models import (
 from app.exam_intelligence.pattern_packs.normalise import NotNormalisable, fraction_in_range, per_question_penalty
 
 __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources",
-           "claimed_values", "claim_in_quote", "quote_issues"]
+           "claimed_values", "claim_in_quote", "quote_issues", "number_word_in", "secondary_entries",
+           "SECONDARY_LABEL"]
 
 MIN_QUOTE_WORDS = 2
 MAX_QUOTE_WORDS = 40
 
 PHASE_FIELDS = ("total_questions", "total_marks", "duration_mins", "negative_marking")
 SECTION_FIELDS = ("question_count", "marks", "duration_mins", "negative_marking")
+PAPER_FIELDS = ("duration_mins",)
+SECONDARY_LABEL = "SECONDARY (not machine-verified)"
+
+_UNITS = ("one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+          "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty")
+_TENS = ("thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety")
+#: Written numbers a count or duration quote may use instead of digits.
+NUMBER_WORDS: dict[str, int] = {
+    **{w: n for n, w in enumerate(_UNITS, start=1)},
+    **{w: n for n, w in zip(range(30, 100, 10), _TENS)},
+    "hundred": 100, "one hundred": 100, "two hundred": 200,
+}
+_COUNT_FIELDS = (".question_count", ".total_questions")
 
 _FRACTION_WORDS = {
     "1/2": ("one-half", "one half", "half of"),
@@ -90,6 +121,24 @@ def _fraction_in_text(claim: str, text: str) -> bool:
     """``claim`` (e.g. ``1/3``) as a whole fraction in ``text``: found in
     "1/3rd" or "(1/3)", never inside another number such as "11/30" or "1/30"."""
     return re.search(rf"(?<![\d./]){re.escape(claim)}(?![\d/]|\.\d)", text) is not None
+
+
+def number_word_in(value: Any, text: str) -> bool:
+    """``value`` written as a number word in the (normalised) ``text``:
+    "two" never matches inside "two hundred", nor "hundred" after "two"."""
+    target = _decimal(value)
+    if target is None:
+        return False
+    for word, n in NUMBER_WORDS.items():
+        if Decimal(n) != target:
+            continue
+        pattern = rf"(?<![a-z-]){re.escape(word)}(?![a-z-])"
+        if " " not in word:
+            pattern = rf"(?<!two )(?<!one ){pattern}(?!\s+hundred)" if word == "hundred" else \
+                rf"{pattern}(?!\s+hundred)"
+        if re.search(pattern, text):
+            return True
+    return False
 
 
 def _issue(code: str, path: str, message: str) -> dict[str, str]:
@@ -119,6 +168,11 @@ def claimed_values(pack: Pack) -> dict[str, Any]:
                 if value is not None:
                     out[f"phases.{i}.sections.{j}.{field}"] = (
                         marking_claim(value) if field == "negative_marking" else value)
+        for k, paper in enumerate(phase.papers):
+            for field in PAPER_FIELDS:
+                value = getattr(paper, field)
+                if value is not None:
+                    out[f"phases.{i}.papers.{k}.{field}"] = value
     return out
 
 
@@ -141,10 +195,19 @@ def claim_in_quote(field_path: str, value: Any, quote: str) -> bool:
         return number_in_quote(claim, quote)
     if number_in_quote(value, quote):
         return True
+    if field_path.endswith(_COUNT_FIELDS):
+        return number_word_in(value, text)
     if field_path.endswith(".duration_mins"):
         minutes = _decimal(value)
-        if minutes is not None and minutes % 60 == 0 and "hour" in text:
-            return number_in_quote(minutes / 60, quote) or (minutes == 60 and "one hour" in text)
+        if minutes is None:
+            return False
+        if minutes == 30 and "half an hour" in text:
+            return True
+        if minutes % 60 == 0 and "hour" in text:
+            hours = minutes / 60
+            return number_in_quote(hours, quote) or (minutes == 60 and "one hour" in text) \
+                or number_word_in(hours, text)
+        return number_word_in(minutes, text)
     return False
 
 
@@ -153,6 +216,8 @@ def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
     ``pages`` is the server text (list, 1-based by position, or ``{page: text}``);
     ``None`` skips the on-page check."""
     out: list[dict[str, str]] = []
+    if getattr(ev, "is_secondary", False):
+        return _secondary_issues(ev)
     in_bounds = ev.page_end >= ev.page_start and (page_count is None or ev.page_end <= page_count)
     if not in_bounds:
         out.append(_issue("page_out_of_bounds", "page_start",
@@ -170,6 +235,30 @@ def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
         out.append(_issue("evidence_quote_not_found", "quote",
                           f"not found on page(s) {ev.page_start}-{ev.page_end} of the server text"))
     return out
+
+
+def _secondary_issues(ev) -> list[dict[str, str]]:
+    """Shape only: an https url, a 2-40 word quote holding the claimed value."""
+    out: list[dict[str, str]] = []
+    if not re.match(r"^https://[^\s/]+\.[^\s/]+", ev.url or ""):
+        out.append(_issue("secondary_url_invalid", "url", "secondary_web evidence needs an https url"))
+    words = word_count(ev.quote)
+    if not MIN_QUOTE_WORDS <= words <= MAX_QUOTE_WORDS:
+        out.append(_issue("evidence_quote_length", "quote",
+                          f"{words} words; must be {MIN_QUOTE_WORDS}-{MAX_QUOTE_WORDS}"))
+        return out
+    if not claim_in_quote(ev.field_path, ev.claim_value, ev.quote):
+        out.append(_issue("evidence_number_missing", "quote",
+                          f"the claimed value {ev.claim_value} is not in the quote"))
+    return out
+
+
+def secondary_entries(pack: Pack) -> list[dict[str, Any]]:
+    """The pack's secondary_web values, as the stage/check report lists them."""
+    return [{"field_path": ev.field_path, "claim_value": ev.claim_value, "url": ev.url,
+             "publisher": ev.publisher, "retrieved_on": ev.retrieved_on.isoformat() if ev.retrieved_on else None,
+             "quote": ev.quote}
+            for ev in pack.evidence if ev.is_secondary]
 
 
 def _schema_errors(exc: ValidationError) -> list[dict[str, str]]:
@@ -193,6 +282,15 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
             errors.append(_issue("unknown_phase_slug", f"{base}.phase_slug",
                                  f"the cycle has no phase '{phase.phase_slug}'; packs never create phases"))
 
+        papers: dict[str, int] = {}
+        for k, paper in enumerate(phase.papers):
+            key = paper.label.strip().lower()
+            if key in papers:
+                errors.append(_issue("duplicate_paper", f"{base}.papers.{k}.label",
+                                     f"'{paper.label}' is also papers.{papers[key]}"))
+            papers.setdefault(key, k)
+        used_papers: set[str] = set()
+
         seen_section: dict[tuple[str, str], int] = {}
         seen_replace: dict[str, int] = {}
         for j, section in enumerate(phase.sections):
@@ -208,6 +306,12 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                     errors.append(_issue("duplicate_replace_target", f"{sbase}.replaces_section_label",
                                          f"sections.{seen_replace[target]} replaces the same live section"))
                 seen_replace.setdefault(target, j)
+            if section.paper is not None:
+                pkey = section.paper.strip().lower()
+                used_papers.add(pkey)
+                if pkey not in papers:
+                    errors.append(_issue("paper_unknown", f"{sbase}.paper",
+                                         f"the phase lists no paper '{section.paper}'"))
             keys = [s.key() for s in section.subjects]
             if len(set(keys)) != len(keys):
                 errors.append(_issue("duplicate_subject", f"{sbase}.subjects", "a subject is listed twice"))
@@ -224,6 +328,10 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                                           varies=section.marks_per_question_varies))
         errors.extend(_marking_errors(phase.negative_marking, phase.total_marks, phase.total_questions,
                                       f"{base}.negative_marking"))
+        for key, k in papers.items():
+            if key not in used_papers:
+                errors.append(_issue("paper_unused", f"{base}.papers.{k}",
+                                     f"no section belongs to paper '{phase.papers[k].label}'"))
 
         counts = [s.question_count for s in phase.sections]
         if phase.total_questions is not None and all(c is not None for c in counts) \
@@ -264,8 +372,13 @@ def _coverage_errors(pack: Pack) -> list[dict[str, str]]:
         entries.setdefault(ev.field_path, []).append(k)
     for path, value in claims.items():
         found = entries.get(path, [])
+        kinds = {pack.evidence[k].kind for k in found}
         if not found:
             errors.append(_issue("evidence_missing", "evidence", f"{path} has no evidence entry"))
+        elif len(kinds) > 1:
+            errors.append(_issue("evidence_kind_conflict", "evidence",
+                                 f"{path} has both pdf and secondary_web evidence; the official text wins: "
+                                 "drop the secondary entry"))
         elif len(found) > 1:
             errors.append(_issue("evidence_duplicate", "evidence",
                                  f"{path} has {len(found)} evidence entries; give exactly one"))
@@ -368,5 +481,9 @@ def lint_pack(
         "evidence": len(pack.evidence),
         "page_count": page_count,
     }
+    secondary = secondary_entries(pack)
+    if secondary:
+        report["summary"]["secondary_evidence"] = len(secondary)
+        report["secondary"] = {"label": SECONDARY_LABEL, "entries": secondary}
     report["ok"] = not errors
     return report

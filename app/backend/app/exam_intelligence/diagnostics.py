@@ -450,8 +450,15 @@ def section_structure_completeness(
         ]
         section_dur = s.get("duration_mins")
         phase_dur = phase_duration.get(s.get("exam_phase_id"))
+        # PAPER-TIME-1: a section whose paper's time is stated for the paper
+        # (metadata.paper_duration_mins, written by commit_pattern_pack 333)
+        # shares that time with the paper's other sections.
+        sec_meta = s.get("metadata") if isinstance(s.get("metadata"), dict) else {}
+        paper_dur = sec_meta.get("paper_duration_mins")
         if section_dur is not None:
             duration_source = "section"
+        elif paper_dur is not None:
+            duration_source = "paper"
         elif phase_dur is not None:
             duration_source = "phase"  # common-timer phase covers the section
         else:
@@ -466,7 +473,6 @@ def section_structure_completeness(
         # a section without one inherits the phase's only when the phase is
         # single-mode (objective / descriptive) — a "mixed" phase says nothing
         # about any one section. Absent on legacy rows (treated as objective).
-        sec_meta = s.get("metadata") if isinstance(s.get("metadata"), dict) else {}
         phase = phase_by_id.get(s.get("exam_phase_id")) or {}
         phase_meta = phase.get("metadata") if isinstance(phase.get("metadata"), dict) else {}
         phase_mode = phase_meta.get("answer_mode")
@@ -490,6 +496,9 @@ def section_structure_completeness(
                 "marks": s.get("marks"),
                 "duration_mins": section_dur,
                 "duration_source": duration_source,
+                # Only on papered sections: others read exactly as before.
+                **({"paper_label": sec_meta.get("paper_label"), "paper_duration_mins": paper_dur}
+                   if sec_meta.get("paper_label") is not None else {}),
                 "missing": missing,
                 "complete": not missing,
             }
