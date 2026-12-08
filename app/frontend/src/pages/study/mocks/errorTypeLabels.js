@@ -15,6 +15,7 @@ export const ERROR_TYPE_LABELS = {
   option_trap: "Distractor trap",
   calc_error: "Calculation error",
   marked_unanswered: "Marked but unanswered",
+  skipped: "Skipped",
 };
 
 /**

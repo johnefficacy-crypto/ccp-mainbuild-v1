@@ -47,3 +47,18 @@ test('PropTypes accept a valid draft and reject a schema mismatch', () => {
 
   errSpy.mockRestore();
 });
+
+test('renders a persisted correction from title + why (CORR-1) without PropTypes warnings', () => {
+  const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const { rerender } = render(
+    <CorrectionTaskCard title="Concept drill" why="3 wrong in Percentages: concept gap" acceptLabel="Add to plan" />,
+  );
+  expect(screen.getByText('Concept drill')).toBeTruthy();
+  expect(screen.getByText('3 wrong in Percentages: concept gap')).toBeTruthy();
+  expect(screen.getByRole('button', { name: 'Add to plan' })).toBeTruthy();
+  rerender(<CorrectionTaskCard title="Concept drill" why="x" accepted />);
+  expect(screen.getByText('Added')).toBeTruthy();
+  expect(screen.queryByRole('button', { name: 'Dismiss' })).toBeNull();
+  expect(errSpy).not.toHaveBeenCalled();
+  errSpy.mockRestore();
+});
