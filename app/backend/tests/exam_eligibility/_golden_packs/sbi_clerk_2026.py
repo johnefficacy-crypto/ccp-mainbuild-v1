@@ -54,7 +54,7 @@ GOLDEN[PACK].update({
     56: g("rajasthan", "eligible", _cand("general", "1988-04-02", lang=_H, pwbd=True, **_PWBD), cutoff="1988-04-02"),
     57: g("rajasthan", "eligible", _cand("obc", "1985-04-02", lang=_H, pwbd=True, **_PWBD), cutoff="1985-04-02"),
     58: g("rajasthan", "eligible", _cand("sc", "1983-04-02", lang=_H, pwbd=True, **_PWBD), cutoff="1983-04-02"),
-    59: g("rajasthan", "not_eligible", _cand("st", "1983-04-01", lang=_H, pwbd=True, **_PWBD)),
+    59: g("rajasthan", "conditional", _cand("st", "1983-04-01", lang=_H, pwbd=True, **_PWBD)),
     60: g("rajasthan", "conditional", _cand("general", "1988-04-02", lang=_H, pwbd=True)),
     61: g("rajasthan", "conditional", _cand("general", "1992-01-01", lang=_H, esm=True)),
     62: g("rajasthan", "conditional", _cand("general", "1992-01-01", lang=_H, profile={"gender": "female", "marital_status": "widowed"})),
@@ -69,4 +69,12 @@ GOLDEN[PACK].update({
     71: g("rajasthan", "conditional", _cand("general", "2000-01-01", lang=_H, profile={"nationality": None})),
     72: g("rajasthan", "conditional", _cand("obc", "1995-04-02", lang=_H, reservations={"sub_category": "creamy_layer"})),
     73: g("west-bengal", "eligible", _cand("general", "2000-01-01")),
+})
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    74: g("rajasthan", "conditional", _cand("sc", "1986-04-02", lang=_H, profile={"gender": "female"})),
+    75: g("rajasthan", "not_eligible", _cand("sc", "1986-04-01", lang=_H, profile={"gender": "female"})),
+    76: g("rajasthan", "conditional", _cand("sc", "1992-04-02", lang=_H, profile={"gender": "male"})),
+    77: g("rajasthan", "not_eligible", _cand("sc", "1992-04-01", lang=_H, profile={"gender": "male"})),
 })

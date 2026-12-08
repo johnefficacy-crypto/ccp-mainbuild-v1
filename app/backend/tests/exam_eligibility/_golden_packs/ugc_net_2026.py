@@ -72,3 +72,9 @@ GOLDEN = {PACK: {
     35: g("assistant-professor", "not_eligible", person("general", "1990-01-01", ed(PG, "M.A.", "History", pct="49.99"),
                                                      profile={"gender": "transgender"}), pct="50.00"),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    36: g("jrf", "eligible", person("sc", "1990-12-02", MA52, profile={"gender": "female"}), cutoff="1990-12-02"),
+    37: g("jrf", "not_eligible", person("sc", "1990-12-01", MA52, profile={"gender": "female"})),
+})

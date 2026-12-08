@@ -202,7 +202,7 @@
         "kind": "other",
         "years": 5,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "children and dependants of victims killed in the 1984 riots (5 years General/EWS, 8 OBC, 10 SC/ST)",
         "method": "standard"
       },

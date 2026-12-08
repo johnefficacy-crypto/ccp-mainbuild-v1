@@ -71,3 +71,12 @@ GOLDEN = {PACK: {
     39: g(CM, "not_eligible", m("general", "2003-01-01", profile={"nationality": None, "nationality_status": "tibetan_refugee_pre_1962"})),
     40: g(CM, "conditional", m("general", "2003-01-01", profile={"nationality": None})),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    41: g(DPM, "conditional", m("sc", "1991-08-02")),
+    42: g(DPM, "not_eligible", m("sc", "1991-08-01")),
+    43: g(DPM, "conditional", m("obc", "1993-08-02")),
+    44: g(DPF, "conditional", f("sc", "1986-08-02")),
+    45: g(DPF, "not_eligible", f("sc", "1986-08-01")),
+})

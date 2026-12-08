@@ -440,7 +440,7 @@
         "kind": "other",
         "years": 3,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
         "method": "standard"
       },
@@ -1974,7 +1974,7 @@
         "kind": "other",
         "years": 3,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
         "method": "standard"
       },
@@ -2243,7 +2243,7 @@
         "kind": "other",
         "years": 3,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
         "method": "standard"
       },

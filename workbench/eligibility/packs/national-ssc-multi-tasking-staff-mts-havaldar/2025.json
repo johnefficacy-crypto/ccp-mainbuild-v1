@@ -356,7 +356,7 @@
         "kind": "other",
         "years": 3,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
         "method": "standard"
       },
@@ -369,18 +369,18 @@
       "worked_example": "Harpreet, General, released after being disabled in operations, gets 3 extra years."
     },
     {
-      "key": "relax_central_govt",
+      "key": "relax_central_govt_mts-18-25",
       "layer": "cycle",
-      "stream_key": null,
+      "stream_key": "mts-18-25",
       "scope": "all",
       "rule_type": "age_relaxation",
       "value_num": null,
       "value_text": null,
       "value_json": {
         "kind": "other",
-        "years": 13,
+        "years": 15,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
         "method": "standard"
       },
@@ -393,9 +393,57 @@
       "worked_example": "Deepak, General, 38, a Central Government employee with 5 years' regular service, may apply."
     },
     {
-      "key": "relax_widows",
+      "key": "relax_central_govt_mts-18-27",
       "layer": "cycle",
-      "stream_key": null,
+      "stream_key": "mts-18-27",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "Central Government Civilian Employees: Who have rendered not less than 3 years regular and continuous service as on closing date for receipt of online applications. Up to 40 years of age.",
+      "clause_ref": "Para 6.2, codes 10-11",
+      "explainer": "Central Government civilian employees with at least 3 years' regular and continuous service on 24 July 2025 may apply up to age 40 (45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Deepak, General, 38, a Central Government employee with 5 years' regular service, may apply."
+    },
+    {
+      "key": "relax_central_govt_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 5,
+      "evidence_quote": "Central Government Civilian Employees: Who have rendered not less than 3 years regular and continuous service as on closing date for receipt of online applications. Up to 40 years of age.",
+      "clause_ref": "Para 6.2, codes 10-11",
+      "explainer": "Central Government civilian employees with at least 3 years' regular and continuous service on 24 July 2025 may apply up to age 40 (45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Deepak, General, 38, a Central Government employee with 5 years' regular service, may apply."
+    },
+    {
+      "key": "relax_widows_mts-18-25",
+      "layer": "cycle",
+      "stream_key": "mts-18-25",
       "scope": "all",
       "rule_type": "age_relaxation",
       "value_num": null,
@@ -404,7 +452,61 @@
         "kind": "other",
         "years": 10,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard",
+        "genders": [
+          "female"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "12 Widows/ Divorced Women/ Women judicially separated and who are not remarried. Up to 35 years of age.",
+      "clause_ref": "Para 6.2, codes 12-13",
+      "explainer": "Widows, divorced women and women judicially separated who have not remarried may apply up to age 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Lata, General, 33, a widow who has not remarried, may apply."
+    },
+    {
+      "key": "relax_widows_mts-18-27",
+      "layer": "cycle",
+      "stream_key": "mts-18-27",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard",
+        "genders": [
+          "female"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "12 Widows/ Divorced Women/ Women judicially separated and who are not remarried. Up to 35 years of age.",
+      "clause_ref": "Para 6.2, codes 12-13",
+      "explainer": "Widows, divorced women and women judicially separated who have not remarried may apply up to age 35 (40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Lata, General, 33, a widow who has not remarried, may apply."
+    },
+    {
+      "key": "relax_widows_havaldar",
+      "layer": "cycle",
+      "stream_key": "havaldar",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
         "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
         "method": "standard",
         "genders": [
