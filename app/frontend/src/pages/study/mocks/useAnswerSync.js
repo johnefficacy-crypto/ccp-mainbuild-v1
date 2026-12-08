@@ -85,6 +85,15 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
     return seqRef.current;
   }, []);
 
+  // Continue above a sequence the server already stored (resumed attempt). The
+  // server acknowledges-and-drops any save whose seq ≤ the stored one, so a
+  // fresh page restarting at 1 would silently lose every save on a question
+  // saved in an earlier session. Never lowers the counter.
+  const seedSeq = useCallback((n) => {
+    const v = Number(n) || 0;
+    if (v > seqRef.current) seqRef.current = v;
+  }, []);
+
   const clearRetry = (qid) => {
     if (retryTimers.current[qid]) {
       clearTimeout(retryTimers.current[qid]);
@@ -262,6 +271,7 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
     flushAll,
     retryNow,
     retryAllFailed,
+    seedSeq,
     failedIds,
     pendingCount,
     failedCount,

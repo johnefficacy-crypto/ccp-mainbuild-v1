@@ -11,6 +11,7 @@ import QuestionStimuli from "./components/questions/shared/QuestionStimuli";
 import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLabel";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { formatOptionLabel } from "./optionLabels";
+import { createActiveTimeTracker } from "./activeTimeTracker";
 
 const DEBOUNCE_MS = 600;
 const MOCK_ATTEMPT_API_BASE = `${BACKEND_URL.replace(/\/+$/, "")}/api/study/mocks/attempts`;
@@ -44,15 +45,17 @@ export default function MockAttemptShell() {
   // launched from an exam's PYQ Explorer. Null for attempts with no stored source.
   const returnCtx = useMemo(() => getAttemptReturnContext(attemptId), [attemptId]);
 
-  // ── per-question dwell tracking ────────────────────────────────────────────
-  // Accumulated seconds spent on each question (survives revisits) + the wall
-  // clock at which the current question became visible. Flushed into the answer
-  // payload's `time_spent_sec` on every question change / select / mark / submit
-  // so the result's time analytics are real instead of a constant 0.
-  const dwellRef = useRef({});
-  const enteredAtRef = useRef(Date.now());
+  // ── per-question active time (TIME-1) ──────────────────────────────────────
+  // Cumulative active seconds per question: accrues only while the question is
+  // current and the tab is visible; pauses on question switch, tab hidden and
+  // submit; survives revisits and is seeded from the server on resume. Sent as
+  // the answer payload's `time_spent_sec` on every select / mark / clear /
+  // question change / submit (the server keeps the max, never decreasing).
+  const timeTrackerRef = useRef(null);
+  if (!timeTrackerRef.current) timeTrackerRef.current = createActiveTimeTracker();
 
   const timerRef = useRef(null);
+  const submittingRef = useRef(false);
   const autoSubmitFired = useRef(false);
   const timeRemainingRef = useRef(null);
   // Points at the current question's palette button so it can be scrolled into
@@ -122,8 +125,16 @@ export default function MockAttemptShell() {
           };
         }
         setResponses(initial);
-        // Start the dwell clock for question 1 once the attempt is on screen.
-        enteredAtRef.current = Date.now();
+        // Resume: continue from the recorded time and above the stored save
+        // sequence (a restarted seq would be dropped as a duplicate by the server).
+        const tracker = timeTrackerRef.current;
+        tracker.setCap(data.duration_sec);
+        let maxSeq = 0;
+        for (const q of data.questions || []) {
+          tracker.seed(q.question_id, q.time_spent_sec);
+          maxSeq = Math.max(maxSeq, Number(q.client_seq) || 0);
+        }
+        answerSync.seedSeq?.(maxSeq);
       } catch (e) {
         if (!cancelled) setError(e?.message || "Could not load attempt.");
       } finally {
@@ -132,7 +143,31 @@ export default function MockAttemptShell() {
     }
     load();
     return () => { cancelled = true; };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attemptId]);
+
+  // Point the active-time clock at the current question (pausing the previous
+  // one) and run it while the tab is visible and the attempt is not submitting.
+  useEffect(() => {
+    const tracker = timeTrackerRef.current;
+    const qid = attempt?.questions?.[currentIdx]?.question_id || null;
+    tracker.focus(qid);
+    const visible = typeof document === "undefined" || document.visibilityState !== "hidden";
+    if (qid && visible && !submitting) tracker.resume();
+    else tracker.pause();
+  }, [attempt, currentIdx, submitting]);
+
+  // Tab hidden → pause the clock; visible again → resume on the same question.
+  useEffect(() => {
+    if (typeof document === "undefined") return undefined;
+    const onVisibility = () => {
+      const tracker = timeTrackerRef.current;
+      if (document.visibilityState === "hidden") tracker.pause();
+      else if (!submittingRef.current) tracker.resume();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, []);
 
   // Keep ref in sync so eventBus heartbeat can read without a closure over stale state.
   useEffect(() => { timeRemainingRef.current = timeRemaining; }, [timeRemaining]);
@@ -224,18 +259,10 @@ export default function MockAttemptShell() {
     [answerSync],
   );
 
-  // Accrue the time spent on the currently-visible question into dwellRef and
-  // reset the clock. Returns the running dwell total (seconds) for that question
-  // so the caller can send it on the answer payload.
+  // Cumulative active seconds on a question (including the running interval),
+  // sent on the answer payload.
   const accrueDwell = useCallback(
-    (questionId) => {
-      if (!questionId) return 0;
-      const now = Date.now();
-      const elapsed = Math.max(0, Math.round((now - enteredAtRef.current) / 1000));
-      enteredAtRef.current = now;
-      dwellRef.current[questionId] = (dwellRef.current[questionId] || 0) + elapsed;
-      return dwellRef.current[questionId];
-    },
+    (questionId) => timeTrackerRef.current.seconds(questionId),
     [],
   );
 
@@ -466,18 +493,22 @@ export default function MockAttemptShell() {
   async function doSubmit(isAuto = false) {
     if (submitting) return;
     setSubmitting(true);
+    submittingRef.current = true;
     clearInterval(timerRef.current);
     try {
-      // Capture the final question's dwell, then flush EVERY touched question
-      // (not just the current one) and wait for terminal states before /submit.
-      // The backend scores from persisted `mock_attempt_responses`, so a submit
-      // must never race a debounced/in-flight save on an earlier question.
+      // Capture the final question's active time and stop the clock, then flush
+      // EVERY touched question (not just the current one) and wait for terminal
+      // states before /submit. The backend scores from persisted
+      // `mock_attempt_responses`, so a submit must never race a debounced/in-flight
+      // save on an earlier question.
       flushDwellForCurrent();
+      timeTrackerRef.current.pause();
       const { failedIds, answeredCount } = await answerSync.flushAll();
       // A save that failed after flushing means an answer is not durable — do
       // not finalize; route the user to the failed-save modal to retry/remove.
       if (failedIds.length > 0) {
         setFailedModalOpen(true);
+        submittingRef.current = false;
         setSubmitting(false);
         return;
       }
@@ -507,6 +538,7 @@ export default function MockAttemptShell() {
         return;
       }
       if (!isAuto) alert(e?.message || "Submission failed. Please try again.");
+      submittingRef.current = false;
       setSubmitting(false);
     }
   }

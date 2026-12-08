@@ -1,8 +1,9 @@
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import useAnswerSync from "./useAnswerSync";
 import AnswerSyncIndicator from "./AnswerSyncIndicator";
+import { createActiveTimeTracker } from "./activeTimeTracker";
 import {
   AntiCheatProvider,
   QuestionPalette,
@@ -26,6 +27,9 @@ export default function TcsIonAttemptShell() {
     [attemptId],
   );
   const answerSync = useAnswerSync({ postAnswer });
+  // TIME-1: cumulative active seconds per question (see activeTimeTracker).
+  const timeTrackerRef = useRef(null);
+  if (!timeTrackerRef.current) timeTrackerRef.current = createActiveTimeTracker();
 
   useEffect(() => {
     (async () => {
@@ -37,8 +41,35 @@ export default function TcsIonAttemptShell() {
         initial[qq.question_id] = { selected_option_id: qq.selected_option_id || null };
       }
       setResponses(initial);
+      const tracker = timeTrackerRef.current;
+      tracker.setCap(data.duration_sec);
+      let maxSeq = 0;
+      for (const qq of data.questions || []) {
+        tracker.seed(qq.question_id, qq.time_spent_sec);
+        maxSeq = Math.max(maxSeq, Number(qq.client_seq) || 0);
+      }
+      answerSync.seedSeq?.(maxSeq);
     })();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attemptId]);
+
+  // Run the clock for the current question only while the tab is visible.
+  useEffect(() => {
+    const tracker = timeTrackerRef.current;
+    const qid = attempt?.questions?.[currentIdx]?.question_id || null;
+    tracker.focus(qid);
+    if (qid && document.visibilityState !== "hidden") tracker.resume();
+    else tracker.pause();
+  }, [attempt, currentIdx]);
+
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.visibilityState === "hidden") timeTrackerRef.current.pause();
+      else timeTrackerRef.current.resume();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, []);
 
   // Warn (don't block) on leave while answers are still un-synced.
   useEffect(() => {
@@ -74,7 +105,7 @@ export default function TcsIonAttemptShell() {
       question_id: questionId,
       selected_option_id: optionId,
       is_marked_for_review: false,
-      time_spent_sec: 0,
+      time_spent_sec: timeTrackerRef.current.seconds(questionId),
     });
   }, [answerSync]);
 

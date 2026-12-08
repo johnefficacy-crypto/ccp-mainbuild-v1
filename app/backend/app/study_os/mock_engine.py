@@ -901,6 +901,10 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             "is_marked_for_review": bool((r or {}).get("is_marked_for_review")),
             "is_visited": bool((r or {}).get("is_visited")),
             "time_spent_sec": int((r or {}).get("time_spent_sec") or 0),
+            # TIME-1: the stored save sequence, so a resumed player continues
+            # above it — a fresh page restarting at 1 would have every save on an
+            # already-saved question acknowledged as a duplicate and dropped.
+            "client_seq": int((r or {}).get("client_seq") or 0),
             "section_index": _question_section_index(snapshot, qid),
         })
 
@@ -911,6 +915,9 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
         "status": attempt["status"],
         "expires_at": attempt["expires_at"],
         "time_remaining_sec": time_remaining,
+        # TIME-1: the attempt's time limit (0 = untimed practice); the player
+        # caps per-question active time at it.
+        "duration_sec": int(snapshot.get("duration_sec") or 0),
         "questions": questions_out,
         "current_section_index": int(attempt.get("current_section_index") or 0),
         "section_locks_enabled": bool(attempt.get("section_locks_enabled")),
@@ -987,7 +994,7 @@ def save_answer(
 
     existing = _safe(
         lambda: supabase.table("mock_attempt_responses")
-        .select("id,client_seq")
+        .select("id,client_seq,time_spent_sec")
         .eq("attempt_id", attempt_id)
         .eq("question_id", question_id)
         .limit(1)
@@ -1003,6 +1010,15 @@ def save_answer(
             # event already emitted) on the first call, so we acknowledge without
             # re-processing — no duplicate row, no duplicate side effect.
             return {"ok": True, "idempotent": True, "status": "already_recorded"}
+
+    # TIME-1: time_spent_sec is the client's cumulative active seconds on the
+    # question. Store the latest cumulative value but never let it decrease — a
+    # resumed/stale client sending a smaller total must not erase recorded time.
+    stored_time = int((existing_rows[0].get("time_spent_sec") if existing_rows else 0) or 0)
+    time_spent_sec = max(stored_time, int(time_spent_sec or 0))
+    duration_sec = int(snapshot.get("duration_sec") or 0)
+    if duration_sec > 0:
+        time_spent_sec = min(time_spent_sec, max(duration_sec, stored_time))
 
     payload = {
         "selected_option_id": selected_option_id,
