@@ -1,4 +1,4 @@
--- 333_trend_1_mock_tests_mode.sql — TREND-1
+-- 334_trend_1_mock_tests_mode.sql — TREND-1
 --
 -- mock_tests.mode (text, nullable): the generated-mock mode of a platform
 -- attempt's compat row — full | short | topic | adaptive. Written by the
@@ -30,7 +30,7 @@ begin
 end $$;
 
 comment on column public.mock_tests.mode is
-  'TREND-1: generated-mock mode of the attempt behind this row (full | short | topic | adaptive). NULL for manual logs and rows before migration 333; readers resolve NULL via mock_trend_mode.effective_mode.';
+  'TREND-1: generated-mock mode of the attempt behind this row (full | short | topic | adaptive). NULL for manual logs and rows before migration 334; readers resolve NULL via mock_trend_mode.effective_mode.';
 
 -- Reload PostgREST schema cache so the new column is visible immediately.
 select pg_notify('pgrst', 'reload schema');

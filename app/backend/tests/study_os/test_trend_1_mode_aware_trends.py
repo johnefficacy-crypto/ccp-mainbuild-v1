@@ -349,10 +349,10 @@ def test_mock_trend_default_is_full():
 # ── migration ───────────────────────────────────────────────────────────────
 
 
-def test_migration_333_shape():
+def test_migration_334_shape():
     sql = (
         Path(__file__).resolve().parents[3]
-        / "supabase" / "migrations" / "333_trend_1_mock_tests_mode.sql"
+        / "supabase" / "migrations" / "334_trend_1_mock_tests_mode.sql"
     ).read_text()
     assert "add column if not exists mode text null" in sql
     assert "check (mode in ('full', 'short', 'topic', 'adaptive') or mode is null)" in sql

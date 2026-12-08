@@ -107,7 +107,7 @@ def _serialise_mock(row: dict[str, Any], breakdowns: Iterable[dict[str, Any]] | 
         "source_type": row.get("source_type") or "manual_log",
         "trust_level": row.get("trust_level") or "self_reported",
         # TREND-1: resolved by list_mocks (mock_trend_mode.effective_mode);
-        # otherwise the stored column, NULL on rows before migration 333.
+        # otherwise the stored column, NULL on rows before migration 334.
         "mode": row.get("effective_mode") or row.get("mode"),
         "subject_breakdown": [
             _serialise_breakdown(b) for b in (breakdowns or [])
