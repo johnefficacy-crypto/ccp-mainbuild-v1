@@ -1,0 +1,2998 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-junior-engineer-je",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC JE 2026",
+    "expected_notification_date": "2026-09-02"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-junior-engineer-je/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-junior-engineer-je/2026.txt",
+    "title": "SSC Notice: Junior Engineer Examination, 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "bro-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Border Roads Organisation: Junior Engineer (Civil) (male only)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "bro-je-em",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Border Roads Organisation: Junior Engineer (Electrical & Mechanical) (male only)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "brahmaputra-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Brahmaputra Board, Ministry of Jal Shakti: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cwc-je-mechanical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Water Commission: Junior Engineer (Mechanical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cwc-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Water Commission: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cpwd-je-electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Public Works Department: Junior Engineer (Electrical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cpwd-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Public Works Department: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cwprs-je-electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Water and Power Research Station: Junior Engineer (Electrical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cwprs-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Central Water and Power Research Station: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dgqa-naval-je-mechanical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "DGQA-Naval, Ministry of Defence: Junior Engineer (Mechanical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dgqa-naval-je-electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "DGQA-Naval, Ministry of Defence: Junior Engineer (Electrical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "farakka-je-electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Farakka Barrage Project, Ministry of Jal Shakti: Junior Engineer (Electrical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "farakka-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Farakka Barrage Project, Ministry of Jal Shakti: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "mes-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Military Engineer Services: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "mes-je-em",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Military Engineer Services: Junior Engineer (Electrical & Mechanical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "ntro-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "National Technical Research Organisation: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dgll-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Directorate General of Lighthouses & Lightships: Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dgll-je-electrical",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Directorate General of Lighthouses & Lightships: Junior Engineer (Electrical)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dot-je-telecom",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Department of Telecommunications: Junior Engineer (Telecom)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "imd-scientific-assistant",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "India Meteorological Department: Scientific Assistant",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "fisheries-je-civil",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Department of Fisheries (Ministry of Fisheries, Animal Husbandry and Dairying): Junior Engineer (Civil)",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(d) a person of Indian origin who has migrated from Pakistan, Burma, Sri",
+      "clause_ref": "Para 6.1-6.3",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan and people of Indian origin who migrated from the listed countries to settle in India, with a Government of India certificate of eligibility. Tibetan refugees are not listed.",
+      "worked_example": "Pema, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For the posts for which the age limit is up to 30 years Candidate must have been born not earlier than 02.08.1996 and not later than 01.08.2008.",
+      "clause_ref": "Para 7.1",
+      "explainer": "For every post with an upper age limit of 30 you must be born from 2 August 1996 to 1 August 2008, both days included (age reckoned on 1 August 2026). CPWD and the Directorate General of Lighthouses & Lightships allow up to 32. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 1996, is within the limit; born 1 August 1996 he is not."
+    },
+    {
+      "key": "dob_window_cpwd-je-electrical",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-electrical",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For the posts for which the age limit is up to 32 years Candidate must have been born not earlier than 02.08.1994 and not later than 01.08.2008.",
+      "clause_ref": "Para 2 (table, age limit); Para 7.1",
+      "explainer": "Central Public Works Department: Junior Engineer (Electrical) has an upper age limit of 32: you must be born from 2 August 1994 to 1 August 2008, both days included (age reckoned on 1 August 2026). The relaxations raise the upper limit.",
+      "worked_example": "Neha, General, born 2 August 1994, is within the limit for this post; born 1 August 1994 she is not."
+    },
+    {
+      "key": "dob_window_cpwd-je-civil",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-civil",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For the posts for which the age limit is up to 32 years Candidate must have been born not earlier than 02.08.1994 and not later than 01.08.2008.",
+      "clause_ref": "Para 2 (table, age limit); Para 7.1",
+      "explainer": "Central Public Works Department: Junior Engineer (Civil) has an upper age limit of 32: you must be born from 2 August 1994 to 1 August 2008, both days included (age reckoned on 1 August 2026). The relaxations raise the upper limit.",
+      "worked_example": "Neha, General, born 2 August 1994, is within the limit for this post; born 1 August 1994 she is not."
+    },
+    {
+      "key": "dob_window_dgll-je-civil",
+      "layer": "cycle",
+      "stream_key": "dgll-je-civil",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For the posts for which the age limit is up to 32 years Candidate must have been born not earlier than 02.08.1994 and not later than 01.08.2008.",
+      "clause_ref": "Para 2 (table, age limit); Para 7.1",
+      "explainer": "Directorate General of Lighthouses & Lightships: Junior Engineer (Civil) has an upper age limit of 32: you must be born from 2 August 1994 to 1 August 2008, both days included (age reckoned on 1 August 2026). The relaxations raise the upper limit.",
+      "worked_example": "Neha, General, born 2 August 1994, is within the limit for this post; born 1 August 1994 she is not."
+    },
+    {
+      "key": "dob_window_dgll-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgll-je-electrical",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "For the posts for which the age limit is up to 32 years Candidate must have been born not earlier than 02.08.1994 and not later than 01.08.2008.",
+      "clause_ref": "Para 2 (table, age limit); Para 7.1",
+      "explainer": "Directorate General of Lighthouses & Lightships: Junior Engineer (Electrical) has an upper age limit of 32: you must be born from 2 August 1994 to 1 August 2008, both days included (age reckoned on 1 August 2026). The relaxations raise the upper limit.",
+      "worked_example": "Neha, General, born 2 August 1994, is within the limit for this post; born 1 August 1994 she is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A SC candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A ST candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit.",
+      "worked_example": "A OBC candidate born 2 August 1993 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 3 years after deduction of the military service rendered from the actual age.",
+      "clause_ref": "Para 7.2, code 06; Para 7.5-7.8",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself. Sons, daughters and dependants of ex-servicemen get no relaxation.",
+      "worked_example": "Suresh, General, 36, who served 9 years: 36 minus 9 is 27, within 30 + 3, so he is within the limit."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any foreign country or in a disturbed area",
+      "clause_ref": "Para 7.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations during hostilities with a foreign country or in a disturbed area, and released as a consequence, get 3 years (Unreserved, EWS and OBC) or 8 years (SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 August 1993, may apply."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 7.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 10 years for General PwBD candidates. The disability must be one the post is identified as suitable for (Para 5.1); BRO posts are identified for none.",
+      "worked_example": "A General PwBD candidate born 2 August 1986 is within the 30-year limit for a post suitable for the disability."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 7.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 10 years for EWS PwBD candidates. The disability must be one the post is identified as suitable for (Para 5.1); BRO posts are identified for none.",
+      "worked_example": "A EWS PwBD candidate born 2 August 1986 is within the 30-year limit for a post suitable for the disability."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 7.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 13 years for OBC PwBD candidates. The disability must be one the post is identified as suitable for (Para 5.1); BRO posts are identified for none.",
+      "worked_example": "A OBC PwBD candidate born 2 August 1983 is within the 30-year limit for a post suitable for the disability."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 7.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 15 years for SC PwBD candidates. The disability must be one the post is identified as suitable for (Para 5.1); BRO posts are identified for none.",
+      "worked_example": "A SC PwBD candidate born 2 August 1981 is within the 30-year limit for a post suitable for the disability."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 7.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 15 years for ST PwBD candidates. The disability must be one the post is identified as suitable for (Para 5.1); BRO posts are identified for none.",
+      "worked_example": "A ST PwBD candidate born 2 August 1981 is within the 30-year limit for a post suitable for the disability."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-09-22"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "2. Details of Posts , Essential Educational Qualifications as on closing date of",
+      "clause_ref": "Para 2; page 1 (closing date)",
+      "explainer": "You must hold the essential qualification (and, where required, the experience) on 22 September 2026, the closing date of the online application.",
+      "worked_example": "Farhan's diploma result was declared in July 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Mere processing of the result by the University/ Institute by the cut-off date does not fulfil the EQ requirement.",
+      "clause_ref": "Para 2.3-2.4",
+      "explainer": "Your result must have been declared, and you declared passed, by 22 September 2026. The notice has no clause for candidates still awaiting their result; mere processing by the university or institute is not enough.",
+      "worked_example": "Nisha's B.Tech result is declared on 25 September 2026: she does not meet the qualification."
+    },
+    {
+      "key": "qual_bro-je-civil",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE(C) Degree in Civil Engineering from a recognized University/Institute; Or",
+      "clause_ref": "Para 2, table S. No. 1 (BRO JE(C))",
+      "explainer": "A degree in Civil Engineering, or a three-year diploma in Civil Engineering together with two years' experience (see the experience rule).",
+      "worked_example": "Ravi, B.Tech Civil, meets the qualification; Arjun, with a three-year Civil diploma, also needs two years' works experience."
+    },
+    {
+      "key": "experience_bro-je-civil",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(b) Two years of working experience in Planning/ Execution/ Maintenance of Civil Engineering works",
+      "clause_ref": "Para 2, table S. No. 1 (BRO JE(C)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in planning, execution or maintenance of civil engineering works by 22 September 2026. A degree in Civil Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Civil Engineering is not checked.",
+      "worked_example": "Arjun, Civil diploma 2022, has worked on road construction since August 2022: he has 4 years and meets it."
+    },
+    {
+      "key": "qual_bro-je-em",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automobile"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (E & M) Degree in Electrical or Mechanical Engineering from a recognized University/Institute; Or",
+      "clause_ref": "Para 2, table S. No. 1 (BRO JE(E&M))",
+      "explainer": "A degree in Electrical or Mechanical Engineering, or a three-year diploma in Electrical, Automobile or Mechanical Engineering together with two years' experience (see the experience rule).",
+      "worked_example": "Sunil, B.E. Mechanical, meets the qualification; Kiran, Automobile diploma, also needs two years' works experience."
+    },
+    {
+      "key": "experience_bro-je-em",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(b) Two-Year experience in Planning/ Execution/ Maintenance of Electrical or Mechanical Engineering works",
+      "clause_ref": "Para 2, table S. No. 1 (BRO JE(E&M)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in planning, execution or maintenance of electrical or mechanical engineering works by 22 September 2026. A degree in Electrical or Mechanical Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Electrical or Mechanical Engineering is not checked.",
+      "worked_example": "Kiran, Automobile diploma 2025, with one year in a workshop, does not meet it."
+    },
+    {
+      "key": "qual_brahmaputra-je-civil",
+      "layer": "cycle",
+      "stream_key": "brahmaputra-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (C) Three-Year Diploma in Civil Engineering from a recognized University or Institution.",
+      "clause_ref": "Para 2, table S. No. 2",
+      "explainer": "A three-year diploma in Civil Engineering. A degree in Civil Engineering is read as the higher qualification and accepted here; the notice does not say so; check this yourself.",
+      "worked_example": "Meera, three-year Civil diploma, meets the qualification; a two-year diploma does not."
+    },
+    {
+      "key": "qual_cwc-je-mechanical",
+      "layer": "cycle",
+      "stream_key": "cwc-je-mechanical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "mechanical"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (M) Bachelor’s Degree or Diploma in Mechanical Engineering from a recognized University or Institution",
+      "clause_ref": "Para 2, table S. No. 3",
+      "explainer": "A Bachelor's degree or a diploma in Mechanical Engineering.",
+      "worked_example": "Sunil, diploma in Mechanical Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_cwc-je-civil",
+      "layer": "cycle",
+      "stream_key": "cwc-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (C) Bachelor’s Degree or Diploma in Civil Engineering from a recognized University or Institution.",
+      "clause_ref": "Para 2, table S. No. 3",
+      "explainer": "A Bachelor's degree or a diploma in Civil Engineering.",
+      "worked_example": "Meera, B.E. Civil, meets the qualification."
+    },
+    {
+      "key": "qual_cpwd-je-electrical",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "electrical"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mechanical"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Department (CPWD) JE (E) Diploma in Electrical or Mechanical Engineering from a recognized University or Institute. Up to 32 years",
+      "clause_ref": "Para 2, table S. No. 4",
+      "explainer": "A diploma in Electrical or Mechanical Engineering. A degree in either is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Imran, diploma in Electrical Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_cpwd-je-civil",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (C) Diploma in Civil Engineering from a recognized University or Institute.",
+      "clause_ref": "Para 2, table S. No. 4",
+      "explainer": "A diploma in Civil Engineering. A degree in Civil Engineering is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Meera, diploma in Civil Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_cwprs-je-electrical",
+      "layer": "cycle",
+      "stream_key": "cwprs-je-electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "electrical"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (E) Diploma in Electrical Engineering from a recognized Institute.",
+      "clause_ref": "Para 2, table S. No. 5",
+      "explainer": "A diploma in Electrical Engineering. A degree is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Imran, diploma in Electrical Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_cwprs-je-civil",
+      "layer": "cycle",
+      "stream_key": "cwprs-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE (C) Diploma in Civil Engineering from a recognized Institute.",
+      "clause_ref": "Para 2, table S. No. 5",
+      "explainer": "A diploma in Civil Engineering. A degree is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Meera, diploma in Civil Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_dgqa-naval-je-mechanical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-mechanical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mechanical"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mechanical"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE(M) Degree in Mechanical Engineering from a recognized Institute; or",
+      "clause_ref": "Para 2, table S. No. 6 (JE(M))",
+      "explainer": "A degree in Mechanical Engineering, or a three-year diploma in Mechanical Engineering plus two years' experience in the field (see the experience rule).",
+      "worked_example": "Sunil, B.Tech Mechanical, meets the qualification."
+    },
+    {
+      "key": "experience_dgqa-naval-je-mechanical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-mechanical",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(b) Two-Year experience in the respective",
+      "clause_ref": "Para 2, table S. No. 6 (JE(M)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in the respective field by 22 September 2026. A degree in Mechanical Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Mechanical Engineering is not checked.",
+      "worked_example": "Kiran, Mechanical diploma, with no work experience, does not meet it."
+    },
+    {
+      "key": "qual_dgqa-naval-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "electrical"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "electrical"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "JE(E) Degree in Electrical Engineering from a recognized University; or",
+      "clause_ref": "Para 2-3, table S. No. 6 (JE(E))",
+      "explainer": "A degree in Electrical Engineering, or a three-year diploma in Electrical Engineering plus two years' experience in the field (see the experience rule).",
+      "worked_example": "Imran, B.E. Electrical, meets the qualification."
+    },
+    {
+      "key": "experience_dgqa-naval-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-electrical",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(b) Two-Year experience in the respective",
+      "clause_ref": "Para 2-3, table S. No. 6 (JE(E)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in the respective field by 22 September 2026. A degree in Electrical Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Electrical Engineering is not checked.",
+      "worked_example": "Kiran, Electrical diploma, with no work experience, does not meet it."
+    },
+    {
+      "key": "qual_farakka-je-electrical",
+      "layer": "cycle",
+      "stream_key": "farakka-je-electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "electrical"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE(E) Diploma in Electrical Engineering from a recognized University, Institute, or Board.",
+      "clause_ref": "Para 2, table S. No. 7-8",
+      "explainer": "A diploma in Electrical Engineering. A degree is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Imran, diploma in Electrical Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_farakka-je-civil",
+      "layer": "cycle",
+      "stream_key": "farakka-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (C) Diploma in Civil Engineering from a recognized University, Institute, or Board.",
+      "clause_ref": "Para 2, table S. No. 7-8",
+      "explainer": "A diploma in Civil Engineering. A degree is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Meera, diploma in Civil Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_mes-je-civil",
+      "layer": "cycle",
+      "stream_key": "mes-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (C) Degree in Civil Engineering from a recognized University; Or",
+      "clause_ref": "Para 2, table S. No. 9 (JE(C))",
+      "explainer": "A degree in Civil Engineering, or a three-year diploma in Civil Engineering plus two years' experience (see the experience rule).",
+      "worked_example": "Ravi, B.Tech Civil, meets the qualification."
+    },
+    {
+      "key": "experience_mes-je-civil",
+      "layer": "cycle",
+      "stream_key": "mes-je-civil",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(b) Two years’ experience in Planning, Execution, and Maintenance of Civil Engineering works.",
+      "clause_ref": "Para 2, table S. No. 9 (JE(C)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in planning, execution and maintenance of civil engineering works by 22 September 2026. A degree in Civil Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Civil Engineering is not checked.",
+      "worked_example": "Arjun, Civil diploma, with 18 months on a building site, does not meet it."
+    },
+    {
+      "key": "qual_mes-je-em",
+      "layer": "cycle",
+      "stream_key": "mes-je-em",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (E & M) Degree in Electrical or Mechanical Engineering from a recognized University; Or",
+      "clause_ref": "Para 2, table S. No. 9 (JE(E&M))",
+      "explainer": "A degree in Electrical or Mechanical Engineering, or a three-year diploma in Electrical or Mechanical Engineering plus two years' experience (see the experience rule).",
+      "worked_example": "Sunil, B.E. Electrical, meets the qualification."
+    },
+    {
+      "key": "experience_mes-je-em",
+      "layer": "cycle",
+      "stream_key": "mes-je-em",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 2,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(b) Two -Year experience in Planning, Execution, and Maintenance of Electrical or Mechanical Engineering Works",
+      "clause_ref": "Para 2, table S. No. 9 (JE(E&M)); Para 2.1",
+      "explainer": "Diploma holders need two years' experience in planning, execution and maintenance of electrical or mechanical engineering works by 22 September 2026. A degree in Electrical or Mechanical Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Electrical or Mechanical Engineering is not checked.",
+      "worked_example": "Kiran, Electrical diploma, with three years at a substation contractor, meets it."
+    },
+    {
+      "key": "qual_ntro-je-civil",
+      "layer": "cycle",
+      "stream_key": "ntro-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE(C) Diploma in Civil Engineering from a recognized University/Institution.",
+      "clause_ref": "Para 2, table S. No. 10",
+      "explainer": "A diploma in Civil Engineering. A degree is read as the higher qualification and accepted; the notice does not say so; check this yourself.",
+      "worked_example": "Meera, diploma in Civil Engineering, meets the qualification."
+    },
+    {
+      "key": "qual_dgll-je-civil",
+      "layer": "cycle",
+      "stream_key": "dgll-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "civil"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (C) Degree in Civil Engineering Or Diploma in Civil Engineering with three years' experience",
+      "clause_ref": "Para 2, table S. No. 11 (JE(C))",
+      "explainer": "A degree in Civil Engineering, or a diploma in Civil Engineering with three years' experience (see the experience rule). 'Equivalent qualification' is not checked here; check this yourself.",
+      "worked_example": "Ravi, B.E. Civil, meets the qualification."
+    },
+    {
+      "key": "experience_dgll-je-civil",
+      "layer": "cycle",
+      "stream_key": "dgll-je-civil",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 3,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (C) Degree in Civil Engineering Or Diploma in Civil Engineering with three years' experience",
+      "clause_ref": "Para 2, table S. No. 11 (JE(C)); Para 2.1",
+      "explainer": "Diploma holders need three years' experience by 22 September 2026 (the field is not named). A degree in Civil Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Civil Engineering is not checked.",
+      "worked_example": "Arjun, Civil diploma, with two years' experience, does not meet it."
+    },
+    {
+      "key": "qual_dgll-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgll-je-electrical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "diploma"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "electrical"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (E) Degree in Electrical Engineering Or Diploma in Electrical Engineering with three years' experience",
+      "clause_ref": "Para 2, table S. No. 11 (JE(E))",
+      "explainer": "A degree in Electrical Engineering, or a diploma in Electrical Engineering with three years' experience (see the experience rule). 'Equivalent qualification' is not checked here; check this yourself.",
+      "worked_example": "Imran, B.Tech Electrical, meets the qualification."
+    },
+    {
+      "key": "experience_dgll-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgll-je-electrical",
+      "scope": "all",
+      "rule_type": "experience_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "knockout",
+        "min_years": 3,
+        "experience_types": [
+          "other"
+        ],
+        "post_qualification": true,
+        "reckoned_on": "2026-09-22",
+        "waived_by": [
+          {
+            "rule_type": "discipline",
+            "value_text": "b.e"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "b.tech"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of engineering"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "bachelor of technology"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (E) Degree in Electrical Engineering Or Diploma in Electrical Engineering with three years' experience",
+      "clause_ref": "Para 2, table S. No. 11 (JE(E)); Para 2.1",
+      "explainer": "Diploma holders need three years' experience by 22 September 2026 (the field is not named). A degree in Electrical Engineering needs no experience. The experience must come after the qualification (Para 2.1): internship or training during the course does not count. The engine counts post-qualification experience from a degree's result date, so a diploma holder's experience is shown as to be confirmed; check this yourself. The waiver is read from a B.E./B.Tech on your profile; that it is in Electrical Engineering is not checked.",
+      "worked_example": "Kiran, Electrical diploma, with four years' experience, meets it."
+    },
+    {
+      "key": "qual_dot-je-telecom",
+      "layer": "cycle",
+      "stream_key": "dot-je-telecom",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "eng"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "electrical"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "electronics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "cs"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "telecommunication"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "telecommunications"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "it"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "instrumentation"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "JE (Telecom) Bachelor's Degree in Engineering or Technology in Electrical or Electronics or Electrical Communications or Computer Science or Telecommunications or Information Technology or Instrumentation",
+      "clause_ref": "Para 2, table S. No. 12",
+      "explainer": "A Bachelor's degree in Engineering or Technology (B.E./B.Tech) in Electrical, Electronics, Electrical Communications, Computer Science, Telecommunications, Information Technology or Instrumentation. A diploma is not enough.",
+      "worked_example": "Divya, B.Tech Electronics and Communication, meets the qualification; a diploma in Electronics does not."
+    },
+    {
+      "key": "qual_imd-scientific-assistant",
+      "layer": "cycle",
+      "stream_key": "imd-scientific-assistant",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "physics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "cs"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "computer applications"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "electronics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "instrumentation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "it"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "telecommunication"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "communication"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "Bachelor’s Degree in Science with Physics as one of the subjects from a recognised institution or university; OR Bachelor’s Degree in Computer Science or Computer Applications or Electronics",
+      "clause_ref": "Para 2, table S. No. 13",
+      "explainer": "A Bachelor's degree in Science with Physics as a subject, or a Bachelor's degree in Computer Science, Computer Applications, Electronics, Electronics and Communication / Telecommunication Engineering, Instrumentation, Information Technology, Telecommunication Engineering or Communication Engineering. Physics is read from your degree's subject or stream.",
+      "worked_example": "Asha, B.Sc. Physics, meets the qualification; Rohan, BCA, also does."
+    },
+    {
+      "key": "qual_fisheries-je-civil",
+      "layer": "cycle",
+      "stream_key": "fisheries-je-civil",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "civil"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "JE(C) Degree or three -year diploma in Civil Engineering from a recognised University or Institute.",
+      "clause_ref": "Para 2, table S. No. 14",
+      "explainer": "A degree or a three-year diploma in Civil Engineering.",
+      "worked_example": "Meera, three-year Civil diploma, meets the qualification."
+    },
+    {
+      "key": "gender_bro-je-civil",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "5.3 Only male candidates are eligible for the post (s) of Junior Engineer (s) in the Border Roads Organisation (BRO).",
+      "clause_ref": "Para 5.3",
+      "explainer": "Only men are eligible for Junior Engineer posts in the Border Roads Organisation.",
+      "worked_example": "Anjali, female, cannot be allotted a BRO post; she may opt for the other JE posts."
+    },
+    {
+      "key": "no_cycle_relaxation_bro-je-civil",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "none": true,
+        "clause": "Para 5.1"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "5.1 Except for the Border Roads Organization (BRO), the post s of Junior Engineer included in this Notice of the Examination have been identified as suitable for",
+      "clause_ref": "Para 5.1",
+      "explainer": "BRO Junior Engineer posts are not identified as suitable for any benchmark disability, so the PwBD age relaxation does not apply to them. The SC/ST, OBC, ex-servicemen and disabled-defence-personnel relaxations still apply (the rows for this post).",
+      "worked_example": "Ramesh, General PwBD born 1 January 1990, is too old for BRO although he is within the PwBD limit for CPWD."
+    },
+    {
+      "key": "bro-je-civil_relax_category_sc",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit (BRO).",
+      "worked_example": "A SC candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-civil_relax_category_st",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit (BRO).",
+      "worked_example": "A ST candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-civil_relax_category_obc",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit (BRO).",
+      "worked_example": "A OBC candidate born 2 August 1993 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-civil_relax_esm",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 3 years after deduction of the military service rendered from the actual age.",
+      "clause_ref": "Para 7.2, code 06; Para 7.5-7.8",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself. Sons, daughters and dependants of ex-servicemen get no relaxation.",
+      "worked_example": "Suresh, General, 36, who served 9 years: 36 minus 9 is 27, within 30 + 3, so he is within the limit."
+    },
+    {
+      "key": "bro-je-civil_relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any foreign country or in a disturbed area",
+      "clause_ref": "Para 7.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations during hostilities with a foreign country or in a disturbed area, and released as a consequence, get 3 years (Unreserved, EWS and OBC) or 8 years (SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 August 1993, may apply."
+    },
+    {
+      "key": "physical_bro-je-civil",
+      "layer": "cycle",
+      "stream_key": "bro-je-civil",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "regions": [
+              "JK",
+              "HP",
+              "UT",
+              "PB"
+            ],
+            "min_height_cm": 158,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "SK",
+              "NL",
+              "AR",
+              "MN",
+              "TR",
+              "MZ",
+              "ML",
+              "AS",
+              "WB",
+              "AN"
+            ],
+            "min_height_cm": 152,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "PB",
+              "HR",
+              "CH",
+              "DL",
+              "RJ",
+              "UP"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "UP",
+              "BR",
+              "WB",
+              "OD",
+              "JH"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "GJ",
+              "MH",
+              "MP",
+              "DH",
+              "CT"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AP",
+              "KA",
+              "TN",
+              "KL",
+              "GA",
+              "PY",
+              "TG"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          }
+        ],
+        "relaxations_text": "Punjab hills, western and eastern UP and the West Bengal hills (Darjeeling, Kalimpong) and Andaman & Nicobar sit in different regions as printed; where a State is split the most lenient row is shown. Gorkhas (Indian domicile): 152 cm, 75 cm chest (+5), 47.5 kg. Sons of serving/ex-GREF personnel and DD cases: 2 cm height, 1 cm chest, 2 kg less. Ladakh and Lakshadweep are not listed. Also a one-mile run in 10 minutes (PET) and the GREF medical standard."
+      },
+      "is_knockout": false,
+      "page_start": 93,
+      "page_end": 93,
+      "evidence_quote": "Schedule-II REGION-WISE PHYSICAL STANDARDS OF PERSONNEL",
+      "clause_ref": "Annexure-XVI, Schedule-II",
+      "explainer": "BRO measures height, chest and weight by region after the final result: 158 cm in the Western Himalaya, 152 cm in the Eastern Himalaya and the North-East, 162.5 cm in the western plains, 157 cm elsewhere listed; chest 75-76 cm with 5 cm expansion; weight 47.5-50 kg. There is also a one-mile run in 10 minutes and the GREF medical standard. Checked later at the PST.",
+      "worked_example": "Rahul, from Rajasthan, 160 cm, is below the 162.5 cm western-plains standard."
+    },
+    {
+      "key": "gender_bro-je-em",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "gender",
+      "value_num": null,
+      "value_text": "male",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "5.3 Only male candidates are eligible for the post (s) of Junior Engineer (s) in the Border Roads Organisation (BRO).",
+      "clause_ref": "Para 5.3",
+      "explainer": "Only men are eligible for Junior Engineer posts in the Border Roads Organisation.",
+      "worked_example": "Anjali, female, cannot be allotted a BRO post; she may opt for the other JE posts."
+    },
+    {
+      "key": "no_cycle_relaxation_bro-je-em",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "none": true,
+        "clause": "Para 5.1"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "5.1 Except for the Border Roads Organization (BRO), the post s of Junior Engineer included in this Notice of the Examination have been identified as suitable for",
+      "clause_ref": "Para 5.1",
+      "explainer": "BRO Junior Engineer posts are not identified as suitable for any benchmark disability, so the PwBD age relaxation does not apply to them. The SC/ST, OBC, ex-servicemen and disabled-defence-personnel relaxations still apply (the rows for this post).",
+      "worked_example": "Ramesh, General PwBD born 1 January 1990, is too old for BRO although he is within the PwBD limit for CPWD."
+    },
+    {
+      "key": "bro-je-em_relax_category_sc",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit (BRO).",
+      "worked_example": "A SC candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-em_relax_category_st",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit (BRO).",
+      "worked_example": "A ST candidate born 2 August 1991 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-em_relax_category_obc",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 7.2, codes 01-02",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit (BRO).",
+      "worked_example": "A OBC candidate born 2 August 1993 is within the 30-year limit; born a day earlier, not."
+    },
+    {
+      "key": "bro-je-em_relax_esm",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 3 years after deduction of the military service rendered from the actual age.",
+      "clause_ref": "Para 7.2, code 06; Para 7.5-7.8",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself. Sons, daughters and dependants of ex-servicemen get no relaxation.",
+      "worked_example": "Suresh, General, 36, who served 9 years: 36 minus 9 is 27, within 30 + 3, so he is within the limit."
+    },
+    {
+      "key": "bro-je-em_relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any foreign country or in a disturbed area",
+      "clause_ref": "Para 7.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations during hostilities with a foreign country or in a disturbed area, and released as a consequence, get 3 years (Unreserved, EWS and OBC) or 8 years (SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 August 1993, may apply."
+    },
+    {
+      "key": "physical_bro-je-em",
+      "layer": "cycle",
+      "stream_key": "bro-je-em",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "regions": [
+              "JK",
+              "HP",
+              "UT",
+              "PB"
+            ],
+            "min_height_cm": 158,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "SK",
+              "NL",
+              "AR",
+              "MN",
+              "TR",
+              "MZ",
+              "ML",
+              "AS",
+              "WB",
+              "AN"
+            ],
+            "min_height_cm": 152,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 47.5
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "PB",
+              "HR",
+              "CH",
+              "DL",
+              "RJ",
+              "UP"
+            ],
+            "min_height_cm": 162.5,
+            "min_chest_cm": 76,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "UP",
+              "BR",
+              "WB",
+              "OD",
+              "JH"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "GJ",
+              "MH",
+              "MP",
+              "DH",
+              "CT"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          },
+          {
+            "gender": "male",
+            "regions": [
+              "AP",
+              "KA",
+              "TN",
+              "KL",
+              "GA",
+              "PY",
+              "TG"
+            ],
+            "min_height_cm": 157,
+            "min_chest_cm": 75,
+            "chest_expansion_cm": 5,
+            "min_weight_kg": 50
+          }
+        ],
+        "relaxations_text": "Punjab hills, western and eastern UP and the West Bengal hills (Darjeeling, Kalimpong) and Andaman & Nicobar sit in different regions as printed; where a State is split the most lenient row is shown. Gorkhas (Indian domicile): 152 cm, 75 cm chest (+5), 47.5 kg. Sons of serving/ex-GREF personnel and DD cases: 2 cm height, 1 cm chest, 2 kg less. Ladakh and Lakshadweep are not listed. Also a one-mile run in 10 minutes (PET) and the GREF medical standard."
+      },
+      "is_knockout": false,
+      "page_start": 93,
+      "page_end": 93,
+      "evidence_quote": "Schedule-II REGION-WISE PHYSICAL STANDARDS OF PERSONNEL",
+      "clause_ref": "Annexure-XVI, Schedule-II",
+      "explainer": "BRO measures height, chest and weight by region after the final result: 158 cm in the Western Himalaya, 152 cm in the Eastern Himalaya and the North-East, 162.5 cm in the western plains, 157 cm elsewhere listed; chest 75-76 cm with 5 cm expansion; weight 47.5-50 kg. There is also a one-mile run in 10 minutes and the GREF medical standard. Checked later at the PST.",
+      "worked_example": "Rahul, from Rajasthan, 160 cm, is below the 162.5 cm western-plains standard."
+    },
+    {
+      "key": "pwbd_suitability_brahmaputra-je-civil",
+      "layer": "cycle",
+      "stream_key": "brahmaputra-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cwc-je-civil",
+      "layer": "cycle",
+      "stream_key": "cwc-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cpwd-je-civil",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cwprs-je-civil",
+      "layer": "cycle",
+      "stream_key": "cwprs-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_farakka-je-civil",
+      "layer": "cycle",
+      "stream_key": "farakka-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_mes-je-civil",
+      "layer": "cycle",
+      "stream_key": "mes-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_ntro-je-civil",
+      "layer": "cycle",
+      "stream_key": "ntro-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Junior Engineer (Civil) S, ST, W, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE (Civil)",
+      "explainer": "Junior Engineer (Civil) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (one leg affected), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cwc-je-mechanical",
+      "layer": "cycle",
+      "stream_key": "cwc-je-mechanical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cpwd-je-electrical",
+      "layer": "cycle",
+      "stream_key": "cpwd-je-electrical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_cwprs-je-electrical",
+      "layer": "cycle",
+      "stream_key": "cwprs-je-electrical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_dgqa-naval-je-mechanical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-mechanical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_dgqa-naval-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgqa-naval-je-electrical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_farakka-je-electrical",
+      "layer": "cycle",
+      "stream_key": "farakka-je-electrical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_mes-je-em",
+      "layer": "cycle",
+      "stream_key": "mes-je-em",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "JE (E/M) S, ST, BN, L, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, CP, LC, D w, AAV",
+      "clause_ref": "Para 5.1, table row JE (E/M)",
+      "explainer": "Junior Engineer (Electrical/Mechanical) posts are identified for deaf and hard of hearing; one arm, one leg, cerebral palsy, leprosy cured, dwarfism, acid attack victims and spinal deformity/injury without neurological or limb dysfunction; specific learning disability and mental illness; and multiple disabilities among these. Not for blindness or low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Ritu, OBC PwBD (hard of hearing), gets the PwBD age relaxation; Imran, who has low vision, does not."
+    },
+    {
+      "key": "pwbd_suitability_dgll-je-civil",
+      "layer": "cycle",
+      "stream_key": "dgll-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "& Lightships S, ST, BN, KC, MF, RW, SE, H, C a) D, HH b) OA, OL, LC, Dw, AAV",
+      "clause_ref": "Para 5.1, table row JE(C) in DGLL",
+      "explainer": "JE (Civil) in the Lighthouses directorate is identified for deaf and hard of hearing; one arm, one leg, leprosy cured, dwarfism and acid attack victims; specific learning disability and mental illness; and multiple disabilities among these. Not for cerebral palsy, blindness or low vision. Multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Asha, General PwBD with cerebral palsy, gets no PwBD age relaxation for this post."
+    },
+    {
+      "key": "pwbd_suitability_dgll-je-electrical",
+      "layer": "cycle",
+      "stream_key": "dgll-je-electrical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "ASD(M)",
+          "SLD",
+          "MI"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "& Lightships S, ST, W, BN, L, KC, PP, MF, RW, SE, C a) D, HH b) OL, CP, LC, Dw, AAV c) ASD(M), SLD, MI,",
+      "clause_ref": "Para 5.1, table row JE(E) in DGLL",
+      "explainer": "JE (Electrical) in the Lighthouses directorate is identified for deaf and hard of hearing; one leg, cerebral palsy, leprosy cured, dwarfism and acid attack victims; autism (mild), specific learning disability and mental illness; and multiple disabilities among these. Not for one arm, blindness or low vision. Multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Kiran, General PwBD with one arm affected, gets no PwBD age relaxation for this post."
+    },
+    {
+      "key": "pwbd_suitability_dot-je-telecom",
+      "layer": "cycle",
+      "stream_key": "dot-je-telecom",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "OA",
+          "OL",
+          "OAL",
+          "LC",
+          "CP",
+          "DW",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "a) VH (Low Vision) b) Locomotor Disability (OA/OL and OAL) including LC, CP, Dw, AAV, SD and SI",
+      "clause_ref": "Para 5.1, table row JE (Telecom) in DoT; Note 2",
+      "explainer": "JE (Telecom) in DoT is identified for low vision; and locomotor disability (one arm, one leg, one arm and one leg, leprosy cured, cerebral palsy, dwarfism, acid attack victims, spinal deformity/injury without neurological or limb dysfunction); and multiple disabilities among these. It is the only JE post open to low vision. Spinal deformity/injury and multiple disabilities are not checked here; check this yourself.",
+      "worked_example": "Divya, SC PwBD with low vision, gets the PwBD age relaxation for JE (Telecom) only."
+    },
+    {
+      "key": "pwbd_suitability_imd-scientific-assistant",
+      "layer": "cycle",
+      "stream_key": "imd-scientific-assistant",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "OL",
+          "OA",
+          "DW",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Assistant in IMD S, ST, W, RW, SE, C OH- (OL or OA), Dw, AAV",
+      "clause_ref": "Para 5.1, table row Scientific Assistant in IMD",
+      "explainer": "Scientific Assistant in IMD is identified only for one leg or one arm affected, dwarfism and acid attack victims.",
+      "worked_example": "Rohan, General PwBD who is hard of hearing, gets no PwBD age relaxation for this post."
+    },
+    {
+      "key": "pwbd_suitability_fisheries-je-civil",
+      "layer": "cycle",
+      "stream_key": "fisheries-je-civil",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "HH",
+          "OA",
+          "OL"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "of Fisheries S, ST, W, BN, L, PP, KC, MF, RW, SE, H, C a) HH b) OA, OL",
+      "clause_ref": "Para 5.1, table row JE (C) in Department of Fisheries",
+      "explainer": "JE (Civil) in the Department of Fisheries is identified only for hard of hearing, one arm and one leg affected.",
+      "worked_example": "Asha, General PwBD who is deaf (not hard of hearing), gets no PwBD age relaxation for this post."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 3",
+      "page": 5,
+      "summary": "Tentative vacancies: 1748; post-wise and category-wise vacancies are published on the SSC website, not in the notice.",
+      "reason": "No per-post breakdown in the source, so streams carry no vacancy_count and no reserved_posts; no relaxation here depends on reserved posts."
+    },
+    {
+      "clause_ref": "Para 2 (table, S. No. 11)",
+      "page": 3,
+      "summary": "Lighthouses directorate JE(C)/JE(E): 'Or Equivalent qualification'.",
+      "reason": "Equivalence is decided by the department; there is no profile field for it."
+    },
+    {
+      "clause_ref": "Para 2 (table, S. No. 1, 6, 9, 11); Para 2.1",
+      "page": 4,
+      "summary": "Experience must be acquired after the qualification; internship, training and research during the course do not count; DGLL names no field for its three years.",
+      "reason": "Experience types have no 'engineering works' type, so 'other' is used. The engine dates post-qualification experience from a degree (graduation or above), so for a diploma holder it cannot count and the experience rule is conditional; stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 2 (table); Para 13.7",
+      "page": 3,
+      "summary": "IMD Scientific Assistant: B.Sc. with Physics as one of the subjects; candidates opt for Part-D/E/F by stream.",
+      "reason": "Graduation subjects are read from the degree's subject/stream text (discipline 'physics'), not from subject_requirement, which cannot sit inside an OR with the other degrees."
+    },
+    {
+      "clause_ref": "Para 2.2",
+      "page": 4,
+      "summary": "Engineering degrees and diplomas through ODL/online mode are not accepted unless recognised; IGNOU B.Tech/diploma for students enrolled up to 2009-10 is valid.",
+      "reason": "Mode of study and recognition are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 4.3; Para 7.4, 7.6-7.7",
+      "page": 5,
+      "summary": "No ESM reservation (Group B posts); ESM status, re-employment in Group C/D, and release within one year of the closing date.",
+      "reason": "Release and re-employment dates are not captured; the ESM relaxation uses service deduction (conditional)."
+    },
+    {
+      "clause_ref": "Para 5.1, Note 1-2",
+      "page": 7,
+      "summary": "Suitability may change by an exemption obtained by the indenting office; SD/SI (spinal) and MD are listed but have no profile sub-code.",
+      "reason": "Not modelled; SD/SI and MD candidates read as not suitable (fail closed) and are told to check themselves."
+    },
+    {
+      "clause_ref": "Para 8.5, 8.7",
+      "page": 11,
+      "summary": "Category status is reckoned on the closing date; EWS Income & Asset certificate for FY 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 2 (Notes 1-4); Para 13.5",
+      "page": 4,
+      "summary": "Candidates for JE (Mechanical) are also eligible for JE (E&M); JE (Telecom), SA and JE (Electrical) candidates may be considered for each other subject to the EQ.",
+      "reason": "Option and preference rules, not eligibility; each post's own qualification rule decides."
+    },
+    {
+      "clause_ref": "Para 17.5; Annexure-XVI",
+      "page": 38,
+      "summary": "BRO PET (one-mile run in 10 minutes), medical and visual standards are examined after the final result; a candidate who fails is not reallocated.",
+      "reason": "Test results are not profile data; the region-wise physical standard is advisory (D18) and the rest is in its relaxations_text."
+    },
+    {
+      "clause_ref": "Para 18.1",
+      "page": 38,
+      "summary": "Minimum qualifying marks in Paper-I and Paper-II: UR 30%, OBC/EWS 25%, others 20%.",
+      "reason": "Examination marks, not eligibility."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 4)",
+    "authored_at": "2026-12-07"
+  }
+}
