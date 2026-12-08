@@ -15,6 +15,7 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from typing import Any
 
+from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os.sequence_order import freeze_sequence, public_sequence
 from app.study_os.attempt_events import record_server_event
 from app.study_os.solution_strategies import strategies_for_questions, strategies_for_stimuli
@@ -1834,6 +1835,7 @@ def _emit_mock_tests_row(
             "trust_level": "platform_verified",
             "mock_attempt_id": attempt["id"],
             "analysis_payload": {"mock_attempt_id": attempt["id"]},
+            "mode": attempt_mode(snap),
         }).execute()
     except Exception as exc:  # noqa: BLE001
         logger.error(
@@ -1902,6 +1904,7 @@ def _retry_emit_mock_tests_row(supabase: Any, attempt_id: str) -> None:
         "trust_level": "platform_verified",
         "mock_attempt_id": attempt_id,
         "analysis_payload": {"mock_attempt_id": attempt_id},
+        "mode": attempt_mode(snap),
     }).execute()
 
 

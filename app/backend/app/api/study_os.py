@@ -27,6 +27,7 @@ from app.study_os.mastery_writer import get_mastery_write_flag
 from app.study_os.planner import apply_plan, compute_draft_plan, generate_plan
 from app.study_os import calibration
 from app.study_os import mocks as mocks_service
+from app.study_os.mock_trend_mode import effective_mode, parse_trend_mode
 from app.study_os import plan_by_subject as plan_by_subject_service
 from app.study_os import planner_board as planner_board_service
 from app.study_os import plan_timeline as plan_timeline_service
@@ -998,10 +999,17 @@ async def improvement_lab_reasoning(user: dict = Depends(get_current_user)) -> d
 
 
 @router.get("/reports/mock-trend")
-async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
+async def reports_mock_trend(
+    days: int = 90, mode: str | None = None, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    # TREND-1: one mode per trend (default full); each point carries its mode.
+    try:
+        mode = parse_trend_mode(mode)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     sb = get_supabase_admin(); user_id = user.get("id")
     rows = (sb.table("mock_attempts")
-              .select("id, submitted_at, score_percentage, total_correct, total_wrong")
+              .select("id, submitted_at, score_percentage, total_correct, total_wrong, template_snapshot")
               .eq("user_id", user_id)
               .eq("status", "submitted")
               .order("submitted_at", desc=False)
@@ -1010,6 +1018,8 @@ async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_us
               .data or [])
     items = []
     for r in rows:
+        if effective_mode(r) != mode:
+            continue
         total_ans = (r.get("total_correct") or 0) + (r.get("total_wrong") or 0)
         accuracy = round((r.get("total_correct") or 0) / total_ans * 100, 2) if total_ans > 0 else 0.0
         items.append({
@@ -1018,8 +1028,9 @@ async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_us
             "score_pct": float(r.get("score_percentage") or 0),
             "accuracy_pct": accuracy,
             "time_used_sec": 0,
+            "mode": mode,
         })
-    return {"items": items}
+    return {"items": items, "mode": mode}
 
 @router.get("/reports/mistakes")
 async def reports_mistakes(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
@@ -1849,9 +1860,16 @@ class MockReviewStateBody(BaseModel):
 
 
 @router.get("/mocks")
-async def list_mocks(user: dict = Depends(get_current_user)) -> dict[str, Any]:
+async def list_mocks(
+    mode: str | None = None, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    # TREND-1: ``items`` is every mock; ``trend`` is one mode (default full).
+    try:
+        mode = parse_trend_mode(mode)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     items = mocks_service.list_mocks(get_supabase_admin(), user.get("id"))
-    return {"items": items, "trend": mocks_service.mock_trend(items)}
+    return {"items": items, "trend": mocks_service.mock_trend(items, mode), "trend_mode": mode}
 
 
 @router.post("/mocks")

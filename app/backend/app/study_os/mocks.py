@@ -24,6 +24,7 @@ from app.study_os.correction_policy import (
     correction_title,
     select_categories,
 )
+from app.study_os.mock_trend_mode import MODE_FULL, with_effective_modes
 from app.utils.safe import safe_required
 
 logger = logging.getLogger("career_copilot.study_os.mocks")
@@ -105,6 +106,9 @@ def _serialise_mock(row: dict[str, Any], breakdowns: Iterable[dict[str, Any]] | 
         "attempted_at": row.get("attempted_at"),
         "source_type": row.get("source_type") or "manual_log",
         "trust_level": row.get("trust_level") or "self_reported",
+        # TREND-1: resolved by list_mocks (mock_trend_mode.effective_mode);
+        # otherwise the stored column, NULL on rows before migration 334.
+        "mode": row.get("effective_mode") or row.get("mode"),
         "subject_breakdown": [
             _serialise_breakdown(b) for b in (breakdowns or [])
         ],
@@ -172,6 +176,7 @@ def list_mocks(supabase: Any, user_id: str, limit: int = 50) -> list[dict[str, A
         for b in (getattr(breakdowns, "data", None) or []):
             breakdown_map.setdefault(b["mock_test_id"], []).append(b)
 
+    items = with_effective_modes(supabase, items)
     return [_serialise_mock(r, breakdown_map.get(r["id"], [])) for r in items]
 
 
@@ -347,12 +352,23 @@ def list_attempt_correction_drafts(
     return out
 
 
-def mock_trend(mocks: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Reverse-chronological list → simple ordered trend points."""
+def mock_trend(mocks: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[str, Any]]:
+    """Reverse-chronological list → ordered trend points of one ``mode``.
+
+    TREND-1: a trend compares like with like, so only mocks whose effective
+    mode (set by ``list_mocks``) is ``mode`` — ``full`` by default — are points.
+    A mock with no resolved mode counts as ``full``.
+    """
     ordered = list(reversed(mocks or []))
     return [
-        {"id": m.get("id"), "name": m.get("name"), "percentage": m.get("percentage")}
+        {
+            "id": m.get("id"),
+            "name": m.get("name"),
+            "percentage": m.get("percentage"),
+            "mode": m.get("mode") or MODE_FULL,
+        }
         for m in ordered
+        if (m.get("mode") or MODE_FULL) == mode
     ]
 
 
