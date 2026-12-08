@@ -56,7 +56,7 @@ GOLDEN[PACK].update({
     82: g("delhi", "eligible", _cand("general", "1988-08-02", lang="hindi", pwbd=True, **_PWBD), cutoff="1988-08-02"),
     83: g("delhi", "eligible", _cand("obc", "1985-08-02", lang="hindi", pwbd=True, **_PWBD), cutoff="1985-08-02"),
     84: g("delhi", "eligible", _cand("sc", "1983-08-02", lang="hindi", pwbd=True, **_PWBD), cutoff="1983-08-02"),
-    85: g("delhi", "not_eligible", _cand("st", "1983-08-01", lang="hindi", pwbd=True, **_PWBD)),
+    85: g("delhi", "conditional", _cand("st", "1983-08-01", lang="hindi", pwbd=True, **_PWBD)),
     86: g("delhi", "conditional", _cand("general", "1988-08-02", lang="hindi", pwbd=True)),
     87: g("delhi", "conditional", _cand("general", "1992-01-01", lang="hindi", esm=True)),
     88: g("delhi", "conditional", _cand("general", "1992-01-01", lang="hindi", profile={"gender": "female", "marital_status": "widowed"})),
@@ -68,4 +68,12 @@ GOLDEN[PACK].update({
     94: g("maharashtra", "not_eligible", person("general", "2000-01-01", BA, languages=_speaks("marathi", write=False))),
     95: g("bihar", "eligible", _cand("general", "2000-01-01", profile={"nationality": None, "nationality_status": "bhutan"})),
     96: g("bihar", "conditional", _cand("general", "2000-01-01", profile={"nationality": None})),
+})
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    97: g("delhi", "conditional", _cand("sc", "1986-08-02", lang="hindi", profile={"gender": "female"})),
+    98: g("delhi", "not_eligible", _cand("sc", "1986-08-01", lang="hindi", profile={"gender": "female"})),
+    99: g("delhi", "conditional", _cand("obc", "1988-08-02", lang="hindi", profile={"gender": "female"})),
+    100: g("delhi", "not_eligible", _cand("obc", "1988-08-01", lang="hindi", profile={"gender": "female"})),
 })

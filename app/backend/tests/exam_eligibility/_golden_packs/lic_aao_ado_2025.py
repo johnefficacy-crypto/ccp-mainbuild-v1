@@ -64,3 +64,9 @@ GOLDEN = {PACK: {
     30: g(S, "conditional", p("general", "2000-01-01", profile={"nationality": None})),
     31: g(S, "not_eligible", p("general", "1990-08-01")),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    32: g(S, "conditional", p("obc", "1987-08-02")),
+    33: g(S, "not_eligible", p("obc", "1987-08-01")),
+})

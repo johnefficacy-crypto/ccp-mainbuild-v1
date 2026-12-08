@@ -67,3 +67,12 @@ GOLDEN = {PACK: {
     37: g(H, "eligible", p("general", "2000-01-01", profile={**MALE, "domicile_state": "AS"},
                          physical={"height_cm": 153, "chest_cm": 77, "chest_expanded_cm": 82})),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    38: g(M25, "conditional", p("sc", "1980-08-02", profile=MALE)),
+    39: g(M25, "not_eligible", p("sc", "1980-08-01", profile=MALE)),
+    40: g(M25, "conditional", p("general", "1985-08-02", profile=MALE)),
+    41: g(M27, "conditional", p("sc", "1980-08-02", profile=MALE)),
+    42: g(M27, "not_eligible", p("sc", "1980-08-01", profile=MALE)),
+})

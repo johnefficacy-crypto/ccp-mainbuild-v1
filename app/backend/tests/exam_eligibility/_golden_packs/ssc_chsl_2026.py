@@ -35,7 +35,7 @@ GOLDEN = {PACK: {
     10: g(L, "eligible", p("general", "1989-08-02", pwbd=True, **_PW), cutoff="1989-08-02"),
     11: g(L, "eligible", p("obc", "1986-08-02", pwbd=True, **_PW), cutoff="1986-08-02"),
     12: g(L, "eligible", p("sc", "1984-08-02", pwbd=True, **_PW), cutoff="1984-08-02"),
-    13: g(L, "not_eligible", p("st", "1984-08-01", pwbd=True, **_PW)),
+    13: g(L, "conditional", p("st", "1984-08-01", pwbd=True, **_PW)),
     14: g(L, "eligible", p("general", "1989-08-02", pwbd=True, reservations={"pwd_type": "B"}), cutoff="1989-08-02"),
     15: g(D, "conditional", p("general", "1989-08-02", pwbd=True, reservations={"pwd_type": "B"})),
     16: g(D, "eligible", p("general", "1989-08-02", pwbd=True, reservations={"pwd_type": "LV"}), cutoff="1989-08-02"),
@@ -58,3 +58,9 @@ GOLDEN = {PACK: {
     33: g(L, "not_eligible", p("general", "2003-01-01", profile={"nationality": None, "nationality_status": "tibetan_refugee_pre_1962"})),
     34: g(L, "conditional", p("general", "2003-01-01", profile={"nationality": None})),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    35: g(L, "conditional", p("sc", "1981-08-02", profile={"gender": "male"})),
+    36: g(L, "not_eligible", p("sc", "1981-08-01", profile={"gender": "male"})),
+})

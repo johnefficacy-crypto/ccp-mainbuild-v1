@@ -442,7 +442,7 @@
         "kind": "other",
         "years": 7,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
         "method": "standard",
         "genders": [
