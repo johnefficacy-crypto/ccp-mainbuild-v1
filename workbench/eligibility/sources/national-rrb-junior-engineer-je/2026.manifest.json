@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rrb-junior-engineer-je",
+  "cycle_year": 2026,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1787058904504CEN_04_2026_JE_DMS_English.pdf/examsDocuments",
+  "pdf_filename": "rrb-je-2026.pdf",
+  "pdf_sha256": "a23eb669bc24e10822f68e4e3e42cb065eee9b0d10742a7e954f6f30a3e5b041",
+  "page_count": 77,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-rrb-junior-engineer-je/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

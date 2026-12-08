@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rrb-assistant-loco-pilot-alp",
+  "cycle_year": 2026,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1780467818641detail_cen_01_2026_eng.pdf/examsDocuments",
+  "pdf_filename": "rrb-alp-2026.pdf",
+  "pdf_sha256": "e8325f97c9680575e68cbec021641026459e5522147c2c160cc25353bd56b23d",
+  "page_count": 37,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-rrb-assistant-loco-pilot-alp/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

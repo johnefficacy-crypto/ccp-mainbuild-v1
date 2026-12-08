@@ -1,0 +1,12 @@
+{
+  "exam_slug": "rrb-ntpc",
+  "cycle_year": 2026,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments",
+  "pdf_filename": "rrb-ntpc-grad-2026.pdf",
+  "pdf_sha256": "e39b58de58e6f140e9a639cb22ebb0fbe981060eec2376ab08ace6cbcf28be52",
+  "page_count": 54,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/rrb-ntpc/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

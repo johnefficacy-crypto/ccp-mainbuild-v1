@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rrb-ntpc-undergraduate",
+  "cycle_year": 2026,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1791999622770Final_CEN_07-2026_14.10.2026_English.pdf/examsDocuments",
+  "pdf_filename": "rrb-ntpc-ug-2026.pdf",
+  "pdf_sha256": "503ecbf994c0b924fc3bcfb560c3e5566e8e2b067b84e676eeab3f99dc60d7fd",
+  "page_count": 57,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-rrb-ntpc-undergraduate/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

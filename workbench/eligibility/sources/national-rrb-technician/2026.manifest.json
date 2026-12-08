@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rrb-technician",
+  "cycle_year": 2026,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1783081193700Detailed_CEN_02_20262.pdf/examsDocuments",
+  "pdf_filename": "rrb-technician-2026.pdf",
+  "pdf_sha256": "4b3c80a424c5ba0e6d78c7f47f4cdb7bea9c4b965e66d4e2fdf087db9a1907ca",
+  "page_count": 66,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-rrb-technician/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
