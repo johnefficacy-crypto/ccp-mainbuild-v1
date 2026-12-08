@@ -1,0 +1,12 @@
+{
+  "exam_slug": "gujarat-gpsc-class-1-2",
+  "cycle_year": 2026,
+  "official_url": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/DA-5-202627.pdf",
+  "pdf_filename": "gpsc-class-1-2-2026.pdf",
+  "pdf_sha256": "f73b60af90fc3c0b74aa4911ecb99df37deeee749bd6e3ec618a5ee581cc64fe",
+  "page_count": 34,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/gujarat-gpsc-class-1-2/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
