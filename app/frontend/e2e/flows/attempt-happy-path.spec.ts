@@ -1,6 +1,6 @@
 import { test, expect, Page } from "@playwright/test";
 import { ensureSeededUser, getAccessToken, loginViaUi, gotoProtectedPage } from "../fixtures/seedUser";
-import { resetAttempts, startAttempt } from "../fixtures/seedAttempt";
+import { getResponseTimes, resetAttempts, startAttempt } from "../fixtures/seedAttempt";
 
 /**
  * Flow 1 — full attempt happy path:
@@ -13,11 +13,21 @@ import { resetAttempts, startAttempt } from "../fixtures/seedAttempt";
  */
 const SECTION_SIZE = 5;
 
-async function answerSection(page: Page, opts: { marks?: number; advance: boolean }) {
+// TIME-1: dwell this long on each of the first N questions before answering so
+// their persisted active time (`time_spent_sec`) is provably > 0.
+const TIMED_QUESTIONS = 3;
+const DWELL_MS = 2_000;
+
+async function answerSection(
+  page: Page,
+  opts: { marks?: number; advance: boolean; dwellFirst?: number },
+) {
   const marks = opts.marks ?? 0;
+  const dwellFirst = opts.dwellFirst ?? 0;
 
   for (let i = 0; i < SECTION_SIZE; i += 1) {
     await expect(page.getByTestId("attempt-option-0")).toBeEnabled({ timeout: 30_000 });
+    if (i < dwellFirst) await page.waitForTimeout(DWELL_MS);
     await page.getByTestId("attempt-option-0").click();
 
     if (i < marks) {
@@ -59,7 +69,7 @@ test.describe("Flow 1: attempt happy path", () => {
     await expect(page.getByTestId("attempt-section-label")).toContainText("locked");
 
     // Section 1: answer 5, mark 2 for review, Save & Next across the boundary.
-    await answerSection(page, { marks: 2, advance: true });
+    await answerSection(page, { marks: 2, advance: true, dwellFirst: TIMED_QUESTIONS });
     await expect(page.getByTestId("attempt-section-label")).toContainText("Section 2 of 3", {
       timeout: 60_000,
     });
@@ -99,6 +109,13 @@ test.describe("Flow 1: attempt happy path", () => {
     const score = Number(await page.getByTestId("result-summary").getAttribute("data-score"));
     expect(Number.isFinite(score)).toBe(true);
     expect(score).toBeGreaterThan(0);
+
+    // TIME-1: the dwelt-on questions carry real active time, and submit did not
+    // zero it.
+    const responses = await getResponseTimes(attemptId);
+    const answered = responses.filter((r) => r.selected_option_id != null);
+    const timed = answered.filter((r) => Number(r.time_spent_sec ?? 0) > 0);
+    expect(timed.length).toBeGreaterThanOrEqual(TIMED_QUESTIONS);
 
     // Charts are code-split: activating a chart tab must fetch a JS chunk.
     const chunkRequest = page.waitForRequest(/static\/js\/.*\.chunk\.js/);
