@@ -1,4 +1,4 @@
--- 334_trend_1_mock_tests_mode.sql — TREND-1
+-- 335_trend_1_mock_tests_mode.sql — TREND-1
 --
 -- mock_tests.mode (text, nullable): the generated-mock mode of a platform
 -- attempt's compat row — full | short | topic | adaptive. Written by the
