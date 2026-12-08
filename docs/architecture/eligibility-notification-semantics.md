@@ -70,6 +70,17 @@ Design locks:
   verdict does not depend on it, eligible / not_eligible are unchanged. Not yet: lowest-marks-wins
   across scopes (an EWS third gender candidate gets the `ews` row), and `profiles.govt_employee` is not
   read by any rule.
+- **Stacking of non-category relaxations** (ELIG-AUDIT-1, 2026-12-08; pack data only). An `other` row is
+  `cumulative_with_category: true` when the notice prints its ceiling per category and the category
+  relaxation plus the row's years reproduces each printed figure (SSC "3 years / SC/ST 8 years", "Up to
+  40 / SC/ST 45"; IBPS/SBI widows 35 / 38 / 40; SSC GD 1984 riots 5 / 8 / 10). It stays `false` where the
+  notice is silent or forbids stacking (UPSC Note-I lists only ESM and PwBD; RBI Grade B, NABARD). One row
+  per relaxation: the engine ignores `category` and `ceiling_age` on `other` rows, so a per-category
+  `other` row is pending for every category and must not be authored. A ceiling ("up to 35") is authored
+  as years over each stream's limit, per stream where the limits differ (SSC MTS). Not modelled
+  (over-grant, `conditional` only): OBC adds 3 where the notice gives one figure to everyone but SC/ST
+  (SSC JE says so outright), and a pending row stacks on the PwBD total where the notice allows the
+  category relaxation with only one other (IBPS Note (i)) or none (RBI Assistant, SBI Clerk).
 - **Age is cycle-only.** Baseline `age_min`/`age_max` can no longer be verified, and the evaluator ignores them.
 - The baseline table holds stable qualification facts only: level, discipline, certification,
   nationality, attempts, qualification_combination, min_percentage.
@@ -212,7 +223,7 @@ Design locks:
 
 ### SSC CGL 2026 — notice F. No. HQ-C11018/1/2026-C-1 (21 May 2026)
 - Age as on 01 Aug 2026, post-wise: 18–27 (Auditor, Accountant / Jr Accountant, Postal/Sorting Assistant, SSA/UDC, Senior Admin Assistant MES, Tax Assistant, SI CBN); 20–30 (ASO CSS / Railways / MEA / AFHQ, SI CBI); 18–32 (JSO); 18–30 (all other posts).
-- Relaxations (no reserved-post condition): OBC 3, SC/ST 5, PwBD 10/13/15. ESM: 3 years after deducting military service. Defence personnel disabled in operations 3 (SC/ST 8).
+- Relaxations (no reserved-post condition): OBC 3, SC/ST 5, PwBD 10/13/15. ESM: 3 years after deducting military service. Defence personnel disabled in operations 3 (SC/ST 8), authored as one row of 3 cumulative with the category relaxation (ELIG-AUDIT-1).
 - Qualification: a Bachelor's degree for all posts. JSO: 60% in Class 12 Maths OR Statistics in graduation. Statistical Investigator: graduation with Statistics / Mathematics / Economics / Demography / Population Studies / Operation Research / IT / CS / Computer Engg / Computer Applications / Data Science / AI.
 - Final-year candidates may apply but must hold the essential qualification by 01 Aug 2026.
 - Vacancies: about 12,256; post-wise and category-wise numbers to be published later.

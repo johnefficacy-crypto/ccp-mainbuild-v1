@@ -18,6 +18,7 @@
   .\scripts\pattern_pack.ps1 status -ImportId 5b0c...
   .\scripts\pattern_pack.ps1 commit -ImportId 5b0c...
   .\scripts\pattern_pack.ps1 review -ImportId 5b0c... -Reason 'Checked sections against the notification'
+  .\scripts\pattern_pack.ps1 review -ImportId 5b0c... -Reason 'Checked the secondary counts too' -ConfirmSecondary
   .\scripts\pattern_pack.ps1 list
   .\scripts\pattern_pack.ps1 status -RenderFile saved-check.json
   .\scripts\pattern_pack.ps1 commit -RenderFile saved-refusal.json -RenderStatus 409
@@ -52,6 +53,12 @@
   every BLOCKS COMMIT entry) or pool_unavailable (the live pool could not be
   read; nothing was changed).
 
+  SECONDARY (not machine-verified) lists values a pack takes from a secondary
+  web source (evidence kind secondary_web: url, publisher, retrieved_on,
+  quote). They are never checked against the PDF and never shown to
+  aspirants. review refuses such a pack (secondary_unconfirmed) unless you
+  pass -ConfirmSecondary after checking each listed value yourself.
+
   -RenderFile prints a saved response body (JSON) exactly as the command would
   print the server's answer, without calling the server; -RenderStatus is the
   HTTP status to render it with (default 200).
@@ -65,6 +72,7 @@ param(
   [string]$Pdf,
   [string]$ImportId,
   [string]$Reason,
+  [switch]$ConfirmSecondary,
   [string]$RepoRoot,
   [string]$RenderFile,
   [int]$RenderStatus = 200
@@ -281,6 +289,19 @@ function Write-Commit($commit) {
   }
 }
 
+function Write-Secondary($secondary) {
+  if ($null -eq $secondary) { return }
+  $entries = @(Get-List $secondary 'entries')
+  if ($entries.Count -eq 0) { return }
+  Write-Host ''
+  Write-Host ("{0}: {1} value(s)" -f (Get-Prop $secondary 'label'), $entries.Count)
+  foreach ($e in $entries) {
+    Write-Host ("  {0} = {1}  ({2}, retrieved {3})" -f (Get-Prop $e 'field_path'), (Get-Prop $e 'claim_value'), (Get-Prop $e 'publisher'), (Get-Prop $e 'retrieved_on'))
+    Write-Host ("    {0}" -f (Get-Prop $e 'url'))
+    Write-Host ("    ""{0}""" -f (Get-Prop $e 'quote'))
+  }
+}
+
 function Write-Refusal($detail) {
   if ($detail -is [string]) { Write-Host ("Refused: {0}" -f $detail); return }
   $code = Get-Prop $detail 'code'
@@ -312,6 +333,11 @@ function Write-Refusal($detail) {
     'pool_unavailable' {
       Write-Host ''
       Write-Host 'Next: the live question pool could not be read, so no pool size was reported and nothing was changed. Run status again once the database is reachable.'
+    }
+    'secondary_unconfirmed' {
+      Write-Secondary $detail
+      Write-Host ''
+      Write-Host 'Next: check every SECONDARY value above against its source, then review again with -ConfirmSecondary.'
     }
   }
   Write-Host ''
@@ -367,6 +393,8 @@ function Write-Report($result) {
     }
   }
 
+  Write-Secondary (Get-Prop $report 'secondary')
+
   if ($null -ne $commit) { Write-Commit $commit }
 
   $review = Get-Prop $body 'review'
@@ -383,7 +411,10 @@ function Write-Report($result) {
       else { Write-Host "Next: read the plan above, then: pattern_pack.ps1 commit -ImportId $id" }
     }
     'failed'              { Write-Host 'Next: fix the pack (or the cited pages) and stage it again.' }
-    'committed'           { Write-Host "Next: pattern_pack.ps1 review -ImportId $id -Reason '...'" }
+    'committed' {
+      if ($null -ne (Get-Prop $report 'secondary')) { Write-Host "Next: check every SECONDARY value above, then: pattern_pack.ps1 review -ImportId $id -Reason '...' -ConfirmSecondary" }
+      else { Write-Host "Next: pattern_pack.ps1 review -ImportId $id -Reason '...'" }
+    }
   }
 }
 
@@ -457,7 +488,7 @@ switch ($Command) {
       Write-Error '-Reason (8-500 characters) is required.'
       exit 2
     }
-    $result = Invoke-Pack 'POST' ($root + '/' + $ImportId + '/review') (Json-Content @{ reason = $Reason.Trim() })
+    $result = Invoke-Pack 'POST' ($root + '/' + $ImportId + '/review') (Json-Content @{ reason = $Reason.Trim(); confirm_secondary = [bool]$ConfirmSecondary })
   }
 }
 

@@ -35,9 +35,9 @@ GOLDEN = {PACK: {
     6: g("male", "eligible", m("obc", "2000-01-02"), cutoff="2000-01-02"),
     7: g("male", "conditional", m("obc", "2000-01-01")),
     8: g("male", "eligible", m("sc", "1998-01-02"), cutoff="1998-01-02"),
-    9: g("male", "not_eligible", m("sc", "1998-01-01")),
+    9: g("male", "conditional", m("sc", "1998-01-01")),
     10: g("male", "eligible", m("st", "1998-01-02"), cutoff="1998-01-02"),
-    11: g("male", "not_eligible", m("st", "1998-01-01")),
+    11: g("male", "conditional", m("st", "1998-01-01")),
     12: g("male", "conditional", m("general", "2000-01-01", esm=True)),
     13: g("male", "conditional", m("general", "2002-06-01", pwbd=True, reservations={"pwd_type": "OL"})),
     14: g("male", "not_eligible", f("general", "2005-01-01")),
@@ -55,7 +55,7 @@ GOLDEN = {PACK: {
     26: g("female", "eligible", f("obc", "2000-01-02"), cutoff="2000-01-02"),
     27: g("female", "eligible", f("sc", "1998-01-02"), cutoff="1998-01-02"),
     28: g("female", "eligible", f("st", "1998-01-02"), cutoff="1998-01-02"),
-    29: g("female", "not_eligible", f("st", "1998-01-01")),
+    29: g("female", "conditional", f("st", "1998-01-01")),
     30: g("female", "not_eligible", m("general", "2005-01-01")),
     31: g("female", "eligible", f("general", "2005-01-01", profile={"domicile_state": "HP", "height_cm": 156})),
 }}
@@ -63,3 +63,11 @@ GOLDEN[PACK][32] = g("male", "eligible", m("st", "2005-01-01", profile={"domicil
                                           physical={"height_cm": 163, "chest_cm": 77}))
 GOLDEN[PACK][33] = g("female", "eligible", f("st", "2005-01-01", profile={"domicile_state": "HP"},
                                             physical={"height_cm": 151}))
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    34: g("male", "conditional", m("sc", "1993-01-02")),
+    35: g("male", "not_eligible", m("sc", "1993-01-01")),
+    36: g("male", "conditional", m("obc", "1995-01-02")),
+    37: g("male", "not_eligible", m("obc", "1995-01-01")),
+})

@@ -323,7 +323,7 @@
         "kind": "other",
         "years": 3,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
         "method": "standard"
       },
@@ -347,7 +347,7 @@
         "kind": "other",
         "years": 13,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
         "method": "standard"
       },
@@ -371,7 +371,7 @@
         "kind": "other",
         "years": 8,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
         "method": "standard",
         "genders": [

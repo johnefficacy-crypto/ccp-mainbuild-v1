@@ -93,7 +93,7 @@ GOLDEN = {PACK: {
     36: g(CWCC, "not_eligible", p("general", "1986-08-02", **pw("LV"))),
     37: g(CWCC, "eligible", p("general", "1986-08-02", **pw("OL")), cutoff="1986-08-02"),
     38: g(CWCC, "eligible", p("obc", "1983-08-02", **pw("HH")), cutoff="1983-08-02"),
-    39: g(CWCC, "not_eligible", p("st", "1981-08-01", **pw("OL"))),
+    39: g(CWCC, "conditional", p("st", "1981-08-01", **pw("OL"))),
     40: g(CPC, "eligible", p("sc", "1979-08-02", **pw("OL")), cutoff="1979-08-02"),
     41: g(CWCC, "conditional", p("general", "1986-08-02", pwbd=True)),
     42: g(IMD, "eligible", p("general", "2000-01-01", BSC_PHY)),
@@ -116,3 +116,9 @@ GOLDEN = {PACK: {
     59: g(BC, "eligible", p("general", "2000-01-01", BE_CIVIL, profile={"gender": "male", "domicile_state": "RJ"}, physical={"height_cm": 160})),
     60: g(FIS, "eligible", p("general", "2000-01-01", BE_CIVIL)),
 }}
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    61: g(CWCC, "conditional", p("sc", "1988-08-02", profile=MALE)),
+    62: g(CWCC, "not_eligible", p("sc", "1988-08-01", profile=MALE)),
+})

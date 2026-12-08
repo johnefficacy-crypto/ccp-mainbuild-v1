@@ -52,6 +52,9 @@ GOLDEN = {
         16: g("general", "eligible", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True, reservations={"pwd_type": "OL"})),
         17: g("general", "not_eligible", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True, reservations={"pwd_type": "D"})),
         18: g("general", "conditional", person("obc", "1984-01-01", ed(GRAD, "B.Com", pct=65), pwbd=True)),
+        # ELIG-AUDIT-1: relaxation stacking
+        19: g("general", "not_eligible", person("sc", "1991-04-01", ed(GRAD, "B.A.", pct=55))),
+        20: g("general", "conditional", person("general", "1991-04-02", ed(GRAD, "B.Com", pct=65))),
     },
     "ifsca-grade-a/2025": {
         1: g("general", "eligible", person("general", "1995-09-26", ed(PG, "M.A.", "Economics", pct=65)), cutoff="1995-09-26"),
@@ -93,6 +96,8 @@ GOLDEN = {
         18: g("legal", "not_eligible", person("general", "1990-01-01", ed(GRAD, "LLB", "Law", pct=65), pwbd=True, reservations={"pwd_type": "CP"})),
         19: g("protocol-security", "unknown", person("general", "1990-01-01", ed(GRAD, "B.A.", pct=60), pwbd=True, reservations={"pwd_type": "LV"}, experience=(_govt_officer("2006-01-01", "2021-01-01"),))),
         20: g("protocol-security", "unknown", person("general", "1990-01-01", ed(GRAD, "B.A.", pct=60), pwbd=True, experience=(_govt_officer("2006-01-01", "2021-01-01"),))),
+        # ELIG-AUDIT-1: relaxation stacking
+        21: g("rdbs-general", "not_eligible", person("sc", "1990-11-01", ed(GRAD, "B.A.", pct=62))),
     },
     "national-ssc-combined-graduate-level-cgl/2026": {
         1: g("auditor-cag", "eligible", person("general", "1999-08-02", ed(GRAD, "B.Com", declared="2025-06-01")), cutoff="1999-08-02"),
@@ -111,6 +116,11 @@ GOLDEN = {
         12: g("inspector-central-excise", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 156})),
         13: g("inspector-central-excise", "eligible", person("st", "2000-01-01", ed(GRAD, "B.Com"), profile={"gender": "male"}, physical={"height_cm": 154, "chest_cm": 80, "chest_expanded_cm": 85})),
         14: g("si-cbi", "eligible", person("general", "2000-01-01", ed(GRAD, "B.Sc."), profile={"gender": "female"})),
+        # ELIG-AUDIT-1: relaxation stacking
+        15: g("auditor-cag", "conditional", person("general", "1996-08-02", ed(GRAD, "B.Com"))),
+        16: g("auditor-cag", "not_eligible", person("general", "1996-08-01", ed(GRAD, "B.Com"))),
+        17: g("auditor-cag", "conditional", person("sc", "1991-08-02", ed(GRAD, "B.Com"))),
+        18: g("auditor-cag", "not_eligible", person("sc", "1991-08-01", ed(GRAD, "B.Com"))),
     },
     "pfrda-grade-a/2026": {
         1: g("general", "eligible", person("general", "1996-08-01", ed(PG, "M.Com", "Commerce")), cutoff="1996-08-01"),

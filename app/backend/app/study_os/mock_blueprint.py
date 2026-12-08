@@ -139,6 +139,9 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
                 "marking_reasons": marking["reasons"],
                 "duration_mins": s.get("duration_mins"),
                 "duration_source": s.get("duration_source"),
+                # PAPER-TIME-1: only on papered sections (others unchanged).
+                **({"paper_label": s.get("paper_label"), "paper_duration_mins": s.get("paper_duration_mins")}
+                   if s.get("paper_label") is not None else {}),
                 "weightage_percent": extra.get("weightage_percent"),
                 "difficulty_level": extra.get("difficulty_level"),
                 "sort_order": extra.get("sort_order"),

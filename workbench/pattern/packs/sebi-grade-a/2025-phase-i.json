@@ -15,6 +15,12 @@
     {
       "phase_slug": "sebi-grade-a-phase-1-2025",
       "answer_mode": "objective",
+      "papers": [
+        {
+          "label": "Paper 1",
+          "duration_mins": 60
+        }
+      ],
       "sections": [
         {
           "section_label": "Paper 1: General Awareness",
@@ -26,6 +32,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
@@ -45,6 +52,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555552"
@@ -61,6 +69,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555551"
@@ -77,6 +86,7 @@
             "form": "fraction",
             "value": "1/4"
           },
+          "paper": "Paper 1",
           "subjects": [
             {
               "subject_id": "55555555-5555-5555-5555-555555555553"
@@ -230,6 +240,13 @@
       "page_start": 1,
       "page_end": 1,
       "quote": "For every wrong answer marked by you, 1/4 of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.papers.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 1,
+      "page_end": 1,
+      "quote": "The time for the test is (Paper 1 – 60 Minutes and Paper 2 – 40 Minutes) 100 minutes"
     }
   ]
 }

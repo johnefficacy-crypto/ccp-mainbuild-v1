@@ -59,12 +59,14 @@ from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import usable_pool
 from app.exam_intelligence.pattern_packs.linter import (
     REPO_ROOT,
+    SECONDARY_LABEL,
     SourceFiles,
     lint_pack,
     quote_issues,
     read_sources,
+    secondary_entries,
 )
-from app.exam_intelligence.pattern_packs.models import Pack
+from app.exam_intelligence.pattern_packs.models import Pack, PackPhase, PackSection
 from app.exam_intelligence.pattern_packs.normalise import marking_source, per_question_penalty
 
 logger = logging.getLogger("career_copilot.exam_intelligence.pattern_packs.importer")
@@ -338,6 +340,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
                   if section.negative_marking is not None else None)
             subject_ids = [str(m["id"]) for m in mapped]
             planned_sections.append({
+                **_paper_fields(phase, section),
                 "key": _section_key(phase.phase_slug, section.section_label),
                 "section_id": str(match["id"]) if match else None,
                 "section_label": section.section_label,
@@ -363,6 +366,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
                 "question_count": section.question_count,
                 "negative_marking": nm,
                 "marks_per_question_varies": varies,
+                **_paper_fields(phase, section),
                 **_pool_split(pool, wanted, section.question_count,
                               needs_pool and section.answer_mode in ("objective", "mixed"), split),
             })
@@ -398,6 +402,21 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
             "orphan_elective": orphans_elective, "blocking": blocking,
         })
     return {"phases": plan_phases}, {"phases": summary_phases}
+
+
+def _paper_fields(phase: PackPhase, section: PackSection) -> dict[str, Any]:
+    """PAPER-TIME-1: ``paper_label`` / ``paper_duration_mins`` of a section that
+    belongs to a phase paper (commit_pattern_pack, 333, writes them to the
+    section's metadata). Absent for a section without a paper, so the plan of a
+    pack without papers — and its sha256 — is exactly what it was before."""
+    if section.paper is None:
+        return {}
+    key = section.paper.strip().lower()
+    paper = next((p for p in phase.papers if p.label.strip().lower() == key), None)
+    out: dict[str, Any] = {"paper_label": paper.label if paper else section.paper}
+    if paper is not None and paper.duration_mins is not None:
+        out["paper_duration_mins"] = paper.duration_mins
+    return out
 
 
 def _blocking(summary: dict[str, Any]) -> list[dict[str, Any]]:
@@ -505,7 +524,8 @@ def stage(
         "pdf_sha256": pdf_sha, "document_id": str(document["id"]),
         "status": "awaiting_extraction", "pack": raw, "created_by": admin.get("id"),
         "report": {"lint": lint, "plan": summary, "document": doc_report,
-                   "superseded_imports": [str(r["id"]) for r in older]},
+                   "superseded_imports": [str(r["id"]) for r in older],
+                   **_secondary_report(pack)},
     }
     inserted = _rows(sb.table(TABLE).insert(row))
     imp = inserted[0] if inserted else row
@@ -532,11 +552,22 @@ def _server_pages(sb, document_id: str) -> dict[int, str]:
     return {int(r["page_number"]): r.get("text_content") or "" for r in rows}
 
 
+def _secondary_report(pack: Pack) -> dict[str, Any]:
+    """``{"secondary": {label, entries}}`` when the pack carries secondary_web
+    values (shape-linted only, never checked against the PDF), else ``{}``."""
+    entries = secondary_entries(pack)
+    return {"secondary": {"label": SECONDARY_LABEL, "entries": entries}} if entries else {}
+
+
 def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     """Evidence entries whose quote (with its value) is not on their cited
-    page(s) of the server's pages, or whose pages were not extracted."""
+    page(s) of the server's pages, or whose pages were not extracted.
+    secondary_web entries are not on the PDF: they are listed under
+    ``SECONDARY (not machine-verified)`` instead and gate the review."""
     failures: list[dict[str, Any]] = []
     for k, ev in enumerate(pack.evidence):
+        if ev.is_secondary:
+            continue
         where = {"path": f"evidence.{k}", "field_path": ev.field_path,
                  "page_start": ev.page_start, "page_end": ev.page_end}
         missing = [n for n in range(ev.page_start, ev.page_end + 1) if n not in pages]
@@ -604,7 +635,9 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     failures = check_evidence(pack, _server_pages(sb, document_id))
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
-                          "entries_checked": len(pack.evidence), "failures": failures}
+                          "entries_checked": sum(1 for ev in pack.evidence if not ev.is_secondary),
+                          "failures": failures}
+    report.update(_secondary_report(pack))
     if failures:
         return _save_import(sb, imp, {"status": "failed", "report": report})
     return _store_plan(sb, imp, report, {"status": "ready"})
@@ -698,15 +731,27 @@ def commit(sb, admin: dict, import_id: str) -> dict[str, Any]:
 
 # ── review ──────────────────────────────────────────────────────────────────
 
-def review(sb, admin: dict, import_id: str, *, reason: str) -> dict[str, Any]:
+def review(sb, admin: dict, import_id: str, *, reason: str, confirm_secondary: bool = False) -> dict[str, Any]:
     """Record the operator's check of a committed import against the
-    notification (committed -> reviewed). Writes nothing outside the import."""
+    notification (committed -> reviewed). Writes nothing outside the import.
+
+    A pack carrying secondary_web values reaches ``reviewed`` only with
+    ``confirm_secondary``: the operator states they checked those values
+    (listed under ``SECONDARY (not machine-verified)``) themselves."""
     imp = _load_import(sb, import_id)
     if imp.get("status") == "reviewed":
         return {**view(imp), "review": (imp.get("report") or {}).get("review")}
     if imp.get("status") != "committed":
         raise PackImportError(409, {"code": "IMPORT_NOT_COMMITTED", "status": imp.get("status")})
+    secondary = secondary_entries(_pack_of(imp))
+    if secondary and not confirm_secondary:
+        raise PackImportError(409, {
+            "code": "secondary_unconfirmed", "label": SECONDARY_LABEL, "entries": secondary,
+            "message": "This pack has values from a secondary source that were not machine-verified. "
+                       "Check them, then review again with confirm_secondary (-ConfirmSecondary)."})
     outcome = {"reviewed_by": admin.get("id"), "reviewed_at": _now(), "reason": reason}
+    if secondary:
+        outcome["secondary_confirmed"] = [e["field_path"] for e in secondary]
     report = {**(imp.get("report") or {}), "review": outcome}
     updated = (sb.table(TABLE)
                .update({"status": "reviewed", "reviewed_at": outcome["reviewed_at"], "report": report,

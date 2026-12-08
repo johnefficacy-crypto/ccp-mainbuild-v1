@@ -621,7 +621,7 @@
         "kind": "other",
         "years": 7,
         "requires_reserved_posts": false,
-        "cumulative_with_category": false,
+        "cumulative_with_category": true,
         "label": "widows, divorced women and women legally separated who have not remarried",
         "method": "standard",
         "genders": [

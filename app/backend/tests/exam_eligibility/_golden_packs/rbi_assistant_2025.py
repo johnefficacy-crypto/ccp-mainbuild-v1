@@ -49,11 +49,11 @@ _BASE = [
     g("ahmedabad", "conditional", p("sc", "1993-02-02", languages=speaks("gujarati"))),
     g("chandigarh", "conditional", p("st", "1993-02-02")),
     g(MU, "eligible", pw("general", "1988-02-02"), cutoff="1988-02-02"),
-    g(MU, "not_eligible", pw("general", "1988-02-01")),
+    g(MU, "conditional", pw("general", "1988-02-01")),
     g(MU, "eligible", pw("ews", "1988-02-02", "OL"), cutoff="1988-02-02"),
     g(MU, "eligible", pw("obc", "1985-02-02", "SLD"), cutoff="1985-02-02"),
     g(MU, "eligible", pw("sc", "1983-02-02", "HH"), cutoff="1983-02-02"),
-    g(MU, "not_eligible", pw("st", "1983-02-01", "B")),
+    g(MU, "conditional", pw("st", "1983-02-01", "B")),
     g("jammu", "not_eligible", pw("general", "1988-02-02")),
     g(MU, "conditional", p("general", "1988-02-02", pwbd=True)),
     g(MU, "conditional", p("general", "1990-01-01", esm=True)),
@@ -80,3 +80,9 @@ GOLDEN[PACK][67] = g(MU, "not_eligible", p("general", "2000-01-01", ed("10th", "
                                            reservations={"esm_service_years": 17, "esm_release_mode": "completed_term"}))
 GOLDEN[PACK][68] = g(MU, "eligible", p("general", "2000-01-01", ed(GRAD, "B.A.", "History", pct=42, declared="2024-06-30"), esm=True,
                                        reservations={"esm_service_years": 17, "esm_release_mode": "completed_term"}))
+
+# ELIG-AUDIT-1: relaxation stacking pinned at the notice's stated ceilings.
+GOLDEN[PACK].update({
+    69: g(MU, "conditional", p("sc", "1986-02-02", profile={"gender": "female"})),
+    70: g(MU, "not_eligible", p("sc", "1986-02-01", profile={"gender": "female"})),
+})
