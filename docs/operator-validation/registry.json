@@ -685,6 +685,41 @@
             "Needs the deployed backend and a test learner plus admin credentials against the live environment."
           ],
           "depends_on": []
+        },
+        {
+          "id": "mock-fix-2-live-modes",
+          "title": "MOCK-FIX-2 full, short and topic generated mocks, pattern timing and the learner launcher on the 8 live phases",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-2 (PR #1322) adds short (25%, D2-M2, timed per section and rounded up) and topic (one section, 10/20/30) generated mocks beside the full mock, times every generated attempt from the pattern instead of 24h, adds GET /api/study/mocks/generated/options, hides retired exams and replaces the IBPS PO button on /app/study/mocks with a launcher by tracked exam. The per-phase modes were derived from the committed pattern packs, not live data. Known data gap PAPER-TIME-1: PFRDA phase 2 Paper 2 has no stored duration, so that phase stays duration_missing.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "After PR #1322 is deployed, run docs/runbooks/mock-fix-2-generated-mock-modes.md for SSC CGL tier-i, UPSC mains, PFRDA, IFSCA and NABARD phase 1 and 2, and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/mock_modes.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/study_os/mock_blueprint_selection.py",
+            "app/backend/app/api/generated_mock.py",
+            "app/frontend/src/pages/study/mocks/GeneratedMockLauncher.jsx"
+          ],
+          "runbook": "docs/runbooks/mock-fix-2-generated-mock-modes.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-2-24h-generated-ttl",
+              "summary": "Generated attempts expired 24 hours after start instead of at the exam pattern's time limit."
+            },
+            {
+              "id": "mock-fix-2-retired-exam-mocks",
+              "summary": "Generated mocks could be offered and started for a tracked exam with is_active=false."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs the deployed backend and a test learner against the live environment."
+          ],
+          "depends_on": [
+            "mock-fix-1-live-phase-readiness"
+          ]
         }
       ]
     }

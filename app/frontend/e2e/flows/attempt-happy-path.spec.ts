@@ -1,6 +1,6 @@
 import { test, expect, Page } from "@playwright/test";
-import { ensureSeededUser, loginViaUi, gotoProtectedPage } from "../fixtures/seedUser";
-import { resetAttempts } from "../fixtures/seedAttempt";
+import { ensureSeededUser, getAccessToken, loginViaUi, gotoProtectedPage } from "../fixtures/seedUser";
+import { resetAttempts, startAttempt } from "../fixtures/seedAttempt";
 
 /**
  * Flow 1 — full attempt happy path:
@@ -50,10 +50,10 @@ test.describe("Flow 1: attempt happy path", () => {
   test("start → section-locked answering → submit → lazy-loaded result", async ({ page }) => {
     await loginViaUi(page);
 
-    await gotoProtectedPage(page, "/app/study/mocks", "mocks-page");
-    await page.getByTestId("start-ibps-mock-btn").click();
-
-    await page.waitForURL(/\/app\/study\/mocks\/attempts\/[^/]+$/, { timeout: 60_000 });
+    // The IBPS template has no learner button any more (MOCK-FIX-2: the mocks
+    // page starts generated mocks); the template attempt starts through the API.
+    const attemptId = await startAttempt(await getAccessToken());
+    await gotoProtectedPage(page, `/app/study/mocks/attempts/${attemptId}`, "attempt-shell");
     await expect(page.getByTestId("attempt-shell")).toBeVisible();
     await expect(page.getByTestId("attempt-section-label")).toContainText("Section 1 of 3");
     await expect(page.getByTestId("attempt-section-label")).toContainText("locked");

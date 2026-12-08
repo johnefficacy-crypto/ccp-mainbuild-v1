@@ -199,8 +199,9 @@ def test_ready_via_api_returns_contract():
     body = r.json()
     assert set(body) == {
         "blueprint_id", "attempt_id", "question_count", "outcome",
-        "expires_at", "selector_snapshot",
+        "mode", "time_limit_mins", "expires_at", "selector_snapshot",
     }
+    assert body["mode"] == "full"  # MOCK-FIX-2: the default mode
     assert body["outcome"] == "ready"
     assert body["question_count"] == 100
     assert body["expires_at"]

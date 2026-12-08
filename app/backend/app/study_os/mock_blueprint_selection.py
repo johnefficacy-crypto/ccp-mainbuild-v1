@@ -234,7 +234,7 @@ def _exam_base_pool(sb, *, exam_id: str, selectable_statuses, now_iso: str) -> l
     rows = _fetch_all(
         lambda: sb.table("mock_question_bank")
         .select(
-            "id, exam_id, subject_id, topic_id, difficulty, question_type, "
+            "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, question_type, "
             "reviewer_status, is_current, is_current_based, valid_until, "
             "source_type, source_kind, pyq_question_id"
         )
@@ -531,6 +531,8 @@ def build_blueprint_with_selection(
     verified_status,
     min_per_section,
     min_locked_coverage,
+    targets_for=None,
+    topic_ids=None,
 ) -> dict:
     """A-PR1 envelope + A-PR2 section-wise selection, non-mutating.
 
@@ -544,6 +546,14 @@ def build_blueprint_with_selection(
     yields a structured selection shortfall and downgrades a ready phase to
     thin_bank — selection never under-fills and still reports ready. thin_bank /
     blocked outcomes from A-PR1 are preserved.
+
+    MOCK-FIX-2 (modes): ``targets_for`` — called with the phase's objective
+    envelope sections — returns ``{section_id: target}``; only those sections are
+    selected (and kept in ``section_snapshot``), each at its target instead of
+    the authored count. ``topic_ids`` narrows the targeted sections' pool to rows
+    whose ``topic_id`` or ``microtopic_id`` is one of them. Without either, the
+    selection is exactly the full-pattern one. Tier-first + fallback, the
+    difficulty / source-mix ladder and the deterministic ordering are unchanged.
     """
     from datetime import datetime, timezone
 
@@ -561,6 +571,11 @@ def build_blueprint_with_selection(
     )
 
     sections = payload.get("section_snapshot") or []
+    targets = targets_for(sections) if targets_for is not None else None
+    if targets is not None:
+        sections = [s for s in sections if s.get("section_id") in targets]
+        payload["section_snapshot"] = sections
+    topic_filter = {str(t) for t in (topic_ids or [])}
     now_iso = datetime.now(timezone.utc).isoformat()
 
     selector_sections: list[dict] = []
@@ -585,10 +600,18 @@ def build_blueprint_with_selection(
     for sec in sections:
         subject_id = sec.get("subject_id")
         target_raw = sec.get("question_count")
-        target = int(target_raw) if target_raw not in (None, "") else 0
+        pattern_count = int(target_raw) if target_raw not in (None, "") else 0
+        target = int(targets[sec.get("section_id")]) if targets is not None else pattern_count
 
         mapped_subjects = set(subjects_by_section.get(sec.get("section_id")) or [subject_id])
         eligible = [r for r in base_pool if r.get("subject_id") in mapped_subjects]
+        if topic_filter:
+            # MOCK-FIX-2 topic mock: only the chosen topics / microtopics.
+            eligible = [
+                r for r in eligible
+                if str(r.get("topic_id")) in topic_filter
+                or str(r.get("microtopic_id")) in topic_filter
+            ]
 
         # Resolve source-mix: envelope wins if explicitly set, else DB policy.
         # topic_id is None here because sections are subject-scoped and may span
@@ -677,7 +700,7 @@ def build_blueprint_with_selection(
                 "section_id": sec.get("section_id"),
                 "subject_id": subject_id,
                 "section_label": sec.get("section_label"),
-                "question_count": target,           # authored structural target
+                "question_count": target,           # authored count, or the mode's target
                 "eligible_pool_count": len(same_tier),  # == readiness base_depth(subject)
                 "selected_count": selected_count,
                 "shortfall": shortfall,
@@ -692,6 +715,8 @@ def build_blueprint_with_selection(
                 "source_mix_policy_meta": policy_meta,
             }
         )
+        if targets is not None:
+            selector_sections[-1]["pattern_question_count"] = pattern_count
         if report_tiers:
             # TIER-1: other-tier rows available / drawn (fallback only).
             selector_sections[-1]["other_tier_pool_count"] = len(other_tier)

@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
-import { ensureSeededUser, loginViaUi, gotoProtectedPage } from "../fixtures/seedUser";
-import { resetAttempts } from "../fixtures/seedAttempt";
+import { ensureSeededUser, getAccessToken, loginViaUi, gotoProtectedPage } from "../fixtures/seedUser";
+import { resetAttempts, startAttempt } from "../fixtures/seedAttempt";
 
 /**
  * PR-fix-7 — answer-save failure UX (AC10).
@@ -20,10 +20,10 @@ test.describe("Flow 4: answer-save failure → recovery", () => {
   test("offline answer retries, blocks submit, recovers on retry", async ({ page, context }) => {
     await loginViaUi(page);
 
-    await gotoProtectedPage(page, "/app/study/mocks", "mocks-page");
-    await page.getByTestId("start-ibps-mock-btn").click();
-
-    await page.waitForURL(/\/app\/study\/mocks\/attempts\/[^/]+$/);
+    // The IBPS template has no learner button any more (MOCK-FIX-2: the mocks
+    // page starts generated mocks); the template attempt starts through the API.
+    const attemptId = await startAttempt(await getAccessToken());
+    await gotoProtectedPage(page, `/app/study/mocks/attempts/${attemptId}`, "attempt-shell");
     await expect(page.getByTestId("attempt-shell")).toBeVisible();
 
     // Go offline, then answer — the debounced POST will fail and enter retry.

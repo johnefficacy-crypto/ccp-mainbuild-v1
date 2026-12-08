@@ -129,8 +129,12 @@ def test_pfrda_phase_2_is_ready_built_from_the_objective_paper_only():
     sections = [
         _section("s-p1", "subj-eng", "Paper 1: English (Descriptive Test)", 0,
                  mode="descriptive", qc=3, marks=100, neg=None),
-        _section("s-p2", "subj-gen", "Paper 2 (General Stream)", 1,
-                 qc=50, marks=100, neg="-0.5000"),
+        {**_section("s-p2", "subj-gen", "Paper 2 (General Stream)", 1,
+                    qc=50, marks=100, neg="-0.5000"),
+         # MOCK-FIX-2: with a descriptive paper excluded, the phase duration no
+         # longer times the mock — the objective paper needs its own duration
+         # (without it the full mock is duration_missing: test_mock_fix_2_modes).
+         "duration_mins": 120},
     ]
     sb = _sb(sections, phase={"metadata": {"answer_mode": "mixed"}}, per_subject=60)
     res = _start(sb)
