@@ -42,6 +42,7 @@ from app.study_os import calibration
 from app.study_os.competition_context import competition_context
 from app.study_os.exam_target_window import resolve_exam_target_window
 from app.study_os.plan_preferences import focus_weights, get_plan_preferences
+from app.study_os.mock_trend_mode import MODE_FULL, only_mode
 from app.study_os.subject_runtime_policy import resolve_planner_launch
 from app.study_os.update_context import policy_update_context
 from app.study_os.writing_practice import planner_tasks
@@ -2376,19 +2377,25 @@ def _deadline_trigger(supabase: Any, user_id: str, today: date) -> dict[str, Any
 
 
 def _mock_drift_trigger(supabase: Any, user_id: str) -> dict[str, Any] | None:
-    """Compare avg percentage of the last 2 mocks vs the prior 2."""
+    """Compare avg percentage of the last 2 FULL mocks vs the prior 2.
+
+    TREND-1: short and topic mocks are not comparable with a full paper, so
+    they never move this trigger (``mock_trend_mode.effective_mode``). The read
+    over-fetches so dropping them does not starve the two windows.
+    """
     rows = _safe(
         lambda: (
             supabase.table("mock_tests")
-            .select("id, attempted_at, scored_marks, total_marks")
+            .select("id, attempted_at, scored_marks, total_marks, mode, mock_attempt_id")
             .eq("user_id", user_id)
             .order("attempted_at", desc=True)
-            .limit(8)
+            .limit(40)
             .execute()
             .data
         ),
         default=[],
     ) or []
+    rows = only_mode(supabase, rows, MODE_FULL)
 
     def _pct(m: dict[str, Any]) -> float | None:
         try:

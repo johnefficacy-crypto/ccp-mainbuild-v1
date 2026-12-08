@@ -1,6 +1,6 @@
 import React from "react";
 import { MemoryRouter } from "react-router-dom";
-import { render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 const mockGet = jest.fn();
 jest.mock("../../lib/api", () => ({
@@ -86,7 +86,23 @@ describe("StudyProgressHub (PR6 trend surface)", () => {
     renderAt(StudyProgressHub);
     expect(screen.getByTestId("study-progress-page")).toBeTruthy();
     await waitFor(() =>
-      expect(mockGet).toHaveBeenCalledWith("/api/study/reports/mock-trend?days=90"),
+      expect(mockGet).toHaveBeenCalledWith("/api/study/reports/mock-trend?days=90&mode=full"),
+    );
+  });
+
+  test("TREND-1: defaults to full mocks; the mode filter refetches short / topic", async () => {
+    mockGet.mockResolvedValue({ items: [] });
+    renderAt(StudyProgressHub);
+    const filter = screen.getByTestId("trend-mode-filter");
+    expect(filter.value).toBe("full");
+    expect(Array.from(filter.options).map((o) => o.value)).toEqual(["full", "short", "topic"]);
+    fireEvent.change(filter, { target: { value: "short" } });
+    await waitFor(() =>
+      expect(mockGet).toHaveBeenCalledWith("/api/study/reports/mock-trend?days=90&mode=short"),
+    );
+    fireEvent.change(filter, { target: { value: "topic" } });
+    await waitFor(() =>
+      expect(mockGet).toHaveBeenCalledWith("/api/study/reports/mock-trend?days=90&mode=topic"),
     );
   });
 
