@@ -1,4 +1,4 @@
--- Migration 335: SEC-FIX-1c — close client write policies on the revision
+-- Migration 337: SEC-FIX-1c — close client write policies on the revision
 -- tables and codify mastery policy drift (RLS).
 --
 -- DATABASE POLICY ONLY. No table, view, function, grant or row is created,

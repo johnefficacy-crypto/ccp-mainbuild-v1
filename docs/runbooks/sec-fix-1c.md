@@ -1,14 +1,14 @@
-# SEC-FIX-1c — revision-table client write lockdown (migration 335)
+# SEC-FIX-1c — revision-table client write lockdown (migration 337)
 
-Use this runbook to apply and validate migration `335_sec_fix_1c_revision_owner_lockdown.sql` (gate `sec-fix-1c`, decision N4-j). It replaces the FOR ALL owner policies on `revision_items`, `flashcards` and `mistake_entries` with owner SELECT for `authenticated`, and drops the 035 `user_topic_mastery` owner INSERT/UPDATE policies that are already absent on production. Grants are untouched.
+Use this runbook to apply and validate migration `337_sec_fix_1c_revision_owner_lockdown.sql` (gate `sec-fix-1c`, decision N4-j). It replaces the FOR ALL owner policies on `revision_items`, `flashcards` and `mistake_entries` with owner SELECT for `authenticated`, and drops the 035 `user_topic_mastery` owner INSERT/UPDATE policies that are already absent on production. Grants are untouched.
 
 Expected effect: a learner can still read their own rows through PostgREST, cannot write them directly, and every FastAPI write keeps working because FastAPI uses the service role.
 
-Commands are for PowerShell 5.1. Placeholders: `<SUPABASE_URL>`, `<ANON_KEY>`, `<SESSION_POOLER_URI>` (Session pooler URI from the dashboard Connect panel, verbatim — the direct host is IPv6-only). `$env:CCP_API_BASE` is the deployed backend base URL.
+Commands are for PowerShell 5.1. Placeholders: `<SUPABASE_URL>`, `<ANON_KEY>`, `<SESSION_POOLER_URI>` (Session pooler URI from the dashboard Connect panel, verbatim — the direct host is IPv6-only). `$env:CCP_API_BASE` (the deployed backend base URL) and `$env:CCP_ADMIN_JWT` (the token) are set by `Set-CcpToken` in §3.
 
 ## 1. Apply
 
-1. Dry run. The pending list must show `335_sec_fix_1c_revision_owner_lockdown.sql` and nothing unexpected:
+1. Dry run. The pending list must show `337_sec_fix_1c_revision_owner_lockdown.sql` and nothing unexpected:
 
    ```powershell
    npx supabase@3.5.0 db push --remote --dry-run
@@ -43,11 +43,11 @@ All four rows must read `PASS`:
 
 ## 3. HTTP smoke checks
 
-Sign in as a test learner and load the token:
+Load the token and API base:
 
 ```powershell
-Set-CcpToken
-$token = $env:CCP_TOKEN   # if your Set-CcpToken stores the JWT elsewhere, assign that value to $token
+. D:\GovtExamAgent\Set-CcpToken.ps1; Set-CcpToken   # sets $env:CCP_ADMIN_JWT and $env:CCP_API_BASE
+$token = $env:CCP_ADMIN_JWT
 $payload = $token.Split('.')[1].Replace('-', '+').Replace('_', '/')
 while ($payload.Length % 4) { $payload += '=' }
 $userId = ([Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($payload)) | ConvertFrom-Json).sub

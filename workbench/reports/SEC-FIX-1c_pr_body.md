@@ -1,6 +1,8 @@
 ## Summary
 
-SEC-FIX-1c (decision N4-j): policy-only migration `335_sec_fix_1c_revision_owner_lockdown.sql`. It replaces the FOR ALL owner policies on `revision_items`, `flashcards` and `mistake_entries` with owner SELECT for `authenticated`, and drops the 035 `user_topic_mastery` owner INSERT/UPDATE policies that are already absent on production. Adds the read-only validation SQL, the operator runbook and gate `sec-fix-1c` (`validation_pending`). No backend, frontend or test code changes. Grants are untouched.
+SEC-FIX-1c (decision N4-j): policy-only migration `337_sec_fix_1c_revision_owner_lockdown.sql`. It replaces the FOR ALL owner policies on `revision_items`, `flashcards` and `mistake_entries` with owner SELECT for `authenticated`, and drops the 035 `user_topic_mastery` owner INSERT/UPDATE policies that are already absent on production. Adds the read-only validation SQL, the operator runbook and gate `sec-fix-1c` (`validation_pending`). No backend, frontend or test code changes. Grants are untouched.
+
+Numbered 337: live has 335 = trend_1_mock_tests_mode; 336 reserved for NOTES-1.
 
 ## Problem / Gap Addressed
 
@@ -9,7 +11,7 @@ SEC-FIX-1c (decision N4-j): policy-only migration `335_sec_fix_1c_revision_owner
 
 ## Implemented in This PR
 
-- [x] Migration 335: drop the two mastery owner write policies; for each of `revision_items` / `flashcards` / `mistake_entries`, enable RLS (idempotent), drop `<p>_owner_all` and `<p>_owner_select`, create `<p>_owner_select FOR SELECT TO authenticated USING (auth.uid() = user_id)`; self-check that raises (and rolls back) if any client write policy remains on the five tables.
+- [x] Migration 337: drop the two mastery owner write policies; for each of `revision_items` / `flashcards` / `mistake_entries`, enable RLS (idempotent), drop `<p>_owner_all` and `<p>_owner_select`, create `<p>_owner_select FOR SELECT TO authenticated USING (auth.uid() = user_id)`; self-check that raises (and rolls back) if any client write policy remains on the five tables.
 - [x] `app/supabase/validation/validate_sec_fix_1c.sql`: read-only, one PASS/FAIL row each for A1–A4.
 - [x] `docs/runbooks/sec-fix-1c.md`: dry-run, push, schema reload, validation SQL, three PowerShell 5.1 HTTP smoke checks.
 - [x] Registry gate `sec-fix-1c` (`validation_pending`, `review_by` 2026-12-16T12:00:00Z), `INDEX.md` regenerated.
@@ -19,7 +21,7 @@ SEC-FIX-1c (decision N4-j): policy-only migration `335_sec_fix_1c_revision_owner
 
 Repo state = replay of every `create/drop/alter policy` on these tables in `migrations/` and `migrations_legacy/` (only `035`, `091`, `092`, `093` touch them; `195`'s dynamic loops do not include them; no later migration drops or alters them).
 
-| Table | Repo (pre-335) | Live (OPS-NOTES-0, 2026-12-08) |
+| Table | Repo (pre-337) | Live (OPS-NOTES-0, 2026-12-08) |
 |---|---|---|
 | `user_topic_mastery` | `_owner_select` (SELECT, authenticated), `_owner_insert` (INSERT, authenticated), `_owner_update` (UPDATE, authenticated) — `035:116-130` | `_owner_select` only |
 | `user_topic_mastery_audit` | none (`144:16`) | none |
@@ -61,7 +63,7 @@ No user-scoped client (`get_supabase_public()` / user JWT) writes these tables. 
 
 ## Files Changed
 
-- `app/supabase/migrations/335_sec_fix_1c_revision_owner_lockdown.sql`
+- `app/supabase/migrations/337_sec_fix_1c_revision_owner_lockdown.sql`
 - `app/supabase/validation/validate_sec_fix_1c.sql`
 - `docs/runbooks/sec-fix-1c.md`
 - `docs/operator-validation/registry.json`
@@ -86,7 +88,7 @@ None expected: every app write path uses the service role.
 
 ## Migration — apply before merge
 
-- [ ] `npx supabase@3.5.0 db push --remote --dry-run` lists 335 only
+- [ ] `npx supabase@3.5.0 db push --remote --dry-run` lists 337 only
 - [ ] `npx supabase@3.5.0 db push --remote`; output shows `sec-fix-1c self-check: passed`
 - [ ] `notify pgrst, 'reload schema';`
 - [ ] `validate_sec_fix_1c.sql`: A1–A4 all PASS
@@ -103,7 +105,7 @@ Full steps: `docs/runbooks/sec-fix-1c.md`.
 ## Commands Run
 
 - ✅ `git merge-base --is-ancestor origin/main HEAD`
-- ✅ `psql -f 335_sec_fix_1c_revision_owner_lockdown.sql` (×2, local fixture) / `psql -f validate_sec_fix_1c.sql` (4 × PASS)
+- ✅ `psql -f 337_sec_fix_1c_revision_owner_lockdown.sql` (×2, local fixture) / `psql -f validate_sec_fix_1c.sql` (4 × PASS)
 - ✅ `node --test scripts/__tests__/operator-validation.test.js` (17/17)
 - ✅ `OPERATOR_VALIDATION_NOW=2026-07-01T00:00:00Z node scripts/operator-validation.js --check`
 - ⚠️ `node scripts/operator-validation.js --check` fails on `main` too: 9 pre-existing stale gates (`gqr-s7-live-validation`, … `essay-builder-266-live-validation`), none touched here

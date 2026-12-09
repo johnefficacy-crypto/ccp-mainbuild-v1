@@ -1,7 +1,7 @@
--- SEC-FIX-1c — live policy/RLS proof for migration 335
--- (335_sec_fix_1c_revision_owner_lockdown.sql).
+-- SEC-FIX-1c — live policy/RLS proof for migration 337
+-- (337_sec_fix_1c_revision_owner_lockdown.sql).
 --
--- Run only after migration 335 has been applied to the target Supabase database:
+-- Run only after migration 337 has been applied to the target Supabase database:
 --
 --   psql "<SESSION_POOLER_URI>" -v ON_ERROR_STOP=1 \
 --     -f app/supabase/validation/validate_sec_fix_1c.sql

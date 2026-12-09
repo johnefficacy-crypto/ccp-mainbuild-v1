@@ -398,7 +398,7 @@ Each has one recommendation. Nothing conditional carries into implementation.
 
 **Recommend 1.** Recall's "never writes mastery" guarantee is only as strong as the weakest path, and SEC-FIX-1's locked principle already says this. Verify with live `pg_policies` first (census §Q3c); operator gate `validation_pending` until live proof.
 **Blast radius:** policy-only migration; no app code (all writers use `get_supabase_admin()`, V for revision `revision.py:17`).
-**Delivered as SEC-FIX-1c:** migration `335_sec_fix_1c_revision_owner_lockdown.sql`, validation `app/supabase/validation/validate_sec_fix_1c.sql`, runbook `docs/runbooks/sec-fix-1c.md`, operator gate `sec-fix-1c` (`validation_pending`).
+**Delivered as SEC-FIX-1c:** migration `337_sec_fix_1c_revision_owner_lockdown.sql`, validation `app/supabase/validation/validate_sec_fix_1c.sql`, runbook `docs/runbooks/sec-fix-1c.md`, operator gate `sec-fix-1c` (`validation_pending`).
 
 ---
 

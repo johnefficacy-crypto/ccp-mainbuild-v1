@@ -646,14 +646,14 @@
         },
         {
           "id": "sec-fix-1c",
-          "title": "SEC-FIX-1c revision-table client write lockdown (migration 335)",
+          "title": "SEC-FIX-1c revision-table client write lockdown (migration 337)",
           "status": "validation_pending",
-          "summary": "SEC-FIX-1c (migration 335, decision N4-j) replaces the FOR ALL owner policies on revision_items, flashcards and mistake_entries with owner SELECT for authenticated, and drops the 035 user_topic_mastery owner INSERT/UPDATE policies that the OPS-NOTES-0 census (2026-12-08) found already absent on production. All writers use the service role; grants are untouched. Code-side only until the operator applies and validates it.",
+          "summary": "SEC-FIX-1c (migration 337, decision N4-j) replaces the FOR ALL owner policies on revision_items, flashcards and mistake_entries with owner SELECT for authenticated, and drops the 035 user_topic_mastery owner INSERT/UPDATE policies that the OPS-NOTES-0 census (2026-12-08) found already absent on production. All writers use the service role; grants are untouched. Code-side only until the operator applies and validates it.",
           "updated_at": "2026-12-09",
           "review_by": "2026-12-16T12:00:00Z",
-          "next_action": "Apply migration 335 with db push --remote, run docs/runbooks/sec-fix-1c.md (validation SQL A1-A4 and the three HTTP smoke checks) and attach one evidence record.",
+          "next_action": "Apply migration 337 with db push --remote, run docs/runbooks/sec-fix-1c.md (validation SQL A1-A4 and the three HTTP smoke checks) and attach one evidence record.",
           "implementation_refs": [
-            "app/supabase/migrations/335_sec_fix_1c_revision_owner_lockdown.sql",
+            "app/supabase/migrations/337_sec_fix_1c_revision_owner_lockdown.sql",
             "app/supabase/validation/validate_sec_fix_1c.sql"
           ],
           "runbook": "docs/runbooks/sec-fix-1c.md",
@@ -670,7 +670,7 @@
           ],
           "defects_fixed": [],
           "blockers": [
-            "Migration 335 not yet merged/applied."
+            "Migration 337 not yet merged/applied."
           ],
           "depends_on": []
         }
