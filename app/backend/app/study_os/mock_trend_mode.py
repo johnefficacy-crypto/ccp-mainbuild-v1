@@ -8,7 +8,7 @@ classifies a row through ``effective_mode`` below — never inline.
 
 Resolution order for one row (a ``mock_tests`` row or a ``mock_attempts`` row):
 
-1. ``row["mode"]`` — the stored column (``mock_tests.mode``, migration 334,
+1. ``row["mode"]`` — the stored column (``mock_tests.mode``, migration 335,
    written by the compat-row builder in ``mock_engine``).
 2. The attempt's ``template_snapshot``: its ``mode`` (MOCK-FIX-2 records the
    generated mode there) else its blueprint ``source`` (``mode_for_source``).
@@ -37,7 +37,7 @@ MODE_FULL = "full"
 MODE_SHORT = "short"
 MODE_TOPIC = "topic"
 MODE_ADAPTIVE = "adaptive"
-# The values the mock_tests.mode CHECK constraint admits (migration 334).
+# The values the mock_tests.mode CHECK constraint admits (migration 335).
 MODES = (MODE_FULL, MODE_SHORT, MODE_TOPIC, MODE_ADAPTIVE)
 DEFAULT_TREND_MODE = MODE_FULL
 
