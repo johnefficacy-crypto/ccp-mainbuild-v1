@@ -5,8 +5,9 @@ import { api } from "../../../lib/api";
 import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
 import useGeneratedMockStart from "./useGeneratedMockStart";
 
-// MOCK-FIX-2 — learner entry to the three generated mocks of a tracked exam:
-// full, short and topic practice. Readiness, sizes and times come from
+// MOCK-FIX-2 — learner entry to the generated mocks of a tracked exam: full,
+// short, adaptive (ADAPT-1: the short shell with a per-aspirant topic mix) and
+// topic practice. Readiness, sizes and times come from
 // GET /api/study/mocks/generated/options; a start posts to
 // /api/study/mocks/generated/start and opens the attempt.
 
@@ -25,6 +26,8 @@ const REASON_WORDS = {
   negative_marking_invalid: "The marking scheme for this paper isn't available yet.",
   marks_per_question_varies: "Marks vary by question in this paper, so it can't be mocked yet.",
   mixed_section_unsupported: "This paper mixes written and objective answers, so it can't be mocked here.",
+  adaptive_cold_start: "Answer more questions on this exam first (a Short mock is a good start).",
+  adaptive_no_eligible_section: "Not enough questions per topic for this exam yet.",
 };
 const FALLBACK_WORDS = "This paper's pattern isn't ready for a mock yet.";
 
@@ -83,6 +86,10 @@ function ModeCard({ title, blurb, option, starting, onStart, testId }) {
         >
           {starting ? "Starting…" : `Start ${title.toLowerCase()}`}
         </button>
+      ) : option?.message ? (
+        <p className="mt-3 text-[13px] text-clay-700" data-testid={`${testId}-reasons`}>
+          {option.message}
+        </p>
       ) : (
         <Reasons reasons={option?.reasons} testId={`${testId}-reasons`} />
       )}
@@ -97,6 +104,7 @@ ModeCard.propTypes = {
     question_count: PropTypes.number,
     time_limit_mins: PropTypes.number,
     reasons: PropTypes.arrayOf(PropTypes.string),
+    message: PropTypes.string,
   }),
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
@@ -380,7 +388,7 @@ export default function GeneratedMockLauncher() {
           <div className="h-24 bg-clay-50 rounded animate-pulse" data-testid="generated-mock-loading" />
         </StudyCard>
       ) : phase ? (
-        <div className="grid md:grid-cols-3 gap-4" data-testid="generated-mock-modes">
+        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-4" data-testid="generated-mock-modes">
           <ModeCard
             title="Full mock"
             blurb="The whole paper, every section, at the real length and time."
@@ -397,6 +405,16 @@ export default function GeneratedMockLauncher() {
             onStart={() => start("short")}
             testId="mock-mode-short"
           />
+          {phase.modes?.adaptive ? (
+            <ModeCard
+              title="Adaptive mock"
+              blurb="A short mock built around you: weak topics, topics due for revision and a few new ones."
+              option={phase.modes.adaptive}
+              starting={starting === "adaptive"}
+              onStart={() => start("adaptive")}
+              testId="mock-mode-adaptive"
+            />
+          ) : null}
           {phase.topic_sections?.length ? (
             <TopicCard
               sections={phase.topic_sections}

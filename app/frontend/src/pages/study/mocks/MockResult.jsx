@@ -8,6 +8,7 @@ import SectionBreakdownBars from "../components/reports/SectionBreakdownBars";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { errorTypeLabel } from "./errorTypeLabels";
 import useAttemptCorrections, { correctionWhy } from "./useAttemptCorrections";
+import WhyTheseTopics from "./WhyTheseTopics";
 const AccuracyHeatmap = lazy(() => import("../components/reports/AccuracyHeatmap"));
 const TimeDistributionChart = lazy(() => import("../components/reports/TimeDistributionChart"));
 const ErrorTypeDonut = lazy(() => import("../components/reports/ErrorTypeDonut"));
@@ -173,6 +174,8 @@ export default function MockResult() {
           timeUsed={hasTiming ? fmtDuration(timeUsed) : "—"}
         />
       </div>
+
+      {result.mode === "adaptive" ? <WhyTheseTopics plan={result.adaptive_plan} /> : null}
 
       <SectionBreakdownBars
         data={(result.section_breakdown || []).map((s) => ({

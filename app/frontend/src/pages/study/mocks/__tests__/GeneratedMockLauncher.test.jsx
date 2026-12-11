@@ -265,3 +265,85 @@ test("the topic card shows the server's limit for each size, not a client estima
   fireEvent.click(screen.getByLabelText("30"));
   expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("30 questions · 21 min");
 });
+
+// ── ADAPT-1: the adaptive card ───────────────────────────────────────────────
+
+function withAdaptive(adaptive) {
+  return {
+    ...SSC_OPTIONS,
+    phases: [{ ...SSC_OPTIONS.phases[0], modes: { ...SSC_OPTIONS.phases[0].modes, adaptive } }],
+  };
+}
+
+test("a ready adaptive card starts an adaptive mock", async () => {
+  wire({
+    options: {
+      "exam-ssc": withAdaptive({ ...READY, question_count: 25, time_limit_mins: 17, answers_needed: 0, message: "" }),
+    },
+  });
+  api.post.mockResolvedValue({ attempt_id: "att-3", outcome: "ready" });
+  renderLauncher();
+
+  const card = await screen.findByTestId("mock-mode-adaptive");
+  expect(within(card).getByTestId("mock-mode-adaptive-facts")).toHaveTextContent("25 questions · 17 min");
+  fireEvent.click(within(card).getByTestId("mock-mode-adaptive-start"));
+  await screen.findByTestId("attempt-route");
+  expect(api.post).toHaveBeenCalledWith("/api/study/mocks/generated/start", {
+    exam_id: "exam-ssc",
+    exam_phase_id: "ph-1",
+    mode: "adaptive",
+  });
+});
+
+test("a not-ready adaptive card shows the server's plain reason and no start", async () => {
+  wire({
+    options: {
+      "exam-ssc": withAdaptive({
+        ready: false,
+        question_count: 25,
+        time_limit_mins: 17,
+        reasons: ["adaptive_cold_start"],
+        answers_needed: 12,
+        message: "Answer 12 more questions on this exam (a Short mock is a good start)",
+      }),
+    },
+  });
+  renderLauncher();
+
+  const card = await screen.findByTestId("mock-mode-adaptive");
+  expect(within(card).getByText("Not available")).toBeInTheDocument();
+  expect(within(card).getByTestId("mock-mode-adaptive-reasons")).toHaveTextContent(
+    "Answer 12 more questions on this exam (a Short mock is a good start)",
+  );
+  expect(within(card).queryByTestId("mock-mode-adaptive-start")).toBeNull();
+});
+
+test("no adaptive card when the options carry no adaptive mode", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
+});
+
+test("a refused adaptive start shows the server message", async () => {
+  wire({
+    options: {
+      "exam-ssc": withAdaptive({ ...READY, question_count: 25, time_limit_mins: 17 }),
+    },
+  });
+  api.post.mockRejectedValue({
+    status: 409,
+    data: {
+      detail: {
+        outcome: "blocked",
+        reasons: ["adaptive_no_eligible_section"],
+        message: "Not enough questions per topic for this exam yet",
+      },
+    },
+  });
+  renderLauncher();
+  fireEvent.click(await screen.findByTestId("mock-mode-adaptive-start"));
+  expect(await screen.findByTestId("generated-mock-error")).toHaveTextContent(
+    "Not enough questions per topic for this exam yet",
+  );
+});

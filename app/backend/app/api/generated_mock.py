@@ -2,7 +2,8 @@
 
 POST /api/study/mocks/generated/start
   Authed. Body: exam_id, exam_phase_id, source, and the MOCK-FIX-2 mode fields —
-  mode ("full" | "short" | "topic", default "full"), and for a topic mock
+  mode ("full" | "short" | "topic" | "adaptive", default "full"; adaptive is
+  the short shell with a per-aspirant topic mix, ADAPT-1), and for a topic mock
   section_id, topic_ids (0-10) and question_count (10 | 20 | 30). Any other field
   (e.g. client-supplied thresholds) is ignored (the service fixes them
   server-side). A mode request that does not fit the phase is 422. On a ready
@@ -12,8 +13,9 @@ POST /api/study/mocks/generated/start
   {section_id, target, usable, reasons} list) and writes nothing.
 
 GET /api/study/mocks/generated/options?exam_id=...
-  Authed, read-only. Per phase of the exam's current cycle: the full / short
-  modes (ready, question_count, time_limit_mins, reasons) and the sections a
+  Authed, read-only. Per phase of the exam's current cycle: the full / short /
+  adaptive modes (ready, question_count, time_limit_mins, reasons; adaptive
+  adds answers_needed and a plain message, per user) and the sections a
   topic mock can draw from.
 
   Lives under the same /study/mocks/* family as the existing mock-engine routes
@@ -43,7 +45,7 @@ class GeneratedStartBody(BaseModel):
     exam_phase_id: str
     source: str = "exam_realistic"
     # MOCK-FIX-2 (D2): which generated mock. An unknown mode is a 422.
-    mode: Literal["full", "short", "topic"] = "full"
+    mode: Literal["full", "short", "topic", "adaptive"] = "full"
     # Topic mock only (ignored otherwise); validated against the phase in the
     # service (objective section, topics of its mapped subjects, 10/20/30).
     section_id: str | None = None
@@ -105,4 +107,4 @@ async def generated_options(
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
     """Which generated mocks each phase of the exam's current cycle can start."""
-    return build_mode_options(get_supabase_admin(), exam_id=exam_id)
+    return build_mode_options(get_supabase_admin(), exam_id=exam_id, user_id=user["id"])
