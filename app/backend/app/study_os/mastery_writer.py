@@ -123,6 +123,17 @@ def _answered_question_count(analytics: DerivedAttemptAnalytics) -> int:
 correction_metrics: Counter = Counter()
 
 
+def _require_link(name: str, value: Any) -> None:
+    """SPINE-2-FIX1: every audit / shadow row carries its source link.
+
+    user_topic_mastery_audit and mock_mastery_shadow CHECK at most one of
+    attempt_id / mock_test_id (338); the writer guarantees exactly one by never
+    issuing a write without the link its path keys on.
+    """
+    if not value:
+        raise ValueError(f"MasteryWriter: {name} is required for a mastery audit/shadow write")
+
+
 class MasteryWriter:
     def __init__(self, supabase: Any, flag_state: FlagState) -> None:
         self.supabase = supabase
@@ -464,6 +475,7 @@ class MasteryWriter:
         return outcome
 
     def _write_review_shadow(self, mock_test_id: str, deltas: list[Any]) -> None:
+        _require_link("mock_test_id", mock_test_id)
         payload = []
         for d in deltas:
             unweighted_db = (d.capped_delta * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
@@ -496,6 +508,7 @@ class MasteryWriter:
 
     def _apply_review_mastery(self, mock_test_id: str, deltas: list[Any]) -> int:
         """Apply capped, trust-weighted deltas; return how many were already applied."""
+        _require_link("mock_test_id", mock_test_id)
         already = 0
         for d in deltas:
             delta_unit = min(_CAP_UNIT, max(-_CAP_UNIT, Decimal(str(d.capped_delta))))
@@ -575,6 +588,7 @@ class MasteryWriter:
         return {r.get("topic_id") for r in rows if r.get("topic_id")}
 
     def _write_shadow(self, attempt_id: str, deltas: list[Any], flag_state: FlagState, trust_level: str = "platform_verified") -> None:
+        _require_link("attempt_id", attempt_id)
         payload = []
         for d in deltas:
             unweighted_db = (d.capped_delta * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
@@ -607,6 +621,7 @@ class MasteryWriter:
             ).execute()
 
     def _apply_mastery(self, attempt_id: str, deltas: list[Any], trust_level: str = "platform_verified") -> None:
+        _require_link("attempt_id", attempt_id)
         for d in deltas:
             # Cap (whiplash guard): bound one mock's swing to ±0.15 unit. PR5a
             # emits both delta_raw_unit and delta_capped_unit; we read the capped

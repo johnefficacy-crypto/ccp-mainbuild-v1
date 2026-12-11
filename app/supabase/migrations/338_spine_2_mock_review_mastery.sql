@@ -13,18 +13,18 @@
 -- 2. mock_mastery_shadow.mock_test_id — nullable, FK mock_tests(id) on delete
 --    cascade (mirrors attempt_id). Unique (mock_test_id, topic_id, flag_state)
 --    for the writer's ignore-duplicates upsert.
--- 3. Both tables: CHECK exactly one of attempt_id / mock_test_id is set. Added
---    NOT VALID (enforced for every new or updated row) and validated in the
---    same run only when no existing row violates it, because rows whose
---    attempt was deleted may already hold attempt_id NULL.
+-- 3. Both tables: CHECK at most one of attempt_id / mock_test_id is set
+--    (validated). Both-null is allowed so a deleted mock / attempt nulls the
+--    link (on delete set null) instead of blocking the delete.
 -- 4. apply_mock_review_mastery_delta(user, topic, mock_test, delta_db, reason):
 --    the sibling of apply_mock_mastery_delta (332) keyed on mock_test_id.
---    Same body otherwise: idempotent per (user, topic, mock_test), neutral 50
+--    Raises on a NULL mock_test_id, so every review audit row carries its
+--    link. Same body otherwise: idempotent per (user, topic, mock_test), neutral 50
 --    baseline, [0,100] clamp, mastery + audit in one transaction. EXECUTE is
 --    service_role only, as for apply_mock_mastery_delta.
 --
 -- RLS policies on both tables are unchanged. Idempotent: add column / create
--- index if not exists; constraints added only when absent; create or replace.
+-- index if not exists; constraints dropped and re-added; create or replace.
 
 -- ── 1. audit link ───────────────────────────────────────────────────────────
 alter table public.user_topic_mastery_audit
@@ -42,48 +42,30 @@ alter table public.mock_mastery_shadow
 create unique index if not exists mock_mastery_shadow_mock_test_topic_flag_unique
   on public.mock_mastery_shadow(mock_test_id, topic_id, flag_state);
 
--- ── 3. exactly one source ───────────────────────────────────────────────────
-do $$
-begin
-  if not exists (
-    select 1 from pg_constraint
-     where conname = 'user_topic_mastery_audit_one_source_check'
-       and conrelid = 'public.user_topic_mastery_audit'::regclass
-  ) then
-    alter table public.user_topic_mastery_audit
-      add constraint user_topic_mastery_audit_one_source_check
-      check (num_nonnulls(attempt_id, mock_test_id) = 1) not valid;
-  end if;
-  if not exists (
-    select 1 from public.user_topic_mastery_audit
-     where num_nonnulls(attempt_id, mock_test_id) <> 1
-  ) then
-    alter table public.user_topic_mastery_audit
-      validate constraint user_topic_mastery_audit_one_source_check;
-  end if;
+-- ── 3. at most one source ───────────────────────────────────────────────────
+-- Holds for every existing row (mock_test_id is new, so it is NULL everywhere),
+-- so the constraint is added VALIDATED. Both-null is allowed on purpose: the
+-- FKs are on delete set null, so deleting a mock_tests / mock_attempts row
+-- nulls its link instead of failing. New rows always carry their link: the
+-- review RPC below raises on a NULL mock_test_id, and MasteryWriter
+-- (_require_link) never calls apply_mock_mastery_delta (332) or writes a
+-- shadow row without its attempt_id / mock_test_id.
+alter table public.user_topic_mastery_audit
+  drop constraint if exists user_topic_mastery_audit_one_source_check;
+alter table public.user_topic_mastery_audit
+  add constraint user_topic_mastery_audit_one_source_check
+  check (num_nonnulls(attempt_id, mock_test_id) <= 1);
 
-  if not exists (
-    select 1 from pg_constraint
-     where conname = 'mock_mastery_shadow_one_source_check'
-       and conrelid = 'public.mock_mastery_shadow'::regclass
-  ) then
-    alter table public.mock_mastery_shadow
-      add constraint mock_mastery_shadow_one_source_check
-      check (num_nonnulls(attempt_id, mock_test_id) = 1) not valid;
-  end if;
-  if not exists (
-    select 1 from public.mock_mastery_shadow
-     where num_nonnulls(attempt_id, mock_test_id) <> 1
-  ) then
-    alter table public.mock_mastery_shadow
-      validate constraint mock_mastery_shadow_one_source_check;
-  end if;
-end $$;
+alter table public.mock_mastery_shadow
+  drop constraint if exists mock_mastery_shadow_one_source_check;
+alter table public.mock_mastery_shadow
+  add constraint mock_mastery_shadow_one_source_check
+  check (num_nonnulls(attempt_id, mock_test_id) <= 1);
 
 comment on column public.user_topic_mastery_audit.mock_test_id is
-  'SPINE-2: the self-reported mock review (mock_tests row) this delta came from. Exactly one of attempt_id / mock_test_id is set.';
+  'SPINE-2: the self-reported mock review (mock_tests row) this delta came from. At most one of attempt_id / mock_test_id is set (both NULL only after the source row was deleted).';
 comment on column public.mock_mastery_shadow.mock_test_id is
-  'SPINE-2: the self-reported mock review (mock_tests row) this shadow decision came from. Exactly one of attempt_id / mock_test_id is set.';
+  'SPINE-2: the self-reported mock review (mock_tests row) this shadow decision came from. At most one of attempt_id / mock_test_id is set (both NULL only after the source row was deleted).';
 
 -- ── 4. review delta RPC ─────────────────────────────────────────────────────
 create or replace function public.apply_mock_review_mastery_delta(
@@ -100,6 +82,11 @@ declare
   v_current    numeric;
   v_new        numeric;
 begin
+  if p_mock_test_id is null then
+    raise exception 'apply_mock_review_mastery_delta: p_mock_test_id is required'
+      using errcode = '22004';  -- null_value_not_allowed
+  end if;
+
   -- Idempotency (first review wins): a prior audit row for this
   -- (user, topic, mock_test) means the delta was already applied.
   perform 1

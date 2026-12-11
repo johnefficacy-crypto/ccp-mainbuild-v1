@@ -1723,3 +1723,48 @@ def test_tq_min_attempts_below_one_rejected(monkeypatch: Any, capsys: Any) -> No
     )
     assert code == 2
     assert data.get("error") == "INVALID_FLAGS"
+
+
+# ---------------------------------------------------------------------------
+# SPINE-2-FIX1 — self-reported review rows (attempt_id NULL, mock_test_id set)
+# share mock_mastery_shadow but are not platform attempts: every window-based
+# population excludes them.
+# ---------------------------------------------------------------------------
+
+
+def _review_row(mock_test_id: str, topic_id: str, *, flag_state: str = "shadow") -> dict:
+    row = _shadow_row("unused", topic_id, 4.5, 50.0, 54.5, "self_reported", flag_state=flag_state)
+    row.update({"id": f"review-{mock_test_id}-{topic_id}", "attempt_id": None, "mock_test_id": mock_test_id})
+    return row
+
+
+def test_sr_excludes_review_rows(capsys: Any) -> None:
+    inputs_map, decisions_map, sb = _make_sr_pass_data(25, 3)
+    sb.db["mock_mastery_shadow"].append(_review_row("m1", "topic-review"))
+    with pytest.raises(SystemExit) as exc:
+        _run_real(sa.shadow_replay, 14, output_json=True, sb=sb,
+                  inputs_map=inputs_map, decisions_map=decisions_map)
+    data = json.loads(capsys.readouterr().out)
+    assert data["status"] == "PASS", data
+    assert data["distinct_attempt_count"] == 25
+    assert data["topic_decision_count"] == 75
+    assert exc.value.code == 0
+
+
+def test_lac_excludes_review_rows() -> None:
+    rows = [_live_row("a1", "t1", 5.0, 50.0, 55.0), _review_row("m1", "t2", flag_state="live")]
+    sb = SBStub({"mock_mastery_shadow": rows, "user_topic_mastery_audit": []})
+    results: list[dict] = []
+    with patch.object(sa, "_get_supabase", return_value=sb):
+        with patch.object(sa, "_emit_result", side_effect=lambda r, _oj: results.append(r)):
+            with pytest.raises(SystemExit):
+                sa.live_audit_compare(14, output_json=True)
+    assert results[0]["shadow_rows"] == 1
+
+
+def test_stray_window_excludes_review_rows() -> None:
+    sb = SBStub({"mock_mastery_shadow": [
+        _shadow_row("a1", "t1", 8.0, 50.0, 58.0), _review_row("m1", "t2"),
+    ]})
+    rows = sa._fetch_shadow_output_in_window(sb, None, None)
+    assert [r["attempt_id"] for r in rows] == ["a1"]

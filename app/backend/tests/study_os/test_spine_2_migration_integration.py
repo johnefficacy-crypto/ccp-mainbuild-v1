@@ -2,12 +2,16 @@
 
 Builds the minimal schema 338 touches (mock_tests, mock_attempts,
 user_topic_mastery as in 033, user_topic_mastery_audit + mock_mastery_shadow
-as in 144/148/180), applies 338 twice (idempotency) and proves:
+as in 144/148/180), applies 145 + 332 (the submit RPC) and then 338 twice
+(idempotency) and proves:
 
 * both mock_test_id columns exist, are nullable uuid;
-* the exactly-one CHECK rejects both-null and both-set on audit and shadow;
-* apply_mock_review_mastery_delta applies once per (user, topic, mock_test)
-  and records mock_test_id on the audit row;
+* the at-most-one CHECK is validated, rejects both-set and accepts one-set and
+  both-null on audit and shadow;
+* deleting a mock_tests / mock_attempts row referenced by audit rows succeeds
+  and nulls the link (SPINE-2-FIX1);
+* apply_mock_review_mastery_delta rejects a NULL mock_test_id, applies once per
+  (user, topic, mock_test) and records mock_test_id on the audit row;
 * authenticated / anon have no EXECUTE; service_role does.
 
 Runs on the backend CI Postgres (``EWP_PG_DSN``); creates and drops its own
@@ -37,6 +41,7 @@ pytestmark = pytest.mark.skipif(
 _USER = "00000000-0000-0000-0000-00000000a001"
 _TOPIC = "00000000-0000-0000-0000-00000000b001"
 _TOPIC_2 = "00000000-0000-0000-0000-00000000b002"
+_TOPIC_3 = "00000000-0000-0000-0000-00000000b003"
 _ATTEMPT = "00000000-0000-0000-0000-00000000c001"
 _MOCK = "00000000-0000-0000-0000-00000000d001"
 
@@ -130,15 +135,19 @@ def _database():
     _psql(_STUB, db=_DB)
     _q(f"""
       insert into profiles values ('{_USER}');
-      insert into topics values ('{_TOPIC}', 'T1'), ('{_TOPIC_2}', 'T2');
+      insert into topics values ('{_TOPIC}', 'T1'), ('{_TOPIC_2}', 'T2'), ('{_TOPIC_3}', 'T3');
       insert into mock_attempts values ('{_ATTEMPT}', '{_USER}');
       insert into mock_tests values ('{_MOCK}', '{_USER}', '{{}}');
       -- A pre-existing submit-path audit row: 338 must apply over it.
       insert into user_topic_mastery_audit (id, user_id, topic_id, attempt_id, reason)
         values (gen_random_uuid(), '{_USER}', '{_TOPIC_2}', '{_ATTEMPT}', 'mock_submit');
+      -- ...and one whose attempt was deleted (attempt_id nulled): the CHECK
+      -- must still be added VALIDATED over it.
+      insert into user_topic_mastery_audit (id, user_id, topic_id, attempt_id, reason)
+        values (gen_random_uuid(), '{_USER}', '{_TOPIC}', null, 'mock_submit');
     """)
-    for _ in range(2):  # applied twice: idempotent second apply
-        _apply("338")
+    for number in ("145", "332", "338", "338"):  # 338 twice: idempotent second apply
+        _apply(number)
     yield
     _psql(f"drop database if exists {_DB}")
 
@@ -159,27 +168,37 @@ def test_one_source_check_is_validated(table, check):
     assert _q(f"select convalidated from pg_constraint where conname = '{check}'") == "t"
 
 
-@pytest.mark.parametrize("attempt,mock", [("null", "null"), (f"'{_ATTEMPT}'", f"'{_MOCK}'")])
-def test_audit_check_rejects_both_null_and_both_set(attempt, mock):
+@pytest.mark.parametrize("table,check,cols", [
+    ("user_topic_mastery_audit", "user_topic_mastery_audit_one_source_check", "reason"),
+    ("mock_mastery_shadow", "mock_mastery_shadow_one_source_check", "flag_state"),
+])
+def test_check_rejects_both_set(table, check, cols):
+    value = "'x'" if cols == "reason" else "'shadow'"
     proc = _run(
-        "insert into user_topic_mastery_audit (id, user_id, topic_id, attempt_id, mock_test_id, reason) "
-        f"values (gen_random_uuid(), '{_USER}', '{_TOPIC}', {attempt}, {mock}, 'x')", _DB,
+        f"insert into {table} (id, user_id, topic_id, attempt_id, mock_test_id, {cols}) "
+        f"values (gen_random_uuid(), '{_USER}', '{_TOPIC}', '{_ATTEMPT}', '{_MOCK}', {value})", _DB,
     )
     assert proc.returncode != 0
-    assert "user_topic_mastery_audit_one_source_check" in proc.stderr
+    assert check in proc.stderr
 
 
-@pytest.mark.parametrize("attempt,mock", [("null", "null"), (f"'{_ATTEMPT}'", f"'{_MOCK}'")])
-def test_shadow_check_rejects_both_null_and_both_set(attempt, mock):
-    proc = _run(
-        "insert into mock_mastery_shadow (id, user_id, topic_id, attempt_id, mock_test_id, flag_state) "
-        f"values (gen_random_uuid(), '{_USER}', '{_TOPIC}', {attempt}, {mock}, 'shadow')", _DB,
+@pytest.mark.parametrize("table,col", [
+    ("user_topic_mastery_audit", "reason"), ("mock_mastery_shadow", "flag_state"),
+])
+@pytest.mark.parametrize("attempt,mock", [
+    ("null", "null"), (f"'{_ATTEMPT}'", "null"), ("null", f"'{_MOCK}'"),
+])
+def test_check_accepts_one_set_and_both_null(table, col, attempt, mock):
+    value = "'x'" if col == "reason" else "'live'"
+    _q(
+        "begin; "
+        f"insert into {table} (id, user_id, topic_id, attempt_id, mock_test_id, {col}) "
+        f"values (gen_random_uuid(), '{_USER}', '{_TOPIC_3}', {attempt}, {mock}, {value}); "
+        "rollback;"
     )
-    assert proc.returncode != 0
-    assert "mock_mastery_shadow_one_source_check" in proc.stderr
 
 
-def test_shadow_accepts_exactly_one_source_and_dedupes_per_mock_test():
+def test_shadow_dedupes_per_mock_test():
     sql = (
         "insert into mock_mastery_shadow (id, user_id, topic_id, mock_test_id, flag_state) "
         f"values (gen_random_uuid(), '{_USER}', '{_TOPIC}', '{_MOCK}', 'shadow')"
@@ -199,13 +218,44 @@ def test_review_rpc_applies_once_per_mock_test():
     assert _q(
         "select coalesce(attempt_id::text, 'null') || '|' || mock_test_id || '|' || reason || '|' "
         "|| before_mastery_db || '|' || after_mastery_db "
-        f"from user_topic_mastery_audit where topic_id = '{_TOPIC}'"
+        f"from user_topic_mastery_audit where topic_id = '{_TOPIC}' and mock_test_id = '{_MOCK}'"
     ) == f"null|{_MOCK}|mock_review|50.00|54.50"
 
     replay = _q(f"select apply_mock_review_mastery_delta('{_USER}', '{_TOPIC}', '{_MOCK}', -4.5, 'mock_review')->>'reason'")
     assert replay == "already_applied"
     assert _q(f"select mastery_score from user_topic_mastery where topic_id = '{_TOPIC}'") == "54.50"
-    assert _q(f"select count(*) from user_topic_mastery_audit where topic_id = '{_TOPIC}'") == "1"
+    assert _q(f"select count(*) from user_topic_mastery_audit where mock_test_id = '{_MOCK}'") == "1"
+
+
+def test_review_rpc_rejects_null_mock_test_id():
+    proc = _run(f"select apply_mock_review_mastery_delta('{_USER}', '{_TOPIC_2}', null, 1, 'mock_review')", _DB)
+    assert proc.returncode != 0
+    assert "p_mock_test_id is required" in proc.stderr
+    assert _q(f"select count(*) from user_topic_mastery_audit where topic_id = '{_TOPIC_2}' and attempt_id is null") == "0"
+
+
+def test_delete_of_referenced_mock_and_attempt_nulls_the_link():
+    mock, attempt = "00000000-0000-0000-0000-00000000d0de", "00000000-0000-0000-0000-00000000c0de"
+    _q(f"""
+      insert into mock_tests values ('{mock}', '{_USER}', '{{}}');
+      insert into mock_attempts values ('{attempt}', '{_USER}');
+      select apply_mock_review_mastery_delta('{_USER}', '{_TOPIC_2}', '{mock}', 1, 'mock_review');
+      select apply_mock_mastery_delta('{_USER}', '{_TOPIC}', '{attempt}', 1, 'mock_submit');
+    """)
+    audit_ids = _q(
+        "select string_agg(id::text, ',') from user_topic_mastery_audit "
+        f"where mock_test_id = '{mock}' or attempt_id = '{attempt}'"
+    ).split(",")
+    assert len(audit_ids) == 2
+
+    _q(f"delete from mock_tests where id = '{mock}'")
+    _q(f"delete from mock_attempts where id = '{attempt}'")
+
+    ids = ",".join(f"'{i}'" for i in audit_ids)
+    assert _q(
+        "select count(*) from user_topic_mastery_audit "
+        f"where id in ({ids}) and attempt_id is null and mock_test_id is null"
+    ) == "2"
 
 
 def test_execute_is_service_role_only():

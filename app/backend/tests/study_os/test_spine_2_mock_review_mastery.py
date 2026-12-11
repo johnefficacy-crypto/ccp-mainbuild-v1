@@ -225,3 +225,20 @@ def test_flag_off_writes_no_mastery_but_still_error_patterns(monkeypatch):
     assert not sb.db.get("mock_mastery_shadow")
     assert _outcome(sb) is None
     assert sb.db["user_topic_error_patterns"]
+
+
+# ── SPINE-2-FIX1: no write without its source link ─────────────────────────
+
+
+@pytest.mark.parametrize("method,args", [
+    ("_write_review_shadow", (None, [])),
+    ("_apply_review_mastery", ("", [])),
+    ("_write_shadow", (None, [], "shadow")),
+    ("_apply_mastery", (None, [])),
+])
+def test_writer_refuses_a_write_without_its_link(method, args):
+    sb = SBStub(_db())
+    with pytest.raises(ValueError, match="is required"):
+        getattr(mw.MasteryWriter(sb, "live"), method)(*args)
+    assert not sb.db.get("mock_mastery_shadow")
+    assert not sb.db.get("user_topic_mastery_audit")
