@@ -136,8 +136,8 @@ Follow [`docs/runbooks/notes-1.md`](../../docs/runbooks/notes-1.md):
 ## Commands Run
 ```bash
 ✅ python -m pytest workbench/drafts/subj-schema-2/tests -q              → 52 passed (inputs, before the move)
-✅ (app/backend) pytest -q, base origin/main 33090e67                    → (running, updated below when complete)
-✅ (app/backend) pytest -q, this branch                                  → (running, updated below when complete)
+✅ (app/backend) pytest -q, base origin/main 33090e67                    → 13360 passed, 405 skipped, 80 deselected, 4 xfailed
+✅ (app/backend) pytest -q, this branch                                  → 13448 passed, 405 skipped, 80 deselected, 4 xfailed (+88: 53 validator incl. CLI smoke, 25 loader, 4 isolation, 6 admin API)
 ✅ (app/backend) pytest tests/content tests/scripts/test_load_topic_notes.py tests/study_os/test_topic_note_learner_isolation.py tests/exam_intelligence/test_content_studio_topic_note.py → 88 passed
 ✅ python scripts/validate_topic_note.py app/backend/tests/content/fixtures/topic_note/fin-tvm-annuities.json --today 2026-12-01 → exit 0
 ✅ python scripts/load_topic_notes.py --help                             → usage, no network
