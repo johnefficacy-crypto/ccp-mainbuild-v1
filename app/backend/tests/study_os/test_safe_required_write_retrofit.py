@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import pytest
 
-from app.study_os.mastery import recompute_topic_mastery
+from app.study_os.mastery import recompute_topic_error_patterns
 from app.study_os.mocks import create_mock
 from tests.persona_questions._stub import SBStub
 
@@ -61,7 +61,7 @@ def test_create_mock_succeeds_on_normal_stub():
     assert sb.db["mock_tests"]
 
 
-# ── mastery.recompute_topic_mastery honest counts ──────────────────────
+# ── mastery.recompute_topic_error_patterns honest counts ──────────────────────
 
 
 def _mastery_seed() -> dict:
@@ -77,16 +77,14 @@ def _mastery_seed() -> dict:
 
 def test_recompute_counts_successful_writes():
     sb = SBStub(_mastery_seed())
-    out = recompute_topic_mastery(sb, "u-1")
-    assert out["mastery_rows"] == 1
+    out = recompute_topic_error_patterns(sb, "u-1")
     assert out["error_pattern_rows"] == 1
-    assert any(m.get("topic_id") == "t1" for m in sb.db.get("user_topic_mastery", []))
+    assert any(m.get("topic_id") == "t1" for m in sb.db.get("user_topic_error_patterns", []))
 
 
-def test_recompute_does_not_overcount_when_mastery_write_fails():
-    sb = _WriteFailsStub(_mastery_seed(), fail_table="user_topic_mastery")
-    out = recompute_topic_mastery(sb, "u-1")
-    # The mastery write was forced to fail → it must NOT be counted as landed.
-    assert out["mastery_rows"] == 0
-    # No mastery row actually persisted.
-    assert not sb.db.get("user_topic_mastery", [])
+def test_recompute_does_not_overcount_when_error_pattern_write_fails():
+    sb = _WriteFailsStub(_mastery_seed(), fail_table="user_topic_error_patterns")
+    out = recompute_topic_error_patterns(sb, "u-1")
+    # The write was forced to fail → it must NOT be counted as landed.
+    assert out["error_pattern_rows"] == 0
+    assert not sb.db.get("user_topic_error_patterns", [])

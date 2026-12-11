@@ -422,6 +422,8 @@ class SBStub:
             return _RpcCall(self._inc("community_resources", params.get("p_resource_id"), "report_count", params.get("p_delta", 0), floor_at_zero=True))
         if name == "apply_mock_mastery_delta":
             return _RpcCall(self._apply_mock_mastery_delta(params))
+        if name == "apply_mock_review_mastery_delta":
+            return _RpcCall(self._apply_mock_review_mastery_delta(params))
         if name == "claim_mock_mastery_retry":
             return _RpcCall(self._claim_mock_mastery_retry(params))
         if name == "complete_mock_mastery_retry":
@@ -1414,6 +1416,42 @@ class SBStub:
         audit.append({
             "id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "attempt_id": attempt_id,
             "before_mastery_db": current, "after_mastery_db": new_value, "delta_applied_db": delta_db, "reason": reason,
+        })
+        return {"applied": True, "before": current, "after": new_value, "delta": delta_db}
+
+    def _apply_mock_review_mastery_delta(self, params: dict[str, Any]) -> dict[str, Any]:
+        """Emulate apply_mock_review_mastery_delta (migration 338): the attempt
+        RPC keyed on (user, topic, mock_test) instead of (user, topic, attempt)."""
+        import uuid as _uuid
+
+        user_id = params.get("p_user_id")
+        topic_id = params.get("p_topic_id")
+        mock_test_id = params.get("p_mock_test_id")
+        delta_db = float(params.get("p_delta_db") or 0)
+        reason = params.get("p_reason") or "mock_review"
+
+        audit = self.db.setdefault("user_topic_mastery_audit", [])
+        for r in audit:
+            if r.get("user_id") == user_id and r.get("topic_id") == topic_id and r.get("mock_test_id") == mock_test_id:
+                return {"applied": False, "reason": "already_applied"}
+
+        mastery = self.db.setdefault("user_topic_mastery", [])
+        row = None
+        for r in mastery:
+            if r.get("user_id") == user_id and r.get("topic_id") == topic_id and not r.get("exam_id") and not r.get("exam_phase_id"):
+                row = r
+                break
+        current = float(row.get("mastery_score")) if row is not None and row.get("mastery_score") is not None else 50.0
+        new_value = max(0.0, min(100.0, current + delta_db))
+        if row is None:
+            mastery.append({"id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "mastery_score": new_value})
+        else:
+            row["mastery_score"] = new_value
+
+        audit.append({
+            "id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "attempt_id": None,
+            "mock_test_id": mock_test_id, "before_mastery_db": current, "after_mastery_db": new_value,
+            "delta_applied_db": delta_db, "reason": reason,
         })
         return {"applied": True, "before": current, "after": new_value, "delta": delta_db}
 
