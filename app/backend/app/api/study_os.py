@@ -9,11 +9,11 @@ from __future__ import annotations
 import logging
 import os
 from datetime import datetime, timedelta, timezone
-from typing import Any
+from typing import Annotated, Any
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -1884,26 +1884,44 @@ async def skip_self_assessment(
 # ─────────────────────────────── Mocks ──────────────────────────────────────
 class MockSubjectBreakdownBody(BaseModel):
     subject: str
-    total_questions: int | None = None
-    correct_answers: int | None = None
-    wrong_answers: int | None = None
+    total_questions: int | None = Field(default=None, ge=0)
+    correct_answers: int | None = Field(default=None, ge=0)
+    wrong_answers: int | None = Field(default=None, ge=0)
     marks: float | None = None
     accuracy: float | None = None
 
 
+# MOCK-LOG-1: field types follow the mock_tests column types. total_marks,
+# duration_mins, correct_answers and questions_attempted are ``integer``;
+# scored_marks is ``numeric`` (negative marking leaves fractional scores).
+# Pydantic's int accepts 200 and 200.0 and refuses 200.5 with a 422 — no
+# silent rounding.
 class MockCreateBody(BaseModel):
     name: str
     exam_slug: str | None = None
-    score: float | None = None
-    max_score: float | None = None
-    duration_min: int | None = None
-    attempted: int | None = None
-    correct: int | None = None
+    score: float | None = Field(default=None, ge=0, allow_inf_nan=False)
+    max_score: int | None = Field(default=None, ge=0)
+    duration_min: int | None = Field(default=None, ge=0)
+    attempted: int | None = Field(default=None, ge=0)
+    correct: int | None = Field(default=None, ge=0)
     weak_topics: list[str] = Field(default_factory=list)
-    error_patterns: dict[str, int] = Field(default_factory=dict)
+    error_patterns: dict[str, Annotated[int, Field(ge=0)]] = Field(default_factory=dict)
     subject_breakdown: list[MockSubjectBreakdownBody] = Field(default_factory=list)
     notes: str | None = None
     attempted_at: str | None = None
+
+    @field_validator("weak_topics", mode="before")
+    @classmethod
+    def _clean_weak_topics(cls, value: Any) -> list[str]:
+        return mocks_service.clean_weak_topics(value)
+
+    @model_validator(mode="after")
+    def _check_totals(self) -> "MockCreateBody":
+        if self.score is not None and self.max_score is not None and self.score > self.max_score:
+            raise ValueError("score can't exceed max_score")
+        if self.correct is not None and self.attempted is not None and self.correct > self.attempted:
+            raise ValueError("correct can't exceed attempted")
+        return self
 
 
 class MockReviewStateBody(BaseModel):
@@ -1935,6 +1953,11 @@ async def create_mock(
     ]
     try:
         return mocks_service.create_mock(get_supabase_admin(), user.get("id"), payload)
+    except mocks_service.MockValidationError as exc:
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "invalid_mock", "field": exc.field, "detail": exc.message},
+        ) from exc
     except RuntimeError:
         logger.exception("mock insert failed for %s", user.get("id"))
         raise HTTPException(status_code=500, detail="Could not log mock.")

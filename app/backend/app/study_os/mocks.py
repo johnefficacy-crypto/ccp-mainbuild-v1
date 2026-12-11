@@ -15,6 +15,7 @@ used to decide which gaps to address.
 from __future__ import annotations
 
 import logging
+import re
 from datetime import datetime, timezone
 from typing import Any, Callable, Iterable
 
@@ -373,6 +374,149 @@ def mock_trend(mocks: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[
 
 
 # ─────────────────────────── write operations ───────────────────────────────
+# MOCK-LOG-1: mock_tests.total_marks / duration_mins / correct_answers /
+# wrong_answers / questions_attempted are ``integer`` columns (migrations
+# 017, 063); scored_marks is ``numeric``. PostgREST rejects a JSON 200.0 for
+# an integer column (22P02), so integer columns are coerced at the boundary.
+WEAK_TOPIC_MAX_LEN = 80
+WEAK_TOPIC_MAX_ITEMS = 20
+
+# Postgres SQLSTATEs that mean "this row's data was refused", not "the
+# database is broken": invalid text representation, numeric out of range,
+# string too long, not-null, foreign key, check, invalid datetime.
+_DATA_REJECTED_CODES = frozenset({
+    "22P02", "22003", "22001", "22007", "22008", "23502", "23503", "23514",
+})
+
+
+class MockValidationError(ValueError):
+    """A manual mock log carries a value the mock_tests row cannot hold."""
+
+    def __init__(self, field: str | None, message: str) -> None:
+        super().__init__(message)
+        self.field = field
+        self.message = message
+
+
+def as_int_column(value: Any, field: str) -> int | None:
+    """Return ``value`` as an int for an ``integer`` column.
+
+    Accepts ints and integral floats (200.0 → 200). Refuses fractional,
+    non-finite, boolean and non-numeric values — never rounds.
+    """
+    if value is None:
+        return None
+    if isinstance(value, bool):
+        raise MockValidationError(field, f"{field} must be a whole number.")
+    if isinstance(value, int):
+        return value
+    if isinstance(value, float):
+        if value != value or value in (float("inf"), float("-inf")) or not value.is_integer():
+            raise MockValidationError(field, f"{field} must be a whole number.")
+        return int(value)
+    raise MockValidationError(field, f"{field} must be a whole number.")
+
+
+def _as_numeric_column(value: Any, field: str) -> float | int | None:
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise MockValidationError(field, f"{field} must be a number.")
+    if isinstance(value, float) and (value != value or value in (float("inf"), float("-inf"))):
+        raise MockValidationError(field, f"{field} must be a finite number.")
+    return value
+
+
+def clean_weak_topics(value: Any) -> list[str]:
+    """Free-text weak topics → a bounded list of plain strings.
+
+    Accepts a list or one comma-separated string. Trims, strips control
+    characters (a NUL breaks jsonb), drops empties and duplicates, caps each
+    item at WEAK_TOPIC_MAX_LEN chars and the list at WEAK_TOPIC_MAX_ITEMS.
+    Does not resolve to topic ids.
+    """
+    if value is None:
+        return []
+    if isinstance(value, str):
+        raw = value.split(",")
+    elif isinstance(value, (list, tuple)):
+        raw = list(value)
+    else:
+        raw = [value]
+    out: list[str] = []
+    seen: set[str] = set()
+    for item in raw:
+        if item is None or isinstance(item, (dict, list, tuple)):
+            continue
+        text = "".join(ch for ch in str(item) if ch.isprintable() or ch == " ")
+        text = " ".join(text.split())[:WEAK_TOPIC_MAX_LEN].strip()
+        if not text or text.casefold() in seen:
+            continue
+        seen.add(text.casefold())
+        out.append(text)
+        if len(out) >= WEAK_TOPIC_MAX_ITEMS:
+            break
+    return out
+
+
+def _clean_error_patterns(value: Any) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for key, count in dict(value or {}).items():
+        n = as_int_column(count, f"error_patterns.{key}")
+        if n is not None and n < 0:
+            raise MockValidationError(
+                f"error_patterns.{key}", f"error_patterns.{key} must be 0 or higher."
+            )
+        if n:
+            out[str(key)] = n
+    return out
+
+
+def _rejected_field(exc: Exception, row: dict[str, Any]) -> str | None:
+    """Best-effort: name the mock_tests column a PostgREST error refers to."""
+    text = " ".join(
+        str(getattr(exc, attr, "") or "") for attr in ("message", "details", "hint")
+    ) or str(exc)
+    m = re.search(r'column "([A-Za-z_][A-Za-z0-9_]*)"', text)
+    if m:
+        return m.group(1)
+    m = re.search(r':\s*"([^"]*)"', text)
+    if m:
+        bad = m.group(1)
+        for key, val in row.items():
+            if val is not None and not isinstance(val, (dict, list)) and str(val) == bad:
+                return key
+    return None
+
+
+def _insert_mock_row(supabase: Any, row: dict[str, Any]) -> dict[str, Any]:
+    """Insert one mock_tests row. Data refusals → MockValidationError (422);
+    anything else → RuntimeError (500), with the PostgREST message logged."""
+    try:
+        res = supabase.table("mock_tests").insert(row).execute()
+    except Exception as exc:  # noqa: BLE001 - classified below, never swallowed
+        code = str(getattr(exc, "code", "") or "")
+        logger.warning(
+            "db_op_failed op=mock_tests.insert code=%s err=%r", code or "-", exc
+        )
+        if code in _DATA_REJECTED_CODES:
+            field = _rejected_field(exc, row)
+            raise MockValidationError(
+                field,
+                f"The mock could not be saved: {field or 'a value'} is not valid.",
+            ) from exc
+        raise RuntimeError("mock_tests insert failed") from exc
+    items = getattr(res, "data", None)
+    if not items:
+        logger.warning("db_op_empty op=mock_tests.insert reason=empty_result")
+        raise RuntimeError("mock_tests insert returned no row")
+    return items[0]
+
+
+def _breakdown_int(b: dict[str, Any], key: str) -> int | None:
+    return as_int_column(b.get(key), f"subject_breakdown.{key}")
+
+
 def create_mock(
     supabase: Any,
     user_id: str,
@@ -383,17 +527,27 @@ def create_mock(
     The frontend speaks the legacy {name, exam_slug, score, max_score,
     duration_min, attempted, correct, weak_topics, error_patterns,
     subject_breakdown} shape — we map it onto the production columns.
+
+    Raises MockValidationError (→ 422) for a value the row cannot hold and
+    RuntimeError (→ 500) for an unexpected write failure.
     """
-    score = payload.get("score")
-    max_score = payload.get("max_score")
-    attempted = payload.get("attempted")
-    correct = payload.get("correct")
+    score = _as_numeric_column(payload.get("score"), "score")
+    max_score = as_int_column(payload.get("max_score"), "max_score")
+    duration = as_int_column(payload.get("duration_min"), "duration_min")
+    attempted = as_int_column(payload.get("attempted"), "attempted")
+    correct = as_int_column(payload.get("correct"), "correct")
+    for field, value in (("score", score), ("max_score", max_score),
+                         ("duration_min", duration), ("attempted", attempted),
+                         ("correct", correct)):
+        if value is not None and value < 0:
+            raise MockValidationError(field, f"{field} must be 0 or higher.")
+    if score is not None and max_score is not None and score > max_score:
+        raise MockValidationError("score", "score can't exceed max_score.")
+    if correct is not None and attempted is not None and correct > attempted:
+        raise MockValidationError("correct", "correct can't exceed attempted.")
     wrong = None
     if correct is not None and attempted is not None:
-        try:
-            wrong = max(0, int(attempted) - int(correct))
-        except (TypeError, ValueError):
-            wrong = None
+        wrong = attempted - correct
 
     row = {
         "user_id": user_id,
@@ -402,12 +556,12 @@ def create_mock(
         "exam_name": payload.get("exam_slug") or None,
         "scored_marks": score,
         "total_marks": max_score,
-        "duration_mins": payload.get("duration_min"),
+        "duration_mins": duration,
         "correct_answers": correct,
         "wrong_answers": wrong,
         "questions_attempted": attempted,
-        "weak_topics": list(payload.get("weak_topics") or []),
-        "error_patterns": dict(payload.get("error_patterns") or {}),
+        "weak_topics": clean_weak_topics(payload.get("weak_topics")),
+        "error_patterns": _clean_error_patterns(payload.get("error_patterns")),
         "review_state": payload.get("review_state") or "unreviewed",
         "attempted_at": payload.get("attempted_at") or _now_iso(),
         "notes": payload.get("notes"),
@@ -416,29 +570,25 @@ def create_mock(
         "mock_attempt_id": None,
     }
 
-    items = safe_required(
-        lambda: supabase.table("mock_tests").insert(row).execute(),
-        op="mock_tests.insert",
-        log=logger,
-    )
-    if not items:
-        raise RuntimeError("mock_tests insert returned no row")
-    mock = items[0]
-    mock_id = mock["id"]
-
+    # Validate breakdowns before the parent insert so a bad breakdown can't
+    # leave a half-written mock behind.
     breakdowns_payload = []
     for b in payload.get("subject_breakdown") or []:
         if not b or not b.get("subject"):
             continue
         breakdowns_payload.append({
-            "mock_test_id": mock_id,
             "subject": b.get("subject"),
-            "total_questions": b.get("total_questions"),
-            "correct_answers": b.get("correct_answers"),
-            "wrong_answers": b.get("wrong_answers"),
+            "total_questions": _breakdown_int(b, "total_questions"),
+            "correct_answers": _breakdown_int(b, "correct_answers"),
+            "wrong_answers": _breakdown_int(b, "wrong_answers"),
             "marks": b.get("marks"),
             "accuracy": b.get("accuracy"),
         })
+
+    mock = _insert_mock_row(supabase, row)
+    mock_id = mock["id"]
+    for b in breakdowns_payload:
+        b["mock_test_id"] = mock_id
     breakdown_rows: list[dict[str, Any]] = []
     if breakdowns_payload:
         bins = _safe(

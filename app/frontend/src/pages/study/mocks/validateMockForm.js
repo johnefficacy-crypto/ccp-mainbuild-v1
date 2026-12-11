@@ -4,8 +4,10 @@
 //
 // Rules:
 //   * name, exam_slug, max_score, duration_min, attempted, correct, score are required.
-//   * max_score must be > 0.
-//   * duration_min must be > 0.
+//   * max_score must be a whole number > 0.
+//   * duration_min must be a whole number > 0.
+//   * attempted and correct must be whole numbers (the API refuses fractions;
+//     score may be fractional for negative marking).
 //   * score in [0, max_score].
 //   * attempted >= 0.
 //   * correct in [0, attempted].
@@ -35,8 +37,14 @@ export function validateMockForm(form) {
   if (Number.isNaN(maxScore) || maxScore <= 0) {
     return { ok: false, message: "Max score must be a positive number." };
   }
+  if (!Number.isInteger(maxScore)) {
+    return { ok: false, message: "Max score must be a whole number." };
+  }
   if (Number.isNaN(duration) || duration <= 0) {
     return { ok: false, message: "Duration must be a positive number of minutes." };
+  }
+  if (!Number.isInteger(duration)) {
+    return { ok: false, message: "Duration must be a whole number of minutes." };
   }
   if (Number.isNaN(score) || score < 0) {
     return { ok: false, message: "Score must be 0 or higher." };
@@ -52,6 +60,9 @@ export function validateMockForm(form) {
   }
   if (Number.isNaN(correct) || correct < 0) {
     return { ok: false, message: "Correct answers must be 0 or higher." };
+  }
+  if (!Number.isInteger(attempted) || !Number.isInteger(correct)) {
+    return { ok: false, message: "Attempted and correct must be whole numbers." };
   }
   if (correct > attempted) {
     return {
