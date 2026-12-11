@@ -926,7 +926,7 @@ function LogMockModal({ form, setForm, onClose, onSubmit, formError, examSlugs }
             </select>
           </F>
           <F label="Max score">
-            <input required type="number" min="1" step="0.01" className="input" value={form.max_score} onChange={(e) => setForm({ ...form, max_score: e.target.value })} />
+            <input required type="number" min="1" step="1" className="input" value={form.max_score} onChange={(e) => setForm({ ...form, max_score: e.target.value })} />
           </F>
           <F label="Score">
             <input

@@ -77,3 +77,15 @@ test("accepts score = max_score (boundary)", () => {
 test("accepts zero score / zero correct (the legitimate-zero case)", () => {
   expect(validateMockForm({ ...VALID, score: 0, correct: 0 }).ok).toBe(true);
 });
+
+// MOCK-LOG-1: integer columns — the API refuses fractions with a 422.
+test("rejects a fractional max_score, duration, attempted or correct", () => {
+  expect(validateMockForm({ ...VALID, max_score: "200.5" }).message).toMatch(/max score.*whole/i);
+  expect(validateMockForm({ ...VALID, duration_min: "60.5" }).message).toMatch(/duration.*whole/i);
+  expect(validateMockForm({ ...VALID, attempted: "45.5" }).message).toMatch(/whole/i);
+  expect(validateMockForm({ ...VALID, correct: "36.2" }).message).toMatch(/whole/i);
+});
+
+test("accepts a fractional score (negative marking) and string integers", () => {
+  expect(validateMockForm({ ...VALID, score: "139.33", max_score: "200" }).ok).toBe(true);
+});
