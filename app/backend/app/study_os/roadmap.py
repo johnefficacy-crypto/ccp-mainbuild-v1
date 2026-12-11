@@ -46,9 +46,11 @@ SYL-1 (L1, L3, L4)
                  self  a ``user_topic_self_marks`` row.
                Answered = the response carries an answer (option, numeric or
                text), so an empty attempt marks nothing. Independent of the
-               SPINE-1 mastery floors. A signal counts only for the node it is
-               tagged to (frozen ``question_snapshot.topic_id`` /
-               ``microtopic_id``) — no push-down, no push-up. Self-marks never
+               SPINE-1 mastery floors. A practice answer credits ONE node, the
+               deepest tag in the frozen snapshot (SYL-FIX-3):
+               ``microtopic_id`` when it is in the tree, else ``topic_id`` —
+               never both, so no push-up and no push-down. Logged-mock
+               breakdowns credit the topic they name. Self-marks never
                affect mastered/weak/revise.
     Covered    Unit = each leaf under a macro (the macro itself when it has no
                children). pct_covered = units studied-or-mastered / units.
@@ -331,15 +333,20 @@ def _answered(row: dict[str, Any]) -> bool:
     return isinstance(text, str) and bool(text.strip())
 
 
-def _response_topic_ids(row: dict[str, Any]) -> set[str]:
-    """Topics a response is tagged to, from the FROZEN question snapshot."""
+def _response_credit_node(row: dict[str, Any], universe: set[str]) -> str | None:
+    """The ONE node an answered response credits (SYL-FIX-3): the deepest tag.
+
+    From the FROZEN question snapshot: ``microtopic_id`` when present and in
+    the roadmap tree, else ``topic_id`` when in the tree, else nothing. The
+    macro is never credited alongside the microtopic from the same response —
+    macro state keeps coming from the rollup and its own direct signals.
+    """
     snap = row.get("question_snapshot") if isinstance(row.get("question_snapshot"), dict) else {}
-    out = set()
-    for alias, key in (("snap_topic_id", "topic_id"), ("snap_microtopic_id", "microtopic_id")):
+    for alias, key in (("snap_microtopic_id", "microtopic_id"), ("snap_topic_id", "topic_id")):
         value = row.get(alias) or snap.get(key)
-        if value:
-            out.add(str(value))
-    return out
+        if value and str(value) in universe:
+            return str(value)
+    return None
 
 
 def load_practice_sources(
@@ -418,7 +425,8 @@ def load_practice_sources(
             kind = source_of_attempt.get(str(r.get("attempt_id")))
             if not kind or not _answered(r):
                 continue
-            for tid in _response_topic_ids(r) & universe:
+            tid = _response_credit_node(r, universe)
+            if tid:
                 out.setdefault(tid, set()).add(kind)
     return out
 

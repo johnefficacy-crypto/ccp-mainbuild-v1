@@ -238,3 +238,52 @@ Full suites: backend `pytest -q` 12502 passed, 357 skipped, 80 deselected, 4 xfa
 - **Full backend suite** (`pytest -q`): 13294 passed, 388 skipped, 80 deselected, 4 xfailed, 0 failed.
 - **Full frontend suite:** 262 suites, 2771 tests passed. `CI=true npm run build` passed. Bundle: main 194.9 KB gzip against a 220 KB budget. `check:study-copy` passed.
 - **`scripts/lint_safe_writes.py`:** OK.
+
+---
+
+## SYL-FIX-3: credit practice to the deepest tagged node
+
+**P1 evidence** (clean tree from `origin/main` `7a38a36`):
+- **Where credit is decided.** `roadmap.load_practice_sources` (`app/backend/app/study_os/roadmap.py`) reads `mock_attempt_responses` with `snap_topic_id:question_snapshot->>topic_id` and `snap_microtopic_id:question_snapshot->>microtopic_id`. PYQ practice, generated mocks and template mocks all go through that one loop.
+- **What `main` did.** The old `_response_topic_ids` credited every tag found in the universe. One answer therefore credited both the microtopic and the macro (push-up).
+- **Logged mocks.** `load_logged_mock_topics` reads `mock_topic_breakdowns.topic_id`, so a logged mock credits the topic it names.
+- **Where snapshots are built.** `mock_engine._question_snapshot` freezes `topic_id` and `microtopic_id` (`mock_engine.py:312-313`). The rows fed to it come from `select("*")`:
+  - `generated_mock_attempt._load_questions`, used by both generated mocks and PYQ practice;
+  - `mock_engine._load_questions_for_template`, used by template mocks.
+
+  So the snapshot carries whatever the bank row holds.
+
+**Finding (needs live data).** On `main`, an answered response whose snapshot carried an in-tree `microtopic_id` already marked that microtopic studied. The mutation check confirms this: on the old code only the two no-push-up tests fail. The live result of 0 microtopics studied from pyq/mock is therefore not explained by the crediting rule. It points to one of two data causes:
+1. **The snapshots carry no `microtopic_id`.**
+   - A bank row projected before migration 270 that has not been re-synced has `microtopic_id` NULL. Its microtopic tag is flattened into `topic_id`, and that alone would credit the microtopic, not the macro.
+   - A post-270 question tagged at the macro has `microtopic_id` NULL and `topic_id` set to the macro.
+   - Either way, the attempt froze the row as it was at attempt start.
+2. **The `microtopic_id` is not in the roadmap tree.** The tree holds only active descendants of covered nodes within the covered subjects, so a microtopic that is inactive, has a different `subject_id`, or sits under an uncovered parent is left out.
+
+Diagnostic query (read-only; run by the operator):
+```sql
+select r.question_snapshot->>'topic_id' as topic_id,
+       r.question_snapshot->>'microtopic_id' as microtopic_id,
+       count(*)
+from mock_attempt_responses r
+join mock_attempts a on a.id = r.attempt_id
+where a.user_id = '<user>' and (r.selected_option_id is not null
+      or r.numeric_answer is not null or nullif(trim(r.answer_text), '') is not null)
+group by 1, 2 order by 3 desc;
+```
+
+**Change:**
+- `_response_topic_ids` is replaced by `_response_credit_node`. One answered response now credits ONE node: `microtopic_id` if it is in the tree, else `topic_id` if that is in the tree, else nothing. The macro is not also credited from the same response.
+- Logged mocks are unchanged.
+- Nothing is written, and there is no migration.
+
+**Tests:** 10 added to `test_syl1_roadmap.py` (62 in the file, all passing):
+- a PYQ microtopic answer credits the microtopic only;
+- `pct_covered` rises;
+- a macro-only tag credits the macro;
+- a microtopic outside the tree falls back to the macro;
+- neither tag in the tree credits nothing;
+- an unanswered response credits nothing;
+- generated and template mocks follow the same rule (parametrised);
+- a template micro answer does not credit the macro;
+- a logged mock still credits the topic it names.

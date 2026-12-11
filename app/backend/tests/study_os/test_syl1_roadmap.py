@@ -548,3 +548,96 @@ def test_logged_mock_read_failure_is_503():
     sb.db.update({k: seed_ok[k] for k in ("mock_tests", "mock_topic_breakdowns")})
     res = _client(sb).get(f"/api/study/progress/roadmap?exam_id={EXAM}")
     assert res.status_code == 503
+
+
+# ─── SYL-FIX-3: practice credits the deepest tagged node ─────────────────────
+
+M3 = "aaaaaaaa-0000-0000-0000-000000000007"   # covered macro with a leaf microtopic
+LEAF = "aaaaaaaa-0000-0000-0000-000000000008"  # microtopic under M3, no children
+STRAY = "aaaaaaaa-0000-0000-0000-000000000009"  # microtopic outside the roadmap tree
+
+
+def _leaf_seed(*attempts: tuple[dict, list[dict]]) -> dict:
+    seed = _with_attempts(*attempts)
+    seed["topics"] = seed["topics"] + [
+        _topic(M3, "Coding-decoding"),
+        _topic(LEAF, "Letter shift", parent=M3, level="microtopic"),
+        {**_topic(STRAY, "Elsewhere", parent=OUT, level="microtopic"), "subject_id": "sub-x"},
+    ]
+    seed["exam_topic_coverage"] = seed["exam_topic_coverage"] + [_cov("c-m3", M3)]
+    return seed
+
+
+def _tagged(aid: str, blueprint: str | None, topic: str | None, micro: str | None,
+            *, opt: str | None = "opt", template: str | None = None):
+    a, rs = _attempt(aid, blueprint, [(topic, opt)], template=template)
+    rs[0]["question_snapshot"] = {"topic_id": topic, "microtopic_id": micro}
+    return a, rs
+
+
+def test_pyq_answer_with_microtopic_credits_the_microtopic_only():
+    nodes = _nodes(_roadmap(SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_TOPIC, M3, LEAF)))))
+    assert (nodes[LEAF]["studied"], nodes[LEAF]["studied_sources"]) == (True, ["pyq"])
+    # No push-up: the macro is not credited from the same response.
+    assert nodes[M3]["studied"] is False and nodes[M3]["studied_sources"] == []
+    assert nodes[M3]["state"] == "not_started"
+
+
+def test_microtopic_credit_raises_pct_covered():
+    before = _roadmap(SBStub(_leaf_seed()))["rollup"]["pct_covered"]
+    after = _roadmap(
+        SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_PAPER, M3, LEAF)))
+    )["rollup"]["pct_covered"]
+    assert after > before
+
+
+def test_macro_only_tagged_question_credits_the_macro():
+    nodes = _nodes(_roadmap(SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_PAPER, M3, None)))))
+    assert (nodes[M3]["studied"], nodes[M3]["studied_sources"]) == (True, ["pyq"])
+    assert nodes[LEAF]["studied"] is False
+
+
+def test_microtopic_outside_the_tree_falls_back_to_the_macro():
+    nodes = _nodes(_roadmap(SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_PAPER, M3, STRAY)))))
+    assert STRAY not in nodes
+    assert (nodes[M3]["studied"], nodes[M3]["studied_sources"]) == (True, ["pyq"])
+    assert nodes[LEAF]["studied"] is False
+
+
+def test_neither_tag_in_the_tree_credits_nothing():
+    nodes = _nodes(_roadmap(SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_PAPER, OUT, STRAY)))))
+    assert not any(n["studied"] for n in nodes.values())
+
+
+def test_unanswered_microtopic_response_credits_nothing():
+    nodes = _nodes(_roadmap(SBStub(_leaf_seed(_tagged("att-1", BP_PYQ_PAPER, M3, LEAF, opt=None)))))
+    assert not any(n["studied"] for n in nodes.values())
+
+
+@pytest.mark.parametrize("blueprint,template", [(BP_MOCK, None), (None, "tpl-1")])
+def test_generated_and_template_mocks_follow_the_same_rule(blueprint, template):
+    seed = _leaf_seed(
+        _tagged("att-1", blueprint, M3, LEAF, template=template),
+        _tagged("att-2", blueprint, M3, STRAY, template=template),
+    )
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert nodes[LEAF]["studied_sources"] == ["mock"]
+    assert nodes[M3]["studied_sources"] == ["mock"]  # only via the STRAY fallback
+
+
+def test_template_mock_micro_answer_does_not_credit_the_macro():
+    seed = _leaf_seed(_tagged("att-1", None, M3, LEAF, template="tpl-1"))
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert nodes[LEAF]["studied_sources"] == ["mock"]
+    assert nodes[M3]["studied"] is False
+
+
+def test_logged_mock_breakdown_still_credits_the_topic_it_names():
+    seed = _merge(
+        _leaf_seed(),
+        _logged("mt-1", "manual_log",
+                [{"id": "b1", "topic_id": M3, "correct_answers": 1, "wrong_answers": 0}]),
+    )
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert nodes[M3]["studied_sources"] == ["mock"]
+    assert nodes[LEAF]["studied"] is False
