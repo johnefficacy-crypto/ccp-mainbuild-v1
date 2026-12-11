@@ -1017,14 +1017,28 @@ _CARD_TRANSITIONS: dict[str, tuple[str, ...]] = {
 }
 _CARD_TARGET_STATUSES = frozenset(s for t in _CARD_TRANSITIONS.values() for s in t)
 
-# content_type -> the subtype vocabulary migration 291 constrains it to.
+# content_type -> the subtype vocabulary migrations 291 / 340 constrain it to.
 _CARD_TYPES: dict[str, frozenset[str]] = {
     "quant_heuristic": frozenset({"shortcut", "standard_method", "trap", "estimation"}),
     "reasoning_strategy": frozenset(
         {"approach", "pattern", "elimination", "diagram_method", "set_method", "trap"}),
+    # NOTES-1 (migration 340): authored topic notes. The note itself lives in
+    # ``body`` (validated against ccp.topic_note/v1) and is returned by the
+    # detail read only — never by the list.
+    "topic_note": frozenset({"note"}),
 }
 
 _CARDS = "content_cards"
+
+# The Library list projects every content_cards column EXCEPT the NOTES-1 body
+# envelope (body, body_schema): a note body is a whole document and belongs to
+# the detail read. Listed explicitly so a later column is a deliberate choice.
+_CARD_LIST_COLUMNS = (
+    "id,content_type,topic_id,microtopic_id,card_code,name,card_subtype,"
+    "formula_latex,standard_method,faster_method,key_observation,worked_example,"
+    "common_traps,reviewer_status,reviewer_notes,reviewed_by,reviewed_at,"
+    "is_active,created_by,created_at,updated_at"
+)
 
 
 class ContentCardReviewBody(BaseModel):
@@ -1100,7 +1114,8 @@ def list_content_cards(
                 f"card_subtype '{card_subtype}' is not valid for content_type "
                 f"'{content_type}'. Allowed: {sorted(_CARD_TYPES[content_type])}"))
     supabase = get_supabase_admin()
-    query = supabase.table(_CARDS).select("*", count="exact").order("created_at", desc=True)
+    query = supabase.table(_CARDS).select(_CARD_LIST_COLUMNS, count="exact").order(
+        "created_at", desc=True)
     for col, val in (
         ("content_type", content_type), ("topic_id", topic_id),
         ("microtopic_id", microtopic_id), ("card_subtype", card_subtype),
@@ -1124,9 +1139,13 @@ def get_content_card(
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
     supabase = get_supabase_admin()
+    # select("*"): the detail read (admin only, _require_content_read) is where a
+    # topic_note's body and body_schema are returned (NOTES-1).
     card = _safe_select(supabase, _CARDS, id=str(card_id))
     if not card:
         raise HTTPException(status_code=404, detail="content_card not found")
+    card.setdefault("body", None)
+    card.setdefault("body_schema", None)
     return _enrich_card_labels_batch(supabase, [card])[0]
 
 
