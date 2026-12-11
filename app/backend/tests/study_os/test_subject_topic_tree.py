@@ -220,3 +220,19 @@ def test_plan_on_other_exam_shows_only_that_exams_topics():
     body = _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()
     assert body["exam_id"] == "exam-2"
     assert _ids(body) == {"t-macro", "t-micro-b"}
+
+
+def test_gate_is_coverage_not_plan_tasks():
+    # SYL-1-FIX1: a locked-covered topic with NO plan task is listed; a plan
+    # task on an uncovered topic does not open it.
+    seed = _seed()
+    seed["topics"].append({"id": "t-tasked", "name": "Tasked, uncovered", "subject_id": "s1",
+                           "level": "topic", "parent_topic_id": None, "is_active": True})
+    seed["study_tasks"] = [
+        {"id": "k1", "user_id": "u-1", "plan_id": "plan-1", "topic_id": "t-tasked",
+         "subject_id": "s1", "status": "planned"},
+    ]
+    body = _client(SBStub(seed)).get("/api/study/subjects/s1/topics").json()
+    ids = _ids(body)
+    assert "t-micro-a" in ids and "t-rollup" in ids  # covered, no task
+    assert "t-tasked" not in ids                     # tasked, uncovered

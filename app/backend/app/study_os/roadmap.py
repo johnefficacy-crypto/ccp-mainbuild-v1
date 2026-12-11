@@ -38,7 +38,8 @@ SYL-1 (L1, L3, L4)
                  pyq   >=1 ANSWERED response in a PYQ-practice attempt
                        (``mock_generated_blueprints.source`` pyq_practice_*);
                  mock  >=1 ANSWERED response in a generated-mock attempt
-                       (source exam_realistic | personalized);
+                       (source exam_realistic | personalized) or a
+                       template-mock attempt (template_id, no blueprint);
                  self  a ``user_topic_self_marks`` row.
                Answered = the response carries an answer (option, numeric or
                text), so an empty attempt marks nothing. Independent of the
@@ -85,7 +86,8 @@ SOURCE_SELF = "self"
 STUDIED_SOURCES = (SOURCE_TASK, SOURCE_PYQ, SOURCE_MOCK, SOURCE_SELF)
 
 # mock_generated_blueprints.source → studied source (migrations 174, 231).
-# Template (non-generated) attempts carry no blueprint and are not a source.
+# A template attempt (template_id set, no blueprint — migration 175's XOR
+# check) is a mock too: SOURCE_MOCK (SYL-1-FIX1, T1).
 _BLUEPRINT_SOURCE = {
     "pyq_practice_paper": SOURCE_PYQ,
     "pyq_practice_section": SOURCE_PYQ,
@@ -347,7 +349,7 @@ def load_practice_sources(
     attempts = _read_all(
         lambda a, b: (
             supabase.table("mock_attempts")
-            .select("id, generated_blueprint_id")
+            .select("id, template_id, generated_blueprint_id")
             .eq("user_id", user_id)
             .order("id")
             .range(a, b)
@@ -375,12 +377,17 @@ def load_practice_sources(
             if kind and r.get("id"):
                 source_of_blueprint[str(r["id"])] = kind
 
-    source_of_attempt = {
-        str(r["id"]): source_of_blueprint[str(r["generated_blueprint_id"])]
-        for r in attempts
-        if r.get("id") and r.get("generated_blueprint_id")
-        and str(r["generated_blueprint_id"]) in source_of_blueprint
-    }
+    source_of_attempt: dict[str, str] = {}
+    for r in attempts:
+        if not r.get("id"):
+            continue
+        blueprint = r.get("generated_blueprint_id")
+        if blueprint:
+            kind = source_of_blueprint.get(str(blueprint))
+            if kind:
+                source_of_attempt[str(r["id"])] = kind
+        elif r.get("template_id"):
+            source_of_attempt[str(r["id"])] = SOURCE_MOCK
     out: dict[str, set[str]] = {}
     for chunk in _chunks(sorted(source_of_attempt)):
         responses = _read_all(

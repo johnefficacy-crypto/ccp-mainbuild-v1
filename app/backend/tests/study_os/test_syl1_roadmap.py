@@ -92,10 +92,13 @@ def _seed(**extra: Any) -> dict:
 
 
 def _attempt(aid: str, blueprint: str | None, answers: list[tuple[str | None, str | None]],
-             *, user: str = "u-1") -> tuple[dict, list[dict]]:
-    """An attempt plus responses: each (topic_id, selected_option_id)."""
+             *, user: str = "u-1", template: str | None = None) -> tuple[dict, list[dict]]:
+    """An attempt plus responses: each (topic_id, selected_option_id).
+
+    Mirrors migration 175's XOR: exactly one of template_id / blueprint is set.
+    """
     attempt = {"id": aid, "user_id": user, "generated_blueprint_id": blueprint,
-               "status": "submitted"}
+               "template_id": template, "status": "submitted"}
     responses = [
         {"id": f"{aid}-r{i}", "attempt_id": aid, "selected_option_id": opt,
          "numeric_answer": None, "answer_text": None, "is_visited": True,
@@ -262,8 +265,38 @@ def test_another_users_attempt_does_not_count():
     assert _nodes(_roadmap(SBStub(seed)))[M2]["studied"] is False
 
 
-def test_template_attempt_without_blueprint_is_not_a_source():
+def test_template_mock_answer_counts_as_mock():
+    # SYL-1-FIX1 (T1): a template attempt (template_id, no blueprint) is a mock.
+    seed = _with_attempts(_attempt("att-1", None, [(M2, "a"), (C, None)], template="tpl-1"))
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert (nodes[M2]["studied"], nodes[M2]["studied_sources"]) == (True, ["mock"])
+    assert nodes[M2]["state"] == "studied"
+    assert nodes[C]["studied"] is False  # unanswered row on C marks nothing
+
+
+def test_template_mock_with_zero_answered_marks_nothing():
+    seed = _with_attempts(_attempt("att-1", None, [(M2, None), (MI, None)], template="tpl-1"))
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert not any(n["studied"] for n in nodes.values())
+
+
+def test_template_and_generated_mocks_share_the_mock_source():
+    seed = _with_attempts(
+        _attempt("att-t", None, [(MI, "a")], template="tpl-1"),
+        _attempt("att-g", BP_MOCK, [(MI, "b")]),
+        _attempt("att-p", BP_PYQ_PAPER, [(MI, "c")]),
+    )
+    assert _nodes(_roadmap(SBStub(seed)))[MI]["studied_sources"] == ["pyq", "mock"]
+
+
+def test_attempt_with_neither_template_nor_blueprint_is_not_a_source():
+    # Impossible under migration 175's XOR check; defensive, never guessed.
     seed = _with_attempts(_attempt("att-1", None, [(M2, "a")]))
+    assert _nodes(_roadmap(SBStub(seed)))[M2]["studied"] is False
+
+
+def test_another_users_template_mock_does_not_count():
+    seed = _with_attempts(_attempt("att-1", None, [(M2, "a")], user="u-2", template="tpl-1"))
     assert _nodes(_roadmap(SBStub(seed)))[M2]["studied"] is False
 
 

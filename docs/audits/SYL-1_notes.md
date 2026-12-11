@@ -24,6 +24,7 @@
 - **Mode column:** `mock_generated_blueprints.source` (`174_mock_generated_blueprints.sql:46-47`, extended by `231_mock_practice_blueprint_source.sql:23-31`). Values:
   - `pyq_practice_paper`, `pyq_practice_section`, `pyq_practice_topic` → the `pyq` source
   - `exam_realistic`, `personalized` → the `mock` source
+  - template mock (`template_id` set, `generated_blueprint_id` null — the XOR check `mock_attempts_one_source_chk`, `175:40-52`) → the `mock` source (SYL-1-FIX1)
 - **Responses:** `public.mock_attempt_responses` (`135:116-129`). A response counts as answered when it has any of:
   - `selected_option_id` (MCQ)
   - `numeric_answer` (`250_integer_numeric_answer.sql:20`)
@@ -138,7 +139,8 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 
 ## Deferred / not done
 
-- **Template (non-generated) mock attempts** have no `generated_blueprint_id`, so they are not a studied source. The decision names "generated-mock attempt" only. Including them is a one-line change to `_BLUEPRINT_SOURCE` and the attempt mapping if wanted.
+- ~~Template mock attempts not counted~~ — resolved in SYL-1-FIX1 (below).
+- **Manual / imported mocks** (`mock_tests`, self-reported via the review route) carry only per-topic aggregates (`mock_topic_breakdowns`), not per-question responses, so they have no answered response to count and remain outside "studied".
 - **`pyq_practice_section`** is counted as PYQ practice. It is a PYQ-practice blueprint source (migration 231) alongside paper and topic mode.
 - **Operator:** migration 333 is not applied anywhere (no live DB in this pass). Live checks to run after apply:
   ```sql
@@ -150,3 +152,35 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 - `graphify update .` was not run because the tool isn't installed here.
 - `docs/status/corpus-readiness.md` doesn't apply: no corpus-shape change.
 - Out of scope, untouched: SPINE-2 (the W2 writer at `canonical.py:2975`), REV-1, PYQ/practice deep links, UPSC GS ingest and coverage writes, `estimated_hours`, the anon grant revoke, feature flags.
+
+
+---
+
+## SYL-1-FIX1 (2026-12-11)
+
+**Decision T1:** template-mock answers count as studied, under the same `mock` source as generated mocks.
+
+**P2 evidence (template mocks):**
+- `start_attempt` (`app/backend/app/study_os/mock_engine.py:728`) inserts the `mock_attempts` row with `template_id` (`:792-794`, no blueprint). It inserts `mock_attempt_responses` (`:832`), each with `question_id` → `mock_question_bank` (`135:119`) and a frozen `question_snapshot` built by `_question_snapshot` (`:818`).
+- That snapshot carries `topic_id` / `microtopic_id` (`mock_engine.py:311-312`), copied from `mock_question_bank.topic_id` / `microtopic_id` (`135:63-64`). This is the same linkage PYQ practice and generated mocks use.
+- How the source is told apart: `mock_attempts_one_source_chk` (`175:40-52`) requires exactly one of `template_id` and `generated_blueprint_id`. A blueprint attempt takes its source from `mock_generated_blueprints.source`; a template attempt is `mock`.
+
+**Change:** `roadmap.load_practice_sources` now selects `template_id` and maps template attempts to `SOURCE_MOCK`. An attempt with neither column set is not a source. Empty attempts (zero answered) still mark nothing, and PYQ-practice attempts stay `pyq`.
+
+**Subject Hub gate, as implemented (confirmed; no code change):** `subject_topic_tree` (`app/backend/app/study_os/subjects.py:338`) gates on **coverage, not plan tasks**:
+- plan exams come from `active_plan_exam_ids` (`roadmap.py:732`; `study_plans` rows with `status='active'`), at `subjects.py:392-396`;
+- the in-scope set is `load_scoped_coverage` per plan exam, filtered to the subject (`subjects.py:424-431`). That reads `exam_topic_coverage` with `reviewer_status='locked'` (`planner.py:345`);
+- ancestors are kept to render each path (`subjects.py:454-457`).
+
+`study_tasks` is never read for the gate. Its only mention in `subjects.py` is the unrelated elective helper (`:533`).
+
+**Tests added:**
+- `test_syl1_roadmap.py`:
+  - `test_template_mock_answer_counts_as_mock`
+  - `test_template_mock_with_zero_answered_marks_nothing`
+  - `test_template_and_generated_mocks_share_the_mock_source`
+  - `test_attempt_with_neither_template_nor_blueprint_is_not_a_source` (replaces the old "template is not a source" test)
+  - `test_another_users_template_mock_does_not_count`
+- `test_subject_topic_tree.py`: `test_gate_is_coverage_not_plan_tasks`. A covered topic with no plan task is listed; a topic that has a plan task but no coverage is not. The earlier `test_topic_without_locked_coverage_is_hidden` and `test_pending_only_topic_is_never_listed` also cover exclusion.
+- Mutation check: disabling the template branch fails `test_template_mock_answer_counts_as_mock`.
+- Full suites: backend `pytest -q` 12493 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed; frontend 257 suites / 2741 tests passed.
