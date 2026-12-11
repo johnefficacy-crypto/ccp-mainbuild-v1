@@ -2820,10 +2820,11 @@ async def review_mock(
 
     Writes the review state and aggregated error-type tags onto the mock
     row, replaces any prior per-topic breakdowns for this mock with the
-    submitted set, recomputes the user's topic mastery, and fires a
-    best-effort plan regeneration so the next study day reflects the
-    review. Idempotent — calling it twice with the same body produces the
-    same final state.
+    submitted set, recomputes the user's topic error patterns, hands the
+    per-topic totals to MasteryWriter (SPINE-2), and fires a best-effort
+    plan regeneration so the next study day reflects the review.
+    Idempotent — calling it twice with the same body produces the same
+    final state (the first review's mastery delta per topic wins).
     """
     supabase = get_supabase_admin()
 
@@ -2972,13 +2973,36 @@ async def review_mock(
             _safe(
                 lambda: supabase.table("mock_topic_breakdowns").insert(rows).execute()
             )  # safe-write-ok: analytics cache; recomputed on next breakdown request
-        from app.study_os.mastery import recompute_topic_mastery
-        # SPINE-1: mastery recompute is correctness-critical — a reviewed mock
-        # whose mastery silently failed to recompute must not return 200.
+        from app.study_os.mastery import recompute_topic_error_patterns
+        from app.study_os.mastery_writer import (
+            MasteryWriter,
+            get_mastery_write_flag,
+            resolve_effective_mastery_flag,
+        )
+        # SPINE-1: mastery is correctness-critical — a reviewed mock whose
+        # mastery or error patterns silently failed must not return 200.
+        # SPINE-2: MasteryWriter is the only writer of user_topic_mastery; the
+        # review's per-topic totals go through the same flag + allowlist,
+        # floors, cap, self_reported trust weight and recorded outcome as an
+        # attempt (MasteryWriter.process_review). Error patterns are still
+        # recomputed here from the breakdowns.
         try:
             execute_or_raise(
-                "mock_review.recompute_topic_mastery",
-                lambda: recompute_topic_mastery(supabase, user["id"]),
+                "mock_review.recompute_topic_error_patterns",
+                lambda: recompute_topic_error_patterns(supabase, user["id"]),
+            )
+            flag = resolve_effective_mastery_flag(get_mastery_write_flag(), user["id"])
+            MasteryWriter(supabase, flag).process_review(
+                user["id"],
+                mock_id,
+                [
+                    {
+                        "topic_id": b.topic_id,
+                        "correct_answers": b.correct_answers,
+                        "wrong_answers": b.wrong_answers,
+                    }
+                    for b in body.topic_breakdowns
+                ],
             )
         except DatabaseError as exc:
             logger.error(

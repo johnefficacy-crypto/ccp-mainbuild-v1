@@ -32,7 +32,7 @@ def test_review_returns_error_when_mastery_recompute_fails(monkeypatch):
     def _boom(_sb, _uid):
         raise RuntimeError("recompute exploded")
 
-    monkeypatch.setattr(mastery_mod, "recompute_topic_mastery", _boom)
+    monkeypatch.setattr(mastery_mod, "recompute_topic_error_patterns", _boom)
     sb = SBStub(_review_db())
     r = _canonical_client(sb).post(
         "/api/study/mocks/m1/review",

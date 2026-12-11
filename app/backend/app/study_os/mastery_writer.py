@@ -11,6 +11,7 @@ from app.db.utils import execute_or_raise
 from app.study_os.attempt_classification_readiness import check_classification_readiness
 from app.study_os.attempt_evidence import load_mock_attempt_evidence
 from app.study_os.mastery_engine import derive_from_analytics
+from app.study_os.mastery_engine.mastery_delta import derive_mastery_deltas_from_totals
 from app.study_os.mastery_engine.schemas import DerivedAttemptAnalytics
 
 logger = logging.getLogger("career_copilot.study_os.mastery_writer")
@@ -98,6 +99,10 @@ REASON_ATTEMPT_FLOOR = "attempt_floor"
 REASON_NO_TOPICS = "no_topics"
 REASON_TOPIC_FLOOR = "topic_floor"
 
+# SPINE-2: a mock review's source tag (audit reason, outcome source) and trust.
+REVIEW_SOURCE = "mock_review"
+REVIEW_TRUST_LEVEL = "self_reported"
+
 
 def _answered_question_count(analytics: DerivedAttemptAnalytics) -> int:
     """How many questions in this attempt the user actually answered.
@@ -116,6 +121,17 @@ def _answered_question_count(analytics: DerivedAttemptAnalytics) -> int:
 # Observable signal for a recoverable deferral (mock_tests compat row not yet
 # present). Tests read this; ops can scrape it. Not a silent skip.
 correction_metrics: Counter = Counter()
+
+
+def _require_link(name: str, value: Any) -> None:
+    """SPINE-2-FIX1: every audit / shadow row carries its source link.
+
+    user_topic_mastery_audit and mock_mastery_shadow CHECK at most one of
+    attempt_id / mock_test_id (339); the writer guarantees exactly one by never
+    issuing a write without the link its path keys on.
+    """
+    if not value:
+        raise ValueError(f"MasteryWriter: {name} is required for a mastery audit/shadow write")
 
 
 class MasteryWriter:
@@ -372,6 +388,174 @@ class MasteryWriter:
         )
         self._draft_correction_tasks(attempt_id, result.correction_task_drafts)
 
+    # ── SPINE-2: self-reported mock reviews ─────────────────────────────────
+    #
+    # A review of a manual_log / imported_result mock carries per-topic totals,
+    # not per-question responses, and has no mock_attempts row. It goes through
+    # the same gates as an attempt — flag + allowlist (resolved by the caller
+    # with resolve_effective_mastery_flag), both floors, the ±0.15 cap, trust
+    # weighting and a recorded outcome — but is keyed on the mock_tests row:
+    # shadow and audit rows carry mock_test_id (migration 339), the delta goes
+    # through apply_mock_review_mastery_delta, and the outcome is stored on
+    # mock_tests.analysis_payload.mastery_outcome (there is no job row).
+    #
+    # Trust is always self_reported: the reviewer typed these totals, whatever
+    # the mock row's own trust_level. First review wins per (user, topic, mock):
+    # the RPC skips a topic whose audit row already exists.
+    def process_review(
+        self, user_id: str, mock_test_id: str, topic_totals: list[dict[str, Any]]
+    ) -> dict | None:
+        """Apply one review's per-topic totals; return the recorded outcome.
+
+        ``topic_totals`` is ``[{topic_id, correct_answers, wrong_answers}]``
+        (repeats of a topic are summed). Answered = correct + wrong. Every DB
+        failure raises ``DatabaseError`` (execute_or_raise) — nothing here is
+        best-effort. Returns None when the flag is off (nothing is written).
+        """
+        if self.flag_state == "off":
+            return None
+
+        totals: dict[str, tuple[int, int]] = {}
+        for t in topic_totals or []:
+            topic_id = t.get("topic_id")
+            if not topic_id:
+                continue
+            correct = max(0, int(t.get("correct_answers") or 0))
+            wrong = max(0, int(t.get("wrong_answers") or 0))
+            prev = totals.get(str(topic_id), (0, 0))
+            totals[str(topic_id)] = (prev[0] + correct, prev[1] + wrong)
+        answered = sum(c + w for c, w in totals.values())
+
+        deltas: list[Any] = []
+        below_floor: list[str] = []
+        already_applied = 0
+        if answered == 0:
+            reason: str | None = REASON_EMPTY_ATTEMPT
+        elif answered < MIN_ANSWERED_QUESTIONS_PER_ATTEMPT:
+            mastery_gate_metrics["attempt_floor_refused"] += 1
+            logger.info(
+                "mastery refused (attempt floor): mock_review=%s user=%s answered=%d "
+                "minimum=%d flag=%s",
+                mock_test_id, user_id, answered, MIN_ANSWERED_QUESTIONS_PER_ATTEMPT,
+                self.flag_state,
+            )
+            reason = REASON_ATTEMPT_FLOOR
+        else:
+            current = execute_or_raise(
+                "mock_review.load_current_mastery",
+                lambda: self._load_current_mastery(user_id),
+            )
+            proposed = derive_mastery_deltas_from_totals(user_id, totals, current)
+            deltas = self._apply_topic_floor(mock_test_id, user_id, proposed)
+            kept = {d.topic_id for d in deltas}
+            below_floor = sorted({str(d.topic_id) for d in proposed if d.topic_id not in kept})
+            self._write_review_shadow(mock_test_id, deltas)
+            if self.flag_state == "live":
+                already_applied = self._apply_review_mastery(mock_test_id, deltas)
+            if deltas:
+                reason = None
+            elif below_floor:
+                reason = REASON_TOPIC_FLOOR
+            else:
+                reason = REASON_NO_TOPICS
+
+        outcome = {
+            "result": OUTCOME_WRITTEN if deltas else OUTCOME_REFUSED,
+            "reason": reason,
+            "answered": answered,
+            "topics_written": len(deltas),
+            "topics_below_floor": below_floor,
+            "flag_state": self.flag_state,
+            # First review wins: topics a previous review of this mock already
+            # moved, which this run therefore left alone.
+            "topics_already_applied": already_applied,
+            "source": REVIEW_SOURCE,
+        }
+        self._record_review_outcome(mock_test_id, outcome)
+        return outcome
+
+    def _write_review_shadow(self, mock_test_id: str, deltas: list[Any]) -> None:
+        _require_link("mock_test_id", mock_test_id)
+        payload = []
+        for d in deltas:
+            unweighted_db = (d.capped_delta * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            weighted = _weighted_delta(d.capped_delta, REVIEW_TRUST_LEVEL)
+            delta_db = (weighted * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            current_db = (d.current_mastery * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            payload.append({
+                "id": str(uuid4()),
+                "mock_test_id": mock_test_id,
+                "user_id": d.user_id,
+                "topic_id": d.topic_id,
+                "proposed_delta_unit": str(weighted),
+                "proposed_delta_db": str(delta_db),
+                "proposed_delta_db_unweighted": str(unweighted_db),
+                "current_mastery_db": str(current_db),
+                "would_be_mastery_db": str(min(Decimal("100"), max(Decimal("0"), current_db + delta_db))),
+                "flag_state": self.flag_state,
+                "trust_level": REVIEW_TRUST_LEVEL,
+            })
+        if payload:
+            # First decision per (mock_test, topic, flag) wins, as for attempts.
+            execute_or_raise(
+                "mock_review.mock_mastery_shadow",
+                lambda: self.supabase.table("mock_mastery_shadow").upsert(
+                    payload,
+                    on_conflict="mock_test_id,topic_id,flag_state",
+                    ignore_duplicates=True,
+                ).execute(),
+            )
+
+    def _apply_review_mastery(self, mock_test_id: str, deltas: list[Any]) -> int:
+        """Apply capped, trust-weighted deltas; return how many were already applied."""
+        _require_link("mock_test_id", mock_test_id)
+        already = 0
+        for d in deltas:
+            delta_unit = min(_CAP_UNIT, max(-_CAP_UNIT, Decimal(str(d.capped_delta))))
+            delta_unit = _weighted_delta(delta_unit, REVIEW_TRUST_LEVEL)
+            delta_db = (delta_unit * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            res = execute_or_raise(
+                "mock_review.apply_mock_review_mastery_delta",
+                lambda d=d, delta_db=delta_db: self.supabase.rpc(
+                    "apply_mock_review_mastery_delta",
+                    {
+                        "p_user_id": d.user_id,
+                        "p_topic_id": d.topic_id,
+                        "p_mock_test_id": mock_test_id,
+                        "p_delta_db": float(delta_db),
+                        "p_reason": REVIEW_SOURCE,
+                    },
+                ).execute(),
+            )
+            data = getattr(res, "data", None)
+            if isinstance(data, list):
+                data = data[0] if data else None
+            if isinstance(data, dict) and data.get("applied") is False:
+                already += 1
+        return already
+
+    def _record_review_outcome(self, mock_test_id: str, outcome: dict) -> None:
+        """Merge ``outcome`` into mock_tests.analysis_payload.mastery_outcome."""
+        rows = execute_or_raise(
+            "mock_review.read_analysis_payload",
+            lambda: self.supabase.table("mock_tests")
+            .select("analysis_payload")
+            .eq("id", mock_test_id)
+            .limit(1)
+            .execute()
+            .data
+            or [],
+        )
+        payload = dict((rows[0].get("analysis_payload") if rows else None) or {})
+        payload["mastery_outcome"] = outcome
+        execute_or_raise(
+            "mock_review.mastery_outcome",
+            lambda: self.supabase.table("mock_tests")
+            .update({"analysis_payload": payload})
+            .eq("id", mock_test_id)
+            .execute(),
+        )
+
     def _load_analytics(self, attempt_id: str) -> DerivedAttemptAnalytics | None:
         # PR-7: the mock-attempt normalization now lives in the unified attempt
         # evidence adapter, so mock and direct-PYQ (trap-drill) attempts share one
@@ -404,6 +588,7 @@ class MasteryWriter:
         return {r.get("topic_id") for r in rows if r.get("topic_id")}
 
     def _write_shadow(self, attempt_id: str, deltas: list[Any], flag_state: FlagState, trust_level: str = "platform_verified") -> None:
+        _require_link("attempt_id", attempt_id)
         payload = []
         for d in deltas:
             unweighted_db = (d.capped_delta * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
@@ -436,6 +621,7 @@ class MasteryWriter:
             ).execute()
 
     def _apply_mastery(self, attempt_id: str, deltas: list[Any], trust_level: str = "platform_verified") -> None:
+        _require_link("attempt_id", attempt_id)
         for d in deltas:
             # Cap (whiplash guard): bound one mock's swing to ±0.15 unit. PR5a
             # emits both delta_raw_unit and delta_capped_unit; we read the capped

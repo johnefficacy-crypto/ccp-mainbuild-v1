@@ -68,6 +68,18 @@ class _Query:
         self.filters.append((k, "lte", v))
         return self
 
+    @property
+    def not_(self) -> "_Query":
+        outer = self
+
+        class _Not:
+            def is_(self, k: str, v: Any) -> "_Query":
+                if v == "null":
+                    outer.filters.append((k, "not_is_null", None))
+                return outer
+
+        return _Not()
+
     def _matches(self, row: dict) -> bool:
         for k, op, v in self.filters:
             cell = row.get(k)
@@ -76,6 +88,8 @@ class _Query:
             if op == "neq" and cell == v:
                 return False
             if op == "in" and cell not in v:
+                return False
+            if op == "not_is_null" and cell is None:
                 return False
             # gte/lte: best-effort string comparison (ISO dates sort correctly)
             if op == "gte" and cell is not None and str(cell) < str(v):
@@ -450,3 +464,19 @@ class TestMultiExamCoveragePagination:
         # The source_split for "authored" must reflect all 1001 rows.
         authored_count = coverage[0]["source_split"].get("authored", 0)
         assert authored_count == N, f"expected {N} authored responses, got {authored_count}"
+
+
+class TestMultiExamCoverageExcludesReviewRows:
+    def test_review_row_does_not_count_as_shadow_coverage(self):
+        """SPINE-2-FIX1: a self-reported review row (attempt_id NULL) is not a platform attempt."""
+        review = {**_shadow_row(), "id": "review-m1", "attempt_id": None, "mock_test_id": "m1"}
+        sb = SBStub(_seed_db(shadow_rows=[_shadow_row(), review]))
+        r = _run(sb, required_exam_ids=[EXAM_A], required_exam_slugs=[], min_questions=1)
+        assert r["result"]["status"] == "PASS"
+        assert r["result"]["exam_coverage"][0]["shadow_row_count"] == 1
+
+    def test_only_review_rows_is_insufficient(self):
+        review = {**_shadow_row(), "id": "review-m1", "attempt_id": None, "mock_test_id": "m1"}
+        sb = SBStub(_seed_db(shadow_rows=[review]))
+        r = _run(sb, required_exam_ids=[EXAM_A], required_exam_slugs=[], min_questions=1)
+        assert r["result"]["status"] == "INSUFFICIENT_DATA"
