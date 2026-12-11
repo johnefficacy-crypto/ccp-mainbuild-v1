@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import PropTypes from "prop-types";
+import { Link } from "react-router-dom";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { Pill } from "../../../shared/ui/studyos";
 
@@ -19,6 +20,12 @@ import { Pill } from "../../../shared/ui/studyos";
 // features/study TopicTreePanel, which is flat/multi-subject and assumes the
 // old /api/study/topics shape). The admin syllabus-mapper TopicTreePanel is a
 // different file entirely and is not touched.
+//
+// SYL-1 (L6): the endpoint now returns only topics on the user's active study
+// plan (locked coverage). An empty list therefore means "nothing from this
+// subject is on your plan yet", and the empty state points to eligibility.
+
+const ELIGIBILITY_PATH = "/app/eligibility";
 
 function fmtPriority(score) {
   if (score === null || score === undefined) return null;
@@ -153,7 +160,14 @@ export default function SubjectTopicTree({ topics, loading, error, onRetry }) {
   if (roots.length === 0) {
     return (
       <p className="mt-2 text-xs text-slate-500" data-testid="topic-tree-empty">
-        No topics for this subject yet.
+        No topics from this subject are on your study plan yet.{" "}
+        <Link
+          to={ELIGIBILITY_PATH}
+          className="font-medium text-clay-800 underline underline-offset-2 hover:text-clay-900"
+          data-testid="topic-tree-empty-cta"
+        >
+          Find exams you&apos;re eligible for
+        </Link>
       </p>
     );
   }

@@ -1276,6 +1276,57 @@ async def progress_roadmap(
         raise HTTPException(status_code=503, detail={"reason": "roadmap_read_failed"})
 
 
+def _self_mark_scope_or_raise(supabase: Any, user_id: str, topic_key: str) -> None:
+    try:
+        allowed = roadmap_service.self_mark_in_scope(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark scope read failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    if not allowed:
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+
+
+@router.put("/roadmap/topics/{topic_id}/self-mark")
+async def put_self_mark(
+    topic_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """SYL-1 — mark a roadmap topic as studied by the user. Idempotent.
+
+    404 unless the topic (or an ancestor) has locked coverage for an exam on the
+    user's active study plans. Writes ``user_topic_self_marks`` only — never
+    mastery.
+    """
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+    _self_mark_scope_or_raise(supabase, user_id, topic_key)
+    try:
+        roadmap_service.set_self_mark(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark write failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    return {"topic_id": topic_key, "self_marked": True}
+
+
+@router.delete("/roadmap/topics/{topic_id}/self-mark")
+async def delete_self_mark(
+    topic_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """SYL-1 — remove the user's self-mark on a roadmap topic. Idempotent."""
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+    _self_mark_scope_or_raise(supabase, user_id, topic_key)
+    try:
+        roadmap_service.clear_self_mark(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark delete failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    return {"topic_id": topic_key, "self_marked": False}
+
+
 # ───────────────────────────── Subjects ─────────────────────────────────────
 @router.get("/subjects")
 async def list_subjects(user: dict = Depends(get_current_user)) -> dict[str, Any]:
