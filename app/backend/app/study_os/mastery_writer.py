@@ -127,7 +127,7 @@ def _require_link(name: str, value: Any) -> None:
     """SPINE-2-FIX1: every audit / shadow row carries its source link.
 
     user_topic_mastery_audit and mock_mastery_shadow CHECK at most one of
-    attempt_id / mock_test_id (338); the writer guarantees exactly one by never
+    attempt_id / mock_test_id (339); the writer guarantees exactly one by never
     issuing a write without the link its path keys on.
     """
     if not value:
@@ -395,7 +395,7 @@ class MasteryWriter:
     # the same gates as an attempt — flag + allowlist (resolved by the caller
     # with resolve_effective_mastery_flag), both floors, the ±0.15 cap, trust
     # weighting and a recorded outcome — but is keyed on the mock_tests row:
-    # shadow and audit rows carry mock_test_id (migration 338), the delta goes
+    # shadow and audit rows carry mock_test_id (migration 339), the delta goes
     # through apply_mock_review_mastery_delta, and the outcome is stored on
     # mock_tests.analysis_payload.mastery_outcome (there is no job row).
     #

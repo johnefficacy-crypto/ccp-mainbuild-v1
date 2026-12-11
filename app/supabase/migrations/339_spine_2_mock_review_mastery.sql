@@ -1,4 +1,4 @@
--- 338_spine_2_mock_review_mastery.sql — SPINE-2
+-- 339_spine_2_mock_review_mastery.sql — SPINE-2
 --
 -- A self-reported mock review (POST /api/study/mocks/{mock_id}/review on a
 -- manual_log / imported_result mock_tests row) now moves mastery through

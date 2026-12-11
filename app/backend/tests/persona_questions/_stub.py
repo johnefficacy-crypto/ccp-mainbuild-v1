@@ -1420,7 +1420,7 @@ class SBStub:
         return {"applied": True, "before": current, "after": new_value, "delta": delta_db}
 
     def _apply_mock_review_mastery_delta(self, params: dict[str, Any]) -> dict[str, Any]:
-        """Emulate apply_mock_review_mastery_delta (migration 338): the attempt
+        """Emulate apply_mock_review_mastery_delta (migration 339): the attempt
         RPC keyed on (user, topic, mock_test) instead of (user, topic, attempt)."""
         import uuid as _uuid
 

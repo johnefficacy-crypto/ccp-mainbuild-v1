@@ -1,8 +1,8 @@
-"""SPINE-2 — behavioural integration test for migration 338 on real Postgres.
+"""SPINE-2 — behavioural integration test for migration 339 on real Postgres.
 
-Builds the minimal schema 338 touches (mock_tests, mock_attempts,
+Builds the minimal schema 339 touches (mock_tests, mock_attempts,
 user_topic_mastery as in 033, user_topic_mastery_audit + mock_mastery_shadow
-as in 144/148/180), applies 145 + 332 (the submit RPC) and then 338 twice
+as in 144/148/180), applies 145 + 332 (the submit RPC) and then 339 twice
 (idempotency) and proves:
 
 * both mock_test_id columns exist, are nullable uuid;
@@ -138,7 +138,7 @@ def _database():
       insert into topics values ('{_TOPIC}', 'T1'), ('{_TOPIC_2}', 'T2'), ('{_TOPIC_3}', 'T3');
       insert into mock_attempts values ('{_ATTEMPT}', '{_USER}');
       insert into mock_tests values ('{_MOCK}', '{_USER}', '{{}}');
-      -- A pre-existing submit-path audit row: 338 must apply over it.
+      -- A pre-existing submit-path audit row: 339 must apply over it.
       insert into user_topic_mastery_audit (id, user_id, topic_id, attempt_id, reason)
         values (gen_random_uuid(), '{_USER}', '{_TOPIC_2}', '{_ATTEMPT}', 'mock_submit');
       -- ...and one whose attempt was deleted (attempt_id nulled): the CHECK
@@ -146,7 +146,7 @@ def _database():
       insert into user_topic_mastery_audit (id, user_id, topic_id, attempt_id, reason)
         values (gen_random_uuid(), '{_USER}', '{_TOPIC}', null, 'mock_submit');
     """)
-    for number in ("145", "332", "338", "338"):  # 338 twice: idempotent second apply
+    for number in ("145", "332", "339", "339"):  # 339 twice: idempotent second apply
         _apply(number)
     yield
     _psql(f"drop database if exists {_DB}")
