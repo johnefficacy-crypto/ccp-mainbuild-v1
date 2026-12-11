@@ -451,3 +451,100 @@ def test_scope_read_failure_is_503():
 
 def test_invalid_topic_id_is_422():
     assert _client(SBStub(_seed())).put(_url("not-a-uuid")).status_code == 422
+
+
+# ─── SYL-1-FIX2: logged mock reviews ────────────────────────────────────────
+
+
+def _logged(mid: str, source_type: str, breakdowns: list[dict], *, user: str = "u-1") -> dict:
+    return {
+        "mock_tests": [{"id": mid, "user_id": user, "source_type": source_type}],
+        "mock_topic_breakdowns": [
+            {"id": f"{mid}-b{i}", "mock_test_id": mid, **b} for i, b in enumerate(breakdowns)
+        ],
+    }
+
+
+def _merge(*parts: dict) -> dict:
+    out: dict = {"mock_tests": [], "mock_topic_breakdowns": []}
+    for p in parts:
+        for k, v in p.items():
+            out[k] = out.get(k, []) + v
+    return out
+
+
+@pytest.mark.parametrize("source_type", ["manual_log", "imported_result"])
+def test_logged_mock_with_answers_marks_topic_studied(source_type):
+    seed = _seed(**_logged("mt-1", source_type, [
+        {"topic_id": M2, "correct_answers": 2, "wrong_answers": 1, "skipped_questions": 0},
+    ]))
+    n = _nodes(_roadmap(SBStub(seed)))[M2]
+    assert (n["studied"], n["studied_sources"], n["state"]) == (True, ["mock"], "studied")
+
+
+def test_logged_mock_skipped_only_marks_nothing():
+    seed = _seed(**_logged("mt-1", "manual_log", [
+        {"topic_id": M2, "correct_answers": 0, "wrong_answers": 0, "skipped_questions": 5},
+        {"topic_id": C, "correct_answers": None, "wrong_answers": None, "skipped_questions": 3},
+    ]))
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert nodes[M2]["studied"] is False and nodes[C]["studied"] is False
+
+
+def test_one_wrong_answer_is_enough():
+    seed = _seed(**_logged("mt-1", "manual_log", [
+        {"topic_id": C, "correct_answers": 0, "wrong_answers": 1},
+    ]))
+    assert _nodes(_roadmap(SBStub(seed)))[C]["studied_sources"] == ["mock"]
+
+
+def test_another_users_logged_mock_is_not_counted():
+    seed = _seed(**_logged("mt-1", "manual_log", [
+        {"topic_id": M2, "correct_answers": 3, "wrong_answers": 0},
+    ], user="u-2"))
+    assert _nodes(_roadmap(SBStub(seed)))[M2]["studied"] is False
+
+
+def test_platform_attempt_mock_tests_row_is_ignored():
+    # Its breakdown alone never marks studied: platform attempts are counted
+    # from their responses only.
+    seed = _seed(**_logged("mt-p", "platform_attempt", [
+        {"topic_id": M2, "correct_answers": 3, "wrong_answers": 1},
+    ]))
+    assert _nodes(_roadmap(SBStub(seed)))[M2]["studied"] is False
+
+
+def test_platform_attempt_is_not_double_counted():
+    # The attempt marks M2 via its responses; the mirrored platform_attempt
+    # mock_tests row adds nothing, and a logged review shares the same source.
+    a, rs = _attempt("att-1", BP_MOCK, [(M2, "a")])
+    seed = _with_attempts((a, rs), **_merge(
+        _logged("mt-p", "platform_attempt", [{"topic_id": MI, "correct_answers": 4, "wrong_answers": 0}]),
+        _logged("mt-l", "manual_log", [{"topic_id": M2, "correct_answers": 1, "wrong_answers": 0}]),
+    ))
+    nodes = _nodes(_roadmap(SBStub(seed)))
+    assert nodes[M2]["studied_sources"] == ["mock"]
+    assert nodes[MI]["studied"] is False
+
+
+def test_logged_mock_outside_the_universe_is_dropped():
+    seed = _seed(**_logged("mt-1", "manual_log", [
+        {"topic_id": OUT, "correct_answers": 3, "wrong_answers": 0},
+    ]))
+    assert OUT not in _nodes(_roadmap(SBStub(seed)))
+
+
+def test_logged_mock_read_failure_is_503():
+    sb = SBStub(_seed())
+    real_table = sb.table
+
+    def table(name):
+        if name == "mock_topic_breakdowns":
+            raise RuntimeError("boom")
+        return real_table(name)
+
+    sb.table = table  # type: ignore[assignment]
+    seed_ok = _seed(**_logged("mt-1", "manual_log", [{"topic_id": M2, "correct_answers": 1}]))
+    sb.db.update({k: seed_ok[k] for k in ("mock_tests", "mock_topic_breakdowns")})
+    res = _client(sb).get(f"/api/study/progress/roadmap?exam_id={EXAM}")
+    assert res.status_code == 503

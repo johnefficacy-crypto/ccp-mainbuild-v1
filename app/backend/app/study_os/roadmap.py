@@ -39,7 +39,10 @@ SYL-1 (L1, L3, L4)
                        (``mock_generated_blueprints.source`` pyq_practice_*);
                  mock  >=1 ANSWERED response in a generated-mock attempt
                        (source exam_realistic | personalized) or a
-                       template-mock attempt (template_id, no blueprint);
+                       template-mock attempt (template_id, no blueprint), or a
+                       logged mock review (mock_tests manual_log |
+                       imported_result) whose mock_topic_breakdowns row has
+                       correct + wrong >= 1;
                  self  a ``user_topic_self_marks`` row.
                Answered = the response carries an answer (option, numeric or
                text), so an empty attempt marks nothing. Independent of the
@@ -84,6 +87,10 @@ SOURCE_PYQ = "pyq"
 SOURCE_MOCK = "mock"
 SOURCE_SELF = "self"
 STUDIED_SOURCES = (SOURCE_TASK, SOURCE_PYQ, SOURCE_MOCK, SOURCE_SELF)
+
+# mock_tests.source_type values that are user-logged reviews (migration 148);
+# 'platform_attempt' rows are excluded — counted from their responses instead.
+LOGGED_MOCK_SOURCE_TYPES = ("manual_log", "imported_result")
 
 # mock_generated_blueprints.source → studied source (migrations 174, 231).
 # A template attempt (template_id set, no blueprint — migration 175's XOR
@@ -389,6 +396,8 @@ def load_practice_sources(
         elif r.get("template_id"):
             source_of_attempt[str(r["id"])] = SOURCE_MOCK
     out: dict[str, set[str]] = {}
+    for tid in load_logged_mock_topics(supabase, user_id, universe):
+        out.setdefault(tid, set()).add(SOURCE_MOCK)
     for chunk in _chunks(sorted(source_of_attempt)):
         responses = _read_all(
             lambda a, b, ids=chunk: (
@@ -411,6 +420,61 @@ def load_practice_sources(
                 continue
             for tid in _response_topic_ids(r) & universe:
                 out.setdefault(tid, set()).add(kind)
+    return out
+
+
+def _num_or_zero(value: Any) -> float:
+    n = _num(value)
+    return n if n is not None else 0.0
+
+
+def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> set[str]:
+    """Topics with >=1 answered question in the user's LOGGED mock reviews.
+
+    SYL-1-FIX2. Logged mocks are ``mock_tests`` rows the user entered by hand
+    (``manual_log``) or imported (``imported_result``); their per-topic counts
+    live in ``mock_topic_breakdowns`` (``mock_test_id`` → ``mock_tests.id``).
+    A topic counts when ``correct_answers + wrong_answers >= 1``; a
+    skipped-only entry marks nothing. ``platform_attempt`` rows are ignored —
+    those attempts are already counted from their responses.
+
+    One read for the user's logged mocks, then their breakdowns in id chunks.
+    Raises :class:`RoadmapReadError` on any failed read.
+    """
+    if not universe:
+        return set()
+    mocks = _read_all(
+        lambda a, b: (
+            supabase.table("mock_tests")
+            .select("id")
+            .eq("user_id", user_id)
+            .in_("source_type", list(LOGGED_MOCK_SOURCE_TYPES))
+            .order("id")
+            .range(a, b)
+            .execute()
+        ),
+        op="roadmap.logged_mock_tests",
+    )
+    mock_ids = sorted({str(m["id"]) for m in mocks if m.get("id")})
+    out: set[str] = set()
+    for chunk in _chunks(mock_ids):
+        rows = _read_all(
+            lambda a, b, ids=chunk: (
+                supabase.table("mock_topic_breakdowns")
+                .select("id, mock_test_id, topic_id, correct_answers, wrong_answers")
+                .in_("mock_test_id", ids)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.mock_topic_breakdowns",
+        )
+        for r in rows:
+            tid = str(r.get("topic_id") or "")
+            if tid not in universe:
+                continue
+            if _num_or_zero(r.get("correct_answers")) + _num_or_zero(r.get("wrong_answers")) >= 1:
+                out.add(tid)
     return out
 
 

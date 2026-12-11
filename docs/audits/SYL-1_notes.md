@@ -140,7 +140,7 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 ## Deferred / not done
 
 - ~~Template mock attempts not counted~~ — resolved in SYL-1-FIX1 (below).
-- **Manual / imported mocks** (`mock_tests`, self-reported via the review route) carry only per-topic aggregates (`mock_topic_breakdowns`), not per-question responses, so they have no answered response to count and remain outside "studied".
+- ~~Manual / imported mocks not counted~~ — resolved in SYL-1-FIX2 (below).
 - **`pyq_practice_section`** is counted as PYQ practice. It is a PYQ-practice blueprint source (migration 231) alongside paper and topic mode.
 - **Operator:** migration 333 is not applied anywhere (no live DB in this pass). Live checks to run after apply:
   ```sql
@@ -184,3 +184,38 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 - `test_subject_topic_tree.py`: `test_gate_is_coverage_not_plan_tasks`. A covered topic with no plan task is listed; a topic that has a plan task but no coverage is not. The earlier `test_topic_without_locked_coverage_is_hidden` and `test_pending_only_topic_is_never_listed` also cover exclusion.
 - Mutation check: disabling the template branch fails `test_template_mock_answer_counts_as_mock`.
 - Full suites: backend `pytest -q` 12493 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed; frontend 257 suites / 2741 tests passed.
+
+
+---
+
+## SYL-1-FIX2 (2026-12-11)
+
+**Decision:** logged mock reviews count as studied, under the `mock` source.
+
+**P2 evidence (logged mocks):**
+- Logged mocks are `public.mock_tests` rows. `source_type` is one of `manual_log` (the default), `platform_attempt` or `imported_result` (`148_add_mock_tests_trust_model.sql:13-14`, repaired in `150_mock_tests_schema_repair.sql:12-13`). The prompt's "imported" is the value `imported_result`.
+- **Link to the user:** `mock_tests.user_id` (`009_schema_sync.sql:190`, foreign key at `:198-201`).
+- **Where the topic breakdowns live:** not in a json column. They are rows in `public.mock_topic_breakdowns` (`034_study_os_exam_intelligence_links.sql:53-68`), with columns `mock_test_id → mock_tests(id)`, `topic_id → topics(id)`, `correct_answers`, `wrong_answers`, `skipped_questions` and others, unique on `(mock_test_id, topic_id)`.
+- **Writer:** `review_mock` replaces them from the request body's `topic_breakdowns` (`app/backend/app/api/canonical.py:2963-2972`), one row per entry, built by `_mock_breakdown_row` (`:2701-2720`).
+
+**Change:** new `roadmap.load_logged_mock_topics`, called from `load_practice_sources`.
+- **Read 1:** one query for the user's logged mocks: `mock_tests` filtered to the user and `source_type in ('manual_log','imported_result')`, paginated.
+- **Read 2:** that mock's breakdowns, read in id chunks (`.in_("mock_test_id", …)`).
+- A topic in the roadmap universe counts as studied (source `mock`) when `correct_answers + wrong_answers >= 1`. A missing count is treated as 0, so a skipped-only entry marks nothing.
+- `platform_attempt` rows are never read here. Those attempts are counted once, from `mock_attempt_responses`.
+- Any failed read raises `RoadmapReadError`, so the endpoint answers 503 rather than showing a partial tree.
+- Nothing here writes, and mastery is untouched. `canonical.py` and `mastery.py` are unchanged.
+
+**Tests added (`test_syl1_roadmap.py`):**
+- `test_logged_mock_with_answers_marks_topic_studied`, run for both `manual_log` and `imported_result` (3 answered: studied, source `mock`)
+- `test_logged_mock_skipped_only_marks_nothing`
+- `test_one_wrong_answer_is_enough`
+- `test_another_users_logged_mock_is_not_counted`
+- `test_platform_attempt_mock_tests_row_is_ignored`
+- `test_platform_attempt_is_not_double_counted`
+- `test_logged_mock_outside_the_universe_is_dropped`
+- `test_logged_mock_read_failure_is_503`
+
+Mutation checks: removing the `source_type` filter fails the two platform-attempt tests. Loosening `>= 1` fails the skipped-only test, along with others.
+
+Full suites: backend `pytest -q` 12502 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed; frontend 257 suites / 2741 tests passed. `scripts/lint_safe_writes.py`: OK.
