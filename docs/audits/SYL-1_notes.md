@@ -3,7 +3,7 @@
 - **Branch:** `feat/SYL-1`. Committed locally, not pushed.
 - **Base:** `db33a5c` (`origin/main` is an ancestor, checked with local `git merge-base --is-ancestor`).
 - **Locked decisions:** L1–L9 (project doc `claude/syllabus-progress-decisions.md`, not in this repo; the rev-3 prompt states them). Where two of them conflict, see "Reconciliations" below.
-- **Migration:** `app/supabase/migrations/333_syl_1_user_topic_self_marks.sql`.
+- **Migration:** `app/supabase/migrations/338_syl_1_user_topic_self_marks.sql`.
 
 ---
 
@@ -16,7 +16,7 @@
 | P3: attempt storage and topic linkage | PASS | See below |
 | P4: REV-1 due-queue | **No.** `grep -rn "REV-1\|due_for_revision\|due_queue\|due-queue"` across `app/backend/app`, `app/frontend/src` and `docs` returns nothing. Weak/Revise logic is unchanged (`roadmap.py` `is_weak`, `is_revise`, `macro_state` are byte-identical) | — |
 | P5: Arrange topic filter | **Absent at base.** The tab was local state, `useState("plan")` (`StudyPlan.jsx:141` at base), and the board was mounted with no props, `<PlannerBoard />` (`:704`). `PlannerBoard()` took no arguments (`PlannerBoard.jsx:31`). The only search was the palette search (`TopicPalette.jsx`), which filters candidates, not tasks. So S5 adds the `topic_id` param | — |
-| P6: migration number | Highest was `332_spine_1_mastery_outcome_last_practiced.sql`, so the new one is **333** | — |
+| P6: migration number | Highest at first authoring was `332`, so the file started as 333. It was renumbered to **338** at SYL-1-SHIP: `origin/main` then ended at `337_sec_fix_1c_revision_owner_lockdown.sql` | — |
 
 ### P3 detail
 
@@ -36,7 +36,7 @@
 ## What changed
 
 **S1 — Self-mark ledger (L2)**
-- Migration 333 creates `user_topic_self_marks` exactly as specified:
+- Migration 338 creates `user_topic_self_marks` exactly as specified:
   - columns `user_id`, `topic_id → topics(id)`, `marked_at default now()`, with primary key `(user_id, topic_id)`
   - an index on `user_id`
   - row-level security on, with no policies
@@ -103,7 +103,7 @@
 | Mutation check | Removing the "answered" filter in `load_practice_sources` | 2 SYL-1 tests fail (empty attempt, blank text), as expected |
 | Full backend suite | `pytest -q` (Python 3.12 venv, `requirements.txt`) | 12485 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed (6m40s) |
 | Safe-write lint | `python scripts/lint_safe_writes.py app/backend` | OK |
-| Migration, scratch Postgres 16 | Applied 333 twice on PG 16 after creating stub `topics`, `anon`, `authenticated`, `service_role`, plus default privileges that grant all to `anon`/`authenticated` (as Supabase does) | Applied twice with no error (NOTICE "already exists, skipping"); `relrowsecurity = t`; 0 policies; 0 rows in `role_table_grants` for `anon`/`authenticated`; `SET ROLE authenticated; SELECT …` → permission denied; `SET ROLE anon; INSERT …` → permission denied; indexes `user_topic_self_marks_pkey`, `idx_user_topic_self_marks_user` |
+| Migration, scratch Postgres 16 | Applied the self-mark migration twice (re-run as 338 at SYL-1-SHIP) on PG 16 after creating stub `topics`, `anon`, `authenticated`, `service_role`, plus default privileges that grant all to `anon`/`authenticated` (as Supabase does) | Applied twice with no error (NOTICE "already exists, skipping"); `relrowsecurity = t`; 0 policies; 0 rows in `role_table_grants` for `anon`/`authenticated`; `SET ROLE authenticated; SELECT …` → permission denied; `SET ROLE anon; INSERT …` → permission denied; indexes `user_topic_self_marks_pkey`, `idx_user_topic_self_marks_user` |
 | Full frontend suite | `CI=true npx react-scripts test --watchAll=false` | 257 suites / 2741 tests passed (before the last two lint-only comment edits; the affected files were re-run green) |
 | Frontend lint (changed files) | `eslint` with the CRA config | clean (`import/first` disables in two test files follow `PlannerBoard.test.jsx`). `src/pages/study/Subjects.test.js:42-43` `import/first` errors are pre-existing and untouched |
 | Build + bundle budget | `npm run build && npm run check:bundle-budget` | `main` 194.9 KB gzip (budget 220 KB), passed |
@@ -115,7 +115,7 @@
 ## Files changed
 
 Backend
-- `app/supabase/migrations/333_syl_1_user_topic_self_marks.sql` (new)
+- `app/supabase/migrations/338_syl_1_user_topic_self_marks.sql` (new)
 - `app/backend/app/study_os/roadmap.py`: descendant/ancestor walk, studied sources, recursive tree, `pct_covered`, exam rollup, self-mark scope and writer
 - `app/backend/app/api/study_os.py`: PUT/DELETE self-mark routes
 - `app/backend/app/study_os/subjects.py`: plan-gated `subject_topic_tree`
@@ -142,7 +142,7 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 - ~~Template mock attempts not counted~~ — resolved in SYL-1-FIX1 (below).
 - ~~Manual / imported mocks not counted~~ — resolved in SYL-1-FIX2 (below).
 - **`pyq_practice_section`** is counted as PYQ practice. It is a PYQ-practice blueprint source (migration 231) alongside paper and topic mode.
-- **Operator:** migration 333 is not applied anywhere (no live DB in this pass). Live checks to run after apply:
+- **Operator:** migration 338 is not applied anywhere (no live DB in this pass). Live checks to run after apply:
   ```sql
   SELECT * FROM pg_policies WHERE tablename = 'user_topic_self_marks';  -- expect 0 rows
   SELECT grantee, privilege_type FROM information_schema.role_table_grants
@@ -219,3 +219,22 @@ No file outside the blast radius except `StudyPlan.jsx`. It is the Arrange host,
 Mutation checks: removing the `source_type` filter fails the two platform-attempt tests. Loosening `>= 1` fails the skipped-only test, along with others.
 
 Full suites: backend `pytest -q` 12502 passed, 357 skipped, 80 deselected, 4 xfailed, 0 failed; frontend 257 suites / 2741 tests passed. `scripts/lint_safe_writes.py`: OK.
+
+---
+
+## SYL-1-SHIP: rebase, renumber, verify
+
+- **Rebase:** `feat/SYL-1` was rebased onto `origin/main` at `9eae8b1`. It was clean, with no conflicts.
+- **Migration number:** the highest migration on main is `337` (`336` is a gap). SPINE-2's migration has not merged. The self-mark migration was renamed `333` → `338_syl_1_user_topic_self_marks.sql`, and its references were updated in the header, `test_syl1_self_marks_migration.py`, and these notes.
+- **Changes on main checked for impact:**
+  - `335` (TREND-1) adds `mock_tests.mode`. SYL-1 filters on `source_type` only, so it is unaffected.
+  - `337` touches none of the tables SYL-1 reads or writes.
+  - The set of blueprint `source` values is unchanged.
+- **Mastery writes:** the diff against `origin/main` adds no line that writes `user_topic_mastery` or its audit.
+
+**Verification after the rebase:**
+- **Scratch PostgreSQL 16:** migration `338` was applied twice, and the second run was a no-op (it printed only "already exists" notices). RLS is on, there are 0 policies and 0 grants for anon/authenticated, an authenticated SELECT gives "permission denied", and an anon INSERT gives "permission denied".
+- **SYL-1 targeted backend tests:** 99 passed.
+- **Full backend suite** (`pytest -q`): see the PR's Commands Run.
+- **Full frontend suite:** 262 suites, 2771 tests passed. `CI=true npm run build` passed. Bundle: main 194.9 KB gzip against a 220 KB budget. `check:study-copy` passed.
+- **`scripts/lint_safe_writes.py`:** OK.

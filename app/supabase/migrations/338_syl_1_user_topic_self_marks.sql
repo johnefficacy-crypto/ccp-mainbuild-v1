@@ -1,4 +1,4 @@
--- 333_syl_1_user_topic_self_marks.sql — SYL-1 (L2)
+-- 338_syl_1_user_topic_self_marks.sql — SYL-1 (L2)
 --
 -- Self-mark ledger: an aspirant's own "I have studied this topic" tick on the
 -- syllabus roadmap. One row per (user, topic); presence = marked.

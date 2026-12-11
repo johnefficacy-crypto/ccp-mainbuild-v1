@@ -1,4 +1,4 @@
-"""Schema contract for SYL-1 migration 333 (``user_topic_self_marks``).
+"""Schema contract for SYL-1 migration 338 (``user_topic_self_marks``).
 
 Text-level, like the other migration contract tests. Live behaviour (applies
 twice, RLS on, zero anon/authenticated privileges) was proven on a scratch
@@ -11,7 +11,7 @@ from pathlib import Path
 
 MIGRATION = (
     Path(__file__).resolve().parents[3]
-    / "supabase" / "migrations" / "333_syl_1_user_topic_self_marks.sql"
+    / "supabase" / "migrations" / "338_syl_1_user_topic_self_marks.sql"
 )
 
 
