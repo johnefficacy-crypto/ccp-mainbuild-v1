@@ -235,6 +235,6 @@ Full suites: backend `pytest -q` 12502 passed, 357 skipped, 80 deselected, 4 xfa
 **Verification after the rebase:**
 - **Scratch PostgreSQL 16:** migration `338` was applied twice, and the second run was a no-op (it printed only "already exists" notices). RLS is on, there are 0 policies and 0 grants for anon/authenticated, an authenticated SELECT gives "permission denied", and an anon INSERT gives "permission denied".
 - **SYL-1 targeted backend tests:** 99 passed.
-- **Full backend suite** (`pytest -q`): see the PR's Commands Run.
+- **Full backend suite** (`pytest -q`): 13294 passed, 388 skipped, 80 deselected, 4 xfailed, 0 failed.
 - **Full frontend suite:** 262 suites, 2771 tests passed. `CI=true npm run build` passed. Bundle: main 194.9 KB gzip against a 220 KB budget. `check:study-copy` passed.
 - **`scripts/lint_safe_writes.py`:** OK.
