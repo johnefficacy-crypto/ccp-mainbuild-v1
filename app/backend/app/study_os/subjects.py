@@ -20,6 +20,8 @@ from app.study_os.planner import (  # type: ignore  # private helpers reused int
     resolve_target_exam_or_none,
 )
 from app.exam_intelligence.coverage import verified_pyq_topic_counts
+from app.study_os import paper_groups as PG
+from app.study_os.roadmap import _read_all as _roadmap_read_all
 from app.study_os.roadmap import active_plan_exam_ids
 from app.current_affairs.bundles import resolve_eligible_bundle
 from app.study_os.pyq_practice import practiceable_topic_ids
@@ -217,13 +219,33 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
 
     mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
 
-    # Bucket coverage rows by subject id.
-    buckets: dict[str, dict[str, Any]] = {}
+    # SYL-GROUP-1: the exam paper (section) each covered topic is shown under,
+    # the same rule as the roadmap. A failed paper read degrades to today's
+    # subject grouping rather than hiding the hub.
+    sections = _safe(
+        lambda: PG.load_section_info(
+            _roadmap_read_all, supabase, (c.get("section_id") for c in coverage)
+        ),
+        default={},
+    ) or {}
+    prefix_phase = PG.spans_phases(coverage, sections)
+
+    # Bucket coverage rows by (paper, subject).
+    buckets: dict[tuple[str, str], dict[str, Any]] = {}
     for c in coverage:
         sid = c.get("subject_id") or "__no_subject__"
+        subject_name = c.get("subject_name") or c.get("subject") or "Other"
+        group = PG.group_for(
+            c,
+            subject_id=c.get("subject_id"),
+            subject_name=subject_name,
+            sections=sections,
+            prefix_phase=prefix_phase,
+        )
         bucket = buckets.setdefault(
-            sid,
+            (group.key, sid),
             {
+                "group": group,
                 "subject_id": c.get("subject_id"),
                 "subject": c.get("subject_name") or c.get("subject") or "Other",
                 # Canonical governed identity → SubjectRuntimePolicy family resolution.
@@ -255,7 +277,7 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
     ) or set()
 
     items: list[dict[str, Any]] = []
-    for sid, bucket in buckets.items():
+    for (_, sid), bucket in buckets.items():
         tids = [t for t in bucket["topic_ids"] if t]
         masts = [mastery.get(t) for t in tids if mastery.get(t) is not None]
         avg = round(sum(masts) / len(masts)) if masts else 0
@@ -267,6 +289,10 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
                 "trend": _classify_trend(avg, prev_by_subject.get(sid)),
                 "weak_count": int(bucket["weak_count"]),
                 "locked_topics": len(tids),
+                "group_key": bucket["group"].key,
+                "group_type": bucket["group"].type,
+                "group_label": bucket["group"].label,
+                "_group_order": bucket["group"].order,
                 "practice": _subject_practice(
                     bucket,
                     eng_available=str(bucket["subject_id"]) in eng_subject_ids if bucket.get("subject_id") else False,
@@ -297,6 +323,10 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
                 "trend": "flat",
                 "weak_count": 0,
                 "locked_topics": 0,
+                "group_key": f"{PG.GROUP_SUBJECT}:{CURRENT_AFFAIRS_VIRTUAL_SUBJECT_ID}",
+                "group_type": PG.GROUP_SUBJECT,
+                "group_label": "Current Affairs",
+                "_group_order": (2, 0, 0, "current affairs"),
                 "practice": _subject_practice(
                     {
                         "topic_ids": [],
@@ -311,8 +341,15 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
             }
         )
 
-    # Stable order: highest weak_count first, then alphabetical.
-    items.sort(key=lambda r: (-r["weak_count"], r["subject"].lower()))
+    # Papers in exam order (subject groups after, Current Affairs last); inside
+    # a paper: highest weak_count first, then alphabetical. With no sections
+    # every group is a subject, so the old weak-first order is unchanged.
+    if any(r["group_type"] == PG.GROUP_SECTION for r in items):
+        items.sort(key=lambda r: (r["_group_order"], -r["weak_count"], r["subject"].lower()))
+    else:
+        items.sort(key=lambda r: (-r["weak_count"], r["subject"].lower()))
+    for r in items:
+        r.pop("_group_order", None)
     return items
 
 

@@ -326,7 +326,9 @@ def test_endpoint_builds_the_scoped_tree():
     assert body["thresholds"] == {"weak_below": 50.0, "mastered_at": 75.0,
                                   "min_attempts": 2, "revise_after_days": 14}
     [subj] = body["subjects"]
-    assert subj["name"] == "Reasoning"
+    # SYL-GROUP-1: the covered row carries a section, so the paper heads it.
+    assert (subj["group_type"], subj["group_label"], subj["name"]) == ("section", "sec-gs", "sec-gs")
+    assert subj["subject_id"] == "sub-gs" and "subject_groups" not in subj
     [macro] = subj["macros"]
     # Macro parent pulled in from the covered micro; its mastery row came from
     # another exam and still counts.

@@ -228,6 +228,33 @@ SubjectPracticeCard.propTypes = {
   }).isRequired,
 };
 
+/**
+ * SYL-GROUP-1: consecutive cards sharing a paper heading, in server order.
+ * The server already sorts by paper, so grouping never reorders cards.
+ */
+export function groupSubjectItems(items) {
+  const groups = [];
+  for (const item of items) {
+    const key = item.group_key || `subject:${item.subject_id || item.subject}`;
+    const last = groups[groups.length - 1];
+    if (last && last.key === key) {
+      last.items.push(item);
+    } else {
+      groups.push({
+        key,
+        type: item.group_type || "subject",
+        label: item.group_label || item.subject,
+        items: [item],
+      });
+    }
+  }
+  return groups;
+}
+
+function cardKey(subject) {
+  return `${subject.group_key || ""}|${subject.subject_id || subject.subject}`;
+}
+
 export default function Subjects() {
   const { items, status, refresh } = useApiCollection("/api/study/subjects");
 
@@ -235,6 +262,11 @@ export default function Subjects() {
     // GA current-affairs has no mastery (domain rule) — never plot it on the mastery
     // radar, where progress:0 would misread as a 0%-mastery subject.
     .filter((i) => i.kind !== "current_affairs")
+    // A subject can sit under two papers (Prelims and Mains); plot it once.
+    .filter(
+      (i, idx, all) =>
+        all.findIndex((j) => (j.subject_id || j.subject) === (i.subject_id || i.subject)) === idx,
+    )
     .slice(0, 10)
     .map((i) => ({ topic: i.subject || i.subject_id, mastery: i.progress || 0 }));
 
@@ -258,14 +290,24 @@ export default function Subjects() {
       ) : (
         <>
           <TopicRadarChart data={radar} loading={false} />
-          <div className="grid md:grid-cols-2 gap-3">
-            {items.map((subject) => (
-              <SubjectPracticeCard
-                key={subject.subject_id || subject.subject}
-                subject={subject}
-              />
-            ))}
-          </div>
+          {items.some((i) => i.group_type === "section") ? (
+            groupSubjectItems(items).map((group) => (
+              <div key={group.key} className="space-y-2" data-testid="subject-paper-group">
+                <h2 className="font-heading text-lg text-neutral-900">{group.label}</h2>
+                <div className="grid md:grid-cols-2 gap-3">
+                  {group.items.map((subject) => (
+                    <SubjectPracticeCard key={cardKey(subject)} subject={subject} />
+                  ))}
+                </div>
+              </div>
+            ))
+          ) : (
+            <div className="grid md:grid-cols-2 gap-3">
+              {items.map((subject) => (
+                <SubjectPracticeCard key={cardKey(subject)} subject={subject} />
+              ))}
+            </div>
+          )}
         </>
       )}
     </section>

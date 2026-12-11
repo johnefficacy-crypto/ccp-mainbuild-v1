@@ -314,3 +314,79 @@ test("no primary exam points to the Plan page", async () => {
   await waitFor(() => expect(screen.getByTestId("roadmap-no-exam")).toBeTruthy());
   expect(mockGet).toHaveBeenCalledTimes(1);
 });
+
+// ─── SYL-GROUP-1: paper headings, subject sub-headings ───────────────────
+
+const macroOf = (id, name, extra = {}) => ({
+  topic_id: id, name, state: "not_started", score: null, attempts: 0, last_practiced: null,
+  weak: false, revise: false, history: [], completed_tasks: 0, studied: false,
+  studied_sources: [], self_marked: false, children: [], ...extra,
+});
+
+const ROLL = { not_started: 1, studied: 0, mastered: 0, weak_count: 0, revise_count: 0,
+  pct_mastered: 0, pct_covered: 0 };
+
+const GROUPED = {
+  ...FIXTURE,
+  subjects: [
+    {
+      group_key: "section:prelims · general studies paper ii / csat",
+      group_type: "section",
+      group_label: "Prelims · General Studies Paper II / CSAT",
+      name: "Prelims · General Studies Paper II / CSAT",
+      subject_id: null,
+      rollup: { ...ROLL, not_started: 2, pct_covered: 50 },
+      macros: [macroOf("q-1", "Number system"), macroOf("r-1", "Blood relations")],
+      subject_groups: [
+        { subject_id: "s-q", name: "Quantitative Aptitude", rollup: { ...ROLL, pct_covered: 100 },
+          macros: [macroOf("q-1", "Number system")] },
+        { subject_id: "s-r", name: "Reasoning", rollup: ROLL,
+          macros: [macroOf("r-1", "Blood relations")] },
+      ],
+    },
+    {
+      group_key: "section:mains · general studies i",
+      group_type: "section",
+      group_label: "Mains · General Studies I",
+      name: "Mains · General Studies I",
+      subject_id: "s-h",
+      rollup: ROLL,
+      macros: [macroOf("h-1", "Modern India")],
+    },
+  ],
+};
+
+test("a multi-subject paper shows subject sub-headings with their own percentages", () => {
+  renderIt(<SyllabusRoadmapView data={GROUPED} />);
+  const blocks = screen.getAllByTestId("roadmap-subject");
+  expect(blocks.map((b) => b.querySelector("button").textContent)).toEqual([
+    expect.stringContaining("Prelims · General Studies Paper II / CSAT"),
+    expect.stringContaining("Mains · General Studies I"),
+  ]);
+  fireEvent.click(screen.getByRole("button", { name: /CSAT/ }));
+  const subs = screen.getAllByTestId("roadmap-subject-group");
+  expect(subs.map((s) => s.querySelector("h4 span").textContent)).toEqual([
+    "Quantitative Aptitude",
+    "Reasoning",
+  ]);
+  expect(subs[0].textContent).toContain("Number system");
+  expect(
+    subs[0].querySelector('[data-testid="roadmap-subject-group-percentages"]').textContent,
+  ).toBe("Covered 100% · Mastered 0%");
+});
+
+test("a single-subject paper lists topics directly, no sub-heading", () => {
+  renderIt(<SyllabusRoadmapView data={GROUPED} />);
+  fireEvent.click(screen.getByRole("button", { name: /Mains · General Studies I/ }));
+  expect(screen.getByText("Modern India")).toBeTruthy();
+  expect(screen.queryAllByTestId("roadmap-subject-group")).toHaveLength(0);
+});
+
+test("withSelfMark patches the node inside subject groups too", () => {
+  const next = withSelfMark(GROUPED, "r-1", true);
+  const paper = next.subjects[0];
+  expect(paper.macros[1]).toMatchObject({ self_marked: true, studied_sources: ["self"] });
+  expect(paper.subject_groups[1].macros[0]).toMatchObject({ self_marked: true, state: "studied" });
+  expect(paper.subject_groups[0].macros[0]).toEqual(GROUPED.subjects[0].subject_groups[0].macros[0]);
+  expect(next.subjects[1]).not.toHaveProperty("subject_groups");
+});

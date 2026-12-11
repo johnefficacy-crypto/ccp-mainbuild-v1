@@ -1,8 +1,15 @@
 """ROADMAP-01 — the aspirant's syllabus roadmap, derived at read time.
 
 Answers "where am I across my syllabus": every topic the user is scoped to for
-one exam, grouped subject → macro topic → microtopic, each with a state derived
-from evidence that already exists. Nothing here writes; no state is stored.
+one exam, grouped paper → (subject →) macro topic → microtopic, each with a
+state derived from evidence that already exists. Nothing here writes; no state
+is stored.
+
+GROUPING (SYL-GROUP-1, rules in ``paper_groups``)
+    Each macro sits under its canonical coverage row's exam paper (section
+    label, phase-prefixed when the coverage spans phases), else under its
+    subject. A paper with >1 subject carries ``subject_groups``. Rollups at
+    paper, subject-group and exam level; the exam level counts each macro once.
 
 NODE UNIVERSE (the denominator)
     The user's scoped LOCKED coverage for the exam
@@ -64,6 +71,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Callable
 
 from app.common.pagination import paginate
+from app.study_os import paper_groups as PG
 from app.study_os import roadmap_thresholds as T
 from app.study_os.planner import load_scoped_coverage_checked
 
@@ -122,6 +130,8 @@ class RoadmapInputs:
     # the universe: {topic_id: {"pyq", "mock"}} and the self-marked ids.
     practice_sources: dict[str, set[str]] = field(default_factory=dict)
     self_marked: set[str] = field(default_factory=set)
+    # SYL-GROUP-1: section_id → paper label / phase, for the covered rows.
+    sections: dict[str, PG.SectionInfo] = field(default_factory=dict)
 
 
 # ─── loader ─────────────────────────────────────────────────────────────────
@@ -320,6 +330,9 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
         task_rows=task_rows,
         practice_sources=load_practice_sources(supabase, user_id, set(topic_ids)),
         self_marked={str(r["topic_id"]) for r in self_rows if r.get("topic_id")},
+        sections=PG.load_section_info(
+            _read_all, supabase, (r.get("section_id") for r in coverage_by_topic.values())
+        ),
     )
 
 
@@ -653,13 +666,24 @@ def derive_roadmap(inputs: RoadmapInputs, *, now: datetime) -> list[dict[str, An
             ],
         }
 
-    def leaves(node: dict[str, Any]) -> list[dict[str, Any]]:
-        if not node["children"]:
-            return [node]
-        return [leaf for c in node["children"] for leaf in leaves(c)]
+    # SYL-GROUP-1: the paper a macro is shown under comes from its own
+    # canonical coverage row, else its highest-priority covered descendant's.
+    prefix_phase = PG.spans_phases(cov.values(), inputs.sections)
 
-    subjects: dict[str, list[dict[str, Any]]] = {}
-    units: dict[str, tuple[int, int]] = {}  # subject → (covered, total)
+    def group_of(tid: str) -> PG.Group:
+        candidates = [t for t in [tid, *descendants(tid)] if t in cov]
+        row = max(candidates, key=lambda t: (priority(t), t), default=None)
+        sid = nodes[tid]["subject_id"]
+        return PG.group_for(
+            cov.get(row) if row else None,
+            subject_id=sid,
+            subject_name=inputs.subject_names.get(sid) or "",
+            sections=inputs.sections,
+            prefix_phase=prefix_phase,
+        )
+
+    groups: dict[str, PG.Group] = {}
+    grouped: dict[str, list[dict[str, Any]]] = {}  # group key → macros
     for tid in order(macros, macro_priority):
         node = nodes[tid]
         s = stats.get(tid, {})
@@ -699,69 +723,96 @@ def derive_roadmap(inputs: RoadmapInputs, *, now: datetime) -> list[dict[str, An
             "completed_tasks": completed,
             "children": children,
         }
-        subjects.setdefault(node["subject_id"], []).append(macro)
-
-        # L4 countable units: the deepest nodes under the macro, else the macro.
-        if children:
-            leaf_nodes = [leaf for c in children for leaf in leaves(c)]
-            covered = sum(1 for leaf in leaf_nodes if leaf["studied"])
-            total = len(leaf_nodes)
-        else:
-            covered, total = (1 if state != STATE_NOT_STARTED else 0), 1
-        held = units.get(node["subject_id"], (0, 0))
-        units[node["subject_id"]] = (held[0] + covered, held[1] + total)
+        macro["subject_id"] = node["subject_id"]
+        group = group_of(tid)
+        groups.setdefault(group.key, group)
+        grouped.setdefault(group.key, []).append(macro)
 
     out: list[dict[str, Any]] = []
-    for sid, macro_rows in subjects.items():
-        counts = {STATE_NOT_STARTED: 0, STATE_STUDIED: 0, STATE_MASTERED: 0}
+    for key, macro_rows in grouped.items():
+        group = groups[key]
+        by_subject: dict[str, list[dict[str, Any]]] = {}
         for m in macro_rows:
-            counts[m["state"]] += 1
-        total = len(macro_rows)
-        covered_units, total_units = units.get(sid, (0, 0))
-        out.append(
-            {
-                "subject_id": sid,
-                "name": inputs.subject_names.get(sid) or "",
-                "rollup": {
-                    **counts,
-                    "weak_count": sum(1 for m in macro_rows if m["weak"]),
-                    "revise_count": sum(1 for m in macro_rows if m["revise"]),
-                    # Percentage (0-100) of macro topics mastered.
-                    "pct_mastered": _pct(counts[STATE_MASTERED], total),
-                    # Percentage (0-100) of countable units studied or mastered.
-                    "pct_covered": _pct(covered_units, total_units),
-                },
-                "macros": macro_rows,
-            }
-        )
-    out.sort(key=lambda s: (s["name"].casefold(), s["subject_id"]))
+            by_subject.setdefault(m["subject_id"], []).append(m)
+        entry: dict[str, Any] = {
+            "group_key": key,
+            "group_type": group.type,
+            "group_label": group.label,
+            # Back-compat: one subject → its id; a multi-subject paper has none.
+            "subject_id": next(iter(by_subject)) if len(by_subject) == 1 else None,
+            "name": group.label,
+            "rollup": macro_rollup(macro_rows),
+            "macros": macro_rows,
+        }
+        # >1 subject inside a paper → a subject sub-heading level; one subject
+        # (or a subject group) → topics directly, no extra level.
+        if len(by_subject) > 1:
+            entry["subject_groups"] = sorted(
+                (
+                    {
+                        "subject_id": sid,
+                        "name": inputs.subject_names.get(sid) or "",
+                        "rollup": macro_rollup(rows),
+                        "macros": rows,
+                    }
+                    for sid, rows in by_subject.items()
+                ),
+                key=lambda g: (g["name"].casefold(), g["subject_id"]),
+            )
+        out.append(entry)
+    out.sort(key=lambda g: (groups[g["group_key"]].order, g["group_key"]))
     return out
+
+
+def macro_units(macro: dict[str, Any]) -> tuple[int, int]:
+    """L4 countable units (covered, total): the deepest nodes, else the macro."""
+    if not macro["children"]:
+        return (1 if macro["state"] != STATE_NOT_STARTED else 0), 1
+    covered = total = 0
+    stack = list(macro["children"])
+    while stack:
+        n = stack.pop()
+        if n["children"]:
+            stack.extend(n["children"])
+        else:
+            total += 1
+            covered += 1 if n["studied"] else 0
+    return covered, total
+
+
+def macro_rollup(macro_rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Counts + Covered / Mastered over a list of macros (a paper or subject)."""
+    counts = {STATE_NOT_STARTED: 0, STATE_STUDIED: 0, STATE_MASTERED: 0}
+    covered_units = total_units = 0
+    for m in macro_rows:
+        counts[m["state"]] += 1
+        c, t = macro_units(m)
+        covered_units += c
+        total_units += t
+    return {
+        **counts,
+        "weak_count": sum(1 for m in macro_rows if m["weak"]),
+        "revise_count": sum(1 for m in macro_rows if m["revise"]),
+        # Percentage (0-100) of macro topics mastered.
+        "pct_mastered": _pct(counts[STATE_MASTERED], len(macro_rows)),
+        # Percentage (0-100) of countable units studied or mastered.
+        "pct_covered": _pct(covered_units, total_units),
+    }
 
 
 def _pct(part: int, whole: int) -> float:
     return round(100.0 * part / whole, 1) if whole else 0.0
 
 
-def exam_rollup(subjects: list[dict[str, Any]]) -> dict[str, float]:
-    """Exam-level Covered / Mastered over every subject's units and macros."""
-    mastered = sum(s["rollup"][STATE_MASTERED] for s in subjects)
-    macros = sum(len(s["macros"]) for s in subjects)
-    covered = total = 0
-    for s in subjects:
-        for m in s["macros"]:
-            if m["children"]:
-                stack = list(m["children"])
-                while stack:
-                    n = stack.pop()
-                    if n["children"]:
-                        stack.extend(n["children"])
-                    else:
-                        total += 1
-                        covered += 1 if n["studied"] else 0
-            else:
-                total += 1
-                covered += 1 if m["state"] != STATE_NOT_STARTED else 0
-    return {"pct_covered": _pct(covered, total), "pct_mastered": _pct(mastered, macros)}
+def exam_rollup(groups: list[dict[str, Any]]) -> dict[str, float]:
+    """Exam-level Covered / Mastered. Each macro counted once (by topic_id),
+    so a topic is never double-counted however the groups are drawn."""
+    unique: dict[str, dict[str, Any]] = {}
+    for g in groups:
+        for m in g["macros"]:
+            unique.setdefault(m["topic_id"], m)
+    rollup = macro_rollup(list(unique.values()))
+    return {"pct_covered": rollup["pct_covered"], "pct_mastered": rollup["pct_mastered"]}
 
 
 def thresholds_payload() -> dict[str, Any]:
