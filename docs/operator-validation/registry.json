@@ -527,6 +527,44 @@
             "Requires an admin JWT with exam_intelligence.cms, exam_intelligence.review and mock_questions review access against the live environment."
           ],
           "depends_on": []
+        },
+        {
+          "id": "cov-resect-1-coverage-placement",
+          "title": "Locked coverage placed on its paper (phase + section) for the Wave 1 exams",
+          "status": "operator_pending",
+          "summary": "1,645 locked exam_topic_coverage rows across SEBI, NABARD, IFSCA, RBI Grade B, PFRDA and SSC CGL carry no phase, section or cycle, so the roadmap cannot group them by paper. The edit endpoint now places a row in place (phase_id + section_id, named 422s, audit row) and a read-only placement-structure endpoint exposes sections with answer mode and mapped subjects; scripts/cov_resect_1.py applies W1/R1 through those endpoints and the CMS create. Planner (R2), exam-wide canonical row (R3) and exam-wide derivation (R5) changes ship with it. Nothing has been run against live data.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-19T18:00:00Z",
+          "next_action": "Deploy, re-import the SEBI 2025, PFRDA 2026 and IFSCA 2025 Phase I packs (W2, every section [update]), then run docs/runbooks/cov-resect-1-coverage-placement.md: dry run, review plan.txt against the expected shape, --live, recompute and lock per-phase score snapshots for the six exams, and attach one evidence record with the five read-only SQL checks.",
+          "implementation_refs": [
+            "scripts/cov_resect_1.py",
+            "app/backend/tests/ops/test_cov_resect_1.py",
+            "app/backend/app/api/admin_exam_intelligence.py",
+            "app/backend/app/exam_intelligence/coverage_placement.py",
+            "app/backend/tests/test_cov_resect_1_placement_edit.py",
+            "app/backend/app/study_os/planner.py",
+            "app/backend/app/study_os/roadmap.py",
+            "app/backend/tests/study_os/test_cov_resect_1_phase_rules.py",
+            "app/backend/app/exam_intelligence/coverage_derivation.py",
+            "app/backend/tests/exam_intelligence/test_cov_resect_1_derivation_r5.py"
+          ],
+          "runbook": "docs/runbooks/cov-resect-1-coverage-placement.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "cov-resect-1-locked-coverage-without-paper",
+              "summary": "Live census 2026-12-12: 1,645 locked coverage rows of six exams have phase, section and cycle NULL, so the roadmap shows them under no paper."
+            },
+            {
+              "id": "cov-resect-1-financial-sector-acts-unmapped",
+              "summary": "financial-sector-acts (126 locked rows each for SEBI, PFRDA, IFSCA) is in no section's subject list, so it cannot be placed until the three Phase I packs are re-imported."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Requires an admin JWT with exam_intelligence.cms and exam_intelligence.review against the live environment, and the three pattern packs re-imported first."
+          ],
+          "depends_on": []
         }
       ]
     },
