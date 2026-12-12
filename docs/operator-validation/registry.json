@@ -752,6 +752,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "revision-notes",
+      "name": "Revision notes (topic notes)",
+      "owner": "Study OS / Content Studio",
+      "gates": [
+        {
+          "id": "notes-1",
+          "title": "NOTES-1 topic-note body on content_cards (migration 340)",
+          "status": "validation_pending",
+          "summary": "NOTES-1 (migration 340, decision N4-b) adds content_cards.body jsonb and body_schema text, the content_cards_body_envelope_chk CHECK tying content_type='topic_note' to body_schema='ccp.topic_note/v1' with a non-null object body, and the topic_note -> note subtype branch. The schema and validator live in app/backend/app/content (Q1); scripts/load_topic_notes.py loads notes inactive and pending (D7). Code-side only until the operator applies and validates it.",
+          "updated_at": "2026-12-11",
+          "review_by": "2026-12-16T12:00:00Z",
+          "next_action": "Apply migration 340 with db push --remote, run docs/runbooks/notes-1.md (validation SQL N1-N4 and the read-only loader dry run of the fixture) and attach one evidence record.",
+          "implementation_refs": [
+            "app/supabase/migrations/340_notes_1_topic_note_body.sql",
+            "app/supabase/validation/validate_notes_1.sql",
+            "app/backend/app/content/topic_note_validator.py",
+            "scripts/load_topic_notes.py",
+            "docs/content/topic-note-schema.md"
+          ],
+          "runbook": "docs/runbooks/notes-1.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Migration 340 not yet merged/applied."
+          ],
+          "depends_on": []
+        }
+      ]
     }
   ]
 }
