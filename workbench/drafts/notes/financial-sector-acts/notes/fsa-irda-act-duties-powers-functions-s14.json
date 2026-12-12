@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-irda-act-duties-powers-functions-s14",
+  "title": "IRDA Act: duties, powers and functions of the Authority (Section 14)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Regulatory and Development Authority Act, 1999",
+    "topic_id": "d5ade9cb-5628-41a5-ae6d-8ff9a58944f1",
+    "microtopic_id": "918bb45d-2a20-4a8e-81fa-59584d9a8185",
+    "microtopic_name": "IRDA Act — duties, powers and functions under s.14"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Regulatory and Development Authority Act, 1999 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "IRDA Act, 1999, Sections 14 and 14A to 14E",
+    "Insurance Act, 1938, Sections 3, 32B, 32C, 64VA and 114A"
+  ],
+  "one_line": "Section 14(1) gives IRDAI the duty to regulate, promote and ensure orderly growth of insurance and re-insurance business; Section 14(2) lists its powers, from registration to rural and social sector obligations.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "duty",
+      "prompt": "What is IRDAI's duty under Section 14(1)?",
+      "answer": "To regulate, promote and ensure orderly growth of the insurance business and re-insurance business.",
+      "section_key": "duty"
+    },
+    {
+      "key": "reg",
+      "prompt": "Which clause of Section 14(2) covers registration of insurers?",
+      "answer": "Clause (a): issue, renew, modify, withdraw, suspend or cancel a certificate of registration.",
+      "section_key": "powers"
+    },
+    {
+      "key": "ph",
+      "prompt": "Which policyholder matters does Section 14(2)(b) list?",
+      "answer": "Assignment of policy, nomination, insurable interest, settlement of claims, surrender value and other terms and conditions.",
+      "section_key": "powers"
+    },
+    {
+      "key": "rural",
+      "prompt": "Which clause lets IRDAI fix rural and social sector business?",
+      "answer": "Clause (p): the percentage of life and general insurance business to be undertaken in the rural or social sector.",
+      "section_key": "powers"
+    },
+    {
+      "key": "disputes",
+      "prompt": "Whose disputes does IRDAI adjudicate under Section 14(2)(m)?",
+      "answer": "Disputes between insurers and intermediaries or insurance intermediaries.",
+      "section_key": "powers"
+    },
+    {
+      "key": "new",
+      "prompt": "What did the 2025 amendment insert after Section 14?",
+      "answer": "Sections 14A to 14E, a framework for collecting, sharing, using and protecting policyholder information.",
+      "section_key": "after-2025"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Authority's charter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter IV of the IRDA Act has one core section. **Section 14** is to IRDAI what Section 11 of the SEBI Act is to SEBI: a general duty followed by a list of specific powers. The list matters because the Insurance Act, 1938 gives IRDAI most of its working tools (registration under Section 3, solvency under Section 64VA, regulations under Section 114A); Section 14 is the statement of what the regulator is for. The recommendation for an independent regulator came from the **Malhotra Committee (1994)**."
+        }
+      ]
+    },
+    {
+      "key": "duty",
+      "title": "The duty (Section 14(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Subject to the Act and any other law in force, the Authority has the duty to **regulate, promote and ensure orderly growth** of the **insurance business and re-insurance business**. Note the three verbs and the two businesses: development is part of the mandate, which is why the body is a regulatory **and development** authority."
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "The listed powers (Section 14(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Power or function"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Issue a **certificate of registration** to an applicant; renew, modify, withdraw, suspend or cancel it"
+            ],
+            [
+              "(b)",
+              "Protect **policyholders' interests** in assignment of policy, nomination, insurable interest, settlement of claims, surrender value and other terms and conditions of contracts"
+            ],
+            [
+              "(c)",
+              "Specify qualifications, code of conduct and practical training for **intermediaries and agents**"
+            ],
+            [
+              "(d)",
+              "Specify the code of conduct for **surveyors and loss assessors**"
+            ],
+            [
+              "(e)",
+              "Promote **efficiency** in the conduct of insurance business"
+            ],
+            [
+              "(f)",
+              "Promote and regulate **professional organisations** connected with insurance and re-insurance"
+            ],
+            [
+              "(g)",
+              "Levy **fees and other charges**"
+            ],
+            [
+              "(h)",
+              "Call for information; undertake **inspection**, inquiries and investigations, including **audit**, of insurers, intermediaries and other organisations"
+            ],
+            [
+              "(i)",
+              "Control and regulate **rates, advantages, terms and conditions** in general insurance not controlled by the Tariff Advisory Committee"
+            ],
+            [
+              "(j)",
+              "Specify the form and manner of **books of account** and statements of accounts"
+            ],
+            [
+              "(k)",
+              "Regulate **investment of funds** by insurance companies"
+            ],
+            [
+              "(l)",
+              "Regulate maintenance of the **margin of solvency**"
+            ],
+            [
+              "(m)",
+              "Adjudicate **disputes between insurers and intermediaries**"
+            ],
+            [
+              "(n)",
+              "Supervise the functioning of the **Tariff Advisory Committee**"
+            ],
+            [
+              "(o)",
+              "Specify the percentage of premium income to finance the professional organisations in clause (f)"
+            ],
+            [
+              "(p)",
+              "Specify the percentage of life and general insurance business to be undertaken in the **rural or social sector**"
+            ],
+            [
+              "(q)",
+              "Exercise such other powers as may be prescribed"
+            ]
+          ],
+          "caption": "Section 14(2), IRDA Act, 1999"
+        },
+        {
+          "type": "paragraph",
+          "text": "General insurance tariffs were withdrawn from **1 January 2007**, so clauses (i) and (n) are largely historical."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "IRDAI issues regulations requiring every general insurer to write a minimum share of its policies in rural areas, and separately orders an audit of a broker. Which clauses of Section 14(2) support each step?",
+          "steps": [
+            "Rural business: clause (p) lets the Authority specify the percentage of business in the rural or social sector.",
+            "The obligation itself is imposed on insurers by Sections 32B and 32C of the Insurance Act, 1938.",
+            "Audit of a broker: clause (h) covers inspection, inquiries, investigations and audit of intermediaries.",
+            "A broker is an insurance intermediary, so clause (h) applies."
+          ],
+          "answer": "Clause (p) for the rural quota; clause (h) for the audit."
+        }
+      ]
+    },
+    {
+      "key": "after-2025",
+      "title": "What the 2025 amendment added",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sections 14A to 14E",
+              "text": "A statutory framework for the **collection, sharing, use and protection of policyholder and policy information** by the Authority."
+            },
+            {
+              "label": "Enforcement",
+              "text": "The amending Act also gives IRDAI the power to **disgorge wrongful gains**, to supersede an insurer's board and appoint an administrator, and to inspect and investigate **insurance intermediaries**; these sit mainly in the Insurance Act, 1938."
+            },
+            {
+              "label": "In force",
+              "text": "From **5 February 2026**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s14-amended",
+              "claim": "Latest amendment to Chapter IV of the IRDA Act",
+              "value": "Sections 14A to 14E inserted, in force 5 February 2026",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 14(2)(b)",
+            "definition": "Protecting policyholders in assignment, nomination, insurable interest, claims and surrender value."
+          },
+          "b": {
+            "term": "Section 14(2)(m)",
+            "definition": "Adjudicating disputes between insurers and intermediaries."
+          },
+          "difference": "Clause (b) is about policyholders; clause (m) is about trade disputes.",
+          "test": "Is a policyholder a party? If yes, it is not clause (m).",
+          "common_error": "Saying IRDAI adjudicates policyholder claim disputes under clause (m); those go to the Ombudsman or consumer fora."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does Section 14 itself give IRDAI power to penalise?",
+              "a": "No. Penalties and adjudication are in the Insurance Act, 1938 (Sections 102 to 105D). Section 14 lists functions; the sanction for breach comes from the 1938 Act and the regulations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Duty under Section 14(1): regulate, promote and ensure orderly growth of insurance and re-insurance business."
+            },
+            {
+              "angle": "Which is not listed in Section 14(2)(b): premium rates (listed: assignment, nomination, insurable interest, claims, surrender value)."
+            },
+            {
+              "angle": "Rural and social sector percentage: clause (p) (distractors: clause (k) investments, clause (l) solvency)."
+            },
+            {
+              "angle": "IRDAI adjudicates disputes between insurers and intermediaries, not between insurers and policyholders."
+            },
+            {
+              "angle": "Committee that recommended an insurance regulator: Malhotra Committee (distractors: Narasimham, Rangarajan, Tarapore)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

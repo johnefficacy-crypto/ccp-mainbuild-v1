@@ -1,0 +1,234 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-insurance-act-assignment-nomination-s38-s39",
+  "title": "Insurance Act: assignment and nomination of life policies (Sections 38, 39)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Act, 1938",
+    "topic_id": "63d9cd92-8ca9-4888-b044-a99685b4aeba",
+    "microtopic_id": "0f1edd01-2b99-42d3-bdb2-73501864f6ce",
+    "microtopic_name": "Insurance Act — assignment and nomination under ss.38–39"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Insurance Act, 1938, Sections 38 and 39",
+    "Insurance Laws (Amendment) Act, 2015 (in force from 26 December 2014)"
+  ],
+  "one_line": "Assignment under Section 38 transfers ownership of a life policy and cancels any nomination; nomination under Section 39 only names who receives the money on death, unless the nominee is a close family member.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s38-form",
+      "prompt": "How is a life policy assigned under Section 38?",
+      "answer": "By endorsement on the policy or a separate instrument, signed by the assignor and attested by at least one witness, stating the fact of and reasons for the assignment.",
+      "section_key": "assignment"
+    },
+    {
+      "key": "s38-notice",
+      "prompt": "When does an assignment bind the insurer?",
+      "answer": "Only when written notice and the endorsement or instrument (or a certified copy) are delivered to the insurer; the date of delivery fixes priority between assignees.",
+      "section_key": "assignment"
+    },
+    {
+      "key": "s38-decline",
+      "prompt": "On what grounds can an insurer decline an assignment, and within what time must it give reasons?",
+      "answer": "Not bona fide, against the policyholder's or public interest, or for trading in policies; reasons within 30 days of the notice.",
+      "section_key": "assignment"
+    },
+    {
+      "key": "s39-who",
+      "prompt": "Who can nominate under Section 39 and when?",
+      "answer": "The holder of a policy on their own life, when the policy is effected or at any time before it matures.",
+      "section_key": "nomination"
+    },
+    {
+      "key": "s39-cancel",
+      "prompt": "What does an assignment do to an existing nomination?",
+      "answer": "It cancels the nomination automatically, except an assignment to the insurer for a loan against the policy.",
+      "section_key": "nomination"
+    },
+    {
+      "key": "s39-beneficial",
+      "prompt": "Who is a beneficial nominee under Section 39(7)?",
+      "answer": "A parent, spouse or child of the policyholder (or spouse and children together); such nominees are beneficially entitled to the policy money.",
+      "section_key": "beneficial"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where the two sections sit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Sections 38 and 39** are in Part II of the Insurance Act, 1938 and apply to **life insurance policies**. Both were **substituted** by the Insurance Laws (Amendment) Act, 2015, which is deemed in force from **26 December 2014**."
+        }
+      ]
+    },
+    {
+      "key": "assignment",
+      "title": "Assignment or transfer (Section 38)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What can be assigned",
+              "text": "A life policy, **wholly or in part**, with or without consideration."
+            },
+            {
+              "label": "Form",
+              "text": "An **endorsement on the policy** or a **separate instrument**, signed by the transferor or assignor (or a duly authorised agent) and **attested by at least one witness**. It states the fact of and reasons for the transfer and the terms."
+            },
+            {
+              "label": "Insurer may decline",
+              "text": "Under **Section 38(2)** the insurer may refuse to act on the endorsement if it has sufficient reason to believe the transfer is **not bona fide**, is **not in the interest of the policyholder or the public**, or is for the purpose of **trading in insurance policies**."
+            },
+            {
+              "label": "Reasons",
+              "text": "The insurer must record its reasons and communicate them to the policyholder within **30 days** of the notice of assignment. The aggrieved person may approach **IRDAI within 30 days**."
+            },
+            {
+              "label": "When effective",
+              "text": "The assignment is complete between the parties on execution and attestation. It operates **against the insurer** only when written notice, with the endorsement or instrument or a certified copy, is delivered to the insurer."
+            },
+            {
+              "label": "Priority",
+              "text": "The **date of delivery of the notice** to the insurer decides priority between competing assignees."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After notice, the insurer recognises the assignee as the **only person entitled** to the policy benefits, subject to the equities that bound the assignor. The assignee can sue, take a policy loan or surrender without the assignor's consent."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Absolute assignment",
+              "definition": "The default: every assignment is deemed absolute."
+            },
+            {
+              "term": "Conditional assignment",
+              "definition": "Valid where the benefit reverts to the policyholder or nominee if the assignee dies before the insured, or if the insured survives the term. A conditional assignee cannot take a policy loan or surrender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nomination",
+      "title": "Nomination (Section 39)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Who nominates",
+              "The holder of a policy of life insurance **on their own life**"
+            ],
+            [
+              "When",
+              "When effecting the policy or at any time **before it matures**"
+            ],
+            [
+              "How",
+              "In the text of the policy, or by an endorsement communicated to the insurer and registered in its records"
+            ],
+            [
+              "Minor nominee",
+              "The policyholder may name an **appointee** to receive the money during the nominee's minority"
+            ],
+            [
+              "Change",
+              "By endorsement, further endorsement or **will**, before maturity"
+            ],
+            [
+              "Effect of assignment",
+              "An assignment under Section 38 **automatically cancels** the nomination. Exception: an assignment to the insurer for a **loan on the policy** does not cancel it; the nominee's right is only reduced by the insurer's interest"
+            ],
+            [
+              "Nominee dies first, or policy matures in lifetime",
+              "The money goes to the policyholder or the policyholder's heirs"
+            ],
+            [
+              "Excluded",
+              "Policies under **Section 6 of the Married Women's Property Act, 1874**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beneficial",
+      "title": "Beneficial nominees after 2015",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 2015 a nominee only collected the money and held it for the legal heirs, the position settled in **Sarbati Devi v. Usha Devi (1984)**. **Section 39(7)** now provides that where the policyholder nominates **parents, spouse, children, spouse and children, or any of them**, the nominee is **beneficially entitled** to the amount payable, unless it is proved that the policyholder could not have conferred such title. If such a nominee dies after the insured but before payment, the nominee's own heirs take the share (**Section 39(8)**)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "R holds a policy on his own life with his wife as nominee. In 2022 he assigns the policy to a bank as security for a business loan and gives notice to the insurer. The loan is still outstanding when R dies in 2026. Who is paid?",
+          "steps": [
+            "The assignment was notified to the insurer, so it binds the insurer (Section 38).",
+            "An assignment cancels the earlier nomination automatically. The policy-loan exception covers only an assignment to the insurer itself.",
+            "The bank, as assignee, is the only person entitled to the policy money, subject to the terms of the assignment."
+          ],
+          "answer": "The insurer pays the bank. The wife's nomination stood cancelled in 2022; any surplus is a matter between the bank and R's estate."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Assignment (Section 38)",
+            "definition": "Transfers the rights and title in the policy to the assignee during the policyholder's lifetime."
+          },
+          "b": {
+            "term": "Nomination (Section 39)",
+            "definition": "Names the person who receives the policy money if the life assured dies; ownership stays with the policyholder."
+          },
+          "difference": "Assignment transfers ownership; nomination only directs payment on death.",
+          "test": "Can the named person take a loan or surrender the policy? Only an assignee can.",
+          "common_error": "Saying a nomination survives a later assignment to a bank."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Attestation needed for an assignment: at least one witness (distractors: two witnesses, a notary, none)."
+            },
+            {
+              "angle": "Time for the insurer to give reasons for declining an assignment: 30 days (distractors: 15, 45, 90 days)."
+            },
+            {
+              "angle": "Effect of assignment on nomination: automatic cancellation, except assignment to the insurer for a policy loan."
+            },
+            {
+              "angle": "Beneficial nominees under Section 39(7): parents, spouse, children (distractors: siblings, any legal heir, appointee)."
+            },
+            {
+              "angle": "Nomination can be changed by endorsement or will before maturity; Section 39 excludes Married Women's Property Act policies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

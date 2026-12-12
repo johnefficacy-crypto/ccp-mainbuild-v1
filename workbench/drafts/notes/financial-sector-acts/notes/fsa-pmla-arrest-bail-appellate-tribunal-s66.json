@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pmla-arrest-bail-appellate-tribunal-s66",
+  "title": "PMLA: arrest, bail under Section 45, Appellate Tribunal and Section 66",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Prevention of Money-laundering Act, 2002",
+    "topic_id": "32e769f8-1ecb-4aa3-b939-79f419c14005",
+    "microtopic_id": "c093c8ef-1093-44df-a042-0e42e165cc28",
+    "microtopic_name": "PMLA — arrest, bail (s.45), Appellate Tribunal and s.66"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Money-laundering Act, 2002, Sections 19, 25, 26, 42 to 45 and 66",
+    "Nikesh Tarachand Shah v. Union of India (Supreme Court, 2017)",
+    "Vijay Madanlal Choudhary v. Union of India (Supreme Court, 2022)",
+    "Finance Act, 2016 (Appellate Tribunal) and Finance Act, 2018 (Section 45)"
+  ],
+  "one_line": "Arrest under Section 19 needs written reasons to believe; bail under Section 45 needs the twin conditions; attachment appeals go to the Appellate Tribunal in 45 days and the High Court in 60.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s19",
+      "prompt": "Who can arrest under Section 19 of the PMLA?",
+      "answer": "The Director, Deputy Director, Assistant Director or another officer authorised by the Central Government, on reasons to believe recorded in writing.",
+      "section_key": "arrest"
+    },
+    {
+      "key": "twin",
+      "prompt": "What are the twin conditions for bail under Section 45?",
+      "answer": "The Public Prosecutor must get a chance to oppose; if opposed, the court must be satisfied the accused is not guilty and is unlikely to offend on bail.",
+      "section_key": "bail"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Who may get bail without the twin conditions?",
+      "answer": "A person under 16, a woman, a sick or infirm person, or an accused in a case involving less than ₹1 crore, if the Special Court so directs.",
+      "section_key": "bail"
+    },
+    {
+      "key": "cases",
+      "prompt": "Which cases struck down and then upheld the twin conditions?",
+      "answer": "Nikesh Tarachand Shah (2017) struck them down; Parliament amended Section 45 in 2018; Vijay Madanlal Choudhary (2022) upheld the amended section.",
+      "section_key": "bail"
+    },
+    {
+      "key": "tribunal",
+      "prompt": "Within how many days must an appeal reach the Appellate Tribunal?",
+      "answer": "45 days from receipt of the order of the Adjudicating Authority or the Director (Section 26).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "hc",
+      "prompt": "What is the time limit for appeal to the High Court under Section 42?",
+      "answer": "60 days from communication of the Tribunal's order, extendable by up to 60 more days for sufficient cause.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "s66",
+      "prompt": "What does Section 66 allow?",
+      "answer": "The Director may share information with tax, foreign exchange and narcotics authorities and other notified bodies, and must share evidence of other offences with the agency concerned.",
+      "section_key": "disclosure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "arrest",
+      "title": "Arrest (Section 19)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The PMLA gives officers of the **Directorate of Enforcement (ED)** their own power of arrest, separate from the police. Section 45(1A) bars a police officer from investigating a PMLA offence unless the Central Government specifically authorises it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who",
+              "text": "The **Director, Deputy Director, Assistant Director** or any other officer authorised by the Central Government."
+            },
+            {
+              "label": "Threshold",
+              "text": "Material in the officer's possession and **reason to believe, recorded in writing**, that the person is guilty of an offence under the Act."
+            },
+            {
+              "label": "Grounds",
+              "text": "The person must be told the grounds of arrest as soon as may be. In **Pankaj Bansal (2023)** the Supreme Court required the grounds to be given **in writing**."
+            },
+            {
+              "label": "Safeguard",
+              "text": "A copy of the arrest order and the material goes at once, in a **sealed envelope**, to the Adjudicating Authority (Section 19(2))."
+            },
+            {
+              "label": "Production",
+              "text": "The arrested person is taken to a Special Court or Magistrate within **24 hours**, excluding travel time (Section 19(3))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bail",
+      "title": "Bail and the twin conditions (Section 45)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every offence under the Act is **cognisable and non-bailable**. Section 45(1) adds two conditions before any court grants bail."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Content"
+          ],
+          "rows": [
+            [
+              "First",
+              "The **Public Prosecutor** gets an opportunity to oppose the bail application"
+            ],
+            [
+              "Second",
+              "If the prosecutor opposes, the court is satisfied that there are reasonable grounds to believe the accused is **not guilty** and is **not likely to commit any offence** while on bail"
+            ],
+            [
+              "Proviso",
+              "A person **under 16**, a **woman**, a **sick or infirm** person, or an accused of laundering **less than ₹1 crore** may be released if the Special Court so directs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "2017",
+              "text": "**Nikesh Tarachand Shah** struck down the twin conditions, which then applied only to scheduled offences punishable with more than three years under Part A, as arbitrary under Articles 14 and 21."
+            },
+            {
+              "label": "2018",
+              "text": "The **Finance Act, 2018** made the conditions apply to any offence \"under this Act\" and added the ₹1 crore proviso."
+            },
+            {
+              "label": "2022",
+              "text": "**Vijay Madanlal Choudhary** (27 July 2022, three judges) upheld the amended Section 45."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s45-status",
+              "claim": "Constitutional status of the Section 45 twin conditions",
+              "value": "Upheld in Vijay Madanlal Choudhary (2022); review petitions were pending before the Supreme Court when last checked",
+              "as_of": "2022-07-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Special Court, Appellate Tribunal and High Court",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **criminal** track (offence, bail, trial, confiscation) lies with the **Special Court**, a Court of Session designated under **Section 43**, which takes cognisance only on a **written complaint** by the ED. The **civil** track (attachment, penalties on reporting entities) goes on appeal to the Appellate Tribunal."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Section",
+            "Appeal lies from",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Appellate Tribunal",
+              "25, 26",
+              "Orders of the Adjudicating Authority; penalty orders of the Director under Section 13",
+              "**45 days** from receipt; later if sufficient cause"
+            ],
+            [
+              "High Court",
+              "42",
+              "Decisions of the Appellate Tribunal, on law or fact",
+              "**60 days** from communication; up to **60 days** more"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the **Finance Act, 2016**, the Tribunal under Section 25 is the Appellate Tribunal constituted under the **Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976**. The Tribunal tries to dispose of an appeal within **six months**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An attachment is confirmed and the order reaches the owner on 1 March. The Tribunal's dismissal is communicated on 1 July. What are the last dates for each appeal, without condonation?",
+          "steps": [
+            "Tribunal: 45 days from 1 March. March has 31 days, so 30 days takes us to 31 March and 15 more to 15 April.",
+            "High Court: 60 days from 1 July. 30 days to 31 July, 30 more to 30 August."
+          ],
+          "answer": "Tribunal by 15 April; High Court by 30 August."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Appellate Tribunal",
+            "definition": "Hears appeals against attachment and penalty orders; a civil forum; 45-day limit."
+          },
+          "b": {
+            "term": "Special Court",
+            "definition": "Tries the money-laundering offence, decides bail and orders confiscation; a criminal court."
+          },
+          "difference": "The Tribunal reviews orders about property; the Special Court decides guilt.",
+          "test": "Is the question about attachment or about trial and bail?",
+          "common_error": "Sending a bail question to the Appellate Tribunal."
+        }
+      ]
+    },
+    {
+      "key": "disclosure",
+      "title": "Disclosure of information (Section 66)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 66(1)",
+              "text": "The Director or a specified authority may furnish information to officers and bodies working under laws on **taxes, duties, cess, foreign exchange or narcotics**, and to any other body the Central Government **notifies** in the public interest."
+            },
+            {
+              "label": "Section 66(2)",
+              "text": "Added in **2019**: where the material shows a contravention of any other law, the Director **shall share** it with the agency concerned for action."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s66-agencies",
+              "claim": "Bodies notified under Section 66(1)(ii)",
+              "value": "25 after the notification of 22 November 2022 (added 15, including SFIO, CCI and NIA); GSTN added in July 2023",
+              "as_of": "2023-07-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Revenue, Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appeal to the Appellate Tribunal: 45 days (distractors: 30, 60, 90)."
+            },
+            {
+              "angle": "Appeal to the High Court under Section 42: 60 days plus up to 60 more."
+            },
+            {
+              "angle": "Case that struck down the original twin conditions: Nikesh Tarachand Shah, 2017 (distractor: Vijay Madanlal Choudhary, which upheld the amended section)."
+            },
+            {
+              "angle": "Persons eligible for bail without the twin conditions: under 16, woman, sick or infirm, or sum below ₹1 crore."
+            },
+            {
+              "angle": "Arrest under Section 19 requires reasons recorded in writing; arrested person produced within 24 hours."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

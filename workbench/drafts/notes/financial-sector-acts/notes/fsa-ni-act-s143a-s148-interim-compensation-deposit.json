@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-s143a-s148-interim-compensation-deposit",
+  "title": "NI Act: interim compensation and appeal deposit (Sections 143A, 148)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "0f6c6a5b-80c9-48fd-8882-c1e9f3696b58",
+    "microtopic_name": "NI Act — interim compensation and appeal deposit (s.143A, s.148)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments (Amendment) Act, 2018 (Act 20 of 2018), in force 1 September 2018",
+    "Negotiable Instruments Act, 1881, Sections 143A and 148",
+    "G.J. Raja v. Tejraj Surana (2019) and Surinder Singh Deswal v. Virender Gandhi (2019), Supreme Court",
+    "Rakesh Ranjan Shrivastava v. State of Jharkhand (2024), Supreme Court"
+  ],
+  "one_line": "Since 1 September 2018 a trial court may order up to 20% of the cheque amount as interim compensation, and an appellate court may order deposit of at least 20% of the fine or compensation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s143a-cap",
+      "prompt": "What is the ceiling on interim compensation under Section 143A?",
+      "answer": "20% of the amount of the cheque.",
+      "section_key": "s143a"
+    },
+    {
+      "key": "s143a-stage",
+      "prompt": "At what stage can interim compensation be ordered?",
+      "answer": "In a summary trial or summons case, when the drawer pleads not guilty; in any other case, on framing of charge.",
+      "section_key": "s143a"
+    },
+    {
+      "key": "pay-time",
+      "prompt": "Within what time must interim compensation or the appeal deposit be paid?",
+      "answer": "Within 60 days of the order, extendable by up to 30 days for sufficient cause.",
+      "section_key": "s143a"
+    },
+    {
+      "key": "s148-floor",
+      "prompt": "What is the minimum deposit an appellate court may order under Section 148?",
+      "answer": "20% of the fine or compensation awarded by the trial court, in addition to any interim compensation already paid.",
+      "section_key": "s148"
+    },
+    {
+      "key": "refund",
+      "prompt": "What happens to the money if the drawer is acquitted?",
+      "answer": "The complainant repays it with interest at the RBI bank rate prevailing at the start of that financial year, within 60 days, extendable by 30 days.",
+      "section_key": "refund"
+    },
+    {
+      "key": "effective",
+      "prompt": "From when do Sections 143A and 148 apply?",
+      "answer": "1 September 2018. Section 143A applies only to offences committed after that date; Section 148 applies to appeals even in older cases.",
+      "section_key": "cases"
+    },
+    {
+      "key": "recovery",
+      "prompt": "How is unpaid interim compensation recovered?",
+      "answer": "As if it were a fine under Section 421 of the Code of Criminal Procedure, 1973.",
+      "section_key": "refund"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the 2018 amendment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 138 cases clog the Magistrates' courts, and drawers often prolong trials and appeals so that the payee waits years for the money. The **Negotiable Instruments (Amendment) Act, 2018**, in force from **1 September 2018**, inserted **Section 143A** (interim compensation during trial) and substituted a new **Section 148** (deposit pending appeal). The offence itself and its notice and complaint timelines are covered in the note on Section 138."
+        }
+      ]
+    },
+    {
+      "key": "s143a",
+      "title": "Interim compensation during trial (Section 143A)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who orders",
+              "text": "The court trying an offence under Section 138. The Act says the court **may** order it."
+            },
+            {
+              "label": "Stage",
+              "text": "In a **summary trial or summons case**, where the drawer **pleads not guilty**; in any other case, on **framing of charge**."
+            },
+            {
+              "label": "Amount",
+              "text": "Not more than **20% of the amount of the cheque**."
+            },
+            {
+              "label": "Time to pay",
+              "text": "Within **60 days** of the order, or a further period of up to **30 days** allowed for sufficient cause."
+            },
+            {
+              "label": "Adjustment",
+              "text": "On conviction, the fine under Section 138 or compensation under Section 357 of the Code of Criminal Procedure is **reduced** by the interim compensation paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s148",
+      "title": "Deposit pending appeal (Section 148)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "When",
+              "text": "In an appeal **by the drawer against conviction** under Section 138."
+            },
+            {
+              "label": "Amount",
+              "text": "A sum that is a **minimum of 20%** of the **fine or compensation awarded** by the trial court. It is **in addition to** interim compensation paid under Section 143A."
+            },
+            {
+              "label": "Time to pay",
+              "text": "Within **60 days** of the order, extendable by up to **30 days**."
+            },
+            {
+              "label": "Release",
+              "text": "The appellate court may direct release of the deposit to the complainant **at any time during the appeal**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 143A",
+            "definition": "Trial stage; up to 20% of the cheque amount; paid to the complainant as interim compensation."
+          },
+          "b": {
+            "term": "Section 148",
+            "definition": "Appeal stage; at least 20% of the fine or compensation awarded; deposited in court, may be released."
+          },
+          "difference": "20% is a ceiling at trial and a floor on appeal, on different bases.",
+          "test": "Look for 'pleads not guilty' (143A) or 'appeal against conviction' (148).",
+          "common_error": "Applying 20% of the cheque amount to the appeal deposit."
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "title": "Recovery, refund and interest",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Drawer does not pay interim compensation",
+              "Recoverable as a **fine** under Section 421 of the Code of Criminal Procedure, 1973, now replaced by the Bharatiya Nagarik Suraksha Sanhita, 2023 (Section 143A(5))"
+            ],
+            [
+              "Drawer is acquitted at trial",
+              "Complainant repays the interim compensation **with interest at the bank rate** published by RBI, prevailing at the **beginning of the relevant financial year**, within 60 days plus up to 30 days"
+            ],
+            [
+              "Appellant is acquitted on appeal",
+              "Complainant repays any amount released from the deposit, with interest at the same bank rate, within the same period"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bank-rate",
+              "claim": "RBI Bank Rate (the rate used for refunds is the one prevailing on 1 April of the relevant financial year)",
+              "value": "6.25%",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cheque for ₹10 lakh is dishonoured in 2024. The drawer pleads not guilty and the Magistrate orders the maximum interim compensation, which he pays. He is convicted and ordered to pay compensation of ₹15 lakh. He appeals. What is the least the appellate court can order him to deposit, and how much has he paid in all?",
+          "steps": [
+            "Section 143A ceiling: 20% of the cheque amount = 20% of ₹10 lakh = ₹2 lakh.",
+            "Section 148 floor: 20% of the compensation awarded = 20% of ₹15 lakh = ₹3 lakh.",
+            "The deposit is in addition to the interim compensation: ₹2 lakh + ₹3 lakh."
+          ],
+          "answer": "Minimum appeal deposit ₹3 lakh; total paid before the appeal is heard ₹5 lakh."
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "title": "How the Supreme Court reads the two sections",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Section",
+            "Holding"
+          ],
+          "rows": [
+            [
+              "G.J. Raja v. Tejraj Surana (2019)",
+              "143A",
+              "**Prospective**: applies only where the offence was committed after 1 September 2018"
+            ],
+            [
+              "Surinder Singh Deswal v. Virender Gandhi (2019)",
+              "148",
+              "Applies to appeals filed after 1 September 2018 even if the complaint is older; ordering a deposit is the rule"
+            ],
+            [
+              "Jamboo Bhandari v. MPSIDC (2023)",
+              "148",
+              "Deposit is not absolute; the court may waive it in exceptional cases, with reasons"
+            ],
+            [
+              "Rakesh Ranjan Shrivastava v. State of Jharkhand (2024)",
+              "143A",
+              "**Discretionary**, not mandatory; the court weighs the prima facie case, the defence and the drawer's means before fixing an amount up to 20%"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does paying interim compensation mean the drawer admits guilt?",
+              "a": "No. It is an interim measure. If the drawer is acquitted, the complainant must return it with interest at the bank rate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interim compensation ceiling: 20% of the cheque amount (distractors: 10%, 25%, 20% of the fine)."
+            },
+            {
+              "angle": "Appeal deposit: minimum 20% of the fine or compensation awarded (distractors: maximum 20%, 20% of the cheque amount)."
+            },
+            {
+              "angle": "Time to pay: 60 days plus up to 30 days (distractors: 30 days, 90 days plus 30)."
+            },
+            {
+              "angle": "Interest on refund after acquittal: RBI bank rate at the start of the financial year (distractors: repo rate, 18%, 6% simple)."
+            },
+            {
+              "angle": "Section 143A is prospective (G.J. Raja); Section 148 reaches older cases (Surinder Singh Deswal)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

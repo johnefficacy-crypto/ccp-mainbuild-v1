@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-irda-act-establishment-composition-tenure",
+  "title": "IRDA Act: establishment, composition and tenure of the Authority",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Regulatory and Development Authority Act, 1999",
+    "topic_id": "d5ade9cb-5628-41a5-ae6d-8ff9a58944f1",
+    "microtopic_id": "4b631eff-f918-4a0a-929c-34662987cb5e",
+    "microtopic_name": "IRDA Act — establishment, composition and tenure"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Regulatory and Development Authority Act, 1999 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "IRDA Act, 1999, Sections 3 to 12"
+  ],
+  "one_line": "IRDAI is a ten-member body corporate: a Chairperson, up to five whole-time and up to four part-time members, appointed by the Central Government for five years, up to age 65.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "strength",
+      "prompt": "What is the composition of IRDAI under Section 4?",
+      "answer": "A Chairperson, not more than five whole-time members and not more than four part-time members, appointed by the Central Government.",
+      "section_key": "composition"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the term of the Chairperson and whole-time members?",
+      "answer": "Five years, with eligibility for reappointment, subject to the age limit of 65.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "age",
+      "prompt": "What changed in the age limit for whole-time members in 2025?",
+      "answer": "It rose from 62 to 65, the same as the Chairperson.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "cooling",
+      "prompt": "What is the bar on future employment under Section 8?",
+      "answer": "For two years after leaving, no employment under the Central or a State Government, or in any company in the insurance sector, without the Central Government's approval.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "vote",
+      "prompt": "How are decisions taken at IRDAI meetings?",
+      "answer": "By a majority of members present and voting; the Chairperson or presiding member has a second or casting vote.",
+      "section_key": "meetings"
+    },
+    {
+      "key": "dates",
+      "prompt": "When did the IRDA Act come into force?",
+      "answer": "19 April 2000; it received assent on 29 December 1999.",
+      "section_key": "establishment"
+    },
+    {
+      "key": "notice",
+      "prompt": "What notice must a member give to resign?",
+      "answer": "Not less than three months' notice in writing to the Central Government.",
+      "section_key": "tenure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "establishment",
+      "title": "Establishment (Section 3)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Insurance Regulatory and Development Authority Act, 1999** (Act 41 of 1999) received assent on **29 December 1999** and came into force on **19 April 2000**. It replaced the Interim Insurance Regulatory Authority set up by a government resolution in 1996. **Section 3** makes the Authority a **body corporate** with perpetual succession and a common seal, able to hold property, contract, sue and be sued. Since the 2015 amendment its name is the **Insurance Regulatory and Development Authority of India**. The head office is at the place the Authority decides; it is in **Hyderabad**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "irdai-ho",
+              "claim": "Head office of IRDAI",
+              "value": "Hyderabad",
+              "as_of": "2001-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition (Section 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "Number",
+            "Appointed by"
+          ],
+          "rows": [
+            [
+              "Chairperson",
+              "1",
+              "Central Government"
+            ],
+            [
+              "Whole-time members",
+              "Not more than **5**",
+              "Central Government"
+            ],
+            [
+              "Part-time members",
+              "Not more than **4**",
+              "Central Government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Members are chosen from persons of **ability, integrity and standing** with knowledge or experience in life insurance, general insurance, actuarial science, finance, economics, law, accountancy, administration or another useful discipline. The Central Government must ensure that **at least one person each** has knowledge or experience of **life insurance, general insurance and actuarial science**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "irdai-strength",
+              "claim": "Maximum strength of IRDAI: Chairperson; whole-time members; part-time members",
+              "value": "1; 5; 4",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "irdai-chair",
+              "claim": "Chairperson of IRDAI",
+              "value": "Ajay Seth (appointed July 2025)",
+              "as_of": "2025-07-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure, removal and after office (Sections 5 to 8)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "The Chairperson and whole-time members hold office for **five years** and are **eligible for reappointment**. A part-time member holds office for **not more than five years**."
+            },
+            {
+              "label": "Age limit",
+              "text": "No Chairperson or whole-time member holds office after **65**. Until the 2025 amendment a whole-time member retired at **62**; the amendment brought parity with the Chairperson."
+            },
+            {
+              "label": "Resignation",
+              "text": "By **not less than three months' written notice** to the Central Government."
+            },
+            {
+              "label": "Removal (Section 6)",
+              "text": "By the Central Government if the member is adjudged **insolvent**; is **physically or mentally incapable**; is convicted of an offence involving **moral turpitude**; has acquired a **financial or other interest** likely to affect their functions; or has **abused their position**. For the last two grounds the member must first be heard."
+            },
+            {
+              "label": "Salary (Section 7)",
+              "text": "As prescribed by rules; it cannot be varied to the member's disadvantage after appointment."
+            },
+            {
+              "label": "Cooling-off (Section 8)",
+              "text": "For **two years** after ceasing to hold office, the Chairperson and whole-time members cannot accept employment under the Central or a State Government, or any appointment in a **company in the insurance sector**, without the Central Government's prior approval."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A whole-time member is appointed to IRDAI on 1 July 2026 at the age of 61 years. When does the term end, and what would the answer have been under the pre-2025 text?",
+          "steps": [
+            "Term: five years from 1 July 2026, that is 30 June 2031, or the age limit, whichever is earlier.",
+            "Current age limit for a whole-time member: 65. The member turns 65 in 2030, before five years are over.",
+            "Pre-2025 limit: 62. The member would have left on turning 62 in 2027."
+          ],
+          "answer": "On turning 65 in 2030, after about four years; under the old text, on turning 62 after about one year."
+        }
+      ]
+    },
+    {
+      "key": "meetings",
+      "title": "Chairperson's powers and meetings (Sections 9 to 12)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 9",
+              "text": "The Chairperson has **general superintendence and direction** of the affairs of the Authority."
+            },
+            {
+              "label": "Section 10",
+              "text": "The Authority meets at times and places, and follows procedure, fixed by its regulations. If the Chairperson cannot attend, the members present choose one of themselves to preside."
+            },
+            {
+              "label": "Voting",
+              "text": "Questions are decided by a **majority of members present and voting**. On a tie, the Chairperson or presiding member has a **second or casting vote**."
+            },
+            {
+              "label": "Section 11",
+              "text": "A vacancy or defect in constitution does not invalidate the Authority's acts."
+            },
+            {
+              "label": "Section 12",
+              "text": "The Authority appoints its own officers and employees."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Whole-time member",
+            "definition": "Full-time office for five years, age limit 65, subject to the two-year cooling-off bar."
+          },
+          "b": {
+            "term": "Part-time member",
+            "definition": "Holds office for not more than five years; the age limit and cooling-off bar are not applied."
+          },
+          "difference": "Age cap and cooling-off apply only to the Chairperson and whole-time members.",
+          "test": "Does the question mention age 65 or post-retirement employment? Then it is not a part-time member.",
+          "common_error": "Counting the Authority as nine members by leaving out the Chairperson."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum members of IRDAI including the Chairperson: ten (distractors: nine, seven, eleven)."
+            },
+            {
+              "angle": "Whole-time and part-time members: five and four (distractors: four and five, three and three)."
+            },
+            {
+              "angle": "Age limit for whole-time members after the 2025 amendment: 65 (distractors: 62, 60, 70)."
+            },
+            {
+              "angle": "Cooling-off period after office: two years (distractors: one year, three years, none)."
+            },
+            {
+              "angle": "Year the IRDA Act came into force: 2000 (distractors: 1999, the year of assent; 1996; 2002)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

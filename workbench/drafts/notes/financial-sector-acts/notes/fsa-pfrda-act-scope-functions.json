@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pfrda-act-scope-functions",
+  "title": "PFRDA Act: scope of the Act and functions of the Authority",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Pension Fund Regulatory and Development Authority Act, 2013",
+    "topic_id": "958d412f-6a4c-4fac-96bb-ecc66957a89a",
+    "microtopic_id": "3f61106d-cfb6-4308-814c-f3682ea1c3f1",
+    "microtopic_name": "PFRDA Act — scope and functions of the Authority"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013)",
+    "PFRDA Act, 2013, Sections 12 and 14 to 19"
+  ],
+  "one_line": "The Act applies to the National Pension System and to pension schemes not regulated by any other law (Section 12); Section 14 charges PFRDA with orderly growth of pension schemes and protecting subscribers.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s12-applies",
+      "prompt": "To which schemes does the PFRDA Act apply?",
+      "answer": "The National Pension System and any other pension scheme not regulated by any other enactment (Section 12(1)).",
+      "section_key": "scope"
+    },
+    {
+      "key": "s12-excluded",
+      "prompt": "Name the provident fund laws outside the PFRDA Act.",
+      "answer": "Coal Mines PF Act, 1948; EPF and Miscellaneous Provisions Act, 1952; Seamen's PF Act, 1966; Assam Tea Plantations PF Act, 1955; Jammu and Kashmir EPF Act, 1961.",
+      "section_key": "scope"
+    },
+    {
+      "key": "s12-life",
+      "prompt": "Are pension products of life insurers under PFRDA?",
+      "answer": "No. Contracts of life insurance business under Section 2(11) of the Insurance Act, 1938 are excluded.",
+      "section_key": "scope"
+    },
+    {
+      "key": "duty",
+      "prompt": "What is PFRDA's duty under Section 14(1)?",
+      "answer": "To regulate, promote and ensure orderly growth of the National Pension System and pension schemes under the Act, and to protect subscribers' interests.",
+      "section_key": "functions"
+    },
+    {
+      "key": "costs",
+      "prompt": "What does Section 14(2)(e) require on costs?",
+      "answer": "That intermediation and other operational costs under the National Pension System are economical and reasonable.",
+      "section_key": "functions"
+    },
+    {
+      "key": "states",
+      "prompt": "How do State Government employees come under the National Pension System?",
+      "answer": "The State Government extends it to them by notification under Section 12.",
+      "section_key": "scope"
+    },
+    {
+      "key": "civil-court",
+      "prompt": "What court powers does PFRDA have under Section 14?",
+      "answer": "Powers of a civil court for discovery and production of books, summoning and examining persons on oath, and inspection of records.",
+      "section_key": "enforcement"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Preamble and place in the Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The long title describes the Act as one 'to provide for the establishment of an Authority to promote old age income security by establishing, developing and regulating pension funds, to protect the interests of subscribers to schemes of pension funds'. **Chapter III (Section 12)** draws the boundary of that mandate; **Chapter IV (Sections 13 to 19)** gives the Authority its functions and enforcement tools. The pension-sector note on the PFRDA Act's powers and functions covers how these work in practice; this note follows the text."
+        }
+      ]
+    },
+    {
+      "key": "scope",
+      "title": "Extent and application (Section 12)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "(1)",
+              "The Act applies to (a) the **National Pension System** and (b) **any other pension scheme not regulated by any other enactment**"
+            ],
+            [
+              "(2)",
+              "Schemes under (b) must conform to the Authority's regulations within the time specified"
+            ],
+            [
+              "(3)",
+              "The Act does **not** apply to schemes and funds under the five provident fund laws listed below; to **life insurance contracts** under Section 2(11) of the Insurance Act, 1938; to schemes the Central Government exempts by notification; or to persons appointed to Central services **before 1 January 2004**"
+            ],
+            [
+              "(4)",
+              "A **State Government** or Union territory administration may, by notification, **extend the NPS to its employees**"
+            ],
+            [
+              "(5)",
+              "The Central Government may extend the Act to other pension schemes, including exempted ones"
+            ],
+            [
+              "(6)",
+              "A person covered by an excluded scheme may still, **at their option, also join the NPS**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Excluded laws",
+              "text": "Coal Mines Provident Fund and Miscellaneous Provisions Act, **1948**; Employees' Provident Funds and Miscellaneous Provisions Act, **1952**; Seamen's Provident Fund Act, **1966**; Assam Tea Plantations Provident Fund and Pension Fund Scheme Act, **1955**; Jammu and Kashmir Employees' Provident Funds Act, **1961**."
+            },
+            {
+              "label": "Result",
+              "text": "EPFO schemes stay with the Ministry of Labour; annuity and pension plans of life insurers stay with IRDAI."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Three products are launched: (i) a deferred annuity plan by a life insurer; (ii) the Employees' Pension Scheme, 1995; (iii) an NPS corporate model scheme offered through an employer. Which of them does PFRDA regulate?",
+          "steps": [
+            "(i) is a contract of life insurance business under Section 2(11) of the Insurance Act, excluded by Section 12(3); IRDAI regulates it.",
+            "(ii) is a scheme under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, excluded by Section 12(3).",
+            "(iii) is part of the National Pension System, covered by Section 12(1)(a)."
+          ],
+          "answer": "Only (iii). The annuity plan is with IRDAI and the Employees' Pension Scheme with EPFO."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Duties and functions (Section 14)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 14(1)**: subject to the Act and other law, the Authority has the duty to **regulate, promote and ensure orderly growth** of the NPS and the pension schemes to which the Act applies, and to **protect the interests of subscribers**. Section 14(2) lists the powers:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Schemes",
+              "text": "Regulate the NPS and other schemes; **approve schemes** and their terms; lay down **norms for management of the corpus**, including **investment guidelines**."
+            },
+            {
+              "label": "Intermediaries",
+              "text": "**Register and regulate** intermediaries; issue, renew, modify, suspend or cancel certificates of registration."
+            },
+            {
+              "label": "Subscribers",
+              "text": "Protect subscribers by ensuring **safety of contributions** and that **intermediation and operational costs are economical and reasonable**; set up a **grievance redressal** mechanism."
+            },
+            {
+              "label": "Disputes",
+              "text": "Adjudicate disputes **between intermediaries, and between intermediaries and subscribers**."
+            },
+            {
+              "label": "Information",
+              "text": "Collect data, commission studies and research; **educate subscribers and the public**; train intermediaries; standardise disclosure of pension fund **performance and benchmarks**."
+            },
+            {
+              "label": "Housekeeping",
+              "text": "Regulate the **regulated assets**; levy **fees and charges**; specify the form of books of account; call for information, inspect, inquire, investigate and **audit** intermediaries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "enforcement",
+      "title": "Enforcement tools (Sections 14 to 19)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Civil court powers",
+              "text": "For its inquiries the Authority has the powers of a **civil court** under the Code of Civil Procedure, 1908: discovery and production of books of account, summoning and examining persons on oath, inspection of books and registers, and issuing commissions."
+            },
+            {
+              "label": "Section 15",
+              "text": "Power to **issue directions** to intermediaries in the interest of subscribers."
+            },
+            {
+              "label": "Section 16",
+              "text": "Power to order an **investigation** by an investigating authority."
+            },
+            {
+              "label": "Section 17",
+              "text": "**Search and seizure**, on application to a Magistrate."
+            },
+            {
+              "label": "Section 18",
+              "text": "**Cease and desist** orders against a person violating the Act."
+            },
+            {
+              "label": "Section 19",
+              "text": "**Management by an administrator** where an intermediary's affairs endanger subscribers."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PFRDA",
+            "definition": "Regulates the National Pension System and pension schemes not covered by another law."
+          },
+          "b": {
+            "term": "EPFO",
+            "definition": "Statutory body under the 1952 Act running provident fund, pension and insurance schemes for organised-sector employees."
+          },
+          "difference": "EPFO schemes are expressly outside the PFRDA Act.",
+          "test": "Is the scheme under the 1952 Act? Then PFRDA has no role.",
+          "common_error": "Saying PFRDA regulates all pension products in India, including insurers' annuity plans."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Act applies to: NPS and pension schemes not regulated by any other enactment (distractor: all pension schemes in India)."
+            },
+            {
+              "angle": "Not regulated by PFRDA: Employees' Pension Scheme, 1995; insurers' annuity plans (regulated: NPS, Atal Pension Yojana)."
+            },
+            {
+              "angle": "Cut-off date for Central Government employees outside the Act: appointed before 1 January 2004."
+            },
+            {
+              "angle": "Dispute adjudication under Section 14 covers intermediaries and subscribers (contrast IRDAI: insurers and intermediaries only)."
+            },
+            {
+              "angle": "Costs under NPS must be: economical and reasonable (Section 14(2)(e))."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

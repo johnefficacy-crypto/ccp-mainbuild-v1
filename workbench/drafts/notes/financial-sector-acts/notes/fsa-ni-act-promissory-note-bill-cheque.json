@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-promissory-note-bill-cheque",
+  "title": "NI Act: promissory notes, bills of exchange and cheques",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "1246b4c9-8347-4d56-840f-5545e58047c9",
+    "microtopic_name": "NI Act — promissory notes, bills of exchange and cheques"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Sections 4 to 7, 11 to 13 and 17 to 19",
+    "Reserve Bank of India Act, 1934, Section 31",
+    "Negotiable Instruments (Amendment and Miscellaneous Provisions) Act, 2002 (truncated and electronic cheques)"
+  ],
+  "one_line": "A promissory note is an unconditional undertaking to pay (Section 4), a bill of exchange an unconditional order (Section 5), and a cheque a bill drawn on a banker payable on demand (Section 6).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s4",
+      "prompt": "What is the core of a promissory note (Section 4)?",
+      "answer": "A written, unconditional undertaking, signed by the maker, to pay a certain sum of money only to a certain person, his order or the bearer.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s5",
+      "prompt": "How does a bill of exchange differ in wording from a promissory note?",
+      "answer": "It contains an unconditional order directing a certain person to pay, not a promise by the maker (Section 5).",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s6",
+      "prompt": "How does Section 6 define a cheque?",
+      "answer": "A bill of exchange drawn on a specified banker and payable only on demand; it includes a truncated cheque's electronic image and a cheque in electronic form.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s13",
+      "prompt": "Which instruments are 'negotiable instruments' under Section 13?",
+      "answer": "A promissory note, bill of exchange or cheque payable either to order or to bearer.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "parties",
+      "prompt": "How many parties do a promissory note and a bill of exchange have?",
+      "answer": "Promissory note: two (maker, payee). Bill of exchange: three (drawer, drawee, payee).",
+      "section_key": "compare"
+    },
+    {
+      "key": "s31",
+      "prompt": "Who alone may issue a promissory note payable to bearer?",
+      "answer": "The Reserve Bank of India or the Central Government (Section 31, RBI Act, 1934).",
+      "section_key": "special"
+    },
+    {
+      "key": "s18",
+      "prompt": "The amount in words and in figures differs. Which prevails?",
+      "answer": "The amount stated in words (Section 18).",
+      "section_key": "special"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Act and its three instruments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Negotiable Instruments Act, 1881** came into force on **1 March 1882**. It does not define 'negotiable instrument' in general terms; **Section 13** simply says it means a **promissory note, bill of exchange or cheque** payable to order or to bearer. The Act does not affect local usage relating to instruments in an oriental language, such as **hundis**, unless the instrument itself shows an intention to be governed by the Act."
+        }
+      ]
+    },
+    {
+      "key": "definitions",
+      "title": "Statutory definitions",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Promissory note (Section 4)",
+              "definition": "An instrument in writing (not being a bank note or currency note) containing an **unconditional undertaking**, signed by the maker, to pay a **certain sum of money only** to, or to the order of, a **certain person**, or to the bearer."
+            },
+            {
+              "term": "Bill of exchange (Section 5)",
+              "definition": "An instrument in writing containing an **unconditional order**, signed by the maker, **directing a certain person** to pay a certain sum of money only to, or to the order of, a certain person or to the bearer."
+            },
+            {
+              "term": "Cheque (Section 6)",
+              "definition": "A bill of exchange **drawn on a specified banker** and **not expressed to be payable otherwise than on demand**. Since the 2002 amendment it includes the **electronic image of a truncated cheque** and a **cheque in the electronic form**."
+            },
+            {
+              "term": "Parties (Section 7)",
+              "definition": "**Drawer**: maker of a bill or cheque. **Drawee**: person directed to pay. **Acceptor**: drawee who signs assent on the bill. **Payee**: person named to receive payment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A promise or order is still unconditional if payment is tied to an event **certain to happen**, such as a death, even though its time is uncertain. 'I promise to pay B ₹500 seven days after my marriage with C' is **not** a promissory note; nor is a bare 'I owe you ₹1,000'."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The three compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Promissory note",
+            "Bill of exchange",
+            "Cheque"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Promise to pay",
+              "Order to pay",
+              "Order to pay, on a banker"
+            ],
+            [
+              "Parties",
+              "Two: maker, payee",
+              "Three: drawer, drawee, payee",
+              "Three: drawer, drawee bank, payee"
+            ],
+            [
+              "Acceptance",
+              "Not needed",
+              "Needed for a time bill",
+              "Never needed"
+            ],
+            [
+              "Primary liability",
+              "Maker",
+              "Acceptor, after acceptance; the drawer until then",
+              "Drawer"
+            ],
+            [
+              "Payable on demand",
+              "May be on demand or after time",
+              "May be on demand or after time",
+              "Always on demand"
+            ],
+            [
+              "Days of grace",
+              "Three, if a time note",
+              "Three, if a time bill",
+              "None"
+            ],
+            [
+              "Payable to bearer",
+              "Not allowed (Section 31, RBI Act)",
+              "Not allowed on demand",
+              "Allowed"
+            ],
+            [
+              "Crossing",
+              "No",
+              "No",
+              "Yes (Sections 123 to 131)"
+            ],
+            [
+              "Stamp duty",
+              "Yes",
+              "Yes",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Promissory note",
+            "definition": "Maker himself undertakes to pay; two parties; maker is primarily liable; no acceptance."
+          },
+          "b": {
+            "term": "Bill of exchange",
+            "definition": "Drawer orders a drawee to pay; three parties; drawee is liable only after acceptance."
+          },
+          "difference": "A note is a promise by the debtor; a bill is an order by the creditor.",
+          "test": "Find the verb: 'I promise to pay' is a note; 'Pay to X' is a bill.",
+          "common_error": "Calling the maker of a note the 'drawer', or asking for acceptance of a note."
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Rules that are often tested",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 31, RBI Act",
+              "text": "No person other than RBI or the Central Government may draw, accept, make or issue a **bill, hundi or promissory note payable to bearer on demand**, or make a **promissory note payable to bearer** at all. Cheques payable to bearer on demand are outside this bar."
+            },
+            {
+              "label": "Section 17: ambiguous instruments",
+              "text": "If an instrument can be read as either a note or a bill, the **holder may elect** to treat it as either."
+            },
+            {
+              "label": "Section 18: words and figures",
+              "text": "If the sum is stated differently in figures and in words, the amount **in words** is the amount payable."
+            },
+            {
+              "label": "Section 19: no time stated",
+              "text": "A note or bill in which no time for payment is specified is payable **on demand**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each instrument signed by A: (1) 'I promise to pay B or order ₹10,000 on demand.' (2) 'Mr C, pay B or order ₹10,000 three months after date.' (3) 'I promise to pay the bearer ₹10,000.' (4) 'I promise to pay B ₹10,000 and all other sums that shall be due to him.'",
+          "steps": [
+            "(1) Unconditional promise, certain sum, certain payee: a valid promissory note payable on demand.",
+            "(2) Unconditional order on a named drawee: a bill of exchange; C must accept it; it matures three months plus three days of grace after its date.",
+            "(3) A promissory note payable to bearer: barred by Section 31 of the RBI Act.",
+            "(4) The sum is not certain: not a promissory note."
+          ],
+          "answer": "(1) valid note; (2) valid time bill; (3) prohibited; (4) not a negotiable instrument."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cheque is defined in Section 6; promissory note in Section 4; bill of exchange in Section 5 (distractors shuffle the numbers)."
+            },
+            {
+              "angle": "Number of parties to a promissory note: two (distractors: three, four)."
+            },
+            {
+              "angle": "Instrument that needs acceptance: a time bill of exchange (distractors: cheque, promissory note)."
+            },
+            {
+              "angle": "Words versus figures: the amount in words prevails, Section 18 (distractors: lower amount, figures)."
+            },
+            {
+              "angle": "A promissory note payable to bearer can be issued only by RBI or the Central Government (Section 31, RBI Act)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pfrda-act-constitution-composition-tenure",
+  "title": "PFRDA Act: constitution, composition and tenure of the Authority",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Pension Fund Regulatory and Development Authority Act, 2013",
+    "topic_id": "958d412f-6a4c-4fac-96bb-ecc66957a89a",
+    "microtopic_id": "0c9013ab-03b2-48c3-bdc1-8efa17ed5236",
+    "microtopic_name": "PFRDA Act — constitution, composition and tenure"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013)",
+    "PFRDA Act, 2013, Sections 3 to 11"
+  ],
+  "one_line": "PFRDA is a seven-member body corporate: a Chairperson, three whole-time and three part-time members, appointed by the Central Government for five years, to age 65 for the Chairperson and 62 for whole-time members.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "strength",
+      "prompt": "What is the composition of PFRDA under Section 4?",
+      "answer": "A Chairperson, three whole-time members and three part-time members, appointed by the Central Government.",
+      "section_key": "composition"
+    },
+    {
+      "key": "fields",
+      "prompt": "From which disciplines must PFRDA's members be drawn?",
+      "answer": "Economics, finance or law, with at least one person from each discipline.",
+      "section_key": "composition"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the term and age limit for the Chairperson and whole-time members?",
+      "answer": "Five years, with eligibility for reappointment; up to age 65 for the Chairperson and 62 for a whole-time member.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "cooling",
+      "prompt": "What is the bar on future employment under Section 7?",
+      "answer": "For two years after leaving, no employment under the Central or a State Government, or in any company in the pension sector, without the Central Government's approval.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "ho",
+      "prompt": "Where must PFRDA's head office be?",
+      "answer": "In the National Capital Region (Section 3).",
+      "section_key": "establishment"
+    },
+    {
+      "key": "dates",
+      "prompt": "When was the interim PFRDA set up, and when did the Act come into force?",
+      "answer": "The interim Authority was set up by a Government resolution in 2003; the Act came into force on 1 February 2014.",
+      "section_key": "establishment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "establishment",
+      "title": "Establishment (Section 3)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **interim PFRDA** was set up by a Government of India resolution in **2003**, to regulate the National Pension System introduced for Central Government recruits from **1 January 2004**. For a decade it had no statute behind it; Bills of 2005 and 2011 preceded the present law. The **PFRDA Act, 2013** received assent on **18 September 2013** and came into force on **1 February 2014**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Body corporate",
+              "text": "The Authority has perpetual succession and a common seal, and can hold property, contract, sue and be sued."
+            },
+            {
+              "label": "Head office",
+              "text": "In the **National Capital Region**; the Authority may open offices elsewhere in India."
+            },
+            {
+              "label": "Continuity",
+              "text": "The assets, liabilities and staff of the interim Authority passed to the statutory Authority."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pfrda-chair",
+              "claim": "Chairperson of PFRDA",
+              "value": "S. Ramann (took charge June 2025)",
+              "as_of": "2025-06-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition (Section 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "Number",
+            "Appointed by"
+          ],
+          "rows": [
+            [
+              "Chairperson",
+              "1",
+              "Central Government"
+            ],
+            [
+              "Whole-time members",
+              "**3**",
+              "Central Government"
+            ],
+            [
+              "Part-time members",
+              "**3**",
+              "Central Government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Members are persons of **ability, integrity and standing** with knowledge and experience in **economics, finance or law**, and the Central Government must appoint **at least one person from each** of the three disciplines. Compare IRDAI, which needs one member each from life insurance, general insurance and actuarial science."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pfrda-strength",
+              "claim": "Strength of PFRDA: Chairperson; whole-time members; part-time members",
+              "value": "1; 3; 3",
+              "as_of": "2014-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure, removal and after office (Sections 5 to 7)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "The Chairperson and whole-time members hold office for **five years** and are **eligible for reappointment**. A part-time member holds office for **not more than five years**."
+            },
+            {
+              "label": "Age limit",
+              "text": "The Chairperson cannot hold office after **65**; a whole-time member cannot after **62**."
+            },
+            {
+              "label": "Removal (Section 6)",
+              "text": "By the Central Government if the member is adjudged **insolvent**; is **physically or mentally incapable**; is convicted of an offence involving **moral turpitude**; has acquired a **financial or other interest** likely to affect their functions; or has **abused their position**. For the last two grounds the member must first be given a reasonable opportunity to be heard."
+            },
+            {
+              "label": "Cooling-off (Section 7)",
+              "text": "For **two years** after ceasing to hold office, the Chairperson and whole-time members cannot accept employment under the Central or a State Government, or any appointment in a **company in the pension sector**, without the Central Government's prior approval."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A whole-time member joins PFRDA on 1 April 2026 at the age of 59 years. A new Chairperson joins the same day at the age of 61 years. When does each demit office?",
+          "steps": [
+            "Both have a five-year term ending 31 March 2031, or the age limit if earlier.",
+            "Whole-time member: age limit 62, reached in 2029, before the five years end.",
+            "Chairperson: age limit 65, reached in 2030, before the five years end."
+          ],
+          "answer": "The whole-time member leaves on turning 62 in 2029; the Chairperson on turning 65 in 2030."
+        }
+      ]
+    },
+    {
+      "key": "meetings",
+      "title": "Chairperson's powers, meetings and staff (Sections 8 to 11)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 8",
+              "text": "The Chairperson has **general superintendence and direction** of the affairs of the Authority."
+            },
+            {
+              "label": "Section 9",
+              "text": "The Authority meets at times and places, and follows procedure, set by regulations. If the Chairperson cannot attend, the members present choose one of themselves to preside."
+            },
+            {
+              "label": "Voting",
+              "text": "Questions are decided by a **majority of members present and voting**; on a tie the Chairperson or presiding member has a **second or casting vote**."
+            },
+            {
+              "label": "Section 10",
+              "text": "A vacancy or defect in constitution does not invalidate the Authority's proceedings."
+            },
+            {
+              "label": "Section 11",
+              "text": "The Authority appoints its officers and employees; their terms are set by regulations."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PFRDA (Section 4)",
+            "definition": "Seven members: Chairperson, three whole-time, three part-time; drawn from economics, finance or law."
+          },
+          "b": {
+            "term": "IRDAI (IRDA Act, Section 4)",
+            "definition": "Up to ten members: Chairperson, up to five whole-time, up to four part-time."
+          },
+          "difference": "PFRDA's numbers are fixed at three and three; IRDAI's are ceilings of five and four.",
+          "test": "Three plus three is PFRDA; five plus four is IRDAI.",
+          "common_error": "Giving PFRDA whole-time members the Chairperson's age limit of 65."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total members of PFRDA including the Chairperson: seven (distractors: five, nine, ten)."
+            },
+            {
+              "angle": "Age limit of a whole-time member of PFRDA: 62 (distractors: 60, 65, 70)."
+            },
+            {
+              "angle": "Disciplines named in Section 4: economics, finance, law (distractors: actuarial science, accountancy, insurance)."
+            },
+            {
+              "angle": "Head office: National Capital Region (distractors: Mumbai, Hyderabad)."
+            },
+            {
+              "angle": "Date the PFRDA Act came into force: 1 February 2014 (distractors: 1 January 2004, 18 September 2013)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-penalties-lesser-penalty",
+  "title": "Competition Act: penalties and lesser penalty (Sections 27 and 46)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "f0ad33c2-1219-46d0-b7cf-094b5b6b9977",
+    "microtopic_name": "Competition Act — penalties and lesser penalty (s.27, s.46)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 27, 42 to 44, 46 and 48",
+    "Competition (Amendment) Act, 2023",
+    "CCI (Determination of Monetary Penalty) Guidelines, 2024",
+    "CCI (Lesser Penalty) Regulations, 2024"
+  ],
+  "one_line": "Section 27 caps the penalty at 10% of average three-year turnover, or for cartels three times profit if higher; under Section 46 the first cartel member to disclose can get up to 100% off.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cap",
+      "prompt": "What is the general penalty cap under Section 27(b)?",
+      "answer": "Not more than 10% of the average turnover for the last three preceding financial years.",
+      "section_key": "s27"
+    },
+    {
+      "key": "cartel",
+      "prompt": "What is the penalty for a cartel under the proviso to Section 27(b)?",
+      "answer": "Up to three times its profit for each year of the cartel, or 10% of its turnover for each year, whichever is higher.",
+      "section_key": "s27"
+    },
+    {
+      "key": "global",
+      "prompt": "What does 'turnover' mean after the 2023 amendment?",
+      "answer": "Global turnover derived from all the products and services of the person or enterprise.",
+      "section_key": "s27"
+    },
+    {
+      "key": "individuals",
+      "prompt": "What penalty can fall on individuals responsible for a company's contravention?",
+      "answer": "Up to 10% of their average income for the last three preceding financial years (Sections 27 and 48).",
+      "section_key": "s27"
+    },
+    {
+      "key": "s46",
+      "prompt": "Who can seek a lesser penalty under Section 46?",
+      "answer": "A cartel member who makes full, true and vital disclosure of the cartel to the CCI and keeps cooperating.",
+      "section_key": "lesser"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What are the maximum reductions under the Lesser Penalty Regulations, 2024?",
+      "answer": "First applicant up to 100%; second up to 50%; third and later applicants up to 30%.",
+      "section_key": "lesser"
+    },
+    {
+      "key": "plus",
+      "prompt": "What is 'lesser penalty plus'?",
+      "answer": "An existing applicant who discloses a second, separate cartel can get up to 30% more off in the first cartel and up to 100% off in the second.",
+      "section_key": "lesser"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where penalties arise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After an inquiry finds a breach of Section 3 or Section 4, the CCI passes orders under **Section 27**. Chapter VI (Sections 42 to 48) adds penalties for disobeying orders, for failing to notify a combination and for false statements. All penalties go to the **Consolidated Fund of India**. **Section 46** is the leniency provision for cartels."
+        }
+      ]
+    },
+    {
+      "key": "s27",
+      "title": "Section 27 orders",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cease and desist",
+              "text": "Direct the parties to discontinue the agreement or the abuse and not to repeat it."
+            },
+            {
+              "label": "Penalty",
+              "text": "Up to **10% of the average turnover for the last three preceding financial years** on each party to the contravention."
+            },
+            {
+              "label": "Cartels",
+              "text": "Up to **three times the profit** for each year of the continuance of the cartel, or **10% of turnover** for each year, **whichever is higher**."
+            },
+            {
+              "label": "Global turnover",
+              "text": "As amended by the Competition (Amendment) Act, 2023 (in force **6 March 2024**), turnover means **global turnover from all products and services**. This overrides the 'relevant turnover' reading in **Excel Crop Care v. CCI** (Supreme Court, 2017), which limited the base to the product involved."
+            },
+            {
+              "label": "Individuals",
+              "text": "Officers responsible under Section 48 face a penalty of up to **10% of their average income** for the last three preceding financial years."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **CCI (Determination of Monetary Penalty) Guidelines, 2024** set the method: the CCI starts from a base of up to **30% of average relevant turnover**, adjusts for aggravating and mitigating factors, and then applies the statutory cap measured on global turnover. Where relevant turnover cannot be worked out, global turnover is used."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cartel ran for two years. Member X earned a profit of ₹40 crore and a turnover of ₹900 crore in year 1, and a profit of ₹20 crore and a turnover of ₹1,000 crore in year 2. What is the maximum penalty on X under the cartel proviso?",
+          "steps": [
+            "Three times profit: 3 × (40 + 20) = ₹180 crore.",
+            "10% of turnover for each year: 10% × (900 + 1,000) = ₹190 crore.",
+            "The proviso takes whichever is higher."
+          ],
+          "answer": "₹190 crore, since 10% of turnover for the two years exceeds three times the profit."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Relevant turnover",
+            "definition": "Turnover from the product or service to which the contravention relates. The starting base under the 2024 Guidelines."
+          },
+          "b": {
+            "term": "Global turnover",
+            "definition": "Turnover from all products and services worldwide. The measure for the 10% statutory cap since 2024."
+          },
+          "difference": "Relevant turnover sets the base; global turnover sets the ceiling.",
+          "test": "'Maximum penalty' or 'cap' points to global turnover.",
+          "common_error": "Saying Excel Crop Care still limits the statutory cap to relevant turnover."
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Other penalties (Sections 42 to 44)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Default",
+            "Penalty"
+          ],
+          "rows": [
+            [
+              "42",
+              "Not complying with CCI orders or directions",
+              "Up to **₹1 lakh per day**, maximum **₹10 crore**; on continued default, imprisonment up to **three years** or fine up to **₹25 crore** or both, on a complaint by the CCI before the Chief Metropolitan Magistrate, Delhi"
+            ],
+            [
+              "43",
+              "Not complying with directions of the CCI or the Director General to furnish information",
+              "Up to **₹1 lakh per day**, maximum **₹1 crore**"
+            ],
+            [
+              "43A",
+              "Not notifying a combination",
+              "Up to **1%** of total turnover, assets or value of the transaction, whichever is higher"
+            ],
+            [
+              "44",
+              "False statement or material omission in a combination filing",
+              "Not less than **₹50 lakh**, up to **₹5 crore** (₹1 crore before 2023)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Section 42 is the only route to imprisonment in the Act, and only a criminal court can order it; the CCI itself imposes civil penalties."
+        }
+      ]
+    },
+    {
+      "key": "lesser",
+      "title": "Lesser penalty (Section 46)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A member of a **cartel** who makes a **full, true and vital disclosure** may be given a penalty lower than Section 27 allows. The applicant must cease participation unless the CCI directs otherwise, cooperate until the proceedings end, and not conceal or destroy evidence. If the conditions are broken, the benefit can be withdrawn."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Priority",
+            "Maximum reduction"
+          ],
+          "rows": [
+            [
+              "First applicant",
+              "Up to **100%**"
+            ],
+            [
+              "Second applicant",
+              "Up to **50%**"
+            ],
+            [
+              "Third and later applicants",
+              "Up to **30%**"
+            ]
+          ],
+          "caption": "CCI (Lesser Penalty) Regulations, 2024"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lesser penalty plus",
+              "text": "Added in 2023. An applicant already seeking leniency in one cartel who discloses a **second, separate cartel** may get an **additional reduction of up to 30%** in the first, and up to 100% in the newly disclosed one."
+            },
+            {
+              "label": "Scope",
+              "text": "Only for cartels under Section 3(3), including hub-and-spoke participants. It is not available for vertical restraints or abuse of dominance, which can instead be settled."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lp-tiers",
+              "claim": "Maximum reductions under the lesser penalty regime",
+              "value": "100% / 50% / 30% by priority; lesser penalty plus up to a further 30%",
+              "as_of": "2024-02-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "General penalty cap: 10% of average turnover of the last three financial years (distractors: 5%, 1%)."
+            },
+            {
+              "angle": "Cartel penalty: three times profit or 10% of turnover for each year of continuance, whichever is higher."
+            },
+            {
+              "angle": "Meaning of turnover since 2024: global turnover from all products and services (distractor: relevant turnover)."
+            },
+            {
+              "angle": "Maximum reduction for the second lesser-penalty applicant: 50% (distractors: 75%, 30%)."
+            },
+            {
+              "angle": "Provision for leniency to cartel members: Section 46 (distractors: Sections 27, 48A)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

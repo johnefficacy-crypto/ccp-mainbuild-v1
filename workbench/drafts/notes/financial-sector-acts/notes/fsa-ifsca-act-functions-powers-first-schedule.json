@@ -1,0 +1,267 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ifsca-act-functions-powers-first-schedule",
+  "title": "IFSCA Act: functions and powers under the First Schedule Acts",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "International Financial Services Centres Authority Act, 2019",
+    "topic_id": "2f84b5fa-9ef9-4c8a-befa-9b87c59720db",
+    "microtopic_id": "64380891-0fda-4cc6-8973-8a0d46499cff",
+    "microtopic_name": "IFSCA Act — functions and powers under First Schedule Acts"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019, Sections 12, 13, 23 and 28",
+    "International Financial Services Centres Authority Act, 2019, First Schedule and Second Schedule",
+    "Ministry of Finance notification bringing Sections 13 and 33 into force on 1 October 2020"
+  ],
+  "one_line": "Section 12 makes the Authority develop and regulate financial products, services and institutions in IFSCs; Section 13 gives it, within IFSCs, the powers of RBI, SEBI, IRDAI and PFRDA under fourteen First Schedule Acts.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s12",
+      "prompt": "What is the Authority's duty under Section 12(1)?",
+      "answer": "To develop and regulate the financial products, financial services and financial institutions in the IFSCs, by such measures as it deems fit.",
+      "section_key": "functions"
+    },
+    {
+      "key": "legacy",
+      "prompt": "What happens to products and institutions that RBI, SEBI, IRDAI or PFRDA permitted in an IFSC before the Act?",
+      "answer": "The Authority regulates them (Section 12(2)).",
+      "section_key": "functions"
+    },
+    {
+      "key": "recommend",
+      "prompt": "Who permits a wholly new financial product in an IFSC?",
+      "answer": "The Central Government notifies it; the Authority may recommend products, services and institutions to the Central Government.",
+      "section_key": "functions"
+    },
+    {
+      "key": "s13",
+      "prompt": "What does Section 13(1) transfer to the Authority?",
+      "answer": "All powers exercisable by an appropriate regulator under its First Schedule Acts, in the IFSCs, for regulating financial products, services and institutions.",
+      "section_key": "powers"
+    },
+    {
+      "key": "count",
+      "prompt": "How many regulators and Acts does the First Schedule list?",
+      "answer": "Four regulators (RBI, SEBI, IRDAI, PFRDA) and fourteen Acts.",
+      "section_key": "schedule"
+    },
+    {
+      "key": "procedure",
+      "prompt": "Which law governs registration or recognition procedures for an IFSC entity?",
+      "answer": "The respective First Schedule Act, applied by the Authority (Section 13(4)).",
+      "section_key": "powers"
+    },
+    {
+      "key": "regs",
+      "prompt": "Under which section does the Authority make regulations?",
+      "answer": "Section 28, usually read with Sections 12 and 13.",
+      "section_key": "regulations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "One regulator, borrowed powers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act does not write a new banking, securities, insurance or pension code for the IFSC. **Chapter III** has two sections. **Section 12** states what the Authority must do. **Section 13** hands it, inside IFSCs, the powers the four domestic regulators hold under their own statutes, listed in the **First Schedule**. The neighbouring note in the GIFT City subject looks at how this unified power works in practice; this note follows the sections."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Functions (Section 12)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 12(1)**: it is the **duty of the Authority to develop and regulate** the financial products, financial services and financial institutions in the IFSCs, by such measures as it deems fit. Development comes first in the text; the Authority is a promoter of the IFSC as well as its regulator."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section 12(2): the Authority shall",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Regulate products, services and institutions **already permitted** in an IFSC by any regulator before the Act commenced",
+              "Legacy business approved by RBI, SEBI, IRDAI or PFRDA moves to the Authority"
+            ],
+            [
+              "Regulate **other** products, services or institutions that the **Central Government notifies**",
+              "New business enters only by notification"
+            ],
+            [
+              "**Recommend** to the Central Government other products, services and institutions that may be permitted",
+              "The Authority proposes; the Central Government decides"
+            ],
+            [
+              "Perform other functions as prescribed",
+              "By rules of the Central Government"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "Powers (Section 13)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 13(1)",
+              "text": "**Notwithstanding anything in any other law**, all powers exercisable by an **appropriate regulator** under the Acts listed against it in the First Schedule are, **in the IFSCs**, exercised by the **Authority**, in so far as they relate to regulating the financial products, financial services and financial institutions permitted there."
+            },
+            {
+              "label": "Same powers",
+              "text": "For this purpose the Authority has all the powers of the appropriate regulator, and the provisions of the respective Act apply to it as they apply to that regulator."
+            },
+            {
+              "label": "Section 13(4)",
+              "text": "The **processes and procedures**, such as applying for, granting or withdrawing recognition or registration, are governed by the respective First Schedule Act."
+            },
+            {
+              "label": "In force",
+              "text": "Section 13 came into force on **1 October 2020**, together with Section 33, which amended the same Acts so that the domestic regulators' powers stop at the IFSC boundary."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company in the GIFT IFSC wants to operate a stock exchange there. Which authority recognises it, and under which law?",
+          "steps": [
+            "Recognition of stock exchanges is a power of SEBI under the Securities Contracts (Regulation) Act, 1956.",
+            "That Act is listed against SEBI in the First Schedule.",
+            "Section 13(1): in an IFSC the power is exercised by the Authority, not SEBI.",
+            "Section 13(4): the procedure for recognition follows the 1956 Act, as applied by the Authority's regulations."
+          ],
+          "answer": "The Authority recognises the exchange, exercising SEBI's power under the Securities Contracts (Regulation) Act, 1956."
+        }
+      ]
+    },
+    {
+      "key": "schedule",
+      "title": "The First Schedule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Appropriate regulator",
+            "Acts listed"
+          ],
+          "rows": [
+            [
+              "Reserve Bank of India",
+              "Reserve Bank of India Act, 1934; Banking Regulation Act, 1949; Deposit Insurance and Credit Guarantee Corporation Act, 1961; and other RBI-administered Acts"
+            ],
+            [
+              "Securities and Exchange Board of India",
+              "Securities Contracts (Regulation) Act, 1956; SEBI Act, 1992; Depositories Act, 1996"
+            ],
+            [
+              "Insurance Regulatory and Development Authority of India",
+              "Insurance Act, 1938; General Insurance Business (Nationalisation) Act, 1972; IRDA Act, 1999"
+            ],
+            [
+              "Pension Fund Regulatory and Development Authority",
+              "PFRDA Act, 2013"
+            ]
+          ],
+          "caption": "First Schedule: four regulators, fourteen Acts"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Central Government may **amend the First Schedule by notification**, adding or omitting a regulator and the law it administers. The **Second Schedule** is different: it lists the Acts that Section 33 amends."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fs-count",
+              "claim": "Size of the First Schedule",
+              "value": "4 appropriate regulators; 14 Acts",
+              "as_of": "2020-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Finance (IFSCA Act, 2019)"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First Schedule",
+            "definition": "Lists each appropriate regulator and its Acts; Section 13 gives the Authority those powers in IFSCs."
+          },
+          "b": {
+            "term": "Second Schedule",
+            "definition": "Lists the amendments that Section 33 makes to other Acts, removing IFSCs from the domestic regulators' reach."
+          },
+          "difference": "The First Schedule gives power to the Authority; the Second takes it from the others.",
+          "test": "Section 13 pairs with the First Schedule; Section 33 with the Second.",
+          "common_error": "Saying the First Schedule Acts are repealed in IFSCs. They apply, administered by the Authority."
+        }
+      ]
+    },
+    {
+      "key": "regulations",
+      "title": "Regulations and delegation (Sections 28 and 23)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 28",
+              "text": "The Authority may, by notification, make **regulations** consistent with the Act and the rules. Its Banking, Fund Management, Insurance and other regulations are made under Section 28 read with Sections 12 and 13."
+            },
+            {
+              "label": "Section 23",
+              "text": "The Authority may, by general or special written order, **delegate** its powers and functions (except the power to make regulations) to a Member, officer or other person."
+            },
+            {
+              "label": "Limits",
+              "text": "The Authority's powers run only inside IFSCs. A parent bank or broker outside the IFSC remains under RBI or SEBI, and the Central Government's policy directions bind the Authority (see the note on Central Government powers)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section giving the Authority the domestic regulators' powers in IFSCs: Section 13 (distractors: 12, 21, 31)."
+            },
+            {
+              "angle": "Number of Acts in the First Schedule: fourteen, across four regulators (distractors: four Acts; ten Acts)."
+            },
+            {
+              "angle": "Not an appropriate regulator in the First Schedule: NABARD or the Ministry of Corporate Affairs (the four are RBI, SEBI, IRDAI, PFRDA)."
+            },
+            {
+              "angle": "New financial products in an IFSC: notified by the Central Government; the Authority recommends."
+            },
+            {
+              "angle": "Section 12(1) duty: to develop and regulate (distractor: only to regulate)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

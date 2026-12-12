@@ -1,0 +1,239 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-holder-hdc-negotiation",
+  "title": "NI Act: holder, holder in due course and negotiation",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "4e371899-8629-4ca2-b270-3bc53a94ea3b",
+    "microtopic_name": "NI Act — holder, holder in due course and negotiation"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Sections 8, 9 and 14 to 16",
+    "Negotiable Instruments Act, 1881, Sections 20, 36, 43, 46 to 60",
+    "Negotiable Instruments Act, 1881, Sections 118 and 120 to 122"
+  ],
+  "one_line": "A holder in due course (Section 9) takes for consideration, before maturity and in good faith, and so gets a title free of earlier defects; a mere holder (Section 8) does not.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s8",
+      "prompt": "Who is a 'holder' under Section 8?",
+      "answer": "A person entitled in his own name to possession of the instrument and to receive or recover the amount due on it.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s9",
+      "prompt": "What three conditions make a holder in due course (Section 9)?",
+      "answer": "Taking for consideration, before the amount became payable, and without sufficient cause to believe the transferor's title was defective.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s14",
+      "prompt": "When is an instrument 'negotiated' (Section 14)?",
+      "answer": "When it is transferred to any person so as to make that person the holder.",
+      "section_key": "negotiation"
+    },
+    {
+      "key": "mode",
+      "prompt": "How are bearer and order instruments negotiated?",
+      "answer": "Bearer: by delivery (Section 47). Order: by indorsement and delivery (Section 48).",
+      "section_key": "negotiation"
+    },
+    {
+      "key": "s53",
+      "prompt": "What title does a holder who derives title from a holder in due course get?",
+      "answer": "The rights of that holder in due course (Section 53), unless he was party to the fraud.",
+      "section_key": "privileges"
+    },
+    {
+      "key": "s118",
+      "prompt": "What does Section 118(g) presume about a holder?",
+      "answer": "That the holder is a holder in due course, unless the instrument was obtained by an offence, fraud or for unlawful consideration.",
+      "section_key": "privileges"
+    },
+    {
+      "key": "s56",
+      "prompt": "Is an indorsement for part of the amount valid?",
+      "answer": "No. It does not operate as a negotiation unless the rest has been paid and the indorsement says so (Section 56).",
+      "section_key": "negotiation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the distinction matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under ordinary property law nobody can give a better title than he has. Negotiable instruments are the exception: a transferee who qualifies as a **holder in due course** can get a **better title** than the transferor. That is what lets bills, notes and cheques circulate like money. The Act therefore separates a holder (**Section 8**) from a holder in due course (**Section 9**) and sets out how an instrument is negotiated (**Sections 14 to 16 and 46 to 60**)."
+        }
+      ]
+    },
+    {
+      "key": "definitions",
+      "title": "Holder and holder in due course",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Holder (Section 8)",
+              "definition": "Any person entitled **in his own name** to the possession of the instrument and to receive or recover the amount due from the parties. A thief or finder is not a holder. If the instrument is lost or destroyed, the holder is the person so entitled at the time of loss."
+            },
+            {
+              "term": "Holder in due course (Section 9)",
+              "definition": "A person who, **for consideration**, became the possessor of a bearer instrument, or the payee or indorsee of an order instrument, **before the amount became payable**, and **without sufficient cause to believe** that any defect existed in the title of the person from whom he derived his title."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "privileges",
+      "title": "Privileges of a holder in due course",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 20",
+              "text": "A person who signs and delivers a stamped but **incomplete (inchoate)** instrument is liable to a holder in due course for the amount filled in, up to the amount the stamp covers."
+            },
+            {
+              "label": "Section 36",
+              "text": "Every **prior party** is liable to a holder in due course until the instrument is duly satisfied."
+            },
+            {
+              "label": "Sections 43 and 58",
+              "text": "Absence of consideration, or the fact that the instrument was lost, or obtained by fraud, an offence or for unlawful consideration, **cannot be set up** against a holder in due course."
+            },
+            {
+              "label": "Section 53",
+              "text": "A holder who **derives title from** a holder in due course has the same rights."
+            },
+            {
+              "label": "Section 118(g)",
+              "text": "Every holder is **presumed** to be a holder in due course; the burden shifts if the instrument was obtained by an offence or fraud."
+            },
+            {
+              "label": "Sections 120 to 122",
+              "text": "The maker, drawer, acceptor and indorser are **estopped** from denying the original validity of the instrument, the payee's capacity to indorse, or a prior party's signature and capacity."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Limit:** a **forged signature** passes no title at all. Even a holder in due course cannot claim through a forged indorsement on an order instrument."
+        }
+      ]
+    },
+    {
+      "key": "negotiation",
+      "title": "Negotiation and indorsement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Negotiation (Section 14)** is transfer that makes the transferee the holder. A **bearer** instrument is negotiated by **delivery** (Section 47); an **order** instrument by **indorsement and delivery** (Section 48). Delivery is essential in both cases (Section 46)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indorsement",
+            "Section",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "In blank",
+              "16, 54",
+              "Indorser signs only his name; the instrument becomes payable to bearer"
+            ],
+            [
+              "In full",
+              "16",
+              "Indorser names the person to whom or to whose order payment is to be made"
+            ],
+            [
+              "Restrictive",
+              "50",
+              "Restricts or excludes further negotiation, for example 'pay C only'"
+            ],
+            [
+              "Sans recourse",
+              "52",
+              "Indorser excludes his own liability to later holders"
+            ],
+            [
+              "Partial",
+              "56",
+              "For part of the amount only: not a valid negotiation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An instrument taken **after maturity** or after dishonour carries the defects of the transferor's title (**Section 59**). It stays negotiable until payment or satisfaction (**Section 60**)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A makes a note for ₹50,000 payable to B or order, three months after date, because B fraudulently promises goods he never supplies. B indorses it to C, who pays ₹48,000 for it a month later, knowing nothing of the fraud. C indorses it to D as a gift. Can D recover from A?",
+          "steps": [
+            "C took for consideration, before maturity and without cause to suspect: C is a holder in due course (Section 9).",
+            "Fraud between A and B cannot be pleaded against C (Section 58).",
+            "D gave no consideration, so D is not a holder in due course in his own right.",
+            "D derives title from C and was not party to the fraud: Section 53 gives D the rights of C."
+          ],
+          "answer": "Yes. D can recover ₹50,000 from A."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Holder",
+            "definition": "Entitled in his own name to possession and to recover the amount; takes the title the transferor had."
+          },
+          "b": {
+            "term": "Holder in due course",
+            "definition": "Holder who took for value, before maturity, without cause to suspect a defect; takes free of earlier defects."
+          },
+          "difference": "Only the holder in due course can get a better title than the transferor.",
+          "test": "Check three things: consideration, before maturity, no cause to suspect.",
+          "common_error": "Treating the payee of a gift cheque as a holder in due course."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Holder in due course is defined in Section 9 (distractors: Sections 8, 10, 14)."
+            },
+            {
+              "angle": "Not a requirement for a holder in due course: registration or notice to the maker (real ones: consideration, before maturity, good faith)."
+            },
+            {
+              "angle": "Order instrument is negotiated by indorsement and delivery (distractors: delivery alone, indorsement alone)."
+            },
+            {
+              "angle": "Indorsement that excludes the indorser's liability: sans recourse (distractors: restrictive, facultative, partial)."
+            },
+            {
+              "angle": "Person taking a bill after maturity: not a holder in due course; takes subject to defects (Section 59)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

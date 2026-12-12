@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-s138-cheque-dishonour-timelines",
+  "title": "NI Act: cheque dishonour under Section 138 and complaint timelines",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "99571ad5-db0b-42d1-a452-859fab8b8551",
+    "microtopic_name": "NI Act — cheque dishonour under s.138 and complaint timelines"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Chapter XVII (Sections 138 to 147)",
+    "Negotiable Instruments (Amendment) Act, 2015 (Section 142(2), Section 142A)",
+    "RBI circular DBOD.AML BC.No.47/14.01.001/2011-12, 4 November 2011 (cheque validity of three months)"
+  ],
+  "one_line": "A bounced cheque is an offence under Section 138 only if the payee sends notice within 30 days, the drawer fails to pay within 15 days, and a complaint follows within one month.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "punishment",
+      "prompt": "What is the maximum punishment under Section 138?",
+      "answer": "Imprisonment up to two years, or fine up to twice the cheque amount, or both.",
+      "section_key": "ingredients"
+    },
+    {
+      "key": "notice",
+      "prompt": "Within what time must the payee send the demand notice?",
+      "answer": "Within 30 days of receiving information from the bank that the cheque was returned unpaid.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "grace",
+      "prompt": "How long does the drawer have to pay after receiving the notice?",
+      "answer": "15 days from receipt of the notice.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "complaint",
+      "prompt": "Within what time must the complaint be filed?",
+      "answer": "Within one month of the date the cause of action arises, which is the day after the 15 days expire; the court may condone delay for sufficient cause.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "court",
+      "prompt": "Which court tries a Section 138 offence?",
+      "answer": "A Metropolitan Magistrate or a Judicial Magistrate of the first class; no inferior court.",
+      "section_key": "trial"
+    },
+    {
+      "key": "jurisdiction",
+      "prompt": "Where is the complaint filed for a cheque deposited for collection through an account?",
+      "answer": "In the court where the payee's bank branch is situated (Section 142(2), added in 2015).",
+      "section_key": "trial"
+    },
+    {
+      "key": "presumption",
+      "prompt": "What does Section 139 presume?",
+      "answer": "That the holder received the cheque in discharge of a debt or other liability, unless the contrary is proved.",
+      "section_key": "trial"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where Section 138 sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Chapter XVII** (Sections 138 to 148) was inserted in **1988** and came into force on **1 April 1989**. It makes the dishonour of a cheque for want of funds a criminal offence, so that cheques are trusted as a means of payment. The remedy is in addition to a civil suit for the money. The 2018 additions on interim compensation and appeal deposit (Sections 143A and 148) have their own note."
+        }
+      ]
+    },
+    {
+      "key": "ingredients",
+      "title": "Ingredients of the offence",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cheque on own account",
+              "text": "The drawer draws a cheque on an account **maintained by him** with a banker."
+            },
+            {
+              "label": "Debt or liability",
+              "text": "The cheque is for the discharge, in whole or in part, of a **legally enforceable debt or other liability**. A cheque given as a gift or donation is outside Section 138."
+            },
+            {
+              "label": "Reason for return",
+              "text": "The bank returns it unpaid because the funds are **insufficient** or the amount **exceeds the arrangement** with the bank. Courts treat 'account closed' and 'payment stopped' without funds the same way."
+            },
+            {
+              "label": "Presentation in time",
+              "text": "The cheque is presented within **six months** of its date or within its **period of validity**, whichever is earlier."
+            },
+            {
+              "label": "Punishment",
+              "text": "Imprisonment up to **two years** (one year before the 2002 amendment), or fine up to **twice the amount of the cheque**, or both."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cheque-validity",
+              "claim": "Period within which a cheque must be presented for payment",
+              "value": "Three months from the date of the cheque",
+              "as_of": "2012-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "timeline",
+      "title": "The three clocks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Time limit",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Payee or holder in due course sends a written demand notice",
+              "Within **30 days** of receiving the bank's information that the cheque is unpaid (15 days before 2002)",
+              "Section 138, proviso (b)"
+            ],
+            [
+              "Drawer pays the cheque amount",
+              "Within **15 days** of receiving the notice",
+              "Section 138, proviso (c)"
+            ],
+            [
+              "Cause of action arises",
+              "On the drawer's failure to pay in those 15 days",
+              "Section 142(1)(b)"
+            ],
+            [
+              "Written complaint to the Magistrate",
+              "Within **one month** of the cause of action; delay may be condoned for sufficient cause",
+              "Section 142(1)(b)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cheque for ₹2 lakh dated 1 January is presented on 20 March. The payee receives the return memo, 'funds insufficient', on 23 March. He posts the notice on 15 April; the drawer receives it on 18 April and does not pay. By when must the complaint be filed?",
+          "steps": [
+            "Presentation on 20 March is within three months of 1 January: valid.",
+            "Notice had to go within 30 days of 23 March, that is by 22 April. Sent on 15 April: in time.",
+            "The drawer has 15 days from 18 April, that is up to 3 May.",
+            "Cause of action arises on 4 May. One month runs from the next day."
+          ],
+          "answer": "The complaint must be filed by 4 June."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "30-day period",
+            "definition": "Time for the payee to send the demand notice, counted from the bank's information of dishonour."
+          },
+          "b": {
+            "term": "15-day period",
+            "definition": "Time for the drawer to pay, counted from the day the drawer receives the notice."
+          },
+          "difference": "One binds the payee; the other is the drawer's last chance to pay.",
+          "test": "Ask who is acting: the payee sending notice (30) or the drawer paying (15).",
+          "common_error": "Counting the 15 days from the date the notice was posted."
+        }
+      ]
+    },
+    {
+      "key": "trial",
+      "title": "Presumption, parties and trial (Sections 139 to 147)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "139",
+              "Presumption that the cheque was received for discharge of a debt or liability; the drawer may rebut it"
+            ],
+            [
+              "140",
+              "No defence that the drawer had no reason to believe the cheque would be dishonoured"
+            ],
+            [
+              "141",
+              "If the drawer is a company, every person in charge of and responsible for its business is also liable"
+            ],
+            [
+              "142(1)",
+              "Cognisance only on a **written complaint** by the payee or holder in due course; court not below Metropolitan Magistrate or Judicial Magistrate first class"
+            ],
+            [
+              "142(2)",
+              "Cheque collected through an account: court where the **payee's branch** is situated. Cheque presented over the counter: court where the **drawee bank's branch** is situated"
+            ],
+            [
+              "143",
+              "Summary trial; in a summary trial the sentence may be up to one year and fine above ₹5,000; the court should try to conclude within **six months** of the complaint"
+            ],
+            [
+              "145 and 146",
+              "Complainant's evidence on affidavit; the bank's slip or memo is prima facie proof of dishonour"
+            ],
+            [
+              "147",
+              "Every offence under the Act is **compoundable**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Section 142(2) was added by the **Negotiable Instruments (Amendment) Act, 2015**, effective **15 June 2015**. It reversed *Dashrath Rupsingh Rathod* (2014), where the Supreme Court had held that only the court at the place of the drawee bank had jurisdiction. Dishonour of an electronic funds transfer is punished on the same pattern by Section 25 of the Payment and Settlement Systems Act; see that Act's note on offences."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Time to send the demand notice: 30 days from the bank's information (distractors: 15 days, 45 days, 60 days)."
+            },
+            {
+              "angle": "Time for the drawer to pay after notice: 15 days (distractors: 30 days, one month)."
+            },
+            {
+              "angle": "Limitation for the complaint: one month from the cause of action (distractors: 30 days from dishonour, three months)."
+            },
+            {
+              "angle": "Maximum punishment: two years or fine up to twice the cheque amount (distractors: one year, three times the amount)."
+            },
+            {
+              "angle": "Jurisdiction after 2015 for a cheque sent for collection: payee's bank branch (distractor: drawee bank's branch)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

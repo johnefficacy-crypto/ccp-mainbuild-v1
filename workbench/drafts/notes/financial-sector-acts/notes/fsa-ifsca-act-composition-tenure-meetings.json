@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ifsca-act-composition-tenure-meetings",
+  "title": "IFSCA Act: composition, tenure and meetings of the Authority",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "International Financial Services Centres Authority Act, 2019",
+    "topic_id": "2f84b5fa-9ef9-4c8a-befa-9b87c59720db",
+    "microtopic_id": "0b081d71-299e-49fa-85ec-d1257d365e22",
+    "microtopic_name": "IFSCA Act — composition, tenure and meetings"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019, Sections 4 to 11",
+    "Ministry of Finance notification of 27 April 2020 establishing the Authority",
+    "IFSCA: About the Authority and Chairperson pages (ifsca.gov.in)"
+  ],
+  "one_line": "The Authority has nine Members: a Chairperson, four regulator nominees, two Ministry of Finance officials and two others; the term is three years, with age caps of 65 (Chairperson) and 62 (whole-time Member).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nine",
+      "prompt": "How many Members does the Authority have under Section 5?",
+      "answer": "Nine: a Chairperson, four regulator nominees, two Ministry of Finance officials and two other Members.",
+      "section_key": "composition"
+    },
+    {
+      "key": "nominees",
+      "prompt": "Which bodies each nominate one ex officio Member?",
+      "answer": "RBI, SEBI, IRDAI and PFRDA.",
+      "section_key": "composition"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the term of office of the Chairperson and appointed Members?",
+      "answer": "Three years from the date of taking office; eligible for reappointment.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "age",
+      "prompt": "What are the age limits under Section 6?",
+      "answer": "65 years for the Chairperson; 62 years for a whole-time Member.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "resign",
+      "prompt": "How much notice must a Member give to resign?",
+      "answer": "At least three months' written notice to the Central Government.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "vote",
+      "prompt": "How are decisions taken at meetings of the Authority?",
+      "answer": "By majority of Members present and voting; on a tie the Chairperson, or the Member presiding, has a second or casting vote.",
+      "section_key": "meetings"
+    },
+    {
+      "key": "hq",
+      "prompt": "When was the Authority established and where is its head office?",
+      "answer": "27 April 2020; head office at GIFT City, Gandhinagar, Gujarat.",
+      "section_key": "establishment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "establishment",
+      "title": "Establishment (Section 4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Chapter II (Sections 4 to 11)** sets up the Authority. Under **Section 4** the Central Government establishes it by notification; this was done on **27 April 2020**. The Authority is a **body corporate** with perpetual succession and a common seal, with power to acquire, hold and dispose of property, to contract, and to sue and be sued in its name. Its **head office** is at the place the Central Government decides, which is **GIFT City, Gandhinagar**. The neighbouring note in the GIFT City subject describes the Authority's working structure; this note sticks to the text of the Act."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition (Section 5)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Members",
+            "Number",
+            "How chosen"
+          ],
+          "rows": [
+            [
+              "Chairperson",
+              "1",
+              "Appointed by the Central Government"
+            ],
+            [
+              "Nominees of RBI, SEBI, IRDAI and PFRDA",
+              "4",
+              "One nominated by each regulator; ex officio"
+            ],
+            [
+              "Officials of the Ministry of Finance",
+              "2",
+              "Nominated by the Central Government; ex officio"
+            ],
+            [
+              "Other Members",
+              "2",
+              "Appointed by the Central Government on the recommendation of a Selection Committee; may be whole-time, full-time or part-time"
+            ],
+            [
+              "Total",
+              "9",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All Members are appointed by the Central Government. Appointed Members must be persons of **ability, integrity and standing** with knowledge or experience in fields such as financial sector law, finance, economics or accountancy. Six of the nine seats are ex officio, so the four domestic regulators and the Ministry of Finance sit on the body that took over their IFSC role."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "chair",
+              "claim": "Chairperson of IFSCA",
+              "value": "K. Rajaraman (took charge August 2023; first Chairperson Injeti Srinivas, July 2020 to July 2023)",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "International Financial Services Centres Authority",
+              "source_url": "https://ifsca.gov.in/Pages/Contents/Chairperson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure, resignation and removal (Sections 6 and 7)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "The Chairperson and appointed Members hold office for **three years** from the date they take office and are **eligible for reappointment**."
+            },
+            {
+              "label": "Age caps",
+              "text": "No one holds office as **Chairperson after 65** or as a **whole-time Member after 62**."
+            },
+            {
+              "label": "Ex officio Members",
+              "text": "Hold their seats by virtue of their office in the nominating body."
+            },
+            {
+              "label": "Resignation",
+              "text": "By written notice of **not less than three months** to the Central Government."
+            },
+            {
+              "label": "Service conditions",
+              "text": "Salaries and allowances are prescribed by rules and cannot be varied to a Member's disadvantage after appointment."
+            },
+            {
+              "label": "After office",
+              "text": "The Act restricts the Chairperson and whole-time Members from taking up certain employment after leaving office without the Central Government's approval."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under **Section 7** the Central Government may remove a Member who:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "is, or has been, adjudged **insolvent**;"
+            },
+            {
+              "text": "has become physically or mentally **incapable** of acting as a Member;"
+            },
+            {
+              "text": "has been **convicted** of an offence involving moral turpitude;"
+            },
+            {
+              "text": "has acquired a **financial or other interest** likely to affect the Member's functions prejudicially; or"
+            },
+            {
+              "text": "has so **abused the position** that continuing in office would harm the public interest."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the last two grounds the Member must first get a **reasonable opportunity of being heard**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A person aged 63 years and 6 months is appointed Chairperson on 1 January 2027. Until when can the appointee hold office in this term?",
+          "steps": [
+            "Section 6 term: three years from taking office, that is until 31 December 2029.",
+            "Age cap for the Chairperson: 65. The appointee turns 65 on 1 July 2028.",
+            "The earlier of the two dates applies."
+          ],
+          "answer": "Until the appointee turns 65 on 1 July 2028: 18 months, not the full three years."
+        }
+      ]
+    },
+    {
+      "key": "meetings",
+      "title": "Meetings and the Chairperson's powers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chairperson",
+              "text": "Has the powers of **general superintendence and direction** of the affairs of the Authority."
+            },
+            {
+              "label": "Procedure",
+              "text": "The Authority meets at the times and places, and follows the rules of procedure (including quorum), that its **regulations** lay down."
+            },
+            {
+              "label": "Presiding",
+              "text": "The Chairperson presides; in the Chairperson's absence the Members present choose one of themselves."
+            },
+            {
+              "label": "Voting",
+              "text": "Questions are decided by a **majority of Members present and voting**; on an equality of votes the Chairperson, or the Member presiding, has a **second or casting vote**."
+            },
+            {
+              "label": "Conflict of interest",
+              "text": "A Member with a direct or indirect interest in a matter must disclose it and take no part in the deliberation or decision."
+            },
+            {
+              "label": "Vacancies",
+              "text": "No act or proceeding of the Authority is invalid merely because of a vacancy, a defect in its constitution or in an appointment, or a procedural irregularity that does not affect the merits."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chairperson",
+            "definition": "Appointed by the Central Government; three-year term; cannot hold office after 65."
+          },
+          "b": {
+            "term": "Whole-time Member",
+            "definition": "One of the two other Members, if appointed whole-time; three-year term; cannot hold office after 62."
+          },
+          "difference": "Same term, different age caps: 65 against 62.",
+          "test": "The larger number goes with the Chairperson.",
+          "common_error": "Applying 65 to every Member, or giving a five-year term."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total Members of the Authority: nine (distractors: five, seven, eleven)."
+            },
+            {
+              "angle": "Regulators that nominate ex officio Members: RBI, SEBI, IRDAI, PFRDA (distractor: NABARD or the Ministry of Commerce)."
+            },
+            {
+              "angle": "Term of the Chairperson: three years, eligible for reappointment (distractor: five years)."
+            },
+            {
+              "angle": "Age cap: Chairperson 65, whole-time Member 62 (figures are often swapped)."
+            },
+            {
+              "angle": "Notice period for resignation: three months; casting vote lies with the Chairperson or presiding Member."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

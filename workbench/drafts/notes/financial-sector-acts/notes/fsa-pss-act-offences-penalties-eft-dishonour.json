@@ -1,0 +1,260 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pss-act-offences-penalties-eft-dishonour",
+  "title": "PSS Act: offences, penalties and dishonour of electronic funds transfer",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Payment and Settlement Systems Act, 2007",
+    "topic_id": "240a7b80-fd63-4d68-8360-13b0e2c958d3",
+    "microtopic_id": "edc5e61e-ee6f-42e2-8a55-ef3be98658b7",
+    "microtopic_name": "PSS Act — offences, penalties and EFT dishonour (s.25–s.30)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007, Sections 25 to 31",
+    "Jan Vishwas (Amendment of Provisions) Act, 2023 (amendment to Section 30, in force 22 January 2024)",
+    "RBI Framework for imposing monetary penalty and compounding of offences under the PSS Act, 30 January 2025"
+  ],
+  "one_line": "Running a payment system without authorisation carries up to ten years' imprisonment or ₹1 crore fine (Section 26); a bounced electronic transfer is punished like a bounced cheque (Section 25).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s25",
+      "prompt": "What is the punishment for dishonour of an electronic funds transfer (Section 25)?",
+      "answer": "Imprisonment up to two years, or fine up to twice the amount of the transfer, or both.",
+      "section_key": "eft"
+    },
+    {
+      "key": "s25-clock",
+      "prompt": "What are the notice and payment periods under Section 25?",
+      "answer": "The beneficiary demands payment within 30 days of the bank's information; the initiator must pay within 15 days of the notice.",
+      "section_key": "eft"
+    },
+    {
+      "key": "s26-1",
+      "prompt": "What is the punishment for operating a payment system without authorisation?",
+      "answer": "Imprisonment from one month up to ten years, or fine up to ₹1 crore, or both; plus up to ₹1 lakh a day for a continuing contravention.",
+      "section_key": "offences"
+    },
+    {
+      "key": "s26-2",
+      "prompt": "What is the punishment for a wilfully false statement in an application or return?",
+      "answer": "Imprisonment up to three years and fine from ₹10 lakh to ₹50 lakh (Section 26(2)).",
+      "section_key": "offences"
+    },
+    {
+      "key": "s30",
+      "prompt": "What penalty can RBI itself impose under Section 30?",
+      "answer": "Up to ₹10 lakh, or twice the amount involved where quantifiable, whichever is more; up to ₹25,000 a day if the contravention continues.",
+      "section_key": "rbi-penalty"
+    },
+    {
+      "key": "s28",
+      "prompt": "Who can file a complaint for an offence under the Act?",
+      "answer": "An authorised RBI officer; for Section 25, the person aggrieved by the dishonour. Trial court: Metropolitan or first class Judicial Magistrate.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "s31",
+      "prompt": "Which offences cannot be compounded under Section 31?",
+      "answer": "Those punishable with imprisonment only, or with imprisonment and also fine.",
+      "section_key": "procedure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two kinds of sanction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter VII (**Sections 25 to 31**) has two tracks. **Offences** under Sections 25 and 26 are tried by a criminal court. Separately, **Section 30** lets **RBI itself** levy a monetary **penalty** without going to court. The **Jan Vishwas (Amendment of Provisions) Act, 2023** raised the Section 30 ceiling from ₹5 lakh to **₹10 lakh** with effect from **22 January 2024**."
+        }
+      ]
+    },
+    {
+      "key": "eft",
+      "title": "Dishonour of electronic funds transfer (Section 25)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If an electronic funds transfer initiated by a person from his account cannot be executed because the balance is **insufficient** or the amount **exceeds the arrangement** with the bank, he commits an offence punishable with imprisonment up to **two years**, or fine up to **twice the amount** of the transfer, or both. Failed ECS and NACH debits are the usual cases."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Debt",
+              "text": "The transfer was to discharge, wholly or partly, a **debt or other liability**; this is presumed unless disproved."
+            },
+            {
+              "label": "Procedure followed",
+              "text": "The transfer followed the **system provider's procedural guidelines**."
+            },
+            {
+              "label": "Notice",
+              "text": "The beneficiary demands payment in writing within **30 days** of receiving the bank's information of dishonour."
+            },
+            {
+              "label": "Default",
+              "text": "The initiator fails to pay within **15 days** of receiving the notice."
+            },
+            {
+              "label": "NI Act applies",
+              "text": "**Chapter XVII of the Negotiable Instruments Act, 1881** applies to such dishonour as far as the circumstances admit, so the one-month complaint period follows; see the NI Act note on Section 138."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 138, NI Act",
+            "definition": "Dishonour of a cheque drawn on the drawer's account, for want of funds."
+          },
+          "b": {
+            "term": "Section 25, PSS Act",
+            "definition": "Dishonour of an electronic funds transfer initiated from the payer's account, for want of funds."
+          },
+          "difference": "Same punishment and timelines; the instrument is paper in one, electronic in the other.",
+          "test": "ECS, NACH or other electronic mandate in the facts points to Section 25.",
+          "common_error": "Prosecuting a bounced NACH mandate under Section 138."
+        }
+      ]
+    },
+    {
+      "key": "offences",
+      "title": "Offences under Section 26",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Contravention",
+            "Punishment"
+          ],
+          "rows": [
+            [
+              "(1)",
+              "Operating a payment system **without authorisation** (Section 4) or breaching the terms of authorisation",
+              "Imprisonment **one month to ten years**, or fine up to **₹1 crore**, or both; up to **₹1 lakh a day** while it continues"
+            ],
+            [
+              "(2)",
+              "**Wilfully false statement** or material omission in an application, return or document",
+              "Imprisonment up to **three years and** fine of **₹10 lakh to ₹50 lakh**"
+            ],
+            [
+              "(3)",
+              "Failure to produce information, returns or documents",
+              "Fine up to **₹10 lakh** per offence; up to **₹25,000 a day** if it persists"
+            ],
+            [
+              "(4)",
+              "Disclosure of information prohibited by Section 22",
+              "Imprisonment up to **six months**, or fine up to **₹5 lakh** or twice the damages caused, whichever is higher, or both"
+            ],
+            [
+              "(5)",
+              "Non-compliance with an RBI **direction**, or non-payment of an RBI penalty within 30 days",
+              "Imprisonment **one month to ten years**, or fine up to **₹1 crore**, or both; up to ₹1 lakh a day"
+            ],
+            [
+              "(6)",
+              "Any other contravention for which no penalty is specified",
+              "Fine up to **₹10 lakh**; up to ₹25,000 a day if it continues"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rbi-penalty",
+      "title": "Penalty imposed by RBI (Section 30)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a contravention or default of the nature referred to in **Section 26(2), (3) or (6)**, RBI may, after giving a **reasonable opportunity of being heard**, impose a penalty of up to **₹10 lakh** or **twice the amount involved** where it is quantifiable, **whichever is more**. For a continuing contravention it may add up to **₹25,000 for every day** after the first."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s30-cap",
+              "claim": "Maximum penalty RBI may impose under Section 30",
+              "value": "₹10 lakh or twice the amount involved, whichever is more; ₹25,000 a day if continuing",
+              "as_of": "2024-01-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A payment system operator fails to file a prescribed return. The default is not quantifiable in money and continues for 20 days after the first day. What is the most RBI can levy under Section 30? What if ₹8 lakh had been involved?",
+          "steps": [
+            "Not quantifiable: base ceiling is ₹10 lakh.",
+            "Continuing default: 20 days × ₹25,000 = ₹5 lakh.",
+            "Total ceiling: ₹10 lakh + ₹5 lakh = ₹15 lakh.",
+            "If ₹8 lakh is involved: twice the amount, ₹16 lakh, exceeds ₹10 lakh and becomes the base ceiling."
+          ],
+          "answer": "₹15 lakh; with ₹8 lakh involved the base ceiling alone is ₹16 lakh."
+        }
+      ]
+    },
+    {
+      "key": "procedure",
+      "title": "Companies, cognisance and compounding",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 27",
+              "text": "For an offence by a **company**, every person in charge of its business is also liable."
+            },
+            {
+              "label": "Section 28",
+              "text": "A court takes cognisance only on a **written complaint by an RBI officer** authorised for the purpose; for **Section 25**, on the complaint of the **aggrieved person**. No court below a **Metropolitan Magistrate or Judicial Magistrate of the first class** may try the offence."
+            },
+            {
+              "label": "Section 31",
+              "text": "An authorised RBI officer may **compound** an offence unless it is punishable with **imprisonment only** or with **imprisonment and also fine**. Section 26(2) is therefore not compoundable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum imprisonment for operating without authorisation: ten years (distractors: three, five, seven years)."
+            },
+            {
+              "angle": "RBI's penalty ceiling under Section 30: ₹10 lakh or twice the amount (distractors: ₹5 lakh, ₹1 crore, ₹25 lakh)."
+            },
+            {
+              "angle": "Dishonour of electronic funds transfer: Section 25, up to two years (distractors: Section 138 NI Act, Section 26)."
+            },
+            {
+              "angle": "Daily penalty RBI may add for a continuing contravention: ₹25,000 (distractors: ₹10,000, ₹1 lakh)."
+            },
+            {
+              "angle": "Offence under Section 26(2) is not compoundable because it carries imprisonment and fine."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

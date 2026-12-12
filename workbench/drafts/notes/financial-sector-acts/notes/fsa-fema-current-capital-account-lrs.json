@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-current-capital-account-lrs",
+  "title": "FEMA: current and capital account transactions (Sections 5, 6) and LRS",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "c8466e21-e4ba-4a3f-adcc-e92b32156636",
+    "microtopic_name": "FEMA — current and capital account transactions (s.5, s.6) and LRS"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Sections 2(e), 2(j), 5 and 6",
+    "Foreign Exchange Management (Current Account Transactions) Rules, 2000, Schedules I to III",
+    "RBI Master Direction: Liberalised Remittance Scheme",
+    "Finance (No. 2) Act, 2019 (amendment of Section 6)"
+  ],
+  "one_line": "Current account transactions are free unless restricted by the Central Government; capital account transactions need permission; resident individuals may remit up to USD 250,000 a financial year under LRS.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "capital",
+      "prompt": "How does Section 2(e) define a capital account transaction?",
+      "answer": "One that alters the assets or liabilities, including contingent liabilities, outside India of residents, or the assets or liabilities in India of non-residents.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "current",
+      "prompt": "How does Section 2(j) define a current account transaction?",
+      "answer": "Any transaction other than a capital account transaction, including trade payments, interest and investment income, family living expenses, and foreign travel, education and medical care.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "s5",
+      "prompt": "Who can restrict current account transactions under Section 5?",
+      "answer": "The Central Government, in public interest and in consultation with RBI, by imposing reasonable restrictions.",
+      "section_key": "current-rules"
+    },
+    {
+      "key": "s6-split",
+      "prompt": "Who regulates capital account transactions after the 2019 amendment?",
+      "answer": "RBI, in consultation with the Central Government, for debt instruments; the Central Government, in consultation with RBI, for non-debt instruments.",
+      "section_key": "capital-rules"
+    },
+    {
+      "key": "schedules",
+      "prompt": "What do Schedules I, II and III of the Current Account Transactions Rules cover?",
+      "answer": "Schedule I: prohibited transactions. Schedule II: prior approval of the Government of India. Schedule III: limits, with RBI approval needed beyond them.",
+      "section_key": "current-rules"
+    },
+    {
+      "key": "lrs-limit",
+      "prompt": "What is the LRS limit and who can use it?",
+      "answer": "USD 250,000 per financial year for resident individuals, including minors; not for companies, firms, HUFs or trusts.",
+      "section_key": "lrs"
+    },
+    {
+      "key": "lrs-history",
+      "prompt": "When did LRS start, and at what limit?",
+      "answer": "4 February 2004, at USD 25,000; the present USD 250,000 dates from 2015.",
+      "section_key": "lrs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Two kinds of transaction",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Capital account transaction",
+              "definition": "A transaction that **alters the assets or liabilities, including contingent liabilities, outside India of persons resident in India**, or the assets or liabilities in India of persons resident outside India (Section 2(e)). Examples: buying foreign shares or property, taking a foreign loan, foreign direct investment."
+            },
+            {
+              "term": "Current account transaction",
+              "definition": "Any transaction **other than** a capital account transaction (Section 2(j)). It includes payments for foreign trade, services and short-term banking and credit facilities in the ordinary course of business; interest on loans and net income from investments; remittances for living expenses of parents, spouse and children abroad; and expenses on foreign travel, education and medical care of parents, spouse and children."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rupee is **fully convertible on the current account** and only **partly convertible on the capital account**. The two sections mirror this."
+        }
+      ]
+    },
+    {
+      "key": "current-rules",
+      "title": "Current account (Section 5)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 5** lets any person sell or draw foreign exchange to or from an authorised person for a current account transaction. The **Central Government** may, in **public interest** and in **consultation with RBI**, impose **reasonable restrictions**. It has done so through the **Current Account Transactions Rules, 2000**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Effect",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "I",
+              "**Prohibited**",
+              "Remittance of lottery winnings; income from racing or riding; purchase of lottery tickets, banned magazines, football pools and sweepstakes"
+            ],
+            [
+              "II",
+              "Needs **prior approval of the Government of India**",
+              "Cultural tours; certain advertising by government bodies in foreign print media; some freight and insurance payments by public sector bodies"
+            ],
+            [
+              "III",
+              "Allowed up to a limit; **RBI approval** beyond it",
+              "For individuals, the limit is USD 250,000 a year under LRS; for others, items such as donations and consultancy fees have their own caps"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Individuals may exceed the Schedule III limit for **emigration, medical treatment abroad and studies abroad** if the receiving country, hospital or institution estimates a higher amount."
+        }
+      ]
+    },
+    {
+      "key": "capital-rules",
+      "title": "Capital account (Section 6)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule",
+              "text": "A capital account transaction is allowed only to the extent **permitted**."
+            },
+            {
+              "label": "Who permits",
+              "text": "As amended by the **Finance (No. 2) Act, 2019**, in force from **15 October 2019**: **RBI**, in consultation with the Central Government, specifies permissible classes of transactions involving **debt instruments** (Section 6(2)); the **Central Government**, in consultation with RBI, prescribes those **not involving debt instruments** (Section 6(2A)). Earlier RBI specified both."
+            },
+            {
+              "label": "Section 6(4)",
+              "text": "A **resident** may hold, own, transfer or invest in foreign currency, foreign security or immovable property outside India if it was acquired when he was **resident outside India**, or **inherited** from a person resident outside India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lrs",
+      "title": "Liberalised Remittance Scheme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Limit",
+              "text": "**USD 250,000 per financial year**, for any permitted current or capital account transaction or a mix of both."
+            },
+            {
+              "label": "Who",
+              "text": "**Resident individuals**, including minors. Not available to companies, partnership firms, Hindu undivided families or trusts."
+            },
+            {
+              "label": "History",
+              "text": "Introduced on **4 February 2004** at USD 25,000; raised in stages to USD 200,000; cut to USD 75,000 in August 2013; USD 125,000 in June 2014; **USD 250,000** from May 2015."
+            },
+            {
+              "label": "Not allowed",
+              "text": "Schedule I items; margin payments or margin calls to overseas exchanges or counterparties; purchase of foreign currency convertible bonds issued by Indian companies abroad; trading in foreign exchange abroad; remittances to jurisdictions the Financial Action Task Force lists as non-cooperative."
+            },
+            {
+              "label": "Conditions",
+              "text": "PAN is required. International **credit card** spending while abroad is not counted towards the limit; a 2023 move to include it was deferred."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lrs-limit",
+              "claim": "LRS limit per resident individual per financial year",
+              "value": "USD 250,000",
+              "as_of": "2015-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "lrs-tcs",
+              "claim": "Income-tax collected at source on LRS remittances",
+              "value": "Nil up to ₹10 lakh a year; above that 20%, or 2% for education and medical treatment (5% before 1 April 2026)",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Central Board of Direct Taxes"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In one financial year a resident individual remits USD 150,000 for a child's university fees, USD 80,000 to buy listed shares abroad, and wishes to gift USD 40,000 to a relative abroad. Is the gift within LRS?",
+          "steps": [
+            "LRS covers current and capital account remittances together: education (current) and shares (capital) both count.",
+            "Used so far: 150,000 + 80,000 = USD 230,000.",
+            "Room left: 250,000 − 230,000 = USD 20,000.",
+            "The gift of USD 40,000 exceeds the room by USD 20,000."
+          ],
+          "answer": "No. Only USD 20,000 more can go this year, unless the university's estimate justifies a higher education remittance or RBI approves."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current account",
+            "definition": "Trade, services, income and family or travel payments. Free unless restricted (Section 5)."
+          },
+          "b": {
+            "term": "Capital account",
+            "definition": "Transactions altering cross-border assets or liabilities. Allowed only as permitted (Section 6)."
+          },
+          "difference": "Current: permitted unless prohibited. Capital: prohibited unless permitted.",
+          "test": "Does it create or change an asset or liability across the border?",
+          "common_error": "Treating interest on a foreign loan as a capital account payment."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "LRS limit: USD 250,000 per financial year (distractors: USD 200,000, USD 125,000, per calendar year)."
+            },
+            {
+              "angle": "Who may restrict current account transactions: Central Government in consultation with RBI (distractor: RBI alone)."
+            },
+            {
+              "angle": "Non-debt capital account rules since 2019: made by the Central Government in consultation with RBI."
+            },
+            {
+              "angle": "Which is a current account transaction: interest on a loan, foreign travel, education (distractor: purchase of foreign shares)."
+            },
+            {
+              "angle": "Prohibited under Schedule I: remittance of lottery winnings (distractors: medical treatment, gifts)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

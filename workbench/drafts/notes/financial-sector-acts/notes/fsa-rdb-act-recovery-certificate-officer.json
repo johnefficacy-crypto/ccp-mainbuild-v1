@@ -1,0 +1,242 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-rdb-act-recovery-certificate-officer",
+  "title": "RDB Act: recovery certificate and the Recovery Officer",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Recovery of Debts and Bankruptcy Act, 1993",
+    "topic_id": "32ea8bdc-28cd-4444-b97b-1062767977b0",
+    "microtopic_id": "9f179382-6301-4442-a3c9-dc197e6d67b3",
+    "microtopic_name": "RDB Act — recovery certificate and recovery officer"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Recovery of Debts and Bankruptcy Act, 1993, Sections 19(22), 19(22A) and 25 to 31B",
+    "Income-tax Act, 1961, Second and Third Schedules; Income-tax (Certificate Proceedings) Rules, 1962",
+    "Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provisions (Amendment) Act, 2016"
+  ],
+  "one_line": "The Presiding Officer's recovery certificate is executed by the Recovery Officer by attachment and sale, possession of secured assets, a receiver or arrest; an appeal against the officer lies to the DRT within 30 days.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "issue",
+      "prompt": "Who issues the recovery certificate, and to whom?",
+      "answer": "The Presiding Officer of the DRT, with the final order, to the Recovery Officer (Section 19(22)).",
+      "section_key": "certificate"
+    },
+    {
+      "key": "modes",
+      "prompt": "What are the modes of recovery under Section 25?",
+      "answer": "Attachment and sale of property; taking possession of secured assets and appointing a receiver; arrest and detention; a receiver to manage property; any other prescribed mode.",
+      "section_key": "modes"
+    },
+    {
+      "key": "s26",
+      "prompt": "Can the defendant dispute the certified amount before the Recovery Officer?",
+      "answer": "No. Section 26 bars it; only the Presiding Officer can withdraw the certificate or correct clerical or arithmetical mistakes.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "garnishee",
+      "prompt": "What can the Recovery Officer demand from the defendant's own debtors?",
+      "answer": "Payment to the officer of money they owe the defendant, up to the certified amount; a garnishee who refuses is treated as a defendant in default (Section 28).",
+      "section_key": "modes"
+    },
+    {
+      "key": "s30",
+      "prompt": "Where and when can a Recovery Officer's order be appealed?",
+      "answer": "To the DRT, within 30 days of the copy of the order being issued (Section 30).",
+      "section_key": "appeal"
+    },
+    {
+      "key": "s30a",
+      "prompt": "What deposit does Section 30A require?",
+      "answer": "50% of the debt due as determined by the DRT, when the person who owes the debt appeals.",
+      "section_key": "appeal"
+    },
+    {
+      "key": "s31b",
+      "prompt": "What priority does Section 31B give?",
+      "answer": "Secured creditors' debts rank ahead of all other debts and government dues, subject to the IBC where insolvency proceedings are pending.",
+      "section_key": "priority"
+    }
+  ],
+  "sections": [
+    {
+      "key": "certificate",
+      "title": "The certificate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A DRT's order is not executed like a civil decree. With the final order the **Presiding Officer** issues a **certificate of recovery** to the **Recovery Officer**, an official attached to the tribunal who works under the Presiding Officer's superintendence (**Section 19(22)**)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deemed decree",
+              "text": "For starting winding-up or insolvency proceedings against the debtor, the certificate counts as a **decree or order of a court** (Section 19(22A))."
+            },
+            {
+              "label": "Property elsewhere",
+              "text": "If property lies in another DRT's area, a copy of the certificate is sent there for execution (Section 19(23))."
+            },
+            {
+              "label": "Final before the officer",
+              "text": "The defendant **cannot dispute the amount** in the certificate before the Recovery Officer, who entertains no objection to it on any ground (**Section 26(1)**)."
+            },
+            {
+              "label": "Correction",
+              "text": "Only the **Presiding Officer** can withdraw the certificate or correct a **clerical or arithmetical mistake**, by intimating the Recovery Officer (Section 26(2))."
+            },
+            {
+              "label": "Time to pay",
+              "text": "The Presiding Officer may grant time; the Recovery Officer then **stays** proceedings until it expires. If the amount changes on appeal, the certificate is amended (Section 27)."
+            },
+            {
+              "label": "Old decrees",
+              "text": "Under **Section 31A** a bank holding an unexecuted court decree can ask the DRT for a recovery certificate for the unpaid amount."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "modes",
+      "title": "How the Recovery Officer recovers (Sections 25, 28, 29)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section 25",
+            "Mode"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "**Attachment and sale** of the defendant's movable or immovable property"
+            ],
+            [
+              "(aa)",
+              "**Taking possession** of property over which security interest is created, or other property of the defendant, appointing a receiver for it and selling it (added in 2016)"
+            ],
+            [
+              "(b)",
+              "**Arrest** of the defendant and detention in prison"
+            ],
+            [
+              "(c)",
+              "Appointing a **receiver** to manage the defendant's properties"
+            ],
+            [
+              "(d)",
+              "Any other mode the Central Government prescribes (added in 2016)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Garnishee (Section 28)",
+              "text": "The officer may require any person who **owes money to the defendant** to pay it to the officer instead. The payer gets a valid discharge. One who fails to pay is deemed a defendant in default for that amount."
+            },
+            {
+              "label": "Borrowed procedure (Section 29)",
+              "text": "The **Second and Third Schedules to the Income-tax Act, 1961** and the **Income-tax (Certificate Proceedings) Rules, 1962** apply, with changes, as if the debt were tax arrears and the defendant the assessee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeal",
+      "title": "Appeal against the Recovery Officer (Sections 30, 30A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person aggrieved by an order of the Recovery Officer may appeal to the **DRT** within **30 days** of the date the copy of the order is issued (**Section 30**). The DRT may confirm, modify or set aside the order. Under **Section 30A**, added in 2016, an appeal by the person from whom the debt is due is not entertained unless that person deposits **50% of the debt due as determined by the DRT**. Unlike Section 21, Section 30A has no proviso allowing a reduction."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s30a-deposit",
+              "claim": "Deposit for a debtor's appeal against the Recovery Officer",
+              "value": "50% of the debt determined by the DRT",
+              "as_of": "2016-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A recovery certificate is for ₹80 lakh. The Recovery Officer orders sale of the borrower's flat on 3 August and issues a copy of the order that day. The borrower says the flat was undervalued. Where, by when and with what deposit can the borrower appeal?",
+          "steps": [
+            "The order is the Recovery Officer's, so the appeal lies to the DRT under Section 30, not to the DRAT.",
+            "Time: 30 days from 3 August ends on 2 September.",
+            "The appellant is the person who owes the debt, so Section 30A applies: 50% of ₹80 lakh."
+          ],
+          "answer": "Appeal to the DRT by 2 September, with a deposit of ₹40 lakh."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 30 appeal",
+            "definition": "Against the Recovery Officer's order; lies to the DRT in 30 days; debtor deposits 50%."
+          },
+          "b": {
+            "term": "Section 20 appeal",
+            "definition": "Against the DRT's order; lies to the DRAT in 30 days; debtor deposits 50%, reducible to 25%."
+          },
+          "difference": "The forum differs, and only the DRAT deposit can be reduced.",
+          "test": "Whose order is challenged: the Recovery Officer's or the Presiding Officer's?",
+          "common_error": "Sending an appeal against a sale order of the Recovery Officer to the DRAT."
+        }
+      ]
+    },
+    {
+      "key": "priority",
+      "title": "Priority of secured creditors (Section 31B)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 31B**, in force from **1 September 2016**, says that a secured creditor's right to realise its secured debt by sale of the charged assets has **priority over all other debts and government dues**, including revenues, taxes, cesses and rates due to the Central Government, a State Government or a local authority. Where insolvency or bankruptcy proceedings are pending, the priority is **subject to the Insolvency and Bankruptcy Code**, whose Section 53 has its own order. The SARFAESI Act has a matching rule in Section 26E, tied to registration with the Central Registry; see the FSA note on asset reconstruction companies and CERSAI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Who executes a DRT's recovery certificate: the Recovery Officer (distractors: civil court, Presiding Officer, Collector)."
+            },
+            {
+              "angle": "Procedure borrowed for recovery: Second and Third Schedules to the Income-tax Act, 1961."
+            },
+            {
+              "angle": "Appeal against the Recovery Officer: to the DRT within 30 days (distractor: DRAT within 45 days)."
+            },
+            {
+              "angle": "Who can correct a clerical mistake in the certificate: the Presiding Officer."
+            },
+            {
+              "angle": "Section giving secured creditors priority over government dues: 31B (distractors: 26, 29, 30A)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

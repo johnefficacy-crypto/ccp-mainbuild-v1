@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pss-act-designated-authority-prb",
+  "title": "PSS Act: designated authority and the Payments Regulatory Board",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Payment and Settlement Systems Act, 2007",
+    "topic_id": "240a7b80-fd63-4d68-8360-13b0e2c958d3",
+    "microtopic_id": "5767f1df-eeb1-4440-947c-251bd3668e21",
+    "microtopic_name": "PSS Act — designated authority and Payments Regulatory Board (s.3)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007, Section 3 (as substituted by the Finance Act, 2017)",
+    "Payments Regulatory Board Regulations, 2025",
+    "RBI press release, Constitution of the Payments Regulatory Board, 30 September 2025"
+  ],
+  "one_line": "RBI is the designated authority for payment systems (Section 3); since 9 May 2025 it acts through a six-member Payments Regulatory Board chaired by the Governor, with three Central Government nominees.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s3-1",
+      "prompt": "Who is the designated authority under Section 3(1)?",
+      "answer": "The Reserve Bank of India, for the regulation and supervision of payment systems.",
+      "section_key": "authority"
+    },
+    {
+      "key": "prb-size",
+      "prompt": "How many members does the Payments Regulatory Board have?",
+      "answer": "Six: three from RBI (ex officio) and three nominated by the Central Government.",
+      "section_key": "composition"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chairs the Payments Regulatory Board?",
+      "answer": "The Governor of RBI, ex officio.",
+      "section_key": "composition"
+    },
+    {
+      "key": "replaced",
+      "prompt": "Which body did the Payments Regulatory Board replace?",
+      "answer": "The Board for Regulation and Supervision of Payment and Settlement Systems (BPSS), a committee of RBI's Central Board.",
+      "section_key": "history"
+    },
+    {
+      "key": "in-force",
+      "prompt": "From which date is the substituted Section 3 in force?",
+      "answer": "9 May 2025. The amendment itself was made by the Finance Act, 2017.",
+      "section_key": "history"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the term of a member nominated by the Central Government?",
+      "answer": "Four years, without re-nomination.",
+      "section_key": "working"
+    },
+    {
+      "key": "quorum",
+      "prompt": "What is the quorum for a meeting of the Board?",
+      "answer": "Three members, including the Chairperson (or, in his absence, the Deputy Governor) and at least one nominated member.",
+      "section_key": "working"
+    }
+  ],
+  "sections": [
+    {
+      "key": "authority",
+      "title": "RBI as designated authority",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 3(1)** makes the **Reserve Bank of India** the **designated authority** for the regulation and supervision of payment systems under the Act. Every power in the Act, to authorise, set standards, inspect, direct and penalise, belongs to RBI. Section 3 then says through which body RBI exercises those powers. That body changed in 2025."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "From BPSS to the Payments Regulatory Board",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "2005",
+              "RBI sets up the **Board for Regulation and Supervision of Payment and Settlement Systems (BPSS)** as a committee of its Central Board"
+            ],
+            [
+              "2008",
+              "PSS Act comes into force; Section 3(2) lets RBI constitute the BPSS by regulation (BPSS Regulations, 2008)"
+            ],
+            [
+              "2016",
+              "The **Ratan Watal Committee** on digital payments recommends a Payments Regulatory Board within RBI"
+            ],
+            [
+              "2017",
+              "The **Finance Act, 2017** substitutes Section 3 to provide for a Payments Regulatory Board"
+            ],
+            [
+              "9 May 2025",
+              "The substituted Section 3 is brought into force"
+            ],
+            [
+              "May 2025",
+              "**Payments Regulatory Board Regulations, 2025** notified; the BPSS Regulations, 2008 are repealed"
+            ],
+            [
+              "30 September 2025",
+              "RBI announces the constitution of the Board"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BPSS",
+            "definition": "Committee of RBI's Central Board: Governor, Deputy Governors and Central Board directors. No Government nominees."
+          },
+          "b": {
+            "term": "Payments Regulatory Board",
+            "definition": "Statutory board under Section 3: three RBI members ex officio and three Central Government nominees."
+          },
+          "difference": "The Board has outside members named by the Government; the BPSS was internal to RBI.",
+          "test": "A question dated after 9 May 2025 expects the Payments Regulatory Board.",
+          "common_error": "Calling the Board an independent regulator. RBI remains the designated authority."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition under Section 3",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Member",
+            "Capacity"
+          ],
+          "rows": [
+            [
+              "Governor, RBI",
+              "**Chairperson**, ex officio"
+            ],
+            [
+              "Deputy Governor in charge of payment and settlement systems",
+              "Member, ex officio"
+            ],
+            [
+              "One officer of RBI nominated by its Central Board (the Executive Director in charge of the department)",
+              "Member, ex officio"
+            ],
+            [
+              "Three persons nominated by the **Central Government**",
+              "Members"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Board may invite persons with experience in payment and settlement systems, information technology, cyber security or law to its meetings; RBI's **Principal Legal Adviser** is a permanent invitee. RBI's **Department of Payment and Settlement Systems** assists the Board and reports to it."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "prb-members",
+              "claim": "Composition of the Payments Regulatory Board",
+              "value": "Six members: Governor (Chairperson), one Deputy Governor, one RBI Executive Director, three Central Government nominees",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "prb-nominees",
+              "claim": "Central Government nominees on the first Board",
+              "value": "Secretary, DFS; Secretary, MeitY; Aruna Sundararajan (former Telecom Secretary)",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "working",
+      "title": "How the Board works (2025 Regulations)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "A nominated member holds office for **four years** and is **not eligible for re-nomination**."
+            },
+            {
+              "label": "Resignation",
+              "text": "A nominated member may resign by giving **six weeks'** notice to the Central Government."
+            },
+            {
+              "label": "Meetings",
+              "text": "The Board ordinarily meets **at least twice a year**."
+            },
+            {
+              "label": "Quorum",
+              "text": "**Three** members, of whom one is the Chairperson, or in his absence the Deputy Governor, and at least one is a nominated member."
+            },
+            {
+              "label": "Voting",
+              "text": "Each member has **one vote**; matters are decided by majority, and the person presiding has a **second or casting vote** on a tie."
+            },
+            {
+              "label": "Powers",
+              "text": "The Board exercises RBI's powers and functions of regulation and supervision of payment systems under the Act."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Four members attend a Board meeting: the Deputy Governor (presiding, as the Governor is away), the RBI Executive Director and two Government nominees. A proposal gets two votes for and two against. Is the meeting valid, and what is the result?",
+          "steps": [
+            "Quorum needs three members: four are present.",
+            "The Chairperson is absent, so the Deputy Governor must be present: he is.",
+            "At least one nominated member must be present: two are. The meeting is valid.",
+            "Votes are tied at two each. The person presiding has a second or casting vote."
+          ],
+          "answer": "The meeting is valid; the Deputy Governor's casting vote decides the proposal."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did India create a payments regulator separate from RBI?",
+              "a": "No. A 2018 inter-ministerial committee proposed an independent regulator, and RBI recorded its dissent. The law as enforced in 2025 keeps the Board inside RBI, chaired by the Governor, with half its members named by the Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chairperson of the Payments Regulatory Board: RBI Governor (distractors: Deputy Governor, Finance Secretary, NPCI chairman)."
+            },
+            {
+              "angle": "Number of Central Government nominees: three of six (distractors: two, four, none)."
+            },
+            {
+              "angle": "Body replaced by the Board: BPSS (distractors: BFS, NPCI, Board for Financial Supervision)."
+            },
+            {
+              "angle": "Statute that substituted Section 3: Finance Act, 2017 (distractors: Finance Act, 2021; Jan Vishwas Act, 2023)."
+            },
+            {
+              "angle": "Term of a nominated member: four years, no re-nomination (distractors: three years, five years)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-sarfaesi-s31-exclusions-applicability",
+  "title": "SARFAESI: exclusions under Section 31 and applicability",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+    "topic_id": "ad7560a1-d3ef-4749-8eb1-6942a264e675",
+    "microtopic_id": "1b556088-1545-44fb-8c10-204f88f16a06",
+    "microtopic_name": "SARFAESI — exclusions under s.31 and applicability"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SARFAESI Act, 2002, Sections 2(1)(c), 2(1)(m), 2(1)(zd), 2(1)(zf), 31, 35 to 37",
+    "Ministry of Finance notifications on NBFCs as financial institutions (5 August 2016, 24 February 2020, 12 February 2021)",
+    "Pandurang Ganpati Chaugule v. Vishwasrao Patil Murgud Sahakari Bank (Supreme Court, 2020)",
+    "ITC Ltd v. Blue Coast Hotels Ltd (Supreme Court, 2018)"
+  ],
+  "one_line": "SARFAESI does not apply to liens, pledges, aircraft, vessels, agricultural land, loans up to ₹1 lakh, or where the amount due is below 20% of principal and interest.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "one-lakh",
+      "prompt": "Below what loan size is SARFAESI excluded?",
+      "answer": "A security interest securing a financial asset not exceeding ₹1 lakh (Section 31(h)).",
+      "section_key": "exclusions"
+    },
+    {
+      "key": "twenty",
+      "prompt": "What is the 20% rule in Section 31(j)?",
+      "answer": "The Act does not apply where the amount due is less than 20% of the principal amount and interest thereon.",
+      "section_key": "exclusions"
+    },
+    {
+      "key": "agri",
+      "prompt": "Is agricultural land covered?",
+      "answer": "No. A security interest created in agricultural land is excluded by Section 31(i).",
+      "section_key": "exclusions"
+    },
+    {
+      "key": "pledge",
+      "prompt": "Which movable securities are excluded?",
+      "answer": "A pledge of movables under Section 172 of the Contract Act, and a lien on goods, money or security.",
+      "section_key": "exclusions"
+    },
+    {
+      "key": "nbfc",
+      "prompt": "Which NBFCs can use SARFAESI?",
+      "answer": "NBFCs with assets of ₹100 crore or more, for secured loans of ₹20 lakh or more (₹50 lakh before 2021).",
+      "section_key": "who"
+    },
+    {
+      "key": "coop",
+      "prompt": "Can co-operative banks use SARFAESI?",
+      "answer": "Yes; a Constitution Bench held so in Pandurang Ganpati Chaugule (2020).",
+      "section_key": "who"
+    },
+    {
+      "key": "s35",
+      "prompt": "What do Sections 35 and 37 say about other laws?",
+      "answer": "Section 35 gives the Act overriding effect; Section 37 says it applies in addition to laws such as the Companies Act and the RDB Act.",
+      "section_key": "other-laws"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "When the Act applies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enforcement under Chapter III needs four things: a **secured creditor**, a **security interest** in its favour, a **default** with the account classified as a **non-performing asset** (see the finance note on asset classification), and a case outside **Section 31**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Secured creditor (Section 2(1)(zd))",
+              "definition": "A bank or financial institution, a consortium of them, a debenture trustee, an asset reconstruction company, or another trustee holding security for a bank or financial institution."
+            },
+            {
+              "term": "Bank (Section 2(1)(c))",
+              "definition": "Banking companies, public sector banks, and co-operative and multi-State co-operative banks. The Constitution Bench in **Pandurang Ganpati Chaugule (2020)** confirmed that co-operative banks are covered."
+            },
+            {
+              "term": "Financial institution (Section 2(1)(m))",
+              "definition": "Public financial institutions, SEBI-registered debenture trustees for secured debt securities, asset reconstruction companies, and any institution or **NBFC notified** by the Central Government."
+            },
+            {
+              "term": "Security interest (Section 2(1)(zf))",
+              "definition": "Mortgage, charge, hypothecation or assignment over property; since 2016 also title retained under hire purchase, financial lease or conditional sale, and rights in intangibles; **other than those in Section 31**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nbfc-sarfaesi",
+              "claim": "NBFCs notified as financial institutions for SARFAESI",
+              "value": "Asset size ₹100 crore or more; secured debt of ₹20 lakh or more",
+              "as_of": "2021-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The first notification, of **5 August 2016**, covered NBFCs with assets of **₹500 crore** for loans of **₹1 crore**. On **24 February 2020** this became ₹100 crore of assets and loans of **₹50 lakh**; the loan floor was cut to **₹20 lakh** in 2021."
+        }
+      ]
+    },
+    {
+      "key": "exclusions",
+      "title": "Section 31: what is left out",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Excluded",
+            "Why"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "A **lien** on goods, money or security under the Contract Act, Sale of Goods Act or other law",
+              "Arises by law; the creditor already holds the goods"
+            ],
+            [
+              "(b)",
+              "A **pledge of movables** under Section 172 of the Contract Act",
+              "The pledgee has possession and can sell on notice"
+            ],
+            [
+              "(c)",
+              "Security in an **aircraft**, as defined in the Aircraft Act, 1934",
+              "Separate law"
+            ],
+            [
+              "(d)",
+              "Security interest in a **vessel**, as defined in the Merchant Shipping Act, 1958",
+              "Separate law"
+            ],
+            [
+              "(f)",
+              "Rights of an **unpaid seller** under Section 47 of the Sale of Goods Act",
+              "Possessory right, not a loan security"
+            ],
+            [
+              "(g)",
+              "Property **not liable to attachment** or sale under Section 60 of the Code of Civil Procedure, unless specifically charged with the debt",
+              "Protects tools, basic household items and similar"
+            ],
+            [
+              "(h)",
+              "Security for a financial asset **not exceeding ₹1 lakh**",
+              "Small borrowers"
+            ],
+            [
+              "(i)",
+              "Security interest in **agricultural land**",
+              "Protects farmers"
+            ],
+            [
+              "(j)",
+              "Cases where the amount due is **less than 20% of the principal and interest**",
+              "Borrower has repaid most of the loan"
+            ]
+          ],
+          "caption": "Clause (e), on conditional sale, hire purchase and lease, was omitted in 2016."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s31-limits",
+              "claim": "Monetary exclusions in Section 31",
+              "value": "Financial asset up to ₹1 lakh; amount due below 20% of principal and interest",
+              "as_of": "2002-06-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agricultural land",
+              "text": "What matters is actual use. In **ITC v. Blue Coast Hotels (2018)** land shown as agricultural in revenue records but meant for a hotel was not protected."
+            },
+            {
+              "label": "Hypothecation",
+              "text": "Hypothecated stock and vehicles are **covered**, because possession stays with the borrower and no possessory remedy exists."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pledge",
+            "definition": "Movables delivered to the lender as security; excluded from SARFAESI by Section 31(b)."
+          },
+          "b": {
+            "term": "Hypothecation",
+            "definition": "Charge on movables that stay with the borrower; a security interest enforceable under SARFAESI."
+          },
+          "difference": "Possession with the lender means excluded; possession with the borrower means covered.",
+          "test": "Who holds the goods: the lender (pledge) or the borrower (hypothecation)?",
+          "common_error": "Using a Section 13(2) notice for a gold loan, which is a pledge."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the 20% test",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A borrower took a secured loan of ₹10 lakh. With interest the total liability came to ₹12 lakh. After repayments ₹2 lakh is outstanding and the account is an NPA. Can the bank use Section 13? What if ₹3 lakh is outstanding?",
+          "steps": [
+            "Section 31(j): excluded if the amount due is below 20% of principal and interest.",
+            "20% of ₹12 lakh = ₹2.4 lakh.",
+            "₹2 lakh is below ₹2.4 lakh, so the Act does not apply.",
+            "₹3 lakh is above ₹2.4 lakh, and the loan exceeds ₹1 lakh, so the Act applies."
+          ],
+          "answer": "No at ₹2 lakh outstanding; yes at ₹3 lakh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where the Act is excluded the lender uses the DRT (for debts of ₹20 lakh or more; see the FSA note on DRT jurisdiction) or a civil suit."
+        }
+      ]
+    },
+    {
+      "key": "other-laws",
+      "title": "Relationship with other laws",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 35",
+              "text": "The Act has effect notwithstanding anything inconsistent in any other law."
+            },
+            {
+              "label": "Section 37",
+              "text": "It is **in addition to**, not in derogation of, the Companies Act, the SCRA, the SEBI Act, the RDB Act and other laws."
+            },
+            {
+              "label": "Section 36",
+              "text": "No Section 13(4) measure unless the claim is within the **limitation period** under the Limitation Act."
+            },
+            {
+              "label": "IBC",
+              "text": "Once insolvency is admitted, the Code's moratorium stops SARFAESI enforcement; see the FSA note on the IBC moratorium."
+            },
+            {
+              "label": "Extent",
+              "text": "The whole of India, including Jammu and Kashmir since 2019."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Loan size below which SARFAESI does not apply: ₹1 lakh (distractors: ₹10 lakh, ₹20 lakh)."
+            },
+            {
+              "angle": "Amount-due exclusion: less than 20% of principal and interest (distractors: 10%, 25%)."
+            },
+            {
+              "angle": "Not a ground of exclusion: hypothecation of stock (distractors that are excluded: pledge, agricultural land, aircraft)."
+            },
+            {
+              "angle": "NBFC eligibility: assets of ₹100 crore, loan of ₹20 lakh."
+            },
+            {
+              "angle": "Case holding co-operative banks are covered: Pandurang Ganpati Chaugule (2020)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

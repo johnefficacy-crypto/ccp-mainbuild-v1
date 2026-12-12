@@ -1,0 +1,255 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-scra-notified-areas-legality-of-derivatives",
+  "title": "SCRA: contracts in notified areas and legality of derivatives",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securities Contracts (Regulation) Act, 1956",
+    "topic_id": "19b8fca1-fcb7-4814-8753-16aad5e13aba",
+    "microtopic_id": "00556205-03ff-4fb6-b258-cec75640a0ab",
+    "microtopic_name": "SCRA — contracts in notified areas and legality of derivatives"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities Contracts (Regulation) Act, 1956, Sections 13 to 18A (Section 20 omitted)",
+    "Securities Laws (Amendment) Act, 1995 and Securities Laws (Amendment) Act, 1999",
+    "SEBI notification under Section 16 dated 3 October 2013",
+    "Reserve Bank of India Act, 1934, Chapter IIID (Section 45V)"
+  ],
+  "one_line": "In a notified area, contracts outside a recognised stock exchange are illegal under Section 13; derivatives are legal under Section 18A only if traded on a recognised exchange and settled through its clearing house.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s13",
+      "prompt": "What is the effect of a notification under Section 13?",
+      "answer": "In the notified State or area, every contract not made between members of a recognised stock exchange, or through or with a member, is illegal.",
+      "section_key": "notified"
+    },
+    {
+      "key": "s14",
+      "prompt": "When is a contract void under Section 14?",
+      "answer": "When it contravenes a bye-law specified under Section 9(3)(a); it is void for the member in breach and for anyone who knowingly took part.",
+      "section_key": "notified"
+    },
+    {
+      "key": "s15",
+      "prompt": "When can a member deal as principal with a non-member?",
+      "answer": "Only with the person's consent and disclosure in the contract note; oral consent must be confirmed in writing within three days.",
+      "section_key": "notified"
+    },
+    {
+      "key": "s16",
+      "prompt": "What power does Section 16 give?",
+      "answer": "The Central Government may prohibit contracts in specified securities to prevent undesirable speculation; a contract in breach is illegal.",
+      "section_key": "prohibit"
+    },
+    {
+      "key": "s18",
+      "prompt": "Which contracts are excluded from Sections 13, 14, 15 and 17?",
+      "answer": "Spot delivery contracts (Section 18).",
+      "section_key": "notified"
+    },
+    {
+      "key": "s18a",
+      "prompt": "When is a derivative contract legal under Section 18A?",
+      "answer": "When traded on a recognised stock exchange and settled on its clearing house, under the exchange's rules and bye-laws.",
+      "section_key": "derivatives"
+    },
+    {
+      "key": "s20",
+      "prompt": "What happened to the ban on options in Section 20?",
+      "answer": "Section 20 was omitted by the Securities Laws (Amendment) Act, 1995.",
+      "section_key": "derivatives"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The scheme of Sections 13 to 19",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The SCRA, in force from **20 February 1957**, channels trading in securities onto **recognised stock exchanges**. It declares off-exchange contracts in notified areas illegal, limits members who trade against their own clients, and lets the Government ban speculative contracts. The economics of futures and options is in the finance notes on derivatives; this note is about when the law treats such contracts as valid."
+        }
+      ]
+    },
+    {
+      "key": "notified",
+      "title": "Contracts in notified areas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "13",
+              "On notification for a State or area, every contract **otherwise than between members** of a recognised stock exchange there, or **through or with** such a member, is **illegal**"
+            ],
+            [
+              "14",
+              "A contract in a notified area that breaches a bye-law specified under **Section 9(3)(a)** is **void** as to the rights of the member in breach and of any person who **knowingly** participated"
+            ],
+            [
+              "15",
+              "A member may not contract **as principal** with a non-member without that person's consent and disclosure in the note or memorandum; oral consent needs written confirmation within **three days**"
+            ],
+            [
+              "17",
+              "In notified areas where Section 13 does not apply, dealing in securities needs a **licence** from SEBI"
+            ],
+            [
+              "18",
+              "**Spot delivery contracts** are outside Sections 13, 14, 15 and 17"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Illegal contract (Section 13 or 16)",
+            "definition": "Forbidden by the Act; unenforceable by anyone and punishable under Section 23."
+          },
+          "b": {
+            "term": "Void contract (Section 14)",
+            "definition": "Breaches a specified bye-law; void only against the member in breach and knowing participants."
+          },
+          "difference": "Illegality hits everyone and is an offence; voidness under Section 14 protects innocent parties.",
+          "test": "Look for the word used in the section: 13 and 16 say illegal, 14 says void.",
+          "common_error": "Treating a bye-law breach under Section 14 as a criminal offence."
+        }
+      ]
+    },
+    {
+      "key": "prohibit",
+      "title": "Power to prohibit contracts (Section 16)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the Central Government thinks it necessary to **prevent undesirable speculation** in specified securities in any State or area, it may by notification declare that no person shall, without permission, enter into contracts for their sale or purchase except as the notification allows. A contract in breach is **illegal**. Under delegation, **SEBI** exercises the power, as does the **RBI** for government securities and repos."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1969 to 2000",
+              "text": "A notification of 27 June 1969 banned forward trading in shares; it was rescinded on 1 March 2000 to let exchange-traded derivatives begin."
+            },
+            {
+              "label": "2013",
+              "text": "The current SEBI notification of **3 October 2013** also allows **pre-emption rights** (right of first refusal, tag-along, drag-along) and **put and call options** in shareholder agreements, on conditions such as one year's continuous holding and settlement by actual delivery."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s16-notification",
+              "claim": "Notification in force under Section 16",
+              "value": "SEBI notification of 3 October 2013",
+              "as_of": "2013-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derivatives",
+      "title": "Legality of derivatives (Section 18A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 1995, **Section 20** prohibited options in securities; the **Securities Laws (Amendment) Act, 1995** omitted it. The **Securities Laws (Amendment) Act, 1999**, in force from **22 February 2000**, defined \"derivative\", included it in \"securities\" and inserted **Section 18A**. Index futures began trading in **June 2000**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule",
+              "text": "Notwithstanding any other law, contracts in derivative are **legal and valid** if they are (a) **traded on a recognised stock exchange** and (b) **settled on the clearing house** of that exchange, in accordance with its rules and bye-laws."
+            },
+            {
+              "label": "Later limbs",
+              "text": "Amendments in 2015 and 2023 added contracts on terms the Central Government **notifies** and contracts regulated by the IFSCA."
+            },
+            {
+              "label": "Over-the-counter",
+              "text": "Interest rate, currency and credit derivatives outside exchanges are validated separately by **Section 45V of the RBI Act** (2006), where at least one party is the RBI, a scheduled bank or another RBI-regulated entity."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which of these are valid contracts? (1) Nifty futures bought through a broker on a recognised exchange. (2) A privately negotiated, cash-settled option on a listed share between two individuals. (3) An interest rate swap between a scheduled bank and a company.",
+          "steps": [
+            "(1) Traded on a recognised stock exchange and settled through its clearing house: Section 18A is met.",
+            "(2) Not exchange-traded, not cleared, no notified exception and no RBI-regulated party: outside Section 18A.",
+            "(3) Not a securities derivative on an exchange, but one party is a scheduled bank: valid under Section 45V of the RBI Act."
+          ],
+          "answer": "(1) and (3) are valid; (2) is not protected by Section 18A."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section making derivative contracts legal: 18A (distractors: 13, 16, 20)."
+            },
+            {
+              "angle": "Two conditions in Section 18A: traded on a recognised stock exchange and settled on its clearing house."
+            },
+            {
+              "angle": "Contracts excluded from Sections 13, 14, 15 and 17: spot delivery contracts."
+            },
+            {
+              "angle": "Section 20 (prohibition of options) was omitted in 1995 (distractors: 1992, 1999)."
+            },
+            {
+              "angle": "Power to prohibit contracts to prevent undesirable speculation: Section 16."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

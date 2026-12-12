@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ifsca-act-application-definitions-sez-linkage",
+  "title": "IFSCA Act: application, definitions and the SEZ Act link",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "International Financial Services Centres Authority Act, 2019",
+    "topic_id": "2f84b5fa-9ef9-4c8a-befa-9b87c59720db",
+    "microtopic_id": "cee189ab-69f4-473d-b067-3c25ad7f9361",
+    "microtopic_name": "IFSCA Act — application, definitions and SEZ linkage"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019 (No. 50 of 2019), Sections 1 to 3",
+    "Special Economic Zones Act, 2005, Sections 2(q) and 18",
+    "Ministry of Finance commencement notifications under Section 1(3), 2020"
+  ],
+  "one_line": "The IFSCA Act, 2019 applies only to International Financial Services Centres set up under Section 18 of the SEZ Act, 2005, and regulates financial products, financial services and financial institutions there.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "apply",
+      "prompt": "To which places does the IFSCA Act apply (Section 2)?",
+      "answer": "Only to International Financial Services Centres set up under Section 18 of the Special Economic Zones Act, 2005.",
+      "section_key": "application"
+    },
+    {
+      "key": "assent",
+      "prompt": "When did the IFSCA Act receive assent, and what is its number?",
+      "answer": "19 December 2019; Act No. 50 of 2019.",
+      "section_key": "context"
+    },
+    {
+      "key": "ifsc-def",
+      "prompt": "How does the Act define an IFSC?",
+      "answer": "It borrows the meaning in Section 2(q) of the SEZ Act: an IFSC approved by the Central Government under Section 18(1) of that Act.",
+      "section_key": "application"
+    },
+    {
+      "key": "one-ifsc",
+      "prompt": "How many IFSCs can the Central Government approve in one SEZ?",
+      "answer": "Only one (proviso to Section 18(1) of the SEZ Act).",
+      "section_key": "application"
+    },
+    {
+      "key": "fin-inst",
+      "prompt": "What is a 'financial institution' under the IFSCA Act?",
+      "answer": "A unit set up in an IFSC that is engaged in dealing with one or more financial services.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "product",
+      "prompt": "Which financial products does the definition list by name?",
+      "answer": "Securities, contracts of insurance, deposits and credit arrangements, plus any product the Central Government notifies.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "takeover",
+      "prompt": "From which date did the Authority take over the domestic regulators' powers in IFSCs?",
+      "answer": "1 October 2020, when Sections 13 and 33 came into force. The Authority itself was established on 27 April 2020.",
+      "section_key": "commencement"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where the Act sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 2020, a unit in an IFSC answered to **RBI, SEBI, IRDAI or PFRDA** depending on its business. The **International Financial Services Centres Authority Act, 2019** (Act **No. 50 of 2019**, assent **19 December 2019**) replaces that with one regulator for the IFSC. Chapter I (**Sections 1 to 3**) fixes three things: where the Act applies, what an IFSC is, and what the Authority regulates. The Act does not create IFSCs. It takes them as approved under the **Special Economic Zones Act, 2005**. The notes on composition, functions, finance and Central Government powers cover the later chapters."
+        }
+      ]
+    },
+    {
+      "key": "application",
+      "title": "Application and the SEZ Act link (Sections 1 and 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Section 1, IFSCA Act",
+              "Short title; the Act extends to the **whole of India**; it comes into force on dates the Central Government notifies, and different provisions may have different dates"
+            ],
+            [
+              "Section 2, IFSCA Act",
+              "The Act applies to IFSCs **set up under Section 18 of the SEZ Act, 2005**"
+            ],
+            [
+              "Section 18(1), SEZ Act",
+              "The Central Government may approve the setting up of an IFSC in a Special Economic Zone and prescribe requirements for its setting up and operation"
+            ],
+            [
+              "Proviso to Section 18(1), SEZ Act",
+              "Only **one IFSC** may be approved in a Special Economic Zone"
+            ],
+            [
+              "Section 2(q), SEZ Act",
+              "IFSC means an IFSC approved by the Central Government under Section 18(1)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So two conditions decide whether the Act reaches a business: it must be a **unit in a notified SEZ**, and that SEZ must hold the Central Government's **IFSC approval**. A financial firm elsewhere in India, even in the non-SEZ part of the same city, stays with the domestic regulators."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifsc-count",
+              "claim": "IFSCs approved and operating in India",
+              "value": "One: GIFT IFSC in the GIFT Multi-Services SEZ, Gandhinagar, Gujarat (operating since 2015)",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Commerce and Industry / IFSCA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "definitions",
+      "title": "Key definitions (Section 3)",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Appropriate regulator",
+              "definition": "Any financial sector regulator named in the First Schedule: RBI, SEBI, IRDAI and PFRDA."
+            },
+            {
+              "term": "Financial institution",
+              "definition": "A unit set up in an IFSC and engaged in dealing with one or more financial services."
+            },
+            {
+              "term": "Financial product",
+              "definition": "Securities, contracts of insurance, deposits, credit arrangements, certain foreign currency contracts, and any other product or instrument the Central Government notifies."
+            },
+            {
+              "term": "Financial service",
+              "definition": "A long list of activities around financial products: buying, selling or subscribing to them; accepting deposits; safeguarding and administering others' assets; effecting contracts of insurance; managing assets; operating investment schemes; underwriting; payment services; advice; and any service the Central Government notifies."
+            },
+            {
+              "term": "International Financial Services Centre",
+              "definition": "Same meaning as in Section 2(q) of the SEZ Act, 2005."
+            },
+            {
+              "term": "Fund",
+              "definition": "The International Financial Services Centres Authority Fund set up under the Act."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The definitions are **open-ended**. The Central Government has used the notification power to bring new activities under the Authority, for example **bullion spot delivery contracts and bullion depository receipts** (financial products, 2020), **aircraft leasing** (2020) and **ship leasing** (2021). Words not defined in the Act take their meaning from the First Schedule Acts and the SEZ Act."
+        }
+      ]
+    },
+    {
+      "key": "commencement",
+      "title": "Commencement in stages",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "What came into force"
+          ],
+          "rows": [
+            [
+              "27 April 2020",
+              "Chapters I and II (Sections 1 to 11), the finance provisions in Sections 14 to 16 and the rule-making machinery; the **Authority is established** the same day"
+            ],
+            [
+              "Later in 2020",
+              "Functions (Section 12), performance review, foreign currency, directions and related provisions"
+            ],
+            [
+              "1 October 2020",
+              "**Section 13** (powers of the domestic regulators pass to the Authority) and **Section 33** (consequential amendments to other Acts); the Authority becomes the **unified regulator**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the test",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A broking company has (i) an office in Mumbai, (ii) a branch in the non-SEZ area of GIFT City and (iii) a unit in the GIFT Multi-Services SEZ, which holds IFSC approval. Which of the three does the IFSCA Act cover?",
+          "steps": [
+            "Section 2: the Act applies only to an IFSC set up under Section 18 of the SEZ Act.",
+            "The Mumbai office is not in an SEZ. The GIFT City branch is outside the SEZ, so it is not in the IFSC.",
+            "Only the SEZ unit is a 'financial institution': a unit set up in an IFSC dealing in financial services."
+          ],
+          "answer": "Only (iii). Offices (i) and (ii) remain under SEBI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Special Economic Zone",
+            "definition": "A notified duty-free enclave under the SEZ Act, 2005, for manufacturing, trading or services of any kind."
+          },
+          "b": {
+            "term": "IFSC",
+            "definition": "A financial services centre inside an SEZ, approved by the Central Government under Section 18 of the SEZ Act."
+          },
+          "difference": "Every IFSC sits inside an SEZ; an SEZ has an IFSC only with a separate approval.",
+          "test": "Ask whether Section 18 approval exists. Without it, the IFSCA Act does not apply.",
+          "common_error": "Saying the IFSCA Act creates or approves IFSCs. The SEZ Act does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The IFSCA Act applies to IFSCs set up under: Section 18 of the SEZ Act, 2005 (distractors: Companies Act, FEMA, RBI Act)."
+            },
+            {
+              "angle": "Year and number of the Act: No. 50 of 2019, assent 19 December 2019 (distractor: 2020, the year the Authority was established)."
+            },
+            {
+              "angle": "Number of IFSCs permitted in one SEZ: only one."
+            },
+            {
+              "angle": "'Financial institution' means: a unit set up in an IFSC dealing in financial services (distractor: any bank or NBFC in India)."
+            },
+            {
+              "angle": "Date the Authority assumed the regulators' powers: 1 October 2020 (distractor: 27 April 2020, the date of establishment)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

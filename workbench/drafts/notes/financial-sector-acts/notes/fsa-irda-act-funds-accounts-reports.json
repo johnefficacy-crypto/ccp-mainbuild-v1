@@ -1,0 +1,249 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-irda-act-funds-accounts-reports",
+  "title": "IRDA Act: Authority Fund, accounts, audit and reports",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Regulatory and Development Authority Act, 1999",
+    "topic_id": "d5ade9cb-5628-41a5-ae6d-8ff9a58944f1",
+    "microtopic_id": "30cc898a-baba-42e8-a6da-16c36663a26e",
+    "microtopic_name": "IRDA Act — funds, accounts and reports"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Regulatory and Development Authority Act, 1999 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "IRDA Act, 1999, Sections 13, 15, 16, 17 and 20"
+  ],
+  "one_line": "IRDAI's grants, fees and charges go into its own Fund (Section 16); the CAG audits its accounts (Section 17); its annual report is due within nine months of the financial year end (Section 20).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fund",
+      "prompt": "What is credited to the IRDA Fund under Section 16?",
+      "answer": "Government grants, fees and charges received by the Authority; sums from other sources the Central Government decides; and the prescribed percentage of premium income received from insurers.",
+      "section_key": "fund"
+    },
+    {
+      "key": "use",
+      "prompt": "For what is the Fund applied?",
+      "answer": "Salaries, allowances and remuneration of members, officers and employees, and other expenses of the Authority's functions.",
+      "section_key": "fund"
+    },
+    {
+      "key": "audit",
+      "prompt": "Who audits IRDAI's accounts?",
+      "answer": "The Comptroller and Auditor-General of India, at intervals the CAG specifies; IRDAI bears the audit cost.",
+      "section_key": "accounts"
+    },
+    {
+      "key": "report",
+      "prompt": "When is IRDAI's annual report due?",
+      "answer": "Within nine months of the close of each financial year, to the Central Government.",
+      "section_key": "reports"
+    },
+    {
+      "key": "lay",
+      "prompt": "What is laid before Parliament?",
+      "answer": "The audited accounts with the CAG's audit report, and the annual report, before each House.",
+      "section_key": "reports"
+    },
+    {
+      "key": "grants",
+      "prompt": "How does the Central Government fund IRDAI under Section 15?",
+      "answer": "By grants, after due appropriation made by Parliament by law.",
+      "section_key": "fund"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Financial autonomy and its checks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter V of the IRDA Act (Finance, Accounts and Audit) gives the regulator its own purse, so that it does not depend on the annual Budget, and then subjects that purse to the **CAG** and to **Parliament**. Section 20, in the next chapter, adds the reporting duty. For the Central Government's other controls, such as policy directions and supersession, see the note on Central Government control and the Insurance Advisory Committee."
+        }
+      ]
+    },
+    {
+      "key": "fund",
+      "title": "Grants and the Fund (Sections 13, 15, 16)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 13",
+              "text": "The assets and liabilities of the **Interim Insurance Regulatory Authority** passed to the Authority on the appointed day."
+            },
+            {
+              "label": "Section 15",
+              "text": "The Central Government may, **after due appropriation made by Parliament by law**, make **grants** to the Authority of such sums as it thinks fit."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Insurance Regulatory and Development Authority Fund (Section 16)",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Credited: clause (a)",
+              "All **Government grants, fees and charges** received by the Authority"
+            ],
+            [
+              "Credited: clause (b)",
+              "All sums received from **such other source** as the Central Government may decide"
+            ],
+            [
+              "Credited: clause (c)",
+              "The **percentage of prescribed premium income** received from insurers"
+            ],
+            [
+              "Applied for",
+              "**Salaries, allowances and other remuneration** of members, officers and employees"
+            ],
+            [
+              "Applied for",
+              "**Other expenses** of the Authority in discharging its functions and for the purposes of the Act"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In practice the Fund is fed by **registration and annual fees** from insurers and intermediaries, levied under Section 14(2)(g). **Penalties are not listed** among the sources of the Fund. The 2025 amendment also provides for a **Policyholders' Education and Protection Fund**."
+        }
+      ]
+    },
+    {
+      "key": "accounts",
+      "title": "Accounts and audit (Section 17)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accounts",
+              "text": "The Authority maintains proper accounts and records and prepares an **annual statement of accounts** in the form the Central Government prescribes **in consultation with the CAG**."
+            },
+            {
+              "label": "Auditor",
+              "text": "The accounts are audited by the **Comptroller and Auditor-General of India** at intervals the CAG specifies. The **cost of audit is payable by the Authority**."
+            },
+            {
+              "label": "Powers",
+              "text": "The CAG, and anyone the CAG appoints, has the same rights and privileges as in the audit of Government accounts, including the right to demand books, vouchers and papers and to inspect the Authority's offices."
+            },
+            {
+              "label": "To Parliament",
+              "text": "The certified accounts, with the **audit report**, are forwarded **annually** to the Central Government, which lays them before **each House of Parliament**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IRDA Fund (Section 16)",
+            "definition": "The Authority's own fund: grants, fees, charges and a share of premium income; pays salaries and expenses."
+          },
+          "b": {
+            "term": "Consolidated Fund of India",
+            "definition": "The Union's account; Parliament appropriates grants to IRDAI out of it under Section 15."
+          },
+          "difference": "Fees stay with IRDAI; grants need Parliament's appropriation.",
+          "test": "Does the money come from insurers as fees, or from the Budget?",
+          "common_error": "Saying IRDAI's fee income is credited to the Consolidated Fund of India."
+        }
+      ]
+    },
+    {
+      "key": "reports",
+      "title": "Returns and annual report (Section 20)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Returns",
+              "text": "The Authority furnishes to the Central Government, at the time and in the form prescribed, **returns and statements** on any proposed or existing programme for the **promotion and development of the insurance industry**."
+            },
+            {
+              "label": "Annual report",
+              "text": "Within **nine months** after the close of each financial year, the Authority submits a report giving a **true and full account of its activities**, including those for the promotion and development of insurance business, during the previous year."
+            },
+            {
+              "label": "Parliament",
+              "text": "Copies of the report are laid before **each House**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ar-deadline",
+              "claim": "Time allowed for IRDAI to submit its annual report after the financial year ends",
+              "value": "Nine months",
+              "as_of": "2000-04-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "IRDAI's financial year ends on 31 March 2026. By when must its annual report for 2025-26 reach the Central Government, and how does that compare with SEBI?",
+          "steps": [
+            "Section 20 of the IRDA Act allows nine months from the close of the financial year.",
+            "Nine months from 31 March 2026 end on 31 December 2026.",
+            "SEBI must submit its annual report within 90 days of the year end under Section 18 of the SEBI Act, that is by the end of June."
+          ],
+          "answer": "By 31 December 2026; SEBI's deadline is 90 days, so IRDAI's nine months is the longer one."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is IRDAI funded from the Budget?",
+              "a": "Not in the ordinary course. Section 15 permits grants, but the Authority runs on the fees it collects from regulated entities, credited to its Fund under Section 16."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Auditor of IRDAI: Comptroller and Auditor-General of India (distractors: a chartered accountant firm, RBI, Ministry of Finance)."
+            },
+            {
+              "angle": "Annual report deadline: nine months from the close of the financial year (distractors: 90 days, six months, one year)."
+            },
+            {
+              "angle": "Section constituting the Fund: 16 (distractors: 14, 18, 25)."
+            },
+            {
+              "angle": "Not listed as a source of the Fund in Section 16: penalties (listed: grants, fees and charges, share of premium income)."
+            },
+            {
+              "angle": "Who prescribes the form of the annual accounts: Central Government in consultation with the CAG."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

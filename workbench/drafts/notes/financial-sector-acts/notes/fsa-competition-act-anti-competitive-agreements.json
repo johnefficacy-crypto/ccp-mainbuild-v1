@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-anti-competitive-agreements",
+  "title": "Competition Act: anti-competitive agreements (Section 3)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "550ec576-7013-42d8-8a91-6038c6d5f7ca",
+    "microtopic_name": "Competition Act — anti-competitive agreements (s.3)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 2(b), 2(c), 3 and 19(3)",
+    "Competition (Amendment) Act, 2023 (hub-and-spoke proviso; changes to Section 3(4) and 3(5))"
+  ],
+  "one_line": "Section 3 voids agreements that cause an appreciable adverse effect on competition in India: horizontal agreements such as cartels are presumed harmful, vertical restraints are judged by rule of reason.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "aaec",
+      "prompt": "What is the test under Section 3(1)?",
+      "answer": "Whether the agreement causes or is likely to cause an appreciable adverse effect on competition (AAEC) within India.",
+      "section_key": "rule"
+    },
+    {
+      "key": "void",
+      "prompt": "What is the status of an agreement that breaches Section 3(1)?",
+      "answer": "It is void (Section 3(2)).",
+      "section_key": "rule"
+    },
+    {
+      "key": "four-horizontal",
+      "prompt": "Which four types of horizontal agreement are presumed to cause AAEC under Section 3(3)?",
+      "answer": "Price fixing; limiting production, supply, markets or technical development; market sharing; bid rigging or collusive bidding.",
+      "section_key": "horizontal"
+    },
+    {
+      "key": "jv",
+      "prompt": "Which horizontal agreements escape the presumption?",
+      "answer": "Joint ventures that increase efficiency in production, supply, distribution, storage, acquisition or control of goods or provision of services.",
+      "section_key": "horizontal"
+    },
+    {
+      "key": "five-vertical",
+      "prompt": "Which five vertical restraints does Section 3(4) list?",
+      "answer": "Tie-in arrangement, exclusive dealing agreement, exclusive distribution agreement, refusal to deal and resale price maintenance.",
+      "section_key": "vertical"
+    },
+    {
+      "key": "hub",
+      "prompt": "What did the 2023 amendment add to Section 3(3)?",
+      "answer": "An enterprise not in the same trade is presumed part of the agreement if it participates, or intends to participate, in furthering it (hub-and-spoke).",
+      "section_key": "horizontal"
+    },
+    {
+      "key": "exempt",
+      "prompt": "What does Section 3(5) exempt?",
+      "answer": "Reasonable conditions to protect listed intellectual property rights, and agreements relating exclusively to export of goods or services from India.",
+      "section_key": "exemptions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "The prohibition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 3(1)** bars any enterprise, person or association from entering into an agreement on production, supply, distribution, storage, acquisition or control of goods or provision of services that causes or is likely to cause an **appreciable adverse effect on competition (AAEC) within India**. **Section 3(2)** makes such an agreement **void**. The section has been in force since **20 May 2009**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Agreement",
+              "definition": "Any arrangement, understanding or action in concert, whether or not formal, in writing, or intended to be enforceable by legal proceedings (Section 2(b))."
+            },
+            {
+              "term": "Cartel",
+              "definition": "An association of producers, sellers, distributors, traders or service providers who, by agreement among themselves, limit, control or attempt to control the production, distribution, sale or price of, or trade in, goods or services (Section 2(c))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "horizontal",
+      "title": "Horizontal agreements (Section 3(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These are agreements between enterprises engaged in **identical or similar trade**, including cartels. Four types **shall be presumed** to have an AAEC, so the burden shifts to the parties to rebut it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Agreement that"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Directly or indirectly **determines purchase or sale prices**"
+            ],
+            [
+              "(b)",
+              "**Limits or controls** production, supply, markets, technical development, investment or provision of services"
+            ],
+            [
+              "(c)",
+              "**Shares the market** or source of production by allocating geographical area, type of goods or services, or number of customers"
+            ],
+            [
+              "(d)",
+              "Directly or indirectly results in **bid rigging or collusive bidding**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Joint ventures",
+              "text": "The presumption does not apply to a joint venture that **increases efficiency** in production, supply, distribution, storage, acquisition or control of goods or provision of services."
+            },
+            {
+              "label": "Hub-and-spoke",
+              "text": "As amended by the Competition (Amendment) Act, 2023, an enterprise or person **not engaged in identical or similar trade** is also presumed to be part of the agreement if it **participates or intends to participate** in furthering it. Earlier only competitors could be caught under Section 3(3)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vertical",
+      "title": "Vertical agreements (Section 3(4))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These are agreements between enterprises at **different stages or levels of the production chain** in different markets. There is **no presumption**: the CCI must find an AAEC on the facts (rule of reason)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Restraint",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Tie-in arrangement",
+              "The buyer must purchase some other goods as a condition of the purchase"
+            ],
+            [
+              "Exclusive dealing agreement",
+              "The buyer is restricted from acquiring or dealing in goods other than the seller's (called 'exclusive supply agreement' before 2023)"
+            ],
+            [
+              "Exclusive distribution agreement",
+              "Output or supply is limited or withheld, or an area or market is allocated for sale"
+            ],
+            [
+              "Refusal to deal",
+              "Restricts the persons or classes of persons to whom goods are sold or from whom they are bought"
+            ],
+            [
+              "Resale price maintenance",
+              "Goods are sold on condition that the resale price is the price stipulated by the seller, unless lower prices are clearly allowed"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2023 amendment added that Section 3(4) does **not apply to an agreement between an enterprise and an end consumer**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Horizontal agreement",
+            "definition": "Between competitors in identical or similar trade. Four listed types are presumed to cause AAEC."
+          },
+          "b": {
+            "term": "Vertical agreement",
+            "definition": "Between enterprises at different levels of the production chain. AAEC must be proved."
+          },
+          "difference": "Presumption for horizontal; rule of reason for vertical.",
+          "test": "Are the parties competitors, or supplier and distributor?",
+          "common_error": "Treating resale price maintenance as presumed anti-competitive like price fixing."
+        }
+      ]
+    },
+    {
+      "key": "aaec-factors",
+      "title": "Judging AAEC (Section 19(3))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Harm factors",
+              "text": "Creation of **barriers to new entrants**; **driving existing competitors** out of the market; **foreclosure** of competition by hindering entry."
+            },
+            {
+              "label": "Benefit factors",
+              "text": "Accrual of **benefits to consumers**; **improvements in production or distribution**; promotion of **technical, scientific and economic development**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Five cement makers attend a trade-association meeting, after which all five cut despatches and raise prices in step. One of them argues that there is no written contract. Does Section 3 apply?",
+          "steps": [
+            "Agreement: Section 2(b) covers an understanding or action in concert, whether or not formal or in writing.",
+            "Type: the makers are in identical trade, so the agreement is horizontal; limiting supply falls under Section 3(3)(b) and fixing prices under Section 3(3)(a).",
+            "Presumption: AAEC is presumed; the makers must rebut it using the Section 19(3) factors."
+          ],
+          "answer": "Yes. The concerted action is a cartel under Section 3(3) and is presumed to cause AAEC; no written contract is needed."
+        }
+      ]
+    },
+    {
+      "key": "exemptions",
+      "title": "Exemptions (Section 3(5))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Intellectual property",
+              "text": "A holder may impose **reasonable conditions** necessary to protect rights under the Copyright Act, 1957, the Patents Act, 1970, the Trade Marks Act, 1999, the Geographical Indications of Goods Act, 1999, the Designs Act, 2000 and the Semiconductor Integrated Circuits Layout-Design Act, 2000. The 2023 amendment added **any other law** protecting intellectual property rights."
+            },
+            {
+              "label": "Exports",
+              "text": "Agreements relating **exclusively to the production, supply or distribution of goods or services for export** from India are outside Section 3."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cartel penalties and leniency under Section 46 are in the note on penalties and lesser penalty."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Test under Section 3: appreciable adverse effect on competition within India (distractor: 'substantial lessening of competition')."
+            },
+            {
+              "angle": "Presumed to cause AAEC: price fixing, output limitation, market sharing, bid rigging (distractor: resale price maintenance)."
+            },
+            {
+              "angle": "Which is a vertical restraint: tie-in, exclusive dealing, exclusive distribution, refusal to deal, resale price maintenance (distractor: bid rigging)."
+            },
+            {
+              "angle": "Exempt under Section 3(5): reasonable conditions to protect intellectual property, and export agreements."
+            },
+            {
+              "angle": "Hub-and-spoke liability for a non-competitor: added by the Competition (Amendment) Act, 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

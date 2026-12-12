@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pss-act-authorisation-revocation-appeal",
+  "title": "PSS Act: authorisation, revocation and appeal",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Payment and Settlement Systems Act, 2007",
+    "topic_id": "240a7b80-fd63-4d68-8360-13b0e2c958d3",
+    "microtopic_id": "5013b3e8-b901-4d32-9b64-1afe7346e260",
+    "microtopic_name": "PSS Act — authorisation, revocation and appeal (s.4–s.9, s.34)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007, Sections 2, 4 to 9 and 34",
+    "Payment and Settlement Systems Regulations, 2008 (Forms A and B)",
+    "RBI circular on perpetual validity of Certificate of Authorisation, 4 December 2020"
+  ],
+  "one_line": "Nobody except RBI may run a payment system without RBI's authorisation (Section 4); refusal or revocation can be appealed to the Central Government within 30 days (Section 9).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s4",
+      "prompt": "What does Section 4 prohibit?",
+      "answer": "Commencing or operating a payment system without an authorisation issued by RBI. RBI itself is exempt.",
+      "section_key": "need"
+    },
+    {
+      "key": "commencement",
+      "prompt": "When did the PSS Act come into force?",
+      "answer": "12 August 2008.",
+      "section_key": "context"
+    },
+    {
+      "key": "s7-time",
+      "prompt": "Within what time should RBI dispose of an application for authorisation?",
+      "answer": "It must endeavour to do so within six months of the application (Section 7).",
+      "section_key": "process"
+    },
+    {
+      "key": "s8",
+      "prompt": "On what grounds can RBI revoke an authorisation (Section 8)?",
+      "answer": "Contravention of the Act, non-compliance with regulations, failure to comply with RBI's orders or directions, or breach of the conditions of authorisation.",
+      "section_key": "revocation"
+    },
+    {
+      "key": "s9",
+      "prompt": "Where does an appeal against refusal or revocation lie, and within what time?",
+      "answer": "To the Central Government, within 30 days of the order being communicated (Section 9).",
+      "section_key": "revocation"
+    },
+    {
+      "key": "s9-final",
+      "prompt": "Is the Central Government's decision on the appeal open to further appeal under the Act?",
+      "answer": "No. It is final; the Government endeavours to decide within three months.",
+      "section_key": "revocation"
+    },
+    {
+      "key": "s34",
+      "prompt": "Which entities does Section 34 keep outside the Act?",
+      "answer": "Stock exchanges and clearing corporations set up by stock exchanges.",
+      "section_key": "need"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Act and what it covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Payment and Settlement Systems Act, 2007** (Act 51 of 2007) came into force on **12 August 2008**. It makes RBI the regulator of payment systems and puts every operator under an **authorisation** regime. A **payment system** is a system that enables payment between a payer and a beneficiary, involving **clearing, payment or settlement service** or all of them; it includes systems for credit cards, debit cards, smart cards, money transfer and similar operations, but **not a stock exchange**. The operator of an authorised system is the **system provider**; banks and others taking part are **system participants**."
+        }
+      ]
+    },
+    {
+      "key": "need",
+      "title": "Who needs authorisation (Sections 4 and 34)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 4(1):** no person other than **RBI** shall commence or operate a payment system except under and in accordance with an authorisation issued by RBI."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agents",
+              "text": "A person acting as the duly appointed **agent** of the person to whom the payment is due is not covered."
+            },
+            {
+              "label": "Group companies",
+              "text": "A company accepting payments from its **holding company, subsidiary or fellow subsidiary** is not covered."
+            },
+            {
+              "label": "Exempted persons",
+              "text": "RBI may **exempt** any other person, having regard to monetary policy, the efficient operation of payment systems or the size of the system."
+            },
+            {
+              "label": "Clearing houses",
+              "text": "RBI may authorise a company to operate or regulate clearing houses of banks, provided **at least 51%** of its equity is held by public sector banks."
+            },
+            {
+              "label": "Section 34",
+              "text": "The Act does **not apply** to stock exchanges or clearing corporations set up by stock exchanges; SEBI regulates them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Application and decision (Sections 5 to 7)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Step"
+          ],
+          "rows": [
+            [
+              "5",
+              "Application to RBI in the prescribed form (**Form A**) with the prescribed fee"
+            ],
+            [
+              "6",
+              "RBI may make **inquiries** to satisfy itself that the particulars are genuine"
+            ],
+            [
+              "7(1)",
+              "RBI may issue the authorisation after weighing the listed factors"
+            ],
+            [
+              "7(3)",
+              "**Refusal** only by written notice with reasons, after a **reasonable opportunity of being heard**"
+            ],
+            [
+              "7",
+              "RBI must **endeavour** to dispose of the application within **six months** of filing"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Factors under Section 7:** the **need** for the proposed system; its technical standards and design; its terms and conditions, including security procedure; the manner of fund transfer; the procedure for netting; the applicant's **financial status, management experience and integrity**; the interests of consumers; **monetary and credit policies**; and any other factor RBI considers relevant."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coa-validity",
+              "claim": "Validity of a Certificate of Authorisation issued to a payment system operator",
+              "value": "Perpetual, subject to continued compliance (earlier granted for specified periods of up to five years)",
+              "as_of": "2020-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "application-fee",
+              "claim": "Fee payable with an application for authorisation in Form A",
+              "value": "₹10,000",
+              "as_of": "2008-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "revocation",
+      "title": "Revocation and appeal (Sections 8 and 9)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Grounds",
+              "text": "The system provider (i) **contravenes** the Act, (ii) does not comply with the **regulations**, (iii) fails to comply with RBI's **orders or directions**, or (iv) operates the system contrary to the **conditions** of the authorisation."
+            },
+            {
+              "label": "Hearing",
+              "text": "No revocation without giving the system provider a **reasonable opportunity of being heard**."
+            },
+            {
+              "label": "Protecting users",
+              "text": "The revocation order includes provisions to protect the interests of persons affected by it."
+            },
+            {
+              "label": "Appeal",
+              "text": "A refused applicant or a system provider whose authorisation is revoked may appeal to the **Central Government** within **30 days** of the date the order is communicated."
+            },
+            {
+              "label": "Disposal",
+              "text": "The Central Government endeavours to dispose of the appeal within **three months**; its decision is **final**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "RBI's order revoking a prepaid instrument issuer's authorisation is communicated to it on 10 March. By when must it appeal, to whom, and by when should it expect a decision if it files on the last day?",
+          "steps": [
+            "Section 9: appeal lies to the Central Government, not to a tribunal or to RBI's Central Board.",
+            "30 days from 10 March: 21 days remain in March, so the 30th day is 9 April.",
+            "The Government endeavours to decide within three months of the appeal: about 9 July. This is a target, not a deadline."
+          ],
+          "answer": "Appeal to the Central Government by 9 April; decision expected by about 9 July, and it is final."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Refusal (Section 7)",
+            "definition": "RBI declines to grant authorisation to an applicant, by written notice with reasons, after a hearing."
+          },
+          "b": {
+            "term": "Revocation (Section 8)",
+            "definition": "RBI withdraws an authorisation already granted, on any of four listed grounds, after a hearing."
+          },
+          "difference": "Refusal stops an entrant; revocation removes an existing system provider.",
+          "test": "Was the entity already operating under an authorisation? Then it is revocation.",
+          "common_error": "Sending the appeal to the Securities Appellate Tribunal or a High Court instead of the Central Government."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appellate authority against refusal or revocation: Central Government (distractors: SAT, RBI Central Board, High Court)."
+            },
+            {
+              "angle": "Time limit for the appeal: 30 days (distractors: 45, 60, 90 days)."
+            },
+            {
+              "angle": "Time within which RBI endeavours to decide an application: six months (distractors: three months, one year)."
+            },
+            {
+              "angle": "Entity outside the Act under Section 34: stock exchange (distractors: card network, prepaid wallet issuer, NPCI)."
+            },
+            {
+              "angle": "The Act came into force on 12 August 2008 (distractors: 20 December 2007, 1 April 2008)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

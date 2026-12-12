@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-rdb-act-drat-appeal-pre-deposit",
+  "title": "RDB Act: appeal to the DRAT and the pre-deposit",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Recovery of Debts and Bankruptcy Act, 1993",
+    "topic_id": "32ea8bdc-28cd-4444-b97b-1062767977b0",
+    "microtopic_id": "62c06a31-2091-4f81-9e6d-c91b098dfa8b",
+    "microtopic_name": "RDB Act — DRAT appeal and pre-deposit"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Recovery of Debts and Bankruptcy Act, 1993, Sections 8 to 11, 17A, 18, 20 and 21",
+    "Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provisions (Amendment) Act, 2016",
+    "Kotak Mahindra Bank v. Ambuj A. Kasliwal (Supreme Court, 2021)",
+    "Department of Financial Services: DRT and DRAT page"
+  ],
+  "one_line": "A DRT order can be appealed to the DRAT within 30 days; a borrower must first deposit 50% of the debt determined, which the DRAT can reduce only down to 25%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "time",
+      "prompt": "What is the time limit for an appeal to the DRAT under Section 20?",
+      "answer": "30 days from receipt of the DRT's order (45 days before the 2016 amendment); the DRAT can condone delay for sufficient cause.",
+      "section_key": "appeal"
+    },
+    {
+      "key": "deposit",
+      "prompt": "What must a debtor deposit before the DRAT entertains an appeal?",
+      "answer": "50% of the debt due as determined by the DRT under Section 19 (Section 21).",
+      "section_key": "deposit"
+    },
+    {
+      "key": "floor",
+      "prompt": "How far can the DRAT reduce the deposit?",
+      "answer": "To not less than 25% of the debt, for reasons recorded in writing; it cannot waive it fully.",
+      "section_key": "deposit"
+    },
+    {
+      "key": "consent",
+      "prompt": "Which DRT orders cannot be appealed?",
+      "answer": "Orders made with the consent of the parties (Section 20(2)).",
+      "section_key": "appeal"
+    },
+    {
+      "key": "disposal",
+      "prompt": "What is the target for disposing of an appeal?",
+      "answer": "Six months from the date the appeal is received (Section 20(6)).",
+      "section_key": "appeal"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who mans a DRAT?",
+      "answer": "A single Chairperson: a present, former or eligible High Court Judge, or a qualifying Indian Legal Service officer or DRT Presiding Officer.",
+      "section_key": "drat"
+    },
+    {
+      "key": "s18",
+      "prompt": "Which courts keep jurisdiction over DRT matters under Section 18?",
+      "answer": "Only the Supreme Court, and High Courts under Articles 226 and 227.",
+      "section_key": "after"
+    }
+  ],
+  "sections": [
+    {
+      "key": "drat",
+      "title": "The Appellate Tribunal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act sets up a two-tier forum for bank recoveries: the **Debts Recovery Tribunal (DRT)** decides the claim and the **Debts Recovery Appellate Tribunal (DRAT)** hears appeals. The Central Government establishes DRATs under **Section 8**. Each consists of **one person, the Chairperson** (Section 9)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Qualification (Section 10)",
+              "text": "Is, has been, or is qualified to be a **High Court Judge**; or was a member of the Indian Legal Service in a Grade I post for at least three years; or was a DRT **Presiding Officer for at least three years**."
+            },
+            {
+              "label": "Term (Section 11, as the Act reads)",
+              "text": "**Five years**, eligible for reappointment, up to age **70**. Tenure and age for tribunal members are also governed by the separate tribunal-reforms law."
+            },
+            {
+              "label": "Superintendence (Section 17A)",
+              "text": "The Chairperson has general superintendence and control over the DRTs in the jurisdiction, appraises Presiding Officers and may **transfer** a case from one DRT to another."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "drat-count",
+              "claim": "Number of DRATs and their seats",
+              "value": "5: Allahabad, Chennai, Delhi, Kolkata and Mumbai",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services, Ministry of Finance",
+              "source_url": "https://financialservices.gov.in/drt-drat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeal",
+      "title": "Right of appeal (Section 20)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "20(1)",
+              "Any person aggrieved by an order made, or deemed to have been made, by a DRT may appeal to the DRAT with jurisdiction"
+            ],
+            [
+              "20(2)",
+              "**No appeal** from an order made with the **consent of the parties**"
+            ],
+            [
+              "20(3)",
+              "File within **30 days** of receiving a copy of the order; delay may be condoned for sufficient cause"
+            ],
+            [
+              "20(4), (5)",
+              "The DRAT hears the parties and may confirm, modify or set aside the order; copies go to the parties and the DRT"
+            ],
+            [
+              "20(6)",
+              "The DRAT must try to dispose of the appeal within **six months** of receiving it"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Either side may appeal: the bank against a dismissed or reduced claim, the borrower or guarantor against a recovery order. Interim orders can be appealed too, because Section 20 speaks of 'an order'."
+        }
+      ]
+    },
+    {
+      "key": "deposit",
+      "title": "The pre-deposit (Section 21)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An appeal by 'any person from whom the amount of debt is due' to a bank, financial institution or consortium **shall not be entertained** unless that person deposits **50% of the debt due as determined by the DRT**. The DRAT may, with written reasons, reduce the deposit, but to **not less than 25%**. The bank pays no deposit on its own appeal."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s21-deposit",
+              "claim": "Pre-deposit for a debtor's appeal under Section 21",
+              "value": "50% of the debt determined by the DRT; reducible to not less than 25%",
+              "as_of": "2016-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it exists",
+              "text": "It filters appeals filed only to delay recovery, and secures part of the public money in dispute."
+            },
+            {
+              "label": "No full waiver",
+              "text": "In **Kotak Mahindra Bank v. Ambuj A. Kasliwal (2021)** the Supreme Court held that the DRAT has no power to waive the deposit entirely; 25% is the floor."
+            },
+            {
+              "label": "Base amount",
+              "text": "The percentage applies to the amount the DRT determined in its final order, which includes interest up to that order."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A DRT's final order holds that a borrower owes a bank ₹2.40 crore. The borrower receives the order on 10 June and wants to appeal. What is the last date, the deposit, and the least the DRAT can accept?",
+          "steps": [
+            "Time: 30 days from receipt on 10 June ends on 10 July.",
+            "Deposit under Section 21: 50% of ₹2.40 crore = ₹1.20 crore.",
+            "The DRAT may reduce it, with written reasons, to not less than 25% of ₹2.40 crore = ₹60 lakh."
+          ],
+          "answer": "Appeal by 10 July with ₹1.20 crore; the DRAT cannot go below ₹60 lakh."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 21 before 2016",
+            "definition": "Deposit of 75% of the debt determined; the DRAT could waive or reduce it without a floor."
+          },
+          "b": {
+            "term": "Section 21 since 2016",
+            "definition": "Deposit of 50%; the DRAT can reduce it only down to 25%, with written reasons."
+          },
+          "difference": "The percentage fell, but a compulsory 25% floor was added.",
+          "test": "Does the option mention a complete waiver? That is the old law.",
+          "common_error": "Quoting 75% as the current deposit, or saying the DRAT can waive it."
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "After the DRAT",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No second appeal",
+              "text": "The Act gives no further statutory appeal. **Section 18** bars every court and authority from the DRT's field, except the **Supreme Court** and a **High Court under Articles 226 and 227**."
+            },
+            {
+              "label": "Writs are exceptional",
+              "text": "High Courts are expected to refuse a writ petition where the statutory appeal, with its deposit, has not been used."
+            },
+            {
+              "label": "Recovery continues",
+              "text": "Filing an appeal does not by itself stay the recovery certificate; the appellant must ask the DRAT for a stay."
+            },
+            {
+              "label": "SARFAESI appeals",
+              "text": "The DRAT also hears appeals under **Section 18 of the SARFAESI Act**, where the deposit is computed differently. See the FSA note on SARFAESI Sections 17 and 18; the DRT's own jurisdiction is in the note on DRT jurisdiction and the pecuniary threshold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Deposit for a debtor's appeal to the DRAT: 50% of the debt determined (distractors: 25%, 75%, 100%)."
+            },
+            {
+              "angle": "Minimum to which the DRAT can reduce the deposit: 25% (distractor: nil)."
+            },
+            {
+              "angle": "Time limit for appeal under Section 20: 30 days (distractors: 45, 60, 90 days)."
+            },
+            {
+              "angle": "Order that cannot be appealed: one made with the consent of the parties."
+            },
+            {
+              "angle": "Composition of a DRAT: a sole Chairperson (distractor: a bench of two members)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

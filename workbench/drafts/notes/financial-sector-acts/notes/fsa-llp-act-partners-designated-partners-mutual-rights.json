@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-llp-act-partners-designated-partners-mutual-rights",
+  "title": "LLP Act: partners, designated partners and mutual rights",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Limited Liability Partnership Act, 2008",
+    "topic_id": "e3c82b7c-220b-411f-8859-e6e5888df717",
+    "microtopic_id": "683191e6-7cac-4256-a578-0f3042323f27",
+    "microtopic_name": "LLP Act — partners, designated partners and mutual rights"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Limited Liability Partnership Act, 2008, Sections 5 to 10 and 22 to 25",
+    "Limited Liability Partnership Act, 2008, Section 42 and the First Schedule",
+    "Limited Liability Partnership (Amendment) Act, 2021 (Section 7, resident in India)"
+  ],
+  "one_line": "An LLP needs at least two partners and two individual designated partners, one resident in India for 120 days in the financial year; mutual rights follow the LLP agreement, else the First Schedule.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who can be a partner of an LLP (Section 5)?",
+      "answer": "Any individual or body corporate. An individual of unsound mind, an undischarged insolvent, or one with a pending insolvency application cannot.",
+      "section_key": "partners"
+    },
+    {
+      "key": "s6",
+      "prompt": "What follows if an LLP carries on business with fewer than two partners?",
+      "answer": "After six months, the sole partner who knows of it is personally liable for obligations incurred during that period (Section 6).",
+      "section_key": "partners"
+    },
+    {
+      "key": "s7",
+      "prompt": "How many designated partners are required, and who can they be?",
+      "answer": "At least two, who must be individuals; at least one must be resident in India (Section 7).",
+      "section_key": "designated"
+    },
+    {
+      "key": "resident",
+      "prompt": "Who is 'resident in India' for Section 7 after the 2021 amendment?",
+      "answer": "A person who has stayed in India for not less than 120 days during the financial year (earlier 182 days in the preceding year).",
+      "section_key": "designated"
+    },
+    {
+      "key": "s9",
+      "prompt": "Within what time must a vacancy of a designated partner be filled?",
+      "answer": "Within 30 days; if there is none, or only one, each partner is deemed a designated partner (Section 9).",
+      "section_key": "designated"
+    },
+    {
+      "key": "s23",
+      "prompt": "What governs mutual rights and duties of partners?",
+      "answer": "The LLP agreement; in its absence, or on matters it does not cover, the First Schedule (Section 23).",
+      "section_key": "mutual"
+    },
+    {
+      "key": "s24",
+      "prompt": "How does a partner leave when the agreement is silent?",
+      "answer": "By giving the other partners not less than 30 days' written notice of intention to resign (Section 24).",
+      "section_key": "mutual"
+    }
+  ],
+  "sections": [
+    {
+      "key": "partners",
+      "title": "Partners (Sections 5, 6 and 22)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act uses three terms: **partner**, **designated partner** and the **LLP agreement** that binds them. There is **no maximum** number of partners."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 5: who can be a partner",
+              "text": "Any **individual or body corporate**. An individual cannot be a partner if found to be of **unsound mind** by a competent court, an **undischarged insolvent**, or a person who has **applied to be adjudicated insolvent** with the application pending."
+            },
+            {
+              "label": "Section 6: minimum two",
+              "text": "Every LLP must have **at least two partners**. If the number falls below two and the LLP carries on business for **more than six months**, the person who is the only partner, and who knows this, is **personally liable** for obligations incurred during that period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "designated",
+      "title": "Designated partners (Sections 7 to 9)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Number",
+              "At least **two designated partners**, who must be **individuals**; at least **one resident in India** (Section 7(1))"
+            ],
+            [
+              "Body-corporate partners",
+              "If all partners are bodies corporate, or there are both individuals and bodies corporate, at least two individuals who are partners, or **nominees of the bodies corporate**, act as designated partners"
+            ],
+            [
+              "Resident in India",
+              "A person who has stayed in India for **not less than 120 days during the financial year** (2021 amendment; earlier 182 days during the immediately preceding one year)"
+            ],
+            [
+              "Consent and number",
+              "The individual gives **prior consent**; the LLP files particulars with the Registrar **within 30 days** of the appointment; each designated partner needs an identification number (DPIN/DIN)"
+            ],
+            [
+              "Liability (Section 8)",
+              "Designated partners are responsible for everything the LLP must do to comply with the Act, including filings, and are liable to the penalties for contravention"
+            ],
+            [
+              "Vacancy (Section 9)",
+              "Fill it **within 30 days**. If no designated partner is appointed, or only one remains, **each partner is deemed a designated partner**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "resident-days",
+              "claim": "Minimum stay for a 'resident in India' designated partner",
+              "value": "120 days during the financial year",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "ABC LLP has two designated partners. D1 lives in Dubai and spends 100 days in India in financial year 2026-27. D2 moves to India and stays 135 days in the same year. Does the LLP meet Section 7?",
+          "steps": [
+            "Section 7 needs at least one designated partner resident in India.",
+            "Resident in India means a stay of not less than 120 days during the financial year.",
+            "D1: 100 days, not resident. D2: 135 days, resident."
+          ],
+          "answer": "Yes. D2 satisfies the 120-day test, and one resident designated partner is enough."
+        }
+      ]
+    },
+    {
+      "key": "mutual",
+      "title": "Mutual rights, cessation and changes (Sections 23 to 25)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 23",
+              "text": "Mutual rights and duties of the partners, and of the partners and the LLP, are governed by the **LLP agreement**. The agreement and every change in it are **filed with the Registrar**. Where there is no agreement on a matter, the **First Schedule** applies."
+            },
+            {
+              "label": "Section 24",
+              "text": "A person ceases to be a partner under the agreement or, failing that, by **30 days' written notice** to the other partners; also on death, on dissolution of a body-corporate partner, on being declared of unsound mind or on applying to be adjudged insolvent. Cessation does not discharge obligations incurred earlier."
+            },
+            {
+              "label": "Section 42",
+              "text": "A partner's right to a **share of profits and losses** and to distributions is **transferable**, wholly or partly. The transfer does not make the partner leave or dissolve the LLP, and the transferee gets no right to manage or to inspect information."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "first-schedule",
+      "title": "First Schedule: the default rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Partners share **equally** in the capital, profits and losses."
+            },
+            {
+              "text": "Every partner may take part in management; **no remuneration** for doing so."
+            },
+            {
+              "text": "No new partner without the **consent of all** existing partners."
+            },
+            {
+              "text": "Ordinary matters are decided by **majority**, each partner having one vote; a **change in the nature of business** needs the consent of all."
+            },
+            {
+              "text": "Disputes that cannot be resolved go to **arbitration** under the Arbitration and Conciliation Act, 1996."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "How far partners are liable to outsiders (Sections 26 to 30) is in the note on incorporation, legal status and liability."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Partner",
+            "definition": "Any individual or body corporate admitted under the agreement; shares profits; no statutory compliance duty as such."
+          },
+          "b": {
+            "term": "Designated partner",
+            "definition": "An individual partner or nominee, named as such; answerable for the LLP's compliance and liable to penalties."
+          },
+          "difference": "Every designated partner is a partner or nominee; only designated partners carry compliance liability.",
+          "test": "A body corporate can be a partner but never a designated partner itself.",
+          "common_error": "Requiring both designated partners to be resident in India. One is enough."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum partners: two; maximum: none (distractors: 50, 100, 200)."
+            },
+            {
+              "angle": "Designated partners: at least two individuals, one resident in India (distractor: both must be resident)."
+            },
+            {
+              "angle": "Resident in India: 120 days during the financial year (distractor: 182 days, the pre-2021 figure)."
+            },
+            {
+              "angle": "If the agreement is silent, mutual rights are governed by: the First Schedule (distractor: the Indian Partnership Act, 1932)."
+            },
+            {
+              "angle": "Default notice for resignation of a partner: 30 days; grace period with fewer than two partners: six months."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
