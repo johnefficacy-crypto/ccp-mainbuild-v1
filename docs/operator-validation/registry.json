@@ -839,11 +839,11 @@
         {
           "id": "notes-2",
           "title": "NOTES-2 question to note-section links and link review (migration 341)",
-          "status": "validation_pending",
-          "summary": "NOTES-2 (migration 341, decisions N1 and N4-c) adds content_card_links.section_key with the N1 format CHECK, the content_card_links_section_key_guard and content_cards_section_key_integrity triggers, the service_role-only cms_rekey_topic_note (loader rename path) and cms_review_content_card_link (link review lifecycle with CAS, reason-to-reject, section re-validation and admin_audit_logs row) RPCs, the Content Studio content-card-links list and review endpoints, scripts/link_topic_note_questions.py and the notes_for_questions reader. Code-side only until the operator applies and validates it.",
+          "status": "passed",
+          "summary": "NOTES-2 (migration 341, decisions N1 and N4-c) adds content_card_links.section_key with the N1 format CHECK, the content_card_links_section_key_guard and content_cards_section_key_integrity triggers, the service_role-only cms_rekey_topic_note (loader rename path) and cms_review_content_card_link (link review lifecycle with CAS, reason-to-reject, section re-validation and admin_audit_logs row) RPCs, the Content Studio content-card-links list and review endpoints, scripts/link_topic_note_questions.py and the notes_for_questions reader. Passed on production 2026-12-12: V1-V7 PASS, the link-script dry run planned 0 rows, and the content-card-links list endpoint returned 200 on the deployed backend.",
           "updated_at": "2026-12-12",
-          "review_by": "2026-12-19T12:00:00Z",
-          "next_action": "Apply migration 341 (after 340), run docs/runbooks/notes-2.md: validation SQL V1-V7, the read-only link-script dry run (expect 0 rows planned) and the content-card-links list call; attach one evidence record.",
+          "review_by": null,
+          "next_action": "No remaining NOTES-2 action.",
           "implementation_refs": [
             "app/supabase/migrations/341_notes_2_card_link_section_key.sql",
             "app/supabase/validation/validate_notes_2.sql",
@@ -854,13 +854,16 @@
             "docs/content/topic-note-schema.md"
           ],
           "runbook": "docs/runbooks/notes-2.md",
-          "evidence": [],
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-12-notes-2-card-link-section-key-validation.md",
+              "recorded_at": "2026-12-12",
+              "result": "passed"
+            }
+          ],
           "defects_found": [],
           "defects_fixed": [],
-          "blockers": [
-            "Migration 341 not yet merged/applied.",
-            "Depends on migration 340 (gate notes-1) being applied first."
-          ],
+          "blockers": [],
           "depends_on": [
             "notes-1"
           ]
