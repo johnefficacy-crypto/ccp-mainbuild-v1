@@ -49,7 +49,14 @@ PATTERN-DATA-3 (all backward compatible: packs without these lint as before):
 
 Number words: a count or a duration also matches its written form ("one" …
 "twenty", "thirty" … "ninety" by tens, "hundred", "two hundred"; for durations
-"two hours", "three hours", "half an hour").
+"two hours", "three hours", "half an hour"). An absolute ``negative_marking``
+also matches its written form directly before "mark(s)" ("one mark" proves 1;
+PATTERN-DATA-4b).
+
+Split decimals (PATTERN-DATA-4b): a digit, ".", whitespace, a digit reads as
+the decimal ("0. 25" is 0.25), both when the claim is looked for in the quote
+and when the quote is looked for in the server text. Nothing else is joined.
+Both checks are additive: a quote that matched before still matches.
 
 Secondary evidence (``kind: secondary_web``) is checked for shape only — https
 url, 2-40 word quote, the claimed value in the quote — never against a page.
@@ -115,6 +122,27 @@ _FRACTION_WORDS = {
     "1/5": ("one-fifth", "one fifth"),
 }
 _NO_PENALTY = ("no negative", "no penalty", "not be any negative", "no deduction", "no marks will be deducted")
+
+
+#: A decimal split by extraction ("0. 25"): digit, ".", whitespace, digit.
+_SPLIT_DECIMAL = re.compile(r"(?<=\d)\.\s+(?=\d)")
+
+
+def join_split_decimals(text: str) -> str:
+    """``text`` with every "digit . whitespace digit" joined into one decimal."""
+    return _SPLIT_DECIMAL.sub(".", text or "")
+
+
+def _penalty_word_in(value: Any, text: str) -> bool:
+    """``value`` (an absolute penalty) as a number word directly before
+    "mark"/"marks" in the normalised ``text`` ("one mark")."""
+    target = _decimal(value)
+    if target is None:
+        return False
+    for word, n in NUMBER_WORDS.items():
+        if Decimal(n) == target and re.search(rf"(?<![a-z-]){re.escape(word)}\s+marks?(?![a-z])", text):
+            return True
+    return False
 
 
 def _fraction_in_text(claim: str, text: str) -> bool:
@@ -192,8 +220,9 @@ def claim_in_quote(field_path: str, value: Any, quote: str) -> bool:
             return any(p in text for p in _NO_PENALTY)
         if "/" in claim:
             return _fraction_in_text(claim, text) or any(w in text for w in _FRACTION_WORDS.get(claim, ()))
-        return number_in_quote(claim, quote)
-    if number_in_quote(value, quote):
+        return number_in_quote(claim, quote) or number_in_quote(claim, join_split_decimals(quote)) \
+            or _penalty_word_in(claim, text)
+    if number_in_quote(value, quote) or number_in_quote(value, join_split_decimals(quote)):
         return True
     if field_path.endswith(_COUNT_FIELDS):
         return number_word_in(value, text)
@@ -231,10 +260,22 @@ def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
     if not claim_in_quote(ev.field_path, ev.claim_value, ev.quote):
         out.append(_issue("evidence_number_missing", "quote",
                           f"the claimed value {ev.claim_value} is not in the quote"))
-    if pages is not None and in_bounds and not quote_on_pages(ev.quote, pages, ev.page_start, ev.page_end):
+    if pages is not None and in_bounds and not _quote_found(ev.quote, pages, ev.page_start, ev.page_end):
         out.append(_issue("evidence_quote_not_found", "quote",
                           f"not found on page(s) {ev.page_start}-{ev.page_end} of the server text"))
     return out
+
+
+def _quote_found(quote: str, pages, page_start: int, page_end: int) -> bool:
+    """The quote on the pages as extracted, or with split decimals joined on
+    both sides (PATTERN-DATA-4b)."""
+    if quote_on_pages(quote, pages, page_start, page_end):
+        return True
+    if isinstance(pages, dict):
+        joined = {k: join_split_decimals(v) for k, v in pages.items()}
+    else:
+        joined = [join_split_decimals(p) for p in pages]
+    return quote_on_pages(join_split_decimals(quote), joined, page_start, page_end)
 
 
 def _secondary_issues(ev) -> list[dict[str, str]]:

@@ -1,0 +1,215 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-cpo-delhi-police-capf-sub-inspector",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "136842b8a2ab6a4b79ed0d4c340c6de2ec1ec98d81eb01a3609896bb20cbc1d0",
+    "document_kind": "notification",
+    "title": "SSC Sub-Inspector in Delhi Police and Central Armed Police Forces Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-cpo-delhi-police-capf-sub-inspector/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-cpo-delhi-police-capf-sub-inspector/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "paper-ii",
+      "answer_mode": "objective",
+      "negative_marking": {
+        "form": "absolute",
+        "value": "0.50"
+      },
+      "sections": [
+        {
+          "section_label": "General Intelligence and Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 40,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "General Knowledge and General Awareness",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 40,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 40,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "English Comprehension",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 200,
+          "duration_mins": 60,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "0.50 marks for each wrong answer in Paper-II"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "I General Intelligence and Reasoning 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 40,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "I General Intelligence and Reasoning 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "sectional timer of 20 Minutes for each part"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "0.50 marks for each wrong answer in Paper-II"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "II General Knowledge and General Awareness 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 40,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "II General Knowledge and General Awareness 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "sectional timer of 20 Minutes for each part"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "0.50 marks for each wrong answer in Paper-II"
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "III Quantitative Aptitude 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 40,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "III Quantitative Aptitude 20 40"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "sectional timer of 20 Minutes for each part"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "0.50 marks for each wrong answer in Paper-II"
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 100,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "IV English Comprehension 100 200 1 Hour"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 200,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "IV English Comprehension 100 200 1 Hour"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 60,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "IV English Comprehension 100 200 1 Hour"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "0.50 marks for each wrong answer in Paper-II"
+    }
+  ]
+}
