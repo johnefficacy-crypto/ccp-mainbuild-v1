@@ -66,9 +66,11 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
         Studied
       </span>
     </div>
-    <div>
+    <div
+      data-practice-kind="topic_mock"
+    >
       <button
-        class="btn btn-primary"
+        class="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
         data-testid="topic-practice"
         type="button"
       >
@@ -84,8 +86,9 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
       class="order-2 space-y-10 lg:order-1"
     >
       <article
-        class="space-y-4"
+        class="scroll-mt-4 space-y-4"
         data-testid="note-fin-tvm-annuities"
+        id="n-fin-tvm-annuities"
       >
         <header>
           <h2
@@ -907,9 +910,11 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
       <div
         class="border-t border-[#E7DECB] pt-4"
       >
-        <div>
+        <div
+          data-practice-kind="topic_mock"
+        >
           <button
-            class="btn btn-primary"
+            class="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
             data-testid="topic-practice-footer"
             type="button"
           >

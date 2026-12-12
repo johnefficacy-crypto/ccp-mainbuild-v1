@@ -12,8 +12,16 @@
   descendants, ordered by the exam's verified primary PYQ counts (N4-g, the
   learner-safe ``exam_intel_pyq_topic_counts`` source behind ``pyq-summary``).
 * ``views_available`` — ``["learn"]`` when there is at least one note, else ``[]``.
-* ``practice`` — the body for ``POST /api/study/mocks/generated/start`` (mode
-  ``topic``, this topic only) or ``None`` when no coverage row names a section.
+* ``practice`` — exactly one of (NOTES-3-FIX):
+  ``{"kind": "topic_mock", "start": {...}}`` — body for
+  ``POST /api/study/mocks/generated/start`` (mode ``topic``), when a coverage row
+  names a section and phase;
+  ``{"kind": "pyq_topic", "launch": {...}}`` — body for
+  ``POST /api/study/mocks/practice/start`` (the PYQ Explorer topic launcher),
+  when there is no topic mock but the topic (a macro: it or any descendant) has
+  at least one verified primary PYQ for the exam;
+  ``{"kind": "none", "reason": "no_section_mapping"}`` otherwise.
+  Never carries a count.
 
 ``None`` when the topic is not in the universe (the route answers 404).
 Read-only: reading a note never writes mastery, tasks or progress.
@@ -33,6 +41,11 @@ logger = logging.getLogger(__name__)
 VIEW_LEARN = "learn"
 VIEWS = (VIEW_LEARN,)
 PRACTICE_QUESTION_COUNT = 10
+PYQ_PRACTICE_LIMIT = 200  # PyqExplorerSection TOPIC_PRACTICE_LIMIT
+PRACTICE_TOPIC_MOCK = "topic_mock"
+PRACTICE_PYQ_TOPIC = "pyq_topic"
+PRACTICE_NONE = "none"
+REASON_NO_SECTION_MAPPING = "no_section_mapping"
 MACRO_STATE_FIELDS = ("state", "weak", "revise", "score", "attempts", "last_practiced")
 MICRO_STATE_FIELDS = ("state", "completed_tasks")
 
@@ -42,7 +55,7 @@ def state_payload(entry: dict[str, Any], is_macro: bool) -> dict[str, Any]:
     return {"kind": "macro" if is_macro else "micro", **{k: entry.get(k) for k in fields}}
 
 
-def practice_payload(
+def topic_mock_start(
     inputs: R.RoadmapInputs, exam_id: str, topic_id: str
 ) -> dict[str, Any] | None:
     """Topic-mock launch body from the nearest coverage row that names a section:
@@ -76,6 +89,40 @@ def practice_payload(
         "topic_ids": [topic_id],
         "question_count": PRACTICE_QUESTION_COUNT,
     }
+
+
+def pyq_topic_launch(
+    inputs: R.RoadmapInputs, exam_id: str, topic_id: str, heat: dict[str, int]
+) -> dict[str, Any] | None:
+    """PYQ topic practice launch body, or ``None`` with no verified primary PYQ.
+
+    Mirrors the PYQ Explorer's choice of mode: a ``level='topic'`` node with
+    descendants practises as ``topic_rollup`` (itself + every descendant);
+    anything else as ``topic`` (that id only)."""
+    nodes = inputs.nodes
+    subtree = R.subtree_ids(nodes, topic_id)
+    rollup = nodes[topic_id].get("level") == "topic" and len(subtree) > 1
+    ids = subtree if rollup else [topic_id]
+    if not any(int(heat.get(t, 0) or 0) > 0 for t in ids):
+        return None
+    return {
+        "mode": "topic_rollup" if rollup else "topic",
+        "target_id": topic_id,
+        "exam_id": exam_id,
+        "limit": PYQ_PRACTICE_LIMIT,
+    }
+
+
+def practice_payload(
+    inputs: R.RoadmapInputs, exam_id: str, topic_id: str, heat: dict[str, int]
+) -> dict[str, Any]:
+    start = topic_mock_start(inputs, exam_id, topic_id)
+    if start is not None:
+        return {"kind": PRACTICE_TOPIC_MOCK, "start": start}
+    launch = pyq_topic_launch(inputs, exam_id, topic_id, heat)
+    if launch is not None:
+        return {"kind": PRACTICE_PYQ_TOPIC, "launch": launch}
+    return {"kind": PRACTICE_NONE, "reason": REASON_NO_SECTION_MAPPING}
 
 
 def topic_payload(inputs: R.RoadmapInputs, topic_id: str) -> dict[str, Any]:
@@ -142,5 +189,5 @@ def build_topic_page(
         "view": VIEW_LEARN,
         "views_available": [VIEW_LEARN] if notes else [],
         "notes": notes,
-        "practice": practice_payload(inputs, exam_id, topic_id),
+        "practice": practice_payload(inputs, exam_id, topic_id, heat),
     }

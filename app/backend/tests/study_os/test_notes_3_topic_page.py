@@ -28,6 +28,7 @@ from tests.study_os.test_syl1_roadmap import (
     OUT,
     PHASE,
     _client,
+    _cov,
     _nodes,
     _roadmap,
     _seed,
@@ -271,9 +272,77 @@ def test_views_available_learn_with_notes():
 
 def test_practice_is_the_topic_mock_launch_body():
     assert _page(_sb(), C)["practice"] == {
-        "exam_id": EXAM, "exam_phase_id": PHASE, "mode": "topic",
-        "section_id": "sec-gs", "topic_ids": [C], "question_count": 10,
+        "kind": "topic_mock",
+        "start": {
+            "exam_id": EXAM, "exam_phase_id": PHASE, "mode": "topic",
+            "section_id": "sec-gs", "topic_ids": [C], "question_count": 10,
+        },
     }
+
+
+def _no_sections() -> dict:
+    """Locked coverage whose rows name no section (the live PFRDA state)."""
+    rows = []
+    for cid, tid in (("c-m", M), ("c-mi", MI), ("c-m2", M2)):
+        row = _cov(cid, tid)
+        row["section_id"] = None
+        rows.append(row)
+    return {"exam_topic_coverage": rows}
+
+
+def _with_heat(monkeypatch, heat: dict) -> None:
+    monkeypatch.setattr(topic_page, "verified_pyq_topic_counts_agg", lambda *_: dict(heat))
+
+
+def test_practice_falls_back_to_pyq_topic_for_a_microtopic(monkeypatch):
+    _with_heat(monkeypatch, {MI: 2})
+    assert _page(_sb(**_no_sections()), MI)["practice"] == {
+        "kind": "pyq_topic",
+        "launch": {"mode": "topic", "target_id": MI, "exam_id": EXAM, "limit": 200},
+    }
+
+
+def test_macro_pyq_fallback_aggregates_descendants_as_a_rollup(monkeypatch):
+    _with_heat(monkeypatch, {C: 1})  # only a depth-3 concept has a PYQ
+    assert _page(_sb(**_no_sections()), M)["practice"] == {
+        "kind": "pyq_topic",
+        "launch": {"mode": "topic_rollup", "target_id": M, "exam_id": EXAM, "limit": 200},
+    }
+
+
+def test_microtopic_does_not_borrow_descendant_pyqs(monkeypatch):
+    # Topic mode practises the target id only, so a microtopic whose PYQs sit on
+    # a child concept has nothing to draw from.
+    _with_heat(monkeypatch, {C: 1})
+    assert _page(_sb(**_no_sections()), MI)["practice"]["kind"] == "none"
+
+
+def test_practice_none_without_section_or_pyqs(monkeypatch):
+    _with_heat(monkeypatch, {})
+    for tid in (M, M2, MI):
+        assert _page(_sb(**_no_sections()), tid)["practice"] == {
+            "kind": "none", "reason": "no_section_mapping",
+        }
+
+
+def test_counts_unavailable_without_section_is_none(monkeypatch):
+    monkeypatch.setattr(topic_page, "verified_pyq_topic_counts_agg", lambda *_: None)
+    assert _page(_sb(**_no_sections()), M)["practice"]["kind"] == "none"
+
+
+def test_section_present_wins_over_pyq_fallback(monkeypatch):
+    _with_heat(monkeypatch, {M: 9})
+    assert _page(_sb(), M)["practice"]["kind"] == "topic_mock"
+
+
+@pytest.mark.parametrize("tid", [M, MI, C])
+def test_practice_never_carries_a_count(monkeypatch, tid):
+    _with_heat(monkeypatch, {M: 7, MI: 7, C: 7})
+    for seed in ({}, _no_sections()):
+        practice = _page(_sb(**seed), tid)["practice"]
+        keys = set(practice) | set(practice.get("start") or {}) | set(practice.get("launch") or {})
+        assert not keys & {"count", "counts", "questions", "pyq_count", "heat", "available"}
+        assert 7 not in [v for v in (practice.get("launch") or {}).values()]
 
 
 def test_topic_payload_shape():

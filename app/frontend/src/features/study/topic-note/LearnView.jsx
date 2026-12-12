@@ -2,65 +2,87 @@
  * NOTES-3 — Learn view of one topic's notes, in server order (N4-g).
  *
  * Per note: title, one-line, reading time, a "Remember" box (prompt and answer
- * both visible), then sections. Each section has DOM id `s-<key>` so
- * `#s-<key>` deep links land on it. A sticky section index sits beside the
- * notes on wide screens and collapses into a disclosure on narrow ones.
+ * both visible), then sections. Anchors come from paths.js: `s-<key>` on a
+ * single-note page, `n-<card_code>--s-<key>` when several notes render (each
+ * <article> is `n-<card_code>`); a legacy `#s-<key>` on a multi-note page
+ * resolves to the first note with that key. The section index is grouped by
+ * note, sticky on wide screens and a disclosure on narrow ones.
  * Read-only: nothing here records progress.
  */
-import React, { useEffect, useMemo } from "react";
+import React, { useEffect } from "react";
 import PropTypes from "prop-types";
 import { useLocation } from "react-router-dom";
 import { NoteBlockList } from "./NoteBlocks";
+import { noteAnchor, resolveHashTarget, sectionAnchor } from "./paths";
 
-/** `s-<key>`; a key already used by an earlier note gets the card code too. */
-export function sectionAnchors(notes) {
-  const used = new Set();
-  return (notes || []).map((note) =>
-    (note.sections || []).map((s) => {
-      let id = `s-${s.key}`;
-      if (used.has(id)) id = `s-${note.card_code}-${s.key}`;
-      used.add(id);
-      return id;
-    }),
-  );
-}
-
-export function scrollToHash(hash) {
-  if (!hash || hash.length < 2 || typeof document === "undefined") return false;
-  const el = document.getElementById(decodeURIComponent(hash.slice(1)));
+export function scrollToHash(hash, notes) {
+  if (typeof document === "undefined") return false;
+  const id = resolveHashTarget(hash, notes);
+  const el = id ? document.getElementById(id) : null;
   if (!el) return false;
   if (typeof el.scrollIntoView === "function") el.scrollIntoView({ block: "start" });
   return true;
 }
 
-function SectionIndex({ notes, anchors }) {
-  const links = (
+function IndexLinks({ note, multi }) {
+  return (
     <ol className="space-y-1 text-[13px]">
-      {notes.map((note, n) =>
-        note.sections.map((s, i) => (
-          <li key={anchors[n][i]}>
-            <a href={`#${anchors[n][i]}`} className="text-clay-800 underline-offset-2 hover:underline">
+      {note.sections.map((s) => {
+        const id = sectionAnchor(note.card_code, s.key, multi);
+        return (
+          <li key={id}>
+            <a href={`#${id}`} className="text-clay-800 underline-offset-2 hover:underline">
               {s.title}
             </a>
           </li>
-        )),
-      )}
+        );
+      })}
     </ol>
   );
+}
+IndexLinks.propTypes = { note: PropTypes.object.isRequired, multi: PropTypes.bool };
+
+/** One group per note (title → note top), its sections in server order. */
+function IndexGroups({ notes }) {
+  const multi = notes.length > 1;
+  if (!multi) return <IndexLinks note={notes[0]} multi={false} />;
+  return (
+    <div className="space-y-3">
+      {notes.map((note) => (
+        <div key={note.card_id} data-testid="note-index-group">
+          <a
+            href={`#${noteAnchor(note.card_code)}`}
+            className="block text-[13px] font-semibold text-clay-900 underline-offset-2 hover:underline"
+          >
+            {note.title}
+          </a>
+          <div className="mt-1 pl-2">
+            <IndexLinks note={note} multi />
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+IndexGroups.propTypes = { notes: PropTypes.array.isRequired };
+
+function SectionIndex({ notes }) {
   return (
     <nav aria-label="Sections" data-testid="note-section-index">
       <details className="rounded-lg border border-[#E7DECB] p-3 lg:hidden">
         <summary className="cursor-pointer text-[13px] font-semibold">Sections</summary>
-        <div className="mt-2">{links}</div>
+        <div className="mt-2">
+          <IndexGroups notes={notes} />
+        </div>
       </details>
       <div className="hidden lg:sticky lg:top-4 lg:block">
         <div className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-clay-700">Sections</div>
-        {links}
+        <IndexGroups notes={notes} />
       </div>
     </nav>
   );
 }
-SectionIndex.propTypes = { notes: PropTypes.array.isRequired, anchors: PropTypes.array.isRequired };
+SectionIndex.propTypes = { notes: PropTypes.array.isRequired };
 
 function RememberBox({ items }) {
   if (!items?.length) return null;
@@ -80,9 +102,9 @@ function RememberBox({ items }) {
 }
 RememberBox.propTypes = { items: PropTypes.array };
 
-function Note({ note, anchors }) {
+function Note({ note, multi }) {
   return (
-    <article className="space-y-4" data-testid={`note-${note.card_code}`}>
+    <article id={noteAnchor(note.card_code)} className="scroll-mt-4 space-y-4" data-testid={`note-${note.card_code}`}>
       <header>
         <h2 className="font-heading text-2xl text-clay-900">{note.title}</h2>
         {note.one_line ? <p className="mt-1 text-[15px] text-clay-800">{note.one_line}</p> : null}
@@ -91,34 +113,37 @@ function Note({ note, anchors }) {
         ) : null}
       </header>
       <RememberBox items={note.remember} />
-      {note.sections.map((s, i) => (
-        <section key={anchors[i]} id={anchors[i]} className="scroll-mt-4 space-y-3" data-testid="note-section">
-          <h3 className="font-heading text-xl text-clay-900">{s.title}</h3>
-          <NoteBlockList blocks={s.blocks} />
-        </section>
-      ))}
+      {note.sections.map((s) => {
+        const id = sectionAnchor(note.card_code, s.key, multi);
+        return (
+          <section key={id} id={id} className="scroll-mt-4 space-y-3" data-testid="note-section">
+            <h3 className="font-heading text-xl text-clay-900">{s.title}</h3>
+            <NoteBlockList blocks={s.blocks} />
+          </section>
+        );
+      })}
     </article>
   );
 }
-Note.propTypes = { note: PropTypes.object.isRequired, anchors: PropTypes.array.isRequired };
+Note.propTypes = { note: PropTypes.object.isRequired, multi: PropTypes.bool };
 
 export default function LearnView({ notes, footer }) {
   const { hash } = useLocation();
-  const anchors = useMemo(() => sectionAnchors(notes), [notes]);
+  const multi = notes.length > 1;
   useEffect(() => {
-    scrollToHash(hash);
+    scrollToHash(hash, notes);
   }, [hash, notes]);
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_14rem]" data-testid="learn-view">
       <div className="order-2 space-y-10 lg:order-1">
-        {notes.map((note, n) => (
-          <Note key={note.card_id} note={note} anchors={anchors[n]} />
+        {notes.map((note) => (
+          <Note key={note.card_id} note={note} multi={multi} />
         ))}
         {footer}
       </div>
       <div className="order-1 lg:order-2">
-        <SectionIndex notes={notes} anchors={anchors} />
+        <SectionIndex notes={notes} />
       </div>
     </div>
   );
