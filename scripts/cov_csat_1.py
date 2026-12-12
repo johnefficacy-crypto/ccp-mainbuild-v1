@@ -50,6 +50,9 @@ DEFAULT_EXAM_SLUG = "upsc-cse"
 DEFAULT_EXAM_ID_PREFIX = "5466e62f"
 EXPECTED_SUBJECTS = {"Quantitative Aptitude", "English Language", "General Intelligence & Reasoning"}
 
+# exam_topic_coverage.reviewer_status CHECK (migration 030).
+COVERAGE_STATUSES = ("draft", "pending_review", "reviewed", "locked", "rejected")
+
 CMS = "/api/admin/exam-intelligence-cms"
 EI = "/api/admin/exam-intelligence"
 MOCKS = "/api/admin/mocks"
@@ -120,15 +123,12 @@ class Api:
     def patch(self, path: str, body: Any) -> Any:
         return self._call("PATCH", path, body=body)
 
-    def offset_pages(self, path: str, params: dict | None = None, limit: int = 200) -> list[dict]:
-        """Read every page. The CMS lists order on non-unique columns (name,
-        sort_order), so offset paging can drift; de-duplicate by id and STOP
-        unless the unique count matches the endpoint's own total."""
+    def _read_pages(self, path: str, params: dict, limit: int) -> tuple[dict[Any, dict], int | None]:
         by_id: dict[Any, dict] = {}
         total = None
         offset = 0
         while True:
-            page = self.get(path, {**(params or {}), "limit": limit, "offset": offset}) or {}
+            page = self.get(path, {**params, "limit": limit, "offset": offset}) or {}
             items = page.get("items") or []
             if total is None:
                 total = page.get("total")
@@ -137,10 +137,35 @@ class Api:
             if len(items) < limit:
                 break
             offset += limit
-        if total is not None and len(by_id) != total:
-            raise Stop(f"{path} {params or ''}: read {len(by_id)} distinct rows but the endpoint reports {total} "
-                       "— paging drifted; re-run")
-        return list(by_id.values())
+        return by_id, total
+
+    def offset_pages(self, path: str, params: dict | None = None, limit: int = 200,
+                     split: list[dict] | None = None, log=None) -> list[dict]:
+        """Read every page, de-duplicated by id, and STOP unless the distinct
+        count matches the endpoint's own total.
+
+        A list that orders only on non-unique columns can drift under offset
+        paging. When it does and ``split`` is given, re-read once as the union
+        of the smaller scopes in ``split`` (each a filter the endpoint supports,
+        added to ``params``), and re-check that union against the unsplit total
+        (COV-CSAT-1-FIX2)."""
+        params = dict(params or {})
+        by_id, total = self._read_pages(path, params, limit)
+        if total is None or len(by_id) == total:
+            return list(by_id.values())
+        drift = f"{path} {params or ''}: read {len(by_id)} distinct rows but the endpoint reports {total}"
+        if not split:
+            raise Stop(f"{drift} — paging drifted; re-run")
+        if log:
+            log(f"  ! {drift} — retrying as {len(split)} split reads")
+        union: dict[Any, dict] = {}
+        for scope in split:
+            part, _ = self._read_pages(path, {**params, **scope}, limit)
+            for rid, r in part.items():
+                union.setdefault(rid, r)
+        if len(union) != total:
+            raise Stop(f"{drift}; split re-read ({len(split)} scopes) found {len(union)} — paging drifted; re-run")
+        return list(union.values())
 
 
 # ── Data load ─────────────────────────────────────────────────────────────
@@ -182,10 +207,13 @@ def load_snapshot(api: Api, exam: dict, workers: int = 8, log=print) -> Snapshot
     sections: list[dict] = []
     for ph in phases:
         sections += api.offset_pages(f"{CMS}/exam-phase-sections", {"exam_phase_id": ph["id"]})
-    coverage = api.offset_pages(f"{CMS}/exam-topic-coverage", {"exam_id": exam_id})
+    # The coverage list filters only on exam_id and reviewer_status, so the split is per status.
+    coverage = api.offset_pages(f"{CMS}/exam-topic-coverage", {"exam_id": exam_id},
+                                split=[{"reviewer_status": st} for st in COVERAGE_STATUSES], log=log)
     log("· reading topics and subjects")
-    topics = {t["id"]: t for t in api.offset_pages(f"{CMS}/topics")}
     subjects = {s["id"]: s for s in api.offset_pages(f"{CMS}/subjects")}
+    topics = {t["id"]: t for t in api.offset_pages(f"{CMS}/topics",
+                                                     split=[{"subject_id": sid} for sid in subjects], log=log)}
     log("· reading the UPSC CSE question bank (list, then one detail read per question for microtopic_id)")
     listed_by_id: dict[str, dict] = {}
     page = 1

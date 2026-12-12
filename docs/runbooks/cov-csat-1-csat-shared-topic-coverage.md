@@ -44,6 +44,11 @@ script stops with exit code 3, before any write, if a check fails.
   label contains "CSAT", or has "General Studies"/"GS" *and* "Paper II/2". A label starting with "Optional"
   is never either, and a CSAT label is never GS Paper I. Mains "General Studies I".."IV", "Essay",
   "Paper-A/B" and "Optional: <subject> Paper-1/2" match neither (COV-CSAT-1-FIX1).
+- **Paging.** Every list read is de-duplicated by id and checked against the endpoint's `total`. If a read
+  drifts, the script retries once as split reads and re-checks the union against the unsplit total. Coverage
+  is split per `reviewer_status`, and topics per `subject_id`. It stops only if the union still does not
+  match. The backend lists also end their ORDER BY with `id` (COV-CSAT-1-FIX2), so drift should not recur
+  once that is deployed.
 - **Flat rows.** Rows of this exam whose topic is in the CSAT section's subject. The plan prints each row's
   phase and marks any outside the target phase "(NOT the target phase)", such as template-phase rows. Check
   those before `--apply`: they are rejected too.

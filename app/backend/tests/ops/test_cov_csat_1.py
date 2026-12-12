@@ -87,13 +87,23 @@ class FakeApi(cs.Api):
         self.db = db
         self.calls: list[tuple[str, str, object]] = []
         self.fail_on: str | None = None
+        # COV-CSAT-1-FIX2: paths whose reads drift. "unsplit" drifts only reads without a split filter;
+        # "all" drifts every read, so a split re-read cannot reconcile either.
+        self.drift: dict[str, str] = {}
+        self.reads: list[tuple[str, dict]] = []
 
-    def _page(self, rows, params):
+    def _page(self, rows, params, path=None, split_keys=()):
         limit, offset = int(params.get("limit", 50)), int(params.get("offset", 0))
+        mode = self.drift.get(path)
+        split = any(k in params for k in split_keys)
+        if offset and (mode == "all" or (mode == "unsplit" and not split)):
+            offset += 1     # tied rows reshuffled between requests: a row slips past the page boundary
         return {"items": rows[offset:offset + limit], "total": len(rows)}
 
     def _call(self, method, path, params=None, body=None):
         self.calls.append((method, path, body))
+        if method == "GET":
+            self.reads.append((path, dict(params or {})))
         if self.fail_on and self.fail_on in path and method != "GET":
             raise RuntimeError(f"{method} {path} -> HTTP 500")
         p = dict(params or {})
@@ -105,11 +115,14 @@ class FakeApi(cs.Api):
         if method == "GET" and path == f"{cs.CMS}/exam-phase-sections":
             return self._page([r for r in db["sections"] if r["exam_phase_id"] == p["exam_phase_id"]], p)
         if method == "GET" and path == f"{cs.CMS}/exam-topic-coverage":
-            return self._page([dict(r) for r in db["coverage"] if r["exam_id"] == p["exam_id"]], p)
+            rows = [dict(r) for r in db["coverage"] if r["exam_id"] == p["exam_id"]
+                    and r["reviewer_status"] == p.get("reviewer_status", r["reviewer_status"])]
+            return self._page(rows, p, path, ("reviewer_status",))
         if method == "GET" and path == f"{cs.CMS}/topics":
-            return self._page(db["topics"], p)
+            rows = [r for r in db["topics"] if r["subject_id"] == p.get("subject_id", r["subject_id"])]
+            return self._page(rows, p, path, ("subject_id",))
         if method == "GET" and path == f"{cs.CMS}/subjects":
-            return self._page(db["subjects"], p)
+            return self._page(db["subjects"], p, path)
         if method == "GET" and path == f"{cs.MOCKS}/questions":
             size, page = int(p["page_size"]), int(p["page"])
             return {"items": [{"id": q["id"]} for q in db["bank"]][(page - 1) * size: page * size]}
@@ -310,3 +323,51 @@ def test_flat_row_outside_target_phase_is_flagged_in_the_plan(capsys):
     cs.print_plan(plan)
     out = capsys.readouterr().out
     assert "cov-flat-template" in out and "(NOT the target phase)" in out
+
+
+def _big_world():
+    """Enough coverage and topics that a 200-row page boundary is crossed, in the
+    unsplit read and in each split scope (about 300 rows per status / subject)."""
+    db = _world()
+    for i in range(900):
+        tid = f"t-gs-extra-{i}"
+        db["topics"].append({"id": tid, "subject_id": SUBJ_GS, "parent_topic_id": None, "name": f"GS extra {i}"})
+        status = ("locked", "reviewed", "draft")[i % 3]
+        db["coverage"].append(_cov(f"cov-extra-{i}", PRELIMS, CYCLE, GS1, tid, status))
+    return db
+
+
+@pytest.mark.parametrize("path", [f"{cs.CMS}/exam-topic-coverage", f"{cs.CMS}/topics"])
+def test_drifting_read_recovers_through_split_reads(path):
+    exam = {"id": EXAM, "slug": "upsc-cse", "name": "UPSC Civil Services"}
+    clean = cs.load_snapshot(FakeApi(_big_world()), exam, workers=2, log=lambda *_: None)
+    api = FakeApi(_big_world())
+    api.drift = {path: "unsplit"}
+    logs: list[str] = []
+    drifted = cs.load_snapshot(api, exam, workers=2, log=logs.append)
+    assert {c["id"] for c in drifted.coverage} == {c["id"] for c in clean.coverage}
+    assert set(drifted.topics) == set(clean.topics)
+    key = "reviewer_status" if "coverage" in path else "subject_id"
+    assert any(p == path and key in params for p, params in api.reads), "expected split reads"
+    assert any("retrying as" in line for line in logs)
+    plan = cs.build_plan(drifted)
+    assert plan.phase["id"] == PRELIMS and len(plan.targets) == 22 and not plan.notes
+
+
+@pytest.mark.parametrize("path", [f"{cs.CMS}/exam-topic-coverage", f"{cs.CMS}/topics"])
+def test_drift_that_split_reads_cannot_reconcile_still_stops(path, monkeypatch, capsys):
+    api = FakeApi(_big_world())
+    api.drift = {path: "all"}
+    assert _run(api, monkeypatch) == 3
+    err = capsys.readouterr().err
+    assert "split re-read" in err and "paging drifted" in err
+    assert not api.writes()
+
+
+def test_drift_on_a_read_without_a_split_stops(monkeypatch, capsys):
+    db = _world()
+    db["subjects"] += [{"id": f"subj-x-{i}", "name": "Same"} for i in range(450)]
+    api = FakeApi(db)
+    api.drift = {f"{cs.CMS}/subjects": "unsplit"}
+    assert _run(api, monkeypatch) == 3
+    assert "paging drifted; re-run" in capsys.readouterr().err

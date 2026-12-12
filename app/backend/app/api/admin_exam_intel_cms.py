@@ -340,7 +340,7 @@ def list_exams(
     query = supabase.table("exams").select(
         "id, exam_family_id, slug, name, exam_type, default_difficulty_level, description, is_active, metadata, conducting_organization_id, management_mode, cadence, created_at, updated_at",
         count="exact",
-    ).order("created_at", desc=True)
+    ).order("created_at", desc=True).order("id", desc=False)
     if is_active is not None:
         query = query.eq("is_active", is_active)
     if exam_family_id:
@@ -738,7 +738,7 @@ def list_phases(
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
     supabase = get_supabase_admin()
-    q = supabase.table("exam_phases").select("*", count="exact").order("phase_order", desc=False)
+    q = supabase.table("exam_phases").select("*", count="exact").order("phase_order", desc=False).order("id", desc=False)
     if exam_id:
         q = q.eq("exam_id", exam_id)
     if exam_cycle_id:
@@ -2779,7 +2779,7 @@ def list_exam_topic_coverage(
     __: None = Depends(_flag_enabled),
 ) -> dict[str, Any]:
     supabase = get_supabase_admin()
-    q = supabase.table("exam_topic_coverage").select("*", count="exact").order("exam_priority_score", desc=True)
+    q = supabase.table("exam_topic_coverage").select("*", count="exact").order("exam_priority_score", desc=True).order("id", desc=False)
     if exam_id:
         q = q.eq("exam_id", exam_id)
     if reviewer_status:
@@ -3621,7 +3621,7 @@ def list_subjects(
     query = supabase.table("subjects").select(
         "id, slug, name, subject_group, default_difficulty_level, description, is_active, metadata, created_at, updated_at",
         count="exact",
-    ).order("name", desc=False)
+    ).order("name", desc=False).order("id", desc=False)
     if is_active is not None:
         query = query.eq("is_active", is_active)
     if q:
@@ -3713,7 +3713,7 @@ def list_topics(
     query = supabase.table("topics").select(
         "id, subject_id, parent_topic_id, slug, name, level, default_difficulty_level, description, is_active, metadata, created_at, updated_at",
         count="exact",
-    ).order("name", desc=False)
+    ).order("name", desc=False).order("id", desc=False)
     if subject_id:
         query = query.eq("subject_id", subject_id)
     if parent_topic_id:
@@ -4266,7 +4266,7 @@ def list_exam_phase_sections(
         "duration_mins, negative_marking, difficulty_level, weightage_percent, "
         "sort_order, metadata, created_at, updated_at",
         count="exact",
-    ).order("sort_order", desc=False)
+    ).order("sort_order", desc=False).order("id", desc=False)
     if exam_phase_id:
         query = query.eq("exam_phase_id", exam_phase_id)
     if subject_id:
