@@ -176,6 +176,18 @@ test("labels Covered and Mastered for the exam and each subject", () => {
   );
 });
 
+test("NOTES-3: every macro and micro row links to its topic page", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  const study = screen.getAllByTestId("roadmap-study-link");
+  const schedule = screen.getAllByTestId("roadmap-schedule-link");
+  expect(study).toHaveLength(schedule.length);
+  expect(study.map((l) => l.getAttribute("href"))).toEqual(
+    expect.arrayContaining(["/app/study/topics/m-1", "/app/study/topics/u-1"]),
+  );
+});
+
 test("Schedule links open Arrange filtered to that topic", () => {
   renderIt(<SyllabusRoadmapView data={FIXTURE} />);
   fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));

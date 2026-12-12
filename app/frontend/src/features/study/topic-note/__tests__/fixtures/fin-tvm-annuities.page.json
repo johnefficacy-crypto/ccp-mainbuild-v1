@@ -1,0 +1,288 @@
+{
+  "exam_id": "11111111-1111-1111-1111-111111111111",
+  "topic": {
+    "id": "aaaaaaaa-0000-0000-0000-000000000002",
+    "name": "Annuities",
+    "level": "microtopic",
+    "parent": {
+      "id": "aaaaaaaa-0000-0000-0000-000000000001",
+      "name": "Time Value of Money"
+    },
+    "subject": {
+      "id": "sub-fin",
+      "name": "Finance"
+    },
+    "children": []
+  },
+  "state": {
+    "kind": "micro",
+    "state": "studied",
+    "completed_tasks": 1
+  },
+  "view": "learn",
+  "views_available": [
+    "learn"
+  ],
+  "notes": [
+    {
+      "card_id": "0b9c8a10-0000-4000-8000-000000000001",
+      "card_code": "fin-tvm-annuities",
+      "title": "Time value of money: annuities",
+      "one_line": "An annuity is a series of equal payments at regular intervals; paying at the start of each period (annuity due) is worth (1 + r) times the ordinary annuity.",
+      "est_minutes": 3,
+      "exams": [
+        "pfrda-grade-a",
+        "sebi-grade-a",
+        "rbi-grade-b"
+      ],
+      "remember": [
+        {
+          "key": "pv-ordinary",
+          "prompt": "Formula for the present value of an ordinary annuity?",
+          "answer": "PV = P × [1 − (1 + r)^−n] ÷ r",
+          "section_key": "ordinary-annuity"
+        },
+        {
+          "key": "due-factor",
+          "prompt": "How do you convert an ordinary annuity value into an annuity-due value?",
+          "answer": "Multiply by (1 + r).",
+          "section_key": "annuity-due"
+        },
+        {
+          "key": "perpetuity",
+          "prompt": "Present value of a perpetuity paying P each year at rate r?",
+          "answer": "P ÷ r",
+          "section_key": "perpetuity"
+        },
+        {
+          "key": "effective-rate",
+          "prompt": "Which is higher when compounding is more than once a year: nominal or effective rate?",
+          "answer": "The effective rate.",
+          "section_key": "rates"
+        }
+      ],
+      "sections": [
+        {
+          "key": "ordinary-annuity",
+          "title": "Ordinary annuity",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An ordinary annuity pays a fixed amount at the **end** of each period. Loan EMIs and most bond coupons follow this pattern, so it is the default assumption in exam questions unless the question says payments are made in advance."
+            },
+            {
+              "type": "formula",
+              "label": "Present value",
+              "latex": "PV = P \\times \\frac{1 - (1+r)^{-n}}{r}",
+              "where": [
+                {
+                  "symbol": "P",
+                  "meaning": "payment per period"
+                },
+                {
+                  "symbol": "r",
+                  "meaning": "rate per period"
+                },
+                {
+                  "symbol": "n",
+                  "meaning": "number of periods"
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "label": "Future value",
+              "latex": "FV = P \\times \\frac{(1+r)^{n} - 1}{r}"
+            },
+            {
+              "type": "worked_example",
+              "prompt": "Find the present value of ₹10,000 received at the end of each year for 3 years at 10%.",
+              "answer": "₹24,869 (approximately)",
+              "steps": [
+                "Annuity factor = [1 − 1.1^−3] ÷ 0.1 = 2.4869",
+                "PV = 10,000 × 2.4869"
+              ]
+            }
+          ],
+          "heat": null
+        },
+        {
+          "key": "annuity-due",
+          "title": "Annuity due",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "An annuity due pays at the **start** of each period, as with rent or insurance premiums. Every payment is received one period earlier, so each one earns one extra period of interest."
+            },
+            {
+              "type": "bullets",
+              "items": [
+                {
+                  "label": "PV",
+                  "text": "PV(due) = PV(ordinary) × (1 + r)"
+                },
+                {
+                  "label": "FV",
+                  "text": "FV(due) = FV(ordinary) × (1 + r)"
+                }
+              ]
+            },
+            {
+              "type": "confusion_pair",
+              "difference": "Annuity due is worth (1 + r) times more.",
+              "test": "Words like 'in advance' or 'beginning of each year' mean annuity due.",
+              "common_error": "Using the ordinary-annuity factor for rent or premium questions.",
+              "a": {
+                "term": "Ordinary annuity",
+                "definition": "Payments at the end of each period."
+              },
+              "b": {
+                "term": "Annuity due",
+                "definition": "Payments at the start of each period."
+              }
+            },
+            {
+              "type": "mcq_angles",
+              "items": [
+                {
+                  "angle": "Choose the higher of two PVs for the same payments made in advance versus in arrears."
+                }
+              ]
+            }
+          ],
+          "heat": null
+        },
+        {
+          "key": "perpetuity",
+          "title": "Perpetuity and growing perpetuity",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A perpetuity is an annuity that never ends. Its present value is finite because later payments are discounted towards zero."
+            },
+            {
+              "type": "table",
+              "caption": "Perpetuity formulas",
+              "columns": [
+                "Type",
+                "Present value",
+                "Condition"
+              ],
+              "rows": [
+                [
+                  "Level perpetuity",
+                  "P ÷ r",
+                  "r > 0"
+                ],
+                [
+                  "Growing perpetuity",
+                  "P₁ ÷ (r − g)",
+                  "r > g"
+                ]
+              ]
+            }
+          ],
+          "heat": null
+        },
+        {
+          "key": "rates",
+          "title": "Nominal versus effective rates",
+          "blocks": [
+            {
+              "type": "formula",
+              "label": "Effective annual rate",
+              "latex": "EAR = \\left(1 + \\frac{i}{m}\\right)^{m} - 1"
+            },
+            {
+              "type": "figures",
+              "items": [
+                {
+                  "key": "repo-rate",
+                  "claim": "RBI policy repo rate",
+                  "value": "5.50",
+                  "unit": "%",
+                  "as_of": "2026-10-01",
+                  "stale_by": "2026-12-05",
+                  "institution": "Reserve Bank of India",
+                  "stale": true
+                }
+              ]
+            },
+            {
+              "type": "faq",
+              "items": [
+                {
+                  "q": "If compounding is annual, are nominal and effective rates equal?",
+                  "a": "Yes. They differ only when interest compounds more than once a year."
+                }
+              ]
+            }
+          ],
+          "heat": null
+        },
+        {
+          "key": "all-blocks",
+          "title": "Every other block",
+          "blocks": [
+            {
+              "type": "key_terms",
+              "items": [
+                {
+                  "term": "Annuity",
+                  "definition": "A series of equal payments at regular intervals."
+                }
+              ]
+            },
+            {
+              "type": "flow",
+              "caption": "Choosing the formula",
+              "steps": [
+                {
+                  "label": "Payments equal?",
+                  "detail": "Same amount each period"
+                },
+                {
+                  "label": "Start or end?"
+                },
+                {
+                  "label": "Pick PV formula"
+                }
+              ]
+            },
+            {
+              "type": "svg_figure",
+              "key": "timeline",
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 20\"><line x1=\"0\" y1=\"10\" x2=\"100\" y2=\"10\" stroke=\"black\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/><text x=\"20\" y=\"18\" font-size=\"4\">1</text></svg>",
+              "alt": "Timeline of five equal payments",
+              "caption": "Payments at the end of each year"
+            },
+            {
+              "type": "subsection",
+              "title": "In short",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Due = ordinary × (1 + r)."
+                }
+              ]
+            },
+            {
+              "type": "hologram"
+            }
+          ],
+          "heat": null
+        }
+      ]
+    }
+  ],
+  "practice": {
+    "exam_id": "11111111-1111-1111-1111-111111111111",
+    "exam_phase_id": "ph-1",
+    "mode": "topic",
+    "section_id": "sec-fin",
+    "topic_ids": [
+      "aaaaaaaa-0000-0000-0000-000000000002"
+    ],
+    "question_count": 10
+  }
+}

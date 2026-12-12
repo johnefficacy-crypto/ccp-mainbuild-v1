@@ -35,6 +35,7 @@ from app.study_os import subjects as subjects_service
 from app.study_os import weekly_review as weekly_review_service
 from app.study_os import report_cards as report_cards_service
 from app.study_os import roadmap as roadmap_service
+from app.study_os import topic_page as topic_page_service
 from app.study_os.improvement_lab import build_feed as _build_improvement_lab_feed
 
 logger = logging.getLogger("career_copilot.api.study_os")
@@ -1325,6 +1326,49 @@ async def delete_self_mark(
         logger.exception("self-mark delete failed for %s / %s", user_id, topic_key)
         raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
     return {"topic_id": topic_key, "self_marked": False}
+
+
+# ─────────────────────────── Topic page (NOTES-3) ───────────────────────────
+@router.get("/topics/{topic_id}/note")
+async def get_topic_note(
+    topic_id: UUID,
+    view: str | None = None,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """NOTES-3 (N4-i) — one topic's page for the user's target exam (read-only).
+
+    404 unless the topic is in the user's scoped LOCKED coverage universe for
+    the target exam (the roadmap's gate: covered topics, their ancestors and
+    descendants). 409 when the target exam is not planner-ready; 503 on a failed
+    read; 422 for any ``view`` other than ``learn``. Only verified, active
+    topic_note cards are returned (D7); reading never writes.
+    """
+    if view is not None and view not in topic_page_service.VIEWS:
+        raise HTTPException(status_code=422, detail={"reason": "view_not_available"})
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+
+    from app.study_os.planner import resolve_target_exam_or_none
+
+    exam = resolve_target_exam_or_none(supabase, user_id, surface="topic_page")
+    if not exam or not exam.get("id"):
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+    exam_key = str(exam["id"])
+    counts = _locked_coverage_counts(supabase, [exam_key])
+    if counts is None:
+        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
+    if not _is_planner_ready(exam, counts):
+        raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
+
+    try:
+        page = topic_page_service.build_topic_page(supabase, user_id, exam_key, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("topic page read failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
+    if page is None:
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+    return page
 
 
 # ───────────────────────────── Subjects ─────────────────────────────────────
