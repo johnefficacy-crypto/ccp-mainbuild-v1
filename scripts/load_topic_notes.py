@@ -30,6 +30,12 @@ PHASES
      * would remove a section key without replaces[] (validate_note against the
        stored body, decision N1).
 4. ``--live`` only, and only when no row is blocked: one write per note.
+   An update whose body renames section keys (a section declares
+   ``replaces: [old]`` for a key the stored body has) goes through the
+   service-role RPC ``cms_rekey_topic_note`` (migration 341, NOTES-2), which
+   rewrites the card's links from each old key to its new key and writes the
+   body in ONE transaction (decision N1). Every other write is a plain guarded
+   insert/update.
 
 WHAT IT NEVER DOES (decision D7)
 --------------------------------
@@ -38,7 +44,8 @@ Activate or review a card. An insert is always ``is_active=false`` and
 set explicitly). Publishing = reviewed to verified, then an explicit
 ``cms_activate_content_card`` call from Content Studio. The loader never calls
 ``cms_review_content_card`` / ``cms_activate_content_card`` and never writes
-``content_card_links`` (NOTES-2).
+``content_card_links`` itself: the only link change is the N1 rekey inside
+``cms_rekey_topic_note``, which never creates, verifies or rejects a link.
 
     export NEXT_PUBLIC_SUPABASE_URL=... SUPABASE_SERVICE_ROLE_KEY=...
     python scripts/load_topic_notes.py notes/                 # dry run (reads only)
@@ -69,6 +76,7 @@ CONTENT_TYPE = "topic_note"
 CARD_SUBTYPE = "note"
 BODY_SCHEMA = vtn.SCHEMA_ID
 UPDATABLE_STATUSES = ("pending", "needs_correction")
+REKEY_RPC = "cms_rekey_topic_note"
 REPORT_DIR = ROOT / "workbench" / "reports"
 
 
@@ -88,6 +96,8 @@ class PlanRow:
     est_minutes: int | None = None
     path: str = ""
     card_id: str | None = None
+    # N1 renames applied with this update: {old_key: new_key}.
+    renames: dict[str, str] = field(default_factory=dict)
     # Write payload; not part of the printed plan.
     _write: dict[str, Any] | None = field(default=None, repr=False)
 
@@ -366,6 +376,15 @@ def build_plan(
         else:
             row.action = "update"
             row._write = fields
+            prev_keys = {
+                s.get("key") for s in (current.get("body") or {}).get("sections", []) if isinstance(s, dict)
+            } if isinstance(current.get("body"), dict) else set()
+            row.renames = {
+                old: sec["key"]
+                for sec in note["sections"]
+                for old in sec.get("replaces", [])
+                if old in prev_keys
+            }
     return plan
 
 
@@ -383,6 +402,20 @@ def write_plan(sb: Any, plan: list[PlanRow]) -> list[str]:
                 errors.append(f"{r.card_code}: insert returned no row")
             else:
                 r.card_id = got[0].get("id")
+        elif r.action == "update" and r.renames:
+            # N1: links are rekeyed and the body written in one transaction. The
+            # RPC re-checks the same guards under the row lock.
+            try:
+                sb.rpc(REKEY_RPC, {
+                    "p_card_id": r.card_id,
+                    "p_name": r._write["name"],
+                    "p_topic_id": r._write["topic_id"],
+                    "p_microtopic_id": r._write["microtopic_id"],
+                    "p_body": r._write["body"],
+                    "p_renames": r.renames,
+                }).execute()
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{r.card_code}: {REKEY_RPC} failed: {exc}")
         elif r.action == "update":
             # Guarded update: the row must still be an inactive, updatable
             # topic_note when the write lands.

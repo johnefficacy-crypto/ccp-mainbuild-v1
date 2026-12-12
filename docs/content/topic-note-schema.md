@@ -96,6 +96,77 @@ A loaded note is **never** live:
 2. A reviewer verifies it in Content Studio (`cms_review_content_card`).
 3. A separate activation authority activates it (`cms_activate_content_card`).
 
-The loader never reviews, activates or writes `content_card_links`. To revise a live note, deactivate it and reopen it for correction (`needs_correction`), then re-load it. It then goes back through review and activation.
+The loader never reviews or activates a card and never creates, verifies or rejects a link. Its only link change is the N1 rename described under [Links and Fix matching](#links-and-fix-matching). To revise a live note, deactivate it and reopen it for correction (`needs_correction`), then re-load it. It then goes back through review and activation.
 
 `GET /api/admin/content-studio/content-cards/{id}` (admin only) returns `body` and `body_schema`. The Library list never returns them. Learner delivery is out of scope until NOTES-3, and the Solution Strategy readers filter on their own `content_type`, so a linked note never appears there.
+
+## Links and Fix matching
+
+NOTES-2 (migration 341, decision N4-c) links questions to the note section that teaches them. NOTES-4 will use these links to show "Read the fix" next to a wrong answer. Nothing learner-facing reads them yet.
+
+### Authoring `source_note`
+
+An authored MCQ names its section in the bank question's metadata, which the mock importer merges as-is:
+
+```json
+"metadata": { "source_note": { "card_code": "fin-tvm-annuities", "section_key": "rates" } }
+```
+
+`card_code` must name a `topic_note` card, and `section_key` must be one of that card's `sections[].key`.
+
+### Creating links
+
+```bash
+python scripts/link_topic_note_questions.py            # dry run (default): reads only
+python scripts/link_topic_note_questions.py --json     # also writes workbench/reports/link_topic_note_questions_<UTC>.json
+python scripts/link_topic_note_questions.py --live     # write
+```
+
+The script plans one row per source-noted question:
+
+| Action | When |
+|---|---|
+| `insert` | No link exists yet for this question and card. |
+| `update` | A **pending** link exists with a different key. |
+| `unchanged` | The link already carries this key. |
+| `blocked` | Any of: the card is not found; the card is not a `topic_note`; the key is not in its body; `source_note` is malformed; a verified or rejected link carries a different key; an existing card-level link (`section_key` null) would be touched. |
+
+The script writes only when nothing is blocked. New links are `relevance = 'primary'`, `reviewer_status = 'pending'`. The script never verifies a link and never touches a link whose `section_key` is null.
+
+The database refuses a `section_key` that is not a section of a `topic_note` card (guard trigger). It also refuses a note body update that would remove a key a non-rejected link still uses (integrity trigger).
+
+### Renaming a section (N1)
+
+A section key is immutable. To rename one, the new section declares `replaces: ["old-key"]`. When the loader updates a card whose stored body has `old-key`, it calls `cms_rekey_topic_note` instead of a plain update. That one transaction moves every link on `old-key` to the new key and writes the new body.
+
+Review state is not changed, so a verified link stays verified on the renamed section. Removing a key without `replaces[]` is refused by the loader, and by the integrity trigger if anything still links to it.
+
+### Review flow
+
+A link is delivered only once it is **verified**. Review goes through Content Studio, which calls `cms_review_content_card_link`. Its `EXECUTE` is granted to `service_role` only.
+
+```
+GET  /api/admin/content-studio/content-card-links?card_id=&status=&has_section_key=&limit=&offset=
+POST /api/admin/content-studio/content-card-links/{id}/review   {expected_status, new_status, reason?}
+```
+
+- The list needs a Content Studio read permission. It returns each link with its `card_code`, `section_key` and `section_title`, never the card body.
+- The review needs `content_studio.review`.
+- Allowed transitions: `pending → verified | rejected` and `verified → rejected`. Rejecting needs a reason of 8–500 characters.
+- A link with a `section_key` can be verified only while that key is still a section of its card.
+- A changed status since the client's read returns `409`. Every transition writes an `admin_audit_logs` row (`content_card_link_status_transition`).
+- There is no admin UI yet; it is endpoint only.
+
+### Fix matching and `match` labels
+
+`app.study_os.note_fixes.notes_for_questions(supabase, question_ids)` returns up to three results per question. Each holds `card_id`, `card_code`, `topic_id`, `microtopic_id`, `title`, `section_key`, `section_title` and `match`. A card counts only if it is a **verified, active** `topic_note`.
+
+- **`match: "link"`.** A verified link from the question to the card. `section_key` is the link's key (null for a card-level link), and `section_title` is that section's title.
+- **`match: "topic"`.** The fallback, used only when the question has no link result. The order of preference is:
+  1. a card whose `microtopic_id` equals the question's microtopic;
+  2. a card whose `topic_id` equals the question's topic.
+
+  Inside the card, the section whose `topic_ref.microtopic_id` equals the question's microtopic is chosen. Otherwise `section_key` is null, which is a card-level match.
+
+Results are ordered link first, then same-microtopic, then same-topic, then `card_code`. The reader makes a constant number of batched reads, whatever the number of questions. It never returns `body` or any review field.
+

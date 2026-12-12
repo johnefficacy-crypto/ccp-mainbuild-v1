@@ -13,6 +13,9 @@ called. Pins (letters from the NOTES-1 brief):
   g  update refused when it drops a stored section key without replaces[]
   h  card_code owned by another content_type -> refused
   i  never calls cms_review/cms_activate_content_card, never writes links
+     directly (NOTES-2: the only link change is the N1 rekey RPC)
+  N1 (NOTES-2) a replaces[] update rewrites links in the same RPC call as the
+     body write, links first; removing a key without replaces[] stays refused
 """
 from __future__ import annotations
 
@@ -67,6 +70,8 @@ class RecordingSB(SBStub):
         self.writes: list[tuple[str, str]] = []
         self.reads: list[str] = []
         self.rpcs: list[str] = []
+        self.rekey_params: list[dict] = []
+        self.events: list[tuple[str, str]] = []
 
     def table(self, name):
         self.reads.append(name)
@@ -74,7 +79,37 @@ class RecordingSB(SBStub):
 
     def rpc(self, name, params=None):
         self.rpcs.append(name)
+        if name == "cms_rekey_topic_note":
+            return _RekeyCall(self, params or {})
         return super().rpc(name, params)
+
+
+class _RekeyCall:
+    """Emulates migration 341's cms_rekey_topic_note: links on each replaced key
+    move to the new key, then the body is written, in one call. ``events``
+    records the order. (The real ordering and triggers are proven against
+    Postgres in tests/content/test_notes_2_migration_integration.py.)"""
+
+    def __init__(self, sb, params):
+        self.sb, self.p = sb, params
+
+    def execute(self):
+        sb, p = self.sb, self.p
+        sb.rekey_params.append(p)
+        for link in sb.db.setdefault("content_card_links", []):
+            if link["card_id"] == p["p_card_id"] and link.get("section_key") in p["p_renames"]:
+                link["section_key"] = p["p_renames"][link["section_key"]]
+                sb.events.append(("link", link["id"]))
+        for card in sb.db["content_cards"]:
+            if card["id"] == p["p_card_id"]:
+                card.update(name=p["p_name"], topic_id=p["p_topic_id"],
+                            microtopic_id=p["p_microtopic_id"], body=p["p_body"],
+                            body_schema="ccp.topic_note/v1")
+                sb.events.append(("body", card["id"]))
+
+        class _R:
+            data = {"ok": True, "links_rekeyed": sum(1 for e in sb.events if e[0] == "link")}
+        return _R()
 
 
 def _db(**extra):
@@ -280,16 +315,83 @@ def test_g_update_refused_when_section_key_removed_without_replaces(tmp_path, no
     assert sb.writes == []
 
 
-def test_g_rename_with_replaces_is_allowed(tmp_path, note):
+def _renamed(note):
     changed = copy.deepcopy(note)
     changed["sections"][3]["key"] = "nominal-vs-effective"
     changed["sections"][3]["replaces"] = ["rates"]
     for r in changed["remember"]:
         if r.get("section_key") == "rates":
             r["section_key"] = "nominal-vs-effective"
+    return changed
+
+
+def _section_link(lid, key, status="pending"):
+    return {"id": lid, "card_id": "card-1", "question_id": f"q-{lid}", "section_key": key,
+            "relevance": "primary", "reviewer_status": status}
+
+
+def test_g_rename_with_replaces_is_allowed(tmp_path, note):
     sb = RecordingSB(_db(content_cards=[_existing(note)]))
+    assert _run(sb, _write(tmp_path, _renamed(note)), live=True) == 0
+    # The body write goes through the rekey RPC, never a plain table update.
+    assert sb.writes == []
+    assert sb.rpcs == ["cms_rekey_topic_note"]
+    assert [s["key"] for s in sb.db["content_cards"][0]["body"]["sections"]][3] == "nominal-vs-effective"
+
+
+def test_n1_replaces_update_rewrites_links_before_body_write(tmp_path, note):
+    links = [_section_link("l-rates", "rates"), _section_link("l-rates-v", "rates", "verified"),
+             _section_link("l-other", "perpetuity")]
+    sb = RecordingSB(_db(content_cards=[_existing(note)], content_card_links=links))
+    assert _run(sb, _write(tmp_path, _renamed(note)), live=True) == 0
+    [params] = sb.rekey_params
+    assert params["p_card_id"] == "card-1"
+    assert params["p_renames"] == {"rates": "nominal-vs-effective"}
+    assert params["p_body"]["sections"][3]["key"] == "nominal-vs-effective"
+    assert params["p_body"]["topic_ref"]["topic_id"] == TOPIC  # the resolved copy
+    # Links first, then the body, in one call.
+    assert sb.events == [("link", "l-rates"), ("link", "l-rates-v"), ("body", "card-1")]
+    keys = {l["id"]: l["section_key"] for l in sb.db["content_card_links"]}
+    assert keys == {"l-rates": "nominal-vs-effective", "l-rates-v": "nominal-vs-effective",
+                    "l-other": "perpetuity"}
+    # The rekey never changes review state.
+    assert {l["id"]: l["reviewer_status"] for l in sb.db["content_card_links"]} == {
+        "l-rates": "pending", "l-rates-v": "verified", "l-other": "pending"}
+    card = sb.db["content_cards"][0]
+    assert (card["reviewer_status"], card["is_active"]) == ("pending", False)
+
+
+def test_n1_rename_dry_run_plans_but_does_not_call_rpc(tmp_path, note):
+    sb = RecordingSB(_db(content_cards=[_existing(note)],
+                         content_card_links=[_section_link("l-rates", "rates")]))
+    assert _run(sb, _write(tmp_path, _renamed(note))) == 0
+    assert sb.rpcs == [] and sb.writes == []
+    assert sb.db["content_card_links"][0]["section_key"] == "rates"
+
+
+def test_n1_replaces_of_key_not_in_stored_body_is_not_a_rename(tmp_path, note):
+    # A historical replaces[] entry (old key already gone) needs no rekey: plain update.
+    stored = copy.deepcopy(note)
+    changed = copy.deepcopy(note)
+    changed["title"] = "Annuities, revised"
+    changed["sections"][3]["replaces"] = ["old-rates"]
+    sb = RecordingSB(_db(content_cards=[_existing(stored)]))
     assert _run(sb, _write(tmp_path, changed), live=True) == 0
+    assert sb.rpcs == []
     assert sb.writes == [("content_cards", "update")]
+
+
+def test_n1_removed_key_without_replaces_is_still_refused_with_links(tmp_path, note):
+    changed = copy.deepcopy(note)
+    changed["sections"][3]["key"] = "nominal-vs-effective"
+    for r in changed["remember"]:
+        if r.get("section_key") == "rates":
+            r["section_key"] = "nominal-vs-effective"
+    sb = RecordingSB(_db(content_cards=[_existing(note)],
+                         content_card_links=[_section_link("l-rates", "rates")]))
+    assert _run(sb, _write(tmp_path, changed), live=True) == 1
+    assert sb.writes == [] and sb.rpcs == []
+    assert sb.db["content_card_links"][0]["section_key"] == "rates"
 
 
 def test_h_card_code_owned_by_another_content_type_is_refused(tmp_path, note):
@@ -323,7 +425,9 @@ def test_i_loader_never_reviews_activates_or_links(tmp_path, note):
     assert all(c["is_active"] is False for c in sb.db["content_cards"])
     src = (_ROOT / "scripts" / "load_topic_notes.py").read_text(encoding="utf-8")
     code = src.split('"""', 2)[2]  # skip the module docstring, which names them
-    assert ".rpc(" not in code
+    # The only RPC is the N1 rekey; never a review or activation RPC.
+    assert code.count(".rpc(") == 1 and "sb.rpc(REKEY_RPC" in code
+    assert "cms_review" not in code and "cms_activate" not in code
     assert "content_card_links" not in code
 
 

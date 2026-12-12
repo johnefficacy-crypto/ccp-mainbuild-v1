@@ -370,6 +370,8 @@ def _map_rpc_error(exc: Exception, ctx: str) -> HTTPException:
         "empty_stem", "empty_explanation", "must_have_exactly_four_options",
         "duplicate_options", "no_linked_claim", "noncurrent_or_missing_claim",
         "no_resolvable_evidence", "sole_evidence_discovery_only",
+        # Link review RPC token (NOTES-2, migration 341).
+        "section_key_missing",
     )) or "violates check constraint" in low:
         return HTTPException(status_code=422, detail=str(exc))
     if "not_found" in low:
@@ -1240,6 +1242,144 @@ def deactivate_content_card(
         }).execute()
     except Exception as exc:  # noqa: BLE001
         raise _map_rpc_error(exc, "deactivate_content_card") from exc
+    return {"ok": True, "result": _rpc_row(result)}
+
+
+# ── Content card links — the link review path (NOTES-2) ─────────────────────
+#
+# A content_card_links row carries its own reviewer_status (migration 292), and
+# learner readers deliver a card only through a VERIFIED link. Until NOTES-2
+# nothing could move a link out of 'pending' except an ad-hoc service-role
+# UPDATE. These two routes are that path: a Library-style read and the review
+# transition, which goes through ``cms_review_content_card_link`` (migration
+# 341). The RPC owns the CAS, the transition matrix, the section_key
+# re-validation and the audit row; this layer only pre-checks the transition so
+# an impossible request fails fast with 422.
+#
+#   pending  -> verified | rejected
+#   verified -> rejected                 (reason required for -> rejected)
+_LINKS = "content_card_links"
+_LINK_TRANSITIONS: dict[str, tuple[str, ...]] = {
+    "pending": ("verified", "rejected"),
+    "verified": ("rejected",),
+    "rejected": (),
+}
+_LINK_STATUSES = frozenset(_LINK_TRANSITIONS)
+_LINK_TARGET_STATUSES = frozenset(s for t in _LINK_TRANSITIONS.values() for s in t)
+_LINK_LIST_COLUMNS = (
+    "id,card_id,question_id,stimulus_id,section_key,relevance,reviewer_status,"
+    "reviewed_at,created_at"
+)
+
+
+class ContentCardLinkReviewBody(BaseModel):
+    """Review body for one content_card_links row.
+
+    ``expected_status`` is the reviewer_status the client last saw; the RPC
+    re-checks it under the row lock (CAS → 409). ``reason`` is required when
+    rejecting and, when given, is 8–500 characters (the RPC enforces both)."""
+    model_config = ConfigDict(extra="forbid")
+    expected_status: str = Field(..., description="reviewer_status the client last saw (CAS)")
+    new_status: str
+    reason: str | None = Field(default=None, max_length=500)
+
+
+def _section_titles(card: dict) -> dict[str, Any]:
+    body = card.get("body")
+    secs = body.get("sections") if isinstance(body, dict) else None
+    return {
+        s.get("key"): s.get("title")
+        for s in (secs or [])
+        if isinstance(s, dict) and s.get("key")
+    }
+
+
+@router.get("/content-card-links")
+def list_content_card_links(
+    card_id: UUID | None = Query(default=None),
+    status: str | None = Query(default=None, description="reviewer_status filter"),
+    has_section_key: bool | None = Query(default=None),
+    limit: int = Query(default=50, ge=1, le=200),
+    offset: int = Query(default=0, ge=0),
+    _admin: dict = Depends(_require_content_read),
+    __: None = Depends(_flag_enabled),
+) -> dict[str, Any]:
+    if status is not None and status not in _LINK_STATUSES:
+        raise HTTPException(status_code=422, detail=f"status must be one of {sorted(_LINK_STATUSES)}")
+    supabase = get_supabase_admin()
+    query = supabase.table(_LINKS).select(_LINK_LIST_COLUMNS, count="exact").order(
+        "created_at", desc=True)
+    if card_id is not None:
+        query = query.eq("card_id", str(card_id))
+    if status is not None:
+        query = query.eq("reviewer_status", status)
+    if has_section_key is True:
+        query = query.not_.is_("section_key", None)
+    elif has_section_key is False:
+        query = query.is_("section_key", None)
+    res = query.range(offset, offset + limit - 1).execute()
+    links = [r for r in (res.data or []) if isinstance(r, dict)]
+
+    # One batched card read for the page. The body is read only to resolve
+    # section titles and never leaves this function.
+    card_ids = sorted({str(r["card_id"]) for r in links if r.get("card_id")})
+    cards: dict[str, dict] = {}
+    if card_ids:
+        cres = (supabase.table(_CARDS)
+                .select("id,card_code,content_type,body").in_("id", card_ids).execute())
+        cards = {str(c.get("id")): c for c in (cres.data or []) if isinstance(c, dict)}
+
+    items = []
+    for r in links:
+        card = cards.get(str(r.get("card_id"))) or {}
+        key = r.get("section_key")
+        items.append({
+            "id": r.get("id"),
+            "card_id": r.get("card_id"),
+            "question_id": r.get("question_id"),
+            "stimulus_id": r.get("stimulus_id"),
+            "card_code": card.get("card_code"),
+            "content_type": card.get("content_type"),
+            "section_key": key,
+            "section_title": _section_titles(card).get(key) if key else None,
+            "reviewer_status": r.get("reviewer_status"),
+            "relevance": r.get("relevance"),
+            "reviewed_at": r.get("reviewed_at"),
+            "created_at": r.get("created_at"),
+        })
+    return {"items": items, "total": getattr(res, "count", None), "limit": limit, "offset": offset}
+
+
+@router.post("/content-card-links/{link_id}/review")
+def review_content_card_link(
+    link_id: UUID,
+    body: ContentCardLinkReviewBody,
+    admin: dict = Depends(require_permission(PERM_REVIEW)),
+    __: None = Depends(_flag_enabled),
+) -> dict[str, Any]:
+    if body.new_status not in _LINK_TARGET_STATUSES:
+        raise HTTPException(status_code=422,
+                            detail=f"new_status must be one of {sorted(_LINK_TARGET_STATUSES)}")
+    if body.new_status not in _LINK_TRANSITIONS.get(body.expected_status, ()):
+        raise HTTPException(status_code=422, detail=(
+            f"Transition '{body.expected_status}' → '{body.new_status}' is not allowed. "
+            f"Allowed: {list(_LINK_TRANSITIONS.get(body.expected_status, ()))}"))
+    reason = (body.reason or "").strip() or None
+    if body.new_status == "rejected" and reason is None:
+        raise HTTPException(status_code=422, detail="reason required when rejecting a link")
+    if reason is not None and len(reason) < 8:
+        raise HTTPException(status_code=422, detail="reason must be 8–500 characters")
+    supabase = get_supabase_admin()
+    try:
+        result = supabase.rpc("cms_review_content_card_link", {
+            "p_link_id": str(link_id),
+            "p_expected_status": body.expected_status,
+            "p_new_status": body.new_status,
+            "p_actor": admin.get("id"),
+            "p_reason": reason,
+        }).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise _map_rpc_error(exc, "review_content_card_link") from exc
     return {"ok": True, "result": _rpc_row(result)}
 
 
