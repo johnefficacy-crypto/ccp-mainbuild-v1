@@ -100,6 +100,83 @@ function Legend({ thresholds }) {
 }
 Legend.propTypes = { thresholds: PropTypes.object };
 
+// SYL-UX-1: one metadata helper for every row type. Keeps only the fields that
+// are present, so the line never has a leading, trailing or doubled separator.
+export const META_SEPARATOR = " · ";
+
+/** The fields worth showing: drops null / undefined / false / "" entries. */
+export function presentMetaFields(fields) {
+  return (fields || []).filter(
+    (f) => f && f.content !== null && f.content !== undefined && f.content !== false && f.content !== "",
+  );
+}
+
+/** Plain-text join of the present fields (used for tests and labels). */
+export function joinMeta(fields) {
+  return presentMetaFields(fields)
+    .map((f) => f.content)
+    .join(META_SEPARATOR);
+}
+
+function MetaLine({ fields }) {
+  const present = presentMetaFields(fields);
+  if (present.length === 0) return null;
+  return (
+    <span className="text-xs text-neutral-600" data-testid="roadmap-row-meta">
+      {present.map((f, i) => (
+        <React.Fragment key={f.key}>
+          {i > 0 && <span aria-hidden="true">{META_SEPARATOR}</span>}
+          <span data-testid={f.testId}>{f.content}</span>
+        </React.Fragment>
+      ))}
+    </span>
+  );
+}
+MetaLine.propTypes = { fields: PropTypes.array };
+
+/** Trailing fields of a macro row, in display order. */
+export function macroMetaFields(macro) {
+  const attempts = Number(macro.attempts);
+  return [
+    {
+      key: "score",
+      testId: "roadmap-score",
+      content: macro.score == null ? null : `Score ${Math.round(macro.score)}`,
+    },
+    {
+      key: "attempts",
+      content:
+        macro.attempts == null || !Number.isFinite(attempts)
+          ? null
+          : `${attempts} attempt${attempts === 1 ? "" : "s"}`,
+    },
+  ];
+}
+
+/** Trailing fields of a node row (any depth below a macro). */
+export function nodeMetaFields(node) {
+  const done = node.completed_tasks || 0;
+  return [{ key: "tasks", content: `${done} task${done === 1 ? "" : "s"} done` }];
+}
+
+// SYL-UX-1: every row in a subject group shares this column template, so the
+// state chip, name, metadata and actions line up whatever the depth. Below lg
+// the name and metadata stack beside the chip column, and the actions take a
+// full-width row underneath; the chip column and the action slots keep their
+// fixed widths, so chips and buttons still line up from row to row.
+const ROW_GRID =
+  "grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-3 gap-y-1 lg:grid-cols-[7.5rem_minmax(0,1fr)_15rem_14.5rem] lg:items-center";
+const CELL_STATE = "col-start-1 row-start-1 row-span-2 flex flex-wrap content-start items-start gap-1 lg:row-span-1 lg:content-center";
+const CELL_NAME = "col-start-2 row-start-1 min-w-0 break-words";
+const CELL_META = "col-start-2 row-start-2 flex min-w-0 flex-wrap items-center gap-2 lg:col-start-3 lg:row-start-1";
+const CELL_ACTIONS =
+  "col-span-2 col-start-1 row-start-3 grid grid-cols-[6.5rem_3rem_4rem] items-center gap-x-2 lg:col-span-1 lg:col-start-4 lg:row-start-1";
+
+/** Indent for a row's depth, applied inside the name column only. */
+function indentStyle(depth) {
+  return depth > 0 ? { paddingLeft: `${depth}rem` } : undefined;
+}
+
 function ScheduleLink({ topicId, name }) {
   return (
     <Link
@@ -129,30 +206,33 @@ function StudyLink({ topicId, name }) {
 }
 StudyLink.propTypes = { topicId: PropTypes.string.isRequired, name: PropTypes.string };
 
+function SelfMarkedBadge({ node }) {
+  if (!node.self_marked) return null;
+  return (
+    <span
+      className="inline-flex items-center rounded border border-sky-300 bg-white px-1.5 py-0.5 text-xs font-medium text-sky-800"
+      data-testid="roadmap-self-marked-badge"
+    >
+      Self-marked
+    </span>
+  );
+}
+SelfMarkedBadge.propTypes = { node: PropTypes.object.isRequired };
+
 function SelfMarkControl({ node, onToggle, busy }) {
   const marked = Boolean(node.self_marked);
   return (
-    <>
-      {marked && (
-        <span
-          className="inline-flex items-center rounded border border-sky-300 bg-white px-1.5 py-0.5 text-xs font-medium text-sky-800"
-          data-testid="roadmap-self-marked-badge"
-        >
-          Self-marked
-        </span>
-      )}
-      <button
-        type="button"
-        className="rounded border border-neutral-300 px-1.5 py-0.5 text-xs text-neutral-800 disabled:opacity-60"
-        aria-pressed={marked}
-        aria-label={`${marked ? "Unmark" : "Mark"} ${node.name || "this topic"} as studied`}
-        onClick={() => onToggle(node)}
-        disabled={busy}
-        data-testid="roadmap-self-mark-toggle"
-      >
-        {marked ? "Unmark" : "Mark studied"}
-      </button>
-    </>
+    <button
+      type="button"
+      className="w-full rounded border border-neutral-300 px-1.5 py-0.5 text-center text-xs text-neutral-800 disabled:opacity-60"
+      aria-pressed={marked}
+      aria-label={`${marked ? "Unmark" : "Mark"} ${node.name || "this topic"} as studied`}
+      onClick={() => onToggle(node)}
+      disabled={busy}
+      data-testid="roadmap-self-mark-toggle"
+    >
+      {marked ? "Unmark" : "Mark studied"}
+    </button>
   );
 }
 SelfMarkControl.propTypes = {
@@ -161,11 +241,11 @@ SelfMarkControl.propTypes = {
   busy: PropTypes.bool,
 };
 
-function ChildList({ parent, nodes, onToggle, busy }) {
+function ChildList({ parent, nodes, onToggle, busy, depth }) {
   return (
-    <ul className="mt-1 pl-4" aria-label={`${parent.name} subtopics`}>
+    <ul className="mt-1" aria-label={`${parent.name} subtopics`}>
       {nodes.map((n) => (
-        <TopicNode key={n.topic_id} node={n} onToggle={onToggle} busy={busy} />
+        <TopicNode key={n.topic_id} node={n} onToggle={onToggle} busy={busy} depth={depth} />
       ))}
     </ul>
   );
@@ -175,16 +255,21 @@ ChildList.propTypes = {
   nodes: PropTypes.array.isRequired,
   onToggle: PropTypes.func.isRequired,
   busy: PropTypes.bool,
+  depth: PropTypes.number.isRequired,
 };
 
 // A node below a macro, at any depth: studied state only — no score or flags.
-function TopicNode({ node, onToggle, busy }) {
+function TopicNode({ node, onToggle, busy, depth }) {
   const [open, setOpen] = useState(false);
   const children = node.children || [];
   return (
     <li className="py-1.5" data-testid="roadmap-node-row" data-level={node.level || ""}>
-      <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-3">
-        <span className="min-w-0 flex-1 text-sm text-neutral-800">
+      <div className={ROW_GRID}>
+        <div className={CELL_STATE}>
+          <StateChip state={node.state} />
+          <SelfMarkedBadge node={node} />
+        </div>
+        <div className={`${CELL_NAME} text-sm text-neutral-800`} style={indentStyle(depth)}>
           {children.length > 0 ? (
             <button
               type="button"
@@ -203,19 +288,18 @@ function TopicNode({ node, onToggle, busy }) {
               <span aria-hidden="true">★ </span>High-yield
             </span>
           )}
-        </span>
-        <div className="flex flex-wrap items-center gap-2">
-          <StateChip state={node.state} />
+        </div>
+        <div className={CELL_META}>
+          <MetaLine fields={nodeMetaFields(node)} />
+        </div>
+        <div className={CELL_ACTIONS}>
           <SelfMarkControl node={node} onToggle={onToggle} busy={busy} />
-          <span className="text-xs text-neutral-600">
-            {node.completed_tasks || 0} task{node.completed_tasks === 1 ? "" : "s"} done
-          </span>
           <StudyLink topicId={node.topic_id} name={node.name} />
           <ScheduleLink topicId={node.topic_id} name={node.name} />
         </div>
       </div>
       {open && children.length > 0 && (
-        <ChildList parent={node} nodes={children} onToggle={onToggle} busy={busy} />
+        <ChildList parent={node} nodes={children} onToggle={onToggle} busy={busy} depth={depth + 1} />
       )}
     </li>
   );
@@ -224,16 +308,22 @@ TopicNode.propTypes = {
   node: PropTypes.object.isRequired,
   onToggle: PropTypes.func.isRequired,
   busy: PropTypes.bool,
+  depth: PropTypes.number.isRequired,
 };
 
 function MacroRow({ macro, onToggle, busy }) {
   const [open, setOpen] = useState(false);
   const children = macro.children || [];
-  const score = macro.score == null ? "—" : Math.round(macro.score);
   return (
     <li className="border-t border-neutral-100 py-2" data-testid="roadmap-macro-row">
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-3">
-        <div className="min-w-0 flex-1">
+      <div className={ROW_GRID}>
+        <div className={CELL_STATE}>
+          <StateChip state={macro.state} />
+          {macro.weak && <FlagBadge testId="roadmap-weak-badge">Weak</FlagBadge>}
+          {macro.revise && <FlagBadge testId="roadmap-revise-badge">Revise</FlagBadge>}
+          <SelfMarkedBadge node={macro} />
+        </div>
+        <div className={CELL_NAME}>
           {children.length > 0 ? (
             <button
               type="button"
@@ -248,22 +338,18 @@ function MacroRow({ macro, onToggle, busy }) {
             <span className="text-sm font-medium text-neutral-900">{macro.name}</span>
           )}
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <StateChip state={macro.state} />
-          {macro.weak && <FlagBadge testId="roadmap-weak-badge">Weak</FlagBadge>}
-          {macro.revise && <FlagBadge testId="roadmap-revise-badge">Revise</FlagBadge>}
-          <SelfMarkControl node={macro} onToggle={onToggle} busy={busy} />
-          <span className="text-xs text-neutral-700" data-testid="roadmap-score">Score {score}</span>
-          <span className="text-xs text-neutral-600">
-            {macro.attempts} attempt{macro.attempts === 1 ? "" : "s"}
-          </span>
+        <div className={CELL_META}>
+          <MetaLine fields={macroMetaFields(macro)} />
           <Sparkline points={macro.history} />
+        </div>
+        <div className={CELL_ACTIONS}>
+          <SelfMarkControl node={macro} onToggle={onToggle} busy={busy} />
           <StudyLink topicId={macro.topic_id} name={macro.name} />
           <ScheduleLink topicId={macro.topic_id} name={macro.name} />
         </div>
       </div>
       {open && children.length > 0 && (
-        <ChildList parent={macro} nodes={children} onToggle={onToggle} busy={busy} />
+        <ChildList parent={macro} nodes={children} onToggle={onToggle} busy={busy} depth={1} />
       )}
     </li>
   );
