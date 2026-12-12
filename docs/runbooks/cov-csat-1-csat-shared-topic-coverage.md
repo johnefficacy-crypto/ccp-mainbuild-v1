@@ -40,6 +40,13 @@ script stops with exit code 3, before any write, if a check fails.
   - Stops when no such coverage exists.
   - Stops when more than one cycle-attached phase qualifies.
 - **Section.** The one section in that phase whose label matches CSAT / Paper II. Stops on 0 or more than 1.
+- **Label rules.** A GS Paper I label needs "General Studies" or a standalone "GS" *and* "Paper I/1". A CSAT
+  label contains "CSAT", or has "General Studies"/"GS" *and* "Paper II/2". A label starting with "Optional"
+  is never either, and a CSAT label is never GS Paper I. Mains "General Studies I".."IV", "Essay",
+  "Paper-A/B" and "Optional: <subject> Paper-1/2" match neither (COV-CSAT-1-FIX1).
+- **Flat rows.** Rows of this exam whose topic is in the CSAT section's subject. The plan prints each row's
+  phase and marks any outside the target phase "(NOT the target phase)", such as template-phase rows. Check
+  those before `--apply`: they are rejected too.
 - **22 topics.** The distinct `topics.parent_topic_id` of `mock_question_bank.microtopic_id`, for UPSC CSE bank
   rows whose parent has no locked UPSC coverage. Rows this script created are discounted, so a re-run sees the
   same set. The script prints each topic with its question count. It stops when:

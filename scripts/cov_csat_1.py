@@ -54,10 +54,30 @@ CMS = "/api/admin/exam-intelligence-cms"
 EI = "/api/admin/exam-intelligence"
 MOCKS = "/api/admin/mocks"
 
-# "General Studies Paper I" / "GS Paper 1" / "GS-I" — but never Paper II.
-_GS1_RE = re.compile(r"(paper[\s\-]*(i|1)(?![iv\d])|\bgs[\s\-]*(i|1)(?![iv\d]))", re.IGNORECASE)
-# "General Studies Paper II / CSAT" / "CSAT" / "GS Paper 2".
-_CSAT_RE = re.compile(r"(csat|paper[\s\-]*(ii|2)(?![iv\d])|\bgs[\s\-]*(ii|2)(?![iv\d]))", re.IGNORECASE)
+# Section-label matching. Live UPSC labels include "General Studies Paper I", "General Studies Paper II / CSAT",
+# Mains "General Studies I".."IV (Ethics)", "Essay", "Paper-B: English" and "Optional: <subject> Paper-1/Paper-2".
+# An optional paper must never read as GS Paper I or CSAT, or the Mains phase joins the Prelims phase (COV-CSAT-1-FIX1).
+_GS_RE = re.compile(r"(general[\s\-]+studies|\bgs\b)", re.IGNORECASE)
+_PAPER_I_RE = re.compile(r"\bpaper[\s\-]*(i|1)(?![iv\d])", re.IGNORECASE)
+_PAPER_II_RE = re.compile(r"\bpaper[\s\-]*(ii|2)(?![iv\d])", re.IGNORECASE)
+_CSAT_WORD_RE = re.compile(r"csat", re.IGNORECASE)
+_OPTIONAL_RE = re.compile(r"^\s*optional\b", re.IGNORECASE)
+
+
+def is_gs1_label(label: str | None) -> bool:
+    """GS Paper I: "general studies"/"gs" AND paper I/1; never an Optional paper, never CSAT."""
+    label = label or ""
+    if _OPTIONAL_RE.search(label) or _CSAT_WORD_RE.search(label):
+        return False
+    return bool(_GS_RE.search(label) and _PAPER_I_RE.search(label))
+
+
+def is_csat_label(label: str | None) -> bool:
+    """CSAT: contains "csat", OR "general studies"/"gs" AND paper II/2; never an Optional paper."""
+    label = label or ""
+    if _OPTIONAL_RE.search(label):
+        return False
+    return bool(_CSAT_WORD_RE.search(label) or (_GS_RE.search(label) and _PAPER_II_RE.search(label)))
 
 
 class Stop(Exception):
@@ -245,8 +265,7 @@ def build_plan(
 
     # Phase: carried by LOCKED coverage on a GS Paper I section.
     def _gs1(sec: dict | None) -> bool:
-        label = (sec or {}).get("section_label") or ""
-        return bool(_GS1_RE.search(label)) and not _CSAT_RE.search(label)
+        return is_gs1_label((sec or {}).get("section_label"))
 
     gs1_phase_ids = {c.get("exam_phase_id") for c in locked if _gs1(sections.get(c.get("section_id") or ""))}
     gs1_phase_ids.discard(None)
@@ -264,7 +283,7 @@ def build_plan(
 
     # Section: the CSAT / GS Paper II section of that phase.
     csat = [s for s in snap.sections
-            if s.get("exam_phase_id") == phase["id"] and _CSAT_RE.search(s.get("section_label") or "")]
+            if s.get("exam_phase_id") == phase["id"] and is_csat_label(s.get("section_label"))]
     if len(csat) != 1:
         labels = [s.get("section_label") for s in snap.sections if s.get("exam_phase_id") == phase["id"]]
         raise Stop(f"expected exactly one CSAT / GS Paper II section in phase {phase['id']}, found {len(csat)}: {labels}")
@@ -418,7 +437,8 @@ def print_plan(plan: Plan, out=print) -> None:
     out(f"\n  Flat CSAT topics → rejected ({len({f.row['topic_id'] for f in plan.flat})} topics, {len(plan.flat)} rows):")
     for f in plan.flat:
         out(f"    {f.topic.get('name', '?'):<40} {f.row['id']}  [{f.row.get('reviewer_status')}]  "
-            f"phase={f.row.get('exam_phase_id')}  {' → '.join(f.steps) or 'already rejected — skip'}")
+            f"phase={f.row.get('exam_phase_id')}"
+            f"{'' if f.row.get('exam_phase_id') == ph['id'] else ' (NOT the target phase)'}  {' → '.join(f.steps) or 'already rejected — skip'}")
     covered, total = plan.census_before
     out(f"\n  bank questions with no resolvable microtopic parent: {plan.unresolved_questions}")
     out(f"  census now: micro_under_covered_topic = {covered} / {total}")

@@ -257,10 +257,56 @@ def test_stops_on_ambiguous_csat_section(monkeypatch, capsys):
     assert "exactly one CSAT / GS Paper II section" in capsys.readouterr().err
 
 
-def test_section_label_patterns():
-    assert cs._GS1_RE.search("General Studies Paper I")
-    assert cs._GS1_RE.search("GS Paper 1")
-    assert not cs._GS1_RE.search("General Studies Paper II / CSAT")
-    assert cs._CSAT_RE.search("General Studies Paper II / CSAT")
-    assert cs._CSAT_RE.search("CSAT")
-    assert not cs._CSAT_RE.search("General Studies Paper I")
+GS1_LABELS = ["General Studies Paper I", "GS Paper 1"]
+CSAT_LABELS = ["General Studies Paper II / CSAT", "CSAT", "GS Paper 2"]
+NEITHER_LABELS = [
+    "General Studies I", "General Studies II", "General Studies III", "General Studies IV (Ethics)",
+    "Essay", "Paper-B: English", "Paper-A: Indian Language",
+    *(f"Optional: {s} Paper-{n}" for s in ("Anthropology", "Geography", "History", "PSIR",
+                                           "Public Administration", "Sociology") for n in (1, 2)),
+]
+
+
+@pytest.mark.parametrize("label", GS1_LABELS)
+def test_gs1_labels(label):
+    assert cs.is_gs1_label(label)
+    assert not cs.is_csat_label(label)
+
+
+@pytest.mark.parametrize("label", CSAT_LABELS)
+def test_csat_labels(label):
+    assert cs.is_csat_label(label)
+    assert not cs.is_gs1_label(label)
+
+
+@pytest.mark.parametrize("label", NEITHER_LABELS)
+def test_labels_that_are_neither(label):
+    assert not cs.is_gs1_label(label)
+    assert not cs.is_csat_label(label)
+
+
+def test_mains_optional_paper_coverage_does_not_join_the_prelims_phase():
+    """Live UPSC: Mains (cycle-attached) carries locked coverage on Optional Paper-1/2, GS I-IV and Essay
+    sections. Only the Prelims GS Paper I coverage may pick the phase (COV-CSAT-1-FIX1)."""
+    db = _world()
+    mains = "phase-mains-2026"
+    db["phases"].append({"id": mains, "exam_id": EXAM, "slug": "mains", "name": "Mains", "exam_cycle_id": CYCLE})
+    mains_labels = [label for label in NEITHER_LABELS if not label.startswith("Paper-")]
+    for n, label in enumerate(mains_labels):
+        sid = f"sec-mains-{n}"
+        db["sections"].append({"id": sid, "exam_phase_id": mains, "subject_id": SUBJ_GS, "section_label": label})
+        db["coverage"].append(_cov(f"cov-mains-{n}", mains, CYCLE, sid, "t-polity", "locked"))
+    plan = _plan(FakeApi(db))
+    assert plan.phase["id"] == PRELIMS
+    assert plan.section["id"] == CSAT
+    assert {f.row["exam_phase_id"] for f in plan.flat} == {PRELIMS}
+    assert len(plan.targets) == 22 and not plan.notes
+
+
+def test_flat_row_outside_target_phase_is_flagged_in_the_plan(capsys):
+    db = _world()
+    db["coverage"].append(_cov("cov-flat-template", PRELIMS_TEMPLATE, None, None, "t-flat-0", "locked"))
+    plan = _plan(FakeApi(db))
+    cs.print_plan(plan)
+    out = capsys.readouterr().out
+    assert "cov-flat-template" in out and "(NOT the target phase)" in out
