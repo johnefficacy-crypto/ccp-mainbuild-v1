@@ -41,6 +41,10 @@ import SyllabusRoadmap, {
   Sparkline,
   SyllabusRoadmapView,
   arrangeHref,
+  joinMeta,
+  macroMetaFields,
+  nodeMetaFields,
+  presentMetaFields,
   withSelfMark,
 } from "../SyllabusRoadmap";
 
@@ -401,4 +405,73 @@ test("withSelfMark patches the node inside subject groups too", () => {
   expect(paper.subject_groups[1].macros[0]).toMatchObject({ self_marked: true, state: "studied" });
   expect(paper.subject_groups[0].macros[0]).toEqual(GROUPED.subjects[0].subject_groups[0].macros[0]);
   expect(next.subjects[1]).not.toHaveProperty("subject_groups");
+});
+
+// ─── SYL-UX-1: row metadata separators + column alignment ────────────────
+
+const STRAY = /(^\s*·)|(·\s*$)|(·\s*·)|,\s*$/;
+
+test("joinMeta keeps only present fields: no leading, trailing or doubled separator", () => {
+  const f = (key, content) => ({ key, content });
+  expect(joinMeta([f("a", "A"), f("b", "B"), f("c", "C")])).toBe("A · B · C");
+  expect(joinMeta([f("a", null), f("b", "B"), f("c", "C")])).toBe("B · C");
+  expect(joinMeta([f("a", "A"), f("b", ""), f("c", "C")])).toBe("A · C");
+  expect(joinMeta([f("a", "A"), f("b", "B"), f("c", undefined)])).toBe("A · B");
+  expect(joinMeta([f("a", false), f("b", null), f("c", "")])).toBe("");
+  expect(presentMetaFields([null, f("a", 0)])).toHaveLength(1);
+});
+
+test("a macro row with every field shows them in the current order", () => {
+  const macro = macroOf("q-1", "Number system", { score: 62.4, attempts: 1 });
+  expect(joinMeta(macroMetaFields(macro))).toBe("Score 62 · 1 attempt");
+  renderIt(<SyllabusRoadmapView data={{ ...GROUPED, subjects: [{ ...GROUPED.subjects[1], macros: [macro] }] }} />);
+  fireEvent.click(screen.getByRole("button", { name: /Mains/ }));
+  const meta = screen.getByTestId("roadmap-row-meta");
+  expect(meta.textContent).toBe("Score 62 · 1 attempt");
+  expect(meta.querySelector('[data-testid="roadmap-score"]').textContent).toBe("Score 62");
+});
+
+test.each([
+  ["score", { score: null, attempts: 1 }, "1 attempt"],
+  ["attempts", { score: 70, attempts: null }, "Score 70"],
+  ["both", { score: null, attempts: undefined }, null],
+])("a macro row missing %s shows no stray separator", (_label, extra, expected) => {
+  const macro = macroOf("q-1", "Number system", extra);
+  expect(joinMeta(macroMetaFields(macro))).toBe(expected || "");
+  renderIt(<SyllabusRoadmapView data={{ ...GROUPED, subjects: [{ ...GROUPED.subjects[1], macros: [macro] }] }} />);
+  fireEvent.click(screen.getByRole("button", { name: /Mains/ }));
+  const meta = screen.queryByTestId("roadmap-row-meta");
+  if (expected === null) {
+    expect(meta).toBeNull();
+  } else {
+    expect(meta.textContent).toBe(expected);
+    expect(meta.textContent).not.toMatch(STRAY);
+  }
+});
+
+test("node rows use the same helper", () => {
+  expect(joinMeta(nodeMetaFields({ completed_tasks: 1 }))).toBe("1 task done");
+  expect(joinMeta(nodeMetaFields({}))).toBe("0 tasks done");
+});
+
+test("every row in a group shares one column grid; depth indents the name cell only", () => {
+  renderIt(<SyllabusRoadmapView data={FIXTURE} />);
+  fireEvent.click(screen.getByRole("button", { name: /Reasoning/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Puzzles" }));
+  fireEvent.click(screen.getByRole("button", { name: "Seating" }));
+  const grids = [
+    ...screen.getAllByTestId("roadmap-macro-row"),
+    ...screen.getAllByTestId("roadmap-node-row"),
+  ].map((row) => row.firstElementChild);
+  const template = grids[0].className;
+  grids.forEach((g) => expect(g.className).toBe(template));
+  // Nested lists add no padding, so columns are not shifted.
+  document.querySelectorAll('ul[aria-label$="subtopics"]').forEach((ul) => {
+    expect(ul.className).not.toMatch(/\bpl-/);
+  });
+  const nodes = screen.getAllByTestId("roadmap-node-row");
+  const nameCell = (row) => row.firstElementChild.children[1];
+  expect(nameCell(nodes[0]).style.paddingLeft).toBe("1rem");
+  expect(nameCell(nodes[1]).style.paddingLeft).toBe("2rem");
+  expect(nameCell(screen.getAllByTestId("roadmap-macro-row")[0]).style.paddingLeft).toBe("");
 });
