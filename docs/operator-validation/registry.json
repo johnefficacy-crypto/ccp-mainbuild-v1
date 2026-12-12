@@ -490,6 +490,32 @@
             "Orphan topics without a locked cycle-phase score snapshot need the snapshot compute-and-lock step first; the derivation copies its numbers verbatim from a locked snapshot and snapshots are not inherited across phases."
           ],
           "depends_on": []
+        },
+        {
+          "id": "cov-csat-1-csat-shared-topic-coverage",
+          "title": "UPSC CSAT coverage on the shared QRE topics, scoped to the CSAT section",
+          "status": "operator_pending",
+          "summary": "315 of 1,209 UPSC CSE bank questions (all CSAT) are tagged to 22 shared QRE topics with no UPSC CSE coverage, while the roadmap's 6 flat 'UPSC CSAT' topics hold locked coverage and no questions, so CSAT practice credits nothing. scripts/cov_csat_1.py derives the Prelims cycle phase, the CSAT section and both topic sets from live data and drives decision C1 through the CMS create and the coverage review endpoint; it has not been run.",
+          "updated_at": "2026-12-11",
+          "review_by": "2026-12-18T18:00:00Z",
+          "next_action": "Run docs/runbooks/cov-csat-1-csat-shared-topic-coverage.md: dry run, check the printed phase, section and the 22-topic list, then --apply; attach one evidence record with the script's final census and the three read-only SQL checks it prints.",
+          "implementation_refs": [
+            "scripts/cov_csat_1.py",
+            "app/backend/tests/ops/test_cov_csat_1.py"
+          ],
+          "runbook": "docs/runbooks/cov-csat-1-csat-shared-topic-coverage.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "cov-csat-1-csat-practice-credits-nothing",
+              "summary": "UPSC CSAT bank questions are tagged to 22 shared QRE topics with no UPSC CSE coverage; the 6 flat CSAT topics that hold coverage have no tagged questions."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Requires an admin JWT with exam_intelligence.cms, exam_intelligence.review and mock_questions review access against the live environment."
+          ],
+          "depends_on": []
         }
       ]
     },
