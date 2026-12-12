@@ -1,0 +1,409 @@
+{
+  "ticket": "CAT-WAVE1-1",
+  "source": "docs/audits/INV-COV-WAVE1-01.md (Wave 1 syllabus gaps); locked list in the CAT-WAVE1-1 brief",
+  "notes": [
+    "Created through the CMS API by scripts/cat_wave1_1.py; never by migration.",
+    "Slug = <subject prefix>-<slugified name>-<left(md5(name), 8)>, the convention of migrations 273/275/305/306.",
+    "parent: null = topic-level row (parent_topic_id IS NULL). parent.id given = known live id, checked against the live name lookup. parent without id = a topic-level row created by this file.",
+    "Body-agnostic subjects: no metadata.exams key on any row.",
+    "Live-only topics that already exist and are deliberately absent: english-language Essay Writing, Precis Writing, Letter and Report Writing, Paragraph Writing, Comprehension and Summary; Grammar > Spelling; general-intelligence-reasoning Non-verbal Reasoning (used as a parent only)."
+  ],
+  "subjects": [
+    {
+      "slug": "statistics",
+      "name": "Statistics",
+      "create_if_missing": true
+    }
+  ],
+  "row_metadata": {
+    "tier": "official",
+    "ticket": "CAT-WAVE1-1"
+  },
+  "subject_metadata": {
+    "ticket": "CAT-WAVE1-1"
+  },
+  "items": [
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Collection, Classification and Presentation of Data",
+      "slug": "stat-collection-classification-and-presentation-of-data-f2d592c5",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Measures of Central Tendency",
+      "slug": "stat-measures-of-central-tendency-b8440500",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Measures of Dispersion",
+      "slug": "stat-measures-of-dispersion-e481f47e",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Moments, Skewness and Kurtosis",
+      "slug": "stat-moments-skewness-and-kurtosis-42eaa5d7",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Correlation and Regression",
+      "slug": "stat-correlation-and-regression-bffe2c8a",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Probability Theory",
+      "slug": "stat-probability-theory-6d69105e",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Random Variables and Probability Distributions",
+      "slug": "stat-random-variables-and-probability-distributions-9b0e9283",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Sampling Theory",
+      "slug": "stat-sampling-theory-4fd038e3",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Statistical Inference",
+      "slug": "stat-statistical-inference-08e543ec",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Analysis of Variance",
+      "slug": "stat-analysis-of-variance-4d96ebe6",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Time Series Analysis",
+      "slug": "stat-time-series-analysis-1c5b15a6",
+      "level": "topic"
+    },
+    {
+      "group": 1,
+      "subject": "statistics",
+      "parent": null,
+      "name": "Index Numbers",
+      "slug": "stat-index-numbers-b2a16e52",
+      "level": "topic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Figural analogy",
+      "slug": "reas-figural-analogy-d57e5009",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Figural classification",
+      "slug": "reas-figural-classification-6ad4c6e4",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Figural series",
+      "slug": "reas-figural-series-320afb5a",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Paper folding and punched hole",
+      "slug": "reas-paper-folding-and-punched-hole-497d7d1c",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Pattern completion",
+      "slug": "reas-pattern-completion-a8b14978",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Embedded figures",
+      "slug": "reas-embedded-figures-11b42321",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Mirror and water images",
+      "slug": "reas-mirror-and-water-images-de3b0465",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Spatial visualisation",
+      "slug": "reas-spatial-visualisation-ab6cad5a",
+      "level": "microtopic"
+    },
+    {
+      "group": 2,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Non-verbal Reasoning",
+        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
+      },
+      "name": "Visual memory",
+      "slug": "reas-visual-memory-1fef00b3",
+      "level": "microtopic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": null,
+      "name": "Clerical Aptitude",
+      "slug": "reas-clerical-aptitude-842b80f5",
+      "level": "topic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Clerical Aptitude"
+      },
+      "name": "Word building",
+      "slug": "reas-word-building-cf0d9916",
+      "level": "microtopic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Clerical Aptitude"
+      },
+      "name": "Indexing",
+      "slug": "reas-indexing-521d4edc",
+      "level": "microtopic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Clerical Aptitude"
+      },
+      "name": "Address matching",
+      "slug": "reas-address-matching-26879b1d",
+      "level": "microtopic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Clerical Aptitude"
+      },
+      "name": "Date and city matching",
+      "slug": "reas-date-and-city-matching-33f80075",
+      "level": "microtopic"
+    },
+    {
+      "group": 3,
+      "subject": "general-intelligence-reasoning",
+      "parent": {
+        "name": "Clerical Aptitude"
+      },
+      "name": "Code and roll-number classification",
+      "slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "level": "microtopic"
+    },
+    {
+      "group": 4,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "General Science",
+        "id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0"
+      },
+      "name": "Physics in everyday life",
+      "slug": "gk-physics-in-everyday-life-57b35381",
+      "level": "microtopic"
+    },
+    {
+      "group": 4,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "General Science",
+        "id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0"
+      },
+      "name": "Chemistry in everyday life",
+      "slug": "gk-chemistry-in-everyday-life-90dca2b8",
+      "level": "microtopic"
+    },
+    {
+      "group": 4,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "General Science",
+        "id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0"
+      },
+      "name": "Human biology and health",
+      "slug": "gk-human-biology-and-health-240aee9a",
+      "level": "microtopic"
+    },
+    {
+      "group": 4,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "General Science",
+        "id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0"
+      },
+      "name": "Plants and animals",
+      "slug": "gk-plants-and-animals-1c21a51d",
+      "level": "microtopic"
+    },
+    {
+      "group": 4,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "General Science",
+        "id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0"
+      },
+      "name": "Environment and ecology",
+      "slug": "gk-environment-and-ecology-6cc39e8c",
+      "level": "microtopic"
+    },
+    {
+      "group": 5,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "History",
+        "id": "05d91fb6-221d-4e09-8477-c3d0f8a50138"
+      },
+      "name": "Indian art, architecture and culture",
+      "slug": "gk-indian-art-architecture-and-culture-b75b1a7b",
+      "level": "microtopic"
+    },
+    {
+      "group": 6,
+      "subject": "general-knowledge",
+      "parent": {
+        "name": "Indian Polity and Constitution",
+        "id": "e8948b78-aa3e-434b-9959-32c047b42be9"
+      },
+      "name": "CAG and the Finance Commission",
+      "slug": "gk-cag-and-the-finance-commission-3c703328",
+      "level": "microtopic"
+    },
+    {
+      "group": 7,
+      "subject": "english-language",
+      "parent": {
+        "name": "Vocabulary",
+        "id": "66666666-6666-6666-6666-666666666666"
+      },
+      "name": "Homonyms",
+      "slug": "eng-homonyms-965c91f3",
+      "level": "microtopic"
+    },
+    {
+      "group": 8,
+      "subject": "english-language",
+      "parent": null,
+      "name": "Situation Analysis",
+      "slug": "eng-situation-analysis-24c663ef",
+      "level": "topic"
+    },
+    {
+      "group": 8,
+      "subject": "english-language",
+      "parent": {
+        "name": "Letter and Report Writing",
+        "id": "67cf777c-c7b2-2f03-13c6-44a679ea490b"
+      },
+      "name": "E-mail writing",
+      "slug": "eng-e-mail-writing-0c109bc9",
+      "level": "microtopic"
+    },
+    {
+      "group": 9,
+      "subject": "quantitative-aptitude",
+      "parent": {
+        "name": "Ratio and Proportion",
+        "id": "1cdce1ef-e454-4354-b62c-c3c8a7a44fb8"
+      },
+      "name": "Standard deviation and dispersion",
+      "slug": "qa-standard-deviation-and-dispersion-8d18c585",
+      "level": "microtopic"
+    },
+    {
+      "group": 9,
+      "subject": "quantitative-aptitude",
+      "parent": {
+        "name": "Ratio and Proportion",
+        "id": "1cdce1ef-e454-4354-b62c-c3c8a7a44fb8"
+      },
+      "name": "Simple probability",
+      "slug": "qa-simple-probability-b2985a86",
+      "level": "microtopic"
+    }
+  ]
+}
