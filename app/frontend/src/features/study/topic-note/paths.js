@@ -10,3 +10,39 @@ export function topicHref(topicId, sectionKey) {
 export function topicNoteApiPath(topicId) {
   return `/api/study/topics/${encodeURIComponent(topicId)}/note`;
 }
+
+// NOTES-3-FIX — section anchors. A page with one note keeps the N1 anchor
+// `s-<key>`; a page with more than one note scopes it by card code so section
+// keys (unique only within a note) never collide. Every link, index entry and
+// scroll target goes through these helpers.
+export function noteAnchor(cardCode) {
+  return `n-${cardCode}`;
+}
+
+export function sectionAnchor(cardCode, key, multi) {
+  return multi ? `${noteAnchor(cardCode)}--s-${key}` : `s-${key}`;
+}
+
+/**
+ * Resolve a URL hash (with or without "#") to an element id on the page.
+ * On a multi-note page a legacy `s-<key>` maps to the first note (server
+ * order) that has that key. Returns null when nothing on the page matches.
+ */
+export function resolveHashTarget(hash, notes) {
+  const raw = decodeURIComponent(String(hash || "").replace(/^#/, ""));
+  if (!raw) return null;
+  const list = Array.isArray(notes) ? notes : [];
+  const multi = list.length > 1;
+  const ids = new Set();
+  list.forEach((n) => {
+    ids.add(noteAnchor(n.card_code));
+    (n.sections || []).forEach((s) => ids.add(sectionAnchor(n.card_code, s.key, multi)));
+  });
+  if (ids.has(raw)) return raw;
+  if (multi && raw.startsWith("s-")) {
+    const key = raw.slice(2);
+    const hit = list.find((n) => (n.sections || []).some((s) => s.key === key));
+    if (hit) return sectionAnchor(hit.card_code, key, true);
+  }
+  return null;
+}

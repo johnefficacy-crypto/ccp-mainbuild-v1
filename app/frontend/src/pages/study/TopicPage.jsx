@@ -7,57 +7,81 @@
  *
  * Source of truth: GET /api/study/topics/{id}/note (useTopicNote). Header:
  * breadcrumb, the roadmap state chip + Weak / Revise flags, "Practice this
- * topic" (POST /api/study/mocks/generated/start, mode "topic", via the
- * useGeneratedMockStart data-layer hook). Body: the Learn view when the server
+ * topic" (topic mock or topic PYQ practice by `practice.kind`, via the
+ * useTopicPracticeStart data-layer hook; disabled with a note when neither). Body: the Learn view when the server
  * lists it in `views_available`, else a quiet empty state. A macro topic lists
  * its subtopics as links. Reading never records progress.
  */
 import React from "react";
 import PropTypes from "prop-types";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import useTopicNote from "../../features/study/topic-note/useTopicNote";
 import LearnView from "../../features/study/topic-note/LearnView";
 import { topicHref } from "../../features/study/topic-note/paths";
-import useGeneratedMockStart from "./mocks/useGeneratedMockStart";
+import useTopicPracticeStart from "../../features/study/topic-note/useTopicPracticeStart";
+import { setAttemptReturnContext } from "./mocks/attemptReturnContext";
 import { FlagBadge, StateChip } from "./components/roadmap/SyllabusRoadmap";
 
-const MOCKS_PATH = "/app/study/mocks";
 const PROGRESS_PATH = "/app/study/progress";
 const VIEW_LABELS = { learn: "Learn" };
 export const EMPTY_NOTE_COPY = "Notes for this topic are being prepared.";
 
+export const PRACTICE_NONE_COPY =
+  "Practice for this topic opens once its questions are mapped to your exam's papers.";
+export const PRACTICE_ERROR_COPY = "Couldn't start practice. Try again.";
+
+/**
+ * "Practice this topic", by `practice.kind` (NOTES-3-FIX):
+ *   topic_mock → start the topic mock, open the attempt;
+ *   pyq_topic  → start topic PYQ practice, open the attempt;
+ *   none       → disabled, one line under it; no navigation.
+ * A failed start shows an inline error and stays on the page. Never falls
+ * back to the mocks list.
+ */
 export function PracticeButton({ practice, testId = "topic-practice" }) {
   const navigate = useNavigate();
-  const { start, starting } = useGeneratedMockStart();
+  const location = useLocation();
+  const { start, starting } = useTopicPracticeStart();
   const [error, setError] = React.useState("");
+  const kind = practice?.kind;
+  const startable = kind === "topic_mock" || kind === "pyq_topic";
 
-  if (!practice) {
-    return (
-      <Link to={MOCKS_PATH} className="btn btn-primary" data-testid={testId}>
-        Practice this topic
-      </Link>
-    );
-  }
   async function onClick() {
+    if (!startable || starting) return;
     setError("");
     const out = await start(practice);
     if (out.ok) {
-      navigate(`/app/study/mocks/attempts/${out.data.attempt_id}`);
+      setAttemptReturnContext(out.attemptId, {
+        return_to: `${location.pathname}${location.hash || ""}`,
+        source_label: "Back to topic",
+      });
+      navigate(`/app/study/mocks/attempts/${out.attemptId}`);
       return;
     }
-    setError(out.error.message);
+    setError(PRACTICE_ERROR_COPY);
   }
+
+  const noteId = `${testId}-note`;
   return (
-    <div>
-      <button type="button" className="btn btn-primary" onClick={onClick} disabled={Boolean(starting)} data-testid={testId}>
+    <div data-practice-kind={kind || "none"}>
+      <button
+        type="button"
+        className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+        onClick={onClick}
+        disabled={!startable || starting}
+        aria-describedby={!startable ? noteId : undefined}
+        data-testid={testId}
+      >
         {starting ? "Starting…" : "Practice this topic"}
       </button>
+      {!startable ? (
+        <p id={noteId} className="mt-2 text-[13px] text-clay-700" data-testid={noteId}>
+          {PRACTICE_NONE_COPY}
+        </p>
+      ) : null}
       {error ? (
-        <p className="mt-2 text-[13px] text-clay-700" role="status" data-testid={`${testId}-error`}>
-          {error}{" "}
-          <Link to={MOCKS_PATH} className="underline underline-offset-2">
-            Open mocks
-          </Link>
+        <p className="mt-2 text-[13px] text-clay-700" role="alert" data-testid={`${testId}-error`}>
+          {error}
         </p>
       ) : null}
     </div>
@@ -65,12 +89,10 @@ export function PracticeButton({ practice, testId = "topic-practice" }) {
 }
 PracticeButton.propTypes = {
   practice: PropTypes.shape({
-    exam_id: PropTypes.string,
-    exam_phase_id: PropTypes.string,
-    mode: PropTypes.string,
-    section_id: PropTypes.string,
-    topic_ids: PropTypes.arrayOf(PropTypes.string),
-    question_count: PropTypes.number,
+    kind: PropTypes.oneOf(["topic_mock", "pyq_topic", "none"]),
+    start: PropTypes.object,
+    launch: PropTypes.object,
+    reason: PropTypes.string,
   }),
   testId: PropTypes.string,
 };

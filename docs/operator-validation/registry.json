@@ -911,7 +911,7 @@
           "summary": "NOTES-3 (decisions N4-a, N4-i, N4-g; no migration) adds the topic page route /app/study/topics/:topicId under StudyShell (not in the sidebar), GET /api/study/topics/{topic_id}/note (coverage-gated, learner-allowlisted note DTO, roadmap state from a single-topic loader, N4-g section order by verified primary PYQ count, views_available, topic-mock practice params), the Learn-view block renderer with a separate svg_figure sanitiser profile, and entry links from the subject hub tree and the syllabus roadmap. Code-side only until the deployed path is smoke-tested.",
           "updated_at": "2026-12-12",
           "review_by": "2026-12-19T12:00:00Z",
-          "next_action": "After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button, and the API guards; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1.",
+          "next_action": "After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button, and the API guards; run step 2a (NOTES-3-FIX): record practice.kind for the PFRDA RBI Act 1934 topic (pyq_topic or none) and check the grouped index and unique anchors on a multi-note page; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1.",
           "implementation_refs": [
             "app/backend/app/api/study_os.py",
             "app/backend/app/study_os/topic_page.py",
@@ -920,7 +920,10 @@
             "app/frontend/src/pages/study/TopicPage.jsx",
             "app/frontend/src/features/study/topic-note/NoteBlocks.jsx",
             "app/frontend/src/features/study/topic-note/svgSanitize.js",
-            "app/frontend/src/routes/appRoutes.jsx"
+            "app/frontend/src/routes/appRoutes.jsx",
+            "app/frontend/src/features/study/topic-note/LearnView.jsx",
+            "app/frontend/src/features/study/topic-note/paths.js",
+            "app/frontend/src/features/study/topic-note/useTopicPracticeStart.js"
           ],
           "runbook": "docs/runbooks/notes-3.md",
           "evidence": [],
