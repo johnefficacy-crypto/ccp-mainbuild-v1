@@ -157,6 +157,8 @@ already per question.
 |---|---|---|---|
 | SSC CGL 2026 | tier-i | 4 × (25 q, 50 marks, 15 min) | -0.5000 |
 | SSC CGL 2026 | tier-ii | P-I S-I 60/180/60, S-II 70/210/60, S-III CKT 20/60/15; P-III GS(F&E) 100/200/120 | -1.0000 (Paper-I), -0.5000 (III) |
+| SSC CHSL 2026 | tier-i | English Language, General Intelligence, Quantitative Aptitude, General Awareness: 25 q, 50 marks, 15 min each; phase 60 min | -0.5000 |
+| SSC CPO 2026 | paper-i | General Intelligence and Reasoning, General Knowledge and General Awareness, Quantitative Aptitude, English Comprehension: 25 q, 25 marks, 15 min each; phase 60 min | -0.2500 |
 | PFRDA 2026 | phase-i | Paper 1 (60 min shared): English 20/25, QA 20/25, Reasoning 30/25, GA 20/25; Paper 2 (General) 50/100/40 | -0.3125, -0.3125, -0.2083, -0.3125; -0.5000 |
 | PFRDA 2026 | phase-ii | Paper 1 English descriptive 3/100/60; Paper 2 (General) 50/100/40 | -; -0.5000 |
 | IFSCA 2025 | phase-i | Paper 1 (60 min shared): GA (fin.), English, QA, Reasoning 25/25 each; Paper 2 (General) 50/100/60 | -0.2500; -0.5000 |
@@ -172,6 +174,7 @@ Live status:
 
 - SSC CGL 2026 `2026-tier-i.json`: loaded live 2026-12-07 (import `42de50a9…`, reviewed).
 - SSC CGL 2026 `2026-tier-ii.json`: **BLOCKED-PHASE**: the 2026 cycle has no tier-ii phase; load after the phase exists.
+- SSC CHSL 2026 `2026-tier-i.json`, SSC CPO 2026 `2026-paper-i.json` (PATTERN-DATA-4): not staged. Neither exam has a section in any cycle (census 2026-12-12), so every section is an insert and no `replaces_section_label` is needed.
 
 Phase slugs are the live values (operator-confirmed 2026-12-07), so for PFRDA,
 IFSCA and NABARD they differ from the file name: PFRDA
@@ -197,6 +200,34 @@ the secondary-source question counts.
 SSC Tier-II Paper-II (Statistics) is left out of the pack by operator decision:
 no Statistics subject exists. The phase therefore carries no `total_questions`
 or `total_marks`.
+
+## Known limitations (PATTERN-DATA-4)
+
+Pack format v1 cannot express these. They are left out of the packs, never
+approximated. Post-specific and qualifying flags are a later format ticket.
+
+- **Qualifying-only status.** The format has no qualifying flag, so these sections are
+  written as ordinary sections: CHSL Tier-I (qualifying for Tier-II only), MTS
+  Session-I, and the Computer Knowledge Test of the CGL and CHSL Tier-II.
+- **Post-specific papers.** CGL Tier-II Paper-II (Statistics, JSO / SI Gr-II only)
+  and Paper-III (General Studies: Finance & Economics, AAO only) are not in any pack.
+  No post-specific flag exists, and a full Tier-II mock must not include them.
+- **Skill tests.** DEST, typing and skill tests (CGL / CHSL Tier-II Session-II) have no
+  questions and are not in any pack. PET / PST / medical stages are not phases of
+  these packs.
+- **Penalties the linter cannot read** (BLOCKED-LINT below). The evidence check
+  matches an absolute penalty against digits only. It reads no number words ("one
+  mark") and does not join a split decimal ("0. 25").
+
+## BLOCKED (PATTERN-DATA-4)
+
+| Exam | Phase | Code | Why |
+|---|---|---|---|
+| SSC CHSL 2026 | tier-ii | BLOCKED-PHASE | The repo cycle records (CYC-DATA-2) hold Tier I only for the 2026 cycle |
+| SSC CPO 2026 | paper-ii | BLOCKED-PHASE | The repo cycle records hold Paper I only for the 2026 cycle |
+| SSC CGL 2026 | tier-ii (rework) | BLOCKED-PHASE | The repo cycle records hold Tier I only for the 2026 cycle. The old `2026-tier-ii.json` is left as it was, not reworked |
+| SSC MTS 2025 | cbt | BLOCKED-LINT | Session-II penalty is "negative marking of one mark" (p. 20), with no digit. Every other value lints clean |
+| SSC GD 2026 | cbt | BLOCKED-LINT | The server text reads "negative marking of 0. 25 marks" (p. 16, pypdf split). The layout text has "0.25", but quotes are checked against the server text |
 
 ## Sources (PATTERN-DATA-2)
 
