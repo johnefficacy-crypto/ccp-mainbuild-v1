@@ -79,3 +79,36 @@ def test_solution_strategies_payload_has_no_topic_note_and_no_body():
     assert [s["id"] for s in out["q1"]] == ["h-quant"]
     for dto in out["q1"]:
         assert "body" not in dto and "body_schema" not in dto
+
+
+# ── NOTES-2: a section_key link changes nothing for the strategy feeds ──────
+
+def _section_link(link, key="rates"):
+    return {**link, "section_key": key}
+
+
+def test_quant_and_combined_payloads_exclude_topic_note_with_section_key_link():
+    note = _topic_note("note-1")
+    note["body"]["sections"] = [{"key": "rates", "title": "Rates"}]
+    sb = SBStub({
+        "content_card_links": [_q_link("q1", "h-quant"), _section_link(_q_link("q1", "note-1"))],
+        "content_cards": [_heur("h-quant"), note],
+    })
+    assert [h["id"] for h in quant_heuristics.heuristics_for_questions(sb, ["q1"])["q1"]] == ["h-quant"]
+    out = ss.strategies_for_questions(sb, ["q1"], subjects=("quant",))
+    assert [s["id"] for s in out["q1"]] == ["h-quant"]
+    for dto in out["q1"]:
+        assert "section_key" not in dto and "body" not in dto
+
+
+def test_reasoning_payload_excludes_topic_note_with_section_key_link():
+    note = _strat("note-r")
+    note.update(content_type="topic_note", card_subtype="note",
+                body={"schema": "ccp.topic_note/v1", "sections": [{"key": "rates"}]},
+                body_schema="ccp.topic_note/v1")
+    sb = SBStub({
+        "content_card_links": [_r_link("q1", "s-ok"), _section_link(_r_link("q1", "note-r"))],
+        "content_cards": [_strat("s-ok"), note],
+    })
+    out = reasoning_strategies.strategies_for_questions(sb, ["q1"])
+    assert [s["id"] for s in out["q1"]] == ["s-ok"]

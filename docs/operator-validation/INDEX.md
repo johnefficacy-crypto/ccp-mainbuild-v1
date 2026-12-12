@@ -96,6 +96,7 @@ Owner: Study OS / Content Studio
 | Gate | Status | Updated | Review by (UTC) | Defects found | Defects fixed | Next action | Runbook | Evidence |
 |---|---|---:|---:|---|---|---|---|---|
 | **NOTES-1 topic-note body on content_cards (migration 340)**<br>`notes-1` | **VALIDATION PENDING** | 2026-12-11 | 2026-12-16T12:00:00Z | — | — | Apply migration 340 with db push --remote, run docs/runbooks/notes-1.md (validation SQL N1-N4 and the read-only loader dry run of the fixture) and attach one evidence record. | [notes-1.md](../../docs/runbooks/notes-1.md) | — |
+| **NOTES-2 question to note-section links and link review (migration 341)**<br>`notes-2` | **VALIDATION PENDING** | 2026-12-12 | 2026-12-19T12:00:00Z | — | — | Apply migration 341 (after 340), run docs/runbooks/notes-2.md: validation SQL V1-V7, the read-only link-script dry run (expect 0 rows planned) and the content-card-links list call; attach one evidence record. | [notes-2.md](../../docs/runbooks/notes-2.md) | — |
 
 ## Update rule
 
