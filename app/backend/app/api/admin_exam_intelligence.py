@@ -17,6 +17,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from enum import Enum
 from typing import Any, Callable
+from uuid import UUID
 
 from fastapi import APIRouter, Body, Depends, HTTPException, Query
 from pydantic import BaseModel, ConfigDict, Field
@@ -29,6 +30,7 @@ from app.exam_intelligence.coverage_derivation import (
     DERIVATION_VERSION as _COVERAGE_DERIVATION_VERSION,
     derive_topic_coverage,
 )
+from app.exam_intelligence.coverage_placement import load_placement_structure
 from app.exam_intelligence.diagnostics import assemble_mock_readiness_report
 from app.exam_intelligence.option_normalize import option_hash, question_hash
 from app.exam_intelligence.readiness import compute_exam_workspace_readiness
@@ -108,23 +110,25 @@ def _audit(
     entity_type: str,
     entity_id: str | None = None,
     new_value: Any = None,
+    old_value: Any = None,
     notes: str = "admin_exam_intelligence",
 ) -> str | None:
     """Best-effort admin_audit_logs insert (mirrors admin_exam_intel_cms._audit)."""
+    row: dict[str, Any] = {
+        "actor_id": actor.get("id"),
+        "actor_email": actor.get("email"),
+        "action": action,
+        "entity_type": entity_type,
+        "entity_id": entity_id,
+        "new_value": new_value,
+        "notes": notes,
+    }
+    if old_value is not None:
+        row["old_value"] = old_value
     try:
         rows = (
             supabase.table("admin_audit_logs")
-            .insert(
-                {
-                    "actor_id": actor.get("id"),
-                    "actor_email": actor.get("email"),
-                    "action": action,
-                    "entity_type": entity_type,
-                    "entity_id": entity_id,
-                    "new_value": new_value,
-                    "notes": notes,
-                }
-            )
+            .insert(row)
             .execute()
             .data
             or []
@@ -1051,6 +1055,88 @@ class CoverageEditBody(BaseModel):
     confidence_score: float | None = Field(default=None, ge=0, le=1)
     source_basis: str | None = Field(default=None, max_length=128)
     review_notes: str | None = Field(default=None, max_length=500)
+    # COV-RESECT-1 W3: placement is edited in place. ``phase_id`` maps to the
+    # ``exam_phase_id`` column. ``exam_cycle_id`` is never written here.
+    phase_id: UUID | None = None
+    section_id: UUID | None = None
+
+
+def _placement_error(status: int, code: str, message: str) -> HTTPException:
+    return HTTPException(status_code=status, detail={"code": code, "message": message})
+
+
+def _one_row(sb, table: str, columns: str, row_id: str, op: str) -> dict[str, Any] | None:
+    """Read one row by id; a failed read is a 502, never a silent miss."""
+    try:
+        rows = sb.table(table).select(columns).eq("id", row_id).limit(1).execute().data or []
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("%s failed: %s", op, exc)
+        raise HTTPException(status_code=502, detail=f"{op} failed") from exc
+    return rows[0] if rows else None
+
+
+def _resolve_placement(sb, row: dict[str, Any], body: CoverageEditBody) -> dict[str, Any]:
+    """Validate a placement change and return the ``{exam_phase_id, section_id}``
+    patch. Raises a named 422 (409 for a duplicate) on any mismatch.
+    """
+    phase_id = str(body.phase_id) if body.phase_id is not None else None
+    section_id = str(body.section_id) if body.section_id is not None else None
+    patch: dict[str, Any] = {}
+    target_phase = row.get("exam_phase_id")
+
+    if phase_id is not None:
+        phase = _one_row(sb, "exam_phases", "id, exam_id, exam_cycle_id", phase_id,
+                         "exam_phases.select_for_placement")
+        if phase is None:
+            raise _placement_error(422, "phase_not_found", f"exam phase {phase_id} does not exist")
+        if str(phase.get("exam_id")) != str(row.get("exam_id")):
+            raise _placement_error(422, "phase_wrong_exam",
+                                   f"exam phase {phase_id} is not a phase of this row's exam")
+        if row.get("exam_cycle_id") and str(phase.get("exam_cycle_id")) != str(row.get("exam_cycle_id")):
+            raise _placement_error(422, "phase_wrong_cycle",
+                                   f"exam phase {phase_id} is not on this row's exam cycle")
+        patch["exam_phase_id"] = phase_id
+        target_phase = phase_id
+
+    if section_id is not None:
+        section = _one_row(sb, "exam_phase_sections", "id, exam_phase_id", section_id,
+                           "exam_phase_sections.select_for_placement")
+        if section is None:
+            raise _placement_error(422, "section_not_found", f"section {section_id} does not exist")
+        section_phase = str(section.get("exam_phase_id"))
+        if phase_id is None:
+            if not row.get("exam_phase_id") or section_phase != str(row.get("exam_phase_id")):
+                raise _placement_error(422, "phase_required",
+                                       "section_id needs phase_id unless the section is on the row's current phase")
+        elif section_phase != phase_id:
+            raise _placement_error(422, "section_wrong_phase",
+                                   f"section {section_id} is not a section of phase {phase_id}")
+        patch["section_id"] = section_id
+    elif phase_id is not None and row.get("section_id"):
+        # Moving the phase must not leave the row on another phase's section.
+        current = _one_row(sb, "exam_phase_sections", "id, exam_phase_id", str(row["section_id"]),
+                           "exam_phase_sections.select_for_placement")
+        if current is None or str(current.get("exam_phase_id")) != phase_id:
+            raise _placement_error(422, "section_wrong_phase",
+                                   "the row's current section is not on the new phase; pass section_id")
+
+    if target_phase and str(target_phase) != str(row.get("exam_phase_id") or ""):
+        # One row per (exam, cycle, phase, topic): refuse a move onto a taken slot
+        # rather than surface the unique-index violation as a generic failure.
+        try:
+            q = (sb.table("exam_topic_coverage").select("id")
+                 .eq("exam_id", row.get("exam_id"))
+                 .eq("exam_phase_id", str(target_phase))
+                 .eq("topic_id", row.get("topic_id")))
+            q = q.eq("exam_cycle_id", row["exam_cycle_id"]) if row.get("exam_cycle_id") \
+                else q.is_("exam_cycle_id", None)
+            clash = [r for r in (q.execute().data or []) if str(r.get("id")) != str(row.get("id"))]
+        except Exception as exc:  # noqa: BLE001
+            raise HTTPException(status_code=502, detail="exam_topic_coverage.select_clash failed") from exc
+        if clash:
+            raise _placement_error(409, "placement_conflict",
+                                   f"coverage row {clash[0].get('id')} already holds this topic on that phase")
+    return patch
 
 
 @router.patch("/topic-coverage/{row_id}")
@@ -1068,8 +1154,33 @@ def edit_topic_coverage(
     stays meaningful even when the lifecycle bit isn't moving.
     """
     sb = get_supabase_admin()
-    patch: dict[str, Any] = body.model_dump(exclude_unset=True, exclude_none=True)
+    patch: dict[str, Any] = body.model_dump(
+        exclude_unset=True, exclude_none=True, exclude={"phase_id", "section_id"}
+    )
+    old_placement: dict[str, Any] | None = None
+    new_placement: dict[str, Any] | None = None
+    if body.phase_id is not None or body.section_id is not None:
+        row = _one_row(
+            sb, "exam_topic_coverage",
+            "id, exam_id, exam_cycle_id, exam_phase_id, section_id, topic_id",
+            row_id, "exam_topic_coverage.select_for_placement",
+        )
+        if row is None:
+            raise HTTPException(status_code=404, detail="Coverage row not found")
+        placement = _resolve_placement(sb, row, body)
+        old_placement = {"exam_phase_id": row.get("exam_phase_id"), "section_id": row.get("section_id")}
+        new_placement = {**old_placement, **placement}
+        if new_placement != old_placement:
+            patch.update(placement)
+        else:
+            old_placement = new_placement = None
     if not patch:
+        if body.phase_id is not None or body.section_id is not None:
+            # Placement already as asked and nothing else to change: idempotent.
+            row = _one_row(sb, "exam_topic_coverage", "*", row_id, "exam_topic_coverage.select")
+            if row is None:
+                raise HTTPException(status_code=404, detail="Coverage row not found")
+            return row
         raise HTTPException(status_code=400, detail="No fields to update")
     patch["reviewed_by"] = admin.get("id")
     patch["reviewed_at"] = _now_iso()
@@ -1085,6 +1196,12 @@ def edit_topic_coverage(
     )
     if not updated:
         raise HTTPException(status_code=404, detail="Coverage row not found")
+    if new_placement is not None:
+        _audit(
+            sb, admin, "exam_topic_coverage.placement_edit",
+            entity_type="exam_topic_coverage", entity_id=row_id,
+            old_value=old_placement, new_value=new_placement,
+        )
     invalidate_per_exam_intelligence()
     return updated[0]
 
@@ -2733,6 +2850,22 @@ def exam_workspace_readiness(
     sb = get_supabase_admin()
     _resolve_exam_and_cycle(sb, exam_id, cycle_id)
     return compute_exam_workspace_readiness(sb, exam_id, cycle_id)
+
+
+# ─── Coverage placement structure (COV-RESECT-1, read-only) ───────────────
+@router.get("/exams/{exam_id}/placement-structure")
+def exam_placement_structure(
+    exam_id: str,
+    _admin: dict = Depends(require_permission(ADMIN_PERM)),
+) -> dict[str, Any]:
+    """The exam's cycles (with the current one, ``select_current_cycle``) and
+    every phase's sections with answer mode, ``is_descriptive``, sort order and
+    mapped subjects (primary first). Read-only; feeds the COV-RESECT-1 operator
+    script, which never reads the database directly. A failed read is a 5xx.
+    """
+    sb = get_supabase_admin()
+    _resolve_exam_and_cycle(sb, exam_id, None)
+    return load_placement_structure(sb, exam_id)
 
 
 # ─── Mock readiness (Wave 4.6D0-BE — read-only mock/template impact) ───────

@@ -229,18 +229,18 @@ def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInput
     if not ok:
         raise RoadmapReadError("coverage")
 
-    # One coverage row per topic: a topic can appear under more than one phase.
-    # Keep the highest-priority row so priority, band and high-yield come from
-    # the same row rather than being mixed across rows.
+    # One coverage row per topic. ``load_scoped_coverage_checked`` already
+    # applied the canonical rule (COV-PHASE-01 + COV-RESECT-1 R3: cycle-attached
+    # first, earliest phase_order, then coverage_id), so a topic placed on
+    # several phases shows once, on its earliest phase's paper. Keep that row
+    # whole — priority, band, high-yield and section come from the same row.
+    # A topic with rows of equal canonical standing cannot reach here.
     coverage_by_topic: dict[str, dict[str, Any]] = {}
     for row in coverage:
         tid = row.get("topic_id")
         if not tid:
             continue
-        tid = str(tid)
-        held = coverage_by_topic.get(tid)
-        if held is None or _priority_key(row) > _priority_key(held):
-            coverage_by_topic[tid] = row
+        coverage_by_topic.setdefault(str(tid), row)
 
     nodes: dict[str, dict[str, Any]] = {}
     subject_names: dict[str, str] = {}

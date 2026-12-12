@@ -463,7 +463,7 @@ def _exam_phase_rows(
     return _paginate_all(
         lambda from_n, to_n: (
             supabase.table("exam_phases")
-            .select("id, exam_cycle_id", count="exact")
+            .select("id, exam_cycle_id, phase_order", count="exact")
             .eq("exam_id", exam_id)
             .order("id")
             .range(from_n, to_n)
@@ -497,8 +497,15 @@ def _canonical_coverage_rows(
        to whichever phase is targeted;
     3. a phase with no cycle — a template, untargetable.
 
-    Ties break on ``coverage_id`` so the choice is deterministic across reads
-    rather than dependent on page order.
+    Among cycle-attached rows the **lowest ``phase_order`` wins** (COV-RESECT-1
+    R3): one topic placed on several papers of the cycle (Phase I and Phase II)
+    shows once, on its earliest phase. A phase with no ``phase_order`` sorts as
+    0. Remaining ties break on ``coverage_id`` so the choice is deterministic
+    across reads rather than dependent on page order.
+
+    A phase-targeted read (plan generation) narrows to the target phase BEFORE
+    this rule runs (:func:`coverage_for_target_phase`), so the target phase's
+    row is the one kept there.
 
     A topic whose ONLY row sits on a template phase keeps that row. Dropping it
     would hide a topic that is genuinely in the user's syllabus; the duplicate
@@ -508,20 +515,27 @@ def _canonical_coverage_rows(
 
     Pure: takes the phases already read, never reads.
     """
-    cycle_attached = {
-        str(p["id"]) for p in phase_rows if p.get("id") and p.get("exam_cycle_id")
-    }
+    phase_order: dict[str, int] = {}
+    for p in phase_rows:
+        if p.get("id") and p.get("exam_cycle_id"):
+            order = p.get("phase_order")
+            phase_order[str(p["id"])] = order if isinstance(order, int) else 0
 
-    def rank(row: dict[str, Any]) -> int:
+    def key(row: dict[str, Any]) -> tuple[int, int, str]:
+        """Smallest wins: rank (cycle-attached, exam-wide, template), then the
+        cycle-attached phase's order, then coverage_id."""
         phase = row.get("exam_phase_id")
+        cov_id = str(row.get("coverage_id") or "")
         if not phase:
-            return 1
-        return 2 if str(phase) in cycle_attached else 0
+            return (1, 0, cov_id)
+        if str(phase) in phase_order:
+            return (0, phase_order[str(phase)], cov_id)
+        return (2, 0, cov_id)
 
     # Index-keyed, not value-keyed: two rows can share a topic AND a blank
     # coverage_id (a caller that built rows by hand), and a value key would
     # keep both of them.
-    winner: dict[str, tuple[int, str, int]] = {}
+    winner: dict[str, tuple[tuple[int, int, str], int]] = {}
     unkeyed: list[int] = []
     for index, r in enumerate(rows):
         tid = r.get("topic_id")
@@ -529,17 +543,12 @@ def _canonical_coverage_rows(
             # Nothing to deduplicate against. Keep it rather than drop it.
             unkeyed.append(index)
             continue
-        candidate = (rank(r), str(r.get("coverage_id") or ""), index)
+        candidate = (key(r), index)
         held = winner.get(str(tid))
-        # Higher rank wins; equal rank falls to the lower coverage_id.
-        if (
-            held is None
-            or candidate[0] > held[0]
-            or (candidate[0] == held[0] and candidate[1] < held[1])
-        ):
+        if held is None or candidate[0] < held[0]:
             winner[str(tid)] = candidate
 
-    keep = {index for _, _, index in winner.values()} | set(unkeyed)
+    keep = {index for _, index in winner.values()} | set(unkeyed)
     return [r for index, r in enumerate(rows) if index in keep]
 
 
@@ -667,6 +676,47 @@ def load_scoped_coverage(
     return load_scoped_coverage_checked(supabase, user_id, exam_id)[0]
 
 
+def coverage_for_target_phase(
+    rows: list[dict[str, Any]], target_phase_id: str | None
+) -> list[dict[str, Any]]:
+    """COV-RESECT-1 R2 — the coverage a plan for one phase is built from.
+
+    Rows on the target phase plus rows with no phase (exam-wide rows apply to
+    whichever phase is targeted). When no row sits on the target phase, every
+    row is returned — the pre-existing fallback. No target: unchanged. Pure.
+    """
+    if target_phase_id is None:
+        return rows
+    target = str(target_phase_id)
+    if not any(str(c.get("exam_phase_id") or "") == target for c in rows):
+        return rows
+    return [
+        c for c in rows
+        if not c.get("exam_phase_id") or str(c.get("exam_phase_id")) == target
+    ]
+
+
+def _load_scoped_coverage_rows(
+    supabase: Any, user_id: str | None, exam_id: str
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], bool, bool]:
+    """Scoped locked coverage BEFORE the one-row-per-topic rule:
+    ``(rows, phase_rows, reads_ok, phases_ok)``. Plan generation narrows these
+    to the target phase first; every other read canonicalises them as-is."""
+    coverage, reads_ok = _load_locked_coverage_checked(supabase, exam_id)
+    if not coverage:
+        return coverage, [], reads_ok, True
+    phase_rows, phases_ok = _exam_phase_rows(supabase, exam_id)
+    scope = _in_scope_section_ids(
+        supabase, user_id, exam_id, phase_rows=phase_rows
+    )
+    if scope is not None:
+        coverage = [
+            c for c in coverage
+            if not c.get("section_id") or str(c["section_id"]) in scope
+        ]
+    return coverage, phase_rows, reads_ok, phases_ok
+
+
 def load_scoped_coverage_checked(
     supabase: Any, user_id: str | None, exam_id: str
 ) -> tuple[list[dict[str, Any]], bool]:
@@ -675,22 +725,16 @@ def load_scoped_coverage_checked(
     Calibration derives its required-subject set from this and must fail CLOSED:
     a failed read has to read as UNKNOWN, never as "nothing to calibrate". The
     graceful wrapper above drops the flag for callers that degrade instead.
+
+    A coverage row with no section_id cannot be attributed to a compulsory or
+    elective section, so elective scoping keeps it: unclassified content stays
+    visible rather than vanishing from a learner's plan without explanation.
     """
-    coverage, reads_ok = _load_locked_coverage_checked(supabase, exam_id)
+    coverage, phase_rows, reads_ok, phases_ok = _load_scoped_coverage_rows(
+        supabase, user_id, exam_id
+    )
     if not coverage:
         return coverage, reads_ok
-    phase_rows, phases_ok = _exam_phase_rows(supabase, exam_id)
-    scope = _in_scope_section_ids(
-        supabase, user_id, exam_id, phase_rows=phase_rows
-    )
-    if scope is not None:
-        # A coverage row with no section_id cannot be attributed to a compulsory
-        # or elective section, so it is kept: unclassified content stays visible
-        # rather than vanishing from a learner's plan without explanation.
-        coverage = [
-            c for c in coverage
-            if not c.get("section_id") or str(c["section_id"]) in scope
-        ]
     if not phases_ok:
         # A partial phase list would rank a cycle-attached phase as a template
         # and keep the wrong row of a duplicated pair. Leave the duplicates —
@@ -1671,7 +1715,12 @@ def _compute_plan(
     #
     # So: refuse rather than plan from a prefix. A user can retry a refusal;
     # they cannot detect a quietly incomplete plan.
-    coverage, coverage_ok = load_scoped_coverage_checked(supabase, user_id, exam_id)
+    coverage, phase_rows, coverage_ok, phases_ok = _load_scoped_coverage_rows(
+        supabase, user_id, exam_id
+    )
+    # A partial phase list cannot apply the canonical rule: refuse like a
+    # partial coverage read (load_scoped_coverage_checked reports it the same).
+    coverage_ok = coverage_ok and (phases_ok or not coverage)
     if not coverage_ok:
         logger.error(
             "plan generation refused: coverage read incomplete for user=%s exam=%s "
@@ -1703,13 +1752,15 @@ def _compute_plan(
             "exam": exam.get("slug"),
         }
 
-    # Phase-specific coverage: prefer rows tagged to the resolver's target phase;
-    # fall back to exam-wide locked coverage only when none match.
+    # Phase-specific coverage (COV-RESECT-1 R2): rows on the resolver's target
+    # phase plus rows with no phase; every row when none sits on the target
+    # phase. Narrowed BEFORE the one-row-per-topic rule so a topic placed on
+    # several phases keeps its target-phase row (R3 alone would keep the
+    # earliest phase's row and drop it from a later phase's plan).
     resolver_phase_id = resolver_result["target_phase_id"]
-    if resolver_phase_id is not None:
-        phase_coverage = [c for c in coverage if c.get("exam_phase_id") == resolver_phase_id]
-        if phase_coverage:
-            coverage = phase_coverage
+    coverage = _canonical_coverage_rows(
+        coverage_for_target_phase(coverage, resolver_phase_id), phase_rows
+    )
 
     topic_ids = [c["topic_id"] for c in coverage]
     pyq_counts = verified_pyq_topic_counts(supabase, exam_id) or {}
