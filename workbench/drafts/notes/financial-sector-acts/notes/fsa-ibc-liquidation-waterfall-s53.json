@@ -1,0 +1,282 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ibc-liquidation-waterfall-s53",
+  "title": "IBC: liquidation waterfall under Section 53",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insolvency and Bankruptcy Code, 2016",
+    "topic_id": "65c6b768-c582-43f3-8d70-70bd7271868c",
+    "microtopic_id": "58997ccb-dde0-4e38-ad37-339fb1d68379",
+    "microtopic_name": "IBC — liquidation waterfall under s.53"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, Sections 33 to 36, 52 and 53",
+    "IBBI (Liquidation Process) Regulations, 2016",
+    "Paschimanchal Vidyut Vitran Nigam v. Raman Ispat (Supreme Court, 2023)"
+  ],
+  "one_line": "Liquidation proceeds go first to insolvency and liquidation costs, then equally to workmen's dues for 24 months and secured creditors who gave up security; government dues rank fifth, shareholders last.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "What is paid first under Section 53(1)(a)?",
+      "answer": "Insolvency resolution process costs and liquidation costs, in full.",
+      "section_key": "order"
+    },
+    {
+      "key": "second",
+      "prompt": "Who shares the second rank under Section 53(1)(b)?",
+      "answer": "Workmen's dues for the 24 months before liquidation commenced, and secured creditors who relinquished their security; they rank equally.",
+      "section_key": "order"
+    },
+    {
+      "key": "employees",
+      "prompt": "How are non-workmen employees treated?",
+      "answer": "Wages and unpaid dues for the preceding 12 months rank third, under Section 53(1)(c).",
+      "section_key": "order"
+    },
+    {
+      "key": "govt",
+      "prompt": "Where do government dues rank?",
+      "answer": "Fifth, under Section 53(1)(e): dues for the two years before liquidation, equal with a secured creditor's unpaid balance after enforcing security.",
+      "section_key": "order"
+    },
+    {
+      "key": "s52",
+      "prompt": "What choice does Section 52 give a secured creditor?",
+      "answer": "Relinquish the security to the liquidation estate and claim under Section 53, or realise the security itself outside the estate.",
+      "section_key": "secured"
+    },
+    {
+      "key": "pf",
+      "prompt": "Are provident fund dues part of the waterfall?",
+      "answer": "No. Sums due to workmen or employees from provident, pension and gratuity funds are excluded from the liquidation estate under Section 36(4).",
+      "section_key": "estate"
+    },
+    {
+      "key": "last",
+      "prompt": "Who is paid last?",
+      "answer": "Equity shareholders or partners, after preference shareholders.",
+      "section_key": "order"
+    }
+  ],
+  "sections": [
+    {
+      "key": "estate",
+      "title": "When the waterfall applies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The NCLT orders **liquidation** under **Section 33** when CIRP fails: no plan is received in time, the plan is rejected, the committee of creditors votes to liquidate, or an approved plan is breached. The resolution professional normally becomes the **liquidator** (Section 34), forms the **liquidation estate** (Section 36), sells the assets and distributes the proceeds in the order fixed by **Section 53**. That order overrides any other central or state law."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outside the estate",
+              "text": "Assets held in trust, and all sums due to workmen or employees from the **provident fund, pension fund and gratuity fund** (Section 36(4)). These are paid in full outside the waterfall."
+            },
+            {
+              "label": "No fresh suits",
+              "text": "After the liquidation order no suit may be filed by or against the corporate debtor, except by the liquidator with the NCLT's leave (Section 33(5))."
+            },
+            {
+              "label": "Liquidator's fee",
+              "text": "Deducted proportionately from what each class receives (Section 53(3))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "order",
+      "title": "The order of priority (Section 53(1))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rank",
+            "Clause",
+            "Who is paid"
+          ],
+          "rows": [
+            [
+              "1",
+              "(a)",
+              "**Insolvency resolution process costs and liquidation costs**, in full"
+            ],
+            [
+              "2",
+              "(b)",
+              "Equally: **workmen's dues for 24 months** before the liquidation commencement date, and debts of **secured creditors who relinquished security** under Section 52"
+            ],
+            [
+              "3",
+              "(c)",
+              "Wages and unpaid dues of **employees other than workmen** for **12 months**"
+            ],
+            [
+              "4",
+              "(d)",
+              "Financial debts owed to **unsecured creditors**"
+            ],
+            [
+              "5",
+              "(e)",
+              "Equally: **Central and State Government dues** for **two years** before commencement, and the unpaid balance of a secured creditor who enforced its security"
+            ],
+            [
+              "6",
+              "(f)",
+              "Any remaining debts and dues, which is where **trade (operational) creditors** fall"
+            ],
+            [
+              "7",
+              "(g)",
+              "Preference shareholders"
+            ],
+            [
+              "8",
+              "(h)",
+              "Equity shareholders or partners"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Within a class",
+              "text": "Each class is paid in full before the next receives anything. If money is short, members of the class share **in equal proportion** to their claims."
+            },
+            {
+              "label": "Contracts cannot reorder",
+              "text": "An agreement between creditors of equal rank that disturbs the order is disregarded by the liquidator (Section 53(2))."
+            },
+            {
+              "label": "Before the Code",
+              "text": "Crown debts and workmen often competed with secured lenders. The Code pushed government dues down to fifth place."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Workmen's dues",
+            "definition": "Dues for 24 months before liquidation; rank second, equal with secured creditors who relinquished security."
+          },
+          "b": {
+            "term": "Employees' dues",
+            "definition": "Wages of employees other than workmen for 12 months; rank third, below workmen and secured creditors."
+          },
+          "difference": "Workmen get 24 months at rank two; other employees 12 months at rank three.",
+          "test": "Does the question say 'workmen' or 'employees other than workmen'?",
+          "common_error": "Giving all staff 24 months at the second rank."
+        }
+      ]
+    },
+    {
+      "key": "secured",
+      "title": "The secured creditor's choice (Section 52)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Option",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "**Relinquish** the security to the liquidation estate",
+              "Paid at rank 2 with workmen, out of the pooled proceeds"
+            ],
+            [
+              "**Realise** the security outside the estate",
+              "Keeps the sale proceeds after contributing its share of CIRP costs; any surplus goes to the liquidator; any **shortfall ranks fifth**, under clause (e)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Are tax authorities with a statutory charge 'secured creditors'? **State Tax Officer v. Rainbow Papers (2022)** treated a State VAT charge as security. **Paschimanchal Vidyut Vitran Nigam v. Raman Ispat (2023)** confined that ruling to its facts and kept government dues at clause (e)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "govt-dues-2026",
+              "claim": "Statutory charges and Section 53 after the 2026 Amendment Act",
+              "value": "Reported to confine 'security interest' to interests created by agreement, excluding statutory charges; to be confirmed",
+              "as_of": "2026-04-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "liq-period",
+              "claim": "Time allowed to complete liquidation",
+              "value": "One year from the liquidation commencement date (two years before July 2019)",
+              "as_of": "2019-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Insolvency and Bankruptcy Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the order",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A liquidator realises ₹90 crore. Claims: costs ₹10 crore; workmen (24 months) ₹20 crore; secured creditors who relinquished security ₹80 crore; other employees (12 months) ₹5 crore; unsecured financial creditors ₹30 crore; GST dues ₹12 crore. Who gets what?",
+          "steps": [
+            "Rank 1: costs ₹10 crore are paid in full. Balance ₹80 crore.",
+            "Rank 2: workmen ₹20 crore and secured creditors ₹80 crore claim ₹100 crore together against ₹80 crore.",
+            "They share equally in proportion: 80/100 = 80% each. Workmen get ₹16 crore; secured creditors get ₹64 crore.",
+            "Nothing is left for ranks 3 to 8."
+          ],
+          "answer": "Costs ₹10 crore; workmen ₹16 crore; secured creditors ₹64 crore; employees, unsecured lenders, GST and shareholders get nil."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same order matters in resolution: Section 30(2) uses the Section 53 entitlement as the floor for operational and dissenting financial creditors. See the FSA note on CIRP timelines and the resolution plan."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Top priority in liquidation: insolvency resolution and liquidation costs (distractors: workmen, secured creditors)."
+            },
+            {
+              "angle": "Workmen's dues that rank with secured creditors: 24 months (distractors: 12 months, 6 months)."
+            },
+            {
+              "angle": "Rank of government dues: fifth, below unsecured financial creditors (distractor: first, as 'Crown debt')."
+            },
+            {
+              "angle": "Where operational trade creditors fall: 'remaining debts and dues', clause (f)."
+            },
+            {
+              "angle": "Provident fund and gratuity dues: outside the liquidation estate, so paid outside Section 53."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

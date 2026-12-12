@@ -1,0 +1,248 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ifsca-act-finance-foreign-currency-accountability",
+  "title": "IFSCA Act: finance, foreign currency and accountability",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "International Financial Services Centres Authority Act, 2019",
+    "topic_id": "2f84b5fa-9ef9-4c8a-befa-9b87c59720db",
+    "microtopic_id": "43a34ed6-c4fa-4e86-8297-31d9ea164dbe",
+    "microtopic_name": "IFSCA Act — finance, foreign currency and accountability"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019, Sections 14 to 20",
+    "IFSCA Annual Reports (laid before Parliament)",
+    "IFSCA regulations specifying foreign currencies under Section 20"
+  ],
+  "one_line": "The Authority runs on the IFSCA Fund (Section 15), is audited by the CAG (Section 16) and reviewed by its own Performance Review Committee (Section 17); IFSC transactions are in specified foreign currency (Section 20).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s14",
+      "prompt": "What does Section 14 provide?",
+      "answer": "The Central Government may, after due appropriation by Parliament, make grants to the Authority.",
+      "section_key": "funding"
+    },
+    {
+      "key": "s15",
+      "prompt": "What is credited to the IFSCA Fund under Section 15?",
+      "answer": "All grants, fees and charges received by the Authority, and sums from other sources the Central Government decides.",
+      "section_key": "funding"
+    },
+    {
+      "key": "s16",
+      "prompt": "Who audits the Authority's accounts?",
+      "answer": "The Comptroller and Auditor-General of India (Section 16).",
+      "section_key": "audit"
+    },
+    {
+      "key": "s17",
+      "prompt": "Who sits on the Performance Review Committee?",
+      "answer": "At least two Members of the Authority; the Authority itself constitutes it (Section 17).",
+      "section_key": "review"
+    },
+    {
+      "key": "prc-work",
+      "prompt": "What three things does the Performance Review Committee review?",
+      "answer": "Adherence to applicable laws, whether regulations promote transparency and good governance, and whether risks to the Authority's functioning are managed reasonably.",
+      "section_key": "review"
+    },
+    {
+      "key": "s20",
+      "prompt": "In what currency must financial services transactions in an IFSC take place?",
+      "answer": "In the foreign currency specified by the Authority's regulations, made in consultation with the Central Government (Section 20).",
+      "section_key": "currency"
+    },
+    {
+      "key": "parliament",
+      "prompt": "Which documents of the Authority reach Parliament?",
+      "answer": "The audited accounts with the CAG's report, and the annual report, both laid before each House by the Central Government.",
+      "section_key": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Money in, scrutiny out",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Chapter IV (Sections 14 to 19)** deals with the Authority's finance, accounts and reporting, and **Chapter V (Section 20)** with the currency of transactions. Read together they answer three exam questions: where the Authority's money comes from, who checks how it is spent and how well the Authority works, and why an IFSC deals in foreign currency. Central Government controls that go beyond finance (policy directions, supersession) are in the note on Central Government powers."
+        }
+      ]
+    },
+    {
+      "key": "funding",
+      "title": "Grants and the Fund (Sections 14 and 15)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 14: grants",
+              "text": "The Central Government may, **after due appropriation made by Parliament by law**, make grants to the Authority of such sums as it thinks fit for the purposes of the Act."
+            },
+            {
+              "label": "Section 15: the Fund",
+              "text": "The **International Financial Services Centres Authority Fund** is constituted. Credited to it are **all grants, fees and charges** received by the Authority and **all sums from other sources** that the Central Government decides."
+            },
+            {
+              "label": "Use of the Fund",
+              "text": "Salaries, allowances and other remuneration of Members, officers and employees, and the expenses the Authority incurs in discharging its functions and for the purposes of the Act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "audit",
+      "title": "Accounts, audit and reports (Sections 16, 18 and 19)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Accounts",
+              "The Authority keeps proper accounts and prepares an **annual statement of accounts** in the form the Central Government prescribes in consultation with the **CAG**"
+            ],
+            [
+              "Audit",
+              "The **Comptroller and Auditor-General of India** audits the accounts at intervals the CAG specifies; the Authority bears the audit expense"
+            ],
+            [
+              "Auditor's powers",
+              "The CAG, and anyone the CAG appoints, has the same rights and privileges as in the audit of Government accounts, including the right to demand books and inspect offices"
+            ],
+            [
+              "To Parliament",
+              "The certified accounts and the audit report go to the Central Government every year, which lays them **before each House of Parliament**"
+            ],
+            [
+              "Website (Section 18)",
+              "The Authority maintains a website to publish prescribed information"
+            ],
+            [
+              "Returns and annual report (Section 19)",
+              "The Authority furnishes the returns and statements the Central Government requires, and an **annual report** giving a true and full account of its activities in the previous financial year; the report is laid before each House"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "review",
+      "title": "Performance Review Committee (Section 17)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 17** is unusual among Indian regulators' statutes: the Authority must set up a committee to review **its own** performance. The Authority constitutes a **Performance Review Committee** of **at least two of its Members**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legality",
+              "text": "Has the Authority **adhered to the applicable laws** while exercising its powers and performing its functions?"
+            },
+            {
+              "label": "Quality of regulation",
+              "text": "Do its regulations promote **transparency and best practices of governance**?"
+            },
+            {
+              "label": "Risk",
+              "text": "Is the Authority **managing risks to its functioning** in a reasonable manner?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Committee reviews the Authority's functioning **at least once a year** and submits a report of its findings to the Authority."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CAG audit (Section 16)",
+            "definition": "External audit of the Authority's accounts by a constitutional authority; report goes to Parliament."
+          },
+          "b": {
+            "term": "Performance review (Section 17)",
+            "definition": "Internal review of how the Authority regulates, by a committee of its own Members; report goes to the Authority."
+          },
+          "difference": "The CAG checks the money; the Committee checks the regulating.",
+          "test": "Accounts and expenditure point to Section 16; laws, governance and risk point to Section 17.",
+          "common_error": "Saying the Central Government or the CAG appoints the Performance Review Committee."
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "title": "Transactions in foreign currency (Section 20)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 20**: every transaction of financial services in an IFSC shall be in **such foreign currency as the Authority specifies by regulations, in consultation with the Central Government**. The IFSC is meant to compete with offshore centres for business that Indian entities would otherwise book abroad, so it works in foreign currency, and exchange control law treats IFSC units like persons resident outside India. The Authority's regulations specify a list of freely convertible currencies, including the **US dollar, euro, pound sterling and Japanese yen**; rupee use is confined to narrow purposes the regulations allow, such as administrative expenses."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An IFSC Banking Unit in GIFT City wants to (a) accept a rupee fixed deposit from a Mumbai resident and (b) give a US dollar loan to a Singapore company. Which is consistent with Section 20?",
+          "steps": [
+            "Section 20: financial services transactions in an IFSC are in the foreign currency specified by regulations.",
+            "(a) is a deposit, which is a financial service, in Indian rupees. The rupee is not a foreign currency, so (a) fails unless a regulation specifically permits it.",
+            "(b) is a credit arrangement in US dollars, a specified foreign currency."
+          ],
+          "answer": "Only (b). The rupee deposit falls outside Section 20."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc-list",
+              "claim": "Currencies specified for IFSC transactions",
+              "value": "Notified list of freely convertible currencies, including USD, EUR, GBP and JPY",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "International Financial Services Centres Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Auditor of the Authority's accounts: the CAG (distractors: a chartered accountant firm appointed by the Authority, RBI)."
+            },
+            {
+              "angle": "Performance Review Committee: constituted by the Authority, with at least two of its Members (distractors: by the Central Government; three independent experts)."
+            },
+            {
+              "angle": "Currency of transactions in an IFSC: foreign currency specified by regulations in consultation with the Central Government (distractor: Indian rupees)."
+            },
+            {
+              "angle": "Grants under Section 14 require: due appropriation by Parliament by law."
+            },
+            {
+              "angle": "Audited accounts and the annual report: laid before each House of Parliament by the Central Government (distractor: submitted only to the Ministry of Finance)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

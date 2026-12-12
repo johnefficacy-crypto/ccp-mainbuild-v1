@@ -1,0 +1,221 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-llp-act-incorporation-legal-status-liability",
+  "title": "LLP Act: incorporation, legal status and liability",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Limited Liability Partnership Act, 2008",
+    "topic_id": "e3c82b7c-220b-411f-8859-e6e5888df717",
+    "microtopic_id": "2f3cedea-b5c0-4c48-8dd4-2c305b77224e",
+    "microtopic_name": "LLP Act — incorporation, legal status and liability"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Limited Liability Partnership Act, 2008, Sections 3, 4 and 11 to 21",
+    "Limited Liability Partnership Act, 2008, Sections 26 to 31",
+    "Limited Liability Partnership (Amendment) Act, 2021 (in force 1 April 2022)"
+  ],
+  "one_line": "An LLP is a body corporate, separate from its partners, with perpetual succession (Section 3); a partner is not personally liable for the LLP's obligations or another partner's wrong, except in fraud (Section 30).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s3",
+      "prompt": "What is the legal status of an LLP under Section 3?",
+      "answer": "A body corporate, a legal entity separate from its partners, with perpetual succession; a change in partners does not affect its existence, rights or liabilities.",
+      "section_key": "status"
+    },
+    {
+      "key": "s4",
+      "prompt": "Does the Indian Partnership Act, 1932 apply to an LLP?",
+      "answer": "No (Section 4), unless otherwise provided.",
+      "section_key": "status"
+    },
+    {
+      "key": "s11",
+      "prompt": "Who can incorporate an LLP under Section 11?",
+      "answer": "Two or more persons associated for carrying on a lawful business with a view to profit, who subscribe their names to an incorporation document.",
+      "section_key": "incorporation"
+    },
+    {
+      "key": "s12",
+      "prompt": "Within what time must the Registrar register the incorporation document, and what is the certificate's effect?",
+      "answer": "Within 14 days; the certificate is conclusive evidence that the LLP is incorporated by the name specified (Section 12).",
+      "section_key": "incorporation"
+    },
+    {
+      "key": "s26",
+      "prompt": "Whose agent is a partner of an LLP?",
+      "answer": "The LLP's, for the purpose of its business; not the agent of the other partners (Section 26).",
+      "section_key": "liability"
+    },
+    {
+      "key": "s28",
+      "prompt": "Is a partner personally liable for the LLP's obligations?",
+      "answer": "No, not merely by being a partner. A partner is liable for their own wrongful act or omission, not for another partner's (Section 28).",
+      "section_key": "liability"
+    },
+    {
+      "key": "s30",
+      "prompt": "When does liability become unlimited?",
+      "answer": "When the LLP or a partner acts with intent to defraud creditors or for a fraudulent purpose; the LLP and the partners who so acted are liable without limit (Section 30).",
+      "section_key": "liability"
+    }
+  ],
+  "sections": [
+    {
+      "key": "status",
+      "title": "What an LLP is (Sections 3 and 4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Limited Liability Partnership Act, 2008** (Act **No. 6 of 2009**, assent **7 January 2009**, in force from **31 March 2009**) creates a form that combines a company's separate personality with a partnership's internal flexibility. Under **Section 3** an LLP is a **body corporate** formed and incorporated under the Act, a **legal entity separate from its partners**, with **perpetual succession**; any change in its partners does not affect its existence, rights or liabilities. **Section 4** keeps the **Indian Partnership Act, 1932** out. Once registered it can sue and be sued, and own and dispose of property, in its own name (**Section 14**)."
+        }
+      ]
+    },
+    {
+      "key": "incorporation",
+      "title": "Incorporation (Sections 11 to 21)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Who",
+              "**Two or more persons** associated for carrying on a **lawful business with a view to profit** subscribe their names to an incorporation document (Section 11)"
+            ],
+            [
+              "Filing",
+              "The incorporation document is filed with the **Registrar of the State** in which the registered office is to be situated, with a statement of compliance by a professional engaged in the formation and by a subscriber"
+            ],
+            [
+              "Registration",
+              "The Registrar registers the document **within 14 days** and gives a certificate of incorporation, which is **conclusive evidence** of incorporation (Section 12)"
+            ],
+            [
+              "Name",
+              "Must end with **'limited liability partnership' or 'LLP'** (Section 15); a name may be reserved for **three months** (Section 16)"
+            ],
+            [
+              "Similar name",
+              "If the name is identical or too nearly resembles that of another LLP, a company or a registered trade mark, the Central Government may direct a change; the LLP must comply **within three months**, failing which a new name is allotted (Section 17, as amended in 2021)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Who can be a partner, and the role of designated partners, are in the note on partners."
+        }
+      ]
+    },
+    {
+      "key": "liability",
+      "title": "Who is liable for what (Sections 26 to 31)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 26",
+              "text": "Every partner is the **agent of the LLP**, but **not of the other partners**, for the purpose of the LLP's business."
+            },
+            {
+              "label": "Section 27",
+              "text": "The LLP **is liable** for a partner's wrongful act or omission in the course of its business or with its authority. An obligation of the LLP is **solely the LLP's**, met out of its property."
+            },
+            {
+              "label": "Section 28",
+              "text": "A partner is **not personally liable**, directly or indirectly, for an obligation of the LLP solely by reason of being a partner. The partner remains liable for **their own wrongful act or omission**, but not for that of **any other partner**."
+            },
+            {
+              "label": "Section 29",
+              "text": "**Holding out**: a person who poses as a partner, or knowingly lets others present them as one, is liable to anyone who gives credit on the faith of that representation."
+            },
+            {
+              "label": "Section 30",
+              "text": "**Fraud**: if the LLP or any partner acts with intent to defraud creditors or for a fraudulent purpose, the liability of the LLP and of the partners who so acted, or who knew, is **unlimited**. Such persons also face imprisonment and fine."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s30-punishment",
+              "claim": "Punishment for fraud under Section 30(2)",
+              "value": "Imprisonment up to five years (two years before the 2021 amendment) and fine of ₹50,000 to ₹5 lakh",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the liability rules",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "PQR LLP is a firm of architects with partners P, Q and R. P negligently certifies a defective design in the course of the business, and a client suffers a loss of ₹40 lakh. The LLP's assets are ₹25 lakh. Who is liable?",
+          "steps": [
+            "Section 27: the LLP is liable for a partner's wrongful act in the course of its business. Its ₹25 lakh of assets are available.",
+            "Section 28: P is personally liable for P's own wrongful act, so the client can pursue P for the balance.",
+            "Section 28: Q and R are not personally liable for P's wrongful act, and not for the LLP's obligation merely as partners. Negligence is not fraud, so Section 30 does not apply."
+          ],
+          "answer": "The LLP and P are liable; Q and R lose at most what they put into the LLP."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Partnership firm",
+            "definition": "No separate entity; each partner is agent of the firm and of other partners; liability unlimited, joint and several."
+          },
+          "b": {
+            "term": "LLP",
+            "definition": "Body corporate; each partner is agent of the LLP only; no personal liability for LLP obligations or co-partners' wrongs."
+          },
+          "difference": "Mutual agency and unlimited liability exist in a firm, not in an LLP.",
+          "test": "Can one partner's act make the others personally liable? In a firm, yes; in an LLP, no.",
+          "common_error": "Saying partners of an LLP are never personally liable. Own wrongs and fraud are exceptions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An LLP is: a body corporate with separate legal entity and perpetual succession (distractor: a partnership governed by the 1932 Act)."
+            },
+            {
+              "angle": "Minimum persons to incorporate: two; purpose must be a lawful business with a view to profit (distractor: charitable objects allowed)."
+            },
+            {
+              "angle": "A partner is agent of: the LLP only (distractor: the LLP and the other partners)."
+            },
+            {
+              "angle": "Unlimited liability arises under: Section 30, fraud (distractors: negligence of a co-partner; insolvency of the LLP)."
+            },
+            {
+              "angle": "Certificate of incorporation: issued within 14 days and conclusive evidence (distractor: 30 days; rebuttable evidence)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

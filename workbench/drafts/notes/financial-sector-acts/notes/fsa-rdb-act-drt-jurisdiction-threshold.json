@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-rdb-act-drt-jurisdiction-threshold",
+  "title": "RDB Act: DRT jurisdiction and the ₹20 lakh threshold",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Recovery of Debts and Bankruptcy Act, 1993",
+    "topic_id": "32ea8bdc-28cd-4444-b97b-1062767977b0",
+    "microtopic_id": "1f62f277-e83d-4cc5-a926-60030863252f",
+    "microtopic_name": "RDB Act — DRT jurisdiction and pecuniary threshold"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Recovery of Debts and Bankruptcy Act, 1993, Sections 1 to 5, 17, 18 and 19(1)",
+    "Ministry of Finance notification of 6 September 2018 (pecuniary limit of ₹20 lakh)",
+    "Insolvency and Bankruptcy Code, 2016, Sections 60, 79 and 179",
+    "Department of Financial Services: DRT and DRAT page"
+  ],
+  "one_line": "Banks and financial institutions go to the DRT, not a civil court, to recover debts of ₹20 lakh or more (₹10 lakh before 6 September 2018); civil courts are barred by Section 18.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "threshold",
+      "prompt": "Below what amount does the Act not apply?",
+      "answer": "₹20 lakh since 6 September 2018; it was ₹10 lakh. The Government cannot set it below ₹1 lakh.",
+      "section_key": "threshold"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can file a recovery application before a DRT?",
+      "answer": "A bank, a financial institution, a consortium of them, and since 2016 a debenture trustee for listed secured debt securities.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "po",
+      "prompt": "Who presides over a DRT and what is the qualification?",
+      "answer": "A sole Presiding Officer who is, has been, or is qualified to be a District Judge.",
+      "section_key": "setup"
+    },
+    {
+      "key": "s18",
+      "prompt": "What does Section 18 bar?",
+      "answer": "Jurisdiction of all courts and authorities over these debts, except the Supreme Court and High Courts under Articles 226 and 227.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "place",
+      "prompt": "Where must the bank file under Section 19(1)?",
+      "answer": "Where the branch keeping the account is located, where a defendant resides or does business, or where the cause of action arises.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "ibc",
+      "prompt": "What insolvency jurisdiction does the DRT have?",
+      "answer": "It is the Adjudicating Authority for individuals and partnership firms under Part III of the IBC.",
+      "section_key": "other"
+    },
+    {
+      "key": "name",
+      "prompt": "What was the Act called before 2016?",
+      "answer": "The Recovery of Debts Due to Banks and Financial Institutions Act, 1993.",
+      "section_key": "setup"
+    }
+  ],
+  "sections": [
+    {
+      "key": "setup",
+      "title": "Why DRTs exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bank suits used to wait for years in civil courts. On the recommendations of the **Tiwari Committee (1981)** and the **Narasimham Committee (1991)**, Parliament passed the **Recovery of Debts Due to Banks and Financial Institutions Act, 1993**, in force from **24 June 1993**. In **2016** it was renamed the **Recovery of Debts and Bankruptcy Act, 1993** when DRTs were given a role under the Insolvency and Bankruptcy Code. The Supreme Court upheld the Act in **Union of India v. Delhi High Court Bar Association (2002)**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Establishment (Section 3)",
+              "text": "The Central Government sets up DRTs by notification and fixes their areas."
+            },
+            {
+              "label": "Composition (Section 4)",
+              "text": "**One person**, the **Presiding Officer**."
+            },
+            {
+              "label": "Qualification (Section 5)",
+              "text": "Is, has been, or is qualified to be a **District Judge**."
+            },
+            {
+              "label": "Term (Section 6, as the Act reads)",
+              "text": "**Five years**, up to age **65**; tenure is also governed by the separate tribunal-reforms law."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "drt-count",
+              "claim": "Number of DRTs and DRATs functioning",
+              "value": "39 DRTs and 5 DRATs",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services, Ministry of Finance",
+              "source_url": "https://financialservices.gov.in/drt-drat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "threshold",
+      "title": "Pecuniary threshold (Section 1(4))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act does **not apply** where the debt due is below the notified amount. The Act itself says **₹10 lakh**, and lets the Central Government notify another amount, **not below ₹1 lakh**. By notification of **6 September 2018** the limit became **₹20 lakh**. Smaller debts go to the civil court or, for secured loans, the SARFAESI route."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "drt-threshold",
+              "claim": "Minimum debt for a DRT recovery application",
+              "value": "₹20 lakh (₹10 lakh before 6 September 2018)",
+              "as_of": "2018-09-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank's loan account shows principal of ₹16 lakh and unpaid interest of ₹5 lakh on the date of filing. A second borrower owes principal of ₹18 lakh and interest of ₹1.5 lakh. Which claim goes to the DRT?",
+          "steps": [
+            "'Debt' in Section 2(g) is the liability claimed as due, inclusive of interest.",
+            "First account: ₹16 lakh + ₹5 lakh = ₹21 lakh, which is not below ₹20 lakh.",
+            "Second account: ₹18 lakh + ₹1.5 lakh = ₹19.5 lakh, which is below ₹20 lakh."
+          ],
+          "answer": "The first goes to the DRT; the second must be filed as a civil suit (or enforced under SARFAESI if secured)."
+        }
+      ]
+    },
+    {
+      "key": "jurisdiction",
+      "title": "What the DRT decides, and where",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Debt (Section 2(g))",
+              "definition": "Any liability, **inclusive of interest**, claimed as due by a bank or financial institution in the course of its business; secured or unsecured; includes sums due under a decree, award or mortgage, and must be legally recoverable on the date of the application."
+            },
+            {
+              "term": "Bank",
+              "definition": "Banking companies, corresponding new banks, State Bank of India, regional rural banks and multi-State co-operative banks."
+            },
+            {
+              "term": "Financial institution",
+              "definition": "Public financial institutions and others the Central Government notifies; asset reconstruction companies and, since 2016, debenture trustees for listed secured debt securities."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 17",
+              "text": "From the appointed day the DRT alone entertains applications by banks and financial institutions for recovery of debts due to them."
+            },
+            {
+              "label": "Section 18",
+              "text": "No court or other authority has jurisdiction over such matters, except the **Supreme Court** and a **High Court under Articles 226 and 227**."
+            },
+            {
+              "label": "Section 19(1): place",
+              "text": "File with the DRT within whose limits (a) the **branch or office keeping the account** is located (added in 2016); (b) the defendant, or any defendant, resides, carries on business or works for gain; or (c) the cause of action arises, wholly or partly."
+            },
+            {
+              "label": "Borrower's claims",
+              "text": "A borrower cannot start a case in the DRT, but can raise a **set-off or counter-claim** in the bank's application."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DRT",
+            "definition": "Original forum; sole Presiding Officer qualified as a District Judge; decides the bank's recovery application."
+          },
+          "b": {
+            "term": "DRAT",
+            "definition": "Appellate forum; sole Chairperson qualified as a High Court Judge; hears appeals from DRT orders."
+          },
+          "difference": "DRT is the first forum; DRAT only hears appeals.",
+          "test": "District Judge qualification points to the DRT; High Court Judge to the DRAT.",
+          "common_error": "Calling the head of a DRT the 'Chairperson'."
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Jurisdiction under other laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "DRT's role",
+            "Money floor"
+          ],
+          "rows": [
+            [
+              "RDB Act, Section 19",
+              "Recovery applications by banks and financial institutions",
+              "₹20 lakh"
+            ],
+            [
+              "SARFAESI Act, Section 17",
+              "Applications by borrowers and others against Section 13(4) measures",
+              "None under the RDB Act; SARFAESI has its own exclusions"
+            ],
+            [
+              "IBC, Part III",
+              "Adjudicating Authority for insolvency and bankruptcy of **individuals and partnership firms**",
+              "As set under the Code"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Part III of the Code has been brought into force only for **personal guarantors to corporate debtors**, from **1 December 2019**. Where the corporate debtor's own process is pending in the NCLT, the guarantor's case also goes to the NCLT (Section 60(2) of the Code). The steps of a recovery application are in the FSA note on the original application; appeals are in the note on the DRAT."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum debt for a DRT application: ₹20 lakh (distractors: ₹10 lakh, ₹1 lakh, ₹1 crore)."
+            },
+            {
+              "angle": "Qualification of a DRT Presiding Officer: District Judge (distractor: High Court Judge, which is the DRAT)."
+            },
+            {
+              "angle": "Courts not barred by Section 18: Supreme Court and High Courts under Articles 226 and 227."
+            },
+            {
+              "angle": "Forum for insolvency of individuals and firms under the IBC: DRT (distractor: NCLT)."
+            },
+            {
+              "angle": "Committee linked to setting up DRTs: Tiwari Committee, 1981 (distractors: Tandon, Chore)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

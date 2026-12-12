@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-scra-penalties-adjudication-s23-s23h",
+  "title": "SCRA: penalties and adjudication under Sections 23 to 23H",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securities Contracts (Regulation) Act, 1956",
+    "topic_id": "19b8fca1-fcb7-4814-8753-16aad5e13aba",
+    "microtopic_id": "9b3bb716-f87d-470d-931b-98663c035f82",
+    "microtopic_name": "SCRA — penalties and adjudication under s.23 to s.23H"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities Contracts (Regulation) Act, 1956, Sections 23 to 23N",
+    "Securities Laws (Amendment) Act, 2004",
+    "Securities Laws (Amendment) Act, 2014",
+    "Finance Act, 2018 (Section 23GA)"
+  ],
+  "one_line": "Section 23 is criminal: up to 10 years or ₹25 crore fine. Sections 23A to 23H are civil penalties from ₹1 lakh to ₹25 crore, imposed by a SEBI adjudicating officer.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s23",
+      "prompt": "What is the punishment on conviction under Section 23?",
+      "answer": "Imprisonment up to ten years, or fine up to ₹25 crore, or both.",
+      "section_key": "criminal"
+    },
+    {
+      "key": "daily",
+      "prompt": "What is the penalty under Sections 23A, 23B and 23C?",
+      "answer": "Not less than ₹1 lakh, which may extend to ₹1 lakh for each day of continuing failure, subject to a maximum of ₹1 crore.",
+      "section_key": "civil"
+    },
+    {
+      "key": "big",
+      "prompt": "What is the penalty under Sections 23E, 23F and 23G?",
+      "answer": "Not less than ₹5 lakh, up to ₹25 crore.",
+      "section_key": "civil"
+    },
+    {
+      "key": "s23h",
+      "prompt": "What does Section 23H provide?",
+      "answer": "A residuary penalty of not less than ₹1 lakh, up to ₹1 crore, where no separate penalty is provided.",
+      "section_key": "civil"
+    },
+    {
+      "key": "ao",
+      "prompt": "Who adjudicates penalties under Section 23-I?",
+      "answer": "An adjudicating officer appointed by SEBI, not below the rank of Division Chief, after an inquiry and a hearing.",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "s23j",
+      "prompt": "What factors decide the quantum of penalty under Section 23J?",
+      "answer": "Disproportionate gain or unfair advantage; loss caused to investors; repetitive nature of the default.",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "s23l",
+      "prompt": "Where does an appeal against the adjudicating officer's order lie?",
+      "answer": "To the Securities Appellate Tribunal within 45 days of receiving the order (Section 23L).",
+      "section_key": "adjudication"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two tracks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The SCRA punishes in two ways. **Section 23** creates **offences** tried by a criminal court. **Sections 23A to 23H**, inserted by the **Securities Laws (Amendment) Act, 2004** (in force 12 October 2004), create **monetary penalties** adjudicated inside SEBI. Section 23 applies \"without prejudice\" to those penalties, so both can follow from the same act. Chapter VIA of the SEBI Act, covered in its own note, mirrors these figures."
+        }
+      ]
+    },
+    {
+      "key": "criminal",
+      "title": "Offences (Section 23)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 23(1)",
+              "text": "Covers entering into contracts in breach of **Section 13 or 16**; contravening **Section 17 or 19**; entering into derivative contracts in breach of **Section 18A**; and running or using a place other than a recognised stock exchange for such contracts."
+            },
+            {
+              "label": "Section 23(2)",
+              "text": "Covers a member contracting as principal in breach of **Section 15**, and failing to comply with **Section 21 or 21A**."
+            },
+            {
+              "label": "Punishment",
+              "text": "On conviction, imprisonment up to **ten years**, or fine up to **₹25 crore**, or both."
+            },
+            {
+              "label": "Section 23M",
+              "text": "Any other contravention, attempt or abetment carries the same maximum. Failure to pay a penalty or obey an order carries imprisonment of **one month to ten years**, or fine up to ₹25 crore, or both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "civil",
+      "title": "Monetary penalties (Sections 23A to 23H)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Default",
+            "Penalty"
+          ],
+          "rows": [
+            [
+              "23A",
+              "Failure to furnish information, returns or reports to a stock exchange, or to maintain books, as the listing conditions or bye-laws require",
+              "Not less than **₹1 lakh**; may extend to **₹1 lakh per day**; maximum **₹1 crore**"
+            ],
+            [
+              "23B",
+              "Failure to enter into an agreement with clients",
+              "Same as 23A"
+            ],
+            [
+              "23C",
+              "Stock broker, sub-broker or listed company failing to redress investor grievances after being called upon in writing",
+              "Same as 23A"
+            ],
+            [
+              "23D",
+              "Stock broker or sub-broker failing to segregate client securities or money",
+              "Not less than **₹1 lakh**, up to **₹1 crore**"
+            ],
+            [
+              "23E",
+              "Failure to comply with listing or delisting conditions",
+              "Not less than **₹5 lakh**, up to **₹25 crore**"
+            ],
+            [
+              "23F",
+              "Dematerialising more securities than issued, or delivering unlisted securities on the exchange",
+              "Not less than ₹5 lakh, up to ₹25 crore"
+            ],
+            [
+              "23G",
+              "Stock exchange failing to furnish periodical returns or comply with SEBI directions",
+              "Not less than ₹5 lakh, up to ₹25 crore"
+            ],
+            [
+              "23GA",
+              "Stock exchange or clearing corporation failing to conduct business as per rules, regulations or SEBI directions (2018)",
+              "Not less than **₹5 crore**; up to ₹25 crore or **three times the gains**, whichever is higher"
+            ],
+            [
+              "23H",
+              "Contravention with no separate penalty",
+              "Not less than ₹1 lakh, up to ₹1 crore"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **minimum** amounts were introduced by the **Securities Laws (Amendment) Act, 2014**. Before that there was no floor."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "scra-penalty-max",
+              "claim": "Penalty range under Sections 23A to 23H",
+              "value": "₹1 lakh to ₹1 crore (23A to 23D, 23H); ₹5 lakh to ₹25 crore (23E to 23G); ₹5 crore minimum (23GA)",
+              "as_of": "2018-03-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Parliament of India (SCRA, 1956)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A listed company files a required report with its stock exchange 40 days late. What is the range of penalty under Section 23A? What if the delay is 150 days?",
+          "steps": [
+            "Floor: not less than ₹1 lakh.",
+            "Per-day limb: up to ₹1 lakh for each day of continuing failure. 40 days gives up to ₹40 lakh.",
+            "150 days would give ₹1.5 crore, but the maximum is ₹1 crore."
+          ],
+          "answer": "40 days: ₹1 lakh to ₹40 lakh. 150 days: ₹1 lakh to ₹1 crore."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 23 punishment",
+            "definition": "Criminal: imprisonment up to ten years or fine up to ₹25 crore, by a court on conviction."
+          },
+          "b": {
+            "term": "Section 23A to 23H penalty",
+            "definition": "Civil: a monetary penalty imposed by a SEBI adjudicating officer after inquiry."
+          },
+          "difference": "Only Section 23 (and 23M) can lead to imprisonment.",
+          "test": "Does the question mention conviction or imprisonment? Then it is Section 23.",
+          "common_error": "Saying an adjudicating officer can award imprisonment."
+        }
+      ]
+    },
+    {
+      "key": "adjudication",
+      "title": "Adjudication and appeal",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 23-I",
+              "text": "SEBI appoints an officer **not below Division Chief** as adjudicating officer to hold an inquiry and give a hearing. SEBI may call for the record and **enhance** an erroneous penalty within **three months**."
+            },
+            {
+              "label": "Section 23J",
+              "text": "Quantum depends on (a) the **disproportionate gain** or unfair advantage, (b) the **loss caused to investors**, and (c) the **repetitive nature** of the default."
+            },
+            {
+              "label": "Section 23K",
+              "text": "Penalties are credited to the **Consolidated Fund of India**."
+            },
+            {
+              "label": "Section 23L",
+              "text": "Appeal to **SAT within 45 days** of receiving the order. Settlement (23JA) and recovery (23JB) follow the SEBI Act pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum imprisonment under Section 23: ten years (distractors: one, three, seven)."
+            },
+            {
+              "angle": "Maximum penalty under Section 23E: ₹25 crore (distractors: ₹1 crore, ₹5 crore)."
+            },
+            {
+              "angle": "Per-day penalty under Section 23A: ₹1 lakh per day, maximum ₹1 crore."
+            },
+            {
+              "angle": "Penalties are credited to the Consolidated Fund of India (distractors: SEBI General Fund, Investor Protection Fund)."
+            },
+            {
+              "angle": "Factors for quantum of penalty are in Section 23J: gain, loss to investors, repetition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

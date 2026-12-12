@@ -1,0 +1,252 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-abuse-of-dominant-position",
+  "title": "Competition Act: abuse of dominant position (Section 4)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "affd32fb-5f17-4520-9c4b-da0403de5daa",
+    "microtopic_name": "Competition Act — abuse of dominant position (s.4)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 2(r) to 2(t), 4, 19(4) to 19(7), 27 and 28",
+    "Competition (Amendment) Act, 2023",
+    "CCI (Determination of Cost of Production) Regulations, 2025"
+  ],
+  "one_line": "Section 4 does not ban dominance; it bans its abuse through five listed kinds of conduct, punishable with a penalty of up to 10% of average turnover of the last three years.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "dominance",
+      "prompt": "How does the Explanation to Section 4 define 'dominant position'?",
+      "answer": "A position of strength in the relevant market in India that lets an enterprise operate independently of competitive forces, or affect competitors, consumers or the market in its favour.",
+      "section_key": "dominance"
+    },
+    {
+      "key": "no-share",
+      "prompt": "Does the Act fix a market-share figure for dominance?",
+      "answer": "No. Market share is only one of the factors listed in Section 19(4).",
+      "section_key": "dominance"
+    },
+    {
+      "key": "five-abuses",
+      "prompt": "Which five kinds of conduct does Section 4(2) treat as abuse?",
+      "answer": "Unfair or discriminatory conditions or prices (including predatory price); limiting production or technical development; denial of market access; unconnected supplementary obligations; leveraging one market to enter or protect another.",
+      "section_key": "abuse"
+    },
+    {
+      "key": "predatory",
+      "prompt": "What is a 'predatory price'?",
+      "answer": "Sale of goods or services below cost, as determined by regulations, with a view to reduce competition or eliminate competitors.",
+      "section_key": "abuse"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What penalty can the CCI impose for abuse under Section 27?",
+      "answer": "Up to 10% of the average turnover for the last three preceding financial years, besides a cease-and-desist order.",
+      "section_key": "remedies"
+    },
+    {
+      "key": "s28",
+      "prompt": "What structural remedy does Section 28 allow?",
+      "answer": "Division of an enterprise enjoying a dominant position, so that it does not abuse that position.",
+      "section_key": "remedies"
+    },
+    {
+      "key": "in-force",
+      "prompt": "From which date are Sections 3 and 4 in force?",
+      "answer": "20 May 2009.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where Section 4 sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Competition Act, 2002 replaced the Monopolies and Restrictive Trade Practices Act, 1969. Its three substantive prohibitions are **Section 3** (anti-competitive agreements), **Section 4** (abuse of dominant position) and **Sections 5 and 6** (combinations). Sections 3 and 4 came into force on **20 May 2009**. Section 4(1) says that no **enterprise or group** shall abuse its dominant position. Size is not the offence; conduct is. The CCI works in three steps: define the relevant market, test dominance, then test abuse."
+        }
+      ]
+    },
+    {
+      "key": "dominance",
+      "title": "Relevant market and dominance",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Dominant position",
+              "definition": "A position of strength, enjoyed by an enterprise in the relevant market in India, which enables it to operate independently of competitive forces prevailing in that market, or to affect its competitors, consumers or the relevant market in its favour (Explanation (a) to Section 4)."
+            },
+            {
+              "term": "Relevant market",
+              "definition": "The market determined by the CCI with reference to the relevant product market, the relevant geographic market, or both (Section 2(r))."
+            },
+            {
+              "term": "Relevant product market",
+              "definition": "All products or services regarded as interchangeable or substitutable by the consumer, by reason of characteristics, prices and intended use (Section 2(t))."
+            },
+            {
+              "term": "Relevant geographic market",
+              "definition": "The area in which conditions of competition are distinctly homogeneous and can be distinguished from neighbouring areas (Section 2(s))."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "There is **no market-share threshold** in the Act. Under **Section 19(4)** the CCI weighs factors that include market share, size and resources of the enterprise, size and importance of competitors, vertical integration, dependence of consumers, entry barriers, countervailing buying power, and a monopoly acquired by statute or as a government company."
+        }
+      ]
+    },
+    {
+      "key": "abuse",
+      "title": "The five abuses in Section 4(2)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Conduct",
+            "Typical form"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Imposing **unfair or discriminatory** conditions or prices in purchase or sale, including a predatory price",
+              "One-sided standard contracts; below-cost pricing"
+            ],
+            [
+              "(b)",
+              "**Limiting or restricting** production, markets, or technical or scientific development, to the prejudice of consumers",
+              "Holding back supply or innovation"
+            ],
+            [
+              "(c)",
+              "Practices resulting in **denial of market access** in any manner",
+              "Exclusive tie-ups that shut out rivals"
+            ],
+            [
+              "(d)",
+              "Making contracts subject to **supplementary obligations** that have no connection with the subject of the contract",
+              "Tying and bundling"
+            ],
+            [
+              "(e)",
+              "Using dominance in one relevant market to **enter into, or protect,** another relevant market",
+              "Leveraging"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **predatory price** is the sale of goods or provision of services at a price **below cost**, as determined by regulations, with a view to reduce competition or eliminate competitors. Both elements are needed: pricing below cost and the intent to exclude. The Explanation saves a discriminatory condition or price that is adopted **to meet the competition**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exchange with 90% of equity trading waives all transaction fees in a new currency-derivatives segment, funding the waiver from its equity income. A smaller rival, whose only business is currency derivatives, complains. How does the CCI test the conduct?",
+          "steps": [
+            "Relevant market: decide whether the product market is stock-exchange services as a whole or currency derivatives alone.",
+            "Dominance: weigh the Section 19(4) factors, such as resources, vertical integration and entry barriers; no share figure decides it.",
+            "Abuse: zero pricing is an unfair price under Section 4(2)(a), and using strength in one market to protect another falls under Section 4(2)(e)."
+          ],
+          "answer": "If dominance is found, the conduct breaches Section 4(2)(a) and 4(2)(e); these were the findings in MCX Stock Exchange v. NSE (2011)."
+        }
+      ]
+    },
+    {
+      "key": "remedies",
+      "title": "Orders and penalties",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 27",
+              "text": "The CCI may order the enterprise to **cease and desist**, modify agreements, and pay a penalty of up to **10% of the average turnover for the last three preceding financial years**."
+            },
+            {
+              "label": "Turnover",
+              "text": "As amended by the Competition (Amendment) Act, 2023, turnover means **global turnover from all products and services**; the penalties note explains how the CCI's 2024 guidelines apply this."
+            },
+            {
+              "label": "Section 28",
+              "text": "The CCI may direct **division of an enterprise** enjoying a dominant position to ensure it does not abuse it."
+            },
+            {
+              "label": "Settlement",
+              "text": "Since 2024 a Section 4 case can end by commitment or settlement; see the note on settlement, commitment and appeals."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Landmark orders: **Belaire Owners' Association v. DLF** (2011), where one-sided terms in flat buyers' agreements led to a penalty of **₹630 crore**, and the **Google Android** order of October 2022, with a penalty of **₹1,337.76 crore** for tying and leveraging."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cost-regs",
+              "claim": "Regulations that determine 'cost' for predatory pricing",
+              "value": "CCI (Determination of Cost of Production) Regulations, 2025 (replaced the 2009 Regulations)",
+              "as_of": "2025-05-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dominance",
+            "definition": "A position of strength in the relevant market. Lawful in itself."
+          },
+          "b": {
+            "term": "Abuse of dominance",
+            "definition": "Conduct by a dominant enterprise that falls within Section 4(2). Prohibited."
+          },
+          "difference": "The Act punishes the conduct, never the size.",
+          "test": "Ask what the enterprise did, not how big it is.",
+          "common_error": "Saying a high market share is itself a contravention."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "What Section 4 prohibits: abuse of dominant position, not dominance itself (distractor: 'monopoly is prohibited')."
+            },
+            {
+              "angle": "Market-share threshold for dominance: none; factors are in Section 19(4) (distractors: 25%, 50%)."
+            },
+            {
+              "angle": "Predatory price: below cost, with a view to reduce competition or eliminate competitors."
+            },
+            {
+              "angle": "Maximum penalty under Section 27: 10% of average turnover of the last three financial years (distractors: 1%, 5%, three times profit)."
+            },
+            {
+              "angle": "Division of a dominant enterprise: Section 28 (distractors: Sections 27, 31)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-scra-listing-delisting-appeals-mps",
+  "title": "SCRA: listing, delisting appeals and minimum public shareholding",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securities Contracts (Regulation) Act, 1956",
+    "topic_id": "19b8fca1-fcb7-4814-8753-16aad5e13aba",
+    "microtopic_id": "29d405ec-fd0f-48de-8939-92d0cecd8d1c",
+    "microtopic_name": "SCRA — listing, delisting appeals and minimum public shareholding"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities Contracts (Regulation) Act, 1956, Sections 21, 21A, 22A, 22F and 23E",
+    "Securities Contracts (Regulation) Rules, 1957, Rules 19(2)(b) and 19A",
+    "Securities Contracts (Regulation) Amendment Rules, 2026 (G.S.R. 184(E), 13 March 2026)",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015"
+  ],
+  "one_line": "A listed company must follow its listing conditions (Section 21), can appeal a refusal to list or a delisting to SAT within 15 days, and must keep at least 25% public shareholding under Rule 19A.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s21",
+      "prompt": "What does Section 21 require?",
+      "answer": "A person whose securities are listed on a recognised stock exchange must comply with the conditions of the listing agreement with that exchange.",
+      "section_key": "listing"
+    },
+    {
+      "key": "s22a",
+      "prompt": "What is the time limit to appeal a refusal to list under Section 22A?",
+      "answer": "15 days from the date the reasons for refusal are furnished; SAT may allow up to one month more.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "s21a",
+      "prompt": "Who can appeal a delisting under Section 21A, and when?",
+      "answer": "The listed company or an aggrieved investor, to SAT within 15 days of the decision; SAT may allow up to one month more.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "s22f",
+      "prompt": "Where does an appeal from SAT lie?",
+      "answer": "To the Supreme Court within 60 days, on a question of law (Section 22F).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "mps",
+      "prompt": "What is the minimum public shareholding under Rule 19A?",
+      "answer": "At least 25% for every listed company; the Central Government may exempt a listed public sector company.",
+      "section_key": "mps"
+    },
+    {
+      "key": "restore",
+      "prompt": "If public shareholding falls below 25%, how long does the company have?",
+      "answer": "A maximum of 12 months from the date of the fall, in the manner SEBI specifies.",
+      "section_key": "mps"
+    },
+    {
+      "key": "s23e",
+      "prompt": "What is the penalty for breaching listing or delisting conditions?",
+      "answer": "Not less than ₹5 lakh, up to ₹25 crore (Section 23E).",
+      "section_key": "listing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "listing",
+      "title": "Listing conditions (Section 21)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Listing is the admission of securities to trading on a recognised stock exchange. **Section 21** makes compliance with the **listing agreement** a statutory duty, so a breach is a breach of the Act and not only of contract. Since **1 December 2015** the conditions are in the **SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalty",
+              "text": "**Section 23E**: a company, or a person managing a collective investment scheme or mutual fund, that fails to comply with listing or delisting conditions is liable to **not less than ₹5 lakh and up to ₹25 crore**."
+            },
+            {
+              "label": "Delisting by the exchange",
+              "text": "**Section 21A** (inserted in 2004): a recognised stock exchange may delist securities, after **recording reasons**, on grounds prescribed in the rules, and only after giving the company a **reasonable opportunity of being heard**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals to SAT and the Supreme Court",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Against",
+            "Who appeals",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "22A",
+              "Refusal by a stock exchange to list a public company's securities",
+              "The company",
+              "**15 days** from the date reasons are furnished; SAT may allow up to **one month** more"
+            ],
+            [
+              "21A(2)",
+              "Decision of a stock exchange to delist",
+              "The listed company or an **aggrieved investor**",
+              "**15 days** from the decision; SAT may allow up to **one month** more"
+            ],
+            [
+              "22F",
+              "Decision or order of SAT",
+              "Any aggrieved person",
+              "**60 days** to the Supreme Court, on a **question of law**; up to 60 days more"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under Section 22A the company is entitled to be given the **reasons** for refusal. SAT may vary or set aside the exchange's decision, and tries to dispose of the appeal within **six months**. SAT's composition and its wider jurisdiction are in the SEBI Act note on SAT, settlement and recovery."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 22A appeal",
+            "definition": "Against refusal to list; only the company can appeal; time runs from receipt of reasons."
+          },
+          "b": {
+            "term": "Section 21A appeal",
+            "definition": "Against delisting; the company or an aggrieved investor can appeal; time runs from the decision."
+          },
+          "difference": "22A is about getting listed; 21A is about staying listed, and investors can appeal too.",
+          "test": "Were the securities already listed? If yes, it is Section 21A.",
+          "common_error": "Saying an investor can appeal a refusal to list under Section 22A."
+        }
+      ]
+    },
+    {
+      "key": "mps",
+      "title": "Minimum public shareholding (Rules 19 and 19A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Securities Contracts (Regulation) Rules, 1957 set the public float. **Rule 19A**, inserted on **4 June 2010**, is the continuing requirement; **Rule 19(2)(b)** is the minimum offer to the public at the time of listing."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule 19A",
+              "text": "Every listed company maintains public shareholding of **at least 25%**. \"Public\" excludes the promoter and promoter group and the company's subsidiaries and associates."
+            },
+            {
+              "label": "Falling below",
+              "text": "The company must restore 25% within a **maximum of 12 months** from the fall, by methods SEBI specifies, such as an offer for sale through the exchange."
+            },
+            {
+              "label": "Public sector",
+              "text": "Listed public sector companies were given repeated extensions, most recently to **1 August 2026**; since 2021 the Central Government may **exempt** any of them from the rule in the public interest."
+            },
+            {
+              "label": "Rule 19(2)(b)",
+              "text": "At least **25%** of each class of equity must be offered to the public if post-issue capital at the offer price is up to **₹1,600 crore**. Larger issuers may offer less and reach 25% over time. The **2026 Amendment Rules** (13 March 2026) recast the larger slabs so that the very largest issuers may list with an offer as low as **2.5%**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mps-level",
+              "claim": "Minimum public shareholding for listed companies (Rule 19A)",
+              "value": "25%; restore within 12 months of a fall",
+              "as_of": "2010-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance, Department of Economic Affairs"
+            },
+            {
+              "key": "mpo-slabs",
+              "claim": "Minimum public offer slabs under Rule 19(2)(b)",
+              "value": "25% up to ₹1,600 crore post-issue capital; graded lower slabs above, recast on 13 March 2026",
+              "as_of": "2026-03-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance, Department of Economic Affairs"
+            },
+            {
+              "key": "psu-mps",
+              "claim": "Deadline for listed public sector companies to reach 25%",
+              "value": "1 August 2026 (last extension known)",
+              "as_of": "2024-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance, Department of Economic Affairs"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A listed company has 10 crore equity shares. After an open offer the promoters hold 7.8 crore shares. How many shares must reach public hands, and by when?",
+          "steps": [
+            "Promoter holding: 7.8 / 10 = 78%. Public holding: 22%.",
+            "Rule 19A needs 25% public, that is 2.5 crore shares.",
+            "Shortfall: 2.5 crore less 2.2 crore = 0.3 crore shares, or 3% of capital."
+          ],
+          "answer": "30 lakh shares must move to the public within 12 months."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum public shareholding under Rule 19A: 25% (distractors: 10%, 35%, 51%)."
+            },
+            {
+              "angle": "Appeal against delisting under Section 21A: to SAT within 15 days (distractors: 30, 45, 60 days)."
+            },
+            {
+              "angle": "Who may appeal a delisting: the listed company or an aggrieved investor."
+            },
+            {
+              "angle": "Appeal from SAT: Supreme Court, within 60 days, on a question of law (distractor: High Court)."
+            },
+            {
+              "angle": "Time to restore public shareholding after a fall: 12 months."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

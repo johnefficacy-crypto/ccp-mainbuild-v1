@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ibc-pre-pack-msme-ibbi",
+  "title": "IBC: pre-packaged insolvency for MSMEs and the IBBI",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insolvency and Bankruptcy Code, 2016",
+    "topic_id": "65c6b768-c582-43f3-8d70-70bd7271868c",
+    "microtopic_id": "0a89295f-5661-45ac-ac8d-657d0c8588ab",
+    "microtopic_name": "IBC — pre-packaged insolvency for MSMEs and IBBI"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, Chapter III-A (Sections 54A to 54P) and Sections 188 to 196",
+    "Insolvency and Bankruptcy Code (Amendment) Act, 2021",
+    "MCA notification S.O. 1543(E), 9 April 2021 (pre-pack threshold)",
+    "IBBI (Pre-packaged Insolvency Resolution Process) Regulations, 2021"
+  ],
+  "one_line": "An MSME with a default of at least ₹10 lakh can use the pre-packaged process, where management stays with the debtor and the whole process ends in 120 days; IBBI regulates the profession.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Which debtors can use the pre-packaged process?",
+      "answer": "Corporate debtors classified as micro, small or medium enterprises under Section 7(1) of the MSMED Act, 2006.",
+      "section_key": "prepack"
+    },
+    {
+      "key": "threshold",
+      "prompt": "What is the minimum default for a pre-pack?",
+      "answer": "₹10 lakh, notified on 9 April 2021; the Government may raise it up to ₹1 crore.",
+      "section_key": "prepack"
+    },
+    {
+      "key": "timeline",
+      "prompt": "What are the time limits in a pre-pack?",
+      "answer": "120 days in all; the resolution professional must file the approved plan with the NCLT within 90 days.",
+      "section_key": "process"
+    },
+    {
+      "key": "consent",
+      "prompt": "What creditor approval is needed before filing?",
+      "answer": "Unrelated financial creditors holding at least 66% in value of financial debt must approve the filing and the resolution professional.",
+      "section_key": "prepack"
+    },
+    {
+      "key": "management",
+      "prompt": "Who runs the company during a pre-pack?",
+      "answer": "The existing board or partners (debtor in possession), unless the NCLT vests management in the resolution professional on a 66% CoC vote.",
+      "section_key": "process"
+    },
+    {
+      "key": "ibbi",
+      "prompt": "When was IBBI set up, and under which section?",
+      "answer": "1 October 2016, under Section 188.",
+      "section_key": "ibbi"
+    },
+    {
+      "key": "ibbi-members",
+      "prompt": "How is the IBBI Board made up under Section 189?",
+      "answer": "A Chairperson, three ex officio Central Government members, one ex officio RBI nominee and five other members, at least three whole-time.",
+      "section_key": "ibbi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "prepack",
+      "title": "Why a pre-pack, and who qualifies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **pre-packaged insolvency resolution process (PPIRP)** is **Chapter III-A** of the Code (**Sections 54A to 54P**), inserted by an Ordinance of **4 April 2021** and confirmed by the **2021 Amendment Act**. It lets a stressed MSME agree a plan with its lenders informally and then get it approved quickly, without the promoters losing control."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Eligible debtor",
+              "text": "A company or LLP that is an **MSME**; it has defaulted; it is **eligible under Section 29A** to submit a plan."
+            },
+            {
+              "label": "Cooling-off",
+              "text": "No pre-pack or completed CIRP in the preceding **three years**; not in CIRP; no liquidation order."
+            },
+            {
+              "label": "Creditor consent",
+              "text": "Unrelated financial creditors with at least **10%** in value propose the resolution professional; those with at least **66%** in value approve the proposal and the filing."
+            },
+            {
+              "label": "Internal approval",
+              "text": "Declaration by a majority of directors or partners, and a **special resolution** of members or consent of three-fourths of partners."
+            },
+            {
+              "label": "Base plan",
+              "text": "The debtor gives creditors a **base resolution plan** before they approve the filing."
+            },
+            {
+              "label": "Applicant",
+              "text": "Only the **corporate applicant** files (Section 54C); the NCLT admits or rejects within **14 days**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ppirp-threshold",
+              "claim": "Minimum default for the pre-packaged process",
+              "value": "₹10 lakh",
+              "as_of": "2021-04-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "msme-limits",
+              "claim": "MSME classification: investment in plant and machinery / turnover",
+              "value": "Micro ₹2.5 crore / ₹10 crore; small ₹25 crore / ₹100 crore; medium ₹125 crore / ₹500 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Micro, Small and Medium Enterprises"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "How the process runs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Pre-pack (Chapter III-A)",
+            "CIRP (Chapter II)"
+          ],
+          "rows": [
+            [
+              "Who can file",
+              "Corporate debtor only",
+              "Financial creditor, operational creditor or debtor"
+            ],
+            [
+              "Minimum default",
+              "**₹10 lakh**",
+              "₹1 crore"
+            ],
+            [
+              "Management",
+              "Stays with board or partners (**Section 54H**)",
+              "Vests in IRP, then RP"
+            ],
+            [
+              "Time limit",
+              "**120 days**; plan to NCLT within **90 days**; NCLT decides in 30 days",
+              "180 + 90 days; outer limit 330 days"
+            ],
+            [
+              "Plan",
+              "Starts from the debtor's base plan",
+              "Invited from the market"
+            ],
+            [
+              "Moratorium",
+              "Yes, from commencement (Section 54E)",
+              "Yes, Section 14"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Swiss challenge",
+              "text": "If the base plan impairs operational creditors' claims, or the CoC does not approve it, the resolution professional invites competing plans; the best one is tested against the base plan (Section 54K)."
+            },
+            {
+              "label": "Approval",
+              "text": "The CoC approves a plan by **66%** of voting share; the NCLT then approves it within 30 days (Section 54L)."
+            },
+            {
+              "label": "Loss of control",
+              "text": "On a **66%** vote alleging fraud or gross mismanagement, the NCLT can vest management in the resolution professional (Section 54J)."
+            },
+            {
+              "label": "Exit routes",
+              "text": "By 66% the CoC can terminate the pre-pack (Section 54N) or convert it into a full CIRP (Section 54O)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An MSME's pre-pack is admitted on 1 July. By when must the approved plan reach the NCLT, and when does the 120-day period end?",
+          "steps": [
+            "Pre-packaged insolvency commencement date: 1 July.",
+            "90 days from 1 July: 29 September. The resolution professional must file the CoC-approved plan by then, or apply to terminate.",
+            "120 days from 1 July: 29 October."
+          ],
+          "answer": "Plan to the NCLT by 29 September; process to end by 29 October."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pre-pack",
+            "definition": "Debtor-initiated, MSME only, default of ₹10 lakh, management stays with promoters, 120 days."
+          },
+          "b": {
+            "term": "CIRP",
+            "definition": "Creditor or debtor initiated, default of ₹1 crore, management passes to the IRP, 330-day outer limit."
+          },
+          "difference": "Pre-pack is debtor in possession; CIRP is creditor in control.",
+          "test": "Does the board keep running the company? Then it is a pre-pack.",
+          "common_error": "Assuming a creditor can file for a pre-pack."
+        }
+      ]
+    },
+    {
+      "key": "ibbi",
+      "title": "Insolvency and Bankruptcy Board of India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**IBBI** was established on **1 October 2016** under **Section 188**. It is a body corporate with its head office in the National Capital Region. **M. S. Sahoo** was its first Chairperson."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section 189: composition",
+            "Number"
+          ],
+          "rows": [
+            [
+              "Chairperson",
+              "1"
+            ],
+            [
+              "Ex officio members from the Central Government, not below Joint Secretary: Ministries of Finance, Corporate Affairs and Law",
+              "3"
+            ],
+            [
+              "Ex officio member nominated by the RBI",
+              "1"
+            ],
+            [
+              "Other members nominated by the Central Government, at least three whole-time",
+              "5"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "The Chairperson and non-ex officio members hold office for **five years** or until age **65**, whichever is earlier, and may be reappointed."
+            },
+            {
+              "label": "Functions (Section 196)",
+              "text": "Registers and regulates **insolvency professionals**, **insolvency professional agencies** and **information utilities**; makes regulations for CIRP, liquidation and pre-packs; inspects and disciplines; publishes data."
+            },
+            {
+              "label": "Other role",
+              "text": "IBBI is also the authority for **registered valuers** under the Companies (Registered Valuers and Valuation) Rules, 2017."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pillars",
+      "title": "The institutional framework",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Insolvency professional",
+              "definition": "Licensed individual who acts as IRP, RP or liquidator; enrolled with an insolvency professional agency."
+            },
+            {
+              "term": "Information utility",
+              "definition": "Stores authenticated records of debt and default; NeSL was the first, registered in 2017."
+            },
+            {
+              "term": "Adjudicating Authority",
+              "definition": "NCLT for corporate persons; Debts Recovery Tribunal for individuals and partnership firms."
+            },
+            {
+              "term": "Appeals",
+              "definition": "NCLAT within 30 days (Section 61); Supreme Court within 45 days on a question of law (Section 62)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ciirp-2026",
+              "claim": "Creditor-initiated insolvency resolution process (2026 Amendment Act)",
+              "value": "New Chapter IV-A (Sections 58A to 58K), enacted 6 April 2026; a separate route; commencement to be confirmed",
+              "as_of": "2026-04-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum default for a pre-pack: ₹10 lakh (distractors: ₹1 lakh, ₹1 crore)."
+            },
+            {
+              "angle": "Total time limit for a pre-pack: 120 days (distractors: 90, 180, 330)."
+            },
+            {
+              "angle": "Who may initiate a pre-pack: the corporate debtor only, with 66% of unrelated financial creditors consenting."
+            },
+            {
+              "angle": "IBBI established: 1 October 2016 under Section 188 (distractor: 28 May 2016, the Code's assent date)."
+            },
+            {
+              "angle": "Body that registers information utilities and insolvency professionals: IBBI (distractors: NCLT, RBI, MCA)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

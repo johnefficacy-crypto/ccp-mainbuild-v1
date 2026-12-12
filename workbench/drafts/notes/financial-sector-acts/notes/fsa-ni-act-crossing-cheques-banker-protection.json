@@ -1,0 +1,239 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-crossing-cheques-banker-protection",
+  "title": "NI Act: crossing of cheques and protection of bankers",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "12d298c5-2f45-4287-bb15-2bd5ef948e9d",
+    "microtopic_name": "NI Act — crossing of cheques and banker protection"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Sections 123 to 131A",
+    "Negotiable Instruments Act, 1881, Sections 10, 85, 85A and 89",
+    "RBI Master Circular on Customer Service in Banks (collection of account payee cheques)"
+  ],
+  "one_line": "A crossed cheque is paid only through a banker (Sections 123 to 126); a collecting banker is protected under Section 131 only if it acts in good faith and without negligence for a customer.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "general",
+      "prompt": "What makes a crossing 'general' under Section 123?",
+      "answer": "Two parallel transverse lines across the face, with or without the words 'and company' or 'not negotiable'.",
+      "section_key": "types"
+    },
+    {
+      "key": "special",
+      "prompt": "What makes a crossing 'special' under Section 124?",
+      "answer": "The name of a banker written across the face of the cheque, with or without 'not negotiable'. Lines are not essential.",
+      "section_key": "types"
+    },
+    {
+      "key": "s126",
+      "prompt": "To whom may the drawee bank pay a specially crossed cheque?",
+      "answer": "Only to the banker named in the crossing, or that banker's agent for collection (Section 126).",
+      "section_key": "rules"
+    },
+    {
+      "key": "s130",
+      "prompt": "What is the effect of 'not negotiable' (Section 130)?",
+      "answer": "The cheque stays transferable, but the transferee gets no better title than the transferor had.",
+      "section_key": "types"
+    },
+    {
+      "key": "s131",
+      "prompt": "What must a collecting banker show to claim Section 131?",
+      "answer": "It received payment for a customer, of a crossed cheque, in good faith and without negligence.",
+      "section_key": "protection"
+    },
+    {
+      "key": "s129",
+      "prompt": "What if a bank pays a crossed cheque over the counter?",
+      "answer": "It is payment out of due course; the bank is liable to the true owner for any loss (Section 129).",
+      "section_key": "protection"
+    },
+    {
+      "key": "s127",
+      "prompt": "What must the drawee do with a cheque crossed specially to two banks?",
+      "answer": "Refuse payment, unless the second crossing is to an agent for collection (Section 127).",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why cheques are crossed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An open cheque can be cashed across the counter by whoever presents it. **Crossing** is a direction to the drawee bank to pay **only through a banker**, so the money lands in an account and the recipient can be traced. Sections **123 to 131** apply to cheques, and **Section 131A** extends them to bank drafts. Crossing does not apply to bills of exchange or promissory notes."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Kinds of crossing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crossing",
+            "Form",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "General (Section 123)",
+              "Two parallel transverse lines, with or without 'and company' or its abbreviation",
+              "Payable only to a banker (Section 126)"
+            ],
+            [
+              "Special (Section 124)",
+              "Name of a banker across the face",
+              "Payable only to that banker or its collecting agent"
+            ],
+            [
+              "Not negotiable (Section 130)",
+              "Those words added to a general or special crossing",
+              "Transferee takes subject to defects in the transferor's title"
+            ],
+            [
+              "Account payee",
+              "Words such as 'A/c payee only' in the crossing; **not defined in the Act**",
+              "By banking practice and RBI instruction, collected only for the named payee's account"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Who may cross (Section 125):** the drawer; the holder, who may cross an open cheque, turn a general crossing into a special one, or add 'not negotiable'; and the banker to whom a cheque is crossed specially, who may cross it again to another banker **as its agent for collection**."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Duties of the paying banker (Sections 126 and 127)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 126",
+              "text": "A cheque crossed generally is paid only to a **banker**. A cheque crossed specially is paid only to the **banker named**, or its agent for collection."
+            },
+            {
+              "label": "Section 127",
+              "text": "A cheque crossed specially to **more than one banker** must be refused, except where one is the collecting agent of the other."
+            },
+            {
+              "label": "Section 89",
+              "text": "If a material alteration or an obliterated crossing is not apparent on reasonable care, a banker paying according to the apparent tenor is discharged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "protection",
+      "title": "Statutory protection of bankers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Banker",
+            "Section",
+            "Protection and condition"
+          ],
+          "rows": [
+            [
+              "Paying banker, order cheque",
+              "85(1)",
+              "Discharged by **payment in due course** if the cheque purports to be indorsed by or for the payee, even if the indorsement is forged"
+            ],
+            [
+              "Paying banker, bearer cheque",
+              "85(2)",
+              "Discharged by payment in due course to the bearer, whatever indorsements appear on it"
+            ],
+            [
+              "Paying banker, crossed cheque",
+              "128",
+              "Payment in due course in accordance with the crossing puts the banker, and the drawer if the cheque reached the payee, in the same position as if the true owner were paid"
+            ],
+            [
+              "Paying banker, wrong payment",
+              "129",
+              "Paying a crossed cheque otherwise than as crossed makes the banker **liable to the true owner** for the loss"
+            ],
+            [
+              "Collecting banker",
+              "131",
+              "Not liable to the true owner merely for receiving payment, if it acted in **good faith and without negligence**, for a **customer**, on a cheque **crossed** generally or specially to itself"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Payment in due course (Section 10)** means payment according to the apparent tenor of the instrument, in good faith and without negligence, to a person in possession in circumstances that give no reason to doubt his right. Under **Section 131**, crediting the customer's account before the cheque is realised does not remove the protection (Explanation I). For a truncated cheque, the collecting banker must verify the apparent genuineness of the instrument from its electronic image with due diligence (Explanation II, added in 2002). Opening an account without proper introduction or KYC, or collecting an account payee cheque for a third party, is usually held to be **negligence**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A draws a cheque for ₹80,000 on Bank P, crossed generally and 'not negotiable', payable to B. C steals it, forges B's indorsement and gives it to D for value. D deposits it with Bank Q, where D has held a properly opened account for years. Bank P pays Bank Q. Who is protected?",
+          "steps": [
+            "Bank P paid a crossed order cheque to a banker, in due course: discharged under Sections 85(1) and 128.",
+            "Bank Q collected a crossed cheque for a customer, in good faith and without negligence: protected under Section 131.",
+            "D took a 'not negotiable' cheque from a thief, so D has no better title than C (Section 130)."
+          ],
+          "answer": "Both banks are protected. D must refund ₹80,000 to B, the true owner, and may proceed against C."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Not negotiable",
+            "definition": "Statutory crossing under Section 130; the cheque can still be transferred but every transferee takes the transferor's defective title."
+          },
+          "b": {
+            "term": "Account payee",
+            "definition": "Customary crossing, not in the Act; the collecting bank should credit only the named payee's account."
+          },
+          "difference": "One limits the transferee's title; the other limits whose account is credited.",
+          "test": "Does the question cite Section 130 or title? Then 'not negotiable'.",
+          "common_error": "Saying a 'not negotiable' cheque cannot be transferred."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "General crossing is defined in Section 123; special crossing in Section 124 (distractors swap the two)."
+            },
+            {
+              "angle": "Essential of special crossing: name of a banker (distractors: two parallel lines, the words 'and company')."
+            },
+            {
+              "angle": "Protection of the collecting banker: Section 131 (distractors: Sections 85, 128, 129)."
+            },
+            {
+              "angle": "'Account payee' crossing: not defined in the NI Act (distractors: Section 123, Section 130)."
+            },
+            {
+              "angle": "Cheque crossed specially to two banks, neither an agent of the other: paying banker must refuse (Section 127)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

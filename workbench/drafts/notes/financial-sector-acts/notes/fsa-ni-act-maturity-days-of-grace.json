@@ -1,0 +1,244 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ni-act-maturity-days-of-grace",
+  "title": "NI Act: maturity and days of grace",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Negotiable Instruments Act, 1881",
+    "topic_id": "f194b8a9-aef5-49a8-9fff-1ad504b244b3",
+    "microtopic_id": "86c10607-bd33-48fd-a666-cc2f406118a6",
+    "microtopic_name": "NI Act — maturity and days of grace"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Sections 21 to 25",
+    "Negotiable Instruments Act, 1881, Sections 19, 66 and 67"
+  ],
+  "one_line": "A note or bill not payable on demand matures on the third day after the day it is expressed to be payable (Section 22); if that day is a public holiday, the preceding business day.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grace",
+      "prompt": "How many days of grace does Section 22 allow?",
+      "answer": "Three. The instrument matures on the third day after the day on which it is expressed to be payable.",
+      "section_key": "rules"
+    },
+    {
+      "key": "no-grace",
+      "prompt": "Which instruments get no days of grace?",
+      "answer": "Those payable on demand, at sight or on presentment, including every cheque.",
+      "section_key": "terms"
+    },
+    {
+      "key": "s23",
+      "prompt": "A bill is payable a stated number of months after date and the month has no corresponding day. When does the period end?",
+      "answer": "On the last day of that month (Section 23).",
+      "section_key": "rules"
+    },
+    {
+      "key": "s24",
+      "prompt": "In counting 'days after date', which day is excluded (Section 24)?",
+      "answer": "The day of the date, or of presentment for acceptance or sight, or on which the event happens.",
+      "section_key": "rules"
+    },
+    {
+      "key": "s25",
+      "prompt": "What if the day of maturity is a public holiday?",
+      "answer": "The instrument is due on the next preceding business day (Section 25).",
+      "section_key": "rules"
+    },
+    {
+      "key": "after-sight",
+      "prompt": "What does 'after sight' mean for a bill of exchange (Section 21)?",
+      "answer": "After acceptance, or after noting or protest for non-acceptance.",
+      "section_key": "terms"
+    },
+    {
+      "key": "s67",
+      "prompt": "How do days of grace apply to a note payable by instalments?",
+      "answer": "Three days of grace are allowed on each instalment (Section 67).",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What maturity decides",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Maturity** is the date on which a promissory note or bill of exchange **falls due** (**Section 22**). It fixes the day on which the instrument must be presented for payment (**Section 66**), the day from which dishonour and notice of dishonour are reckoned, and the last day on which a transferee can become a holder in due course. Sections **21 to 25** give the rules of calculation. They matter only for **time (usance) instruments**; a demand instrument is due as soon as it is presented."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "The expressions used",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "At sight / on presentment",
+              "definition": "Both mean **on demand** (Section 21). No days of grace."
+            },
+            {
+              "term": "On demand",
+              "definition": "Payable immediately on presentation. An instrument that states **no time for payment** is payable on demand (Section 19). A cheque is always payable on demand."
+            },
+            {
+              "term": "After sight, promissory note",
+              "definition": "After **presentment for sight** to the maker."
+            },
+            {
+              "term": "After sight, bill of exchange",
+              "definition": "After **acceptance**, or after noting for non-acceptance, or protest for non-acceptance."
+            },
+            {
+              "term": "After date",
+              "definition": "A stated period counted from the date written on the instrument."
+            },
+            {
+              "term": "Days of grace",
+              "definition": "The **three** extra days the Act adds to every note or bill that is not payable on demand, at sight or on presentment."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "After date",
+            "definition": "Period runs from the date written on the instrument; maturity is known the day it is drawn."
+          },
+          "b": {
+            "term": "After sight",
+            "definition": "Period runs from presentment for sight (note) or acceptance (bill); maturity is fixed only then."
+          },
+          "difference": "The starting point differs: date of the instrument versus date of sight or acceptance.",
+          "test": "Look for an acceptance date in the question; if it is given, the bill is after sight.",
+          "common_error": "Reading 'at sight' as 'after sight' and adding days of grace."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules for calculating maturity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Situation",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "22",
+              "Any note or bill not payable on demand, at sight or on presentment",
+              "Matures on the **third day after** the day on which it is expressed to be payable"
+            ],
+            [
+              "23",
+              "Payable a stated number of **months** after date, sight or an event",
+              "Period ends on the **corresponding day** of the month; if that month has no such day, on its **last day**. Then add three days"
+            ],
+            [
+              "24",
+              "Payable a stated number of **days** after date, sight or an event",
+              "**Exclude** the day of the date, presentment or event; count the days; then add three days"
+            ],
+            [
+              "25",
+              "Day of maturity is a **public holiday**",
+              "Due on the **next preceding business day**"
+            ],
+            [
+              "67",
+              "Note payable by **instalments**",
+              "Three days of grace on **each** instalment; present on the third day after each due date"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Public holiday** in Section 25 includes **Sundays** and any day the Central Government declares a public holiday by notification in the Official Gazette. The Act's own illustrations: a bill dated **29 January** payable one month after date matures on the third day after **28 February**; a bill dated **30 August** payable three months after date matures on **3 December**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Order of steps",
+              "text": "First find the due date under Section 23 or 24, then add three days, and only then test for a holiday."
+            },
+            {
+              "label": "Two holidays in a row",
+              "text": "Keep moving **back** until a business day is reached. The Act never moves maturity forward."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "calc",
+      "title": "Applying the rules",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bill of exchange is dated 1 January 2027 and is payable 90 days after date. Find its date of maturity. (1 April 2027 is a Thursday.)",
+          "steps": [
+            "Section 24: exclude 1 January. Days left in January: 30.",
+            "Add February 2027: 28 days. Running total 58.",
+            "Add March: 31 days. Running total 89. The 90th day is 1 April 2027.",
+            "Section 22: add three days of grace: 4 April 2027.",
+            "4 April 2027 is a Sunday, a public holiday. Section 25: go to the next preceding business day."
+          ],
+          "answer": "Saturday, 3 April 2027."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "A bill dated 30 November 2026 is payable three months after date. When does it mature?",
+              "a": "February 2027 has no 30th day, so under Section 23 the period ends on 28 February 2027. Adding three days of grace gives 3 March 2027."
+            },
+            {
+              "q": "Does a demand draft or a cheque get days of grace?",
+              "a": "No. Both are payable on demand, and Section 22 excludes instruments payable on demand, at sight or on presentment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of days of grace: three (distractors: two, five, seven)."
+            },
+            {
+              "angle": "Maturity falls on a public holiday: preceding business day (distractor: next succeeding business day)."
+            },
+            {
+              "angle": "Instrument with no days of grace: cheque or bill payable at sight (distractor: bill payable 30 days after sight)."
+            },
+            {
+              "angle": "'At sight' means on demand under Section 21 (distractors: after acceptance, after three days)."
+            },
+            {
+              "angle": "Bill dated 31 August payable three months after date: due 30 November, matures 3 December."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

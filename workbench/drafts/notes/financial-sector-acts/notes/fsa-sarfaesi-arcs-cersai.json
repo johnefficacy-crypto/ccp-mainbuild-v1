@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-sarfaesi-arcs-cersai",
+  "title": "SARFAESI: asset reconstruction companies and CERSAI",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+    "topic_id": "ad7560a1-d3ef-4749-8eb1-6942a264e675",
+    "microtopic_id": "157f5a01-12f3-48d3-a9db-57029c0bd160",
+    "microtopic_name": "SARFAESI — asset reconstruction companies and CERSAI"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SARFAESI Act, 2002, Sections 2 to 12B and 20 to 26E",
+    "RBI Master Direction: Reserve Bank of India (Asset Reconstruction Companies) Directions, 2024",
+    "RBI circular of 11 October 2022: Review of Regulatory Framework for ARCs",
+    "Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provisions (Amendment) Act, 2016"
+  ],
+  "one_line": "ARCs register with the RBI under Section 3, need net owned funds of ₹300 crore and fund purchases through security receipts; CERSAI records security interests, and registration there gives priority.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "register",
+      "prompt": "Who registers and regulates ARCs?",
+      "answer": "The RBI, under Section 3; no ARC can start business without a certificate of registration.",
+      "section_key": "arc"
+    },
+    {
+      "key": "nof",
+      "prompt": "What is the minimum net owned fund for an ARC?",
+      "answer": "₹300 crore under RBI's October 2022 framework (the Act's floor is ₹2 crore; RBI's earlier figure was ₹100 crore).",
+      "section_key": "arc"
+    },
+    {
+      "key": "sr",
+      "prompt": "What must an ARC itself invest in security receipts?",
+      "answer": "The higher of 15% of the transferors' investment in the security receipts and 2.5% of the total issued.",
+      "section_key": "sr"
+    },
+    {
+      "key": "measures",
+      "prompt": "Name the Section 9 measures for asset reconstruction.",
+      "answer": "Change or takeover of management, sale or lease of business, rescheduling debts, enforcing security, settlement, taking possession, and converting debt into shares.",
+      "section_key": "arc"
+    },
+    {
+      "key": "cersai",
+      "prompt": "What is CERSAI and when did it start?",
+      "answer": "The Central Registry under Section 20, a government company incorporated on 11 March 2011 and operating from 31 March 2011.",
+      "section_key": "cersai"
+    },
+    {
+      "key": "s26d",
+      "prompt": "What happens if a security interest is not registered with CERSAI?",
+      "answer": "The secured creditor cannot enforce it under Chapter III (Section 26D).",
+      "section_key": "cersai"
+    },
+    {
+      "key": "s26e",
+      "prompt": "What priority follows registration under Section 26E?",
+      "answer": "The secured creditor's dues rank ahead of all other debts and government revenues, taxes, cesses and rates, subject to the IBC.",
+      "section_key": "cersai"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three-limbs",
+      "title": "Where these sit in the Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **SARFAESI Act, 2002** has three limbs: **securitisation and asset reconstruction** (Chapter II), **enforcement of security interest** without a court (Chapter III) and a **Central Registry** (Chapters IV and IV-A). This note covers the first and third. The **2016 amendment** replaced the terms 'securitisation company' and 'reconstruction company' with **asset reconstruction company (ARC)**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Securitisation",
+            "definition": "Acquiring financial assets from an originator and funding them by issuing security receipts to qualified buyers."
+          },
+          "b": {
+            "term": "Asset reconstruction",
+            "definition": "Acquiring a bank's right in a bad loan in order to realise it by the Section 9 measures."
+          },
+          "difference": "Securitisation is about funding the purchase; reconstruction is about recovering the loan.",
+          "test": "Is the question about security receipts, or about recovery measures?",
+          "common_error": "Treating security receipts as shares of the ARC."
+        }
+      ]
+    },
+    {
+      "key": "arc",
+      "title": "Asset reconstruction companies",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Registration (Section 3)",
+              "text": "With the **RBI**. The Act requires net owned fund of at least **₹2 crore** or a higher amount RBI specifies. RBI's prior approval is needed for a change in control or management."
+            },
+            {
+              "label": "Acquisition (Section 5)",
+              "text": "An ARC acquires financial assets from a bank or financial institution by agreement or by issuing debentures or bonds. It then stands in the lender's shoes for all rights, including pending DRT cases. Transfer documents are exempt from **stamp duty** (2016)."
+            },
+            {
+              "label": "Notice (Section 6)",
+              "text": "Once the borrower is told of the acquisition, payment must be made to the ARC."
+            },
+            {
+              "label": "Measures (Section 9)",
+              "text": "Change in or **takeover of management**; sale or lease of the business; **rescheduling** debts; enforcing security; **settlement**; taking possession; and **converting debt into shares** of the borrower (2016)."
+            },
+            {
+              "label": "RBI powers (Sections 12, 12B)",
+              "text": "Policy directions, and since 2016 audit and inspection, with penalties."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "arc-nof",
+              "claim": "Minimum net owned fund for an ARC",
+              "value": "₹300 crore; existing ARCs to reach ₹200 crore by 31 March 2024 and ₹300 crore by 31 March 2026",
+              "as_of": "2022-10-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "arc-ibc-nof",
+              "claim": "Net owned fund for an ARC to act as resolution applicant under the IBC",
+              "value": "₹1,000 crore",
+              "as_of": "2022-10-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sr",
+      "title": "Security receipts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ARC usually buys loans through a **trust** and pays partly in cash and partly in **security receipts (SRs)** issued under **Section 7** to **qualified buyers** (banks, insurers, mutual funds, foreign portfolio investors and similar institutions). An SR is an undivided interest in the acquired assets, so its value depends on recoveries."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sr-skin",
+              "claim": "ARC's own minimum investment in security receipts",
+              "value": "Higher of 15% of the transferors' investment in the SRs and 2.5% of total SRs issued",
+              "as_of": "2022-10-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "arc-period",
+              "claim": "Period for realising acquired assets",
+              "value": "5 years from acquisition; the ARC's board may extend it to 8 years in all",
+              "as_of": "2024-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An ARC buys a bad loan and issues SRs of ₹200 crore. The selling bank subscribes to SRs of ₹100 crore; other qualified buyers take the rest. What is the least the ARC must hold?",
+          "steps": [
+            "15% of the transferor's investment: 15% of ₹100 crore = ₹15 crore.",
+            "2.5% of total SRs issued: 2.5% of ₹200 crore = ₹5 crore.",
+            "The higher figure applies."
+          ],
+          "answer": "The ARC must hold SRs of at least ₹15 crore."
+        },
+        {
+          "type": "paragraph",
+          "text": "**NARCL**, the government-backed 'bad bank' incorporated in **July 2021**, is an ARC registered with the RBI. Public sector banks hold a majority in it. It pays **15% in cash and 85% in SRs**, and the SRs carry a Central Government guarantee of up to **₹30,600 crore**, approved in September 2021 for five years. **IDRCL** manages the assets."
+        }
+      ]
+    },
+    {
+      "key": "cersai",
+      "title": "Central Registry (CERSAI)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loans against the same property from several lenders, each relying on title deeds, were a common fraud. **Section 20** provides for a **Central Registry**. It is run by the **Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI)**, incorporated on **11 March 2011** with the Central Government holding **51%** and public sector banks and the National Housing Bank the rest."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "23",
+              "Particulars of securitisation, reconstruction and **creation of security interest** must be filed with the Central Registrar in the prescribed time (30 days under the rules, later with an additional fee)"
+            ],
+            [
+              "25",
+              "**Satisfaction** of a registered security interest must be reported within 30 days of full payment"
+            ],
+            [
+              "26",
+              "Records are open to **public inspection** on payment of a fee"
+            ],
+            [
+              "26B",
+              "Registration by secured and other creditors, including attachment orders"
+            ],
+            [
+              "26C",
+              "Registration is **public notice**; a registered interest prevails over later interests in the asset"
+            ],
+            [
+              "26D",
+              "No enforcement under Chapter III **unless the security interest is registered**"
+            ],
+            [
+              "26E",
+              "After registration, the secured creditor is paid **in priority** over all other debts and government revenues, taxes, cesses and rates, subject to the IBC"
+            ]
+          ],
+          "caption": "Sections 26B to 26E are Chapter IV-A, added in 2016 and brought into force on 24 January 2020."
+        },
+        {
+          "type": "paragraph",
+          "text": "CERSAI also registers assignments of receivables under the Factoring Regulation Act (see the FSA note on the Factoring Act, CERSAI and TReDS) and runs the **Central KYC Records Registry**. Section 31B of the RDB Act gives a parallel priority; see the FSA note on the recovery certificate."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulator of ARCs: RBI (distractors: SEBI, Ministry of Finance, IBBI)."
+            },
+            {
+              "angle": "Minimum net owned fund of an ARC: ₹300 crore (distractors: ₹2 crore, ₹100 crore, ₹1,000 crore)."
+            },
+            {
+              "angle": "Security receipts can be issued to: qualified buyers only (distractor: retail investors)."
+            },
+            {
+              "angle": "Effect of not registering with CERSAI: no enforcement under SARFAESI (Section 26D)."
+            },
+            {
+              "angle": "Central Government's shareholding in CERSAI: 51%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

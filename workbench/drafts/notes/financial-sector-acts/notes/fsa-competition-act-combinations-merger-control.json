@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-combinations-merger-control",
+  "title": "Competition Act: combinations and merger control (Sections 5 and 6)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "8252b1c4-f6d3-4fe6-b6fc-4745acb0cc98",
+    "microtopic_name": "Competition Act — combinations and merger control (s.5, s.6)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 5, 6, 20, 29 to 31 and 43A",
+    "Competition (Amendment) Act, 2023",
+    "MCA notification S.O. 1131(E) dated 7 March 2024; Competition (Minimum Value of Assets or Turnover) Rules, 2024",
+    "CCI (Combinations) Regulations, 2024"
+  ],
+  "one_line": "A merger or acquisition crossing the Section 5 asset, turnover or ₹2,000 crore deal-value thresholds must be notified to the CCI and cannot close until approval or 150 days, whichever is earlier.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s6",
+      "prompt": "What does Section 6(1) prohibit?",
+      "answer": "Any combination that causes or is likely to cause an appreciable adverse effect on competition in the relevant market in India; such a combination is void.",
+      "section_key": "rule"
+    },
+    {
+      "key": "standstill",
+      "prompt": "How long is the standstill period under Section 6(2A)?",
+      "answer": "150 days from the notice, or until the CCI's order under Section 31, whichever is earlier; it was 210 days before the 2023 amendment.",
+      "section_key": "review"
+    },
+    {
+      "key": "prima-facie",
+      "prompt": "By when must the CCI form its prima facie opinion on a notice?",
+      "answer": "Within 30 days of receiving the notice; otherwise the combination is deemed approved.",
+      "section_key": "review"
+    },
+    {
+      "key": "dvt",
+      "prompt": "What is the deal value threshold in Section 5(d)?",
+      "answer": "Transaction value above ₹2,000 crore where the target has substantial business operations in India; in force from 10 September 2024.",
+      "section_key": "thresholds"
+    },
+    {
+      "key": "de-minimis",
+      "prompt": "What is the de minimis (small target) exemption?",
+      "answer": "No notice if the target's assets in India are not more than ₹450 crore or its turnover in India is not more than ₹1,250 crore; not available against the deal value threshold.",
+      "section_key": "thresholds"
+    },
+    {
+      "key": "gun-jumping",
+      "prompt": "What is the penalty for not notifying a combination (Section 43A)?",
+      "answer": "Up to 1% of the total turnover, the assets or, since 2023, the value of the transaction, whichever is higher.",
+      "section_key": "review"
+    },
+    {
+      "key": "control",
+      "prompt": "How does the Act define 'control' after 2023?",
+      "answer": "The ability to exercise material influence, in any manner whatsoever, over the management or affairs or strategic commercial decisions of an enterprise.",
+      "section_key": "rule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "What is regulated",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 5** defines a **combination**: an acquisition of control, shares, voting rights or assets, or a merger or amalgamation, that crosses the thresholds below. **Section 6(1)** prohibits a combination that causes or is likely to cause an **appreciable adverse effect on competition** in the relevant market in India, and makes it **void**. Both sections have been in force since **1 June 2011**. Review is **ex ante**: the parties notify first and close later."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Control",
+              "definition": "As amended in 2023, the ability to exercise **material influence**, in any manner whatsoever, over the management or affairs or strategic commercial decisions of an enterprise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thresholds",
+      "title": "Thresholds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "In India",
+            "Worldwide, with an India leg"
+          ],
+          "rows": [
+            [
+              "Parties (acquirer plus target)",
+              "Assets above **₹2,500 crore** or turnover above **₹7,500 crore**",
+              "Assets above **USD 1.25 billion** with at least ₹1,250 crore in India, or turnover above **USD 3.75 billion** with at least ₹3,750 crore in India"
+            ],
+            [
+              "Group after the combination",
+              "Assets above **₹10,000 crore** or turnover above **₹30,000 crore**",
+              "Assets above **USD 5 billion** with at least ₹1,250 crore in India, or turnover above **USD 15 billion** with at least ₹3,750 crore in India"
+            ]
+          ],
+          "caption": "Section 5 thresholds as revised on 7 March 2024"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deal value threshold",
+              "text": "New **Section 5(d)**: any transaction whose value exceeds **₹2,000 crore** is a combination if the target has **substantial business operations in India**, whatever the asset or turnover figures. In force from **10 September 2024**."
+            },
+            {
+              "label": "De minimis exemption",
+              "text": "No notice is needed if the target has assets in India of not more than **₹450 crore** or turnover in India of not more than **₹1,250 crore** (earlier ₹350 crore and ₹1,000 crore). It does **not** apply where the deal value threshold is crossed."
+            },
+            {
+              "label": "Revision",
+              "text": "Under **Section 20(3)** the Central Government revises the thresholds every **two years** on the basis of the wholesale price index or exchange-rate movements."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s5-thresholds",
+              "claim": "Section 5 asset and turnover thresholds (parties, India)",
+              "value": "Assets above ₹2,500 crore or turnover above ₹7,500 crore",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "deal-value",
+              "claim": "Deal value threshold under Section 5(d)",
+              "value": "₹2,000 crore, with substantial business operations in India",
+              "as_of": "2024-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "de-minimis",
+              "claim": "De minimis (small target) exemption",
+              "value": "Target's assets in India up to ₹450 crore or turnover in India up to ₹1,250 crore",
+              "as_of": "2024-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Company A (assets in India ₹2,200 crore, turnover ₹6,000 crore) agrees to buy all shares of Company T (assets in India ₹500 crore, turnover ₹1,400 crore) for ₹1,500 crore. Must the parties notify the CCI?",
+          "steps": [
+            "Deal value: ₹1,500 crore is below ₹2,000 crore, so Section 5(d) is not triggered.",
+            "De minimis: T's assets (₹500 crore) exceed ₹450 crore and its turnover (₹1,400 crore) exceeds ₹1,250 crore, so the exemption is not available.",
+            "Parties test: combined assets are ₹2,700 crore, above ₹2,500 crore. Combined turnover is ₹7,400 crore, below ₹7,500 crore. One limb is enough."
+          ],
+          "answer": "Yes. Combined assets of ₹2,700 crore cross the ₹2,500 crore threshold, so notice under Section 6(2) is required before closing."
+        }
+      ]
+    },
+    {
+      "key": "review",
+      "title": "Notice, standstill and review",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Notice",
+              "Filed with the CCI after board approval of the merger or execution of the acquisition agreement, and **before consummation**; Form I (short) or Form II (long)",
+              "6(2)"
+            ],
+            [
+              "Standstill",
+              "The combination cannot take effect until **150 days** from the notice or the CCI's order, whichever is earlier (210 days before 2023)",
+              "6(2A)"
+            ],
+            [
+              "Prima facie opinion",
+              "Within **30 days** of the notice; if none is formed, the combination is **deemed approved**",
+              "29(1B)"
+            ],
+            [
+              "Order",
+              "Approve, reject, or approve with **modifications**",
+              "31"
+            ],
+            [
+              "Gun-jumping",
+              "Penalty up to **1%** of total turnover, assets or value of the transaction, whichever is higher",
+              "43A"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Green channel",
+              "text": "Where the parties have **no horizontal, vertical or complementary overlap**, the combination is deemed approved on filing. Introduced in August 2019."
+            },
+            {
+              "label": "Open offers and market purchases",
+              "text": "As amended in 2023, these may be completed before approval if the notice is filed in time and the acquirer does **not exercise ownership or voting rights or receive dividends** until the CCI approves."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "filing-fee",
+              "claim": "Filing fee for a combination notice",
+              "value": "Form I: ₹30 lakh; Form II: ₹90 lakh (earlier ₹20 lakh and ₹65 lakh)",
+              "as_of": "2024-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 5",
+            "definition": "Definition: which transactions count as combinations, by thresholds."
+          },
+          "b": {
+            "term": "Section 6",
+            "definition": "Regulation: bars harmful combinations, requires notice and imposes the standstill."
+          },
+          "difference": "Section 5 asks 'is it a combination'; Section 6 asks 'may it go ahead'.",
+          "test": "A threshold figure points to Section 5; a time limit points to Section 6.",
+          "common_error": "Quoting the 150-day standstill as a Section 5 rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Standstill period for a combination: 150 days (distractors: 210 days, 90 days, 30 days)."
+            },
+            {
+              "angle": "Deal value threshold: ₹2,000 crore (distractors: ₹1,000 crore, ₹2,500 crore)."
+            },
+            {
+              "angle": "Time for the CCI's prima facie opinion: 30 days, else deemed approval."
+            },
+            {
+              "angle": "Penalty for failing to notify: up to 1% of turnover, assets or deal value, whichever is higher (distractor: 10% of turnover)."
+            },
+            {
+              "angle": "Definition of control after 2023: material influence (distractors: decisive influence, majority shareholding)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-rdb-act-original-application-limitation",
+  "title": "RDB Act: original application procedure and limitation",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Recovery of Debts and Bankruptcy Act, 1993",
+    "topic_id": "32ea8bdc-28cd-4444-b97b-1062767977b0",
+    "microtopic_id": "6b63cfc0-7ae9-43d9-9962-8c0b3ef8266b",
+    "microtopic_name": "RDB Act — original application procedure and limitation"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Recovery of Debts and Bankruptcy Act, 1993, Sections 19, 19A, 22 and 24",
+    "Debts Recovery Tribunal (Procedure) Rules, 1993",
+    "Limitation Act, 1963, Section 18 and the Schedule",
+    "Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provisions (Amendment) Act, 2016"
+  ],
+  "one_line": "A bank files an original application under Section 19; the defendant has 30 days (plus at most 15) to file a written statement, and the DRT should finish within 180 days.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ws",
+      "prompt": "How long does a defendant have to file a written statement?",
+      "answer": "30 days from service of summons; the DRT may allow up to 15 days more in exceptional cases, with written reasons.",
+      "section_key": "steps"
+    },
+    {
+      "key": "disposal",
+      "prompt": "What is the target for disposing of an original application?",
+      "answer": "Two hearings and 180 days from receipt of the application (Section 19(24)).",
+      "section_key": "steps"
+    },
+    {
+      "key": "limitation",
+      "prompt": "Which law of limitation applies to DRT applications?",
+      "answer": "The Limitation Act, 1963, by Section 24: generally three years for a money claim, 12 years to enforce a mortgage.",
+      "section_key": "limitation"
+    },
+    {
+      "key": "procedure",
+      "prompt": "Is the DRT bound by the Code of Civil Procedure?",
+      "answer": "No. Section 22 says it is guided by natural justice, though it has a civil court's powers to summon, take evidence and review.",
+      "section_key": "nature"
+    },
+    {
+      "key": "counter",
+      "prompt": "What can a defendant claim against the bank in the same case?",
+      "answer": "A set-off and a counter-claim, which the DRT treats like a cross-suit and decides in the same order.",
+      "section_key": "steps"
+    },
+    {
+      "key": "order",
+      "prompt": "Within what time must the DRT pass its order after hearing?",
+      "answer": "Within 30 days of concluding the hearing (Section 19(20)).",
+      "section_key": "steps"
+    },
+    {
+      "key": "withdraw",
+      "prompt": "Can a bank leave the DRT to use SARFAESI?",
+      "answer": "Yes; with the DRT's permission it may withdraw the application to act under the SARFAESI Act (proviso to Section 19(1)).",
+      "section_key": "nature"
+    }
+  ],
+  "sections": [
+    {
+      "key": "nature",
+      "title": "What an original application is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The bank's recovery claim before a Debts Recovery Tribunal is called an **original application (OA)**, made under **Section 19**. It replaces the civil suit. The DRT is not bound by the Code of Civil Procedure; **Section 22** tells it to follow **natural justice** and gives it a civil court's powers to summon witnesses, order discovery, receive evidence on affidavit and review its orders."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Contents",
+              "text": "The debt claimed; the **secured assets** and their estimated value; and, if the security is not enough, details of the defendant's **other properties** (Section 19(3), (3A))."
+            },
+            {
+              "label": "Joining in",
+              "text": "Another bank or financial institution with a claim against the same defendant may join at any stage before the final order (Section 19(2))."
+            },
+            {
+              "label": "Switching",
+              "text": "With the DRT's permission the bank may **withdraw** the OA to take action under the **SARFAESI Act**."
+            },
+            {
+              "label": "E-filing",
+              "text": "**Section 19A** (2016) allows applications, documents and written statements to be filed electronically."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "oa-fee",
+              "claim": "Fee for an original application",
+              "value": "₹12,000 up to ₹10 lakh of debt, plus ₹1,000 per further lakh, capped at ₹1,50,000",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Steps and time limits (Section 19)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Time",
+            "Sub-section"
+          ],
+          "rows": [
+            [
+              "DRT issues **summons** with a copy of the OA, asking the defendant to show cause and to disclose assets",
+              "Within **30 days** of the application",
+              "19(4)"
+            ],
+            [
+              "Defendant files a **written statement**, with any set-off or counter-claim",
+              "**30 days** from service of summons",
+              "19(5)"
+            ],
+            [
+              "Extension for the written statement, in exceptional cases with written reasons",
+              "Not more than **15 days**",
+              "19(5) proviso"
+            ],
+            [
+              "Admission or denial of documents; evidence, normally on affidavit",
+              "Date fixed by the DRT",
+              "19(5A), (10A)"
+            ],
+            [
+              "Interim or final **order**, including interest up to realisation",
+              "Within **30 days** of concluding the hearing",
+              "19(20)"
+            ],
+            [
+              "**Recovery certificate** issued to the Recovery Officer",
+              "Along with the final order",
+              "19(22)"
+            ],
+            [
+              "Overall disposal",
+              "Effort to finish in **two hearings** and within **180 days**",
+              "19(24)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Freeze on assets",
+              "text": "The summons can restrain the defendant from dealing with secured assets and disclosed properties except in the ordinary course of business (Section 19(4))."
+            },
+            {
+              "label": "Interim relief",
+              "text": "The DRT may grant an injunction, order attachment before judgment or appoint a receiver (Section 19(12) to (18)). Disobedience can lead to detention in civil prison for up to three months."
+            },
+            {
+              "label": "Set-off and counter-claim",
+              "text": "Have the effect of a cross-suit, so one order settles both sides' claims (Section 19(6) to (11))."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A DRT receives an OA on 1 March. Summons is served on the borrower on 20 March. By when must the written statement be filed, and what is the 180-day target date?",
+          "steps": [
+            "Written statement: 30 days from service on 20 March ends on 19 April.",
+            "Maximum extension of 15 days, if the DRT records exceptional reasons: 4 May.",
+            "180 days from receipt on 1 March: 28 August."
+          ],
+          "answer": "Written statement by 19 April (4 May at the latest); target disposal by 28 August."
+        }
+      ]
+    },
+    {
+      "key": "limitation",
+      "title": "Limitation (Section 24)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 24** applies the **Limitation Act, 1963** to applications made to a DRT. The bank must therefore file within the period that would apply to a suit on the same claim."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Claim",
+            "Period",
+            "Runs from"
+          ],
+          "rows": [
+            [
+              "Money lent or due on a loan agreement or promissory note",
+              "**3 years**",
+              "When the money becomes due"
+            ],
+            [
+              "Enforcing payment of money secured by a **mortgage**",
+              "**12 years**",
+              "When the money becomes due"
+            ],
+            [
+              "Fresh start",
+              "A new period begins",
+              "A written, signed **acknowledgment** made before expiry (Section 18), or a part-payment (Section 19)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Limitation for the OA",
+            "definition": "Time within which the bank must file; set by the Limitation Act: three years, or 12 for a mortgage."
+          },
+          "b": {
+            "term": "Disposal target",
+            "definition": "Time within which the DRT should decide the OA: 180 days under Section 19(24)."
+          },
+          "difference": "One binds the bank and bars the claim; the other guides the tribunal.",
+          "test": "Ask who is late: the bank (limitation) or the tribunal (disposal target).",
+          "common_error": "Saying the OA lapses if the DRT crosses 180 days."
+        }
+      ]
+    },
+    {
+      "key": "after-order",
+      "title": "After the order",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The final order carries a **recovery certificate**, which the Recovery Officer executes; see the FSA note on the recovery certificate and Recovery Officer. A party aggrieved by the order may appeal to the DRAT within 30 days; see the note on the DRAT appeal and pre-deposit. Whether the claim can come to the DRT at all (the ₹20 lakh floor and place of filing) is in the note on DRT jurisdiction."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Time for the written statement: 30 days, extendable by not more than 15 (distractors: 45, 60, 90 days)."
+            },
+            {
+              "angle": "Target for disposal of an OA: 180 days (distractors: 60 days, six months from appeal, one year)."
+            },
+            {
+              "angle": "Procedure the DRT follows: natural justice; not bound by the Code of Civil Procedure."
+            },
+            {
+              "angle": "Limitation for a DRT application: the Limitation Act, 1963 applies through Section 24."
+            },
+            {
+              "angle": "Defendant's claim against the bank in the same OA: set-off or counter-claim (distractor: must file a separate civil suit)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

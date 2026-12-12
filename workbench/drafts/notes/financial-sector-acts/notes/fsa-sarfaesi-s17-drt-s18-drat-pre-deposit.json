@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-sarfaesi-s17-drt-s18-drat-pre-deposit",
+  "title": "SARFAESI: DRT application (s.17) and DRAT pre-deposit (s.18)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+    "topic_id": "ad7560a1-d3ef-4749-8eb1-6942a264e675",
+    "microtopic_id": "3bfe113c-5edf-49a2-a371-4d03e19040e1",
+    "microtopic_name": "SARFAESI — DRT application (s.17) and DRAT pre-deposit (s.18)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SARFAESI Act, 2002, Sections 17, 18, 19 and 34",
+    "Mardia Chemicals Ltd v. Union of India (Supreme Court, 2004)",
+    "Narayan Chandra Ghosh v. UCO Bank (Supreme Court, 2011)",
+    "Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provisions (Amendment) Act, 2016"
+  ],
+  "one_line": "A borrower can challenge Section 13(4) measures before the DRT within 45 days with no deposit; an appeal to the DRAT in 30 days needs a 50% deposit, reducible to 25%.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s17-time",
+      "prompt": "Within what time must a Section 17 application be filed?",
+      "answer": "45 days from the date the Section 13(4) measure was taken.",
+      "section_key": "s17"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can apply under Section 17?",
+      "answer": "Any person aggrieved by a Section 13(4) measure, including the borrower, a guarantor or a tenant.",
+      "section_key": "s17"
+    },
+    {
+      "key": "disposal",
+      "prompt": "How quickly must the DRT decide?",
+      "answer": "Within 60 days; with written reasons it may take longer, but not beyond four months from the application.",
+      "section_key": "s17"
+    },
+    {
+      "key": "restore",
+      "prompt": "What can the DRT do if the measures are unlawful?",
+      "answer": "Declare them invalid, restore possession or management to the borrower or other aggrieved person, and pass other directions (Section 17(3)).",
+      "section_key": "s17"
+    },
+    {
+      "key": "s18-time",
+      "prompt": "What is the time limit for appeal to the DRAT?",
+      "answer": "30 days from the date of receipt of the DRT's order.",
+      "section_key": "s18"
+    },
+    {
+      "key": "deposit",
+      "prompt": "What is the pre-deposit under Section 18?",
+      "answer": "50% of the debt due, as claimed by the secured creditor or determined by the DRT, whichever is less.",
+      "section_key": "s18"
+    },
+    {
+      "key": "floor",
+      "prompt": "How low can the DRAT reduce the deposit?",
+      "answer": "To not less than 25%, with written reasons; it cannot waive it (Narayan Chandra Ghosh, 2011).",
+      "section_key": "s18"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The borrower's remedy comes after the measure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act lets the lender act first. The borrower's objection to the 60-day notice is decided by the lender itself, and that reply **cannot be challenged** before the tribunal. The right to go to the **Debts Recovery Tribunal (DRT)** arises only when the lender takes a **Section 13(4) measure**, such as possession. **Section 34** bars civil courts and injunctions. In **Mardia Chemicals v. Union of India (2004)** the Supreme Court upheld the Act but struck down the original condition that a borrower deposit **75%** of the claim before the DRT would hear a Section 17 application."
+        }
+      ]
+    },
+    {
+      "key": "s17",
+      "title": "Application to the DRT (Section 17)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "17(1)",
+              "**Any person**, including the borrower, aggrieved by a Section 13(4) measure may apply, with the prescribed fee, within **45 days** of the measure"
+            ],
+            [
+              "17(1A)",
+              "File where the cause of action arises, where the **secured asset is located**, or where the **branch keeping the account** is (added in 2016)"
+            ],
+            [
+              "17(2)",
+              "The DRT examines whether the measures follow the Act and the rules"
+            ],
+            [
+              "17(3)",
+              "If they do not: declare them **invalid**, **restore possession or management**, and give other directions"
+            ],
+            [
+              "17(4)",
+              "If they do: the secured creditor may proceed with its Section 13(4) measures"
+            ],
+            [
+              "17(4A)",
+              "For a person claiming **tenancy or a lease**, the DRT checks whether it has expired, breaches Section 65A of the Transfer of Property Act or the mortgage terms, or was created after the Section 13(2) notice"
+            ],
+            [
+              "17(5)",
+              "Dispose of within **60 days**; extendable with written reasons, but not beyond **four months** from the application"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No deposit",
+              "text": "Since Mardia Chemicals the borrower pays only the application fee at this stage."
+            },
+            {
+              "label": "Compensation (Section 19)",
+              "text": "If possession was taken contrary to the Act and rules, the DRT or DRAT may order the asset returned and award **compensation and costs** against the secured creditor."
+            },
+            {
+              "label": "Writ petitions",
+              "text": "In **United Bank of India v. Satyawati Tondon (2010)** the Supreme Court told High Courts not to entertain writs where the Section 17 remedy is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s18",
+      "title": "Appeal to the DRAT (Section 18)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Any person aggrieved by a DRT order under Section 17 may appeal to the **Debts Recovery Appellate Tribunal (DRAT)**, with the prescribed fee, within **30 days of receiving the order**. No appeal is entertained unless the **borrower** deposits **50% of the debt due, as claimed by the secured creditors or as determined by the DRT, whichever is less**. With written reasons the DRAT may reduce this to **not less than 25%**. 'Borrower' includes a guarantor."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s18-deposit",
+              "claim": "Pre-deposit for a borrower's appeal under Section 18",
+              "value": "50% of the debt claimed or determined, whichever is less; reducible to not less than 25%",
+              "as_of": "2004-11-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "s17-time",
+              "claim": "Time to apply under Section 17 / to appeal under Section 18",
+              "value": "45 days from the measure / 30 days from receipt of the DRT order",
+              "as_of": "2016-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank's Section 13(2) notice claims ₹4 crore. It takes possession on 10 May. The borrower applies to the DRT, which on 1 September holds the measures valid but finds the debt to be ₹3.20 crore; the borrower receives the order that day. Give the last dates and the deposit for an appeal.",
+          "steps": [
+            "Section 17: 45 days from 10 May ends on 24 June.",
+            "Section 18: 30 days from receipt on 1 September ends on 1 October.",
+            "Base for the deposit: the lesser of ₹4 crore claimed and ₹3.20 crore determined, so ₹3.20 crore.",
+            "50% of ₹3.20 crore = ₹1.60 crore; the floor of 25% = ₹80 lakh."
+          ],
+          "answer": "DRT by 24 June; DRAT by 1 October with ₹1.60 crore, which the DRAT may reduce to not less than ₹80 lakh."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 17 application",
+            "definition": "First challenge, before the DRT, within 45 days of the measure; no pre-deposit."
+          },
+          "b": {
+            "term": "Section 18 appeal",
+            "definition": "Appeal to the DRAT within 30 days of the DRT's order; borrower deposits 50%, reducible to 25%."
+          },
+          "difference": "Only the appeal carries a deposit, and its time limit is shorter.",
+          "test": "Is a DRT order already under challenge? Then it is Section 18.",
+          "common_error": "Applying the struck-down 75% deposit to Section 17."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Section 18 here and Section 21 of the RDB Act",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "SARFAESI, Section 18",
+            "RDB Act, Section 21"
+          ],
+          "rows": [
+            [
+              "Order appealed",
+              "DRT order on a Section 17 application",
+              "DRT order on the bank's original application"
+            ],
+            [
+              "Base for the 50%",
+              "Debt **claimed by the creditor or determined by the DRT, whichever is less**",
+              "Debt **as determined by the DRT**"
+            ],
+            [
+              "Floor",
+              "25%",
+              "25%"
+            ],
+            [
+              "Who deposits",
+              "The borrower",
+              "The person from whom the debt is due"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two Acts can be used together: in **Transcore v. Union of India (2006)** the Supreme Court held that a bank need not withdraw its DRT recovery application before acting under SARFAESI. The appeal procedure and the DRAT's composition are in the FSA note on the RDB Act's DRAT appeal; this note covers only the SARFAESI route."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Time to approach the DRT under Section 17: 45 days from the measure (distractors: 30, 60, 90 days)."
+            },
+            {
+              "angle": "Pre-deposit before the DRT under Section 17: none; the 75% condition was struck down in Mardia Chemicals."
+            },
+            {
+              "angle": "Pre-deposit before the DRAT: 50%, reducible to 25% (distractors: 75%, full waiver)."
+            },
+            {
+              "angle": "Base for the Section 18 deposit: amount claimed or determined, whichever is less."
+            },
+            {
+              "angle": "Outer limit for the DRT to dispose of a Section 17 application: four months."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
