@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import { Link } from "react-router-dom";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { Pill } from "../../../shared/ui/studyos";
+import { topicHref } from "../topic-note/paths";
 
 // SubjectTopicTree — aspirant-facing drill-down for ONE subject, backed by
 // GET /api/study/subjects/{subject_id}/topics (PR #1032). Renders the macro
@@ -66,9 +67,17 @@ function TopicNode({ node, depth }) {
           <span className="inline-block" style={{ width: 14 }} aria-hidden="true" />
         )}
 
-        <span className={"text-sm " + (rollup ? "text-slate-500" : "text-slate-800")}>
+        {/* NOTES-3: every row opens its topic page, note or not. */}
+        <Link
+          to={topicHref(node.topic_id)}
+          className={
+            "text-sm underline-offset-2 hover:underline " +
+            (rollup ? "text-slate-500" : "text-slate-800")
+          }
+          data-testid={`topic-link-${node.topic_id}`}
+        >
           {node.name || node.topic_id}
-        </span>
+        </Link>
 
         {highYield ? (
           <Pill tone="amber" className="text-[10px]">

@@ -57,6 +57,12 @@ const ALLOWED_ATTR = [
   "xmlns", "width", "height", "viewBox", "preserveAspectRatio", "d",
   "x1", "x2", "y1", "y2", "stroke-width",
 ];
+// Exposed read-only so a test can pin the allowlist (NOTES-3: the topic-note
+// SVG sanitiser has its own profile and must never widen this one).
+export const MARKDOWN_ALLOWLIST = Object.freeze({
+  tags: Object.freeze([...ALLOWED_TAGS]),
+  attrs: Object.freeze([...ALLOWED_ATTR]),
+});
 const STYLE_OK = new Set(["SPAN", "SVG"]);
 const CLASS_OK = new Set(["SPAN", "SVG", "DIV", "TABLE"]);
 const ALIGN_CLASS = { right: "text-right", center: "text-center", left: "text-left" };

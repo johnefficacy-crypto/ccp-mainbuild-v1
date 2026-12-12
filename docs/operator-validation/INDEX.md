@@ -97,6 +97,7 @@ Owner: Study OS / Content Studio
 |---|---|---:|---:|---|---|---|---|---|
 | **NOTES-1 topic-note body on content_cards (migration 340)**<br>`notes-1` | **PASSED** | 2026-12-12 | — | — | — | No remaining NOTES-1 action. | [notes-1.md](../../docs/runbooks/notes-1.md) | [2026-12-12 PASSED](../../docs/operator-validation/evidence/2026-12-12-notes-1-topic-note-body-validation.md) |
 | **NOTES-2 question to note-section links and link review (migration 341)**<br>`notes-2` | **VALIDATION PENDING** | 2026-12-12 | 2026-12-19T12:00:00Z | — | — | Apply migration 341 (after 340), run docs/runbooks/notes-2.md: validation SQL V1-V7, the read-only link-script dry run (expect 0 rows planned) and the content-card-links list call; attach one evidence record. | [notes-2.md](../../docs/runbooks/notes-2.md) | — |
+| **NOTES-3 topic page and Learn view**<br>`notes-3` | **VALIDATION PENDING** | 2026-12-12 | 2026-12-19T12:00:00Z | — | — | After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button, and the API guards; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1. | [notes-3.md](../../docs/runbooks/notes-3.md) | — |
 
 ## Update rule
 

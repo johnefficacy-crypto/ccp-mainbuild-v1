@@ -8,7 +8,7 @@
 // "Self-marked" badge and a toggle (PUT/DELETE
 // /api/study/roadmap/topics/{id}/self-mark via useApiAction). Each subject and
 // the exam show "Covered" and "Mastered" percentages. The Schedule link opens
-// Arrange filtered to that topic.
+// Arrange filtered to that topic. NOTES-3: a Study link opens the topic page.
 //
 // Every threshold shown in the legend comes from the response; nothing here
 // hard-codes 50 / 75 / 2 / 14. States are text + icon, never colour alone.
@@ -17,6 +17,7 @@ import PropTypes from "prop-types";
 import { Link } from "react-router-dom";
 import { api } from "../../../../lib/api";
 import useApiAction from "../../../../lib/hooks/useApiAction";
+import { topicHref } from "../../../../features/study/topic-note/paths";
 
 const PLAN_PATH = "/app/study/plan";
 
@@ -50,7 +51,7 @@ export function StateChip({ state }) {
 }
 StateChip.propTypes = { state: PropTypes.string };
 
-function Badge({ children, testId }) {
+export function FlagBadge({ children, testId }) {
   return (
     <span
       className="inline-flex items-center rounded border border-amber-300 bg-amber-50 px-1.5 py-0.5 text-xs font-medium text-amber-900"
@@ -60,7 +61,7 @@ function Badge({ children, testId }) {
     </span>
   );
 }
-Badge.propTypes = { children: PropTypes.node, testId: PropTypes.string };
+FlagBadge.propTypes = { children: PropTypes.node, testId: PropTypes.string };
 
 // Inline SVG sparkline — no chart library. Renders nothing without history.
 export function Sparkline({ points, width = 72, height = 20 }) {
@@ -112,6 +113,21 @@ function ScheduleLink({ topicId, name }) {
   );
 }
 ScheduleLink.propTypes = { topicId: PropTypes.string.isRequired, name: PropTypes.string };
+
+/** NOTES-3: the topic page, whether or not a note exists yet. */
+function StudyLink({ topicId, name }) {
+  return (
+    <Link
+      to={topicHref(topicId)}
+      className="text-xs font-medium text-sky-700 underline-offset-2 hover:underline"
+      aria-label={`Study ${name || "this topic"}`}
+      data-testid="roadmap-study-link"
+    >
+      Study
+    </Link>
+  );
+}
+StudyLink.propTypes = { topicId: PropTypes.string.isRequired, name: PropTypes.string };
 
 function SelfMarkControl({ node, onToggle, busy }) {
   const marked = Boolean(node.self_marked);
@@ -194,6 +210,7 @@ function TopicNode({ node, onToggle, busy }) {
           <span className="text-xs text-neutral-600">
             {node.completed_tasks || 0} task{node.completed_tasks === 1 ? "" : "s"} done
           </span>
+          <StudyLink topicId={node.topic_id} name={node.name} />
           <ScheduleLink topicId={node.topic_id} name={node.name} />
         </div>
       </div>
@@ -233,14 +250,15 @@ function MacroRow({ macro, onToggle, busy }) {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <StateChip state={macro.state} />
-          {macro.weak && <Badge testId="roadmap-weak-badge">Weak</Badge>}
-          {macro.revise && <Badge testId="roadmap-revise-badge">Revise</Badge>}
+          {macro.weak && <FlagBadge testId="roadmap-weak-badge">Weak</FlagBadge>}
+          {macro.revise && <FlagBadge testId="roadmap-revise-badge">Revise</FlagBadge>}
           <SelfMarkControl node={macro} onToggle={onToggle} busy={busy} />
           <span className="text-xs text-neutral-700" data-testid="roadmap-score">Score {score}</span>
           <span className="text-xs text-neutral-600">
             {macro.attempts} attempt{macro.attempts === 1 ? "" : "s"}
           </span>
           <Sparkline points={macro.history} />
+          <StudyLink topicId={macro.topic_id} name={macro.name} />
           <ScheduleLink topicId={macro.topic_id} name={macro.name} />
         </div>
       </div>

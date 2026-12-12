@@ -57,6 +57,7 @@ const AttemptShellRouter = lazy(() => import("../pages/study/mocks/AttemptShellR
 const MockResult = lazy(() => import("../pages/study/mocks/MockResult"));
 const MockReview = lazy(() => import("../pages/study/mocks/MockReview"));
 const EssaySpine = lazy(() => import("../pages/study/EssaySpine"));
+const TopicPage = lazy(() => import("../pages/study/TopicPage"));
 
 export const appRouteElements = (
   <>
@@ -142,6 +143,11 @@ export const appRouteElements = (
             mounted UNDER StudyShell and inside RouteErrorBoundary, ABSENT from
             the sidebar (no-new-surface rule). Entered from the Learning hub. */}
         <Route path="english-drills" element={<EnglishDrills />} />
+        {/* Topic page (NOTES-3, N4-a): one topic's state, practice launch and
+            Learn view. Mounted UNDER StudyShell and inside RouteErrorBoundary,
+            ABSENT from the sidebar (no-new-surface rule). Entered from the
+            subject hub tree and the syllabus roadmap "Study" links. */}
+        <Route path="topics/:topicId" element={<TopicPage />} />
         {/* Backward-compatible alias: the former Error Lab route redirects to
             the canonical Improvement Lab route so existing links keep working. */}
         <Route path="error-lab" element={<Navigate to="/app/study/improvement-lab" replace />} />

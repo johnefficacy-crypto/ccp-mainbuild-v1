@@ -66,7 +66,7 @@ FAILURE
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable
 
@@ -163,6 +163,65 @@ def _priority_key(row: dict[str, Any]) -> float:
 
 def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInputs:
     """Read the node universe and the user's evidence on it. Raises on any failure."""
+    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
+    return _with_evidence(supabase, user_id, universe, sorted(universe.nodes))
+
+
+def load_topic_inputs(
+    supabase: Any, user_id: str, exam_id: str, topic_id: str
+) -> RoadmapInputs | None:
+    """NOTES-3 single-topic loader: the same universe as :func:`load_roadmap_inputs`
+    (so the coverage gate and the macro/child split are identical), but the
+    user's evidence is read only for ``topic_id`` and its descendants.
+
+    ``None`` when the topic is not in the user's scoped locked-coverage universe
+    (the route answers 404). :func:`derive_roadmap` over the result yields the
+    same entry for ``topic_id`` as the full roadmap: a node's state reads only
+    its own evidence and its descendants'. Raises :class:`RoadmapReadError`.
+    """
+    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
+    if topic_id not in universe.nodes:
+        return None
+    return _with_evidence(supabase, user_id, universe, subtree_ids(universe.nodes, topic_id))
+
+
+def subtree_ids(nodes: dict[str, dict[str, Any]], topic_id: str) -> list[str]:
+    """``topic_id`` plus every descendant inside ``nodes``, sorted. Pure."""
+    kids: dict[str, list[str]] = {}
+    for tid, node in nodes.items():
+        parent = node.get("parent_topic_id")
+        if parent and parent in nodes and parent != tid:
+            kids.setdefault(parent, []).append(tid)
+    seen: set[str] = set()
+    stack = [topic_id]
+    while stack:
+        cur = stack.pop()
+        if cur in seen:
+            continue
+        seen.add(cur)
+        stack.extend(kids.get(cur, []))
+    return sorted(seen)
+
+
+def find_entry(
+    groups: list[dict[str, Any]], topic_id: str
+) -> tuple[dict[str, Any], bool] | None:
+    """``(entry, is_macro)`` for ``topic_id`` in a :func:`derive_roadmap` tree. Pure."""
+    for g in groups:
+        for macro in g.get("macros") or []:
+            if macro.get("topic_id") == topic_id:
+                return macro, True
+            stack = list(macro.get("children") or [])
+            while stack:
+                node = stack.pop()
+                if node.get("topic_id") == topic_id:
+                    return node, False
+                stack.extend(node.get("children") or [])
+    return None
+
+
+def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInputs:
+    """Coverage + structure only (no evidence). Raises on any failure."""
     try:
         coverage, ok = load_scoped_coverage_checked(supabase, user_id, exam_id)
     except Exception as exc:  # noqa: BLE001
@@ -264,7 +323,21 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
                     found.append(str(t["id"]))
         frontier = sorted(found)
 
-    topic_ids = sorted(nodes)
+    return RoadmapInputs(
+        nodes=nodes,
+        coverage_by_topic=coverage_by_topic,
+        subject_names=subject_names,
+        sections=PG.load_section_info(
+            _read_all, supabase, (r.get("section_id") for r in coverage_by_topic.values())
+        ),
+    )
+
+
+def _with_evidence(
+    supabase: Any, user_id: str, universe: RoadmapInputs, topic_ids: list[str]
+) -> RoadmapInputs:
+    """``universe`` plus the user's evidence on ``topic_ids``. Raises on any failure."""
+    subject_ids = sorted(universe.subject_names)
     mastery_rows: list[dict[str, Any]] = []
     audit_rows: list[dict[str, Any]] = []
     task_rows: list[dict[str, Any]] = []
@@ -321,18 +394,13 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
             op="roadmap.user_topic_self_marks",
         )
 
-    return RoadmapInputs(
-        nodes=nodes,
-        coverage_by_topic=coverage_by_topic,
-        subject_names=subject_names,
+    return replace(
+        universe,
         mastery_rows=mastery_rows,
         audit_rows=audit_rows,
         task_rows=task_rows,
         practice_sources=load_practice_sources(supabase, user_id, set(topic_ids)),
         self_marked={str(r["topic_id"]) for r in self_rows if r.get("topic_id")},
-        sections=PG.load_section_info(
-            _read_all, supabase, (r.get("section_id") for r in coverage_by_topic.values())
-        ),
     )
 
 
