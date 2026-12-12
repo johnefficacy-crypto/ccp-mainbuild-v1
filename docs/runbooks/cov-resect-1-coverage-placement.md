@@ -220,6 +220,20 @@ rollback;
 8. **Learner check.** On the roadmap for SEBI Grade A, each Paper 2 subject sits under its Phase I paper.
    Financial Sector Acts sits under "Paper 1: General Awareness". No topic appears twice.
 
+## After CYC-SEL-1 deploys
+
+CYC-SEL-1 changes `work_queue.select_current_cycle`: a cycle with a year now ranks above any cycle without
+one. Before it, a registry-workbook placeholder cycle (year NULL, status `expected`, no phases) won once an
+exam's real cycles were completed. NABARD Grade A picked the empty "Annual / periodic" cycle, so its 360
+rows placed 0.
+
+1. Run `workbench/sql/CYC-SEL-1_current_cycle_diff.sql` (read-only) to list the exams whose current cycle
+   changed.
+2. Re-run the COV-RESECT-1 dry run (step 3) and read `plan.txt` for those exams. Expect NABARD Grade A's 360
+   rows to place on the "NABARD Grade A 2025" cycle (Phase I, and Phase II · Paper II for ESI/ARD).
+3. Run `--live` (step 5), then the per-phase score-snapshot recompute (step 6), for **those exams only**.
+   The script reads all six exams, but exams already placed have nothing left to place or create.
+
 ## Expected shape
 
 Read this against `plan.txt`. These numbers are not checked by the script.

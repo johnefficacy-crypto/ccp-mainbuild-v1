@@ -461,9 +461,26 @@ _CYCLE_STATUS_PRIORITY = {"active": 0, "open": 1, "expected": 2}
 
 
 def select_current_cycle(cycles: list[dict[str, Any]]) -> dict[str, Any] | None:
-    """Pick the 'current' cycle deterministically per design-lock Section 8.3.
+    """Pick the 'current' cycle deterministically (design-lock Section 8.3,
+    amended by CYC-SEL-1).
 
-    Priority: active > open > expected > highest year > lowest UUID.
+    Order, first difference wins:
+
+    1. a cycle WITH a year before any cycle without one, whatever its status;
+    2. status: active > open > expected > anything else;
+    3. highest year;
+    4. lowest id.
+
+    Rule 1 exists for the exam-registry workbook's placeholder cycles
+    (``metadata.import_source='exam_registry_workbook'``, ``year`` NULL,
+    status ``expected``, no phases, named "Annual" / "Periodic" / …). Under
+    the old order such a placeholder outranked every real cycle once the real
+    ones were completed (NABARD Grade A picked an empty "Annual / periodic"
+    cycle over "NABARD Grade A 2025"), so placement, mocks and the EI pages
+    pointed at a cycle with no phases. When every cycle has a year, rule 1 is
+    constant and the order is exactly the old one; an exam whose only cycles
+    are year-less still gets one of them, by rules 2-4.
+
     The backend applies this rule; the frontend receives ``current_cycle``
     pre-selected and must NOT recompute or override it on initial load.
     """
@@ -472,6 +489,7 @@ def select_current_cycle(cycles: list[dict[str, Any]]) -> dict[str, Any] | None:
 
     def _key(c: dict[str, Any]) -> tuple:
         return (
+            0 if c.get("year") is not None else 1,
             _CYCLE_STATUS_PRIORITY.get(c.get("status") or "", 3),
             -(c.get("year") or 0),
             c.get("id") or "",
