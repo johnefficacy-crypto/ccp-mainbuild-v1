@@ -1,0 +1,238 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-higher-secondary-level-chsl",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "74eb89c24cb232000393f0ad9b9edce7ac2b2ebda100248090581676a162dfb8",
+    "document_kind": "notification",
+    "title": "SSC Combined Higher Secondary (10+2) Level Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "tier-ii",
+      "answer_mode": "objective",
+      "negative_marking": {
+        "form": "absolute",
+        "value": "1"
+      },
+      "papers": [
+        {
+          "label": "Session-I"
+        }
+      ],
+      "sections": [
+        {
+          "section_label": "Mathematical Abilities",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Reasoning and General Intelligence",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "English Language and Comprehension",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "duration_mins": 40,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "Computer Knowledge Test",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 15,
+          "marks": 45,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 30,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "A: Mathematical Abilities B: Reasoning and General Intelligence. 30 30 Total = 60"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 30,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "sectional timer of 30 minutes each for Mathematical Abilities and Reasoning and General Intelligence"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 30,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "A: Mathematical Abilities B: Reasoning and General Intelligence. 30 30 Total = 60"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 30,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "sectional timer of 30 minutes each for Mathematical Abilities and Reasoning and General Intelligence"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 40,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "A: English Language and Comprehension B: General Awareness 40 20 Total = 60"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 40,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "sectional timer of 40 minutes for Subject A i.e. English Language & Comprehension"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 20,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "A: English Language and Comprehension B: General Awareness 40 20 Total = 60"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 20,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "20 minutes for Subject B i.e. General Awareness"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 15,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "Section-III: Computer Knowledge Test 15 15*3 = 45 15 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 45,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "Section-III: Computer Knowledge Test 15 15*3 = 45 15 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 15,
+      "page_start": 18,
+      "page_end": 18,
+      "quote": "Section-III: Computer Knowledge Test 15 15*3 = 45 15 Minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1",
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "There will be negative marking of 1 mark for each wrong answer in Section-I, Section- II and Section -III."
+    }
+  ]
+}

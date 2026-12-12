@@ -1,0 +1,198 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-multi-tasking-staff-mts-havaldar",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "72d2f8ac950580af62b46bfb343ed7d7c73885f0ea3a0fdd691e7d1777c41a44",
+    "document_kind": "notification",
+    "title": "SSC Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination 2025 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-multi-tasking-staff-mts-havaldar/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-multi-tasking-staff-mts-havaldar/2025.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "cbt",
+      "answer_mode": "objective",
+      "papers": [
+        {
+          "label": "Session-I",
+          "duration_mins": 45
+        },
+        {
+          "label": "Session-II",
+          "duration_mins": 45
+        }
+      ],
+      "sections": [
+        {
+          "section_label": "Numerical and Mathematical Ability",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 60,
+          "negative_marking": {
+            "form": "none"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Reasoning Ability and Problem Solving",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 20,
+          "marks": 60,
+          "negative_marking": {
+            "form": "none"
+          },
+          "paper": "Session-I",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 75,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-II",
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "English Language and Comprehension",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 75,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "1"
+          },
+          "paper": "Session-II",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.papers.0.duration_mins",
+      "claim_value": 45,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "The candidates will get 45 minutes to complete Session-I."
+    },
+    {
+      "field_path": "phases.0.papers.1.duration_mins",
+      "claim_value": 45,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Session-II will also be for 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 20,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "Numerical and Mathematical Ability 20/60"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 60,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "Numerical and Mathematical Ability 20/60"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "none",
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "There will be no negative marking in Session-I."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 20,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "Reasoning Ability and Problem Solving 20/60"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 60,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "Reasoning Ability and Problem Solving 20/60"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "none",
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "There will be no negative marking in Session-I."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 25,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "I General Awareness 25/75"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 75,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "I General Awareness 25/75"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1",
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "In Session-II, there will be negative marking of one mark for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 25,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "English Language and Comprehension 25/75"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 75,
+      "page_start": 19,
+      "page_end": 19,
+      "quote": "English Language and Comprehension 25/75"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1",
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "In Session-II, there will be negative marking of one mark for each wrong answer."
+    }
+  ]
+}
