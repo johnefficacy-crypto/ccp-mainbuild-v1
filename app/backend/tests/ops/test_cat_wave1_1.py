@@ -112,7 +112,7 @@ def test_census_plan_counts():
     others = [s for s in plan.creates("topic", "topic") if s.subject_slug != "statistics"]
     assert len(statistics) == 12
     assert sorted(s.name for s in others) == ["Clerical Aptitude", "Situation Analysis"]
-    assert len(plan.creates("topic", "microtopic")) == 25
+    assert len(plan.creates("topic", "microtopic")) == 21
     assert all(s.action == "create" for s in plan.steps)
 
 
@@ -121,7 +121,8 @@ def test_data_file_carries_no_exams_key_and_no_excluded_names():
     assert "exams" not in doc["row_metadata"] and "exams" not in doc["subject_metadata"]
     names = {i["name"].casefold() for i in doc["items"]}
     for excluded in ("spelling", "essay writing", "précis writing", "letter and report writing",
-                     "paragraph writing", "comprehension and summary", "non-verbal reasoning", "hindi language"):
+                     "paragraph writing", "comprehension and summary", "non-verbal reasoning", "hindi language",
+                     "figural series", "pattern completion", "mirror and water images", "paper folding and punched hole"):
         assert excluded not in names
 
 
@@ -231,7 +232,7 @@ def test_live_order_subject_then_topics_then_microtopics():
     assert kinds[0] == "subject"
     first_micro = kinds.index("microtopic")
     assert all(k == "topic" for k in kinds[1:first_micro]) and all(k == "microtopic" for k in kinds[first_micro:])
-    assert kinds.count("topic") == 14 and kinds.count("microtopic") == 25
+    assert kinds.count("topic") == 14 and kinds.count("microtopic") == 21
     rows = [r for _, r in api.writes]
     clerical = next(r for r in rows if r["name"] == "Clerical Aptitude")
     assert all(r["parent_topic_id"] == clerical["id"] for r in rows
