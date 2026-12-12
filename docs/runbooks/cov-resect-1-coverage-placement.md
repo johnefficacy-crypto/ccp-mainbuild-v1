@@ -244,6 +244,7 @@ Read this against `plan.txt`. These numbers are not checked by the script.
 - **R2 (planner).** A plan targeting a phase uses the rows on that phase plus rows with no phase. When no
   row sits on the target phase, it falls back to every row. The plan narrows to the target phase before the
   one-row-per-topic rule, so a topic placed on Phase I and Phase II stays in the Phase II plan.
+  - UPSC CSE has 0 locked rows with no phase (checked live 2026-12-12), so R2 does not change UPSC plans.
 - **R3 (exam-wide reads).** Among cycle-attached rows for one topic, the lowest `phase_order` wins, then
   `coverage_id`.
   - `_canonical_coverage_rows` applies this in `load_scoped_coverage[_checked]`. Through it, the rule reaches:
