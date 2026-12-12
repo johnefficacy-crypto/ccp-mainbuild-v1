@@ -294,13 +294,30 @@ function SubjectBlock({ subject, onToggle, busy }) {
           </span>
         </span>
       </button>
-      {open && (
-        <ul className="px-3 pb-2">
-          {(subject.macros || []).map((m) => (
-            <MacroRow key={m.topic_id} macro={m} onToggle={onToggle} busy={busy} />
-          ))}
-        </ul>
-      )}
+      {open &&
+        (Array.isArray(subject.subject_groups) && subject.subject_groups.length > 0 ? (
+          <div className="space-y-2 px-3 pb-2">
+            {subject.subject_groups.map((sg) => (
+              <section key={sg.subject_id} data-testid="roadmap-subject-group">
+                <h4 className="flex flex-col gap-0.5 pt-1 text-sm font-medium text-neutral-800 sm:flex-row sm:items-center sm:justify-between">
+                  <span>{sg.name}</span>
+                  <Percentages rollup={sg.rollup} testId="roadmap-subject-group-percentages" />
+                </h4>
+                <ul>
+                  {(sg.macros || []).map((m) => (
+                    <MacroRow key={m.topic_id} macro={m} onToggle={onToggle} busy={busy} />
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+        ) : (
+          <ul className="px-3 pb-2">
+            {(subject.macros || []).map((m) => (
+              <MacroRow key={m.topic_id} macro={m} onToggle={onToggle} busy={busy} />
+            ))}
+          </ul>
+        ))}
     </div>
   );
 }
@@ -347,7 +364,18 @@ export function withSelfMark(data, topicId, marked) {
   };
   return {
     ...data,
-    subjects: (data?.subjects || []).map((s) => ({ ...s, macros: (s.macros || []).map(patch) })),
+    subjects: (data?.subjects || []).map((s) => ({
+      ...s,
+      macros: (s.macros || []).map(patch),
+      ...(Array.isArray(s.subject_groups)
+        ? {
+            subject_groups: s.subject_groups.map((sg) => ({
+              ...sg,
+              macros: (sg.macros || []).map(patch),
+            })),
+          }
+        : {}),
+    })),
   };
 }
 
@@ -366,7 +394,12 @@ export function SyllabusRoadmapView({ data, onToggleSelfMark, busy }) {
         </p>
       )}
       {subjects.map((s) => (
-        <SubjectBlock key={s.subject_id} subject={s} onToggle={onToggle} busy={busy} />
+        <SubjectBlock
+          key={s.group_key || s.subject_id}
+          subject={s}
+          onToggle={onToggle}
+          busy={busy}
+        />
       ))}
     </div>
   );

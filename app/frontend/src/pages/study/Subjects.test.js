@@ -400,3 +400,48 @@ test("an empty (plan-gated) topic tree shows a CTA to eligibility", async () => 
   expect(screen.getByTestId("topic-tree-empty-cta").getAttribute("href")).toBe("/app/eligibility");
   expect(screen.queryByTestId("topic-tree")).toBeNull();
 });
+
+// ─── SYL-GROUP-1: cards grouped under the exam paper ───────────────────────
+
+const paperCard = (subjectId, subject, groupLabel, extra = {}) => ({
+  subject_id: subjectId,
+  subject,
+  progress: 10,
+  trend: "flat",
+  weak_count: 0,
+  locked_topics: 2,
+  practice: { available: false, modes: [] },
+  group_type: "section",
+  group_key: `section:${groupLabel.toLowerCase()}`,
+  group_label: groupLabel,
+  ...extra,
+});
+
+test("cards render under their paper heading, in server order", async () => {
+  const items = [
+    paperCard("sub-hist", "History", "Prelims · General Studies Paper I"),
+    paperCard("sub-quant", "Quantitative Aptitude", "Prelims · General Studies Paper II / CSAT"),
+    paperCard("sub-reason", "Reasoning", "Prelims · General Studies Paper II / CSAT"),
+    paperCard("sub-hist", "History", "Mains · General Studies I", { progress: 70 }),
+  ];
+  mockGet.mockResolvedValue({ items, count: items.length });
+  renderPage();
+  const groups = await screen.findAllByTestId("subject-paper-group");
+  expect(groups.map((g) => g.querySelector("h2").textContent)).toEqual([
+    "Prelims · General Studies Paper I",
+    "Prelims · General Studies Paper II / CSAT",
+    "Mains · General Studies I",
+  ]);
+  expect(groups[1].textContent).toMatch(/Quantitative Aptitude/);
+  expect(groups[1].textContent).toMatch(/Reasoning/);
+  // A subject under two papers plots once on the radar.
+  await waitFor(() => expect(radarData.length).toBeGreaterThan(0));
+  expect(radarData.filter((d) => d.topic === "History")).toHaveLength(1);
+});
+
+test("without paper sections the hub shows no paper headings", async () => {
+  mockGet.mockResolvedValue({ items: SUBJECTS, count: SUBJECTS.length });
+  renderPage();
+  await screen.findByText("English");
+  expect(screen.queryAllByTestId("subject-paper-group")).toHaveLength(0);
+});
