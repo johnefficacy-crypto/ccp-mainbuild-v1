@@ -7,6 +7,7 @@ from typing import Any
 from fastapi import HTTPException
 
 from app.study_os.attempt_event_types import ATTEMPT_AUTO_SUBMITTED
+from app.study_os import timing_blocks
 
 from .classifier import classify_response
 from .scoring import compute_scoring
@@ -73,9 +74,31 @@ def ran_out_of_time(attempt: dict, events: list[dict]) -> bool:
     return False
 
 
+def question_ran_out_of_time(attempt: dict, events: list[dict]):
+    """``question_snapshot -> bool``: the CORR-1 time-pressure fact per question.
+
+    Unlocked attempts: the attempt-level ``ran_out_of_time`` for every question,
+    unchanged. A LOCKED attempt (MOCK-FIX-3 timing blocks): a question is time
+    pressured when its block closed as ``expired`` or used >= 95% of its time
+    (``timing_blocks.time_pressured_sections``)."""
+    by_section = timing_blocks.time_pressured_sections(attempt)
+    if by_section is None:
+        out_of_time = ran_out_of_time(attempt, events)
+        return lambda _snapshot: out_of_time
+
+    def _for(snapshot: dict) -> bool:
+        idx = (snapshot or {}).get("section_index")
+        try:
+            return bool(by_section.get(int(idx))) if idx is not None else False
+        except (TypeError, ValueError):
+            return False
+
+    return _for
+
+
 def derive_attempt_analytics(attempt: dict, responses: list[dict], events: list[dict]) -> DerivedAttemptAnalytics:
     dwell_by_q, warnings, quality = compute_dwell_times(responses, events, attempt.get("submitted_at"))
-    out_of_time = ran_out_of_time(attempt, events)
+    out_of_time_for = question_ran_out_of_time(attempt, events)
     summary, sections = compute_scoring(attempt, responses, dwell_by_q)
     topics = compute_topic_breakdown(responses, dwell_by_q)
 
@@ -93,7 +116,7 @@ def derive_attempt_analytics(attempt: dict, responses: list[dict], events: list[
             "difficulty": q.get("difficulty") or "medium",
             "subject": q.get("subject") or q.get("subject_name"),
             "option_tags": q.get("option_tags") or {},
-            "ran_out_of_time": out_of_time,
+            "ran_out_of_time": out_of_time_for(q),
         }
         et, signals = classify_response(row)
         classifications.append({"question_id": r["question_id"], "error_type": et, "signals": signals})

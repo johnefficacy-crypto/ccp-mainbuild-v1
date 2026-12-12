@@ -3,6 +3,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import useAnswerSync from "./useAnswerSync";
 import AnswerSyncIndicator from "./AnswerSyncIndicator";
+import { blockOfQuestion } from "./timingBlocks";
 import { createActiveTimeTracker } from "./activeTimeTracker";
 import {
   AntiCheatProvider,
@@ -21,12 +22,21 @@ export default function TcsIonAttemptShell() {
   const [failedModalOpen, setFailedModalOpen] = useState(false);
   const [violationCount, setViolationCount] = useState(0);
   const [responses, setResponses] = useState({});
+  // MOCK-FIX-3 locked timing blocks — always restored from the server.
+  const [blockRemaining, setBlockRemaining] = useState(null);
+  const [blockTick, setBlockTick] = useState(0);
+  const [advanceOpen, setAdvanceOpen] = useState(false);
+  const [transitioning, setTransitioning] = useState(false);
+  const [blockNotice, setBlockNotice] = useState(null);
+  const refreshingRef = useRef(false);
+  const onBlockClosedRef = useRef(null);
 
   const postAnswer = useCallback(
     (payload) => api.post(`/api/study/mocks/attempts/${attemptId}/answer`, payload),
     [attemptId],
   );
-  const answerSync = useAnswerSync({ postAnswer });
+  const onBlockClosed = useCallback((detail) => onBlockClosedRef.current?.(detail), []);
+  const answerSync = useAnswerSync({ postAnswer, onBlockClosed });
   // TIME-1: cumulative active seconds per question (see activeTimeTracker).
   const timeTrackerRef = useRef(null);
   if (!timeTrackerRef.current) timeTrackerRef.current = createActiveTimeTracker();
@@ -36,6 +46,14 @@ export default function TcsIonAttemptShell() {
       const data = await api.get(`/api/study/mocks/attempts/${attemptId}`);
       setAttempt(data);
       setCurrentIdx(Math.max(0, Number(data.current_question_index || 0)));
+      if (data.blocks_locked) {
+        setBlockRemaining(data.current_block_remaining_sec ?? null);
+        setBlockTick((t) => t + 1);
+        const first = (data.questions || []).findIndex(
+          (qq) => blockOfQuestion(data.blocks, qq) === data.current_block_index,
+        );
+        if (first >= 0) setCurrentIdx(first);
+      }
       const initial = {};
       for (const qq of data.questions || []) {
         initial[qq.question_id] = { selected_option_id: qq.selected_option_id || null };
@@ -56,11 +74,77 @@ export default function TcsIonAttemptShell() {
   // Run the clock for the current question only while the tab is visible.
   useEffect(() => {
     const tracker = timeTrackerRef.current;
-    const qid = attempt?.questions?.[currentIdx]?.question_id || null;
+    const cq = attempt?.questions?.[currentIdx];
+    const qid = cq?.question_id || null;
     tracker.focus(qid);
-    if (qid && document.visibilityState !== "hidden") tracker.resume();
+    const readOnly = Boolean(attempt?.blocks_locked)
+      && blockOfQuestion(attempt.blocks, cq) !== attempt.current_block_index;
+    if (qid && document.visibilityState !== "hidden" && !transitioning && !readOnly) tracker.resume();
     else tracker.pause();
-  }, [attempt, currentIdx]);
+  }, [attempt, currentIdx, transitioning]);
+
+  // MOCK-FIX-3: re-read after a block transition and move to the open block.
+  const refreshBlocks = useCallback(async (reason) => {
+    if (refreshingRef.current) return;
+    refreshingRef.current = true;
+    setTransitioning(true);
+    try {
+      const data = await api.get(`/api/study/mocks/attempts/${attemptId}`);
+      if (data.status === "submitted") {
+        navigate(`/app/study/mocks/attempts/${attemptId}/result`, { replace: true });
+        return;
+      }
+      setAttempt(data);
+      setBlockRemaining(data.current_block_remaining_sec ?? null);
+      setBlockTick((t) => t + 1);
+      const qs = data.questions || [];
+      setResponses((prev) => {
+        const next = { ...prev };
+        for (const qq of qs) {
+          if (blockOfQuestion(data.blocks, qq) !== data.current_block_index) {
+            next[qq.question_id] = { selected_option_id: qq.selected_option_id || null };
+          }
+        }
+        return next;
+      });
+      const first = qs.findIndex((qq) => blockOfQuestion(data.blocks, qq) === data.current_block_index);
+      if (first >= 0) setCurrentIdx(first);
+      const to = (data.blocks || []).find((b) => b.block_index === data.current_block_index);
+      if (reason) {
+        setBlockNotice(reason === "expired"
+          ? `Time's up. You're now on ${to?.label || "the next part"}.`
+          : `That part has closed. You're now on ${to?.label || "the next part"}. Your saved answers are kept.`);
+      }
+    } finally {
+      refreshingRef.current = false;
+      setTransitioning(false);
+    }
+  }, [attemptId, navigate]);
+  onBlockClosedRef.current = () => refreshBlocks("closed");
+
+  // The open block's own clock.
+  useEffect(() => {
+    if (!attempt?.blocks_locked) return undefined;
+    const id = setInterval(() => setBlockRemaining((p) => (p === null ? null : Math.max(0, p - 1))), 1000);
+    return () => clearInterval(id);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [attempt?.blocks_locked, blockTick]);
+  const expiryFiredRef = useRef(-1);
+  useEffect(() => {
+    if (!attempt?.blocks_locked || blockRemaining !== 0 || expiryFiredRef.current === blockTick) return;
+    expiryFiredRef.current = blockTick;
+    (async () => {
+      const blocks = attempt.blocks || [];
+      const cb = attempt.current_block_index;
+      const qids = (attempt.questions || [])
+        .filter((qq) => blockOfQuestion(blocks, qq) === cb)
+        .map((qq) => qq.question_id);
+      await answerSync.flushMany?.(qids);
+      // After the last block the server auto-submits; the re-read routes to the result.
+      await refreshBlocks("expired");
+    })();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [blockRemaining, attempt?.blocks_locked]);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -100,6 +184,10 @@ export default function TcsIonAttemptShell() {
   })), [attempt, responses]);
 
   const selectOption = useCallback((questionId, optionId) => {
+    if (attempt?.blocks_locked) {
+      const qq = (attempt.questions || []).find((x) => x.question_id === questionId);
+      if (blockOfQuestion(attempt.blocks, qq) !== attempt.current_block_index) return;
+    }
     setResponses((prev) => ({ ...prev, [questionId]: { ...prev[questionId], selected_option_id: optionId } }));
     answerSync.queueSave(questionId, {
       question_id: questionId,
@@ -107,7 +195,7 @@ export default function TcsIonAttemptShell() {
       is_marked_for_review: false,
       time_spent_sec: timeTrackerRef.current.seconds(questionId),
     });
-  }, [answerSync]);
+  }, [answerSync, attempt]);
 
   const antiCheatPolicy = () => {
     const policy = config.anti_cheat_policy || "warn";
@@ -135,11 +223,40 @@ export default function TcsIonAttemptShell() {
     setConfirmOpen(true);
   };
   const resp = responses[q?.question_id] || {};
+  const blocksLocked = Boolean(attempt.blocks_locked);
+  const blocks = attempt.blocks || [];
+  const curBlock = blocks.find((b) => b.block_index === attempt.current_block_index) || null;
+  const nextBlock = blocks.find((b) => b.block_index === Number(attempt.current_block_index) + 1) || null;
+  const qReadOnly = blocksLocked && blockOfQuestion(blocks, q) !== attempt.current_block_index;
+  const confirmAdvance = async () => {
+    setAdvanceOpen(false);
+    const cb = attempt.current_block_index;
+    setTransitioning(true);
+    try {
+      const qids = (attempt.questions || [])
+        .filter((qq) => blockOfQuestion(blocks, qq) === cb)
+        .map((qq) => qq.question_id);
+      await answerSync.flushMany?.(qids);
+      await api.post(`/api/study/mocks/attempts/${attemptId}/blocks/advance`, { block_index: cb });
+    } catch (e) {
+      console.warn("[TcsShell] advance failed; re-reading state:", e);
+    } finally {
+      setTransitioning(false);
+    }
+    await refreshBlocks(null);
+  };
 
   return (
     <AntiCheatProvider enforceFullscreen={Boolean(config.tcs_ion_fullscreen)} blockCopy blockPaste onViolation={antiCheatPolicy}>
       <SectionLockGuard locked={config.allow_switching === false}>
-        <SectionTimer expiresAt={currentSection?.expires_at} onExpire={() => api.post(`/api/study/mocks/attempts/${attemptId}/enter-section`, {})} />
+        {blocksLocked ? (
+          <div data-testid="tcs-block-timer" aria-label={`Time left in ${curBlock?.label || "this part"}`}>
+            {curBlock?.label} · {blockRemaining == null ? "--" : `${Math.floor(blockRemaining / 60)}:${String(blockRemaining % 60).padStart(2, "0")}`}
+          </div>
+        ) : (
+          <SectionTimer expiresAt={currentSection?.expires_at} onExpire={() => api.post(`/api/study/mocks/attempts/${attemptId}/enter-section`, {})} />
+        )}
+        {blockNotice ? <div role="status" data-testid="tcs-block-notice">{blockNotice}</div> : null}
         <QuestionPalette items={paletteItems} />
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
           <div data-testid="tcs-question">{q?.question_text || "No question"}</div>
@@ -156,12 +273,25 @@ export default function TcsIonAttemptShell() {
               data-testid={`tcs-option-${optIdx}`}
               data-sync={answerSync.syncStates[q?.question_id]?.state || "none"}
               aria-pressed={resp.selected_option_id === opt.id}
+              disabled={qReadOnly}
               onClick={() => selectOption(q.question_id, opt.id)}
             >
               {opt.option_text}
             </button>
           ))}
         </div>
+        {blocksLocked && nextBlock ? (
+          <button data-testid="tcs-next-block" disabled={transitioning} onClick={() => setAdvanceOpen(true)}>
+            Next {nextBlock.kind === "paper" ? "paper" : "section"}
+          </button>
+        ) : null}
+        {advanceOpen && nextBlock ? (
+          <div role="dialog" aria-modal="true" data-testid="tcs-advance-dialog">
+            <p>Move to {nextBlock.label}? Unused time is lost.</p>
+            <button data-testid="tcs-advance-cancel" onClick={() => setAdvanceOpen(false)}>Stay</button>
+            <button data-testid="tcs-advance-confirm" onClick={confirmAdvance}>Move on</button>
+          </div>
+        ) : null}
         <button data-testid="tcs-submit" onClick={onSubmitClick} disabled={submitDisabled} title={submitTooltip}>
           Submit
         </button>

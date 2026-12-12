@@ -371,3 +371,147 @@ def outcome_for(statuses: list[dict], time_reasons: list[str]) -> str:
     if all_reasons:
         return "thin_bank"
     return "ready"
+
+
+# ── D. Timing blocks (MOCK-FIX-3, D4 / MF3-a..d) ────────────────────────────
+#
+# A timing block is the unit a locked attempt's clock runs on:
+#   * ``paper``   — the sections sharing a ``paper_label`` timed by the paper's
+#                   ``paper_duration_mins`` (PAPER-TIME-1). Always locked at the
+#                   paper boundary.
+#   * ``section`` — one section, when the phase is flagged ``sectional``; in a
+#                   composite phase that has a paper block, a single section
+#                   outside every paper is its own block too.
+#   * ``phase``   — the whole phase (composite, no locks), or the run of
+#                   non-paper sections between paper blocks.
+#
+# MF3-d: locks come from an explicit flag (``exam_phases.section_timing``), never
+# from per-section durations — SSC CGL Tier I stores 15 min per section yet is one
+# composite sitting. MF3-c: a topic mock never locks.
+#
+# Block time is the share of the mode's ``time_limit_mins`` that belongs to the
+# block, so the blocks always add up to the attempt's limit: full → a paper's
+# whole time once (or a section's own time); short / adaptive → the sum of the
+# block's per-section scaled times, each rounded up exactly as MOCK-FIX-2 rounds
+# them (SEBI Phase I short: Paper 1 = 4 + 4 + 4 + 4 = 16, Paper 2 = 11).
+
+SECTION_TIMING_COMPOSITE = "composite"
+SECTION_TIMING_SECTIONAL = "sectional"
+SECTION_TIMINGS = (SECTION_TIMING_COMPOSITE, SECTION_TIMING_SECTIONAL)
+
+BLOCK_PAPER = "paper"
+BLOCK_SECTION = "section"
+BLOCK_PHASE = "phase"
+
+
+def _timed_by_paper(section: dict) -> bool:
+    return section.get("duration_mins") is None and section.get("paper_duration_mins") is not None
+
+
+def _unlocked_plan(time_limit_mins, section_ids: list, *, reason: str, section_timing: str) -> dict:
+    return {
+        "locked": False,
+        "reason": reason,
+        "section_timing": section_timing,
+        "blocks": [{
+            "block_index": 0,
+            "kind": BLOCK_PHASE,
+            "label": "Whole test",
+            "section_ids": list(section_ids),
+            "duration_sec": _int(time_limit_mins) * 60,
+        }],
+    }
+
+
+def timing_blocks(
+    mode: str,
+    sections: list[dict],
+    targets: dict,
+    timing: dict,
+    *,
+    section_timing: str | None = SECTION_TIMING_COMPOSITE,
+    locks_available: bool = True,
+) -> dict:
+    """The ordered timing-block plan for one mode, frozen at attempt start.
+
+    ``sections`` are the phase's objective sections in pattern order (the order
+    the attempt freezes them in); ``targets`` the mode's per-section counts;
+    ``timing`` the matching ``time_limit(...)`` result. Returns
+    ``{"locked", "reason", "section_timing", "blocks": [{block_index, kind,
+    label, section_ids, duration_sec}]}``. An unlocked plan is one ``phase``
+    block over every targeted section with the whole limit.
+
+    ``locks_available`` is False when the database cannot hold block runtime
+    state yet (migration not applied): every plan is then unlocked.
+    """
+    flag = section_timing if section_timing in SECTION_TIMINGS else SECTION_TIMING_COMPOSITE
+    targeted = [s for s in sections if _int(targets.get(s.get("section_id")))]
+    ids = [s.get("section_id") for s in targeted]
+    limit = timing.get("time_limit_mins")
+
+    if mode == MODE_TOPIC:
+        return _unlocked_plan(limit, ids, reason="topic_mock", section_timing=flag)
+    if not locks_available:
+        return _unlocked_plan(limit, ids, reason="locks_unavailable", section_timing=flag)
+    if limit is None or not _sectional(sections):
+        return _unlocked_plan(limit, ids, reason="no_per_unit_time", section_timing=flag)
+
+    # Units in pattern order: consecutive sections of one paper, else one section.
+    units: list[dict] = []
+    for s in targeted:
+        if _timed_by_paper(s):
+            key = _paper_key(s)
+            if units and units[-1]["kind"] == BLOCK_PAPER and units[-1]["key"] == key:
+                units[-1]["sections"].append(s)
+                continue
+            units.append({"kind": BLOCK_PAPER, "key": key, "label": str(s.get("paper_label")), "sections": [s]})
+        else:
+            units.append({"kind": BLOCK_SECTION, "key": None, "label": s.get("section_label"), "sections": [s]})
+    paper_keys = [u["key"] for u in units if u["kind"] == BLOCK_PAPER]
+    if len(paper_keys) != len(set(paper_keys)):
+        # A paper split by another section cannot be one block: never lock it.
+        return _unlocked_plan(limit, ids, reason="paper_not_contiguous", section_timing=flag)
+
+    if flag == SECTION_TIMING_SECTIONAL:
+        grouped = units
+    elif paper_keys:
+        # Composite with paper(s): lock at each paper boundary; the sections
+        # between papers run as one block (a lone section keeps its own name).
+        grouped = []
+        for u in units:
+            if u["kind"] == BLOCK_PAPER or not grouped or grouped[-1]["kind"] == BLOCK_PAPER:
+                grouped.append({**u, "sections": list(u["sections"])})
+            else:
+                grouped[-1]["sections"].extend(u["sections"])
+                grouped[-1]["kind"] = BLOCK_PHASE
+                grouped[-1]["label"] = "Remaining sections"
+    else:
+        return _unlocked_plan(limit, ids, reason="composite", section_timing=flag)
+    if len(grouped) < 2:
+        return _unlocked_plan(limit, ids, reason="single_block", section_timing=flag)
+
+    per_section = timing.get("section_time_mins") or {}
+    blocks = []
+    for i, u in enumerate(grouped):
+        if mode == MODE_FULL:
+            if u["kind"] == BLOCK_PAPER:
+                mins = _int(u["sections"][0].get("paper_duration_mins"))
+            else:
+                mins = sum(
+                    _int(s.get("duration_mins")) if not _timed_by_paper(s)
+                    else _int(per_section.get(s.get("section_id")))
+                    for s in u["sections"]
+                )
+        else:  # short / adaptive: the per-section scaled times, already rounded up
+            mins = sum(_int(per_section.get(s.get("section_id"))) for s in u["sections"])
+        blocks.append({
+            "block_index": i,
+            "kind": u["kind"],
+            "label": u["label"] or f"Part {i + 1}",
+            "section_ids": [s.get("section_id") for s in u["sections"]],
+            "duration_sec": mins * 60,
+        })
+    if sum(b["duration_sec"] for b in blocks) != _int(limit) * 60 or any(b["duration_sec"] <= 0 for b in blocks):
+        # Defensive: block times must add up to the attempt's limit exactly.
+        return _unlocked_plan(limit, ids, reason="time_mismatch", section_timing=flag)
+    return {"locked": True, "reason": flag, "section_timing": flag, "blocks": blocks}
