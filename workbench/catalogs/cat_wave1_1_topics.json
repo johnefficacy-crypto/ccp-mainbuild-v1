@@ -148,52 +148,8 @@
         "name": "Non-verbal Reasoning",
         "id": "175f9260-6e16-46da-90c9-dde69f08009f"
       },
-      "name": "Figural series",
-      "slug": "reas-figural-series-320afb5a",
-      "level": "microtopic"
-    },
-    {
-      "group": 2,
-      "subject": "general-intelligence-reasoning",
-      "parent": {
-        "name": "Non-verbal Reasoning",
-        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
-      },
-      "name": "Paper folding and punched hole",
-      "slug": "reas-paper-folding-and-punched-hole-497d7d1c",
-      "level": "microtopic"
-    },
-    {
-      "group": 2,
-      "subject": "general-intelligence-reasoning",
-      "parent": {
-        "name": "Non-verbal Reasoning",
-        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
-      },
-      "name": "Pattern completion",
-      "slug": "reas-pattern-completion-a8b14978",
-      "level": "microtopic"
-    },
-    {
-      "group": 2,
-      "subject": "general-intelligence-reasoning",
-      "parent": {
-        "name": "Non-verbal Reasoning",
-        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
-      },
       "name": "Embedded figures",
       "slug": "reas-embedded-figures-11b42321",
-      "level": "microtopic"
-    },
-    {
-      "group": 2,
-      "subject": "general-intelligence-reasoning",
-      "parent": {
-        "name": "Non-verbal Reasoning",
-        "id": "175f9260-6e16-46da-90c9-dde69f08009f"
-      },
-      "name": "Mirror and water images",
-      "slug": "reas-mirror-and-water-images-de3b0465",
       "level": "microtopic"
     },
     {

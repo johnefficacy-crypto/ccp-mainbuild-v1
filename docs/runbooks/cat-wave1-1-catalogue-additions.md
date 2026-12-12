@@ -10,7 +10,7 @@ This run adds exactly the locked list in `workbench/catalogs/cat_wave1_1_topics.
 | # | where | adds |
 |---|---|---|
 | 1 | new subject `statistics` | 12 topic-level topics |
-| 2 | general-intelligence-reasoning › Non-verbal Reasoning | 9 microtopics |
+| 2 | general-intelligence-reasoning › Non-verbal Reasoning | 5 microtopics |
 | 3 | general-intelligence-reasoning | topic "Clerical Aptitude" + 5 microtopics |
 | 4 | general-knowledge › General Science | 5 microtopics |
 | 5 | general-knowledge › History | 1 microtopic |
@@ -19,13 +19,16 @@ This run adds exactly the locked list in `workbench/catalogs/cat_wave1_1_topics.
 | 8 | english-language | topic "Situation Analysis"; › Letter and Report Writing: 1 microtopic (E-mail writing) |
 | 9 | quantitative-aptitude › Ratio and Proportion | 2 microtopics |
 
-Total against the 2026-12-12 census: 1 subject, 14 topic-level topics, 25 microtopics.
+Total against the 2026-12-12 census: 1 subject, 14 topic-level topics, 21 microtopics.
 
 The new topics have no questions yet. That is intended: the syllabus is shown even where practice is missing.
 
 Not added, because they exist live already: english-language Essay Writing, Précis Writing, Letter and Report
 Writing, Paragraph Writing, Comprehension and Summary; english-language › Grammar › Spelling;
-general-intelligence-reasoning › Non-verbal Reasoning (used as a parent). Hindi Language is not added.
+general-intelligence-reasoning › Non-verbal Reasoning (used as a parent). Figural series, pattern completion,
+mirror and water images, and paper folding are not added: the existing general-intelligence-reasoning microtopics
+"Figure series and pattern completion" (`6a36422b-…`) and "Mirror, water image and paper folding" (`dbcd498e-…`)
+already cover them (CAT-WAVE1-1-FIX1). Hindi Language is not added.
 
 ## Tool
 
@@ -91,7 +94,7 @@ Slugs follow migrations 273/275/305/306: `<prefix>-<slugified name>-<left(md5(na
 5. **Verify in SQL** (read-only, Supabase SQL editor). Record the output as evidence.
 
    ```sql
-   -- a. Everything this run created (expect 1 subject; 39 topics: 14 topic-level, 25 microtopics).
+   -- a. Everything this run created (expect 1 subject; 35 topics: 14 topic-level, 21 microtopics).
    select (select count(*) from public.subjects where metadata->>'ticket' = 'CAT-WAVE1-1') as subjects,
           count(*) as topics,
           count(*) filter (where parent_topic_id is null and level = 'topic') as topic_level,
@@ -100,7 +103,7 @@ Slugs follow migrations 273/275/305/306: `<prefix>-<slugified name>-<left(md5(na
           count(*) filter (where metadata ? 'exams') as with_exams_key
      from public.topics where metadata->>'ticket' = 'CAT-WAVE1-1';
 
-   -- b. Each addition with its parent (expect 39 rows; parents as in the table above).
+   -- b. Each addition with its parent (expect 35 rows; parents as in the table above).
    select s.slug as subject, p.name as parent, p.id as parent_id, t.name, t.level, t.is_active
      from public.topics t
      join public.subjects s on s.id = t.subject_id
