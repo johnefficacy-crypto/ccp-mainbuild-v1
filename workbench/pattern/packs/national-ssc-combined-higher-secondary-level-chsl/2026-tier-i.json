@@ -1,0 +1,223 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-higher-secondary-level-chsl",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "74eb89c24cb232000393f0ad9b9edce7ac2b2ebda100248090581676a162dfb8",
+    "document_kind": "notification",
+    "title": "SSC Combined Higher Secondary (10+2) Level Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-combined-higher-secondary-level-chsl/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "tier-i",
+      "answer_mode": "objective",
+      "duration_mins": 60,
+      "negative_marking": {
+        "form": "absolute",
+        "value": "0.50"
+      },
+      "sections": [
+        {
+          "section_label": "English Language",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 50,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "General Intelligence",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 50,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 50,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 25,
+          "marks": 50,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.50"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "60 Minutes (with sectional timer of 15 minutes for each subject)"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "There will be negative marking of 0.50 marks for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 25,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "I English Language 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 50,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "I English Language 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 15,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "timer of 15 minutes for each subject"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "There will be negative marking of 0.50 marks for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 25,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "II General Intelligence 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 50,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "II General Intelligence 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 15,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "timer of 15 minutes for each subject"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "There will be negative marking of 0.50 marks for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 25,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "III Quantitative Aptitude 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 50,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "III Quantitative Aptitude 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 15,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "timer of 15 minutes for each subject"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "There will be negative marking of 0.50 marks for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 25,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "IV General Awareness 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 50,
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "IV General Awareness 25/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 15,
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "timer of 15 minutes for each subject"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "0.50",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "There will be negative marking of 0.50 marks for each wrong answer."
+    }
+  ]
+}
