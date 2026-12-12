@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-credit-rating-agencies-sovereign-ratings",
+  "title": "Credit rating agencies and sovereign ratings",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial System & Regulatory Bodies",
+    "topic_id": "53650367-e7a9-401d-a21b-703ab705c65f",
+    "microtopic_id": "bd20e212-5d6f-44c3-bddf-daede6e0516f",
+    "microtopic_name": "Credit rating agencies and sovereign ratings"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Credit Rating Agencies) Regulations, 1999 (amended up to January 2026)",
+    "SEBI Annual Report 2025-26, Chapter 7",
+    "Economic Survey 2020-21, Volume 1, Chapter 2"
+  ],
+  "one_line": "Credit rating agencies, registered and regulated by SEBI, grade the default risk of debt; India's sovereign rating sits at the lowest or second-lowest investment grade at the big three global agencies.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "regs",
+      "prompt": "Under which regulations are credit rating agencies registered in India?",
+      "answer": "SEBI (Credit Rating Agencies) Regulations, 1999.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "networth",
+      "prompt": "What is the minimum net worth for a credit rating agency?",
+      "answer": "₹25 crore.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "count",
+      "prompt": "How many CRAs were registered with SEBI on 31 March 2026?",
+      "answer": "Eight; three of them (CARE, ICRA, CRISIL Ratings) are listed.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "ig",
+      "prompt": "What is the lowest investment-grade rating on the S&P/Fitch scale, and Moody's equivalent?",
+      "answer": "BBB− on S&P/Fitch; Baa3 on Moody's.",
+      "section_key": "scales"
+    },
+    {
+      "key": "sp-india",
+      "prompt": "What is S&P's rating of India, and since when?",
+      "answer": "BBB (stable), after an upgrade from BBB− on 14 August 2025, its first upgrade of India in 18 years.",
+      "section_key": "sovereign"
+    },
+    {
+      "key": "fitch-moodys",
+      "prompt": "What are Fitch's and Moody's ratings of India?",
+      "answer": "Fitch BBB− (stable, since 2006); Moody's Baa3 (since June 2020).",
+      "section_key": "sovereign"
+    },
+    {
+      "key": "first-cra",
+      "prompt": "Which was India's first credit rating agency?",
+      "answer": "CRISIL, set up in 1987.",
+      "section_key": "regulation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what-ratings-do",
+      "title": "What a rating does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **credit rating** is an opinion on the likelihood that an issuer will pay interest and principal on time. It is not a recommendation to buy or sell. Ratings reduce information gaps between issuers and investors, and regulators use them: RBI sets bank capital requirements using ratings from accredited agencies (**External Credit Assessment Institutions**), and SEBI uses them in mutual fund investment limits."
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulation in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "CRAs register with SEBI under the **SEBI (Credit Rating Agencies) Regulations, 1999**, framed under Section 12(1A) of the SEBI Act."
+            },
+            {
+              "label": "Entry",
+              "text": "Minimum **net worth of ₹25 crore** (raised from ₹5 crore in 2018), with eligible promoters such as banks, financial institutions or foreign rating agencies."
+            },
+            {
+              "label": "Conduct",
+              "text": "Ratings must come from a rating committee; agencies may not rate their promoters or related entities, must publish rating rationales and default studies, and must use a standard rating scale."
+            },
+            {
+              "label": "2026 change",
+              "text": "Amendments in January 2026 allow CRAs to rate instruments regulated by other financial regulators (such as RBI and IRDAI), with stricter separation of SEBI-regulated activity."
+            },
+            {
+              "label": "ESG",
+              "text": "ESG rating providers are also regulated under the same 1999 Regulations."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Set up",
+            "Note"
+          ],
+          "rows": [
+            [
+              "CRISIL",
+              "1987",
+              "First Indian CRA; majority owned by S&P Global"
+            ],
+            [
+              "ICRA",
+              "1991",
+              "Moody's is the largest shareholder"
+            ],
+            [
+              "CARE Ratings",
+              "1993",
+              "Listed"
+            ],
+            [
+              "India Ratings",
+              "1996",
+              "Fitch group"
+            ],
+            [
+              "Acuité, Infomerics, others",
+              "2000s–2010s",
+              "Smaller agencies"
+            ],
+            [
+              "Acer Credit Rating",
+              "2025",
+              "Newest; registered 21 August 2025"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cra-count",
+              "claim": "CRAs registered with SEBI",
+              "value": "Eight, of which three are listed (CARE Ratings, ICRA, CRISIL Ratings)",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-12T10:00:00+05:30",
+              "stale_by": "2027-08-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scales",
+      "title": "Rating scales",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grade",
+            "S&P / Fitch / Indian CRAs",
+            "Moody's"
+          ],
+          "rows": [
+            [
+              "Highest safety",
+              "AAA",
+              "Aaa"
+            ],
+            [
+              "High safety",
+              "AA",
+              "Aa"
+            ],
+            [
+              "Adequate safety",
+              "A",
+              "A"
+            ],
+            [
+              "Moderate safety (lowest investment grade)",
+              "BBB (BBB− lowest)",
+              "Baa (Baa3 lowest)"
+            ],
+            [
+              "Speculative",
+              "BB, B",
+              "Ba, B"
+            ],
+            [
+              "High risk / default",
+              "C, D",
+              "Caa–C"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Short-term instruments use a separate scale (for example A1+ to A4 and D in India). Ratings carry **outlooks** (positive, stable, negative) and can be put on **watch** when a change is likely soon."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rating outlook",
+            "definition": "Likely direction of a rating over six months to two years."
+          },
+          "b": {
+            "term": "Credit watch",
+            "definition": "Signal that a rating may change in the near term after an event."
+          },
+          "difference": "Outlook is medium-term; watch is short-term and event-driven.",
+          "test": "'Event' or 'merger announced' points to watch.",
+          "common_error": "Treating a negative outlook as a downgrade."
+        }
+      ]
+    },
+    {
+      "key": "sovereign",
+      "title": "India's sovereign rating",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Rating",
+            "Outlook",
+            "Last major action"
+          ],
+          "rows": [
+            [
+              "S&P Global",
+              "BBB",
+              "Stable",
+              "Upgraded from BBB− on 14 August 2025; affirmed August 2026"
+            ],
+            [
+              "Fitch",
+              "BBB−",
+              "Stable",
+              "At BBB− since 2006; affirmed 11 August 2026"
+            ],
+            [
+              "Moody's",
+              "Baa3",
+              "Stable",
+              "At Baa3 since June 2020"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The agencies cite India's strong growth and external position as strengths, and its high government debt and fiscal deficits as the main constraint. The **Economic Survey 2020-21** argued that India's ratings do not reflect its fundamentals and that methodologies are opaque."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sovereign-ratings",
+              "claim": "India's sovereign ratings",
+              "value": "S&P BBB (stable); Fitch BBB− (stable); Moody's Baa3",
+              "as_of": "2026-08-26",
+              "revised_at": "2026-12-12T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "S&P Global, Fitch Ratings, Moody's"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a sovereign rating matter if India borrows mostly in rupees?",
+              "a": "It sets a ceiling for most Indian companies' foreign-currency ratings, affects the cost of external borrowing and inclusion in global bond indices, and influences foreign portfolio flows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Lowest investment grade: BBB− (S&P/Fitch), Baa3 (Moody's)."
+            },
+            {
+              "angle": "Regulator of CRAs in India: SEBI (distractors: RBI, MCA)."
+            },
+            {
+              "angle": "Minimum net worth of a CRA: ₹25 crore."
+            },
+            {
+              "angle": "Which agency upgraded India to BBB in 2025: S&P Global."
+            },
+            {
+              "angle": "India's first CRA: CRISIL (1987)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

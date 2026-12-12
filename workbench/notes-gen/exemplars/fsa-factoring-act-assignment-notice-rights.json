@@ -1,0 +1,215 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-factoring-act-assignment-notice-rights",
+  "title": "Factoring Act: assignment, notice and rights of the factor",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Factoring Regulation Act, 2011",
+    "topic_id": "5de67aeb-18ac-4d39-9b52-4616fd162b1b",
+    "microtopic_id": "a87954fc-94ae-4c7f-8dd1-49fca2916bbb",
+    "microtopic_name": "Factoring Act — assignment, notice and rights of the factor"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Factoring Regulation Act, 2011 (as amended by the Factoring Regulation (Amendment) Act, 2021)",
+    "Factoring Regulation Act, 2011, Sections 7 to 18"
+  ],
+  "one_line": "An assignment must be in writing; the debtor pays the factor only after notice of assignment; before notice, payment to the seller discharges the debtor, and the debtor keeps its defences.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "s7",
+      "prompt": "What form must an assignment of receivables take?",
+      "answer": "A written agreement; the assignor must disclose the debtor's defences and set-off rights (Section 7).",
+      "section_key": "assignment"
+    },
+    {
+      "key": "s8",
+      "prompt": "When can the factor demand payment from the debtor?",
+      "answer": "Only after notice of the assignment is given to the debtor (Section 8).",
+      "section_key": "notice"
+    },
+    {
+      "key": "s9",
+      "prompt": "What is the effect of the debtor paying the factor after notice?",
+      "answer": "It discharges the debtor (Section 9).",
+      "section_key": "notice"
+    },
+    {
+      "key": "s11",
+      "prompt": "What if the debtor pays the assignor before notice?",
+      "answer": "The payment discharges the debtor; the assignor holds it in trust for the factor (Sections 10, 11).",
+      "section_key": "notice"
+    },
+    {
+      "key": "s16",
+      "prompt": "Can the debtor raise defences against the factor?",
+      "answer": "Yes, the defences and set-off from the original contract (Section 16).",
+      "section_key": "debtor-rights"
+    },
+    {
+      "key": "s14",
+      "prompt": "What happens if the assignor is a micro or small enterprise?",
+      "answer": "The MSMED Act's delayed-payment rules apply, and the factor must pay interest on delays to the enterprise (Section 14).",
+      "section_key": "debtor-rights"
+    }
+  ],
+  "sections": [
+    {
+      "key": "assignment",
+      "title": "Making the assignment (Section 7)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The assignment must be by **written agreement** between the assignor and the factor."
+            },
+            {
+              "text": "The assignor must disclose to the factor any **defences and rights of set-off** the debtor has."
+            },
+            {
+              "text": "Assignments involving a **foreign debtor** are subject to FEMA, 1999."
+            },
+            {
+              "text": "On execution, the assignor's rights in the receivable, and any security for it, **vest in the factor**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notice",
+      "title": "Notice to the debtor (Sections 8 to 12)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "8",
+              "The factor cannot demand payment until **notice of assignment** is given to the debtor, with express authority from the assignor"
+            ],
+            [
+              "9",
+              "After notice, payment to the factor **discharges** the debtor"
+            ],
+            [
+              "10",
+              "Payments the assignor receives before notice are held **in trust** for the factor and must be passed on"
+            ],
+            [
+              "11",
+              "Until notice, the debtor may pay the assignor under the original contract, and that payment discharges it"
+            ],
+            [
+              "12",
+              "After notice, the debtor must tell the factor of earlier payments and can discharge its liability only by paying the factor"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A buyer owes a supplier ₹5 lakh. The supplier assigns the invoice to a factor on 1 May. The buyer, not yet notified, pays the supplier on 10 May. The factor sends notice on 15 May. Is the buyer still liable to the factor?",
+          "steps": [
+            "Before notice, payment to the assignor discharges the debtor (Section 11).",
+            "The supplier holds the ₹5 lakh in trust for the factor (Section 10)."
+          ],
+          "answer": "No. The buyer is discharged; the factor must recover the ₹5 lakh from the supplier."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Before notice",
+            "definition": "Debtor may pay the seller; payment discharges it."
+          },
+          "b": {
+            "term": "After notice",
+            "definition": "Debtor must pay the factor; paying the seller no longer discharges it."
+          },
+          "difference": "Notice switches the person the debtor must pay.",
+          "test": "Was the debtor notified before paying?",
+          "common_error": "Holding the debtor liable twice for a pre-notice payment."
+        }
+      ]
+    },
+    {
+      "key": "debtor-rights",
+      "title": "Protecting the debtor (Sections 13 to 18)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 13",
+              "text": "The assignor is a **trustee** for the factor of any payment it receives on an assigned receivable."
+            },
+            {
+              "label": "Section 14",
+              "text": "If the assignor is a **micro or small enterprise**, the MSMED Act's rules on delayed payment (Sections 15–17) apply, and the factor must pay interest on delays to that enterprise."
+            },
+            {
+              "label": "Section 15",
+              "text": "Assignment cannot change the debtor's rights or obligations without its written consent; a payment instruction may change the payee's name, address or account, but not the amount, place or date of payment."
+            },
+            {
+              "label": "Section 16",
+              "text": "The debtor may raise against the factor all **defences and set-off** arising from the original contract; the factor can recover losses from the assignor."
+            },
+            {
+              "label": "Section 17",
+              "text": "Changes to the contract agreed **before** notice bind the factor; changes **after** notice do not, unless the factor consents."
+            },
+            {
+              "label": "Section 18",
+              "text": "A breach by the assignor does not let the debtor recover sums already paid to the assignor or factor; the debtor can still claim damages from the assignor."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If the goods were defective, can the buyer refuse to pay the factor?",
+              "a": "Yes. Under Section 16 the buyer keeps the defences from the original contract, including defective goods. The factor then has to look to the seller, often under the recourse terms of the factoring agreement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Factor can demand payment only after notice to the debtor (Section 8)."
+            },
+            {
+              "angle": "Payment to the seller before notice discharges the debtor (Section 11)."
+            },
+            {
+              "angle": "The assignor holds pre-notice receipts in trust (Sections 10, 13)."
+            },
+            {
+              "angle": "Debtor keeps contract defences against the factor (Section 16)."
+            },
+            {
+              "angle": "MSMED delayed-payment rules apply if the assignor is a micro or small enterprise (Section 14)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

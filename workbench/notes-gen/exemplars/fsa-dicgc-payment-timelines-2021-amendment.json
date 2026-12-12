@@ -1,0 +1,240 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-dicgc-payment-timelines-2021-amendment",
+  "title": "DICGC Act: payment timelines and the 2021 amendment",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Deposit Insurance and Credit Guarantee Corporation Act, 1961",
+    "topic_id": "7930b922-ddd4-4c0b-bb1b-f587b4157699",
+    "microtopic_id": "5f10be88-8668-4074-9e7e-dcbdc99c4d6c",
+    "microtopic_name": "DICGC Act — Payment timelines and the 2021 amendment"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Deposit Insurance and Credit Guarantee Corporation Act, 1961",
+    "DICGC: A Guide to deposit insurance (FAQs)",
+    "DICGC (Amendment) Act, 2021 (Section 18A)",
+    "DICGC press release, 21 September 2021"
+  ],
+  "one_line": "Since September 2021, depositors of a bank placed under RBI withdrawal restrictions get up to ₹5 lakh from DICGC within 90 days, without waiting for liquidation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "s18a",
+      "prompt": "What does Section 18A, added in 2021, provide?",
+      "answer": "Interim payment of insured deposits, up to ₹5 lakh, to depositors of a bank under RBI restrictions, within 90 days.",
+      "section_key": "interim"
+    },
+    {
+      "key": "effective",
+      "prompt": "From when is Section 18A in force?",
+      "answer": "1 September 2021.",
+      "section_key": "interim"
+    },
+    {
+      "key": "split",
+      "prompt": "How is the 90-day period split under Section 18A?",
+      "answer": "45 days for the bank to submit depositor lists; 30 days for DICGC to verify; 15 days to pay.",
+      "section_key": "interim"
+    },
+    {
+      "key": "liquidation",
+      "prompt": "What are the timelines when a bank is liquidated (Section 16)?",
+      "answer": "The liquidator sends the claims list within three months; DICGC pays within two months of receiving it.",
+      "section_key": "liquidation"
+    },
+    {
+      "key": "repay",
+      "prompt": "Does a bank have to repay DICGC for interim payments?",
+      "answer": "Yes; the amount paid becomes due from the bank to DICGC.",
+      "section_key": "interim"
+    },
+    {
+      "key": "extension",
+      "prompt": "Can the 90-day deadline be extended?",
+      "answer": "Yes, by up to 90 days more in specified situations.",
+      "section_key": "interim"
+    }
+  ],
+  "sections": [
+    {
+      "key": "before-2021",
+      "title": "The problem before 2021",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under **Section 16**, DICGC pays only when a bank is **liquidated**, or when an **amalgamation or reconstruction scheme** takes effect. When RBI merely restricted a weak bank's withdrawals under Section 35A of the BR Act, as with **PMC Bank** in 2019, depositors could wait **years** for liquidation before receiving their insured money."
+        }
+      ]
+    },
+    {
+      "key": "liquidation",
+      "title": "Payment on liquidation (Section 16)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Time allowed"
+          ],
+          "rows": [
+            [
+              "Liquidator sends DICGC the list of insured depositors and amounts",
+              "Within three months of taking charge"
+            ],
+            [
+              "DICGC pays the liquidator, who pays depositors",
+              "Within two months of receiving the list"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In an amalgamation or reconstruction, DICGC pays the difference between the insured amount and what the depositor receives under the scheme, to the transferee bank."
+        }
+      ]
+    },
+    {
+      "key": "interim",
+      "title": "Interim payment (Section 18A, 2021)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **DICGC (Amendment) Act, 2021**, in force from **1 September 2021**, added **Section 18A**. When RBI places an insured bank under **directions restricting withdrawals** (often called All-Inclusive Directions), DICGC must make an **interim payment** of insured deposits, up to ₹5 lakh, within **90 days** of the date its liability arises."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Days",
+            "Who"
+          ],
+          "rows": [
+            [
+              "Bank submits list of depositors, amounts and their willingness to claim",
+              "Within 45 days",
+              "Insured bank"
+            ],
+            [
+              "Verification of claims",
+              "Next 30 days",
+              "DICGC"
+            ],
+            [
+              "Payment to depositors",
+              "Next 15 days",
+              "DICGC"
+            ],
+            [
+              "Total",
+              "90 days",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extension",
+              "text": "The deadline can be extended by up to **90 days** more in specified cases, for example if a scheme of amalgamation or reconstruction is under way."
+            },
+            {
+              "label": "Repayment",
+              "text": "The amount DICGC pays becomes a debt the bank must repay DICGC, on terms DICGC sets."
+            },
+            {
+              "label": "If a scheme follows",
+              "text": "If RBI announces a merger or reconstruction within the period, DICGC may not need to pay because the scheme itself protects depositors."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "RBI places Bank Q under All-Inclusive Directions on 1 March. When must depositors receive their insured amount at the latest, without extension?",
+          "steps": [
+            "Bank Q's list is due within 45 days: by about 15 April.",
+            "DICGC verifies within 30 days and pays within 15 days.",
+            "Total 90 days from 1 March."
+          ],
+          "answer": "By 29 May (90 days from 1 March), unless the deadline is extended."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 16",
+            "definition": "Payment after liquidation or a scheme; timelines run from the liquidator's list."
+          },
+          "b": {
+            "term": "Section 18A",
+            "definition": "Interim payment within 90 days when RBI restricts withdrawals, before any liquidation."
+          },
+          "difference": "18A pays early, while the bank is still alive.",
+          "test": "Is the bank only under withdrawal restrictions? Then 18A.",
+          "common_error": "Thinking depositors must wait for liquidation even after 2021."
+        }
+      ]
+    },
+    {
+      "key": "aid",
+      "title": "What triggers Section 18A",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 18A applies when RBI issues directions, a prohibition, an order or a scheme under the BR Act that **restricts depositors' withdrawals** from an insured bank, commonly called **All-Inclusive Directions (AID)**. Depositors must confirm they are willing to claim; the bank collects these confirmations within the 45-day window. Depositors with balances above ₹5 lakh get ₹5 lakh from DICGC and wait for the bank's revival or liquidation for the rest."
+        }
+      ]
+    },
+    {
+      "key": "other-changes",
+      "title": "Other changes in 2021",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "DICGC may **defer or vary** the bank's repayment of amounts it has paid out."
+            },
+            {
+              "text": "DICGC may raise the **premium** above the statutory ceiling with RBI's prior approval."
+            },
+            {
+              "text": "Depositors of PMC Bank and other banks under restrictions were among the first paid under Section 18A, in late 2021."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interim payment deadline under Section 18A: 90 days."
+            },
+            {
+              "angle": "Split: 45 days (bank) + 30 days (DICGC verifies) + 15 days (payment)."
+            },
+            {
+              "angle": "Section 18A in force from 1 September 2021."
+            },
+            {
+              "angle": "Liquidation route: list within 3 months; payment within 2 months."
+            },
+            {
+              "angle": "Which bank's crisis prompted the amendment: PMC Bank."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
