@@ -601,7 +601,10 @@ def list_questions(
         q = q.eq("language", language)
 
     offset = (page - 1) * page_size
-    rows = q.order("created_at", desc=True).range(offset, offset + page_size - 1).execute().data or []
+    rows = (
+        q.order("created_at", desc=True).order("id", desc=False)
+        .range(offset, offset + page_size - 1).execute().data or []
+    )
 
     return {"items": rows, "page": page, "page_size": page_size}
 
