@@ -1,0 +1,104 @@
+{
+ "ticket": "COV-SSC-1",
+ "source": "docs/audits/INV-COV-WAVE1-01.md (Q2 'Syllabus -> shared topics', Q6 'Batch SSC') as amended by the COV-SSC-1 locked decisions (2026-12-13)",
+ "notes": [
+  "Topic-level coverage on the shared parents (the COV-CSAT-1 pattern): covering a parent brings all its microtopics into the roadmap.",
+  "Each topic is resolved live by (subject slug, exact name, parent_topic_id IS NULL); the script STOPs on any miss or duplicate.",
+  "Names are the live parent names (workbench/corpus/qre/lists/<subject>.tsv column 'topic'; migration 275 for computer-knowledge).",
+  "A list applies to every phase of the exam's current cycle that has a section mapping the topic's subject (R1). No such section -> UNPLACED, nothing created.",
+  "Computer Knowledge is listed for CGL, CHSL and CPO; it lands only where a Computer Knowledge section exists (CGL and CHSL Tier II).",
+  "Descriptive-writing topics (Essay, Precis, Letter and Report, Paragraph, Comprehension and Summary, Situation Analysis) are not covered for SSC.",
+  "Out of reach: CGL Tier II Paper-II Statistics and Paper-III (no sections), Hindi (no subject)."
+ ],
+ "review_notes": "COV-SSC-1 2026-12-13",
+ "reject_notes": {
+  "superseded": "COV-SSC-1 superseded by topic row",
+  "excluded": "COV-SSC-1 parent topic not on the SSC CGL syllabus"
+ },
+ "subjects": {
+  "quantitative-aptitude": "55555555-5555-5555-5555-555555555551",
+  "english-language": "55555555-5555-5555-5555-555555555552",
+  "general-intelligence-reasoning": "55555555-5555-5555-5555-555555555553",
+  "general-knowledge": "cf18392b-3ee8-4046-b6bf-8a0b415bf209",
+  "computer-knowledge": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+ },
+ "topic_sets": {
+  "QA_ALL": ["Algebra", "Data Interpretation", "Geometry and Mensuration", "Number System", "Percentage",
+             "Profit and Loss", "Ratio and Proportion", "Simplification", "Speed, Time and Distance",
+             "Time and Work", "Trigonometry"],
+  "GIR_SSC": ["Analogy and Classification", "Series", "Coding-Decoding", "Critical Reasoning", "Syllogism",
+              "Input-Output", "Blood Relation", "Direction and Distance", "Order and Ranking",
+              "Non-verbal Reasoning"],
+  "ENG_SSC": ["Cloze Test", "Error Spotting", "Fill in the Blanks", "Idioms and Phrases", "Reading Comprehension",
+              "Sentence Improvement", "Vocabulary"],
+  "GK_ALL": ["General Science", "Geography", "History", "Indian Economy", "Indian Polity and Constitution",
+             "International Relations", "Miscellaneous"],
+  "CK_ALL": ["Computer Fundamentals and Evolution", "Hardware, Peripherals and Storage",
+             "Operating Systems and File Management", "Office Productivity Software", "Networking and the Internet",
+             "Cyber Security and Digital Literacy"]
+ },
+ "exams": [
+  {
+   "slug": "national-ssc-combined-graduate-level-cgl",
+   "label": "SSC CGL",
+   "reject_superseded_microtopics": true,
+   "topics": {
+    "quantitative-aptitude": "QA_ALL",
+    "general-intelligence-reasoning": "GIR_SSC",
+    "english-language": "ENG_SSC",
+    "general-knowledge": "GK_ALL",
+    "computer-knowledge": "CK_ALL"
+   }
+  },
+  {
+   "slug": "national-ssc-combined-higher-secondary-level-chsl",
+   "label": "SSC CHSL",
+   "topics": {
+    "quantitative-aptitude": "QA_ALL",
+    "general-intelligence-reasoning": "GIR_SSC",
+    "english-language": "ENG_SSC",
+    "general-knowledge": "GK_ALL",
+    "computer-knowledge": "CK_ALL"
+   }
+  },
+  {
+   "slug": "national-ssc-cpo-delhi-police-capf-sub-inspector",
+   "label": "SSC CPO",
+   "topics": {
+    "quantitative-aptitude": "QA_ALL",
+    "general-intelligence-reasoning": "GIR_SSC",
+    "english-language": "ENG_SSC",
+    "general-knowledge": "GK_ALL",
+    "computer-knowledge": "CK_ALL"
+   }
+  },
+  {
+   "slug": "national-ssc-multi-tasking-staff-mts-havaldar",
+   "label": "SSC MTS",
+   "topics": {
+    "quantitative-aptitude": ["Number System", "Simplification", "Percentage", "Ratio and Proportion",
+                              "Time and Work", "Profit and Loss", "Geometry and Mensuration",
+                              "Speed, Time and Distance", "Data Interpretation"],
+    "general-intelligence-reasoning": ["Series", "Coding-Decoding", "Analogy and Classification",
+                                       "Direction and Distance", "Non-verbal Reasoning"],
+    "general-knowledge": ["History", "Geography", "Indian Polity and Constitution", "Indian Economy",
+                          "General Science"],
+    "english-language": ["Vocabulary", "Error Spotting", "Fill in the Blanks", "Sentence Improvement",
+                         "Reading Comprehension"]
+   }
+  },
+  {
+   "slug": "national-ssc-gd-constable",
+   "label": "SSC GD",
+   "topics": {
+    "general-intelligence-reasoning": ["Analogy and Classification", "Series", "Coding-Decoding",
+                                       "Direction and Distance", "Non-verbal Reasoning"],
+    "general-knowledge": "GK_ALL",
+    "quantitative-aptitude": ["Number System", "Simplification", "Percentage", "Ratio and Proportion",
+                              "Profit and Loss", "Geometry and Mensuration", "Speed, Time and Distance",
+                              "Time and Work"],
+    "english-language": ["Reading Comprehension", "Vocabulary", "Error Spotting", "Fill in the Blanks"]
+   }
+  }
+ ]
+}
