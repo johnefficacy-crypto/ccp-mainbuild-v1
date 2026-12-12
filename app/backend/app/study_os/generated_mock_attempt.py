@@ -395,17 +395,64 @@ def _build_attempt_payload(
     return template_snapshot, response_rows, ordered_ids
 
 
-def _phase_duration_mins(sb, exam_phase_id: str):
+def _phase_timing(sb, exam_phase_id: str) -> dict:
+    """``{duration_mins, section_timing, locks_available}`` for one phase.
+
+    ``select("*")`` on purpose (MOCK-FIX-3): ``section_timing`` exists only once
+    migration 342 is applied, and the same migration adds the attempt columns
+    that hold block runtime state. Its presence is therefore the switch for
+    locked timing blocks — code deployed ahead of the migration keeps every
+    generated attempt unlocked instead of failing the read.
+    """
     rows = execute_or_raise(
-        "exam_phases.select_duration",
+        "exam_phases.select_timing",
         lambda: sb.table("exam_phases")
-        .select("id, duration_mins")
+        .select("*")
         .eq("id", exam_phase_id)
         .execute()
         .data
         or [],
     )
-    return (rows[0] if rows else {}).get("duration_mins")
+    row = rows[0] if rows else {}
+    return {
+        "duration_mins": row.get("duration_mins"),
+        "section_timing": row.get("section_timing"),
+        "locks_available": "section_timing" in row,
+    }
+
+
+def _freeze_block_plan(plan: dict, snapshot_sections: list[dict]) -> dict:
+    """The block plan as frozen into ``template_snapshot.timing_blocks``: each
+    block's section ids resolved to the attempt's frozen ``section_index`` (D5).
+    Blocks whose sections froze no question are dropped and the rest renumbered;
+    a plan left with fewer than two blocks is unlocked."""
+    index_by_id = {
+        s.get("section_id"): int(s.get("section_index") or 0)
+        for s in snapshot_sections
+        if s.get("question_ids")
+    }
+    blocks = []
+    for b in plan.get("blocks") or []:
+        idxs = [index_by_id[sid] for sid in b.get("section_ids") or [] if sid in index_by_id]
+        if not idxs:
+            continue
+        blocks.append({**b, "block_index": len(blocks), "section_indexes": idxs})
+    locked = bool(plan.get("locked")) and len(blocks) > 1
+    if not locked and len(blocks) > 1:
+        blocks = [{
+            "block_index": 0,
+            "kind": mock_modes.BLOCK_PHASE,
+            "label": "Whole test",
+            "section_ids": [sid for b in blocks for sid in b["section_ids"]],
+            "section_indexes": [i for b in blocks for i in b["section_indexes"]],
+            "duration_sec": sum(int(b.get("duration_sec") or 0) for b in blocks),
+        }]
+    return {
+        "locked": locked,
+        "reason": plan.get("reason"),
+        "section_timing": plan.get("section_timing"),
+        "blocks": blocks,
+    }
 
 
 def _exam_is_retired(sb, exam_id: str) -> bool:
@@ -602,10 +649,11 @@ def persist_and_start(
     has_excluded = bool(
         (payload.get("structural_envelope") or {}).get("excluded_descriptive_sections")
     )
+    phase_timing = _phase_timing(sb, exam_phase_id)
     timing = (
         mock_modes.time_limit(
             mode, objective_sections, targets,
-            phase_duration_mins=_phase_duration_mins(sb, exam_phase_id),
+            phase_duration_mins=phase_timing["duration_mins"],
             has_excluded_sections=has_excluded,
         )
         if targets
@@ -740,6 +788,17 @@ def persist_and_start(
         sec["time_limit_mins"] = timing["section_time_mins"].get(sec.get("section_id"))
         # EXPO-1: rows held back by the exposure cooldown / drawn back to fill.
         sec.update(cooldown_by_section.get(sec.get("section_id"), {}))
+    # MOCK-FIX-3: the timing-block plan, frozen next to the D5 question snapshot
+    # and never recomputed during the attempt. Its blocks add up to the time
+    # limit, so expires_at (start + limit) is start + the sum of block times.
+    template_snapshot["timing_blocks"] = _freeze_block_plan(
+        mock_modes.timing_blocks(
+            mode, objective_sections, targets, timing,
+            section_timing=phase_timing["section_timing"],
+            locks_available=phase_timing["locks_available"],
+        ),
+        template_snapshot.get("sections") or [],
+    )
     if isinstance(payload.get("template_snapshot"), dict):
         payload["template_snapshot"].update(mode_record)
 

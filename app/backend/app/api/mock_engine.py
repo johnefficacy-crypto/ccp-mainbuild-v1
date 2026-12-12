@@ -6,6 +6,9 @@ Routes (all under /api/study/mocks):
   POST /attempts/:id/answer     -> idempotent upsert, reject if expired
   POST /attempts/:id/submit     -> score + finalise, idempotent
   GET  /attempts/:id/result     -> score summary + per-question breakdown
+  POST /attempts/:id/blocks/advance -> close the open timing block early and
+                                       open the next (MOCK-FIX-3); on the last
+                                       block, submit
 """
 from __future__ import annotations
 
@@ -29,6 +32,8 @@ from app.study_os.mastery_writer import (
 from app.study_os.mock_engine import (
     AnswerPersistenceError,
     AttemptFinalizationError,
+    BlockClosedError,
+    advance_block,
     ConflictError,
     SubmissionPersistenceError,
     SubmitConsistencyError,
@@ -75,6 +80,12 @@ class AnswerBody(BaseModel):
 
 class SubmitBody(BaseModel):
     claimed_answered_count: int | None = None
+
+
+class AdvanceBlockBody(BaseModel):
+    # The timing block the caller is leaving. A block the attempt has already
+    # left (double click, second tab, expiry) makes the call a no-op.
+    block_index: int = Field(ge=0)
 
 
 class StartPracticeBody(BaseModel):
@@ -198,6 +209,13 @@ async def answer(
         )
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
+    except BlockClosedError as exc:
+        # MOCK-FIX-3: the question's timing block is closed (or its deadline
+        # passed beyond the grace). The client re-fetches state and moves on.
+        raise HTTPException(
+            status_code=409,
+            detail={"code": "block_closed", "current_block_index": exc.current_block_index},
+        )
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
     except AnswerPersistenceError as exc:
@@ -301,6 +319,31 @@ async def submit(
     except RuntimeError:
         logger.exception("submit_attempt failed attempt=%s user=%s", attempt_id, user_id)
         raise HTTPException(status_code=500, detail="Could not submit attempt.")
+
+
+@router.post("/attempts/{attempt_id}/blocks/advance")
+async def advance_block_route(
+    attempt_id: str,
+    body: AdvanceBlockBody,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """MOCK-FIX-3: leave the open timing block early (unused time is lost)."""
+    user_id = user["id"]
+    try:
+        out = advance_block(get_supabase_admin(), user_id, attempt_id, body.block_index)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+    except RuntimeError:
+        logger.exception("advance_block failed attempt=%s user=%s", attempt_id, user_id)
+        raise HTTPException(status_code=503, detail="Could not move to the next block.", headers={"Retry-After": "1"})
+    if out.get("submit"):
+        # The last block: submit through the normal path (scoring, analytics,
+        # mastery write-back) exactly as the Submit button does.
+        result = await submit(attempt_id, SubmitBody(), user)
+        return {**out, "status": "submitted", "result": result}
+    return out
 
 
 @router.get("/attempts/{attempt_id}/result")

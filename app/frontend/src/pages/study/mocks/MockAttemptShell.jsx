@@ -13,6 +13,7 @@ import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLab
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { formatOptionLabel } from "./optionLabels";
 import { createActiveTimeTracker } from "./activeTimeTracker";
+import { blockNoun, blockOfQuestion } from "./timingBlocks";
 
 const DEBOUNCE_MS = 600;
 const MOCK_ATTEMPT_API_BASE = `${BACKEND_URL.replace(/\/+$/, "")}/api/study/mocks/attempts`;
@@ -41,6 +42,13 @@ export default function MockAttemptShell() {
   // Right-side question navigator is always visible on desktop; on small screens
   // it collapses to a bottom sheet toggled by this flag.
   const [paletteOpen, setPaletteOpen] = useState(false);
+  // MOCK-FIX-3 block runtime, always restored from the server.
+  const [currentBlock, setCurrentBlock] = useState(null);
+  const [blockRemaining, setBlockRemaining] = useState(null);
+  const [blockTick, setBlockTick] = useState(0);
+  const [advanceOpen, setAdvanceOpen] = useState(false);
+  const [transitioning, setTransitioning] = useState(false);
+  const [blockNotice, setBlockNotice] = useState(null);
 
   // Source-aware back link (e.g. "Back to UPSC CSE PYQs") when the attempt was
   // launched from an exam's PYQ Explorer. Null for attempts with no stored source.
@@ -76,7 +84,16 @@ export default function MockAttemptShell() {
       console.warn("[Shell] sync event enqueue error:", e);
     }
   }, []);
-  const answerSync = useAnswerSync({ postAnswer, onEvent: emitSyncEvent, debounceMs: DEBOUNCE_MS });
+  // A save refused with 409 block_closed: the block moved on server-side
+  // (expiry or another tab). Re-fetch and move to the open block.
+  const onBlockClosedRef = useRef(null);
+  const onBlockClosed = useCallback((detail) => onBlockClosedRef.current?.(detail), []);
+  const answerSync = useAnswerSync({
+    postAnswer,
+    onEvent: emitSyncEvent,
+    onBlockClosed,
+    debounceMs: DEBOUNCE_MS,
+  });
 
   // ── event bus init/teardown ────────────────────────────────────────────────
   useEffect(() => {
@@ -114,6 +131,19 @@ export default function MockAttemptShell() {
         setAttempt(data);
         setTimeRemaining(data.time_remaining_sec ?? null);
         setCurrentSection(Number(data.current_section_index || 0));
+        if (data.blocks_locked) {
+          // Resume: restore the open block from the server and start on its
+          // first question.
+          const cb = data.current_block_index ?? null;
+          setCurrentBlock(cb);
+          setBlockRemaining(data.current_block_remaining_sec ?? null);
+          setBlockTick((t) => t + 1);
+          const firstIdx = (data.questions || []).findIndex((qq) => blockOfQuestion(data.blocks, qq) === cb);
+          if (firstIdx > 0) {
+            setCurrentIdx(firstIdx);
+            setCurrentSection(Number(data.questions[firstIdx].section_index || 0));
+          }
+        }
 
         const initial = {};
         for (const q of data.questions || []) {
@@ -151,12 +181,15 @@ export default function MockAttemptShell() {
   // one) and run it while the tab is visible and the attempt is not submitting.
   useEffect(() => {
     const tracker = timeTrackerRef.current;
-    const qid = attempt?.questions?.[currentIdx]?.question_id || null;
+    const cq = attempt?.questions?.[currentIdx];
+    const qid = cq?.question_id || null;
     tracker.focus(qid);
     const visible = typeof document === "undefined" || document.visibilityState !== "hidden";
-    if (qid && visible && !submitting) tracker.resume();
+    // A question in a closed block is read-only: no active time accrues there.
+    const readOnly = Boolean(attempt?.blocks_locked) && blockOfQuestion(attempt.blocks, cq) !== currentBlock;
+    if (qid && visible && !submitting && !transitioning && !readOnly) tracker.resume();
     else tracker.pause();
-  }, [attempt, currentIdx, submitting]);
+  }, [attempt, currentIdx, submitting, transitioning, currentBlock]);
 
   // Tab hidden → pause the clock; visible again → resume on the same question.
   useEffect(() => {
@@ -208,6 +241,142 @@ export default function MockAttemptShell() {
     return () => clearInterval(timerRef.current);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [timeRemaining === null ? "null" : "ready"]);
+
+  // ── MOCK-FIX-3 block countdown ────────────────────────────────────────────
+  // The open block's own clock (MF3-b). Restarted from the server's
+  // current_block_remaining_sec on every load / refresh (blockTick).
+  const blockExpiryFired = useRef(false);
+  const currentBlockRef = useRef(null);
+  useEffect(() => { currentBlockRef.current = currentBlock; }, [currentBlock]);
+  useEffect(() => {
+    blockExpiryFired.current = false;
+    if (!attempt?.blocks_locked) return undefined;
+    const id = setInterval(() => {
+      setBlockRemaining((prev) => (prev === null ? null : Math.max(0, prev - 1)));
+    }, 1000);
+    return () => clearInterval(id);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [attempt?.blocks_locked, blockTick]);
+
+  // Re-read the attempt after a block transition (expiry, 409, advance). The
+  // server is authoritative: closed-block answers come from it, the open block
+  // keeps local edits, and the view moves to the open block's first question.
+  const refreshingRef = useRef(false);
+  async function refreshBlocks(reason) {
+    if (refreshingRef.current) return;
+    refreshingRef.current = true;
+    setTransitioning(true);
+    const leaving = currentBlockRef.current;
+    try {
+      const data = await api.get(`/api/study/mocks/attempts/${attemptId}`);
+      if (data.status === "submitted") {
+        navigate(`/app/study/mocks/attempts/${attemptId}/result`, { replace: true });
+        return;
+      }
+      const cb = data.current_block_index ?? null;
+      const qs = data.questions || [];
+      setAttempt(data);
+      setTimeRemaining(data.time_remaining_sec ?? null);
+      setCurrentBlock(cb);
+      setBlockRemaining(data.current_block_remaining_sec ?? null);
+      setBlockTick((t) => t + 1);
+      setResponses((prev) => {
+        const next = { ...prev };
+        for (const qq of qs) {
+          if (blockOfQuestion(data.blocks, qq) === cb) continue;
+          next[qq.question_id] = {
+            selected_option_id: qq.selected_option_id || null,
+            numeric_answer: qq.numeric_answer ?? null,
+            numeric_input: qq.numeric_answer == null ? "" : String(qq.numeric_answer),
+            is_marked_for_review: qq.is_marked_for_review || false,
+          };
+        }
+        return next;
+      });
+      const firstIdx = qs.findIndex((qq) => blockOfQuestion(data.blocks, qq) === cb);
+      if (firstIdx >= 0) {
+        setCurrentIdx((idx) => (blockOfQuestion(data.blocks, qs[idx]) === cb ? idx : firstIdx));
+        setCurrentSection(Number(qs[firstIdx].section_index || 0));
+      }
+      if (reason && leaving !== cb) {
+        const from = (data.blocks || []).find((b) => Number(b.block_index) === leaving);
+        const to = (data.blocks || []).find((b) => Number(b.block_index) === cb);
+        const fromLabel = from?.label || "This part";
+        const toLabel = to?.label || "the next part";
+        setBlockNotice(
+          reason === "expired"
+            ? `Time's up for ${fromLabel}. You're now on ${toLabel}.`
+            : `${fromLabel} has closed. You're now on ${toLabel}. Your saved answers are kept.`,
+        );
+      }
+    } catch (e) {
+      console.warn("[Shell] block refresh failed:", e);
+    } finally {
+      refreshingRef.current = false;
+      setTransitioning(false);
+    }
+  }
+  onBlockClosedRef.current = () => refreshBlocks("closed");
+
+  // The open block's clock reached 0. The last block ends the test (MF3-a);
+  // otherwise drain the block's pending saves (the server accepts them for a
+  // few seconds after the deadline) and move to the block the server opened.
+  async function onBlockExpired() {
+    const blocks = attempt?.blocks || [];
+    const cb = currentBlockRef.current;
+    if (cb == null) return;
+    if (cb >= blocks.length - 1) {
+      if (!autoSubmitFired.current) {
+        autoSubmitFired.current = true;
+        clearInterval(timerRef.current);
+        doSubmit(true);
+      }
+      return;
+    }
+    setTransitioning(true);
+    try {
+      flushDwellForCurrent();
+      const qids = (attempt?.questions || [])
+        .filter((qq) => blockOfQuestion(blocks, qq) === cb)
+        .map((qq) => qq.question_id);
+      await answerSync.flushMany?.(qids);
+    } finally {
+      setTransitioning(false);
+    }
+    await refreshBlocks("expired");
+  }
+  useEffect(() => {
+    if (!attempt?.blocks_locked || blockRemaining !== 0 || blockExpiryFired.current) return;
+    blockExpiryFired.current = true;
+    onBlockExpired();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [blockRemaining, attempt?.blocks_locked]);
+
+  // "Next paper / section": close the open block early (unused time is lost)
+  // after the aspirant confirms.
+  async function confirmAdvance() {
+    setAdvanceOpen(false);
+    const cb = currentBlockRef.current;
+    if (cb == null || refreshingRef.current) return;
+    setTransitioning(true);
+    try {
+      flushDwellForCurrent();
+      const qids = (attempt?.questions || [])
+        .filter((qq) => blockOfQuestion(attempt.blocks, qq) === cb)
+        .map((qq) => qq.question_id);
+      await answerSync.flushMany?.(qids);
+      const out = await api.post(`/api/study/mocks/attempts/${attemptId}/blocks/advance`, { block_index: cb });
+      if (out?.status === "submitted") {
+        navigate(`/app/study/mocks/attempts/${attemptId}/result`, { replace: true });
+        return;
+      }
+    } catch (e) {
+      console.warn("[Shell] advance failed; re-reading state:", e);
+    } finally {
+      setTransitioning(false);
+    }
+    await refreshBlocks(null);
+  }
 
   // ── track current question in event bus ──────────────────────────────────
   // IMPORTANT: these two concerns are merged into one effect so that when the
@@ -273,14 +442,25 @@ export default function MockAttemptShell() {
     const qs = attempt?.questions || [];
     const cq = qs[currentIdx];
     if (!cq) return;
+    // A closed block's question cannot be written (MOCK-FIX-3).
+    if (attempt?.blocks_locked && blockOfQuestion(attempt.blocks, cq) !== currentBlock) return;
     const qid = cq.question_id;
     const total = accrueDwell(qid);
     const r = responses[qid] || {};
     sendAnswer(qid, r.selected_option_id || null, r.is_marked_for_review || false, total, r.numeric_answer ?? null);
-  }, [attempt, currentIdx, responses, accrueDwell, sendAnswer]);
+  }, [attempt, currentIdx, currentBlock, responses, accrueDwell, sendAnswer]);
+
+  // MOCK-FIX-3: questions outside the open block are read-only (closed) or
+  // not yet reachable (upcoming).
+  function isReadOnly(questionId) {
+    if (!attempt?.blocks_locked) return false;
+    const qq = (attempt.questions || []).find((x) => x.question_id === questionId);
+    return blockOfQuestion(attempt.blocks, qq) !== currentBlock;
+  }
 
   // ── handle option select ──────────────────────────────────────────────────
   function selectOption(questionId, optionId) {
+    if (isReadOnly(questionId)) return;
     const dwell = accrueDwell(questionId);
     setResponses((prev) => {
       const cur = prev[questionId] || {};
@@ -301,6 +481,7 @@ export default function MockAttemptShell() {
 
   // ── handle numeric answer (integer/numerical questions) ─────────────────────
   function setNumericAnswer(questionId, rawValue) {
+    if (isReadOnly(questionId)) return;
     const dwell = accrueDwell(questionId);
     // Empty or non-numeric input → null (unattempted / fail-closed); the raw
     // string is kept for display so intermediate typing ("3.") isn't lost.
@@ -327,6 +508,7 @@ export default function MockAttemptShell() {
   // this queues that null through the same sync path so counts, the palette, and
   // the post-refresh/submit state all reflect the cleared question.
   function clearResponse(questionId) {
+    if (isReadOnly(questionId)) return;
     const dwell = accrueDwell(questionId);
     setResponses((prev) => {
       const cur = prev[questionId] || {};
@@ -345,6 +527,7 @@ export default function MockAttemptShell() {
   }
 
   function toggleReview(questionId) {
+    if (isReadOnly(questionId)) return;
     const dwell = accrueDwell(questionId);
     setResponses((prev) => {
       const cur = prev[questionId] || {};
@@ -380,7 +563,7 @@ export default function MockAttemptShell() {
   const kbdRef = useRef({});
   kbdRef.current = {
     attempt, currentIdx, currentSection,
-    confirmOpen, failedModalOpen, paletteOpen,
+    confirmOpen, failedModalOpen, paletteOpen, advanceOpen,
     failedCount: answerSync.failedCount,
     pendingCount: answerSync.pendingCount,
     submitting,
@@ -397,12 +580,13 @@ export default function MockAttemptShell() {
 
       if (e.key === "Escape") {
         if (h.confirmOpen) setConfirmOpen(false);
+        else if (h.advanceOpen) setAdvanceOpen(false);
         else if (h.failedModalOpen) setFailedModalOpen(false);
         else if (h.paletteOpen) setPaletteOpen(false);
         return;
       }
       // Don't hijack shortcuts while a blocking dialog is open.
-      if (h.confirmOpen || h.failedModalOpen) return;
+      if (h.confirmOpen || h.failedModalOpen || h.advanceOpen) return;
 
       const qs = a.questions || [];
       const cq = qs[h.currentIdx];
@@ -456,6 +640,13 @@ export default function MockAttemptShell() {
     const all = attempt?.questions || [];
     const nextIdx = currentIdx + 1;
     if (nextIdx >= all.length) return;
+    if (attempt?.blocks_locked) {
+      const nextBlock = blockOfQuestion(attempt.blocks, all[nextIdx]);
+      if (nextBlock != null && currentBlock != null && nextBlock > currentBlock) {
+        setAdvanceOpen(true);
+        return;
+      }
+    }
     // Capture dwell on the leaving question before any section flush/advance.
     flushDwellForCurrent();
     const nextSection = Number(all[nextIdx]?.section_index || 0);
@@ -571,6 +762,17 @@ export default function MockAttemptShell() {
   const sectionCount = sectionIndices.length || 1;
   const isLastQuestion = currentIdx === total - 1;
 
+  // MOCK-FIX-3 locked timing blocks.
+  const blocksLocked = Boolean(attempt.blocks_locked);
+  const blocks = attempt.blocks || [];
+  const curBlock = blocksLocked ? blocks.find((b) => Number(b.block_index) === currentBlock) : null;
+  const nextBlock = blocksLocked ? blocks.find((b) => Number(b.block_index) === Number(currentBlock) + 1) : null;
+  const qBlock = blocksLocked ? blockOfQuestion(blocks, q) : null;
+  const qReadOnly = blocksLocked && qBlock !== currentBlock;
+  const nextQBlock = blocksLocked ? blockOfQuestion(blocks, questions[currentIdx + 1]) : null;
+  const atBlockEnd = blocksLocked && !qReadOnly && nextBlock != null && nextQBlock != null && nextQBlock > currentBlock;
+  const shownTime = blocksLocked ? blockRemaining : timeRemaining;
+
   const { pendingCount, failedCount } = answerSync;
   const submitDisabled = submitting || pendingCount > 0;
   const submitTooltip = pendingCount > 0 ? `Waiting for ${pendingCount} answer${pendingCount === 1 ? "" : "s"} to save` : undefined;
@@ -590,7 +792,10 @@ export default function MockAttemptShell() {
     // With locks on, the palette only lets you move within the section you're
     // currently in — earlier sections are sealed, later ones not yet entered.
     const outOfSection = Number(qq.section_index || 0) !== currentSection;
-    const disabled = sectionLocked && outOfSection;
+    // MOCK-FIX-3: upcoming blocks are not reachable yet; closed blocks stay
+    // viewable but read-only.
+    const futureBlock = blocksLocked && Number(blockOfQuestion(blocks, qq)) > Number(currentBlock);
+    const disabled = (sectionLocked && outOfSection) || futureBlock;
     const syncState = answerSync.syncStates[qq.question_id]?.state;
     const isFailed = syncState === SYNC.FAILED;
     const isSyncing = syncState === SYNC.SAVING || syncState === SYNC.RETRYING;
@@ -638,11 +843,18 @@ export default function MockAttemptShell() {
             {sectionLocked ? " · locked" : ""}
           </span>
         )}
+        {blocksLocked && curBlock ? (
+          <span style={styles.sectionLabel} data-testid="attempt-block-label">
+            {curBlock.label} · {Number(currentBlock) + 1} of {blocks.length}
+          </span>
+        ) : null}
         <span
           data-testid="attempt-timer"
-          style={timeRemaining !== null && timeRemaining < 60 ? styles.timerWarn : styles.timer}
+          data-scope={blocksLocked ? "block" : "attempt"}
+          aria-label={blocksLocked && curBlock ? `Time left in ${curBlock.label}` : "Time left"}
+          style={shownTime !== null && shownTime < 60 ? styles.timerWarn : styles.timer}
         >
-          {timeRemaining !== null ? formatTime(timeRemaining) : "--"}
+          {shownTime !== null ? formatTime(shownTime) : "--"}
         </span>
         <button
           style={{ ...styles.submitBtn, opacity: submitDisabled ? 0.5 : 1, cursor: submitDisabled ? "not-allowed" : "pointer" }}
@@ -666,6 +878,24 @@ export default function MockAttemptShell() {
             <Link to={returnCtx.return_to} data-testid="attempt-back-source" style={styles.backLink}>
               ← {returnCtx.source_label}
             </Link>
+          ) : null}
+          {blockNotice ? (
+            <div role="status" data-testid="attempt-block-notice" style={styles.blockNotice}>
+              <span>{blockNotice}</span>
+              <button
+                type="button"
+                style={styles.noticeClose}
+                onClick={() => setBlockNotice(null)}
+                aria-label="Dismiss notice"
+              >
+                ✕
+              </button>
+            </div>
+          ) : null}
+          {qReadOnly ? (
+            <div data-testid="attempt-block-readonly" style={styles.readOnlyNote}>
+              This {blockNoun(blocks.find((b) => Number(b.block_index) === qBlock))} is closed. Answers are read-only.
+            </div>
           ) : null}
           {attempt.mode === "adaptive" ? (
             <WhyTheseTopics plan={attempt.adaptive_plan} className="mb-3" />
@@ -704,6 +934,8 @@ export default function MockAttemptShell() {
                     data-testid="attempt-numeric-input"
                     value={resp.numeric_input ?? (resp.numeric_answer == null ? "" : String(resp.numeric_answer))}
                     onChange={(e) => setNumericAnswer(q.question_id, e.target.value)}
+                    readOnly={qReadOnly}
+                    aria-readonly={qReadOnly}
                     placeholder="e.g. 42"
                     style={styles.numericInput}
                   />
@@ -717,6 +949,7 @@ export default function MockAttemptShell() {
                         key={opt.id}
                         data-testid={`attempt-option-${optIdx}`}
                         aria-pressed={selected}
+                        disabled={qReadOnly}
                         onClick={() => selectOption(q.question_id, opt.id)}
                         style={{
                           ...styles.optBtn,
@@ -737,11 +970,12 @@ export default function MockAttemptShell() {
                     type="checkbox"
                     data-testid="attempt-mark-review"
                     checked={Boolean(resp.is_marked_for_review)}
+                    disabled={qReadOnly}
                     onChange={() => toggleReview(q.question_id)}
                   />
                   &nbsp; Mark for review
                 </label>
-                {(Boolean(resp.selected_option_id) || resp.numeric_answer != null) ? (
+                {!qReadOnly && (Boolean(resp.selected_option_id) || resp.numeric_answer != null) ? (
                   <button
                     type="button"
                     data-testid="attempt-clear-response"
@@ -774,14 +1008,25 @@ export default function MockAttemptShell() {
             <span style={styles.progress}>
               {answered}/{total} answered
             </span>
-            <button
-              style={styles.navArrow}
-              data-testid="attempt-save-next"
-              disabled={isLastQuestion}
-              onClick={saveAndNext}
-            >
-              Save &amp; Next →
-            </button>
+            {atBlockEnd ? (
+              <button
+                style={styles.navArrow}
+                data-testid="attempt-next-block"
+                disabled={transitioning || submitting}
+                onClick={() => { flushDwellForCurrent(); setAdvanceOpen(true); }}
+              >
+                Next {blockNoun(nextBlock)} →
+              </button>
+            ) : (
+              <button
+                style={styles.navArrow}
+                data-testid="attempt-save-next"
+                disabled={isLastQuestion || transitioning}
+                onClick={saveAndNext}
+              >
+                Save &amp; Next →
+              </button>
+            )}
           </div>
         </div>
 
@@ -820,6 +1065,42 @@ export default function MockAttemptShell() {
       >
         Questions {answered}/{total}
       </button>
+
+      {/* MOCK-FIX-3: leave the open block early */}
+      {advanceOpen && nextBlock && (
+        <div style={styles.overlay}>
+          <div
+            style={styles.dialog}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="attempt-advance-title"
+            data-testid="attempt-advance-dialog"
+          >
+            <h3 id="attempt-advance-title" style={{ marginTop: 0 }}>Move to {nextBlock.label}?</h3>
+            <p>
+              Unused time is lost. You can&apos;t change answers in {curBlock?.label || "this part"} after
+              you move on.
+            </p>
+            <div style={styles.dialogActions}>
+              <button
+                style={styles.cancelBtn}
+                data-testid="attempt-advance-cancel"
+                onClick={() => setAdvanceOpen(false)}
+              >
+                Stay
+              </button>
+              <button
+                style={styles.confirmBtn}
+                data-testid="attempt-advance-confirm"
+                onClick={confirmAdvance}
+                disabled={transitioning}
+              >
+                Move on
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Confirm dialog */}
       {confirmOpen && (
@@ -938,6 +1219,9 @@ const styles = {
   navRow: { display: "flex", justifyContent: "space-between", alignItems: "center", padding: "12px 24px", borderTop: "1px solid #374151", background: "#1f2937" },
   navArrow: { padding: "8px 18px", background: "#374151", color: "#f9fafb", border: "none", borderRadius: 6, cursor: "pointer", fontSize: 14 },
   progress: { fontSize: 14, color: "#9ca3af" },
+  blockNotice: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, margin: "12px 28px 0", padding: "10px 14px", borderRadius: 8, background: "#1e3a8a", color: "#dbeafe", fontSize: 14 },
+  noticeClose: { background: "transparent", border: "none", color: "#dbeafe", cursor: "pointer", fontSize: 14 },
+  readOnlyNote: { margin: "12px 28px 0", padding: "8px 14px", borderRadius: 8, background: "#374151", color: "#e5e7eb", fontSize: 13 },
   overlay: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.7)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 100 },
   dialog: { background: "#1f2937", padding: 28, borderRadius: 12, maxWidth: 400, width: "90%", color: "#f9fafb" },
   dialogActions: { display: "flex", gap: 10, justifyContent: "flex-end", marginTop: 20 },

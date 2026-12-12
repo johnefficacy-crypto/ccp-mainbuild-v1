@@ -749,6 +749,9 @@ class SBStub:
             "section_locks_enabled": bool(
                 p_template_snapshot.get("section_locks_enabled", False)
             ),
+            # MOCK-FIX-3 (migration 342) column defaults.
+            "current_block_index": 0,
+            "block_state": None,
         }
         new_responses = [
             {

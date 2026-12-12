@@ -10,6 +10,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
  *   saved    → server ack
  *   retrying → failed once, backoff timer running
  *   failed   → retries exhausted (or a 4xx) — user action required
+ *   closed   → MOCK-FIX-3: the server refused the save because the question's
+ *              timing block is closed (409 block_closed). Terminal, not a
+ *              failure: the block can no longer be written, so it never blocks
+ *              submit; the server keeps the last answer it accepted.
  *
  * Retries use exponential backoff (1s, 2s, 4s; max 3) and reuse the same
  * client_seq so the server's idempotency guard collapses the duplicate write.
@@ -22,7 +26,16 @@ export const SYNC = Object.freeze({
   SAVED: "saved",
   RETRYING: "retrying",
   FAILED: "failed",
+  CLOSED: "closed",
 });
+
+/** MOCK-FIX-3: a save refused because its timing block is closed. */
+export function isBlockClosedError(e) {
+  return e?.status === 409 && e?.detail?.code === "block_closed";
+}
+
+const isTerminal = (state) =>
+  state === SYNC.SAVED || state === SYNC.FAILED || state === SYNC.CLOSED;
 
 const BACKOFFS_MS = [1000, 2000, 4000];
 const MAX_RETRIES = BACKOFFS_MS.length;
@@ -35,7 +48,7 @@ function isRetryable(status) {
   return status >= 500;
 }
 
-export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 }) {
+export default function useAnswerSync({ postAnswer, onEvent, onBlockClosed, debounceMs = 600 }) {
   const [syncStates, setSyncStates] = useState({});
 
   const debounceTimers = useRef({}); // questionId -> timeout id
@@ -68,7 +81,7 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
       [qid]: { ...syncStatesRef.current[qid], ...patch },
     };
     setSyncStates((prev) => ({ ...prev, [qid]: { ...prev[qid], ...patch } }));
-    if (patch.state === SYNC.SAVED || patch.state === SYNC.FAILED) {
+    if (isTerminal(patch.state)) {
       const arr = flushResolvers.current[qid];
       if (arr?.length) {
         delete flushResolvers.current[qid];
@@ -112,6 +125,17 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
       } catch (e) {
         if (!aliveRef.current) return;
         const status = e?.status;
+        if (isBlockClosedError(e)) {
+          setEntry(qid, { state: SYNC.CLOSED, error: null, attempt: retryCount });
+          onEvent?.("answer.save_failed", {
+            question_id: qid,
+            status,
+            reason: "block_closed",
+            attempt: retryCount,
+          });
+          onBlockClosed?.(e.detail);
+          return;
+        }
         if (!isRetryable(status)) {
           setEntry(qid, { state: SYNC.FAILED, error: e, attempt: retryCount });
           onEvent?.("answer.save_failed", {
@@ -147,7 +171,7 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
         }, delay);
       }
     },
-    [postAnswer, onEvent, setEntry],
+    [postAnswer, onEvent, onBlockClosed, setEntry],
   );
 
   /**
@@ -195,7 +219,7 @@ export default function useAnswerSync({ postAnswer, onEvent, debounceMs = 600 })
         // Check state inside the Promise constructor to avoid a race between
         // the doSave call above and registering the resolver.
         const state = syncStatesRef.current[qid]?.state;
-        if (!state || state === SYNC.SAVED || state === SYNC.FAILED) {
+        if (!state || isTerminal(state)) {
           resolve();
           return;
         }

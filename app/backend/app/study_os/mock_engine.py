@@ -24,6 +24,7 @@ from app.study_os.pyq_explanations import (
     explanations_for_pyq_questions,
 )
 from app.study_os.attempt_analytics import service as attempt_analytics
+from app.study_os import timing_blocks
 from app.study_os.attempt_event_types import (
     ATTEMPT_AUTO_SUBMITTED,
     ATTEMPT_STARTED,
@@ -855,8 +856,14 @@ def start_attempt(supabase: Any, user_id: str, template_slug: str) -> dict:
 
 
 def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
-    """Return current attempt state with saved responses and time_remaining_sec."""
+    """Return current attempt state with saved responses and time_remaining_sec.
+
+    MOCK-FIX-3: a locked attempt's timing blocks are expired lazily here (and on
+    every save) — a block past its deadline closes and the next one opens; after
+    the last block the attempt auto-submits through the sweeper's path.
+    """
     attempt = _fetch_attempt(supabase, user_id, attempt_id)
+    attempt, block_state = _sync_blocks(supabase, attempt, _now())
 
     resp_rows = _safe(
         lambda: supabase.table("mock_attempt_responses")
@@ -929,6 +936,13 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
         # picked and why (frozen at start; read-only here).
         "mode": attempt_mode(snapshot),
         "adaptive_plan": snapshot.get("adaptive_plan"),
+        # MOCK-FIX-3: timing blocks — plan + server runtime, and the open
+        # block's remaining seconds computed from its entered_at.
+        **(
+            block_state.public(_now())
+            if block_state is not None
+            else timing_blocks.unlocked_view(snapshot)
+        ),
     }
 
 
@@ -963,6 +977,140 @@ def enter_section(supabase: Any, user_id: str, attempt_id: str, section_index: i
     _safe(lambda: supabase.table("mock_attempt_section_state").upsert({"attempt_id": attempt_id, "section_index": section_index, "entered_at": now}).execute(), default=None)  # safe-write-ok: navigation state; non-critical, not used for scoring
     return {"ok": True, "current_section_index": section_index}
 
+# ── MOCK-FIX-3: timing-block runtime (server-authoritative) ───────────────────
+
+_BLOCK_CAS_RETRIES = 3
+
+
+class BlockClosedError(Exception):
+    """A save for a question whose timing block is closed (→ HTTP 409)."""
+
+    def __init__(self, current_block_index: int | None):
+        super().__init__("block_closed")
+        self.current_block_index = current_block_index
+
+
+def _write_blocks(supabase: Any, attempt: dict, state: "timing_blocks.BlockState") -> bool:
+    """Compare-and-set the block runtime on ``current_block_index``.
+
+    The UPDATE filters on the index this state was read at (and on
+    ``in_progress``), so of two racing writers — two tabs advancing, or an
+    advance and an expiry — exactly one moves the attempt; the loser re-reads.
+    ``expires_at`` follows the runtime: the open block's deadline plus the full
+    time of every later block, so the sweeper and the shared countdown see an
+    attempt that an early move made shorter (MF3-b)."""
+    patch = {
+        "current_block_index": state.current,
+        "block_state": state.to_column(),
+    }
+    final = state.final_deadline()
+    if final is not None:
+        patch["expires_at"] = final.isoformat()
+    try:
+        res = (
+            supabase.table("mock_attempts")
+            .update(patch)
+            .eq("id", attempt["id"])
+            .eq("status", "in_progress")
+            .eq("current_block_index", state.stored_current)
+            .execute()
+        )
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("block state write failed attempt=%s: %s", attempt.get("id"), exc)
+        return False
+    return bool(getattr(res, "data", None))
+
+
+def _refetch(supabase: Any, attempt: dict) -> dict:
+    return _fetch_attempt_by_id(supabase, attempt["id"]) or attempt
+
+
+def _sync_blocks(
+    supabase: Any, attempt: dict, cutoff: datetime
+) -> tuple[dict, "timing_blocks.BlockState | None"]:
+    """Lazy expiry (MF3-a): close every block whose deadline is at or before
+    ``cutoff`` and persist it; after the last block, auto-submit (stamped at the
+    last deadline, marked ``attempt.auto_submitted`` like any expiry). Returns
+    the (possibly re-read) attempt and its block state; ``None`` for an
+    unlocked attempt, which is left exactly as before."""
+    snapshot = attempt.get("template_snapshot") or {}
+    if not timing_blocks.is_locked(snapshot):
+        return attempt, None
+    plan = timing_blocks.plan_of(snapshot)
+    for _ in range(_BLOCK_CAS_RETRIES):
+        state = timing_blocks.BlockState(plan, attempt)
+        if attempt.get("status") != "in_progress":
+            return attempt, state
+        if not state.roll(cutoff):
+            break
+        if _write_blocks(supabase, attempt, state):
+            attempt = _refetch(supabase, attempt)
+            break
+        attempt = _refetch(supabase, attempt)  # lost the race: re-read, re-roll
+    state = timing_blocks.BlockState(plan, attempt)
+    if state.finished and attempt.get("status") == "in_progress":
+        auto_submit_attempt(supabase, attempt["id"])
+        attempt = _refetch(supabase, attempt)
+        state = timing_blocks.BlockState(plan, attempt)
+    return attempt, state
+
+
+def advance_block(supabase: Any, user_id: str, attempt_id: str, block_index: int) -> dict:
+    """Close the open block early and open the next (MF3-b: unused time is lost).
+
+    Idempotent and race-safe: ``block_index`` is the block the caller is leaving.
+    When the attempt has already moved past it (a double click, a second tab, or
+    an expiry that won the race) nothing changes and the current state is
+    returned with ``advanced: false``. Leaving the LAST block returns
+    ``submit: true`` — the route then submits through the normal submit path.
+    """
+    attempt = _fetch_attempt(supabase, user_id, attempt_id)
+    snapshot = attempt.get("template_snapshot") or {}
+    if not timing_blocks.is_locked(snapshot):
+        raise ValueError("attempt has no locked timing blocks")
+    if attempt.get("status") != "in_progress":
+        return {"ok": True, "advanced": False, "submit": False, "status": attempt.get("status"),
+                "current_block_index": None}
+    plan = timing_blocks.plan_of(snapshot)
+    attempt, state = _sync_blocks(supabase, attempt, _now())
+    for _ in range(_BLOCK_CAS_RETRIES):
+        if attempt.get("status") != "in_progress" or state.finished or state.current != int(block_index):
+            return {
+                "ok": True, "advanced": False, "submit": False, "status": attempt.get("status"),
+                "current_block_index": None if state.finished else state.current,
+            }
+        state.advance(_now())
+        if _write_blocks(supabase, attempt, state):
+            return {
+                "ok": True, "advanced": True, "submit": state.finished, "status": "in_progress",
+                "current_block_index": None if state.finished else state.current,
+            }
+        attempt = _refetch(supabase, attempt)
+        state = timing_blocks.BlockState(plan, attempt)
+    raise RuntimeError("could not advance the timing block (concurrent writes)")
+
+
+def _close_blocks_for_submit(supabase: Any, attempt: dict) -> dict:
+    """Before a user submit of a locked attempt: expire what is past its
+    deadline (beyond the save grace) and close the open block as ``submitted``.
+    Best effort — CORR-1 re-derives block closes from ``submitted_at`` anyway —
+    so a lost race never blocks the submit. Returns the (re-read) attempt."""
+    now = _now()
+    attempt, state = _sync_blocks(
+        supabase, attempt, now - timedelta(seconds=timing_blocks.GRACE_SEC)
+    )
+    plan = timing_blocks.plan_of(attempt.get("template_snapshot") or {})
+    for _ in range(_BLOCK_CAS_RETRIES):
+        if state is None or state.finished or attempt.get("status") != "in_progress":
+            return attempt
+        state.close_for_submit(now)
+        if _write_blocks(supabase, attempt, state):
+            return _refetch(supabase, attempt)
+        attempt = _refetch(supabase, attempt)
+        state = timing_blocks.BlockState(plan, attempt)
+    return attempt
+
+
 def save_answer(
     supabase: Any,
     user_id: str,
@@ -989,9 +1137,22 @@ def save_answer(
     attempt = _fetch_attempt(supabase, user_id, attempt_id)
     if attempt["status"] != "in_progress":
         raise ValueError("attempt is not in progress")
+    snapshot = attempt.get("template_snapshot") or {}
+    if timing_blocks.is_locked(snapshot):
+        # MOCK-FIX-3: expire lazily (auto-submitting after the last block), then
+        # accept a save only for the open block, or for a block that just
+        # expired, within GRACE_SEC of its deadline.
+        now = _now()
+        attempt, block_state = _sync_blocks(supabase, attempt, now)
+        if attempt.get("status") != "in_progress":
+            raise ValueError("attempt is not in progress")
+        q_block = timing_blocks.block_of_section(
+            timing_blocks.plan_of(snapshot), _question_section_index(snapshot, question_id)
+        )
+        if not block_state.accepts_save(q_block, now):
+            raise BlockClosedError(None if block_state.finished else block_state.current)
     if _time_remaining_sec(attempt) <= 0:
         raise ValueError("attempt has expired")
-    snapshot = attempt.get("template_snapshot") or {}
     if bool(attempt.get("section_locks_enabled")):
         expected = _question_section_index(snapshot, question_id)
         if expected is not None and expected != int(attempt.get("current_section_index") or 0):
@@ -1327,6 +1488,15 @@ def submit_attempt(
 
     if attempt["status"] != "in_progress":
         raise ValueError("attempt is not in progress")
+
+    if timing_blocks.is_locked(attempt.get("template_snapshot") or {}):
+        # MOCK-FIX-3: close the open block as submitted (or, past the last
+        # deadline and its grace, the expiry auto-submits it first).
+        attempt = _close_blocks_for_submit(supabase, attempt)
+        if attempt.get("status") == "submitted":
+            return _build_result(supabase, attempt)
+        if attempt.get("status") != "in_progress":
+            raise ValueError("attempt is not in progress")
 
     if claimed_answered_count is not None:
         resp_rows = _safe(

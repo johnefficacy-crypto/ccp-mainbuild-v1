@@ -800,6 +800,42 @@
           "depends_on": [
             "mock-fix-1-live-phase-readiness"
           ]
+        },
+        {
+          "id": "mock-fix-3",
+          "title": "MOCK-FIX-3 locked timing blocks for generated mocks (paper / sectional / composite)",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-3 freezes a timing-block plan into each generated attempt at start: a paper always locks at its boundary, a section locks only when its phase is flagged sectional (migration 342 adds exam_phases.section_timing, default composite), and topic mocks never lock. The server owns the runtime: blocks expire lazily on every state read and save, advance and expiry are compare-and-set on mock_attempts.current_block_index, a save for a closed block returns 409 block_closed after a 5 s grace, and the last block auto-submits. The per-phase plans were derived from the committed pattern packs, not live data.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-19T12:00:00Z",
+          "next_action": "After the MOCK-FIX-3 PR and migration 342 are deployed, run docs/runbooks/mock-fix-3.md (validation SQL, SEBI Grade A 2025 Phase I paper-locking smoke, SSC CGL Tier I unlocked smoke) and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/mock_modes.py",
+            "app/backend/app/study_os/timing_blocks.py",
+            "app/backend/app/study_os/mock_engine.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/api/mock_engine.py",
+            "app/backend/app/study_os/attempt_analytics/service.py",
+            "app/frontend/src/pages/study/mocks/MockAttemptShell.jsx",
+            "app/frontend/src/pages/study/mocks/TcsIonAttemptShell.jsx",
+            "app/supabase/migrations/342_mock_fix_3_timing_blocks.sql",
+            "app/supabase/validation/validate_mock_fix_3.sql"
+          ],
+          "runbook": "docs/runbooks/mock-fix-3.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-3-no-paper-lock",
+              "summary": "Generated mocks for papered phases (SEBI, PFRDA, IFSCA Phase I) ran as one composite clock: an aspirant could spend Paper 2's time on Paper 1, which the exam does not allow."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs migration 342 applied, the deployed backend and frontend, and a test learner against the live environment."
+          ],
+          "depends_on": [
+            "mock-fix-2-live-modes"
+          ]
         }
       ]
     },
