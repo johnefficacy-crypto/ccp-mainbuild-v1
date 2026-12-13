@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-ayushman-bharat-health-insurance",
+  "title": "Ayushman Bharat: PM-JAY and the health and wellness centres",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "bd23f639-354b-49e1-a8be-be068316153d",
+    "microtopic_name": "Ayushman Bharat and health insurance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana guidelines, National Health Authority",
+    "Union Cabinet decision of 11 September 2024 on senior citizens aged 70 and above",
+    "National Health Policy, 2017",
+    "National Health Accounts Estimates for India 2021-22"
+  ],
+  "one_line": "Ayushman Bharat (2018) has two arms: Ayushman Arogya Mandirs for primary care and PM-JAY, giving ₹5 lakh of cashless hospital cover per family a year and, since October 2024, covering everyone aged 70 and above.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cover",
+      "prompt": "What cover does PM-JAY give?",
+      "answer": "₹5 lakh per family per year for secondary and tertiary hospitalisation, cashless, on a family floater basis.",
+      "section_key": "pmjay"
+    },
+    {
+      "key": "launch",
+      "prompt": "When and where was PM-JAY launched?",
+      "answer": "23 September 2018 at Ranchi.",
+      "section_key": "pmjay"
+    },
+    {
+      "key": "who",
+      "prompt": "Who implements PM-JAY?",
+      "answer": "The National Health Authority at the Centre and State Health Agencies in States.",
+      "section_key": "pmjay"
+    },
+    {
+      "key": "seniors",
+      "prompt": "What changed for senior citizens in 2024?",
+      "answer": "All citizens aged 70 and above get PM-JAY cover of ₹5 lakh irrespective of income, through the Ayushman Vay Vandana card, from 29 October 2024.",
+      "section_key": "pmjay"
+    },
+    {
+      "key": "aam",
+      "prompt": "What are Ayushman Arogya Mandirs?",
+      "answer": "Sub-centres and primary health centres upgraded as health and wellness centres offering comprehensive primary care; about 1.5 lakh planned.",
+      "section_key": "primary"
+    },
+    {
+      "key": "abdm",
+      "prompt": "What is ABHA?",
+      "answer": "Ayushman Bharat Health Account: a 14-digit health identity under the Ayushman Bharat Digital Mission, launched on 27 September 2021.",
+      "section_key": "others"
+    },
+    {
+      "key": "oope",
+      "prompt": "What share of health spending is out-of-pocket?",
+      "answer": "39.4% of total health expenditure in 2021-22 (National Health Accounts), down from over 60% a decade earlier.",
+      "section_key": "why"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why it was needed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian households pay a large part of health costs directly, and a hospital stay can push a family into poverty. Public health spending has been low and earlier insurance (the Rashtriya Swasthya Bima Yojana of 2008, with cover of ₹30,000) was shallow. The **National Health Policy, 2017** set the goal of universal health coverage and public spending of 2.5% of GDP. **Ayushman Bharat**, announced in the 2018-19 Budget, follows it with a two-part design: strengthen primary care, and insure the poor against hospital costs."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "oope",
+              "claim": "Out-of-pocket expenditure as a share of total health expenditure, 2021-22",
+              "value": "39.4%; government health expenditure 1.84% of GDP",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Health Systems Resource Centre, MoHFW"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "primary",
+      "title": "Ayushman Arogya Mandir",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What",
+              "text": "Existing sub-health centres and primary health centres upgraded to **health and wellness centres**; renamed Ayushman Arogya Mandir in 2023. The first opened at Jangla, Bijapur (Chhattisgarh) on 14 April 2018."
+            },
+            {
+              "label": "Services",
+              "text": "Twelve packages: maternal and child health, communicable diseases, screening for hypertension, diabetes and common cancers, mental health, elderly and palliative care, oral, eye and ENT care, plus free essential drugs and diagnostics and teleconsultation."
+            },
+            {
+              "label": "Staff",
+              "text": "A Community Health Officer leads the sub-centre level team with ANMs and ASHAs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmjay",
+      "title": "Pradhan Mantri Jan Arogya Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cover",
+              "text": "**₹5 lakh per family per year**; no cap on family size or age; pre-existing diseases covered from day one."
+            },
+            {
+              "label": "Benefits",
+              "text": "About 1,900 treatment packages; three days of pre-hospitalisation and fifteen days of post-hospitalisation expenses."
+            },
+            {
+              "label": "Beneficiaries",
+              "text": "Bottom 40% of the population: families identified from the Socio-Economic Caste Census 2011 by deprivation and occupation, later enlarged to about **12 crore families** (about 55 crore people). ASHA and Anganwadi workers and helpers were added in 2024."
+            },
+            {
+              "label": "Senior citizens",
+              "text": "From **29 October 2024**, everyone aged **70 and above** is covered regardless of income; seniors in already covered families get a separate top-up of ₹5 lakh for themselves."
+            },
+            {
+              "label": "Delivery",
+              "text": "Cashless and paperless at empanelled public and private hospitals, **portable across States**."
+            },
+            {
+              "label": "Funding",
+              "text": "Centrally Sponsored: 60:40, 90:10 for north-eastern and Himalayan States."
+            },
+            {
+              "label": "Models",
+              "text": "States choose the trust, insurance or mixed model."
+            },
+            {
+              "label": "Agency",
+              "text": "**National Health Authority**, an attached office of the health ministry."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A covered family of six has one member aged 73. In a year the senior has heart surgery costing ₹4.2 lakh, a child has an operation costing ₹1.5 lakh and another adult is hospitalised for ₹3 lakh. How much is cashless?",
+          "steps": [
+            "The family floater of ₹5 lakh covers members below 70; the senior has a separate top-up of ₹5 lakh.",
+            "Senior's claim of ₹4.2 lakh is within the top-up: fully cashless.",
+            "Other members' claims = 1.5 + 3 = ₹4.5 lakh, within the ₹5 lakh floater: fully cashless.",
+            "Without the 2024 change the three claims (₹8.7 lakh) would have exceeded ₹5 lakh by ₹3.7 lakh."
+          ],
+          "answer": "All ₹8.7 lakh is cashless; the senior's top-up saves the family ₹3.7 lakh."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM-JAY",
+            "definition": "Insurance arm: pays for secondary and tertiary hospital care up to ₹5 lakh a family."
+          },
+          "b": {
+            "term": "Ayushman Arogya Mandir",
+            "definition": "Service arm: delivers free primary care, screening, drugs and diagnostics near home."
+          },
+          "difference": "One finances hospitalisation; the other provides primary care.",
+          "test": "Outpatient consultation is not covered by PM-JAY.",
+          "common_error": "Saying PM-JAY cover is ₹5 lakh per person."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other Ayushman Bharat pillars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Ayushman Bharat Digital Mission",
+              "2021",
+              "ABHA number, registries of health professionals and facilities, consent-based health records"
+            ],
+            [
+              "PM Ayushman Bharat Health Infrastructure Mission",
+              "2021",
+              "₹64,180 crore over five years for critical care blocks, block public health units, laboratories and surveillance"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other cover",
+              "text": "Employees' State Insurance Scheme and the Central Government Health Scheme for the organised sector; State schemes often top up PM-JAY."
+            },
+            {
+              "label": "Critiques",
+              "text": "Low public spending overall, fraud and denial by private hospitals, weak coverage of outpatient costs and medicines, uneven hospital availability in poorer States, and the 'missing middle' without any cover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PM-JAY cover: ₹5 lakh per family per year (distractors: ₹1 lakh, ₹2 lakh, ₹30,000)."
+            },
+            {
+              "angle": "Launch date and place of PM-JAY: 23 September 2018, Ranchi."
+            },
+            {
+              "angle": "Age from which all citizens are covered: 70 and above, from 29 October 2024."
+            },
+            {
+              "angle": "Implementing agency: National Health Authority."
+            },
+            {
+              "angle": "Digits in an ABHA number: 14."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 52 of 136 units; 49,102 words in all. Validator run with `--today 2026-12-13`.
+Written 66 of 136 units; 61,753 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -56,8 +56,22 @@ Written 52 of 136 units; 49,102 words in all. Validator run with `--today 2026-1
 | esi-gov-parliamentary-committees-oversight | Parliamentary committees and oversight | 951 | 7 |
 | esi-gov-right-to-information | Right to Information | 965 | 7 |
 | esi-gov-schedules-constitution | Schedules of the Constitution | 998 | 7 |
+| esi-edu-adult-vocational-nonformal | Adult, vocational and non-formal education | 952 | 7 |
+| esi-edu-ayushman-bharat-health-insurance | Ayushman Bharat and health insurance | 853 | 6 |
+| esi-edu-community-health-maternal-child | Community health workers and maternal-child health programmes | 802 | 6 |
+| esi-edu-disease-elimination-missions | Disease elimination missions | 823 | 6 |
+| esi-edu-education-market-online-learning | Education sector market and online learning | 911 | 7 |
+| esi-edu-food-safety-standards | Food safety and standards | 924 | 7 |
+| esi-edu-higher-education-aishe | Higher education, enrolment and AISHE | 782 | 6 |
+| esi-edu-national-education-policy-2020 | National Education Policy 2020 | 972 | 7 |
+| esi-edu-nfhs-health-indicators | National family health surveys and health indicators | 923 | 7 |
+| esi-edu-nutrition-missions-poshan | Nutrition missions and POSHAN | 961 | 7 |
+| esi-edu-right-to-education-act | Right to Education Act | 961 | 7 |
+| esi-edu-scholarships-student-support | Scholarships and student support schemes | 1001 | 7 |
+| esi-edu-school-schemes-curriculum | School education schemes and curriculum frameworks | 887 | 6 |
+| esi-edu-tribal-residential-education | Tribal residential education | 899 | 6 |
 
-## Facts to verify (68)
+## Facts to verify (82)
 
 | note | fact | where to check |
 |---|---|---|
@@ -129,6 +143,20 @@ Written 52 of 136 units; 49,102 words in all. Validator run with `--today 2026-1
 | esi-gov-ministries-organisation | Any ministry created, merged or renamed in 2026; current list of Cabinet Committees; nodal ministry of the law replacing MGNREGA | Cabinet Secretariat: Allocation of Business Rules (latest amendment) |
 | esi-gov-right-to-information | Commencement of DPDP Act Section 44(3) amending RTI Section 8(1)(j) (DPDP Rules notified November 2025) and any later RTI amendment | Gazette notifications; DoPT |
 | esi-gov-schedules-constitution | No change to Fifth or Sixth Schedule coverage (for example Ladakh's demand) or to the count of States and Union Territories in 2026 | Ministry of Home Affairs; legislative.gov.in |
+| esi-edu-adult-vocational-nonformal | List of States and UTs declared fully literate under ULLAS up to 2026; latest PLFS literacy rate; ITI upgradation scheme name and outlay | Ministry of Education; MoSPI; MSDE |
+| esi-edu-ayushman-bharat-health-insurance | Current counts (Ayushman cards, hospital admissions, operational Ayushman Arogya Mandirs), non-implementing States, and the latest National Health Accounts (2022-23) out-of-pocket share | nha.gov.in dashboard; NHSRC |
+| esi-edu-community-health-maternal-child | SRS values: MMR 88 (2021-23), IMR 25 (2023) and any newer SRS bulletin; current JSY amounts | Registrar General of India SRS bulletins; NHM |
+| esi-edu-disease-elimination-missions | WHO Global TB Report 2026 figures; whether WHO has validated kala-azar elimination; status of the measles-rubella 2026 target and of any revised TB target year | WHO; Central TB Division; NCVBDC |
+| esi-edu-education-market-online-learning | Size of the education and ed-tech market (not stated: no official figure); UDISE+ 2024-25 connectivity numbers; list of foreign campuses approved to date | UDISE+; UGC; IFSCA |
+| esi-edu-food-safety-standards | Latest State Food Safety Index toppers (not stated); any amendment to penalties (Jan Vishwas changes) or to licensing turnover slabs | fssai.gov.in |
+| esi-edu-higher-education-aishe | AISHE 2022-23 and later editions (enrolment about 4.46 crore and GER about 29.5% were reported; not used because unconfirmed); status of the Bill for a single higher education regulator; NIRF 2026 toppers | aishe.gov.in; Ministry of Education; PRS |
+| esi-edu-national-education-policy-2020 | Status of the higher education regulator Bill; NIPUN Bharat deadline (2026-27) and any extension; number of PM SHRI schools | Ministry of Education |
+| esi-edu-nfhs-health-indicators | Whether NFHS-6 (2023-24) results have been released; if so every NFHS-5 figure in this note is superseded | rchiips.org/nfhs; MoHFW |
+| esi-edu-nutrition-missions-poshan | Global Hunger Index 2026 rank and score (note carries 2025: rank 102 of 123, score 25.8, from memory); Poshan 2.0 and PM POSHAN continuation beyond 2025-26 and current coverage | globalhungerindex.org; MWCD; Ministry of Education |
+| esi-edu-right-to-education-act | States that have ended no-detention, and the Centre's December 2024 rules for Central schools; any proposal enacted to extend the Act to ages 3 to 18 | Ministry of Education; Gazette |
+| esi-edu-scholarships-student-support | Current amounts and income ceilings (NMMSS ₹12,000 and ₹3.5 lakh; PM-USP amounts and ₹4.5 lakh ceiling); PM Internship Scheme status after the pilot; scheme continuations for 2026-31 | scholarships.gov.in; Ministry of Education |
+| esi-edu-school-schemes-curriculum | UDISE+ 2024-25 figures quoted from memory (24.7 crore students, 14.7 lakh schools, dropout 2.3/3.5/8.2%) and UDISE+ 2025-26 if released; Samagra Shiksha continuation and outlay for 2026-31 | udiseplus.gov.in; Ministry of Education |
+| esi-edu-tribal-residential-education | Number of EMRS sanctioned and functional in 2026; cost norms (₹38 crore, ₹48 crore, ₹1.09 lakh per student); progress of the 38,800 recruitment | nests.tribal.gov.in; Ministry of Tribal Affairs |
 
 ## Overlaps
 
@@ -166,27 +194,20 @@ Written 52 of 136 units; 49,102 words in all. Validator run with `--today 2026-1
 | esi-bank-rbi-committees-working-groups | esi-bank-public-sector-bank-reforms; esi-bank-lead-bank-scheme-district-credit; fsa-rbi-act-mpc-inflation-targeting | List note; substance of each reform is in its own note |
 | esi-bank-sovereign-infrastructure-funds | fin-dfis-nabard-sidbi-nhb-nabfid-exim; esi National Infrastructure Pipeline note; finance InvITs note | NIIF structure here; NaBFID detail in the finance DFI note; pipeline in the NIP note |
 | esi-gov-finance-commission-fiscal-federalism | finance: Finance Commission and devolution criteria | Constitutional design and federal debate here; criteria definitions in the finance note |
+| esi-edu-ayushman-bharat-health-insurance | esi life and accident insurance schemes; esi welfare schemes for senior citizens | PM-JAY here; PMJJBY/PMSBY and other senior schemes in those notes |
+| esi-edu-community-health-maternal-child | esi nutrition missions and POSHAN; esi women and child welfare schemes | Health-side schemes here; ICDS/POSHAN and Mission Shakti in those notes |
+| esi-edu-education-market-online-learning | esi higher education and AISHE; esi scholarships and student support | Regulators and enrolment data, and loan terms, are in those notes |
+| esi-edu-national-education-policy-2020 | esi school education schemes and curriculum frameworks; esi higher education and AISHE | Policy design here; scheme details and enrolment data in those notes |
+| esi-edu-nfhs-health-indicators | esi-edu-community-health-maternal-child; esi nutrition missions; esi gender statistics | Survey and its numbers here; schemes that act on them in those notes |
+| esi-edu-school-schemes-curriculum | esi-edu-national-education-policy-2020; esi-edu-right-to-education-act; esi-edu-nutrition-missions-poshan | Scheme mechanics and data here; policy, the Act and school meals in those notes |
+| esi-edu-tribal-residential-education | esi tribal welfare and particularly vulnerable tribal groups | Schools here; PM-JANMAN and wider tribal welfare in that note |
 
-## Not written (84)
+## Not written (70)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Education, Health and Human Development | Adult, vocational and non-formal education | 749a4d1c-5502-4cf7-b31e-52fd1b673e2f |
-| Education, Health and Human Development | Ayushman Bharat and health insurance | bd23f639-354b-49e1-a8be-be068316153d |
-| Education, Health and Human Development | Community health workers and maternal-child health programmes | 311bedc8-f9af-49ae-bc73-316190ebc302 |
-| Education, Health and Human Development | Disease elimination missions | 0b985eb1-ba0f-43d7-9f8c-dc0650a0c91e |
-| Education, Health and Human Development | Education sector market and online learning | de46c277-f402-4137-8f97-aebe2fbe3fa6 |
-| Education, Health and Human Development | Food safety and standards | c0a7c245-3fb1-4a85-9f8e-2c3399bf68af |
-| Education, Health and Human Development | Higher education, enrolment and AISHE | 3b29fc1a-f888-4188-8f85-a828933d644e |
-| Education, Health and Human Development | National Education Policy 2020 | 05a332b6-47f0-46fc-ae4d-86f2fc883872 |
-| Education, Health and Human Development | National family health surveys and health indicators | 179feef8-e17e-4adc-a782-c7a24a84ead1 |
-| Education, Health and Human Development | Nutrition missions and POSHAN | a019a036-4990-494f-ba26-4d7d73152c85 |
-| Education, Health and Human Development | Right to Education Act | 88076255-4d18-4da2-9791-782e06adf825 |
-| Education, Health and Human Development | Scholarships and student support schemes | 572d0eaa-691a-4172-aa52-98a315b3f558 |
-| Education, Health and Human Development | School education schemes and curriculum frameworks | e7ca4271-6ec8-4a73-be40-7e7dd799da28 |
-| Education, Health and Human Development | Tribal residential education | c5dad17a-4e02-4d2e-9dc2-2734e2313497 |
 | Indian Economy, Public Finance and Industry | Balance of payments and the external sector | a0b3ccef-9ea8-4bce-9a3d-1eacb5cfe165 |
 | Indian Economy, Public Finance and Industry | Ease of doing business and reform rankings | 5ea94c26-23cd-446f-b227-d4c886223566 |
 | Indian Economy, Public Finance and Industry | Economic reforms of 1991 and liberalisation | 9a64933c-c2fa-4db6-aed5-2b87f33c8202 |

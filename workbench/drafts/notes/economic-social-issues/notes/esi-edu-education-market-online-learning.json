@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-education-market-online-learning",
+  "title": "Online learning and the education market: platforms and rules",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "de46c277-f402-4137-8f97-aebe2fbe3fa6",
+    "microtopic_name": "Education sector market and online learning"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC (Credit Framework for Online Learning Courses through SWAYAM) Regulations, 2021",
+    "UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020",
+    "UGC (Setting up and Operation of Campuses of Foreign Higher Educational Institutions in India) Regulations, 2023",
+    "PM eVIDYA guidelines (Ministry of Education, 2020); UDISE+ 2023-24"
+  ],
+  "one_line": "Public digital platforms (DIKSHA for schools, SWAYAM for higher education, PM eVIDYA channels) sit beside a private ed-tech market; up to 40% of a programme's credits can be earned through SWAYAM courses.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "swayam",
+      "prompt": "What is SWAYAM and when was it launched?",
+      "answer": "Study Webs of Active-Learning for Young Aspiring Minds: the national MOOC platform, launched on 9 July 2017.",
+      "section_key": "public"
+    },
+    {
+      "key": "credit",
+      "prompt": "What share of credits can be earned through SWAYAM?",
+      "answer": "Up to 40% of the total courses in a programme in a semester, raised from 20% in 2021.",
+      "section_key": "public"
+    },
+    {
+      "key": "diksha",
+      "prompt": "What is DIKSHA?",
+      "answer": "Digital Infrastructure for Knowledge Sharing (2017): the 'one nation, one digital platform' for school education, with QR-coded textbooks.",
+      "section_key": "public"
+    },
+    {
+      "key": "evidya",
+      "prompt": "What is PM eVIDYA?",
+      "answer": "A May 2020 initiative unifying digital, online and on-air education, including 'one class, one channel' television channels.",
+      "section_key": "public"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the FDI limit in education?",
+      "answer": "100% under the automatic route.",
+      "section_key": "market"
+    },
+    {
+      "key": "foreign",
+      "prompt": "Which foreign universities may set up campuses in India under the 2023 UGC regulations?",
+      "answer": "Those ranked within the global top 500 overall or in a subject, or with outstanding expertise in an area.",
+      "section_key": "market"
+    },
+    {
+      "key": "coaching",
+      "prompt": "What age limit do the 2024 coaching centre guidelines set?",
+      "answer": "No enrolment of students below 16 years or before completing secondary school.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Education as public service and as market",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Education in India is both a constitutional duty of the State and a large private market. Private unaided schools, colleges, coaching institutes and ed-tech firms together serve a large share of students, and households spend heavily on tuition. Institutions must legally be **not-for-profit** trusts, societies or Section 8 companies, but services around them (coaching, test preparation, content, software) are commercial. The pandemic moved teaching online almost overnight and exposed a **digital divide**. Policy since then has two tracks: free public digital infrastructure, and conduct rules for private providers."
+        }
+      ]
+    },
+    {
+      "key": "public",
+      "title": "Public digital platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Year",
+            "Level",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "NPTEL",
+              "2003",
+              "Engineering and science",
+              "Video courses by IITs and IISc"
+            ],
+            [
+              "DIKSHA",
+              "2017",
+              "School",
+              "E-content mapped to curriculum, QR-coded textbooks, teacher training (NISHTHA)"
+            ],
+            [
+              "SWAYAM",
+              "2017",
+              "Class 9 to postgraduate",
+              "Free MOOCs with proctored examinations and credit transfer; nine national coordinators"
+            ],
+            [
+              "SWAYAM Prabha",
+              "2017",
+              "School and higher",
+              "Direct-to-home educational channels; expanded to 200 channels under PM eVIDYA"
+            ],
+            [
+              "National Digital Library",
+              "2018",
+              "All",
+              "Single window to learning resources"
+            ],
+            [
+              "PM eVIDYA",
+              "2020",
+              "School",
+              "Umbrella for multi-mode access: DIKSHA, television, radio, podcasts, content for learners with disabilities"
+            ],
+            [
+              "Academic Bank of Credits",
+              "2021",
+              "Higher",
+              "Digital store of credits allowing transfer and multiple entry and exit; linked to the APAAR identity"
+            ],
+            [
+              "National Digital Education Architecture",
+              "2021",
+              "School",
+              "Open standards and building blocks for the school ecosystem"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A four-year undergraduate programme has 160 credits, 20 in each semester. What is the largest number of credits a student may earn through SWAYAM in one semester, and over the programme if she uses the limit every semester?",
+          "steps": [
+            "Limit = 40% of the courses offered in a semester.",
+            "Per semester: 40% of 20 = 8 credits.",
+            "Over eight semesters: 8 × 8 = 64 credits, that is 40% of 160."
+          ],
+          "answer": "Eight credits a semester and 64 over the programme; before 2021 the limit was 20%, or 32 credits."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SWAYAM",
+            "definition": "MOOC platform mainly for higher education, with examinations and credit transfer."
+          },
+          "b": {
+            "term": "DIKSHA",
+            "definition": "School education platform with curriculum-linked content and teacher training."
+          },
+          "difference": "SWAYAM awards transferable credits; DIKSHA supports school teaching and learning.",
+          "test": "'QR code in textbooks' means DIKSHA; 'credit transfer' means SWAYAM.",
+          "common_error": "Saying SWAYAM Prabha is a web portal; it is a set of television channels."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "title": "The private and cross-border market",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Foreign investment",
+              "text": "**100% FDI** under the automatic route in education."
+            },
+            {
+              "label": "Online degrees",
+              "text": "Under the 2020 regulations, universities meeting accreditation or ranking thresholds may offer full online degree programmes; others need UGC approval. Franchising of online degrees to ed-tech firms is prohibited."
+            },
+            {
+              "label": "Foreign campuses",
+              "text": "The 2023 regulations let top-500 foreign universities open campuses with freedom on fees and admissions; campuses may not offer programmes online. Separately, foreign universities operate in GIFT City under IFSCA rules: Deakin and Wollongong were the first."
+            },
+            {
+              "label": "Indian campuses abroad",
+              "text": "IIT Madras in Zanzibar (2023) and IIT Delhi in Abu Dhabi (2024)."
+            },
+            {
+              "label": "Public spending",
+              "text": "The 2020 policy repeats the target of **6% of GDP** on education first set by the Kothari Commission; actual Centre and State spending is around 4%."
+            },
+            {
+              "label": "Education loans",
+              "text": "PM Vidyalaxmi (2024) gives collateral-free loans for quality institutions, with a partial credit guarantee and interest subvention for lower-income families."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Conduct rules for private providers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ed-tech advisories",
+              "text": "The education ministry's December 2021 advisory warns parents about automatic debit, 'free' trials and misleading success claims; the industry formed a self-regulatory consortium in 2022."
+            },
+            {
+              "label": "Advertising",
+              "text": "The Central Consumer Protection Authority has penalised coaching institutes for misleading rank claims and issued coaching advertisement guidelines in 2024."
+            },
+            {
+              "label": "Coaching centres",
+              "text": "The January 2024 guidelines: registration, **no enrolment below 16 years**, no misleading promises, fee refund on exit, and mental health support; implementation is by States."
+            },
+            {
+              "label": "Data",
+              "text": "Children's data needs verifiable parental consent under the Digital Personal Data Protection Act, 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "divide",
+      "title": "The digital divide",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "school-internet",
+              "claim": "Schools with internet and with computers (UDISE+ 2023-24)",
+              "value": "Internet 53.9%; functional computers 57.2%",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Access varies sharply by State, by management (private schools are far better connected) and by gender within households. BharatNet broadband to gram panchayats, and broadband for all government secondary schools announced in Budget 2025-26, are the infrastructure response; television and radio channels are the low-technology fallback."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Platform for school e-content with QR-coded textbooks: DIKSHA."
+            },
+            {
+              "angle": "Maximum credits through SWAYAM: 40% (distractors: 20%, 50%)."
+            },
+            {
+              "angle": "FDI in education: 100% automatic."
+            },
+            {
+              "angle": "Eligibility for foreign campuses under the 2023 regulations: global top 500."
+            },
+            {
+              "angle": "Minimum age for coaching enrolment under the 2024 guidelines: 16 years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

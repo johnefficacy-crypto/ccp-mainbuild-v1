@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-school-schemes-curriculum",
+  "title": "School education schemes and curriculum frameworks",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "e7ca4271-6ec8-4a73-be40-7e7dd799da28",
+    "microtopic_name": "School education schemes and curriculum frameworks"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Samagra Shiksha Framework for Implementation (Ministry of Education, 2018; revised 2022)",
+    "National Curriculum Framework for the Foundational Stage, 2022; National Curriculum Framework for School Education, 2023",
+    "PM SHRI scheme guidelines (2022)",
+    "UDISE+ 2024-25 report"
+  ],
+  "one_line": "Samagra Shiksha (2018) merges SSA, RMSA and teacher education from pre-school to Class 12; curriculum is set by the National Curriculum Frameworks of 2022 (foundational stage) and 2023 (school education).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "samagra",
+      "prompt": "Which schemes did Samagra Shiksha merge?",
+      "answer": "Sarva Shiksha Abhiyan, Rashtriya Madhyamik Shiksha Abhiyan and Teacher Education, from 2018-19.",
+      "section_key": "samagra"
+    },
+    {
+      "key": "span",
+      "prompt": "What span of schooling does Samagra Shiksha cover?",
+      "answer": "Pre-school to Class 12.",
+      "section_key": "samagra"
+    },
+    {
+      "key": "pmshri",
+      "prompt": "What is PM SHRI?",
+      "answer": "PM Schools for Rising India (2022): over 14,500 existing schools developed as exemplars of the 2020 policy, with ₹27,360 crore over five years.",
+      "section_key": "others"
+    },
+    {
+      "key": "ncf",
+      "prompt": "Which curriculum frameworks followed NEP 2020?",
+      "answer": "The framework for the Foundational Stage (October 2022) and for School Education (August 2023).",
+      "section_key": "curriculum"
+    },
+    {
+      "key": "ncfs",
+      "prompt": "How many National Curriculum Frameworks came before 2022?",
+      "answer": "Four: 1975, 1988, 2000 and 2005.",
+      "section_key": "curriculum"
+    },
+    {
+      "key": "udise",
+      "prompt": "What is UDISE+?",
+      "answer": "Unified District Information System for Education Plus: the annual school-level database of the Ministry of Education.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "kgbv",
+      "prompt": "What are Kasturba Gandhi Balika Vidyalayas?",
+      "answer": "Residential schools for girls from SC, ST, OBC, minority and poor families in educationally backward blocks, started in 2004.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How school education is organised",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "School education is a Concurrent subject: States run most schools and employ teachers, while the Centre funds national schemes, sets curriculum frameworks through **NCERT** and runs its own school systems. Four out of five schools are government or aided. The 2020 policy reorganised the stages into 5+3+3+4, and the main Centrally Sponsored Scheme, **Samagra Shiksha**, was realigned to it."
+        }
+      ]
+    },
+    {
+      "key": "samagra",
+      "title": "Samagra Shiksha",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Announced in Budget 2018-19; subsumes **Sarva Shiksha Abhiyan** (2001, elementary), **Rashtriya Madhyamik Shiksha Abhiyan** (2009, secondary) and **Teacher Education**."
+            },
+            {
+              "label": "Coverage",
+              "text": "**Pre-school to Class 12**, treating school as a continuum; government and aided schools."
+            },
+            {
+              "label": "Period",
+              "text": "Extended for 2021-22 to 2025-26 with an outlay of about ₹2.94 lakh crore, including a Central share of ₹1.85 lakh crore."
+            },
+            {
+              "label": "Funding",
+              "text": "Centrally Sponsored: 60:40; 90:10 for north-eastern and Himalayan States."
+            },
+            {
+              "label": "Components",
+              "text": "Infrastructure and composite grants; free textbooks and uniforms; transport; the Right to Education entitlements including reimbursement for the 25% quota; **NIPUN Bharat**; inclusive education for children with special needs; vocational education; ICT and smart classrooms; teacher training (NISHTHA); KGBVs and girls' hostels; Rani Laxmibai self-defence training."
+            },
+            {
+              "label": "Delivery",
+              "text": "A single State Implementation Society; direct benefit transfer for child-centric items."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other schemes and school systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme or system",
+            "Year",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Navodaya Vidyalayas",
+              "1986",
+              "Residential schools for talented rural children, one per district, Classes 6 to 12"
+            ],
+            [
+              "Kendriya Vidyalayas",
+              "1963",
+              "Central schools mainly for children of transferable Central employees"
+            ],
+            [
+              "Kasturba Gandhi Balika Vidyalaya",
+              "2004",
+              "Girls' residential schools in educationally backward blocks; now up to Class 12"
+            ],
+            [
+              "PM POSHAN",
+              "1995; renamed 2021",
+              "Cooked midday meal for Bal Vatika to Class 8"
+            ],
+            [
+              "NIPUN Bharat",
+              "2021",
+              "Foundational literacy and numeracy by Grade 3"
+            ],
+            [
+              "PM SHRI",
+              "2022",
+              "Exemplar schools with green features, labs, competency-based teaching; 2022-23 to 2026-27"
+            ],
+            [
+              "Vidyanjali",
+              "2021",
+              "Volunteer and corporate support to schools"
+            ],
+            [
+              "ULLAS",
+              "2022",
+              "Adult literacy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "curriculum",
+      "title": "Curriculum frameworks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What a framework is",
+              "text": "A national document on aims, stages, subjects, pedagogy and assessment, from which syllabi and textbooks are written. NCERT prepared frameworks in **1975, 1988, 2000 and 2005**."
+            },
+            {
+              "label": "Foundational Stage, 2022",
+              "text": "For ages 3 to 8: play-based learning; the 'Jadui Pitara' kit of play material (2023); no textbooks before age 6."
+            },
+            {
+              "label": "School Education, 2023",
+              "text": "Drafted by a steering committee under K. Kasturirangan: board examinations at least twice a year with the best score retained; in Classes 11 and 12 two languages, one of them Indian, and subject choice across groups; three languages up to Class 10; art, physical education and vocational education as assessed subjects."
+            },
+            {
+              "label": "Assessment bodies",
+              "text": "**PARAKH** sets norms for boards and runs the national achievement survey, renamed PARAKH Rashtriya Sarvekshan in 2024."
+            },
+            {
+              "label": "Grading States",
+              "text": "The Performance Grading Index ranks States and districts on school education."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Education Policy",
+            "definition": "Government's statement of goals and direction for the whole education system."
+          },
+          "b": {
+            "term": "National Curriculum Framework",
+            "definition": "NCERT's academic document translating the policy into stages, subjects and assessment."
+          },
+          "difference": "The policy says what to achieve; the framework says what and how to teach.",
+          "test": "'Board examinations twice a year' is operationalised in the 2023 framework.",
+          "common_error": "Saying the 2005 framework is still the basis of new textbooks."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "udise-enrol",
+              "claim": "School enrolment and teachers, UDISE+ 2024-25",
+              "value": "About 24.7 crore students in about 14.7 lakh schools; teachers crossed 1 crore",
+              "as_of": "2025-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "udise-dropout",
+              "claim": "Dropout rates, UDISE+ 2024-25",
+              "value": "Preparatory 2.3%, middle 3.5%, secondary 8.2%",
+              "as_of": "2025-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A school has 310 students in Classes 1 to 5 and 9 teachers. Does it meet the Right to Education norm, and how many teachers should it have? If 8.2% of 500 secondary students drop out, how many leave?",
+          "steps": [
+            "Pupil-teacher ratio = 310 / 9 = 34.4, above the norm of 30.",
+            "Teachers needed = 310 / 30 = 10.3, so 11 teachers.",
+            "Dropouts = 8.2% of 500 = 41 students."
+          ],
+          "answer": "It is two teachers short (needs 11); 41 of 500 secondary students would drop out at the national rate."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pattern in the data is consistent: enrolment is near-universal up to Class 8, falls at the secondary stage, and learning levels lag enrolment. ASER 2024 found that under half of rural Class 5 children could read a Class 2 text, though with recovery from the pandemic dip."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Schemes merged into Samagra Shiksha: SSA, RMSA and Teacher Education."
+            },
+            {
+              "angle": "Coverage of Samagra Shiksha: pre-school to Class 12 (distractor: Classes 1 to 8)."
+            },
+            {
+              "angle": "Number of PM SHRI schools: over 14,500."
+            },
+            {
+              "angle": "Year of the National Curriculum Framework for School Education: 2023."
+            },
+            {
+              "angle": "Database giving school enrolment and dropout: UDISE+."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
