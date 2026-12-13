@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-orchard-planting-systems",
+  "title": "Orchard planting systems, spacing and high-density planting",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "be85d287-69fe-49ff-8607-1dda2bfe4cd8",
+    "microtopic_name": "Orchard planting systems"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture: orchard establishment and layout",
+    "ICAR-Central Institute for Subtropical Horticulture, Lucknow: meadow orchard and high-density planting technology",
+    "National Horticulture Board and MIDH guidelines: normal and high-density planting components",
+    "NABARD model bankable projects for fruit orchards"
+  ],
+  "one_line": "Square planting is the commonest layout; the hexagonal system fits about 15% more trees and quincunx nearly double; plants per hectare equal 10,000 divided by row spacing times plant spacing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "formula",
+      "prompt": "How is the number of plants per hectare calculated in the square or rectangular system?",
+      "answer": "10,000 square metres divided by (row-to-row spacing × plant-to-plant spacing, in metres).",
+      "section_key": "systems"
+    },
+    {
+      "key": "hex",
+      "prompt": "How many more plants does the hexagonal system hold than the square system at the same spacing?",
+      "answer": "About 15% more.",
+      "section_key": "systems"
+    },
+    {
+      "key": "quincunx",
+      "prompt": "What is the quincunx system?",
+      "answer": "A square layout with one extra, usually short-lived filler tree at the centre of each square; plant number is nearly doubled.",
+      "section_key": "systems"
+    },
+    {
+      "key": "mango",
+      "prompt": "What are the normal spacing and plant population of mango?",
+      "answer": "10 m × 10 m, giving 100 plants per hectare.",
+      "section_key": "spacing"
+    },
+    {
+      "key": "amrapali",
+      "prompt": "What is the high-density spacing used for the mango variety Amrapali?",
+      "answer": "2.5 m × 2.5 m in a triangular layout, about 1,600 plants per hectare.",
+      "section_key": "hdp"
+    },
+    {
+      "key": "meadow",
+      "prompt": "What is the meadow orchard system in guava?",
+      "answer": "Ultra-high-density planting at 2 m × 1 m (5,000 plants per hectare) with repeated pruning; developed at CISH, Lucknow.",
+      "section_key": "hdp"
+    },
+    {
+      "key": "contour",
+      "prompt": "Which planting system is used on hill slopes?",
+      "answer": "Contour planting, with trees set along contour lines or on terraces.",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why layout matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An orchard stands for decades, so mistakes in layout cannot be corrected later. The planting system fixes the number of trees per hectare, the light each tree receives, room for tractors and intercrops, and the cost of the project. Banks finance orchards on a **per-hectare unit cost** that is built up from plant population, so a credit officer must be able to work out the number of plants from the spacing."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Planting systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Layout",
+            "Plant number against square",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Square",
+              "Tree at each corner of a square; rows at right angles",
+              "Base (100%)",
+              "Most common; cross-cultivation and intercropping easy"
+            ],
+            [
+              "Rectangular",
+              "Row spacing wider than plant spacing",
+              "Varies with spacing",
+              "Mechanised orchards; inter-row cropping"
+            ],
+            [
+              "Hexagonal (equilateral triangle)",
+              "Each tree equidistant from six neighbours",
+              "About 15% more",
+              "Fertile, costly land; cultivation possible in three directions"
+            ],
+            [
+              "Quincunx (filler or diagonal)",
+              "Square with a filler tree at the centre",
+              "Nearly double",
+              "Fillers such as papaya, banana, guava removed when main trees spread"
+            ],
+            [
+              "Triangular",
+              "Trees of alternate rows placed midway between those of the next row",
+              "Slightly fewer",
+              "Seldom used; layout is difficult"
+            ],
+            [
+              "Contour",
+              "Trees along contour lines or on terraces",
+              "Irregular",
+              "Hill slopes; checks erosion"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Plants per hectare, square or rectangular",
+          "latex": "N = \\frac{10{,}000}{a \\times b}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here **a** and **b** are row and plant spacing in metres. For the hexagonal system divide 10,000 by **0.866 a²**, which is the same as multiplying the square-system number by about 1.15."
+        }
+      ]
+    },
+    {
+      "key": "spacing",
+      "title": "Standard spacing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Spacing (m)",
+            "Plants per hectare"
+          ],
+          "rows": [
+            [
+              "Mango, litchi, sapota",
+              "10 × 10",
+              "100"
+            ],
+            [
+              "Coconut",
+              "7.5 × 7.5",
+              "177"
+            ],
+            [
+              "Guava, citrus, apple (seedling stock)",
+              "6 × 6",
+              "277"
+            ],
+            [
+              "Pomegranate",
+              "5 × 5",
+              "400"
+            ],
+            [
+              "Grape (bower)",
+              "3 × 3",
+              "1,111"
+            ],
+            [
+              "Banana, papaya",
+              "1.8 × 1.8",
+              "3,086"
+            ]
+          ],
+          "caption": "Normal-density spacing; actual recommendations vary with variety, soil and region"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pits",
+              "text": "Usually **1 m × 1 m × 1 m**, dug in summer, weathered and refilled with topsoil and farmyard manure."
+            },
+            {
+              "label": "Planting time",
+              "text": "Evergreen fruits at the onset of the monsoon (June–July); deciduous temperate fruits when dormant (December–January)."
+            },
+            {
+              "label": "Pollinisers",
+              "text": "Self-unfruitful crops such as apple need polliniser varieties set at regular intervals in the layout."
+            },
+            {
+              "label": "Windbreaks",
+              "text": "Tall trees planted on the windward boundary before the orchard is set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hdp",
+      "title": "High-density planting",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**High-density planting (HDP)** puts more trees on a hectare than the normal spacing and keeps them small by dwarfing rootstocks, dwarf varieties, pruning and growth regulators such as paclobutrazol. It gives earlier and higher yield per hectare and easier harvesting, at the cost of more planting material, drip irrigation and skilled canopy management."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mango",
+              "text": "**Amrapali** at 2.5 m × 2.5 m triangular: about **1,600** plants per hectare."
+            },
+            {
+              "label": "Guava",
+              "text": "**Meadow orchard** at 2 m × 1 m: **5,000** plants per hectare; technology from ICAR-CISH, Lucknow."
+            },
+            {
+              "label": "Apple",
+              "text": "Dwarfing clonal rootstocks such as **M9** allow several thousand trees per hectare on trellis."
+            },
+            {
+              "label": "Pineapple",
+              "text": "Double-row planting holds over 40,000 plants per hectare."
+            },
+            {
+              "label": "Banana",
+              "text": "Paired-row and closer planting with tissue-cultured Grand Naine."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MIDH and the National Horticulture Board give separate, higher cost norms for high-density orchards; see the note on horticulture development programmes."
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "The credit angle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Orchard development is financed by **term loans**. Unit costs per hectare are fixed for each State by the **State Level Unit Cost Committee** convened by NABARD, and NABARD's model bankable projects show the cash flow. Because trees bear only after a gestation period, repayment starts after a **moratorium** (for example several years for mango), and interest in that period is often deferred. Intercrops and filler trees give income in the early years and improve repayment capacity."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer plants 2 hectares of guava at 6 m × 6 m in the square system. How many plants are needed? How many would the hexagonal system hold, and how many at meadow-orchard spacing of 2 m × 1 m?",
+          "steps": [
+            "Square: 10,000 ÷ (6 × 6) = 277 per hectare, so 554 plants for 2 hectares.",
+            "Hexagonal: 277 × 1.15 ≈ 319 per hectare, so about 638 plants.",
+            "Meadow orchard: 10,000 ÷ (2 × 1) = 5,000 per hectare, so 10,000 plants.",
+            "Add about 10% for gap filling when estimating planting-material cost."
+          ],
+          "answer": "554 plants (square), about 638 (hexagonal), 10,000 (meadow orchard)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hexagonal system",
+            "definition": "Trees at the corners of equilateral triangles, all equidistant; about 15% more trees than square."
+          },
+          "b": {
+            "term": "Quincunx system",
+            "definition": "Square system with an extra filler tree at the centre of each square; nearly double the trees."
+          },
+          "difference": "Hexagonal trees are all permanent; quincunx adds temporary fillers.",
+          "test": "'Filler' or 'centre of the square' means quincunx; 'six neighbours' or '15%' means hexagonal.",
+          "common_error": "Giving 15% more plants as the quincunx answer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "System that accommodates 15% more plants than square: hexagonal (distractors: quincunx, triangular, rectangular)."
+            },
+            {
+              "angle": "Plants per hectare at a given spacing, for example 5 m × 5 m: 400."
+            },
+            {
+              "angle": "System suited to hilly land: contour (distractors: square, hexagonal)."
+            },
+            {
+              "angle": "Meadow orchard was developed for: guava, at CISH Lucknow (distractors: mango, IIHR Bengaluru)."
+            },
+            {
+              "angle": "Spacing and population of Amrapali mango under high density: 2.5 m × 2.5 m, 1,600 per hectare."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

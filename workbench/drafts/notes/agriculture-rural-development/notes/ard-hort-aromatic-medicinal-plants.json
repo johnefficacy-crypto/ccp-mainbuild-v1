@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-aromatic-medicinal-plants",
+  "title": "Aromatic and medicinal plants: crops, active principles and institutions",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "12569d79-75a5-49c2-9a7e-8c767856094c",
+    "microtopic_name": "Aromatic and medicinal plants"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Medicinal Plants Board (Ministry of Ayush): scheme guidelines and e-CHARAK",
+    "CSIR Aroma Mission documents (CSIR-CIMAP, Lucknow; CSIR-IIIM, Jammu)",
+    "ICAR-Directorate of Medicinal and Aromatic Plants Research, Anand: crop profiles",
+    "Narcotic Drugs and Psychotropic Substances Act, 1985 (opium licensing)"
+  ],
+  "one_line": "Medicinal plants are grown for an active principle and aromatic plants for an essential oil; NMPB (2000, Ministry of Ayush) promotes the former, CSIR-CIMAP and the Aroma Mission the latter.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nmpb",
+      "prompt": "When was the National Medicinal Plants Board set up, and under which ministry does it work?",
+      "answer": "24 November 2000; it now works under the Ministry of Ayush.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "cimap",
+      "prompt": "Which CSIR laboratory leads research on medicinal and aromatic plants, and where is it?",
+      "answer": "CSIR-Central Institute of Medicinal and Aromatic Plants (CIMAP), Lucknow, set up in 1959.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "purple",
+      "prompt": "What is the Purple Revolution?",
+      "answer": "Lavender cultivation in Jammu and Kashmir (Bhaderwah, Doda district) promoted by CSIR-IIIM under the CSIR Aroma Mission.",
+      "section_key": "aromatic"
+    },
+    {
+      "key": "isabgol",
+      "prompt": "Which part of isabgol is used, and which states grow it?",
+      "answer": "The seed husk of Plantago ovata; Gujarat and Rajasthan. India is the leading producer and exporter.",
+      "section_key": "medicinal"
+    },
+    {
+      "key": "reserpine",
+      "prompt": "Which plant yields reserpine and what is it used for?",
+      "answer": "Sarpagandha (Rauvolfia serpentina) roots; reserpine lowers blood pressure.",
+      "section_key": "medicinal"
+    },
+    {
+      "key": "mint",
+      "prompt": "Which crop yields menthol and which state leads in it?",
+      "answer": "Japanese or menthol mint (Mentha arvensis); Uttar Pradesh, with Barabanki the main district.",
+      "section_key": "aromatic"
+    },
+    {
+      "key": "opium",
+      "prompt": "Who licenses opium poppy cultivation in India?",
+      "answer": "The Central Bureau of Narcotics (Department of Revenue) under the NDPS Act, 1985, in notified tracts of Madhya Pradesh, Rajasthan and Uttar Pradesh.",
+      "section_key": "medicinal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scope",
+      "title": "What the two groups are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Medicinal plants** are cultivated or collected for a pharmacologically active compound (an alkaloid, glycoside or similar **active principle**) held in a specific plant part. **Aromatic plants** are grown for volatile **essential oils**, recovered mostly by **steam or hydro-distillation** and sold to the flavour, fragrance and pharmaceutical industries. Together they are treated as a branch of horticulture (MAPs) and are counted in the horticulture Advance Estimates. They suit rainfed and marginal land, are rarely grazed by stray cattle or wild animals, and give a high value per unit weight, which is why they figure in crop-diversification schemes."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Active principle",
+              "definition": "The compound responsible for the therapeutic effect, for example reserpine or sennosides."
+            },
+            {
+              "term": "Essential oil",
+              "definition": "Volatile, aromatic oil obtained from herbage, flowers, roots or bark by distillation; distinct from fixed (fatty) oils."
+            },
+            {
+              "term": "Herbage",
+              "definition": "Fresh above-ground biomass harvested for distillation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "medicinal",
+      "title": "Major medicinal crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "Part used",
+            "Active principle or use",
+            "Main area"
+          ],
+          "rows": [
+            [
+              "Isabgol (psyllium)",
+              "Plantago ovata",
+              "Seed husk",
+              "Mucilage; laxative",
+              "Gujarat, Rajasthan"
+            ],
+            [
+              "Senna",
+              "Cassia angustifolia",
+              "Leaves and pods",
+              "Sennosides; laxative",
+              "Tamil Nadu (Tirunelveli), Rajasthan"
+            ],
+            [
+              "Ashwagandha",
+              "Withania somnifera",
+              "Roots",
+              "Withanolides; tonic",
+              "Madhya Pradesh (Neemuch, Mandsaur)"
+            ],
+            [
+              "Sarpagandha",
+              "Rauvolfia serpentina",
+              "Roots",
+              "Reserpine; hypertension",
+              "Sub-Himalayan tracts, Western Ghats"
+            ],
+            [
+              "Opium poppy",
+              "Papaver somniferum",
+              "Latex of capsule",
+              "Morphine, codeine",
+              "MP, Rajasthan, UP (licensed)"
+            ],
+            [
+              "Periwinkle",
+              "Catharanthus roseus",
+              "Leaves and roots",
+              "Vincristine, vinblastine; anti-cancer",
+              "Southern states"
+            ],
+            [
+              "Cinchona",
+              "Cinchona spp.",
+              "Bark",
+              "Quinine; anti-malarial",
+              "Darjeeling hills, Nilgiris"
+            ],
+            [
+              "Aloe",
+              "Aloe barbadensis",
+              "Leaf gel",
+              "Aloin; cosmetics",
+              "Rajasthan, Gujarat"
+            ],
+            [
+              "Safed musli",
+              "Chlorophytum borivilianum",
+              "Tuberous roots",
+              "Saponins; tonic",
+              "MP, Gujarat, Rajasthan"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other names an examiner uses: **Artemisia annua** (artemisinin, anti-malarial), **stevia** (Stevia rebaudiana, a zero-calorie sweetener), **brahmi** (Bacopa monnieri), **guggul** (Commiphora wightii) and **tulsi** (Ocimum sanctum)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "opium-tracts",
+              "claim": "States with licensed opium poppy cultivation",
+              "value": "Madhya Pradesh, Rajasthan and Uttar Pradesh; licences issued each crop year by the Central Bureau of Narcotics",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Central Bureau of Narcotics, Department of Revenue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aromatic",
+      "title": "Major aromatic crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "Oil constituent or use"
+          ],
+          "rows": [
+            [
+              "Menthol mint",
+              "Mentha arvensis",
+              "Menthol; India is the largest producer and exporter of mint oil"
+            ],
+            [
+              "Lemongrass",
+              "Cymbopogon flexuosus",
+              "Citral; soaps, vitamin A synthesis"
+            ],
+            [
+              "Citronella",
+              "Cymbopogon winterianus",
+              "Citronellal; mosquito repellents"
+            ],
+            [
+              "Palmarosa",
+              "Cymbopogon martinii",
+              "Geraniol; perfumery"
+            ],
+            [
+              "Vetiver (khus)",
+              "Chrysopogon zizanioides",
+              "Root oil; also a soil-binding grass"
+            ],
+            [
+              "Geranium",
+              "Pelargonium graveolens",
+              "Geraniol, citronellol"
+            ],
+            [
+              "Patchouli",
+              "Pogostemon cablin",
+              "Fixative in perfumes"
+            ],
+            [
+              "Lavender",
+              "Lavandula angustifolia",
+              "Linalool; grown in Jammu and Kashmir"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **CSIR Aroma Mission**, launched in **2016-17** and now in a later phase, supplies planting material, distillation units and buy-back links to farmers' clusters. Its best-known result is the **Purple Revolution**: lavender in the temperate hills of Jammu and Kashmir, led by **CSIR-IIIM, Jammu**. Mint is a short-duration crop fitted after potato or mustard and before paddy in the Indo-Gangetic plains."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NMPB",
+              "text": "National Medicinal Plants Board, set up on **24 November 2000**, under the **Ministry of Ayush**. Runs the Central Sector Scheme for conservation, development and sustainable management of medicinal plants and works through State Medicinal Plants Boards."
+            },
+            {
+              "label": "e-CHARAK",
+              "text": "NMPB's online platform and mobile application (built with C-DAC) for trade and price information on medicinal plants."
+            },
+            {
+              "label": "CSIR-CIMAP",
+              "text": "Lucknow, **1959**; varieties, agro-technology and processing for MAPs. CSIR-IIIM (Jammu), CSIR-IHBT (Palampur) and CSIR-NBRI (Lucknow) are partners in the Aroma Mission."
+            },
+            {
+              "label": "ICAR-DMAPR",
+              "text": "Directorate of Medicinal and Aromatic Plants Research at **Anand, Gujarat**; coordinates the All India Coordinated Research Project on MAPs and betelvine."
+            },
+            {
+              "label": "MIDH",
+              "text": "The Mission for Integrated Development of Horticulture funds area expansion of aromatic plants; see the note on horticulture development programmes."
+            },
+            {
+              "label": "NABARD",
+              "text": "Treats MAPs as part of plantation and horticulture in district Potential Linked Credit Plans; bank term loans for cultivation and distillation units count as agriculture under priority sector lending and are eligible for NABARD refinance."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **May 2020** the Atmanirbhar Bharat package announced **₹4,000 crore** for herbal cultivation, with a target of **10 lakh hectares** in two years and a medicinal-plant corridor along the Ganga, implemented through NMPB."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farmer harvests 20 tonnes of lemongrass herbage per hectare in a year. Assume oil recovery of 0.5% and an oil price of ₹1,200 per kg. What is the gross return per hectare?",
+          "steps": [
+            "Oil = 20,000 kg × 0.5% = 100 kg.",
+            "Gross return = 100 kg × ₹1,200 = ₹1,20,000.",
+            "The recovery percentage and price are assumed; actual recovery depends on variety, season and distillation."
+          ],
+          "answer": "100 kg of oil worth ₹1.2 lakh per hectare; the return rests on oil recovery, not on herbage alone."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Medicinal plant",
+            "definition": "Grown for a non-volatile active principle in a specific part, used as a crude drug or extract."
+          },
+          "b": {
+            "term": "Aromatic plant",
+            "definition": "Grown for a volatile essential oil recovered by distillation, used in flavour and fragrance."
+          },
+          "difference": "Active principle and extraction for one; essential oil and distillation for the other.",
+          "test": "If the product is an oil obtained by steam distillation, the crop is aromatic.",
+          "common_error": "Calling isabgol or senna aromatic crops, or placing NMPB under the Agriculture Ministry."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match crop with botanical name: isabgol is Plantago ovata, sarpagandha is Rauvolfia serpentina (distractors swap senna and ashwagandha)."
+            },
+            {
+              "angle": "Part used: isabgol husk, senna leaves, ashwagandha roots, cinchona bark, opium latex."
+            },
+            {
+              "angle": "Ministry of NMPB: Ayush (distractors: Agriculture, Environment, Science and Technology)."
+            },
+            {
+              "angle": "Purple Revolution: lavender, Jammu and Kashmir, CSIR-IIIM (distractors: saffron, brinjal)."
+            },
+            {
+              "angle": "Location: CIMAP Lucknow, DMAPR Anand (distractors: Solan, Kasaragod, Kozhikode)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

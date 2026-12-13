@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-tissue-culture-nursery",
+  "title": "Tissue culture and nursery techniques: micropropagation and hardening",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "c0907f8c-4101-4509-a958-4b59a572bb3e",
+    "microtopic_name": "Tissue culture and nursery techniques"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Biotechnology: National Certification System for Tissue Culture Raised Plants (NCS-TCP) guidelines, under the Seeds Act, 1966",
+    "National Horticulture Board: guidelines for recognition and accreditation of horticulture nurseries",
+    "Cabinet decision of 9 August 2024 on the Clean Plant Programme (PIB)",
+    "Murashige and Skoog (1962), Physiologia Plantarum 15: 473–497"
+  ],
+  "one_line": "Micropropagation rests on totipotency: explants on MS medium multiply under cytokinin and root under auxin, then are hardened; DBT certifies tissue-culture plants under NCS-TCP and NHB accredits nurseries.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "totipotency",
+      "prompt": "What is totipotency and who proposed the idea?",
+      "answer": "The capacity of a single plant cell to regenerate a whole plant; proposed by Gottlieb Haberlandt (1902), the father of plant tissue culture.",
+      "section_key": "basis"
+    },
+    {
+      "key": "ms",
+      "prompt": "Which is the most widely used tissue culture medium?",
+      "answer": "MS medium, developed by Murashige and Skoog in 1962.",
+      "section_key": "basis"
+    },
+    {
+      "key": "ratio",
+      "prompt": "How does the auxin to cytokinin ratio direct growth in culture?",
+      "answer": "High auxin favours roots; high cytokinin favours shoots; a balance gives callus.",
+      "section_key": "basis"
+    },
+    {
+      "key": "meristem",
+      "prompt": "Which technique gives virus-free plants?",
+      "answer": "Meristem (shoot-tip) culture, because the meristem dome is largely free of virus.",
+      "section_key": "techniques"
+    },
+    {
+      "key": "ncstcp",
+      "prompt": "Which body certifies tissue-culture plants in India and under which system?",
+      "answer": "Department of Biotechnology, as certification agency under the Seeds Act, 1966, through NCS-TCP, set up in 2006.",
+      "section_key": "quality"
+    },
+    {
+      "key": "autoclave",
+      "prompt": "What are the standard autoclave conditions for sterilising media?",
+      "answer": "121°C at 15 psi for about 15–20 minutes.",
+      "section_key": "stages"
+    },
+    {
+      "key": "cpp",
+      "prompt": "What does the Clean Plant Programme provide?",
+      "answer": "₹1,765.67 crore (approved 9 August 2024) for nine Clean Plant Centres supplying virus-free planting material of fruit crops.",
+      "section_key": "quality"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why planting material is the issue",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fruit plant carries its genetics and its diseases for decades, and conventional methods give only a few plants from each mother plant in a year. **Tissue culture** (micropropagation) multiplies selected plants rapidly, round the year, in a small space, and can free them of viruses. A well-run **nursery** then turns laboratory or grafted plants into field-ready ones. Both are capital-intensive enterprises financed by banks."
+        }
+      ]
+    },
+    {
+      "key": "basis",
+      "title": "Scientific basis",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Totipotency",
+              "definition": "Ability of a living plant cell to regenerate a complete plant; Haberlandt, 1902."
+            },
+            {
+              "term": "Explant",
+              "definition": "The piece of plant tissue (shoot tip, node, leaf, anther) placed in culture."
+            },
+            {
+              "term": "Callus",
+              "definition": "An unorganised mass of dividing cells formed on the explant."
+            },
+            {
+              "term": "MS medium",
+              "definition": "Murashige and Skoog (1962) mixture of mineral salts and vitamins, with about 3% sucrose, gelled with agar at pH about 5.8."
+            },
+            {
+              "term": "Somaclonal variation",
+              "definition": "Genetic variation arising among plants regenerated from culture; a risk to uniformity and a source of new variants."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Skoog and Miller (1957) showed that the **auxin : cytokinin ratio** controls organ formation: more auxin (IBA, NAA) gives roots, more cytokinin (BAP, kinetin) gives shoots."
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "Stages of micropropagation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "0: Mother plant",
+              "Select a healthy, true-to-type, virus-indexed plant"
+            ],
+            [
+              "I: Initiation",
+              "Surface-sterilise the explant and establish it aseptically on medium"
+            ],
+            [
+              "II: Multiplication",
+              "Repeated sub-culture on cytokinin-rich medium to multiply shoots"
+            ],
+            [
+              "III: Rooting",
+              "Shoots moved to auxin-rich medium to form roots"
+            ],
+            [
+              "IV: Hardening",
+              "Plantlets acclimatised: primary hardening under mist or in a greenhouse, secondary hardening under shade net"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Asepsis",
+              "text": "Media and vessels are sterilised in an **autoclave at 121°C and 15 psi**; transfers are done in a **laminar air-flow cabinet**; explants are surface-sterilised with sodium hypochlorite or mercuric chloride."
+            },
+            {
+              "label": "Culture room",
+              "text": "About 25°C with controlled light."
+            },
+            {
+              "label": "Weak link",
+              "text": "Hardening: plantlets have poor cuticle and roots, and losses are highest here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "techniques",
+      "title": "Techniques and crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Technique",
+            "Use",
+            "Example or landmark"
+          ],
+          "rows": [
+            [
+              "Meristem culture",
+              "Virus-free plants",
+              "Morel and Martin, 1952, dahlia; potato, sugarcane"
+            ],
+            [
+              "Anther or pollen culture",
+              "Haploids for quick homozygous lines",
+              "Guha and Maheshwari, 1964, Datura"
+            ],
+            [
+              "Embryo rescue",
+              "Saving embryos of wide crosses",
+              "Early-ripening stone fruits, seedless grape breeding"
+            ],
+            [
+              "Protoplast fusion",
+              "Somatic hybrids",
+              "Pomato (potato + tomato)"
+            ],
+            [
+              "Synthetic seed",
+              "Somatic embryos encapsulated in alginate",
+              "Easier handling and storage"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Commercial tissue culture in India is led by **banana** (Grand Naine), followed by sugarcane, potato (mini-tubers), bamboo, date palm, pomegranate, strawberry, and ornamentals such as gerbera, orchid and anthurium."
+        }
+      ]
+    },
+    {
+      "key": "nursery",
+      "title": "Nursery techniques",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Blocks",
+              "text": "A nursery has a **mother block** of labelled true-to-type trees for scion wood, a **rootstock block**, propagation structures and a sale area."
+            },
+            {
+              "label": "Structures",
+              "text": "Polyhouse or greenhouse, **mist chamber** for rooting cuttings, **shade-net house** (commonly 50% or 75% shade) for hardening."
+            },
+            {
+              "label": "Media",
+              "text": "Soil, sand and farmyard manure in equal parts for polybags; soilless media of **cocopeat, vermiculite and perlite** for trays."
+            },
+            {
+              "label": "Pro-trays",
+              "text": "Plug trays raise uniform vegetable seedlings with intact root balls and little transplant shock."
+            },
+            {
+              "label": "Sanitation",
+              "text": "Soil solarisation under clear polythene, or sterilised media, against damping-off and nematodes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "title": "Quality assurance and credit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NCS-TCP",
+              "text": "**National Certification System for Tissue Culture Raised Plants**, set up in **2006**; the **Department of Biotechnology** is the certification agency under the **Seeds Act, 1966**. It recognises production facilities and accredits test laboratories for virus indexing and genetic fidelity."
+            },
+            {
+              "label": "Nursery accreditation",
+              "text": "The **National Horticulture Board** recognises and rates horticulture nurseries; planting material bought with MIDH assistance should come from accredited nurseries."
+            },
+            {
+              "label": "Clean Plant Programme",
+              "text": "Approved **9 August 2024**, **₹1,765.67 crore**, with Asian Development Bank support; **nine Clean Plant Centres** with diagnostics and therapy for crops such as grape, apple, citrus, mango and pomegranate; implemented by NHB with ICAR. See the note on horticulture development programmes."
+            },
+            {
+              "label": "NABARD",
+              "text": "Tissue-culture laboratories and hi-tech nurseries are appraised as hi-tech agriculture projects; bank term loans draw NABARD refinance and MIDH or NHB credit-linked subsidy."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpp-outlay",
+              "claim": "Clean Plant Programme outlay and centres",
+              "value": "₹1,765.67 crore; nine Clean Plant Centres",
+              "as_of": "2024-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare / National Horticulture Board"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A laboratory starts with 10 banana shoot cultures. Each culture gives 3 shoots at every sub-culture, done every 4 weeks. How many shoots exist after 6 sub-cultures, and how many plants reach the field if 90% root and 85% of those survive hardening?",
+          "steps": [
+            "Shoots = 10 × 3⁶ = 10 × 729 = 7,290 in 24 weeks.",
+            "Rooted = 7,290 × 0.90 = 6,561.",
+            "Hardened = 6,561 × 0.85 = 5,577.",
+            "The number of sub-cultures is capped in practice to limit somaclonal variation."
+          ],
+          "answer": "7,290 shoots; about 5,577 field-ready plants in roughly six months from 10 cultures."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Primary hardening",
+            "definition": "First acclimatisation of plantlets taken out of culture, under mist or high humidity in a greenhouse."
+          },
+          "b": {
+            "term": "Secondary hardening",
+            "definition": "Later growing-on in polybags under shade net until the plants can stand field conditions."
+          },
+          "difference": "Primary is high-humidity greenhouse; secondary is shade net, in polybags.",
+          "test": "Plants in polybags under shade net, ready for sale, are at the secondary stage.",
+          "common_error": "Treating rooting in the laboratory (Stage III) as hardening."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Father of plant tissue culture: Haberlandt (distractors: Skoog, Murashige, Morel)."
+            },
+            {
+              "angle": "Virus-free plants are obtained by: meristem culture (distractors: anther culture, callus culture)."
+            },
+            {
+              "angle": "Hormone for shoot multiplication: cytokinin; for rooting: auxin."
+            },
+            {
+              "angle": "Certification agency for tissue-culture plants: Department of Biotechnology under NCS-TCP (distractors: NHB, ICAR, APEDA)."
+            },
+            {
+              "angle": "Largest tissue-culture crop in India: banana; autoclave setting 121°C, 15 psi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-plantation-crop-management",
+  "title": "Plantation crop management: tea, coffee, rubber, coconut, cashew and oil palm",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "6010004a-bf6d-4db6-9487-7f32107d4d1f",
+    "microtopic_name": "Plantation crop management"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Tea Act, 1953; Coffee Act, 1942; Rubber Act, 1947; Spices Board Act, 1986; Coconut Development Board Act, 1979",
+    "ICAR-Central Plantation Crops Research Institute, Kasaragod: crop production technologies",
+    "National Mission on Edible Oils-Oil Palm: operational guidelines (2021)",
+    "Union Budget 2026-27 speech (support for high-value agriculture)"
+  ],
+  "one_line": "Tea, coffee, rubber and spices are served by commodity boards under the Commerce Ministry; coconut, cashew, cocoa, arecanut and oil palm fall under the Agriculture Ministry, with the Coconut Development Board at Kochi.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "boards",
+      "prompt": "Which commodity boards work under the Ministry of Commerce and Industry?",
+      "answer": "Tea Board (Kolkata), Coffee Board (Bengaluru), Rubber Board (Kottayam), Spices Board (Kochi) and Tobacco Board (Guntur).",
+      "section_key": "boards"
+    },
+    {
+      "key": "cdb",
+      "prompt": "Under which ministry and Act does the Coconut Development Board function?",
+      "answer": "Ministry of Agriculture and Farmers Welfare; Coconut Development Board Act, 1979; set up in 1981 at Kochi.",
+      "section_key": "boards"
+    },
+    {
+      "key": "cpcri",
+      "prompt": "Where is ICAR-CPCRI and which crops does it cover?",
+      "answer": "Kasaragod, Kerala; coconut, arecanut and cocoa.",
+      "section_key": "boards"
+    },
+    {
+      "key": "coffee",
+      "prompt": "What are the two coffee species grown in India and which is at higher altitude?",
+      "answer": "Coffea arabica (higher elevations, milder cup) and Coffea canephora or robusta (lower elevations, hardier, larger share of output).",
+      "section_key": "crops"
+    },
+    {
+      "key": "tea",
+      "prompt": "What is the plucking standard and soil need of tea?",
+      "answer": "Two leaves and a bud; acidic, well-drained soil of about pH 4.5–5.5.",
+      "section_key": "crops"
+    },
+    {
+      "key": "oilpalm",
+      "prompt": "What is the spacing and population of oil palm?",
+      "answer": "9 m triangular planting, 143 palms per hectare.",
+      "section_key": "management"
+    },
+    {
+      "key": "nmeo",
+      "prompt": "What is the outlay and launch year of NMEO-Oil Palm?",
+      "answer": "₹11,040 crore; approved in August 2021.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What a plantation crop is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Plantation crops** are perennial, high-value commercial crops grown on a large scale, traditionally on estates, whose produce is used only after processing: **tea, coffee, rubber, coconut, arecanut, oil palm, cashew and cocoa**. They are concentrated in the humid tropics of the south-west and the North East, earn foreign exchange, and employ a large resident workforce, much of it women. Small growers now hold most of the area in tea, coffee, rubber and coconut, which makes credit and price support rural-finance questions."
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Crop profile",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "Leading states",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Tea",
+              "Camellia sinensis",
+              "Assam, West Bengal, Tamil Nadu, Kerala",
+              "India is the second-largest producer after China; needs acidic soil, 150–300 cm rain and shade; CTC and orthodox types"
+            ],
+            [
+              "Coffee",
+              "Coffea arabica, C. canephora",
+              "Karnataka (about 70%), Kerala, Tamil Nadu",
+              "Shade-grown; blossom showers in March–April; washed (parchment) and dry (cherry) processing"
+            ],
+            [
+              "Rubber",
+              "Hevea brasiliensis",
+              "Kerala, Tripura",
+              "Tapping starts in about the seventh year; clone RRII 105"
+            ],
+            [
+              "Coconut",
+              "Cocos nucifera",
+              "Kerala, Karnataka, Tamil Nadu, Andhra Pradesh",
+              "Tall, dwarf and hybrid (T × D, D × T) palms; product is copra"
+            ],
+            [
+              "Arecanut",
+              "Areca catechu",
+              "Karnataka, Kerala, Assam",
+              "Koleroga (fruit rot) and yellow leaf disease"
+            ],
+            [
+              "Cashew",
+              "Anacardium occidentale",
+              "Maharashtra, Andhra Pradesh, Odisha, Karnataka, Kerala",
+              "Brought by the Portuguese; softwood grafts; raw nuts are also imported for processing"
+            ],
+            [
+              "Cocoa",
+              "Theobroma cacao",
+              "Andhra Pradesh, Kerala",
+              "Shade-loving intercrop in coconut and arecanut gardens"
+            ],
+            [
+              "Oil palm",
+              "Elaeis guineensis",
+              "Andhra Pradesh, Telangana",
+              "Highest edible-oil yield per hectare among oil crops"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "management",
+      "title": "Management practices",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planting",
+              "text": "Coconut **7.5 m × 7.5 m** square, **177** palms per hectare; oil palm **9 m** triangular, **143** palms; arecanut 2.7 m × 2.7 m; tea in hedges along the contour."
+            },
+            {
+              "label": "Propagation",
+              "text": "Tea by single-node clonal cuttings; coffee and coconut by seed; rubber by bud grafting; cashew by softwood grafting."
+            },
+            {
+              "label": "Shade",
+              "text": "Tea and coffee are grown under regulated shade of trees such as silver oak; cocoa uses the shade of palms."
+            },
+            {
+              "label": "Pruning and plucking",
+              "text": "Tea bushes are pruned in cycles to hold a flat **plucking table**; fine plucking is **two leaves and a bud**."
+            },
+            {
+              "label": "Multi-storeyed cropping",
+              "text": "Coconut with black pepper, cocoa and pineapple uses light and soil at different levels and spreads income."
+            },
+            {
+              "label": "Pests and diseases",
+              "text": "Coconut: root wilt, bud rot, rhinoceros beetle, red palm weevil, eriophyid mite. Coffee: white stem borer, leaf rust. Cashew: tea mosquito bug. Tea: blister blight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boards",
+      "title": "Boards and research",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Law or year",
+            "Headquarters",
+            "Ministry"
+          ],
+          "rows": [
+            [
+              "Tea Board",
+              "Tea Act, 1953",
+              "Kolkata",
+              "Commerce and Industry"
+            ],
+            [
+              "Coffee Board",
+              "Coffee Act, 1942",
+              "Bengaluru",
+              "Commerce and Industry"
+            ],
+            [
+              "Rubber Board",
+              "Rubber Act, 1947",
+              "Kottayam",
+              "Commerce and Industry"
+            ],
+            [
+              "Spices Board",
+              "Spices Board Act, 1986",
+              "Kochi",
+              "Commerce and Industry"
+            ],
+            [
+              "National Turmeric Board",
+              "Notified October 2023",
+              "Nizamabad",
+              "Commerce and Industry"
+            ],
+            [
+              "Coconut Development Board",
+              "1979 Act; set up 1981",
+              "Kochi",
+              "Agriculture and Farmers Welfare"
+            ],
+            [
+              "Directorate of Cashewnut and Cocoa Development",
+              "1966",
+              "Kochi",
+              "Agriculture and Farmers Welfare"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Research: **ICAR-CPCRI, Kasaragod** (coconut, arecanut, cocoa); ICAR-Indian Institute of Oil Palm Research, Pedavegi; ICAR-Directorate of Cashew Research, Puttur; Central Coffee Research Institute, Balehonnur; Rubber Research Institute of India, Kottayam; Tocklai Tea Research Institute, Jorhat."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy, prices and credit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Copra MSP",
+              "text": "Coconut is the only plantation crop with a Minimum Support Price: the Government fixes MSPs for **milling copra** and **ball copra** each season on CACP's advice; NAFED and NCCF procure."
+            },
+            {
+              "label": "NMEO-Oil Palm",
+              "text": "Approved **August 2021** with **₹11,040 crore**; target of **10 lakh hectares** under oil palm by 2025-26; assured **viability price** for fresh fruit bunches."
+            },
+            {
+              "label": "Budget 2026-27",
+              "text": "Support for high-value agriculture, **₹350 crore**, covering coconut, cocoa, cashew and sandalwood, with a Coconut Promotion Scheme."
+            },
+            {
+              "label": "NABARD",
+              "text": "Plantations have long gestation, so banks give term loans with a repayment moratorium and NABARD refinances them; unit costs for new planting, replanting and rejuvenation are set State-wise, and the sector has its own chapter in Potential Linked Credit Plans."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "copra-msp",
+              "claim": "Minimum Support Price of copra, 2026 season",
+              "value": "Milling copra ₹12,027 and ball copra ₹12,500 per quintal",
+              "as_of": "2025-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Cabinet Committee on Economic Affairs / CACP"
+            },
+            {
+              "key": "hva-budget",
+              "claim": "Support for high-value agriculture, Union Budget 2026-27",
+              "value": "₹350 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "nmeo-op",
+              "claim": "NMEO-Oil Palm outlay and area target",
+              "value": "₹11,040 crore; 10 lakh hectares by 2025-26",
+              "as_of": "2021-08-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A small tea grower plucks 12,000 kg of green leaf from one hectare in a year. Using the usual out-turn of about 22.5% (roughly 4.5 kg of green leaf for 1 kg of made tea), how much made tea does this give? What is the palm count for 3 hectares each of coconut and oil palm?",
+          "steps": [
+            "Made tea = 12,000 × 22.5% = 2,700 kg.",
+            "Coconut: 177 palms × 3 = 531 palms.",
+            "Oil palm: 143 palms × 3 = 429 palms."
+          ],
+          "answer": "2,700 kg of made tea; 531 coconut palms; 429 oil palms."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Arabica coffee",
+            "definition": "Coffea arabica; higher elevations; mild, aromatic; more prone to leaf rust and white stem borer."
+          },
+          "b": {
+            "term": "Robusta coffee",
+            "definition": "Coffea canephora; lower elevations; hardier, higher-yielding, stronger cup; larger share of Indian output."
+          },
+          "difference": "Arabica is the quality, high-altitude species; robusta the hardy, high-volume one.",
+          "test": "'Susceptible to leaf rust' or 'higher altitude' points to arabica.",
+          "common_error": "Stating that arabica forms the bulk of Indian coffee production."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Board not under the Commerce Ministry: Coconut Development Board (distractors: Tea, Coffee, Rubber, Spices Boards)."
+            },
+            {
+              "angle": "Headquarters: Tea Board Kolkata, Coffee Board Bengaluru, Rubber Board Kottayam, Spices Board Kochi."
+            },
+            {
+              "angle": "Leading coffee state: Karnataka; leading rubber state: Kerala; leading tea state: Assam."
+            },
+            {
+              "angle": "Palms per hectare: coconut 177, oil palm 143."
+            },
+            {
+              "angle": "Location of CPCRI: Kasaragod (distractors: Kozhikode, Kochi, Puttur)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
