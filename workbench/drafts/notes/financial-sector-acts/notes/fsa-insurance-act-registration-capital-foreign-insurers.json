@@ -16,10 +16,9 @@
   ],
   "provenance": "ai_drafted_reviewed",
   "source_refs": [
-    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
-    "Insurance Act, 1938, Sections 2(7A), 2(9), 2C, 2CB, 3, 3A, 6 and 6A",
-    "Ministry of Finance notification S.O. 490(E), 3 February 2026 (commencement of the 2025 Act)",
-    "Indian Insurance Companies (Foreign Investment) Rules, 2015"
+    "Insurance Act, 1938, Sections 2(7A), 2(9), 2CB, 3, 3AA, 6, 6A and 103 (as amended by the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Ministry of Finance notification S.O. 490(E), 3 February 2026 (commencement from 5 February 2026, except section 25 of the 2025 Act)",
+    "Indian Insurance Companies (Foreign Investment) Amendment Rules, 2025 (30 December 2025)"
   ],
   "one_line": "No one can carry on insurance business without IRDAI registration under Section 3; minimum paid-up equity is ₹100 crore (₹200 crore for reinsurers), and foreign investment is allowed up to 100% from 5 February 2026.",
   "est_minutes": 8,
@@ -45,7 +44,7 @@
     {
       "key": "fdi",
       "prompt": "What is the foreign investment limit in an Indian insurance company?",
-      "answer": "100% of paid-up equity capital from 5 February 2026; it was 26% (1999), 49% (2015) and 74% (2021).",
+      "answer": "100% of paid-up equity capital (Act in force 5 February 2026); it was 26% (1999), 49% (2015) and 74% (2021).",
       "section_key": "foreign"
     },
     {
@@ -57,13 +56,13 @@
     {
       "key": "s103",
       "prompt": "What is the punishment for carrying on insurance business without registration?",
-      "answer": "Penalty up to ₹25 crore and imprisonment up to 10 years (Section 103).",
+      "answer": "A penalty of up to ₹25 crore and imprisonment of up to 10 years (Section 103).",
       "section_key": "registration"
     },
     {
       "key": "transfer",
       "prompt": "When does a transfer of an insurer's shares need IRDAI's prior approval under Section 6A?",
-      "answer": "When the transferee's holding would exceed 5% of paid-up capital; the separate transfer-size threshold was raised from 1% to 5% in 2025.",
+      "answer": "When the transferee's holding would exceed 5% of paid-up capital, or the shares transferred exceed 5% of it (raised from 1% in 2025).",
       "section_key": "capital"
     }
   ],
@@ -164,7 +163,11 @@
             },
             {
               "label": "Transfer of shares",
-              "text": "IRDAI's prior approval is needed to register a transfer after which the transferee would hold **more than 5%** of paid-up capital. The 2025 Act also raised the threshold based on the size of the shares transferred from **1% to 5%**."
+              "text": "IRDAI's prior approval is needed to register a transfer if, after it, the transferee would hold **more than 5%** of paid-up equity capital, or if the nominal value of the shares transferred exceeds **5%** of it. The second limb was **1%** before the 2025 Act (Section 6A(4)(b)(iii))."
+            },
+            {
+              "label": "Co-operatives",
+              "text": "The 2025 Act removed the **₹100 crore** minimum paid-up capital condition from the definition of an **insurance co-operative society**."
             }
           ]
         },
@@ -221,15 +224,15 @@
               "Indian ownership and control condition dropped; safeguards moved to rules"
             ],
             [
-              "Sabka Bima Sabki Raksha Act, 2025",
+              "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025",
               "100%",
-              "In force from 5 February 2026"
+              "Automatic route, subject to the Foreign Investment Rules; Act in force 5 February 2026"
             ]
           ]
         },
         {
           "type": "paragraph",
-          "text": "A **foreign insurer cannot sell direct insurance in India** except through an Indian insurance company. A foreign **reinsurer** may operate through a **branch**. Under **Section 2CB**, no person may insure property in India, or a ship, vessel or aircraft registered in India, with an insurer whose principal place of business is **outside India**, without IRDAI's prior permission; the penalty is up to **₹5 crore**."
+          "text": "The 100% limit sits in the definition of **Indian insurance company (Section 2(7A))** and the new **Section 3AA**; conditions are in the **Indian Insurance Companies (Foreign Investment) Amendment Rules, 2025**, notified on 30 December 2025. One provision of the 2025 Act (its section 25, on directors and officers common to insurers in the same class) was left out of the 5 February 2026 commencement. A **foreign insurer cannot sell direct insurance in India** except through an Indian insurance company; a foreign **reinsurer** may operate through a **branch**. Under **Section 2CB**, no person may insure property in India, or a ship, vessel or aircraft registered in India, with an insurer whose principal place of business is **outside India**, without IRDAI's prior permission; the penalty is up to **₹5 crore**."
         },
         {
           "type": "figures",
@@ -237,11 +240,12 @@
             {
               "key": "fdi-cap",
               "claim": "Foreign investment limit in an Indian insurance company",
-              "value": "100% of paid-up equity capital",
+              "value": "100% of paid-up equity capital (automatic route, subject to the Foreign Investment Rules)",
               "as_of": "2026-02-05",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-13",
-              "institution": "Ministry of Finance"
+              "institution": "Ministry of Finance",
+              "source_url": "https://egazette.gov.in/WriteReadData/2026/269804.pdf"
             }
           ]
         },

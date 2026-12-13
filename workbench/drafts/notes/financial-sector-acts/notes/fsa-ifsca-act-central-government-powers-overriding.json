@@ -20,8 +20,8 @@
     "International Financial Services Centres Authority Act, 2019, Second Schedule",
     "Special Economic Zones Act, 2005, Section 18"
   ],
-  "one_line": "The Central Government can bind the Authority by written policy directions (Section 21) and supersede it (Section 22); Section 31 gives the Act overriding effect over any inconsistent law.",
-  "est_minutes": 7,
+  "one_line": "The Central Government binds the Authority by written policy directions (Section 21) and can supersede it for up to six months (Section 22); Section 30 gives the Act overriding effect.",
+  "est_minutes": 8,
   "remember": [
     {
       "key": "s21",
@@ -36,21 +36,21 @@
       "section_key": "directions"
     },
     {
-      "key": "views",
-      "prompt": "What must the Authority be given before a direction is issued?",
-      "answer": "An opportunity to express its views, as far as practicable.",
-      "section_key": "directions"
-    },
-    {
       "key": "s22",
-      "prompt": "Which section lets the Central Government supersede the Authority?",
-      "answer": "Section 22.",
+      "prompt": "For how long can the Central Government supersede the Authority under Section 22?",
+      "answer": "Up to six months, by notification, after giving the Authority a reasonable opportunity to make representations.",
       "section_key": "supersession"
     },
     {
+      "key": "s30",
+      "prompt": "Which section gives the IFSCA Act overriding effect?",
+      "answer": "Section 30: the Act has effect notwithstanding anything inconsistent in any other law.",
+      "section_key": "overriding"
+    },
+    {
       "key": "s31",
-      "prompt": "What does Section 31 provide?",
-      "answer": "The Act has effect notwithstanding anything inconsistent in any other law in force.",
+      "prompt": "What does Section 31 empower the Central Government to do?",
+      "answer": "By notification, declare that a Central Act shall not apply to an IFSC, or apply with modifications; drafts are laid before Parliament for 30 days.",
       "section_key": "overriding"
     },
     {
@@ -60,9 +60,9 @@
       "section_key": "overriding"
     },
     {
-      "key": "s24",
-      "prompt": "What is the legal status of the Authority's members, officers and employees?",
-      "answer": "They are deemed public servants (Section 24); Section 25 protects action taken in good faith.",
+      "key": "s26",
+      "prompt": "Is the Authority liable to income tax?",
+      "answer": "No. Section 26 exempts it from tax on its income, profits or gains under any tax law.",
       "section_key": "other-powers"
     }
   ],
@@ -73,7 +73,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The Authority is an independent statutory regulator, but it regulates an enclave that the Central Government itself approves under **Section 18 of the SEZ Act, 2005**, and it was carved out of four older regulators. **Chapter VI (Sections 21 to 34)** therefore gives the Central Government the usual controls over a regulator (policy directions, supersession, rules, laying before Parliament) and adds two provisions that make the carve-out work: **Section 31** (overriding effect) and **Section 33** (amendments to other Acts). Appointment and removal of Members are covered in the note on composition; grants, audit and reports in the note on finance and accountability."
+          "text": "The Authority is an independent statutory regulator, but it regulates an enclave that the Central Government itself approves under **Section 18 of the SEZ Act, 2005**, and it was carved out of four older regulators. **Sections 21 to 34** therefore give the Central Government the usual controls over a regulator (policy directions, supersession, rules, laying before Parliament) and add the provisions that make the carve-out work: **Section 30** (overriding effect), **Section 31** (power to modify other Central Acts for IFSCs) and **Section 33** (amendments to other Acts). Appointment and removal of Members are covered in the note on composition; grants, audit and reports in the note on finance and accountability."
         }
       ]
     },
@@ -106,7 +106,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Section 22** lets the Central Government **supersede the Authority by notification**, for the period stated in the notification."
+          "text": "**Section 22** lets the Central Government **supersede the Authority by notification** for a period **not exceeding six months**."
         },
         {
           "type": "table",
@@ -117,19 +117,19 @@
           "rows": [
             [
               "Grounds",
-              "A grave emergency leaves the Authority unable to discharge its functions; or it persistently defaults in complying with Central Government directions or in discharging its functions; or public interest requires it"
+              "The Authority is unable to discharge its functions because of circumstances beyond its control; or it has persistently defaulted in complying with Central Government directions or in discharging its functions; or supersession is necessary in the public interest"
+            ],
+            [
+              "Before notifying",
+              "The Authority must be given a reasonable opportunity to make representations against the proposed supersession"
             ],
             [
               "On supersession",
-              "The Chairperson and Members vacate office; the Authority's powers are exercised by the person or persons the Central Government appoints; its property vests in the Central Government"
+              "The Chairperson and Members vacate office; the Authority's powers and functions are exercised by the person or persons the Central Government directs; its property vests in the Central Government"
             ],
             [
-              "Before the period ends",
+              "At the end of the period",
               "The Central Government reconstitutes the Authority by fresh appointments"
-            ],
-            [
-              "Parliament",
-              "The notification and a report on the action taken are laid before each House"
             ]
           ]
         },
@@ -153,29 +153,25 @@
         {
           "type": "table",
           "columns": [
-            "Power",
-            "Content"
+            "Section",
+            "Power"
           ],
           "rows": [
             [
-              "Notify products and services",
-              "Add to 'financial product' and 'financial service' under Section 3, and notify further products, services or institutions for the Authority to regulate under Section 12"
+              "27",
+              "The Central Government makes **rules** on matters such as salaries of Members and the form of accounts"
             ],
             [
-              "Amend the First Schedule",
-              "By notification, add or omit a financial sector regulator and the law it administers"
+              "28",
+              "The **Authority** makes **regulations**, consistent with the Act and the rules, on matters such as its meetings and the foreign currencies used in IFSCs"
             ],
             [
-              "Make rules",
-              "On matters such as salaries of Members, the Selection Committee, the form of accounts and returns; the Authority makes **regulations** separately"
+              "29",
+              "Every rule and regulation is laid before each House of Parliament for **30 days**; either House may modify or annul it"
             ],
             [
-              "Laying",
-              "Every rule and regulation is laid before each House of Parliament, which may modify or annul it"
-            ],
-            [
-              "Remove difficulties",
-              "By order published in the Official Gazette, not inconsistent with the Act (Section 34)"
+              "32",
+              "The Central Government may remove difficulties by order, but **not after five years** from commencement; each order is laid before Parliament"
             ]
           ]
         },
@@ -184,15 +180,19 @@
           "items": [
             {
               "label": "Section 23",
-              "text": "The **Authority** (not the Government) may delegate its powers to a Member, officer or other person by general or special written order."
+              "text": "The **Authority** (not the Government) may delegate its powers to a Member, officer or other person by written order, **except the power to make regulations under Section 28**, and may set up committees."
             },
             {
               "label": "Section 24",
-              "text": "Members, officers and employees are deemed **public servants** within the meaning of the Indian Penal Code."
+              "text": "Members, officers and employees are deemed **public servants** under section 21 of the Indian Penal Code when acting under the Act."
             },
             {
               "label": "Section 25",
-              "text": "No suit, prosecution or other legal proceeding lies against the Central Government, the Authority or its Members and staff for anything done **in good faith** under the Act."
+              "text": "No suit, prosecution or other legal proceeding lies for anything done **in good faith** under the Act."
+            },
+            {
+              "label": "Section 26",
+              "text": "The Authority is **not liable to tax** on its income, profits or gains under the Income-tax Act or any other tax law."
             }
           ]
         }
@@ -200,15 +200,19 @@
     },
     {
       "key": "overriding",
-      "title": "Overriding effect and consequential amendments (Sections 31 and 33)",
+      "title": "Overriding effect, modification of other Acts, amendments and savings (Sections 30 to 34)",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Section 31**: the provisions of the Act have effect **notwithstanding anything inconsistent** in any other law for the time being in force. In an IFSC, the IFSCA Act prevails over a conflicting provision of, say, the SEBI Act or the Banking Regulation Act."
+          "text": "**Section 30**: the provisions of the Act have effect **notwithstanding anything inconsistent** in any other law for the time being in force. In an IFSC, the IFSCA Act prevails over a conflicting provision of, say, the SEBI Act or the Banking Regulation Act."
         },
         {
           "type": "paragraph",
-          "text": "**Section 33** amends the enactments listed in the **Second Schedule**. Each amended Act gains a provision stating that the powers of its regulator do **not extend to an IFSC** and are exercised there by the Authority. Section 33 came into force with Section 13 on **1 October 2020**. The note on functions sets out how Section 13 transfers those powers."
+          "text": "**Section 31** lets the Central Government, by notification, declare that any Central Act **shall not apply** to an IFSC, or shall apply with the **exceptions, modifications and adaptations** it specifies. A draft of each such notification is laid before each House of Parliament for **30 days**. This is how the Government tailors domestic law for GIFT City without amending each Act."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 33** amends the enactments listed in the **Second Schedule**, so that each domestic regulator's powers do **not extend to an IFSC** and are exercised there by the Authority. **Section 34** (savings) keeps existing rules, regulations and notifications under the related Acts in force, where consistent, until the Authority supersedes them. The note on functions sets out how Section 13 transfers the regulators' powers."
         },
         {
           "type": "confusion_pair",
@@ -237,16 +241,16 @@
               "angle": "Section 21: directions must be on questions of policy and in writing (distractors: any matter; oral)."
             },
             {
-              "angle": "Final authority on whether a question is one of policy: the Central Government (distractors: the Authority, Securities Appellate Tribunal, High Court)."
+              "angle": "Maximum period of supersession under Section 22: six months (distractors: one year, three years, no limit)."
             },
             {
-              "angle": "Section giving the Act overriding effect: Section 31 (distractors: 13, 21, 33)."
+              "angle": "Section giving the Act overriding effect: Section 30 (distractors: 21, 31, 33)."
             },
             {
-              "angle": "Effect of supersession: Members vacate office and powers pass to persons the Central Government appoints (distractor: powers revert to RBI and SEBI)."
+              "angle": "Power to disapply or modify a Central Act for IFSCs: Section 31, with drafts laid before Parliament for 30 days."
             },
             {
-              "angle": "Section 33 read with the Second Schedule: amends other Acts so their regulators' powers do not extend to IFSCs."
+              "angle": "Delegation under Section 23 excludes the power to make regulations (Section 28)."
             }
           ]
         }
