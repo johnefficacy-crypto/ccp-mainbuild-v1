@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsca-unified-powers-four-regulators",
+  "title": "IFSCA's unified powers over the RBI, SEBI, IRDAI and PFRDA domains",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSCA Act & Authority",
+    "topic_id": "7f2352ff-ebfb-4ea7-b9d1-cb385da45f67",
+    "microtopic_id": "af47c6ee-252a-4618-acde-f828e5cbdd84",
+    "microtopic_name": "Unified powers over RBI, SEBI, IRDAI and PFRDA domains"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019, Sections 12 and 13 and the First and Second Schedules",
+    "Ministry of Finance notification bringing Section 13 into force on 1 October 2020",
+    "IFSCA regulations, 2020 onwards (Banking; Market Infrastructure Institutions; Insurance; Fund Management; Finance Company; Bullion Exchange)"
+  ],
+  "one_line": "Under Section 13 of the IFSCA Act, powers that RBI, SEBI, IRDAI and PFRDA hold under the Acts in the First Schedule are, inside an IFSC, exercised solely by IFSCA.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s13",
+      "prompt": "Which section transfers the sectoral regulators' powers to IFSCA?",
+      "answer": "Section 13.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "s12",
+      "prompt": "Which section sets out IFSCA's functions?",
+      "answer": "Section 12: develop and regulate financial products, services and institutions in IFSCs.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "schedule",
+      "prompt": "What does the First Schedule of the IFSCA Act list?",
+      "answer": "The central financial-sector Acts whose regulatory powers IFSCA exercises in IFSCs: 14 Acts.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "date",
+      "prompt": "From when does IFSCA exercise these powers?",
+      "answer": "1 October 2020.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "appeal",
+      "prompt": "Where does an appeal against an IFSCA order lie?",
+      "answer": "The Securities Appellate Tribunal.",
+      "section_key": "limits"
+    },
+    {
+      "key": "home",
+      "prompt": "Does an Indian bank still need RBI's approval to open an IBU?",
+      "answer": "Yes. The home regulator approves the parent's presence; IFSCA licenses and supervises the IFSC unit.",
+      "section_key": "limits"
+    },
+    {
+      "key": "new",
+      "prompt": "Name activities IFSCA regulates that had no dedicated domestic regulator.",
+      "answer": "Aircraft and ship leasing, bullion exchange, finance companies, global in-house centres, bookkeeping, accounting and taxation services.",
+      "section_key": "domains"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "One licence window for a financial conglomerate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bank in Mumbai answers to RBI, its broking arm to SEBI and its insurance arm to IRDAI. In an IFSC all three answer to **IFSCA**. This is the core design of the **IFSCA Act, 2019**: it does not write a new banking or securities law, but **redirects existing regulatory powers** to a single body within the IFSC. The statutory text is covered in the financial-sector-acts note on IFSCA's functions and powers under the First Schedule Acts; this note shows how the transfer works in practice."
+        }
+      ]
+    },
+    {
+      "key": "transfer",
+      "title": "How the transfer is made",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 12: functions",
+              "text": "The Authority's duty is to **develop and regulate** the financial products, financial services and financial institutions in IFSCs, and it may recommend to the Central Government further products, services and institutions to be notified."
+            },
+            {
+              "label": "Section 13: powers",
+              "text": "All powers exercisable by an **appropriate regulator** (RBI, SEBI, IRDAI or PFRDA) under the Acts in the **First Schedule** shall, in an IFSC, be exercised **solely by the Authority** in respect of financial products, services and institutions permitted there."
+            },
+            {
+              "label": "First Schedule",
+              "text": "Lists **14** central Acts, among them the RBI Act, 1934; Banking Regulation Act, 1949; SEBI Act, 1992; Securities Contracts (Regulation) Act, 1956; Depositories Act, 1996; Insurance Act, 1938; IRDA Act, 1999; PFRDA Act, 2013; and Payment and Settlement Systems Act, 2007."
+            },
+            {
+              "label": "Second Schedule",
+              "text": "Makes the consequential amendments to those Acts."
+            },
+            {
+              "label": "Commencement",
+              "text": "Section 13 was brought into force on **1 October 2020**; from that date the four regulators stepped back from the IFSC."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifsca-first-schedule-acts",
+              "claim": "Number of Acts listed in the First Schedule to the IFSCA Act",
+              "value": "14",
+              "as_of": "2019-12-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / IFSCA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "domains",
+      "title": "The four domains and beyond",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Domestic regulator",
+            "IFSC entity",
+            "IFSCA instrument"
+          ],
+          "rows": [
+            [
+              "Banking",
+              "RBI",
+              "IFSC Banking Unit (IBU)",
+              "IFSCA (Banking) Regulations, 2020"
+            ],
+            [
+              "Capital markets",
+              "SEBI",
+              "Exchanges, clearing corporations, depository, brokers, fund managers",
+              "Market Infrastructure Institutions, Listing, Capital Market Intermediaries and Fund Management Regulations"
+            ],
+            [
+              "Insurance",
+              "IRDAI",
+              "IFSC Insurance Office (IIO), intermediaries",
+              "Registration of Insurance Business and Insurance Intermediary Regulations, 2021"
+            ],
+            [
+              "Pensions",
+              "PFRDA",
+              "Pension funds and retirement products for non-residents",
+              "IFSCA's pension framework"
+            ],
+            [
+              "New lines",
+              "None dedicated",
+              "Aircraft and ship lessors, bullion exchange, finance companies, payment service providers, fintech, GICs",
+              "Finance Company, Bullion Exchange, Payment Services and related regulations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the 'new lines', IFSCA regulates because the Central Government has **notified** them as financial products or services under the Act, for example **aircraft lease** and **bullion spot delivery contracts** in 2020 and **ship lease** in 2021."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "What IFSCA does not take over",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outside the IFSC",
+              "text": "The four regulators keep their full powers in the rest of India."
+            },
+            {
+              "label": "Home-regulator consent",
+              "text": "An Indian bank needs RBI's approval, and an Indian insurer IRDAI's, before opening an IFSC unit; the **parent** remains under its home regulator, and the unit's exposures count in the parent's consolidated supervision."
+            },
+            {
+              "label": "Monetary policy and exchange control",
+              "text": "RBI's monetary functions and the FEMA rules governing residents' dealings with the IFSC stay with RBI and the Central Government."
+            },
+            {
+              "label": "Tax",
+              "text": "Direct and indirect tax concessions are given by Parliament and the Finance Ministry, not IFSCA."
+            },
+            {
+              "label": "Appeals",
+              "text": "Orders of the Authority are appealable to the **Securities Appellate Tribunal**, and from there to the Supreme Court."
+            },
+            {
+              "label": "Government control",
+              "text": "The Central Government may give the Authority binding directions on **questions of policy** and may supersede it in specified circumstances."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Indian life insurer wants to write dollar-denominated policies for NRIs from GIFT City, and its group bank wants an IBU. List the approvals.",
+          "steps": [
+            "Insurer: no-objection from IRDAI as home regulator for opening the office.",
+            "Insurer's IFSC Insurance Office: registration from IFSCA under its insurance regulations.",
+            "Bank: RBI's approval for the parent bank to open an IBU.",
+            "IBU: licence from IFSCA under the Banking Regulations, 2020.",
+            "After set-up, day-to-day supervision of both IFSC units is IFSCA's alone."
+          ],
+          "answer": "Home-regulator consent (IRDAI, RBI) for each parent, then IFSCA registration and sole supervision of each IFSC unit."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Unified regulator against coordinating council",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IFSCA",
+            "definition": "A statutory regulator that itself exercises the four regulators' powers within IFSCs."
+          },
+          "b": {
+            "term": "FSDC",
+            "definition": "A non-statutory council chaired by the Finance Minister that coordinates among regulators across India; it issues no licences."
+          },
+          "difference": "IFSCA regulates directly; FSDC only coordinates.",
+          "test": "Does the body license and penalise entities? Then it is a regulator, not FSDC.",
+          "common_error": "Saying IFSCA regulates jointly with RBI and SEBI inside the IFSC; its power there is exclusive."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section vesting the sectoral regulators' powers in IFSCA: 13 (functions: 12)."
+            },
+            {
+              "angle": "Powers transferred with effect from 1 October 2020."
+            },
+            {
+              "angle": "Regulators replaced within the IFSC: RBI, SEBI, IRDAI and PFRDA."
+            },
+            {
+              "angle": "Appeal from IFSCA's orders: Securities Appellate Tribunal."
+            },
+            {
+              "angle": "Entity form of a bank in the IFSC: IBU; of an insurer: IIO."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

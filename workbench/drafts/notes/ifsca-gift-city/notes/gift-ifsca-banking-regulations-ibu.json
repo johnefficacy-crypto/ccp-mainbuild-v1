@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsca-banking-regulations-ibu",
+  "title": "IFSCA (Banking) Regulations, 2020: the IFSC Banking Unit",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSCA Regulations",
+    "topic_id": "4bfc4bd0-afdc-4b35-8158-80ae9c081e44",
+    "microtopic_id": "67cbcf15-b007-4ffe-b2cc-2ba4458f0759",
+    "microtopic_name": "IFSCA Banking Regulations"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IFSCA (Banking) Regulations, 2020, as amended",
+    "IFSCA Banking Handbook: General Directions, Conduct of Business Directions and Prudential Directions",
+    "RBI scheme for setting up IFSC Banking Units, 1 April 2015 (the earlier framework)"
+  ],
+  "one_line": "A bank operates in the IFSC through a branch, the IFSC Banking Unit: the parent provides at least US$ 20 million of capital, and no CRR, SLR or DICGC cover applies.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "form",
+      "prompt": "In what legal form does a bank operate in the IFSC?",
+      "answer": "As a branch of an Indian or foreign bank, called an IFSC Banking Unit (IBU).",
+      "section_key": "licence"
+    },
+    {
+      "key": "capital",
+      "prompt": "What minimum capital must the parent provide to an IBU?",
+      "answer": "US$ 20 million or equivalent, maintained at all times.",
+      "section_key": "licence"
+    },
+    {
+      "key": "reserves",
+      "prompt": "Do CRR and SLR apply to an IBU?",
+      "answer": "No.",
+      "section_key": "prudential"
+    },
+    {
+      "key": "dicgc",
+      "prompt": "Are deposits with an IBU covered by DICGC?",
+      "answer": "No; deposit insurance does not apply.",
+      "section_key": "business"
+    },
+    {
+      "key": "currency",
+      "prompt": "In what currency does an IBU do business?",
+      "answer": "Freely convertible foreign currencies; rupees only through a special non-resident rupee account for administrative expenses.",
+      "section_key": "business"
+    },
+    {
+      "key": "year",
+      "prompt": "When were the IFSCA Banking Regulations notified?",
+      "answer": "November 2020; they replaced RBI's 2015 IBU scheme.",
+      "section_key": "context"
+    },
+    {
+      "key": "resident",
+      "prompt": "Can a resident individual open an account with an IBU?",
+      "answer": "Yes, a foreign-currency account funded under the Liberalised Remittance Scheme, for permitted transactions.",
+      "section_key": "business"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Offshore banking, onshore",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before the IFSC, Indian companies raised foreign-currency loans from Indian banks' branches in Singapore, Dubai or London. The **IFSC Banking Unit (IBU)** was created to book that business in India. IBUs first operated under an **RBI scheme of 1 April 2015**. When IFSCA took over, it notified the **IFSCA (Banking) Regulations, 2020** in **November 2020**, later supplemented by a **Banking Handbook** of general, conduct-of-business and prudential directions. An IBU is regulated as if it were a **foreign branch** of its parent."
+        }
+      ]
+    },
+    {
+      "key": "licence",
+      "title": "Licence and capital",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Who may apply",
+              "An Indian bank or a foreign bank (the parent bank)"
+            ],
+            [
+              "Form",
+              "A branch: the IBU is not a separate company"
+            ],
+            [
+              "Home-regulator consent",
+              "No-objection from the parent's home regulator: RBI for Indian banks"
+            ],
+            [
+              "Licence",
+              "From IFSCA, under the Banking Regulation Act powers it exercises in the IFSC"
+            ],
+            [
+              "Minimum capital",
+              "Parent to provide and maintain at least US$ 20 million or equivalent, without restriction, to the IBU"
+            ],
+            [
+              "Capital adequacy",
+              "Maintained by the parent on a bank-wide basis under its home regulator's norms"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ibu-min-capital",
+              "claim": "Minimum capital to be provided by a parent bank to its IFSC Banking Unit",
+              "value": "US$ 20 million",
+              "as_of": "2020-11-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IFSCA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "What an IBU may do",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lending",
+              "text": "Foreign-currency loans to non-residents and, within the external commercial borrowing and trade-credit rules, to Indian residents; loans to other IFSC units; syndication."
+            },
+            {
+              "label": "Deposits",
+              "text": "Foreign-currency current, savings and term deposits from non-residents, IFSC units, and resident individuals remitting under the **Liberalised Remittance Scheme**. **No DICGC cover** applies."
+            },
+            {
+              "label": "Trade finance",
+              "text": "Letters of credit, guarantees, factoring and forfaiting, including through the International Trade Finance Services platform."
+            },
+            {
+              "label": "Treasury and derivatives",
+              "text": "Foreign-currency derivatives, non-deliverable rupee derivatives with non-residents, and investment in permitted securities."
+            },
+            {
+              "label": "Market roles",
+              "text": "Trading or clearing member of IFSC exchanges; custodial services; bullion-related services as a participant of IIBX."
+            },
+            {
+              "label": "Leasing finance",
+              "text": "Financing and leasing of aircraft and ships, including operating leases."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An IBU **cannot deal in Indian rupees**, except to meet administrative and statutory expenses through a **special non-resident rupee (SNRR) account** with a domestic bank. It may not accept cash deposits."
+        }
+      ]
+    },
+    {
+      "key": "prudential",
+      "title": "Prudential rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Norm",
+            "Treatment of IBU"
+          ],
+          "rows": [
+            [
+              "Cash reserve ratio",
+              "Not applicable"
+            ],
+            [
+              "Statutory liquidity ratio",
+              "Not applicable"
+            ],
+            [
+              "Priority sector lending",
+              "Not applicable"
+            ],
+            [
+              "Liquidity",
+              "Liquidity coverage ratio and net stable funding ratio as directed by IFSCA; may be met at the parent level with IFSCA's consent"
+            ],
+            [
+              "Exposure limits",
+              "Linked to the parent bank's capital, as the IBU has no separate capital base"
+            ],
+            [
+              "Asset classification and provisioning",
+              "Home-regulator norms of the parent"
+            ],
+            [
+              "KYC and AML",
+              "IFSCA's anti-money-laundering, counter-terrorist-financing and KYC guidelines"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Indian bank's board proposes an IBU with US$ 15 million of assigned capital, holding 3% of its deposits as CRR with RBI and taking rupee fixed deposits from NRIs. What must change?",
+          "steps": [
+            "Capital: the minimum is US$ 20 million, so US$ 5 million more is needed.",
+            "CRR: not applicable to an IBU; nothing is to be held with RBI.",
+            "Rupee deposits: not permitted; NRI deposits must be in a freely convertible foreign currency.",
+            "The bank also needs RBI's no-objection before IFSCA licenses the unit."
+          ],
+          "answer": "Raise capital to US$ 20 million, drop the CRR, and take deposits only in foreign currency."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "IBU against a domestic branch",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IBU",
+            "definition": "Foreign-currency branch in the IFSC; no CRR, SLR or priority-sector targets; no DICGC cover; regulated by IFSCA."
+          },
+          "b": {
+            "term": "Domestic branch",
+            "definition": "Rupee branch in India; CRR, SLR and priority-sector norms apply; deposits insured up to ₹5 lakh; regulated by RBI."
+          },
+          "difference": "Currency, reserve requirements, deposit insurance and regulator all differ.",
+          "test": "Is the branch in the GIFT SEZ dealing in foreign currency?",
+          "common_error": "Assuming DICGC's ₹5 lakh cover extends to IBU deposits."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is an IBU a subsidiary?",
+              "a": "No. It is a branch of the parent bank, without separate legal personality, which is why capital adequacy and exposure limits are reckoned at the parent level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum capital for an IBU: US$ 20 million (distractors US$ 5 million, US$ 100 million)."
+            },
+            {
+              "angle": "CRR and SLR: not applicable to IBUs."
+            },
+            {
+              "angle": "IBU's legal form: branch, treated as a foreign branch of the parent."
+            },
+            {
+              "angle": "Deposit insurance: not available on IBU deposits."
+            },
+            {
+              "angle": "Regulations: IFSCA (Banking) Regulations, 2020, replacing RBI's 2015 scheme."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

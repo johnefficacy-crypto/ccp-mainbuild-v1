@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsca-capital-market-regulations",
+  "title": "IFSCA capital market regulations: exchanges, listing and funds",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSCA Regulations",
+    "topic_id": "4bfc4bd0-afdc-4b35-8158-80ae9c081e44",
+    "microtopic_id": "1af08d43-cdee-4c13-bdcd-ac7ef28b7b08",
+    "microtopic_name": "IFSCA Capital Market Regulations"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IFSCA (Market Infrastructure Institutions) Regulations, 2021",
+    "IFSCA (Listing) Regulations, 2024; Companies (Listing of Equity Shares in Permissible Jurisdictions) Rules, 2024",
+    "IFSCA (Fund Management) Regulations, 2025; IFSCA (Capital Market Intermediaries) Regulations, 2025"
+  ],
+  "one_line": "IFSCA regulates IFSC capital markets through four sets of regulations: Market Infrastructure Institutions (2021), Listing (2024), Capital Market Intermediaries and Fund Management (both recast in 2025).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name the four main capital-market regulations of IFSCA.",
+      "answer": "Market Infrastructure Institutions; Listing; Capital Market Intermediaries; Fund Management.",
+      "section_key": "map"
+    },
+    {
+      "key": "mii",
+      "prompt": "What is a market infrastructure institution in the IFSC?",
+      "answer": "A recognised stock exchange, clearing corporation or depository.",
+      "section_key": "mii"
+    },
+    {
+      "key": "direct",
+      "prompt": "Since when can Indian public companies list equity directly on IFSC exchanges?",
+      "answer": "January 2024, when the Government notified the enabling rules; India INX and NSE IX are the permitted exchanges.",
+      "section_key": "listing"
+    },
+    {
+      "key": "fme",
+      "prompt": "What are the three categories of fund management entity?",
+      "answer": "Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail).",
+      "section_key": "funds"
+    },
+    {
+      "key": "fme-nw",
+      "prompt": "What net worth must each category of FME hold?",
+      "answer": "US$ 75,000, US$ 500,000 and US$ 1,000,000 respectively.",
+      "section_key": "funds"
+    },
+    {
+      "key": "restricted",
+      "prompt": "What is the minimum investment in a restricted (non-retail) scheme?",
+      "answer": "US$ 150,000 per investor.",
+      "section_key": "funds"
+    },
+    {
+      "key": "listing-year",
+      "prompt": "Which regulations replaced the 2021 Issuance and Listing of Securities Regulations?",
+      "answer": "The IFSCA (Listing) Regulations, 2024.",
+      "section_key": "listing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A securities market in dollars",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The IFSC's capital market lets issuers raise money and investors trade in **foreign currency**, for up to about 22 hours a day, without Indian transaction taxes. IFSCA exercises here the powers SEBI holds under the **SEBI Act, SCRA and Depositories Act**. Rather than adopt SEBI's rulebook, it has written a compact set of its own regulations, revised frequently; the 2021-22 originals for listing, intermediaries and funds have each been replaced."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025 (would replace the SEBI Act, SCRA and Depositories Act, under which IFSCA exercises securities-market powers)",
+              "value": "Bill introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "map",
+      "title": "The four pillars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regulations",
+            "Covers",
+            "SEBI counterpart"
+          ],
+          "rows": [
+            [
+              "Market Infrastructure Institutions, 2021",
+              "Recognition, ownership and governance of exchanges, clearing corporations, depositories",
+              "SECC Regulations; Depositories and Participants Regulations"
+            ],
+            [
+              "Listing, 2024",
+              "Issue and listing of equity, debt, depository receipts, SPACs, ESG debt; continuing disclosure",
+              "ICDR and LODR Regulations"
+            ],
+            [
+              "Capital Market Intermediaries, 2025",
+              "Broker-dealers, clearing members, depository participants, investment bankers, investment advisers, custodians and others",
+              "Separate SEBI regulations for each intermediary"
+            ],
+            [
+              "Fund Management, 2025",
+              "Fund management entities and their schemes",
+              "AIF, Mutual Fund and Portfolio Managers Regulations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mii",
+      "title": "Market infrastructure institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exchanges",
+              "text": "**India INX** and **NSE IX**: equity index and single-stock derivatives (including **GIFT Nifty**), currency and commodity derivatives, debt listings, depository receipts."
+            },
+            {
+              "label": "Clearing corporations",
+              "text": "India International Clearing Corporation and NSE IFSC Clearing Corporation guarantee settlement, in US dollars."
+            },
+            {
+              "label": "Depository",
+              "text": "India International Depository IFSC holds securities in dematerialised form."
+            },
+            {
+              "label": "Ownership and governance",
+              "text": "Shareholding limits, fit-and-proper tests, public-interest directors and a regulatory department separate from business functions, on the pattern of Indian MIIs."
+            },
+            {
+              "label": "Bullion",
+              "text": "The India International Bullion Exchange is recognised under separate Bullion Exchange Regulations, 2020."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "listing",
+      "title": "Listing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who can list",
+              "text": "Companies incorporated in India, in the IFSC or abroad; start-ups and SMEs; special purpose acquisition companies; issuers of debt including green, social and sustainability-linked bonds."
+            },
+            {
+              "label": "Direct listing",
+              "text": "In **January 2024** the Government notified rules allowing **Indian public companies** to issue and list equity shares directly on the international exchanges in GIFT IFSC, the first permissible jurisdiction."
+            },
+            {
+              "label": "2024 Regulations",
+              "text": "The **IFSCA (Listing) Regulations, 2024** replaced the Issuance and Listing of Securities Regulations, 2021, with disclosure-based entry norms and lighter continuing obligations."
+            },
+            {
+              "label": "Public float",
+              "text": "For an Indian company listing in the IFSC, the minimum offer and continuing public shareholding was set at **10%** by amendment to the securities contracts rules in 2024."
+            },
+            {
+              "label": "Debt",
+              "text": "Masala, foreign-currency and ESG-labelled bonds of Indian issuers are listed on the IFSC exchanges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Fund management",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "FME category",
+            "May manage",
+            "Minimum net worth"
+          ],
+          "rows": [
+            [
+              "Authorised FME",
+              "Venture capital schemes and family investment funds",
+              "US$ 75,000"
+            ],
+            [
+              "Registered FME (Non-Retail)",
+              "The above, plus restricted schemes (alternative funds for accredited or large investors) and portfolio management",
+              "US$ 500,000"
+            ],
+            [
+              "Registered FME (Retail)",
+              "All of the above, plus retail schemes and exchange-traded funds",
+              "US$ 1,000,000"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The regulation attaches to the **manager**, not to each fund: once registered, an FME launches schemes by filing a placement memorandum. A **restricted scheme** takes a minimum of **US$ 150,000** from each investor. The **2025 regulations** lowered the minimum scheme corpus for venture capital and restricted schemes from US$ 5 million to **US$ 3 million**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fme-net-worth",
+              "claim": "Minimum net worth: Authorised FME / Registered FME (Non-Retail) / Registered FME (Retail)",
+              "value": "US$ 75,000 / 500,000 / 1,000,000",
+              "as_of": "2022-05-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IFSCA"
+            },
+            {
+              "key": "restricted-scheme-min",
+              "claim": "Minimum investment per investor in a restricted scheme",
+              "value": "US$ 150,000",
+              "as_of": "2022-05-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IFSCA"
+            },
+            {
+              "key": "scheme-min-corpus",
+              "claim": "Minimum corpus of a venture capital or restricted scheme",
+              "value": "US$ 3 million",
+              "as_of": "2025-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IFSCA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A manager with net worth of US$ 600,000 plans a restricted scheme with eight investors committing US$ 400,000 each, and later a retail scheme. What is permitted?",
+          "steps": [
+            "Net worth US$ 600,000 meets the Registered FME (Non-Retail) floor of US$ 500,000.",
+            "Each investor's US$ 400,000 exceeds the US$ 150,000 minimum.",
+            "Corpus = 8 x 400,000 = US$ 3.2 million, above the US$ 3 million minimum.",
+            "A retail scheme needs Registered FME (Retail) status: net worth US$ 1,000,000."
+          ],
+          "answer": "The restricted scheme is permitted; the retail scheme needs US$ 400,000 more net worth and the retail registration."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "IFSC listing against domestic listing",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Listing on India INX or NSE IX",
+            "definition": "Foreign-currency securities under IFSCA's Listing Regulations; investors mainly non-residents; no STT or stamp duty."
+          },
+          "b": {
+            "term": "Listing on BSE or NSE",
+            "definition": "Rupee securities under SEBI's ICDR and LODR Regulations; open to all resident investors."
+          },
+          "difference": "Currency, regulator and investor base differ.",
+          "test": "Is the security quoted in US dollars on an exchange in GIFT City?",
+          "common_error": "Treating NSE IX as a segment of NSE regulated by SEBI; it is a separate exchange under IFSCA."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulator of India INX and NSE IX: IFSCA, not SEBI."
+            },
+            {
+              "angle": "Direct listing of Indian companies in GIFT IFSC permitted from January 2024."
+            },
+            {
+              "angle": "FME categories and net worth: US$ 75,000 / 500,000 / 1 million."
+            },
+            {
+              "angle": "Minimum investment in a restricted scheme: US$ 150,000."
+            },
+            {
+              "angle": "Listing Regulations year: 2024 (replacing 2021)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
