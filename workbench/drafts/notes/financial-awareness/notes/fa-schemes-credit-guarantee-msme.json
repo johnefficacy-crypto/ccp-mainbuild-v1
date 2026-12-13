@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-schemes-credit-guarantee-msme",
+  "title": "Credit guarantee and MSME schemes: CGTMSE, MUDRA and the rest",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Central Government Schemes in the Financial Sector",
+    "topic_id": "c0ec6d75-0495-4bdd-b47e-1f0cb7f5f6e3",
+    "microtopic_id": "398e64eb-a793-4921-98a3-50bbdaf6976e",
+    "microtopic_name": "Credit guarantee and MSME schemes"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MSMED Act, 2006 and Ministry of MSME notification on revised classification effective 1 April 2025",
+    "CGTMSE circulars on enhancement of guarantee ceiling (2023, 2025); Union Budget 2025-26 speech",
+    "Department of Financial Services: PMMY, Stand-Up India and NCGTC scheme guidelines"
+  ],
+  "one_line": "CGTMSE guarantees collateral-free loans to micro and small enterprises up to ₹10 crore; MUDRA loans run up to ₹20 lakh in four tiers; MSMEs are classified by investment and turnover.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cgtmse-limit",
+      "prompt": "What is the ceiling on a CGTMSE-guaranteed loan?",
+      "answer": "₹10 crore per borrower (raised from ₹5 crore from 1 April 2025; ₹2 crore before April 2023).",
+      "section_key": "guarantee"
+    },
+    {
+      "key": "cgtmse-who",
+      "prompt": "Who set up CGTMSE, and when?",
+      "answer": "The Ministry of MSME and SIDBI, in 2000.",
+      "section_key": "guarantee"
+    },
+    {
+      "key": "mudra-tiers",
+      "prompt": "What are the four MUDRA loan tiers?",
+      "answer": "Shishu up to ₹50,000; Kishore ₹50,000 to ₹5 lakh; Tarun ₹5 lakh to ₹10 lakh; Tarun Plus ₹10 lakh to ₹20 lakh.",
+      "section_key": "credit"
+    },
+    {
+      "key": "micro",
+      "prompt": "What defines a micro enterprise from 1 April 2025?",
+      "answer": "Investment up to ₹2.5 crore and turnover up to ₹10 crore.",
+      "section_key": "definition"
+    },
+    {
+      "key": "medium",
+      "prompt": "What defines a medium enterprise from 1 April 2025?",
+      "answer": "Investment up to ₹125 crore and turnover up to ₹500 crore.",
+      "section_key": "definition"
+    },
+    {
+      "key": "standup",
+      "prompt": "What loan range does Stand-Up India cover, and for whom?",
+      "answer": "₹10 lakh to ₹1 crore for SC, ST and women entrepreneurs setting up greenfield enterprises.",
+      "section_key": "credit"
+    },
+    {
+      "key": "eclgs",
+      "prompt": "What was ECLGS?",
+      "answer": "A 100% government-guaranteed emergency credit line through NCGTC, launched May 2020 with an eventual ₹5 lakh crore limit; closed 31 March 2023.",
+      "section_key": "guarantee"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the State guarantees small loans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Small firms lack collateral and audited accounts, so banks ration credit to them. Government policy attacks the problem in three ways: **guarantee funds** that take part of the bank's loss, **refinance and targeted loan products**, and **rules** on classification and prompt payment that make MSMEs easier to lend to. MUDRA and micro-credit are also treated in the economic-and-social-issues subject; this note sets the schemes side by side with their current limits."
+        }
+      ]
+    },
+    {
+      "key": "definition",
+      "title": "Who is an MSME",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Investment in plant and machinery or equipment",
+            "Annual turnover"
+          ],
+          "rows": [
+            [
+              "Micro",
+              "Up to ₹2.5 crore",
+              "Up to ₹10 crore"
+            ],
+            [
+              "Small",
+              "Up to ₹25 crore",
+              "Up to ₹100 crore"
+            ],
+            [
+              "Medium",
+              "Up to ₹125 crore",
+              "Up to ₹500 crore"
+            ]
+          ],
+          "caption": "Classification from 1 April 2025; both tests must be met"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Budget of 2025-26 raised the investment limits **2.5 times** and the turnover limits **2 times** over the 2020 figures (micro was ₹1 crore and ₹5 crore). Registration is on the **Udyam** portal, in force since 1 July 2020. Under the MSMED Act a buyer must pay a micro or small supplier within **45 days**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme-micro-limits",
+              "claim": "Micro enterprise: investment / turnover ceiling",
+              "value": "₹2.5 crore / ₹10 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "msme-medium-limits",
+              "claim": "Medium enterprise: investment / turnover ceiling",
+              "value": "₹125 crore / ₹500 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of MSME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "guarantee",
+      "title": "Credit guarantee schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Guarantor",
+            "Cover"
+          ],
+          "rows": [
+            [
+              "CGTMSE (2000)",
+              "Trust of Ministry of MSME and SIDBI",
+              "Collateral-free loans to micro and small enterprises up to ₹10 crore; cover 75% to 85% of default by category"
+            ],
+            [
+              "CGFMU (2015)",
+              "NCGTC",
+              "Portfolio guarantee for MUDRA loans"
+            ],
+            [
+              "ECLGS (2020 to 2023)",
+              "NCGTC",
+              "100% guarantee on additional pandemic credit; closed 31 March 2023"
+            ],
+            [
+              "Credit Guarantee Scheme for Startups",
+              "NCGTC",
+              "Loans to DPIIT-recognised startups; ceiling doubled to ₹20 crore in 2025"
+            ],
+            [
+              "Mutual Credit Guarantee Scheme for MSMEs (2025)",
+              "NCGTC",
+              "60% cover on loans up to ₹100 crore for plant and machinery"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NCGTC** (National Credit Guarantee Trustee Company), set up in 2014 under the Department of Financial Services, manages the Centre's guarantee funds other than CGTMSE."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cgtmse-ceiling",
+              "claim": "Maximum guarantee-eligible loan per borrower under CGTMSE",
+              "value": "₹10 crore",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "CGTMSE / Ministry of MSME"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank lends ₹40 lakh without collateral to a micro enterprise under CGTMSE with 85% cover. The borrower defaults with ₹30 lakh outstanding. How is the loss shared?",
+          "steps": [
+            "Amount in default = ₹30 lakh.",
+            "CGTMSE's share = 85% of 30 = ₹25.5 lakh.",
+            "Bank's share = 15% of 30 = ₹4.5 lakh.",
+            "The bank must still pursue recovery; recoveries are shared in the same ratio."
+          ],
+          "answer": "CGTMSE pays ₹25.5 lakh; the bank bears ₹4.5 lakh."
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Loan schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Start",
+            "Loan",
+            "Target"
+          ],
+          "rows": [
+            [
+              "PM MUDRA Yojana",
+              "8 April 2015",
+              "Up to ₹20 lakh in four tiers; no collateral",
+              "Non-farm, non-corporate micro enterprises"
+            ],
+            [
+              "Stand-Up India",
+              "5 April 2016",
+              "₹10 lakh to ₹1 crore",
+              "SC, ST and women; greenfield units"
+            ],
+            [
+              "PM SVANidhi",
+              "1 June 2020",
+              "Working-capital loans in three rising tranches",
+              "Street vendors"
+            ],
+            [
+              "PM Vishwakarma",
+              "17 September 2023",
+              "₹1 lakh, then ₹2 lakh, at 5% interest",
+              "Artisans in 18 traditional trades"
+            ],
+            [
+              "PMEGP",
+              "2008",
+              "Margin-money subsidy of 15% to 35% of project cost",
+              "New micro units; implemented by KVIC"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Tarun Plus** tier of ₹10 lakh to ₹20 lakh was added in **October 2024** for borrowers who have repaid an earlier Tarun loan. Receivables of MSMEs are financed on the **TReDS** platforms."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mudra-max-loan",
+              "claim": "Maximum loan under PM MUDRA Yojana (Tarun Plus)",
+              "value": "₹20 lakh",
+              "as_of": "2024-10-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Guarantee against subsidy",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Credit guarantee",
+            "definition": "A third party promises to pay the lender part of the loss if the borrower defaults (CGTMSE, CGFMU)."
+          },
+          "b": {
+            "term": "Credit-linked subsidy",
+            "definition": "Government pays part of the project cost or interest upfront, reducing the borrower's burden (PMEGP)."
+          },
+          "difference": "A guarantee protects the bank; a subsidy benefits the borrower.",
+          "test": "Does money flow only on default? Then it is a guarantee.",
+          "common_error": "Saying MUDRA itself guarantees loans; the guarantee comes from CGFMU."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CGTMSE ceiling: ₹10 crore (older ₹5 crore and ₹2 crore as distractors)."
+            },
+            {
+              "angle": "MUDRA tiers and limits; Tarun Plus up to ₹20 lakh."
+            },
+            {
+              "angle": "Micro / small / medium limits from 1 April 2025: 2.5-25-125 crore investment; 10-100-500 crore turnover."
+            },
+            {
+              "angle": "Stand-Up India: ₹10 lakh to ₹1 crore; SC, ST, women."
+            },
+            {
+              "angle": "ECLGS guarantor: NCGTC, 100% cover."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

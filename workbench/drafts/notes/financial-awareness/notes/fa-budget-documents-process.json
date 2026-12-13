@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-budget-documents-process",
+  "title": "Budget documents and the budget process in Parliament",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Union Budget",
+    "topic_id": "0a3ab407-34ae-410a-b2ef-101aa9365728",
+    "microtopic_id": "efd7de44-a236-4f45-ad92-35940425d2ac",
+    "microtopic_name": "Budget documents and the budget process"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 109, 110, 112 to 117",
+    "Rules of Procedure and Conduct of Business in Lok Sabha (financial business; cut motions)",
+    "Union Budget: Key to Budget Documents"
+  ],
+  "one_line": "The Budget, presented on 1 February, passes through general discussion, committee scrutiny, voting on demands in the Lok Sabha, the Appropriation Bill (Article 114) and the Finance Bill, which must be enacted within 75 days.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "On what date is the Union Budget presented, and since when?",
+      "answer": "1 February, since 2017 (earlier the last working day of February).",
+      "section_key": "calendar"
+    },
+    {
+      "key": "demands",
+      "prompt": "Which House votes on Demands for Grants?",
+      "answer": "Only the Lok Sabha (Article 113).",
+      "section_key": "stages"
+    },
+    {
+      "key": "approp",
+      "prompt": "Which Article covers the Appropriation Bill?",
+      "answer": "Article 114: no money can be drawn from the Consolidated Fund without it.",
+      "section_key": "stages"
+    },
+    {
+      "key": "vote-account",
+      "prompt": "What is a vote on account?",
+      "answer": "An advance grant under Article 116 to meet expenditure for part of the year, pending passage of the Budget.",
+      "section_key": "stages"
+    },
+    {
+      "key": "cuts",
+      "prompt": "Name the three cut motions.",
+      "answer": "Policy cut (demand reduced to ₹1), economy cut (reduced by a specified amount) and token cut (reduced by ₹100).",
+      "section_key": "stages"
+    },
+    {
+      "key": "rs",
+      "prompt": "How long can the Rajya Sabha hold a Money Bill?",
+      "answer": "14 days; its recommendations are not binding (Article 109).",
+      "section_key": "stages"
+    },
+    {
+      "key": "rail",
+      "prompt": "From which year was the Railway Budget merged with the Union Budget?",
+      "answer": "2017-18.",
+      "section_key": "calendar"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From ministry files to law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Budget is prepared by the **Budget Division of the Department of Economic Affairs**, Ministry of Finance, starting with the budget circular issued to ministries in August or September, followed by pre-budget meetings and revised estimates. What is presented in February is a **proposal**: money can be spent and taxes collected only after Parliament passes the **Appropriation Bill** and the **Finance Bill**. Concepts such as fiscal deficit are in the companion note on budget concepts."
+        }
+      ]
+    },
+    {
+      "key": "documents",
+      "title": "The documents",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Document",
+            "Basis",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Annual Financial Statement",
+              "Article 112",
+              "Receipts and expenditure for three years (actuals, revised estimates, budget estimates) in three funds"
+            ],
+            [
+              "Demands for Grants",
+              "Article 113",
+              "Expenditure estimates, ministry-wise, to be voted by the Lok Sabha"
+            ],
+            [
+              "Appropriation Bill",
+              "Article 114",
+              "Authorises withdrawal from the Consolidated Fund for voted and charged expenditure"
+            ],
+            [
+              "Finance Bill",
+              "Article 110",
+              "Tax proposals; a Money Bill"
+            ],
+            [
+              "Macro-economic Framework Statement; Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement",
+              "FRBM Act, 2003",
+              "Outlook and fiscal targets"
+            ],
+            [
+              "Budget at a Glance; Receipt Budget; Expenditure Budget and Expenditure Profile",
+              "Explanatory",
+              "Summary and detail"
+            ],
+            [
+              "Output-Outcome Monitoring Framework; Memorandum explaining the Finance Bill",
+              "Explanatory",
+              "Scheme outcomes; tax changes clause by clause"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Finance Minister's **Budget Speech** has two parts: Part A on the economy and expenditure policy, Part B on tax proposals."
+        }
+      ]
+    },
+    {
+      "key": "calendar",
+      "title": "Calendar changes to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Presentation moved from 5 pm to 11 am",
+              "1999"
+            ],
+            [
+              "Presentation date moved to 1 February",
+              "2017"
+            ],
+            [
+              "Railway Budget merged with the Union Budget (separate since 1924)",
+              "2017-18"
+            ],
+            [
+              "Plan and non-plan classification dropped",
+              "2017-18"
+            ],
+            [
+              "First paperless Budget",
+              "2021"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The first Budget of independent India was presented by **R. K. Shanmukham Chetty** on 26 November 1947; the first Indian budget of all, by **James Wilson** in 1860."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "budget-date",
+              "claim": "Date of presentation of the Union Budget",
+              "value": "1 February",
+              "as_of": "2017-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "Six stages in Parliament",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1. Presentation",
+              "text": "By the Finance Minister in the Lok Sabha, on the President's recommendation; the papers are laid in the Rajya Sabha."
+            },
+            {
+              "label": "2. General discussion",
+              "text": "Both Houses discuss the Budget as a whole; no voting."
+            },
+            {
+              "label": "3. Committee scrutiny",
+              "text": "Parliament recesses; the **departmentally related standing committees** examine each ministry's Demands for Grants and report."
+            },
+            {
+              "label": "4. Voting on Demands for Grants",
+              "text": "In the **Lok Sabha only**. Members may move **cut motions**: policy cut (reduce the demand to ₹1), economy cut (reduce by a specified amount), token cut (reduce by ₹100). On the last allotted day the Speaker puts all remaining demands to vote together: the **guillotine**."
+            },
+            {
+              "label": "5. Appropriation Bill",
+              "text": "Introduced after the demands are voted; no amendment can vary the amount or destination of a grant. Only on its passage can money be drawn from the Consolidated Fund (**Article 114**)."
+            },
+            {
+              "label": "6. Finance Bill",
+              "text": "Gives effect to the tax proposals; must be passed and assented to within **75 days** of introduction. Both Bills are Money Bills: the Rajya Sabha must return them within **14 days**, with or without recommendations."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Grant",
+            "Article",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Vote on account",
+              "116",
+              "Advance grant, usually for two months, until the Budget is passed"
+            ],
+            [
+              "Supplementary grant",
+              "115",
+              "Amount voted proves insufficient during the year"
+            ],
+            [
+              "Excess grant",
+              "115",
+              "Money already spent beyond the grant; regularised after the Public Accounts Committee's examination"
+            ],
+            [
+              "Vote of credit",
+              "116",
+              "For an unexpected demand whose details cannot be stated"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Finance Bill is introduced on 1 February. The demands of a ministry total ₹50,000 crore. A member wants to register disapproval of the ministry's policy; another wants ₹500 crore saved. What motions do they move, and by when must the Finance Bill be enacted?",
+          "steps": [
+            "Policy disapproval: a policy cut, moving that the demand be reduced to ₹1.",
+            "Saving a specific sum: an economy cut, moving that the demand be reduced by ₹500 crore.",
+            "Finance Bill: 75 days from 1 February; 27 days remain in February (28-day month), 31 in March, leaving 17 in April."
+          ],
+          "answer": "A policy cut and an economy cut; the Finance Bill must be enacted by 17 April."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two Bills that complete the Budget",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Appropriation Bill",
+            "definition": "Authorises spending: withdrawal from the Consolidated Fund for the grants voted and charged expenditure (Article 114)."
+          },
+          "b": {
+            "term": "Finance Bill",
+            "definition": "Authorises raising revenue: imposes, alters or continues taxes (Article 110)."
+          },
+          "difference": "One is the expenditure side, the other the revenue side.",
+          "test": "Does the Bill deal with taxes or with withdrawal of money?",
+          "common_error": "Saying the Rajya Sabha votes on Demands for Grants; it only discusses the Budget."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is an interim budget?",
+              "a": "In an election year the outgoing Government presents a full set of estimates but seeks only a vote on account and avoids major tax changes, leaving the regular Budget to the new Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Budget presentation date: 1 February (since 2017)."
+            },
+            {
+              "angle": "Voting on Demands for Grants: Lok Sabha only."
+            },
+            {
+              "angle": "Token cut reduces the demand by ₹100; policy cut reduces it to ₹1."
+            },
+            {
+              "angle": "Articles: 112 AFS, 113 Demands, 114 Appropriation, 116 vote on account."
+            },
+            {
+              "angle": "Finance Bill to be passed within 75 days; Rajya Sabha has 14 days on a Money Bill."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

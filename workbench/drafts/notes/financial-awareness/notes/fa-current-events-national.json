@@ -1,0 +1,406 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-current-events-national",
+  "title": "National current events: laws, reforms and office-holders (2025 to mid-2026)",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "General Knowledge & Current Events",
+    "topic_id": "419e1387-2705-4ba2-b5b6-f182ce20fdb8",
+    "microtopic_id": "71b06075-f4d6-4b04-8921-30d18492f18a",
+    "microtopic_name": "Current events of national importance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PIB releases: 56th GST Council meeting (3 September 2025); notification of the labour codes (21 November 2025); Income-tax Act, 2025",
+    "RBI monetary policy statements; Sixteenth Finance Commission report (tabled 1 February 2026)",
+    "Gazette notifications of appointments: Ministry of Finance, Ministry of Law and Justice"
+  ],
+  "one_line": "Anchor facts for 2025 to 2026: GST moved to 5% and 18% slabs on 22 September 2025, four labour codes took effect in November 2025, and the Income-tax Act, 2025 applies from 1 April 2026.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gst",
+      "prompt": "What are the main GST rates after the September 2025 reform?",
+      "answer": "5% and 18%, with 40% on specified luxury and sin goods; effective 22 September 2025.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "it-act",
+      "prompt": "From when does the Income-tax Act, 2025 apply?",
+      "answer": "1 April 2026, replacing the Income-tax Act, 1961.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "labour",
+      "prompt": "When did the four labour codes come into force?",
+      "answer": "21 November 2025.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "fc16",
+      "prompt": "What share of the divisible pool did the Sixteenth Finance Commission recommend for States?",
+      "answer": "41%, for 2026-27 to 2030-31; Chairman Arvind Panagariya.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "cpc",
+      "prompt": "Who chairs the Eighth Central Pay Commission?",
+      "answer": "Justice Ranjana Prakash Desai; terms of reference approved in October 2025.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "repo",
+      "prompt": "What is the RBI repo rate after the December 2026 policy?",
+      "answer": "6.00%; SDF 5.75%; MSF and Bank Rate 6.25%.",
+      "section_key": "rates"
+    },
+    {
+      "key": "rbi-gov",
+      "prompt": "Who is the RBI Governor?",
+      "answer": "Sanjay Malhotra, from 11 December 2024.",
+      "section_key": "office"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How to use this note",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "National current affairs for the regulatory exams cluster around **economic legislation, tax and fiscal reform, RBI and regulator decisions, appointments, and government schemes**. This note records the durable anchors of **2025 to mid-2026**, each with its date. It is not a news digest: **events after mid-2026 are not covered**, apart from the policy rates, and office-holders in particular must be re-checked. Scheme detail sits in the scheme notes of this subject."
+        }
+      ]
+    },
+    {
+      "key": "reforms",
+      "title": "Laws and reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Date",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "GST rate rationalisation ('GST 2.0')",
+              "Effective 22 September 2025",
+              "Slabs of 5% and 18%; 40% on specified luxury and sin goods; 12% and 28% slabs removed; individual life and health insurance premiums exempted"
+            ],
+            [
+              "Income-tax Act, 2025",
+              "Applies from 1 April 2026",
+              "Replaces the 1961 Act; simplified language; 'tax year' replaces previous year and assessment year"
+            ],
+            [
+              "New tax regime relief (Budget 2025-26)",
+              "From 2025-26",
+              "No income tax up to ₹12 lakh of income (₹12.75 lakh for salaried with standard deduction)"
+            ],
+            [
+              "Four labour codes",
+              "In force 21 November 2025",
+              "Wages; Industrial Relations; Social Security; Occupational Safety, Health and Working Conditions: replace 29 central labour laws"
+            ],
+            [
+              "Sabka Bima Sabki Raksha Act",
+              "Passed December 2025",
+              "Insurance FDI up to 100%"
+            ],
+            [
+              "Rural employment guarantee law",
+              "Passed December 2025",
+              "Replaces MGNREGA; 125 days"
+            ],
+            [
+              "Census 2027",
+              "Notified 16 June 2025",
+              "Reference date 1 March 2027; digital; includes caste"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gst-slabs",
+              "claim": "Principal GST rate slabs",
+              "value": "5% and 18%; 40% on specified goods",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "GST Council"
+            },
+            {
+              "key": "new-regime-rebate",
+              "claim": "Income up to which no tax is payable under the new regime",
+              "value": "₹12 lakh",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Commissions and fiscal institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sixteenth Finance Commission",
+              "text": "Chaired by **Arvind Panagariya**; report submitted in November 2025 and tabled with the Budget on 1 February 2026; award period **2026-27 to 2030-31**; States' share of the divisible pool kept at **41%**."
+            },
+            {
+              "label": "Eighth Central Pay Commission",
+              "text": "Terms of reference approved on 28 October 2025; chaired by **Justice Ranjana Prakash Desai**; to report within 18 months."
+            },
+            {
+              "label": "Sovereign rating",
+              "text": "S&P raised India's long-term rating to **BBB** from BBB- in August 2025, its first upgrade in 18 years."
+            },
+            {
+              "label": "Unified Pension Scheme",
+              "text": "Operational for Central Government employees from 1 April 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc16-devolution",
+              "claim": "States' share in the divisible pool of central taxes, Sixteenth Finance Commission",
+              "value": "41%",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Finance Commission / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "title": "Policy rates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rate",
+            "Level"
+          ],
+          "rows": [
+            [
+              "Repo rate",
+              "6.00%"
+            ],
+            [
+              "Standing Deposit Facility",
+              "5.75%"
+            ],
+            [
+              "Marginal Standing Facility and Bank Rate",
+              "6.25%"
+            ],
+            [
+              "Cash Reserve Ratio",
+              "3%"
+            ],
+            [
+              "Statutory Liquidity Ratio",
+              "18%"
+            ]
+          ],
+          "caption": "As of the December 2026 monetary policy; next MPC meeting 3-5 February 2027"
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rbi-repo",
+              "claim": "RBI policy repo rate",
+              "value": "6.00%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "RBI"
+            },
+            {
+              "key": "rbi-crr",
+              "claim": "Cash Reserve Ratio",
+              "value": "3%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "RBI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With the repo rate at 6.00%, what are the floor and ceiling of the liquidity adjustment corridor, and how wide is it?",
+          "steps": [
+            "Floor = SDF rate = repo - 0.25 = 5.75%.",
+            "Ceiling = MSF rate = repo + 0.25 = 6.25%.",
+            "Width = 6.25 - 5.75 = 0.50 percentage point, symmetric around the repo rate."
+          ],
+          "answer": "Corridor 5.75% to 6.25%; width 50 basis points."
+        }
+      ]
+    },
+    {
+      "key": "office",
+      "title": "Who is who",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Holder",
+            "Since"
+          ],
+          "rows": [
+            [
+              "RBI Governor",
+              "Sanjay Malhotra",
+              "11 December 2024"
+            ],
+            [
+              "SEBI Chairman",
+              "Tuhin Kanta Pandey",
+              "1 March 2025"
+            ],
+            [
+              "IRDAI Chairman",
+              "Ajay Seth",
+              "September 2025"
+            ],
+            [
+              "PFRDA Chairperson",
+              "S. Ramann",
+              "June 2025"
+            ],
+            [
+              "Chief Justice of India",
+              "Justice Surya Kant",
+              "24 November 2025"
+            ],
+            [
+              "Vice-President of India",
+              "C. P. Radhakrishnan",
+              "12 September 2025"
+            ],
+            [
+              "Chief Election Commissioner",
+              "Gyanesh Kumar",
+              "19 February 2025"
+            ],
+            [
+              "Chief Economic Adviser",
+              "V. Anantha Nageswaran",
+              "January 2022"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rbi-governor",
+              "claim": "Governor of the Reserve Bank of India",
+              "value": "Sanjay Malhotra",
+              "as_of": "2024-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "RBI"
+            },
+            {
+              "key": "sebi-chairman",
+              "claim": "Chairman of SEBI",
+              "value": "Tuhin Kanta Pandey",
+              "as_of": "2025-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "irdai-chairman",
+              "claim": "Chairman of IRDAI",
+              "value": "Ajay Seth",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "cji",
+              "claim": "Chief Justice of India",
+              "value": "Justice Surya Kant",
+              "as_of": "2025-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-09",
+              "institution": "Ministry of Law and Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two tax reforms of 2025",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GST 2.0",
+            "definition": "Indirect-tax rate rationalisation by the GST Council; two main slabs; effective 22 September 2025."
+          },
+          "b": {
+            "term": "Income-tax Act, 2025",
+            "definition": "New direct-tax statute passed by Parliament; replaces the 1961 Act from 1 April 2026."
+          },
+          "difference": "One changes indirect-tax rates; the other rewrites the direct-tax law.",
+          "test": "Was the decision taken by the GST Council or enacted by Parliament?",
+          "common_error": "Dating the new Income-tax Act's application to 2025 because of its title."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "GST slabs after September 2025: 5% and 18% (plus 40%)."
+            },
+            {
+              "angle": "Income-tax Act, 2025 applies from 1 April 2026."
+            },
+            {
+              "angle": "Number of labour codes: four, replacing 29 laws; in force 21 November 2025."
+            },
+            {
+              "angle": "Sixteenth Finance Commission: Arvind Panagariya; 41%."
+            },
+            {
+              "angle": "Current repo rate and the regulator heads."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
