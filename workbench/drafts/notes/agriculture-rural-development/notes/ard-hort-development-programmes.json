@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-development-programmes",
+  "title": "Horticulture development programmes: MIDH, NHB, clusters and clean plants",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "ccf5fb0a-73f4-4969-a993-6d7d9bbcd876",
+    "microtopic_name": "Horticulture development programmes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mission for Integrated Development of Horticulture: operational guidelines (Department of Agriculture and Farmers Welfare)",
+    "Cabinet decision of 9 August 2024 on the Clean Plant Programme (PIB)",
+    "National Horticulture Board: scheme guidelines and Cluster Development Programme",
+    "Union Budget speeches 2025-26 and 2026-27"
+  ],
+  "one_line": "MIDH (2014-15) is the umbrella Centrally Sponsored Scheme for horticulture, funded 60:40 (90:10 for north-eastern and Himalayan states); the Clean Plant Programme (2024) adds ₹1,765.67 crore and nine Clean Plant Centres.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "midh-year",
+      "prompt": "When was MIDH launched and what kind of scheme is it?",
+      "answer": "2014-15; a Centrally Sponsored Scheme of the Department of Agriculture and Farmers Welfare, now part of Krishonnati Yojana.",
+      "section_key": "midh"
+    },
+    {
+      "key": "funding",
+      "prompt": "What is the Centre:State funding pattern of MIDH?",
+      "answer": "60:40 for general states; 90:10 for north-eastern and Himalayan states; 100% Central for Union Territories and national agencies.",
+      "section_key": "midh"
+    },
+    {
+      "key": "subschemes",
+      "prompt": "Which sub-schemes does MIDH bring together?",
+      "answer": "NHM, HMNEH, National Horticulture Board, Coconut Development Board and Central Institute of Horticulture, Nagaland.",
+      "section_key": "midh"
+    },
+    {
+      "key": "nhb",
+      "prompt": "When was the National Horticulture Board set up and where is it?",
+      "answer": "1984; headquartered at Gurugram, Haryana.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "cpp",
+      "prompt": "What are the outlay and centres of the Clean Plant Programme?",
+      "answer": "₹1,765.67 crore, approved on 9 August 2024; nine Clean Plant Centres; implemented by NHB with ICAR.",
+      "section_key": "newer"
+    },
+    {
+      "key": "cdp",
+      "prompt": "When was the Horticulture Cluster Development Programme launched and how many clusters were identified?",
+      "answer": "31 May 2021; 53 clusters identified, 12 taken up in the pilot phase; implemented by NHB.",
+      "section_key": "newer"
+    },
+    {
+      "key": "opgreens",
+      "prompt": "Which ministry runs Operation Greens and for which crops was it launched?",
+      "answer": "Ministry of Food Processing Industries; launched in 2018-19 with ₹500 crore for tomato, onion and potato (TOP).",
+      "section_key": "newer"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where the programmes sit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Horticulture support began with the **Technology Mission for the North East** (2001-02) and the **National Horticulture Mission** (2005-06). In **2014-15** these and three institutions were brought under one umbrella, the **Mission for Integrated Development of Horticulture (MIDH)**. MIDH is now a component of **Krishonnati Yojana**, which the Cabinet rationalised in September 2024 alongside PM-Rashtriya Krishi Vikas Yojana. Newer programmes target planting material, clusters and specific commodities."
+        }
+      ]
+    },
+    {
+      "key": "midh",
+      "title": "MIDH design",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-scheme",
+            "Coverage",
+            "Central share"
+          ],
+          "rows": [
+            [
+              "National Horticulture Mission (NHM), 2005-06",
+              "States and UTs other than north-eastern and Himalayan states",
+              "60% (100% for UTs)"
+            ],
+            [
+              "Horticulture Mission for North East and Himalayan States (HMNEH)",
+              "North-eastern states and Himalayan states",
+              "90%"
+            ],
+            [
+              "National Horticulture Board (NHB)",
+              "Commercial horticulture in all states",
+              "100%"
+            ],
+            [
+              "Coconut Development Board (CDB)",
+              "Coconut-growing states",
+              "100%"
+            ],
+            [
+              "Central Institute of Horticulture (CIH), Medziphema, Nagaland",
+              "Capacity building in the North East",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Approach",
+              "text": "End-to-end and cluster-based: planting material, area expansion, rejuvenation of old orchards, protected cultivation, water sources, integrated nutrient and pest management, pollination through beekeeping, post-harvest management and markets."
+            },
+            {
+              "label": "Delivery",
+              "text": "State Horticulture Missions prepare Annual Action Plans; District Mission Committees implement. Assistance is a subsidy on a normative unit cost, and for larger projects it is **credit-linked and back-ended**: released to the lending bank after the loan is disbursed."
+            },
+            {
+              "label": "Crops",
+              "text": "Fruits, vegetables, root and tuber crops, mushroom, spices, flowers, aromatic plants, coconut, cashew and cocoa. Bamboo moved to the restructured National Bamboo Mission in 2018-19."
+            },
+            {
+              "label": "Recent change",
+              "text": "Revised operational guidelines and cost norms were issued in 2025; check the current unit costs before quoting any."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "National agencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Set up",
+            "Headquarters",
+            "Role"
+          ],
+          "rows": [
+            [
+              "National Horticulture Board",
+              "1984",
+              "Gurugram",
+              "Commercial horticulture, cold storage subsidy, nursery accreditation, market information"
+            ],
+            [
+              "Coconut Development Board",
+              "1981 (Coconut Development Board Act, 1979)",
+              "Kochi",
+              "Coconut area, productivity, processing"
+            ],
+            [
+              "Central Institute of Horticulture",
+              "2006",
+              "Medziphema, Nagaland",
+              "Training and demonstration for the North East"
+            ],
+            [
+              "Directorate of Cashewnut and Cocoa Development",
+              "1966",
+              "Kochi",
+              "Cashew and cocoa development"
+            ],
+            [
+              "Directorate of Arecanut and Spices Development",
+              "1966",
+              "Kozhikode",
+              "Arecanut and spices development"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "newer",
+      "title": "Newer programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cluster Development Programme",
+              "text": "Central Sector programme of NHB, launched **31 May 2021**; **53** horticulture clusters identified, **12** in the pilot; covers pre-production, post-harvest and logistics, marketing and branding."
+            },
+            {
+              "label": "Clean Plant Programme",
+              "text": "Cabinet approval **9 August 2024**; **₹1,765.67 crore**, part-financed by an Asian Development Bank loan of **USD 98 million**; **nine** Clean Plant Centres for diagnostics, therapeutics and virus-free mother plants; certification and nursery support; implemented by NHB in association with ICAR."
+            },
+            {
+              "label": "Operation Greens",
+              "text": "Ministry of Food Processing Industries, **2018-19**, **₹500 crore**, for TOP crops; widened from TOP to TOTAL (all fruits and vegetables) in 2020."
+            },
+            {
+              "label": "NMEO-Oil Palm",
+              "text": "August 2021, **₹11,040 crore**; oil palm area to reach **10 lakh hectares by 2025-26**, with focus on the North East and Andaman and Nicobar Islands."
+            },
+            {
+              "label": "Budget 2025-26",
+              "text": "Comprehensive Programme for Vegetables and Fruits; Makhana Board in Bihar."
+            },
+            {
+              "label": "Budget 2026-27",
+              "text": "Support for high-value agriculture with **₹350 crore** for crops such as coconut, cocoa, cashew and sandalwood, and a Coconut Promotion Scheme."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpp-outlay",
+              "claim": "Clean Plant Programme outlay and centres",
+              "value": "₹1,765.67 crore; nine Clean Plant Centres; ADB loan USD 98 million",
+              "as_of": "2024-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare / National Horticulture Board"
+            },
+            {
+              "key": "hva-budget",
+              "claim": "Support for high-value agriculture, Union Budget 2026-27",
+              "value": "₹350 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "cdp-clusters",
+              "claim": "Horticulture clusters identified under the Cluster Development Programme",
+              "value": "53 identified; 12 in the pilot phase",
+              "as_of": "2021-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "National Horticulture Board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Credit link and NABARD",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most horticulture subsidies reach the farmer only with a **bank term loan**, so the lending bank appraises the project and NABARD's unit costs and refinance shape what gets financed. Post-harvest projects also draw the **Agriculture Infrastructure Fund** (2020, ₹1 lakh crore of lending, **3% interest subvention** on loans up to ₹2 crore), for which NABARD refinances eligible lenders. State governments borrow from NABARD's **RIDF** for market yards and rural godowns. Orchard loans carry a moratorium matched to the gestation period."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State Horticulture Mission has an approved Annual Action Plan of ₹80 crore under NHM. What do the Centre and the State each provide? What would the split be for a Himalayan state under HMNEH?",
+          "steps": [
+            "General state: Centre 60% = ₹48 crore; State 40% = ₹32 crore.",
+            "Himalayan or north-eastern state: Centre 90% = ₹72 crore; State 10% = ₹8 crore.",
+            "NHB, CDB and CIH programmes in either state are fully Centrally funded and sit outside this split."
+          ],
+          "answer": "₹48 crore and ₹32 crore in a general state; ₹72 crore and ₹8 crore in a Himalayan state."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NHM",
+            "definition": "Sub-scheme of MIDH for states outside the north-eastern and Himalayan group; 60:40 funding."
+          },
+          "b": {
+            "term": "NHB",
+            "definition": "A board set up in 1984 at Gurugram; funds commercial horticulture projects; 100% Central."
+          },
+          "difference": "NHM is a mission run through states; NHB is an autonomous national body.",
+          "test": "'Credit-linked back-ended subsidy for a commercial unit' points to NHB.",
+          "common_error": "Writing that NHB was created by MIDH in 2014-15."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year of MIDH: 2014-15 (distractors: 2005-06 for NHM, 2001-02 for the North East mission)."
+            },
+            {
+              "angle": "Funding pattern for north-eastern and Himalayan states: 90:10 (distractors: 60:40, 75:25)."
+            },
+            {
+              "angle": "Headquarters: NHB Gurugram, CDB Kochi, CIH Medziphema."
+            },
+            {
+              "angle": "Clean Plant Programme: ₹1,765.67 crore, nine centres, NHB with ICAR."
+            },
+            {
+              "angle": "Operation Greens ministry: Food Processing Industries (distractor: Agriculture)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

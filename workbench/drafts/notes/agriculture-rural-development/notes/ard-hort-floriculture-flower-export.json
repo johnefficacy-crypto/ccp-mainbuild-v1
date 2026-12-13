@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-floriculture-flower-export",
+  "title": "Floriculture and flower export: crops, post-harvest handling and trade",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "2f1d3bfa-ddd2-425f-916e-f29913c0eb16",
+    "microtopic_name": "Floriculture and flower export"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare: Third Advance Estimates of horticultural crops 2025-26",
+    "APEDA: floriculture product profile and Agri Exchange export statistics",
+    "CSIR Floriculture Mission documents (CSIR-NBRI, Lucknow)",
+    "ICAR-Directorate of Floricultural Research, Pune: crop technologies"
+  ],
+  "one_line": "India grows about 48.8 lakh tonnes of flowers on 4.1 lakh hectares (2025-26, Third Advance Estimates); APEDA promotes exports, which are led by dry flowers and go mainly to the USA and the Netherlands.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "apeda",
+      "prompt": "Which body promotes floriculture exports?",
+      "answer": "APEDA (Agricultural and Processed Food Products Export Development Authority), under the Ministry of Commerce and Industry.",
+      "section_key": "trade"
+    },
+    {
+      "key": "output",
+      "prompt": "What is India's flower production in 2025-26 (Third Advance Estimates)?",
+      "answer": "About 48.82 lakh tonnes from about 4.10 lakh hectares.",
+      "section_key": "sector"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the FDI rule for floriculture?",
+      "answer": "100% foreign direct investment under the automatic route.",
+      "section_key": "trade"
+    },
+    {
+      "key": "dry",
+      "prompt": "Which product group forms the largest part of floriculture exports?",
+      "answer": "Dry flowers and dried plant parts, because of long shelf life.",
+      "section_key": "trade"
+    },
+    {
+      "key": "pulsing",
+      "prompt": "What is pulsing of cut flowers?",
+      "answer": "A short pre-shipment treatment with a concentrated sucrose solution plus a germicide such as 8-HQC to extend vase life.",
+      "section_key": "handling"
+    },
+    {
+      "key": "mission",
+      "prompt": "When was the CSIR Floriculture Mission launched and which lab is nodal?",
+      "answer": "2021; CSIR-National Botanical Research Institute (NBRI), Lucknow.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "dfr",
+      "prompt": "Where is the ICAR-Directorate of Floricultural Research?",
+      "answer": "Pune, Maharashtra.",
+      "section_key": "institutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sector",
+      "title": "The sector",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Floriculture** is the branch of horticulture dealing with flowers and ornamental plants: loose flowers, cut flowers, cut foliage, pot plants, bulbs and seeds, dry flowers, and extracts such as concrete and essential oil. The Government treats it as a **sunrise industry** with export-oriented status. Traditional loose flowers (marigold, jasmine, crossandra, tuberose) dominate area and are grown in open fields by small farmers; export-quality cut flowers (rose, gerbera, carnation, orchid, anthurium) come from **protected cultivation** in polyhouses around Bengaluru, Pune and Hosur."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "flower-output",
+              "claim": "Flower production and area, 2025-26 (Third Advance Estimates)",
+              "value": "48.82 lakh tonnes from about 4.10 lakh hectares, against 42.65 lakh tonnes in 2024-25",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Loose flowers",
+              "definition": "Flowers plucked without a stalk and sold by weight for garlands and worship: marigold, jasmine."
+            },
+            {
+              "term": "Cut flowers",
+              "definition": "Flowers harvested with the stem and sold by number for vases and bouquets: rose, gladiolus, gerbera."
+            },
+            {
+              "term": "Vase life",
+              "definition": "Days a cut flower stays presentable in water; the main quality measure in trade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Main crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Flower",
+            "Botanical name",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Rose",
+              "Rosa spp.",
+              "Queen of flowers; propagated by T-budding; Dutch roses under polyhouse for export"
+            ],
+            [
+              "Marigold",
+              "Tagetes erecta (African), T. patula (French)",
+              "Leading loose flower; also a trap crop for nematodes and a source of lutein"
+            ],
+            [
+              "Jasmine",
+              "Jasminum sambac",
+              "Tamil Nadu (Madurai); concrete extracted for perfumery"
+            ],
+            [
+              "Chrysanthemum",
+              "Dendranthema grandiflora",
+              "Short-day plant; flowering controlled by day length"
+            ],
+            [
+              "Tuberose",
+              "Polianthes tuberosa",
+              "Bulbous; loose and cut flower; West Bengal, Tamil Nadu"
+            ],
+            [
+              "Gladiolus",
+              "Gladiolus grandiflorus",
+              "Queen of bulbous flowers; propagated by corms"
+            ],
+            [
+              "Carnation",
+              "Dianthus caryophyllus",
+              "Cool climate; highly ethylene-sensitive"
+            ],
+            [
+              "Gerbera",
+              "Gerbera jamesonii",
+              "Tissue-cultured plants; polyhouse crop"
+            ],
+            [
+              "Orchids, anthurium",
+              "Dendrobium spp., Anthurium andreanum",
+              "North-eastern states, Kerala; shade-net culture"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tamil Nadu, Karnataka, Madhya Pradesh and West Bengal are among the leading flower-producing states."
+        }
+      ]
+    },
+    {
+      "key": "handling",
+      "title": "Harvest and post-harvest handling",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Harvest stage",
+              "text": "Rose at tight-bud stage; gladiolus when the lowest one or two florets show colour; carnation at paint-brush stage; gerbera when two to three outer rows of disc florets have opened."
+            },
+            {
+              "label": "Pre-cooling",
+              "text": "Field heat is removed within hours of harvest; flowers then move through a cold chain at low temperature."
+            },
+            {
+              "label": "Pulsing",
+              "text": "Stems stand for some hours in concentrated **sucrose** with a germicide, **8-hydroxyquinoline citrate (8-HQC)**."
+            },
+            {
+              "label": "Ethylene control",
+              "text": "**Silver thiosulphate (STS)** and 1-MCP block ethylene action in sensitive flowers such as carnation."
+            },
+            {
+              "label": "Value addition",
+              "text": "Dry flowers, pot-pourri, essential oil, concrete, gulkand and natural dyes use produce that cannot be sold fresh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trade",
+      "title": "Exports",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**APEDA**, a statutory body under the Ministry of Commerce and Industry, registers exporters and funds cold storage, pack-houses and market development. **100% FDI** is allowed in floriculture under the automatic route. **Dry flowers** form the largest part of exports; others are cut flowers, bulbs, cut foliage and tissue-cultured plants."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "flori-export",
+              "claim": "Exports of floriculture products with fruit and vegetable seeds, 2025-26",
+              "value": "USD 258.26 million",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA / Ministry of Commerce and Industry"
+            },
+            {
+              "key": "flori-markets",
+              "claim": "Top markets for floriculture and seed exports, 2025-26",
+              "value": "USA USD 45.94 million; Netherlands USD 42.18 million; then Bangladesh, UAE, Italy",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA / Ministry of Commerce and Industry"
+            },
+            {
+              "key": "flori-only",
+              "claim": "Exports of floriculture products alone, 2024-25",
+              "value": "USD 88.58 million",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two figures use different product groupings; the larger one adds seeds. Check which grouping a question uses."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exporter grows Dutch roses in a 4,000 square metre polyhouse at 7 plants per square metre. Assume 120 marketable stems per plant a year and a realisation of ₹4 a stem. What is the yearly gross income?",
+          "steps": [
+            "Plants = 4,000 × 7 = 28,000.",
+            "Stems = 28,000 × 120 = 33,60,000.",
+            "Gross income = 33,60,000 × ₹4 = ₹1,34,40,000.",
+            "Stem yield and price are assumed for the exercise; bank appraisals use the unit cost and yield norms approved for the State."
+          ],
+          "answer": "About ₹1.34 crore a year from one acre of polyhouse: high income, but with high capital and cold-chain cost."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ICAR-DFR",
+              "text": "Directorate of Floricultural Research, **Pune**; coordinates the All India Coordinated Research Project on Floriculture."
+            },
+            {
+              "label": "CSIR Floriculture Mission",
+              "text": "Launched in **2021** in 21 States and Union Territories; nodal laboratory **CSIR-NBRI, Lucknow**; links flower growing with apiculture and value addition."
+            },
+            {
+              "label": "MIDH and NHB",
+              "text": "Assistance for protected cultivation, planting material and post-harvest infrastructure; the National Horticulture Board gives credit-linked back-ended subsidy for commercial units."
+            },
+            {
+              "label": "NABARD",
+              "text": "Classes export-oriented floriculture as hi-tech agriculture; refinances bank term loans for polyhouses, tissue-culture laboratories and cold chain, and includes the activity in district Potential Linked Credit Plans."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Loose flowers",
+            "definition": "Plucked without stalk, sold by weight, used for garlands and worship; mostly open-field crops."
+          },
+          "b": {
+            "term": "Cut flowers",
+            "definition": "Harvested with stem, sold by number of stems, used in vases; mostly protected cultivation."
+          },
+          "difference": "Stalk and unit of sale: weight for loose flowers, stems for cut flowers.",
+          "test": "If the question mentions vase life or stem length, it means cut flowers.",
+          "common_error": "Treating marigold and jasmine output as cut-flower trade."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Export promotion body for floriculture: APEDA (distractors: NHB, Spices Board, MPEDA)."
+            },
+            {
+              "angle": "FDI in floriculture: 100% under the automatic route."
+            },
+            {
+              "angle": "Largest export market for Indian floriculture: USA, followed by the Netherlands."
+            },
+            {
+              "angle": "Chemical used in pulsing or to block ethylene: sucrose with 8-HQC; silver thiosulphate."
+            },
+            {
+              "angle": "Queen of flowers: rose; queen of bulbous flowers: gladiolus; short-day flower: chrysanthemum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-farmer-welfare-schemes-grievance-portals",
+  "title": "Farmer welfare schemes, helplines and grievance portals",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "164e4a9f-8e9c-4ab4-82c7-cd4dbf6b1ee2",
+    "microtopic_name": "Farmer welfare schemes and grievance portals"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Kisan Maan-Dhan Yojana: scheme guidelines, Department of Agriculture and Farmers Welfare (2019)",
+    "Prime Minister Dhan-Dhaanya Krishi Yojana: Cabinet decision of 16 July 2025 (PIB)",
+    "Kisan Call Centre scheme guidelines, Department of Agriculture and Farmers Welfare",
+    "PIB release on seven years of PM-KMY, September 2026"
+  ],
+  "one_line": "PM-KMY gives small and marginal farmers a ₹3,000 monthly pension at 60 against a matched contribution of ₹55–₹200; the Kisan Call Centre (1800-180-1551) is the main farmer helpline.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "kmy-pension",
+      "prompt": "What pension does PM-KMY assure, and from what age?",
+      "answer": "A minimum ₹3,000 a month from the age of 60.",
+      "section_key": "pension"
+    },
+    {
+      "key": "kmy-entry",
+      "prompt": "What are the entry age and contribution range under PM-KMY?",
+      "answer": "Entry at 18 to 40 years; ₹55 to ₹200 a month depending on entry age, matched equally by the Central Government.",
+      "section_key": "pension"
+    },
+    {
+      "key": "kmy-manager",
+      "prompt": "Who manages the PM-KMY pension fund?",
+      "answer": "Life Insurance Corporation of India.",
+      "section_key": "pension"
+    },
+    {
+      "key": "kcc-number",
+      "prompt": "What is the Kisan Call Centre number and when did it start?",
+      "answer": "Toll-free 1800-180-1551; started on 21 January 2004.",
+      "section_key": "helplines"
+    },
+    {
+      "key": "pmfby-help",
+      "prompt": "Which helpline handles crop insurance grievances?",
+      "answer": "14447, the Krishi Rakshak Portal and Helpline for the Pradhan Mantri Fasal Bima Yojana.",
+      "section_key": "helplines"
+    },
+    {
+      "key": "pmddky",
+      "prompt": "How many districts does the PM Dhan-Dhaanya Krishi Yojana cover, and with what outlay?",
+      "answer": "100 districts, with ₹24,000 crore a year for six years from 2025-26, by converging 36 schemes of 11 departments.",
+      "section_key": "convergence"
+    },
+    {
+      "key": "pmksk",
+      "prompt": "What is a PM Kisan Samriddhi Kendra?",
+      "answer": "A fertiliser retail outlet converted into a one-stop shop for inputs, soil testing and advice; the programme began in October 2022.",
+      "section_key": "convergence"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From production to welfare",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In **2015** the Ministry of Agriculture was renamed the **Ministry of Agriculture and Farmers Welfare**, marking a shift from raising output to securing the farmer's income and old age. The National Commission on Farmers (chaired by M. S. Swaminathan, 2004–06) and the National Policy for Farmers, 2007 had made the same argument. Welfare delivery now rests on four legs: income support (see the note on Direct income support to farmers), **pension**, **district-level convergence** and **helplines and portals** through which a farmer can ask a question or lodge a complaint."
+        }
+      ]
+    },
+    {
+      "key": "pension",
+      "title": "Pension: PM-KMY",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Name and start",
+              "text": "Pradhan Mantri Kisan Maan-Dhan Yojana, launched **12 September 2019** at Ranchi."
+            },
+            {
+              "label": "Type",
+              "text": "**Voluntary and contributory** pension scheme; Central Sector."
+            },
+            {
+              "label": "Who",
+              "text": "**Small and marginal farmers** (cultivable land up to **2 hectares**) aged **18 to 40** at entry."
+            },
+            {
+              "label": "Contribution",
+              "text": "**₹55 a month at age 18** rising to **₹200 at age 40**, paid until 60; the Central Government pays an **equal** amount."
+            },
+            {
+              "label": "Benefit",
+              "text": "Assured **₹3,000 a month** after 60. On the subscriber's death the spouse gets a family pension of **50%** (₹1,500)."
+            },
+            {
+              "label": "Fund manager",
+              "text": "**Life Insurance Corporation of India**. Enrolment is through Common Service Centres and state nodal officers."
+            },
+            {
+              "label": "Link",
+              "text": "A farmer may authorise the contribution to be deducted from PM-KISAN instalments."
+            },
+            {
+              "label": "Excluded",
+              "text": "Members of NPS, EPFO and ESIC schemes, PM Shram Yogi Maan-Dhan subscribers and income tax payers."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kmy-enrolment",
+              "claim": "Farmers enrolled under PM-KMY",
+              "value": "24,96,252; Haryana highest (about 5.75 lakh), then Bihar (over 3.46 lakh)",
+              "as_of": "2026-02-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A marginal farmer joins PM-KMY at 29, when the monthly contribution is ₹100. What goes into the pension account each year, and what do the farmer and spouse receive?",
+          "steps": [
+            "Farmer's contribution: ₹100 × 12 = ₹1,200 a year.",
+            "Central Government's matching contribution: another ₹1,200 a year.",
+            "Total credited: ₹2,400 a year for 31 years (age 29 to 60).",
+            "From 60: pension of ₹3,000 a month. If the farmer dies after that, the spouse receives 50%, that is ₹1,500 a month."
+          ],
+          "answer": "₹2,400 a year goes in (half from the Centre); the pension is ₹3,000 a month, with ₹1,500 family pension."
+        }
+      ]
+    },
+    {
+      "key": "convergence",
+      "title": "Convergence and service points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM Dhan-Dhaanya Krishi Yojana",
+              "text": "Announced in the Budget for 2025-26, approved by the Cabinet on **16 July 2025** and launched in October 2025. Targets **100 districts** chosen for low productivity, moderate cropping intensity and below-average credit, with at least one district in every state. Outlay **₹24,000 crore a year for six years**; it converges **36 existing schemes of 11 departments** and is modelled on the Aspirational Districts Programme. District plans are prepared by a District Dhan-Dhaanya Samiti chaired by the Collector."
+            },
+            {
+              "label": "PM Kisan Samriddhi Kendras",
+              "text": "From October 2022, fertiliser retail shops are being converted into one-stop centres that sell fertiliser, seed and implements, offer soil and seed testing and give scheme information. Department of Fertilisers."
+            },
+            {
+              "label": "Kisan Rin Portal",
+              "text": "Launched September 2023 with the Ghar-Ghar KCC Abhiyaan; tracks Kisan Credit Card loans and interest subvention claims. See the note on Kisan Credit Card and agricultural credit targets."
+            },
+            {
+              "label": "Farmer ID",
+              "text": "Under the Digital Agriculture Mission (2024), each farmer receives a digital identity linked to land records, meant to remove repeated document checks across schemes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmddky-outlay",
+              "claim": "PM Dhan-Dhaanya Krishi Yojana: coverage and outlay",
+              "value": "100 districts; ₹24,000 crore a year for six years from 2025-26",
+              "as_of": "2025-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "helplines",
+      "title": "Helplines and grievance portals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Channel",
+            "Number or platform",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Kisan Call Centre",
+              "**1800-180-1551**, toll-free, 7 am to 10 pm daily, 22 languages",
+              "Farm advisory; unanswered queries escalate to subject experts. Started **21 January 2004**"
+            ],
+            [
+              "Kisan e-Mitra",
+              "AI voice and text chatbot on the PM-KISAN portal and app",
+              "Payment status, eligibility and complaints in Indian languages; launched September 2023"
+            ],
+            [
+              "PM-KISAN helpline",
+              "155261",
+              "Instalment and registration queries"
+            ],
+            [
+              "Krishi Rakshak Portal and Helpline",
+              "**14447**",
+              "Crop insurance (PMFBY) complaints, with tracking; 2024"
+            ],
+            [
+              "mKisan",
+              "SMS portal (2013)",
+              "Advisories by text message in the farmer's language"
+            ],
+            [
+              "Kisan Suvidha",
+              "Mobile app (2016)",
+              "Weather, market prices, dealers, plant protection"
+            ],
+            [
+              "Kisan Sarathi",
+              "ICAR platform (2021)",
+              "Connects farmers to Krishi Vigyan Kendra scientists"
+            ],
+            [
+              "CPGRAMS",
+              "pgportal.gov.in",
+              "General public grievance portal for any central ministry"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kisan Call Centre",
+            "definition": "Toll-free telephone advisory service on 1800-180-1551, run since 2004, answering farm queries in 22 languages."
+          },
+          "b": {
+            "term": "Kisan e-Mitra",
+            "definition": "AI chatbot, launched 2023, answering PM-KISAN payment, eligibility and grievance queries."
+          },
+          "difference": "The call centre gives agronomic advice by phone; e-Mitra handles scheme queries by chatbot.",
+          "test": "A question on 'instalment status' or 'AI chatbot' points to Kisan e-Mitra.",
+          "common_error": "Giving 14447 as the Kisan Call Centre number; 14447 is the crop insurance helpline."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's part",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NABARD does not run these central schemes. Its welfare-side work is promotional: **Farmers' Clubs**, financial literacy camps through co-operative banks and regional rural banks, and grant support from the Farm Sector Promotion Fund for technology demonstrations. Its **Potential Linked Credit Plans** feed the district credit plans that the PM Dhan-Dhaanya Krishi Yojana districts use to raise credit flow. Complaints against a bank on farm loans go to the Reserve Bank's Integrated Ombudsman Scheme, 2021, not to NABARD."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PM-KMY numbers: ₹3,000 pension, entry age 18–40, contribution ₹55–₹200, fund manager LIC (distractors: PFRDA, NABARD)."
+            },
+            {
+              "angle": "Helpline matching: 1800-180-1551 Kisan Call Centre; 14447 crop insurance; 155261 PM-KISAN."
+            },
+            {
+              "angle": "PM Dhan-Dhaanya Krishi Yojana: 100 districts, 36 schemes, 11 departments, six years."
+            },
+            {
+              "angle": "Year of renaming of the ministry to Agriculture and Farmers Welfare: 2015."
+            },
+            {
+              "angle": "PM-KMY is contributory with an equal central share; PM-KISAN is a non-contributory transfer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

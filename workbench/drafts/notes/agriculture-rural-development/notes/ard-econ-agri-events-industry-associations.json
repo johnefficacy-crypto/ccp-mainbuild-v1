@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-agri-events-industry-associations",
+  "title": "Agricultural events, observance days and industry associations",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "1ef2d87a-8450-4fec-b77f-32e616a9b664",
+    "microtopic_name": "Agricultural events and industry associations"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "FAO and UN General Assembly resolutions on international years and days",
+    "Ministry of Agriculture and Farmers Welfare, Ministry of Food Processing Industries and ICAR event releases (PIB)",
+    "Official websites of FAI, ISMA, SEA, CAI, NECC, IDA, Sa-Dhan and MFIN"
+  ],
+  "one_line": "Kisan Diwas is 23 December, National Milk Day 26 November and World Food Day 16 October; 2026 is the UN International Year of the Woman Farmer and of Rangelands and Pastoralists.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "kisan-diwas",
+      "prompt": "When is Kisan Diwas (National Farmers' Day) and whom does it honour?",
+      "answer": "23 December, the birth anniversary of Chaudhary Charan Singh, fifth Prime Minister of India.",
+      "section_key": "days"
+    },
+    {
+      "key": "milk-days",
+      "prompt": "What are the dates of National Milk Day and World Milk Day?",
+      "answer": "National Milk Day is 26 November (birthday of Dr Verghese Kurien); World Milk Day is 1 June (FAO).",
+      "section_key": "days"
+    },
+    {
+      "key": "year-2026",
+      "prompt": "Which two farm-related international years does the UN observe in 2026?",
+      "answer": "International Year of the Woman Farmer and International Year of Rangelands and Pastoralists.",
+      "section_key": "years"
+    },
+    {
+      "key": "millets-year",
+      "prompt": "Which year was the International Year of Millets, and who proposed it?",
+      "answer": "2023, on India's proposal, adopted by the UN General Assembly in March 2021.",
+      "section_key": "years"
+    },
+    {
+      "key": "wfi",
+      "prompt": "Which ministry organises World Food India, and when was the first edition?",
+      "answer": "Ministry of Food Processing Industries; first held in 2017 in New Delhi.",
+      "section_key": "events"
+    },
+    {
+      "key": "isma",
+      "prompt": "What is ISMA and what is its present name?",
+      "answer": "Indian Sugar Mills Association, set up in 1932; renamed Indian Sugar and Bio-energy Manufacturers Association in 2023.",
+      "section_key": "associations"
+    },
+    {
+      "key": "mfi-sro",
+      "prompt": "Which two bodies are RBI-recognised self-regulatory organisations for microfinance?",
+      "answer": "MFIN (Microfinance Institutions Network) and Sa-Dhan.",
+      "section_key": "associations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why this unit is tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NABARD Grade A papers carry one-mark questions on **dates, themes, hosts and full forms**: an observance day and the person behind it, the UN international year, the ministry behind a fair, or the commodity an industry body represents. Themes change every year, so learn the fixed facts (date, organiser, origin) first and check the current year's theme just before the exam."
+        }
+      ]
+    },
+    {
+      "key": "days",
+      "title": "Observance days",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Day",
+            "Origin or organiser"
+          ],
+          "rows": [
+            [
+              "10 February",
+              "World Pulses Day",
+              "UN; follows the International Year of Pulses 2016"
+            ],
+            [
+              "20 May / 21 May",
+              "World Bee Day / International Tea Day",
+              "UN (FAO)"
+            ],
+            [
+              "1 June",
+              "World Milk Day",
+              "FAO, since 2001"
+            ],
+            [
+              "First Saturday of July",
+              "International Day of Cooperatives",
+              "International Cooperative Alliance and UN"
+            ],
+            [
+              "10 July",
+              "National Fish Farmers' Day",
+              "Marks induced breeding of carps by Dr Hiralal Chaudhuri and Dr K.H. Alikunhi, 1957"
+            ],
+            [
+              "12 July / 16 July",
+              "NABARD Foundation Day / ICAR Foundation Day",
+              "NABARD set up 1982; ICAR set up 1929"
+            ],
+            [
+              "15 October",
+              "Rashtriya Mahila Kisan Diwas",
+              "Government of India; also International Day of Rural Women"
+            ],
+            [
+              "16 October",
+              "World Food Day",
+              "Founding day of FAO, 1945"
+            ],
+            [
+              "21 November",
+              "World Fisheries Day",
+              "Fishing communities worldwide"
+            ],
+            [
+              "26 November",
+              "National Milk Day",
+              "Birthday of Dr Verghese Kurien; observed since 2014"
+            ],
+            [
+              "3 December / 5 December",
+              "Agricultural Education Day / World Soil Day",
+              "Birthday of Dr Rajendra Prasad / UN (FAO)"
+            ],
+            [
+              "23 December",
+              "Kisan Diwas",
+              "Birthday of Chaudhary Charan Singh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "years",
+      "title": "UN international years",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Theme",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "2016",
+              "Pulses",
+              "Led to World Pulses Day"
+            ],
+            [
+              "2022",
+              "Artisanal Fisheries and Aquaculture",
+              "FAO-led"
+            ],
+            [
+              "2023",
+              "Millets",
+              "Proposed by India; millets branded 'Shree Anna'"
+            ],
+            [
+              "2024",
+              "Camelids",
+              "Camels, llamas, alpacas"
+            ],
+            [
+              "2025",
+              "Cooperatives",
+              "Second such year after 2012"
+            ],
+            [
+              "2026",
+              "Woman Farmer; Rangelands and Pastoralists",
+              "FAO facilitates both; the second was proposed by Mongolia"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "intl-year-2026",
+              "claim": "Farm-related UN international years being observed",
+              "value": "International Year of the Woman Farmer; International Year of Rangelands and Pastoralists",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2026-12-31",
+              "institution": "United Nations / FAO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "events",
+      "title": "Fairs, conferences and campaigns",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World Food India",
+              "text": "Flagship food-processing investment fair of the **Ministry of Food Processing Industries**. First edition **2017**; later editions in November 2023, September 2024 and **25–28 September 2025** at Bharat Mandapam, New Delhi."
+            },
+            {
+              "label": "Pusa Krishi Vigyan Mela",
+              "text": "Annual farmers' fair of **ICAR-Indian Agricultural Research Institute**, New Delhi, usually held in February or March."
+            },
+            {
+              "label": "ICAE 2024",
+              "text": "The **32nd International Conference of Agricultural Economists** met in New Delhi in **August 2024**, returning to India after **65 years** (last held at Mysore in 1958)."
+            },
+            {
+              "label": "IDF World Dairy Summit 2022",
+              "text": "Held at Greater Noida in September 2022, in India after **48 years**."
+            },
+            {
+              "label": "ICA Global Cooperative Conference",
+              "text": "New Delhi, **November 2024**: the first in India in the International Cooperative Alliance's history; it launched the International Year of Cooperatives 2025."
+            },
+            {
+              "label": "Viksit Krishi Sankalp Abhiyan",
+              "text": "Pre-kharif outreach by ICAR scientists and Krishi Vigyan Kendras, launched from Puri, Odisha, on **29 May 2025**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wfi-latest",
+              "claim": "Most recent edition of World Food India",
+              "value": "Fourth edition, 25–28 September 2025, Bharat Mandapam, New Delhi",
+              "as_of": "2025-09-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Food Processing Industries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "associations",
+      "title": "Industry associations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Represents",
+            "Set up / seat"
+          ],
+          "rows": [
+            [
+              "FAI, Fertiliser Association of India",
+              "Fertiliser manufacturers and marketers",
+              "1955, New Delhi"
+            ],
+            [
+              "ISMA",
+              "Private sugar mills; now Indian Sugar and Bio-energy Manufacturers Association",
+              "1932, New Delhi"
+            ],
+            [
+              "SEA, Solvent Extractors' Association of India",
+              "Vegetable oil and oilmeal industry",
+              "1963, Mumbai"
+            ],
+            [
+              "CAI, Cotton Association of India",
+              "Cotton trade",
+              "1921, Mumbai"
+            ],
+            [
+              "UPASI",
+              "Planters of tea, coffee, rubber and spices in south India",
+              "1893, Coonoor"
+            ],
+            [
+              "CLFMA of India",
+              "Compound livestock feed manufacturers",
+              "1967, Mumbai"
+            ],
+            [
+              "NECC, National Egg Coordination Committee",
+              "Layer farmers; declares daily egg prices",
+              "1982, Pune; founder Dr B.V. Rao"
+            ],
+            [
+              "IDA, Indian Dairy Association",
+              "Dairy professionals and industry",
+              "1948, New Delhi"
+            ],
+            [
+              "NAFSCOB",
+              "State co-operative banks",
+              "1964"
+            ],
+            [
+              "MFIN and Sa-Dhan",
+              "Microfinance lenders; RBI-recognised self-regulatory organisations",
+              "2009 and 1999"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are **member associations**, not statutory bodies. Do not confuse them with statutory export bodies such as **APEDA** (Act of 1985) and **MPEDA** (1972), or with commodity boards for tea, coffee, rubber and spices under the Ministry of Commerce and Industry. NABARD deals with NAFSCOB on co-operative credit and with MFIN and Sa-Dhan on microfinance data."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NECC",
+            "definition": "Egg farmers' association (1982) that announces egg prices and promotes consumption."
+          },
+          "b": {
+            "term": "NCDC",
+            "definition": "Statutory corporation (1963) that finances co-operatives, under the Ministry of Cooperation."
+          },
+          "difference": "NECC is a voluntary poultry body; NCDC is a statutory lender to co-operatives.",
+          "test": "'Egg price' or 'Dr B.V. Rao' points to NECC; 'loans to co-operatives' points to NCDC.",
+          "common_error": "Expanding NECC as National Egg Co-operative Corporation."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the facts",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question lists four observances: Kisan Diwas, World Food Day, National Milk Day and World Soil Day. Arrange them in calendar order and name the person or body behind each.",
+          "steps": [
+            "World Food Day: 16 October, founding day of FAO (1945).",
+            "National Milk Day: 26 November, birthday of Dr Verghese Kurien.",
+            "World Soil Day: 5 December, a UN day led by FAO.",
+            "Kisan Diwas: 23 December, birthday of Chaudhary Charan Singh."
+          ],
+          "answer": "Order: World Food Day, National Milk Day, World Soil Day, Kisan Diwas; two are UN days and two honour Indian leaders."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kisan Diwas: 23 December, Chaudhary Charan Singh (distractors: 26 November, M.S. Swaminathan, Lal Bahadur Shastri)."
+            },
+            {
+              "angle": "National Milk Day 26 November versus World Milk Day 1 June; the two dates are swapped in options."
+            },
+            {
+              "angle": "International year: 2023 Millets, 2025 Cooperatives, 2026 Woman Farmer (distractors: Pulses 2016, Camelids 2024)."
+            },
+            {
+              "angle": "Organiser of World Food India: Ministry of Food Processing Industries (distractors: APEDA, Ministry of Agriculture, FSSAI)."
+            },
+            {
+              "angle": "Full form and sector: SEA is solvent extractors (edible oil), FAI is fertiliser, CLFMA is livestock feed, NECC is eggs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-rocks-minerals-soil-formation",
+  "title": "Rocks, minerals and soil formation: weathering, Jenny's factors, soil profile",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "eebf5297-0ae0-4f84-bd14-717052c42219",
+    "microtopic_name": "Rocks, minerals and soil formation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR, Handbook of Agriculture (chapter on soils and soil formation)",
+    "Hans Jenny, Factors of Soil Formation (1941)",
+    "Indian Society of Soil Science, Fundamentals of Soil Science"
+  ],
+  "one_line": "Soil forms when rocks weather under Jenny's five factors (climate, organisms, relief, parent material, time); climate and organisms are active, the other three passive.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "jenny",
+      "prompt": "What is Jenny's (1941) soil formation equation?",
+      "answer": "s = f(cl, o, r, p, t): climate, organisms, relief, parent material and time.",
+      "section_key": "factors"
+    },
+    {
+      "key": "active",
+      "prompt": "Which soil-forming factors are active and which passive?",
+      "answer": "Active: climate and organisms (biosphere). Passive: parent material, relief (topography) and time.",
+      "section_key": "factors"
+    },
+    {
+      "key": "crust",
+      "prompt": "Which rock group and which mineral dominate the earth's crust?",
+      "answer": "Igneous rocks form about 95% of the crust by volume; feldspars are the most abundant mineral group, followed by quartz.",
+      "section_key": "rocks"
+    },
+    {
+      "key": "clay",
+      "prompt": "Which clay mineral is 1:1 non-expanding and which is 2:1 expanding?",
+      "answer": "Kaolinite is 1:1 non-expanding (low CEC); montmorillonite (smectite) is 2:1 expanding (high CEC), dominant in black soils.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "solum",
+      "prompt": "What is the solum?",
+      "answer": "The A and B horizons together (with E where present): the true soil, where soil-forming processes act. Regolith is all unconsolidated material above bedrock.",
+      "section_key": "profile"
+    },
+    {
+      "key": "laterisation",
+      "prompt": "What happens in laterisation?",
+      "answer": "Under hot, humid tropical conditions silica and bases leach out and iron and aluminium sesquioxides accumulate, giving laterite soils.",
+      "section_key": "processes"
+    },
+    {
+      "key": "father",
+      "prompt": "Who is regarded as the father of soil science (pedology)?",
+      "answer": "V. V. Dokuchaev, the Russian scientist who treated soil as a natural body formed by climate, organisms and parent rock.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where this sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Pedology** studies soil as a natural body: its origin, profile and classification. **Edaphology** studies soil as a medium for plant growth. **V. V. Dokuchaev** is the father of soil science. See the note on soil types and their distribution in India for where each soil occurs, and the note on soil classification for soil orders."
+        }
+      ]
+    },
+    {
+      "key": "rocks",
+      "title": "Rocks: the three groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "How formed",
+            "Examples",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Igneous",
+              "Cooling of molten magma",
+              "Granite (acid, plutonic), basalt (basic, volcanic)",
+              "About **95%** of the crust by volume; primary rocks"
+            ],
+            [
+              "Sedimentary",
+              "Deposition and cementation of weathered material",
+              "Sandstone, shale, limestone",
+              "Cover about **75%** of the land surface; stratified, may hold fossils"
+            ],
+            [
+              "Metamorphic",
+              "Change of existing rock by heat and pressure",
+              "Gneiss (from granite), marble (from limestone), quartzite (from sandstone), slate (from shale)",
+              "Banded or foliated"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Igneous rocks are graded by silica: **acid** (above 65% silica, such as granite), intermediate, and **basic** (45–55%, such as basalt). In India, the **Deccan Trap basalt** gives black soils and the **granite and gneiss** of the peninsula give red soils."
+        }
+      ]
+    },
+    {
+      "key": "minerals",
+      "title": "Minerals and clay",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Primary minerals",
+              "definition": "Formed from cooling magma and unchanged in composition: quartz, feldspars, micas, olivine, pyroxenes, amphiboles. They dominate sand and silt."
+            },
+            {
+              "term": "Secondary minerals",
+              "definition": "Formed by weathering of primary minerals: the silicate clays (kaolinite, illite, montmorillonite) and oxides of iron and aluminium. They dominate the clay fraction."
+            },
+            {
+              "term": "Mohs scale",
+              "definition": "Hardness scale from talc (1) to diamond (10); quartz is 7, which is why it resists weathering and persists as sand."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clay mineral",
+            "Layer type",
+            "Swelling",
+            "Cation exchange capacity",
+            "Typical Indian soil"
+          ],
+          "rows": [
+            [
+              "Kaolinite",
+              "1:1",
+              "Non-expanding",
+              "Low (about 3–15 cmol(+)/kg)",
+              "Red and laterite soils"
+            ],
+            [
+              "Illite",
+              "2:1",
+              "Non-expanding (potassium holds layers)",
+              "Medium (about 10–40)",
+              "Alluvial soils"
+            ],
+            [
+              "Montmorillonite",
+              "2:1",
+              "Expanding; shrinks and cracks",
+              "High (about 80–150)",
+              "Black cotton soils"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "factors",
+      "title": "Weathering and the five factors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Physical weathering",
+              "text": "Disintegration without chemical change: temperature change, frost wedging, exfoliation, abrasion by water, wind and ice. Dominant in arid and cold regions."
+            },
+            {
+              "label": "Chemical weathering",
+              "text": "Decomposition: **hydration**, **hydrolysis** (the most important reaction for silicates), **oxidation**, **carbonation** and solution. Dominant in hot, humid regions."
+            },
+            {
+              "label": "Jenny's equation",
+              "text": "**s = f(cl, o, r, p, t)**. **Climate** (rainfall and temperature) is the most influential factor; climate and **organisms** are **active** factors that supply energy; **parent material**, **relief** and **time** are **passive**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A soil scientist finds a deep red, acidic soil rich in iron and aluminium oxides, with kaolinite clay, on a high-rainfall plateau in Kerala. Name the process, the dominant factor and the expected fertility.",
+          "steps": [
+            "High rainfall and high temperature point to intense chemical weathering and leaching.",
+            "Silica and bases (calcium, magnesium, potassium) are leached; sesquioxides of iron and aluminium remain: this is laterisation.",
+            "The dominant factor is climate, an active factor.",
+            "Kaolinite and oxides give low cation exchange capacity, so the soil is acidic, poor in bases, nitrogen and phosphorus (phosphorus is fixed by iron and aluminium)."
+          ],
+          "answer": "Laterisation, driven by climate; a laterite soil of low fertility suited to plantation crops such as tea, cashew and rubber with liming and manuring."
+        }
+      ]
+    },
+    {
+      "key": "processes",
+      "title": "Soil-forming processes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Process",
+            "Condition",
+            "What happens",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Eluviation / illuviation",
+              "Percolating water",
+              "Washing out of clay and salts from A or E; deposition in B",
+              "E horizon (leached) and B horizon (enriched)"
+            ],
+            [
+              "Podzolisation",
+              "Cool, humid, acid litter (conifers)",
+              "Iron, aluminium and humus leach; silica stays",
+              "Ash-grey E horizon; Spodosols"
+            ],
+            [
+              "Laterisation",
+              "Hot, humid tropics",
+              "Silica leaches; sesquioxides stay",
+              "Laterites; Oxisols and Ultisols"
+            ],
+            [
+              "Calcification",
+              "Semi-arid to arid",
+              "Calcium carbonate accumulates in the profile",
+              "Calcic horizon, kankar"
+            ],
+            [
+              "Salinisation / alkalisation",
+              "Arid, poor drainage",
+              "Soluble salts, then sodium, accumulate",
+              "Saline and sodic soils"
+            ],
+            [
+              "Gleization",
+              "Waterlogging",
+              "Iron is reduced under poor aeration",
+              "Bluish-grey gley horizon"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Podzolisation",
+            "definition": "Cool humid process: iron and aluminium leach downward, silica stays in the bleached surface layer."
+          },
+          "b": {
+            "term": "Laterisation",
+            "definition": "Hot humid process: silica leaches away, iron and aluminium oxides stay and harden."
+          },
+          "difference": "Opposite elements move: sesquioxides in podzolisation, silica in laterisation.",
+          "test": "Conifer forest and ash-grey layer mean podzol; tropical rain and red brick-like material mean laterite.",
+          "common_error": "Saying silica accumulates in laterite, or that both processes occur in the same climate."
+        }
+      ]
+    },
+    {
+      "key": "profile",
+      "title": "The soil profile",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "O",
+              "text": "Organic layer of litter and humus above the mineral soil."
+            },
+            {
+              "label": "A",
+              "text": "Topsoil: mineral horizon mixed with humus; zone of maximum biological activity."
+            },
+            {
+              "label": "E",
+              "text": "Zone of maximum eluviation; light coloured."
+            },
+            {
+              "label": "B",
+              "text": "Subsoil: zone of illuviation where clay, iron and salts accumulate."
+            },
+            {
+              "label": "C",
+              "text": "Weathered parent material, little affected by soil-forming processes."
+            },
+            {
+              "label": "R",
+              "text": "Consolidated bedrock."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A + B (with E) is the **solum**; everything loose above bedrock is the **regolith**. A soil formed in place from the rock below is **residual** (sedentary); one formed from moved material is **transported**: by water (**alluvial**), wind (**aeolian**, loess), gravity (**colluvial**) or ice (**glacial**). The Indo-Gangetic plain is alluvial; peninsular red and black soils are largely residual. Soil forms far more slowly than erosion removes it, which is the economic case for soil conservation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Active soil-forming factors: climate and organisms (distractors: parent material, relief, time)."
+            },
+            {
+              "angle": "Most abundant mineral group in the crust: feldspars (distractors: quartz, mica)."
+            },
+            {
+              "angle": "2:1 expanding clay in black soils: montmorillonite (distractors: kaolinite, illite)."
+            },
+            {
+              "angle": "Marble is metamorphosed limestone; quartzite from sandstone; slate from shale; gneiss from granite."
+            },
+            {
+              "angle": "Solum = A + B horizons (distractors: A + C, whole regolith)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

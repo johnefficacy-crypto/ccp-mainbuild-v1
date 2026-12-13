@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-animal-breeding-methods",
+  "title": "Animal breeding methods: inbreeding, outbreeding and artificial insemination",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "66d0f2a2-7b86-4c45-91e3-200c09285ff0",
+    "microtopic_name": "Animal breeding methods"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (breeding chapters)",
+    "Department of Animal Husbandry and Dairying: Rashtriya Gokul Mission guidelines and revised scheme approval, March 2025",
+    "National Dairy Development Board: artificial insemination and breeding manuals"
+  ],
+  "one_line": "Breeding systems are inbreeding or outbreeding; India's policy is selective breeding of good indigenous breeds, crossbreeding non-descript cattle up to 50% exotic blood, and grading up, delivered mainly through artificial insemination.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "inbreeding",
+      "prompt": "What is inbreeding, and what are its two forms?",
+      "answer": "Mating of animals more closely related than the breed average; close breeding (sire-daughter, full sibs) and line breeding (keeps relationship to one outstanding ancestor).",
+      "section_key": "systems"
+    },
+    {
+      "key": "grading-up",
+      "prompt": "What is grading up?",
+      "answer": "Mating non-descript females with purebred sires generation after generation; the herd reaches about 97% of the improved breed's inheritance in five generations.",
+      "section_key": "systems"
+    },
+    {
+      "key": "exotic-level",
+      "prompt": "What exotic inheritance level does India's cattle crossbreeding policy aim for?",
+      "answer": "About 50% (never above 62.5%), using Holstein Friesian in irrigated plains and Jersey in hilly or resource-poor areas.",
+      "section_key": "policy"
+    },
+    {
+      "key": "first-ai",
+      "prompt": "Who performed the first artificial insemination in India, and where?",
+      "answer": "Dr Sampat Kumaran, at the Palace Dairy Farm, Mysore, in 1939.",
+      "section_key": "ai"
+    },
+    {
+      "key": "ln2",
+      "prompt": "At what temperature is frozen semen stored?",
+      "answer": "At −196°C in liquid nitrogen, in 0.25 ml (French mini) straws.",
+      "section_key": "ai"
+    },
+    {
+      "key": "synthetic",
+      "prompt": "Which two breeds produced Karan Swiss and Karan Fries?",
+      "answer": "Karan Swiss: Brown Swiss × Sahiwal. Karan Fries: Holstein Friesian × Tharparkar. Both were developed at NDRI, Karnal.",
+      "section_key": "policy"
+    },
+    {
+      "key": "rgm",
+      "prompt": "When was the Rashtriya Gokul Mission launched, and what is its revised outlay?",
+      "answer": "December 2014; the revised mission approved in March 2025 has an outlay of ₹3,400 crore for 2021-22 to 2025-26.",
+      "section_key": "programmes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why breeding method matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Milk yield per animal in India is low because most cattle are **non-descript**: they belong to no recognised breed. Breeding is the cheapest permanent way to raise yield, since gains pass to the next generation. The exam tests three things: the definitions of the mating systems, India's breeding policy and its synthetic breeds, and the facts of **artificial insemination (AI)**. Breed descriptions are in the note on cattle breeds; heat detection and gestation are in the note on livestock reproduction."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Mating systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "What is mated",
+            "Purpose and risk"
+          ],
+          "rows": [
+            [
+              "Close breeding (inbreeding)",
+              "Sire-daughter, dam-son, full brother-sister",
+              "Fixes traits quickly and raises homozygosity; causes inbreeding depression (lower fertility and vigour)"
+            ],
+            [
+              "Line breeding (inbreeding)",
+              "Less close relatives, such as cousins, tracing to one outstanding ancestor",
+              "Keeps a high relationship to that ancestor with slower loss of vigour"
+            ],
+            [
+              "Crossbreeding",
+              "Animals of two different breeds",
+              "Combines traits and gives hybrid vigour (heterosis) in the first cross"
+            ],
+            [
+              "Grading up",
+              "Non-descript females with purebred sires, repeated every generation",
+              "Turns a nondescript herd into a near-purebred one in 5 to 6 generations"
+            ],
+            [
+              "Species hybridisation",
+              "Two species",
+              "Mule = jack (male donkey) × mare; hinny = stallion × jenny; both sterile"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Heterosis",
+              "definition": "Superiority of crossbred offspring over the average of the parents; highest in the first cross (F1) and halved if F1 animals are mated among themselves."
+            },
+            {
+              "term": "Progeny testing",
+              "definition": "The most accurate way to evaluate a dairy bull, because milk yield is sex-limited: the bull is judged by his daughters' yields."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Crossbreeding",
+            "definition": "Mating two distinct breeds, for example Holstein Friesian bull on Sahiwal cow, to combine traits and gain hybrid vigour."
+          },
+          "b": {
+            "term": "Grading up",
+            "definition": "Repeated use of purebred sires of one breed on non-descript females and their daughters."
+          },
+          "difference": "Crossbreeding stops at a chosen blood level; grading up continues until the herd is near-purebred.",
+          "test": "If the question says 'successive generations' or 'non-descript females', it is grading up.",
+          "common_error": "Calling the first cross of a non-descript cow with a Jersey bull 'grading up'; one cross is crossbreeding."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "India's breeding policy and synthetic breeds",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Non-descript cattle",
+              "text": "Crossbreeding with exotic dairy breeds, holding exotic inheritance at about **50%** and not above **62.5%**, because higher levels lose heat tolerance and disease resistance. **Holstein Friesian** suits irrigated plains with good fodder; **Jersey** suits hills and poorer feed."
+            },
+            {
+              "label": "Buffaloes",
+              "text": "Grading up of non-descript buffaloes with **Murrah** (or Surti in its tract)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Synthetic or crossbred strain",
+            "Parent breeds",
+            "Developed at"
+          ],
+          "rows": [
+            [
+              "Karan Swiss",
+              "Brown Swiss × Sahiwal",
+              "ICAR-NDRI, Karnal"
+            ],
+            [
+              "Karan Fries",
+              "Holstein Friesian × Tharparkar",
+              "ICAR-NDRI, Karnal"
+            ],
+            [
+              "Frieswal",
+              "Holstein Friesian (62.5%) × Sahiwal (37.5%)",
+              "Military Farms with ICAR, Meerut"
+            ],
+            [
+              "Taylor",
+              "British breeds × local cattle (first crossbred strain, 1856)",
+              "Patna"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "Artificial insemination and newer tools",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Facts",
+              "text": "First AI in India: **Dr Sampat Kumaran, Palace Dairy Farm, Mysore, 1939**. Frozen semen is stored at **−196°C in liquid nitrogen** in **0.25 ml** straws."
+            },
+            {
+              "label": "Timing",
+              "text": "The **AM-PM rule**: a cow first seen in heat in the morning is inseminated the same evening; one seen in the evening is inseminated next morning."
+            },
+            {
+              "label": "Sex-sorted semen",
+              "text": "Gives about **90% female calves**; an indigenously developed sorting technology was launched in October 2024 to cut the cost per dose."
+            },
+            {
+              "label": "Genomic selection",
+              "text": "DNA chips for indigenous animals, **Gau Chip** (cattle) and **Mahish Chip** (buffalo), were launched in October 2024 to pick superior young bulls early."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A non-descript cow is mated to a pure Murrah-type improved sire, and each generation of daughters is again mated to pure sires of the same breed. What share of the improved breed's inheritance do the first four generations carry?",
+          "steps": [
+            "Each generation halves the remaining non-descript share: improved share = 1 − (1/2)^n.",
+            "Generation 1: 1 − 1/2 = 50%.",
+            "Generation 2: 1 − 1/4 = 75%.",
+            "Generation 3: 1 − 1/8 = 87.5%.",
+            "Generation 4: 1 − 1/16 = 93.75%; generation 5 gives 96.9%."
+          ],
+          "answer": "50%, 75%, 87.5% and 93.75%; by the fifth generation the herd is treated as purebred for practical purposes."
+        }
+      ]
+    },
+    {
+      "key": "programmes",
+      "title": "Programmes and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rashtriya Gokul Mission",
+              "text": "Launched **December 2014** by the Department of Animal Husbandry and Dairying to conserve and develop indigenous bovine breeds. It funds semen stations, IVF laboratories, sex-sorted semen, Gokul Grams and breed multiplication farms."
+            },
+            {
+              "label": "Nationwide AI Programme",
+              "text": "Started in **September 2019** to give free AI at the farmer's doorstep in districts with under 50% AI coverage."
+            },
+            {
+              "label": "NABARD",
+              "text": "No direct breeding role; it refinances bank loans for dairy animals and supported dairy infrastructure through the Dairy Processing and Infrastructure Development Fund."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rgm-outlay",
+              "claim": "Rashtriya Gokul Mission revised outlay, 2021-22 to 2025-26",
+              "value": "₹3,400 crore (additional ₹1,000 crore approved March 2025)",
+              "as_of": "2025-03-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First AI in India: Dr Sampat Kumaran, Mysore, 1939 (distractors: NDRI Karnal, Anand, 1965)."
+            },
+            {
+              "angle": "Storage temperature of frozen semen: −196°C in liquid nitrogen (distractors: −79°C dry ice, −20°C)."
+            },
+            {
+              "angle": "Karan Fries parents: Holstein Friesian × Tharparkar; Karan Swiss: Brown Swiss × Sahiwal (parents are swapped in options)."
+            },
+            {
+              "angle": "Best method to evaluate a dairy bull: progeny testing (distractors: mass selection, pedigree selection)."
+            },
+            {
+              "angle": "Mating system for improving non-descript animals over successive generations: grading up (distractors: outcrossing, line breeding)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

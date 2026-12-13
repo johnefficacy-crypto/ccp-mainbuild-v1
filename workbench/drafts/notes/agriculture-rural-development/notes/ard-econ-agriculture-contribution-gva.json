@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-agriculture-contribution-gva",
+  "title": "Agriculture's contribution to gross value added and employment",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "56f59525-88a2-4951-862d-88bc7d422d5d",
+    "microtopic_name": "Agriculture's contribution to gross value added"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI/NSO National Accounts Statistics; First Advance Estimates 2025-26 (7 January 2026); Provisional Estimates 2025-26 (5 June 2026)",
+    "Economic Survey 2024-25 and 2025-26, chapters on agriculture and food management",
+    "Periodic Labour Force Survey Annual Report 2023-24 (MoSPI)"
+  ],
+  "one_line": "Agriculture, forestry and fishing gives roughly 18% of India's GVA at current prices but employs about 46% of workers, so output per farm worker is far below the economy's average.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What is the approximate share of agriculture and allied activities in India's GVA at current prices?",
+      "answer": "About 18%: 'nearly one-fifth of national income' in the words of the Economic Survey 2025-26.",
+      "section_key": "share"
+    },
+    {
+      "key": "employment",
+      "prompt": "What share of India's workforce is engaged in agriculture as per PLFS 2023-24?",
+      "answer": "46.1%.",
+      "section_key": "share"
+    },
+    {
+      "key": "growth-fy26",
+      "prompt": "What growth did the First Advance Estimates give for agriculture and allied GVA in 2025-26?",
+      "answer": "3.1% at constant prices, against 4.6% in 2024-25.",
+      "section_key": "growth"
+    },
+    {
+      "key": "decade",
+      "prompt": "What was the average annual growth of agriculture and allied GVA from 2015-16 to 2024-25?",
+      "answer": "About 4.5% a year at constant prices.",
+      "section_key": "growth"
+    },
+    {
+      "key": "livestock-share",
+      "prompt": "How did livestock's share in agricultural GVA change between 2014-15 and 2022-23?",
+      "answer": "It rose from 24.38% to 30.23% at current prices.",
+      "section_key": "composition"
+    },
+    {
+      "key": "gva-def",
+      "prompt": "How is GVA at basic prices related to GDP at market prices?",
+      "answer": "GDP = GVA at basic prices + taxes on products − subsidies on products.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "who",
+      "prompt": "Who compiles and releases GVA estimates in India?",
+      "answer": "The National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+      "section_key": "definitions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "What is measured",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross value added (GVA)",
+              "definition": "Value of output minus value of intermediate consumption (seed, fertiliser, feed, diesel, repairs). For crops, output includes by-products such as straw."
+            },
+            {
+              "term": "GVA at basic prices",
+              "definition": "GVA valued at what the producer receives: it includes production subsidies and excludes product taxes. **GDP at market prices = GVA at basic prices + product taxes − product subsidies.**"
+            },
+            {
+              "term": "Agriculture, forestry and fishing",
+              "definition": "The National Accounts sector with four sub-sectors: **crops**, **livestock**, **forestry and logging**, and **fishing and aquaculture**. 'Agriculture and allied activities' means the same."
+            },
+            {
+              "term": "Primary sector",
+              "definition": "Agriculture and allied activities plus mining and quarrying; a 'primary sector' growth figure is not an agriculture figure."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Estimates are compiled by the **National Statistics Office (NSO), MoSPI**. In a year the NSO issues the First Advance Estimates (early January), Second Advance Estimates (end February), Provisional Estimates (end May or early June), and then three Revised Estimates. In **February 2026** the NSO moved the national accounts to a new base year, **2022-23**, replacing 2011-12; shares and growth rates from the two series are not strictly comparable."
+        }
+      ]
+    },
+    {
+      "key": "share",
+      "title": "Share in GVA and in employment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sector's share has fallen from **over half of national income in 1950-51** to **under one-fifth** now, as industry and services grew faster. This is the normal path of structural change. What is unusual in India is how slowly workers have left farming: the **Periodic Labour Force Survey 2023-24** puts **46.1%** of workers in agriculture, up from about 42.5% in 2018-19 after the pandemic sent workers back to villages."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-gva-share",
+              "claim": "Share of agriculture and allied activities in total GVA at current prices",
+              "value": "About 18% (nearly one-fifth)",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "NSO, MoSPI / Economic Survey 2025-26"
+            },
+            {
+              "key": "agri-employment",
+              "claim": "Share of workforce engaged in agriculture (usual status)",
+              "value": "46.1%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "MoSPI, PLFS Annual Report 2023-24"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The gap between the two shares is the central exam point: about **46% of workers produce about 18% of value added**, which signals low labour productivity, disguised unemployment and small holdings."
+        }
+      ]
+    },
+    {
+      "key": "growth",
+      "title": "Growth record",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Growth of agriculture and allied GVA (constant prices)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "2023-24",
+              "2.7%",
+              "NSO"
+            ],
+            [
+              "2024-25",
+              "4.6%",
+              "Provisional Estimates, May 2025"
+            ],
+            [
+              "2025-26",
+              "3.1%",
+              "First Advance Estimates, January 2026 (2011-12 base)"
+            ],
+            [
+              "2015-16 to 2024-25",
+              "About 4.5% a year",
+              "Economic Survey 2025-26"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-gva-growth-fy26",
+              "claim": "Growth of agriculture and allied GVA, 2025-26, First Advance Estimates",
+              "value": "3.1%",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Agricultural growth is volatile because about half of the net sown area depends on the monsoon. In years of industrial slowdown (2020-21, for example) it is the one sector that keeps growing, which pushes its share of GVA up temporarily."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition within the sector",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Growth now comes mainly from allied activities. Over the decade to 2024-25, **fishing grew about 8.8% a year and livestock about 7.1%**, against about **3.5% for crops**. As a result the crop sub-sector's share in agricultural GVA has slipped to a little over half, while livestock's share rose from **24.38% in 2014-15 to 30.23% in 2022-23**. Livestock alone contributed about **5.5% of total GVA in 2022-23**. Horticulture, which sits inside the crop sub-sector, now exceeds foodgrains in tonnage."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy reading",
+              "text": "Diversification towards livestock, fisheries and horticulture raises farm incomes faster than cereals do; the Committee on Doubling Farmers' Income made this one of its sources of growth."
+            },
+            {
+              "label": "NABARD's role",
+              "text": "NABARD's refinance and its infrastructure funds (dairy, fisheries, animal husbandry, micro-irrigation, RIDF) are directed at capital formation in these sub-sectors. Its **State Focus Papers** and district **Potential Linked Credit Plans** estimate credit potential sector by sector."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Share in GVA",
+            "definition": "Sector's value added as a percentage of total value added of the economy."
+          },
+          "b": {
+            "term": "Share in employment",
+            "definition": "Sector's workers as a percentage of all workers, from PLFS."
+          },
+          "difference": "GVA share is about 18%; employment share is about 46%.",
+          "test": "'National income' or 'output' points to GVA share; 'workforce' or 'livelihood' points to employment share.",
+          "common_error": "Quoting 46% as agriculture's share in GDP."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Relative productivity",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Agriculture has 18% of GVA and 46% of workers. Find the ratio of output per worker in agriculture to the economy-wide average, and to the non-farm sector.",
+          "steps": [
+            "Relative productivity of agriculture = share in GVA ÷ share in workers = 18 ÷ 46 = 0.39.",
+            "Non-farm share in GVA = 82%; non-farm share in workers = 54%.",
+            "Relative productivity of non-farm sector = 82 ÷ 54 = 1.52.",
+            "Ratio of non-farm to farm productivity = 1.52 ÷ 0.39 = 3.9."
+          ],
+          "answer": "A farm worker produces about 39% of the average worker's output; a non-farm worker produces nearly four times as much as a farm worker."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Share of agriculture and allied sector in GVA: about 18% (distractors: 14%, 25%, 46%)."
+            },
+            {
+              "angle": "Share of workforce in agriculture, PLFS 2023-24: 46.1% (distractors: 18%, 54.6% from Census 2011, 60%)."
+            },
+            {
+              "angle": "Sub-sectors of 'agriculture, forestry and fishing': crops, livestock, forestry and logging, fishing; mining is not included."
+            },
+            {
+              "angle": "Fastest-growing sub-sector over the last decade: fishing and aquaculture, then livestock (distractor: crops)."
+            },
+            {
+              "angle": "Agency that releases GVA estimates: NSO under MoSPI (distractors: RBI, NITI Aayog, Ministry of Agriculture)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-irrigation-groundwater-schemes",
+  "title": "Irrigation and groundwater schemes: PMKSY, Atal Bhujal and NABARD's funds",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "69c473a2-6bff-4c48-b309-9029f8e745c9",
+    "microtopic_name": "Irrigation and groundwater schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Krishi Sinchayee Yojana: operational guidelines and Cabinet note on continuation for 2021–26",
+    "Atal Bhujal Yojana programme guidelines, Department of Water Resources, River Development and Ganga Rejuvenation",
+    "Central Ground Water Board: National Compilation on Dynamic Ground Water Resources of India, 2025",
+    "NABARD Annual Report: Long Term Irrigation Fund and Micro Irrigation Fund"
+  ],
+  "one_line": "PMKSY (2015) joins source creation, distribution and on-farm efficiency under 'Har Khet Ko Pani' and 'Per Drop More Crop'; NABARD funds it through the Long Term Irrigation Fund and the Micro Irrigation Fund.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pmksy-launch",
+      "prompt": "When was PMKSY launched and what are its two slogans?",
+      "answer": "1 July 2015; 'Har Khet Ko Pani' and 'Per Drop More Crop'.",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "pmksy-ministries",
+      "prompt": "Which departments run the components of PMKSY?",
+      "answer": "AIBP and Har Khet Ko Pani: Jal Shakti; Per Drop More Crop: Agriculture and Farmers Welfare; watershed component: Department of Land Resources.",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "pdmc-subsidy",
+      "prompt": "What is the assistance for micro-irrigation under Per Drop More Crop?",
+      "answer": "55% of the indicative unit cost for small and marginal farmers and 45% for other farmers.",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "ltif",
+      "prompt": "What is the Long Term Irrigation Fund?",
+      "answer": "A NABARD fund set up in 2016-17, initial corpus ₹20,000 crore, to finance completion of 99 prioritised AIBP projects.",
+      "section_key": "nabard"
+    },
+    {
+      "key": "mif",
+      "prompt": "What is the corpus of the Micro Irrigation Fund with NABARD?",
+      "answer": "₹5,000 crore from 2018-19, doubled to ₹10,000 crore in Union Budget 2021-22.",
+      "section_key": "nabard"
+    },
+    {
+      "key": "atal-bhujal",
+      "prompt": "Which States does Atal Bhujal Yojana cover, and what is its outlay?",
+      "answer": "Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh; ₹6,000 crore, half from a World Bank loan.",
+      "section_key": "groundwater"
+    },
+    {
+      "key": "gw-2025",
+      "prompt": "What was India's stage of groundwater extraction in the 2025 assessment?",
+      "answer": "60.63%; 730 of 6,762 assessment units (10.80%) were over-exploited.",
+      "section_key": "groundwater"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the schemes were merged",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Irrigation is a State subject, but the Centre funds it through centrally sponsored and central sector schemes. Until 2015 source creation (dams and canals), field distribution and on-farm water use sat in separate programmes and ministries, and created potential ran ahead of what farmers actually used. The **Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)**, launched on **1 July 2015**, put them under one umbrella with district and State irrigation plans. Coverage figures are in the note on irrigation coverage and statistics; solar pumps (PM-KUSUM) and watershed projects have their own notes."
+        }
+      ]
+    },
+    {
+      "key": "pmksy",
+      "title": "PMKSY components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Department",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Accelerated Irrigation Benefits Programme (AIBP), begun 1996-97",
+              "Water Resources, Jal Shakti",
+              "Central assistance to complete major and medium projects; 99 projects prioritised in 2016"
+            ],
+            [
+              "Har Khet Ko Pani",
+              "Water Resources, Jal Shakti",
+              "Command area development and water management, surface minor irrigation, repair, renovation and restoration of water bodies, groundwater irrigation"
+            ],
+            [
+              "Per Drop More Crop",
+              "Agriculture and Farmers Welfare",
+              "Drip and sprinkler systems; run under Rashtriya Krishi Vikas Yojana since 2022-23"
+            ],
+            [
+              "Watershed Development Component",
+              "Land Resources, Rural Development",
+              "Rainfed area treatment; WDC-PMKSY 2.0"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Continuation",
+              "text": "The Cabinet extended PMKSY for **2021–26** with an outlay of **₹93,068 crore**, of which central assistance was **₹37,454 crore**."
+            },
+            {
+              "label": "Micro-irrigation subsidy",
+              "text": "**55%** for small and marginal farmers and **45%** for others, shared between Centre and State."
+            },
+            {
+              "label": "M-CADWM",
+              "text": "Modernisation of Command Area Development and Water Management, a sub-scheme approved in **April 2025** with **₹1,600 crore** for 2025-26, to pilot pressurised piped networks from canal to farm gate."
+            },
+            {
+              "label": "After March 2026",
+              "text": "A further five-year phase (2026-27 to 2030-31) has been reported as proposed; check for the Cabinet approval before quoting an outlay."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmksy-outlay",
+              "claim": "PMKSY outlay approved for 2021–26",
+              "value": "₹93,068 crore, including ₹37,454 crore central assistance",
+              "as_of": "2021-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Jal Shakti"
+            },
+            {
+              "key": "mcadwm",
+              "claim": "M-CADWM sub-scheme outlay for 2025-26",
+              "value": "₹1,600 crore",
+              "as_of": "2025-04-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Long Term Irrigation Fund (LTIF)",
+              "text": "Set up in **2016-17** with an initial corpus of **₹20,000 crore**. NABARD lends the central share to the National Water Development Agency and the State share to State governments for the **99 prioritised AIBP projects** and their command area works."
+            },
+            {
+              "label": "Micro Irrigation Fund (MIF)",
+              "text": "Created in **2018-19** with **₹5,000 crore**, doubled to **₹10,000 crore** in Budget 2021-22. States borrow at a concessional rate (interest subvention from the Centre) to top up subsidy or widen micro-irrigation coverage."
+            },
+            {
+              "label": "RIDF",
+              "text": "Minor and medium irrigation, soil conservation and flood protection are eligible activities under the Rural Infrastructure Development Fund; see the note on priority sector lending and RIDF."
+            },
+            {
+              "label": "Refinance",
+              "text": "Bank loans for wells, pump sets and drip systems are refinanced as investment credit."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Long Term Irrigation Fund",
+            "definition": "NABARD fund for completing large AIBP projects: dams, canals and command area works."
+          },
+          "b": {
+            "term": "Micro Irrigation Fund",
+            "definition": "NABARD fund lending to States to expand drip and sprinkler coverage beyond Per Drop More Crop."
+          },
+          "difference": "LTIF builds source and canal capacity; MIF finances on-farm water-saving systems.",
+          "test": "'99 projects' or 'AIBP' means LTIF; 'drip', 'sprinkler' or '₹10,000 crore' means MIF.",
+          "common_error": "Placing the Micro Irrigation Fund with the Ministry of Jal Shakti; it backs the Agriculture Department's component."
+        }
+      ]
+    },
+    {
+      "key": "groundwater",
+      "title": "Groundwater: assessment and Atal Bhujal Yojana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Central Ground Water Board (CGWB)** and States assess dynamic groundwater every year. The **Central Ground Water Authority**, constituted under the Environment (Protection) Act, 1986, regulates extraction."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Stage of extraction"
+          ],
+          "rows": [
+            [
+              "Safe",
+              "Up to 70%"
+            ],
+            [
+              "Semi-critical",
+              "Above 70% to 90%"
+            ],
+            [
+              "Critical",
+              "Above 90% to 100%"
+            ],
+            [
+              "Over-exploited",
+              "Above 100%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Atal Bhujal Yojana",
+              "text": "Central sector scheme launched on **25 December 2019**, **₹6,000 crore** (half a World Bank loan), for community-led groundwater management in water-stressed gram panchayats of **seven States**. Funds are released against results; each panchayat prepares a water budget and water security plan. Planned for 2020-21 to 2024-25 and then extended; confirm its closure date."
+            },
+            {
+              "label": "Jal Shakti Abhiyan: Catch the Rain",
+              "text": "Annual campaign since **2021** for rainwater harvesting structures before the monsoon."
+            },
+            {
+              "label": "Mission Amrit Sarovar",
+              "text": "Launched **24 April 2022**: 75 ponds in every district, each of at least one acre."
+            },
+            {
+              "label": "NAQUIM",
+              "text": "National Aquifer Mapping and Management Programme of CGWB."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gw-stage",
+              "claim": "Stage of groundwater extraction, all India, 2025 assessment",
+              "value": "60.63%; annual recharge 448.52 BCM; extractable resource 407.75 BCM",
+              "as_of": "2025-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Central Ground Water Board"
+            },
+            {
+              "key": "gw-units",
+              "claim": "Over-exploited assessment units, 2025",
+              "value": "730 of 6,762 units (10.80%); safe units 73.14%",
+              "as_of": "2025-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Central Ground Water Board"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A block has an annual extractable groundwater resource of 80 million cubic metres (MCM) and annual extraction of 76 MCM. Classify it.",
+          "steps": [
+            "Stage of extraction = extraction ÷ extractable resource × 100.",
+            "76 ÷ 80 × 100 = 95%.",
+            "95% lies above 90% and up to 100%."
+          ],
+          "answer": "The block is 'critical'; above 100% it would be over-exploited."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMKSY component and department matching: Per Drop More Crop with Agriculture (distractor: Jal Shakti)."
+            },
+            {
+              "angle": "Micro-irrigation assistance: 55% small and marginal, 45% others (distractors: 50/40, 60/50)."
+            },
+            {
+              "angle": "Fund matching: LTIF ₹20,000 crore for 99 AIBP projects; MIF ₹10,000 crore; both with NABARD."
+            },
+            {
+              "angle": "Atal Bhujal Yojana: seven States, ₹6,000 crore, World Bank support (distractor: all States, ADB)."
+            },
+            {
+              "angle": "Groundwater category at 95% extraction: critical (distractors: semi-critical, over-exploited)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

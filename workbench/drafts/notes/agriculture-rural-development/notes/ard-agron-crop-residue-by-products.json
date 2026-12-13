@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-crop-residue-by-products",
+  "title": "Crop residue and by-products: in-situ and ex-situ management, CRM scheme",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "35539a9a-fb89-4447-8941-00367cea042d",
+    "microtopic_name": "Crop residue and by-products"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Agriculture, National Policy for Management of Crop Residues (NPMCR), 2014",
+    "DA&FW, Crop Residue Management Operational Guidelines (revised 2023 and 2025)",
+    "Commission for Air Quality Management in NCR and Adjoining Areas Act, 2021, and CAQM directions",
+    "ICAR-IARI technical bulletins on Pusa Decomposer and conservation agriculture"
+  ],
+  "one_line": "India generates about 500 million tonnes of crop residue a year; the Crop Residue Management scheme (2018-19) subsidises machines at 50% for farmers and 80% for custom hiring centres to stop burning.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "quantity",
+      "prompt": "How much crop residue does India generate each year, per the 2014 national policy?",
+      "answer": "About 500 million tonnes, of which roughly 140 million tonnes is surplus and about 92 million tonnes was burnt.",
+      "section_key": "scale"
+    },
+    {
+      "key": "crm-year",
+      "prompt": "When did the central Crop Residue Management scheme start, and for which region?",
+      "answer": "2018-19, for Punjab, Haryana, Uttar Pradesh and NCT of Delhi; Madhya Pradesh is covered in the current guidelines.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What assistance does the CRM scheme give on machinery?",
+      "answer": "50% of cost to individual farmers; 80% of project cost to custom hiring centres run by co-operatives, FPOs, SHGs and panchayats.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "happy-seeder",
+      "prompt": "What does a Happy Seeder do?",
+      "answer": "Sows wheat directly into standing paddy stubble, cutting and placing straw as mulch, without burning or tillage.",
+      "section_key": "insitu"
+    },
+    {
+      "key": "pusa",
+      "prompt": "What is Pusa Decomposer and who developed it?",
+      "answer": "A fungal consortium (capsule or liquid) from ICAR-IARI that speeds up decomposition of paddy straw in the field.",
+      "section_key": "insitu"
+    },
+    {
+      "key": "cane-byproducts",
+      "prompt": "Name the three by-products of sugar manufacture and their uses.",
+      "answer": "Bagasse (power co-generation, paper), molasses (ethanol), press mud (manure, compressed biogas).",
+      "section_key": "byproducts"
+    },
+    {
+      "key": "caqm",
+      "prompt": "Which statutory body directs action on stubble burning in the NCR region?",
+      "answer": "The Commission for Air Quality Management, set up under the 2021 Act.",
+      "section_key": "scheme"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scale",
+      "title": "The problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Crop residue** is the straw, stubble, stalk, husk and other plant material left after the economic part is harvested. A **by-product** is a secondary output of processing, such as bran or molasses. Residue becomes a problem where combine harvesters leave loose straw and the gap before the next sowing is short: in Punjab and Haryana only about three weeks separate paddy harvest from wheat sowing, so farmers burn."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Quantity",
+              "text": "The National Policy for Management of Crop Residues (2014) estimated about **500 million tonnes** generated annually, a surplus of about **140 million tonnes** and about **92 million tonnes** burnt. Cereals give the most; rice and wheat dominate."
+            },
+            {
+              "label": "Cost of burning",
+              "text": "Loss of organic carbon and almost all the nitrogen and sulphur in the straw, death of soil microbes in the top layer, particulate pollution and greenhouse gases."
+            },
+            {
+              "label": "Nutrient value",
+              "text": "One tonne of paddy straw holds roughly 5.5 kg nitrogen, 2.3 kg phosphate, 25 kg potash and 1.2 kg sulphur."
+            },
+            {
+              "label": "Law",
+              "text": "Burning is barred by a National Green Tribunal order of 2015 and by CAQM directions; environmental compensation is levied on farmers by land size."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fire-counts-2025",
+              "claim": "Paddy residue burning events, 2025 season (15 September to 30 November)",
+              "value": "Punjab 5,114; Haryana 662",
+              "as_of": "2025-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Commission for Air Quality Management (satellite counts by ICAR-CREAMS)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "insitu",
+      "title": "In-situ management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**In-situ** means handling the residue in the field where it was grown: retained as mulch or mixed into the soil."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Machine or input",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Super Straw Management System (Super SMS)",
+              "Attachment on a combine that chops and spreads straw evenly behind it"
+            ],
+            [
+              "Happy Seeder",
+              "Zero-till drill that sows wheat into standing stubble and leaves straw as mulch"
+            ],
+            [
+              "Super Seeder, Smart Seeder",
+              "Incorporates or partly retains straw and sows in one pass"
+            ],
+            [
+              "Mulcher, straw chopper, rotavator",
+              "Shreds residue and mixes it in"
+            ],
+            [
+              "Pusa Decomposer",
+              "IARI fungal consortium that hastens decomposition of straw, in about three to four weeks"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Straw has a wide **carbon to nitrogen ratio** (about 80:1), so microbes decomposing it lock up soil nitrogen for a time (immobilisation); a starter dose of nitrogen is advised when straw is incorporated."
+        }
+      ]
+    },
+    {
+      "key": "exsitu",
+      "title": "Ex-situ uses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ex-situ** means collecting the residue with rakes and balers and using it elsewhere."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Biomass co-firing",
+              "text": "The Ministry of Power's policy requires coal thermal plants to blend **5% biomass pellets**; the SAMARTH mission coordinates it."
+            },
+            {
+              "label": "Compressed biogas",
+              "text": "**SATAT** (launched 1 October 2018, Ministry of Petroleum and Natural Gas) promotes compressed biogas plants using paddy straw, press mud and dung."
+            },
+            {
+              "label": "Second-generation ethanol",
+              "text": "Indian Oil's Panipat plant, dedicated in August 2022, makes ethanol from rice straw; supported under the PM JI-VAN Yojana."
+            },
+            {
+              "label": "Other",
+              "text": "Fodder, mushroom substrate, packaging and board, biochar, brick-kiln fuel, biomass power plants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scheme",
+      "title": "The Crop Residue Management scheme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start",
+              "text": "Central Sector scheme from **2018-19** for Punjab, Haryana, Uttar Pradesh and NCT of Delhi, under the Department of Agriculture and Farmers Welfare."
+            },
+            {
+              "label": "Assistance",
+              "text": "**50%** of machine cost to individual farmers; **80%** of project cost to custom hiring centres of co-operatives, FPOs, registered farmer societies, SHGs and panchayats."
+            },
+            {
+              "label": "Change",
+              "text": "Since 2023-24 it runs within the Rashtriya Krishi Vikas Yojana with Centre and State sharing **60:40**, and funds paddy straw supply-chain projects for ex-situ use; guidelines now also cover Madhya Pradesh."
+            },
+            {
+              "label": "Oversight",
+              "text": "The **CAQM**, a statutory body under the 2021 Act, sets State action plans and reviews districts."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances bank loans for farm machinery and custom hiring centres, and its Agri-Clinics and Agri-Business Centres subsidy channel supports such service ventures."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "crm-pattern",
+              "claim": "CRM scheme assistance pattern",
+              "value": "50% to individual farmers; 80% to custom hiring centres; Centre:State 60:40",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer harvests 6 t/ha of paddy from 4 ha. Straw to grain ratio is 1.5. How much straw is produced, and how much nitrogen and potash does it contain?",
+          "steps": [
+            "Grain: 6 x 4 = 24 tonnes.",
+            "Straw: 24 x 1.5 = 36 tonnes.",
+            "Nitrogen: 36 x 5.5 kg = 198 kg.",
+            "Potash: 36 x 25 kg = 900 kg."
+          ],
+          "answer": "36 tonnes of straw holding about 198 kg nitrogen and 900 kg potash, lost or wasted if burnt."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "In-situ management",
+            "definition": "Residue handled in the same field: mulched under a Happy Seeder or incorporated with a Super Seeder."
+          },
+          "b": {
+            "term": "Ex-situ management",
+            "definition": "Residue baled, removed and used as fuel, feedstock or fodder elsewhere."
+          },
+          "difference": "In-situ returns nutrients to soil; ex-situ earns from the biomass.",
+          "test": "Balers, rakes and pellet plants signal ex-situ; seeders and mulchers signal in-situ.",
+          "common_error": "Classifying the baler as an in-situ machine, or Pusa Decomposer as ex-situ."
+        }
+      ]
+    },
+    {
+      "key": "byproducts",
+      "title": "Processing by-products",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "By-product",
+            "Approximate share",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Paddy",
+              "Husk",
+              "About 20% of paddy",
+              "Boiler fuel, silica, briquettes"
+            ],
+            [
+              "Paddy",
+              "Bran",
+              "5 to 8%",
+              "Rice bran oil, cattle feed"
+            ],
+            [
+              "Sugarcane",
+              "Bagasse",
+              "About 30% of cane",
+              "Co-generation of power, paper, board"
+            ],
+            [
+              "Sugarcane",
+              "Molasses",
+              "About 4.5%",
+              "Ethanol, alcohol, cattle feed"
+            ],
+            [
+              "Sugarcane",
+              "Press mud",
+              "3 to 4%",
+              "Manure, compressed biogas"
+            ],
+            [
+              "Cotton",
+              "Cottonseed, linters, hulls, stalks",
+              "Seed is about two-thirds of seed cotton",
+              "Oil, cake, cellulose, particle board"
+            ],
+            [
+              "Oilseeds",
+              "Oilcake (meal)",
+              "Varies",
+              "Feed (edible cakes); manure (non-edible, such as neem and castor)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Subsidy under the CRM scheme: 50% individual, 80% custom hiring centre (distractors: 40%, 100%)."
+            },
+            {
+              "angle": "Machine that sows wheat into paddy stubble: Happy Seeder (distractors: baler, rotavator)."
+            },
+            {
+              "angle": "Pusa Decomposer developed by: ICAR-IARI, New Delhi."
+            },
+            {
+              "angle": "By-product matching: molasses to ethanol; bagasse to co-generation; rice bran to edible oil."
+            },
+            {
+              "angle": "SATAT promotes compressed biogas; launched 2018 by the Ministry of Petroleum and Natural Gas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

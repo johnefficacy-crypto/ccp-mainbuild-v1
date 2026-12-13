@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-poultry-housing-systems",
+  "title": "Poultry housing systems: free range, deep litter and cages",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "b8d5bb29-9307-4e11-9805-c1f269a3ef65",
+    "microtopic_name": "Poultry housing systems"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (poultry housing and management)",
+    "Bureau of Indian Standards: code of practice for poultry housing (IS 2732)",
+    "NABARD model bankable projects: broiler and layer farming",
+    "Department of Animal Husbandry and Dairying: National Livestock Mission operational guidelines"
+  ],
+  "one_line": "Poultry are housed under free-range, semi-intensive or intensive (deep litter, cage) systems; open-sided houses in India run east to west, and a broiler needs about one square foot of floor.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "systems",
+      "prompt": "Name the systems of poultry housing.",
+      "answer": "Free range (extensive), semi-intensive, and intensive; intensive housing is deep litter, cage (battery) or slatted floor.",
+      "section_key": "systems"
+    },
+    {
+      "key": "orientation",
+      "prompt": "Which way should the long axis of an open-sided poultry house run in India?",
+      "answer": "East to west, so that direct sunlight does not enter and the house stays cooler.",
+      "section_key": "design"
+    },
+    {
+      "key": "width",
+      "prompt": "What is the maximum recommended width of an open-sided poultry house?",
+      "answer": "About 9 metres (25 to 30 feet), so that cross-ventilation reaches the middle of the house.",
+      "section_key": "design"
+    },
+    {
+      "key": "floor-space",
+      "prompt": "How much floor space do a broiler and a layer need on deep litter?",
+      "answer": "About 1 square foot per broiler and 2 to 2.5 square feet per layer.",
+      "section_key": "space"
+    },
+    {
+      "key": "litter",
+      "prompt": "Name common litter materials and the right litter moisture.",
+      "answer": "Rice husk, sawdust, wood shavings and groundnut hulls; moisture should stay at about 20 to 25%.",
+      "section_key": "systems"
+    },
+    {
+      "key": "brooding",
+      "prompt": "What is the brooding temperature for chicks?",
+      "answer": "95°F (35°C) in the first week, lowered by 5°F each week until about 70°F (21°C).",
+      "section_key": "space"
+    },
+    {
+      "key": "light",
+      "prompt": "How much light do laying hens need?",
+      "answer": "About 16 hours of light a day during lay; the day length is never reduced while birds are laying.",
+      "section_key": "space"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why housing is examined",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Housing is the largest fixed cost in a poultry project and the main item a bank appraises: the shed area fixes the flock size, and the flock size fixes the loan. Good housing protects birds from heat, rain and predators, allows disease control and saves labour. Questions ask for the definition of each system, the dimensions and direction of the house, and space, temperature and light norms. Breeds are in the note on poultry breeds; feeding, incubation and marketing are in the note on poultry production."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Systems of housing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "What it is",
+            "Merits and limits"
+          ],
+          "rows": [
+            [
+              "Free range (extensive)",
+              "Birds roam on open land by day with a night shelter; about 250 birds per hectare",
+              "Lowest cost, uses scavenged feed; losses to predators and disease, low output; the backyard system"
+            ],
+            [
+              "Semi-intensive",
+              "A house with an attached fenced run",
+              "Some control of feeding and disease; needs land"
+            ],
+            [
+              "Deep litter (intensive)",
+              "Birds kept indoors throughout on 5 to 15 cm of bedding that absorbs droppings",
+              "Standard for broilers; cheap to build; litter becomes manure; risk of coccidiosis and worms if litter is wet"
+            ],
+            [
+              "Cage or battery (intensive)",
+              "Birds kept in wire cages in rows and tiers; droppings fall below",
+              "Standard for commercial layers; more birds per house, clean eggs, easy culling, less feed waste; high capital cost, cage layer fatigue"
+            ],
+            [
+              "Slatted or wire floor",
+              "Raised floor of slats or mesh, sometimes with part litter",
+              "Used for breeders and ducks"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Litter management",
+              "text": "Start with about 5 cm and build up; stir often; keep moisture near **20 to 25%**. Wet litter gives ammonia and coccidiosis; dusty litter gives respiratory trouble. Spent litter is a good manure."
+            },
+            {
+              "label": "Cage types",
+              "text": "Single-bird, multiple-bird and colony cages; the **California cage** arrangement staggers the tiers so droppings do not fall on birds below. Elevated cage houses stand on pillars above a manure pit."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Deep litter system",
+            "definition": "Birds move freely on a bedding of rice husk or sawdust on the floor of the house."
+          },
+          "b": {
+            "term": "Cage system",
+            "definition": "Birds are confined in wire cages off the floor, a few birds to a cage, in tiers."
+          },
+          "difference": "Litter suits broilers and costs less; cages suit layers and hold more birds per house.",
+          "test": "'Clean eggs', 'easy culling' or 'cage layer fatigue' means cages; 'coccidiosis' or 'built-up bedding' means deep litter.",
+          "common_error": "Saying commercial broilers are raised in cages; in India they are raised on deep litter."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design of an open-sided house",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Norm",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Direction of long axis",
+              "East to west",
+              "Keeps direct sun out"
+            ],
+            [
+              "Width",
+              "Not more than about 9 m (25 to 30 ft)",
+              "Cross-ventilation"
+            ],
+            [
+              "Side walls",
+              "Low wall of about 30 cm, wire mesh above",
+              "Air movement"
+            ],
+            [
+              "Site",
+              "Elevated, well drained, with water, power and road access, away from other farms",
+              "Biosecurity"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Environment-controlled houses** are closed sheds with tunnel ventilation, exhaust fans and evaporative cooling pads. They hold more birds per square metre and give better feed conversion, at a much higher capital cost; large integrators use them. Farms follow **all-in all-out** stocking: one age group enters and leaves together, and the house is cleaned and rested between batches. Separate **brooder** (0 to 8 weeks), **grower** (9 to 18 weeks) and **layer** (from about 18 weeks) houses are used on layer farms."
+        }
+      ]
+    },
+    {
+      "key": "space",
+      "title": "Space, brooding and light norms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Norm"
+          ],
+          "rows": [
+            [
+              "Floor space, broiler on deep litter",
+              "About 1 sq ft per bird"
+            ],
+            [
+              "Floor space, layer on deep litter",
+              "2 to 2.5 sq ft per bird"
+            ],
+            [
+              "Cage space, layer",
+              "About 0.6 to 0.75 sq ft (roughly 450 to 550 cm²) per bird"
+            ],
+            [
+              "Brooding temperature",
+              "95°F (35°C) in week 1, less 5°F a week to about 70°F"
+            ],
+            [
+              "Light, layers",
+              "About 16 hours a day"
+            ],
+            [
+              "Ammonia in house air",
+              "Below 25 ppm"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An entrepreneur plans a deep-litter shed for 5,000 broilers per batch. What floor area and shed length are needed if the shed is 30 feet wide?",
+          "steps": [
+            "Floor space = 1 sq ft per broiler × 5,000 = 5,000 sq ft.",
+            "Width is fixed at 30 ft for cross-ventilation.",
+            "Length = 5,000 ÷ 30 = about 167 ft.",
+            "Long axis east to west; add a feed store and office outside this area."
+          ],
+          "answer": "5,000 sq ft: a shed of about 167 ft × 30 ft."
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Project finance and regulation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bank projects",
+              "text": "NABARD publishes **model bankable projects** for broiler and layer units; shed cost per square foot, cages and equipment are the main investment items, with the flock financed as working capital. NABARD refinances term loans that banks give for sheds and equipment."
+            },
+            {
+              "label": "National Livestock Mission",
+              "text": "Gives a **50% capital subsidy up to ₹25 lakh** for rural poultry parent farms with hatchery and brooder-cum-mother units."
+            },
+            {
+              "label": "Welfare rule",
+              "text": "Rules notified in 2023 under the Prevention of Cruelty to Animals Act, 1960 set minimum space for caged laying hens."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nlm-poultry-housing",
+              "claim": "National Livestock Mission capital subsidy for rural poultry entrepreneurship",
+              "value": "50% of project cost, up to ₹25 lakh",
+              "as_of": "2021-07-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Direction of the long axis of a poultry house in the tropics: east to west (distractor: north to south)."
+            },
+            {
+              "angle": "System best suited to commercial layers: cage system (distractors: free range, deep litter)."
+            },
+            {
+              "angle": "Floor space per broiler on deep litter: 1 sq ft (distractors: 2.5 sq ft, 0.5 sq ft)."
+            },
+            {
+              "angle": "Brooding temperature in the first week: 95°F (distractors: 70°F, 105°F)."
+            },
+            {
+              "angle": "Most common litter material in India: rice husk (distractors: sand, paddy straw)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

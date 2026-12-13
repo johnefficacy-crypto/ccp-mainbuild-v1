@@ -1,0 +1,398 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-scientific-names-of-crops",
+  "title": "Scientific names, families and origins of horticultural crops",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "47ed515d-e31c-4996-aea1-f7665a369a2f",
+    "microtopic_name": "Scientific names of horticultural crops"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture: crop chapters (botanical names and families)",
+    "International Code of Nomenclature for algae, fungi and plants",
+    "Linnaeus, Species Plantarum (1753)"
+  ],
+  "one_line": "A botanical name is genus plus species (Linnaeus, 1753): mango is Mangifera indica, banana Musa paradisiaca, potato Solanum tuberosum, tomato Solanum lycopersicum, black pepper Piper nigrum.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "binomial",
+      "prompt": "Who introduced binomial nomenclature and in which work?",
+      "answer": "Carl Linnaeus, in Species Plantarum (1753).",
+      "section_key": "rules"
+    },
+    {
+      "key": "mango",
+      "prompt": "What are the botanical name and family of mango?",
+      "answer": "Mangifera indica; Anacardiaceae, the family of cashew.",
+      "section_key": "fruits"
+    },
+    {
+      "key": "tomato",
+      "prompt": "What is the botanical name of tomato?",
+      "answer": "Solanum lycopersicum (older name Lycopersicon esculentum); family Solanaceae.",
+      "section_key": "vegetables"
+    },
+    {
+      "key": "cole",
+      "prompt": "What separates cabbage, cauliflower and broccoli botanically?",
+      "answer": "All are Brassica oleracea; the variety differs: capitata, botrytis and italica.",
+      "section_key": "vegetables"
+    },
+    {
+      "key": "spices",
+      "prompt": "What are the botanical names of the king and queen of spices?",
+      "answer": "Black pepper, Piper nigrum; small cardamom, Elettaria cardamomum.",
+      "section_key": "others"
+    },
+    {
+      "key": "citrus",
+      "prompt": "Give the botanical names of sweet orange, mandarin and acid lime.",
+      "answer": "Citrus sinensis, Citrus reticulata and Citrus aurantifolia; family Rutaceae.",
+      "section_key": "fruits"
+    },
+    {
+      "key": "origin",
+      "prompt": "Where did potato, tomato and chilli originate?",
+      "answer": "Tropical America: potato in the Andes of South America, tomato in Peru and Mexico, chilli in Mexico.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rules",
+      "title": "The naming rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every plant has one valid scientific name under the **binomial system** of **Carl Linnaeus** (*Species Plantarum*, **1753**), governed today by the International Code of Nomenclature. The name has two Latin words: the **genus**, with a capital initial, and the **species epithet**, in lower case; both are written in italics (or underlined by hand). A rank below species is shown as **var.** (variety), and **×** marks a hybrid, as in *Fragaria × ananassa*. Crops are grouped into **families**; family names end in **-aceae**. Family matters in practice because related crops share pests and diseases and should not follow each other in rotation."
+        }
+      ]
+    },
+    {
+      "key": "fruits",
+      "title": "Fruit crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "Family"
+          ],
+          "rows": [
+            [
+              "Mango",
+              "Mangifera indica",
+              "Anacardiaceae"
+            ],
+            [
+              "Banana",
+              "Musa paradisiaca",
+              "Musaceae"
+            ],
+            [
+              "Sweet orange / mandarin / acid lime",
+              "Citrus sinensis / C. reticulata / C. aurantifolia",
+              "Rutaceae"
+            ],
+            [
+              "Guava",
+              "Psidium guajava",
+              "Myrtaceae"
+            ],
+            [
+              "Papaya",
+              "Carica papaya",
+              "Caricaceae"
+            ],
+            [
+              "Grape",
+              "Vitis vinifera",
+              "Vitaceae"
+            ],
+            [
+              "Apple",
+              "Malus domestica (M. pumila)",
+              "Rosaceae"
+            ],
+            [
+              "Pineapple",
+              "Ananas comosus",
+              "Bromeliaceae"
+            ],
+            [
+              "Litchi",
+              "Litchi chinensis",
+              "Sapindaceae"
+            ],
+            [
+              "Pomegranate",
+              "Punica granatum",
+              "Lythraceae (earlier Punicaceae)"
+            ],
+            [
+              "Sapota",
+              "Manilkara achras (Achras zapota)",
+              "Sapotaceae"
+            ],
+            [
+              "Ber",
+              "Ziziphus mauritiana",
+              "Rhamnaceae"
+            ],
+            [
+              "Aonla",
+              "Emblica officinalis (Phyllanthus emblica)",
+              "Euphorbiaceae (now Phyllanthaceae)"
+            ],
+            [
+              "Jackfruit",
+              "Artocarpus heterophyllus",
+              "Moraceae"
+            ],
+            [
+              "Date palm",
+              "Phoenix dactylifera",
+              "Arecaceae"
+            ],
+            [
+              "Strawberry",
+              "Fragaria × ananassa",
+              "Rosaceae"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vegetables",
+      "title": "Vegetable crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "Family"
+          ],
+          "rows": [
+            [
+              "Potato",
+              "Solanum tuberosum",
+              "Solanaceae"
+            ],
+            [
+              "Tomato",
+              "Solanum lycopersicum",
+              "Solanaceae"
+            ],
+            [
+              "Brinjal",
+              "Solanum melongena",
+              "Solanaceae"
+            ],
+            [
+              "Chilli",
+              "Capsicum annuum",
+              "Solanaceae"
+            ],
+            [
+              "Onion / garlic",
+              "Allium cepa / A. sativum",
+              "Alliaceae (Amaryllidaceae)"
+            ],
+            [
+              "Okra",
+              "Abelmoschus esculentus",
+              "Malvaceae"
+            ],
+            [
+              "Cabbage / cauliflower / broccoli",
+              "Brassica oleracea var. capitata / botrytis / italica",
+              "Brassicaceae"
+            ],
+            [
+              "Radish",
+              "Raphanus sativus",
+              "Brassicaceae"
+            ],
+            [
+              "Carrot",
+              "Daucus carota",
+              "Apiaceae"
+            ],
+            [
+              "Garden pea",
+              "Pisum sativum",
+              "Fabaceae"
+            ],
+            [
+              "Cucumber / muskmelon",
+              "Cucumis sativus / C. melo",
+              "Cucurbitaceae"
+            ],
+            [
+              "Watermelon",
+              "Citrullus lanatus",
+              "Cucurbitaceae"
+            ],
+            [
+              "Bottle gourd / bitter gourd",
+              "Lagenaria siceraria / Momordica charantia",
+              "Cucurbitaceae"
+            ],
+            [
+              "Sweet potato",
+              "Ipomoea batatas",
+              "Convolvulaceae"
+            ],
+            [
+              "Cassava (tapioca)",
+              "Manihot esculenta",
+              "Euphorbiaceae"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Spices, plantation crops, flowers and origins",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name"
+          ],
+          "rows": [
+            [
+              "Black pepper",
+              "Piper nigrum"
+            ],
+            [
+              "Small cardamom",
+              "Elettaria cardamomum"
+            ],
+            [
+              "Turmeric / ginger",
+              "Curcuma longa / Zingiber officinale"
+            ],
+            [
+              "Coriander / cumin",
+              "Coriandrum sativum / Cuminum cyminum"
+            ],
+            [
+              "Clove / nutmeg",
+              "Syzygium aromaticum / Myristica fragrans"
+            ],
+            [
+              "Saffron",
+              "Crocus sativus"
+            ],
+            [
+              "Tea / cocoa",
+              "Camellia sinensis / Theobroma cacao"
+            ],
+            [
+              "Coconut / arecanut / oil palm",
+              "Cocos nucifera / Areca catechu / Elaeis guineensis"
+            ],
+            [
+              "Cashew / rubber",
+              "Anacardium occidentale / Hevea brasiliensis"
+            ],
+            [
+              "Marigold / jasmine / tuberose",
+              "Tagetes erecta / Jasminum sambac / Polianthes tuberosa"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Titles",
+              "text": "King of fruits: mango. King of spices: black pepper. Queen of spices: cardamom. Queen of flowers: rose. Poor man's apple: guava or ber, by region."
+            },
+            {
+              "label": "Native to the Indian region",
+              "text": "Mango (Indo-Burma), brinjal, cucumber, black pepper, cardamom, turmeric."
+            },
+            {
+              "label": "From tropical America",
+              "text": "Potato, tomato, chilli, papaya, guava, pineapple, cashew, cassava, sapota; several came with the Portuguese."
+            },
+            {
+              "label": "From elsewhere in Asia",
+              "text": "Litchi (China), citrus (South-East Asia and China), banana (South-East Asia), onion (Central Asia)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Read these names: (a) Brassica oleracea var. botrytis; (b) Fragaria × ananassa; (c) Solanum tuberosum and Solanum melongena. What does each tell you?",
+          "steps": [
+            "(a) Genus Brassica, species oleracea, variety botrytis: cauliflower. Cabbage (var. capitata) and knol-khol (var. gongylodes) are the same species.",
+            "(b) The × shows a hybrid species: the cultivated strawberry.",
+            "(c) Potato and brinjal share the genus Solanum and the family Solanaceae, so they share pests such as shoot and fruit borers and diseases such as bacterial wilt; avoid growing one after the other."
+          ],
+          "answer": "Variety separates the cole crops; × marks a hybrid; a shared genus or family signals shared pests and a rotation risk."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Citrus sinensis",
+            "definition": "Sweet orange (mosambi, malta); tight peel; grown mainly for juice."
+          },
+          "b": {
+            "term": "Citrus reticulata",
+            "definition": "Mandarin (santra), such as Nagpur mandarin and kinnow parentage; loose peel; eaten fresh."
+          },
+          "difference": "Sinensis is tight-skinned sweet orange; reticulata is loose-skinned mandarin.",
+          "test": "'Loose jacket' or 'Nagpur santra' means reticulata.",
+          "common_error": "Giving Citrus aurantifolia (acid lime) or Citrus limon (lemon) for orange."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Direct match: Psidium guajava is guava; Punica granatum is pomegranate (distractors swap the two)."
+            },
+            {
+              "angle": "Family of mango and cashew: Anacardiaceae (distractors: Rutaceae, Myrtaceae)."
+            },
+            {
+              "angle": "Which is not Solanaceae: okra, among potato, tomato, brinjal, chilli."
+            },
+            {
+              "angle": "Botanical name of cauliflower: Brassica oleracea var. botrytis (distractor: var. capitata)."
+            },
+            {
+              "angle": "Centre of origin: potato South America, mango Indo-Burma, litchi China."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

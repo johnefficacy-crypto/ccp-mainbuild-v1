@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-cover-forest-policy",
+  "title": "Forest cover (ISFR 2023) and national forest policy",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "0cb4578c-d1d6-4ec8-8f82-19fb4cd4b70b",
+    "microtopic_name": "Forest cover and forest policy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Forest Survey of India, India State of Forest Report 2023 (released 21 December 2024)",
+    "National Forest Policy, 1988",
+    "Indian Forest Act, 1927; Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980",
+    "Compensatory Afforestation Fund Act, 2016"
+  ],
+  "one_line": "ISFR 2023 puts forest cover at 7,15,343 sq km (21.76%) and forest plus tree cover at 8,27,357 sq km (25.17%) of India's area, against the 33% goal of the National Forest Policy, 1988.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "forest-cover",
+      "prompt": "What is India's forest cover as per ISFR 2023?",
+      "answer": "7,15,343 sq km, 21.76% of geographical area.",
+      "section_key": "isfr"
+    },
+    {
+      "key": "total-cover",
+      "prompt": "What is India's total forest and tree cover as per ISFR 2023?",
+      "answer": "8,27,357 sq km, 25.17% of geographical area; tree cover alone is 1,12,014 sq km (3.41%).",
+      "section_key": "isfr"
+    },
+    {
+      "key": "top-area",
+      "prompt": "Which states have the largest forest cover by area?",
+      "answer": "Madhya Pradesh, then Arunachal Pradesh, then Chhattisgarh.",
+      "section_key": "isfr"
+    },
+    {
+      "key": "top-pct",
+      "prompt": "Which states/UTs have the highest forest cover as a share of area?",
+      "answer": "Lakshadweep (91.33%), Mizoram (85.34%) and Andaman and Nicobar Islands (81.62%).",
+      "section_key": "isfr"
+    },
+    {
+      "key": "density",
+      "prompt": "What are the canopy density classes of forest cover?",
+      "answer": "Very dense: 70% and above. Moderately dense: 40% to below 70%. Open: 10% to below 40%. Scrub (below 10%) is not forest cover.",
+      "section_key": "define"
+    },
+    {
+      "key": "target",
+      "prompt": "What forest and tree cover does the National Forest Policy, 1988 aim for?",
+      "answer": "One-third (33%) of the country's area, and two-thirds in hill and mountain regions.",
+      "section_key": "policy"
+    },
+    {
+      "key": "fsi",
+      "prompt": "Who publishes the India State of Forest Report, and how often?",
+      "answer": "The Forest Survey of India, Dehradun, every two years since 1987; ISFR 2023 is the 18th report.",
+      "section_key": "define"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the numbers matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Forests supply timber, fuelwood, fodder and non-timber produce to rural households, protect watersheds and store carbon. Policy sets a target for green cover; the **India State of Forest Report (ISFR)** measures progress. The report is prepared every two years by the **Forest Survey of India (FSI)**, Dehradun, an organisation of the Ministry of Environment, Forest and Climate Change, from satellite data and field inventory. **ISFR 2023**, the 18th, was released on **21 December 2024**."
+        }
+      ]
+    },
+    {
+      "key": "define",
+      "title": "Definitions",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Forest cover",
+              "definition": "All land of **one hectare or more** with tree **canopy density of 10% or more**, whatever its ownership, legal status or species; it includes orchards, bamboo and palms."
+            },
+            {
+              "term": "Tree cover",
+              "definition": "Tree patches of **less than one hectare** outside recorded forest area, including scattered trees."
+            },
+            {
+              "term": "Recorded forest area",
+              "definition": "Land recorded as forest in government records, whether or not it has trees: reserved, protected and unclassed forests."
+            },
+            {
+              "term": "Very dense forest",
+              "definition": "Canopy density **70% and above**."
+            },
+            {
+              "term": "Moderately dense forest",
+              "definition": "Canopy density **40% and above but below 70%**."
+            },
+            {
+              "term": "Open forest",
+              "definition": "Canopy density **10% and above but below 40%**."
+            },
+            {
+              "term": "Scrub",
+              "definition": "Degraded forest land with canopy density below 10%; **not counted** as forest cover."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Forest cover",
+            "definition": "Land of at least one hectare with 10% or more canopy, irrespective of legal status."
+          },
+          "b": {
+            "term": "Recorded forest area",
+            "definition": "Land legally notified or recorded as forest, irrespective of whether trees stand on it."
+          },
+          "difference": "Forest cover is a satellite-measured fact; recorded forest area is a legal status.",
+          "test": "'Canopy density' or 'satellite' points to forest cover; 'reserved' or 'protected' points to recorded area.",
+          "common_error": "Assuming all recorded forest has tree cover, or that a plantation on private land is not forest cover."
+        }
+      ]
+    },
+    {
+      "key": "isfr",
+      "title": "ISFR 2023: key findings",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc",
+              "claim": "Forest cover of India",
+              "value": "7,15,343 sq km; 21.76% of geographical area",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "tc",
+              "claim": "Tree cover of India",
+              "value": "1,12,014 sq km; 3.41% of geographical area",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "ftc",
+              "claim": "Total forest and tree cover",
+              "value": "8,27,357 sq km; 25.17% of geographical area; up 1,445 sq km over ISFR 2021",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "mangrove",
+              "claim": "Mangrove cover",
+              "value": "4,992 sq km, a decrease of 7.43 sq km over 2021",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "carbon",
+              "claim": "Carbon stock in forests",
+              "value": "7,285.5 million tonnes, up 81.5 million tonnes over the previous assessment",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "First",
+            "Second",
+            "Third"
+          ],
+          "rows": [
+            [
+              "Largest forest cover (area)",
+              "Madhya Pradesh",
+              "Arunachal Pradesh",
+              "Chhattisgarh"
+            ],
+            [
+              "Largest forest and tree cover (area)",
+              "Madhya Pradesh",
+              "Arunachal Pradesh",
+              "Maharashtra"
+            ],
+            [
+              "Highest forest cover (% of area)",
+              "Lakshadweep 91.33%",
+              "Mizoram 85.34%",
+              "Andaman and Nicobar 81.62%"
+            ],
+            [
+              "Largest gain in forest and tree cover",
+              "Chhattisgarh (684 sq km)",
+              "Uttar Pradesh (559 sq km)",
+              "Odisha (559 sq km)"
+            ],
+            [
+              "Largest gain in forest cover",
+              "Mizoram (242 sq km)",
+              "Gujarat (180 sq km)",
+              "Odisha (152 sq km)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Of the 1,445 sq km gain, **forest cover rose 156 sq km and tree cover 1,289 sq km**: most of the increase is outside forests, on farms and in plantations. Nineteen States and Union Territories have more than 33% of their area under forest cover. Bamboo-bearing area is 1,54,670 sq km. Mangroves are largest in West Bengal, then Gujarat."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy and law",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Instrument",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1894",
+              "First forest policy",
+              "Revenue and agriculture given priority over forests"
+            ],
+            [
+              "1927",
+              "Indian Forest Act",
+              "Reserved, protected and village forests; transit of forest produce"
+            ],
+            [
+              "1952",
+              "National Forest Policy",
+              "One-third of land under forest: 60% in hills, 20% in plains"
+            ],
+            [
+              "1976",
+              "42nd Constitutional Amendment",
+              "Forests moved from the State List to the Concurrent List"
+            ],
+            [
+              "1980",
+              "Forest (Conservation) Act",
+              "Central approval for diverting forest land; renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam by the 2023 amendment"
+            ],
+            [
+              "1988",
+              "National Forest Policy",
+              "Environmental stability first; 33% cover, two-thirds in hills; basis of Joint Forest Management"
+            ],
+            [
+              "2006",
+              "Forest Rights Act",
+              "Recognises rights of forest-dwelling Scheduled Tribes and other traditional forest dwellers"
+            ],
+            [
+              "2016",
+              "Compensatory Afforestation Fund Act",
+              "National and State funds (CAMPA); 90% of money to States, 10% to the national fund"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **National Mission for a Green India** (2014), one of the eight missions of the National Action Plan on Climate Change, and the commitment to create an additional carbon sink of **2.5–3 billion tonnes of CO2 equivalent by 2030** drive current afforestation. Constitutional anchors are **Article 48A** (State to protect forests and wildlife) and **Article 51A(g)** (citizen's duty). NABARD's link is through financing of farm forestry, watershed and tribal *wadi* plantations, which add to tree cover outside forests; see the note on agroforestry systems."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: the gap to 33%",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's geographical area is 32,87,469 sq km. Using ISFR 2023, how far is total forest and tree cover from the 33% policy goal?",
+          "steps": [
+            "Target area = 33% × 32,87,469 = 10,84,865 sq km.",
+            "Present forest and tree cover = 8,27,357 sq km (25.17%).",
+            "Shortfall = 10,84,865 − 8,27,357 = 2,57,508 sq km.",
+            "As a share of area: 33% − 25.17% = 7.83 percentage points."
+          ],
+          "answer": "About 2.57 lakh sq km (7.83 percentage points) short; at 1,445 sq km per two-year cycle the gap cannot close without large planting outside forests."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Forest cover as % of geographical area, ISFR 2023: 21.76% (distractors: 25.17%, 24.62%, 33%)."
+            },
+            {
+              "angle": "State with the largest forest cover by area: Madhya Pradesh (distractors: Arunachal Pradesh, Chhattisgarh, Maharashtra)."
+            },
+            {
+              "angle": "Canopy density of moderately dense forest: 40–70% (distractors: 10–40%, above 70%)."
+            },
+            {
+              "angle": "Target of the National Forest Policy, 1988: 33% of area, two-thirds in hills."
+            },
+            {
+              "angle": "ISFR is published by: Forest Survey of India, Dehradun, biennially (distractors: ICFRE, FRI)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

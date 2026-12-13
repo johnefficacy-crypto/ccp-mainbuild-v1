@@ -1,0 +1,393 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-production-statistics",
+  "title": "Horticulture production statistics: 2025-26 estimates and leading states",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "3f1a7f36-2c18-4145-a3e4-0bac21a5c68b",
+    "microtopic_name": "Horticulture production statistics"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare: Third Advance Estimates of area and production of horticultural crops 2025-26 (17 November 2026)",
+    "Department of Agriculture and Farmers Welfare: Final Estimates 2024-25",
+    "Horticultural Statistics at a Glance (Horticulture Statistics Division)",
+    "FAOSTAT: crop production rankings"
+  ],
+  "one_line": "Horticulture output is estimated at a record 386.9 million tonnes in 2025-26 (Third Advance Estimates): vegetables 227.3 and fruits 123.1 million tonnes; India ranks second in the world in both.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "total",
+      "prompt": "What is total horticulture production in 2025-26 (Third Advance Estimates)?",
+      "answer": "386.9 million tonnes (3,869.15 lakh tonnes), 4.36% above the 370.74 million tonnes of 2024-25.",
+      "section_key": "headline"
+    },
+    {
+      "key": "area",
+      "prompt": "What is the horticulture area in 2025-26 (Third Advance Estimates)?",
+      "answer": "About 297.21 lakh hectares, slightly below 301.36 lakh hectares in 2024-25.",
+      "section_key": "headline"
+    },
+    {
+      "key": "fruit-veg",
+      "prompt": "What are fruit and vegetable production in 2025-26 (Third Advance Estimates)?",
+      "answer": "Fruits about 123.07 million tonnes; vegetables about 227.27 million tonnes.",
+      "section_key": "headline"
+    },
+    {
+      "key": "top",
+      "prompt": "What are potato, onion and tomato production in 2025-26 (Third Advance Estimates)?",
+      "answer": "Potato 655.70 lakh tonnes; onion 288.96 lakh tonnes (down 6.1%); tomato 214.11 lakh tonnes.",
+      "section_key": "crops"
+    },
+    {
+      "key": "rank",
+      "prompt": "What is India's world rank in fruit and vegetable production?",
+      "answer": "Second in both, after China.",
+      "section_key": "world"
+    },
+    {
+      "key": "since",
+      "prompt": "Since which year has horticulture output exceeded foodgrain output?",
+      "answer": "2012-13.",
+      "section_key": "headline"
+    },
+    {
+      "key": "states",
+      "prompt": "Which states lead in total fruit and total vegetable production?",
+      "answer": "Fruits: Andhra Pradesh, then Maharashtra. Vegetables: Uttar Pradesh, then West Bengal.",
+      "section_key": "states"
+    }
+  ],
+  "sections": [
+    {
+      "key": "source",
+      "title": "Who publishes the numbers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Horticulture Statistics Division** of the Department of Agriculture and Farmers Welfare compiles State data and releases **three Advance Estimates and a Final Estimate** for each agricultural year (July to June). The latest release is the **Third Advance Estimates for 2025-26**, issued on **17 November 2026**. Always quote a horticulture figure with its estimate and year; the systems that feed the estimates are in the note on horticulture information systems."
+        }
+      ]
+    },
+    {
+      "key": "headline",
+      "title": "Headline figures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "2024-25 (Final)",
+            "2025-26 (Third AE)"
+          ],
+          "rows": [
+            [
+              "Total production",
+              "370.74 million tonnes",
+              "386.9 million tonnes (+4.36%)"
+            ],
+            [
+              "Total area",
+              "301.36 lakh ha",
+              "297.21 lakh ha"
+            ],
+            [
+              "Fruits",
+              "117.65 million tonnes",
+              "123.07 million tonnes (+4.60%)"
+            ],
+            [
+              "Vegetables",
+              "217.8 million tonnes",
+              "227.27 million tonnes (+4.35%)"
+            ],
+            [
+              "Flowers",
+              "42.65 lakh tonnes",
+              "48.82 lakh tonnes"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hort-total",
+              "claim": "Total horticulture production, 2025-26 (Third Advance Estimates)",
+              "value": "386.9 million tonnes (3,869.15 lakh tonnes)",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "hort-area",
+              "claim": "Total horticulture area, 2025-26 (Third Advance Estimates)",
+              "value": "297.21 lakh hectares",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "fruit-total",
+              "claim": "Fruit production, 2025-26 (Third Advance Estimates)",
+              "value": "123.07 million tonnes",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "veg-total",
+              "claim": "Vegetable production, 2025-26 (Third Advance Estimates)",
+              "value": "227.27 million tonnes",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "hort-final-2425",
+              "claim": "Total horticulture production, 2024-25 (Final Estimates)",
+              "value": "370.74 million tonnes from 301.36 lakh hectares",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Production was **280.70 million tonnes in 2013-14**, so output has risen by over 100 million tonnes in twelve years. Horticulture has out-produced foodgrains every year since **2012-13**, from less than a quarter of the foodgrain area. Vegetables give close to **59%** of the total and fruits about **32%**; the rest is plantation crops, spices, flowers, and aromatic and medicinal plants."
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Crop-wise points",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop group",
+            "2025-26 (Third AE)",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Potato",
+              "655.70 lakh tonnes",
+              "Up about 12% on 2024-25; the largest single horticulture crop"
+            ],
+            [
+              "Onion",
+              "288.96 lakh tonnes",
+              "Down 6.1% from 307.67 lakh tonnes"
+            ],
+            [
+              "Tomato",
+              "214.11 lakh tonnes",
+              "Up from 205.99 lakh tonnes"
+            ],
+            [
+              "Spices",
+              "123.54 lakh tonnes from 47.56 lakh ha",
+              "Chilli, garlic, turmeric and ginger are the bulk"
+            ],
+            [
+              "Plantation crops",
+              "Higher area and output reported",
+              "Coconut, arecanut, cashew, cocoa"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "top-crops",
+              "claim": "Potato, onion and tomato production, 2025-26 (Third Advance Estimates)",
+              "value": "Potato 655.70, onion 288.96, tomato 214.11 lakh tonnes",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Potato, onion and tomato (the **TOP** crops) matter beyond their tonnage because their prices drive food inflation; see the note on value-chain and price stabilisation initiatives."
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "Leading states",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Leading state",
+            "Others"
+          ],
+          "rows": [
+            [
+              "All fruits",
+              "Andhra Pradesh",
+              "Maharashtra, Uttar Pradesh"
+            ],
+            [
+              "All vegetables",
+              "Uttar Pradesh",
+              "West Bengal, Madhya Pradesh"
+            ],
+            [
+              "Mango",
+              "Uttar Pradesh",
+              "Andhra Pradesh, Bihar, Karnataka"
+            ],
+            [
+              "Banana",
+              "Andhra Pradesh",
+              "Maharashtra, Gujarat, Tamil Nadu"
+            ],
+            [
+              "Grapes, pomegranate",
+              "Maharashtra",
+              "Karnataka"
+            ],
+            [
+              "Apple",
+              "Jammu and Kashmir",
+              "Himachal Pradesh"
+            ],
+            [
+              "Litchi",
+              "Bihar",
+              "West Bengal"
+            ],
+            [
+              "Potato",
+              "Uttar Pradesh",
+              "West Bengal, Bihar"
+            ],
+            [
+              "Onion",
+              "Maharashtra",
+              "Madhya Pradesh, Karnataka"
+            ],
+            [
+              "Tomato",
+              "Madhya Pradesh",
+              "Andhra Pradesh, Karnataka"
+            ],
+            [
+              "Spices",
+              "Madhya Pradesh",
+              "Rajasthan, Gujarat"
+            ]
+          ],
+          "caption": "State ranks shift between years; these are the positions in recent official estimates"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "India in the world",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rank",
+              "text": "**Second** largest producer of both fruits and vegetables, after China."
+            },
+            {
+              "label": "First in",
+              "text": "Banana, mango, papaya, okra and ginger."
+            },
+            {
+              "label": "Second in",
+              "text": "Potato, onion, cauliflower, brinjal and cabbage."
+            },
+            {
+              "label": "Exports",
+              "text": "Small relative to output: most produce is eaten at home, and post-harvest losses and cold-chain gaps limit trade. Grapes, pomegranate, mango, banana, onion and potato lead fresh exports, promoted by APEDA."
+            },
+            {
+              "label": "NABARD",
+              "text": "District-level figures feed the plantation and horticulture chapter of NABARD's Potential Linked Credit Plans; NABARD's consultancy arm NABCONS carried out the 2022 national post-harvest loss study."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Using the 2025-26 Third Advance Estimates, find (a) average productivity, and (b) the share of vegetables in total output.",
+          "steps": [
+            "Productivity = 3,869.15 lakh tonnes ÷ 297.21 lakh hectares = 13.02 tonnes per hectare.",
+            "Vegetable share = 227.27 ÷ 386.9 = 58.7%.",
+            "Fruit share = 123.07 ÷ 386.9 = 31.8%, so fruits and vegetables together are about 90.5%."
+          ],
+          "answer": "About 13 tonnes per hectare; vegetables are roughly 59% of horticulture output."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Advance Estimate",
+            "definition": "Provisional figure released during or just after the year; three are issued and each replaces the last."
+          },
+          "b": {
+            "term": "Final Estimate",
+            "definition": "Settled figure for the year, released after State data are reconciled."
+          },
+          "difference": "Advance Estimates are revised; the Final Estimate is the number of record.",
+          "test": "A 2025-26 figure quoted before the Final release must be an Advance Estimate.",
+          "common_error": "Quoting 377.78 million tonnes (Second AE) as the latest 2025-26 figure."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total horticulture production, 2025-26 Third AE: 386.9 million tonnes (distractors: 377.78, 370.74, 354.74)."
+            },
+            {
+              "angle": "Largest group in horticulture output: vegetables (distractors: fruits, plantation crops)."
+            },
+            {
+              "angle": "Leading state: banana Andhra Pradesh, mango Uttar Pradesh, grapes Maharashtra, litchi Bihar."
+            },
+            {
+              "angle": "India's rank in fruits and vegetables: second, after China."
+            },
+            {
+              "angle": "Crop whose output fell in 2025-26: onion, by 6.1% (distractors: potato, tomato)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

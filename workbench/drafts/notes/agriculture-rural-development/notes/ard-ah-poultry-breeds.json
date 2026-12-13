@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-poultry-breeds",
+  "title": "Poultry breeds: classes of fowl, indigenous breeds and backyard varieties",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "63270eb0-ec5d-4c78-9e7a-b6b7c7e25559",
+    "microtopic_name": "Poultry breeds"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (poultry chapters)",
+    "ICAR-Directorate of Poultry Research, Hyderabad and ICAR-Central Avian Research Institute, Izatnagar: variety release notes",
+    "ICAR-National Bureau of Animal Genetic Resources: registered chicken breeds",
+    "20th Livestock Census 2019 (poultry tables)"
+  ],
+  "one_line": "Fowl are classed as American, Asiatic, English and Mediterranean; White Leghorn is the standard layer, Aseel and Kadaknath are the best-known Indian breeds, and Vanaraja and Giriraja are backyard varieties.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "classes",
+      "prompt": "Name the four standard classes of fowl and one breed of each.",
+      "answer": "American: Rhode Island Red. Asiatic: Brahma. English: Australorp. Mediterranean: White Leghorn.",
+      "section_key": "classes"
+    },
+    {
+      "key": "leghorn",
+      "prompt": "Which breed is the basis of commercial white-egg layers, and where is it from?",
+      "answer": "White Leghorn, a light Mediterranean breed from Italy: white ear lobes, white eggs, non-broody.",
+      "section_key": "classes"
+    },
+    {
+      "key": "kadaknath",
+      "prompt": "What is special about Kadaknath?",
+      "answer": "A breed of Jhabua and Dhar, Madhya Pradesh, with black skin, flesh and organs; its meat is called Kalamasi and carries a GI tag (2018).",
+      "section_key": "indigenous"
+    },
+    {
+      "key": "aseel",
+      "prompt": "Which Indian breed is known for fighting ability and meat?",
+      "answer": "Aseel, native to Andhra Pradesh; it contributed to the Cornish breed used in broiler lines.",
+      "section_key": "indigenous"
+    },
+    {
+      "key": "vanaraja",
+      "prompt": "Which institute developed Vanaraja and Gramapriya?",
+      "answer": "ICAR-Directorate of Poultry Research, Hyderabad. Vanaraja is dual-purpose; Gramapriya is an egg-type backyard bird.",
+      "section_key": "improved"
+    },
+    {
+      "key": "giriraja",
+      "prompt": "Where was Giriraja developed?",
+      "answer": "At the veterinary university in Bengaluru, Karnataka; Swarnadhara came from the same centre.",
+      "section_key": "improved"
+    },
+    {
+      "key": "ducks",
+      "prompt": "Which duck breeds are kept for eggs and which for meat?",
+      "answer": "Khaki Campbell and Indian Runner for eggs; White Pekin and Muscovy for meat.",
+      "section_key": "other-species"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Poultry** means domesticated birds kept for eggs or meat: chicken (fowl), duck, turkey, quail, guinea fowl, goose and emu. Chicken dominates. A **breed** shares body shape and origin; a **variety** differs within a breed in plumage colour or comb; a **strain** is a line bred by one breeder for a production trait. Commercial birds are strain crosses, not pure breeds, but breed questions remain common. Housing and management are in separate notes."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Standard classes of fowl",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Breeds",
+            "Characters",
+            "Use"
+          ],
+          "rows": [
+            [
+              "American",
+              "Rhode Island Red, Plymouth Rock, New Hampshire, Wyandotte",
+              "Yellow skin, clean shanks, red ear lobes, brown eggs",
+              "Dual purpose"
+            ],
+            [
+              "Asiatic",
+              "Brahma, Cochin, Langshan",
+              "Heavy body, feathered shanks, red ear lobes, brown eggs, broody",
+              "Meat"
+            ],
+            [
+              "English",
+              "Australorp, Orpington, Sussex, Cornish",
+              "White skin (Cornish yellow), red ear lobes, brown eggs",
+              "Meat and dual purpose"
+            ],
+            [
+              "Mediterranean",
+              "Leghorn, Minorca, Ancona",
+              "Light body, white ear lobes, white eggs, non-broody, early maturing",
+              "Eggs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**White Leghorn** (Italy) is the parent of white-egg commercial layers, which lay about 300 or more eggs a year."
+            },
+            {
+              "text": "**Cornish** males crossed with **White Plymouth Rock** females are the basis of commercial broilers."
+            },
+            {
+              "text": "**Rhode Island Red** is the most popular dual-purpose breed and a parent of several Indian backyard varieties."
+            },
+            {
+              "text": "Ear-lobe colour usually predicts egg-shell colour: white lobes, white eggs; red lobes, brown eggs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indigenous",
+      "title": "Indigenous breeds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Breed",
+            "Home tract",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Aseel",
+              "Andhra Pradesh",
+              "Game (fighting) bird; pugnacious, good meat"
+            ],
+            [
+              "Kadaknath",
+              "Jhabua and Dhar, Madhya Pradesh",
+              "Black meat (Kalamasi); GI tag 2018"
+            ],
+            [
+              "Chittagong (Malay)",
+              "North-eastern states",
+              "Tall dual-purpose bird"
+            ],
+            [
+              "Busra",
+              "Gujarat and Maharashtra",
+              "Small, light layer"
+            ],
+            [
+              "Ghagus",
+              "Andhra Pradesh and Karnataka",
+              "Kept by nomadic communities"
+            ],
+            [
+              "Ankaleshwar",
+              "Bharuch, Gujarat",
+              "Hardy scavenger"
+            ],
+            [
+              "Nicobari",
+              "Andaman and Nicobar Islands",
+              "Highest egg production among indigenous breeds"
+            ],
+            [
+              "Kashmir Favorolla",
+              "Kashmir",
+              "Adapted to cold"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Desi hens lay only **50 to 60 eggs** a year but are hardy, broody, good at scavenging and fetch a premium price. Their numbers and breeds are registered by ICAR-NBAGR."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "chicken-breeds",
+              "claim": "Registered indigenous chicken breeds (January 2025 round)",
+              "value": "20",
+              "as_of": "2025-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-National Bureau of Animal Genetic Resources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "improved",
+      "title": "Improved backyard varieties",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Backyard varieties look like desi birds (coloured plumage, long shanks to escape predators) but grow faster and lay more on kitchen waste and scavenging. They are the birds supplied under rural poultry schemes."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Variety",
+            "Developed by",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Vanaraja",
+              "ICAR-Directorate of Poultry Research, Hyderabad",
+              "Dual purpose"
+            ],
+            [
+              "Gramapriya",
+              "ICAR-Directorate of Poultry Research, Hyderabad",
+              "Egg type"
+            ],
+            [
+              "Krishibro",
+              "ICAR-Directorate of Poultry Research, Hyderabad",
+              "Coloured broiler"
+            ],
+            [
+              "Giriraja; Swarnadhara",
+              "Veterinary university, Bengaluru",
+              "Dual purpose"
+            ],
+            [
+              "CARI Nirbheek, CARI Shyama, Upcari, Hitcari",
+              "ICAR-Central Avian Research Institute, Izatnagar",
+              "Crosses of Aseel, Kadaknath, Frizzle and Naked Neck with improved stock"
+            ],
+            [
+              "Kalinga Brown",
+              "Central Poultry Development Organisation, Bhubaneswar",
+              "Egg type"
+            ],
+            [
+              "Kuroiler",
+              "Keggfarms (private)",
+              "Dual purpose"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A self-help group member replaces 20 desi hens laying 55 eggs a year with 20 Gramapriya hens laying about 170 eggs a year under backyard conditions. What is the gain in eggs and, at ₹7 an egg, in income?",
+          "steps": [
+            "Desi flock: 20 × 55 = 1,100 eggs a year.",
+            "Gramapriya flock: 20 × 170 = 3,400 eggs a year.",
+            "Extra eggs: 3,400 − 1,100 = 2,300.",
+            "Extra income: 2,300 × ₹7 = ₹16,100 a year, before the cost of some supplementary feed."
+          ],
+          "answer": "About 2,300 more eggs and ₹16,100 more gross income a year."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vanaraja",
+            "definition": "Dual-purpose backyard variety from the Directorate of Poultry Research; males reach table weight early, hens lay about 110 eggs."
+          },
+          "b": {
+            "term": "Gramapriya",
+            "definition": "Egg-type backyard variety from the same institute; lighter bird laying about 160 to 180 eggs a year."
+          },
+          "difference": "Vanaraja is for meat and eggs; Gramapriya is mainly for eggs.",
+          "test": "Same institute, so decide by purpose: 'dual purpose' is Vanaraja, 'layer for free range' is Gramapriya.",
+          "common_error": "Attributing Vanaraja to Bengaluru; the Bengaluru bird is Giriraja."
+        }
+      ]
+    },
+    {
+      "key": "other-species",
+      "title": "Other poultry species and institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Breeds or varieties",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Duck",
+              "Khaki Campbell, Indian Runner (eggs); White Pekin, Muscovy (meat)",
+              "Second to chicken in numbers; concentrated in eastern and southern states; Khaki Campbell can lay about 300 eggs"
+            ],
+            [
+              "Japanese quail",
+              "CARI Uttam, CARI Ujjawal",
+              "Matures in about 6 weeks; small space"
+            ],
+            [
+              "Turkey",
+              "Broad Breasted Bronze, Beltsville Small White",
+              "Lean meat"
+            ],
+            [
+              "Guinea fowl",
+              "Kadambari, Chitambari, Swetambari",
+              "Hardy; suits dry areas"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Numbers",
+              "text": "The 20th Livestock Census counted **851.81 million** poultry: **534.74 million commercial** and **317.07 million backyard**. Backyard poultry grew by about 46% over 2012. Tamil Nadu had the most poultry."
+            },
+            {
+              "label": "Institutions",
+              "text": "**ICAR-CARI, Izatnagar** (1979); **ICAR-Directorate of Poultry Research, Hyderabad**; four Central Poultry Development Organisations (Chandigarh, Bhubaneswar, Mumbai, Hessarghatta)."
+            },
+            {
+              "label": "Finance",
+              "text": "The National Livestock Mission gives a **50% capital subsidy up to ₹25 lakh** for a rural poultry parent farm with hatchery and mother unit; banks finance the balance, and NABARD refinances such loans."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "poultry-census",
+              "claim": "Poultry population, 20th Livestock Census",
+              "value": "851.81 million (commercial 534.74 million; backyard 317.07 million)",
+              "as_of": "2019-10-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "nlm-poultry-subsidy",
+              "claim": "National Livestock Mission capital subsidy for rural poultry entrepreneurs",
+              "value": "50% of project cost, up to ₹25 lakh",
+              "as_of": "2021-07-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Mediterranean class breed: Leghorn (distractors: Rhode Island Red, Brahma, Australorp)."
+            },
+            {
+              "angle": "Breed with black meat: Kadaknath (distractors: Aseel, Busra, Nicobari)."
+            },
+            {
+              "angle": "Vanaraja was developed at: Directorate of Poultry Research, Hyderabad (distractors: CARI Izatnagar, Bengaluru)."
+            },
+            {
+              "angle": "Duck breed for egg production: Khaki Campbell (distractors: White Pekin, Muscovy)."
+            },
+            {
+              "angle": "Asiatic class character: feathered shanks (distractors: white ear lobes, white eggs)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

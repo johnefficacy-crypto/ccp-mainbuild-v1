@@ -1,0 +1,444 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-field-crops-characteristics",
+  "title": "Field crops: classification, botanical names and grain composition",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "10b948c3-61dc-4c89-9d68-fecbc91dd51a",
+    "microtopic_name": "Field crops: characteristics and composition"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Agriculture (field crops chapters)",
+    "ICMR-National Institute of Nutrition, Indian Food Composition Tables, 2017",
+    "Chhidda Singh, Modern Techniques of Raising Field Crops"
+  ],
+  "one_line": "Cereals (Poaceae) supply starch with 7 to 12% protein, pulses (Fabaceae) 20 to 25% protein, and oilseeds 20 to 50% oil; soybean alone carries about 40% protein and 20% oil.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wheat",
+      "prompt": "Give the botanical name and chromosome number of bread wheat.",
+      "answer": "Triticum aestivum; 2n = 42 (hexaploid).",
+      "section_key": "names"
+    },
+    {
+      "key": "rice",
+      "prompt": "Give the botanical name and chromosome number of rice.",
+      "answer": "Oryza sativa; 2n = 24.",
+      "section_key": "names"
+    },
+    {
+      "key": "soy",
+      "prompt": "What is the protein and oil content of soybean?",
+      "answer": "About 40% protein and 20% oil.",
+      "section_key": "composition"
+    },
+    {
+      "key": "groundnut",
+      "prompt": "What is the oil content of groundnut kernels?",
+      "answer": "About 45 to 50% oil, with about 25% protein.",
+      "section_key": "composition"
+    },
+    {
+      "key": "limiting",
+      "prompt": "Which amino acids are limiting in cereals and in pulses?",
+      "answer": "Cereals are low in lysine; pulses are low in methionine (and cysteine) but rich in lysine.",
+      "section_key": "composition"
+    },
+    {
+      "key": "lathyrus",
+      "prompt": "Which toxin in khesari (Lathyrus sativus) causes lathyrism?",
+      "answer": "BOAA, also called ODAP, a neurotoxin.",
+      "section_key": "antinutrients"
+    },
+    {
+      "key": "gluten",
+      "prompt": "Which wheat proteins form gluten?",
+      "answer": "Gliadin and glutenin.",
+      "section_key": "composition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "classes",
+      "title": "How field crops are classified",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Field crops** are crops grown on a large scale under extensive management, as distinct from horticultural crops. The agronomic (use-based) classification is the one used in statistics and price policy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Family",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Cereals",
+              "Poaceae (Gramineae)",
+              "Rice, wheat, maize, barley"
+            ],
+            [
+              "Millets (nutri-cereals)",
+              "Poaceae",
+              "Sorghum, pearl millet, finger millet, small millets"
+            ],
+            [
+              "Pulses",
+              "Fabaceae (Leguminosae)",
+              "Gram, pigeon pea, green gram, black gram, lentil, field pea"
+            ],
+            [
+              "Oilseeds",
+              "Several",
+              "Groundnut and soybean (Fabaceae); rapeseed-mustard (Brassicaceae); sunflower, safflower, niger (Asteraceae); sesame (Pedaliaceae); castor (Euphorbiaceae); linseed (Linaceae)"
+            ],
+            [
+              "Fibre crops",
+              "Malvaceae; Tiliaceae",
+              "Cotton; jute"
+            ],
+            [
+              "Sugar crops",
+              "Poaceae; Chenopodiaceae",
+              "Sugarcane; sugar beet"
+            ],
+            [
+              "Forage crops",
+              "Poaceae; Fabaceae",
+              "Fodder sorghum, oats; berseem, lucerne"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "By season",
+              "text": "Kharif, rabi, zaid."
+            },
+            {
+              "label": "By life cycle",
+              "text": "Annual (rice, wheat), biennial (sugar beet), perennial (sugarcane ratoons, lucerne)."
+            },
+            {
+              "label": "By purpose",
+              "text": "Catch crop (short crop between two main crops), cover crop, green manure crop (dhaincha, sunnhemp), trap crop, nurse crop, cash crop."
+            },
+            {
+              "label": "Nine oilseeds",
+              "text": "Seven edible (groundnut, rapeseed-mustard, soybean, sunflower, sesame, safflower, niger) and two non-edible (castor, linseed)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "names",
+      "title": "Botanical names, chromosome numbers and origin",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Botanical name",
+            "2n",
+            "Centre of origin"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Oryza sativa",
+              "24",
+              "South-east Asia (Indo-Burma)"
+            ],
+            [
+              "Bread wheat",
+              "Triticum aestivum",
+              "42",
+              "South-west Asia"
+            ],
+            [
+              "Durum wheat",
+              "Triticum durum",
+              "28",
+              "Mediterranean"
+            ],
+            [
+              "Maize",
+              "Zea mays",
+              "20",
+              "Mexico, Central America"
+            ],
+            [
+              "Barley",
+              "Hordeum vulgare",
+              "14",
+              "South-west Asia"
+            ],
+            [
+              "Sorghum",
+              "Sorghum bicolor",
+              "20",
+              "Africa"
+            ],
+            [
+              "Pearl millet",
+              "Pennisetum glaucum",
+              "14",
+              "Africa"
+            ],
+            [
+              "Gram (chickpea)",
+              "Cicer arietinum",
+              "16",
+              "South-west Asia"
+            ],
+            [
+              "Pigeon pea",
+              "Cajanus cajan",
+              "22",
+              "India"
+            ],
+            [
+              "Soybean",
+              "Glycine max",
+              "40",
+              "China"
+            ],
+            [
+              "Groundnut",
+              "Arachis hypogaea",
+              "40",
+              "Brazil"
+            ],
+            [
+              "Indian mustard",
+              "Brassica juncea",
+              "36",
+              "China, India"
+            ],
+            [
+              "Sunflower",
+              "Helianthus annuus",
+              "34",
+              "North America"
+            ],
+            [
+              "Upland cotton",
+              "Gossypium hirsutum",
+              "52",
+              "Central America"
+            ],
+            [
+              "Potato",
+              "Solanum tuberosum",
+              "48",
+              "Peru (Andes)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Popular titles: maize is the **queen of cereals**, gram the **king of pulses**, groundnut the **king of oilseeds**, sesame the **queen of oilseeds**, and soybean a **wonder crop** because it is both pulse and oilseed."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Grain composition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Protein (%)",
+            "Oil (%)",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Rice (milled)",
+              "6 to 7",
+              "Under 1",
+              "Lowest protein among cereals, but good quality; main protein oryzenin"
+            ],
+            [
+              "Wheat",
+              "11 to 12",
+              "1.5 to 2",
+              "Gluten (gliadin + glutenin) gives dough its elasticity"
+            ],
+            [
+              "Maize",
+              "9 to 10",
+              "4",
+              "Protein zein lacks lysine and tryptophan; Quality Protein Maize uses the opaque-2 gene"
+            ],
+            [
+              "Pulses",
+              "20 to 25",
+              "1 to 2",
+              "Twice the protein of cereals; rich in lysine"
+            ],
+            [
+              "Soybean",
+              "About 40",
+              "About 20",
+              "Highest protein among field crops"
+            ],
+            [
+              "Groundnut",
+              "About 25",
+              "45 to 50",
+              "Pegs enter the soil; pods form underground"
+            ],
+            [
+              "Rapeseed-mustard",
+              "20 to 25",
+              "35 to 42",
+              "Pungency from allyl isothiocyanate"
+            ],
+            [
+              "Sesame",
+              "18 to 20",
+              "46 to 52",
+              "Oil keeps well due to natural antioxidants"
+            ],
+            [
+              "Sunflower",
+              "About 20",
+              "40 to 45",
+              "High in linoleic acid"
+            ],
+            [
+              "Castor",
+              "",
+              "45 to 50",
+              "Ricinoleic acid; industrial lubricant"
+            ],
+            [
+              "Linseed",
+              "About 20",
+              "35 to 45",
+              "Drying oil; rich in alpha-linolenic acid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A cereal-pulse diet is complementary: cereals supply the methionine pulses lack, and pulses the lysine cereals lack. For millet composition see the note on millets and coarse cereals."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer harvests 20 quintals of soybean and 15 quintals of groundnut kernels. Using 20% and 48% oil content and assuming full extraction, which lot yields more oil, and how much protein does the soybean contain?",
+          "steps": [
+            "Soybean oil: 2,000 kg x 0.20 = 400 kg.",
+            "Groundnut oil: 1,500 kg x 0.48 = 720 kg.",
+            "Soybean protein: 2,000 kg x 0.40 = 800 kg."
+          ],
+          "answer": "Groundnut gives more oil (720 kg against 400 kg); soybean gives 800 kg of protein, which is why its meal dominates feed."
+        }
+      ]
+    },
+    {
+      "key": "antinutrients",
+      "title": "Toxins and anti-nutritional factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Factor",
+            "Effect or note"
+          ],
+          "rows": [
+            [
+              "Khesari (Lathyrus)",
+              "BOAA (ODAP)",
+              "Lathyrism: paralysis of the lower limbs"
+            ],
+            [
+              "Rapeseed-mustard",
+              "Erucic acid, glucosinolates",
+              "Canola or double-zero types are low in both"
+            ],
+            [
+              "Cottonseed",
+              "Gossypol",
+              "Toxic to non-ruminants"
+            ],
+            [
+              "Sorghum (young plants)",
+              "HCN from dhurrin",
+              "Cattle poisoning if grazed early or under drought"
+            ],
+            [
+              "Soybean",
+              "Trypsin inhibitor",
+              "Destroyed by heat"
+            ],
+            [
+              "Castor",
+              "Ricin",
+              "Toxic protein in the cake"
+            ],
+            [
+              "Groundnut",
+              "Aflatoxin",
+              "From the fungus Aspergillus flavus in poorly dried pods"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cereal protein",
+            "definition": "About 7 to 12%; deficient in lysine; adequate in methionine."
+          },
+          "b": {
+            "term": "Pulse protein",
+            "definition": "About 20 to 25%; rich in lysine; deficient in methionine and cysteine."
+          },
+          "difference": "Opposite limiting amino acids, so the two complement each other.",
+          "test": "Lysine-deficient points to cereals (especially maize); sulphur amino acids deficient points to pulses.",
+          "common_error": "Treating soybean and groundnut only as oilseeds; both are legumes that fix nitrogen."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chromosome number of bread wheat: 42 (distractors: 14, 28, 24)."
+            },
+            {
+              "angle": "Crop with about 40% protein and 20% oil: soybean."
+            },
+            {
+              "angle": "Lathyrism is caused by BOAA in khesari dal (distractors: gossypol, aflatoxin)."
+            },
+            {
+              "angle": "Family matching: mustard Brassicaceae; cotton Malvaceae; sesame Pedaliaceae; sunflower Asteraceae."
+            },
+            {
+              "angle": "Quality Protein Maize is rich in lysine and tryptophan through the opaque-2 gene."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

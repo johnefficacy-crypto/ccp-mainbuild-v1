@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-panchayati-raj-rural-governance",
+  "title": "Panchayati Raj: the 73rd Amendment and rural local finance",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "e8a7b389-1b01-4024-93a9-e1bf79df8c81",
+    "microtopic_name": "Panchayati Raj and rural governance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Part IX (Articles 243 to 243-O) and the Eleventh Schedule",
+    "Constitution (Seventy-third Amendment) Act, 1992",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "Report of the Sixteenth Finance Commission for 2026-31, chapter on local bodies"
+  ],
+  "one_line": "The 73rd Amendment, in force from 24 April 1993, added Part IX (Articles 243 to 243-O) and the Eleventh Schedule of 29 subjects, creating a three-tier Panchayati Raj with five-year terms.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When did the 73rd Amendment come into force?",
+      "answer": "On 24 April 1993; the day is observed as National Panchayati Raj Day.",
+      "section_key": "amendment"
+    },
+    {
+      "key": "schedule",
+      "prompt": "Which Schedule lists panchayat subjects, and how many are there?",
+      "answer": "The Eleventh Schedule, with 29 subjects, read with Article 243G.",
+      "section_key": "amendment"
+    },
+    {
+      "key": "women",
+      "prompt": "What reservation for women does Article 243D require?",
+      "answer": "Not less than one-third of seats and of chairperson posts, including within the seats reserved for Scheduled Castes and Scheduled Tribes.",
+      "section_key": "amendment"
+    },
+    {
+      "key": "sfc",
+      "prompt": "Which Article provides for the State Finance Commission, and how often?",
+      "answer": "Article 243-I; constituted by the Governor every five years.",
+      "section_key": "amendment"
+    },
+    {
+      "key": "first",
+      "prompt": "Where and when was Panchayati Raj first inaugurated?",
+      "answer": "At Nagaur, Rajasthan, on 2 October 1959, following the Balwant Rai Mehta Committee (1957).",
+      "section_key": "history"
+    },
+    {
+      "key": "pesa",
+      "prompt": "What does PESA, 1996 do?",
+      "answer": "Extends Part IX to Fifth Schedule areas with modifications, giving the Gram Sabha power over land, minor forest produce and local resources.",
+      "section_key": "special"
+    },
+    {
+      "key": "fc16",
+      "prompt": "What did the Sixteenth Finance Commission recommend for rural local bodies?",
+      "answer": "Grants of ₹4,35,236 crore for 2026-31, split 80% basic and 20% performance-based.",
+      "section_key": "finance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Road to constitutional status",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Article 40**, a Directive Principle, asks the state to organise village panchayats as units of self-government. Until 1993 panchayats existed only under state laws, and elections were irregular. A line of committees shaped the present system."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Main recommendation"
+          ],
+          "rows": [
+            [
+              "Balwant Rai Mehta",
+              "1957",
+              "**Three-tier** system: village, block, district; block as the key unit"
+            ],
+            [
+              "Ashok Mehta",
+              "1977",
+              "**Two-tier** system: district (zila parishad) and mandal panchayat"
+            ],
+            [
+              "G. V. K. Rao",
+              "1985",
+              "District as the unit of planning; zila parishad as the main body"
+            ],
+            [
+              "L. M. Singhvi",
+              "1986",
+              "**Constitutional status** for panchayats; Nyaya Panchayats"
+            ],
+            [
+              "P. K. Thungon",
+              "1988",
+              "Constitutional recognition; fixed five-year term"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rajasthan was first to adopt the system, at **Nagaur on 2 October 1959**, followed by Andhra Pradesh. The Ministry of Panchayati Raj was created as a separate ministry in **May 2004**."
+        }
+      ]
+    },
+    {
+      "key": "amendment",
+      "title": "73rd Amendment: what Part IX requires",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "243A",
+              "**Gram Sabha**: all registered voters of the village; powers as the state legislature provides"
+            ],
+            [
+              "243B",
+              "Three tiers: village, intermediate, district. The intermediate tier is optional for states with population up to **20 lakh**"
+            ],
+            [
+              "243C",
+              "Members of all tiers chosen by **direct election**"
+            ],
+            [
+              "243D",
+              "Seats reserved for Scheduled Castes and Scheduled Tribes in proportion to population; **not less than one-third** for women"
+            ],
+            [
+              "243E",
+              "**Five-year** term; fresh election within **six months** of dissolution"
+            ],
+            [
+              "243F",
+              "Disqualifications; minimum age to contest is **21**"
+            ],
+            [
+              "243G",
+              "Powers to plan and implement schemes on the **29 subjects** of the Eleventh Schedule"
+            ],
+            [
+              "243H",
+              "Power to levy taxes, duties, tolls and fees as the state authorises"
+            ],
+            [
+              "243-I",
+              "**State Finance Commission** every five years"
+            ],
+            [
+              "243K",
+              "**State Election Commission** conducts panchayat elections"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some provisions are compulsory (elections, reservation, finance commission); devolution of functions and taxes under Articles 243G and 243H is left to state legislatures, which is why devolution varies widely. Over 20 states have raised women's reservation to **50%**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A gram panchayat has 15 seats. Scheduled Castes form 20% of its population and there are no Scheduled Tribes. What is the minimum reservation pattern under Article 243D?",
+          "steps": [
+            "Scheduled Caste seats in proportion to population: 20% of 15 = 3 seats.",
+            "Women: not less than one-third of all seats = 5 seats.",
+            "Within the 3 Scheduled Caste seats, not less than one-third (1 seat) goes to Scheduled Caste women; this seat counts towards the 5.",
+            "So 5 women's seats in all: 1 Scheduled Caste woman and 4 women from the other 12 seats."
+          ],
+          "answer": "3 Scheduled Caste seats (1 for a woman) and at least 5 women's seats in total."
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Exempt and scheduled areas",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 243M",
+              "text": "Part IX does not apply to Nagaland, Meghalaya, Mizoram and certain hill and tribal areas, which have their own councils."
+            },
+            {
+              "label": "PESA, 1996",
+              "text": "The **Panchayats (Extension to the Scheduled Areas) Act, 1996** extends Part IX to Fifth Schedule areas in ten states. The Gram Sabha must be consulted on land acquisition and controls minor forest produce, minor minerals, village markets and money-lending to Scheduled Tribes."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gram Sabha",
+            "definition": "The body of all registered voters of a village; a permanent assembly, not elected."
+          },
+          "b": {
+            "term": "Gram Panchayat",
+            "definition": "The elected executive of the village, with a five-year term, headed by the sarpanch."
+          },
+          "difference": "Gram Sabha is all voters; Gram Panchayat is the body they elect.",
+          "test": "Social audit and approval of plans belong to the Gram Sabha; execution to the Gram Panchayat.",
+          "common_error": "Calling the District Planning Committee a Part IX body; it is Article 243ZD, added by the 74th Amendment."
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Finances and current programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sources",
+              "text": "Own taxes and fees (property tax, user charges), state transfers on State Finance Commission advice, Central Finance Commission grants under Article 280(3)(bb), and scheme funds."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "**₹2,36,805 crore** for rural local bodies for 2021-26; 60% tied to drinking water and sanitation, 40% untied."
+            },
+            {
+              "label": "Sixteenth Finance Commission",
+              "text": "Report tabled on 1 February 2026; **₹4,35,236 crore** for 2026-31 with basic and performance components and conditions on audited accounts and own revenue."
+            },
+            {
+              "label": "Rashtriya Gram Swaraj Abhiyan",
+              "text": "Capacity-building scheme of the Ministry of Panchayati Raj, revamped for 2022-23 to 2025-26."
+            },
+            {
+              "label": "SVAMITVA",
+              "text": "Launched **24 April 2020**; drone survey of village inhabited areas and issue of property cards that can be used as collateral for bank loans."
+            },
+            {
+              "label": "Planning tools",
+              "text": "Gram Panchayat Development Plans, the eGramSwaraj accounting portal and the Panchayat Advancement Index built on nine localised Sustainable Development Goal themes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc16-rlb",
+              "claim": "Sixteenth Finance Commission grants to rural local bodies, 2026-31",
+              "value": "₹4,35,236 crore; 80% basic, 20% performance",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Sixteenth Finance Commission; Ministry of Finance"
+            },
+            {
+              "key": "pri-count",
+              "claim": "Elected panchayat representatives",
+              "value": "About 31 lakh, of whom about 14.5 lakh (roughly 46%) are women, in about 2.55 lakh gram panchayats",
+              "as_of": "2024-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Panchayati Raj"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's link**: panchayats are eligible to implement RIDF projects sanctioned through state governments, and the district Potential Linked Credit Plans draw on panchayat-level infrastructure plans. SVAMITVA property cards widen the base of acceptable rural collateral."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Article matching: 243-I State Finance Commission; 243K State Election Commission; 243G with the Eleventh Schedule."
+            },
+            {
+              "angle": "Number of subjects: 29 in the Eleventh Schedule (distractor: 18 in the Twelfth Schedule for municipalities)."
+            },
+            {
+              "angle": "Committee matching: Balwant Rai Mehta three-tier; Ashok Mehta two-tier; L. M. Singhvi constitutional status."
+            },
+            {
+              "angle": "Dates: Nagaur 2 October 1959; 24 April 1993 in force; PESA 1996."
+            },
+            {
+              "angle": "Minimum age to contest panchayat elections: 21 (distractors: 18, 25)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

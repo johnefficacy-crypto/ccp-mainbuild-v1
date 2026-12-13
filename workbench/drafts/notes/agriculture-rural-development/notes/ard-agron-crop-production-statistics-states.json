@@ -1,0 +1,388 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-crop-production-statistics-states",
+  "title": "Crop production statistics: Final Estimates 2025-26 and leading States",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "77d11d05-45e8-4a8f-a30c-25d1bb402ecb",
+    "microtopic_name": "Crop production statistics and leading states"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "DA&FW, Final Estimates of Production of Major Agricultural Crops 2025-26 and First Advance Estimates (Kharif) 2026-27, PIB release of 26 November 2026",
+    "Directorate of Economics and Statistics, Third Advance Estimates 2025-26 (May 2026)",
+    "Directorate of Economics and Statistics, Agricultural Statistics at a Glance and Land Use Statistics"
+  ],
+  "one_line": "Final Estimates for 2025-26 put foodgrain output at a record 3,785.38 lakh tonnes (378.54 million tonnes): rice 1,551.54, wheat 1,220.64, maize 550.25 and pulses 272.40 lakh tonnes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "foodgrain",
+      "prompt": "What is India's foodgrain production in 2025-26 (Final Estimates)?",
+      "answer": "3,785.38 lakh tonnes (378.54 million tonnes), a record; 5.82% above 3,577.32 lakh tonnes in 2024-25.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "rice-wheat",
+      "prompt": "What are rice and wheat production in 2025-26 (Final Estimates)?",
+      "answer": "Rice 1,551.54 lakh tonnes; wheat 1,220.64 lakh tonnes; both records.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pulses-oilseeds",
+      "prompt": "What are pulses and oilseeds production in 2025-26 (Final Estimates)?",
+      "answer": "Pulses 272.40 lakh tonnes; oilseeds 432.55 lakh tonnes.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "who",
+      "prompt": "Which office releases the Advance Estimates of crop production?",
+      "answer": "The Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare.",
+      "section_key": "system"
+    },
+    {
+      "key": "cycle",
+      "prompt": "How many Advance Estimates are now issued before the Final Estimates?",
+      "answer": "Three (kharif only; kharif and rabi; kharif, rabi and summer). The fourth Advance Estimate was dropped from 2023-24.",
+      "section_key": "system"
+    },
+    {
+      "key": "wheat-states",
+      "prompt": "Which three States lead in wheat production?",
+      "answer": "Uttar Pradesh, Madhya Pradesh and Punjab.",
+      "section_key": "states"
+    },
+    {
+      "key": "kharif-fae",
+      "prompt": "What is kharif foodgrain production in the First Advance Estimates 2026-27?",
+      "answer": "1,671.43 lakh tonnes (167.14 million tonnes), below the previous year's first estimate after an El Nino monsoon.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "How the estimates are made",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Crop output figures come from the **Directorate of Economics and Statistics (DES)** in the Department of Agriculture and Farmers Welfare. Area is reported by State revenue agencies and yield comes from crop-cutting experiments under the General Crop Estimation Survey; the **Digital Crop Survey** and the revamped DGCES portal are replacing manual area reporting. The agricultural year runs **July to June**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Estimate",
+            "Usual timing",
+            "Seasons covered"
+          ],
+          "rows": [
+            [
+              "First Advance Estimates",
+              "October-November",
+              "Kharif only"
+            ],
+            [
+              "Second Advance Estimates",
+              "February-March",
+              "Kharif and rabi"
+            ],
+            [
+              "Third Advance Estimates",
+              "May-June",
+              "Kharif, rabi and summer"
+            ],
+            [
+              "Final Estimates",
+              "September-November of the next year",
+              "All seasons, with State-validated data"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Until 2022-23 there were four Advance Estimates; from **2023-24** the fourth was dropped and summer crops are shown as a separate season. Figures are stated in **lakh tonnes** (10 lakh tonnes = 1 million tonnes); cotton in lakh bales of 170 kg and jute in lakh bales of 180 kg."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Latest national figures",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fg-final-2526",
+              "claim": "Total foodgrain production, Final Estimates 2025-26",
+              "value": "3,785.38 lakh tonnes (2024-25: 3,577.32 lakh tonnes)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+            },
+            {
+              "key": "rice-final-2526",
+              "claim": "Rice production, Final Estimates 2025-26",
+              "value": "1,551.54 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "wheat-final-2526",
+              "claim": "Wheat production, Final Estimates 2025-26",
+              "value": "1,220.64 lakh tonnes (2024-25: 1,179.45 lakh tonnes)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "maize-final-2526",
+              "claim": "Maize production, Final Estimates 2025-26",
+              "value": "550.25 lakh tonnes (2024-25: 434.09 lakh tonnes)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "coarse-final-2526",
+              "claim": "Nutri-cereals and coarse cereals, Final Estimates 2025-26",
+              "value": "740.80 lakh tonnes, of which Shree Anna (millets) 172.09 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "pulses-final-2526",
+              "claim": "Total pulses, Final Estimates 2025-26",
+              "value": "272.40 lakh tonnes (2024-25: 256.83 lakh tonnes)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "oilseeds-final-2526",
+              "claim": "Total oilseeds, Final Estimates 2025-26",
+              "value": "432.55 lakh tonnes, of which groundnut 131.71 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "cane-final-2526",
+              "claim": "Sugarcane, Final Estimates 2025-26",
+              "value": "5,037.29 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "cotton-tae-2526",
+              "claim": "Cotton, Third Advance Estimates 2025-26",
+              "value": "290.24 lakh bales of 170 kg",
+              "as_of": "2026-05-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "kharif-fae-2627",
+              "claim": "Kharif foodgrain, First Advance Estimates 2026-27",
+              "value": "1,671.43 lakh tonnes; kharif rice 1,219.05 lakh tonnes; sugarcane 4,543.39 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rice, wheat, maize, groundnut and rapeseed-mustard were all at record levels in 2025-26. The 2026-27 kharif estimate is lower because the 2026 monsoon was affected by El Nino; the Second Advance Estimates, due around February-March 2027, will add rabi crops."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Foodgrain output rose from 3,577.32 lakh tonnes in 2024-25 to 3,785.38 lakh tonnes in 2025-26. Find the increase, the growth rate and the figure in million tonnes.",
+          "steps": [
+            "Increase = 3,785.38 - 3,577.32 = 208.06 lakh tonnes.",
+            "Growth = 208.06 / 3,577.32 x 100 = 5.82%.",
+            "In million tonnes: 3,785.38 / 10 = 378.54."
+          ],
+          "answer": "Up 208.06 lakh tonnes (5.82%) to 378.54 million tonnes."
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "Leading States by crop",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Leading States (in order)",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Total foodgrain",
+              "Uttar Pradesh, Madhya Pradesh, Punjab",
+              "Punjab has the highest yield among major States"
+            ],
+            [
+              "Rice",
+              "West Bengal, Uttar Pradesh, Telangana, Punjab form the top group",
+              "Order has changed between years; check the latest State table"
+            ],
+            [
+              "Wheat",
+              "Uttar Pradesh, Madhya Pradesh, Punjab",
+              "Rabi; over three-quarters from five States"
+            ],
+            [
+              "Maize",
+              "Karnataka, Madhya Pradesh, Bihar",
+              "Bihar leads in rabi maize"
+            ],
+            [
+              "Pearl millet (bajra)",
+              "Rajasthan",
+              "Then Uttar Pradesh, Haryana"
+            ],
+            [
+              "Sorghum (jowar)",
+              "Maharashtra",
+              "Then Karnataka"
+            ],
+            [
+              "Finger millet (ragi)",
+              "Karnataka",
+              "Well over half of output"
+            ],
+            [
+              "Total pulses",
+              "Madhya Pradesh, Maharashtra, Rajasthan",
+              "Gram is the largest pulse"
+            ],
+            [
+              "Total oilseeds",
+              "Rajasthan, Madhya Pradesh, Gujarat",
+              ""
+            ],
+            [
+              "Soybean",
+              "Madhya Pradesh, Maharashtra",
+              "Kharif"
+            ],
+            [
+              "Groundnut",
+              "Gujarat",
+              "Then Rajasthan"
+            ],
+            [
+              "Rapeseed-mustard",
+              "Rajasthan",
+              "Rabi; close to half of output"
+            ],
+            [
+              "Sugarcane",
+              "Uttar Pradesh, Maharashtra, Karnataka",
+              ""
+            ],
+            [
+              "Cotton",
+              "Gujarat, Maharashtra, Telangana",
+              ""
+            ],
+            [
+              "Jute",
+              "West Bengal",
+              "About three-quarters"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "World position, as stated by the Ministry with the 2025-26 Final Estimates: India is **first in pulses** (and in millets and jute), **second to China** in wheat, cotton, groundnut, fruits and vegetables, and **second to Brazil** in sugarcane. The Ministry has described India as the largest rice producer since 2024-25."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Advance Estimates",
+            "definition": "Provisional in-season forecasts, three per year, revised as crop-cutting data arrive."
+          },
+          "b": {
+            "term": "Final Estimates",
+            "definition": "The settled figure for a completed agricultural year, released after State validation."
+          },
+          "difference": "Advance figures are provisional; Final Estimates close the year.",
+          "test": "Always quote the estimate's name and year with the number.",
+          "common_error": "Mixing a Third Advance figure (376.56 million tonnes for 2025-26) with the Final figure (378.54)."
+        }
+      ]
+    },
+    {
+      "key": "land",
+      "title": "Area base",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nsa-gca",
+              "claim": "Net sown area, gross cropped area and cropping intensity",
+              "value": "About 141 million ha net sown; about 219 million ha gross cropped; cropping intensity about 156%",
+              "as_of": "2024-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics (Land Use Statistics 2022-23)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foodgrains occupy roughly three-fifths of gross cropped area. See the note on cropping systems for the cropping intensity formula, and the note on agriculture's contribution to gross value added for value figures."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Foodgrain production 2025-26 (Final Estimates): 378.54 million tonnes (distractors: 357.73, the 2024-25 figure; 376.56, the Third Advance Estimate)."
+            },
+            {
+              "angle": "Agency releasing Advance Estimates: DES, Department of Agriculture and Farmers Welfare (distractors: NSO, CACP, NABARD)."
+            },
+            {
+              "angle": "Leading State pairs: wheat Uttar Pradesh; mustard Rajasthan; groundnut Gujarat; ragi Karnataka; jute West Bengal."
+            },
+            {
+              "angle": "India ranks first in pulses and second in wheat and sugarcane."
+            },
+            {
+              "angle": "Number of Advance Estimates since 2023-24: three, plus Final Estimates."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-post-harvest-storage-grading-losses",
+  "title": "Post-harvest losses, storage structures, AGMARK grading and warehouse receipts",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "691d05b7-bfdf-47d2-ac5e-36b937f2d3f6",
+    "microtopic_name": "Post-harvest storage, grading and losses"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NABCONS, Study to Determine Post-Harvest Losses of Agri Produce in India (2022), for the Ministry of Food Processing Industries",
+    "Warehousing (Development and Regulation) Act, 2007; Agricultural Produce (Grading and Marking) Act, 1937",
+    "Agriculture Infrastructure Fund scheme guidelines, Department of Agriculture and Farmers Welfare",
+    "NABARD Annual Report (Warehouse Infrastructure Fund)"
+  ],
+  "one_line": "Post-harvest losses run from about 4-6% in cereals to 6-15% in fruits, worth roughly ₹1.53 lakh crore a year; scientific storage, AGMARK grading and WDRA-registered warehouses reduce them.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "loss-range",
+      "prompt": "What are post-harvest loss ranges for cereals and for fruits (NABCONS 2022)?",
+      "answer": "Cereals 3.89-5.92%; fruits 6.02-15.05%.",
+      "section_key": "losses"
+    },
+    {
+      "key": "loss-value",
+      "prompt": "What is the estimated annual value of post-harvest losses?",
+      "answer": "About ₹1.53 lakh crore (NABCONS 2022, reference year 2020-21); the earlier ICAR-CIPHET 2015 estimate was ₹92,651 crore.",
+      "section_key": "losses"
+    },
+    {
+      "key": "agmark",
+      "prompt": "Under which Act is AGMARK given and who administers it?",
+      "answer": "Agricultural Produce (Grading and Marking) Act, 1937; the Directorate of Marketing and Inspection, Faridabad.",
+      "section_key": "grading"
+    },
+    {
+      "key": "wdra",
+      "prompt": "What does WDRA do and since when?",
+      "answer": "Registers warehouses and regulates negotiable warehouse receipts under the 2007 Act; set up on 26 October 2010.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "moisture",
+      "prompt": "What is the safe storage moisture for cereals?",
+      "answer": "About 12-14% (wheat 12%, paddy 14%); oilseeds need lower, about 7-9%.",
+      "section_key": "storage"
+    },
+    {
+      "key": "aif",
+      "prompt": "What does the Agriculture Infrastructure Fund offer?",
+      "answer": "₹1 lakh crore of loans for post-harvest infrastructure with 3% interest subvention on loans up to ₹2 crore for up to seven years, plus credit guarantee.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "cap-ca",
+      "prompt": "Expand CAP and CA storage.",
+      "answer": "CAP is cover and plinth (open storage of bagged grain under covers); CA is controlled atmosphere (low oxygen, high carbon dioxide cold storage).",
+      "section_key": "storage"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why losses matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Post-harvest loss** is the measurable fall in quantity or quality of produce between harvest and consumption: in harvesting, threshing, drying, transport, storage and processing. Cutting losses adds to supply without extra land or water, and storage lets farmers avoid distress sale at harvest. See the note on e-NAM and agricultural marketing platforms for market reform, and the note on Minimum Support Price and procurement for Food Corporation of India operations."
+        }
+      ]
+    },
+    {
+      "key": "losses",
+      "title": "How much is lost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commodity group",
+            "ICAR-CIPHET 2015 (%)",
+            "NABCONS 2022 (%)"
+          ],
+          "rows": [
+            [
+              "Cereals",
+              "4.65-5.99",
+              "3.89-5.92"
+            ],
+            [
+              "Pulses",
+              "6.36-8.41",
+              "5.65-6.74"
+            ],
+            [
+              "Oilseeds",
+              "3.08-9.96",
+              "2.87-7.51"
+            ],
+            [
+              "Fruits",
+              "6.70-15.88",
+              "6.02-15.05"
+            ],
+            [
+              "Vegetables",
+              "4.58-12.44",
+              "4.87-11.61"
+            ]
+          ],
+          "caption": "Harvest and post-harvest losses; NABCONS studied 54 commodities"
+        },
+        {
+          "type": "paragraph",
+          "text": "Losses are highest in perishables because of poor pre-cooling, packing and cold-chain links; in grains, most loss occurs at harvesting, threshing and farm-level storage."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "phl-value",
+              "claim": "Annual value of post-harvest losses",
+              "value": "About ₹1.53 lakh crore (reference year 2020-21)",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABCONS for Ministry of Food Processing Industries"
+            },
+            {
+              "key": "phl-cereal",
+              "claim": "Loss range, cereals and fruits",
+              "value": "Cereals 3.89-5.92%; fruits 6.02-15.05%",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABCONS for Ministry of Food Processing Industries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "title": "Storage principles and structures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Moisture",
+              "text": "Grain is dried before storage: cereals to about **12-14%**, pulses to about **10-12%**, oilseeds to about **7-9%**. Higher moisture invites moulds, heating and insects."
+            },
+            {
+              "label": "Traditional structures",
+              "text": "Mud kothi, bukhari, morai and bamboo bins: cheap but neither moisture-proof nor rodent-proof."
+            },
+            {
+              "label": "Improved farm structures",
+              "text": "**Pusa bin** (mud-brick with a polythene layer, from IARI), **PAU bin** (galvanised metal), **Hapur tekka** (rubberised cloth cylinder on a metal base)."
+            },
+            {
+              "label": "Bulk and commercial",
+              "text": "Bag warehouses (godowns), **silos** for bulk grain, and **CAP (cover and plinth)** storage: bagged grain stacked on a raised plinth under polythene covers, used when godowns are full."
+            },
+            {
+              "label": "Perishables",
+              "text": "**Cold storage**; **controlled atmosphere (CA)** storage, which lowers oxygen and raises carbon dioxide to slow respiration (apples); **zero energy cool chamber** (IARI), a double brick wall with wet sand that cools by evaporation."
+            },
+            {
+              "label": "Pests and fumigation",
+              "text": "Rice weevil, lesser grain borer and khapra beetle attack whole grain; red flour beetle attacks broken grain and flour. **Aluminium phosphide** (phosphine) is the common fumigant."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer harvests 1,000 kg of paddy at 20% moisture and dries it to 14% for safe storage. What weight is stored?",
+          "steps": [
+            "Dry matter is unchanged: 1,000 × (100 − 20) ÷ 100 = 800 kg.",
+            "At 14% moisture, dry matter is 86% of the weight.",
+            "Final weight = 800 ÷ 0.86 = 930.2 kg.",
+            "Moisture removed = 1,000 − 930.2 = 69.8 kg."
+          ],
+          "answer": "About 930 kg; the 70 kg drop is drying shrinkage, not a storage loss."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CAP storage",
+            "definition": "Cover and plinth: bagged foodgrain stacked in the open on a raised platform under waterproof covers."
+          },
+          "b": {
+            "term": "CA storage",
+            "definition": "Controlled atmosphere: sealed cold store with reduced oxygen and raised carbon dioxide for fruits."
+          },
+          "difference": "CAP is temporary open storage for grain; CA is high-technology cold storage for perishables.",
+          "test": "Wheat or paddy stacks point to CAP; apples and gas composition point to CA.",
+          "common_error": "Expanding CAP as 'controlled atmosphere packaging'."
+        }
+      ]
+    },
+    {
+      "key": "grading",
+      "title": "Grading and standards",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AGMARK",
+              "text": "Certification mark for agricultural produce under the **Agricultural Produce (Grading and Marking) Act, 1937**, administered by the **Directorate of Marketing and Inspection (DMI)**, headquartered at **Faridabad**, with its Central Agmark Laboratory at **Nagpur**. Grading for the domestic market is voluntary."
+            },
+            {
+              "label": "Food safety",
+              "text": "The **Food Safety and Standards Authority of India (FSSAI)**, under the Food Safety and Standards Act, 2006, sets mandatory food standards; the Bureau of Indian Standards sets product standards."
+            },
+            {
+              "label": "Why grade",
+              "text": "Graded lots can be traded by description, which electronic markets and warehouse-receipt finance both need."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions, schemes and NABARD's role",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or scheme",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Central Warehousing Corporation",
+              "1957",
+              "Central public warehousing agency; State Warehousing Corporations work alongside"
+            ],
+            [
+              "Food Corporation of India",
+              "1965",
+              "Set up under the Food Corporations Act, 1964; holds the central pool stocks"
+            ],
+            [
+              "Warehousing Development and Regulatory Authority (WDRA)",
+              "2010",
+              "Registers warehouses; electronic negotiable warehouse receipts since 2017 through two repositories"
+            ],
+            [
+              "ICAR-CIPHET, Ludhiana",
+              "1989",
+              "Post-harvest engineering research"
+            ],
+            [
+              "Agriculture Infrastructure Fund (AIF)",
+              "2020",
+              "₹1 lakh crore; 3% interest subvention on loans up to ₹2 crore; scheme runs to 2032-33"
+            ],
+            [
+              "Grain storage plan in the co-operative sector",
+              "2023",
+              "Godowns at Primary Agricultural Credit Societies by converging AIF and other schemes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's role**: it operates the **Warehouse Infrastructure Fund** (2013-14, corpus **₹5,000 crore**) to lend for warehouses, silos and cold storage; finances rural godowns under RIDF; routes the capital subsidy for storage under the **Agricultural Marketing Infrastructure** sub-scheme (25% or 33.33% of cost by category); and refinances AIF loans given by co-operative banks and RRBs. Loans against **negotiable warehouse receipts** let farmers pledge stored produce instead of selling at harvest and count as priority sector agriculture."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aif-terms",
+              "claim": "Agriculture Infrastructure Fund: size and interest subvention",
+              "value": "₹1 lakh crore; 3% a year on loans up to ₹2 crore, for up to 7 years",
+              "as_of": "2020-07-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "wif-corpus",
+              "claim": "NABARD Warehouse Infrastructure Fund corpus",
+              "value": "₹5,000 crore",
+              "as_of": "2013-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABARD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency that estimated losses at ₹1.53 lakh crore: NABCONS, 2022 (distractors: ICAR-CIPHET, FCI, NITI Aayog)."
+            },
+            {
+              "angle": "AGMARK is issued by: Directorate of Marketing and Inspection (distractors: BIS, FSSAI, APEDA)."
+            },
+            {
+              "angle": "Regulator of negotiable warehouse receipts: WDRA (distractors: SEBI, CWC, NABARD)."
+            },
+            {
+              "angle": "Hapur tekka and Pusa bin are: improved grain storage structures (distractors: seed drills, irrigation devices)."
+            },
+            {
+              "angle": "Interest subvention under AIF: 3% up to ₹2 crore (distractors: 2%, 4%, 7%)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

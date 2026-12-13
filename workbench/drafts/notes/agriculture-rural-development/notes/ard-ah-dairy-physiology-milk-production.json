@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-dairy-physiology-milk-production",
+  "title": "Dairy physiology and milk production: lactation, composition and standards",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "c1faeb38-3982-4810-a1fb-3c9dedb97cce",
+    "microtopic_name": "Dairy physiology and milk production"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Basic Animal Husbandry Statistics 2025 (Department of Animal Husbandry and Dairying, released 26 November 2025)",
+    "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011: standards for milk",
+    "ICAR Handbook of Animal Husbandry; NDDB dairy handbooks"
+  ],
+  "one_line": "Prolactin makes milk and oxytocin lets it down; a standard lactation is 305 days with a 60-day dry period, and India produced 247.87 million tonnes of milk in 2024-25.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hormones",
+      "prompt": "Which hormones control milk secretion and milk let-down?",
+      "answer": "Prolactin (anterior pituitary) drives milk synthesis; oxytocin (released from the posterior pituitary) causes let-down. Adrenaline blocks let-down.",
+      "section_key": "physiology"
+    },
+    {
+      "key": "colostrum",
+      "prompt": "What is colostrum, and when should the calf get it?",
+      "answer": "The first milk for 3 to 5 days after calving, rich in antibodies; feed within 1 to 2 hours of birth, at about one-tenth of body weight a day.",
+      "section_key": "physiology"
+    },
+    {
+      "key": "lactation",
+      "prompt": "What are the standard lactation length and dry period?",
+      "answer": "305 days of lactation and a 60-day dry period, giving one calf a year.",
+      "section_key": "physiology"
+    },
+    {
+      "key": "composition",
+      "prompt": "How do cow and buffalo milk differ in fat?",
+      "answer": "Cow milk has about 4% fat; buffalo milk about 7%. FSSAI minimums are 3.2% fat and 8.3% SNF for cow milk.",
+      "section_key": "composition"
+    },
+    {
+      "key": "pasteurisation",
+      "prompt": "Give the two pasteurisation time-temperature combinations.",
+      "answer": "LTLT (batch): 63°C for 30 minutes. HTST (continuous): 72°C for 15 seconds.",
+      "section_key": "processing"
+    },
+    {
+      "key": "output",
+      "prompt": "What were India's milk production and per capita availability in 2024-25?",
+      "answer": "247.87 million tonnes, up 3.58%; 485 grams per person per day.",
+      "section_key": "production"
+    },
+    {
+      "key": "flood",
+      "prompt": "What was Operation Flood?",
+      "answer": "NDDB's dairy development programme of 1970 to 1996, led by Dr Verghese Kurien, built on the three-tier Anand co-operative pattern.",
+      "section_key": "production"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Milk is India's largest single agricultural commodity by value, and India has been the world's largest milk producer since 1998. The ARD paper asks about it from two sides: the animal (how milk is made, the lactation cycle, what milk contains) and the sector (output, standards, co-operatives, schemes). Breeds are in the note on cattle and buffalo breeds; heat and gestation are in the note on livestock reproduction."
+        }
+      ]
+    },
+    {
+      "key": "physiology",
+      "title": "Lactation physiology",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hormones",
+              "text": "**Oestrogen** grows the duct system and **progesterone** the alveoli during pregnancy. **Prolactin** starts and maintains secretion. Suckling or washing the udder triggers **oxytocin**, which squeezes milk out of the alveoli within about a minute. Fear or pain releases **adrenaline**, which blocks let-down."
+            },
+            {
+              "label": "Colostrum",
+              "text": "First milk for **3 to 5 days**; thick, yellow, laxative, with far more protein (immunoglobulins) and vitamin A than normal milk. The calf's gut absorbs antibodies well only in the first day."
+            },
+            {
+              "label": "Cycle targets",
+              "text": "**305-day** lactation, **60-day** dry period, calving interval of 12 to 13 months in cows and 13 to 15 months in buffaloes."
+            },
+            {
+              "label": "Milking",
+              "text": "The **full-hand** method is best; **stripping** suits small teats and the end of milking; **knuckling** (thumb folded in) injures teats. Milk twice a day at equal intervals; the last-drawn milk is richest in fat."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prolactin",
+            "definition": "Anterior pituitary hormone that starts and maintains milk synthesis in the alveoli."
+          },
+          "b": {
+            "term": "Oxytocin",
+            "definition": "Hormone released from the posterior pituitary that contracts cells around the alveoli and ejects milk."
+          },
+          "difference": "Prolactin makes milk; oxytocin moves milk already made.",
+          "test": "'Let-down', 'ejection' or 'suckling reflex' means oxytocin; 'secretion' or 'synthesis' means prolactin.",
+          "common_error": "Saying oxytocin injections raise milk production; they only empty the udder and their misuse on dairy animals is prohibited."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition and legal standards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Constituent",
+            "Cow milk (approx.)",
+            "Buffalo milk (approx.)"
+          ],
+          "rows": [
+            [
+              "Water",
+              "87%",
+              "83%"
+            ],
+            [
+              "Fat",
+              "4%",
+              "7%"
+            ],
+            [
+              "Protein (about 80% casein)",
+              "3.3%",
+              "3.8%"
+            ],
+            [
+              "Lactose (milk sugar)",
+              "4.8%",
+              "5%"
+            ],
+            [
+              "Solids-not-fat (SNF)",
+              "8.5 to 9%",
+              "9 to 10%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Cow milk is yellowish because of **carotene**; buffaloes convert carotene to vitamin A, so their milk is white."
+            },
+            {
+              "text": "Milk is poor in **iron** and **vitamin C**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class of milk (FSSAI)",
+            "Minimum fat %",
+            "Minimum SNF %"
+          ],
+          "rows": [
+            [
+              "Cow milk",
+              "3.2",
+              "8.3"
+            ],
+            [
+              "Buffalo milk",
+              "6.0 (5.0 in some states)",
+              "9.0"
+            ],
+            [
+              "Full cream milk",
+              "6.0",
+              "9.0"
+            ],
+            [
+              "Standardised milk",
+              "4.5",
+              "8.5"
+            ],
+            [
+              "Toned milk",
+              "3.0",
+              "8.5"
+            ],
+            [
+              "Double toned milk",
+              "1.5",
+              "9.0"
+            ],
+            [
+              "Skimmed milk",
+              "Not more than 0.5",
+              "8.7"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "processing",
+      "title": "Tests and processing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Purpose",
+            "Test or method"
+          ],
+          "rows": [
+            [
+              "Fat percentage",
+              "Gerber method (butyrometer)"
+            ],
+            [
+              "Added water",
+              "Lactometer (specific gravity); freezing point"
+            ],
+            [
+              "Bacterial quality at the dock",
+              "Methylene Blue Reduction Test (MBRT)"
+            ],
+            [
+              "Adequacy of pasteurisation",
+              "Phosphatase test (should be negative)"
+            ],
+            [
+              "Mastitis in the animal",
+              "California Mastitis Test; strip cup"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Pasteurisation** kills pathogens without changing the milk much: **63°C for 30 minutes** (low temperature long time, batch) or **72°C for 15 seconds** (high temperature short time)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A dairy must make toned milk of 3.0% fat by mixing whole milk of 6.0% fat with skimmed milk of 0.5% fat. In what ratio should they be mixed (Pearson square)?",
+          "steps": [
+            "Write the target (3.0) in the centre, whole milk (6.0) top left, skimmed milk (0.5) bottom left.",
+            "Subtract diagonally: 3.0 − 0.5 = 2.5 parts of whole milk.",
+            "6.0 − 3.0 = 3.0 parts of skimmed milk.",
+            "Check: (2.5 × 6.0 + 3.0 × 0.5) ÷ 5.5 = 16.5 ÷ 5.5 = 3.0% fat."
+          ],
+          "answer": "2.5 parts whole milk to 3.0 parts skimmed milk, that is 5 : 6."
+        }
+      ]
+    },
+    {
+      "key": "production",
+      "title": "Production, co-operatives and finance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Output",
+              "text": "**247.87 million tonnes** in 2024-25, growth **3.58%**; per capita availability **485 g/day**. Top five states: **Uttar Pradesh 15.66%, Rajasthan 14.82%, Madhya Pradesh 9.12%, Gujarat 7.78%, Maharashtra 6.71%**, together 54.09%."
+            },
+            {
+              "label": "Anand pattern",
+              "text": "Three tiers: village **dairy co-operative society**, district **milk union**, state **federation** (for example GCMMF, which markets Amul). Farmers are paid on fat and SNF."
+            },
+            {
+              "label": "NDDB",
+              "text": "Set up in **1965** at Anand; made a statutory body by the NDDB Act, 1987. It ran **Operation Flood (1970 to 1996)**, the White Revolution. **26 November**, Dr Kurien's birthday, is National Milk Day."
+            },
+            {
+              "label": "NABARD",
+              "text": "Raised and lent the corpus of the **Dairy Processing and Infrastructure Development Fund (2017-18, ₹8,004 crore)** to NDDB and NCDC, refinances dairy loans, and fixes unit costs; dairy farmers also get **Kisan Credit Card** working capital."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "milk-output",
+              "claim": "Milk production, 2024-25",
+              "value": "247.87 million tonnes (growth 3.58%)",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying",
+              "source_url": "https://dahd.gov.in/sites/default/files/2026-02/BAHS2025.pdf"
+            },
+            {
+              "key": "milk-states",
+              "claim": "Top milk-producing states, 2024-25",
+              "value": "Uttar Pradesh 15.66%, Rajasthan 14.82%, Madhya Pradesh 9.12%, Gujarat 7.78%, Maharashtra 6.71%",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Milk let-down hormone: oxytocin (distractors: prolactin, oestrogen, adrenaline)."
+            },
+            {
+              "angle": "HTST pasteurisation: 72°C for 15 seconds (distractors: 63°C for 30 minutes, 100°C for 15 seconds)."
+            },
+            {
+              "angle": "FSSAI minimum for toned milk: 3.0% fat and 8.5% SNF (double toned 1.5% and 9.0% is the usual distractor)."
+            },
+            {
+              "angle": "Top milk-producing state: Uttar Pradesh; second: Rajasthan (distractors: Gujarat, Punjab)."
+            },
+            {
+              "angle": "Test for efficiency of pasteurisation: phosphatase test (distractors: MBRT, Gerber, lactometer)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

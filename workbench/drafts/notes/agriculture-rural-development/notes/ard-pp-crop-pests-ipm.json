@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-pp-crop-pests-ipm",
+  "title": "Crop pests and integrated pest management",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Plant Protection and Crop Health",
+    "topic_id": "5ead0880-be58-4107-8199-6f2e655b068f",
+    "microtopic_id": "6840d7ac-777a-4024-ae2e-c53cb53ffc4f",
+    "microtopic_name": "Crop pests and their management"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insecticides Act, 1968 and Insecticides Rules, 1971",
+    "Directorate of Plant Protection, Quarantine and Storage: IPM packages of practices",
+    "ICAR Handbook of Agriculture (entomology chapters)",
+    "Department of Agriculture and Farmers Welfare: National Pest Surveillance System (2024)"
+  ],
+  "one_line": "Know each crop's key pest and its damage symptom, and that integrated pest management, India's stated plant protection policy since 1985, triggers control at the economic threshold level, below the economic injury level.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "etl",
+      "prompt": "Define economic threshold level (ETL).",
+      "answer": "The pest density at which control should start so that the population does not reach the economic injury level.",
+      "section_key": "ipm"
+    },
+    {
+      "key": "ipm-year",
+      "prompt": "Since when is IPM the main plank of India's plant protection policy?",
+      "answer": "Since 1985.",
+      "section_key": "ipm"
+    },
+    {
+      "key": "ysb",
+      "prompt": "What symptoms does rice yellow stem borer cause?",
+      "answer": "Dead heart at the vegetative stage and white ear at the reproductive stage.",
+      "section_key": "key-pests"
+    },
+    {
+      "key": "bph",
+      "prompt": "Which pest causes hopper burn in rice?",
+      "answer": "Brown planthopper, Nilaparvata lugens.",
+      "section_key": "key-pests"
+    },
+    {
+      "key": "faw",
+      "prompt": "When and where was fall armyworm first reported in India?",
+      "answer": "In 2018, on maize in Karnataka; the species is Spodoptera frugiperda.",
+      "section_key": "key-pests"
+    },
+    {
+      "key": "labels",
+      "prompt": "What do the colour triangles on pesticide labels mean?",
+      "answer": "Red: extremely toxic; yellow: highly toxic; blue: moderately toxic; green: slightly toxic.",
+      "section_key": "law"
+    },
+    {
+      "key": "cibrc",
+      "prompt": "Which body registers pesticides in India, and under which Act?",
+      "answer": "The Registration Committee under the Insecticides Act, 1968; the Central Insecticides Board advises. Both sit at Faridabad.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Pests and how they damage crops",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **pest** is any organism that causes economic loss to crops or stored produce: insects, mites, nematodes, rodents, birds and weeds. Insects are grouped by how they feed, which also tells you the type of insecticide that works."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feeding group",
+            "Damage",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Borers",
+              "Tunnel into stem, shoot, fruit or boll",
+              "Rice stem borer, sugarcane shoot borer, brinjal shoot and fruit borer, bollworms"
+            ],
+            [
+              "Sap suckers",
+              "Suck plant sap; many transmit viruses",
+              "Aphids, jassids, whitefly, planthoppers, thrips, mealybugs"
+            ],
+            [
+              "Defoliators",
+              "Eat leaves",
+              "Armyworms, hairy caterpillars, locusts, diamondback moth"
+            ],
+            [
+              "Soil pests",
+              "Cut roots or seedlings",
+              "Termites, white grubs, cutworms"
+            ],
+            [
+              "Storage pests",
+              "Feed on stored grain",
+              "Rice weevil, khapra beetle, lesser grain borer, pulse beetle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "key-pests",
+      "title": "Key pests of major crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Pest (scientific name)",
+            "Symptom or point"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Yellow stem borer (Scirpophaga incertulas)",
+              "**Dead heart** and **white ear**"
+            ],
+            [
+              "Rice",
+              "Brown planthopper (Nilaparvata lugens)",
+              "**Hopper burn**; also spreads grassy stunt virus"
+            ],
+            [
+              "Rice",
+              "Gall midge (Orseolia oryzae)",
+              "**Silver shoot** or onion leaf"
+            ],
+            [
+              "Cotton",
+              "American bollworm (Helicoverpa armigera)",
+              "Polyphagous; also the gram pod borer"
+            ],
+            [
+              "Cotton",
+              "Pink bollworm (Pectinophora gossypiella)",
+              "Rosette flowers; has developed resistance to Bt cotton"
+            ],
+            [
+              "Sugarcane",
+              "Early shoot borer (Chilo infuscatellus); pyrilla (Pyrilla perpusilla)",
+              "Dead heart; pyrilla is a sap-sucking leafhopper"
+            ],
+            [
+              "Maize",
+              "Fall armyworm (Spodoptera frugiperda)",
+              "Invasive; first Indian report **2018, Karnataka**"
+            ],
+            [
+              "Cabbage, cauliflower",
+              "Diamondback moth (Plutella xylostella)",
+              "Resistant to many insecticides"
+            ],
+            [
+              "Mango",
+              "Hopper (Idioscopus species); fruit fly (Bactrocera dorsalis)",
+              "Fruit fly is a quarantine pest in exports"
+            ],
+            [
+              "Stored grain",
+              "Khapra beetle (Trogoderma granarium); rice weevil (Sitophilus oryzae)",
+              "Khapra is a quarantine pest of wheat"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **desert locust** (Schistocerca gregaria) is a migratory pest monitored by the **Locust Warning Organisation**, set up in 1939, with its field headquarters at Jodhpur."
+        }
+      ]
+    },
+    {
+      "key": "ipm",
+      "title": "Integrated pest management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**IPM** combines all suitable methods to keep pests below the level that causes economic loss, with pesticides as the last resort. India made it the cardinal principle of plant protection in **1985**. The Directorate of Plant Protection, Quarantine and Storage (Faridabad) runs Central Integrated Pest Management Centres that hold Farmers' Field Schools; the National Institute of Plant Health Management, Hyderabad, trains extension staff."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Economic injury level (EIL)",
+              "definition": "The lowest pest population that causes loss equal to the cost of control."
+            },
+            {
+              "term": "Economic threshold level (ETL)",
+              "definition": "The population at which control begins, set below the EIL to allow time to act."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cultural",
+              "text": "Summer ploughing, crop rotation, trap crops (marigold for Helicoverpa in tomato, mustard for diamondback moth in cabbage), adjusted sowing dates."
+            },
+            {
+              "label": "Mechanical",
+              "text": "Hand-picking of egg masses, light traps, pheromone traps, yellow sticky traps for whitefly."
+            },
+            {
+              "label": "Biological",
+              "text": "Egg parasitoid **Trichogramma**, predator Chrysoperla, nuclear polyhedrosis virus (NPV) against Helicoverpa and Spodoptera, Bacillus thuringiensis, neem products."
+            },
+            {
+              "label": "Host resistance",
+              "text": "**Bt cotton**, India's only approved transgenic crop for cultivation: approved in **2002**; the two-gene Bollgard II followed in 2006."
+            },
+            {
+              "label": "Chemical",
+              "text": "Need-based use of the label-recommended pesticide once the ETL is crossed."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The recommendation is 0.5 kg active ingredient per hectare of an insecticide sold as a 25% emulsifiable concentrate (EC). How much product is needed for 2 hectares?",
+          "steps": [
+            "Formula: product required = (active ingredient rate × area) ÷ (percentage of active ingredient ÷ 100).",
+            "Active ingredient needed = 0.5 kg × 2 ha = 1 kg.",
+            "Product = 1 ÷ 0.25 = 4 kg, taken as 4 litres of the 25% EC."
+          ],
+          "answer": "4 litres of the 25% EC formulation for 2 hectares (2 litres per hectare)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Economic injury level",
+            "definition": "Pest density at which the value of crop loss equals the cost of control."
+          },
+          "b": {
+            "term": "Economic threshold level",
+            "definition": "Lower density at which control is started to stop the pest reaching the injury level."
+          },
+          "difference": "ETL is the action point; EIL is the loss point. ETL lies below EIL.",
+          "test": "If the stem asks 'when should the farmer spray', the answer is ETL.",
+          "common_error": "Stating that spraying starts at EIL; by then economic loss has begun."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Pesticide regulation and surveillance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "The **Insecticides Act, 1968** regulates import, manufacture, sale, transport and use of pesticides. The Central Insecticides Board advises on technical matters; the Registration Committee registers each product."
+            },
+            {
+              "label": "Toxicity labels",
+              "text": "A diamond-shaped label with a coloured lower triangle: **red** (extremely toxic), **yellow** (highly toxic), **blue** (moderately toxic), **green** (slightly toxic). Toxicity is measured as LD50; a lower LD50 means a more toxic chemical."
+            },
+            {
+              "label": "Ban",
+              "text": "Endosulfan was banned by the Supreme Court in **2011**."
+            },
+            {
+              "label": "Surveillance",
+              "text": "The AI-based **National Pest Surveillance System** was launched on 15 August 2024 for image-based pest identification and advisories."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bt-crops",
+              "claim": "Transgenic crops approved for commercial cultivation in India",
+              "value": "One: Bt cotton (2002). GM mustard DMH-11 (approval October 2022) is before the Supreme Court",
+              "as_of": "2024-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Genetic Engineering Appraisal Committee, Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "pmb-status",
+              "claim": "Status of the replacement for the Insecticides Act, 1968",
+              "value": "Not replaced; Pesticide Management Bill, 2020 (Rajya Sabha, March 2020) not enacted",
+              "as_of": "2020-03-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NABARD has no regulatory role here. It meets plant protection through credit: crop loans cover pesticide cost in the scale of finance, and its refinance and promotional funds support bio-input units and farmer field training."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Symptom to pest: dead heart and white ear (stem borer); hopper burn (brown planthopper); silver shoot (gall midge)."
+            },
+            {
+              "angle": "ETL versus EIL: which is lower and which triggers action (ETL for both)."
+            },
+            {
+              "angle": "Biological agents: Trichogramma is an egg parasitoid (distractors: predator, pathogen, pheromone)."
+            },
+            {
+              "angle": "Label colours: red is extremely toxic, green slightly toxic; order red, yellow, blue, green."
+            },
+            {
+              "angle": "Fall armyworm: first report 2018, Karnataka, on maize; Locust Warning Organisation at Jodhpur."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

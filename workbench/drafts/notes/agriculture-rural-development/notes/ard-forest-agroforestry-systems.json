@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-agroforestry-systems",
+  "title": "Agroforestry systems: classification and policy",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "3b991e17-56af-488e-ad5e-b65fb0907df6",
+    "microtopic_name": "Agroforestry systems"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Agroforestry Policy, 2014 (Department of Agriculture and Cooperation)",
+    "P. K. R. Nair, An Introduction to Agroforestry (ICRAF classification)",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "ICAR-Central Agroforestry Research Institute, Jhansi"
+  ],
+  "one_line": "Agroforestry deliberately grows trees with crops or livestock on the same land; its three structural classes are agrisilviculture, silvopastoral and agrosilvopastoral, and India adopted the first national agroforestry policy in 2014.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is agroforestry?",
+      "answer": "A land-use system in which woody perennials are deliberately grown on the same land unit as crops and/or animals, with ecological and economic interactions between them.",
+      "section_key": "context"
+    },
+    {
+      "key": "classes",
+      "prompt": "What are the three structural classes of agroforestry?",
+      "answer": "Agrisilviculture (crops + trees), silvopastoral (trees + pasture or animals) and agrosilvopastoral (crops + trees + animals).",
+      "section_key": "classes"
+    },
+    {
+      "key": "policy",
+      "prompt": "When did India adopt its National Agroforestry Policy?",
+      "answer": "February 2014, launched at the World Congress on Agroforestry in New Delhi; India was the first country with such a policy.",
+      "section_key": "policy"
+    },
+    {
+      "key": "cafri",
+      "prompt": "Which institute leads agroforestry research, and where is it?",
+      "answer": "ICAR-Central Agroforestry Research Institute (CAFRI), Jhansi; set up in 1988 as a national research centre.",
+      "section_key": "policy"
+    },
+    {
+      "key": "taungya",
+      "prompt": "What is the taungya system and where did it start?",
+      "answer": "Raising forest plantations with farmers' crops for the first few years; started in Burma (Myanmar) in 1856.",
+      "section_key": "systems"
+    },
+    {
+      "key": "ler",
+      "prompt": "What does a land equivalent ratio above 1 mean?",
+      "answer": "The mixture yields more than the same land split into sole crops; LER 1.4 means sole cropping needs 40% more land.",
+      "section_key": "example"
+    },
+    {
+      "key": "smaf",
+      "prompt": "What was the tagline of the Sub-Mission on Agroforestry (2016-17)?",
+      "answer": "Har Medh Par Ped (a tree on every field bund); since 2022-23 it runs as the agroforestry component of RKVY.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Definition and why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Agroforestry** is a collective name for land-use systems in which **woody perennials** (trees, shrubs, bamboos, palms) are deliberately used on the same land-management unit as **agricultural crops and/or animals**, in some spatial arrangement or time sequence. The trees give timber, fuelwood, fodder, fruit and shade, cut wind and soil erosion, add organic matter and, where leguminous, fix nitrogen. For India it is the main route to raising tree cover outside forests and meeting the carbon-sink commitment, and it supplies most of the country's industrial wood. **Social forestry** is a programme defined by who benefits; agroforestry is a land-use system on farmland: see the note on types of forestry and social forestry."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "af-cover",
+              "claim": "Tree green cover under agroforestry (ISFR 2023)",
+              "value": "1,27,590 sq km, up 21,287 sq km (20.02%) over 2013",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class (structural basis)",
+            "Components",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Agrisilviculture",
+              "Crops + trees",
+              "Poplar with wheat; alley cropping; taungya; shelterbelts; shade trees in tea and coffee"
+            ],
+            [
+              "Silvopastoral",
+              "Trees + pasture and/or livestock",
+              "Fodder trees on grazing land; protein banks; live fences"
+            ],
+            [
+              "Agrosilvopastoral",
+              "Crops + trees + animals",
+              "Home gardens of Kerala; woody hedgerows for browse, mulch and soil cover"
+            ],
+            [
+              "Others",
+              "Trees with other enterprises",
+              "Apiculture with trees; aqua-forestry (fish ponds with trees); multipurpose woodlots"
+            ]
+          ],
+          "caption": "Nair's classification; systems are also grouped by function (productive or protective), socio-economic scale and ecological zone"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Agri-horticulture and agri-silvi-horticulture",
+              "definition": "Fruit trees with crops, or fruit trees, forest trees and crops together; the base of NABARD's **wadi** model."
+            },
+            {
+              "term": "Hortipasture",
+              "definition": "Fruit trees with grasses and legumes on degraded land."
+            },
+            {
+              "term": "Multipurpose tree species (MPTs)",
+              "definition": "Trees grown for more than one output, such as subabul, neem, khejri and Gliricidia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Systems to know",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Taungya",
+              "text": "Forest plantations raised along with farmers' crops for the first two or three years, until the canopy closes. Began in **Burma in 1856**; 'taung' means hill and 'ya' cultivation."
+            },
+            {
+              "label": "Shifting cultivation (jhum)",
+              "text": "Clearing and burning forest, cropping for a few years, then leaving a long fallow; practised in the North-East. Improved fallows are its managed form."
+            },
+            {
+              "label": "Alley cropping",
+              "text": "Crops grown in alleys between hedgerows of fast-growing, usually nitrogen-fixing shrubs such as **subabul (Leucaena leucocephala)**, pruned for mulch and fodder."
+            },
+            {
+              "label": "Home gardens",
+              "text": "Multi-storey mixes of coconut, arecanut, pepper, banana, vegetables and livestock around the homestead; typical of **Kerala**."
+            },
+            {
+              "label": "Poplar-based system",
+              "text": "**Populus deltoides** with wheat and sugarcane in Punjab, Haryana and western Uttar Pradesh; rotation of 6–8 years for plywood and matchwood."
+            },
+            {
+              "label": "Khejri-based system",
+              "text": "**Prosopis cineraria** scattered in pearl millet fields of arid Rajasthan; gives fodder and improves the crop beneath."
+            },
+            {
+              "label": "Eucalyptus and casuarina",
+              "text": "Bund and block planting for pulp and poles; casuarina fixes nitrogen through Frankia."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Windbreak",
+            "definition": "One or a few rows of trees or shrubs planted to protect a field or farmstead from wind."
+          },
+          "b": {
+            "term": "Shelterbelt",
+            "definition": "A wide belt of several rows of trees and shrubs across the wind, protecting a large area."
+          },
+          "difference": "Scale: a windbreak protects a field; a shelterbelt, longer and wider, protects a tract.",
+          "test": "Many rows, pyramid shape and kilometres in length point to shelterbelt.",
+          "common_error": "Using the two terms as exact synonyms, or planting them parallel to the wind."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy, schemes and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Agroforestry Policy, 2014",
+              "text": "Adopted in **February 2014**; India was the **first country** to have one. It sought to simplify tree felling and transit rules, improve planting material, credit and insurance, and bring scattered schemes under one mission."
+            },
+            {
+              "label": "Sub-Mission on Agroforestry",
+              "text": "Launched **2016-17** under the National Mission for Sustainable Agriculture, tagline **Har Medh Par Ped**; from 2022-23 it is the agroforestry component of the **Rashtriya Krishi Vikas Yojana**, focused on quality planting material."
+            },
+            {
+              "label": "Bamboo",
+              "text": "The **Indian Forest Act, 1927** was amended in **2017** so that bamboo grown outside forests is no longer a 'tree'; the restructured **National Bamboo Mission** followed in 2018-19."
+            },
+            {
+              "label": "Felling rules",
+              "text": "In 2025 the Environment Ministry issued model rules for felling of trees on agricultural land for States to adopt."
+            },
+            {
+              "label": "Research",
+              "text": "**ICAR-CAFRI, Jhansi** (1988; present name since 2014) and the All India Coordinated Research Project on Agroforestry (1983)."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances farm-forestry and agroforestry loans; promoted bank-financed poplar farming with a match company from the 1980s; and funds orchard-based **wadi** projects for tribal families from its Tribal Development Fund."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: land equivalent ratio",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In a poplar–wheat system, intercropped wheat yields 3.0 t/ha against 4.0 t/ha as a sole crop; poplar gives 160 cubic metres/ha against 200 cubic metres/ha in a pure block. Find the land equivalent ratio (LER) and interpret it.",
+          "steps": [
+            "LER = (intercrop yield of A ÷ sole yield of A) + (intercrop yield of B ÷ sole yield of B).",
+            "Wheat: 3.0 ÷ 4.0 = 0.75.",
+            "Poplar: 160 ÷ 200 = 0.80.",
+            "LER = 0.75 + 0.80 = 1.55."
+          ],
+          "answer": "LER 1.55: sole crops would need 55% more land for the same output, so the mixture is advantageous."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trees + crops + livestock together: agrosilvopastoral (distractors: agrisilviculture, silvopastoral)."
+            },
+            {
+              "angle": "First country with a national agroforestry policy: India, 2014."
+            },
+            {
+              "angle": "Location of the Central Agroforestry Research Institute: Jhansi (distractors: Dehradun, Jodhpur, Coimbatore)."
+            },
+            {
+              "angle": "Taungya system originated in: Burma/Myanmar (distractors: India, Indonesia, Nigeria)."
+            },
+            {
+              "angle": "Common hedgerow species in alley cropping: subabul (Leucaena leucocephala)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

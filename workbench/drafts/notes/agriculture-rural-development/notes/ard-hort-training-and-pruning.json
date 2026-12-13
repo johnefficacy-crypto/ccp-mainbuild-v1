@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-training-and-pruning",
+  "title": "Training and pruning of fruit crops: systems, methods and crop regulation",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "58e20f14-ad39-486c-87d1-23bcd032f71f",
+    "microtopic_name": "Training and pruning"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture: training, pruning and canopy management",
+    "ICAR-National Research Centre for Grapes, Pune: package of practices",
+    "ICAR-Central Institute for Subtropical Horticulture, Lucknow: rejuvenation of old mango orchards and guava canopy management",
+    "Mission for Integrated Development of Horticulture: operational guidelines (rejuvenation component)"
+  ],
+  "one_line": "Training shapes the framework of a young tree; pruning removes parts to balance growth and fruiting. Modified leader is the most accepted tree form; grapes in peninsular India are pruned twice, in April and October.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is the difference between training and pruning?",
+      "answer": "Training gives the plant a desired shape and framework, mainly in early years; pruning removes plant parts to regulate growth, flowering and fruit quality.",
+      "section_key": "context"
+    },
+    {
+      "key": "modified",
+      "prompt": "Which training system is most widely accepted for fruit trees?",
+      "answer": "The modified leader system, which combines the strength of central leader with the light of open centre.",
+      "section_key": "training"
+    },
+    {
+      "key": "open",
+      "prompt": "Which system suits peach and plum?",
+      "answer": "Open centre (vase) system.",
+      "section_key": "training"
+    },
+    {
+      "key": "bower",
+      "prompt": "Which grape training system gives the highest yield and for which varieties?",
+      "answer": "Bower (pandal or arbour) system; vigorous varieties such as Anab-e-Shahi and Thompson Seedless.",
+      "section_key": "grape"
+    },
+    {
+      "key": "grape-prune",
+      "prompt": "When are grapes pruned in peninsular India?",
+      "answer": "Twice: back (foundation) pruning in April and forward (fruit) pruning in October.",
+      "section_key": "grape"
+    },
+    {
+      "key": "heading",
+      "prompt": "What is the difference between heading back and thinning out?",
+      "answer": "Heading back removes the terminal part of a shoot and induces laterals; thinning out removes a whole shoot from its base and opens the canopy.",
+      "section_key": "methods"
+    },
+    {
+      "key": "bahar",
+      "prompt": "What are the three bahars and which is preferred in guava?",
+      "answer": "Ambe (February–March), Mrig (June–July) and Hasta (October) flowering; Mrig bahar is preferred because the winter crop is of better quality.",
+      "section_key": "regulation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Training** is the shaping of a plant by tying, staking and selective cutting so that it develops a strong, well-spaced framework; it is done mainly in the first few years. **Pruning** is the judicious removal of shoots, branches, roots, flowers or fruit to keep a balance between vegetative growth and fruiting, admit light and air, remove dead and diseased wood, and control tree size. The physiological basis is the **carbohydrate : nitrogen ratio** (Kraus and Kraybill, 1918): moderate nitrogen with ample carbohydrate favours flowering, while heavy pruning with high nitrogen pushes vegetative growth. Cut ends are painted with **Bordeaux paste** to keep out infection."
+        }
+      ]
+    },
+    {
+      "key": "training",
+      "title": "Training systems for trees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Form",
+            "Merit and limit",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Central leader",
+              "Main trunk grows unchecked; pyramidal tree",
+              "Strong framework; tall tree with shaded interior",
+              "Some apple and pear varieties"
+            ],
+            [
+              "Open centre (vase)",
+              "Leader cut early; three to five scaffold branches form a bowl",
+              "Good light and colour; weak crotches, sun-scald",
+              "Peach, plum, apricot"
+            ],
+            [
+              "Modified leader",
+              "Leader allowed for some years, then cut back to a lateral",
+              "Strong and well-lit; the most accepted system",
+              "Apple, pear, citrus, guava and most fruit trees"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grape",
+      "title": "Grape: training and pruning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Feature",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Bower (pandal, arbour)",
+              "Vines spread on an overhead mesh about 2 m high",
+              "Highest yield; costly; vigorous varieties such as Anab-e-Shahi, Thompson Seedless"
+            ],
+            [
+              "Telephone or T-trellis",
+              "Three or more wires on cross-arms",
+              "Moderately vigorous varieties"
+            ],
+            [
+              "Kniffin",
+              "Two wires with four arms",
+              "Less vigorous varieties; cheaper"
+            ],
+            [
+              "Head",
+              "Low bush without wires",
+              "Cheapest; low yield; Beauty Seedless"
+            ],
+            [
+              "Y-trellis",
+              "Open, slanting canopy",
+              "Export table grapes in Maharashtra"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the tropics of peninsular India the vine does not go dormant, so it is pruned **twice**: **back pruning in April** builds canes, and **forward pruning in October** leaves fruiting buds for the crop harvested from January to April. In north India vines are pruned **once, in January**, when dormant."
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Pruning methods and terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Heading back",
+              "definition": "Cutting off the terminal portion of a shoot; breaks apical dominance and gives a bushy plant."
+            },
+            {
+              "term": "Thinning out",
+              "definition": "Removing an entire shoot or branch at its origin; no new laterals are stimulated."
+            },
+            {
+              "term": "Pinching and disbudding",
+              "definition": "Removing the soft shoot tip, or unwanted buds, by hand; common in flowers such as chrysanthemum and carnation."
+            },
+            {
+              "term": "Ringing (girdling)",
+              "definition": "Removing a narrow ring of bark to hold carbohydrates above the cut; improves berry size in grape and induces flowering."
+            },
+            {
+              "term": "Notching and nicking",
+              "definition": "A small cut above a bud stimulates it; a cut below a bud checks it. Notching is used in fig."
+            },
+            {
+              "term": "Desuckering",
+              "definition": "Removing surplus suckers, as in banana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Bearing habit and crop regulation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Bearing habit and pruning practice"
+          ],
+          "rows": [
+            [
+              "Apple",
+              "Bears on spurs; dormant pruning in December–January"
+            ],
+            [
+              "Peach",
+              "Bears on one-year-old shoots; needs heavy annual pruning"
+            ],
+            [
+              "Ber",
+              "Bears on current season's growth; pruned in the hot, leafless period of May"
+            ],
+            [
+              "Guava",
+              "Bears on current season's growth; shoot pruning and branch bending are used to shift the crop to winter"
+            ],
+            [
+              "Mango",
+              "Little routine pruning; old, unproductive orchards are **rejuvenated** by heading back main branches, a practice standardised by CISH"
+            ],
+            [
+              "Tea",
+              "Pruned in cycles to maintain the plucking table"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Bahar treatment** regulates flowering in guava, pomegranate and citrus: water is withheld for some weeks, the trees are lightly pruned and manured, then irrigated to force a flush. **Ambe bahar** flowers in February–March, **Mrig bahar** in June–July and **Hasta bahar** in October."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A guava grower in Maharashtra gets a poor-quality, fruit-fly-damaged rainy-season crop and wants a winter crop instead. Which bahar should be taken and what is the sequence?",
+          "steps": [
+            "Choose Mrig bahar: flowering in June–July, harvest in winter (roughly November to January).",
+            "Suppress the Ambe bahar flowering of February–March: withhold irrigation from about February to mid-May so that trees shed leaves and rest.",
+            "In May–June prune lightly, apply manure and fertiliser, and irrigate (or let the monsoon break).",
+            "New shoots carry the flowers, since guava bears on current season's growth."
+          ],
+          "answer": "Mrig bahar: stress in summer, prune and feed in June, flower in June–July, harvest a better-priced winter crop."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Heading back",
+            "definition": "Removal of the terminal part of a shoot, leaving its base; lateral buds below the cut grow out."
+          },
+          "b": {
+            "term": "Thinning out",
+            "definition": "Removal of a whole shoot or branch from its point of origin, with no stub."
+          },
+          "difference": "Heading back shortens and thickens the canopy; thinning out opens it.",
+          "test": "If the cut leaves part of the shoot behind, it is heading back.",
+          "common_error": "Using thinning out to mean fruit thinning, which is removal of excess fruitlets."
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Why a rural banker needs this",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Canopy management decides the yield and fruit grade assumed in an orchard project. **Rejuvenation of senile orchards** is a funded component of MIDH, and banks lend for it and for trellis structures in grape and high-density orchards, with NABARD refinance on the term loans."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Training system for peach: open centre (distractors: central leader, bower, Kniffin)."
+            },
+            {
+              "angle": "Most accepted training system for fruit trees: modified leader."
+            },
+            {
+              "angle": "Grape pruning in peninsular India: twice, April and October (distractor: once in January, which is north India)."
+            },
+            {
+              "angle": "Crop bearing on current season's growth and pruned in May: ber."
+            },
+            {
+              "angle": "Bahar that flowers in June–July: Mrig (distractors: Ambe, Hasta)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

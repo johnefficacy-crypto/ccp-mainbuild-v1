@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-production-economics-factors",
+  "title": "Production economics: factors of production and the three stages",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "0630aa25-6472-403e-a3a4-fc1d3a0dfe43",
+    "microtopic_name": "Production economics and factors of production"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Heady, E.O., Economics of Agricultural Production and Resource Use",
+    "Johl, S.S. and Kapur, T.R., Fundamentals of Farm Business Management",
+    "ICAR e-course: Agricultural Production Economics (farm management, production and resource economics)"
+  ],
+  "one_line": "Land, labour, capital and management earn rent, wages, interest and profit; a farmer should apply an input within Stage II, up to the point where marginal value product equals marginal factor cost.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "factors",
+      "prompt": "Name the four factors of production and the reward of each.",
+      "answer": "Land: rent; labour: wages; capital: interest; management (organisation or entrepreneurship): profit.",
+      "section_key": "factors"
+    },
+    {
+      "key": "stage-two",
+      "prompt": "Which stage of the production function is the rational zone, and where does it start and end?",
+      "answer": "Stage II: from the point where APP is maximum (MPP = APP) to the point where TPP is maximum (MPP = 0).",
+      "section_key": "stages"
+    },
+    {
+      "key": "ep",
+      "prompt": "How is elasticity of production defined, and what is its range in Stage II?",
+      "answer": "Ep = MPP ÷ APP; it lies between 1 and 0 in Stage II.",
+      "section_key": "stages"
+    },
+    {
+      "key": "optimum",
+      "prompt": "What is the profit-maximising rule for one variable input?",
+      "answer": "Use the input until marginal value product equals marginal factor cost: MPP × price of output = price of input.",
+      "section_key": "optimum"
+    },
+    {
+      "key": "least-cost",
+      "prompt": "What is the least-cost rule for two substitutable inputs?",
+      "answer": "Marginal rate of technical substitution equals the inverse ratio of input prices; the isoquant is tangent to the iso-cost line.",
+      "section_key": "relations"
+    },
+    {
+      "key": "product-product",
+      "prompt": "What condition gives the optimum combination of two enterprises?",
+      "answer": "Marginal rate of product substitution equals the inverse ratio of product prices; the production possibility curve is tangent to the iso-revenue line.",
+      "section_key": "relations"
+    },
+    {
+      "key": "cobb",
+      "prompt": "In a Cobb-Douglas function, what does the sum of exponents show?",
+      "answer": "Returns to scale: sum equal to 1 is constant, above 1 increasing, below 1 decreasing.",
+      "section_key": "relations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "factors",
+      "title": "Factors of production",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agricultural production economics studies how a farmer allocates scarce resources among inputs and enterprises to maximise net income. It answers three questions: **how much** to produce (factor-product), **how** to produce (factor-factor) and **what** to produce (product-product). See the note on farm management and cost accounting for cost concepts and farm budgeting."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Reward",
+            "Feature on the farm"
+          ],
+          "rows": [
+            [
+              "Land",
+              "Rent",
+              "Fixed in supply, immobile, varies in fertility; includes water and climate"
+            ],
+            [
+              "Labour",
+              "Wages",
+              "Perishable (cannot be stored); family and hired; seasonal demand"
+            ],
+            [
+              "Capital",
+              "Interest",
+              "Man-made: fixed (machinery, wells, livestock) and working (seed, fertiliser, feed)"
+            ],
+            [
+              "Management",
+              "Profit",
+              "Decision-making and risk-bearing; combines the other three"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fixed input",
+              "definition": "Does not change with output in the short run: land, buildings, tractor."
+            },
+            {
+              "term": "Variable input",
+              "definition": "Changes with output: seed, fertiliser, hired labour, irrigation."
+            },
+            {
+              "term": "Short run and long run",
+              "definition": "In the short run at least one input is fixed; in the long run all inputs are variable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "The production function and its three stages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **production function** states the physical relation between inputs and output, Y = f(X). With other inputs held fixed, adding one variable input brings the **law of diminishing marginal returns** into play: beyond some point each extra unit adds less output than the one before."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Total physical product (TPP)",
+              "definition": "Total output from a given quantity of input."
+            },
+            {
+              "term": "Average physical product (APP)",
+              "definition": "Output per unit of input: Y ÷ X."
+            },
+            {
+              "term": "Marginal physical product (MPP)",
+              "definition": "Extra output from one more unit of input: change in Y ÷ change in X."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Elasticity of production",
+          "latex": "E_p = \\frac{\\Delta Y / Y}{\\Delta X / X} = \\frac{MPP}{APP}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Range",
+            "MPP and APP",
+            "Ep",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "I",
+              "Origin to maximum APP",
+              "MPP above APP; APP rising",
+              "Above 1",
+              "Irrational: fixed input under-used; keep adding the variable input"
+            ],
+            [
+              "II",
+              "Maximum APP to maximum TPP",
+              "MPP below APP, both falling, MPP positive",
+              "Between 1 and 0",
+              "Rational zone: the optimum lies here"
+            ],
+            [
+              "III",
+              "Beyond maximum TPP",
+              "MPP negative; TPP falling",
+              "Below 0",
+              "Irrational: too much variable input"
+            ]
+          ],
+          "caption": "MPP cuts APP from above at maximum APP; MPP is zero at maximum TPP"
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Diminishing returns",
+            "definition": "Short-run law: output added by successive units of one variable input falls, other inputs fixed."
+          },
+          "b": {
+            "term": "Returns to scale",
+            "definition": "Long-run concept: response of output when all inputs are changed in the same proportion."
+          },
+          "difference": "One input varies in the first; all inputs vary together in the second.",
+          "test": "'Fertiliser doses on one hectare' is diminishing returns; 'doubling land, labour and capital' is returns to scale.",
+          "common_error": "Calling Stage II 'decreasing returns to scale'."
+        }
+      ]
+    },
+    {
+      "key": "optimum",
+      "title": "How much input to use",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stage II only marks the boundaries; prices fix the exact point. Profit is highest where the value added by the last unit of input equals its cost."
+        },
+        {
+          "type": "formula",
+          "label": "Optimum input use",
+          "latex": "MVP = MFC \\;\\Rightarrow\\; MPP \\times P_y = P_x \\;\\Rightarrow\\; MPP = \\frac{P_x}{P_y}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Each unit of a fertiliser package costs ₹3,000. Successive units add 4.0, 3.0, 2.0, 1.5, 1.0 and 0.5 quintals of grain per hectare. Grain sells at ₹2,000 per quintal. How many units should the farmer apply?",
+          "steps": [
+            "Marginal value product = MPP × ₹2,000: ₹8,000, ₹6,000, ₹4,000, ₹3,000, ₹2,000, ₹1,000.",
+            "Marginal factor cost = ₹3,000 per unit.",
+            "Units 1 to 3 add more than they cost (MVP above ₹3,000).",
+            "At unit 4, MVP = ₹3,000 = MFC: the optimum.",
+            "Unit 5 adds ₹2,000 for ₹3,000, a loss of ₹1,000, although total output is still rising."
+          ],
+          "answer": "Four units. Maximum profit comes before maximum yield; stopping at maximum TPP would waste the last two units."
+        }
+      ]
+    },
+    {
+      "key": "relations",
+      "title": "Factor-factor and product-product relations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Isoquant",
+              "text": "Curve of input combinations giving the same output. Its slope is the **marginal rate of technical substitution (MRTS)**: units of X2 replaced by one unit of X1."
+            },
+            {
+              "label": "Least-cost combination",
+              "text": "Where MRTS = Px1 ÷ Px2, the isoquant touches the lowest **iso-cost line**. Example: substituting concentrates for green fodder in a dairy ration."
+            },
+            {
+              "label": "Production possibility curve",
+              "text": "Combinations of two products from a fixed bundle of resources. Its slope is the **marginal rate of product substitution (MRPS)**."
+            },
+            {
+              "label": "Optimum product mix",
+              "text": "Where MRPS = Py1 ÷ Py2 taken inversely, the curve touches the highest **iso-revenue line**."
+            },
+            {
+              "label": "Enterprise relations",
+              "text": "**Competitive** (paddy against maize for the same land), **complementary** (a legume raising the next cereal's yield), **supplementary** (backyard poultry using spare family labour), **joint** (wheat grain and straw, in fixed proportion)."
+            },
+            {
+              "label": "Equi-marginal returns",
+              "text": "Limited capital should go to each use until the marginal return per rupee is equal in all uses; the return forgone in the next-best use is the **opportunity cost**."
+            },
+            {
+              "label": "Comparative advantage",
+              "text": "Regions and farms specialise in the enterprise with the highest relative, not absolute, return."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Cobb-Douglas production function",
+          "latex": "Y = aX_1^{b_1}X_2^{b_2}, \\quad b_1 + b_2 = \\text{returns to scale}"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the Cobb-Douglas form each exponent is the **elasticity of production** of that input, which is why it is the standard function fitted to Indian farm data."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Rational zone of production: Stage II (distractors: Stage I because APP is rising, Stage III)."
+            },
+            {
+              "angle": "Where Stage II begins: MPP = APP, APP maximum (distractors: MPP maximum, TPP maximum)."
+            },
+            {
+              "angle": "Value of Ep when TPP is maximum: zero (distractors: 1, infinity, negative)."
+            },
+            {
+              "angle": "Relation between wheat grain and straw: joint products (distractors: complementary, supplementary)."
+            },
+            {
+              "angle": "Reward of management or entrepreneurship: profit (distractors: interest, rent); labour is the perishable factor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

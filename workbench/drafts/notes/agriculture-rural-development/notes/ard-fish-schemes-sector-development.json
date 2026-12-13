@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-fish-schemes-sector-development",
+  "title": "Fisheries schemes: PMMSY, FIDF and PM-MKSSY",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Fisheries and Aquaculture",
+    "topic_id": "6c0fe741-4bca-4d70-8fa0-9d631e768f4e",
+    "microtopic_id": "8d51c02d-55c2-456c-9cf3-1fcd1f895496",
+    "microtopic_name": "Fisheries schemes and sector development"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Matsya Sampada Yojana: Operational Guidelines, Department of Fisheries (2020)",
+    "Fisheries and Aquaculture Infrastructure Development Fund: Guidelines and Cabinet decisions of 2018 and 2024",
+    "Cabinet decision on Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (8 February 2024)",
+    "RBI/Government guidelines on Kisan Credit Card for animal husbandry and fisheries (2019)"
+  ],
+  "one_line": "PMMSY (launched 10 September 2020, ₹20,050 crore) is the umbrella fisheries scheme; FIDF (₹7,522.48 crore, 2018-19) gives concessional infrastructure loans through NABARD, NCDC and banks.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pmmsy",
+      "prompt": "When was PMMSY launched and with what outlay?",
+      "answer": "10 September 2020; ₹20,050 crore for 2020-21 to 2024-25 (Centre ₹9,407 crore, States ₹4,880 crore, beneficiaries ₹5,763 crore).",
+      "section_key": "pmmsy"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What is the beneficiary subsidy under PMMSY?",
+      "answer": "40% of unit cost for general category and 60% for Scheduled Castes, Scheduled Tribes and women.",
+      "section_key": "pmmsy"
+    },
+    {
+      "key": "fidf",
+      "prompt": "What is the size of FIDF and who are its nodal loaning entities?",
+      "answer": "₹7,522.48 crore; NABARD, National Cooperative Development Corporation and all scheduled banks.",
+      "section_key": "fidf"
+    },
+    {
+      "key": "fidf-rate",
+      "prompt": "What interest support does FIDF give?",
+      "answer": "Interest subvention of up to 3% a year, with lending at not less than 5%; repayment up to 12 years including a 2-year moratorium.",
+      "section_key": "fidf"
+    },
+    {
+      "key": "mkssy",
+      "prompt": "What is PM-MKSSY?",
+      "answer": "A Central Sector sub-scheme of PMMSY approved in February 2024: ₹6,000 crore over 2023-24 to 2026-27, to formalise the sector.",
+      "section_key": "pmmsy"
+    },
+    {
+      "key": "kcc",
+      "prompt": "Since when do fishers get Kisan Credit Cards, and for what?",
+      "answer": "Since 2018-19, for working capital of fisheries and animal husbandry, with interest subvention as for crop loans.",
+      "section_key": "credit"
+    },
+    {
+      "key": "ban",
+      "prompt": "How long is the uniform marine fishing ban, and when?",
+      "answer": "61 days: 15 April–14 June on the east coast and 1 June–31 July on the west coast.",
+      "section_key": "welfare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From Blue Revolution to PMMSY",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Centrally Sponsored Scheme **Blue Revolution: Integrated Development and Management of Fisheries** (**2015-16**, ₹3,000 crore) merged earlier schemes. It was succeeded in 2020 by the **Pradhan Mantri Matsya Sampada Yojana (PMMSY)**, run by the Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying. Output figures and institutions are in the note on fisheries institutions and marine exports."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fish-output",
+              "claim": "Fish production, 2024-25 (provisional)",
+              "value": "197.75 lakh tonnes, against 95.79 lakh tonnes in 2013-14",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Fisheries, Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmmsy",
+      "title": "PMMSY and its sub-scheme",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "PMMSY"
+          ],
+          "rows": [
+            [
+              "Launch",
+              "**10 September 2020** (announced in Budget 2019-20; part of the Atmanirbhar Bharat package)"
+            ],
+            [
+              "Outlay and period",
+              "**₹20,050 crore**, 2020-21 to 2024-25; continued through 2025-26"
+            ],
+            [
+              "Structure",
+              "Central Sector component (fully Centre-funded) and Centrally Sponsored component"
+            ],
+            [
+              "Centre : State share",
+              "60 : 40 general States; 90 : 10 North-Eastern and Himalayan States; 100% for Union Territories"
+            ],
+            [
+              "Beneficiary subsidy",
+              "**40%** of unit cost for general category; **60%** for SC, ST and women"
+            ],
+            [
+              "Original targets for 2024-25",
+              "Production 22 million tonnes; exports ₹1 lakh crore; aquaculture productivity 3 to 5 tonnes per ha; post-harvest loss 20–25% to about 10%; 55 lakh jobs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM-MKSSY",
+              "text": "**Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana**, approved on **8 February 2024**: a Central Sector sub-scheme of **₹6,000 crore** for **2023-24 to 2026-27**, half of it from World Bank and AFD loans. It formalises the sector through digital identities on the **National Fisheries Digital Platform** (launched September 2024) and supports aquaculture insurance."
+            },
+            {
+              "label": "Implementing agency",
+              "text": "The **National Fisheries Development Board**, Hyderabad, for Central Sector components; State fisheries departments for the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fidf",
+      "title": "FIDF: the infrastructure loan window",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Set up",
+              "text": "**2018-19**, fund size **₹7,522.48 crore**, of which ₹5,266.40 crore is to be raised by the nodal loaning entities."
+            },
+            {
+              "label": "Nodal loaning entities",
+              "text": "**NABARD** (lends to State Governments and State entities), **NCDC** (co-operatives) and **all scheduled banks** (private entrepreneurs and others)."
+            },
+            {
+              "label": "Terms",
+              "text": "Loan up to **80%** of project cost; interest subvention up to **3%** a year so that the borrower pays **not less than 5%**; repayment up to **12 years** including a **2-year moratorium**."
+            },
+            {
+              "label": "Extension",
+              "text": "In February 2024 the Cabinet extended FIDF for three years, **2023-24 to 2025-26**, within the same fund size, and added credit guarantee cover from the existing animal husbandry infrastructure guarantee fund."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fidf-status",
+              "claim": "FIDF approved period",
+              "value": "Extended up to 31 March 2026; continuation into the next Finance Commission cycle not confirmed in this note",
+              "as_of": "2024-02-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Fisheries, Government of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMMSY",
+            "definition": "Umbrella scheme giving grants: 40% or 60% subsidy on unit cost to beneficiaries, shared by Centre and State."
+          },
+          "b": {
+            "term": "FIDF",
+            "definition": "Loan fund giving concessional credit with up to 3% interest subvention through NABARD, NCDC and banks."
+          },
+          "difference": "PMMSY is subsidy; FIDF is interest-subvented loan for infrastructure.",
+          "test": "'Nodal loaning entity', 'moratorium' or 'interest subvention' point to FIDF; '60% for women' points to PMMSY.",
+          "common_error": "Quoting ₹20,050 crore as the size of FIDF, or naming NABARD as the implementing agency of PMMSY."
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Credit: KCC for fishers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Kisan Credit Card** was extended to fisheries and animal husbandry in **2018-19**. It covers working capital (seed, feed, fuel, ice, lease rent, labour). Fishers and fish farmers get the **2%** interest subvention on short-term loans and a further **3%** for prompt repayment, giving an effective rate of **4%**. Budget 2025-26 announced a rise in the loan ceiling under the Modified Interest Subvention Scheme from **₹3 lakh to ₹5 lakh**, covering farmers, fishers and dairy farmers; fisheries-only borrowers earlier had a subvention ceiling of ₹2 lakh. NABARD refinances co-operative banks and regional rural banks for these loans. See the note on Kisan Credit Card and agricultural credit targets."
+        }
+      ]
+    },
+    {
+      "key": "welfare",
+      "title": "Welfare and resource management",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fishing ban",
+              "text": "A uniform **61-day** ban on mechanised fishing in the exclusive economic zone: **15 April–14 June** (east coast) and **1 June–31 July** (west coast), to protect breeding stocks."
+            },
+            {
+              "label": "Lean-period support",
+              "text": "Under PMMSY a fisher family saves ₹1,500 and governments add ₹3,000, giving **₹4,500** over the three ban or lean months."
+            },
+            {
+              "label": "Accident insurance",
+              "text": "Group accident cover under PMMSY: **₹5 lakh** for death or permanent total disability, **₹2.5 lakh** for permanent partial disability, ₹25,000 for hospitalisation; premium paid by government."
+            },
+            {
+              "label": "Policy",
+              "text": "**National Policy on Marine Fisheries, 2017** guides marine resource management. Budget 2025-26 announced a framework for sustainable fishing in the exclusive economic zone and high seas, with a focus on the Andaman and Nicobar and Lakshadweep islands."
+            },
+            {
+              "label": "Days",
+              "text": "National Fish Farmers' Day: 10 July. World Fisheries Day: 21 November."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: PMMSY subsidy",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A woman fish farmer in a general-category State sets up a biofloc unit with a PMMSY unit cost of ₹7.5 lakh. What subsidy does she get, how is it shared, and how much must she arrange?",
+          "steps": [
+            "Subsidy rate for women = 60% of unit cost = ₹7.5 lakh × 60% = ₹4.5 lakh.",
+            "Central share (60% of subsidy) = ₹2.7 lakh.",
+            "State share (40% of subsidy) = ₹1.8 lakh.",
+            "Beneficiary contribution = ₹7.5 lakh − ₹4.5 lakh = ₹3.0 lakh, which may be own funds or a bank loan."
+          ],
+          "answer": "Subsidy ₹4.5 lakh (Centre ₹2.7 lakh, State ₹1.8 lakh); beneficiary share ₹3.0 lakh."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total outlay of PMMSY: ₹20,050 crore (distractors: ₹7,522 crore, ₹6,000 crore, ₹3,000 crore)."
+            },
+            {
+              "angle": "Nodal loaning entities of FIDF: NABARD, NCDC and scheduled banks (distractor: SIDBI)."
+            },
+            {
+              "angle": "PMMSY subsidy for women beneficiaries: 60% (distractors: 40%, 50%, 75%)."
+            },
+            {
+              "angle": "Minimum lending rate to borrowers under FIDF: 5% a year, after up to 3% subvention."
+            },
+            {
+              "angle": "PM-MKSSY is a sub-scheme of: PMMSY; outlay ₹6,000 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

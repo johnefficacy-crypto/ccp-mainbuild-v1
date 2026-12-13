@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-precision-agriculture-digital-tools",
+  "title": "Precision agriculture and digital tools: GPS, NDVI, drones and AgriStack",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "efc748fc-956d-4f13-b913-4261e9d701a3",
+    "microtopic_name": "Precision agriculture and digital tools"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Agriculture Mission, Cabinet approval of 2 September 2024 (Press Information Bureau)",
+    "Drone Rules, 2021 (Ministry of Civil Aviation) and SOP for drone application of pesticides (Department of Agriculture and Farmers Welfare, 2021)",
+    "ICAR Handbook of Agriculture, chapter on precision farming",
+    "NABARD Annual Report (digitisation initiatives)"
+  ],
+  "one_line": "Precision agriculture applies the right input at the right place, time and rate using GPS, sensors and variable-rate machines; the ₹2,817 crore Digital Agriculture Mission (2024) builds AgriStack with farmer IDs.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Define precision agriculture in one line.",
+      "answer": "Site-specific management that matches inputs to variability within a field: right input, right amount, right place, right time.",
+      "section_key": "context"
+    },
+    {
+      "key": "ndvi",
+      "prompt": "Give the NDVI formula and its range.",
+      "answer": "(NIR − Red) ÷ (NIR + Red); from −1 to +1, with dense healthy vegetation near +1.",
+      "section_key": "tools"
+    },
+    {
+      "key": "dam",
+      "prompt": "When was the Digital Agriculture Mission approved and with what outlay?",
+      "answer": "On 2 September 2024; ₹2,817 crore, of which the central share is ₹1,940 crore.",
+      "section_key": "mission"
+    },
+    {
+      "key": "agristack",
+      "prompt": "Name the three foundational registries of AgriStack.",
+      "answer": "Farmers' registry, geo-referenced village maps and crop sown registry.",
+      "section_key": "mission"
+    },
+    {
+      "key": "farmer-id",
+      "prompt": "What is the Farmer ID target?",
+      "answer": "Digital identities for 11 crore farmers by 2026-27.",
+      "section_key": "mission"
+    },
+    {
+      "key": "drone-class",
+      "prompt": "Which weight class is a drone of 2-25 kg under the Drone Rules, 2021?",
+      "answer": "Small (nano up to 250 g; micro 250 g-2 kg; medium 25-150 kg; large above 150 kg).",
+      "section_key": "tools"
+    },
+    {
+      "key": "eshakti",
+      "prompt": "What is NABARD's e-Shakti?",
+      "answer": "A project started in 2015 to digitise self-help group records so that banks can assess groups for credit.",
+      "section_key": "nabard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What precision agriculture is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conventional farming treats a field as uniform. **Precision agriculture** (site-specific crop management) measures the variation in soil and crop within the field and varies seed, water, fertiliser and pesticide to match it: the **right input, in the right amount, at the right place and time**. The gains are lower input cost, higher input-use efficiency and less pollution. On small Indian holdings it mostly appears as low-cost tools (leaf colour chart, laser levelling, micro-irrigation, drone spraying on hire) and as digital advisory. See the note on farm implements and mechanisation for drone subsidy schemes."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "GPS / GNSS",
+              "definition": "Satellite positioning that fixes location in the field; guides machinery and geo-tags samples. India's own system is NavIC."
+            },
+            {
+              "term": "GIS",
+              "definition": "Software that stores, layers and analyses mapped data such as soil-test, yield and boundary maps."
+            },
+            {
+              "term": "Remote sensing",
+              "definition": "Sensing crop and soil condition from satellites or drones without contact; healthy leaves reflect strongly in near-infrared and absorb red light."
+            },
+            {
+              "term": "NDVI",
+              "definition": "Normalised Difference Vegetation Index = (NIR − Red) ÷ (NIR + Red). Range **−1 to +1**; water is negative, bare soil near zero, dense crop high."
+            },
+            {
+              "term": "Variable rate technology",
+              "definition": "Applicators that change the input rate on the move from a prescription map or a live sensor."
+            },
+            {
+              "term": "Leaf colour chart and SPAD meter",
+              "definition": "Low-cost and hand-held ways to read leaf greenness and time nitrogen top-dressing."
+            },
+            {
+              "term": "Laser land leveller",
+              "definition": "Laser-guided scraper that levels the field precisely, saving irrigation water and improving crop stand."
+            },
+            {
+              "term": "Drones",
+              "definition": "Used for spraying, mapping and crop-loss assessment. **Drone Rules, 2021** classes: nano (up to 250 g), micro (250 g-2 kg), small (2-25 kg), medium (25-150 kg), large (above 150 kg)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A drone sensor records reflectance of 0.50 in near-infrared and 0.10 in red over plot A, and 0.30 and 0.20 over plot B. Which plot needs attention?",
+          "steps": [
+            "NDVI of A = (0.50 − 0.10) ÷ (0.50 + 0.10) = 0.40 ÷ 0.60 = 0.67.",
+            "NDVI of B = (0.30 − 0.20) ÷ (0.30 + 0.20) = 0.10 ÷ 0.50 = 0.20.",
+            "Higher NDVI means denser, healthier canopy."
+          ],
+          "answer": "Plot B (NDVI 0.20) is stressed or sparse and should be scouted; plot A (0.67) is healthy."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GPS",
+            "definition": "Satellite-based system that tells where a point is on the ground."
+          },
+          "b": {
+            "term": "GIS",
+            "definition": "Computer system that stores and analyses map layers about those points."
+          },
+          "difference": "GPS gives location; GIS analyses data tied to location.",
+          "test": "'Position', 'navigation' or 'guidance' means GPS; 'layers', 'maps' or 'overlay' means GIS.",
+          "common_error": "Saying GPS produces soil fertility maps; it only supplies coordinates for them."
+        }
+      ]
+    },
+    {
+      "key": "mission",
+      "title": "Digital Agriculture Mission and AgriStack",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Approval",
+              "text": "Union Cabinet, **2 September 2024**; outlay **₹2,817 crore** (central share **₹1,940 crore**); Ministry of Agriculture and Farmers Welfare."
+            },
+            {
+              "label": "AgriStack",
+              "text": "A farmer-centric digital public infrastructure with three registries: the **farmers' registry**, **geo-referenced village maps** and the **crop sown registry**. Each farmer gets a **Farmer ID** linked to land records, built and held by the States."
+            },
+            {
+              "label": "Krishi Decision Support System",
+              "text": "Combines remote-sensing data on crops, soil, weather and water on one geospatial platform."
+            },
+            {
+              "label": "Digital Crop Survey",
+              "text": "Plot-level, app-based recording of the crop sown each season; replaces manual girdawari and feeds the crop sown registry."
+            },
+            {
+              "label": "Digital General Crop Estimation Survey",
+              "text": "Yield estimates from scientifically designed crop-cutting experiments recorded digitally."
+            },
+            {
+              "label": "Use",
+              "text": "Faster, paperless crop loans and Kisan Credit Cards, crop insurance settlement, procurement and targeted advisories, because identity, land and crop are verified online."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dam-outlay",
+              "claim": "Digital Agriculture Mission outlay",
+              "value": "₹2,817 crore, of which central share ₹1,940 crore",
+              "as_of": "2024-09-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "farmer-ids",
+              "claim": "Farmer IDs generated under AgriStack",
+              "value": "About 11.64 crore against a target of 11 crore by 2026-27",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other-tools",
+      "title": "Other digital and space-based tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Kisan Call Centre",
+              "2004",
+              "Toll-free advisory on 1800-180-1551"
+            ],
+            [
+              "FASAL",
+              "2006",
+              "Pre-harvest crop forecasts from space, agro-meteorology and land observations"
+            ],
+            [
+              "Mahalanobis National Crop Forecast Centre",
+              "2012",
+              "New Delhi; operational remote-sensing crop forecasts and drought assessment"
+            ],
+            [
+              "e-NAM",
+              "2016",
+              "Online trading across regulated markets"
+            ],
+            [
+              "Meghdoot app",
+              "2019",
+              "Location-specific weather-based crop advisories from the India Meteorological Department and ICAR"
+            ],
+            [
+              "YES-TECH and WINDS",
+              "2023",
+              "Technology-based yield estimation and a denser weather-station network for crop insurance"
+            ],
+            [
+              "National Pest Surveillance System",
+              "2024",
+              "AI-based pest identification from field photographs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "e-Shakti",
+              "text": "Digitisation of self-help group accounts, begun in **2015**, giving banks real-time data for credit linkage."
+            },
+            {
+              "label": "PACS computerisation",
+              "text": "NABARD is the national implementing agency for the central project (approved 2022, **₹2,516 crore**) to put about **63,000** Primary Agricultural Credit Societies on common software."
+            },
+            {
+              "label": "AgriSURE",
+              "text": "A **₹750 crore** fund for agri start-ups and rural enterprises launched in September 2024, managed by NABARD's subsidiary NABVENTURES."
+            },
+            {
+              "label": "Credit",
+              "text": "Bank loans to farmers and custom hiring centres for drones, sensors and laser levellers are term credit eligible for NABARD refinance."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pacs-computerisation",
+              "claim": "PACS computerisation project: outlay and coverage",
+              "value": "₹2,516 crore; about 63,000 functional PACS",
+              "as_of": "2022-06-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Cooperation / NABARD"
+            },
+            {
+              "key": "agrisure",
+              "claim": "AgriSURE fund size",
+              "value": "₹750 crore",
+              "as_of": "2024-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABARD / NABVENTURES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NDVI uses which two bands: near-infrared and red (distractors: blue and green, thermal and red)."
+            },
+            {
+              "angle": "Outlay of the Digital Agriculture Mission: ₹2,817 crore (distractors: ₹1,261 crore, ₹2,516 crore, ₹750 crore)."
+            },
+            {
+              "angle": "Not a registry of AgriStack: soil health registry (the three are farmers, village maps, crop sown)."
+            },
+            {
+              "angle": "Drone of 20 kg falls in which class: small (distractors: micro, medium)."
+            },
+            {
+              "angle": "NABARD's SHG digitisation project: e-Shakti (distractors: e-NAM, AgriSURE, Kisan Suvidha)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

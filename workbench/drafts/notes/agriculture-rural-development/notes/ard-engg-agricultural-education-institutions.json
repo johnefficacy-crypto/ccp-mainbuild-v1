@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-agricultural-education-institutions",
+  "title": "Agricultural education: ICAR, agricultural universities and training institutes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "f858f233-3a83-4ffa-972e-e02d7ebf56be",
+    "microtopic_name": "Agricultural education and institutions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Annual Report (DARE/ICAR), latest edition",
+    "ICAR Model Act for Agricultural Universities and Sixth Deans' Committee Report (2024)",
+    "NABARD Annual Report (chapter on BIRD and capacity building)"
+  ],
+  "one_line": "ICAR (1929), under DARE, coordinates agricultural education through State Agricultural Universities built on the land-grant pattern; the first was at Pantnagar in 1960.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "icar-year",
+      "prompt": "When and as what was ICAR founded?",
+      "answer": "On 16 July 1929 as the Imperial Council of Agricultural Research, on the recommendation of the Royal Commission on Agriculture (1926).",
+      "section_key": "apex"
+    },
+    {
+      "key": "dare",
+      "prompt": "Under which department does ICAR work, and when was it created?",
+      "answer": "The Department of Agricultural Research and Education (DARE), created in 1973 in the Ministry of Agriculture and Farmers Welfare.",
+      "section_key": "apex"
+    },
+    {
+      "key": "first-sau",
+      "prompt": "Which was India's first State Agricultural University?",
+      "answer": "G. B. Pant University of Agriculture and Technology, Pantnagar (then Uttar Pradesh, now Uttarakhand), set up in 1960 on the US land-grant pattern.",
+      "section_key": "universities"
+    },
+    {
+      "key": "deemed",
+      "prompt": "Name ICAR's four deemed universities.",
+      "answer": "IARI New Delhi, IVRI Izatnagar, NDRI Karnal and CIFE Mumbai.",
+      "section_key": "universities"
+    },
+    {
+      "key": "asrb",
+      "prompt": "Which body recruits scientists to the Agricultural Research Service?",
+      "answer": "The Agricultural Scientists Recruitment Board (ASRB), set up in 1973.",
+      "section_key": "apex"
+    },
+    {
+      "key": "bird",
+      "prompt": "Which training institute did NABARD set up, where and when?",
+      "answer": "The Bankers Institute of Rural Development (BIRD), Lucknow, in 1983; it also has campuses at Mangaluru and Kolkata.",
+      "section_key": "training"
+    },
+    {
+      "key": "edu-day",
+      "prompt": "When is Agricultural Education Day observed and why?",
+      "answer": "On 3 December, the birth anniversary of Dr Rajendra Prasad, India's first Union Minister of Agriculture.",
+      "section_key": "universities"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where agricultural education sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture is a State subject, so most teaching is done by **State Agricultural Universities (SAUs)** created under State Acts. The Centre coordinates standards, funds part of the system and runs national institutes through the **Indian Council of Agricultural Research (ICAR)**. The model is the US **land-grant** college: one university integrates **teaching, research and extension** for its State. Questions in the NABARD paper are mostly factual: founding years, locations, firsts and who does what."
+        }
+      ]
+    },
+    {
+      "key": "apex",
+      "title": "ICAR and DARE",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "The **Royal Commission on Agriculture (1926)**, chaired by Lord Linlithgow, recommended a central research council. ICAR was registered as a society on **16 July 1929** as the Imperial Council of Agricultural Research; 16 July is ICAR Foundation Day."
+            },
+            {
+              "label": "Status",
+              "text": "An autonomous society under **DARE** (created **1973**). The Union Agriculture Minister is President of the ICAR Society; the **Director General of ICAR is also Secretary, DARE**."
+            },
+            {
+              "label": "Mandate",
+              "text": "Plans, coordinates and funds research and education in agriculture, horticulture, animal science and fisheries across the country."
+            },
+            {
+              "label": "Recruitment",
+              "text": "The **Agricultural Scientists Recruitment Board (ASRB, 1973)** recruits to the Agricultural Research Service (ARS)."
+            },
+            {
+              "label": "Quality",
+              "text": "The **National Agricultural Education Accreditation Board** accredits universities and colleges. Periodic **Deans' Committees** set course curricula: the Fifth (2016) declared agricultural degrees professional degrees; the Sixth (2024) aligned curricula with the National Education Policy 2020."
+            },
+            {
+              "label": "Admissions",
+              "text": "ICAR's All India quota seats are filled through national entrance tests run by the National Testing Agency."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "icar-network",
+              "claim": "Size of the ICAR system",
+              "value": "113 ICAR institutes; 74 agricultural universities; 731 Krishi Vigyan Kendras",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR / DARE"
+            },
+            {
+              "key": "icar-dg",
+              "claim": "Secretary, DARE and Director General, ICAR",
+              "value": "Dr Mangi Lal Jat (appointed April 2025)",
+              "as_of": "2025-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "DARE, Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "universities",
+      "title": "Universities and early institutes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Place",
+            "Year",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Imperial (now Indian) Agricultural Research Institute",
+              "Pusa, Bihar; moved to New Delhi in 1936",
+              "1905",
+              "Shifted after the 1934 Bihar earthquake; deemed university"
+            ],
+            [
+              "Indian Veterinary Research Institute",
+              "Izatnagar, Bareilly",
+              "1889",
+              "Began as the Imperial Bacteriological Laboratory at Pune; deemed university"
+            ],
+            [
+              "National Dairy Research Institute",
+              "Karnal",
+              "1923",
+              "Began at Bengaluru; headquarters moved to Karnal in 1955; deemed university"
+            ],
+            [
+              "Central Institute of Fisheries Education",
+              "Mumbai",
+              "1961",
+              "Deemed university for fisheries"
+            ],
+            [
+              "G. B. Pant University of Agriculture and Technology",
+              "Pantnagar",
+              "1960",
+              "First SAU; land-grant pattern"
+            ],
+            [
+              "Central Agricultural University",
+              "Imphal",
+              "1993",
+              "First central agricultural university"
+            ],
+            [
+              "Rani Lakshmi Bai Central Agricultural University",
+              "Jhansi",
+              "2014",
+              "Serves Bundelkhand"
+            ],
+            [
+              "Dr Rajendra Prasad Central Agricultural University",
+              "Pusa, Samastipur",
+              "2016",
+              "Converted from a State university"
+            ]
+          ],
+          "caption": "Deemed universities, the first SAU and the three central agricultural universities"
+        },
+        {
+          "type": "paragraph",
+          "text": "The 74 agricultural universities comprise State agricultural, veterinary, horticultural and fisheries universities, the four deemed universities, three central agricultural universities and central universities with agriculture faculties. **Agricultural Education Day** is observed on **3 December**. **Student READY** (Rural Entrepreneurship Awareness Development Yojana, 2015) gives final-year undergraduates rural work experience and industry attachment."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "State Agricultural University",
+            "definition": "Created by a State Act; funded mainly by the State; ICAR gives development grants and sets norms."
+          },
+          "b": {
+            "term": "ICAR deemed university",
+            "definition": "An ICAR research institute given degree-awarding status by the Centre; funded by ICAR."
+          },
+          "difference": "SAUs serve a State with teaching, research and extension; deemed universities are national institutes.",
+          "test": "A name with a State or a person and 'University' is usually an SAU; IARI, IVRI, NDRI, CIFE are the deemed four.",
+          "common_error": "Calling IARI the first agricultural university; the first was Pantnagar (1960)."
+        }
+      ]
+    },
+    {
+      "key": "training",
+      "title": "Training and management institutes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institute",
+            "Place",
+            "Set up",
+            "Under / role"
+          ],
+          "rows": [
+            [
+              "NAARM (National Academy of Agricultural Research Management)",
+              "Hyderabad",
+              "1976",
+              "ICAR; trains ARS scientists"
+            ],
+            [
+              "MANAGE (National Institute of Agricultural Extension Management)",
+              "Hyderabad",
+              "1987",
+              "Ministry of Agriculture; extension management"
+            ],
+            [
+              "NIAM (Ch. Charan Singh National Institute of Agricultural Marketing)",
+              "Jaipur",
+              "1988",
+              "Ministry of Agriculture; marketing"
+            ],
+            [
+              "NIRDPR (National Institute of Rural Development and Panchayati Raj)",
+              "Hyderabad",
+              "1958 origin",
+              "Ministry of Rural Development"
+            ],
+            [
+              "VAMNICOM (Vaikunth Mehta National Institute of Cooperative Management)",
+              "Pune",
+              "1967",
+              "Co-operative management"
+            ],
+            [
+              "IRMA (Institute of Rural Management Anand)",
+              "Anand",
+              "1979",
+              "Founded by Dr Verghese Kurien"
+            ],
+            [
+              "BIRD (Bankers Institute of Rural Development)",
+              "Lucknow",
+              "1983",
+              "NABARD; trains rural bankers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's role** is in training rural finance staff, not in degree education. **BIRD**, Lucknow (1983), with campuses at Mangaluru and Kolkata, trains officers of co-operative banks, Regional Rural Banks and commercial banks in agricultural credit, microfinance and project appraisal. The finance note on development financial institutions covers NABARD's other functions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the classification",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question lists Pantnagar University, NDRI Karnal, CAU Imphal and NAARM Hyderabad and asks which one is a deemed university under ICAR, and which body would recruit its scientists.",
+          "steps": [
+            "Pantnagar (1960) is created by a State Act: a State Agricultural University.",
+            "CAU Imphal (1993) is created by an Act of Parliament: a central agricultural university.",
+            "NAARM (1976) is an ICAR training academy, not a university.",
+            "NDRI Karnal is an ICAR institute with deemed-university status.",
+            "ICAR scientists belong to the Agricultural Research Service, recruited by ASRB."
+          ],
+          "answer": "NDRI Karnal is the deemed university; its scientists are recruited by ASRB."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "ICAR founding date: 16 July 1929 (distractors: 1905, 1935, 1965)."
+            },
+            {
+              "angle": "First State Agricultural University: Pantnagar, 1960 (distractors: PAU Ludhiana, IARI, TNAU)."
+            },
+            {
+              "angle": "Match the institute to its city: MANAGE and NAARM Hyderabad, NIAM Jaipur, VAMNICOM Pune, BIRD Lucknow."
+            },
+            {
+              "angle": "Odd one out among deemed universities: IARI, IVRI, NDRI, CIFE (distractor: CAU Imphal)."
+            },
+            {
+              "angle": "Agricultural Education Day: 3 December (distractors: 16 July, 23 December Kisan Diwas)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

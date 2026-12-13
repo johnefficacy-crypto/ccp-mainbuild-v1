@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-union-budget-agriculture-allocations",
+  "title": "Union Budget and agriculture: reading the allocations (2026-27)",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "4ae25a21-8514-427f-855d-9f93db330ab2",
+    "microtopic_name": "Union Budget and agriculture allocations"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27: Expenditure Budget, Demands for Grants of the Ministry of Agriculture and Farmers Welfare",
+    "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Agriculture and Farmers Welfare",
+    "Union Budget Speeches 2025-26 (1 February 2025) and 2026-27 (1 February 2026)",
+    "Cabinet decision of 3 October 2024 on PM-RKVY and Krishonnati Yojana (PIB)"
+  ],
+  "one_line": "Union Budget 2026-27 gives the Ministry of Agriculture and Farmers Welfare ₹1,40,529 crore; PM-KISAN (₹63,500 crore) and interest subvention (₹22,600 crore) alone take about 61% of it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "total",
+      "prompt": "What is the 2026-27 allocation to the Ministry of Agriculture and Farmers Welfare?",
+      "answer": "₹1,40,529 crore, 5.4% above the Revised Estimates for 2025-26.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pmkisan",
+      "prompt": "What is the 2026-27 allocation for PM-KISAN and its share of the Ministry's budget?",
+      "answer": "₹63,500 crore, about 45% of the Ministry's budget; unchanged from 2025-26.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "miss",
+      "prompt": "What is the 2026-27 allocation for the Modified Interest Subvention Scheme?",
+      "answer": "₹22,600 crore, about 16% of the Ministry's budget, the second-largest head.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "depts",
+      "prompt": "Which two departments make up the Ministry of Agriculture and Farmers Welfare?",
+      "answer": "Department of Agriculture and Farmers Welfare (DA&FW) and Department of Agricultural Research and Education (DARE, which funds ICAR).",
+      "section_key": "where"
+    },
+    {
+      "key": "outside",
+      "prompt": "Which big farm-related subsidies lie outside the Agriculture Ministry's budget?",
+      "answer": "Fertiliser subsidy (Department of Fertilisers) and food subsidy (Department of Food and Public Distribution).",
+      "section_key": "where"
+    },
+    {
+      "key": "umbrella",
+      "prompt": "Into which two umbrella schemes were centrally sponsored agriculture schemes merged in October 2024?",
+      "answer": "Pradhan Mantri Rashtriya Krishi Vikas Yojana (PM-RKVY) and Krishonnati Yojana, with a combined outlay of ₹1,01,321.61 crore.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "pmddky",
+      "prompt": "What is the PM Dhan-Dhaanya Krishi Yojana?",
+      "answer": "Announced in Budget 2025-26: 100 low-productivity districts, six years from 2025-26, ₹24,000 crore a year by converging 36 schemes of 11 ministries.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "where",
+      "title": "Where agriculture sits in the Budget",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Union Budget is presented on **1 February**; spending is voted through **Demands for Grants**, one or more per ministry. Agriculture spending is spread across several demands, so the 'agriculture budget' quoted in news is usually only the Ministry of Agriculture and Farmers Welfare."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ministry or department",
+            "What it carries"
+          ],
+          "rows": [
+            [
+              "Department of Agriculture and Farmers Welfare (DA&FW)",
+              "PM-KISAN, interest subvention, crop insurance, PM-RKVY, Krishonnati Yojana, PM-AASHA"
+            ],
+            [
+              "Department of Agricultural Research and Education (DARE)",
+              "ICAR, central agricultural universities"
+            ],
+            [
+              "Ministry of Fisheries, Animal Husbandry and Dairying",
+              "PMMSY, Rashtriya Gokul Mission, livestock health; a separate ministry since 2019"
+            ],
+            [
+              "Department of Fertilisers (Ministry of Chemicals and Fertilisers)",
+              "Urea subsidy and nutrient-based subsidy for P and K fertilisers"
+            ],
+            [
+              "Department of Food and Public Distribution",
+              "Food subsidy to FCI and states under PMGKAY"
+            ],
+            [
+              "Ministry of Rural Development; Ministry of Jal Shakti; Ministry of Cooperation",
+              "Rural employment and housing; PMKSY irrigation components; PACS and co-operatives"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Central sector scheme",
+              "definition": "Funded 100% and implemented by the Centre: PM-KISAN, interest subvention, formation of 10,000 FPOs."
+            },
+            {
+              "term": "Centrally sponsored scheme",
+              "definition": "Cost shared with states, usually 60:40 and 90:10 for north-eastern and Himalayan states: PM-RKVY, Krishonnati Yojana."
+            },
+            {
+              "term": "BE and RE",
+              "definition": "Budget Estimates are the allocation for the coming year; Revised Estimates are the mid-year update for the current year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Allocations for 2026-27",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "moafw-be-2627",
+              "claim": "Ministry of Agriculture and Farmers Welfare, Budget Estimates 2026-27",
+              "value": "₹1,40,529 crore (5.4% above RE 2025-26)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "pmkisan-be-2627",
+              "claim": "PM-KISAN, Budget Estimates 2026-27",
+              "value": "₹63,500 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "miss-be-2627",
+              "claim": "Modified Interest Subvention Scheme, Budget Estimates 2026-27",
+              "value": "₹22,600 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "pmfby-be-2627",
+              "claim": "Pradhan Mantri Fasal Bima Yojana, Budget Estimates 2026-27",
+              "value": "₹12,200 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "dahd-be-2627",
+              "claim": "Department of Animal Husbandry and Dairying, Budget Estimates 2026-27",
+              "value": "₹6,153.46 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For comparison, the Budget Estimates for **2025-26** were **₹1,37,756.55 crore** for the Ministry (DA&FW ₹1,27,290.16 crore; DARE ₹10,466.39 crore). Three points stand out in 2026-27: income transfer and credit subsidy dominate; PM-KISAN and interest subvention are flat in nominal terms; and crop insurance is lower than the previous year's revised spending."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the 2026-27 Budget Estimates, find the combined share of PM-KISAN and interest subvention in the Ministry's budget, and what is left for everything else.",
+          "steps": [
+            "PM-KISAN + MISS = ₹63,500 crore + ₹22,600 crore = ₹86,100 crore.",
+            "Share = ₹86,100 crore ÷ ₹1,40,529 crore = 61.3%.",
+            "PM-KISAN alone: ₹63,500 ÷ ₹1,40,529 = 45.2%; MISS alone: 16.1%.",
+            "Remainder = ₹1,40,529 − ₹86,100 = ₹54,429 crore.",
+            "That remainder covers crop insurance (₹12,200 crore), research, PM-RKVY, Krishonnati Yojana, PM-AASHA and all missions."
+          ],
+          "answer": "About 61% goes to two transfer and subsidy schemes; ₹54,429 crore (39%) funds everything else, including research and investment."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Announcements to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Budget",
+            "Announcement",
+            "Key number"
+          ],
+          "rows": [
+            [
+              "2025-26",
+              "PM Dhan-Dhaanya Krishi Yojana",
+              "100 districts; ₹24,000 crore a year for six years; 36 schemes of 11 ministries converged"
+            ],
+            [
+              "2025-26",
+              "Mission for Aatmanirbharta in Pulses",
+              "Six years; focus on tur, urad and masur; NAFED and NCCF to buy all that registered farmers offer for four years"
+            ],
+            [
+              "2025-26",
+              "Mission for Cotton Productivity; National Mission on High Yielding Seeds; Makhana Board in Bihar",
+              "Five-year cotton mission"
+            ],
+            [
+              "2025-26",
+              "Kisan Credit Card",
+              "Loan limit under interest subvention to rise from ₹3 lakh to ₹5 lakh"
+            ],
+            [
+              "2026-27",
+              "Bharat-VISTAAR",
+              "Multilingual AI advisory tool linked to AgriStack; ₹150 crore"
+            ],
+            [
+              "2026-27",
+              "Coconut Promotion Scheme and support for high-value crops",
+              "Coconut, cashew, cocoa and sandalwood in coastal regions; ₹350 crore under Support for High Value Agriculture"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **October 2024** the Cabinet rationalised DA&FW's centrally sponsored schemes into two umbrellas: **PM-RKVY** (₹57,074.72 crore; sustainable agriculture, with states free to re-allocate between components) and **Krishonnati Yojana** (₹44,246.89 crore; food security and self-sufficiency), total **₹1,01,321.61 crore**. **NABARD's** link to the Budget is threefold: the Budget announces the RIDF corpus and the agricultural credit target, and routes interest subvention to co-operative banks and RRBs through NABARD. See the notes on Kisan Credit Card and on priority sector lending and RIDF."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Budget of MoA&FW",
+            "definition": "Demands of DA&FW and DARE only: ₹1,40,529 crore in 2026-27."
+          },
+          "b": {
+            "term": "Spending on agriculture",
+            "definition": "The wider total, adding fertiliser and food subsidies, fisheries and animal husbandry, irrigation and rural development."
+          },
+          "difference": "The first is one ministry; the second spans several ministries and is far larger.",
+          "test": "If fertiliser subsidy or ICAR is mentioned, check which demand it belongs to.",
+          "common_error": "Adding fertiliser subsidy to the Agriculture Ministry's allocation, or leaving ICAR (DARE) out of it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Largest scheme in the Agriculture Ministry's budget: PM-KISAN, ₹63,500 crore (distractors: PMFBY, MISS, PM-RKVY)."
+            },
+            {
+              "angle": "Ministry allocation 2026-27: ₹1,40,529 crore (distractors: ₹1,37,757 crore of BE 2025-26, ₹1.27 lakh crore which is DA&FW alone in 2025-26)."
+            },
+            {
+              "angle": "Which department pays fertiliser subsidy: Department of Fertilisers, Ministry of Chemicals and Fertilisers (distractor: DA&FW)."
+            },
+            {
+              "angle": "PM Dhan-Dhaanya Krishi Yojana coverage: 100 districts, 36 schemes, 11 ministries (distractors: 112 aspirational districts, 500 blocks)."
+            },
+            {
+              "angle": "Central sector versus centrally sponsored: PM-KISAN is central sector; PM-RKVY is centrally sponsored."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

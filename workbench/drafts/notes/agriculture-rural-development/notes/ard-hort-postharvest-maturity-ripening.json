@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-postharvest-maturity-ripening",
+  "title": "Post-harvest physiology: maturity indices, ripening and storage of fruits",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "c33c0eb6-4a93-43aa-9dfc-571b43f805b8",
+    "microtopic_name": "Post-harvest physiology, maturity and ripening"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture: post-harvest management",
+    "Food Safety and Standards (Prohibition and Restrictions on Sales) Regulations, 2011, regulation 2.3.5; FSSAI guidance note on artificial ripening of fruits",
+    "NABCONS (2022): Study to determine post-harvest losses of agri produce in India, for the Ministry of Food Processing Industries",
+    "ICAR-Indian Agricultural Research Institute: zero energy cool chamber technology"
+  ],
+  "one_line": "Climacteric fruits (mango, banana, papaya) ripen after harvest with a burst of respiration and ethylene; non-climacteric fruits (citrus, grape, litchi) do not. Ethylene up to 100 ppm is permitted for ripening; calcium carbide is banned.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "climacteric",
+      "prompt": "Name four climacteric and four non-climacteric fruits.",
+      "answer": "Climacteric: mango, banana, papaya, sapota. Non-climacteric: citrus, grape, litchi, pineapple.",
+      "section_key": "ripening"
+    },
+    {
+      "key": "ethylene",
+      "prompt": "Which hormone triggers ripening and what limit does FSSAI allow in ripening chambers?",
+      "answer": "Ethylene; up to 100 ppm of ethylene gas, depending on crop, variety and maturity.",
+      "section_key": "ripening"
+    },
+    {
+      "key": "carbide",
+      "prompt": "Why is calcium carbide banned for ripening?",
+      "answer": "It releases acetylene and carries traces of arsenic and phosphorus; prohibited under regulation 2.3.5 of the 2011 FSS sales regulations.",
+      "section_key": "ripening"
+    },
+    {
+      "key": "tss",
+      "prompt": "Which instruments measure TSS and firmness?",
+      "answer": "Hand refractometer for total soluble solids (°Brix); penetrometer or pressure tester for firmness.",
+      "section_key": "maturity"
+    },
+    {
+      "key": "zecc",
+      "prompt": "What is a zero energy cool chamber?",
+      "answer": "A double-walled brick chamber with wet sand between the walls, cooled by evaporation; developed at IARI, New Delhi.",
+      "section_key": "storage"
+    },
+    {
+      "key": "losses",
+      "prompt": "What post-harvest loss range did the 2022 NABCONS study report for fruits and vegetables?",
+      "answer": "Fruits 6.02–15.05%; vegetables 4.87–11.61%.",
+      "section_key": "losses"
+    },
+    {
+      "key": "mcp",
+      "prompt": "What does 1-MCP do?",
+      "answer": "1-Methylcyclopropene blocks ethylene action and so delays ripening and senescence.",
+      "section_key": "ripening"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why produce keeps changing after harvest",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fruits and vegetables are **living tissue** after harvest. They respire, lose water (transpiration) and respond to ethylene, with no further supply from the plant. The faster the **respiration**, the shorter the shelf life. Every post-harvest practice is a way of slowing these processes, and every rupee of cold-chain investment is justified by the loss it prevents."
+        }
+      ]
+    },
+    {
+      "key": "maturity",
+      "title": "Maturity and its indices",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Physiological maturity",
+              "definition": "Stage at which the fruit has completed development and can ripen normally after harvest."
+            },
+            {
+              "term": "Horticultural (commercial) maturity",
+              "definition": "Stage at which the produce meets the market's need; may come before or after physiological maturity, as in tender okra or baby corn."
+            },
+            {
+              "term": "Maturity index",
+              "definition": "A measurable sign used to decide harvest date."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Maturity index used"
+          ],
+          "rows": [
+            [
+              "Mango",
+              "Fullness of shoulders, specific gravity of 1.01–1.02, flesh colour near the stone"
+            ],
+            [
+              "Banana",
+              "Disappearance of angularity of fingers; days from flowering"
+            ],
+            [
+              "Grape",
+              "TSS and TSS:acid ratio"
+            ],
+            [
+              "Citrus",
+              "TSS:acid ratio, juice content, peel colour"
+            ],
+            [
+              "Apple",
+              "Firmness, starch-iodine test, days from full bloom"
+            ],
+            [
+              "Pineapple",
+              "Flattening of eyes, colour break at the base"
+            ],
+            [
+              "Tomato",
+              "Colour stage: mature green, breaker, turning, pink, red"
+            ],
+            [
+              "Watermelon",
+              "Dull sound on tapping, drying of tendril, yellow ground spot"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ripening",
+      "title": "Ripening",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ripening** converts a mature fruit into an edible one: starch turns to sugar, acids fall, pectin breaks down and the fruit softens, chlorophyll is lost and aroma develops."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Behaviour",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Climacteric",
+              "Sharp rise in respiration and ethylene at ripening; can be harvested mature-green and ripened later",
+              "Mango, banana, papaya, sapota, guava, apple, pear, peach, plum, tomato, custard apple"
+            ],
+            [
+              "Non-climacteric",
+              "Respiration declines steadily; no ripening after harvest, so must be picked ripe",
+              "Citrus, grape, litchi, pineapple, pomegranate, strawberry, cherry, cucumber"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Permitted ripening",
+              "text": "**Ethylene gas up to 100 ppm** in a ripening chamber, or ethylene from sources such as **ethephon** (2-chloroethylphosphonic acid) kept in sachets that do not touch the fruit, as per FSSAI guidance."
+            },
+            {
+              "label": "Banned",
+              "text": "**Calcium carbide** ('masala'), under regulation 2.3.5 of the Food Safety and Standards (Prohibition and Restrictions on Sales) Regulations, 2011."
+            },
+            {
+              "label": "Delaying ripening",
+              "text": "Low temperature; **1-MCP**; potassium permanganate as an ethylene absorbent; waxing; controlled or modified atmosphere."
+            },
+            {
+              "label": "Degreening",
+              "text": "Ethylene is used to remove green peel colour in citrus; this is not ripening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "title": "Cooling and storage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pre-cooling",
+              "text": "Rapid removal of **field heat** soon after harvest: room cooling, forced-air cooling, hydro-cooling, and vacuum cooling for leafy vegetables."
+            },
+            {
+              "label": "Cold storage",
+              "text": "Each crop has its own temperature: apple about 0–2°C, potato 2–4°C for seed, banana about 13°C. Relative humidity is kept high for most produce."
+            },
+            {
+              "label": "Chilling injury",
+              "text": "Tropical and sub-tropical fruits are damaged below about 10–13°C: banana peel turns black, mango fails to ripen."
+            },
+            {
+              "label": "Controlled atmosphere",
+              "text": "Low oxygen and raised carbon dioxide slow respiration; used for apple. Modified atmosphere packaging does the same inside a film pack."
+            },
+            {
+              "label": "Curing",
+              "text": "Onion, garlic, potato and sweet potato are held warm and ventilated to dry the neck or heal wounds before storage."
+            },
+            {
+              "label": "Zero energy cool chamber",
+              "text": "IARI design of bricks, sand and water; holds produce some 10–15°C below ambient at about 90% humidity, without electricity."
+            },
+            {
+              "label": "Quarantine treatments",
+              "text": "Vapour heat treatment, hot-water treatment and irradiation of mango for export; irradiation also inhibits sprouting in onion and potato."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "losses",
+      "title": "Losses and the investment case",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **NABCONS** study of 2022, done for the Ministry of Food Processing Industries, is the current official estimate of harvest and post-harvest losses. NABCONS is the consultancy subsidiary of NABARD. Pack-houses, ripening chambers, cold stores and reefer vehicles are financed by bank loans with support from MIDH, the National Horticulture Board and the Agriculture Infrastructure Fund, and NABARD refinances them. Grain storage and grading are in the note on post-harvest storage, grading and losses."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "phl-fruits",
+              "claim": "Harvest and post-harvest loss of fruits",
+              "value": "6.02% to 15.05%",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABCONS for the Ministry of Food Processing Industries"
+            },
+            {
+              "key": "phl-veg",
+              "claim": "Harvest and post-harvest loss of vegetables",
+              "value": "4.87% to 11.61%",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABCONS for the Ministry of Food Processing Industries"
+            },
+            {
+              "key": "ethylene-limit",
+              "claim": "Ethylene gas permitted for artificial ripening",
+              "value": "Up to 100 ppm",
+              "as_of": "2016-08-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Food Safety and Standards Authority of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Ripe mangoes keep for 4 days at 30°C. Assume respiration halves for every 10°C fall in temperature (Q10 = 2). Roughly how long will they keep at 10°C, ignoring chilling injury?",
+          "steps": [
+            "Fall in temperature = 20°C = two steps of 10°C.",
+            "Respiration falls to 1 ÷ (2 × 2) = one-quarter.",
+            "Shelf life rises in inverse proportion: 4 days × 4 = 16 days."
+          ],
+          "answer": "About 16 days. In practice mango is not stored below about 10–13°C because of chilling injury."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Maturity",
+            "definition": "Completion of development on the plant; the fruit is ready to harvest but may be hard, green and inedible."
+          },
+          "b": {
+            "term": "Ripening",
+            "definition": "Changes after maturity that make the fruit soft, sweet, coloured and edible."
+          },
+          "difference": "Maturity is readiness for harvest; ripening is readiness to eat.",
+          "test": "A mature-green mango or banana is mature but not ripe.",
+          "common_error": "Saying non-climacteric fruits can be picked mature-green and ripened with ethylene."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Odd one out: grape among mango, banana, papaya (non-climacteric)."
+            },
+            {
+              "angle": "Ripening hormone: ethylene (distractors: auxin, gibberellin, cytokinin)."
+            },
+            {
+              "angle": "Chemical banned for ripening: calcium carbide; permitted: ethylene up to 100 ppm."
+            },
+            {
+              "angle": "Instrument for TSS: refractometer (distractors: penetrometer, hydrometer, lactometer)."
+            },
+            {
+              "angle": "Maturity index of banana or mango: angularity of fingers; specific gravity and shoulder fullness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-millets-coarse-cereals",
+  "title": "Millets and coarse cereals: Shree Anna, nutri-cereals and maize",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "ef0541ee-5cd6-4e67-b125-618fed9e6138",
+    "microtopic_name": "Millets and coarse cereals"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "DA&FW Gazette notification of 10 April 2018 declaring millets as Nutri-Cereals",
+    "UN General Assembly resolution 75/263 (March 2021) on the International Year of Millets 2023",
+    "DA&FW, Final Estimates of Production 2025-26 (26 November 2026)",
+    "ICAR-Indian Institute of Millets Research, Hyderabad; ICMR-NIN Indian Food Composition Tables, 2017"
+  ],
+  "one_line": "Millets were notified as nutri-cereals in April 2018 and 2023 was the UN International Year of Millets; India, the largest producer, harvested 172.09 lakh tonnes of Shree Anna in 2025-26.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "iym",
+      "prompt": "Which year was the International Year of Millets, and who proposed it?",
+      "answer": "2023, declared by the UN General Assembly in March 2021 on India's proposal.",
+      "section_key": "policy"
+    },
+    {
+      "key": "nutri",
+      "prompt": "When were millets notified as nutri-cereals in India?",
+      "answer": "April 2018; 2018 was also observed as the National Year of Millets.",
+      "section_key": "policy"
+    },
+    {
+      "key": "iimr",
+      "prompt": "Which institute is the Global Centre of Excellence for millets?",
+      "answer": "ICAR-Indian Institute of Millets Research (IIMR), Hyderabad.",
+      "section_key": "policy"
+    },
+    {
+      "key": "states",
+      "prompt": "Which States lead in bajra, jowar and ragi?",
+      "answer": "Bajra: Rajasthan. Jowar: Maharashtra. Ragi: Karnataka.",
+      "section_key": "distribution"
+    },
+    {
+      "key": "ragi-ca",
+      "prompt": "Which millet is richest in calcium?",
+      "answer": "Finger millet (ragi), about 344 mg per 100 g, roughly thirty times rice.",
+      "section_key": "nutrition"
+    },
+    {
+      "key": "production",
+      "prompt": "What was Shree Anna production in 2025-26 (Final Estimates)?",
+      "answer": "172.09 lakh tonnes, within nutri-cereals and coarse cereals of 740.80 lakh tonnes.",
+      "section_key": "distribution"
+    },
+    {
+      "key": "pseudo",
+      "prompt": "Which two pseudo-millets are included among nutri-cereals?",
+      "answer": "Buckwheat (kuttu) and amaranth (chaulai).",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Coarse cereals** is the statistical term for cereals other than rice and wheat: maize, barley, sorghum, pearl millet, finger millet and small millets. **Millets** are the small-seeded grasses within that group. The Government notified them as **nutri-cereals** in April 2018 and Union Budget 2023-24 named them **Shree Anna**. Maize and barley are coarse cereals but not millets. The Advance Estimates now carry a combined line for nutri-cereals and coarse cereals with Shree Anna shown inside it."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The millets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Hindi name",
+            "Botanical name",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Sorghum",
+              "Jowar",
+              "Sorghum bicolor",
+              "Major millet; kharif and rabi (Maharashtra, Karnataka)"
+            ],
+            [
+              "Pearl millet",
+              "Bajra",
+              "Pennisetum glaucum",
+              "Most drought-hardy major millet; largest millet area"
+            ],
+            [
+              "Finger millet",
+              "Ragi, mandua",
+              "Eleusine coracana",
+              "Richest in calcium"
+            ],
+            [
+              "Foxtail millet",
+              "Kangni, kakun",
+              "Setaria italica",
+              "Small millet"
+            ],
+            [
+              "Proso millet",
+              "Cheena",
+              "Panicum miliaceum",
+              "Shortest duration"
+            ],
+            [
+              "Kodo millet",
+              "Kodo",
+              "Paspalum scrobiculatum",
+              "Small millet; long duration"
+            ],
+            [
+              "Barnyard millet",
+              "Sawa, jhangora",
+              "Echinochloa frumentacea",
+              "Small millet; fasting food"
+            ],
+            [
+              "Little millet",
+              "Kutki",
+              "Panicum sumatrense",
+              "Small millet"
+            ],
+            [
+              "Buckwheat, amaranth",
+              "Kuttu, chaulai",
+              "Fagopyrum esculentum; Amaranthus species",
+              "Pseudo-millets (not grasses)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agronomy",
+              "text": "C4 plants; mature in about 65 to 120 days; grow on 350 to 500 mm rainfall and on shallow, poor soils; mostly rainfed kharif crops."
+            },
+            {
+              "label": "Economic point",
+              "text": "Low water and input need, climate resilience and fodder value make them the fit for dryland farms; the constraints are low yield, hard processing (dehulling of small millets) and weak demand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nutrition",
+      "title": "Nutrition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grain",
+            "Protein (g per 100 g)",
+            "Standout nutrient"
+          ],
+          "rows": [
+            [
+              "Finger millet",
+              "About 7",
+              "Calcium, about 344 mg per 100 g"
+            ],
+            [
+              "Pearl millet",
+              "About 11",
+              "Iron and fat; biofortified variety Dhanashakti"
+            ],
+            [
+              "Sorghum",
+              "About 10",
+              "Fibre; gluten-free"
+            ],
+            [
+              "Foxtail and proso millet",
+              "About 12",
+              "Protein"
+            ],
+            [
+              "Barnyard millet",
+              "About 6",
+              "Crude fibre; low glycaemic response"
+            ],
+            [
+              "Rice (milled), for comparison",
+              "About 7",
+              "Calcium about 10 mg per 100 g"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All millets are **gluten-free**, high in dietary fibre and have a lower glycaemic index than polished rice or refined wheat flour. Anti-nutrients such as phytates and tannins are reduced by soaking, germination and fermentation."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "How much calcium do 150 g of finger millet provide, and what share is that of an adult's recommended 1,000 mg a day? Compare with 150 g of milled rice.",
+          "steps": [
+            "Finger millet: 344 mg x 1.5 = 516 mg.",
+            "Share of requirement: 516 / 1,000 = 51.6%.",
+            "Rice: 10 mg x 1.5 = 15 mg, or 1.5%."
+          ],
+          "answer": "516 mg (about half the daily need) from ragi against 15 mg from rice."
+        }
+      ]
+    },
+    {
+      "key": "distribution",
+      "title": "Production and distribution",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shree-anna-2526",
+              "claim": "Shree Anna (millets) production, Final Estimates 2025-26",
+              "value": "172.09 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+            },
+            {
+              "key": "coarse-2526",
+              "claim": "Nutri-cereals and coarse cereals, Final Estimates 2025-26",
+              "value": "740.80 lakh tonnes, including maize 550.25 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "millet-area-share",
+              "claim": "State shares of millet area, 2024-25",
+              "value": "Rajasthan 29.86%; Maharashtra 13.62%; Karnataka 12.91%; Uttar Pradesh 12.67%",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA (from DA&FW data)"
+            },
+            {
+              "key": "kharif-coarse-2627",
+              "claim": "Kharif nutri-cereals and coarse cereals, First Advance Estimates 2026-27",
+              "value": "381.05 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Leaders",
+              "text": "**Rajasthan** for pearl millet, **Maharashtra** for sorghum, **Karnataka** for finger millet; Madhya Pradesh, Chhattisgarh and Uttarakhand for small millets."
+            },
+            {
+              "label": "World",
+              "text": "India is the largest producer of millets; pearl millet and sorghum make up most of the output."
+            },
+            {
+              "label": "Maize",
+              "text": "The fastest-growing cereal, driven by poultry feed, starch and now grain-based ethanol. Leading States: Karnataka, Madhya Pradesh, Bihar. Called the queen of cereals for its yield potential."
+            },
+            {
+              "label": "Barley",
+              "text": "Rabi coarse cereal for malt and feed; Rajasthan and Uttar Pradesh lead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nutri-cereals sub-mission",
+              "text": "A sub-mission on nutri-cereals has run under the National Food Security Mission since **2018-19** (the mission is now the National Food Security and Nutrition Mission)."
+            },
+            {
+              "label": "International Year of Millets 2023",
+              "text": "UN General Assembly resolution of **March 2021**, moved by India and co-sponsored by over 70 countries; FAO was the lead agency."
+            },
+            {
+              "label": "Global hub",
+              "text": "Budget 2023-24 announced support to **ICAR-IIMR, Hyderabad** as a Centre of Excellence for sharing research and technology internationally."
+            },
+            {
+              "label": "Processing",
+              "text": "Production Linked Incentive Scheme for Millet-based Products, outlay **Rs 800 crore**, 2022-23 to 2026-27, under the Ministry of Food Processing Industries."
+            },
+            {
+              "label": "Procurement and distribution",
+              "text": "MSP is declared for sorghum, pearl millet, finger millet, maize and barley; States procure millets for the public distribution system and PM POSHAN."
+            },
+            {
+              "label": "State model",
+              "text": "The Odisha Millets Mission (2017) links tribal growers, processing and public distribution of ragi."
+            },
+            {
+              "label": "NABARD",
+              "text": "Finances millet FPOs and processing units, and supports millet value chains in its watershed and tribal development (Wadi) projects."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coarse cereals",
+            "definition": "All cereals other than rice and wheat: includes maize and barley as well as millets."
+          },
+          "b": {
+            "term": "Millets (Shree Anna)",
+            "definition": "Small-seeded grasses notified as nutri-cereals: sorghum, pearl millet, finger millet and small millets."
+          },
+          "difference": "Every millet is a coarse cereal; maize and barley are not millets.",
+          "test": "If the figure is near 740 lakh tonnes it is coarse cereals; near 170 lakh tonnes it is millets.",
+          "common_error": "Quoting maize output as part of millet production."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "International Year of Millets: 2023 (distractors: 2018, the National Year of Millets; 2021, the resolution year)."
+            },
+            {
+              "angle": "Richest in calcium: finger millet (distractors: pearl millet, sorghum)."
+            },
+            {
+              "angle": "Largest bajra-producing State: Rajasthan; ragi: Karnataka; jowar: Maharashtra."
+            },
+            {
+              "angle": "Botanical name matching: Eleusine coracana is ragi; Setaria italica is foxtail millet."
+            },
+            {
+              "angle": "Institute designated as global centre for millets: IIMR, Hyderabad (distractor: ICRISAT)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

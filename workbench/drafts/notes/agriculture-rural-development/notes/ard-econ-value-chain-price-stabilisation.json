@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-value-chain-price-stabilisation",
+  "title": "Value-chain and price stabilisation: PM-AASHA, PSF and Operation Greens",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "1a8f7670-53ba-4b97-8a50-82c9a5cbf68d",
+    "microtopic_name": "Value-chain and price stabilisation initiatives"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cabinet decision of 18 September 2024 on continuation of PM-AASHA up to 2025-26 (PIB)",
+    "PM-AASHA guidelines: Price Support Scheme, Price Deficiency Payment Scheme, Market Intervention Scheme (DA&FW)",
+    "Price Stabilisation Fund guidelines, Department of Consumer Affairs",
+    "Ministry of Food Processing Industries: Operation Greens, PMKSY and PMFME scheme guidelines"
+  ],
+  "one_line": "PM-AASHA (2018) protects farmers when prices fall below MSP through PSS, PDPS and MIS; the Price Stabilisation Fund (2014-15) protects consumers by buffering pulses and onion.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "aasha-year",
+      "prompt": "When was PM-AASHA launched and which ministry runs it?",
+      "answer": "September 2018; Department of Agriculture and Farmers Welfare. The Price Stabilisation Fund within it is run by the Department of Consumer Affairs.",
+      "section_key": "aasha"
+    },
+    {
+      "key": "pss-cap",
+      "prompt": "What is the normal procurement ceiling under the Price Support Scheme?",
+      "answer": "25% of national production of the notified pulse, oilseed or copra; 100% is allowed for tur, urad and masur.",
+      "section_key": "aasha"
+    },
+    {
+      "key": "pdps",
+      "prompt": "What are the two caps under the Price Deficiency Payment Scheme?",
+      "answer": "Coverage up to 40% of the state's oilseed production; payment up to 15% of MSP.",
+      "section_key": "aasha"
+    },
+    {
+      "key": "mis",
+      "prompt": "When is the Market Intervention Scheme triggered and how is the loss shared?",
+      "answer": "On a state's request when prices of a perishable fall at least 10% below the previous normal year; loss shared 50:50 (75:25 in north-eastern states).",
+      "section_key": "aasha"
+    },
+    {
+      "key": "psf",
+      "prompt": "When was the Price Stabilisation Fund set up and who administers it?",
+      "answer": "2014-15 under DA&FW; transferred to the Department of Consumer Affairs on 1 April 2016.",
+      "section_key": "psf"
+    },
+    {
+      "key": "greens",
+      "prompt": "What is Operation Greens?",
+      "answer": "A Ministry of Food Processing Industries scheme announced in Budget 2018-19 with ₹500 crore for tomato, onion and potato; widened in 2020 to 22 perishables (TOP to TOTAL).",
+      "section_key": "chain"
+    },
+    {
+      "key": "pmfme",
+      "prompt": "What subsidy does PMFME give a micro food-processing unit?",
+      "answer": "Credit-linked capital subsidy of 35% of project cost, up to ₹10 lakh; scheme launched 2020 with ₹10,000 crore on a One District One Product approach.",
+      "section_key": "chain"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two different price problems",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farm prices fail in two directions. At harvest they can fall below the Minimum Support Price, hurting **producers**; in lean months, or after a poor crop, they can spike, hurting **consumers**. India runs separate instruments for each, plus value-chain schemes that cut the loss between farm and market. See the note on Minimum Support Price and procurement for MSP itself; e-NAM and Farmer Producer Organisations have their own notes."
+        }
+      ]
+    },
+    {
+      "key": "aasha",
+      "title": "PM-AASHA: protecting producers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Pradhan Mantri Annadata Aay SanraksHan Abhiyan (PM-AASHA)** was launched in **September 2018** for pulses, oilseeds and copra. In **September 2024** the Cabinet continued it for the 15th Finance Commission cycle up to **2025-26** with **₹35,000 crore**, and brought the Price Stabilisation Fund and the Market Intervention Scheme under the same umbrella."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Crops",
+            "How it works",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "Price Support Scheme (PSS)",
+              "Notified pulses, oilseeds, copra",
+              "Physical purchase at MSP from registered farmers by NAFED and NCCF with state agencies, backed by a government guarantee",
+              "25% of national production; 100% for tur, urad and masur"
+            ],
+            [
+              "Price Deficiency Payment Scheme (PDPS)",
+              "Oilseeds",
+              "No purchase; the farmer sells in the mandi and is paid the gap between MSP and the sale or modal price",
+              "Up to 40% of state production; payment up to 15% of MSP"
+            ],
+            [
+              "Market Intervention Scheme (MIS)",
+              "Perishables without MSP: tomato, onion, potato, fruits",
+              "On a state's request when prices fall at least 10% below the previous normal year; state agencies buy at a market intervention price",
+              "25% of production; loss shared 50:50 between Centre and state, 75:25 in the north-east"
+            ]
+          ],
+          "caption": "A state chooses PSS or PDPS for a given oilseed in a season, not both"
+        },
+        {
+          "type": "paragraph",
+          "text": "Budget 2025-26 extended **100% procurement of tur, urad and masur** for **four years**, up to 2028-29, as part of the Mission for Aatmanirbharta in Pulses."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aasha-outlay",
+              "claim": "PM-AASHA outlay for the 15th Finance Commission cycle (up to 2025-26)",
+              "value": "₹35,000 crore",
+              "as_of": "2024-09-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare / Cabinet"
+            },
+            {
+              "key": "pss-ceiling",
+              "claim": "PSS procurement ceiling for notified crops",
+              "value": "25% of national production; 100% for tur, urad and masur up to 2028-29",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Soybean MSP is ₹5,000 per quintal. A registered farmer under PDPS sells 20 quintals. Find the payment if the notified modal price is (a) ₹4,400 and (b) ₹4,100.",
+          "steps": [
+            "Cap on payment: 15% of MSP = 0.15 × ₹5,000 = ₹750 per quintal.",
+            "(a) Gap = ₹5,000 − ₹4,400 = ₹600, below the cap.",
+            "Payment (a) = ₹600 × 20 = ₹12,000.",
+            "(b) Gap = ₹5,000 − ₹4,100 = ₹900, above the cap; payable ₹750.",
+            "Payment (b) = ₹750 × 20 = ₹15,000; the remaining ₹150 per quintal is borne by the farmer or the state."
+          ],
+          "answer": "(a) ₹12,000; (b) ₹15,000, because payment is capped at 15% of MSP."
+        }
+      ]
+    },
+    {
+      "key": "psf",
+      "title": "Price Stabilisation Fund: protecting consumers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Set up in **2014-15** under DA&FW; moved to the **Department of Consumer Affairs** from **1 April 2016**."
+            },
+            {
+              "label": "What it does",
+              "text": "Funds a strategic buffer of **pulses and onion** (and other volatile items when needed), bought at market or MSP-linked prices and released in a calibrated way to cool retail prices."
+            },
+            {
+              "label": "Agencies",
+              "text": "NAFED and NCCF procure and dispose; stocks also go to states and to welfare schemes."
+            },
+            {
+              "label": "Bharat brand",
+              "text": "Since 2023 buffer stocks have been retailed as **Bharat Dal, Bharat Atta and Bharat Rice** through NAFED, NCCF and Kendriya Bhandar at subsidised prices."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Price Support Scheme",
+            "definition": "Buys pulses, oilseeds and copra at MSP when market prices fall; protects farmers; under DA&FW."
+          },
+          "b": {
+            "term": "Price Stabilisation Fund",
+            "definition": "Builds and releases buffers of pulses and onion to curb price spikes; protects consumers; under Consumer Affairs."
+          },
+          "difference": "PSS puts a floor under farm prices; PSF puts a lid on retail prices.",
+          "test": "Purchase 'at MSP' when prices crash is PSS; buffer 'released to cool prices' is PSF.",
+          "common_error": "Placing PSF under the Agriculture Ministry, where it sat only until March 2016."
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "Value-chain schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Ministry and year",
+            "Key numbers"
+          ],
+          "rows": [
+            [
+              "Operation Greens",
+              "MoFPI; Budget 2018-19",
+              "₹500 crore for tomato, onion, potato (TOP) clusters; from 2020 extended to 22 perishables (TOTAL) with a 50% subsidy on transport and storage in gluts"
+            ],
+            [
+              "Pradhan Mantri Kisan SAMPADA Yojana",
+              "MoFPI; 2017",
+              "Cold chain, agro-processing clusters, backward and forward linkages, food testing labs; grants to projects"
+            ],
+            [
+              "PMFME",
+              "MoFPI; 2020",
+              "₹10,000 crore; 35% credit-linked subsidy up to ₹10 lakh per micro unit; One District One Product"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "DA&FW; 2020",
+              "₹1 lakh crore of loans; 3% interest subvention on loans up to ₹2 crore for seven years, with credit guarantee"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's** part: it runs the **Food Processing Fund** (2014-15, ₹2,000 crore) for designated food parks and units in them, the **Warehouse Infrastructure Fund**, refinances bank loans under the Agriculture Infrastructure Fund and promotes Farmer Producer Organisations that aggregate produce."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmfme-terms",
+              "claim": "PMFME credit-linked subsidy for individual micro food-processing units",
+              "value": "35% of project cost, ceiling ₹10 lakh",
+              "as_of": "2020-06-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Food Processing Industries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which is not a component of PM-AASHA: for example e-NAM or PMFBY, among PSS, PDPS, MIS and PSF."
+            },
+            {
+              "angle": "PDPS caps: 40% of state oilseed production, 15% of MSP (distractors: 25%, 10%)."
+            },
+            {
+              "angle": "Ministry running the Price Stabilisation Fund: Consumer Affairs (distractors: Agriculture, Food Processing)."
+            },
+            {
+              "angle": "MIS loss sharing: 50:50, and 75:25 for north-eastern states (distractors: 60:40, 90:10)."
+            },
+            {
+              "angle": "TOP in Operation Greens: tomato, onion, potato; nodal ministry MoFPI (distractor: DA&FW)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

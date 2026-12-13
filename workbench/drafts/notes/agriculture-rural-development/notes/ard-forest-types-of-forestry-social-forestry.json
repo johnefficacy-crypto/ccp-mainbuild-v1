@@ -1,0 +1,274 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-types-of-forestry-social-forestry",
+  "title": "Types of forestry and social forestry",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "6a50ceb9-80de-43a0-9f6d-02791f16682c",
+    "microtopic_name": "Types of forestry and social forestry"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Commission on Agriculture, Report (1976), Part IX: Forestry; Interim Report on Social Forestry (1973)",
+    "National Forest Policy, 1988",
+    "Ministry of Environment, Forest and Climate Change: Nagar Van Yojana guidelines (2020)",
+    "Forest Survey of India, India State of Forest Report 2023"
+  ],
+  "one_line": "Forestry is protection, production or social; social forestry, recommended by the National Commission on Agriculture in 1976, comprises farm forestry, extension forestry, rehabilitation of degraded forests and recreation forestry.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coined",
+      "prompt": "Who coined the term 'social forestry', and when?",
+      "answer": "Jack Westoby, at the Ninth Commonwealth Forestry Congress in New Delhi in 1968.",
+      "section_key": "context"
+    },
+    {
+      "key": "nca",
+      "prompt": "Which body gave social forestry its place in Indian policy?",
+      "answer": "The National Commission on Agriculture, in its 1976 report (interim report on social forestry, 1973).",
+      "section_key": "context"
+    },
+    {
+      "key": "components",
+      "prompt": "What are the components of social forestry under the NCA scheme?",
+      "answer": "Farm forestry, extension forestry, reforestation (rehabilitation) of degraded forests and recreation forestry.",
+      "section_key": "social"
+    },
+    {
+      "key": "farm",
+      "prompt": "What is farm forestry?",
+      "answer": "Growing trees by farmers on their own land (bunds, boundaries or blocks) for their needs or for sale.",
+      "section_key": "social"
+    },
+    {
+      "key": "extension",
+      "prompt": "What is extension forestry?",
+      "answer": "Planting on land outside conventional forest: village commons, wastelands, and strips along roads, canals and railways; includes shelterbelts.",
+      "section_key": "social"
+    },
+    {
+      "key": "van-mahotsav",
+      "prompt": "When is Van Mahotsav observed, and who started it?",
+      "answer": "In the first week of July; started in 1950 by K. M. Munshi, then Union Minister for Food and Agriculture.",
+      "section_key": "programmes"
+    },
+    {
+      "key": "tree-cover",
+      "prompt": "What is India's tree cover outside forests as per ISFR 2023?",
+      "answer": "1,12,014 sq km, 3.41% of geographical area.",
+      "section_key": "programmes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Branches and origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Forestry** is the science and practice of creating, managing and using forests. By purpose it has three branches: **protection forestry** (soil, water, climate), **production (commercial) forestry** (timber and industrial wood) and **social forestry** (meeting rural people's needs). The term **social forestry** was coined by **Jack Westoby** at the Ninth Commonwealth Forestry Congress, New Delhi, **1968**. The **National Commission on Agriculture (1976)** recommended it so that villages could get fuelwood, fodder and small timber from trees outside forests, relieving pressure on production forests. State programmes began in the late 1970s, many with World Bank and bilateral aid."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Protection forestry",
+              "definition": "Managing forests chiefly for watershed protection, erosion control and climate moderation."
+            },
+            {
+              "term": "Production forestry",
+              "definition": "Raising and harvesting forests for timber, pulpwood and other industrial raw material."
+            },
+            {
+              "term": "Social forestry",
+              "definition": "Forestry outside conventional forests, by and for the community, for fuel, fodder, small timber, shade and recreation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Components of social forestry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Where",
+            "Purpose and example"
+          ],
+          "rows": [
+            [
+              "Farm forestry",
+              "Farmers' own land",
+              "Trees on bunds, boundaries or in blocks; commercial (for sale) or non-commercial (own use)"
+            ],
+            [
+              "Extension forestry",
+              "Outside traditional forest area",
+              "Mixed forestry on wastelands and panchayat land; shelterbelts; linear strip plantations along roads, canals and railways"
+            ],
+            [
+              "Rehabilitation of degraded forests",
+              "Degraded forest land",
+              "Reforestation for the needs of nearby communities"
+            ],
+            [
+              "Recreation forestry",
+              "Around towns and tourist sites",
+              "Flowering and shade trees for amenity; also called aesthetic forestry"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Community forestry",
+              "text": "Planting on community land (village commons, grazing land) with produce shared by the community; the State supplies seedlings and technical help."
+            },
+            {
+              "label": "Urban forestry",
+              "text": "Raising and managing trees in and around cities: avenues, parks, green belts."
+            },
+            {
+              "label": "Agroforestry",
+              "text": "Trees deliberately combined with crops or livestock on farmland; a land-use system, covered in the note on agroforestry systems."
+            },
+            {
+              "label": "Objectives",
+              "text": "Fuelwood (to save cow dung for manure), fodder, small timber, minor produce, rural employment, shelter from wind, and greening of wastelands."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Farm forestry",
+            "definition": "Trees raised by individual farmers on their own private land, for own use or sale."
+          },
+          "b": {
+            "term": "Community forestry",
+            "definition": "Trees raised on common or public land, managed and shared by the village community."
+          },
+          "difference": "Ownership of land and produce: individual in farm forestry, collective in community forestry.",
+          "test": "'Own field', 'bund' or 'for sale' points to farm forestry; 'panchayat land' or 'village common' to community forestry.",
+          "common_error": "Treating roadside strip plantations as farm forestry; they are extension forestry."
+        }
+      ]
+    },
+    {
+      "key": "programmes",
+      "title": "Programmes and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Wastelands Development Board, 1985",
+              "text": "Set up to bring wastelands under fuelwood and fodder plantations through people's participation."
+            },
+            {
+              "label": "National Afforestation and Eco-Development Board, 1992",
+              "text": "Under the Environment Ministry; promotes afforestation and eco-restoration with community participation."
+            },
+            {
+              "label": "National Afforestation Programme",
+              "text": "Operated through Forest Development Agencies and Joint Forest Management Committees; now merged with the **National Mission for a Green India**."
+            },
+            {
+              "label": "Nagar Van Yojana, 2020",
+              "text": "Urban forests (Nagar Vans and Nagar Vatikas) on forest or other vacant land in cities, funded from the national compensatory afforestation fund."
+            },
+            {
+              "label": "Van Mahotsav",
+              "text": "Annual tree-planting festival in the **first week of July**, begun in **1950** by **K. M. Munshi**."
+            },
+            {
+              "label": "Days",
+              "text": "International Day of Forests: **21 March**. World Environment Day: 5 June; the 'Ek Ped Maa Ke Naam' planting campaign was launched on 5 June 2024."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tof",
+              "claim": "Tree cover (trees outside recorded forest, patches below 1 ha), ISFR 2023",
+              "value": "1,12,014 sq km; 3.41% of geographical area; up 1,289 sq km over ISFR 2021",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Experience from the 1980s is examined in descriptive papers: farm forestry exceeded targets but leaned towards **eucalyptus** sold as poles and pulpwood by better-off farmers, while community woodlots, meant for the poor, did less well because benefit-sharing was unclear. Later policy answered this with Joint Forest Management (see the note on forest management and community forestry)."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "Credit and NABARD",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farm forestry is a bankable activity under agriculture in priority sector lending. NABARD refinances banks for farm forestry, wasteland development and nursery projects, sets unit costs, and from the 1980s backed tripartite poplar schemes in north India linking farmers, a bank and a buying company. Loans are structured with a long moratorium, since income comes only at harvest, and repayment is tied to the felling year. Its watershed and tribal development (*wadi*) projects plant trees on private and common land."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: sizing a village woodlot",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A village of 250 households uses 1.2 tonnes of fuelwood per household a year. A community plantation yields 6 tonnes per hectare a year on a sustained basis. What area is needed to meet half the demand?",
+          "steps": [
+            "Annual demand = 250 × 1.2 = 300 tonnes.",
+            "Half the demand = 150 tonnes.",
+            "Area = 150 ÷ 6 = 25 hectares.",
+            "With a 5-year rotation, one-fifth (5 ha) is felled and replanted each year."
+          ],
+          "answer": "25 hectares of woodlot, worked in five annual coupes of 5 hectares."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Term 'social forestry' was coined by: Jack Westoby (distractors: Dietrich Brandis, K. M. Munshi, Champion)."
+            },
+            {
+              "angle": "Social forestry was recommended in India by: National Commission on Agriculture, 1976."
+            },
+            {
+              "angle": "Planting along roads, canals and railway lines is: extension forestry (distractors: farm forestry, production forestry)."
+            },
+            {
+              "angle": "Van Mahotsav is celebrated in: first week of July (distractors: 21 March, 5 June)."
+            },
+            {
+              "angle": "Trees raised on a farmer's own field boundaries: farm forestry (distractors: community forestry, recreation forestry)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
