@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-rural-roads-pmgsy",
+  "title": "Rural roads and PMGSY: phases I to IV, eligibility and NABARD's RIDF",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "33e5ac65-b15e-4079-ad4b-e32675e4f168",
+    "microtopic_name": "Rural roads and PMGSY"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PMGSY Programme Guidelines and PMGSY-IV Guidelines, Ministry of Rural Development",
+    "Union Cabinet decision of 11 September 2024 on PMGSY-IV",
+    "NABARD Annual Report (Rural Infrastructure Development Fund chapter)"
+  ],
+  "one_line": "PMGSY, launched on 25 December 2000, gives all-weather road connectivity to rural habitations; PMGSY-IV (2024-25 to 2028-29) targets 25,000 habitations and 62,500 km at ₹70,125 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PMGSY launched and by which ministry is it run?",
+      "answer": "25 December 2000; Ministry of Rural Development, with the National Rural Infrastructure Development Agency (NRIDA) for technical and management support.",
+      "section_key": "context"
+    },
+    {
+      "key": "p1-norm",
+      "prompt": "What habitation size did PMGSY-I cover?",
+      "answer": "500 and above in plain areas and 250 and above in hill, North-Eastern, desert and tribal areas, on Census 2001 population.",
+      "section_key": "phases"
+    },
+    {
+      "key": "p3",
+      "prompt": "What is PMGSY-III?",
+      "answer": "Approved in July 2019: consolidation of 1,25,000 km of Through Routes and Major Rural Links connecting habitations to rural markets, higher secondary schools and hospitals.",
+      "section_key": "phases"
+    },
+    {
+      "key": "p4-target",
+      "prompt": "What does PMGSY-IV target?",
+      "answer": "62,500 km of new all-weather roads to 25,000 unconnected habitations during FY 2024-25 to 2028-29.",
+      "section_key": "phases"
+    },
+    {
+      "key": "p4-outlay",
+      "prompt": "What is the PMGSY-IV outlay and its split?",
+      "answer": "₹70,125 crore: Central share ₹49,087.50 crore and state share ₹21,037.50 crore.",
+      "section_key": "phases"
+    },
+    {
+      "key": "share",
+      "prompt": "What is the PMGSY funding pattern?",
+      "answer": "100% Central until 2015-16; since then 60:40, and 90:10 for North-Eastern and Himalayan states.",
+      "section_key": "context"
+    },
+    {
+      "key": "ridf-roads",
+      "prompt": "When did rural roads and bridges become eligible under NABARD's RIDF?",
+      "answer": "From RIDF II in 1996-97; RIDF XII to XV also carried a separate ₹18,500 crore window for Bharat Nirman rural roads.",
+      "section_key": "nabard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Rural roads and where PMGSY sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the Indian Roads Congress classification, **rural roads** are **Other District Roads (ODR)** and **Village Roads (VR)**. They are a state subject and make up the largest share of the road network. The **Pradhan Mantri Gram Sadak Yojana (PMGSY)** was launched on **25 December 2000** as a Centrally Sponsored Scheme to give unconnected habitations a single **all-weather road**: one usable in all seasons, with cross-drainage, though not necessarily paved."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry",
+              "text": "Ministry of Rural Development. The **National Rural Infrastructure Development Agency (NRIDA)**, formerly NRRDA (2002), gives technical and management support; State Rural Roads Development Agencies execute."
+            },
+            {
+              "label": "Funding",
+              "text": "**100% Central** at launch, financed from the diesel cess in the Central Road Fund. From **2015-16** the pattern is **60:40**, and **90:10** for North-Eastern and Himalayan states."
+            },
+            {
+              "label": "Unit",
+              "text": "The unit is the **habitation**, not the revenue village or panchayat. Roads are picked from the District Rural Roads Plan and the Core Network."
+            },
+            {
+              "label": "Quality",
+              "text": "Three tiers: the executing unit, independent State Quality Monitors and National Quality Monitors. The contractor maintains the road for **five years** after construction; **OMMAS** and **eMARG** track works and maintenance online."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phases",
+      "title": "The four phases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "PMGSY-I",
+              "2000",
+              "New connectivity to habitations of 500+ (plains) and 250+ (hill, North-East, desert, tribal areas), Census 2001; 100+ in blocks affected by left-wing extremism"
+            ],
+            [
+              "PMGSY-II",
+              "2013",
+              "Upgradation of 50,000 km of existing rural roads"
+            ],
+            [
+              "RCPLWEA",
+              "2016",
+              "Road Connectivity Project for Left Wing Extremism Affected Areas"
+            ],
+            [
+              "PMGSY-III",
+              "July 2019",
+              "Consolidation of 1,25,000 km of Through Routes and Major Rural Links to Gramin Agricultural Markets, higher secondary schools and hospitals; ₹80,250 crore"
+            ],
+            [
+              "PMGSY-IV",
+              "11 September 2024",
+              "62,500 km of new roads to 25,000 unconnected habitations, FY 2024-25 to 2028-29; ₹70,125 crore"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**PMGSY-IV eligibility** uses **Census 2011** population: **500 and above** in plains; **250 and above** in North-Eastern and hill states and Union Territories and in special category areas (Schedule V tribal areas, aspirational districts and blocks, desert areas); **100 and above** in districts affected by left-wing extremism."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Four unconnected habitations (Census 2011): A, plains, 480 people; B, plains, 520; C, a hill state, 260; D, a left-wing-extremism district, 120. Which qualify under PMGSY-IV?",
+          "steps": [
+            "A: plains threshold is 500; 480 is below it. Not eligible.",
+            "B: 520 is above 500. Eligible.",
+            "C: hill-state threshold is 250; 260 is above it. Eligible.",
+            "D: threshold in LWE districts is 100; 120 is above it. Eligible."
+          ],
+          "answer": "B, C and D qualify; A does not."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgsy4-target",
+              "claim": "PMGSY-IV target and outlay",
+              "value": "62,500 km to 25,000 habitations; ₹70,125 crore (Centre ₹49,087.50 crore, states ₹21,037.50 crore)",
+              "as_of": "2024-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "pmgsy4-sanction",
+              "claim": "Road length sanctioned under PMGSY-IV",
+              "value": "Over 10,000 km",
+              "as_of": "2026-01-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "pmgsy-cum",
+              "claim": "Road length sanctioned and completed under all PMGSY verticals since 2000",
+              "value": "About 8.25 lakh km sanctioned; about 7.87 lakh km completed",
+              "as_of": "2025-12-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMGSY-III",
+            "definition": "2019 phase that upgrades and consolidates existing through routes linking habitations to markets, schools and hospitals."
+          },
+          "b": {
+            "term": "PMGSY-IV",
+            "definition": "2024 phase that builds new all-weather roads to habitations still unconnected, using Census 2011 population."
+          },
+          "difference": "III upgrades existing routes (1,25,000 km); IV builds new connectivity (62,500 km).",
+          "test": "'Consolidation' or 'Gramin Agricultural Markets' points to III; 'unconnected habitations' and 'Census 2011' point to IV.",
+          "common_error": "Swapping the lengths: 1,25,000 km belongs to PMGSY-III, 62,500 km to PMGSY-IV."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role: RIDF and beyond",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NABARD does not implement PMGSY; it finances the states' own rural roads. The **Rural Infrastructure Development Fund (RIDF)**, set up in NABARD in **1995-96** from the priority sector shortfall deposits of banks, began with irrigation. **Rural roads and bridges** were added from **RIDF II (1996-97)**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bharat Nirman window",
+              "text": "A separate window under RIDF XII to XV lent **₹18,500 crore** to the then NRRDA for the rural roads component of Bharat Nirman."
+            },
+            {
+              "label": "NIDA",
+              "text": "The **NABARD Infrastructure Development Assistance** line lends to state entities for larger rural connectivity projects outside RIDF."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The RIDF corpus, tranche numbers and interest terms are covered in the note on priority sector lending and RIDF."
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why roads matter for agriculture",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Markets",
+              "text": "An all-weather road cuts transport cost and time to mandis, raises farm-gate prices for perishables and widens the choice of buyers. PMGSY-III is built around links to Gramin Agricultural Markets."
+            },
+            {
+              "label": "Services",
+              "text": "Better access to banks, input dealers, schools and health centres; more non-farm jobs."
+            },
+            {
+              "label": "Green technology",
+              "text": "PMGSY promotes waste plastic, cold mix and full depth reclamation in road construction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PMGSY: 25 December 2000 (distractors: 15 August 2000, 2 October 2005)."
+            },
+            {
+              "angle": "PMGSY-IV: 62,500 km and 25,000 habitations (distractors: 1,25,000 km, which is PMGSY-III; 50,000 km, PMGSY-II)."
+            },
+            {
+              "angle": "Population base for PMGSY-IV: Census 2011 (distractor: Census 2001, used for PMGSY-I)."
+            },
+            {
+              "angle": "Funding pattern in plains states: 60:40 since 2015-16 (distractors: 100% Central, 75:25, 50:50)."
+            },
+            {
+              "angle": "RIDF tranche from which rural roads and bridges became eligible: RIDF II (distractors: RIDF I, RIDF V, RIDF XII)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

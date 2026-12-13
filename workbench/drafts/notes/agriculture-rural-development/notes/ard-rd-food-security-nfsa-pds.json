@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-food-security-nfsa-pds",
+  "title": "Food security and the public distribution system",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "8ada94bb-b65d-4607-a561-7d91e3e9a95d",
+    "microtopic_name": "Food security and the public distribution system"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Food Security Act, 2013 (sections 3, 4, 8, 10, 13, 16 and Schedule I)",
+    "Cabinet decision of 29 November 2023 extending PMGKAY for five years from 1 January 2024 (PIB)",
+    "Department of Food and Public Distribution: foodgrain stocking norms (January 2015)",
+    "PRS Demand for Grants 2026-27 Analysis: Food and Public Distribution"
+  ],
+  "one_line": "The National Food Security Act, 2013 covers up to 75% of rural and 50% of urban people: 5 kg per person a month, or 35 kg per Antyodaya household, free since January 2023.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coverage",
+      "prompt": "What share of the population does the NFSA cover?",
+      "answer": "Up to 75% of the rural and 50% of the urban population, about two-thirds overall: a ceiling of 81.35 crore people on Census 2011.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "phh",
+      "prompt": "What is the entitlement of a priority household?",
+      "answer": "5 kg of foodgrain per person per month.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "aay",
+      "prompt": "What is the Antyodaya Anna Yojana entitlement?",
+      "answer": "35 kg per household per month, whatever the family size.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "free",
+      "prompt": "Since when is NFSA grain free, and until when?",
+      "answer": "Free from 1 January 2023; continued for five years from 1 January 2024 under PMGKAY, that is to December 2028.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "head",
+      "prompt": "Who is the head of household for a ration card under the NFSA?",
+      "answer": "The eldest woman aged 18 or above (section 13).",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "tpds",
+      "prompt": "When did the Targeted PDS and Antyodaya Anna Yojana begin?",
+      "answer": "TPDS in June 1997; Antyodaya Anna Yojana in December 2000.",
+      "section_key": "evolution"
+    },
+    {
+      "key": "fci",
+      "prompt": "When was the Food Corporation of India set up, and under which law?",
+      "answer": "On 14 January 1965, under the Food Corporations Act, 1964.",
+      "section_key": "chain"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What food security means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The FAO defines **food security** as all people, at all times, having physical and economic access to sufficient, safe and nutritious food. It has four dimensions: **availability** (production, stocks, imports), **access** (income and prices), **utilisation** (nutrition, water, health) and **stability** over time. India secures availability through minimum support prices and buffer stocks, and access through the **public distribution system (PDS)**, the network of fair price shops that sells or gives rationed grain. See the note on Minimum Support Price and procurement for the procurement side."
+        }
+      ]
+    },
+    {
+      "key": "evolution",
+      "title": "Evolution of the PDS",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Stage",
+            "Change"
+          ],
+          "rows": [
+            [
+              "1960s",
+              "Universal PDS",
+              "Expanded after the food shortages of the 1960s; urban bias"
+            ],
+            [
+              "1992",
+              "Revamped PDS",
+              "Extra reach in remote, hill, tribal and drought-prone blocks"
+            ],
+            [
+              "June 1997",
+              "Targeted PDS",
+              "Households split into below and above poverty line, with different prices"
+            ],
+            [
+              "December 2000",
+              "Antyodaya Anna Yojana",
+              "Poorest of the poor given 35 kg at the lowest price"
+            ],
+            [
+              "2013",
+              "National Food Security Act",
+              "Entitlement becomes a **legal right**; Act deemed in force from 5 July 2013"
+            ],
+            [
+              "2019–22",
+              "One Nation One Ration Card",
+              "National portability of ration cards; all 36 states and Union Territories covered by June 2022"
+            ],
+            [
+              "2023",
+              "Free grain",
+              "Central issue prices set to zero from 1 January 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nfsa",
+      "title": "National Food Security Act, 2013",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coverage",
+              "text": "Up to **75% of rural** and **50% of urban** population; states identify households within the state-wise ceiling fixed by the Centre."
+            },
+            {
+              "label": "Priority households",
+              "text": "**5 kg per person per month**."
+            },
+            {
+              "label": "Antyodaya households",
+              "text": "**35 kg per household per month**."
+            },
+            {
+              "label": "Issue price",
+              "text": "Schedule I fixed **₹3, ₹2 and ₹1 per kg** for rice, wheat and coarse grains. From 1 January 2023 the grain is **free**, under the Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY), now extended to December 2028."
+            },
+            {
+              "label": "Women and children",
+              "text": "Meals for pregnant women, lactating mothers and children through anganwadis and school meals; maternity benefit of not less than **₹6,000**."
+            },
+            {
+              "label": "Ration card",
+              "text": "Issued in the name of the **eldest woman aged 18 or more**."
+            },
+            {
+              "label": "If grain is not supplied",
+              "text": "The beneficiary is entitled to a **food security allowance** from the state."
+            },
+            {
+              "label": "Redress",
+              "text": "District Grievance Redressal Officer and a **State Food Commission**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nfsa-ceiling",
+              "claim": "NFSA and PMGKAY coverage",
+              "value": "Ceiling 81.35 crore persons; about 80.6 crore identified by states",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Food and Public Distribution"
+            },
+            {
+              "key": "pmgkay-budget",
+              "claim": "Budget allocation for PMGKAY, 2026-27",
+              "value": "₹2,27,429 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "fps",
+              "claim": "Fair price shops and automation",
+              "value": "About 5.51 lakh shops; 99.8% have electronic point of sale devices",
+              "as_of": "2026-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Food and Public Distribution"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A ration shop serves two households: a priority household of six members and an Antyodaya household of two members. How much grain does each receive in a month, and what do they pay in 2026?",
+          "steps": [
+            "Priority household: 5 kg × 6 persons = 30 kg.",
+            "Antyodaya household: flat 35 kg per household; the number of members does not matter.",
+            "Price: nil for both, because NFSA grain is free under PMGKAY until December 2028. At the Schedule I prices, 30 kg of rice would have cost ₹90."
+          ],
+          "answer": "Priority household 30 kg, Antyodaya household 35 kg, both free."
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "Who does what",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Centre",
+              "text": "Procures through the **Food Corporation of India** (set up 14 January 1965) and state agencies, stores, moves grain to state depots and bears the food subsidy."
+            },
+            {
+              "label": "States",
+              "text": "Identify beneficiaries, issue ration cards, lift grain, license and supervise fair price shops."
+            },
+            {
+              "label": "Food subsidy",
+              "text": "The gap between the **economic cost** (support price plus procurement incidentals plus distribution cost) and the **central issue price**, now zero for NFSA grain."
+            },
+            {
+              "label": "Buffer norms",
+              "text": "Central pool stocking norms of 2015: **21.41 million tonnes on 1 January**, 21.04 on 1 April, **41.12 on 1 July** and 30.77 on 1 October, including a strategic reserve of 5 million tonnes."
+            },
+            {
+              "label": "Reforms",
+              "text": "Aadhaar seeding and e-POS authentication, the Mera Ration app, fortified rice across schemes, and open market sales to cool prices. The Shanta Kumar Committee (2015) had advised cutting coverage to about 40% and using cash transfers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's role** is in storage: the Warehouse Infrastructure Fund (2013-14), RIDF loans to states for godowns, and support to the grain storage plan in the co-operative sector (2023), under which primary agricultural credit societies build godowns."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Priority household",
+            "definition": "Identified by state criteria; gets 5 kg per person per month."
+          },
+          "b": {
+            "term": "Antyodaya household",
+            "definition": "Poorest of the poor; gets 35 kg per household per month."
+          },
+          "difference": "Priority entitlement is per person; Antyodaya entitlement is per household.",
+          "test": "If a small family gets more than 5 kg a head, it is an Antyodaya card.",
+          "common_error": "Multiplying 35 kg by the number of members."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Coverage: 75% rural and 50% urban (distractors: 67% and 50%, 75% and 67%)."
+            },
+            {
+              "angle": "Entitlement: 5 kg per person versus 35 kg per household."
+            },
+            {
+              "angle": "Head of household for the ration card: eldest woman aged 18 or above."
+            },
+            {
+              "angle": "Chronology: Revamped PDS 1992, Targeted PDS 1997, Antyodaya 2000, NFSA 2013."
+            },
+            {
+              "angle": "Buffer norm peak: 41.12 million tonnes on 1 July; FCI founded 1965."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

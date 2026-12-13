@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-rural-demography-census",
+  "title": "Rural demography: Census 2011 baseline, Census 2027 and NABARD's NAFIS",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "3ef254ed-95da-4750-9976-ec845eca5cb6",
+    "microtopic_name": "Rural demography and census"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011, Primary Census Abstract (Registrar General and Census Commissioner, Ministry of Home Affairs)",
+    "Census Act, 1948; Gazette notification of 16 June 2025 on Census 2027",
+    "NABARD All India Rural Financial Inclusion Survey (NAFIS) 2021-22",
+    "Household Consumption Expenditure Survey 2023-24 (MoSPI)"
+  ],
+  "one_line": "Census 2011 counted 83.37 crore rural Indians (68.84% of 121.09 crore) in 6.41 lakh villages; Census 2027, the first digital census with caste enumeration, has a reference date of 1 March 2027.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "rural-share",
+      "prompt": "What share of India's population was rural in Census 2011?",
+      "answer": "68.84%: 83.37 crore of 121.09 crore. The urban share was 31.16% (37.71 crore).",
+      "section_key": "census-2011"
+    },
+    {
+      "key": "villages",
+      "prompt": "How many villages did Census 2011 record?",
+      "answer": "6,40,867 villages, of which about 5.98 lakh were inhabited.",
+      "section_key": "census-2011"
+    },
+    {
+      "key": "urban-test",
+      "prompt": "What three tests make a place a census town?",
+      "answer": "Population of at least 5,000; at least 75% of male main workers in non-agricultural work; density of at least 400 persons per sq km.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "sex-ratio",
+      "prompt": "What was the rural sex ratio in Census 2011, against urban?",
+      "answer": "949 females per 1,000 males in rural areas against 929 in urban areas; all-India 943.",
+      "section_key": "census-2011"
+    },
+    {
+      "key": "farm-workers",
+      "prompt": "How many cultivators and agricultural labourers did Census 2011 count?",
+      "answer": "11.88 crore cultivators and 14.43 crore agricultural labourers; labourers outnumbered cultivators for the first time.",
+      "section_key": "census-2011"
+    },
+    {
+      "key": "census-2027",
+      "prompt": "What is the reference date of Census 2027?",
+      "answer": "00:00 hours of 1 March 2027; 1 October 2026 for Ladakh and snow-bound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand.",
+      "section_key": "census-2027"
+    },
+    {
+      "key": "nafis",
+      "prompt": "What average monthly income did NAFIS 2021-22 report for rural households?",
+      "answer": "₹12,698, up from ₹8,059 in NAFIS 2016-17; average monthly expenditure was ₹11,262.",
+      "section_key": "nafis"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Who counts as rural",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The census does not define rural directly: **rural is whatever is not urban**, and the basic rural unit is the **revenue village**. The census is taken under the **Census Act, 1948** by the **Registrar General and Census Commissioner of India**, an office under the Ministry of Home Affairs. Census is a Union List subject (Entry 69)."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Statutory town",
+              "definition": "A place with a municipality, municipal corporation, cantonment board or notified town area committee. Urban by law, whatever its size."
+            },
+            {
+              "term": "Census town",
+              "definition": "A place without an urban local body that meets all three tests: population **5,000 or more**, **75% or more** of male main workers in non-agricultural pursuits, density **400 or more** per sq km."
+            },
+            {
+              "term": "Revenue village",
+              "definition": "A village with defined surveyed boundaries in the land revenue records; it may contain several hamlets."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A village has 6,200 people, 68% of its male main workers in non-farm work and a density of 520 per sq km. It is governed by a gram panchayat. Is it rural or urban for the census?",
+          "steps": [
+            "No urban local body, so it is not a statutory town; apply the census-town tests.",
+            "Population: 6,200 is above 5,000. Pass.",
+            "Density: 520 is above 400 per sq km. Pass.",
+            "Non-agricultural male main workers: 68% is below the 75% needed. Fail.",
+            "All three tests must be met together."
+          ],
+          "answer": "Rural. It fails the 75% non-agricultural workforce test, so it stays a village."
+        }
+      ]
+    },
+    {
+      "key": "census-2011",
+      "title": "Census 2011: the rural baseline",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Census 2011 was the **15th** census since 1872 and the seventh after Independence. Until Census 2027 results are published it remains the base for rural targets such as PMGSY population thresholds."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indicator (Census 2011)",
+            "Rural",
+            "Urban",
+            "All India"
+          ],
+          "rows": [
+            [
+              "Population",
+              "83.37 crore (68.84%)",
+              "37.71 crore (31.16%)",
+              "121.09 crore"
+            ],
+            [
+              "Decadal growth 2001-11",
+              "12.3%",
+              "31.8%",
+              "17.7%"
+            ],
+            [
+              "Sex ratio",
+              "949",
+              "929",
+              "943"
+            ],
+            [
+              "Child sex ratio (0-6)",
+              "923",
+              "905",
+              "919"
+            ],
+            [
+              "Literacy rate",
+              "67.8%",
+              "84.1%",
+              "73.0%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Villages",
+              "text": "**6,40,867** (6,38,588 in 2001)."
+            },
+            {
+              "label": "First",
+              "text": "The absolute increase in urban population (9.1 crore) exceeded the rural increase (9.0 crore) for the first time since Independence."
+            },
+            {
+              "label": "States",
+              "text": "Largest rural population: **Uttar Pradesh** (about 15.5 crore). Highest rural share: **Himachal Pradesh** (about 90%), then Bihar (about 89%). Lowest rural share among states: Goa."
+            },
+            {
+              "label": "Workers",
+              "text": "Of 48.17 crore workers, **11.88 crore were cultivators** and **14.43 crore agricultural labourers**, together 54.6%. In 2001 cultivators (12.73 crore) exceeded labourers (10.68 crore)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rural-pop-2011",
+              "claim": "Rural population and share, latest published census",
+              "value": "83.37 crore, 68.84% of 121.09 crore",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Registrar General and Census Commissioner of India"
+            },
+            {
+              "key": "villages-2011",
+              "claim": "Number of villages",
+              "value": "6,40,867",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Registrar General and Census Commissioner of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "census-2027",
+      "title": "Census 2027",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2021 census was postponed. The intention to hold **Census 2027** was notified on **16 June 2025**. It will be the 16th census and the eighth after Independence, the **first digital census** (mobile app with a self-enumeration option) and the first since 1931 to enumerate **caste** (decided 30 April 2025)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "What is counted",
+            "When"
+          ],
+          "rows": [
+            [
+              "Phase I: Houselisting and Housing Census",
+              "Buildings, households, amenities and assets",
+              "1 April to 30 September 2026, 30 days chosen by each State or UT"
+            ],
+            [
+              "Phase II: Population Enumeration",
+              "Every person, with caste",
+              "February 2027; September 2026 in snow-bound areas"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2027-ref",
+              "claim": "Census 2027 reference date",
+              "value": "00:00 hours, 1 March 2027 (1 October 2026 for Ladakh and snow-bound areas)",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "census-2027-cost",
+              "claim": "Approved cost of Census 2027",
+              "value": "₹11,718.24 crore (Union Cabinet, 12 December 2025)",
+              "as_of": "2025-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nafis",
+      "title": "Between censuses: surveys, and NABARD's NAFIS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Between censuses, rural indicators come from sample surveys: the **Sample Registration System**, the **National Family Health Survey**, the **Periodic Labour Force Survey** and the **Household Consumption Expenditure Survey** (HCES 2023-24: monthly per capita expenditure **₹4,122 rural**, **₹6,996 urban**). See the note on operational land holdings for the Agriculture Census."
+        },
+        {
+          "type": "paragraph",
+          "text": "NABARD runs its own large survey, the **All India Rural Financial Inclusion Survey (NAFIS)**. The second round (agricultural year July 2021 to June 2022) covered about 1 lakh households in rural and semi-urban centres."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Income",
+              "text": "Average monthly household income **₹12,698** (₹8,059 in 2016-17); expenditure **₹11,262**."
+            },
+            {
+              "label": "Agricultural households",
+              "text": "**57%** of households, up from 48%. NAFIS counts a household as agricultural if its farm produce is worth more than **₹6,500** a year and a member is self-employed in farming."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Census",
+            "definition": "Complete count of every person, once in ten years, under the Census Act, 1948."
+          },
+          "b": {
+            "term": "Sample survey",
+            "definition": "Estimates from a sample of households, run frequently by MoSPI, health ministry or NABARD."
+          },
+          "difference": "Census enumerates everyone; a survey estimates from a sample and carries sampling error.",
+          "test": "Village-level or exact head-count data points to the census; income, consumption or debt points to a survey.",
+          "common_error": "Quoting NAFIS or PLFS figures as census figures."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nafis-income",
+              "claim": "Average monthly income of rural households",
+              "value": "₹12,698 (NAFIS 2021-22)",
+              "as_of": "2024-10-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABARD"
+            },
+            {
+              "key": "hces-mpce",
+              "claim": "Monthly per capita consumption expenditure, HCES 2023-24",
+              "value": "Rural ₹4,122; urban ₹6,996",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Rural share of population in Census 2011: 68.84% (distractors: 72.2%, which is 2001; 65%; 31.16%)."
+            },
+            {
+              "angle": "Census town tests: 5,000 population, 75% male main workers non-agricultural, density 400 per sq km (distractors: 10,000; 50%; 1,000)."
+            },
+            {
+              "angle": "Rural sex ratio 2011: 949 (distractors: 943 all-India, 929 urban, 919 child sex ratio)."
+            },
+            {
+              "angle": "Census 2027 reference date: 1 March 2027; ministry: Home Affairs (distractors: MoSPI, 1 April 2026)."
+            },
+            {
+              "angle": "Publisher of NAFIS: NABARD; average monthly rural household income 2021-22: ₹12,698 (distractor: ₹8,059, the 2016-17 figure)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
