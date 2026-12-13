@@ -570,10 +570,10 @@
           "id": "cov-ssc-1-ssc-coverage",
           "title": "SSC family syllabus coverage on their papers (CGL, CHSL, CPO, MTS, GD)",
           "status": "operator_pending",
-          "summary": "The five SSC exams have pattern packs loaded but no locked topic coverage on their sections, so their roadmaps show no papers and generated mocks are blocked by no_locked_coverage. scripts/cov_ssc_1.py creates topic-level rows on the shared QRE / GK / CK parents per phase of each exam's current cycle (R1, W1 section choice; expected about 270 rows) through the CMS create and the coverage review endpoint, then rejects SSC CGL's 69 COV-RESECT-1 microtopic rows that the topic rows supersede or whose parent is off the CGL syllabus. Nothing has been run against live data.",
-          "updated_at": "2026-12-12",
+          "summary": "The five SSC exams have pattern packs loaded but no locked topic coverage on their sections, so their roadmaps show no papers and generated mocks are blocked by no_locked_coverage. scripts/cov_ssc_1.py creates topic-level rows on the shared QRE / GK / CK parents per phase of each exam's current cycle (R1, W1 section choice; expected about 270 rows) through the CMS create and the coverage review endpoint, then rejects SSC CGL's 69 COV-RESECT-1 microtopic rows that the topic rows supersede or whose parent is off the CGL syllabus. The operator reports a live run on 2026-12-13 (270 created, 69 rejected; no evidence record attached yet). That run rejected CGL's Spelling microtopic row because its parent, english-language Grammar, was in no list; COV-SSC-1-FIX1 adds Grammar to the CGL / CHSL / CPO English list, so a re-run creates 6 Grammar rows (one per English section) and rejects nothing.",
+          "updated_at": "2026-12-13",
           "review_by": "2026-12-20T18:00:00Z",
-          "next_action": "Run docs/runbooks/cov-ssc-1-ssc-coverage.md: dry run, review plan.txt against the expected shape (current cycle per exam, about 270 rows, only CPO Computer Knowledge UNPLACED, every CGL microtopic row rejected), --live, recompute and lock per-phase score snapshots for the eight phases, then attach one evidence record with the four read-only SQL checks and a CHSL roadmap check.",
+          "next_action": "After COV-SSC-1-FIX1 deploys to main, re-run docs/runbooks/cov-ssc-1-ssc-coverage.md (dry run: expect 6 creates, 0 rejects; --live; snapshot recompute for those 6 phases). For the first run, as recorded: dry run, review plan.txt against the expected shape (current cycle per exam, about 270 rows, only CPO Computer Knowledge UNPLACED, every CGL microtopic row rejected), --live, recompute and lock per-phase score snapshots for the eight phases, then attach one evidence record with the four read-only SQL checks and a CHSL roadmap check.",
           "implementation_refs": [
             "scripts/cov_ssc_1.py",
             "workbench/catalogs/cov_ssc_1_topics.json",
@@ -590,6 +590,10 @@
             {
               "id": "cov-ssc-1-pack-status-pool-snapshot",
               "summary": "Pattern-pack status shows a generated-mock pool of 0 for every section of the first pack checked per exam (CHSL Tier I, CPO Paper I, MTS CBT, GD CBT): the check reads body-agnostic authored rows through the exam's existing sections, which did not exist yet, and the report is not recomputed after commit. Report only; not fixed by COV-SSC-1."
+            },
+            {
+              "id": "cov-ssc-1-grammar-missing-from-english-lists",
+              "summary": "Live run 2026-12-13 rejected CGL's microtopic row Spelling as excluded: its parent english-language Grammar (c4b8ebe3-3173-4864-9e04-16ab99470c6e) was in no SSC list, though Spelling is on the SSC English syllabus. Data fix COV-SSC-1-FIX1 (Grammar in the CGL / CHSL / CPO English list); awaiting a live re-run."
             }
           ],
           "defects_fixed": [],
