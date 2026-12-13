@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-agromet-rainfall-instruments",
+  "title": "Agro-meteorology: monsoon rainfall, IMD categories and weather instruments",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "5b888ec9-1569-4ed0-b723-9e551c5b2989",
+    "microtopic_name": "Agro-meteorology, rainfall and instruments"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India Meteorological Department: Salient Features of Southwest Monsoon 2026 (30 September 2026)",
+    "IMD Long Range Forecast press releases, 13 April 2026 and 29 May 2026",
+    "IMD Agrimet Division: Gramin Krishi Mausam Sewa operational guidelines",
+    "Reddy and Reddi, Principles of Agronomy (agricultural meteorology chapters)"
+  ],
+  "one_line": "The south-west monsoon (June–September) gives about 75% of India's annual rain; IMD measures it against a long period average of 87 cm, and the 2026 season ended at 87% of it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lpa",
+      "prompt": "What is the long period average (LPA) of all-India south-west monsoon rainfall, and its base period?",
+      "answer": "About 87 cm (868.6 mm), the average for 1971–2020.",
+      "section_key": "monsoon"
+    },
+    {
+      "key": "normal-band",
+      "prompt": "What range of seasonal rainfall does IMD call 'normal'?",
+      "answer": "96–104% of the LPA; below 90% is deficient and above 110% is excess.",
+      "section_key": "monsoon"
+    },
+    {
+      "key": "monsoon-2026",
+      "prompt": "How did the 2026 south-west monsoon end?",
+      "answer": "At 87% of the LPA for the country as a whole, a deficient season; IMD had forecast 92% in April and 90% in May.",
+      "section_key": "monsoon"
+    },
+    {
+      "key": "rainy-day",
+      "prompt": "What is a 'rainy day' in IMD usage?",
+      "answer": "A day with rainfall of 2.5 mm or more.",
+      "section_key": "monsoon"
+    },
+    {
+      "key": "pan",
+      "prompt": "Which instrument measures evaporation from a free water surface, and what are its dimensions?",
+      "answer": "The USWB Class A open pan evaporimeter: about 120.7 cm in diameter and 25 cm deep.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "radiation",
+      "prompt": "Which instruments measure total solar radiation and bright sunshine hours?",
+      "answer": "Pyranometer for total (global) radiation; Campbell–Stokes sunshine recorder for hours of bright sunshine.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "gkms",
+      "prompt": "Which service issues district agromet advisories, and how often?",
+      "answer": "Gramin Krishi Mausam Sewa of IMD with ICAR and agricultural universities; advisories every Tuesday and Friday.",
+      "section_key": "services"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why weather matters to the farm economy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Agro-meteorology** studies the weather and climate factors that decide crop growth, yield and farm operations. About **45% of India's net sown area is rainfed**, so the timing and quantity of monsoon rain move kharif sowing, reservoir storage, rural demand and food inflation. The **India Meteorological Department (IMD)**, set up in **1875** and now under the **Ministry of Earth Sciences**, is the official forecaster. See the note on rainfed and dryland farming for crop strategy, and the note on climate change and emission reports for long-term trends."
+        }
+      ]
+    },
+    {
+      "key": "monsoon",
+      "title": "Monsoon rainfall and how IMD classifies it",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "South-west monsoon",
+              "text": "June–September; about **75%** of annual rainfall. Normal onset over Kerala is **1 June**; it covers the whole country by about **8 July**; withdrawal from north-west India starts around **17 September**."
+            },
+            {
+              "label": "North-east monsoon",
+              "text": "October–December; the main rainy season for Tamil Nadu and adjoining coastal Andhra Pradesh."
+            },
+            {
+              "label": "Western disturbances",
+              "text": "Winter systems from the Mediterranean side that bring rain to north-west India and help rabi wheat."
+            },
+            {
+              "label": "El Niño and La Niña",
+              "text": "El Niño is warming of the central and eastern equatorial Pacific and usually weakens the monsoon; La Niña is the cool phase and usually strengthens it. A positive Indian Ocean Dipole also helps."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Season rainfall, all India (% of LPA)",
+            "IMD category"
+          ],
+          "rows": [
+            [
+              "Below 90",
+              "Deficient"
+            ],
+            [
+              "90–95",
+              "Below normal"
+            ],
+            [
+              "96–104",
+              "Normal"
+            ],
+            [
+              "105–110",
+              "Above normal"
+            ],
+            [
+              "Above 110",
+              "Excess"
+            ]
+          ],
+          "caption": "Seasonal forecast categories; LPA = 87 cm for 1971–2020"
+        },
+        {
+          "type": "paragraph",
+          "text": "For a district or one of the **36 meteorological subdivisions**, IMD uses departure from normal: **±19%** is normal, **−20% to −59%** deficient, **−60% to −99%** large deficient, **+20% to +59%** excess and **+60% or more** large excess. A **rainy day** has **2.5 mm** or more of rain."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "monsoon-2026",
+              "claim": "All-India south-west monsoon rainfall, June–September 2026",
+              "value": "87% of LPA (deficient); June 65%, July 101%, August 84%, September 92%",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "monsoon-2025",
+              "claim": "All-India south-west monsoon rainfall, June–September 2025",
+              "value": "108% of LPA (above normal)",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "lpa-base",
+              "claim": "Long period average of seasonal monsoon rainfall",
+              "value": "868.6 mm (about 87 cm), base period 1971–2020",
+              "as_of": "2022-04-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "India Meteorological Department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "instruments",
+      "title": "Weather instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Rain gauge (pluviometer, ombrometer); natural siphon type is self-recording",
+              "Rainfall depth, in mm"
+            ],
+            [
+              "Cup anemometer",
+              "Wind speed"
+            ],
+            [
+              "Wind vane",
+              "Wind direction"
+            ],
+            [
+              "Barometer (barograph records it)",
+              "Atmospheric pressure"
+            ],
+            [
+              "Psychrometer (wet and dry bulb) and hygrometer",
+              "Relative humidity"
+            ],
+            [
+              "Maximum and minimum thermometers in a Stevenson screen",
+              "Air temperature"
+            ],
+            [
+              "Pyranometer",
+              "Total (global) solar radiation"
+            ],
+            [
+              "Pyrheliometer",
+              "Direct solar radiation"
+            ],
+            [
+              "Campbell–Stokes sunshine recorder",
+              "Hours of bright sunshine"
+            ],
+            [
+              "USWB Class A pan evaporimeter",
+              "Evaporation"
+            ],
+            [
+              "Lysimeter",
+              "Evapotranspiration of a crop"
+            ],
+            [
+              "Tensiometer",
+              "Soil moisture tension"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Isohyet",
+              "definition": "Line joining places of equal rainfall."
+            },
+            {
+              "term": "Isotherm and isobar",
+              "definition": "Lines of equal temperature and equal pressure."
+            },
+            {
+              "term": "Isohel",
+              "definition": "Line of equal sunshine duration."
+            },
+            {
+              "term": "Isotach",
+              "definition": "Line of equal wind speed."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pyranometer",
+            "definition": "Measures total short-wave radiation, direct plus diffuse, on a horizontal surface."
+          },
+          "b": {
+            "term": "Pyrheliometer",
+            "definition": "Measures only the direct beam of the sun at normal incidence."
+          },
+          "difference": "Pyranometer reads global radiation; pyrheliometer reads the direct beam alone.",
+          "test": "'Total' or 'global' radiation points to the pyranometer; 'direct' points to the pyrheliometer.",
+          "common_error": "Choosing the sunshine recorder for radiation intensity; it records duration only."
+        }
+      ]
+    },
+    {
+      "key": "services",
+      "title": "Agromet services and the farm link",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gramin Krishi Mausam Sewa",
+              "text": "IMD scheme run with ICAR and State Agricultural Universities through **Agromet Field Units** in the agro-climatic zones; medium-range forecasts become crop advisories every **Tuesday and Friday**."
+            },
+            {
+              "label": "Apps",
+              "text": "**Meghdoot** (crop advisories), **Mausam** (forecasts) and **Damini** (lightning alerts)."
+            },
+            {
+              "label": "Mission Mausam",
+              "text": "Approved in **September 2024** with **₹2,000 crore** over two years under the Ministry of Earth Sciences to upgrade radars, observation networks and models."
+            },
+            {
+              "label": "Insurance and credit",
+              "text": "Weather-station data trigger payouts under the Restructured Weather Based Crop Insurance Scheme, and a deficient monsoon leads banks to restructure crop loans under RBI's natural-calamity directions; NABARD gives matching refinance support to co-operative banks and RRBs."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A season's all-India rainfall is 755.7 mm against the LPA of 868.6 mm. State the percentage of LPA, the departure and the IMD category.",
+          "steps": [
+            "Percentage of LPA = 755.7 ÷ 868.6 × 100 = 87%.",
+            "Departure = 87 − 100 = −13%.",
+            "Seasonal category: below 90% of LPA is deficient."
+          ],
+          "answer": "87% of LPA, a departure of −13%: a deficient monsoon, as in 2026."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Instrument matching: pyranometer (total radiation), lysimeter (evapotranspiration), anemometer (wind speed); distractors swap wind vane and anemometer."
+            },
+            {
+              "angle": "'Normal' monsoon band: 96–104% of LPA (distractors: 90–110%, ±19%, which is the district-level band)."
+            },
+            {
+              "angle": "LPA value and base period: 87 cm, 1971–2020 (distractors: 88 cm for 1961–2010, 89 cm for 1951–2000)."
+            },
+            {
+              "angle": "Isohyet joins places of equal rainfall (distractors: isotherm, isobar, isohel)."
+            },
+            {
+              "angle": "Latest season: 2026 monsoon at 87% of LPA, deficient; 2025 at 108%, above normal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-manures-fertilisers-biofertilisers",
+  "title": "Manures, fertilisers and biofertilisers: nutrient content, subsidy and use",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "843fc8a7-4333-4abb-94ff-fd1368248a46",
+    "microtopic_name": "Manures, fertilizers and biofertilizers"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fertiliser (Inorganic, Organic or Mixed) (Control) Order, 1985, under the Essential Commodities Act, 1955",
+    "Department of Fertilisers: Nutrient Based Subsidy rates for Rabi 2026-27 (Cabinet decision of 11 November 2026)",
+    "ICAR Handbook of Agriculture (manures, fertilisers and biofertilisers)",
+    "Yawalkar, Agarwal and Bokde, Manures and Fertilizers"
+  ],
+  "one_line": "Urea has 46% nitrogen, DAP is 18-46-0 and muriate of potash has 60% K2O; urea is price-controlled while phosphatic and potassic fertilisers get a per-kilogram Nutrient Based Subsidy fixed each season.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "urea",
+      "prompt": "What is the nitrogen content of urea, and in what form?",
+      "answer": "46% nitrogen in amide form; all urea sold for farm use in India is neem coated.",
+      "section_key": "fertilisers"
+    },
+    {
+      "key": "dap",
+      "prompt": "What is the grade of di-ammonium phosphate (DAP)?",
+      "answer": "18-46-0: 18% nitrogen and 46% P2O5.",
+      "section_key": "fertilisers"
+    },
+    {
+      "key": "ssp",
+      "prompt": "What does single super phosphate supply?",
+      "answer": "16% P2O5 with about 12% sulphur and calcium; preferred for oilseeds and pulses.",
+      "section_key": "fertilisers"
+    },
+    {
+      "key": "fym",
+      "prompt": "What is the average nutrient content of farmyard manure?",
+      "answer": "About 0.5% nitrogen, 0.2% P2O5 and 0.5% K2O.",
+      "section_key": "manures"
+    },
+    {
+      "key": "nbs",
+      "prompt": "When did the Nutrient Based Subsidy start and what does it cover?",
+      "answer": "1 April 2010; phosphatic and potassic fertilisers, with a fixed subsidy per kilogram of N, P, K and S. Urea is outside it.",
+      "section_key": "policy"
+    },
+    {
+      "key": "rhizobium",
+      "prompt": "Which biofertiliser is used for legumes, and how does it fix nitrogen?",
+      "answer": "Rhizobium, symbiotically in root nodules; it is crop-specific and applied as seed treatment.",
+      "section_key": "biofertilisers"
+    },
+    {
+      "key": "azolla",
+      "prompt": "Which biofertilisers are used in wetland rice?",
+      "answer": "Blue-green algae (such as Anabaena and Nostoc) and Azolla, a water fern carrying Anabaena azollae.",
+      "section_key": "biofertilisers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three sources of nutrients",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Manures** are bulky or concentrated organic materials that supply small amounts of nutrients and improve soil structure. **Fertilisers** are manufactured or mined products with a guaranteed, high nutrient content. **Biofertilisers** are carrier-based or liquid cultures of living micro-organisms that fix or mobilise nutrients. Using all three together is **integrated nutrient management**. Nutrient functions and deficiency symptoms are in the note on plant nutrients; soil testing and the Soil Health Card are in the note on soil health management."
+        }
+      ]
+    },
+    {
+      "key": "manures",
+      "title": "Manures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Examples",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Bulky organic manures",
+              "Farmyard manure, compost, vermicompost",
+              "FYM about 0.5-0.2-0.5% N-P2O5-K2O; vermicompost uses the earthworm Eisenia foetida"
+            ],
+            [
+              "Green manures",
+              "Sunnhemp, dhaincha (Sesbania aculeata), Sesbania rostrata",
+              "Legumes ploughed in at flowering; Sesbania rostrata has stem nodules"
+            ],
+            [
+              "Green leaf manures",
+              "Gliricidia, pongamia, neem leaves",
+              "Leaves brought from outside the field"
+            ],
+            [
+              "Concentrated organic manures",
+              "Oil cakes, blood meal, bone meal, fish meal",
+              "Groundnut cake about 7% N; castor and neem cakes are non-edible; bone meal is a phosphorus source"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fertilisers",
+      "title": "Fertilisers and their grades",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fertiliser",
+            "Nutrient content"
+          ],
+          "rows": [
+            [
+              "Anhydrous ammonia",
+              "82% N (highest)"
+            ],
+            [
+              "Urea",
+              "46% N (amide)"
+            ],
+            [
+              "Ammonium sulphate",
+              "20.6% N, 24% S"
+            ],
+            [
+              "Calcium ammonium nitrate",
+              "25% N"
+            ],
+            [
+              "Single super phosphate (SSP)",
+              "16% P2O5, about 12% S"
+            ],
+            [
+              "Triple super phosphate",
+              "46% P2O5"
+            ],
+            [
+              "Di-ammonium phosphate (DAP)",
+              "18% N, 46% P2O5"
+            ],
+            [
+              "Muriate of potash (MOP, potassium chloride)",
+              "60% K2O"
+            ],
+            [
+              "Sulphate of potash",
+              "50% K2O, about 18% S"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Straight fertiliser",
+              "definition": "Supplies one primary nutrient: urea, SSP, MOP."
+            },
+            {
+              "term": "Complex fertiliser",
+              "definition": "Two or three primary nutrients chemically combined: DAP, 10-26-26, 12-32-16."
+            },
+            {
+              "term": "Mixed fertiliser",
+              "definition": "Physical mixture of straight fertilisers."
+            },
+            {
+              "term": "Fertiliser grade",
+              "definition": "Guaranteed percentages of N, P2O5 and K2O, in that order."
+            },
+            {
+              "term": "Nano urea and nano DAP",
+              "definition": "IFFCO liquid products sold in 500 ml bottles for foliar spray; notified under the Fertiliser Control Order in 2021 and 2023."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Recommend quantities of DAP, urea and MOP per hectare to supply 120 kg N, 60 kg P2O5 and 40 kg K2O.",
+          "steps": [
+            "DAP for phosphorus = 60 ÷ 0.46 = 130.4 kg.",
+            "Nitrogen from that DAP = 130.4 × 0.18 = 23.5 kg.",
+            "Urea for the balance = (120 − 23.5) ÷ 0.46 = 209.8 kg.",
+            "MOP = 40 ÷ 0.60 = 66.7 kg."
+          ],
+          "answer": "About 130 kg DAP, 210 kg urea and 67 kg MOP per hectare."
+        }
+      ]
+    },
+    {
+      "key": "biofertilisers",
+      "title": "Biofertilisers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Organism",
+            "Type",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Rhizobium",
+              "Symbiotic nitrogen fixer in root nodules",
+              "Pulses, groundnut, soybean"
+            ],
+            [
+              "Azotobacter",
+              "Free-living aerobic nitrogen fixer",
+              "Wheat, vegetables, cotton and other non-legumes"
+            ],
+            [
+              "Azospirillum",
+              "Associative nitrogen fixer on roots",
+              "Rice, maize, sorghum, millets, grasses"
+            ],
+            [
+              "Blue-green algae; Azolla",
+              "Photosynthetic nitrogen fixers in standing water",
+              "Wetland rice"
+            ],
+            [
+              "Gluconacetobacter (Acetobacter)",
+              "Endophytic nitrogen fixer",
+              "Sugarcane"
+            ],
+            [
+              "Phosphate-solubilising bacteria (Bacillus, Pseudomonas)",
+              "Dissolve fixed soil phosphate",
+              "All crops"
+            ],
+            [
+              "Mycorrhiza (VAM)",
+              "Fungus extending root reach for phosphorus and zinc",
+              "Orchard and nursery crops"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Azotobacter",
+            "definition": "Free-living, aerobic nitrogen-fixing bacterium of the soil; recommended for non-legumes such as wheat and vegetables."
+          },
+          "b": {
+            "term": "Azospirillum",
+            "definition": "Associative nitrogen fixer living on and in roots of cereals, millets and grasses."
+          },
+          "difference": "Azotobacter lives free in soil; Azospirillum lives in association with grass-family roots.",
+          "test": "'Associative' or 'millets and grasses' means Azospirillum; 'free-living aerobic' means Azotobacter.",
+          "common_error": "Recommending Rhizobium for cereals; it nodulates legumes only."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Regulation, subsidy and NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Quality, grades and sale are controlled by the **Fertiliser (Control) Order, 1985** under the Essential Commodities Act, 1955; it also covers biofertilisers and organic fertilisers. The **Department of Fertilisers** is under the Ministry of Chemicals and Fertilisers."
+            },
+            {
+              "label": "Urea",
+              "text": "Statutorily controlled price of **₹242 per 45 kg bag** (before neem-coating charge and taxes); the gap with cost is paid as subsidy. **Neem coating** of all urea has been mandatory since **2015**."
+            },
+            {
+              "label": "NBS",
+              "text": "Since **1 April 2010** phosphatic and potassic fertilisers get a fixed subsidy per kilogram of nutrient, notified for kharif and rabi; companies set prices under government monitoring."
+            },
+            {
+              "label": "Imbalance",
+              "text": "Cheap urea skews use towards nitrogen, away from the recommended **4:2:1** N:P:K ratio. India imports all its potash and much of its DAP."
+            },
+            {
+              "label": "Recent schemes",
+              "text": "**PM-PRANAM** (2023) rewards States that cut chemical fertiliser use; **One Nation One Fertiliser** (2022) sells all subsidised fertiliser under the 'Bharat' brand."
+            },
+            {
+              "label": "NABARD",
+              "text": "Bank loans for compost, vermicompost and biofertiliser units are eligible for refinance; the capital investment subsidy for such units under the National Project on Organic Farming was routed through NABARD."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nbs-rabi-2026",
+              "claim": "NBS rates, Rabi 2026-27 (1 October 2026 to 31 March 2027)",
+              "value": "Outlay about ₹62,370 crore; per-kg rates not confirmed at drafting",
+              "as_of": "2026-11-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Fertilisers"
+            },
+            {
+              "key": "nbs-kharif-2026",
+              "claim": "NBS rates, Kharif 2026 (1 April to 30 September 2026)",
+              "value": "N ₹47.32, P ₹52.76, S ₹3.16 per kg; outlay about ₹41,534 crore",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Fertilisers"
+            },
+            {
+              "key": "urea-mrp",
+              "claim": "Maximum retail price of urea",
+              "value": "₹242 per 45 kg bag, excluding neem-coating charge and taxes",
+              "as_of": "2018-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Fertilisers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nutrient content matching: urea 46% N, DAP 18-46-0, MOP 60% K2O, SSP 16% P2O5 (distractors swap SSP and TSP)."
+            },
+            {
+              "angle": "Fertiliser outside the Nutrient Based Subsidy: urea (distractors: DAP, MOP, SSP)."
+            },
+            {
+              "angle": "Biofertiliser for sugarcane: Acetobacter; for rice: Azolla and blue-green algae; for pulses: Rhizobium."
+            },
+            {
+              "angle": "Numerical: quantity of urea for a given nitrogen dose (divide by 0.46; distractors divide by 0.18 or 0.60)."
+            },
+            {
+              "angle": "Green manure crop with stem nodules: Sesbania rostrata (distractors: sunnhemp, dhaincha, gliricidia)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

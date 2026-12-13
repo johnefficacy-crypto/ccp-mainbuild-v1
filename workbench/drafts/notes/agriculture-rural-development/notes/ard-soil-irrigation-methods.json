@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-irrigation-methods",
+  "title": "Irrigation methods: surface, sprinkler and drip, and how irrigation is scheduled",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "c6f2420b-90f9-4510-9579-fed2249b046b",
+    "microtopic_name": "Irrigation methods"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Michael, A.M., Irrigation: Theory and Practice (Vikas Publishing)",
+    "Reddy and Reddi, Principles of Agronomy (water management chapters)",
+    "Per Drop More Crop operational guidelines, Department of Agriculture and Farmers Welfare",
+    "ICAR Handbook of Agriculture (irrigation water management)"
+  ],
+  "one_line": "Surface methods apply water at 30–60% efficiency, sprinklers at about 70–80% and drip at about 90%; irrigation is timed by critical growth stages and the IW/CPE ratio.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "efficiency",
+      "prompt": "Rank surface, sprinkler and drip irrigation by application efficiency.",
+      "answer": "Drip about 90%, sprinkler about 70–80%, surface methods about 30–60%.",
+      "section_key": "pressurised"
+    },
+    {
+      "key": "furrow",
+      "prompt": "Which surface method suits row crops such as maize, sugarcane, cotton and potato?",
+      "answer": "Furrow irrigation; water runs in channels between rows and wets only part of the surface.",
+      "section_key": "surface"
+    },
+    {
+      "key": "border",
+      "prompt": "Which surface method suits close-growing crops such as wheat on gently sloping land?",
+      "answer": "Border strip irrigation; the check basin method is used on level land and for rice.",
+      "section_key": "surface"
+    },
+    {
+      "key": "drip-origin",
+      "prompt": "Where was modern drip irrigation developed?",
+      "answer": "Israel, in the 1960s; water is delivered at the root zone through emitters at low pressure.",
+      "section_key": "pressurised"
+    },
+    {
+      "key": "fertigation",
+      "prompt": "What is fertigation?",
+      "answer": "Applying soluble fertiliser through the irrigation system, usually drip; it saves about a quarter or more of fertiliser.",
+      "section_key": "pressurised"
+    },
+    {
+      "key": "cri",
+      "prompt": "Which is the most critical stage for irrigating wheat?",
+      "answer": "Crown root initiation, about 21 days after sowing.",
+      "section_key": "scheduling"
+    },
+    {
+      "key": "iw-cpe",
+      "prompt": "What is the IW/CPE ratio?",
+      "answer": "Depth of irrigation water applied divided by cumulative pan evaporation since the last irrigation; a climatological guide to timing.",
+      "section_key": "scheduling"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Choosing a method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An irrigation method is the way water is applied to the field. The choice depends on **soil texture and infiltration rate, land slope, crop spacing, water supply and cost**. Most irrigated land in India still uses surface methods; pressurised micro-irrigation (drip and sprinkler) is promoted under **Per Drop More Crop** because it saves water, energy and fertiliser. The note on irrigation engineering and lift irrigation covers canals and pumps; the note on irrigation and groundwater schemes covers funding."
+        }
+      ]
+    },
+    {
+      "key": "surface",
+      "title": "Surface (gravity) methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How it works",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Wild flooding",
+              "Water let on to the field without control",
+              "Cheap, wasteful; pasture, some rice land"
+            ],
+            [
+              "Check basin",
+              "Field divided into small level plots bounded by bunds",
+              "Rice, and most close-growing crops on level land; the most common method"
+            ],
+            [
+              "Ring basin",
+              "Circular basin around each tree",
+              "Orchards"
+            ],
+            [
+              "Border strip",
+              "Long strips between low bunds on a uniform gentle slope",
+              "Wheat, barley, fodder and other close-growing crops"
+            ],
+            [
+              "Furrow",
+              "Water in channels between crop rows",
+              "Maize, sugarcane, cotton, potato, vegetables"
+            ],
+            [
+              "Surge",
+              "Intermittent on–off flow down furrows or borders",
+              "Long furrows; gives more uniform wetting"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Surface methods need little capital or energy, but efficiency is only **30–60%** because of deep percolation and runoff, and they need land levelling. **Sub-surface irrigation** raises the water table or feeds water through buried pipes below the root zone and is rare in India."
+        }
+      ]
+    },
+    {
+      "key": "pressurised",
+      "title": "Sprinkler and drip",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sprinkler",
+              "text": "Water is sprayed like rain through nozzles at about **2.5–4.5 kg/cm²**. Suits **sandy soils, undulating land and shallow soils** and almost all crops except rice and jute. Not suited to high wind or heavy clay soils with very low infiltration. Efficiency about **70–80%**. Rain guns and centre pivots are variants."
+            },
+            {
+              "label": "Drip (trickle)",
+              "text": "Water drips at the root zone through **emitters** (commonly 2–8 litres an hour) at about **1 kg/cm²**. Components: pump, **filters** (sand, screen), fertiliser injector (venturi), mains, sub-mains, laterals and emitters. Suits **wide-spaced, high-value crops**: orchards, sugarcane, cotton, vegetables. Efficiency about **90%**; water saving of 30–70% and higher yield are widely reported."
+            },
+            {
+              "label": "Fertigation",
+              "text": "Fertiliser fed through the drip line; raises nutrient-use efficiency and saves labour."
+            },
+            {
+              "label": "Limits",
+              "text": "High initial cost, emitter clogging (hence filtration) and salt build-up at the edge of the wetted zone."
+            },
+            {
+              "label": "India distribution",
+              "text": "**Sprinkler** area is largest in **Rajasthan and Haryana**; **drip** area is largest in **Maharashtra, Andhra Pradesh, Karnataka and Gujarat**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pdmc-assistance",
+              "claim": "Assistance for drip and sprinkler systems under Per Drop More Crop",
+              "value": "55% of indicative unit cost for small and marginal farmers; 45% for other farmers",
+              "as_of": "2015-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Drip irrigation",
+            "definition": "Low-pressure delivery at the root zone through emitters; wets only part of the soil; about 90% efficient."
+          },
+          "b": {
+            "term": "Sprinkler irrigation",
+            "definition": "Higher-pressure spray over the whole canopy and soil surface; about 70–80% efficient."
+          },
+          "difference": "Drip wets the root zone only; sprinkler wets the entire field like rainfall.",
+          "test": "Wide-spaced orchard or row crop: drip. Close-growing crop on sandy or undulating land: sprinkler.",
+          "common_error": "Recommending sprinklers for rice, or drip for a broadcast wheat crop."
+        }
+      ]
+    },
+    {
+      "key": "scheduling",
+      "title": "When and how much to irrigate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Most critical stages for irrigation"
+          ],
+          "rows": [
+            [
+              "Wheat",
+              "Crown root initiation (about 21 days after sowing); then flowering and milk stage"
+            ],
+            [
+              "Rice",
+              "Panicle initiation and flowering"
+            ],
+            [
+              "Maize",
+              "Tasselling and silking"
+            ],
+            [
+              "Groundnut",
+              "Pegging and pod development"
+            ],
+            [
+              "Pulses",
+              "Flowering and pod formation"
+            ],
+            [
+              "Sugarcane",
+              "Formative (tillering) phase"
+            ],
+            [
+              "Cotton",
+              "Flowering and boll formation"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Critical stage",
+              "definition": "Growth stage at which water stress cuts yield the most."
+            },
+            {
+              "term": "IW/CPE ratio",
+              "definition": "Irrigation water depth ÷ cumulative pan evaporation; irrigation is given when the chosen ratio (often 0.6–1.0) is reached."
+            },
+            {
+              "term": "Water-use efficiency",
+              "definition": "Economic yield per unit of water used, in kg per hectare-millimetre."
+            },
+            {
+              "term": "Consumptive use",
+              "definition": "Evapotranspiration plus the small amount of water held in plant tissue."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Approximate seasonal water requirement: **rice 1,200 mm or more**, **sugarcane 1,500–2,500 mm**, **wheat 450–650 mm**, **maize 500–800 mm**. In rice, **alternate wetting and drying** and the **System of Rice Intensification** cut water use without continuous flooding."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Wheat is to be irrigated at an IW/CPE ratio of 0.9 with 6 cm of water each time. After how much cumulative pan evaporation is the next irrigation due? If pan evaporation averages 3 mm a day, what is the interval?",
+          "steps": [
+            "CPE = IW ÷ ratio = 6 cm ÷ 0.9 = 6.67 cm, or 66.7 mm.",
+            "Interval = 66.7 mm ÷ 3 mm a day = about 22 days."
+          ],
+          "answer": "Irrigate when cumulative pan evaporation reaches 66.7 mm, roughly every 22 days."
+        }
+      ]
+    },
+    {
+      "key": "economics",
+      "title": "The economic point",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Micro-irrigation turns a fixed water supply into more irrigated area and saves pumping energy and fertiliser, but the farmer bears a high up-front cost. Hence the subsidy under Per Drop More Crop, the **Micro Irrigation Fund** with NABARD from which States borrow to top it up, and bank term loans for drip and sprinkler sets, which count as agricultural priority-sector credit and are eligible for NABARD refinance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Most efficient method: drip, about 90% (distractors: sprinkler, furrow, check basin)."
+            },
+            {
+              "angle": "Method for row crops: furrow; for wheat on a gentle slope: border strip; for orchards: ring basin or drip."
+            },
+            {
+              "angle": "Crop and critical stage matching: wheat with crown root initiation, maize with tasselling and silking, groundnut with pegging."
+            },
+            {
+              "angle": "Sprinkler suits sandy soil and undulating land; it is not used for rice."
+            },
+            {
+              "angle": "IW/CPE numerical: CPE = IW ÷ ratio (distractor multiplies instead of dividing)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

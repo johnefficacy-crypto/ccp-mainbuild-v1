@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-classification-soil-orders",
+  "title": "Soil classification: USDA Soil Taxonomy, the 12 orders and land capability classes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "644ad60a-a652-4609-870a-5ec437e0b2a0",
+    "microtopic_name": "Soil classification systems and soil orders"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "USDA Soil Survey Staff, Soil Taxonomy (1975; second edition 1999) and Keys to Soil Taxonomy",
+    "ICAR-National Bureau of Soil Survey and Land Use Planning (NBSS&LUP), Nagpur: Soils of India",
+    "USDA Agriculture Handbook 210: Land Capability Classification (1961)"
+  ],
+  "one_line": "USDA Soil Taxonomy has six categories from order to series and 12 orders; Inceptisols, Entisols, Alfisols and Vertisols together cover about 90% of India's soil area.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "categories",
+      "prompt": "What are the six categories of USDA Soil Taxonomy, highest to lowest?",
+      "answer": "Order, suborder, great group, subgroup, family, series.",
+      "section_key": "system"
+    },
+    {
+      "key": "orders",
+      "prompt": "How many soil orders does Soil Taxonomy recognise, and which were added last?",
+      "answer": "Twelve. Andisols (1989) and Gelisols (1998) were added to the original ten.",
+      "section_key": "orders"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which soil order covers the largest area in India?",
+      "answer": "Inceptisols, about 39.7% of the area, followed by Entisols (about 28.1%), Alfisols (about 13.6%) and Vertisols (about 8.5%).",
+      "section_key": "india"
+    },
+    {
+      "key": "vertisol",
+      "prompt": "Which order do black cotton soils belong to?",
+      "answer": "Vertisols: swelling and shrinking clay soils that crack deeply when dry (formative element 'ert').",
+      "section_key": "orders"
+    },
+    {
+      "key": "nbss",
+      "prompt": "Which institute is responsible for soil survey and correlation in India?",
+      "answer": "ICAR-NBSS&LUP, Nagpur, set up in 1976.",
+      "section_key": "india"
+    },
+    {
+      "key": "lcc",
+      "prompt": "How many land capability classes are there, and which are arable?",
+      "answer": "Eight (I to VIII). Classes I to IV are suited to cultivation; V to VIII are not.",
+      "section_key": "lcc"
+    },
+    {
+      "key": "series",
+      "prompt": "What is the lowest category of Soil Taxonomy?",
+      "answer": "The soil series, named after the place where it was first described; it is the basic unit of soil mapping.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why soils are classified",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Classification lets research results and credit norms be transferred between places with the same soil. India has used two systems. The older **genetic** system groups soils by origin and appearance into the ICAR groups (alluvial, black, red, laterite and others), covered in the note on soil types and their distribution in India. The modern system is the **USDA Soil Taxonomy**, based on measurable properties of the soil itself, which NBSS&LUP uses for all soil maps."
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "title": "How Soil Taxonomy works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Developed by the USDA Soil Survey Staff; circulated as the **7th Approximation in 1960** and published as **Soil Taxonomy in 1975**."
+            },
+            {
+              "label": "Basis",
+              "text": "**Diagnostic horizons**: surface horizons (**epipedons**, such as mollic, ochric, umbric, histic) and subsurface horizons (such as argillic, cambic, oxic, spodic, calcic, natric), plus soil moisture and temperature regimes."
+            },
+            {
+              "label": "Hierarchy",
+              "text": "**Order → suborder → great group → subgroup → family → series**: six categories. Orders reflect the dominant soil-forming process; suborders mostly the moisture regime; the series is the lowest unit."
+            },
+            {
+              "label": "Moisture regimes",
+              "text": "Aquic (saturated), udic (humid), ustic (semi-arid, moisture limited), aridic or torric (dry), xeric (Mediterranean)."
+            },
+            {
+              "label": "Names",
+              "text": "Built from formative elements, so the name itself describes the soil."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Decode the soil name 'Typic Haplustert' and say which Indian soil group it is.",
+          "steps": [
+            "Read from the right. The ending 'ert' is the formative element of the order Vertisols.",
+            "'ust' before it gives the suborder Ustert: a Vertisol with an ustic (semi-arid) moisture regime.",
+            "'Hapl' (simple, minimum horizon development) gives the great group Haplustert.",
+            "'Typic' is the subgroup: the central concept of that great group."
+          ],
+          "answer": "A typical black cotton soil (Vertisol) of the semi-arid Deccan: order Vertisol, suborder Ustert, great group Haplustert, subgroup Typic."
+        }
+      ]
+    },
+    {
+      "key": "orders",
+      "title": "The 12 orders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Order",
+            "Element",
+            "Key feature",
+            "Indian equivalent"
+          ],
+          "rows": [
+            [
+              "Entisols",
+              "ent",
+              "Recent soils with no horizon development",
+              "Recent alluvium, sandy and hill soils"
+            ],
+            [
+              "Inceptisols",
+              "ept",
+              "Young soils with a weak (cambic) B horizon",
+              "Older alluvium of the Indo-Gangetic plain"
+            ],
+            [
+              "Alfisols",
+              "alf",
+              "Clay-enriched (argillic) horizon, high base saturation",
+              "Red soils"
+            ],
+            [
+              "Ultisols",
+              "ult",
+              "Argillic horizon, low base saturation, strongly leached",
+              "Laterite and red-yellow soils of high-rainfall areas"
+            ],
+            [
+              "Oxisols",
+              "ox",
+              "Oxic horizon of iron and aluminium oxides; most weathered",
+              "True laterites (Kerala)"
+            ],
+            [
+              "Vertisols",
+              "ert",
+              "Cracking clays that swell and shrink",
+              "Black cotton soils (regur)"
+            ],
+            [
+              "Mollisols",
+              "oll",
+              "Thick, dark, base-rich mollic epipedon",
+              "Tarai and some forest soils"
+            ],
+            [
+              "Aridisols",
+              "id",
+              "Dry-region soils",
+              "Desert soils of Rajasthan and Gujarat"
+            ],
+            [
+              "Spodosols",
+              "od",
+              "Spodic horizon from podzolisation",
+              "Rare; podzolic hill soils"
+            ],
+            [
+              "Histosols",
+              "ist",
+              "Organic soils",
+              "Peat and marshy soils (Kerala kari)"
+            ],
+            [
+              "Andisols",
+              "and",
+              "Volcanic ash soils",
+              "Negligible"
+            ],
+            [
+              "Gelisols",
+              "el",
+              "Permafrost soils",
+              "Cold high-altitude areas"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alfisols",
+            "definition": "Soils with a clay-enriched subsoil and high base saturation (35% or more); moderately leached; typical red soils."
+          },
+          "b": {
+            "term": "Ultisols",
+            "definition": "Soils with a clay-enriched subsoil but low base saturation (below 35%); strongly leached and acidic."
+          },
+          "difference": "Same argillic horizon; base saturation separates them at 35%.",
+          "test": "High rainfall, strong acidity and low bases point to Ultisols; semi-arid red soils are Alfisols.",
+          "common_error": "Treating all red soils as Ultisols, or confusing either with Oxisols, which lack the clay-enriched horizon."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian soils by order",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**ICAR-NBSS&LUP, Nagpur (1976)** prepared the soil resource map of India at 1:250,000 scale and correlates soil series nationally. The **Soil and Land Use Survey of India** (begun in 1958 as the All India Soil and Land Use Survey) under the Department of Agriculture and Farmers Welfare carries out detailed surveys for watershed prioritisation."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "order-share",
+              "claim": "Share of India's soil area by order",
+              "value": "Inceptisols about 39.7%; Entisols 28.1%; Alfisols 13.6%; Vertisols 8.5%; Aridisols 4.3%; Ultisols 2.5%; Mollisols 0.4%",
+              "as_of": "2013-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-NBSS&LUP, Nagpur"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The economic point: Inceptisols and Entisols of the alluvial plains carry the rice–wheat system; Vertisols carry cotton, soybean and sorghum; Alfisols carry millets, groundnut and pulses under rainfed conditions."
+        }
+      ]
+    },
+    {
+      "key": "lcc",
+      "title": "Land capability classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The USDA land capability system groups land by the degree of permanent limitation and erosion hazard, and is used in watershed and land-development project reports that banks appraise."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Classes",
+            "Use",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "I",
+              "Arable",
+              "Few limitations; all crops"
+            ],
+            [
+              "II",
+              "Arable",
+              "Moderate limitations; simple conservation practices"
+            ],
+            [
+              "III",
+              "Arable",
+              "Severe limitations; special conservation practices"
+            ],
+            [
+              "IV",
+              "Arable",
+              "Very severe limitations; occasional cultivation"
+            ],
+            [
+              "V",
+              "Non-arable",
+              "No erosion hazard but wet, stony or flooded; pasture or forestry"
+            ],
+            [
+              "VI–VII",
+              "Non-arable",
+              "Severe to very severe limitations; grazing and forestry"
+            ],
+            [
+              "VIII",
+              "Non-arable",
+              "Wildlife, recreation and watershed protection only"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Subclasses show the kind of limitation: **e** erosion, **w** wetness, **s** soil (root zone), **c** climate. On capability maps Class I is coloured green, II yellow, III red and IV blue."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of orders in Soil Taxonomy: 12 (distractors: 10, 11, 8)."
+            },
+            {
+              "angle": "Black soils belong to: Vertisols (distractors: Alfisols, Mollisols, Aridisols)."
+            },
+            {
+              "angle": "Largest order by area in India: Inceptisols (distractors: Entisols, Alfisols)."
+            },
+            {
+              "angle": "Lowest category of Soil Taxonomy: series (distractors: family, subgroup)."
+            },
+            {
+              "angle": "Land capability classes suited to cultivation: I to IV (distractors: I to III, I to VI)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

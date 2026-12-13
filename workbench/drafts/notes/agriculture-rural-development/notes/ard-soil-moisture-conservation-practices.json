@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-moisture-conservation-practices",
+  "title": "Soil moisture conservation practices: mulches, antitranspirants, in situ methods",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "2ad78959-fd73-4e54-b3c3-b6127b4ffd98",
+    "microtopic_name": "Soil moisture conservation practices"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-Central Research Institute for Dryland Agriculture (CRIDA), Hyderabad: in situ moisture conservation practices",
+    "ICRISAT: broad bed and furrow system for Vertisols",
+    "ICAR, Handbook of Agriculture (dryland agriculture, mulching and antitranspirants)"
+  ],
+  "one_line": "In situ moisture conservation holds rain where it falls: mulches cut evaporation, antitranspirants cut transpiration, and land shaping such as broad bed and furrow or compartmental bunding raises infiltration.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "insitu",
+      "prompt": "What is in situ moisture conservation?",
+      "answer": "Conserving rainwater in the soil profile at the place where it falls, by raising infiltration and reducing runoff and evaporation.",
+      "section_key": "context"
+    },
+    {
+      "key": "pma",
+      "prompt": "Which antitranspirant closes stomata?",
+      "answer": "Phenyl mercuric acetate (PMA); abscisic acid also acts as a stomatal-closing type.",
+      "section_key": "antitranspirants"
+    },
+    {
+      "key": "kaolin",
+      "prompt": "Name a reflectant antitranspirant and its usual concentration.",
+      "answer": "Kaolin, sprayed at about 5%; it raises leaf reflectance and lowers leaf temperature.",
+      "section_key": "antitranspirants"
+    },
+    {
+      "key": "bbf",
+      "prompt": "Which institute developed the broad bed and furrow system, and for which soil?",
+      "answer": "ICRISAT, Hyderabad, for deep black soils (Vertisols) in medium to high rainfall areas.",
+      "section_key": "land"
+    },
+    {
+      "key": "compart",
+      "prompt": "Where is compartmental bunding recommended?",
+      "answer": "On medium to deep black soils in low-rainfall areas: small square basins hold rain for the post-rainy (rabi) crop.",
+      "section_key": "land"
+    },
+    {
+      "key": "film",
+      "prompt": "What thickness of plastic mulch film suits short-duration annual crops?",
+      "answer": "About 25 micron; thicker films (50 and 100–200 micron) are used for medium and long duration crops.",
+      "section_key": "mulch"
+    },
+    {
+      "key": "crida",
+      "prompt": "Which ICAR institute leads dryland agriculture research?",
+      "answer": "ICAR-CRIDA, Hyderabad, which coordinates the All India Coordinated Research Project for Dryland Agriculture.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Roughly half of India's net sown area depends on rain alone, and in those areas the soil profile is the only reservoir. Rain that falls on a field leaves as runoff, deep drainage, evaporation from the soil surface or transpiration through the crop; only transpiration produces yield. **In situ moisture conservation** aims to store rain in the root zone where it falls. **Ex situ** conservation harvests runoff in farm ponds or tanks for later use; that, and the area approach, are in the note on watershed management. Mechanical erosion-control structures are in the note on soil conservation and erosion control."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rainfed-share",
+              "claim": "Share of net sown area that is rainfed",
+              "value": "About 51% by the National Rainfed Area Authority's estimate; recent Land Use Statistics imply a lower share, near 45%",
+              "as_of": "2022-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "National Rainfed Area Authority; Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mulch",
+      "title": "Mulching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **mulch** is any material spread on the soil surface to cut evaporation, moderate soil temperature, suppress weeds and protect against raindrop impact."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Material",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Organic mulch",
+              "Straw, stover, dry leaves, sugarcane trash",
+              "Adds organic matter; usual rate about 5 tonnes per hectare"
+            ],
+            [
+              "Stubble mulch",
+              "Crop residue left standing or anchored",
+              "Controls wind and water erosion; basis of conservation tillage"
+            ],
+            [
+              "Soil (dust) mulch",
+              "Loose surface soil made by shallow intercultivation",
+              "Breaks capillary continuity; closes cracks in black soils"
+            ],
+            [
+              "Plastic mulch",
+              "Polyethylene film, black or reflective",
+              "**25 micron** for short-duration annuals, 50 micron for medium duration, 100–200 micron for perennial crops"
+            ],
+            [
+              "Vertical mulch",
+              "Trenches across the slope filled with stubble",
+              "Improves intake in black soils and plantations"
+            ],
+            [
+              "Live mulch",
+              "Cover crop grown between rows",
+              "Legume covers also fix nitrogen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "antitranspirants",
+      "title": "Antitranspirants",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "About 99% of the water a crop absorbs is lost in transpiration. **Antitranspirants** are materials applied to foliage to reduce that loss; they are used mainly to save a crop during a dry spell or in nurseries, because photosynthesis also falls."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Examples",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Stomatal closing",
+              "Phenyl mercuric acetate (PMA), abscisic acid",
+              "Close stomata partly"
+            ],
+            [
+              "Film forming",
+              "Hexadecanol, waxes, silicone and plastic emulsions (Mobileaf)",
+              "Thin film over the leaf slows vapour escape"
+            ],
+            [
+              "Reflectant",
+              "Kaolin (5%), lime wash",
+              "Reflect radiation; lower leaf temperature"
+            ],
+            [
+              "Growth retardant",
+              "Cycocel (CCC)",
+              "Reduces shoot growth, increases root growth"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mulch",
+            "definition": "Material on the soil surface that reduces evaporation from the soil."
+          },
+          "b": {
+            "term": "Antitranspirant",
+            "definition": "Material sprayed on leaves that reduces transpiration from the plant."
+          },
+          "difference": "Mulch acts on the soil surface; antitranspirant acts on the leaf.",
+          "test": "Kaolin, PMA, hexadecanol and cycocel are leaf sprays; straw, plastic film and dust mulch cover soil.",
+          "common_error": "Listing kaolin as a mulch, or treating evaporation and transpiration as the same loss."
+        }
+      ]
+    },
+    {
+      "key": "land",
+      "title": "Land configuration and tillage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Summer (off-season) ploughing",
+              "text": "Opens the soil before the monsoon so early showers soak in; also exposes pests and weed seeds."
+            },
+            {
+              "label": "Contour cultivation",
+              "text": "Ploughing and sowing across the slope; each furrow acts as a small dam."
+            },
+            {
+              "label": "Ridges and furrows; tied ridges",
+              "text": "Furrows hold water; tying ridges at intervals stops flow along the furrow."
+            },
+            {
+              "label": "Broad bed and furrow (BBF)",
+              "text": "ICRISAT system for **Vertisols**: raised beds about 1 metre wide separated by furrows on a gentle grade (about 0.4–0.8%), which drain excess water safely and store moisture in the bed."
+            },
+            {
+              "label": "Compartmental bunding",
+              "text": "Small square basins on medium to deep black soils in low-rainfall tracts, formed before the rains to store moisture for rabi sorghum, chickpea or sunflower."
+            },
+            {
+              "label": "Dead furrows and conservation furrows",
+              "text": "Furrows opened at intervals between crop rows to trap runoff in red soils."
+            },
+            {
+              "label": "Scooping, basin listing, micro-catchments",
+              "text": "Small depressions; micro-catchments and half-moon basins concentrate runoff around tree crops."
+            },
+            {
+              "label": "Conservation tillage",
+              "text": "Minimum or zero tillage with at least 30% residue cover."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Agronomic support: drought-tolerant short-duration varieties, early sowing, wider spacing, intercropping, timely weeding, mid-season thinning and one life-saving irrigation from a farm pond. **Hydrogels** such as Pusa Hydrogel (ICAR-IARI) absorb several hundred times their weight of water in the root zone and release it slowly."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Bare-soil evaporation in a rabi sorghum field averages 4 mm a day during a 30-day dry spell. Straw mulch cuts evaporation by 40%. How much water is saved per hectare?",
+          "steps": [
+            "Evaporation saved per day = 40% of 4 mm = 1.6 mm.",
+            "Over 30 days = 1.6 × 30 = 48 mm.",
+            "1 mm of water over 1 hectare = 10 cubic metres (10,000 litres).",
+            "Saving = 48 × 10 = 480 cubic metres per hectare."
+          ],
+          "answer": "48 mm, or 480 cubic metres (4.8 lakh litres) per hectare: about the size of one life-saving irrigation."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Institutions and schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ICAR-CRIDA, Hyderabad",
+              "text": "Leads dryland research and the All India Coordinated Research Project for Dryland Agriculture, which issues location-specific moisture conservation packages."
+            },
+            {
+              "label": "Rainfed Area Development",
+              "text": "Component started in 2014-15 under the National Mission for Sustainable Agriculture; promotes integrated farming systems with moisture conservation; now within RKVY."
+            },
+            {
+              "label": "Per Drop More Crop",
+              "text": "Micro-irrigation component begun in 2015-16 under PMKSY, operated under RKVY from 2022-23; its 'other interventions' fund farm-level water harvesting and moisture conservation."
+            },
+            {
+              "label": "MGNREGA",
+              "text": "Farm ponds, field bunds and land development on individual holdings are permissible works."
+            },
+            {
+              "label": "NABARD",
+              "text": "Supports in situ conservation through watershed and tribal development projects, and refinances bank term loans for land development, farm ponds and plastic mulching in horticulture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stomatal-closing antitranspirant: PMA (distractors: kaolin, hexadecanol, cycocel)."
+            },
+            {
+              "angle": "Reflectant antitranspirant: kaolin (distractors: PMA, CCC)."
+            },
+            {
+              "angle": "BBF system is recommended for: Vertisols, developed by ICRISAT (distractors: red soils, CRIDA)."
+            },
+            {
+              "angle": "Compartmental bunding suits: black soils of low-rainfall areas for rabi crops."
+            },
+            {
+              "angle": "Plastic mulch thickness for short-duration crops: 25 micron (distractors: 50, 100, 200 micron)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

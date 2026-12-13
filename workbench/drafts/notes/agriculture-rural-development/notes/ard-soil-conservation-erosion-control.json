@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-conservation-erosion-control",
+  "title": "Soil conservation and erosion control: erosion types, USLE and field measures",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "4a877cc7-abc0-4163-9fb9-7fd2000b6702",
+    "microtopic_name": "Soil conservation and erosion control"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Space Applications Centre (ISRO), Desertification and Land Degradation Atlas of India (2021)",
+    "ICAR-Indian Institute of Soil and Water Conservation, Dehradun: soil loss and conservation measures",
+    "Wischmeier and Smith, Predicting Rainfall Erosion Losses, USDA Agriculture Handbook 537 (1978)"
+  ],
+  "one_line": "Water erosion is India's largest form of land degradation; the Universal Soil Loss Equation (A = RKLSCP) predicts loss, and contour bunds, graded bunds and bench terraces are matched to slope and rainfall.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "usle",
+      "prompt": "What is the Universal Soil Loss Equation?",
+      "answer": "A = R × K × L × S × C × P: rainfall erosivity, soil erodibility, slope length, slope steepness, crop cover and conservation practice.",
+      "section_key": "usle"
+    },
+    {
+      "key": "stages",
+      "prompt": "What is the sequence of water erosion?",
+      "answer": "Splash (raindrop), sheet, rill, gully, then ravine.",
+      "section_key": "types"
+    },
+    {
+      "key": "saltation",
+      "prompt": "Which mode of wind erosion moves the most soil?",
+      "answer": "Saltation: particles of about 0.1–0.5 mm bounce along the surface, accounting for roughly 50–75% of the soil moved.",
+      "section_key": "types"
+    },
+    {
+      "key": "degraded",
+      "prompt": "How much of India's area is under land degradation?",
+      "answer": "97.85 million hectares, 29.77% of the geographical area, in 2018-19.",
+      "section_key": "extent"
+    },
+    {
+      "key": "bunds",
+      "prompt": "When are contour bunds used and when graded bunds?",
+      "answer": "Contour bunds in low-rainfall areas (below about 600 mm) on permeable soils to hold water; graded bunds in higher rainfall to dispose of excess safely.",
+      "section_key": "measures"
+    },
+    {
+      "key": "iiswc",
+      "prompt": "Which ICAR institute leads soil and water conservation research?",
+      "answer": "ICAR-Indian Institute of Soil and Water Conservation (IISWC), Dehradun, formerly CSWCRTI.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "ldn",
+      "prompt": "What land restoration target has India set for 2030?",
+      "answer": "Restore 26 million hectares of degraded land and achieve land degradation neutrality by 2030.",
+      "section_key": "institutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil erosion is the detachment and transport of soil by water or wind faster than soil forms. It removes fertile topsoil and silts reservoirs. The classic ICAR estimate is that India loses about **5,334 million tonnes** of soil a year, about **16.4 tonnes per hectare**, of which 29% is lost to the sea, 10% settles in reservoirs and 61% is moved from one place to another. In situ moisture practices are in the note on soil moisture conservation practices, and the area approach is in the note on watershed management."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of erosion",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Form",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Water",
+              "Splash",
+              "Raindrop impact detaches particles; the first stage"
+            ],
+            [
+              "Water",
+              "Sheet",
+              "Uniform removal of a thin layer; least noticed, most damaging to fertility"
+            ],
+            [
+              "Water",
+              "Rill",
+              "Finger-like channels removable by tillage"
+            ],
+            [
+              "Water",
+              "Gully",
+              "Channels too deep for tillage to remove; advanced stage"
+            ],
+            [
+              "Water",
+              "Ravine",
+              "Network of deep gullies along rivers, as in the **Chambal** and Yamuna belts"
+            ],
+            [
+              "Wind",
+              "Saltation",
+              "Particles of 0.1–0.5 mm bounce; **50–75%** of movement"
+            ],
+            [
+              "Wind",
+              "Suspension",
+              "Particles below 0.1 mm carried high and far; 3–40%"
+            ],
+            [
+              "Wind",
+              "Surface creep",
+              "Particles of 0.5–1 mm roll along the surface; 5–25%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Shifting cultivation (jhum)** in the north-east accelerates erosion on steep slopes. Row crops such as maize, sorghum and cotton are erosion-permitting; close-growing legumes and grasses such as cowpea, groundnut and fodder grasses are erosion-resisting."
+        }
+      ]
+    },
+    {
+      "key": "extent",
+      "title": "Extent in India",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "degraded-area",
+              "claim": "Land under degradation and desertification",
+              "value": "97.85 million ha, 29.77% of geographical area (2018-19); up from 96.40 million ha in 2011-13",
+              "as_of": "2021-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Space Applications Centre, ISRO"
+            },
+            {
+              "key": "degradation-processes",
+              "claim": "Leading degradation processes by share of geographical area",
+              "value": "Water erosion 10.98%; vegetation degradation 9.15%; wind erosion 5.46%",
+              "as_of": "2021-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Space Applications Centre, ISRO"
+            },
+            {
+              "key": "naas-degraded",
+              "claim": "Degraded land, harmonised ICAR–NAAS estimate",
+              "value": "About 120 million ha, of which water erosion about 82.6 million ha and wind erosion about 12.4 million ha",
+              "as_of": "2010-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR and National Academy of Agricultural Sciences"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two totals come from different methods (satellite mapping against harmonised soil-survey data); quote the source with the number."
+        }
+      ]
+    },
+    {
+      "key": "usle",
+      "title": "Predicting soil loss",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Universal Soil Loss Equation** of **Wischmeier and Smith** estimates average annual sheet and rill erosion: **A = R × K × L × S × C × P**. **C (crop management) and P (conservation practice)** are the factors a farmer can change. The **soil loss tolerance (T value)** generally used is about **4.5–11.2 tonnes per hectare a year**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A field has R = 400, K = 0.30, LS = 1.2, C = 0.5 (maize up and down the slope) and P = 1.0. Estimate soil loss, then the loss after contour bunding (P = 0.3) and a maize–cowpea intercrop (C = 0.2). Tolerance is 11.2 t/ha.",
+          "steps": [
+            "Present loss A = 400 × 0.30 × 1.2 × 0.5 × 1.0 = 72 t/ha a year.",
+            "With contour bunds only: 400 × 0.30 × 1.2 × 0.5 × 0.3 = 21.6 t/ha; still above tolerance.",
+            "With bunds and intercrop: 400 × 0.30 × 1.2 × 0.2 × 0.3 = 8.64 t/ha.",
+            "8.64 is below 11.2, so the combination brings loss within tolerance."
+          ],
+          "answer": "Loss falls from 72 to 8.64 t/ha a year; mechanical and agronomic measures are needed together."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "Conservation measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agronomic",
+              "text": "**Contour farming**, **strip cropping** (alternate strips of erosion-permitting and erosion-resisting crops), cover crops, mulching, crop rotation, intercropping and conservation tillage. Cheapest; first choice on slopes up to about 2%."
+            },
+            {
+              "label": "Contour bunds",
+              "text": "Earthen embankments along the contour on slopes up to about 6% in **low-rainfall** areas with permeable soils; they hold runoff for infiltration."
+            },
+            {
+              "label": "Graded bunds",
+              "text": "Bunds with a slight longitudinal grade in **higher-rainfall** areas or on clay soils, leading excess water to a grassed waterway."
+            },
+            {
+              "label": "Bench terraces",
+              "text": "Steps cut across steep slopes, typically **16–33%**, for hill cultivation; costly, so used for high-value crops."
+            },
+            {
+              "label": "Other mechanical",
+              "text": "Contour trenches on non-arable slopes; gully plugs, check dams and gabions; grassed waterways."
+            },
+            {
+              "label": "Wind erosion",
+              "text": "**Shelterbelts** (several rows of trees and shrubs) and **windbreaks** across the wind direction, stubble mulching, strip cropping, and sand-dune stabilisation as developed by CAZRI, Jodhpur."
+            },
+            {
+              "label": "Vegetative",
+              "text": "Vetiver grass barriers, afforestation and controlled grazing."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Contour bund",
+            "definition": "Level bund along the contour that impounds runoff so it soaks in; for low rainfall and permeable soils."
+          },
+          "b": {
+            "term": "Graded bund",
+            "definition": "Bund with a gentle grade that leads surplus runoff off the field at safe velocity; for higher rainfall."
+          },
+          "difference": "Contour bunds store water; graded bunds dispose of it.",
+          "test": "Rainfall below about 600 mm or light soil: contour bund. Higher rainfall or black clay soil: graded bund.",
+          "common_error": "Recommending contour bunds on deep black soils, where ponded water causes waterlogging and breaches."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and commitments",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ICAR-IISWC, Dehradun",
+              "text": "The national institute for soil and water conservation research and training; known until 2014 as the Central Soil and Water Conservation Research and Training Institute (CSWCRTI)."
+            },
+            {
+              "label": "ICAR-CAZRI, Jodhpur",
+              "text": "Arid-zone research: wind erosion and dune stabilisation."
+            },
+            {
+              "label": "International",
+              "text": "India hosted **UNCCD COP14** at New Delhi in September 2019 and raised its restoration pledge from 21 to **26 million hectares by 2030**, with land degradation neutrality by 2030."
+            },
+            {
+              "label": "NABARD",
+              "text": "Finances soil conservation through its Watershed Development Fund and RIDF loans to states, and refinances bank loans for land development such as bunding, terracing and levelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "USLE factors a farmer controls: C and P (distractors: R, K)."
+            },
+            {
+              "angle": "Order of water erosion: splash, sheet, rill, gully (distractors with rill before sheet)."
+            },
+            {
+              "angle": "Wind erosion mode moving most soil: saltation (distractors: suspension, surface creep)."
+            },
+            {
+              "angle": "Degraded land in India per the 2021 atlas: 97.85 million ha, 29.77% (distractor: 120 million ha, the ICAR–NAAS figure)."
+            },
+            {
+              "angle": "Measure for steep hill slopes of 16–33%: bench terracing (distractors: contour bunding, strip cropping)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
