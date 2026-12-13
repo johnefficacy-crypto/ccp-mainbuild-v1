@@ -1,0 +1,390 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-livestock-terminology-management",
+  "title": "Livestock terminology and routine management practices",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "9e18528b-a603-4032-834d-6ec9be203f03",
+    "microtopic_name": "Livestock terminology and management practices"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (livestock production and management chapters)",
+    "Bureau of Indian Standards: recommendations for housing of dairy cattle and buffaloes",
+    "Department of Animal Husbandry and Dairying: National Digital Livestock Mission (Bharat Pashudhan) documents"
+  ],
+  "one_line": "Know the species terms (wether, barrow, gelding, capon; farrowing, kidding, lambing) and the routine operations: colostrum feeding, disbudding, castration, identification, steaming up and flushing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "castrates",
+      "prompt": "What are castrated males of cattle, sheep or goat, pig, horse and fowl called?",
+      "answer": "Bullock or steer; wether; barrow; gelding; capon.",
+      "section_key": "terms"
+    },
+    {
+      "key": "births",
+      "prompt": "Name the act of giving birth in sheep, goat, pig, horse and rabbit.",
+      "answer": "Lambing, kidding, farrowing, foaling and kindling.",
+      "section_key": "terms"
+    },
+    {
+      "key": "meats",
+      "prompt": "What is the meat of buffalo, goat, sheep and pig called?",
+      "answer": "Carabeef, chevon, mutton and pork; beef is from cattle and veal from calves.",
+      "section_key": "terms"
+    },
+    {
+      "key": "burdizzo",
+      "prompt": "What is a Burdizzo castrator used for?",
+      "answer": "Bloodless castration: it crushes the spermatic cord through the skin without an open wound.",
+      "section_key": "operations"
+    },
+    {
+      "key": "flushing",
+      "prompt": "What is flushing?",
+      "answer": "Extra feeding of ewes or does for two to three weeks before mating to raise ovulation, twinning and the lamb or kid crop.",
+      "section_key": "feeding"
+    },
+    {
+      "key": "steaming",
+      "prompt": "What is steaming up?",
+      "answer": "Extra concentrate for a pregnant cow in the last six to eight weeks before calving to prepare her for lactation.",
+      "section_key": "feeding"
+    },
+    {
+      "key": "tag",
+      "prompt": "How are bovines identified under the national livestock database?",
+      "answer": "A 12-digit unique ear-tag number (Pashu Aadhaar), recorded on the Bharat Pashudhan database of the National Digital Livestock Mission.",
+      "section_key": "operations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Objective papers reliably carry one or two vocabulary questions on livestock: the name of a young, castrated or breeding animal, the term for giving birth, or the name of a routine operation. The same terms appear in bankable project reports, where herd composition, culling and replacement decide the cash flow. Gestation lengths are in the reproduction note; poultry operations such as debeaking are in the poultry production note."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Species terminology",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Adult male",
+            "Adult female",
+            "Young",
+            "Castrated male",
+            "Giving birth"
+          ],
+          "rows": [
+            [
+              "Cattle",
+              "Bull",
+              "Cow",
+              "Calf (heifer: young female)",
+              "Bullock or steer",
+              "Calving"
+            ],
+            [
+              "Buffalo",
+              "Buffalo bull",
+              "Buffalo cow",
+              "Buffalo calf",
+              "Buffalo bullock",
+              "Calving"
+            ],
+            [
+              "Sheep",
+              "Ram or tup",
+              "Ewe",
+              "Lamb",
+              "Wether",
+              "Lambing"
+            ],
+            [
+              "Goat",
+              "Buck or billy",
+              "Doe or nanny",
+              "Kid",
+              "Wether",
+              "Kidding"
+            ],
+            [
+              "Pig",
+              "Boar",
+              "Sow (gilt: young female)",
+              "Piglet",
+              "Barrow (stag if castrated late)",
+              "Farrowing"
+            ],
+            [
+              "Horse",
+              "Stallion",
+              "Mare",
+              "Foal (colt male, filly female)",
+              "Gelding",
+              "Foaling"
+            ],
+            [
+              "Fowl",
+              "Cock",
+              "Hen (pullet: young female)",
+              "Chick",
+              "Capon",
+              "Hatching"
+            ],
+            [
+              "Rabbit",
+              "Buck",
+              "Doe",
+              "Kit",
+              "",
+              "Kindling"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Animal",
+            "Meat"
+          ],
+          "rows": [
+            [
+              "Cattle; calf",
+              "Beef; veal"
+            ],
+            [
+              "Buffalo",
+              "Carabeef"
+            ],
+            [
+              "Sheep",
+              "Mutton"
+            ],
+            [
+              "Goat",
+              "Chevon"
+            ],
+            [
+              "Pig",
+              "Pork"
+            ],
+            [
+              "Deer",
+              "Venison"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Groups: a **herd** of cattle, a **flock** of sheep, goats or birds, a **drove** of pigs. A **heifer** is a female that has not yet calved; a **dry cow** is one between lactations; a **cull** is an animal removed from the herd as unproductive."
+        }
+      ]
+    },
+    {
+      "key": "operations",
+      "title": "Routine operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "What and why",
+            "When and how"
+          ],
+          "rows": [
+            [
+              "Colostrum feeding",
+              "Passes antibodies to the newborn",
+              "Within 1 to 2 hours of birth, about one-tenth of body weight a day"
+            ],
+            [
+              "Navel care",
+              "Prevents navel ill",
+              "Cut the cord and dip in tincture of iodine at birth"
+            ],
+            [
+              "Weaning",
+              "Separating the young from the dam's milk",
+              "At birth on organised dairy farms; piglets at about 8 weeks; lambs and kids at about 3 months"
+            ],
+            [
+              "Disbudding or dehorning",
+              "Removes horn buds; safer handling, less space",
+              "Within the first 1 to 2 weeks, by hot iron or caustic potash stick"
+            ],
+            [
+              "Castration",
+              "Makes males docile, improves meat, stops unwanted breeding",
+              "Burdizzo castrator (bloodless), rubber ring (elastrator) or open knife method"
+            ],
+            [
+              "Identification",
+              "Records, insurance, loans, vaccination",
+              "Ear tagging (12-digit tag), tattooing, branding, ear notching in pigs"
+            ],
+            [
+              "Deworming",
+              "Controls internal parasites",
+              "Calves from the second week, then at regular intervals"
+            ],
+            [
+              "Docking",
+              "Removing the tail of lambs for hygiene",
+              "In the first two weeks"
+            ],
+            [
+              "Needle-teeth clipping and iron injection",
+              "Protects the sow's udder; prevents piglet anaemia",
+              "In the first days after farrowing"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the **National Digital Livestock Mission**, each animal's **12-digit ear tag** links to the **Bharat Pashudhan** database, which stores breeding, vaccination and treatment records. Insurers and banks use the tag number to identify the financed animal."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pashu-aadhaar",
+              "claim": "Unique livestock identification number",
+              "value": "12-digit ear-tag number recorded on Bharat Pashudhan",
+              "as_of": "2024-03-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "feeding",
+      "title": "Feeding and breeding terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Steaming up",
+              "definition": "Extra concentrate in the last six to eight weeks of pregnancy."
+            },
+            {
+              "term": "Flushing",
+              "definition": "Extra feed for ewes, does or sows two to three weeks before mating."
+            },
+            {
+              "term": "Challenge feeding",
+              "definition": "Raising concentrate step by step after calving to find the cow's peak yield."
+            },
+            {
+              "term": "Drying off",
+              "definition": "Stopping milking about 60 days before the next calving."
+            },
+            {
+              "term": "Creep feeding",
+              "definition": "Giving young animals (piglets, lambs) a special starter feed that the dam cannot reach."
+            },
+            {
+              "term": "Culling",
+              "definition": "Removing old, sterile, low-yielding or diseased animals; a dairy herd replaces roughly a fifth of its cows a year."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Steaming up",
+            "definition": "Extra concentrate for a pregnant cow in late pregnancy, to build reserves and the udder for lactation."
+          },
+          "b": {
+            "term": "Flushing",
+            "definition": "Extra feed for ewes, does or sows just before the breeding season, to raise ovulation and litter size."
+          },
+          "difference": "Steaming up comes before calving; flushing comes before mating.",
+          "test": "'Twinning', 'ovulation rate' or 'before breeding' means flushing; 'last weeks of pregnancy' means steaming up.",
+          "common_error": "Applying flushing to the dairy cow before calving."
+        }
+      ]
+    },
+    {
+      "key": "housing",
+      "title": "Housing and body norms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Systems",
+              "text": "**Loose housing**: animals move freely in an open paddock with a common shelter and are tied only for milking; cheapest and suited to most of India. **Conventional barn**: animals tied in stalls, in one row or two rows."
+            },
+            {
+              "label": "Two-row barns",
+              "text": "**Tail-to-tail** (facing out) is preferred: milking and cleaning are easier to supervise and animals do not breathe on each other. **Head-to-head** (facing in) makes feeding easier."
+            },
+            {
+              "label": "Floor space (BIS)",
+              "text": "Cow: **3.5 m² covered and 7 m² open**. Buffalo: **4 m² covered and 8 m² open**."
+            },
+            {
+              "label": "Normal body temperature",
+              "text": "Cow about 38.5°C (101.5°F); sheep and goat about 39°C; pig about 39°C; fowl about 41.7°C (107°F), the highest among farm species."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer plans a loose-housing shed for 20 crossbred cows. Using the BIS norm, how much covered and open area is needed?",
+          "steps": [
+            "Covered area = 3.5 m² per cow × 20 = 70 m².",
+            "Open paddock = 7 m² per cow × 20 = 140 m².",
+            "Total = 210 m², before adding calf pens, feed store and milking space."
+          ],
+          "answer": "70 m² covered and 140 m² open, 210 m² in all."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Castrated male pig: barrow (distractors: wether, gelding, capon)."
+            },
+            {
+              "angle": "Act of parturition in rabbit: kindling (distractors: kidding, farrowing, foaling)."
+            },
+            {
+              "angle": "Goat meat: chevon (distractors: mutton, carabeef, venison)."
+            },
+            {
+              "angle": "Instrument for bloodless castration: Burdizzo castrator (distractors: elastrator, trocar, dehorner)."
+            },
+            {
+              "angle": "Extra feeding of ewes before mating: flushing (distractors: steaming up, challenge feeding, creep feeding)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

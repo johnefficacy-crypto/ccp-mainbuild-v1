@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-livestock-reproduction-gestation",
+  "title": "Livestock reproduction: oestrous cycle, gestation periods and breeding targets",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "9e04e1af-c82b-465c-9f5c-2d0d9bf006e9",
+    "microtopic_name": "Livestock reproduction and gestation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (reproduction chapters)",
+    "National Dairy Development Board: reproduction and artificial insemination manuals",
+    "ICAR-National Dairy Research Institute, Karnal: releases on cloning and embryo technologies"
+  ],
+  "one_line": "Gestation is about 283 days in the cow, 310 in the buffalo, 150 in sheep and goats and 114 in the sow; the oestrous cycle is 21 days in most farm animals.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "cow",
+      "prompt": "What is the gestation period of a cow?",
+      "answer": "About 280 to 283 days, roughly nine months and nine days.",
+      "section_key": "gestation"
+    },
+    {
+      "key": "buffalo",
+      "prompt": "What is the gestation period of a buffalo?",
+      "answer": "About 310 days, roughly ten months and ten days.",
+      "section_key": "gestation"
+    },
+    {
+      "key": "sow",
+      "prompt": "What is the gestation period of a sow?",
+      "answer": "114 days: three months, three weeks and three days.",
+      "section_key": "gestation"
+    },
+    {
+      "key": "sheep-goat",
+      "prompt": "What is the gestation period of sheep and goats?",
+      "answer": "About 150 days (five months); the ewe's oestrous cycle is 17 days and the doe's about 21 days.",
+      "section_key": "gestation"
+    },
+    {
+      "key": "cycle",
+      "prompt": "How long is the oestrous cycle of a cow, and how long does heat last?",
+      "answer": "21 days on average; standing heat lasts about 12 to 18 hours, and ovulation follows 10 to 12 hours after heat ends.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "am-pm",
+      "prompt": "State the AM-PM rule of insemination.",
+      "answer": "A cow seen in heat in the morning is inseminated the same evening; one seen in the evening is inseminated the next morning.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "targets",
+      "prompt": "What are the target calving interval and dry period for a dairy cow?",
+      "answer": "A calving interval of 12 to 13 months (a calf a year) with a 60-day dry period and a service period of 60 to 90 days.",
+      "section_key": "targets"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why reproduction is an economics topic",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A dairy animal earns only when she calves regularly: each missed heat costs about three weeks of milk, and a long calving interval is the largest hidden loss on Indian dairy farms. The exam asks for gestation lengths, cycle lengths, parturition terms and the timing of insemination. Mating systems and artificial insemination technology are in the note on animal breeding methods; hormones of milk secretion are in the dairy physiology note."
+        }
+      ]
+    },
+    {
+      "key": "gestation",
+      "title": "Gestation periods and terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Gestation (days)",
+            "Oestrous cycle (days)",
+            "Act of giving birth"
+          ],
+          "rows": [
+            [
+              "Cow",
+              "280 to 283",
+              "21",
+              "Calving"
+            ],
+            [
+              "Buffalo",
+              "310",
+              "21",
+              "Calving"
+            ],
+            [
+              "Sheep (ewe)",
+              "147 to 150",
+              "17",
+              "Lambing"
+            ],
+            [
+              "Goat (doe)",
+              "150",
+              "21",
+              "Kidding"
+            ],
+            [
+              "Pig (sow)",
+              "114",
+              "21",
+              "Farrowing"
+            ],
+            [
+              "Horse (mare)",
+              "340",
+              "21",
+              "Foaling"
+            ],
+            [
+              "Camel",
+              "390",
+              "Induced ovulator",
+              "Calving"
+            ],
+            [
+              "Dog (bitch)",
+              "63",
+              "Two heats a year",
+              "Whelping"
+            ]
+          ],
+          "caption": "Incubation periods of poultry eggs (21 days in chicken) are in the poultry production note."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Memory aids: cow **9 months 9 days**; buffalo **10 months 10 days**; sow **3 months 3 weeks 3 days**; ewe and doe **5 months**; mare **11 months**; camel **13 months**."
+            },
+            {
+              "text": "Sheep, goats and buffaloes show seasonal breeding in India; buffaloes come into heat mostly from September to February and often show **silent heat**, which is why heat detection is harder than in cows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cycle",
+      "title": "The oestrous cycle and insemination timing",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Puberty",
+              "definition": "Age at which the animal first shows heat and can reproduce; later than this she reaches the body weight for first service."
+            },
+            {
+              "term": "Oestrus (heat)",
+              "definition": "The period when the female accepts the male. Signs in a cow: standing to be mounted, bellowing, clear stringy mucus, swollen vulva, restlessness, a drop in milk."
+            },
+            {
+              "term": "Corpus luteum",
+              "definition": "Yellow body formed on the ovary after ovulation; secretes progesterone, which maintains pregnancy."
+            },
+            {
+              "term": "Repeat breeder",
+              "definition": "A cow with normal cycles that fails to conceive after three or more services."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Hormone",
+            "Source",
+            "Role"
+          ],
+          "rows": [
+            [
+              "FSH",
+              "Anterior pituitary",
+              "Grows the follicle on the ovary"
+            ],
+            [
+              "LH",
+              "Anterior pituitary",
+              "Triggers ovulation"
+            ],
+            [
+              "Oestrogen",
+              "Follicle",
+              "Produces the signs of heat"
+            ],
+            [
+              "Progesterone",
+              "Corpus luteum, later placenta",
+              "Maintains pregnancy"
+            ],
+            [
+              "Prostaglandin F2-alpha",
+              "Uterus",
+              "Dissolves the corpus luteum; used to synchronise heat"
+            ],
+            [
+              "Oxytocin and relaxin",
+              "Posterior pituitary; ovary and placenta",
+              "Contractions at birth; relaxing of the pelvis"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because ovulation comes **10 to 12 hours after the end of heat**, insemination in the second half of heat gives the best conception. The field rule is **AM-PM**: morning heat, evening insemination; evening heat, next-morning insemination. Pregnancy is confirmed by rectal palpation at about 45 to 60 days, or by ultrasound from about 30 days."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Oestrous cycle",
+            "definition": "The whole interval from one heat to the next: 21 days in the cow, buffalo, goat and sow; 17 days in the ewe."
+          },
+          "b": {
+            "term": "Oestrus",
+            "definition": "The heat period within the cycle when the female stands to be mated: about 12 to 18 hours in the cow."
+          },
+          "difference": "The cycle is measured in days; oestrus is the short receptive phase, measured in hours.",
+          "test": "An answer in days (21, 17) is the cycle; an answer in hours is oestrus.",
+          "common_error": "Giving 21 days as the 'duration of oestrus' in the cow."
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Reproductive targets for a dairy herd",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Target"
+          ],
+          "rows": [
+            [
+              "Age at first calving",
+              "About 30 months in crossbred cows; 36 to 42 months in indigenous cows and buffaloes"
+            ],
+            [
+              "Service period (calving to conception)",
+              "60 to 90 days"
+            ],
+            [
+              "Calving interval",
+              "12 to 13 months in cows; 13 to 15 months in buffaloes"
+            ],
+            [
+              "Dry period",
+              "60 days"
+            ],
+            [
+              "Services per conception",
+              "Fewer than 2"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cow is inseminated on 10 January and conceives. When should she calve, taking gestation as 283 days, and when should she be dried off?",
+          "steps": [
+            "Shortcut for 283 days: go back 3 months and add 10 days.",
+            "10 January minus 3 months = 10 October; plus 10 days = 20 October.",
+            "Check: 10 January is day 10 of the year; 10 + 283 = day 293, which is 20 October in a non-leap year.",
+            "Dry period of 60 days before calving: stop milking around 21 August."
+          ],
+          "answer": "Expected calving on about 20 October; dry her off around 21 August."
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "Assisted reproduction and programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Synchronisation",
+              "text": "Prostaglandin or progesterone protocols bring a batch of animals into heat together for fixed-time insemination; useful for buffaloes with silent heat."
+            },
+            {
+              "label": "Cloning",
+              "text": "NDRI produced the world's first cloned buffalo calf, **Samrupa**, in **February 2009** (it died within days); **Garima** followed in June 2009. A cloned Gir calf, **Ganga**, was born in 2023."
+            },
+            {
+              "label": "Rashtriya Gokul Mission",
+              "text": "Funds IVF laboratories, sex-sorted semen and doorstep insemination by trained MAITRI technicians, with every service recorded against the animal's 12-digit ear tag on the Bharat Pashudhan database."
+            },
+            {
+              "label": "Credit angle",
+              "text": "Bankable dairy projects are appraised on an assumed calving interval and lactation length, so a longer interval directly weakens the repayment capacity of a NABARD-refinanced dairy loan."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rgm-status",
+              "claim": "Rashtriya Gokul Mission period and outlay",
+              "value": "Continues to 2025-26 with ₹3,400 crore for 2021-22 to 2025-26",
+              "as_of": "2025-03-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Gestation period of buffalo: 310 days (distractors: 283, 150, 340)."
+            },
+            {
+              "angle": "Gestation period of sow: 114 days (distractors: 150, 63, 21)."
+            },
+            {
+              "angle": "Hormone that maintains pregnancy: progesterone (distractors: oestrogen, LH, oxytocin)."
+            },
+            {
+              "angle": "Act of parturition in pigs: farrowing (distractors: kidding, lambing, kindling)."
+            },
+            {
+              "angle": "Length of oestrous cycle in the ewe: 17 days (distractor: 21 days, which is correct for the cow, doe and sow)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

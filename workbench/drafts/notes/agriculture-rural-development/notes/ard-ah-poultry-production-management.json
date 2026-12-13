@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-poultry-production-management",
+  "title": "Poultry production and management: broilers, layers, incubation and egg quality",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "dc83f041-e5e3-4adf-89f8-80455cec19f1",
+    "microtopic_name": "Poultry production and management"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Basic Animal Husbandry Statistics 2025 (Department of Animal Husbandry and Dairying)",
+    "ICAR Handbook of Animal Husbandry (poultry production)",
+    "Bureau of Indian Standards: poultry feeds specification (IS 1374)",
+    "Agmark: Egg Grading and Marking Rules"
+  ],
+  "one_line": "India produced 149.11 billion eggs in 2024-25 (106 per person); a broiler is sold at about six weeks, a layer starts laying at 18 to 20 weeks, and hen eggs hatch in 21 days.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "eggs",
+      "prompt": "What was India's egg production and per capita availability in 2024-25?",
+      "answer": "149.11 billion eggs, up 4.44%; 106 eggs per person a year.",
+      "section_key": "sector"
+    },
+    {
+      "key": "top-state",
+      "prompt": "Which state produces the most eggs?",
+      "answer": "Andhra Pradesh (18.37%), followed by Tamil Nadu (15.63%) and Telangana (12.98%).",
+      "section_key": "sector"
+    },
+    {
+      "key": "incubation",
+      "prompt": "What are the incubation periods of chicken, duck, turkey and quail eggs?",
+      "answer": "Chicken 21 days; duck 28; turkey 28; Japanese quail about 18.",
+      "section_key": "incubation"
+    },
+    {
+      "key": "fcr",
+      "prompt": "What is feed conversion ratio, and what is typical for a broiler?",
+      "answer": "Kilograms of feed eaten per kilogram of live weight gained; about 1.6 to 1.8 for a commercial broiler.",
+      "section_key": "broiler-layer"
+    },
+    {
+      "key": "feed-cost",
+      "prompt": "What share of poultry production cost is feed?",
+      "answer": "About 65 to 70%; maize is the main energy source and soybean meal the main protein source.",
+      "section_key": "broiler-layer"
+    },
+    {
+      "key": "oviduct",
+      "prompt": "Where in the hen's oviduct are the albumen and the shell formed?",
+      "answer": "Albumen in the magnum (about 3 hours); shell in the uterus or shell gland (about 20 hours).",
+      "section_key": "egg"
+    },
+    {
+      "key": "necc",
+      "prompt": "What is NECC?",
+      "answer": "The National Egg Coordination Committee, formed in 1982 by layer farmers led by Dr B. V. Rao, which declares daily egg prices.",
+      "section_key": "sector"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Poultry is the most organised part of Indian livestock farming: most broilers are grown under **contract (integration)**, where a company supplies chicks, feed and medicine and pays the farmer a growing charge, and most table eggs come from large caged-layer farms. The exam asks for the production numbers, the broiler and layer cycles, incubation, the egg and routine operations. Breeds and housing have their own notes; diseases such as Ranikhet are in the note on livestock and poultry diseases."
+        }
+      ]
+    },
+    {
+      "key": "sector",
+      "title": "Output and markets",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Eggs",
+              "text": "**149.11 billion** in 2024-25, growth **4.44%**; **106 eggs** per person a year. Commercial farms gave **84.49%** and backyard flocks **15.51%**."
+            },
+            {
+              "label": "States",
+              "text": "**Andhra Pradesh 18.37%, Tamil Nadu 15.63%, Telangana 12.98%, West Bengal 10.72%, Karnataka 6.67%**. Namakkal in Tamil Nadu is the best-known egg hub."
+            },
+            {
+              "label": "Meat",
+              "text": "Total meat was **10.50 million tonnes**; poultry gives about half of it."
+            },
+            {
+              "label": "Price discovery",
+              "text": "The **National Egg Coordination Committee (1982)** announces daily farm-gate egg prices by zone and promotes consumption."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "egg-output",
+              "claim": "Egg production, 2024-25",
+              "value": "149.11 billion (growth 4.44%); 106 eggs per person per year",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying",
+              "source_url": "https://dahd.gov.in/sites/default/files/2026-02/BAHS2025.pdf"
+            },
+            {
+              "key": "egg-states",
+              "claim": "Top egg-producing states, 2024-25",
+              "value": "Andhra Pradesh 18.37%, Tamil Nadu 15.63%, Telangana 12.98%, West Bengal 10.72%, Karnataka 6.67%",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "broiler-layer",
+      "title": "Broiler and layer cycles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Broiler",
+            "Layer"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Meat",
+              "Table eggs"
+            ],
+            [
+              "Cycle",
+              "Sold at 5 to 6 weeks at about 2 kg",
+              "Starts laying at 18 to 20 weeks; kept to about 72 weeks"
+            ],
+            [
+              "Output",
+              "5 to 6 batches a year from one shed",
+              "About 300 to 320 eggs per hen"
+            ],
+            [
+              "Key ratio",
+              "Feed conversion ratio 1.6 to 1.8",
+              "Hen-day egg production; feed per dozen eggs"
+            ],
+            [
+              "Feed (crude protein)",
+              "Starter about 22 to 23%; finisher about 19 to 20%",
+              "Chick about 20%; grower about 16%; layer about 18% with 3 to 3.5% calcium"
+            ],
+            [
+              "Housing",
+              "Deep litter",
+              "Cages"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Feed is **65 to 70%** of cost, so maize and soybean prices decide profit. Layers need extra **calcium** (shell grit, limestone) for shell formation."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer grows 1,000 broilers to an average 2.0 kg live weight with a feed conversion ratio of 1.7. Ignoring mortality, how much feed is used, and what is the feed cost per kg of bird at ₹40 a kg of feed?",
+          "steps": [
+            "Total live weight = 1,000 × 2.0 = 2,000 kg.",
+            "Feed used = live weight × FCR = 2,000 × 1.7 = 3,400 kg.",
+            "Feed cost = 3,400 × ₹40 = ₹1,36,000.",
+            "Feed cost per kg live weight = 1.7 × ₹40 = ₹68."
+          ],
+          "answer": "3,400 kg of feed; ₹68 of feed per kg of live bird."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Broiler",
+            "definition": "Fast-growing meat bird of either sex, sold at five to six weeks at about 2 kg."
+          },
+          "b": {
+            "term": "Layer",
+            "definition": "Light-bodied hen kept for table eggs from about 18 weeks to 72 weeks of age."
+          },
+          "difference": "Broilers are judged on feed conversion to weight; layers on eggs per hen housed.",
+          "test": "Weeks to market and FCR point to broilers; hen-day production, calcium and 72 weeks point to layers.",
+          "common_error": "Giving 18% protein layer feed norms for broiler starter, which needs about 22 to 23%."
+        }
+      ]
+    },
+    {
+      "key": "incubation",
+      "title": "Incubation and hatching",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Incubation period (days)"
+          ],
+          "rows": [
+            [
+              "Chicken",
+              "21"
+            ],
+            [
+              "Japanese quail",
+              "17 to 18"
+            ],
+            [
+              "Duck",
+              "28"
+            ],
+            [
+              "Turkey",
+              "28"
+            ],
+            [
+              "Goose",
+              "28 to 32"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Incubator temperature is about **37.5 to 37.8°C (99.5 to 100°F)**; relative humidity about 60% in the setter and about 70% in the hatcher."
+            },
+            {
+              "text": "Eggs are **turned** several times a day until day 18, then moved to the hatcher."
+            },
+            {
+              "text": "**Candling** (holding the egg against a light) on about day 7 and day 18 removes infertile eggs and dead embryos."
+            },
+            {
+              "text": "**Hatchability** is chicks hatched as a percentage of eggs set (or of fertile eggs)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "egg",
+      "title": "The egg and its quality",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part of oviduct",
+            "What is added",
+            "Time"
+          ],
+          "rows": [
+            [
+              "Infundibulum",
+              "Yolk is caught; fertilisation occurs here",
+              "About 15 minutes"
+            ],
+            [
+              "Magnum",
+              "Thick albumen (egg white)",
+              "About 3 hours"
+            ],
+            [
+              "Isthmus",
+              "Shell membranes",
+              "About 1.25 hours"
+            ],
+            [
+              "Uterus (shell gland)",
+              "Shell and its pigment",
+              "About 20 hours"
+            ],
+            [
+              "Vagina",
+              "Passage; cuticle (bloom)",
+              "Minutes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Only the **left ovary and oviduct** work in the hen; an egg takes about **24 to 26 hours** to form."
+            },
+            {
+              "text": "A standard egg weighs about **58 g**: roughly 58% albumen, 31% yolk and 11% shell. The shell is about 94% **calcium carbonate**."
+            },
+            {
+              "text": "**Agmark** grades eggs by weight: extra large 60 g and above, large 53 to 59 g, medium 45 to 52 g, small 38 to 44 g."
+            },
+            {
+              "text": "The **Haugh unit** measures albumen quality (freshness) from albumen height and egg weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "operations",
+      "title": "Routine operations and support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Debeaking",
+              "text": "Trimming part of the beak, in the first weeks and again before lay, to prevent cannibalism, feather pecking and feed wastage."
+            },
+            {
+              "label": "Culling",
+              "text": "Removing poor layers; a good layer has a bright red comb, a moist wide vent and pliable abdomen."
+            },
+            {
+              "label": "Sexing",
+              "text": "Separating day-old chicks by the vent method or by feather sexing."
+            },
+            {
+              "label": "Support",
+              "text": "National Livestock Mission subsidy for rural poultry entrepreneurs, the Animal Husbandry Infrastructure Development Fund for feed and processing plants, and Kisan Credit Card working capital for poultry farmers. NABARD refinances poultry term loans and publishes model projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Incubation period of a hen's egg: 21 days (distractors: 28, 18, 30)."
+            },
+            {
+              "angle": "Part of oviduct where the shell forms: uterus (distractors: magnum, isthmus, infundibulum)."
+            },
+            {
+              "angle": "Largest egg-producing state: Andhra Pradesh (distractors: Tamil Nadu, Telangana, Haryana)."
+            },
+            {
+              "angle": "Debeaking is done to prevent: cannibalism (distractors: Ranikhet disease, broodiness)."
+            },
+            {
+              "angle": "Feed conversion ratio of a commercial broiler: about 1.6 to 1.8 (distractors: 0.8, 3.5)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

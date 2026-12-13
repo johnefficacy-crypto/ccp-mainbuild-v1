@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-livestock-poultry-diseases",
+  "title": "Livestock and poultry diseases: causal agents, vaccines and programmes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "99cce517-c7b0-4f01-9ef2-b1c75569bae7",
+    "microtopic_name": "Livestock and poultry diseases"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Animal Husbandry and Dairying: Livestock Health and Disease Control Programme, revised scheme approved March 2025",
+    "National Animal Disease Control Programme for FMD and Brucellosis: operational guidelines, 2019",
+    "ICAR Handbook of Animal Husbandry (animal health chapters); WOAH Terrestrial Animal Health Code"
+  ],
+  "one_line": "Match each disease to its agent: FMD, PPR, lumpy skin disease and Ranikhet are viral; anthrax, HS, black quarter and brucellosis are bacterial; NADCP (2019) targets FMD and brucellosis.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "fmd",
+      "prompt": "What causes foot-and-mouth disease, and which animals get it?",
+      "answer": "A picornavirus (Aphthovirus); cloven-hoofed animals such as cattle, buffalo, sheep, goats and pigs. Serotypes O, A and Asia-1 circulate in India.",
+      "section_key": "viral"
+    },
+    {
+      "key": "hs-bq",
+      "prompt": "Name the causal organisms of haemorrhagic septicaemia and black quarter.",
+      "answer": "Haemorrhagic septicaemia: Pasteurella multocida. Black quarter: Clostridium chauvoei. Both are bacterial and are vaccinated against before the monsoon.",
+      "section_key": "bacterial"
+    },
+    {
+      "key": "brucellosis",
+      "prompt": "Who is vaccinated against brucellosis, and when?",
+      "answer": "Female calves of 4 to 8 months, once in a lifetime, with Brucella abortus strain 19.",
+      "section_key": "bacterial"
+    },
+    {
+      "key": "nadcp",
+      "prompt": "When was NADCP launched, and what does it cover?",
+      "answer": "11 September 2019 at Mathura; 100% centrally funded vaccination against FMD and brucellosis, aiming at FMD control by 2025 and eradication by 2030.",
+      "section_key": "programmes"
+    },
+    {
+      "key": "lsd",
+      "prompt": "What causes lumpy skin disease, and when did it reach India?",
+      "answer": "A capripoxvirus spread by biting insects; first reported in India in 2019 (Odisha), with a major outbreak in 2022.",
+      "section_key": "viral"
+    },
+    {
+      "key": "ranikhet",
+      "prompt": "Which poultry disease is also called Newcastle disease?",
+      "answer": "Ranikhet disease, caused by a paramyxovirus; controlled with F-strain or LaSota vaccine in chicks and R2B at about 8 weeks.",
+      "section_key": "poultry"
+    },
+    {
+      "key": "milk-fever",
+      "prompt": "What is milk fever?",
+      "answer": "A metabolic disease of high-yielding cows soon after calving, caused by low blood calcium; treated with intravenous calcium borogluconate.",
+      "section_key": "other"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How the topic is tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Disease cuts milk, meat and draught output and closes export markets, so control is a public programme as much as a farm practice. Nearly every question is a match: disease to **causal agent**, disease to **species**, disease to **vaccine or programme**. A **zoonosis** passes from animals to people (anthrax, brucellosis, rabies, tuberculosis, avian influenza). The world body is the **World Organisation for Animal Health (WOAH, formerly OIE), Paris**. Mastitis testing is mentioned in the dairy physiology note."
+        }
+      ]
+    },
+    {
+      "key": "viral",
+      "title": "Viral diseases of livestock",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Agent",
+            "Species and point to remember"
+          ],
+          "rows": [
+            [
+              "Foot-and-mouth disease (FMD)",
+              "Aphthovirus (Picornaviridae)",
+              "Cloven-hoofed animals; blisters on mouth and feet, drooling, lameness; vaccinate every 6 months"
+            ],
+            [
+              "Peste des petits ruminants (PPR)",
+              "Morbillivirus",
+              "Sheep and goats; called goat plague; global eradication target 2030"
+            ],
+            [
+              "Lumpy skin disease",
+              "Capripoxvirus",
+              "Cattle and buffalo; skin nodules; indigenous vaccine Lumpi-ProVacInd (ICAR, 2022)"
+            ],
+            [
+              "Rinderpest",
+              "Morbillivirus",
+              "Cattle plague; declared eradicated worldwide in 2011"
+            ],
+            [
+              "Rabies",
+              "Lyssavirus",
+              "All warm-blooded animals; zoonotic, fatal"
+            ],
+            [
+              "Classical swine fever; African swine fever",
+              "Pestivirus; Asfivirus",
+              "Pigs; African swine fever reached India (Assam, Arunachal Pradesh) in 2020 and has no vaccine in use"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bacterial",
+      "title": "Bacterial and protozoan diseases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Agent",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Anthrax",
+              "Bacillus anthracis",
+              "Sudden death, dark unclotted blood from openings; zoonotic; carcass must not be opened"
+            ],
+            [
+              "Haemorrhagic septicaemia (HS)",
+              "Pasteurella multocida",
+              "Buffalo and cattle in the rains; throat swelling, high fever"
+            ],
+            [
+              "Black quarter (BQ)",
+              "Clostridium chauvoei",
+              "Young, well-fed cattle; gas-filled crackling swelling of the hindquarter"
+            ],
+            [
+              "Brucellosis",
+              "Brucella abortus",
+              "Abortion in the last third of pregnancy; undulant fever in people"
+            ],
+            [
+              "Mastitis",
+              "Staphylococcus, Streptococcus and others",
+              "Udder inflammation; the costliest disease of dairy herds"
+            ],
+            [
+              "Enterotoxaemia",
+              "Clostridium perfringens type D",
+              "Sheep and goats; pulpy kidney disease"
+            ],
+            [
+              "Surra (trypanosomiasis)",
+              "Trypanosoma evansi (protozoan), spread by biting flies",
+              "Camels, horses, cattle"
+            ],
+            [
+              "Theileriosis; babesiosis",
+              "Theileria annulata; Babesia (protozoa), spread by ticks",
+              "Crossbred cattle; babesiosis gives red urine"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Haemorrhagic septicaemia",
+            "definition": "Pasteurella multocida infection, mostly of buffaloes in the monsoon, with throat swelling and breathing distress."
+          },
+          "b": {
+            "term": "Black quarter",
+            "definition": "Clostridium chauvoei infection of young cattle, with a hot, gas-filled swelling of the thigh muscle."
+          },
+          "difference": "HS swells the throat; BQ swells the hindquarter and crackles on pressing.",
+          "test": "'Crepitating swelling' or 'thigh' means black quarter; 'buffalo, rainy season, throat oedema' means HS.",
+          "common_error": "Treating both as viral because they are given as a combined vaccine with FMD."
+        }
+      ]
+    },
+    {
+      "key": "poultry",
+      "title": "Poultry diseases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Agent",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Ranikhet (Newcastle) disease",
+              "Paramyxovirus",
+              "Twisted neck, greenish diarrhoea; the most important poultry disease in India"
+            ],
+            [
+              "Avian influenza (bird flu)",
+              "Influenza A virus, H5N1 and other subtypes",
+              "First Indian outbreak 2006, Navapur, Maharashtra; zoonotic; birds are culled, not vaccinated"
+            ],
+            [
+              "Marek's disease",
+              "Herpesvirus",
+              "Paralysis of leg and wing; vaccinate day-old chicks"
+            ],
+            [
+              "Infectious bursal disease (Gumboro)",
+              "Birnavirus",
+              "Destroys the bursa and immunity in young chicks"
+            ],
+            [
+              "Pullorum disease; fowl typhoid",
+              "Salmonella pullorum; Salmonella gallinarum",
+              "Bacillary white diarrhoea in chicks; passes through the egg"
+            ],
+            [
+              "Coccidiosis",
+              "Eimeria (protozoan)",
+              "Bloody droppings; worse on wet litter"
+            ],
+            [
+              "Aspergillosis",
+              "Aspergillus fumigatus (fungus)",
+              "Brooder pneumonia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Metabolic disorders and the vaccination calendar",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Milk fever",
+              "text": "Low blood calcium soon after calving; the cow goes down with her head turned to the flank."
+            },
+            {
+              "label": "Bloat (tympany)",
+              "text": "Gas in the rumen after lush legumes; the left flank swells."
+            },
+            {
+              "label": "Grass tetany",
+              "text": "Low blood magnesium on lush pasture."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer keeps 20 adult cows and buffaloes and 6 female calves aged 4 to 8 months. Using the standard calendar, how many vaccine doses are needed in a year for FMD, HS, BQ and brucellosis?",
+          "steps": [
+            "FMD: all bovines twice a year. Counting the calves, 26 animals × 2 = 52 doses.",
+            "HS: once a year before the monsoon = 26 doses.",
+            "BQ: once a year before the monsoon = 26 doses.",
+            "Brucellosis: once in a lifetime, female calves of 4 to 8 months only = 6 doses."
+          ],
+          "answer": "52 FMD, 26 HS, 26 BQ and 6 brucellosis doses: 110 in all."
+        }
+      ]
+    },
+    {
+      "key": "programmes",
+      "title": "Programmes and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NADCP",
+              "text": "Launched **11 September 2019** at Mathura with **₹13,343 crore** for five years, fully centrally funded. It vaccinates cattle, buffalo, sheep, goats and pigs against **FMD** and bovine female calves against **brucellosis**; every animal is ear-tagged with a 12-digit number."
+            },
+            {
+              "label": "Livestock Health and Disease Control Programme",
+              "text": "The umbrella scheme. As revised in **March 2025** it has an outlay of **₹3,880 crore for 2024-25 and 2025-26**, covers NADCP, PPR and classical swine fever control, mobile veterinary units (toll-free **1962**) and a new **Pashu Aushadhi** component for low-cost generic veterinary medicines."
+            },
+            {
+              "label": "Institutions",
+              "text": "**ICAR-IVRI, Izatnagar** (Bareilly, 1889); **ICAR-NIHSAD, Bhopal** (avian influenza and exotic diseases); **ICAR-NIVEDI, Bengaluru** (disease surveillance and forecasting); **ICAR-NIFMD, Bhubaneswar** (FMD)."
+            },
+            {
+              "label": "Finance",
+              "text": "Vaccine and veterinary drug plants qualify for the Animal Husbandry Infrastructure Development Fund."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lhdcp-outlay",
+              "claim": "Revised Livestock Health and Disease Control Programme outlay, 2024-25 and 2025-26",
+              "value": "₹3,880 crore, including ₹75 crore for Pashu Aushadhi",
+              "as_of": "2025-03-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "fmd-target",
+              "claim": "National target for foot-and-mouth disease",
+              "value": "Control by 2025 with vaccination; eradication by 2030",
+              "as_of": "2019-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Causal agent of black quarter: Clostridium chauvoei (distractors: Pasteurella multocida, Bacillus anthracis)."
+            },
+            {
+              "angle": "Which is a viral disease: FMD (bacterial distractors: anthrax, HS, brucellosis)."
+            },
+            {
+              "angle": "Diseases covered by NADCP: FMD and brucellosis (distractors: PPR, HS, lumpy skin disease)."
+            },
+            {
+              "angle": "Ranikhet disease affects: poultry (distractors: sheep, cattle, pigs)."
+            },
+            {
+              "angle": "Milk fever is caused by deficiency of: calcium (distractors: magnesium, phosphorus, glucose)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

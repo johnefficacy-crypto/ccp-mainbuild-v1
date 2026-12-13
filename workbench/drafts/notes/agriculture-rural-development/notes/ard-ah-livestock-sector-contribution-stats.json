@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-livestock-sector-contribution-stats",
+  "title": "Livestock sector: contribution to GVA, census numbers and production statistics",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "e86d8867-5a86-49bd-925e-2a1b62dfe3e9",
+    "microtopic_name": "Livestock sector contribution and statistics"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Basic Animal Husbandry Statistics 2025 (Department of Animal Husbandry and Dairying, released 26 November 2025)",
+    "20th Livestock Census 2019, All India Report",
+    "Economic Survey 2024-25, chapter on agriculture and food management",
+    "Department of Animal Husbandry and Dairying, Annual Report 2025-26"
+  ],
+  "one_line": "Livestock gives about 30% of agricultural GVA and 5.5% of total GVA; the 2019 census counted 536.76 million livestock, and 2024-25 output was 247.87 million tonnes of milk and 149.11 billion eggs.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "gva",
+      "prompt": "What is the livestock sector's share in agricultural and total GVA?",
+      "answer": "30.23% of agriculture and allied GVA and 5.5% of total GVA in 2022-23 at current prices, up from 24.38% of agricultural GVA in 2014-15.",
+      "section_key": "economy"
+    },
+    {
+      "key": "census-total",
+      "prompt": "What was the total livestock population in the 20th Livestock Census?",
+      "answer": "536.76 million in 2019, up 4.8% over 2012; poultry was 851.81 million, up 16.8%.",
+      "section_key": "census"
+    },
+    {
+      "key": "census-species",
+      "prompt": "Give the 2019 census numbers for cattle, buffalo, goats and sheep.",
+      "answer": "Cattle 193.46 million, buffalo 109.85 million, goats 148.88 million, sheep 74.26 million; pigs were 9.06 million.",
+      "section_key": "census"
+    },
+    {
+      "key": "milk",
+      "prompt": "What was milk production in 2024-25, and which state led?",
+      "answer": "247.87 million tonnes, up 3.58%; Uttar Pradesh led with 15.66%, followed by Rajasthan with 14.82%.",
+      "section_key": "production"
+    },
+    {
+      "key": "eggs",
+      "prompt": "What was egg production in 2024-25, and which state led?",
+      "answer": "149.11 billion eggs, up 4.44%; Andhra Pradesh led with 18.37%; per capita availability was 106 eggs a year.",
+      "section_key": "production"
+    },
+    {
+      "key": "meat-wool",
+      "prompt": "What were meat and wool production in 2024-25?",
+      "answer": "Meat 10.50 million tonnes, led by West Bengal (12.46%); wool 34.57 million kg, led by Rajasthan (47.85%).",
+      "section_key": "production"
+    },
+    {
+      "key": "ahidf",
+      "prompt": "What is the size of the Animal Husbandry Infrastructure Development Fund?",
+      "answer": "₹29,610 crore after the dairy infrastructure fund was merged into it in February 2024; loans carry 3% interest subvention.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the numbers matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Livestock is the fastest-growing part of Indian agriculture and the main asset of small, marginal and landless households, for whom milk gives a daily cash flow that crops cannot. The ARD paper asks for the sector's share in the economy, the census counts and the latest production figures with leading states. Two sources supply almost every figure: the five-yearly **Livestock Census** (animal numbers) and the annual **Basic Animal Husbandry Statistics** (output). Both come from the Department of Animal Husbandry and Dairying, in the **Ministry of Fisheries, Animal Husbandry and Dairying** created in 2019."
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Contribution to the economy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Share of agriculture",
+              "text": "Livestock's share of agriculture and allied GVA rose from **24.38% in 2014-15 to 30.23% in 2022-23** (current prices)."
+            },
+            {
+              "label": "Share of the economy",
+              "text": "About **5.5%** of total GVA in 2022-23."
+            },
+            {
+              "label": "Distribution",
+              "text": "Livestock is more evenly distributed than land, so its growth favours the poor; women do most of the work of dairying."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "livestock-gva",
+              "claim": "Livestock share of agriculture and allied GVA, current prices",
+              "value": "30.23% (2022-23); 5.5% of total GVA",
+              "as_of": "2023-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Statistics and Programme Implementation; Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "census",
+      "title": "Livestock Census",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The census began in **1919-20** and is held about every five years. The **20th census (2019)** was the first to collect data on tablets. Enumeration for the **21st census** began on **25 October 2024**; it covers 16 species and, for the first time, records pastoralists and the gender of the main livestock keeper. Until its report is published, 2019 figures remain the official count."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "2019 (million)",
+            "Change over 2012",
+            "Leading state"
+          ],
+          "rows": [
+            [
+              "Total livestock",
+              "536.76",
+              "+4.8%",
+              "Uttar Pradesh"
+            ],
+            [
+              "Cattle",
+              "193.46",
+              "+1.3%",
+              "West Bengal"
+            ],
+            [
+              "Buffalo",
+              "109.85",
+              "+1.1%",
+              "Uttar Pradesh"
+            ],
+            [
+              "Goat",
+              "148.88",
+              "+10.1%",
+              "Rajasthan"
+            ],
+            [
+              "Sheep",
+              "74.26",
+              "+14.1%",
+              "Telangana"
+            ],
+            [
+              "Pig",
+              "9.06",
+              "−12.0%",
+              "Assam"
+            ],
+            [
+              "Poultry",
+              "851.81",
+              "+16.8%",
+              "Tamil Nadu"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2019",
+              "claim": "Total livestock and poultry, 20th Livestock Census",
+              "value": "Livestock 536.76 million; poultry 851.81 million",
+              "as_of": "2019-10-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "census-21-status",
+              "claim": "Status of the 21st Livestock Census",
+              "value": "Enumeration began 25 October 2024; national report not confirmed as published",
+              "as_of": "2024-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Livestock Census",
+            "definition": "A complete count of animals by species, breed, age and sex, in every household, about once in five years."
+          },
+          "b": {
+            "term": "Basic Animal Husbandry Statistics",
+            "definition": "Annual publication of milk, egg, meat and wool output, estimated from the Integrated Sample Survey."
+          },
+          "difference": "The census counts animals; the annual statistics estimate what the animals produce.",
+          "test": "A figure in million animals with a 2019 date is census; tonnes or billion eggs with a financial year is the annual statistics.",
+          "common_error": "Quoting 536.76 million as a 2024-25 figure, or looking for milk output in the census."
+        }
+      ]
+    },
+    {
+      "key": "production",
+      "title": "Production in 2024-25",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "Output",
+            "Growth",
+            "Top states (share)"
+          ],
+          "rows": [
+            [
+              "Milk",
+              "247.87 million tonnes",
+              "3.58%",
+              "Uttar Pradesh 15.66%, Rajasthan 14.82%, Madhya Pradesh 9.12%, Gujarat 7.78%, Maharashtra 6.71%"
+            ],
+            [
+              "Eggs",
+              "149.11 billion",
+              "4.44%",
+              "Andhra Pradesh 18.37%, Tamil Nadu 15.63%, Telangana 12.98%, West Bengal 10.72%, Karnataka 6.67%"
+            ],
+            [
+              "Meat",
+              "10.50 million tonnes",
+              "2.46%",
+              "West Bengal 12.46%, Uttar Pradesh 12.20%, Maharashtra 11.57%, Andhra Pradesh 10.84%, Telangana 10.49%"
+            ],
+            [
+              "Wool",
+              "34.57 million kg",
+              "",
+              "Rajasthan 47.85%, Jammu and Kashmir 22.88%, Gujarat 6.22%, Maharashtra 4.75%, Himachal Pradesh 4.30%"
+            ]
+          ],
+          "caption": "Basic Animal Husbandry Statistics 2025; survey period March 2024 to February 2025."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Check the per capita milk figure: 247.87 million tonnes of milk in a year for a population of about 1.40 billion.",
+          "steps": [
+            "Convert to grams: 247.87 million tonnes = 247.87 × 10^12 g.",
+            "Per person per year: 247.87 × 10^12 ÷ 1.40 × 10^9 = about 177,050 g, that is 177 kg.",
+            "Per day: 177,050 ÷ 365 = about 485 g."
+          ],
+          "answer": "About 485 grams per person per day, matching the published figure."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bahs-milk",
+              "claim": "Milk production, 2024-25",
+              "value": "247.87 million tonnes; 485 g per person per day",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying",
+              "source_url": "https://dahd.gov.in/sites/default/files/2026-02/BAHS2025.pdf"
+            },
+            {
+              "key": "bahs-eggs",
+              "claim": "Egg production, 2024-25",
+              "value": "149.11 billion; 106 eggs per person per year",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "bahs-meat-wool",
+              "claim": "Meat and wool production, 2024-25",
+              "value": "Meat 10.50 million tonnes; wool 34.57 million kg",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and finance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Start",
+            "Key point"
+          ],
+          "rows": [
+            [
+              "Rashtriya Gokul Mission",
+              "2014",
+              "Indigenous bovine breeds, artificial insemination; ₹3,400 crore for 2021-22 to 2025-26"
+            ],
+            [
+              "National Livestock Mission",
+              "2014-15; realigned 2021-22",
+              "50% capital subsidy for poultry, sheep, goat, pig and fodder entrepreneurs"
+            ],
+            [
+              "Livestock Health and Disease Control Programme",
+              "Revised March 2025",
+              "₹3,880 crore for 2024-25 and 2025-26; vaccination against FMD and brucellosis"
+            ],
+            [
+              "Animal Husbandry Infrastructure Development Fund",
+              "2020",
+              "₹29,610 crore; 3% interest subvention for processing, feed, breed and vaccine units"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kisan Credit Card",
+              "text": "Extended to animal husbandry and fisheries farmers from **2018-19** for working capital, with interest subvention on loans up to ₹2 lakh."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances investment credit for dairy, poultry, sheep, goat and pig units; lent the Dairy Processing and Infrastructure Development Fund corpus to NDDB and NCDC; its subsidiary **NABSanrakshan** manages the credit guarantee fund under the infrastructure fund."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ahidf-size",
+              "claim": "Animal Husbandry Infrastructure Development Fund size after merger of the dairy fund",
+              "value": "₹29,610 crore, extended to 2025-26",
+              "as_of": "2024-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total livestock in the 20th census: 536.76 million (distractors: 512.06 million of 2012, 851.81 million poultry)."
+            },
+            {
+              "angle": "State with the largest cattle population: West Bengal; buffalo: Uttar Pradesh (options swap them)."
+            },
+            {
+              "angle": "Top egg-producing state: Andhra Pradesh (distractors: Tamil Nadu, Telangana, Haryana)."
+            },
+            {
+              "angle": "Top wool-producing state: Rajasthan (distractors: Jammu and Kashmir, Himachal Pradesh)."
+            },
+            {
+              "angle": "Species whose numbers fell between 2012 and 2019: pigs (distractors: sheep, goats, buffalo)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
