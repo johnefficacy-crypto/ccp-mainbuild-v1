@@ -2961,7 +2961,7 @@ N("gov-parliamentary-committees-oversight", "Parliamentary committees and financ
 
 N("gov-right-to-information", "Right to Information Act, 2005",
   "5ebbc083-bcd8-490d-96ad-364700dde1f5",
-  "Under the RTI Act (in force 12 October 2005) a reply is due in 30 days, or 48 hours for life or liberty; the fee is ₹10 and the penalty ₹250 a day up to ₹25,000.",
+  "Under the RTI Act (in force 12 October 2005) a reply is due in 30 days, or 48 hours for life or liberty; the penalty is ₹250 a day up to ₹25,000.",
   ["Right to Information Act, 2005", "Right to Information (Amendment) Act, 2019 and Rules, 2019",
    "Digital Personal Data Protection Act, 2023, Section 44(3)", "Central Public Information Officer, Supreme Court v. Subhash Chandra Agarwal (2019)"],
   [("force", "When did the RTI Act come fully into force?", "12 October 2005.", "context"),
@@ -3113,3 +3113,4 @@ if __name__ == '__main__':
     print(f"notes={len(notes)} words={total} verify={len(VERIFY)} not_written={len(nw)}")
     short = [(c, w) for c, (w, e) in wc.items() if w < 720 or w > 1100]
     if short: print('OUT OF RANGE:', short)
+    print('CLEAN' if f'{len(notes)} file(s), 0 error(s), 0 warning(s)' in out else '*** NOT CLEAN ***')
