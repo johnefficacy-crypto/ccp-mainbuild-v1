@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-repo-triparty-repo-croms",
+  "title": "Repo, tri-party repo and CROMS",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "57fb49b3-fff9-4874-b1fc-232ce7be0044",
+    "microtopic_name": "Repo, tri-party repo and CROMS"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Repurchase Transactions (Repo) (Reserve Bank) Directions, 2018",
+    "Clearing Corporation of India Ltd: CROMS and TREPS product documents",
+    "SEBI framework for Limited Purpose Clearing Corporation; AMC Repo Clearing Ltd (2023)"
+  ],
+  "one_line": "A repo is a sale of securities with an agreement to repurchase them at a higher price; CROMS is the G-sec repo platform, and TREPS replaced CBLO on 5 November 2018.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "repo",
+      "prompt": "What is a repo?",
+      "answer": "Borrowing funds by selling securities with an agreement to repurchase them on a future date at an agreed price.",
+      "section_key": "what"
+    },
+    {
+      "key": "reverse",
+      "prompt": "What is a reverse repo?",
+      "answer": "The same transaction seen from the lender of funds, who buys securities and agrees to resell them.",
+      "section_key": "what"
+    },
+    {
+      "key": "croms",
+      "prompt": "What is CROMS?",
+      "answer": "Clearcorp Repo Order Matching System: an anonymous order-matching platform for repo in government securities, launched in January 2009.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "treps",
+      "prompt": "What is TREPS and what did it replace?",
+      "answer": "The tri-party repo dealing system of CCIL; it replaced CBLO on 5 November 2018.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "triparty",
+      "prompt": "What does a tri-party agent do?",
+      "answer": "Acts between borrower and lender for collateral selection, custody, payment and settlement during the life of the repo.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "tenor",
+      "prompt": "What tenor is allowed for a market repo?",
+      "answer": "Minimum one day and maximum one year.",
+      "section_key": "what"
+    },
+    {
+      "key": "arcl",
+      "prompt": "Which clearing corporation guarantees corporate bond repo?",
+      "answer": "AMC Repo Clearing Ltd, a limited purpose clearing corporation launched in July 2023.",
+      "section_key": "platforms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What a repo is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a **repurchase agreement (repo)** one party sells securities and agrees to buy them back on a fixed date at a fixed price. In substance it is a **collateralised loan**: the seller borrows cash, the buyer lends it, and the securities are collateral. The same deal is a **reverse repo** for the lender. Repos between market participants are **market repos**, distinct from RBI's repo under the liquidity adjustment facility (see the finance note on monetary policy operations)."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "First leg",
+              "definition": "Sale of securities for cash at the start."
+            },
+            {
+              "term": "Second leg",
+              "definition": "Repurchase at the first-leg price plus repo interest."
+            },
+            {
+              "term": "Haircut",
+              "definition": "The margin by which the cash lent is lower than the market value of the collateral; it protects the lender against a fall in price."
+            },
+            {
+              "term": "Eligible securities",
+              "definition": "Government securities, Treasury bills, State Government Securities, and listed corporate bonds, commercial paper and certificates of deposit."
+            },
+            {
+              "term": "Tenor",
+              "definition": "Minimum **1 day**, maximum **1 year**."
+            },
+            {
+              "term": "Accounting",
+              "definition": "Treated as collateralised borrowing and lending: the securities stay on the borrower's balance sheet; coupon accrues to the borrower."
+            },
+            {
+              "term": "Participants",
+              "definition": "Banks, primary dealers, mutual funds, insurers, NBFCs, listed companies and other regulated entities with gilt accounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "title": "Platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Operator",
+            "Collateral",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "CROMS",
+              "Clearcorp, the CCIL group",
+              "Government securities",
+              "Anonymous order matching. Basket repo: the borrower can deliver any security from a basket. Special repo: a specific security is named"
+            ],
+            [
+              "TREPS",
+              "CCIL as tri-party agent and central counterparty",
+              "Government securities held with CCIL",
+              "Members borrow and lend against a pool of collateral within borrowing limits; CCIL selects and values collateral"
+            ],
+            [
+              "Corporate bond repo",
+              "Stock exchanges; AMC Repo Clearing Ltd",
+              "Listed corporate bonds, CP and CDs",
+              "Tri-party repo with a guaranteed settlement by a limited purpose clearing corporation"
+            ],
+            [
+              "Bilateral OTC repo",
+              "Reported to CROMS or F-TRAC",
+              "Any eligible security",
+              "Negotiated terms; must be reported"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "CBLO to TREPS",
+              "text": "The Collateralised Borrowing and Lending Obligation, launched in 2003, was a CCIL product for entities with little access to the call market. It was replaced by **TREPS** on **5 November 2018** when RBI's repo directions allowed tri-party repo."
+            },
+            {
+              "label": "Why tri-party",
+              "text": "The agent does the operational work of collateral management, so mutual funds and corporates can lend without their own securities desk, and collateral can be substituted during the repo."
+            },
+            {
+              "label": "Volumes",
+              "text": "TREPS and market repo together carry far more overnight volume than the unsecured call market, which is why a secured benchmark, SORR, was created."
+            },
+            {
+              "label": "Hours",
+              "text": "Market repo and TREPS trade until 4:00 pm since 1 August 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "repo-hours",
+              "claim": "Closing time of market repo and tri-party repo",
+              "value": "4:00 pm",
+              "as_of": "2025-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "price",
+      "title": "Pricing",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cash lent in the first leg",
+          "latex": "\\text{Cash} = \\text{Dirty price of collateral} \\times (1 - h)"
+        },
+        {
+          "type": "formula",
+          "label": "Repo interest",
+          "latex": "\\text{Interest} = \\text{Cash} \\times r \\times \\frac{n}{365}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank repos government securities of face value ₹10 crore for 3 days at a repo rate of 6.10%. The clean price is ₹101.50 and accrued interest ₹1.20 per ₹100; the haircut is 2%. Find the cash borrowed and the amount repaid.",
+          "steps": [
+            "Dirty price = 101.50 + 1.20 = ₹102.70 per ₹100. Market value = ₹10 crore × 102.70 ÷ 100 = ₹10.27 crore.",
+            "Cash lent after a 2% haircut = 10.27 × 0.98 = ₹10.0646 crore.",
+            "Repo interest = 10,06,46,000 × 6.10% × 3 ÷ 365 = ₹50,461.",
+            "Second-leg payment = 10,06,46,000 + 50,461 = ₹10,06,96,461.",
+            "The bank gets its securities back; any coupon paid during the repo belongs to it."
+          ],
+          "answer": "Borrows ₹10.0646 crore; repays ₹10,06,96,461 after 3 days."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Uses and safeguards",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Funding",
+              "text": "Banks and primary dealers finance their bond holdings; mutual funds place overnight cash."
+            },
+            {
+              "label": "Covering short sales",
+              "text": "A dealer who has sold a security short borrows it through a special repo."
+            },
+            {
+              "label": "SLR",
+              "text": "The lender of funds may count government securities acquired under market repo towards SLR; the borrower cannot count the securities it has repoed out."
+            },
+            {
+              "label": "Risk control",
+              "text": "Haircuts, daily margining for longer repos, settlement through CCIL with delivery versus payment, and a master repo agreement for OTC deals."
+            },
+            {
+              "label": "Re-repo",
+              "text": "Securities received under reverse repo can be re-repoed, subject to conditions."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Market repo",
+            "definition": "Borrowing between market participants against securities, at a market-determined rate."
+          },
+          "b": {
+            "term": "LAF repo",
+            "definition": "RBI's lending to banks against government securities at the policy repo rate."
+          },
+          "difference": "Market repo is participant to participant; LAF repo has RBI as the lender.",
+          "test": "CCIL, CROMS or TREPS in the stem means market repo; 'policy rate' or 'RBI injects liquidity' means LAF.",
+          "common_error": "Treating a repo as an outright sale. The seller keeps the price risk and the coupon."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Instrument that replaced CBLO in November 2018: tri-party repo (TREPS)."
+            },
+            {
+              "angle": "Platform for anonymous order matching of G-sec repo: CROMS."
+            },
+            {
+              "angle": "Maximum tenor of a market repo: one year."
+            },
+            {
+              "angle": "Margin deducted from collateral value: haircut."
+            },
+            {
+              "angle": "Tri-party agent and central counterparty for TREPS: CCIL."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

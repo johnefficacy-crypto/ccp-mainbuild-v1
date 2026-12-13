@@ -1,0 +1,239 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secondary-fbil-benchmark-rates",
+  "title": "FBIL benchmark rates",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Secondary & Infrastructure",
+    "topic_id": "0aee0e4f-e8fd-48e1-beca-f21df2f20766",
+    "microtopic_id": "ed452a5c-75d7-4e2c-847d-7dff14a6b022",
+    "microtopic_name": "FBIL benchmark rates"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Financial Benchmark Administrators) Directions, 2023",
+    "Report of the Committee on Financial Benchmarks (Chair: P. Vijaya Bhaskar), February 2014",
+    "FBIL benchmark methodology documents",
+    "RBI Report of the Committee on MIBOR Benchmark, October 2024"
+  ],
+  "one_line": "Financial Benchmarks India Pvt Ltd, owned by FIMMDA, FEDAI and IBA, administers India's money market and forex benchmarks, including Overnight MIBOR and the USD/INR reference rate it took over from RBI in July 2018.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "owners",
+      "prompt": "Who owns FBIL?",
+      "answer": "FIMMDA, FEDAI and the Indian Banks' Association jointly.",
+      "section_key": "fbil"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee's report led to FBIL?",
+      "answer": "The Committee on Financial Benchmarks chaired by P. Vijaya Bhaskar, 2014.",
+      "section_key": "fbil"
+    },
+    {
+      "key": "first",
+      "prompt": "Which benchmark did FBIL publish first, and when?",
+      "answer": "FBIL Overnight MIBOR, from 22 July 2015.",
+      "section_key": "bench"
+    },
+    {
+      "key": "refrate",
+      "prompt": "Since when does FBIL publish the USD/INR reference rate?",
+      "answer": "10 July 2018, taking over from the RBI.",
+      "section_key": "bench"
+    },
+    {
+      "key": "mibor-basis",
+      "prompt": "On what is Overnight MIBOR based?",
+      "answer": "Actual call money trades on the NDS-Call platform in the first hour of trading, by volume-weighted average.",
+      "section_key": "bench"
+    },
+    {
+      "key": "valuation",
+      "prompt": "Who publishes prices for valuing government securities held by banks?",
+      "answer": "FBIL, since 31 March 2018; FIMMDA did it earlier.",
+      "section_key": "bench"
+    },
+    {
+      "key": "sorr",
+      "prompt": "What is SORR?",
+      "answer": "The Secured Overnight Rupee Rate, a benchmark built from overnight secured funding trades in basket repo and tri-party repo.",
+      "section_key": "reform"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why an independent administrator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **financial benchmark** is a published rate used to price or value contracts. The LIBOR manipulation scandal of 2012 showed that benchmarks built from **polled quotes** can be rigged. RBI set up the **Committee on Financial Benchmarks under P. Vijaya Bhaskar**, which reported in **2014** and recommended an independent administrator and a move from polls to **actual transactions**. IOSCO's Principles for Financial Benchmarks (2013) set the global standard."
+        }
+      ]
+    },
+    {
+      "key": "fbil",
+      "title": "FBIL",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Incorporation",
+              "text": "**Financial Benchmarks India Private Limited** was incorporated in **December 2014** and recognised by RBI as an independent benchmark administrator in 2015."
+            },
+            {
+              "label": "Ownership",
+              "text": "Jointly promoted by the **Fixed Income Money Market and Derivatives Association of India (FIMMDA)**, the **Foreign Exchange Dealers' Association of India (FEDAI)** and the **Indian Banks' Association (IBA)**."
+            },
+            {
+              "label": "Regulation",
+              "text": "RBI's Financial Benchmark Administrators Directions (first issued in June 2019, reissued as a Master Direction in 2023) require an administrator of a **significant benchmark** to obtain RBI authorisation, with rules on governance, methodology and conflicts of interest."
+            },
+            {
+              "label": "Calculation agent",
+              "text": "The Clearing Corporation of India group computes most of the rates for FBIL from trade data on its platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bench",
+      "title": "The main benchmarks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Benchmark",
+            "What it measures",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "FBIL Overnight MIBOR",
+              "Mumbai Interbank Outright Rate for overnight unsecured money",
+              "Volume-weighted average of call money trades on NDS-Call in the first hour; published from 22 July 2015"
+            ],
+            [
+              "Term MIBOR",
+              "14-day, 1-month and 3-month interbank rates",
+              "Trades and polled submissions"
+            ],
+            [
+              "MIBOR-OIS",
+              "Overnight index swap curve",
+              "Transactions in the OIS market"
+            ],
+            [
+              "USD/INR reference rate",
+              "Daily reference exchange rate; also EUR, GBP and JPY against the rupee",
+              "Trades on electronic platforms in a randomly chosen 15-minute window between 11:30 am and 12:30 pm; FBIL since 10 July 2018"
+            ],
+            [
+              "Treasury bill and CD curves",
+              "Benchmark yields for money market paper",
+              "Traded data"
+            ],
+            [
+              "G-sec and SDL valuation",
+              "Prices and yields used by banks and others to value portfolios",
+              "Trades on NDS-OM; FBIL since 31 March 2018"
+            ],
+            [
+              "Modified MIFOR",
+              "Mumbai Interbank Forward Outright Rate for forex swaps",
+              "Adjusted after LIBOR ended; uses a SOFR-based component"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Overnight MIBOR is the floating leg of the **overnight index swap**, India's most traded rupee derivative. Before 2015 MIBOR was a polled rate published by NSE with FIMMDA."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Reform: towards a secured rate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unsecured call money is now a small share of overnight funding; most of it is secured through **tri-party repo and market repo**. An RBI committee on the MIBOR benchmark (**October 2024**) therefore recommended computing MIBOR from a longer window of trades and developing a secured benchmark. FBIL has since introduced the **Secured Overnight Rupee Rate (SORR)**, built from basket repo and TREPS trades, on which a new derivative market can be based."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sorr-status",
+              "claim": "Secured Overnight Rupee Rate",
+              "value": "Published by FBIL as a new secured overnight benchmark (introduced 2025)",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Financial Benchmarks India Pvt Ltd; Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the first hour, NDS-Call shows three overnight trades: ₹2,000 crore at 5.90%, ₹1,500 crore at 5.95% and ₹500 crore at 6.10%. Compute the volume-weighted rate on which Overnight MIBOR would be based.",
+          "steps": [
+            "Weighted sum = 2,000 × 5.90 + 1,500 × 5.95 + 500 × 6.10 = 11,800 + 8,925 + 3,050 = 23,775.",
+            "Total volume = 2,000 + 1,500 + 500 = ₹4,000 crore.",
+            "Volume-weighted average = 23,775 ÷ 4,000 = 5.94%.",
+            "A simple average of the three rates would be 5.98%; weighting by volume stops a small trade from moving the benchmark."
+          ],
+          "answer": "5.94%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MIBOR",
+            "definition": "Benchmark for unsecured overnight interbank lending, from call money trades."
+          },
+          "b": {
+            "term": "SORR",
+            "definition": "Benchmark for secured overnight lending, from repo and tri-party repo trades."
+          },
+          "difference": "MIBOR is unsecured and thinly traded; SORR is collateralised and reflects most overnight volume.",
+          "test": "'Call money' or 'NDS-Call' points to MIBOR; 'repo' or 'TREPS' points to SORR.",
+          "common_error": "Saying RBI still publishes the rupee reference rate. FBIL has done so since July 2018."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Owners of FBIL: FIMMDA, FEDAI and IBA (distractors: RBI, CCIL, NSE)."
+            },
+            {
+              "angle": "Publisher of the USD/INR reference rate: FBIL, since 10 July 2018 (distractor: RBI)."
+            },
+            {
+              "angle": "Committee that recommended an independent benchmark administrator: Vijaya Bhaskar Committee."
+            },
+            {
+              "angle": "Platform whose trades determine Overnight MIBOR: NDS-Call."
+            },
+            {
+              "angle": "Benchmark based on secured overnight transactions: SORR."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

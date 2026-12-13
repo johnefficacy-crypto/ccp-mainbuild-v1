@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-inflation-cpi-components-trends",
+  "title": "CPI components and trends",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Inflation — Measurement",
+    "topic_id": "03ce211a-420c-4b39-9871-6aac091267f1",
+    "microtopic_id": "49ee5e32-38df-46ab-981f-e9c9761a5ef3",
+    "microtopic_name": "CPI components and trends"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Statistics and Programme Implementation, CPI press releases and the new series (base 2024 = 100) methodology note",
+    "Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (Urjit Patel Committee), January 2014",
+    "Labour Bureau, CPI for Industrial Workers (base 2016 = 100)"
+  ],
+  "one_line": "CPI (Combined), compiled monthly by the National Statistics Office, is India's headline inflation measure and the MPC's target; food and beverages weighed 45.86% in the 2012 series, less in the 2024 series.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who compiles the all-India CPI?",
+      "answer": "The National Statistics Office, Ministry of Statistics and Programme Implementation; released on the 12th of each month.",
+      "section_key": "what"
+    },
+    {
+      "key": "food-old",
+      "prompt": "What was the weight of food and beverages in CPI (Combined), base 2012?",
+      "answer": "45.86%.",
+      "section_key": "weights"
+    },
+    {
+      "key": "cfpi",
+      "prompt": "What is the weight of the Consumer Food Price Index in the 2012 series?",
+      "answer": "39.06% of the CPI basket.",
+      "section_key": "weights"
+    },
+    {
+      "key": "core",
+      "prompt": "What is core inflation?",
+      "answer": "CPI inflation excluding the food and fuel groups.",
+      "section_key": "what"
+    },
+    {
+      "key": "formula",
+      "prompt": "Which index formula does CPI use?",
+      "answer": "Laspeyres: a fixed base-period basket valued at current prices.",
+      "section_key": "what"
+    },
+    {
+      "key": "iw",
+      "prompt": "Which CPI is used to fix dearness allowance?",
+      "answer": "CPI for Industrial Workers, compiled by the Labour Bureau; base 2016 = 100.",
+      "section_key": "others"
+    },
+    {
+      "key": "low",
+      "prompt": "What was the lowest CPI inflation in the 2012 series?",
+      "answer": "0.25% year on year in October 2025.",
+      "section_key": "trends"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What CPI measures",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Consumer Price Index** tracks the change over time in retail prices of a fixed basket of goods and services that households buy. The **National Statistics Office (NSO)** publishes CPI for Rural, Urban and **Combined** on the **12th of every month**. On the Urjit Patel Committee's advice (2014), CPI (Combined) replaced the WPI as the nominal anchor of monetary policy; since 2016 the law requires the Monetary Policy Committee to keep it at 4% within a 2% to 6% band."
+        },
+        {
+          "type": "formula",
+          "label": "Laspeyres price index",
+          "latex": "I_t = \\frac{\\sum p_t \\, q_0}{\\sum p_0 \\, q_0} \\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Year-on-year inflation",
+          "latex": "\\pi_t = \\frac{I_t - I_{t-12}}{I_{t-12}} \\times 100"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Headline inflation",
+              "definition": "Year-on-year change in the all-items CPI (Combined)."
+            },
+            {
+              "term": "Core inflation",
+              "definition": "Headline excluding **food and fuel**, the most volatile groups; a guide to underlying demand pressure."
+            },
+            {
+              "term": "CFPI",
+              "definition": "Consumer Food Price Index: the food items within CPI, excluding prepared meals and beverages such as tea and alcohol."
+            },
+            {
+              "term": "Base effect",
+              "definition": "A high index a year ago makes this year's rate look low, and the reverse."
+            },
+            {
+              "term": "Weights",
+              "definition": "Shares of each item in household spending, taken from a consumer expenditure survey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "weights",
+      "title": "Components and weights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group, CPI (Combined), base 2012 = 100",
+            "Weight (%)"
+          ],
+          "rows": [
+            [
+              "Food and beverages",
+              "45.86"
+            ],
+            [
+              "Pan, tobacco and intoxicants",
+              "2.38"
+            ],
+            [
+              "Clothing and footwear",
+              "6.53"
+            ],
+            [
+              "Housing",
+              "10.07"
+            ],
+            [
+              "Fuel and light",
+              "6.84"
+            ],
+            [
+              "Miscellaneous (health, education, transport, personal care and others)",
+              "28.32"
+            ],
+            [
+              "Total",
+              "100.00"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural and urban",
+              "text": "Food and beverages weighed **54.18%** in the rural basket and **36.29%** in the urban one. Housing had no weight in the rural index."
+            },
+            {
+              "label": "Why food dominates",
+              "text": "With nearly half the basket in food, vegetable and cereal prices drive headline inflation; this is why monsoon and supply shocks matter so much for policy."
+            },
+            {
+              "label": "New series",
+              "text": "In **February 2026** the NSO moved CPI to **base 2024 = 100**, with weights from the Household Consumption Expenditure Survey 2023-24. The basket follows an international classification with more groups, covers rural house rent, takes prices from more markets and from e-commerce, and gives **food and beverages a much lower weight**, a little over one-third."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-base",
+              "claim": "Base year of the all-India CPI",
+              "value": "2024 = 100, from the release of 12 February 2026 (earlier 2012 = 100)",
+              "as_of": "2026-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office, MoSPI"
+            },
+            {
+              "key": "cpi-food-new",
+              "claim": "Weight of food and beverages in CPI (Combined), base 2024",
+              "value": "About 36.75%",
+              "as_of": "2026-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "How a group moves the headline",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Using the 2012 weights, suppose food and beverages inflation is 8%, fuel and light 4% and all other groups together 4.5%. Estimate headline inflation and core inflation, and the contribution of food.",
+          "steps": [
+            "Weights: food and beverages 45.86%; fuel and light 6.84%; the rest = 100 − 45.86 − 6.84 = 47.30%.",
+            "Contribution of food = 0.4586 × 8 = 3.67 percentage points.",
+            "Contribution of fuel = 0.0684 × 4 = 0.27 points. Contribution of the rest = 0.4730 × 4.5 = 2.13 points.",
+            "Headline ≈ 3.67 + 0.27 + 2.13 = 6.07%.",
+            "Core (excluding food and fuel) = 4.5%. Food alone accounts for about 60% of headline inflation."
+          ],
+          "answer": "Headline about 6.1%, above the 6% upper tolerance, although core is only 4.5%. (This weighted sum is an approximation; exact contributions use index levels.)"
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other consumer price indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Compiled by",
+            "Base",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "CPI (Rural, Urban, Combined)",
+              "NSO, MoSPI",
+              "2024 (2012 earlier)",
+              "Headline inflation; monetary policy target"
+            ],
+            [
+              "CPI for Industrial Workers",
+              "Labour Bureau",
+              "2016",
+              "Dearness allowance of government employees and pensioners; wage indexation"
+            ],
+            [
+              "CPI for Agricultural Labourers and Rural Labourers",
+              "Labour Bureau",
+              "Revised series",
+              "Minimum wages in agriculture; MGNREGA wage revision"
+            ],
+            [
+              "Wholesale Price Index",
+              "Office of the Economic Adviser, DPIIT",
+              "2011-12",
+              "Producer-level prices; deflator; excludes services"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a pension regulator the CPI for Industrial Workers matters most: dearness relief on government pensions is revised twice a year on its twelve-month average."
+        }
+      ]
+    },
+    {
+      "key": "trends",
+      "title": "Recent trends",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "CPI (Combined) inflation",
+            "Note"
+          ],
+          "rows": [
+            [
+              "2022-23",
+              "6.7% average",
+              "Above the 6% upper tolerance; MPC failed its mandate for three consecutive quarters"
+            ],
+            [
+              "2023-24",
+              "5.4% average",
+              "Food price spikes; core easing"
+            ],
+            [
+              "2024-25",
+              "4.6% average",
+              "Vegetable prices volatile"
+            ],
+            [
+              "October 2025",
+              "0.25% year on year",
+              "Lowest in the 2012 series: food deflation, GST rate cuts and a favourable base"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-fy25",
+              "claim": "Average CPI inflation, 2024-25",
+              "value": "4.6%",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office, MoSPI"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CPI",
+            "definition": "Retail prices paid by households, including services; base 2024; compiled by the NSO."
+          },
+          "b": {
+            "term": "WPI",
+            "definition": "Wholesale prices of goods only; base 2011-12; compiled by the Office of the Economic Adviser."
+          },
+          "difference": "CPI measures the cost of living and includes services; WPI measures producer-level goods prices.",
+          "test": "'Inflation target', 'MPC' or 'retail' means CPI; 'wholesale' or 'manufactured products' means WPI.",
+          "common_error": "Quoting food's weight as 45.86% for the current series. That was base 2012; the 2024 series weight is lower."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency that publishes the all-India CPI: NSO, MoSPI (distractors: RBI, Labour Bureau, DPIIT)."
+            },
+            {
+              "angle": "Weight of food and beverages in CPI (Combined), base 2012: 45.86%."
+            },
+            {
+              "angle": "Core inflation excludes: food and fuel."
+            },
+            {
+              "angle": "Index used for dearness allowance: CPI for Industrial Workers."
+            },
+            {
+              "angle": "Formula used for CPI: Laspeyres."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

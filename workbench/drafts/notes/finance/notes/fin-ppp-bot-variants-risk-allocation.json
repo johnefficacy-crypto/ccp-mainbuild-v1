@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-ppp-bot-variants-risk-allocation",
+  "title": "BOT variants and risk allocation in PPP projects",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Alternate Finance & PPP",
+    "topic_id": "163b5155-15f7-4154-a510-73e5e11a0f9a",
+    "microtopic_id": "74e6d821-069d-4ff1-a058-425ca8b5ba58",
+    "microtopic_name": "BOT variants and risk allocation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Economic Affairs, PPP Guide for Practitioners and Model Concession Agreements",
+    "Cabinet Committee on Economic Affairs approval of the Hybrid Annuity Model, January 2016",
+    "Report of the Committee on Revisiting and Revitalising the PPP Model (Kelkar Committee), November 2015"
+  ],
+  "one_line": "BOT variants differ in who carries traffic and financing risk: the concessionaire in BOT-Toll, the authority in BOT-Annuity, and both under the Hybrid Annuity Model's 40:60 split.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "toll-risk",
+      "prompt": "Who bears traffic (revenue) risk in a BOT-Toll project?",
+      "answer": "The private concessionaire, which recovers its investment from user tolls.",
+      "section_key": "variants"
+    },
+    {
+      "key": "annuity-risk",
+      "prompt": "Who bears traffic risk in a BOT-Annuity project?",
+      "answer": "The public authority; the concessionaire receives fixed semi-annual annuities whatever the traffic.",
+      "section_key": "variants"
+    },
+    {
+      "key": "ham-split",
+      "prompt": "What is the funding split under the Hybrid Annuity Model?",
+      "answer": "40% of project cost paid by the authority during construction; 60% arranged by the developer and repaid as annuities.",
+      "section_key": "ham"
+    },
+    {
+      "key": "ham-period",
+      "prompt": "Over how many years are HAM annuities paid after construction?",
+      "answer": "15 years.",
+      "section_key": "ham"
+    },
+    {
+      "key": "epc",
+      "prompt": "Who funds and who owns the asset in an EPC contract?",
+      "answer": "The government funds it fully and owns it; the contractor only builds for a price.",
+      "section_key": "variants"
+    },
+    {
+      "key": "tot",
+      "prompt": "What is the Toll-Operate-Transfer model?",
+      "answer": "An operating public highway is leased for an upfront payment; the investor collects tolls for the concession period.",
+      "section_key": "variants"
+    },
+    {
+      "key": "principle",
+      "prompt": "What is the basic rule of risk allocation in PPPs?",
+      "answer": "A risk goes to the party best able to manage it at least cost.",
+      "section_key": "risk"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why the variants exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **Build-Operate-Transfer (BOT)** concession lets a private party build a public asset, run it for a fixed concession period and hand it back. The variants exist because one risk, **demand (traffic) risk**, is hard for a private party to price. After many BOT-Toll highway projects stalled around 2012-14, the government shifted risk back to itself in steps: first annuity payments, then the **Hybrid Annuity Model (HAM)** in **January 2016**. The Kelkar Committee (2015) summed up the lesson: allocate each risk to the party best able to manage it, and allow fair renegotiation."
+        }
+      ]
+    },
+    {
+      "key": "variants",
+      "title": "The main variants",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Who finances",
+            "Revenue to private party",
+            "Traffic risk"
+          ],
+          "rows": [
+            [
+              "BOT-Toll",
+              "Concessionaire",
+              "User tolls",
+              "Concessionaire"
+            ],
+            [
+              "BOT-Annuity",
+              "Concessionaire",
+              "Fixed semi-annual annuities from the authority",
+              "Authority"
+            ],
+            [
+              "Hybrid Annuity (HAM)",
+              "Authority 40%, developer 60%",
+              "Annuities plus interest and O&M payments",
+              "Authority"
+            ],
+            [
+              "EPC",
+              "Government 100%",
+              "Contract price for construction",
+              "Government"
+            ],
+            [
+              "Toll-Operate-Transfer (TOT)",
+              "Investor pays upfront lump sum",
+              "Tolls on an already operating road",
+              "Investor"
+            ],
+            [
+              "Operate-Maintain-Transfer (OMT)",
+              "Operator (maintenance only)",
+              "Tolls or a fee",
+              "Shared, by contract"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "BOOT",
+              "definition": "Build-Own-Operate-Transfer: the private party owns the asset during the concession and transfers it at the end."
+            },
+            {
+              "term": "BOO",
+              "definition": "Build-Own-Operate: no transfer; ownership stays private (common in power generation)."
+            },
+            {
+              "term": "DBFOT",
+              "definition": "Design-Build-Finance-Operate-Transfer: the standard form in Indian model concession agreements; design risk also sits with the concessionaire."
+            },
+            {
+              "term": "BOLT / BLT",
+              "definition": "Build-(Operate)-Lease-Transfer: the asset is leased to the authority, which pays lease rentals; used by the Railways."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ham",
+      "title": "Hybrid Annuity Model",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Construction support",
+              "text": "The authority pays **40% of the bid project cost** in instalments linked to construction milestones."
+            },
+            {
+              "label": "Developer's share",
+              "text": "The developer arranges the remaining **60%** through equity and debt."
+            },
+            {
+              "label": "Annuities",
+              "text": "The 60% is repaid by the authority as semi-annual annuities over **15 years** of operation, with interest on the reducing balance and separate O&M payments."
+            },
+            {
+              "label": "Tolls",
+              "text": "The authority collects the toll. The developer carries construction and maintenance risk, not traffic risk."
+            },
+            {
+              "label": "Bid parameter",
+              "text": "The lowest bid project cost plus life-cycle O&M cost wins."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A highway is awarded on HAM at a bid project cost of ₹2,000 crore. How is it funded, and who loses if traffic is half the forecast?",
+          "steps": [
+            "Construction support from the authority = 40% × ₹2,000 crore = ₹800 crore, paid against milestones.",
+            "Developer arranges 60% = ₹1,200 crore from equity and loans.",
+            "After completion the authority repays ₹1,200 crore as semi-annual annuities over 15 years, plus interest and O&M payments.",
+            "Tolls go to the authority, so a traffic shortfall reduces the authority's receipts, not the annuities."
+          ],
+          "answer": "₹800 crore public, ₹1,200 crore private; the authority bears the traffic loss."
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "Risk allocation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Risk",
+            "Usually borne by",
+            "Typical tool"
+          ],
+          "rows": [
+            [
+              "Land acquisition, clearances",
+              "Authority",
+              "Conditions precedent; appointed date only after land is handed over"
+            ],
+            [
+              "Construction cost and time overrun",
+              "Concessionaire",
+              "Fixed-price EPC sub-contract; damages for delay"
+            ],
+            [
+              "Traffic / demand",
+              "Depends on the variant",
+              "Toll, annuity or revenue-share design"
+            ],
+            [
+              "Financing and interest rate",
+              "Concessionaire",
+              "Financial close deadline; refinancing"
+            ],
+            [
+              "Change in law, political force majeure",
+              "Authority",
+              "Compensation or termination payment"
+            ],
+            [
+              "Natural force majeure",
+              "Shared",
+              "Insurance; extension of concession"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Where user charges cannot make a project viable, **Viability Gap Funding** bridges the gap: up to **20%** of total project cost from the Centre and a further **20%** from the sponsoring authority under the 2006 scheme."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BOT-Annuity",
+            "definition": "Developer finances all of the cost and receives fixed annuities; the authority bears traffic risk."
+          },
+          "b": {
+            "term": "Hybrid Annuity Model",
+            "definition": "Authority pays 40% during construction; developer finances 60% and receives annuities with interest."
+          },
+          "difference": "HAM cuts the developer's financing burden; neither model puts traffic risk on the developer.",
+          "test": "If the question mentions 40% paid during construction, it is HAM.",
+          "common_error": "Saying the HAM developer collects tolls. The authority does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Model in which the concessionaire bears traffic risk: BOT-Toll (distractors: BOT-Annuity, HAM, EPC)."
+            },
+            {
+              "angle": "HAM split between authority and developer: 40:60 (distractors: 60:40, 50:50, 20:80)."
+            },
+            {
+              "angle": "Model fully funded by the government: EPC."
+            },
+            {
+              "angle": "Model used to monetise operating highways for an upfront payment: TOT (distractor: OMT)."
+            },
+            {
+              "angle": "Maximum central Viability Gap Funding under the 2006 scheme: 20% of total project cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

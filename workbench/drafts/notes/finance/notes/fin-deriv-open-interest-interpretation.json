@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-open-interest-interpretation",
+  "title": "Open interest interpretation",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "3140dd31-8735-45e8-a6c9-2eb30216fdca",
+    "microtopic_name": "Open interest interpretation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NISM Series VIII: Equity Derivatives workbook (open interest and volume)",
+    "SEBI Master Circular for Stock Exchanges and Clearing Corporations (position limits and market-wide position limit)",
+    "SEBI circular on measures for enhancing trading convenience and strengthening risk monitoring in equity derivatives, 29 May 2025"
+  ],
+  "one_line": "Open interest is the number of derivative contracts outstanding; read with price, rising OI means fresh positions (long or short build-up) and falling OI means positions being closed.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is open interest?",
+      "answer": "The total number of contracts outstanding, that is, opened and not yet closed, exercised or expired.",
+      "section_key": "what"
+    },
+    {
+      "key": "count",
+      "prompt": "How is one contract counted in open interest?",
+      "answer": "Once: one long plus one matching short equals open interest of one.",
+      "section_key": "what"
+    },
+    {
+      "key": "long-build",
+      "prompt": "What do rising price and rising OI indicate?",
+      "answer": "Long build-up: fresh buying, a bullish sign.",
+      "section_key": "read"
+    },
+    {
+      "key": "short-build",
+      "prompt": "What do falling price and rising OI indicate?",
+      "answer": "Short build-up: fresh selling, a bearish sign.",
+      "section_key": "read"
+    },
+    {
+      "key": "short-cover",
+      "prompt": "What do rising price and falling OI indicate?",
+      "answer": "Short covering: shorts buying back, a weaker rally.",
+      "section_key": "read"
+    },
+    {
+      "key": "pcr",
+      "prompt": "What is the put-call ratio?",
+      "answer": "Put open interest divided by call open interest (or put volume by call volume).",
+      "section_key": "read"
+    },
+    {
+      "key": "ban",
+      "prompt": "When does a stock enter the F&O ban period?",
+      "answer": "When its open interest crosses 95% of the market-wide position limit.",
+      "section_key": "limits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What open interest measures",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Volume** counts contracts traded during a period and starts from zero each day. **Open interest (OI)** counts contracts that remain open at a point in time and carries forward. Every contract has a long and a short, but it is counted **once**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Trade",
+            "Effect on open interest"
+          ],
+          "rows": [
+            [
+              "New buyer meets new seller",
+              "Rises by one"
+            ],
+            [
+              "New buyer buys from an existing long who is closing",
+              "Unchanged: the long position changes hands"
+            ],
+            [
+              "New seller sells to an existing short who is covering",
+              "Unchanged"
+            ],
+            [
+              "Existing long sells to an existing short; both close",
+              "Falls by one"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "OI therefore shows whether money is entering or leaving a contract. High OI with high volume means a liquid contract. OI drops to zero at expiry as positions are settled or rolled to the next month."
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Reading OI with price",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Price",
+            "Open interest",
+            "Called",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "Up",
+              "Up",
+              "Long build-up",
+              "New buyers are committing money: bullish"
+            ],
+            [
+              "Down",
+              "Up",
+              "Short build-up",
+              "New sellers are committing money: bearish"
+            ],
+            [
+              "Up",
+              "Down",
+              "Short covering",
+              "Shorts are buying back; the rise may not last"
+            ],
+            [
+              "Down",
+              "Down",
+              "Long unwinding",
+              "Longs are exiting; the fall may be near its end"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Put-call ratio by open interest",
+          "latex": "\\text{PCR} = \\frac{\\text{Put open interest}}{\\text{Call open interest}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Put-call ratio",
+              "text": "A PCR well above 1 shows heavy put positions. Since most options are written by large participants, heavy put writing is often read as support and a high PCR as mildly bullish; extreme values are used as contrarian signals."
+            },
+            {
+              "label": "Strike-wise OI",
+              "text": "The strike with the highest call OI is treated as resistance and the one with the highest put OI as support, because writers defend those levels."
+            },
+            {
+              "label": "Max pain",
+              "text": "The strike at which option buyers together lose the most at expiry."
+            },
+            {
+              "label": "Rollover",
+              "text": "The share of near-month OI carried into the next month before expiry; high rollover shows conviction."
+            },
+            {
+              "label": "Caution",
+              "text": "OI does not show who is long or short. It is a supporting indicator, not a signal by itself."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A stock future shows: Monday close ₹500, OI 40 lakh shares; Tuesday ₹512, OI 46 lakh; Wednesday ₹520, OI 41 lakh; Thursday ₹505, OI 47 lakh. Interpret each move.",
+          "steps": [
+            "Tuesday: price up 2.4%, OI up 6 lakh. Long build-up: fresh buying.",
+            "Wednesday: price up, OI down 5 lakh. Short covering: the rise comes from shorts exiting, not new longs.",
+            "Thursday: price down 2.9%, OI up 6 lakh. Short build-up: fresh selling.",
+            "Net over three days: price up 1% but the last move adds new shorts, so the short-term reading is bearish."
+          ],
+          "answer": "Long build-up, then short covering, then short build-up."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Regulatory use of open interest",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Market-wide position limit (MWPL)",
+              "text": "A cap on total OI across exchanges in the futures and options of one stock, linked to its free-float shares and cash market turnover."
+            },
+            {
+              "label": "Ban period",
+              "text": "When OI in a stock exceeds **95% of the MWPL**, no new positions are allowed; traders may only reduce. Normal trading resumes when OI falls to **80%** or below."
+            },
+            {
+              "label": "Position limits",
+              "text": "Separate limits apply to each client, trading member, FPI and mutual fund, expressed as a share of OI or of the MWPL."
+            },
+            {
+              "label": "Delta-based measurement",
+              "text": "From **October 2025** SEBI measures OI on a **future-equivalent (delta) basis**, so that far out-of-the-money options do not overstate exposure. The MWPL formula was tied more closely to cash market delivery volume at the same time."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fut-eq-oi",
+              "claim": "Method of computing open interest for position limits",
+              "value": "Future-equivalent (delta-adjusted) open interest",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "ban-trigger",
+              "claim": "Open interest level that triggers the F&O ban period",
+              "value": "Above 95% of MWPL; lifted at 80% or below",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Volume versus open interest",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Volume",
+            "definition": "Number of contracts traded in a session; a flow that resets each day."
+          },
+          "b": {
+            "term": "Open interest",
+            "definition": "Number of contracts outstanding at a moment; a stock that carries forward."
+          },
+          "difference": "Volume measures activity; open interest measures commitment.",
+          "test": "A day trader who buys and sells ten lots adds twenty to volume and nothing to OI.",
+          "common_error": "Counting longs and shorts separately, which doubles open interest."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can volume exceed open interest?",
+              "a": "Yes, often. Intraday trading adds to volume without leaving any open position at the close."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Open interest is: contracts outstanding (distractor: contracts traded during the day)."
+            },
+            {
+              "angle": "Price up with OI up: long build-up."
+            },
+            {
+              "angle": "Price up with OI down: short covering."
+            },
+            {
+              "angle": "Trigger for the F&O ban period: OI above 95% of MWPL."
+            },
+            {
+              "angle": "Put-call ratio: put OI ÷ call OI."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

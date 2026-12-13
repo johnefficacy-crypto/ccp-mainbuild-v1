@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-commercial-paper",
+  "title": "Commercial paper: eligibility and net worth",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "aa771f11-bf97-4208-865b-e85f784f6c9a",
+    "microtopic_name": "Commercial paper — eligibility and net worth"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity up to one year) Directions, 2024",
+    "RBI Commercial Paper Directions, 2017 (superseded)",
+    "FIMMDA operational guidelines on commercial paper"
+  ],
+  "one_line": "Commercial paper is an unsecured promissory note of 7 days to one year in ₹5 lakh units, issued by companies, NBFCs and others; other bodies corporate need net worth of ₹100 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When was commercial paper introduced in India?",
+      "answer": "January 1990.",
+      "section_key": "what"
+    },
+    {
+      "key": "tenor",
+      "prompt": "What is the tenor of commercial paper?",
+      "answer": "Minimum 7 days and maximum one year from the date of issue.",
+      "section_key": "terms"
+    },
+    {
+      "key": "denom",
+      "prompt": "What is the denomination of commercial paper?",
+      "answer": "₹5 lakh and multiples of ₹5 lakh.",
+      "section_key": "terms"
+    },
+    {
+      "key": "networth",
+      "prompt": "What net worth must other bodies corporate have to issue CP?",
+      "answer": "At least ₹100 crore.",
+      "section_key": "who"
+    },
+    {
+      "key": "rating",
+      "prompt": "What is the minimum credit rating for CP?",
+      "answer": "A3 on the short-term scale, from a SEBI-registered credit rating agency.",
+      "section_key": "terms"
+    },
+    {
+      "key": "ipa",
+      "prompt": "Who is the Issuing and Paying Agent?",
+      "answer": "A scheduled bank that verifies the issuer's documents, handles issue proceeds and makes payment at maturity.",
+      "section_key": "terms"
+    },
+    {
+      "key": "underwrite",
+      "prompt": "Can a CP issue be underwritten or guaranteed?",
+      "answer": "No underwriting or co-acceptance is allowed; credit enhancement by a guarantee is permitted with disclosure.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What CP is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Commercial paper (CP)** is an **unsecured** money market instrument issued as a **promissory note**. It lets highly rated borrowers raise short-term funds directly from investors, usually below bank lending rates. India introduced it in **January 1990** on the Vaghul Committee's recommendation. The current rules are the RBI Directions of **January 2024**, effective **1 April 2024**, which cover CP and non-convertible debentures of up to one year together."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who can issue",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Named classes",
+              "text": "Companies; NBFCs, including housing finance companies; InvITs and REITs; and All-India Financial Institutions."
+            },
+            {
+              "label": "Others",
+              "text": "Any other body corporate, and co-operative societies and limited liability partnerships, with a minimum **net worth of ₹100 crore**; and any entity RBI specifically permits."
+            },
+            {
+              "label": "Standard asset condition",
+              "text": "All fund-based facilities of the issuer from banks, AIFIs and NBFCs must be classified as **Standard** at the time of issue."
+            },
+            {
+              "label": "Old rule",
+              "text": "Before 2017 the test was a tangible net worth of ₹4 crore with a sanctioned working capital limit. That figure still appears in dated material."
+            },
+            {
+              "label": "Investors",
+              "text": "All residents, and non-residents to the extent FEMA allows. Under the 2024 Directions the total subscription by **individuals** in any issue is capped at **25%** of the amount issued."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cp-networth",
+              "claim": "Minimum net worth for other bodies corporate, co-operative societies and LLPs to issue CP",
+              "value": "₹100 crore",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms of issue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Tenor",
+              "7 days to 1 year; it cannot extend beyond the validity of the rating"
+            ],
+            [
+              "Denomination",
+              "₹5 lakh and multiples"
+            ],
+            [
+              "Form",
+              "Dematerialised, through a depository"
+            ],
+            [
+              "Pricing",
+              "At a discount to face value; yield freely determined"
+            ],
+            [
+              "Rating",
+              "Minimum A3 from a SEBI-registered agency"
+            ],
+            [
+              "Issuing and Paying Agent",
+              "A scheduled bank; verifies documents, reports the issue to the F-TRAC platform and reports defaults"
+            ],
+            [
+              "Underwriting, options",
+              "No underwriting or co-acceptance; no call or put options"
+            ],
+            [
+              "Buyback",
+              "After at least 7 days from issue, at market price, offered to all investors in the issue"
+            ],
+            [
+              "End use",
+              "Disclosed in the offer document; normally current assets and operating expenses"
+            ],
+            [
+              "Default",
+              "Reported by the IPA; the issuer is barred from the CP market for a period after default"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each renewal is a fresh issue; there is no automatic rollover. Stamp duty is payable. Listing on a stock exchange is optional and subject to SEBI's rules."
+        }
+      ]
+    },
+    {
+      "key": "price",
+      "title": "Cost to the issuer",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Issue price",
+          "latex": "P = \\frac{F}{1 + y \\times \\dfrac{d}{365}}"
+        },
+        {
+          "type": "formula",
+          "label": "Effective annual cost",
+          "latex": "\\text{Cost} = \\frac{(F - P) + \\text{issue expenses}}{P - \\text{issue expenses}} \\times \\frac{365}{d}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 90-day CP of face value ₹10 crore at a discount, receiving ₹9.82 crore. Rating, IPA and stamp duty charges total ₹2 lakh. Find the investor's yield and the company's all-in cost. A bank would have charged 9.5%.",
+          "steps": [
+            "Discount = 10.00 − 9.82 = ₹0.18 crore = ₹18 lakh.",
+            "Investor's yield = 18 ÷ 982 × 365 ÷ 90 = 1.833% × 4.0556 = 7.43% a year.",
+            "Net funds available to the company = 982 − 2 = ₹980 lakh. Total cost = 18 + 2 = ₹20 lakh.",
+            "All-in cost = 20 ÷ 980 × 365 ÷ 90 = 2.041% × 4.0556 = 8.28% a year.",
+            "Against a bank rate of 9.5%, CP saves about 1.2 percentage points."
+          ],
+          "answer": "Yield to investor 7.43%; all-in cost to issuer 8.28%, cheaper than the 9.5% bank loan."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "title": "The market and its risks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Issuers",
+              "text": "NBFCs and housing finance companies are the largest issuers, followed by manufacturing and oil companies and financial institutions."
+            },
+            {
+              "label": "Investors",
+              "text": "Mutual funds, mainly liquid and money market schemes, hold most outstanding CP; banks and insurers hold the rest."
+            },
+            {
+              "label": "Rollover risk",
+              "text": "Because CP funds are short, an issuer relying on them to finance long assets is exposed if investors refuse to roll over. The IL&FS default of September 2018 froze the CP market for NBFCs."
+            },
+            {
+              "label": "Back-up lines",
+              "text": "Rating agencies look for unutilised bank limits or liquid assets that can repay maturing CP."
+            },
+            {
+              "label": "Benchmark",
+              "text": "FBIL and FIMMDA publish CP yield curves used by funds for valuation."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commercial paper",
+            "definition": "Unsecured promissory note of up to one year, issued at a discount in ₹5 lakh units."
+          },
+          "b": {
+            "term": "Short-term NCD",
+            "definition": "Debenture of original maturity up to one year; may be secured and carry a coupon."
+          },
+          "difference": "CP is a discounted promissory note; a short NCD is a debenture that can pay coupons and be secured.",
+          "test": "'Promissory note' and 'IPA' mean CP; 'debenture trustee' means NCD.",
+          "common_error": "Quoting tangible net worth of ₹4 crore as the current eligibility test. That was replaced in 2017."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is CP secured by the company's assets?",
+              "a": "No. It is unsecured, which is why only well-rated issuers can place it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maturity range of commercial paper: 7 days to 1 year."
+            },
+            {
+              "angle": "Denomination: ₹5 lakh and multiples."
+            },
+            {
+              "angle": "Minimum credit rating: A3."
+            },
+            {
+              "angle": "Nature of the instrument: unsecured promissory note (distractor: secured debenture)."
+            },
+            {
+              "angle": "Net worth required for bodies corporate outside the named classes: ₹100 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

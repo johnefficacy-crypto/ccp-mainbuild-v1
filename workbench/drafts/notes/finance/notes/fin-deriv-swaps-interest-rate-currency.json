@@ -1,0 +1,252 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-swaps-interest-rate-currency",
+  "title": "Swaps: interest rate and currency",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "b8aa6c4d-7880-4c5a-a78d-134faa5d6749",
+    "microtopic_name": "Swaps — interest rate and currency"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Rupee Interest Rate Derivatives (Reserve Bank) Directions, 2019",
+    "RBI Master Direction, Risk Management and Inter-Bank Dealings (foreign exchange derivatives)",
+    "Hull, Options, Futures and Other Derivatives (chapter on swaps)"
+  ],
+  "one_line": "In an interest rate swap two parties exchange fixed and floating interest on a notional that is never exchanged; in a currency swap they exchange principal and interest in two currencies.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "irs",
+      "prompt": "What is exchanged in a plain vanilla interest rate swap?",
+      "answer": "Fixed-rate interest for floating-rate interest on the same notional, in one currency; only the net amount is paid.",
+      "section_key": "irs"
+    },
+    {
+      "key": "notional",
+      "prompt": "Is the notional principal exchanged in an interest rate swap?",
+      "answer": "No. It is only the base for computing interest.",
+      "section_key": "irs"
+    },
+    {
+      "key": "ois",
+      "prompt": "What is the floating leg of India's overnight index swap?",
+      "answer": "Overnight MIBOR, compounded daily over the period.",
+      "section_key": "india"
+    },
+    {
+      "key": "ccs",
+      "prompt": "What is exchanged in a currency swap?",
+      "answer": "Principal at the start and at maturity, and interest in between, in two different currencies.",
+      "section_key": "ccs"
+    },
+    {
+      "key": "payer",
+      "prompt": "Who gains from an interest rate swap when rates rise?",
+      "answer": "The fixed-rate payer, who receives the higher floating rate.",
+      "section_key": "irs"
+    },
+    {
+      "key": "year",
+      "prompt": "When did RBI allow rupee interest rate swaps and FRAs?",
+      "answer": "July 1999.",
+      "section_key": "india"
+    },
+    {
+      "key": "rbi-swap",
+      "prompt": "What was RBI's first USD/INR buy/sell swap auction?",
+      "answer": "March 2019: USD 5 billion for three years, to inject rupee liquidity.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "irs",
+      "title": "Interest rate swaps",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **swap** is an agreement to exchange a series of cash flows on set dates. It is a string of forward contracts. In a **plain vanilla interest rate swap (IRS)** one party pays a **fixed** rate and the other a **floating** rate on the same **notional principal**. The notional is not exchanged, and on each date only the **net** difference is paid."
+        },
+        {
+          "type": "formula",
+          "label": "Net payment by the fixed-rate payer",
+          "latex": "N \\times (r_{fixed} - r_{float}) \\times \\frac{d}{365}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fixed-rate payer",
+              "text": "Pays fixed, receives floating. Gains when rates rise. A borrower with a floating loan becomes a fixed-rate borrower this way."
+            },
+            {
+              "label": "Fixed-rate receiver",
+              "text": "Receives fixed, pays floating. Gains when rates fall. A bank with fixed-rate assets funded by floating deposits may want this."
+            },
+            {
+              "label": "Swap rate",
+              "text": "The fixed rate that makes the swap worth zero at the start."
+            },
+            {
+              "label": "Valuation",
+              "text": "A swap equals a long position in one bond and a short position in another: fixed-rate bond against floating-rate bond."
+            },
+            {
+              "label": "Basis swap",
+              "text": "Floating against floating on two different benchmarks."
+            },
+            {
+              "label": "Forward rate agreement",
+              "text": "A one-period swap: a single exchange of fixed for floating interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "advantage",
+      "title": "Why swap: comparative advantage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Firms often borrow where they are relatively cheapest and swap into the form they want. The total gain available equals the difference between the two firms' rate gaps in the fixed and floating markets."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Firm A can borrow at 8% fixed or MIBOR + 0.5% floating. Firm B can borrow at 10% fixed or MIBOR + 1.5% floating. A wants floating money and B wants fixed. What is the total gain from a swap, and what does each pay if they share it equally with no intermediary?",
+          "steps": [
+            "Fixed market gap = 10% − 8% = 2%. Floating market gap = 1.5% − 0.5% = 1%.",
+            "A has an absolute advantage in both but a comparative advantage in fixed; B is relatively better in floating.",
+            "Total gain = 2% − 1% = 1%, so 0.5% each.",
+            "A borrows fixed at 8%; B borrows floating at MIBOR + 1.5%. In the swap B pays A 8.5% fixed and A pays B MIBOR + 0.5%.",
+            "A's net cost = 8% − 8.5% + MIBOR + 0.5% = MIBOR, against MIBOR + 0.5% directly.",
+            "B's net cost = MIBOR + 1.5% + 8.5% − (MIBOR + 0.5%) = 9.5% fixed, against 10% directly."
+          ],
+          "answer": "Total gain 1%; A pays MIBOR flat and B pays 9.5% fixed, each saving 0.5%."
+        }
+      ]
+    },
+    {
+      "key": "ccs",
+      "title": "Currency swaps",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Interest rate swap",
+            "Currency swap"
+          ],
+          "rows": [
+            [
+              "Currencies",
+              "One",
+              "Two"
+            ],
+            [
+              "Principal",
+              "Notional; never exchanged",
+              "Exchanged at the start and re-exchanged at maturity at the original rate"
+            ],
+            [
+              "Interest",
+              "Fixed against floating, netted",
+              "Each side pays interest in the currency it received; not netted"
+            ],
+            [
+              "Risk managed",
+              "Interest rate risk",
+              "Exchange rate and interest rate risk"
+            ],
+            [
+              "Credit exposure",
+              "Small: net interest only",
+              "Larger: includes principal"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An Indian company that borrows dollars abroad can swap them into rupees: it hands over the dollars, receives rupees, pays rupee interest during the life, and at maturity returns the rupees and gets back dollars to repay the loan. A **forex swap** is different: a spot purchase and a forward sale of a currency, with no interim interest."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Swaps in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overnight index swap (OIS)",
+              "text": "The main rupee swap. The floating leg is **Overnight MIBOR** compounded daily. RBI permitted rupee IRS and forward rate agreements in **July 1999**."
+            },
+            {
+              "label": "Other benchmarks",
+              "text": "Swaps on Modified MIFOR, and newer ones on secured overnight rates."
+            },
+            {
+              "label": "Rules",
+              "text": "The Rupee Interest Rate Derivatives Directions, 2019 let retail users hedge and non-retail users transact for any purpose. Trades are reported to the CCIL trade repository; most OIS are cleared through CCIL."
+            },
+            {
+              "label": "RBI's forex swaps",
+              "text": "RBI uses **USD/INR buy/sell swap auctions** to inject durable rupee liquidity: it buys dollars from banks now and sells them back later. The first, in **March 2019**, was for USD 5 billion over three years."
+            },
+            {
+              "label": "Central bank swap lines",
+              "text": "Bilateral arrangements, such as the USD 75 billion line with Japan and the framework for SAARC countries, give short-term foreign currency support."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Currency swap",
+            "definition": "Exchange of principal and periodic interest in two currencies over several years."
+          },
+          "b": {
+            "term": "Forex swap",
+            "definition": "A spot trade plus an opposite forward trade in the same currency pair; no interim interest."
+          },
+          "difference": "A currency swap has interest payments throughout; a forex swap has only two exchanges.",
+          "test": "'Buy/sell swap' by RBI or a tenor under a year usually means a forex swap.",
+          "common_error": "Saying the notional is exchanged in an interest rate swap. It never is."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Principal is exchanged in: a currency swap, not an interest rate swap."
+            },
+            {
+              "angle": "Party that benefits when rates rise: the fixed-rate payer."
+            },
+            {
+              "angle": "Floating benchmark of India's OIS: Overnight MIBOR."
+            },
+            {
+              "angle": "Total gain from a swap equals: the difference between the two firms' fixed and floating rate gaps."
+            },
+            {
+              "angle": "RBI's USD/INR buy/sell swap: injects rupee liquidity (distractor: absorbs)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

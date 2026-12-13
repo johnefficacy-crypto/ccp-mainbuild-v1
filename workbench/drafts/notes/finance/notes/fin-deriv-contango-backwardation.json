@@ -1,0 +1,253 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-contango-backwardation",
+  "title": "Contango and backwardation",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "96a29b61-265f-45da-ac54-b7fc2abbf95b",
+    "microtopic_name": "Contango and backwardation"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Hull, Options, Futures and Other Derivatives (chapters on futures prices and commodity futures)",
+    "NISM Series VIII: Equity Derivatives and Series XVI: Commodity Derivatives workbooks",
+    "SEBI Master Circular for Commodity Derivatives Market"
+  ],
+  "one_line": "A market is in contango when the futures price is above spot and in backwardation when it is below; the gap is the basis, and it shrinks to zero at expiry.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "contango",
+      "prompt": "What is contango?",
+      "answer": "Futures price above the spot price, or far-month futures above near-month futures.",
+      "section_key": "terms"
+    },
+    {
+      "key": "back",
+      "prompt": "What is backwardation?",
+      "answer": "Futures price below the spot price, or far-month futures below near-month futures.",
+      "section_key": "terms"
+    },
+    {
+      "key": "basis",
+      "prompt": "How is basis defined?",
+      "answer": "Spot price minus futures price; it is negative in contango and positive in backwardation.",
+      "section_key": "terms"
+    },
+    {
+      "key": "converge",
+      "prompt": "What happens to the basis at expiry?",
+      "answer": "It converges to zero, because the futures price must equal the spot price at delivery.",
+      "section_key": "terms"
+    },
+    {
+      "key": "cause-back",
+      "prompt": "What usually causes backwardation in commodities?",
+      "answer": "A shortage of the physical commodity now, which gives a high convenience yield to holding stock.",
+      "section_key": "why"
+    },
+    {
+      "key": "roll",
+      "prompt": "What is the roll yield for a long futures holder in contango?",
+      "answer": "Negative: the expiring contract is sold cheap and the next one bought dear.",
+      "section_key": "roll"
+    },
+    {
+      "key": "normal-back",
+      "prompt": "What is Keynes's 'normal backwardation'?",
+      "answer": "Futures trade below the expected future spot price because hedgers who are short pay speculators a risk premium.",
+      "section_key": "why"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "The terms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A futures contract and its underlying trade at different prices before expiry. The shape of that difference has a name."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Contango",
+            "Backwardation"
+          ],
+          "rows": [
+            [
+              "Futures versus spot",
+              "Futures above spot",
+              "Futures below spot"
+            ],
+            [
+              "Futures curve",
+              "Upward sloping: far months dearer",
+              "Downward sloping: far months cheaper"
+            ],
+            [
+              "Basis (spot − futures)",
+              "Negative",
+              "Positive"
+            ],
+            [
+              "Typical in",
+              "Financial assets, gold, well-stocked commodities",
+              "Commodities in short supply; high-dividend stocks near record date"
+            ],
+            [
+              "Signal",
+              "Carrying costs exceed the benefit of holding the asset",
+              "Holding the physical asset now is valuable"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Basis",
+          "latex": "\\text{Basis} = S_t - F_t"
+        },
+        {
+          "type": "paragraph",
+          "text": "As expiry approaches the two prices **converge**, since a futures contract for immediate delivery is the spot asset. If they did not, an arbitrageur would buy the cheaper and deliver into the dearer. Basis can still move unpredictably before expiry: that is **basis risk**, the risk left in an imperfect hedge."
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why each arises",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cost of carry with convenience yield",
+          "latex": "F_0 = S_0 \\, e^{(r + u - y)T}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Contango",
+              "text": "The futures price covers the cost of carrying the asset to the delivery date: interest (r) and storage and insurance (u). With no offsetting benefit, futures exceed spot."
+            },
+            {
+              "label": "Backwardation",
+              "text": "When stocks are tight, holding the physical commodity lets a user keep a plant running. This benefit is the **convenience yield (y)**. If y exceeds r + u, futures fall below spot."
+            },
+            {
+              "label": "Financial assets",
+              "text": "Storage is nil and the income is the dividend or coupon. Index futures trade above spot when the interest rate exceeds the dividend yield."
+            },
+            {
+              "label": "Normal backwardation",
+              "text": "Keynes and Hicks argued that producers hedging by selling futures must offer a discount to the **expected** spot price to attract speculators. 'Normal contango' is the reverse."
+            },
+            {
+              "label": "Extreme case",
+              "text": "On **20 April 2020** the expiring WTI crude oil contract settled at about **minus 37 dollars** a barrel: storage was full, so holders paid to avoid delivery. That was a super-contango."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "roll",
+      "title": "Why it matters to investors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roll yield",
+              "text": "A long position must be rolled before expiry. In contango the investor sells the cheaper near contract and buys the dearer far one, so the roll loses money even if spot is unchanged. In backwardation the roll earns."
+            },
+            {
+              "label": "Commodity funds",
+              "text": "Funds that hold futures rather than the physical commodity underperform spot in a persistent contango."
+            },
+            {
+              "label": "Hedgers",
+              "text": "A short hedger gains when the basis strengthens (spot rises relative to futures); a long hedger gains when it weakens."
+            },
+            {
+              "label": "Arbitrage",
+              "text": "If futures exceed spot plus carrying cost, buy spot and sell futures (**cash-and-carry**). If futures are too low, do the reverse where short selling is possible."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Gold is ₹72,000 per 10 grams in the spot market. The interest rate is 7% a year and storage costs 1% a year. The three-month futures trade at ₹73,700. Is the market in contango, what is the basis, and is there an arbitrage? Use simple interest.",
+          "steps": [
+            "Carrying cost for three months = (7% + 1%) × 3 ÷ 12 = 2%.",
+            "Fair futures price = 72,000 × 1.02 = ₹73,440.",
+            "Actual futures (₹73,700) are above spot: contango. Basis = 72,000 − 73,700 = −₹1,700.",
+            "Futures exceed fair value by 73,700 − 73,440 = ₹260.",
+            "Cash-and-carry: borrow and buy gold at ₹72,000, sell futures at ₹73,700, deliver in three months after paying ₹1,440 of carry. Profit ₹260 per 10 grams before costs."
+          ],
+          "answer": "Contango; basis −₹1,700; cash-and-carry arbitrage of ₹260 per 10 grams."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two meanings of backwardation",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Backwardation",
+            "definition": "Futures price below the current spot price; observable today."
+          },
+          "b": {
+            "term": "Normal backwardation",
+            "definition": "Futures price below the expected future spot price; a theory about risk premium."
+          },
+          "difference": "One compares futures with today's spot, the other with the spot expected at expiry.",
+          "test": "If the question gives today's spot and futures prices, it means plain backwardation.",
+          "common_error": "Defining basis as futures minus spot. In Indian exam usage it is spot minus futures."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a market be in contango for near months and backwardation for far months?",
+              "a": "Yes. The curve can be humped; seasonal commodities often show backwardation into the next harvest and contango after it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Futures price above spot price: contango (distractor: backwardation)."
+            },
+            {
+              "angle": "Sign of the basis (spot − futures) in contango: negative."
+            },
+            {
+              "angle": "Value of the basis at expiry: zero."
+            },
+            {
+              "angle": "Factor that produces backwardation in a commodity: convenience yield exceeding carrying cost."
+            },
+            {
+              "angle": "Roll yield for a long futures position in backwardation: positive."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

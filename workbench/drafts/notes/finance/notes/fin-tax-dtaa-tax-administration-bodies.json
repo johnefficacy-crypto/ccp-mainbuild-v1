@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-dtaa-tax-administration-bodies",
+  "title": "DTAA and tax administration bodies",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "8c29c222-524d-4175-8579-8701719ded98",
+    "microtopic_name": "DTAA and tax administration bodies"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Income-tax Act, 1961: Sections 90, 90A and 91; Chapter X-A (GAAR)",
+    "Multilateral Convention to Implement Tax Treaty Related Measures to Prevent BEPS (MLI), in force for India from 1 October 2019",
+    "Central Boards of Revenue Act, 1963",
+    "OECD and UN Model Tax Conventions"
+  ],
+  "one_line": "A Double Taxation Avoidance Agreement allocates taxing rights between two countries; Section 90 of the Income-tax Act, 1961 lets a taxpayer choose the treaty or the Act, whichever is more beneficial.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s90",
+      "prompt": "Which section empowers the Centre to enter into DTAAs?",
+      "answer": "Section 90 of the Income-tax Act, 1961; Section 90A covers agreements between specified associations.",
+      "section_key": "law"
+    },
+    {
+      "key": "s91",
+      "prompt": "What relief is available where no DTAA exists?",
+      "answer": "Unilateral relief under Section 91: a deduction of tax at the lower of the Indian rate and the foreign rate.",
+      "section_key": "law"
+    },
+    {
+      "key": "beneficial",
+      "prompt": "If the treaty and the Act differ, which applies?",
+      "answer": "Whichever is more beneficial to the taxpayer (Section 90(2)), subject to GAAR.",
+      "section_key": "law"
+    },
+    {
+      "key": "trc",
+      "prompt": "What must a non-resident produce to claim treaty benefit?",
+      "answer": "A Tax Residency Certificate from the government of the country of residence.",
+      "section_key": "law"
+    },
+    {
+      "key": "methods",
+      "prompt": "What are the two main methods of relieving double taxation?",
+      "answer": "The exemption method and the credit method.",
+      "section_key": "methods"
+    },
+    {
+      "key": "mli",
+      "prompt": "When did the MLI enter into force for India?",
+      "answer": "1 October 2019.",
+      "section_key": "abuse"
+    },
+    {
+      "key": "itat",
+      "prompt": "When was the Income Tax Appellate Tribunal set up?",
+      "answer": "25 January 1941.",
+      "section_key": "bodies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why treaties are needed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A country may tax a person because he **resides** there (on worldwide income) or because the income **arises** there (source). When the residence country and the source country both tax the same income, there is **juridical double taxation**. A **Double Taxation Avoidance Agreement (DTAA)** is a bilateral treaty that divides the right to tax each type of income, caps withholding rates, and provides for exchange of information. India has comprehensive agreements with more than 90 countries."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The statutory base",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision (Income-tax Act, 1961)",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Section 90",
+              "Central Government may enter into agreements with other countries for relief from double taxation, exchange of information and recovery of tax"
+            ],
+            [
+              "Section 90(2)",
+              "The taxpayer may apply the Act or the treaty, whichever is more beneficial"
+            ],
+            [
+              "Section 90(4)",
+              "A non-resident must hold a Tax Residency Certificate to claim treaty relief"
+            ],
+            [
+              "Section 90A",
+              "Agreements between specified associations, adopted by the Central Government"
+            ],
+            [
+              "Section 91",
+              "Unilateral relief for residents where no agreement exists"
+            ],
+            [
+              "Chapter X-A",
+              "General Anti-Avoidance Rule, effective 1 April 2017; can override a treaty"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Income-tax Act, 2025** replaced the 1961 Act from **1 April 2026** and renumbered every provision without changing most of the substance. Section numbers in this note are those of the **Income-tax Act, 1961**, which still governs proceedings for earlier years and is what most question banks cite."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "it-act-2025",
+              "claim": "Income-tax law in force",
+              "value": "Income-tax Act, 2025 from 1 April 2026; the 1961 Act continues for earlier years",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance; CBDT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Methods of relief",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Exemption method",
+              "definition": "The residence country does not tax income that the treaty allots to the source country; it may still count it to fix the rate on other income."
+            },
+            {
+              "term": "Credit method",
+              "definition": "The residence country taxes the income but gives credit for tax paid abroad, limited to its own tax on that income. India generally follows this."
+            },
+            {
+              "term": "Permanent establishment",
+              "definition": "A fixed place of business in the source country. Business profits of a foreign enterprise are taxed at source only if it has one."
+            },
+            {
+              "term": "Withholding caps",
+              "definition": "Treaties limit source-country tax on dividends, interest, royalties and fees for technical services."
+            },
+            {
+              "term": "OECD and UN models",
+              "definition": "The OECD model favours residence-country taxation; the UN model gives more rights to source countries and is preferred by developing countries."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Foreign tax credit",
+          "latex": "\\text{Credit} = \\min(\\text{Foreign tax paid},\\ \\text{Indian tax on that foreign income})"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A resident Indian earns ₹10 lakh of interest abroad, on which the foreign country withholds 15% under the treaty. Her Indian tax rate on this income is 30%. Compute the credit and net Indian tax. What if the foreign tax were 35%?",
+          "steps": [
+            "Foreign tax paid = 15% × 10,00,000 = ₹1,50,000.",
+            "Indian tax on the same income = 30% × 10,00,000 = ₹3,00,000.",
+            "Credit = lower of the two = ₹1,50,000. Net Indian tax = 3,00,000 − 1,50,000 = ₹1,50,000. Total tax burden 30%.",
+            "If foreign tax were 35% (₹3,50,000): credit is capped at ₹3,00,000; Indian tax is nil; the excess ₹50,000 is not refunded.",
+            "To claim the credit she files the prescribed statement with proof of foreign tax paid."
+          ],
+          "answer": "Credit ₹1,50,000 and Indian tax ₹1,50,000; with a 35% foreign rate, credit is capped at ₹3,00,000."
+        }
+      ]
+    },
+    {
+      "key": "abuse",
+      "title": "Preventing treaty abuse",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Treaty shopping",
+              "text": "Routing investment through a third country only to use its treaty. Mauritius and Singapore long gave exemption from Indian capital gains tax."
+            },
+            {
+              "label": "2016 protocols",
+              "text": "India amended the Mauritius, Singapore and Cyprus treaties so that capital gains on shares acquired from **1 April 2017** are taxable in India."
+            },
+            {
+              "label": "MLI",
+              "text": "The OECD's Multilateral Instrument modifies many treaties at once to add anti-abuse rules, chiefly the **principal purpose test**. India signed it in June 2017 and it entered into force for India on **1 October 2019**."
+            },
+            {
+              "label": "GAAR",
+              "text": "Lets the tax authority disregard an arrangement whose main purpose is a tax benefit and which lacks commercial substance."
+            },
+            {
+              "label": "Transfer pricing and POEM",
+              "text": "Arm's length pricing of related-party transactions, and the 'place of effective management' test of company residence."
+            },
+            {
+              "label": "Equalisation levy",
+              "text": "India's levy on digital advertising (6%) and e-commerce (2%) was withdrawn in 2025 and 2024 as global rules on taxing the digital economy developed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Tax administration bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Central Board of Direct Taxes (CBDT)",
+              "Statutory board under the 1963 Act; administers direct taxes; issues circulars binding on officers"
+            ],
+            [
+              "Central Board of Indirect Taxes and Customs (CBIC)",
+              "Administers customs, central excise, CGST and IGST; renamed from CBEC in 2018"
+            ],
+            [
+              "GST Council",
+              "Constitutional body under Article 279A, chaired by the Union Finance Minister; recommends rates and rules"
+            ],
+            [
+              "Income Tax Appellate Tribunal (ITAT)",
+              "Second appellate authority, set up on 25 January 1941; final fact-finding body"
+            ],
+            [
+              "GST Appellate Tribunal; CESTAT",
+              "Appeals in GST matters; customs, excise and service tax matters"
+            ],
+            [
+              "Dispute Resolution Panel; Board for Advance Rulings",
+              "Collegium for transfer pricing and foreign company disputes; advance rulings, replacing the Authority for Advance Rulings"
+            ],
+            [
+              "National Faceless Assessment Centre",
+              "Runs faceless assessment and appeals"
+            ],
+            [
+              "Financial Intelligence Unit-India; Directorate of Enforcement",
+              "Receive suspicious transaction reports; enforce PMLA and FEMA"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 90 relief",
+            "definition": "Bilateral: relief as provided in the DTAA with the other country."
+          },
+          "b": {
+            "term": "Section 91 relief",
+            "definition": "Unilateral: relief given by India to its residents where no DTAA exists."
+          },
+          "difference": "Section 90 depends on a treaty; Section 91 applies in its absence.",
+          "test": "'No agreement with that country' means Section 91.",
+          "common_error": "Saying a treaty can impose a tax that the domestic Act does not. A treaty only relieves or limits tax."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section of the Income-tax Act, 1961 on DTAAs: Section 90 (unilateral relief: Section 91)."
+            },
+            {
+              "angle": "Document needed by a non-resident to claim treaty benefit: Tax Residency Certificate."
+            },
+            {
+              "angle": "Method India mainly follows for relief: credit method."
+            },
+            {
+              "angle": "Instrument that introduced the principal purpose test across treaties: MLI."
+            },
+            {
+              "angle": "Statutory board for direct taxes: CBDT."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

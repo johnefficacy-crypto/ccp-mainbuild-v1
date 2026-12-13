@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-gst-supply-itc-zero-rated-exports",
+  "title": "GST: supply, input tax credit, zero-rated supplies and exports",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "eedab1ad-56e1-4f9a-bf27-e6b077af1760",
+    "microtopic_name": "GST — supply, input tax credit, zero-rated, exports"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Goods and Services Tax Act, 2017: Sections 2, 7, 8, 9, 16, 17, 49 and 54; Schedules I, II and III",
+    "Integrated Goods and Services Tax Act, 2017: Sections 2, 5 and 16",
+    "Constitution (One Hundred and First Amendment) Act, 2016",
+    "GST Council recommendations, 56th meeting, September 2025"
+  ],
+  "one_line": "GST is levied on 'supply' under Section 7 of the CGST Act; tax paid on inputs is set off against output tax, and exports are zero-rated, so the exporter gets the input tax back.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "supply",
+      "prompt": "Which section defines the scope of supply?",
+      "answer": "Section 7 of the CGST Act, 2017.",
+      "section_key": "supply"
+    },
+    {
+      "key": "sch1",
+      "prompt": "What does Schedule I cover?",
+      "answer": "Activities treated as supply even when made without consideration, such as supplies between related persons.",
+      "section_key": "supply"
+    },
+    {
+      "key": "composite",
+      "prompt": "How is a composite supply taxed?",
+      "answer": "At the rate of the principal supply.",
+      "section_key": "supply"
+    },
+    {
+      "key": "mixed",
+      "prompt": "How is a mixed supply taxed?",
+      "answer": "At the highest rate applicable to any item in it.",
+      "section_key": "supply"
+    },
+    {
+      "key": "itc",
+      "prompt": "Which section lays down conditions for input tax credit?",
+      "answer": "Section 16; blocked credits are in Section 17(5).",
+      "section_key": "itc"
+    },
+    {
+      "key": "zero",
+      "prompt": "What supplies are zero-rated?",
+      "answer": "Exports of goods or services, and supplies to an SEZ developer or unit for authorised operations (Section 16, IGST Act).",
+      "section_key": "zero"
+    },
+    {
+      "key": "order",
+      "prompt": "In what order is IGST credit used?",
+      "answer": "First against IGST, then against CGST and SGST in any order, before CGST or SGST credit is touched.",
+      "section_key": "itc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "levy",
+      "title": "The levy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "GST, in force from **1 July 2017**, is a **destination-based** tax on the **supply** of goods and services. On a supply within a state, the Centre levies **CGST** and the state **SGST** on the same value (**Section 9** of the CGST Act). On an inter-state supply or an import, the Centre levies **IGST** (**Section 5** of the IGST Act) and shares it with the destination state. Alcohol for human consumption is outside GST; petroleum crude, petrol, diesel, natural gas and aviation fuel are in the law but not yet notified."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gst-rates",
+              "claim": "Main GST rates",
+              "value": "5% and 18%, with 40% on specified sin and luxury goods; 12% and 28% slabs removed",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "GST Council; CBIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "supply",
+      "title": "Meaning of supply",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 7(1)(a)",
+              "text": "All forms of supply, such as **sale, transfer, barter, exchange, licence, rental, lease or disposal**, made for a **consideration** in the **course or furtherance of business**."
+            },
+            {
+              "label": "Import of services",
+              "text": "For a consideration, whether or not in the course of business."
+            },
+            {
+              "label": "Schedule I",
+              "text": "Supplies **without consideration** that are still taxed: permanent transfer of business assets on which credit was taken; supplies between **related persons** or distinct persons; principal-agent supplies; import of services from a related person."
+            },
+            {
+              "label": "Schedule II",
+              "text": "Classifies activities as supply of goods or of services: for example, a works contract and renting are services."
+            },
+            {
+              "label": "Schedule III",
+              "text": "Neither goods nor services: an employee's services to the employer, court functions, funerals, **sale of land** and completed buildings, and actionable claims other than specified ones."
+            },
+            {
+              "label": "Composite supply",
+              "text": "Naturally bundled supplies with one **principal supply**; taxed at the principal supply's rate (goods sold with packing and freight)."
+            },
+            {
+              "label": "Mixed supply",
+              "text": "Unrelated items sold together for a single price; taxed at the **highest** rate among them (a gift hamper)."
+            },
+            {
+              "label": "Reverse charge",
+              "text": "Under Section 9(3) and 9(4) the **recipient** pays the tax on notified supplies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "itc",
+      "title": "Input tax credit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "GST avoids tax on tax by letting a registered person set off tax paid on purchases against tax due on sales. Only the value added at each stage is taxed."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Conditions, Section 16(2)",
+              "Tax invoice or debit note; goods or services received; the supplier has reported the invoice and paid the tax; the recipient has filed its return"
+            ],
+            [
+              "Payment to supplier",
+              "Within 180 days of the invoice; otherwise the credit is reversed with interest"
+            ],
+            [
+              "Time limit, Section 16(4)",
+              "Credit for a financial year must be taken by 30 November of the next year or the annual return, whichever is earlier"
+            ],
+            [
+              "Blocked credits, Section 17(5)",
+              "Motor vehicles for up to 13 passengers (with exceptions), food and beverages, club and health memberships, works contracts for immovable property, goods for personal use, gifts and free samples, goods lost or destroyed"
+            ],
+            [
+              "Apportionment, Section 17(1)-(2)",
+              "No credit for inputs used for exempt supplies or non-business use"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Credit of",
+            "Used first against",
+            "Then against"
+          ],
+          "rows": [
+            [
+              "IGST",
+              "IGST",
+              "CGST and SGST, in any order"
+            ],
+            [
+              "CGST",
+              "CGST",
+              "IGST"
+            ],
+            [
+              "SGST",
+              "SGST",
+              "IGST"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**CGST credit cannot pay SGST and SGST credit cannot pay CGST.** IGST credit must be exhausted before CGST or SGST credit is used."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a month a dealer has output tax of IGST ₹20,000, CGST ₹50,000 and SGST ₹50,000. Input tax credit available is IGST ₹60,000, CGST ₹30,000 and SGST ₹30,000. How much must be paid in cash?",
+          "steps": [
+            "Use IGST credit first: ₹20,000 against IGST output. IGST liability nil; IGST credit left ₹40,000.",
+            "Use the remaining IGST credit against CGST and SGST in any order: ₹20,000 each.",
+            "CGST: 50,000 − 20,000 (IGST credit) − 30,000 (CGST credit) = nil.",
+            "SGST: 50,000 − 20,000 (IGST credit) − 30,000 (SGST credit) = nil.",
+            "Total output ₹1,20,000 is fully met by credit of ₹1,20,000."
+          ],
+          "answer": "No cash payment; all three liabilities are discharged from credit."
+        }
+      ]
+    },
+    {
+      "key": "zero",
+      "title": "Zero-rated supplies and exports",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under **Section 16 of the IGST Act**, **exports** and supplies to a **Special Economic Zone developer or unit** for authorised operations are **zero-rated**: no tax is borne by the supply, yet the supplier keeps the input tax credit. Taxes are thus not exported."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of supply",
+            "Tax on output",
+            "Input tax credit"
+          ],
+          "rows": [
+            [
+              "Taxable",
+              "Yes",
+              "Available"
+            ],
+            [
+              "Zero-rated",
+              "Nil in effect",
+              "Available; refundable"
+            ],
+            [
+              "Nil-rated",
+              "0% in the rate schedule",
+              "Not available"
+            ],
+            [
+              "Exempt",
+              "Exempted by notification",
+              "Not available"
+            ],
+            [
+              "Non-GST",
+              "Outside the law (alcohol)",
+              "Not available"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Route 1",
+              "text": "Export under a **bond or letter of undertaking** without paying IGST, and claim a **refund of unutilised input tax credit**."
+            },
+            {
+              "label": "Route 2",
+              "text": "Pay IGST on the export and claim a refund of it; available only to notified classes of persons and goods."
+            },
+            {
+              "label": "Refund",
+              "text": "Applied for under **Section 54** within **two years** of the relevant date; 90% may be granted provisionally."
+            },
+            {
+              "label": "Export of services",
+              "text": "Supplier in India, recipient and place of supply outside India, payment in convertible foreign exchange (or rupees where RBI permits), and the two not merely establishments of the same person."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Zero-rated supply",
+            "definition": "No tax on the output and full credit or refund of input tax; exports and SEZ supplies."
+          },
+          "b": {
+            "term": "Exempt supply",
+            "definition": "No tax on the output, but input tax credit is denied and becomes a cost."
+          },
+          "difference": "Only zero-rating removes tax from the whole chain.",
+          "test": "If the supplier can claim a refund of input tax, the supply is zero-rated.",
+          "common_error": "Using CGST credit to pay SGST. Cross-utilisation between the two is not allowed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section defining supply: Section 7, CGST Act."
+            },
+            {
+              "angle": "Tax treatment of a mixed supply: the highest rate among the items."
+            },
+            {
+              "angle": "Supplies to an SEZ unit are: zero-rated."
+            },
+            {
+              "angle": "Credit blocked under Section 17(5): food and beverages; works contract for immovable property."
+            },
+            {
+              "angle": "Credit that cannot be used against SGST: CGST credit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

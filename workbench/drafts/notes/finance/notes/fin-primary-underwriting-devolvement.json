@@ -1,0 +1,237 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-underwriting-devolvement",
+  "title": "Underwriting and devolvement",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "a9883304-de94-409d-9982-1321b6035395",
+    "microtopic_name": "Underwriting and devolvement"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018: Regulation 40 (underwriting) and Regulation 45 (minimum subscription)",
+    "Companies Act, 2013: Section 40(6); Companies (Prospectus and Allotment of Securities) Rules, 2014: Rule 13",
+    "RBI Master Direction, Operational Guidelines for Primary Dealers (underwriting of government securities auctions)"
+  ],
+  "one_line": "An underwriter agrees, for a commission, to take up securities the public does not subscribe; the part that falls on it is devolvement, computed from gross liability less marked and unmarked applications.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What is devolvement?",
+      "answer": "The part of an issue an underwriter must itself subscribe because the public did not take it up.",
+      "section_key": "what"
+    },
+    {
+      "key": "commission-sh",
+      "prompt": "What is the cap on underwriting commission for shares?",
+      "answer": "5% of the issue price, or the rate in the articles, whichever is less.",
+      "section_key": "law"
+    },
+    {
+      "key": "commission-deb",
+      "prompt": "What is the cap on underwriting commission for debentures?",
+      "answer": "2.5% of the issue price, or the rate in the articles, whichever is less.",
+      "section_key": "law"
+    },
+    {
+      "key": "lm",
+      "prompt": "How much must the lead manager underwrite?",
+      "answer": "At least 5% of the total underwriting commitment or ₹25 lakh, whichever is less.",
+      "section_key": "law"
+    },
+    {
+      "key": "sme",
+      "prompt": "What underwriting applies to an SME IPO?",
+      "answer": "100% of the issue must be underwritten, with the merchant banker taking at least 15% on its own account.",
+      "section_key": "law"
+    },
+    {
+      "key": "qib",
+      "prompt": "Can the mandatory 75% QIB portion be underwritten?",
+      "answer": "No. If the minimum QIB subscription fails, the issue fails.",
+      "section_key": "law"
+    },
+    {
+      "key": "pd",
+      "prompt": "How is a government securities auction underwritten?",
+      "answer": "Primary dealers underwrite the whole notified amount through Minimum Underwriting Commitment and Additional Competitive Underwriting.",
+      "section_key": "gsec"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What underwriting does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An issue fails if it does not get **minimum subscription of 90%**. **Underwriting** is a contract that removes this risk: the underwriter agrees to subscribe, or procure subscribers for, whatever the public leaves, in return for a commission. The shares that fall on the underwriter are said to **devolve** on it."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Firm underwriting",
+              "definition": "A definite commitment to take a stated number of securities whether or not the issue is oversubscribed."
+            },
+            {
+              "term": "Sub-underwriting",
+              "definition": "The underwriter passes part of its commitment to others; its own liability to the issuer stays."
+            },
+            {
+              "term": "Marked applications",
+              "definition": "Applications bearing an underwriter's stamp, credited to that underwriter."
+            },
+            {
+              "term": "Unmarked applications",
+              "definition": "Applications received directly, shared among underwriters in the ratio of gross liability."
+            },
+            {
+              "term": "Syndicate",
+              "definition": "In a book-built issue, the lead managers and syndicate members who underwrite and make good any bidder's default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who may underwrite",
+              "text": "SEBI-registered merchant bankers and stock brokers, and registered underwriters. An underwriter's total obligations may not exceed **20 times its net worth**."
+            },
+            {
+              "label": "Optional or mandatory",
+              "text": "Underwriting is optional in a main-board fixed-price issue. In a book-built issue the lead managers and syndicate members underwrite. In an **SME issue 100% underwriting is mandatory**, and the merchant banker takes at least **15%** on its own books."
+            },
+            {
+              "label": "Lead manager's share",
+              "text": "At least **5% of the underwriting commitment or ₹25 lakh, whichever is less**."
+            },
+            {
+              "label": "QIB portion",
+              "text": "Where 75% must be allotted to QIBs under Regulation 6(2), that portion **cannot be underwritten**."
+            },
+            {
+              "label": "Commission",
+              "text": "Section 40(6) and Rule 13: not more than **5%** of the issue price for shares and **2.5%** for debentures, or the rate in the articles if lower. No commission on securities not offered to the public."
+            },
+            {
+              "label": "Time to pay",
+              "text": "On devolvement the underwriter must subscribe promptly on the issuer's notice; failure is a breach of the regulations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compute",
+      "title": "Computing an underwriter's liability",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Net liability of an underwriter",
+          "latex": "\\text{Net liability} = \\text{Gross liability} - \\text{Marked applications} - \\left(\\text{Unmarked applications} \\times \\frac{\\text{Gross liability}}{\\text{Total gross liability}}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A negative result is a surplus. It is redistributed to the other underwriters in the ratio of their gross liabilities. Firm underwriting is added back at the end."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 1,00,000 shares, underwritten by A (60%) and B (40%). Applications total 80,000: marked A 40,000, marked B 25,000, unmarked 15,000. Find each underwriter's devolvement.",
+          "steps": [
+            "Gross liability: A = 60,000; B = 40,000.",
+            "Less marked applications: A = 60,000 − 40,000 = 20,000; B = 40,000 − 25,000 = 15,000.",
+            "Unmarked 15,000 shared 60:40: A = 9,000; B = 6,000.",
+            "Net liability: A = 20,000 − 9,000 = 11,000; B = 15,000 − 6,000 = 9,000.",
+            "Check: 11,000 + 9,000 = 20,000 = shares not subscribed (1,00,000 − 80,000)."
+          ],
+          "answer": "A takes up 11,000 shares and B 9,000 shares."
+        }
+      ]
+    },
+    {
+      "key": "gsec",
+      "title": "Devolvement in government securities auctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same word is used in the government bond market. **Primary dealers (PDs)** must underwrite every auction of dated central government securities."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Minimum Underwriting Commitment (MUC)",
+              "Divided equally among PDs so that together it covers 50% of the notified amount"
+            ],
+            [
+              "Additional Competitive Underwriting (ACU)",
+              "The other 50% is allotted through competitive bidding for underwriting commission"
+            ],
+            [
+              "Devolvement",
+              "If bids at the auction are inadequate or at unacceptable yields, RBI may devolve the unsold amount on PDs in proportion to their underwriting"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Underwriting",
+            "definition": "A commitment to subscribe to the shortfall in a new issue; a primary-market service."
+          },
+          "b": {
+            "term": "Broking",
+            "definition": "Executing buy and sell orders for clients in existing securities for brokerage."
+          },
+          "difference": "An underwriter risks its own capital on the unsold part; a broker takes no such risk.",
+          "test": "Liability that arises only when an issue is undersubscribed is underwriting.",
+          "common_error": "Sharing unmarked applications equally. They are shared in the ratio of gross liability."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum underwriting commission on shares: 5%; on debentures: 2.5%."
+            },
+            {
+              "angle": "Underwriting in an SME IPO: 100% mandatory, with 15% by the merchant banker (distractor: optional)."
+            },
+            {
+              "angle": "Devolvement arises when: the issue is undersubscribed."
+            },
+            {
+              "angle": "Unmarked applications are shared: in the ratio of gross liability."
+            },
+            {
+              "angle": "Underwriters of government securities auctions: primary dealers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

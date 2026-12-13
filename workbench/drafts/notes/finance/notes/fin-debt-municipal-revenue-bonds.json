@@ -1,0 +1,284 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-municipal-revenue-bonds",
+  "title": "Municipal and revenue bonds",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "aee552d1-1abc-4a29-8f6c-b8228db54a60",
+    "microtopic_name": "Municipal and revenue bonds"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015, as amended in 2019",
+    "Ministry of Housing and Urban Affairs, AMRUT guidelines on incentive for municipal bond issuance",
+    "Union Budget 2025-26 speech (Urban Challenge Fund)",
+    "RBI Report on Municipal Finances"
+  ],
+  "one_line": "Municipal bonds are debt of urban local bodies, regulated by SEBI's 2015 regulations; a general obligation bond is repaid from all revenues, a revenue bond only from the escrowed income of the project.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "regs",
+      "prompt": "Which regulations govern municipal bond issues?",
+      "answer": "SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015.",
+      "section_key": "rules"
+    },
+    {
+      "key": "first",
+      "prompt": "Which city issued India's first municipal bond?",
+      "answer": "Bengaluru in 1997, with a state guarantee; Ahmedabad in 1998 was the first without one.",
+      "section_key": "history"
+    },
+    {
+      "key": "go",
+      "prompt": "What backs a general obligation bond?",
+      "answer": "The full faith and all revenues of the municipality, including taxes.",
+      "section_key": "types"
+    },
+    {
+      "key": "revenue",
+      "prompt": "What backs a revenue bond?",
+      "answer": "Only the earmarked revenue of the project financed, such as water charges or tolls, kept in an escrow account.",
+      "section_key": "types"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the minimum tenure for a public issue of municipal bonds?",
+      "answer": "Three years.",
+      "section_key": "rules"
+    },
+    {
+      "key": "incentive",
+      "prompt": "What incentive does AMRUT give for municipal bonds?",
+      "answer": "₹13 crore for every ₹100 crore raised, up to ₹26 crore for an urban local body.",
+      "section_key": "support"
+    },
+    {
+      "key": "ucf",
+      "prompt": "What is the Urban Challenge Fund?",
+      "answer": "A ₹1 lakh crore fund announced in Budget 2025-26 that finances up to 25% of a bankable project if at least 50% comes from bonds, loans or PPPs.",
+      "section_key": "support"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Why they matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Urban local bodies (ULBs) carry the functions listed in the **Twelfth Schedule** added by the **74th Constitutional Amendment**, but their own revenues are small. **Municipal bonds** let a city borrow directly from the market for water, sewerage, roads and transport, and repay over the life of the asset. The **Bangalore Municipal Corporation** issued the first in **1997** with a state guarantee. **Ahmedabad Municipal Corporation's** ₹100 crore issue of **1998** was the first without a guarantee. Activity revived after SEBI's 2015 regulations, with issues by Pune (2017), Hyderabad, Indore, Lucknow, Ghaziabad and Vadodara among others."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "General obligation and revenue bonds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "General obligation bond",
+            "Revenue bond"
+          ],
+          "rows": [
+            [
+              "Repaid from",
+              "All revenues of the ULB: property tax, grants, fees",
+              "Earmarked revenue of the project financed"
+            ],
+            [
+              "Security",
+              "The issuer's general credit",
+              "Escrow of project cash flows"
+            ],
+            [
+              "Typical project",
+              "Non-revenue assets such as roads and drains",
+              "Water supply, toll bridges, parking, solar plants"
+            ],
+            [
+              "Risk",
+              "Lower; depends on the ULB's finances",
+              "Higher; depends on one project's collections"
+            ],
+            [
+              "Coupon",
+              "Lower",
+              "Higher"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Structured payment mechanism",
+              "definition": "Identified revenues flow into an **escrow account** and from there to a debt service reserve before the ULB can use them."
+            },
+            {
+              "term": "Pooled finance",
+              "definition": "Several small ULBs borrow together through a state-level entity, as Tamil Nadu's Water and Sanitation Pooled Fund did in 2002."
+            },
+            {
+              "term": "Green municipal bond",
+              "definition": "Proceeds are ring-fenced for environmental projects. Ghaziabad issued the first in 2021; Indore made the first public issue to retail investors in 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "SEBI's regulations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who can issue",
+              "text": "A municipality, or a corporate municipal entity such as a special purpose vehicle set up by it."
+            },
+            {
+              "label": "Financial eligibility",
+              "text": "No negative net worth in any of the three preceding financial years, and no default on debt securities or loans in the last **365 days**."
+            },
+            {
+              "label": "Accounts",
+              "text": "Accounts prepared under the National Municipal Accounts Manual or a similar state manual."
+            },
+            {
+              "label": "Public issue",
+              "text": "Needs a credit rating, a merchant banker, and a **minimum tenure of three years**. Minimum subscription is **75%** of the issue size."
+            },
+            {
+              "label": "Use of funds",
+              "text": "Proceeds are kept in a separate account and used only for the stated projects; a monitoring agency reports on revenue bonds."
+            },
+            {
+              "label": "Private placement",
+              "text": "Allowed for institutional investors, on the exchanges' electronic bidding platform."
+            },
+            {
+              "label": "Listing and disclosure",
+              "text": "Bonds are listed; issuers make continuous disclosures. SEBI runs an information database on municipal bonds, and NSE publishes the Nifty India Municipal Bond Index (2023)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Central support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AMRUT incentive",
+              "text": "The Centre pays **₹13 crore for every ₹100 crore** of bonds issued, capped at ₹200 crore of bonds, that is **₹26 crore** per ULB. It works as an interest subsidy."
+            },
+            {
+              "label": "Credit rating push",
+              "text": "AMRUT and Smart Cities funded credit ratings for hundreds of cities; only those rated investment grade can realistically borrow."
+            },
+            {
+              "label": "Urban Challenge Fund",
+              "text": "Announced in the **Union Budget 2025-26** with **₹1 lakh crore**. It will finance up to **25%** of the cost of bankable projects provided at least **50%** is raised from bonds, bank loans and PPPs."
+            },
+            {
+              "label": "Tax",
+              "text": "Interest on municipal bonds is generally taxable; tax-free status was given to a few early issues."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ucf",
+              "claim": "Urban Challenge Fund",
+              "value": "₹1 lakh crore; funds up to 25% of project cost if at least 50% comes from bonds, loans and PPPs",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance; Ministry of Housing and Urban Affairs"
+            },
+            {
+              "key": "amrut-incentive",
+              "claim": "AMRUT incentive for municipal bonds",
+              "value": "₹13 crore per ₹100 crore raised, maximum ₹26 crore per ULB",
+              "as_of": "2018-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Housing and Urban Affairs"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A municipal corporation plans a ₹600 crore water project and wants Urban Challenge Fund support. It raises ₹200 crore through a revenue bond. How much more market finance is needed to qualify, and what incentive does the bond earn under AMRUT rules?",
+          "steps": [
+            "Minimum from bonds, loans and PPPs = 50% × ₹600 crore = ₹300 crore.",
+            "The bond gives ₹200 crore, so another ₹100 crore must come from bank loans, more bonds or a PPP partner.",
+            "Fund support = up to 25% × ₹600 crore = ₹150 crore; the balance of ₹150 crore comes from the state or the ULB.",
+            "AMRUT incentive = ₹13 crore per ₹100 crore, capped at ₹26 crore: the ₹200 crore bond earns ₹26 crore."
+          ],
+          "answer": "₹100 crore more market finance; the bond earns the maximum ₹26 crore incentive."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two security structures",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "General obligation bond",
+            "definition": "Serviced from the municipality's total revenue; investors rely on its overall credit."
+          },
+          "b": {
+            "term": "Revenue bond",
+            "definition": "Serviced only from the financed project's escrowed income; investors rely on that cash flow."
+          },
+          "difference": "The source of repayment: the whole budget against one project's receipts.",
+          "test": "An escrow of user charges or a named project revenue means a revenue bond.",
+          "common_error": "Saying RBI regulates municipal bond issues. SEBI does; state law authorises the borrowing."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulator of municipal bond issues and listing: SEBI (distractors: RBI, Ministry of Housing and Urban Affairs)."
+            },
+            {
+              "angle": "First municipal bond without a state guarantee: Ahmedabad, 1998."
+            },
+            {
+              "angle": "Bond repaid only from project income: revenue bond."
+            },
+            {
+              "angle": "Minimum tenure of publicly issued municipal bonds: three years."
+            },
+            {
+              "angle": "AMRUT incentive: ₹13 crore per ₹100 crore of bonds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

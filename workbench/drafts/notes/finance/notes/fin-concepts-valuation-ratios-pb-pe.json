@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-concepts-valuation-ratios-pb-pe",
+  "title": "Valuation ratios: price to earnings and price to book",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Concepts & Analysis",
+    "topic_id": "afca87c4-ec1f-4362-a63f-02939fea3b4d",
+    "microtopic_id": "9044d257-b50a-4e24-8ef1-f69b59b78a91",
+    "microtopic_name": "Valuation ratios — price to book, price to earnings"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management and Strategic Financial Management (security valuation)",
+    "Damodaran, Investment Valuation (relative valuation)",
+    "NSE Indices methodology note on index P/E, P/B and dividend yield"
+  ],
+  "one_line": "P/E is market price divided by earnings per share and P/B is price divided by book value per share; P/E suits firms with steady profits, P/B suits banks and asset-heavy firms.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pe",
+      "prompt": "How is the P/E ratio computed?",
+      "answer": "Market price per share divided by earnings per share.",
+      "section_key": "pe"
+    },
+    {
+      "key": "pb",
+      "prompt": "How is the P/B ratio computed?",
+      "answer": "Market price per share divided by book value (net worth) per share.",
+      "section_key": "pb"
+    },
+    {
+      "key": "ey",
+      "prompt": "What is the earnings yield?",
+      "answer": "The inverse of P/E: earnings per share divided by price.",
+      "section_key": "pe"
+    },
+    {
+      "key": "peg",
+      "prompt": "What is the PEG ratio?",
+      "answer": "P/E divided by the expected earnings growth rate in per cent; about 1 is taken as fairly valued.",
+      "section_key": "pe"
+    },
+    {
+      "key": "pb-banks",
+      "prompt": "For which companies is P/B the preferred multiple?",
+      "answer": "Banks and financial companies, whose assets are carried close to market value, and firms with losses or volatile earnings.",
+      "section_key": "pb"
+    },
+    {
+      "key": "link",
+      "prompt": "How are P/B, P/E and ROE linked?",
+      "answer": "P/B = P/E × ROE.",
+      "section_key": "pb"
+    },
+    {
+      "key": "trailing",
+      "prompt": "What is the difference between trailing and forward P/E?",
+      "answer": "Trailing uses the last twelve months' actual EPS; forward uses forecast EPS for the next year.",
+      "section_key": "pe"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "Relative valuation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **valuation ratio**, or multiple, expresses the market price of a share relative to a fundamental such as earnings, book value, sales or cash flow. It lets an investor compare companies of different sizes and judge whether a share is dear or cheap against its peers, its own history or the market. Multiples are quick, but each hides assumptions about growth, risk and profitability that a discounted cash flow model states openly. The commerce-accountancy note on market ratios covers EPS, book value per share and dividend yield as accounting measures; this note covers their use in valuation."
+        }
+      ]
+    },
+    {
+      "key": "pe",
+      "title": "Price to earnings",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "P/E ratio",
+          "latex": "\\text{P/E} = \\frac{\\text{Market price per share}}{\\text{Earnings per share}}"
+        },
+        {
+          "type": "formula",
+          "label": "Justified forward P/E (Gordon model)",
+          "latex": "\\frac{P_0}{E_1} = \\frac{1 - b}{k_e - g}"
+        },
+        {
+          "type": "formula",
+          "label": "PEG ratio",
+          "latex": "\\text{PEG} = \\frac{\\text{P/E}}{\\text{Growth rate of EPS in per cent}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "The price investors pay for each rupee of annual profit, or the years of current earnings needed to recover the price."
+            },
+            {
+              "label": "Drivers",
+              "text": "P/E rises with expected growth (g) and payout (1 − b), and falls with risk and the cost of equity (k_e)."
+            },
+            {
+              "label": "Trailing and forward",
+              "text": "Trailing P/E uses reported earnings of the last four quarters. Forward P/E uses analysts' forecasts and is lower when profits are expected to grow."
+            },
+            {
+              "label": "Earnings yield",
+              "text": "E ÷ P. It can be compared with the government bond yield."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Meaningless when earnings are negative; distorted by one-off items, accounting choices and cyclical peaks and troughs."
+            },
+            {
+              "label": "Index P/E",
+              "text": "Since 31 March 2021 NSE computes the Nifty P/E from **consolidated** earnings of constituents instead of standalone earnings, which lowered the reported figure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pb",
+      "title": "Price to book",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "P/B ratio",
+          "latex": "\\text{P/B} = \\frac{\\text{Market price per share}}{\\text{Book value per share}}"
+        },
+        {
+          "type": "formula",
+          "label": "Justified P/B",
+          "latex": "\\frac{P_0}{B_0} = \\frac{ROE - g}{k_e - g}"
+        },
+        {
+          "type": "formula",
+          "label": "Link between the two",
+          "latex": "\\text{P/B} = \\text{P/E} \\times ROE"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Book value per share",
+              "text": "Equity share capital plus reserves, less revaluation reserves and fictitious assets, divided by the number of equity shares."
+            },
+            {
+              "label": "Meaning",
+              "text": "P/B above 1 means the market values the firm above its accounting net worth, expecting a return on equity above the cost of equity."
+            },
+            {
+              "label": "Where it is used",
+              "text": "**Banks, NBFCs and insurers**, where assets are financial and marked close to market, and firms with losses, where P/E fails."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Book value reflects historical cost and ignores intangibles such as brands, software and human capital, so asset-light firms show very high P/B. Buy-backs and write-offs also distort it."
+            },
+            {
+              "label": "For banks",
+              "text": "Analysts use adjusted book value: net worth less net non-performing assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A company has profit after tax of ₹50 crore, 5 crore shares, net worth of ₹250 crore and a share price of ₹180. Earnings are expected to grow 15% a year. Compute EPS, P/E, earnings yield, PEG, book value per share, P/B and ROE, and check the link.",
+          "steps": [
+            "EPS = 50 ÷ 5 = ₹10.",
+            "P/E = 180 ÷ 10 = 18 times. Earnings yield = 10 ÷ 180 = 5.56%.",
+            "PEG = 18 ÷ 15 = 1.2.",
+            "Book value per share = 250 ÷ 5 = ₹50. P/B = 180 ÷ 50 = 3.6 times.",
+            "ROE = 50 ÷ 250 = 20%.",
+            "Check: P/E × ROE = 18 × 0.20 = 3.6 = P/B."
+          ],
+          "answer": "EPS ₹10; P/E 18; PEG 1.2; P/B 3.6; ROE 20%."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other multiple",
+            "Formula",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "EV/EBITDA",
+              "Enterprise value ÷ EBITDA",
+              "Comparing firms with different debt levels; capital-intensive sectors"
+            ],
+            [
+              "Price to sales",
+              "Market capitalisation ÷ revenue",
+              "Loss-making or early-stage firms"
+            ],
+            [
+              "Dividend yield",
+              "Dividend per share ÷ price",
+              "Income stocks"
+            ],
+            [
+              "Tobin's Q",
+              "Market value of firm ÷ replacement cost of assets",
+              "Market-wide over- or under-valuation"
+            ],
+            [
+              "CAPE (Shiller P/E)",
+              "Price ÷ ten-year average real earnings",
+              "Smoothing the business cycle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Which multiple when",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "P/E ratio",
+            "definition": "Price relative to profits; an income-statement measure driven by growth and risk."
+          },
+          "b": {
+            "term": "P/B ratio",
+            "definition": "Price relative to net worth; a balance-sheet measure driven by return on equity."
+          },
+          "difference": "P/E values the earning stream; P/B values the asset base.",
+          "test": "A bank, or a firm with losses, calls for P/B; a steady consumer goods firm calls for P/E.",
+          "common_error": "Reading a low P/E as cheap without checking whether earnings are at a cyclical peak."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can P/B be below 1?",
+              "a": "Yes. It means the market expects returns below the cost of equity or doubts the stated asset values, as with banks carrying unrecognised bad loans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "P/E ratio formula: market price ÷ EPS."
+            },
+            {
+              "angle": "Multiple preferred for valuing banks: P/B."
+            },
+            {
+              "angle": "Inverse of the P/E ratio: earnings yield."
+            },
+            {
+              "angle": "If P/E is 20 and ROE is 15%, P/B is: 3."
+            },
+            {
+              "angle": "PEG ratio of a stock with P/E 30 and growth 20%: 1.5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

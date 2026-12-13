@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secondary-depositories-dematerialisation",
+  "title": "Depositories and dematerialisation in practice",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Secondary & Infrastructure",
+    "topic_id": "0aee0e4f-e8fd-48e1-beca-f21df2f20766",
+    "microtopic_id": "567b9717-73ac-46ef-bd37-671acc8420b0",
+    "microtopic_name": "Depositories and dematerialisation"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Depositories Act, 1996",
+    "SEBI (Depositories and Participants) Regulations, 2018",
+    "SEBI (LODR) Regulations, 2015: Regulation 40 (transfer only in dematerialised form)",
+    "SEBI circular on Basic Services Demat Account, 28 June 2024"
+  ],
+  "one_line": "India has two depositories, NSDL (1996) and CDSL (1999); investors hold securities in electronic form through depository participants, and listed shares can be transferred only in demat form since 1 April 2019.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "Which are India's two depositories and when did they start?",
+      "answer": "NSDL, 1996, and CDSL, 1999.",
+      "section_key": "system"
+    },
+    {
+      "key": "isin",
+      "prompt": "What identifies a security in the depository system?",
+      "answer": "The ISIN, a 12-character code beginning with the country code IN.",
+      "section_key": "system"
+    },
+    {
+      "key": "drf",
+      "prompt": "Which form starts dematerialisation?",
+      "answer": "The Dematerialisation Request Form, submitted to the depository participant with the defaced share certificates.",
+      "section_key": "process"
+    },
+    {
+      "key": "physical-ban",
+      "prompt": "From when were transfers of listed shares in physical form barred?",
+      "answer": "1 April 2019, under Regulation 40 of the LODR Regulations.",
+      "section_key": "process"
+    },
+    {
+      "key": "bsda",
+      "prompt": "What holding qualifies for a Basic Services Demat Account?",
+      "answer": "Securities worth up to ₹10 lakh, raised from ₹2 lakh with effect from 1 September 2024.",
+      "section_key": "bsda"
+    },
+    {
+      "key": "bsda-amc",
+      "prompt": "What annual maintenance charge applies to a BSDA?",
+      "answer": "Nil up to ₹4 lakh of holdings; ₹100 for ₹4 lakh to ₹10 lakh.",
+      "section_key": "bsda"
+    },
+    {
+      "key": "remat",
+      "prompt": "What is rematerialisation?",
+      "answer": "Conversion of electronic holdings back into physical certificates, through a Remat Request Form.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The depository system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Paper share certificates brought bad deliveries, forgery, theft and weeks of delay in transfer. The **Depositories Act, 1996** created a system in which securities are held as electronic entries. A **depository** is like a bank for securities; a **depository participant (DP)**, such as a bank, broker or custodian, is its agent and the investor's point of contact. The investor is the **beneficial owner**; the depository is the registered owner in the company's books only to effect transfers. Four financial-sector-acts notes cover the Act section by section; this note covers how the system works."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Depository",
+            "Began",
+            "Main promoters",
+            "Listed"
+          ],
+          "rows": [
+            [
+              "National Securities Depository Ltd (NSDL)",
+              "1996",
+              "IDBI Bank, NSE, the UTI successor",
+              "2025"
+            ],
+            [
+              "Central Depository Services (India) Ltd (CDSL)",
+              "1999",
+              "BSE and banks",
+              "2017"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "ISIN",
+              "definition": "International Securities Identification Number: 12 characters, starting with **IN**, unique to each security."
+            },
+            {
+              "term": "Fungibility",
+              "definition": "Dematerialised securities have no distinctive numbers; any unit is identical to any other."
+            },
+            {
+              "term": "BO ID / DP ID",
+              "definition": "The account number that identifies the investor and the participant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Dematerialisation and after",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Step 1",
+              "text": "The investor opens a demat account with a DP after KYC and signs the rights and obligations document."
+            },
+            {
+              "label": "Step 2",
+              "text": "The investor fills a **Dematerialisation Request Form (DRF)** and hands over the certificates, defaced with the words 'surrendered for dematerialisation'."
+            },
+            {
+              "label": "Step 3",
+              "text": "The DP sends the request electronically to the depository and the certificates to the issuer or its registrar and transfer agent."
+            },
+            {
+              "label": "Step 4",
+              "text": "The registrar verifies, cancels the certificates and confirms to the depository, which credits the investor's account."
+            },
+            {
+              "label": "Transfers",
+              "text": "A sale is executed by a **delivery instruction** or the electronic authorisation that replaced the paper slip. No transfer deed is needed."
+            },
+            {
+              "label": "Pledge",
+              "text": "Securities can be pledged or hypothecated by marking them in the system, without moving them."
+            },
+            {
+              "label": "Rematerialisation",
+              "text": "Works in reverse through a **Remat Request Form**, though it is rare."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Regulation 40** of the LODR Regulations bars transfer of listed securities in physical form from **1 April 2019**; since January 2022 even transmission and duplicate issue are done only in demat form. An IPO applicant must have a demat account, and T+1 settlement depends on it."
+        }
+      ]
+    },
+    {
+      "key": "bsda",
+      "title": "Basic Services Demat Account",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To encourage small investors, SEBI requires DPs to offer a no-frills **Basic Services Demat Account (BSDA)** to an individual who has only one demat account as sole or first holder across depositories."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Value of holdings",
+            "Annual maintenance charge"
+          ],
+          "rows": [
+            [
+              "Up to ₹4 lakh",
+              "Nil"
+            ],
+            [
+              "Above ₹4 lakh, up to ₹10 lakh",
+              "₹100"
+            ],
+            [
+              "Above ₹10 lakh",
+              "Account converts to a regular demat account"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bsda-limit",
+              "claim": "Maximum value of holdings in a Basic Services Demat Account",
+              "value": "₹10 lakh",
+              "as_of": "2024-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "demat-count",
+              "claim": "Demat accounts in India",
+              "value": "More than 20 crore (NSDL and CDSL together, 2025)",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NSDL; CDSL; SEBI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An investor's only demat account holds shares worth ₹3.2 lakh and debt securities worth ₹2.3 lakh. Is it eligible as a BSDA, and what is the annual charge? What if the shares rise to ₹8 lakh?",
+          "steps": [
+            "Total value = ₹3.2 lakh + ₹2.3 lakh = ₹5.5 lakh, within the ₹10 lakh limit, so the account qualifies as a BSDA.",
+            "₹5.5 lakh falls in the ₹4 lakh to ₹10 lakh slab: annual maintenance charge ₹100.",
+            "If shares rise to ₹8 lakh, total = ₹10.3 lakh, above ₹10 lakh: the DP converts it to a regular account with normal charges."
+          ],
+          "answer": "BSDA with a ₹100 annual charge now; it becomes a regular account once holdings cross ₹10 lakh."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Depository versus custodian",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Depository",
+            "definition": "Holds securities in electronic form for all investors and records transfers; NSDL and CDSL."
+          },
+          "b": {
+            "term": "Custodian",
+            "definition": "Safekeeps assets and settles trades for institutional clients such as mutual funds and FPIs."
+          },
+          "difference": "A depository is market infrastructure for everyone; a custodian is a service provider to institutions.",
+          "test": "If the question is about ISIN, demat or beneficial owner records, the answer is depository.",
+          "common_error": "Saying dematerialised shares carry distinctive numbers. They are fungible."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in the Lok Sabha on **18 December 2025**. It would repeal the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996 and replace them with one code. The Standing Committee on Finance reported on the Bill on **23 July 2026**. It has not been enacted, so the three Acts and their section numbers remain the law to cite in an answer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Bill pending in Parliament; not enacted",
+              "as_of": "2026-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First depository in India: NSDL, 1996 (distractor: CDSL)."
+            },
+            {
+              "angle": "BSDA holding limit: ₹10 lakh (distractors: ₹2 lakh, ₹5 lakh)."
+            },
+            {
+              "angle": "Form used to convert physical certificates: DRF (distractors: DIS, RRF)."
+            },
+            {
+              "angle": "Date after which listed shares cannot be transferred in physical form: 1 April 2019."
+            },
+            {
+              "angle": "Agent of the depository through which an investor opens an account: depository participant."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

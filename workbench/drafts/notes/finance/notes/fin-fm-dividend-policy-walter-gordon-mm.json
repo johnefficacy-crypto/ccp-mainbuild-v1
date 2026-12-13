@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-dividend-policy-walter-gordon-mm",
+  "title": "Dividend policy models: Walter, Gordon and MM",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "1c4a7a76-5535-49c9-8d5f-31e27135bbb4",
+    "microtopic_name": "Dividend policy models — Walter, Gordon and MM"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice",
+    "Miller and Modigliani, Dividend Policy, Growth and the Valuation of Shares, Journal of Business, 1961"
+  ],
+  "one_line": "Walter and Gordon hold that dividend policy affects share price, depending on whether the return on investment exceeds the cost of equity; Modigliani and Miller hold that it is irrelevant in perfect markets.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "walter",
+      "prompt": "State Walter's formula for share price.",
+      "answer": "P = [D + (r/Ke)(E − D)] ÷ Ke.",
+      "section_key": "walter"
+    },
+    {
+      "key": "growth-firm",
+      "prompt": "What payout does Walter prescribe for a growth firm (r > Ke)?",
+      "answer": "Zero payout: retain all earnings.",
+      "section_key": "walter"
+    },
+    {
+      "key": "declining",
+      "prompt": "What payout does Walter prescribe for a declining firm (r < Ke)?",
+      "answer": "100% payout.",
+      "section_key": "walter"
+    },
+    {
+      "key": "gordon",
+      "prompt": "State Gordon's formula for share price.",
+      "answer": "P = E(1 − b) ÷ (Ke − br), where b is the retention ratio.",
+      "section_key": "gordon"
+    },
+    {
+      "key": "bird",
+      "prompt": "What is the bird-in-the-hand argument?",
+      "answer": "Investors value a certain dividend now above uncertain future capital gains, so a higher payout lowers the cost of equity.",
+      "section_key": "gordon"
+    },
+    {
+      "key": "mm",
+      "prompt": "What does the MM dividend hypothesis say?",
+      "answer": "In perfect markets, firm value depends on earning power and investment policy, not on how earnings are split between dividends and retention.",
+      "section_key": "mm"
+    },
+    {
+      "key": "mm-price",
+      "prompt": "What is the MM one-period valuation equation?",
+      "answer": "P0 = (D1 + P1) ÷ (1 + Ke).",
+      "section_key": "mm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "question",
+      "title": "The question",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Should a firm pay its earnings out or retain them? **Relevance theories** (Walter, Gordon) say the choice changes the share price. The **irrelevance theory** (Modigliani and Miller, 1961) says it does not. The symbols are common: E = earnings per share, D = dividend per share, r = return on the firm's investments, Ke = cost of equity, b = retention ratio, g = b × r = growth rate."
+        }
+      ]
+    },
+    {
+      "key": "walter",
+      "title": "Walter's model",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Walter",
+          "latex": "P = \\frac{D + \\dfrac{r}{K_e}(E - D)}{K_e}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of firm",
+            "Condition",
+            "Optimal payout",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Growth firm",
+              "r > Ke",
+              "0%",
+              "The firm earns more on retained earnings than shareholders could elsewhere"
+            ],
+            [
+              "Normal firm",
+              "r = Ke",
+              "Any; payout is irrelevant",
+              "Retention and distribution are worth the same"
+            ],
+            [
+              "Declining firm",
+              "r < Ke",
+              "100%",
+              "Shareholders can earn more outside the firm"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assumptions",
+              "text": "All investment is financed by retained earnings, with no new debt or equity; r and Ke are constant; the firm has a perpetual life."
+            },
+            {
+              "label": "Criticism",
+              "text": "No external financing is unrealistic; r falls as investment grows; Ke changes with risk."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company earns ₹10 per share. Its return on investment is 15% and its cost of equity 10%. Using Walter's model, find the share price at payout ratios of 0%, 40% and 100%. What is the optimal payout?",
+          "steps": [
+            "r ÷ Ke = 0.15 ÷ 0.10 = 1.5.",
+            "Payout 0% (D = 0): P = [0 + 1.5 × 10] ÷ 0.10 = ₹150.",
+            "Payout 40% (D = 4): P = [4 + 1.5 × 6] ÷ 0.10 = 13 ÷ 0.10 = ₹130.",
+            "Payout 100% (D = 10): P = [10 + 0] ÷ 0.10 = ₹100.",
+            "Price is highest at zero payout because r (15%) exceeds Ke (10%): this is a growth firm."
+          ],
+          "answer": "₹150, ₹130 and ₹100; the optimal payout is zero."
+        }
+      ]
+    },
+    {
+      "key": "gordon",
+      "title": "Gordon's model",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Gordon",
+          "latex": "P_0 = \\frac{E_1 (1 - b)}{K_e - br} = \\frac{D_1}{K_e - g}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Same conclusion as Walter",
+              "text": "Price rises with retention when r > Ke, falls when r < Ke, and is unaffected when r = Ke."
+            },
+            {
+              "label": "Bird in the hand",
+              "text": "Gordon went further: even when r = Ke, investors are risk-averse and prefer near dividends to distant ones, so they discount retained earnings at a higher rate. A higher payout therefore raises the price."
+            },
+            {
+              "label": "Assumptions",
+              "text": "All-equity firm, no external finance, constant r and Ke, perpetual earnings, constant retention ratio, and Ke greater than br."
+            },
+            {
+              "label": "Illustration",
+              "text": "With E = ₹10, b = 60%, r = 15% and Ke = 12%: g = 9%, D = ₹4, and P = 4 ÷ (0.12 − 0.09) = ₹133.33."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mm",
+      "title": "Modigliani and Miller: irrelevance",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "One-period value",
+          "latex": "P_0 = \\frac{D_1 + P_1}{1 + K_e}"
+        },
+        {
+          "type": "formula",
+          "label": "New shares to be issued",
+          "latex": "\\Delta n = \\frac{I - (E - nD_1)}{P_1}"
+        },
+        {
+          "type": "formula",
+          "label": "Value of the firm",
+          "latex": "nP_0 = \\frac{(n + \\Delta n) P_1 - I + E}{1 + K_e}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Argument",
+              "text": "A dividend paid must be replaced by new shares if the investment plan is fixed. The fall in the ex-dividend price exactly offsets the dividend, so the shareholder's wealth is unchanged."
+            },
+            {
+              "label": "Home-made dividends",
+              "text": "A shareholder who wants cash can sell a few shares; one who does not can reinvest the dividend."
+            },
+            {
+              "label": "Assumptions",
+              "text": "Perfect capital markets, no taxes, no flotation or transaction costs, a fixed investment policy, and certainty about future profits."
+            },
+            {
+              "label": "Criticism",
+              "text": "Taxes on dividends and capital gains differ, issues are costly, and dividends carry information."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "Other views used in practice",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Residual theory",
+              "definition": "Pay as dividend only what is left after financing all positive-NPV projects."
+            },
+            {
+              "term": "Lintner's model",
+              "definition": "Firms have a target payout ratio and move actual dividends towards it gradually; managers dislike cutting dividends."
+            },
+            {
+              "term": "Signalling",
+              "definition": "A dividend increase signals managers' confidence in future earnings."
+            },
+            {
+              "term": "Clientele effect",
+              "definition": "Different investors prefer different payouts; a firm attracts those who like its policy."
+            },
+            {
+              "term": "Stable dividend policy",
+              "definition": "Constant rupee dividend, constant payout ratio, or a small regular dividend plus extras."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Walter's model",
+            "definition": "Price depends on D, E, r and Ke; retained earnings are the only source of finance."
+          },
+          "b": {
+            "term": "Gordon's model",
+            "definition": "Dividend capitalisation with growth g = br; adds the bird-in-the-hand preference for current dividends."
+          },
+          "difference": "Both link payout to r versus Ke; only Gordon says payout matters even when r = Ke.",
+          "test": "A formula with (E − D) and r/Ke is Walter; one with (Ke − br) is Gordon.",
+          "common_error": "Saying a growth firm should pay high dividends. Under Walter and Gordon it should retain."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Optimal payout under Walter when r > Ke: zero."
+            },
+            {
+              "angle": "Model associated with the bird-in-the-hand argument: Gordon."
+            },
+            {
+              "angle": "Theory holding that dividend policy is irrelevant: Modigliani-Miller."
+            },
+            {
+              "angle": "Share price under Walter when E = ₹10, D = ₹10 and Ke = 10%: ₹100."
+            },
+            {
+              "angle": "Growth rate in Gordon's model: retention ratio × return on investment (b × r)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

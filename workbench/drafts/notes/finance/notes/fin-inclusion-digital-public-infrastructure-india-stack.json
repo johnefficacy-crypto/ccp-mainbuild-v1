@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-inclusion-digital-public-infrastructure-india-stack",
+  "title": "Digital Public Infrastructure and India Stack",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Inclusion & Technology",
+    "topic_id": "e0f205f1-850e-4a41-9caf-63a70301e567",
+    "microtopic_id": "00d3f0d6-79a3-4c9b-a019-d0ac728fbb19",
+    "microtopic_name": "Digital Public Infrastructure and India Stack"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "G20 New Delhi Leaders' Declaration, September 2023 (framework for systems of digital public infrastructure)",
+    "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+    "NITI Aayog, Data Empowerment and Protection Architecture (DEPA), 2020",
+    "Digital Personal Data Protection Act, 2023"
+  ],
+  "one_line": "India Stack is a set of open digital layers: identity (Aadhaar), payments (UPI) and consent-based data sharing (DigiLocker, Account Aggregator), on which public and private services are built.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "layers",
+      "prompt": "What are the three core layers of India Stack?",
+      "answer": "Identity, payments and data exchange.",
+      "section_key": "stack"
+    },
+    {
+      "key": "four",
+      "prompt": "What four qualities describe services built on India Stack?",
+      "answer": "Presenceless, paperless, cashless and consent-based.",
+      "section_key": "stack"
+    },
+    {
+      "key": "uidai",
+      "prompt": "When did UIDAI become a statutory authority?",
+      "answer": "12 July 2016, under the Aadhaar Act, 2016.",
+      "section_key": "blocks"
+    },
+    {
+      "key": "upi",
+      "prompt": "When was UPI launched and by whom?",
+      "answer": "11 April 2016, by the National Payments Corporation of India.",
+      "section_key": "blocks"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and Mobile, used together for direct benefit transfers.",
+      "section_key": "stack"
+    },
+    {
+      "key": "g20",
+      "prompt": "Which G20 summit adopted a framework for digital public infrastructure?",
+      "answer": "New Delhi, September 2023, under India's presidency.",
+      "section_key": "global"
+    },
+    {
+      "key": "depa",
+      "prompt": "What is DEPA?",
+      "answer": "The Data Empowerment and Protection Architecture: consent managers let individuals share their own data between institutions.",
+      "section_key": "blocks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What DPI means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Digital Public Infrastructure (DPI)** is shared digital systems that are open, interoperable and built for public benefit, on which government and private firms can both build services. It is compared to roads: the state provides the rails and anyone may run vehicles on them. The **G20 New Delhi Leaders' Declaration (September 2023)** described DPI as secure and interoperable shared digital systems built on open standards that deliver equitable access to services at societal scale. India's version is called **India Stack**."
+        }
+      ]
+    },
+    {
+      "key": "stack",
+      "title": "The layers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Quality",
+            "Main components"
+          ],
+          "rows": [
+            [
+              "Identity",
+              "Presenceless",
+              "Aadhaar, e-KYC, Aadhaar authentication"
+            ],
+            [
+              "Documents",
+              "Paperless",
+              "eSign, DigiLocker"
+            ],
+            [
+              "Payments",
+              "Cashless",
+              "UPI, Aadhaar-enabled Payment System, Aadhaar Payments Bridge"
+            ],
+            [
+              "Data",
+              "Consent-based",
+              "Account Aggregator framework under DEPA"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each layer is exposed through open **application programming interfaces (APIs)**. A lender can therefore verify identity, fetch signed documents, pull bank statements with consent and disburse and collect a loan without paper or a branch visit. The **JAM trinity** (Jan Dhan, Aadhaar, Mobile) used the first and third layers to send subsidies straight to beneficiaries' accounts."
+        }
+      ]
+    },
+    {
+      "key": "blocks",
+      "title": "Building blocks and dates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Start",
+            "Run by",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Aadhaar",
+              "First number issued September 2010",
+              "UIDAI, statutory since 12 July 2016",
+              "12-digit biometric identity"
+            ],
+            [
+              "e-KYC",
+              "2012-13",
+              "UIDAI",
+              "Paperless identity verification with consent"
+            ],
+            [
+              "DigiLocker",
+              "2015",
+              "Ministry of Electronics and IT",
+              "Issued documents held and shared digitally; legally equal to originals"
+            ],
+            [
+              "eSign",
+              "2015",
+              "Licensed providers",
+              "Aadhaar-based electronic signature"
+            ],
+            [
+              "UPI",
+              "11 April 2016",
+              "NPCI",
+              "Instant, interoperable account-to-account payments"
+            ],
+            [
+              "Bharat Bill Payment System",
+              "2016-17",
+              "NPCI Bharat BillPay",
+              "Interoperable bill payments"
+            ],
+            [
+              "Account Aggregator",
+              "Live 2 September 2021",
+              "RBI-licensed NBFC-AAs",
+              "Consent-based sharing of financial data"
+            ],
+            [
+              "ONDC",
+              "Incorporated 31 December 2021",
+              "Section 8 company",
+              "Open network for digital commerce"
+            ],
+            [
+              "Unified Lending Interface",
+              "Pilot 2023",
+              "Reserve Bank Innovation Hub",
+              "Standard pipes for lenders to reach data sources"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "DEPA",
+              "text": "Separates the consent manager from the data holder and the data user, so the individual controls the flow. The Account Aggregator is its first use."
+            },
+            {
+              "label": "Sector stacks",
+              "text": "CoWIN for vaccination, Ayushman Bharat Digital Mission for health records, DIKSHA for education, FASTag for tolls, and Agri Stack for farmers follow the same design."
+            },
+            {
+              "label": "Legal base",
+              "text": "The Aadhaar Act, 2016, the Payment and Settlement Systems Act, 2007, the Information Technology Act, 2000 and the **Digital Personal Data Protection Act, 2023**, whose rules were notified in November 2025 with phased commencement."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "upi-monthly",
+              "claim": "UPI monthly transaction volume",
+              "value": "About 20 billion transactions a month, first crossed in August 2025",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Payments Corporation of India"
+            },
+            {
+              "key": "dpdp-rules",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified November 2025; main obligations commence in phases over 18 months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "The stack in one transaction",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A dairy farmer applies on her phone for a ₹1 lakh working capital loan from a bank she has never visited. Trace which India Stack layer does each step.",
+          "steps": [
+            "Identity: she authenticates with an Aadhaar OTP; the bank receives e-KYC data. Identity layer.",
+            "Data: she approves a consent request on an Account Aggregator app; her bank statements and GST or milk-payment records flow, encrypted, to the lender. Data layer.",
+            "Documents: land or cattle records are pulled from DigiLocker, and she signs the loan agreement with eSign. Paperless layer.",
+            "Disbursal: the amount is credited to her account, and repayments are collected through a UPI AutoPay mandate. Payments layer.",
+            "No paper, no branch visit and no cash were needed; each step left a consent or transaction record."
+          ],
+          "answer": "Identity (Aadhaar e-KYC), data (Account Aggregator), documents (DigiLocker and eSign), payments (UPI)."
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "India's push abroad, and the concerns",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "G20 2023",
+              "text": "India's presidency secured a G20 framework for DPI, a **Global DPI Repository**, and a proposal for a **Social Impact Fund** for DPI in developing countries, to which India pledged USD 25 million."
+            },
+            {
+              "label": "UPI abroad",
+              "text": "NPCI International Payments Ltd links UPI with systems in countries including Singapore, the UAE, France, Sri Lanka, Mauritius, Nepal and Bhutan."
+            },
+            {
+              "label": "MOSIP",
+              "text": "An open-source identity platform from IIIT Bangalore used by several countries."
+            },
+            {
+              "label": "Concerns",
+              "text": "Exclusion when biometric authentication fails, data privacy, concentration of UPI volume in two apps, cyber fraud and dependence on connectivity."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "India Stack",
+            "definition": "India's specific set of open APIs: Aadhaar, eSign, DigiLocker, UPI and consent-based data sharing."
+          },
+          "b": {
+            "term": "Digital Public Infrastructure",
+            "definition": "The general concept of open, interoperable public digital systems for identity, payments and data."
+          },
+          "difference": "India Stack is one country's implementation; DPI is the category.",
+          "test": "A question naming Aadhaar or UPI layers means India Stack; one on G20 principles means DPI.",
+          "common_error": "Treating JAM and India Stack as the same. JAM is a delivery strategy that uses parts of the stack."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Three core layers of India Stack: identity, payments, data."
+            },
+            {
+              "angle": "Component that provides the consent layer: Account Aggregator under DEPA."
+            },
+            {
+              "angle": "Operator of UPI: NPCI (distractors: RBI, UIDAI)."
+            },
+            {
+              "angle": "G20 summit that adopted the DPI framework: New Delhi, 2023."
+            },
+            {
+              "angle": "Statutory basis of UIDAI: Aadhaar Act, 2016."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

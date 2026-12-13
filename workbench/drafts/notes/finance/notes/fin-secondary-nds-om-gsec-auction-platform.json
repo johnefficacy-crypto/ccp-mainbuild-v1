@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secondary-nds-om-gsec-auction-platform",
+  "title": "NDS-OM and the government securities auction platform",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Secondary & Infrastructure",
+    "topic_id": "0aee0e4f-e8fd-48e1-beca-f21df2f20766",
+    "microtopic_id": "ba164b72-afb0-458f-87f4-b413e45719e7",
+    "microtopic_name": "NDS-OM and the G-sec auction platform"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (FAQs)",
+    "Government Securities Act, 2006",
+    "RBI scheme for non-competitive bidding in auctions of government securities and Treasury bills",
+    "RBI Master Direction on access criteria for NDS-OM"
+  ],
+  "one_line": "Government securities are auctioned on RBI's e-Kuber system and traded on NDS-OM, an anonymous order-matching platform owned by RBI and run by CCIL, which also guarantees settlement on T+1.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was NDS-OM launched?",
+      "answer": "1 August 2005.",
+      "section_key": "ndsom"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who owns and who operates NDS-OM?",
+      "answer": "RBI owns it; the Clearing Corporation of India Ltd operates it and guarantees settlement.",
+      "section_key": "ndsom"
+    },
+    {
+      "key": "ekuber",
+      "prompt": "On which system are primary auctions of government securities held?",
+      "answer": "E-Kuber, the RBI's core banking solution.",
+      "section_key": "auction"
+    },
+    {
+      "key": "ncb",
+      "prompt": "How much of a dated G-sec auction is set aside for non-competitive bids?",
+      "answer": "Up to 5% of the notified amount.",
+      "section_key": "auction"
+    },
+    {
+      "key": "ncb-size",
+      "prompt": "What are the bid limits for a non-competitive bidder in dated G-secs?",
+      "answer": "Minimum ₹10,000; maximum ₹2 crore per security per auction.",
+      "section_key": "auction"
+    },
+    {
+      "key": "yield-price",
+      "prompt": "When is an auction yield-based and when price-based?",
+      "answer": "Yield-based for a new security, where the coupon is discovered; price-based for a reissue of an existing security.",
+      "section_key": "auction"
+    },
+    {
+      "key": "settle",
+      "prompt": "On what cycle do secondary market G-sec trades settle?",
+      "answer": "T+1, through CCIL as central counterparty.",
+      "section_key": "ndsom"
+    }
+  ],
+  "sections": [
+    {
+      "key": "map",
+      "title": "Two platforms, two markets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Market",
+            "Platform",
+            "Operator",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Primary",
+              "E-Kuber",
+              "RBI",
+              "Auctions of dated securities, Treasury bills and State Government Securities"
+            ],
+            [
+              "Secondary",
+              "NDS-OM",
+              "CCIL, on behalf of RBI",
+              "Anonymous order matching and reporting of over-the-counter deals"
+            ],
+            [
+              "Repo",
+              "CROMS and TREPS",
+              "CCIL group",
+              "Borrowing against government securities"
+            ],
+            [
+              "Call money",
+              "NDS-Call",
+              "CCIL group",
+              "Unsecured overnight funds"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "RBI is the government's debt manager under the RBI Act and the **Government Securities Act, 2006**. The original **Negotiated Dealing System (NDS)** of **February 2002** was a reporting and negotiation system. **NDS-OM** (Order Matching) replaced telephone dealing with a screen on **1 August 2005**."
+        }
+      ]
+    },
+    {
+      "key": "auction",
+      "title": "Primary auctions on e-Kuber",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Yield-based auction",
+              "definition": "Used for a **new** security. Bidders quote yields; the cut-off yield becomes the coupon."
+            },
+            {
+              "term": "Price-based auction",
+              "definition": "Used for a **reissue**. The coupon is known; bidders quote a price per ₹100 face value."
+            },
+            {
+              "term": "Uniform price auction",
+              "definition": "All successful bidders pay the cut-off price."
+            },
+            {
+              "term": "Multiple price auction",
+              "definition": "Each successful bidder pays the price it bid, so aggressive bidders pay more: the 'winner's curse'."
+            },
+            {
+              "term": "Notified amount",
+              "definition": "The amount the government announces it will borrow in that auction."
+            },
+            {
+              "term": "Devolvement",
+              "definition": "If bids are inadequate or too costly, RBI may reject them and place the shortfall with primary dealers, who underwrite every auction."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Calendar",
+              "text": "Dated securities are normally auctioned on **Fridays**, Treasury bills on **Wednesdays** and state securities on **Tuesdays**, under half-yearly or quarterly calendars."
+            },
+            {
+              "label": "Non-competitive bidding",
+              "text": "Small investors can bid without quoting a price. Up to **5%** of the notified amount of dated securities is set aside; allotment is at the **weighted average price** of competitive bids. Bid size is ₹10,000 to **₹2 crore**. For state securities the set-aside is up to 10%."
+            },
+            {
+              "label": "Who bids",
+              "text": "Banks and primary dealers bid directly. Others bid through them or, for individuals, through RBI Retail Direct."
+            },
+            {
+              "label": "Settlement",
+              "text": "Auction settlement is on the next working day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ndsom",
+      "title": "Secondary trading on NDS-OM",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anonymity",
+              "text": "Orders are matched on price-time priority without revealing the counterparty, so large participants cannot be front-run."
+            },
+            {
+              "label": "Members",
+              "text": "Direct members hold a Subsidiary General Ledger (SGL) account and a current account with RBI: banks, primary dealers, insurers, mutual funds and provident funds. Others trade through a **gilt account** with a custodian that holds a Constituents' SGL account."
+            },
+            {
+              "label": "Lot size",
+              "text": "The standard market lot is **₹5 crore**. An odd-lot segment handles smaller trades down to ₹10,000, and a web module lets gilt account holders trade directly."
+            },
+            {
+              "label": "Settlement",
+              "text": "All trades settle on **T+1** through **CCIL**, which acts as central counterparty and guarantees settlement on a delivery-versus-payment basis, with funds in RBI money."
+            },
+            {
+              "label": "Reporting",
+              "text": "Deals struck over the counter or on a request-for-quote basis must be reported on NDS-OM."
+            },
+            {
+              "label": "When-issued",
+              "text": "Trading in a security that has been notified for auction but not yet issued is allowed on NDS-OM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "RBI reissues ₹30,000 crore of an existing 10-year security in a multiple-price auction. Competitive bids are accepted down to a cut-off price of ₹101.20; the weighted average accepted price is ₹101.32. A retail investor bids non-competitively for ₹1 lakh face value. What is the non-competitive quota and what does she pay, ignoring accrued interest?",
+          "steps": [
+            "It is a reissue, so the auction is price-based.",
+            "Non-competitive quota = 5% × ₹30,000 crore = ₹1,500 crore.",
+            "She is allotted at the weighted average price of ₹101.32 per ₹100, not at the cut-off.",
+            "Cost = ₹1,00,000 × 101.32 ÷ 100 = ₹1,01,320, plus accrued interest from the last coupon date."
+          ],
+          "answer": "Quota ₹1,500 crore; she pays ₹1,01,320 plus accrued interest."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "E-Kuber",
+            "definition": "RBI's core banking system; hosts primary auctions where the government sells new securities."
+          },
+          "b": {
+            "term": "NDS-OM",
+            "definition": "Order-matching system for secondary trading in government securities among investors."
+          },
+          "difference": "E-Kuber is where securities are issued; NDS-OM is where they are traded afterwards.",
+          "test": "'Auction', 'cut-off' and 'notified amount' mean e-Kuber; 'anonymous order matching' means NDS-OM.",
+          "common_error": "Saying SEBI regulates NDS-OM. The government securities market is regulated by RBI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Operator of NDS-OM: CCIL (owner: RBI) (distractors: NSE, FIMMDA)."
+            },
+            {
+              "angle": "Year NDS-OM was launched: 2005 (distractor: 2002, the original NDS)."
+            },
+            {
+              "angle": "Non-competitive allotment price: weighted average of accepted competitive bids."
+            },
+            {
+              "angle": "Auction type for a new security: yield-based."
+            },
+            {
+              "angle": "Standard market lot on NDS-OM: ₹5 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

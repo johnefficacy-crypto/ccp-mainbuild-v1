@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mf-scheme-types-fund-of-funds",
+  "title": "Mutual fund scheme types and fund of funds",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Mutual Funds & Pooled Vehicles",
+    "topic_id": "9ad4bd0b-8718-46cb-9841-b5b31042f723",
+    "microtopic_id": "739faf06-bd8e-464f-8035-5927c492ca7a",
+    "microtopic_name": "Scheme types and fund of funds"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI circular on Categorization and Rationalization of Mutual Fund Schemes, 6 October 2017, as amended",
+    "SEBI (Mutual Funds) Regulations, 1996",
+    "SEBI Master Circular for Mutual Funds"
+  ],
+  "one_line": "SEBI's 2017 categorisation puts open-ended schemes into five groups (equity, debt, hybrid, solution-oriented, other), one scheme per category per fund house; a fund of funds holds at least 95% in underlying funds.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "groups",
+      "prompt": "What are the five groups of schemes under SEBI's categorisation?",
+      "answer": "Equity, debt, hybrid, solution-oriented and other schemes.",
+      "section_key": "groups"
+    },
+    {
+      "key": "large",
+      "prompt": "What must a large cap fund hold?",
+      "answer": "At least 80% of assets in large cap stocks: the top 100 companies by market capitalisation.",
+      "section_key": "equity"
+    },
+    {
+      "key": "mid-small",
+      "prompt": "How are mid cap and small cap companies defined?",
+      "answer": "Mid cap: 101st to 250th by full market capitalisation; small cap: 251st onwards.",
+      "section_key": "equity"
+    },
+    {
+      "key": "elss",
+      "prompt": "What is the lock-in of an ELSS?",
+      "answer": "Three years; it must hold at least 80% in equity.",
+      "section_key": "equity"
+    },
+    {
+      "key": "liquid",
+      "prompt": "What can a liquid fund invest in?",
+      "answer": "Debt and money market securities with maturity of up to 91 days.",
+      "section_key": "debt"
+    },
+    {
+      "key": "fof",
+      "prompt": "What must a fund of funds hold?",
+      "answer": "At least 95% of its assets in the underlying fund or funds.",
+      "section_key": "fof"
+    },
+    {
+      "key": "flexi",
+      "prompt": "What is the equity floor of a flexi cap fund?",
+      "answer": "65% in equity, with freedom across large, mid and small caps.",
+      "section_key": "equity"
+    }
+  ],
+  "sections": [
+    {
+      "key": "groups",
+      "title": "Why SEBI categorised schemes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 2017 a fund house could run several look-alike schemes, and names such as 'opportunities' or 'prudence' said little about the portfolio. SEBI's circular of **6 October 2017** defined categories with fixed characteristics and allowed **one scheme per category** per fund house (index funds, ETFs, funds of funds and sectoral or thematic funds are exceptions). Investors can now compare like with like."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Categories",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Equity",
+              "11",
+              "Large cap, mid cap, small cap, large and mid cap, multi cap, flexi cap, focused, value or contra, dividend yield, sectoral/thematic, ELSS"
+            ],
+            [
+              "Debt",
+              "16",
+              "Overnight, liquid, ultra short, low, short, medium and long duration, money market, corporate bond, credit risk, banking and PSU, gilt, floater, dynamic bond"
+            ],
+            [
+              "Hybrid",
+              "6",
+              "Conservative, balanced or aggressive, dynamic asset allocation, multi asset, arbitrage, equity savings"
+            ],
+            [
+              "Solution-oriented",
+              "2",
+              "Retirement fund, children's fund; five-year lock-in"
+            ],
+            [
+              "Other",
+              "2",
+              "Index funds and ETFs; fund of funds"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "By structure, schemes are **open-ended** (buy and sell at NAV any day), **close-ended** (fixed term, listed) or **interval** (open at set intervals)."
+        }
+      ]
+    },
+    {
+      "key": "equity",
+      "title": "Equity categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Minimum investment"
+          ],
+          "rows": [
+            [
+              "Large cap",
+              "80% in large cap stocks (1st to 100th by market capitalisation)"
+            ],
+            [
+              "Mid cap",
+              "65% in mid cap stocks (101st to 250th)"
+            ],
+            [
+              "Small cap",
+              "65% in small cap stocks (251st onwards)"
+            ],
+            [
+              "Large and mid cap",
+              "35% each in large cap and mid cap"
+            ],
+            [
+              "Multi cap",
+              "75% in equity, with at least 25% each in large, mid and small cap"
+            ],
+            [
+              "Flexi cap (added November 2020)",
+              "65% in equity, any mix of market capitalisation"
+            ],
+            [
+              "Focused",
+              "65% in equity; maximum 30 stocks"
+            ],
+            [
+              "Sectoral / thematic",
+              "80% in the sector or theme"
+            ],
+            [
+              "ELSS",
+              "80% in equity; three-year lock-in; tax deduction under the old regime"
+            ],
+            [
+              "Value, contra, dividend yield",
+              "65% in equity following the stated strategy"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Association of Mutual Funds in India publishes the list of large, mid and small cap stocks every six months."
+        }
+      ]
+    },
+    {
+      "key": "debt",
+      "title": "Debt and hybrid categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Overnight",
+              "Securities maturing in 1 day"
+            ],
+            [
+              "Liquid",
+              "Maturity up to 91 days"
+            ],
+            [
+              "Ultra short / low / short duration",
+              "Macaulay duration of 3-6 months / 6-12 months / 1-3 years"
+            ],
+            [
+              "Medium / medium to long / long duration",
+              "Macaulay duration of 3-4 years / 4-7 years / above 7 years"
+            ],
+            [
+              "Corporate bond",
+              "80% in AA+ and above rated corporate bonds"
+            ],
+            [
+              "Credit risk",
+              "65% in AA and below rated corporate bonds"
+            ],
+            [
+              "Banking and PSU",
+              "80% in debt of banks, PSUs and public financial institutions"
+            ],
+            [
+              "Gilt",
+              "80% in government securities"
+            ],
+            [
+              "Conservative hybrid",
+              "10-25% equity; 75-90% debt"
+            ],
+            [
+              "Aggressive hybrid",
+              "65-80% equity; 20-35% debt"
+            ],
+            [
+              "Arbitrage",
+              "65% in equity and equity-related arbitrage positions"
+            ],
+            [
+              "Multi asset allocation",
+              "At least three asset classes, 10% minimum in each"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fof",
+      "title": "Fund of funds",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "A scheme that invests in units of **other mutual fund schemes** instead of securities directly; at least **95%** of its assets must be in the underlying fund or funds."
+            },
+            {
+              "label": "Types",
+              "text": "Domestic (for example an asset allocation fund of funds or one feeding into a gold ETF) and overseas (a **feeder fund** into a foreign fund, within industry-wide overseas investment limits)."
+            },
+            {
+              "label": "Cost",
+              "text": "The investor bears the fund of funds' own expenses and those of the underlying schemes, within an overall cap."
+            },
+            {
+              "label": "Tax",
+              "text": "Treated according to the underlying asset mix, not automatically as equity."
+            },
+            {
+              "label": "Use",
+              "text": "One-stop diversification across managers or asset classes, and access to ETFs without a demat account."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify these schemes: (a) holds 70% in companies ranked 120 to 240 by market capitalisation and 30% in large caps; (b) holds 90% in Treasury bills and commercial paper maturing within 60 days; (c) holds 97% in units of a US technology index fund; (d) holds 28 stocks, 85% in equity across all sizes.",
+          "steps": [
+            "(a) More than 65% in mid cap stocks (101st to 250th): a mid cap fund.",
+            "(b) All instruments mature within 91 days: a liquid fund.",
+            "(c) At least 95% in another fund's units: a fund of funds (overseas feeder).",
+            "(d) Up to 30 stocks with at least 65% in equity: a focused fund. It also meets the flexi cap floor, but the 30-stock limit is what the fund house would have to commit to under the focused category."
+          ],
+          "answer": "(a) Mid cap; (b) liquid; (c) fund of funds; (d) focused fund."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two categories often mixed up",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Multi cap fund",
+            "definition": "At least 75% in equity with a minimum 25% each in large, mid and small caps."
+          },
+          "b": {
+            "term": "Flexi cap fund",
+            "definition": "At least 65% in equity with no minimum in any market-cap segment."
+          },
+          "difference": "Multi cap has fixed segment minimums; flexi cap leaves the mix to the manager.",
+          "test": "'25% each' means multi cap.",
+          "common_error": "Calling stocks ranked 101 to 250 small caps. They are mid caps."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mf-categories",
+              "claim": "Scheme categorisation framework",
+              "value": "Five groups under the 6 October 2017 circular, as amended; SEBI proposed revisions in 2025",
+              "as_of": "2020-11-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum large cap holding of a large cap fund: 80%."
+            },
+            {
+              "angle": "Mid cap companies by rank: 101st to 250th."
+            },
+            {
+              "angle": "Lock-in period of ELSS: three years."
+            },
+            {
+              "angle": "Maximum number of stocks in a focused fund: 30."
+            },
+            {
+              "angle": "Minimum investment of a fund of funds in underlying funds: 95%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

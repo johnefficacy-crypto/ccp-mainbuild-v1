@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-ppp-models-sponsoring-authority",
+  "title": "PPP models and the project sponsoring authority",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Alternate Finance & PPP",
+    "topic_id": "163b5155-15f7-4154-a510-73e5e11a0f9a",
+    "microtopic_id": "d17a9a7b-d3dd-4b7f-910c-160c168fa6a3",
+    "microtopic_name": "PPP models and the project sponsoring authority"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Economic Affairs, Scheme for Financial Support to PPPs in Infrastructure (VGF Scheme), 2006, as revamped in 2020",
+    "Department of Economic Affairs, Guidelines for Formulation, Appraisal and Approval of Central Sector PPP Projects",
+    "India Infrastructure Project Development Fund (IIPDF) Scheme, notified 3 November 2022"
+  ],
+  "one_line": "In a PPP the sponsoring authority (the ministry or public body owning the project) awards a long concession; central projects are appraised by the PPPAC and may get Viability Gap Funding up to 40%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What makes an arrangement a PPP rather than a works contract?",
+      "answer": "A long-term contract in which the private party invests or manages, bears substantial risk and is paid by performance or user charges.",
+      "section_key": "what"
+    },
+    {
+      "key": "sponsor",
+      "prompt": "Who is the project sponsoring authority?",
+      "answer": "The ministry, state government or statutory body that owns the project, runs the bid and signs the concession agreement.",
+      "section_key": "process"
+    },
+    {
+      "key": "pppac",
+      "prompt": "Which body appraises central-sector PPP projects?",
+      "answer": "The Public Private Partnership Appraisal Committee, chaired by the Secretary, Department of Economic Affairs.",
+      "section_key": "process"
+    },
+    {
+      "key": "vgf",
+      "prompt": "What is the VGF ceiling for economic infrastructure?",
+      "answer": "20% of total project cost from the Centre plus up to 20% from the sponsoring authority: 40% in all.",
+      "section_key": "support"
+    },
+    {
+      "key": "vgf-form",
+      "prompt": "In what form is Viability Gap Funding given?",
+      "answer": "A capital grant at the construction stage, decided by competitive bidding: the lowest grant sought wins.",
+      "section_key": "support"
+    },
+    {
+      "key": "iipdf",
+      "prompt": "What does the IIPDF fund?",
+      "answer": "The cost of transaction advisers and project development for PPP projects, up to ₹5 crore a project.",
+      "section_key": "support"
+    },
+    {
+      "key": "swiss",
+      "prompt": "What is the Swiss challenge method?",
+      "answer": "An unsolicited proposal is opened to rival bids; the original proposer gets the right to match the best bid.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What counts as a PPP",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **public-private partnership** is a long-term contract between a public authority and a private party to provide a public asset or service, in which the private party invests or manages, **bears a substantial share of risk**, and is paid through user charges or performance-linked payments. The asset normally returns to the public side when the concession ends. A plain works contract (EPC) or the outright sale of a public enterprise is not a PPP."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Private role",
+            "Typical term"
+          ],
+          "rows": [
+            [
+              "Service contract",
+              "Performs a defined task for a fee (billing, meter reading)",
+              "1-3 years"
+            ],
+            [
+              "Management contract",
+              "Manages a public facility; public side funds capital",
+              "3-5 years"
+            ],
+            [
+              "Lease (affermage)",
+              "Operates and maintains, collects revenue, pays lease rent",
+              "10-15 years"
+            ],
+            [
+              "Concession: BOT / DBFOT",
+              "Designs, finances, builds and operates; recovers through tolls or annuities",
+              "15-30 years"
+            ],
+            [
+              "BOO / BOOT",
+              "Builds and owns; may or may not transfer",
+              "Long or perpetual"
+            ],
+            [
+              "Joint venture",
+              "Shares equity and control with the public partner",
+              "Open-ended"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "The sponsoring authority and the approval chain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **project sponsoring authority** is the public body that owns the project: a central ministry, a statutory body such as NHAI or a port authority, a state government or an urban local body. It prepares the feasibility report, runs the bid, signs the concession agreement and monitors performance."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bidding",
+              "text": "Normally two stages: Request for Qualification (RFQ), then Request for Proposal (RFP) with a single financial bid parameter such as lowest grant, highest premium or highest revenue share."
+            },
+            {
+              "label": "PPPAC",
+              "text": "Central-sector PPP projects above the delegated threshold are appraised by the **Public Private Partnership Appraisal Committee**, chaired by the **Secretary, Department of Economic Affairs**, before the competent authority approves them."
+            },
+            {
+              "label": "Model documents",
+              "text": "Sector-wise Model Concession Agreements standardise risk allocation and cut negotiation time."
+            },
+            {
+              "label": "Swiss challenge",
+              "text": "For an unsolicited proposal, rival bids are invited and the original proponent may match the best one. The Kelkar Committee (2015) advised against routine use."
+            },
+            {
+              "label": "Contingent liability",
+              "text": "Guarantees and termination payments are liabilities of the authority and must be disclosed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Central support schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it gives",
+            "Key number"
+          ],
+          "rows": [
+            [
+              "VGF, economic infrastructure",
+              "Capital grant to make a project commercially viable",
+              "Centre up to 20% of total project cost; sponsoring authority up to another 20%"
+            ],
+            [
+              "VGF sub-scheme 1, social sectors (2020)",
+              "Capital grant for water, waste, health and education projects",
+              "Centre up to 30%; state or sponsoring authority up to 30%"
+            ],
+            [
+              "VGF sub-scheme 2, pilot health and education (2020)",
+              "Capital grant plus operating support",
+              "Centre up to 40% of capital cost and 25% of O&M cost for the first five years"
+            ],
+            [
+              "IIPDF (2022)",
+              "Funds transaction advisers for project development",
+              "Up to ₹5 crore a project"
+            ],
+            [
+              "IIFCL (2006)",
+              "Long-term debt to viable infrastructure projects",
+              "Lends up to 20% of project cost"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pipelines set the demand for PPPs: the **National Infrastructure Pipeline** (₹111 lakh crore, FY2020-25) and the **National Monetisation Pipeline** (₹6 lakh crore, FY2022-25), with a second monetisation plan for 2025-30 announced in the Union Budget 2025-26."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmp2",
+              "claim": "Second asset monetisation plan, 2025-30",
+              "value": "₹10 lakh crore of capital to be ploughed back into new projects",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2025-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the VGF rule",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A state road PPP has a total project cost of ₹500 crore. Bidders quote the grant they need: A ₹150 crore, B ₹90 crore, C ₹230 crore. Who wins, and who pays the grant?",
+          "steps": [
+            "The bid parameter is the lowest VGF sought, so B (₹90 crore) is the preferred bidder.",
+            "C's bid exceeds the 40% ceiling (₹200 crore) and cannot be funded under the scheme.",
+            "Centre's ceiling = 20% × ₹500 crore = ₹100 crore. B's ₹90 crore falls within it.",
+            "Had B needed ₹150 crore, the Centre would give ₹100 crore and the state up to ₹50 crore."
+          ],
+          "answer": "B wins; the whole ₹90 crore can come from the Centre's 20% window."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PPP concession",
+            "definition": "Private party finances and operates the asset for years, carries risk, and returns the asset at the end."
+          },
+          "b": {
+            "term": "Privatisation",
+            "definition": "Ownership of a public enterprise or asset passes permanently to the private buyer."
+          },
+          "difference": "A PPP keeps public ownership and reverts; privatisation transfers ownership for good.",
+          "test": "A concession period and a handback clause mean PPP.",
+          "common_error": "Calling an EPC contract a PPP. The contractor takes no financing or demand risk."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chair of the PPPAC: Secretary, Department of Economic Affairs (distractors: Finance Secretary, CEO NITI Aayog)."
+            },
+            {
+              "angle": "Total VGF available for an economic-sector PPP: 40% (20% Centre + 20% sponsoring authority)."
+            },
+            {
+              "angle": "Bid parameter under the VGF scheme: lowest grant sought."
+            },
+            {
+              "angle": "Swiss challenge: right of the original proponent to match the best counter-bid."
+            },
+            {
+              "angle": "Scheme that funds transaction advisory costs: IIPDF (distractors: VGF, NIIF, IIFCL)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-certificates-of-deposit",
+  "title": "Certificates of deposit: denomination and maturity",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "aadffd0f-e754-42e1-9395-bb2589fa1c37",
+    "microtopic_name": "Certificates of deposit — denomination and maturity"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Certificate of Deposit) Directions, 2021 (4 June 2021)",
+    "Report of the Working Group on the Money Market (Vaghul Committee), 1987",
+    "FIMMDA operational guidelines on certificates of deposit"
+  ],
+  "one_line": "A certificate of deposit is a negotiable demat instrument issued by banks for 7 days to one year in a minimum denomination of ₹5 lakh; financial institutions issue for one to three years.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When were certificates of deposit introduced in India?",
+      "answer": "June 1989, following the Vaghul Committee's report.",
+      "section_key": "what"
+    },
+    {
+      "key": "denom",
+      "prompt": "What is the minimum denomination of a CD?",
+      "answer": "₹5 lakh, and in multiples of ₹5 lakh thereafter.",
+      "section_key": "terms"
+    },
+    {
+      "key": "bank-tenor",
+      "prompt": "What is the maturity range of a CD issued by a bank?",
+      "answer": "Not less than 7 days and not more than one year.",
+      "section_key": "terms"
+    },
+    {
+      "key": "fi-tenor",
+      "prompt": "What is the maturity range of a CD issued by a financial institution?",
+      "answer": "Not less than one year and not more than three years.",
+      "section_key": "terms"
+    },
+    {
+      "key": "issuers",
+      "prompt": "Which banks can issue CDs?",
+      "answer": "Scheduled commercial banks, regional rural banks and small finance banks.",
+      "section_key": "terms"
+    },
+    {
+      "key": "form",
+      "prompt": "In what form are CDs issued?",
+      "answer": "Only in dematerialised form, held with a SEBI-registered depository.",
+      "section_key": "terms"
+    },
+    {
+      "key": "loan",
+      "prompt": "Can a bank lend against a CD it has issued?",
+      "answer": "No; loans against CDs are not permitted, though buyback is allowed after seven days.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What a CD is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **certificate of deposit (CD)** is a negotiable, unsecured money market instrument issued by a bank against funds deposited with it for a fixed period. It is a **term deposit that can be traded**. The Vaghul Committee (1987) recommended it to widen the money market, and RBI introduced it in **June 1989**. Banks use CDs to raise bulk funds quickly when deposit growth lags credit growth; rates therefore rise when liquidity is tight, especially near the financial year-end. The rules are in the **Certificate of Deposit Directions, 2021**."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms under the 2021 Directions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Issuers",
+              "Scheduled commercial banks, regional rural banks, small finance banks; All-India Financial Institutions permitted by RBI"
+            ],
+            [
+              "Investors",
+              "All persons resident in India; non-residents on a non-repatriable basis"
+            ],
+            [
+              "Denomination",
+              "Minimum ₹5 lakh, in multiples of ₹5 lakh"
+            ],
+            [
+              "Tenor, banks",
+              "7 days to 1 year"
+            ],
+            [
+              "Tenor, financial institutions",
+              "1 year to 3 years"
+            ],
+            [
+              "Form",
+              "Dematerialised only"
+            ],
+            [
+              "Pricing",
+              "At a discount to face value; may also carry a fixed or floating rate linked to a transparent benchmark"
+            ],
+            [
+              "Reserves",
+              "The issuing bank maintains CRR and SLR on the issue price"
+            ],
+            [
+              "Loans and buyback",
+              "No loans against CDs; buyback permitted only after 7 days from issue, at market price, offered to all holders"
+            ],
+            [
+              "Settlement",
+              "T+0 or T+1"
+            ],
+            [
+              "Reporting",
+              "Primary issues and secondary trades reported to the F-TRAC platform of the Clearing Corporation of India group"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Transfer",
+              "text": "Freely transferable by debit and credit of demat accounts; there is no lock-in."
+            },
+            {
+              "label": "Stamp duty",
+              "text": "Payable on issue."
+            },
+            {
+              "label": "Payments banks",
+              "text": "Cannot issue CDs, since they may accept only demand deposits."
+            },
+            {
+              "label": "Before 2021",
+              "text": "The minimum denomination was ₹1 lakh and physical issue as a promissory note was possible; quoting those is a common error."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cd-denom",
+              "claim": "Minimum denomination of a certificate of deposit",
+              "value": "₹5 lakh",
+              "as_of": "2021-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "price",
+      "title": "Pricing a CD",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Issue price of a discounted CD",
+          "latex": "P = \\frac{F}{1 + y \\times \\dfrac{d}{365}}"
+        },
+        {
+          "type": "formula",
+          "label": "Yield from price",
+          "latex": "y = \\frac{F - P}{P} \\times \\frac{365}{d}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank issues a 91-day CD of face value ₹5 lakh at a yield of 7% a year. Find the issue price. If the holder sells it after 30 days when the market yield for the remaining 61 days is 6.80%, what price does she get and what return has she earned?",
+          "steps": [
+            "Issue price = 5,00,000 ÷ (1 + 0.07 × 91 ÷ 365) = 5,00,000 ÷ 1.017452 = ₹4,91,424.",
+            "Sale price with 61 days left = 5,00,000 ÷ (1 + 0.068 × 61 ÷ 365) = 5,00,000 ÷ 1.011364 = ₹4,94,382.",
+            "Gain over 30 days = 4,94,382 − 4,91,424 = ₹2,958.",
+            "Annualised return = 2,958 ÷ 4,91,424 × 365 ÷ 30 = 7.32%.",
+            "The return exceeds 7% because yields fell after she bought."
+          ],
+          "answer": "Issue price ₹4,91,424; sale price ₹4,94,382; holding return 7.32% a year."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "CD against a fixed deposit and CP",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Certificate of deposit",
+            "Bank fixed deposit",
+            "Commercial paper"
+          ],
+          "rows": [
+            [
+              "Issuer",
+              "Banks and financial institutions",
+              "Banks",
+              "Companies, NBFCs and other eligible entities"
+            ],
+            [
+              "Negotiable",
+              "Yes",
+              "No",
+              "Yes"
+            ],
+            [
+              "Minimum size",
+              "₹5 lakh",
+              "Small amounts",
+              "₹5 lakh"
+            ],
+            [
+              "Premature withdrawal",
+              "Not from the bank; sell in the market",
+              "Allowed, usually with penalty",
+              "Not from the issuer; sell in the market"
+            ],
+            [
+              "Deposit insurance",
+              "Covered as a deposit, within the DICGC limit",
+              "Covered within the DICGC limit",
+              "Not applicable"
+            ],
+            [
+              "Credit rating",
+              "Not mandatory",
+              "Not applicable",
+              "Mandatory"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mutual funds, especially liquid and money market schemes, are the largest buyers of CDs. FBIL publishes a CD curve used for valuation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Certificate of deposit",
+            "definition": "Issued by banks and financial institutions; a negotiable deposit; 7 days to 1 year for banks."
+          },
+          "b": {
+            "term": "Commercial paper",
+            "definition": "Issued by companies and NBFCs; an unsecured promissory note; 7 days to 1 year."
+          },
+          "difference": "The issuer: a CD is a bank's liability, CP a company's.",
+          "test": "A bank raising funds means CD; a company raising working capital means CP.",
+          "common_error": "Quoting ₹1 lakh as the minimum denomination of a CD. It is ₹5 lakh since 2021."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum denomination of a CD: ₹5 lakh (distractors: ₹1 lakh, ₹25 lakh)."
+            },
+            {
+              "angle": "Maturity of a CD issued by a bank: 7 days to 1 year."
+            },
+            {
+              "angle": "Maturity of a CD issued by an All-India Financial Institution: 1 to 3 years."
+            },
+            {
+              "angle": "Bank category that cannot issue CDs: payments banks."
+            },
+            {
+              "angle": "Year CDs were introduced in India: 1989."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

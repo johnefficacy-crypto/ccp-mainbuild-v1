@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-rbi-payments-vision-4es",
+  "title": "RBI Payments Vision 2025 and the 4Es",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "4ac5fc1d-9fcf-4772-bd60-d9cfa9f8e673",
+    "microtopic_name": "RBI Payments Vision and the 4Es"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Payments Vision 2025, 17 June 2022",
+    "RBI, Payment and Settlement Systems in India: Vision 2019-2021",
+    "RBI press releases on the RBI Digital Payments Index",
+    "Payment and Settlement Systems Act, 2007: Section 3 (Payments Regulatory Board)"
+  ],
+  "one_line": "Payments Vision 2025, released on 17 June 2022, has the theme 'E-Payments for Everyone, Everywhere, Everytime' (the 4Es) and five goalposts: integrity, inclusion, innovation, institutionalisation and internationalisation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "theme",
+      "prompt": "What is the theme of Payments Vision 2025?",
+      "answer": "E-Payments for Everyone, Everywhere, Everytime: the 4Es.",
+      "section_key": "vision"
+    },
+    {
+      "key": "date",
+      "prompt": "When was Payments Vision 2025 released?",
+      "answer": "17 June 2022.",
+      "section_key": "vision"
+    },
+    {
+      "key": "goalposts",
+      "prompt": "What are the five anchor goalposts of Vision 2025?",
+      "answer": "Integrity, Inclusion, Innovation, Institutionalisation and Internationalisation.",
+      "section_key": "vision"
+    },
+    {
+      "key": "prev",
+      "prompt": "What was the theme of Vision 2019-21?",
+      "answer": "Empowering Exceptional (E)payment Experience, with goalposts of competition, cost, convenience and confidence.",
+      "section_key": "earlier"
+    },
+    {
+      "key": "dpi-base",
+      "prompt": "What is the base of the RBI Digital Payments Index?",
+      "answer": "March 2018 = 100.",
+      "section_key": "dpi"
+    },
+    {
+      "key": "dpi-weight",
+      "prompt": "Which parameter has the highest weight in the RBI-DPI?",
+      "answer": "Payment Performance, 45%.",
+      "section_key": "dpi"
+    },
+    {
+      "key": "prb",
+      "prompt": "Which body now regulates payment systems within RBI?",
+      "answer": "The Payments Regulatory Board, which replaced the Board for Regulation and Supervision of Payment and Settlement Systems in May 2025.",
+      "section_key": "dpi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "vision",
+      "title": "Payments Vision 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI publishes a 'vision document' every few years to set the direction for payment systems. **Payments Vision 2025** was released on **17 June 2022** and covers the period to December 2025. Its core theme is **'E-Payments for Everyone, Everywhere, Everytime' (4Es)**, and its stated aim is to give every user safe, secure, fast, convenient, accessible and affordable e-payment options."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Goalpost (the five 'I's)",
+            "Illustrative initiatives"
+          ],
+          "rows": [
+            [
+              "Integrity",
+              "Data localisation review; 'on-us' fraud reporting; legal entity identifier for large payments; guidelines on payment aggregators and gateways"
+            ],
+            [
+              "Inclusion",
+              "Geo-tagging of acceptance infrastructure; Payments Infrastructure Development Fund; UPI for feature phones; offline payments"
+            ],
+            [
+              "Innovation",
+              "Central bank digital currency; credit on UPI; Internet of Things payments; alternatives to OTP-based authentication"
+            ],
+            [
+              "Institutionalisation",
+              "Review of the PSS Act; a payments advisory council; regulation of BigTechs and FinTechs in payments; a self-regulatory organisation"
+            ],
+            [
+              "Internationalisation",
+              "Global outreach of UPI, RuPay, RTGS and NEFT; linking with fast payment systems abroad; rupee in cross-border trade settlement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The document lists **47 specific initiatives** and **10 expected outcomes**."
+        }
+      ]
+    },
+    {
+      "key": "outcomes",
+      "title": "Expected outcomes by 2025",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Cheque volume to fall below **0.25%** of total retail payments."
+            },
+            {
+              "text": "More than a **three-fold** increase in the number of digital payment transactions."
+            },
+            {
+              "text": "UPI to grow at an average of **50%** a year and IMPS and NEFT at **20%**."
+            },
+            {
+              "text": "Payment transaction turnover to rise to **8 times GDP**."
+            },
+            {
+              "text": "Debit card transactions at point of sale to grow 20%, and debit card usage to surpass credit cards in value."
+            },
+            {
+              "text": "Prepaid payment instrument transactions to grow **150%**."
+            },
+            {
+              "text": "Card acceptance infrastructure to reach **250 lakh** touch points."
+            },
+            {
+              "text": "Registered mobile-based transaction customers to grow at 50% a year."
+            },
+            {
+              "text": "Cash in circulation as a percentage of GDP to fall."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Several were overtaken by events: UPI grew far faster than the plan, while debit card usage at merchants fell as UPI replaced it."
+        }
+      ]
+    },
+    {
+      "key": "earlier",
+      "title": "Earlier vision documents",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Vision",
+            "Theme",
+            "Goalposts"
+          ],
+          "rows": [
+            [
+              "Vision 2018",
+              "Building best-of-class payment and settlement systems for a 'less-cash' India",
+              "Coverage, convenience, confidence, convergence and cost"
+            ],
+            [
+              "Vision 2019-21",
+              "Empowering Exceptional (E)payment Experience",
+              "Competition, cost, convenience and confidence: 36 action points, 12 outcomes"
+            ],
+            [
+              "Vision 2025",
+              "E-Payments for Everyone, Everywhere, Everytime",
+              "Integrity, inclusion, innovation, institutionalisation and internationalisation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Outcomes of the 2019-21 cycle included 24x7 NEFT and RTGS, the Payments Infrastructure Development Fund, an online dispute resolution system, the Digital Payments Index and a framework for self-regulatory organisations."
+        }
+      ]
+    },
+    {
+      "key": "dpi",
+      "title": "Measuring progress: the RBI-DPI",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **RBI Digital Payments Index (RBI-DPI)**, launched in **January 2021**, measures the extent of digitisation of payments. Its base is **March 2018 = 100** and it is published **half-yearly**, for March and September."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Parameter",
+            "Weight"
+          ],
+          "rows": [
+            [
+              "Payment Enablers",
+              "25%"
+            ],
+            [
+              "Payment Infrastructure: demand-side factors",
+              "10%"
+            ],
+            [
+              "Payment Infrastructure: supply-side factors",
+              "15%"
+            ],
+            [
+              "Payment Performance",
+              "45%"
+            ],
+            [
+              "Consumer Centricity",
+              "5%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rbi-dpi",
+              "claim": "RBI Digital Payments Index",
+              "value": "493.22 for March 2025",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The RBI-DPI was 100 in March 2018, 445.50 in March 2024 and 493.22 in March 2025. What do the figures say?",
+          "steps": [
+            "Index of 493.22 means digital payment adoption, on the five parameters, was about 4.93 times its March 2018 level.",
+            "Growth over the year = (493.22 − 445.50) ÷ 445.50 = 10.7%.",
+            "Compound annual growth over seven years = (493.22 ÷ 100)^(1/7) − 1 = about 25.6% a year.",
+            "Payment Performance, with a 45% weight, drives most of the movement, so rising UPI volume and value dominate the index."
+          ],
+          "answer": "Nearly five times the March 2018 level; up 10.7% in the year."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Payments Regulatory Board",
+              "text": "Under the amended Section 3 of the PSS Act, a six-member **Payments Regulatory Board** chaired by the Governor replaced the Board for Regulation and Supervision of Payment and Settlement Systems in **May 2025**; three members are nominated by the Central Government. The financial-sector-acts note on the PSS Act covers it."
+            },
+            {
+              "label": "Next cycle",
+              "text": "Vision 2025 ran to December 2025; check RBI's site for its successor document."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "4Es",
+            "definition": "Theme of Vision 2025: E-Payments for Everyone, Everywhere, Everytime."
+          },
+          "b": {
+            "term": "Five 'I's",
+            "definition": "Goalposts of Vision 2025: integrity, inclusion, innovation, institutionalisation, internationalisation."
+          },
+          "difference": "The 4Es are the slogan; the five 'I's are the pillars under which initiatives are grouped.",
+          "test": "A question on 'theme' wants the 4Es; one on 'anchor goalposts' wants the five 'I's.",
+          "common_error": "Mixing them with the four Cs of Vision 2019-21: competition, cost, convenience, confidence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Theme of Payments Vision 2025: E-Payments for Everyone, Everywhere, Everytime."
+            },
+            {
+              "angle": "Number of anchor goalposts in Vision 2025: five."
+            },
+            {
+              "angle": "Goalpost not part of Vision 2025: competition (it belongs to Vision 2019-21)."
+            },
+            {
+              "angle": "Base period of the RBI Digital Payments Index: March 2018."
+            },
+            {
+              "angle": "Weight of Payment Performance in the RBI-DPI: 45%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

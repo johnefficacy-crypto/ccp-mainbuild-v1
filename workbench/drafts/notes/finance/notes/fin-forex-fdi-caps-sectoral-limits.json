@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-fdi-caps-sectoral-limits",
+  "title": "FDI caps and sectoral limits",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "c4012952-1df1-4ce4-a6ce-f54083541fd6",
+    "microtopic_name": "FDI caps and sectoral limits"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management (Non-debt Instruments) Rules, 2019: Schedule I",
+    "DPIIT Consolidated FDI Policy Circular, 15 October 2020, and later Press Notes",
+    "Press Note 3 (2020 Series), 17 April 2020",
+    "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025"
+  ],
+  "one_line": "FDI enters under the automatic or government route up to a sectoral cap in the NDI Rules, 2019: private banks 74%, public sector banks 20%, multi-brand retail 51%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "routes",
+      "prompt": "What are the two entry routes for FDI?",
+      "answer": "Automatic route, with no prior approval, and government route, with prior approval of the administrative ministry.",
+      "section_key": "routes"
+    },
+    {
+      "key": "ten",
+      "prompt": "What holding in a listed company is treated as FDI rather than portfolio investment?",
+      "answer": "10% or more of the post-issue paid-up equity capital on a fully diluted basis.",
+      "section_key": "routes"
+    },
+    {
+      "key": "pvt-bank",
+      "prompt": "What is the FDI cap in private sector banks?",
+      "answer": "74%: up to 49% automatic and beyond that with government approval.",
+      "section_key": "caps"
+    },
+    {
+      "key": "psb",
+      "prompt": "What is the FDI cap in public sector banks?",
+      "answer": "20%, under the government route.",
+      "section_key": "caps"
+    },
+    {
+      "key": "pn3",
+      "prompt": "What does Press Note 3 of 2020 require?",
+      "answer": "Government approval for investment from countries sharing a land border with India, or where the beneficial owner is from such a country.",
+      "section_key": "routes"
+    },
+    {
+      "key": "mbrt",
+      "prompt": "What is the cap for multi-brand retail trading?",
+      "answer": "51%, under the government route.",
+      "section_key": "caps"
+    },
+    {
+      "key": "fipb",
+      "prompt": "Which body was abolished in 2017?",
+      "answer": "The Foreign Investment Promotion Board; approvals moved to administrative ministries through the Foreign Investment Facilitation Portal.",
+      "section_key": "routes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "routes",
+      "title": "Framework and routes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Foreign direct investment (FDI)** is investment by a person resident outside India in an unlisted Indian company, or in **10% or more** of the post-issue paid-up equity of a listed company. Below 10% in a listed company it is foreign portfolio investment. Policy is made by the **Department for Promotion of Industry and Internal Trade (DPIIT)** through Press Notes. It takes legal effect through the **FEMA (Non-debt Instruments) Rules, 2019**, made by the Central Government; RBI prescribes reporting and payment rules."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Automatic route",
+              "text": "No prior approval; the investee reports to RBI through the FIRMS portal after the investment."
+            },
+            {
+              "label": "Government route",
+              "text": "Prior approval from the administrative ministry, applied for on the **Foreign Investment Facilitation Portal**. The **Foreign Investment Promotion Board** was abolished in **2017**."
+            },
+            {
+              "label": "Sectoral cap",
+              "text": "The maximum total foreign investment, direct and indirect, in a company in that sector."
+            },
+            {
+              "label": "Press Note 3 of 2020",
+              "text": "An entity of a country sharing a **land border** with India, or whose beneficial owner is situated in or is a citizen of such a country, may invest only under the government route."
+            },
+            {
+              "label": "Conditions",
+              "text": "Many sectors add conditions such as minimum capitalisation, local sourcing or Indian management control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "caps",
+      "title": "Caps to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sector",
+            "Cap",
+            "Route"
+          ],
+          "rows": [
+            [
+              "Insurance companies",
+              "100%, subject to conditions (74% earlier)",
+              "Automatic"
+            ],
+            [
+              "Insurance intermediaries",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Pension sector",
+              "49%",
+              "Automatic"
+            ],
+            [
+              "Private sector banks",
+              "74%",
+              "Automatic up to 49%; government beyond"
+            ],
+            [
+              "Public sector banks",
+              "20%",
+              "Government"
+            ],
+            [
+              "Stock exchanges, clearing corporations, depositories",
+              "49%",
+              "Automatic"
+            ],
+            [
+              "Life Insurance Corporation of India",
+              "20%",
+              "Automatic"
+            ],
+            [
+              "Defence manufacturing",
+              "100%",
+              "Automatic up to 74%; government beyond"
+            ],
+            [
+              "Telecom services",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Single-brand retail trading",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Multi-brand retail trading",
+              "51%",
+              "Government"
+            ],
+            [
+              "E-commerce, marketplace model",
+              "100%; inventory model not permitted",
+              "Automatic"
+            ],
+            [
+              "Print media: newspapers and news periodicals",
+              "26%",
+              "Government"
+            ],
+            [
+              "Digital news media",
+              "26%",
+              "Government"
+            ],
+            [
+              "News and current affairs TV channels; FM radio",
+              "49%",
+              "Government"
+            ],
+            [
+              "Scheduled air transport service",
+              "100%",
+              "Automatic up to 49%; government beyond"
+            ],
+            [
+              "Pharmaceuticals",
+              "Greenfield 100% automatic; brownfield 100%",
+              "Brownfield: automatic up to 74%, government beyond"
+            ],
+            [
+              "Satellites: manufacture and operation",
+              "100%",
+              "Automatic up to 74%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi-insurance",
+              "claim": "FDI limit in Indian insurance companies",
+              "value": "100%, for insurers investing the entire premium in India (raised from 74%)",
+              "as_of": "2025-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance; DPIIT"
+            },
+            {
+              "key": "fdi-inflow",
+              "claim": "Gross FDI inflows, 2024-25",
+              "value": "About USD 81 billion (provisional)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "DPIIT; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prohibited",
+      "title": "Prohibited sectors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Lottery business, including government, private and online lotteries."
+            },
+            {
+              "text": "Gambling and betting, including casinos."
+            },
+            {
+              "text": "Chit funds and Nidhi companies."
+            },
+            {
+              "text": "Trading in transferable development rights."
+            },
+            {
+              "text": "Real estate business or construction of farm houses. (Development of townships and construction projects is permitted, and REITs are not 'real estate business'.)"
+            },
+            {
+              "text": "Manufacture of cigars, cheroots, cigarillos and cigarettes, and of tobacco substitutes."
+            },
+            {
+              "text": "Sectors not open to private investment: atomic energy and railway operations, other than permitted activities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foreign technology collaboration in any form is also barred for lottery, gambling and betting."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the caps",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A listed private sector bank has total foreign holding of 45%. A foreign fund wants to buy shares that would take foreign holding to 60%; a separate investor from a country sharing a land border with India wants 2%. What approvals are needed?",
+          "steps": [
+            "Private sector banks: FDI up to 49% is under the automatic route.",
+            "Going from 45% to 60% crosses 49%, so the part above 49% needs government approval; the overall ceiling is 74%, so 60% is permissible.",
+            "Separately, RBI's prior approval is needed for any person acquiring 5% or more of a bank's paid-up capital or voting rights, under the Banking Regulation Act.",
+            "The land-border investor needs government approval under Press Note 3 of 2020, however small the stake and whatever the sectoral route."
+          ],
+          "answer": "Government approval for the holding above 49%; RBI approval for a 5% or larger acquisition; government approval for the land-border investor."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FDI",
+            "definition": "Investment in an unlisted company, or 10% or more of a listed company's equity; lasting interest and control."
+          },
+          "b": {
+            "term": "FPI",
+            "definition": "Investment by a registered foreign portfolio investor of less than 10% in a listed company."
+          },
+          "difference": "The 10% line in a listed company separates the two.",
+          "test": "A stake of 10% or more, or any investment in an unlisted company, is FDI.",
+          "common_error": "Saying RBI sets FDI sectoral caps. The Central Government does, through DPIIT policy and the NDI Rules."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "FDI cap in private sector banks: 74% (distractors: 49%, 51%, 100%)."
+            },
+            {
+              "angle": "FDI cap in public sector banks: 20%."
+            },
+            {
+              "angle": "Sector where FDI is prohibited: lottery, chit funds, Nidhi companies."
+            },
+            {
+              "angle": "Route for investors from land-border countries: government route."
+            },
+            {
+              "angle": "Nodal department for FDI policy: DPIIT."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

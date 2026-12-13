@@ -1,0 +1,254 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-capital-budgeting-npv-irr-pi-mirr",
+  "title": "Capital budgeting: NPV, IRR, PI and MIRR",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "03501a48-bdb7-4b38-b7cf-25e93b071da4",
+    "microtopic_name": "Capital budgeting — NPV, IRR, PI and MIRR"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "Accept a project if NPV is positive, IRR exceeds the cost of capital or PI exceeds 1; NPV is the most reliable because it measures the addition to shareholder wealth in rupees.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "npv",
+      "prompt": "What is net present value?",
+      "answer": "Present value of cash inflows minus present value of cash outflows, discounted at the cost of capital.",
+      "section_key": "methods"
+    },
+    {
+      "key": "npv-rule",
+      "prompt": "What is the NPV accept rule?",
+      "answer": "Accept if NPV is positive; reject if negative; indifferent at zero.",
+      "section_key": "methods"
+    },
+    {
+      "key": "irr",
+      "prompt": "What is the internal rate of return?",
+      "answer": "The discount rate at which the project's NPV is zero.",
+      "section_key": "methods"
+    },
+    {
+      "key": "pi",
+      "prompt": "How is the profitability index computed?",
+      "answer": "Present value of cash inflows divided by the initial outlay; accept if above 1.",
+      "section_key": "methods"
+    },
+    {
+      "key": "mirr",
+      "prompt": "What reinvestment rate does MIRR assume?",
+      "answer": "The cost of capital, not the project's own IRR.",
+      "section_key": "mirr"
+    },
+    {
+      "key": "reinvest",
+      "prompt": "What reinvestment rate does the IRR method implicitly assume?",
+      "answer": "That intermediate cash flows are reinvested at the IRR itself.",
+      "section_key": "mirr"
+    },
+    {
+      "key": "interp",
+      "prompt": "How is IRR found by interpolation?",
+      "answer": "Lower rate plus [NPV at lower rate ÷ (NPV at lower rate − NPV at higher rate)] × difference in rates.",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Discounted cash flow methods",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Capital budgeting** is the decision to commit funds now for benefits spread over future years. The **discounted cash flow (DCF)** methods use **after-tax cash flows**, not accounting profit, and recognise the time value of money. Relevant cash flows are incremental: include working capital changes, salvage value and opportunity costs; ignore sunk costs and financing charges such as interest, because the discount rate already allows for them. Depreciation is added back, but its tax shield is counted."
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "NPV, IRR and PI",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Net present value",
+          "latex": "NPV = \\sum_{t=1}^{n} \\frac{CF_t}{(1 + k)^t} - C_0"
+        },
+        {
+          "type": "formula",
+          "label": "Internal rate of return",
+          "latex": "\\sum_{t=1}^{n} \\frac{CF_t}{(1 + IRR)^t} - C_0 = 0"
+        },
+        {
+          "type": "formula",
+          "label": "IRR by interpolation",
+          "latex": "IRR = r_L + \\frac{NPV_L}{NPV_L - NPV_H} \\times (r_H - r_L)"
+        },
+        {
+          "type": "formula",
+          "label": "Profitability index",
+          "latex": "PI = \\frac{PV \\text{ of cash inflows}}{C_0}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Accept if",
+            "Unit",
+            "Strength",
+            "Weakness"
+          ],
+          "rows": [
+            [
+              "NPV",
+              "NPV > 0",
+              "Rupees",
+              "Measures wealth added; values are additive across projects",
+              "Needs the cost of capital; ignores project size"
+            ],
+            [
+              "IRR",
+              "IRR > cost of capital",
+              "Per cent",
+              "Easy to compare with a hurdle rate",
+              "Multiple or no IRR with non-conventional flows; unrealistic reinvestment assumption"
+            ],
+            [
+              "PI",
+              "PI > 1",
+              "Ratio",
+              "Ranks projects per rupee invested; useful under capital rationing",
+              "Can mislead when choosing between mutually exclusive projects"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a single conventional project the three always agree: NPV > 0 exactly when IRR > k and PI > 1."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "One project, four measures",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A project costs ₹1,00,000 and yields cash inflows of ₹40,000, ₹50,000 and ₹40,000 at the end of years 1 to 3. The cost of capital is 10%. Find NPV, PI, IRR and MIRR.",
+          "steps": [
+            "Present values at 10%: 40,000 × 0.9091 = 36,364; 50,000 × 0.8264 = 41,322; 40,000 × 0.7513 = 30,053. Total = ₹1,07,739.",
+            "NPV = 1,07,739 − 1,00,000 = ₹7,739. Accept.",
+            "PI = 1,07,739 ÷ 1,00,000 = 1.077.",
+            "IRR: NPV at 14% = +₹560; NPV at 15% = −₹1,109. IRR = 14 + 560 ÷ (560 + 1,109) × 1 = 14.34%.",
+            "MIRR: compound inflows to year 3 at 10%: 40,000 × 1.21 + 50,000 × 1.10 + 40,000 = ₹1,43,400.",
+            "MIRR = (1,43,400 ÷ 1,00,000)^(1/3) − 1 = 12.77%."
+          ],
+          "answer": "NPV ₹7,739; PI 1.077; IRR 14.34%; MIRR 12.77%. All four say accept."
+        }
+      ]
+    },
+    {
+      "key": "mirr",
+      "title": "Why MIRR",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Modified internal rate of return",
+          "latex": "MIRR = \\left( \\frac{\\text{Terminal value of inflows at } k}{\\text{PV of outflows}} \\right)^{1/n} - 1"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reinvestment assumption",
+              "text": "IRR assumes each inflow is reinvested at the IRR until the end of the project. For a high-IRR project that is optimistic. NPV and MIRR assume reinvestment at the **cost of capital**."
+            },
+            {
+              "label": "Single answer",
+              "text": "MIRR always gives one rate, even when cash flows change sign more than once and the ordinary IRR has several solutions."
+            },
+            {
+              "label": "Relation to IRR",
+              "text": "When IRR is above the cost of capital, MIRR lies between the two, as in the example: 10% < 12.77% < 14.34%."
+            },
+            {
+              "label": "Ranking",
+              "text": "For projects of equal size and life, MIRR ranks the same way as NPV."
+            },
+            {
+              "label": "Non-DCF methods",
+              "text": "Payback and accounting rate of return ignore or mishandle the time value of money; see the note on payback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "NPV versus IRR",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NPV",
+            "definition": "Absolute rupee surplus of discounted inflows over outflows at the cost of capital."
+          },
+          "b": {
+            "term": "IRR",
+            "definition": "The percentage rate that makes the present value of inflows equal the outflow."
+          },
+          "difference": "NPV is a rupee amount at a given rate; IRR is a rate found by trial.",
+          "test": "A question giving the cost of capital and asking for value added wants NPV; one asking for a 'break-even discount rate' wants IRR.",
+          "common_error": "Calling IRR the return on the initial investment for its whole life. That holds only if inflows are reinvested at the IRR."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which method should decide when they conflict?",
+              "a": "NPV, because it measures the change in shareholder wealth directly. The note on NPV versus IRR conflict explains the cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discount rate at which NPV is zero: IRR."
+            },
+            {
+              "angle": "Decision rule for the profitability index: accept if PI > 1."
+            },
+            {
+              "angle": "Reinvestment rate assumed by NPV and MIRR: cost of capital."
+            },
+            {
+              "angle": "Method that directly measures the increase in shareholder wealth: NPV."
+            },
+            {
+              "angle": "If NPV is positive, then: IRR > cost of capital and PI > 1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

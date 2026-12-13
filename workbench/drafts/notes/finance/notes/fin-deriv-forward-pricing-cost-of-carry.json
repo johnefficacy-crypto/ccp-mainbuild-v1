@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-forward-pricing-cost-of-carry",
+  "title": "Forward pricing and cost of carry",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "d6708edc-a145-436a-8a30-1a207ad0640a",
+    "microtopic_name": "Forward pricing and cost of carry"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Hull, Options, Futures and Other Derivatives (chapter on determination of forward and futures prices)",
+    "NISM Series VIII: Equity Derivatives workbook (cost of carry model)",
+    "NISM Series I: Currency Derivatives workbook (interest rate parity)"
+  ],
+  "one_line": "The fair forward price equals the spot price plus the cost of carrying the asset to delivery (interest and storage) minus any income it pays; a different price allows arbitrage.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "basic",
+      "prompt": "What is the forward price of an asset that pays no income?",
+      "answer": "Spot price compounded at the risk-free rate for the period: F = S(1 + r)^T.",
+      "section_key": "model"
+    },
+    {
+      "key": "income",
+      "prompt": "How does a known dividend change the forward price?",
+      "answer": "Deduct the present value of the dividend from spot before compounding.",
+      "section_key": "model"
+    },
+    {
+      "key": "carry",
+      "prompt": "What makes up the cost of carry?",
+      "answer": "Interest on the money tied up, plus storage and insurance, minus income earned from the asset.",
+      "section_key": "model"
+    },
+    {
+      "key": "fx",
+      "prompt": "What determines the forward exchange rate?",
+      "answer": "Interest rate parity: the spot rate adjusted for the interest differential between the two currencies.",
+      "section_key": "fx"
+    },
+    {
+      "key": "premium",
+      "prompt": "Which currency trades at a forward premium?",
+      "answer": "The one with the lower interest rate.",
+      "section_key": "fx"
+    },
+    {
+      "key": "cash-carry",
+      "prompt": "What is cash-and-carry arbitrage?",
+      "answer": "Buy the asset spot with borrowed money and sell it forward when the forward price is above fair value.",
+      "section_key": "arb"
+    },
+    {
+      "key": "value0",
+      "prompt": "What is the value of a forward contract at inception?",
+      "answer": "Zero; the delivery price is set equal to the forward price.",
+      "section_key": "arb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "model",
+      "title": "The cost of carry model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A forward price is not a forecast. It is fixed by **arbitrage**: buying the asset today and holding it until delivery must cost the same as agreeing today to buy it then. The cost of holding is the **cost of carry**."
+        },
+        {
+          "type": "formula",
+          "label": "No income",
+          "latex": "F_0 = S_0 (1 + r)^T"
+        },
+        {
+          "type": "formula",
+          "label": "Known cash income with present value I",
+          "latex": "F_0 = (S_0 - I)(1 + r)^T"
+        },
+        {
+          "type": "formula",
+          "label": "Known yield q, continuous compounding",
+          "latex": "F_0 = S_0 \\, e^{(r - q)T}"
+        },
+        {
+          "type": "formula",
+          "label": "Commodity with storage cost u and convenience yield y",
+          "latex": "F_0 = S_0 \\, e^{(r + u - y)T}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Underlying",
+            "Carry cost",
+            "Carry benefit"
+          ],
+          "rows": [
+            [
+              "Non-dividend share",
+              "Interest",
+              "None"
+            ],
+            [
+              "Share or index",
+              "Interest",
+              "Dividends"
+            ],
+            [
+              "Bond",
+              "Interest (repo rate)",
+              "Coupon accrued"
+            ],
+            [
+              "Gold",
+              "Interest, storage, insurance",
+              "Lease rate, if lent"
+            ],
+            [
+              "Industrial commodity",
+              "Interest, storage",
+              "Convenience yield"
+            ],
+            [
+              "Foreign currency",
+              "Domestic interest",
+              "Foreign interest"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If benefits exceed costs the carry is negative and the forward price is below spot. The note on contango and backwardation describes the resulting curve shapes."
+        }
+      ]
+    },
+    {
+      "key": "fx",
+      "title": "Currency forwards: interest rate parity",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Covered interest rate parity",
+          "latex": "F = S \\times \\frac{1 + r_d \\, T}{1 + r_f \\, T}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reading it",
+              "text": "S and F are in domestic currency per unit of foreign currency; r_d and r_f are the domestic and foreign interest rates."
+            },
+            {
+              "label": "Premium and discount",
+              "text": "The currency with the **lower** interest rate is at a forward **premium**. With rupee rates above dollar rates, the dollar is at a premium against the rupee."
+            },
+            {
+              "label": "Forward premium",
+              "text": "Roughly equal to the interest differential: annualised premium ≈ r_d − r_f."
+            },
+            {
+              "label": "Why it holds",
+              "text": "Otherwise a bank could borrow one currency, convert, invest in the other and sell the proceeds forward for a riskless gain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "arb",
+      "title": "Arbitrage and valuation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mispricing",
+            "Strategy",
+            "Steps"
+          ],
+          "rows": [
+            [
+              "Forward above fair value",
+              "Cash-and-carry",
+              "Borrow, buy spot, sell forward; deliver at maturity and repay the loan"
+            ],
+            [
+              "Forward below fair value",
+              "Reverse cash-and-carry",
+              "Short sell spot, invest the proceeds, buy forward; take delivery to close the short"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Value of a long forward before maturity",
+          "latex": "f = \\frac{F_t - K}{(1 + r)^{T - t}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "K is the delivery price agreed at the start and F_t the current forward price for the same date. At inception K equals the forward price, so the contract is worth **zero**; later it gains or loses as the forward price moves. In practice transaction costs, different borrowing and lending rates and limits on short selling create a **no-arbitrage band** around the fair price rather than a single figure."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A share trades at ₹500. The risk-free rate is 8% a year and a dividend of ₹10 is due in three months. Find the fair six-month forward price using simple interest. If the market forward is ₹515, what should an arbitrageur do?",
+          "steps": [
+            "Present value of the dividend = 10 ÷ (1 + 0.08 × 3 ÷ 12) = 10 ÷ 1.02 = ₹9.80.",
+            "Adjusted spot = 500 − 9.80 = ₹490.20.",
+            "Fair forward price = 490.20 × (1 + 0.08 × 6 ÷ 12) = 490.20 × 1.04 = ₹509.80.",
+            "Market forward of ₹515 is above fair value by ₹5.20.",
+            "Cash-and-carry: borrow ₹500 and buy the share, sell forward at ₹515, use the dividend to repay part of the loan. Riskless profit is about ₹5.20 a share at maturity."
+          ],
+          "answer": "Fair price ₹509.80; sell the forward and buy the share."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Forward price versus forward value",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Forward price",
+            "definition": "The delivery price that makes a new contract worth zero today; changes every day."
+          },
+          "b": {
+            "term": "Value of a forward",
+            "definition": "What an existing contract is worth: discounted gap between current forward price and its delivery price."
+          },
+          "difference": "Price is a rate for new deals; value is the gain or loss on an old deal.",
+          "test": "'At inception' means value is zero; 'after two months' asks for value.",
+          "common_error": "Treating the forward price as the market's forecast of the future spot price."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are forward and futures prices the same?",
+              "a": "For the same asset and date they are equal if interest rates are constant. Daily settlement of futures makes them differ slightly when rates are uncertain and correlated with the asset."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Forward price of a non-dividend share: S(1 + r)^T."
+            },
+            {
+              "angle": "Effect of a higher dividend on the forward price: lowers it."
+            },
+            {
+              "angle": "Currency at a forward premium: the one with the lower interest rate."
+            },
+            {
+              "angle": "Strategy when the forward is overpriced: cash-and-carry (buy spot, sell forward)."
+            },
+            {
+              "angle": "Value of a forward contract at inception: zero."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

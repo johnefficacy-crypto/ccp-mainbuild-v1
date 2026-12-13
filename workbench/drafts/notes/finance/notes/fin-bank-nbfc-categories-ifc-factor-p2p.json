@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-bank-nbfc-categories-ifc-factor-p2p",
+  "title": "NBFC categories: IFC, Factor, P2P and the rest",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Banking Regulation & NBFCs",
+    "topic_id": "60744a81-c455-493e-9ab8-182c50e646b7",
+    "microtopic_id": "e8fccc09-a2c9-4076-a001-ad1c2378a23f",
+    "microtopic_name": "NBFC categories — IFC, Factor, P2P"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Non-Banking Financial Company - Scale Based Regulation) Directions, 2023",
+    "RBI Master Direction, Non-Banking Financial Company - Peer to Peer Lending Platform (Reserve Bank) Directions, 2017 (amended August 2024)",
+    "Registration of Factors (Reserve Bank) Regulations, 2022"
+  ],
+  "one_line": "NBFCs are classified by activity: an IFC keeps 75% of assets in infrastructure loans, a Factor earns at least half its income from factoring, and a P2P platform only matches lenders and borrowers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pbc",
+      "prompt": "What is the principal business (50-50) test for an NBFC?",
+      "answer": "Financial assets above 50% of total assets and income from them above 50% of gross income.",
+      "section_key": "test"
+    },
+    {
+      "key": "ifc",
+      "prompt": "What asset test defines an NBFC-IFC?",
+      "answer": "At least 75% of total assets deployed in infrastructure loans.",
+      "section_key": "types"
+    },
+    {
+      "key": "ifc-nof",
+      "prompt": "What net owned funds must an NBFC-IFC have?",
+      "answer": "₹300 crore.",
+      "section_key": "types"
+    },
+    {
+      "key": "factor",
+      "prompt": "What test defines an NBFC-Factor?",
+      "answer": "Factoring assets at least 50% of total assets and factoring income at least 50% of gross income.",
+      "section_key": "types"
+    },
+    {
+      "key": "p2p-lender",
+      "prompt": "What is a lender's aggregate exposure cap across all P2P platforms?",
+      "answer": "₹50 lakh, consistent with the lender's net worth.",
+      "section_key": "p2p"
+    },
+    {
+      "key": "p2p-single",
+      "prompt": "How much can one lender lend to one borrower on P2P platforms?",
+      "answer": "₹50,000.",
+      "section_key": "p2p"
+    },
+    {
+      "key": "mfi",
+      "prompt": "What qualifying-assets share must an NBFC-MFI hold after June 2025?",
+      "answer": "60% of total assets in microfinance loans, reduced from 75%.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "test",
+      "title": "What makes a company an NBFC",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A company needs RBI registration under **Section 45-IA of the RBI Act** if financial activity is its principal business. RBI applies the **50-50 test**: financial assets are more than 50% of total assets **and** income from financial assets is more than 50% of gross income. Registered NBFCs are then put into categories by what they do. Categories decide activity-specific rules; the **scale-based layers** (Base, Middle, Upper, Top) decide the intensity of prudential regulation. See the note on scale-based regulation for the layers and the financial-sector-acts note on Chapter IIIB of the RBI Act for the statute."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Activity-based categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Defining test",
+            "Minimum net owned funds"
+          ],
+          "rows": [
+            [
+              "Investment and Credit Company (ICC)",
+              "Lending and investment; formed in February 2019 by merging asset finance, loan and investment companies",
+              "₹10 crore by 31 March 2027"
+            ],
+            [
+              "Infrastructure Finance Company (IFC)",
+              "At least 75% of total assets in infrastructure loans; minimum rating A",
+              "₹300 crore"
+            ],
+            [
+              "Infrastructure Debt Fund (IDF-NBFC)",
+              "Refinances operating infrastructure projects; raises long-term bonds",
+              "₹300 crore"
+            ],
+            [
+              "NBFC-MFI",
+              "Microfinance loans at least 60% of total assets (75% before June 2025)",
+              "₹10 crore by 31 March 2027"
+            ],
+            [
+              "NBFC-Factor",
+              "Factoring assets and factoring income each at least 50%",
+              "₹10 crore by 31 March 2027"
+            ],
+            [
+              "Core Investment Company (CIC)",
+              "At least 90% of net assets in group companies, 60% in their equity",
+              "Registration needed at assets of ₹100 crore with public funds"
+            ],
+            [
+              "Housing Finance Company",
+              "At least 60% of assets in housing finance, 50% to individuals",
+              "₹20 crore"
+            ],
+            [
+              "Account Aggregator",
+              "Consent-based transfer of financial data; no lending",
+              "₹2 crore"
+            ],
+            [
+              "P2P lending platform",
+              "Online marketplace matching lenders and borrowers",
+              "₹2 crore"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After the **Factoring Regulation (Amendment) Act, 2021**, every NBFC-ICC with assets of **₹1,000 crore or more** may also do factoring, so the business is no longer confined to NBFC-Factors."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mfi-qa",
+              "claim": "Qualifying assets requirement for NBFC-MFIs",
+              "value": "60% of total assets (reduced from 75%)",
+              "as_of": "2025-06-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "nof-glide",
+              "claim": "Minimum net owned funds for NBFC-ICC, MFI and Factor",
+              "value": "₹10 crore by 31 March 2027 (₹5 crore from 31 March 2025)",
+              "as_of": "2022-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "p2p",
+      "title": "P2P platforms: an intermediary, not a lender",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Role",
+              "text": "The platform matches lenders with borrowers. It **cannot lend on its own**, take deposits, give credit enhancement or guarantee, or hold funds on its balance sheet."
+            },
+            {
+              "label": "Lender cap",
+              "text": "A lender's total exposure across all P2P platforms is capped at **₹50 lakh**; above ₹10 lakh a chartered accountant must certify net worth of at least ₹50 lakh."
+            },
+            {
+              "label": "Borrower cap",
+              "text": "A borrower may owe at most **₹10 lakh** across all platforms."
+            },
+            {
+              "label": "Single exposure",
+              "text": "One lender to one borrower: **₹50,000** across platforms."
+            },
+            {
+              "label": "Tenor",
+              "text": "Loans cannot exceed **36 months**."
+            },
+            {
+              "label": "Fund flow",
+              "text": "Money moves only through escrow accounts run by a bank-promoted trustee; cash is barred. Since August 2024 funds must leave escrow within T+1."
+            },
+            {
+              "label": "Leverage",
+              "text": "The platform's outside liabilities cannot exceed twice its owned funds."
+            },
+            {
+              "label": "2024 tightening",
+              "text": "Platforms may not present P2P lending as an investment product with assured returns or cross-sell insurance that works as credit enhancement."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Meera has lent ₹8 lakh through platform A and ₹6 lakh through platform B. She wants to lend ₹40 lakh more, including ₹1 lakh to one borrower. What do the rules allow?",
+          "steps": [
+            "Existing exposure = ₹14 lakh, already above ₹10 lakh, so she needs a CA certificate of net worth of at least ₹50 lakh.",
+            "Aggregate cap is ₹50 lakh, so further lending is limited to ₹50 lakh − ₹14 lakh = ₹36 lakh.",
+            "Any one borrower can receive at most ₹50,000 from her across platforms, not ₹1 lakh."
+          ],
+          "answer": "She may add ₹36 lakh at most, spread so that no borrower gets more than ₹50,000 from her."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "IFC versus IDF",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NBFC-IFC",
+            "definition": "Lends to infrastructure projects at any stage; 75% of assets in infrastructure loans."
+          },
+          "b": {
+            "term": "IDF-NBFC",
+            "definition": "Takes over loans of infrastructure projects that have completed at least one year of commercial operation."
+          },
+          "difference": "IFC finances construction risk; IDF refinances operating projects with long-term bond money.",
+          "test": "'Post-commencement' or 'refinance' in the stem points to an IDF.",
+          "common_error": "Quoting 85% for NBFC-MFI qualifying assets: that was the pre-2022 net-assets test."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum infrastructure-loan share for an NBFC-IFC: 75% of total assets (distractors: 50%, 60%, 90%)."
+            },
+            {
+              "angle": "P2P lender's aggregate cap across platforms: ₹50 lakh; borrower's cap: ₹10 lakh."
+            },
+            {
+              "angle": "Maximum tenor of a P2P loan: 36 months."
+            },
+            {
+              "angle": "NBFC category that cannot lend or hold funds itself: P2P platform / Account Aggregator."
+            },
+            {
+              "angle": "Net owned funds of an NBFC-P2P: ₹2 crore (distractors: ₹5 crore, ₹10 crore)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

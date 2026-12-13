@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-wacc-marginal-cost-of-capital",
+  "title": "Weighted average and marginal cost of capital",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "043d1bd4-1005-4e2c-8e88-b5aa5e4a5c2f",
+    "microtopic_name": "Weighted average and marginal cost of capital"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "WACC is the average of the after-tax costs of each source of funds weighted by its share in the capital structure; marginal cost of capital is the WACC of the next rupee raised.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "wacc",
+      "prompt": "State the WACC formula.",
+      "answer": "Sum of each source's weight multiplied by its after-tax cost: Ko = We·Ke + Wd·Kd + Wp·Kp.",
+      "section_key": "wacc"
+    },
+    {
+      "key": "weights",
+      "prompt": "Which weights are theoretically best for WACC?",
+      "answer": "Market value weights, or target capital structure weights for new investment.",
+      "section_key": "weights"
+    },
+    {
+      "key": "book",
+      "prompt": "What is the weakness of book value weights?",
+      "answer": "They reflect historical amounts, not the current cost of raising funds; equity is usually understated.",
+      "section_key": "weights"
+    },
+    {
+      "key": "mcc",
+      "prompt": "What is the marginal cost of capital?",
+      "answer": "The weighted average cost of the additional funds a firm raises.",
+      "section_key": "mcc"
+    },
+    {
+      "key": "break",
+      "prompt": "How is a break point in the MCC schedule computed?",
+      "answer": "Amount of cheaper funds available from a source ÷ that source's weight in the capital structure.",
+      "section_key": "mcc"
+    },
+    {
+      "key": "use",
+      "prompt": "Which rate is the correct hurdle for a new project of average risk?",
+      "answer": "The marginal (weighted) cost of capital, not the cost of the specific source used.",
+      "section_key": "wacc"
+    },
+    {
+      "key": "rise",
+      "prompt": "Why does the MCC rise as more funds are raised?",
+      "answer": "Retained earnings run out, forcing costlier new equity, and lenders charge more for extra debt.",
+      "section_key": "mcc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "wacc",
+      "title": "Weighted average cost of capital",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A firm finances its assets from a pool of funds. The return it must earn on the pool is the **weighted average cost of capital (WACC)**, also called the overall cost of capital (Ko). It is the discount rate for projects that have the same risk as the firm's existing business and are financed in the same proportions."
+        },
+        {
+          "type": "formula",
+          "label": "WACC",
+          "latex": "K_o = W_e K_e + W_r K_r + W_p K_p + W_d K_d (1 - t)"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Steps",
+              "text": "Compute the specific cost of each source; assign weights; multiply and add."
+            },
+            {
+              "label": "After tax",
+              "text": "Only debt gets the (1 − t) adjustment. If Kd is already stated after tax, do not adjust again."
+            },
+            {
+              "label": "Pool of funds",
+              "text": "A project financed this year by cheap debt uses up borrowing capacity that must be balanced by equity later. So every project is charged the overall cost, not the cost of whichever source happens to fund it."
+            },
+            {
+              "label": "Risk",
+              "text": "A project riskier than the firm's average needs a higher rate; see the note on capital budgeting under risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "weights",
+      "title": "Choice of weights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Weights",
+            "Basis",
+            "Merit",
+            "Weakness"
+          ],
+          "rows": [
+            [
+              "Book value",
+              "Balance sheet amounts",
+              "Easy to obtain; stable",
+              "Historical; understate equity when shares trade above book value"
+            ],
+            [
+              "Market value",
+              "Current market price of each security",
+              "Reflect what investors now require; consistent with valuation",
+              "Fluctuate; not available for unlisted securities"
+            ],
+            [
+              "Target",
+              "The capital structure the firm plans to maintain",
+              "Right for new investment decisions",
+              "Needs a stated target"
+            ],
+            [
+              "Marginal",
+              "Proportions of the new funds actually being raised",
+              "Used for the marginal cost of capital",
+              "Can mislead if this year's mix differs from the long-run mix"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With market value weights, equity and retained earnings are not valued separately: the market value of equity covers both. Since market value of equity usually exceeds book value, market-weighted WACC is usually higher."
+        }
+      ]
+    },
+    {
+      "key": "mcc",
+      "title": "Marginal cost of capital",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **marginal cost of capital (MCC)** is the cost of raising one more rupee, in the target proportions. It stays level while cheaper sources last and then steps up. The **MCC schedule** shows these steps; set against the investment opportunity schedule (projects ranked by IRR), it gives the optimal capital budget where the two cross."
+        },
+        {
+          "type": "formula",
+          "label": "Break point",
+          "latex": "BP = \\frac{\\text{Amount of funds available from a source at a given cost}}{\\text{Weight of that source}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm's target structure is 60% equity, 10% preference and 30% debt. Costs: retained earnings 15%, preference 11%, debt 7% after tax. It expects retained earnings of ₹6,00,000; beyond that, new equity costs 16.5% because of flotation costs. Find the WACC, the break point and the MCC beyond it.",
+          "steps": [
+            "WACC using retained earnings = 0.60 × 15 + 0.10 × 11 + 0.30 × 7 = 9.0 + 1.1 + 2.1 = 12.2%.",
+            "Break point = retained earnings ÷ equity weight = 6,00,000 ÷ 0.60 = ₹10,00,000 of total new capital.",
+            "Up to ₹10,00,000 the firm can fund 60% of every rupee from retained earnings; MCC = 12.2%.",
+            "Beyond it, equity costs 16.5%: MCC = 0.60 × 16.5 + 1.1 + 2.1 = 9.9 + 3.2 = 13.1%.",
+            "A project of ₹4,00,000 with IRR 12.8% is acceptable within the first ₹10,00,000 but not after it."
+          ],
+          "answer": "WACC 12.2% up to ₹10,00,000 of new capital; 13.1% beyond."
+        }
+      ]
+    },
+    {
+      "key": "factors",
+      "title": "What moves WACC",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outside the firm's control",
+              "text": "The level of interest rates, the market risk premium and tax rates."
+            },
+            {
+              "label": "Within its control",
+              "text": "Capital structure (more debt lowers WACC up to a point, then raises it), dividend policy (which decides how much retained earnings are available) and investment policy (riskier assets raise every component cost)."
+            },
+            {
+              "label": "Link to firm value",
+              "text": "Value of the firm = operating free cash flows discounted at WACC. Minimising WACC maximises value, which is the aim of the capital structure decision."
+            },
+            {
+              "label": "Common errors in use",
+              "text": "Using the cost of the specific source; applying one WACC to divisions of very different risk; using book weights with market-based costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Average versus marginal",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Weighted average cost of capital",
+            "definition": "Average cost of all funds, existing or new, at given weights."
+          },
+          "b": {
+            "term": "Marginal cost of capital",
+            "definition": "Weighted cost of the next tranche of new funds; rises in steps as cheaper sources run out."
+          },
+          "difference": "WACC is an average over the pool; MCC is the cost at the margin.",
+          "test": "'Additional funds' or 'break point' in the stem means marginal cost.",
+          "common_error": "Evaluating a debt-financed project at the after-tax cost of debt instead of the overall cost."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are WACC and MCC ever equal?",
+              "a": "Yes. Until the first break point, new funds are raised at the same component costs and weights as the average, so the two coincide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "WACC for 50% equity at 16% and 50% debt at 8% after tax: 12%."
+            },
+            {
+              "angle": "Weights preferred in theory: market value (or target) weights."
+            },
+            {
+              "angle": "Break point for retained earnings of ₹3,00,000 and an equity weight of 60%: ₹5,00,000."
+            },
+            {
+              "angle": "Discount rate for a new project of average risk: the firm's WACC / MCC."
+            },
+            {
+              "angle": "Component whose cost is adjusted for tax: debt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

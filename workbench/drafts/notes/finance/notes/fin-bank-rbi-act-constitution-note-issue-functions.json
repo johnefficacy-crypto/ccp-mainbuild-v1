@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-bank-rbi-act-constitution-note-issue-functions",
+  "title": "RBI Act 1934: constitution, note issue and functions at a glance",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Banking Regulation & NBFCs",
+    "topic_id": "60744a81-c455-493e-9ab8-182c50e646b7",
+    "microtopic_id": "7e1e6fc8-4e40-4e18-bfb7-660c80143603",
+    "microtopic_name": "RBI Act 1934 — constitution, note issue, functions"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934: Sections 3, 4, 7, 8, 17, 20-22, 24, 26, 33, 42, 45ZB, 47",
+    "Reserve Bank (Transfer to Public Ownership) Act, 1948",
+    "RBI Annual Report 2024-25; Economic Capital Framework as revised in May 2025"
+  ],
+  "one_line": "The RBI, opened on 1 April 1935 and nationalised on 1 January 1949, is run by a Central Board of up to 21 directors and has the sole right to issue bank notes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When did the RBI begin operations, and on whose recommendation?",
+      "answer": "1 April 1935, following the Hilton Young Commission (1926).",
+      "section_key": "origin"
+    },
+    {
+      "key": "nationalised",
+      "prompt": "When was the RBI nationalised?",
+      "answer": "1 January 1949, under the Reserve Bank (Transfer to Public Ownership) Act, 1948.",
+      "section_key": "origin"
+    },
+    {
+      "key": "board",
+      "prompt": "What is the maximum strength of the Central Board?",
+      "answer": "21: Governor, up to four Deputy Governors, four Local Board directors, ten nominated directors and two government officials.",
+      "section_key": "board"
+    },
+    {
+      "key": "s22",
+      "prompt": "Which section gives the RBI the sole right to issue notes?",
+      "answer": "Section 22.",
+      "section_key": "notes"
+    },
+    {
+      "key": "mrs",
+      "prompt": "What is the minimum reserve the Issue Department must hold?",
+      "answer": "₹200 crore in gold and foreign securities, of which gold at least ₹115 crore (minimum reserve system, since 1957).",
+      "section_key": "notes"
+    },
+    {
+      "key": "max-denom",
+      "prompt": "What is the highest note denomination the Act permits?",
+      "answer": "₹10,000 (Section 24).",
+      "section_key": "notes"
+    },
+    {
+      "key": "s47",
+      "prompt": "What does Section 47 provide?",
+      "answer": "After provisions, the balance of the RBI's profits is paid to the Central Government.",
+      "section_key": "functions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and legal status",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Hilton Young Commission** (Royal Commission on Indian Currency and Finance, 1926) recommended a central bank. The **Reserve Bank of India Act, 1934** created it and the Bank opened on **1 April 1935** as a shareholders' bank with share capital of **₹5 crore**. Its central office moved from Kolkata to Mumbai in 1937. The **Reserve Bank (Transfer to Public Ownership) Act, 1948** nationalised it from **1 January 1949**. Under **Section 3** it is a body corporate with perpetual succession and a common seal. This note is a map of the Act; four financial-sector-acts notes go section by section through the Board, note issue, the Bank's business and Section 42."
+        }
+      ]
+    },
+    {
+      "key": "board",
+      "title": "Constitution: who runs the Bank",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Member of the Central Board (Section 8)",
+            "Number",
+            "Appointed by"
+          ],
+          "rows": [
+            [
+              "Governor",
+              "1",
+              "Central Government; term up to five years, eligible for reappointment"
+            ],
+            [
+              "Deputy Governors",
+              "Up to 4",
+              "Central Government"
+            ],
+            [
+              "Directors from the four Local Boards",
+              "4",
+              "Central Government nominates one from each"
+            ],
+            [
+              "Other directors",
+              "10",
+              "Central Government"
+            ],
+            [
+              "Government officials",
+              "2",
+              "Central Government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 7** lets the Central Government give directions to the Bank in the public interest after consulting the Governor; subject to that, the Central Board has general superintendence. Local Boards sit for the western, eastern, northern and southern areas. The **Monetary Policy Committee** under **Section 45ZB** (six members, three from the RBI and three appointed by the government) sets the policy rate."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "governor",
+              "claim": "Governor of the Reserve Bank of India",
+              "value": "Sanjay Malhotra, 26th Governor, in office from 11 December 2024",
+              "as_of": "2024-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notes",
+      "title": "Note issue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "22",
+              "Sole right of the Bank to issue bank notes"
+            ],
+            [
+              "22A",
+              "Certain provisions do not apply to bank notes in digital form (inserted 2022, for the e-rupee)"
+            ],
+            [
+              "24",
+              "Denominations of ₹2, 5, 10, 20, 50, 100, 500, 1,000, 5,000 and 10,000 or others the government specifies, not above ₹10,000"
+            ],
+            [
+              "26",
+              "Notes are legal tender and guaranteed by the Central Government; Section 26(2) allows a series to be withdrawn"
+            ],
+            [
+              "33",
+              "Assets of the Issue Department: gold coin and bullion, foreign securities, rupee coin and rupee securities"
+            ],
+            [
+              "34",
+              "Liabilities of the Issue Department equal the notes in circulation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "One-rupee notes and all coins are issued by the **Government of India** under the Coinage Act, 2011; the RBI only circulates them. Since 1957 India follows the **minimum reserve system**: the Issue Department must hold at least **₹200 crore** in gold and foreign securities, with gold not below **₹115 crore**."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Functions under the Act",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Banker to government",
+              "text": "Sections 20, 21 and 21A: transacts government business, manages public debt and gives Ways and Means Advances."
+            },
+            {
+              "label": "Bankers' bank",
+              "text": "Section 42: scheduled banks keep the cash reserve ratio with the Bank; Section 17 allows loans and rediscounting; Section 18 allows emergency lending."
+            },
+            {
+              "label": "Monetary authority",
+              "text": "Sections 45ZA to 45ZO: flexible inflation targeting through the MPC; Section 49 requires the Bank Rate to be published."
+            },
+            {
+              "label": "Regulator",
+              "text": "Chapter IIIB (NBFCs), Chapter IIID (derivatives and money market), and the power to collect credit information."
+            },
+            {
+              "label": "Custodian of reserves",
+              "text": "Section 40: buys and sells foreign exchange; holds the country's reserves."
+            },
+            {
+              "label": "Profits",
+              "text": "Section 47: the surplus after provisions is transferred to the Central Government. Section 48 exempts the Bank from income tax."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "surplus",
+              "claim": "Surplus transferred to the Central Government for 2024-25",
+              "value": "₹2,68,590 crore, with the contingent risk buffer at 7.5%",
+              "as_of": "2025-05-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "crb",
+              "claim": "Contingent risk buffer range under the revised Economic Capital Framework",
+              "value": "4.5% to 7.5% of the balance sheet",
+              "as_of": "2025-05-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the RBI's gross income is ₹3,40,000 crore and expenditure before risk provisions is ₹30,000 crore. The Board decides that ₹45,000 crore must go to the Contingency Fund to hold the risk buffer. What goes to the government under Section 47?",
+          "steps": [
+            "Income less expenditure = ₹3,40,000 crore − ₹30,000 crore = ₹3,10,000 crore.",
+            "Less risk provision to the Contingency Fund = ₹45,000 crore.",
+            "Balance = ₹2,65,000 crore. Section 47 requires the whole balance to be paid to the Central Government."
+          ],
+          "answer": "₹2,65,000 crore is transferred; the RBI does not declare a dividend at a rate, it transfers the entire surplus."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two things often mixed up",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Central Board",
+            "definition": "Up to 21 directors under Section 8; general superintendence and direction of the Bank's affairs."
+          },
+          "b": {
+            "term": "Monetary Policy Committee",
+            "definition": "Six members under Section 45ZB; decides only the policy repo rate."
+          },
+          "difference": "The Board governs the institution; the MPC decides the rate by majority vote.",
+          "test": "A question on rate setting or inflation targets points to the MPC, not the Board.",
+          "common_error": "Saying the RBI issues one-rupee notes. The Ministry of Finance does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year of establishment and nationalisation: 1935 and 1949 (distractors: 1934, 1947, 1950)."
+            },
+            {
+              "angle": "Section giving the sole right of note issue: Section 22 (distractors: 24, 26, 42)."
+            },
+            {
+              "angle": "Minimum reserve system: ₹200 crore, of which gold ₹115 crore."
+            },
+            {
+              "angle": "Authority that issues coins and the one-rupee note: Government of India."
+            },
+            {
+              "angle": "Maximum number of Deputy Governors: four."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

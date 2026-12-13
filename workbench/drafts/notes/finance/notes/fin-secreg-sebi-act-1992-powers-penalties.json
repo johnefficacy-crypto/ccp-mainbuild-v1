@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secreg-sebi-act-1992-powers-penalties",
+  "title": "SEBI Act 1992: establishment, powers and penalties in practice",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Securities Market Regulation",
+    "topic_id": "0a9b836d-96c3-4e0a-9bc1-46faa09ea536",
+    "microtopic_id": "4d85c12a-062f-461e-874b-a7456e8afa65",
+    "microtopic_name": "SEBI Act 1992 — establishment, powers, penalties"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities and Exchange Board of India Act, 1992: Sections 3, 4, 11, 11B, 11C, 12, 12A, 15A to 15HB, 15JB, 15K, 15T, 15Z, 24 and 28A",
+    "SEBI (Prohibition of Insider Trading) Regulations, 2015; SEBI (PFUTP) Regulations, 2003",
+    "SEBI (Settlement Proceedings) Regulations, 2018"
+  ],
+  "one_line": "SEBI, set up in 1988 and statutory from 30 January 1992, protects investors and regulates the securities market; insider trading attracts ₹10 lakh to ₹25 crore or three times the profit.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When was SEBI set up and when did it become statutory?",
+      "answer": "Set up on 12 April 1988 by a government resolution; statutory from 30 January 1992.",
+      "section_key": "est"
+    },
+    {
+      "key": "board",
+      "prompt": "How many members does the SEBI Board have?",
+      "answer": "Nine: a chairman, two from the Finance Ministry, one from RBI, and five others of whom at least three are whole-time.",
+      "section_key": "est"
+    },
+    {
+      "key": "preamble",
+      "prompt": "What are SEBI's three objectives?",
+      "answer": "To protect investors, to promote the development of the securities market, and to regulate it.",
+      "section_key": "est"
+    },
+    {
+      "key": "s11b",
+      "prompt": "Which section empowers SEBI to issue directions?",
+      "answer": "Section 11B.",
+      "section_key": "powers"
+    },
+    {
+      "key": "s15g",
+      "prompt": "What is the penalty for insider trading?",
+      "answer": "₹10 lakh to ₹25 crore, or three times the profit made, whichever is higher (Section 15G).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "sat",
+      "prompt": "Within how many days must an appeal be filed before the SAT?",
+      "answer": "45 days from receipt of the order (Section 15T); 60 days for a further appeal to the Supreme Court.",
+      "section_key": "appeal"
+    },
+    {
+      "key": "s24",
+      "prompt": "What is the punishment for an offence under Section 24?",
+      "answer": "Imprisonment up to ten years, or fine up to ₹25 crore, or both.",
+      "section_key": "penalties"
+    }
+  ],
+  "sections": [
+    {
+      "key": "est",
+      "title": "Establishment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities and Exchange Board of India** was set up as a non-statutory body on **12 April 1988**. After the securities scam of 1992 it was given statutory powers by an Ordinance on **30 January 1992**, later the **SEBI Act, 1992**. The **Capital Issues (Control) Act, 1947** was repealed and the Controller of Capital Issues abolished, so pricing of issues moved from government control to disclosure-based regulation. Four financial-sector-acts notes go through the Act section by section; this note shows how the powers are used."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Preamble",
+              "text": "To **protect the interests of investors** in securities, to **promote the development** of the securities market and to **regulate** it."
+            },
+            {
+              "label": "Board, Section 4",
+              "text": "A **chairman**; **two** members from the central ministries dealing with finance and company law; **one** from RBI; **five** others, of whom at least **three are whole-time**. Nine in all, appointed by the Central Government."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sebi-chair",
+              "claim": "Chairman of SEBI",
+              "value": "Tuhin Kanta Pandey, from 1 March 2025, for three years",
+              "as_of": "2025-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Government of India; SEBI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "Powers as they are used",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Power",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "11(4)",
+              "Interim and final measures: suspend trading, restrain persons from the market, impound proceeds, attach bank accounts",
+              "Ex parte interim orders in fraud cases"
+            ],
+            [
+              "11AA",
+              "Collective investment schemes: any pooling arrangement of ₹100 crore or more is deemed a CIS",
+              "Action against unregistered money-pooling schemes"
+            ],
+            [
+              "11B",
+              "Directions to any person in the securities market; includes disgorgement of unlawful gains",
+              "Debarment and refund orders"
+            ],
+            [
+              "11C",
+              "Investigation, including search and seizure with a court's authorisation",
+              "Insider trading and front-running cases"
+            ],
+            [
+              "12",
+              "No intermediary may operate without a certificate of registration",
+              "Entry control; suspension or cancellation"
+            ],
+            [
+              "12A",
+              "Prohibits manipulative and deceptive devices, insider trading and substantial acquisition contrary to regulations",
+              "Basis of the PFUTP and insider trading regulations"
+            ],
+            [
+              "28A",
+              "Recovery of dues as arrears: attachment of property and bank accounts, arrest",
+              "Recovery of penalties and disgorgement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "penalties",
+      "title": "Penalties: Chapter VIA",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Default",
+            "Penalty"
+          ],
+          "rows": [
+            [
+              "15A",
+              "Failure to furnish information, returns or reports",
+              "₹1 lakh to ₹1 lakh a day, maximum ₹1 crore"
+            ],
+            [
+              "15G",
+              "Insider trading",
+              "₹10 lakh to ₹25 crore, or three times the profit made, whichever is higher"
+            ],
+            [
+              "15HA",
+              "Fraudulent and unfair trade practices",
+              "₹5 lakh to ₹25 crore, or three times the profit, whichever is higher"
+            ],
+            [
+              "15HB",
+              "Contravention where no separate penalty is provided",
+              "₹1 lakh to ₹1 crore"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Adjudication",
+              "text": "Section 15-I: an adjudicating officer holds an inquiry; Section 15J lists the factors: gain made, loss caused to investors, and repetitive nature of the default."
+            },
+            {
+              "label": "Where the money goes",
+              "text": "Penalties are credited to the **Consolidated Fund of India** (Section 15JA); disgorged amounts go to SEBI's Investor Protection and Education Fund."
+            },
+            {
+              "label": "Offences, Section 24",
+              "text": "Contravention of the Act, or failure to pay a penalty or comply with an order, is punishable with imprisonment up to **ten years**, or fine up to **₹25 crore**, or both. Special courts try them (Section 26A)."
+            },
+            {
+              "label": "Settlement, Section 15JB",
+              "text": "A person may settle proceedings by paying a settlement amount without admitting or denying guilt; serious market-wide fraud is excluded."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company executive trades on unpublished price-sensitive information and makes a profit of ₹12 crore. What is the maximum penalty under Section 15G? What other orders can SEBI pass, and where can he appeal?",
+          "steps": [
+            "Section 15G: minimum ₹10 lakh; maximum is the higher of ₹25 crore and three times the profit.",
+            "Three times the profit = 3 × ₹12 crore = ₹36 crore, which exceeds ₹25 crore. Maximum penalty = ₹36 crore.",
+            "Under Section 11B SEBI can separately order disgorgement of the ₹12 crore with interest and bar him from the market and from holding office in a listed company.",
+            "Prosecution under Section 24 is also possible.",
+            "He may appeal to the Securities Appellate Tribunal within 45 days of receiving the order, and then to the Supreme Court on a question of law within 60 days."
+          ],
+          "answer": "Maximum penalty ₹36 crore, plus disgorgement and debarment; appeal to the SAT within 45 days."
+        }
+      ]
+    },
+    {
+      "key": "appeal",
+      "title": "Appeals",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Securities Appellate Tribunal",
+              "text": "Set up under Section 15K, sitting in Mumbai. It hears appeals against orders of SEBI and its adjudicating officers, and also of IRDAI and PFRDA. Appeal within **45 days** (Section 15T)."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Appeal from the SAT on a **question of law** within **60 days** (Section 15Z)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adjudication (Chapter VIA)",
+            "definition": "An adjudicating officer imposes a monetary penalty after inquiry."
+          },
+          "b": {
+            "term": "Directions (Section 11B)",
+            "definition": "The Board orders remedial or preventive action: debarment, disgorgement, refunds."
+          },
+          "difference": "Adjudication punishes with money; directions restrain and restore.",
+          "test": "'Penalty' with a section 15 number means adjudication; 'restrained from the market' means 11B.",
+          "common_error": "Saying SEBI penalties go to SEBI's own fund. They are credited to the Consolidated Fund of India."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in the Lok Sabha on **18 December 2025**. It would repeal the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996 and replace them with one code. The Standing Committee on Finance reported on the Bill on **23 July 2026**. It has not been enacted, so the three Acts and their section numbers remain the law to cite in an answer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Bill pending in Parliament; not enacted",
+              "as_of": "2026-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Date SEBI acquired statutory status: 30 January 1992 (established 12 April 1988)."
+            },
+            {
+              "angle": "Maximum penalty for insider trading: ₹25 crore or three times the profit, whichever is higher."
+            },
+            {
+              "angle": "Section empowering SEBI to issue directions: 11B."
+            },
+            {
+              "angle": "Time limit for appeal to the SAT: 45 days."
+            },
+            {
+              "angle": "Fund to which SEBI penalties are credited: Consolidated Fund of India."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

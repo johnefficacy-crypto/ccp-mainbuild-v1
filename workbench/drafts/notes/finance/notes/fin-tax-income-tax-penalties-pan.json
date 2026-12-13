@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-income-tax-penalties-pan",
+  "title": "Income-tax: penalties and PAN provisions",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "08143302-6a31-4d6c-9957-83d1948aa124",
+    "microtopic_name": "Income-tax — penalties and PAN provisions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Income-tax Act, 1961: Sections 139A, 139AA, 206AA, 234A to 234F, 270A, 271B, 271C, 271D, 271DA, 272B and 276C",
+    "Income-tax Rules, 1962: Rules 114, 114B and 114BA",
+    "Income-tax Act, 2025 (in force from 1 April 2026)"
+  ],
+  "one_line": "Under the Income-tax Act, 1961 under-reporting of income attracts a penalty of 50% of the tax on it and misreporting 200%; failure to obtain or quote PAN attracts ₹10,000 under Section 272B.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s270a-under",
+      "prompt": "What is the penalty for under-reporting of income?",
+      "answer": "50% of the tax payable on the under-reported income (Section 270A).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s270a-mis",
+      "prompt": "What is the penalty for misreporting of income?",
+      "answer": "200% of the tax payable on the misreported income.",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s234f",
+      "prompt": "What is the fee for late filing of a return?",
+      "answer": "₹5,000; ₹1,000 if total income does not exceed ₹5 lakh (Section 234F).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s272b",
+      "prompt": "What is the penalty for not complying with PAN provisions?",
+      "answer": "₹10,000 for each default (Section 272B).",
+      "section_key": "pan"
+    },
+    {
+      "key": "s271b",
+      "prompt": "What is the penalty for failure to get accounts audited?",
+      "answer": "0.5% of turnover or gross receipts, or ₹1,50,000, whichever is less (Section 271B).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "pan-format",
+      "prompt": "What does the fourth character of a PAN show?",
+      "answer": "The status of the holder: P for individual, C for company, H for HUF, F for firm, T for trust.",
+      "section_key": "pan"
+    },
+    {
+      "key": "s206aa",
+      "prompt": "At what rate is tax deducted if the payee gives no PAN?",
+      "answer": "At the higher of the prescribed rate and 20% (Section 206AA).",
+      "section_key": "pan"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scope",
+      "title": "Which Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Income-tax Act, 2025** replaced the 1961 Act from **1 April 2026** and renumbered every provision without changing most of the substance. Section numbers in this note are those of the **Income-tax Act, 1961**, which still governs proceedings for earlier years and is what most question banks cite."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "it-act-2025",
+              "claim": "Income-tax law in force",
+              "value": "Income-tax Act, 2025 from 1 April 2026; the 1961 Act continues for earlier years",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance; CBDT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The law distinguishes **interest** (compensation for delay), **fee** (a fixed charge for late compliance), **penalty** (a civil sanction after a hearing) and **prosecution** (a criminal trial). The same default can attract more than one."
+        }
+      ]
+    },
+    {
+      "key": "penalties",
+      "title": "Interest, fee and penalties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Default",
+            "Section",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Late filing of return",
+              "234F",
+              "Fee of ₹5,000; ₹1,000 if total income is up to ₹5 lakh"
+            ],
+            [
+              "Delay in filing return",
+              "234A",
+              "Interest at 1% a month on tax due"
+            ],
+            [
+              "Default in advance tax",
+              "234B",
+              "Interest at 1% a month where advance tax paid is below 90% of assessed tax"
+            ],
+            [
+              "Under-reporting of income",
+              "270A",
+              "Penalty of 50% of the tax on under-reported income"
+            ],
+            [
+              "Misreporting of income",
+              "270A(9)",
+              "Penalty of 200% of that tax: suppression of facts, false entries, unrecorded investments, unsubstantiated expenses"
+            ],
+            [
+              "Failure to get accounts audited",
+              "271B",
+              "0.5% of turnover or gross receipts, maximum ₹1,50,000"
+            ],
+            [
+              "Failure to deduct tax at source",
+              "271C",
+              "Penalty equal to the tax not deducted"
+            ],
+            [
+              "Accepting or repaying loans or deposits of ₹20,000 or more in cash",
+              "271D, 271E",
+              "Penalty equal to the amount"
+            ],
+            [
+              "Receiving ₹2 lakh or more in cash in a transaction (Section 269ST)",
+              "271DA",
+              "Penalty equal to the amount received"
+            ],
+            [
+              "Wilful attempt to evade tax",
+              "276C",
+              "Prosecution: rigorous imprisonment, with a higher range where the tax evaded exceeds ₹25 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Immunity",
+              "text": "Under Section 270AA a taxpayer who pays the tax and interest in time and does not appeal may seek immunity from the under-reporting penalty; it is not available for misreporting."
+            },
+            {
+              "label": "Reasonable cause",
+              "text": "Section 273B: several penalties are not imposed if the taxpayer proves a reasonable cause."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A taxpayer in the 30% bracket declares income of ₹18 lakh. The assessing officer finds a further ₹4 lakh of income not declared, of which ₹1.5 lakh is from a bogus expense entry in the books. Compute the penalty under Section 270A, with cess at 4%.",
+          "steps": [
+            "Under-reported income = ₹4 lakh, of which ₹1.5 lakh is misreported (false entry) and ₹2.5 lakh is plain under-reporting.",
+            "Tax on ₹2.5 lakh = 30% × 2,50,000 = ₹75,000; with cess ₹78,000. Penalty at 50% = ₹39,000.",
+            "Tax on ₹1.5 lakh = 30% × 1,50,000 = ₹45,000; with cess ₹46,800. Penalty at 200% = ₹93,600.",
+            "Total penalty = 39,000 + 93,600 = ₹1,32,600, in addition to tax of ₹1,24,800 and interest.",
+            "Immunity under Section 270AA could be sought only for the ₹39,000 part."
+          ],
+          "answer": "Penalty ₹1,32,600: ₹39,000 for under-reporting and ₹93,600 for misreporting."
+        }
+      ]
+    },
+    {
+      "key": "pan",
+      "title": "Permanent Account Number",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What",
+              "text": "A ten-character alphanumeric number allotted under **Section 139A**: five letters, four digits, one letter. The **fourth** character shows status (P individual, C company, H HUF, F firm, A association of persons, T trust, G government); the fifth is the first letter of the surname or name."
+            },
+            {
+              "label": "Who must have one",
+              "text": "A person whose total income exceeds the basic exemption limit; a business with turnover above ₹5 lakh; a person required to file a return; non-individuals entering financial transactions of ₹2.5 lakh or more in a year, and their key persons."
+            },
+            {
+              "label": "Quoting PAN, Rule 114B",
+              "text": "Mandatory in specified transactions: buying or selling a motor vehicle other than a two-wheeler; opening a bank or demat account; cash deposits above ₹50,000 in a day; hotel or foreign travel payments in cash above ₹50,000; mutual fund, bond or debenture purchases above ₹50,000; time deposits above ₹50,000 or ₹5 lakh in a year; immovable property above ₹10 lakh; any purchase or sale of goods or services above ₹2 lakh."
+            },
+            {
+              "label": "Rule 114BA",
+              "text": "PAN or Aadhaar is needed for cash deposits or withdrawals of **₹20 lakh or more in a financial year**, and for opening a current or cash credit account."
+            },
+            {
+              "label": "Form 60",
+              "text": "A declaration by a person who has no PAN, for transactions in Rule 114B."
+            },
+            {
+              "label": "Aadhaar link, Section 139AA",
+              "text": "A PAN not linked with Aadhaar became **inoperative from 1 July 2023**; linking later needs a fee of ₹1,000. PAN and Aadhaar can be quoted interchangeably."
+            },
+            {
+              "label": "No PAN, higher TDS",
+              "text": "Under **Section 206AA** tax is deducted at the higher of the rate in the Act and **20%**."
+            },
+            {
+              "label": "Penalty, Section 272B",
+              "text": "**₹10,000** for failing to obtain PAN, for quoting a false PAN, or for failing to quote or authenticate it where required. Holding more than one PAN is also a default."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pan-cash",
+              "claim": "Cash deposits or withdrawals needing PAN or Aadhaar",
+              "value": "₹20 lakh or more in a financial year",
+              "as_of": "2022-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Central Board of Direct Taxes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two levels of penalty",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Under-reporting",
+            "definition": "Income assessed is higher than income returned, without deliberate falsification; penalty 50% of tax."
+          },
+          "b": {
+            "term": "Misreporting",
+            "definition": "Under-reporting through suppression, false entries or bogus claims; penalty 200% of tax."
+          },
+          "difference": "Misreporting needs a deliberate wrong act; under-reporting is any shortfall.",
+          "test": "'False entry', 'suppression of facts' or 'unrecorded' means misreporting.",
+          "common_error": "Calling the ₹5,000 under Section 234F a penalty. It is a fee, charged automatically without a hearing."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the old 'concealment penalty' still in force?",
+              "a": "Section 271(1)(c), with a penalty of 100% to 300% of tax sought to be evaded, applies only to assessment years before 2017-18. Section 270A replaced it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Penalty for under-reporting of income: 50% of the tax on it."
+            },
+            {
+              "angle": "Penalty for misreporting of income: 200%."
+            },
+            {
+              "angle": "Penalty under Section 272B for PAN defaults: ₹10,000."
+            },
+            {
+              "angle": "Fee for late filing where income exceeds ₹5 lakh: ₹5,000."
+            },
+            {
+              "angle": "Number of characters in a PAN: ten."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-unified-lending-interface",
+  "title": "Unified Lending Interface",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "9dd7c31e-abab-4cdb-b52c-6e5063cf2d1d",
+    "microtopic_name": "Unified Lending Interface"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI press release on the pilot of the Public Tech Platform for Frictionless Credit, 14 August 2023",
+    "Governor's address at the Global Conference on DPI and Emerging Technologies, Bengaluru, 26 August 2024",
+    "RBI Annual Report 2024-25; Reserve Bank Innovation Hub publications"
+  ],
+  "one_line": "The Unified Lending Interface, built by the Reserve Bank Innovation Hub and piloted from August 2023, gives lenders standard, consent-based access to data sources so that small loans can be appraised in minutes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "builder",
+      "prompt": "Who built the Unified Lending Interface?",
+      "answer": "The Reserve Bank Innovation Hub, a wholly owned subsidiary of RBI based in Bengaluru.",
+      "section_key": "what"
+    },
+    {
+      "key": "pilot",
+      "prompt": "When did the pilot begin, and under what name?",
+      "answer": "17 August 2023, as the Public Tech Platform for Frictionless Credit.",
+      "section_key": "what"
+    },
+    {
+      "key": "renamed",
+      "prompt": "When was the name Unified Lending Interface announced?",
+      "answer": "26 August 2024, by Governor Shaktikanta Das.",
+      "section_key": "what"
+    },
+    {
+      "key": "trinity",
+      "prompt": "What 'new trinity' did the Governor describe?",
+      "answer": "JAM, UPI and ULI.",
+      "section_key": "what"
+    },
+    {
+      "key": "how",
+      "prompt": "How does ULI connect lenders to data?",
+      "answer": "Through standardised, 'plug and play' APIs: one integration reaches many data providers.",
+      "section_key": "how"
+    },
+    {
+      "key": "consent",
+      "prompt": "On what basis does data flow on ULI?",
+      "answer": "The borrower's consent.",
+      "section_key": "how"
+    },
+    {
+      "key": "products",
+      "prompt": "Which loan products did the pilot begin with?",
+      "answer": "Kisan Credit Card loans up to ₹1.6 lakh, dairy loans, collateral-free MSME loans, personal loans and home loans.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What ULI is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Appraising a small loan needs many facts: identity, land ownership, crop or milk sales, tax filings, bank cash flows. These sit with different central and state agencies, banks and private firms, each with its own format. A lender had to build a separate link to each, or rely on paper. The **Unified Lending Interface (ULI)** is a technology platform that sits in the middle and standardises those links."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Builder",
+              "Reserve Bank Innovation Hub (RBIH), RBI's wholly owned subsidiary, set up in Bengaluru in 2022"
+            ],
+            [
+              "Pilot",
+              "Began 17 August 2023 as the 'Public Tech Platform for Frictionless Credit'"
+            ],
+            [
+              "Renaming",
+              "Announced as the Unified Lending Interface on 26 August 2024 by the RBI Governor"
+            ],
+            [
+              "Framing",
+              "With JAM and UPI, described as the 'new trinity' of India's digital public infrastructure"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "UPI changed payments by giving every bank one interface to every other bank. ULI aims to do the same for the **flow of information needed for credit**."
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How it works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standard APIs",
+              "text": "ULI defines common, open application programming interfaces. A lender integrates **once** and can then call any data provider on the platform: 'plug and play'."
+            },
+            {
+              "label": "Data providers",
+              "text": "Digitised state land records, Aadhaar e-KYC, PAN validation, Account Aggregators, milk-pouring data from dairy co-operatives, satellite data on crops, property search, and e-signature and stamping services."
+            },
+            {
+              "label": "Consent-based",
+              "text": "Data about a borrower moves only with the borrower's consent, and privacy is protected by design."
+            },
+            {
+              "label": "Lender's decision",
+              "text": "ULI supplies information; it does not lend, score or decide. The credit decision and the risk remain with the bank or NBFC."
+            },
+            {
+              "label": "Open architecture",
+              "text": "Any regulated lender and any authorised data or service provider can join; it is not tied to one bank or one fintech."
+            },
+            {
+              "label": "Effect",
+              "text": "Less documentation, shorter turnaround and lower operating cost per loan, which makes small-ticket lending viable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Products and users",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product in the pilot",
+            "Data that helps"
+          ],
+          "rows": [
+            [
+              "Kisan Credit Card loans up to ₹1.6 lakh",
+              "Land records, crop and satellite data, Aadhaar e-KYC"
+            ],
+            [
+              "Dairy loans",
+              "Milk-pouring records from co-operatives"
+            ],
+            [
+              "MSME loans without collateral",
+              "GST returns, bank statements through Account Aggregators"
+            ],
+            [
+              "Personal loans",
+              "Identity, income and bank cash flows"
+            ],
+            [
+              "Home loans",
+              "Property and title records"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The main beneficiaries are **farmers and micro and small enterprises**, especially those without a credit history. The pilot started in selected districts and states with a small group of banks and has been widened to more lenders, products and data sources."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A dairy farmer in a pilot district applies on a bank's app for a ₹1.2 lakh loan to buy cattle. Show how ULI changes the process compared with a paper application.",
+          "steps": [
+            "Paper route: she submits identity proof, land papers and six months of milk slips; the branch verifies each with different offices; sanction takes days or weeks.",
+            "ULI route, step 1: she gives consent on the app. The bank calls ULI once.",
+            "Step 2: through ULI the bank pulls Aadhaar e-KYC, her land record from the state database and her milk-pouring history from the dairy co-operative, all in standard formats.",
+            "Step 3: the bank's own model assesses repayment capacity from the milk income; the loan agreement is e-signed.",
+            "Step 4: the amount is credited to her account; repayments can be linked to milk payments.",
+            "The bank still decides and bears the risk; ULI only shortened the gathering of facts."
+          ],
+          "answer": "Sanction in minutes instead of days, with no paper and no branch visits."
+        }
+      ]
+    },
+    {
+      "key": "place",
+      "title": "Where ULI sits among similar platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "What it does",
+            "Run by"
+          ],
+          "rows": [
+            [
+              "Account Aggregator",
+              "Carries a customer's financial data from a provider to a user on consent",
+              "RBI-licensed NBFC-AAs"
+            ],
+            [
+              "ULI",
+              "Gives lenders one standard gateway to many data sources, financial and non-financial, including AAs",
+              "Reserve Bank Innovation Hub"
+            ],
+            [
+              "OCEN",
+              "Open protocol connecting lenders with marketplaces where borrowers transact",
+              "Industry initiative"
+            ],
+            [
+              "Jan Samarth",
+              "Government portal for applying to credit-linked central schemes",
+              "Government and public sector banks"
+            ],
+            [
+              "TReDS",
+              "Discounting of MSME invoices by multiple financiers",
+              "RBI-authorised operators"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "uli-status",
+              "claim": "Status of the Unified Lending Interface",
+              "value": "Operating as an expanded pilot run by the Reserve Bank Innovation Hub",
+              "as_of": "2025-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India; Reserve Bank Innovation Hub"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "UPI",
+            "definition": "A payment system: moves money between bank accounts instantly; run by NPCI."
+          },
+          "b": {
+            "term": "ULI",
+            "definition": "A data gateway for lending: moves information to lenders on consent; run by RBIH."
+          },
+          "difference": "UPI moves funds; ULI moves information for credit decisions.",
+          "test": "'Frictionless credit' or 'land records' means ULI.",
+          "common_error": "Calling ULI a lender or a credit bureau. It neither lends nor scores."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Organisation that developed ULI: Reserve Bank Innovation Hub (distractors: NPCI, NABARD)."
+            },
+            {
+              "angle": "Original name of the pilot: Public Tech Platform for Frictionless Credit."
+            },
+            {
+              "angle": "'New trinity' named by the RBI Governor: JAM, UPI, ULI."
+            },
+            {
+              "angle": "Basis on which borrower data flows through ULI: consent."
+            },
+            {
+              "angle": "Segment ULI mainly targets: farmers and MSMEs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-export-credit-trade-finance",
+  "title": "Export credit and trade finance",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "26aeb1e5-1491-4618-bba6-bf43e884ea89",
+    "microtopic_name": "Export credit and trade finance"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Circular / Directions on Rupee and Foreign Currency Export Credit and Customer Service to Exporters",
+    "ICC Uniform Customs and Practice for Documentary Credits (UCP 600) and Incoterms 2020",
+    "Cabinet approval of the Export Promotion Mission, 12 November 2025",
+    "RBI Master Direction on Export of Goods and Services (FEMA)"
+  ],
+  "one_line": "Banks finance exporters before shipment through packing credit and after shipment by purchasing or discounting export bills; letters of credit under UCP 600 shift payment risk from the buyer to a bank.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pre",
+      "prompt": "What is pre-shipment (packing) credit?",
+      "answer": "A loan to an exporter to buy, process, manufacture or pack goods before shipment, against an export order or letter of credit.",
+      "section_key": "credit"
+    },
+    {
+      "key": "post",
+      "prompt": "What is post-shipment credit?",
+      "answer": "Finance from the date of shipment until the export proceeds are realised, by purchase, negotiation or discount of export bills.",
+      "section_key": "credit"
+    },
+    {
+      "key": "pcfc",
+      "prompt": "What is PCFC?",
+      "answer": "Packing Credit in Foreign Currency, priced off an international benchmark rate rather than rupee rates.",
+      "section_key": "credit"
+    },
+    {
+      "key": "ucp",
+      "prompt": "Which rules govern letters of credit?",
+      "answer": "UCP 600 of the International Chamber of Commerce, in force from 1 July 2007.",
+      "section_key": "lc"
+    },
+    {
+      "key": "lou",
+      "prompt": "When did RBI stop banks from issuing Letters of Undertaking for trade credit?",
+      "answer": "13 March 2018.",
+      "section_key": "lc"
+    },
+    {
+      "key": "ecgc",
+      "prompt": "Which body insures exporters and banks against non-payment?",
+      "answer": "ECGC Ltd, set up in 1957 and wholly owned by the Government of India.",
+      "section_key": "support"
+    },
+    {
+      "key": "forfait",
+      "prompt": "What is forfaiting?",
+      "answer": "Sale of medium-term export receivables to a forfaiter without recourse to the exporter.",
+      "section_key": "lc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "credit",
+      "title": "Export credit from banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Pre-shipment (packing) credit",
+            "Post-shipment credit"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Buy raw material, manufacture, pack and move goods to the port",
+              "Bridge the gap between shipment and receipt of payment"
+            ],
+            [
+              "Given against",
+              "Confirmed export order or letter of credit",
+              "Shipping documents and export bills"
+            ],
+            [
+              "Forms",
+              "Rupee packing credit; Packing Credit in Foreign Currency (PCFC)",
+              "Purchase or discount of bills, negotiation under LC, advance against bills sent on collection, export bills rediscounting"
+            ],
+            [
+              "Liquidated by",
+              "Proceeds of the post-shipment credit or export bills",
+              "Export proceeds received from abroad"
+            ],
+            [
+              "Period",
+              "Set by the bank according to the production cycle",
+              "Up to the due date of the bill or realisation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Running account",
+              "text": "Exporters with a good record may get packing credit without lodging each order in advance."
+            },
+            {
+              "label": "Foreign currency credit",
+              "text": "PCFC and export bill rediscounting let the exporter borrow at international rates and repay from export proceeds, with no exchange risk."
+            },
+            {
+              "label": "Priority sector",
+              "text": "Export credit counts as priority sector lending within the limits in the PSL directions."
+            },
+            {
+              "label": "Realisation",
+              "text": "Under FEMA, export proceeds must be realised and repatriated within the period RBI prescribes: nine months from shipment as the long-standing rule, extended in late 2025 as a relief measure."
+            },
+            {
+              "label": "Gold Card",
+              "text": "A scheme giving creditworthy exporters faster sanction and easier terms."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exporter holds a confirmed order with an FOB value of ₹1 crore. The bank grants packing credit with a 25% margin at 9% a year, and the exporter uses it for 90 days before shipping. How much can be drawn and what interest is payable?",
+          "steps": [
+            "Eligible packing credit = FOB value less margin = ₹1 crore × (1 − 0.25) = ₹75 lakh.",
+            "Interest = 75,00,000 × 9% × 90 ÷ 365 = ₹1,66,438.",
+            "On shipment the bank purchases the export bill and uses the proceeds to close the packing credit; the balance, less interest, is credited to the exporter.",
+            "If the bill is realised from abroad in 60 days, post-shipment interest runs for those 60 days."
+          ],
+          "answer": "₹75 lakh may be drawn; interest for 90 days is ₹1,66,438."
+        }
+      ]
+    },
+    {
+      "key": "lc",
+      "title": "Instruments of trade finance",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Letter of credit (LC)",
+              "definition": "A bank's undertaking, at the importer's request, to pay the exporter on presentation of complying documents. Banks deal in **documents, not goods**. Governed by **UCP 600**."
+            },
+            {
+              "term": "Parties to an LC",
+              "definition": "Applicant (importer), issuing bank, beneficiary (exporter), advising bank, and optionally a confirming bank and a negotiating bank."
+            },
+            {
+              "term": "Confirmed LC",
+              "definition": "A second bank, usually in the exporter's country, adds its own undertaking to pay."
+            },
+            {
+              "term": "Sight and usance LC",
+              "definition": "Payment on presentation, or after a credit period."
+            },
+            {
+              "term": "Transferable, back-to-back, revolving, red clause",
+              "definition": "Variants that let a trader pass credit to suppliers, reuse a limit, or draw an advance before shipment."
+            },
+            {
+              "term": "Standby LC",
+              "definition": "Works like a guarantee: paid only if the applicant defaults."
+            },
+            {
+              "term": "Documentary collection",
+              "definition": "The exporter's bank sends documents for release against payment (D/P) or acceptance (D/A); no bank undertakes to pay."
+            },
+            {
+              "term": "Factoring and forfaiting",
+              "definition": "Sale of receivables. Factoring covers short-term receivables on an ongoing basis; forfaiting covers medium-term bills **without recourse**, usually backed by the importer's bank."
+            },
+            {
+              "term": "Buyer's and supplier's credit",
+              "definition": "Credit to the importer from an overseas lender, or extended by the overseas supplier."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After a fraud based on unauthorised Letters of Undertaking, RBI on **13 March 2018** stopped banks from issuing Letters of Undertaking and Letters of Comfort for trade credit; LCs and bank guarantees continue. **Incoterms 2020** (11 terms such as FOB, CIF and DDP) define who bears cost and risk at each stage of delivery."
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Institutions and schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ECGC Ltd",
+              "text": "Set up in **1957**. Insures exporters against commercial and political risk of non-payment, and covers banks' export credit."
+            },
+            {
+              "label": "Exim Bank",
+              "text": "Set up in 1982 under the Export-Import Bank of India Act, 1981. Finances project exports, lines of credit to overseas governments and buyer's credit. The finance note on development financial institutions covers it."
+            },
+            {
+              "label": "Interest Equalisation Scheme",
+              "text": "Gave an interest subvention on rupee export credit to MSME and specified exporters from 2015; it ended on 31 December 2024."
+            },
+            {
+              "label": "Export Promotion Mission",
+              "text": "Approved by the Cabinet on **12 November 2025** with an outlay of **₹25,060 crore** for 2025-26 to 2030-31. It combines financial support (Niryat Protsahan) and non-financial support (Niryat Disha) for exporters."
+            },
+            {
+              "label": "RBI relief, November 2025",
+              "text": "After higher US tariffs, RBI allowed lenders to give affected exporters a moratorium and longer export credit periods, and extended the time to realise export proceeds."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "epm",
+              "claim": "Export Promotion Mission outlay",
+              "value": "₹25,060 crore for 2025-26 to 2030-31",
+              "as_of": "2025-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "realisation",
+              "claim": "Period for realisation and repatriation of export proceeds",
+              "value": "Extended from 9 months to 15 months from the date of export",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two commonly confused pairs",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Letter of credit",
+            "definition": "Primary undertaking by a bank to pay the exporter against complying documents."
+          },
+          "b": {
+            "term": "Bank guarantee",
+            "definition": "Secondary undertaking to pay only if the applicant fails to perform or pay."
+          },
+          "difference": "An LC is the means of payment; a guarantee is called only on default.",
+          "test": "If the bank pays in the normal course of the deal, it is an LC.",
+          "common_error": "Saying banks under an LC verify the goods. They examine documents only."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is an LC a guarantee that the exporter will be paid?",
+              "a": "Only if the documents comply strictly with its terms. A discrepancy lets the issuing bank refuse, which is why exporters prefer confirmed LCs and careful document preparation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Finance granted before shipment against an export order: packing credit."
+            },
+            {
+              "angle": "Rules governing documentary credits: UCP 600."
+            },
+            {
+              "angle": "Sale of export receivables without recourse: forfaiting."
+            },
+            {
+              "angle": "Export credit insurer in India: ECGC (distractors: Exim Bank, DICGC)."
+            },
+            {
+              "angle": "Instrument discontinued by RBI in March 2018: Letter of Undertaking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
