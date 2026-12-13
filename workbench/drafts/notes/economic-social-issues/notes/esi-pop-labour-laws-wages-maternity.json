@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-labour-laws-wages-maternity",
+  "title": "Labour codes, wages and maternity benefit",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "7d090fe2-c214-431c-9408-93bdc8693ecc",
+    "microtopic_name": "Labour laws, wages and maternity benefit"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Code on Wages, 2019; Industrial Relations Code, 2020; Code on Social Security, 2020; Occupational Safety, Health and Working Conditions Code, 2020",
+    "Maternity Benefit Act, 1961, as amended by the Maternity Benefit (Amendment) Act, 2017",
+    "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+    "Report of the Committee on Fair Wages (1948)"
+  ],
+  "one_line": "Four Labour Codes, in force from 21 November 2025, consolidate 29 Central labour laws; the Maternity Benefit Act as amended in 2017 gives 26 weeks of paid leave for the first two children.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "Which are the four Labour Codes and how many laws do they replace?",
+      "answer": "The Codes on Wages (2019), Industrial Relations, Social Security, and Occupational Safety, Health and Working Conditions (all 2020); 29 Central laws.",
+      "section_key": "codes"
+    },
+    {
+      "key": "force",
+      "prompt": "When did the Labour Codes come into force?",
+      "answer": "21 November 2025.",
+      "section_key": "codes"
+    },
+    {
+      "key": "floor",
+      "prompt": "What is the national floor wage?",
+      "answer": "A minimum fixed by the Centre under the Code on Wages below which no State may set its minimum wage.",
+      "section_key": "wages"
+    },
+    {
+      "key": "maternity",
+      "prompt": "How much paid maternity leave does the law give?",
+      "answer": "26 weeks for the first two children, of which up to 8 weeks before delivery; 12 weeks for a third child onwards.",
+      "section_key": "maternity"
+    },
+    {
+      "key": "creche",
+      "prompt": "Which establishments must provide a creche?",
+      "answer": "Those with 50 or more employees.",
+      "section_key": "maternity"
+    },
+    {
+      "key": "threshold",
+      "prompt": "What is the new threshold for prior permission for lay-off, retrenchment and closure?",
+      "answer": "Establishments with 300 or more workers, raised from 100.",
+      "section_key": "codes"
+    },
+    {
+      "key": "gig",
+      "prompt": "Which Code recognises gig and platform workers?",
+      "answer": "The Code on Social Security, 2020, which provides for social security schemes funded partly by aggregators.",
+      "section_key": "codes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why codification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Labour is in the **Concurrent List**, and by 2019 there were over 40 Central and about 100 State labour laws with overlapping definitions, many thresholds and separate registers and inspectors. The **Second National Commission on Labour (2002)** recommended grouping them into codes. Parliament passed the Code on Wages in 2019 and three more in September 2020; after States framed rules, all four were brought into force on **21 November 2025**. Supporters stress simplicity, universal coverage of minimum wages and social security for new forms of work; trade unions object to easier retrenchment and limits on strikes."
+        }
+      ]
+    },
+    {
+      "key": "codes",
+      "title": "The four Codes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Replaces",
+            "Key provisions"
+          ],
+          "rows": [
+            [
+              "Code on Wages, 2019",
+              "4 laws: Minimum Wages, Payment of Wages, Payment of Bonus, Equal Remuneration",
+              "Minimum wage for **all** employees, not only scheduled employments; national floor wage; uniform definition of 'wages' with allowances capped at 50%; equal pay regardless of gender; timely payment"
+            ],
+            [
+              "Industrial Relations Code, 2020",
+              "3 laws: Industrial Disputes, Trade Unions, Industrial Employment (Standing Orders)",
+              "Permission for lay-off, retrenchment and closure only for **300 or more** workers; **fixed-term employment** with the same benefits as permanent workers; 14 days' strike notice in all establishments; negotiating union with 51% membership; re-skilling fund of 15 days' wages per retrenched worker"
+            ],
+            [
+              "Code on Social Security, 2020",
+              "9 laws including EPF, ESI, Maternity Benefit, Gratuity, Employees' Compensation",
+              "Definitions of **gig, platform and unorganised workers**; social security fund with aggregators contributing 1% to 2% of turnover, capped at 5% of payouts; gratuity for fixed-term employees after one year; ESI coverage extendable across the country"
+            ],
+            [
+              "Occupational Safety, Health and Working Conditions Code, 2020",
+              "13 laws including Factories, Mines, Contract Labour, Inter-State Migrant Workmen",
+              "Appointment letter for every worker; 8-hour day and 48-hour week; women may work at night with consent and safeguards; free annual health check-up; single registration and licence; wider definition of inter-State migrant worker"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common features",
+              "text": "One registration, one licence and one return; 'inspector-cum-facilitator' with web-based, randomised inspections; compounding of offences."
+            },
+            {
+              "label": "Thresholds",
+              "text": "A factory is now a unit with 20 workers using power or 40 without (earlier 10 and 20)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wages",
+      "title": "Wage concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Minimum wage",
+              "definition": "Statutory lowest wage, fixed by the Centre or State by skill, area and occupation; non-payment is an offence."
+            },
+            {
+              "term": "Floor wage",
+              "definition": "A national minimum set by the Centre taking account of living standards; States cannot go below it."
+            },
+            {
+              "term": "Fair wage",
+              "definition": "Above the minimum, related to the industry's capacity to pay."
+            },
+            {
+              "term": "Living wage",
+              "definition": "Enough for food, shelter, education, health and some comforts; the goal in Article 43."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The three-level idea comes from the **Committee on Fair Wages (1948)**. Other wage-related rights: equal remuneration for men and women (Article 39(d)), and bonus of at least 8.33% of wages under the bonus provisions."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lay-off",
+            "definition": "Temporary inability of the employer to give work, for reasons such as shortage of power or raw material; the worker stays on the rolls."
+          },
+          "b": {
+            "term": "Retrenchment",
+            "definition": "Termination of service for reasons other than disciplinary action, usually surplus labour."
+          },
+          "difference": "Lay-off is temporary suspension of work; retrenchment ends employment.",
+          "test": "Compensation of 15 days' average pay for each completed year of service applies to retrenchment.",
+          "common_error": "Stating the permission threshold as 100 workers, the pre-Code figure."
+        }
+      ]
+    },
+    {
+      "key": "maternity",
+      "title": "Maternity benefit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "**Maternity Benefit Act, 1961**, amended in **2017**; its provisions are carried into the Code on Social Security."
+            },
+            {
+              "label": "Coverage",
+              "text": "Factories, mines, plantations, shops and establishments with **10 or more** employees; a woman must have worked 80 days in the preceding 12 months. Women covered by Employees' State Insurance get the benefit from ESIC."
+            },
+            {
+              "label": "Leave",
+              "text": "**26 weeks** paid for the first two surviving children (12 weeks before 2017), with not more than **8 weeks** before the expected delivery; **12 weeks** for a third child onwards."
+            },
+            {
+              "label": "Adoption and surrogacy",
+              "text": "12 weeks for a woman adopting a child below three months and for a commissioning mother."
+            },
+            {
+              "label": "Creche",
+              "text": "Mandatory in establishments with **50 or more** employees; four visits a day."
+            },
+            {
+              "label": "Other",
+              "text": "Work from home by mutual agreement after the leave; no dismissal during maternity leave; the full cost is borne by the employer."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A woman earning an average daily wage of ₹800 is having her first child and works in a firm with 60 employees. What maternity benefit is due, how much leave can she take before delivery, and what facility must the firm provide?",
+          "steps": [
+            "Leave = 26 weeks = 182 days.",
+            "Benefit = 182 × ₹800 = ₹1,45,600, paid by the employer at the rate of her average daily wage.",
+            "Up to 8 weeks (56 days) can be taken before the expected date of delivery.",
+            "With 50 or more employees the firm must provide a creche."
+          ],
+          "answer": "₹1,45,600 for 26 weeks, up to 8 weeks of it before delivery, and a creche at the workplace."
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Allied laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Sexual Harassment of Women at Workplace Act, 2013",
+              "Internal Committee in workplaces with 10 or more employees; Local Committee in each district; complaint within 3 months; inquiry within 90 days"
+            ],
+            [
+              "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (amended 2016)",
+              "No employment below 14; adolescents of 14 to 18 barred from hazardous work"
+            ],
+            [
+              "Bonded Labour System (Abolition) Act, 1976",
+              "Abolishes bonded labour and extinguishes bonded debt"
+            ],
+            [
+              "Employees' Provident Funds and ESI laws",
+              "See the statutory social security note"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of Labour Codes and laws replaced: 4 Codes; 29 laws."
+            },
+            {
+              "angle": "Date the Codes came into force: 21 November 2025."
+            },
+            {
+              "angle": "Paid maternity leave for the first two children: 26 weeks."
+            },
+            {
+              "angle": "Creche requirement applies at: 50 employees."
+            },
+            {
+              "angle": "Threshold for prior permission to retrench under the Industrial Relations Code: 300 workers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

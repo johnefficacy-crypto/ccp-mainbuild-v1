@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-urban-development-smart-cities",
+  "title": "Urban development and the Smart Cities Mission",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "556d4723-154e-48d6-ad3f-046a8018586d",
+    "microtopic_name": "Urban development and Smart Cities"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Smart Cities Mission Statement and Guidelines (Ministry of Housing and Urban Affairs, 2015)",
+    "AMRUT 2.0 operational guidelines (2021)",
+    "Constitution (Seventy-fourth Amendment) Act, 1992",
+    "Census of India 2011: definition of urban areas"
+  ],
+  "one_line": "The Smart Cities Mission (25 June 2015) gave 100 cities about ₹500 crore each from the Centre for area-based and pan-city projects and closed on 31 March 2025.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was the Smart Cities Mission launched and for how many cities?",
+      "answer": "25 June 2015; 100 cities selected through a competition.",
+      "section_key": "smart"
+    },
+    {
+      "key": "funding",
+      "prompt": "How was a smart city funded?",
+      "answer": "About ₹500 crore from the Centre over five years (₹48,000 crore in all), matched by the State and urban local body, plus convergence, loans and PPP.",
+      "section_key": "smart"
+    },
+    {
+      "key": "spv",
+      "prompt": "Who implemented the Mission in each city?",
+      "answer": "A Special Purpose Vehicle: a company owned equally by the State and the urban local body.",
+      "section_key": "smart"
+    },
+    {
+      "key": "abd",
+      "prompt": "What are the three models of area-based development?",
+      "answer": "Retrofitting, redevelopment and greenfield development.",
+      "section_key": "smart"
+    },
+    {
+      "key": "amrut",
+      "prompt": "What does AMRUT stand for and aim at?",
+      "answer": "Atal Mission for Rejuvenation and Urban Transformation: water supply, sewerage, drainage and green spaces; AMRUT 2.0 (2021) aims at water-secure cities.",
+      "section_key": "others"
+    },
+    {
+      "key": "urban",
+      "prompt": "What share of India's population was urban in 2011?",
+      "answer": "31.16%, about 37.7 crore people.",
+      "section_key": "context"
+    },
+    {
+      "key": "census-town",
+      "prompt": "What are the three tests for a census town?",
+      "answer": "Population of at least 5,000; at least 75% of male main workers in non-farm work; density of at least 400 persons per sq km.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Urban India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cities generate about three-fifths of India's GDP on under a third of its population, and almost all future population growth will be urban. Urban governance is a **State subject**; the **74th Amendment (1992)** gave municipalities constitutional status, a list of 18 functions in the Twelfth Schedule, State Finance Commissions and planning committees. In practice urban local bodies remain short of functions, funds and functionaries, which is the background to Centrally funded missions."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Statutory town",
+              "definition": "A place with a municipality, corporation, cantonment board or notified town area committee."
+            },
+            {
+              "term": "Census town",
+              "definition": "A place without such a body that meets three tests: population **5,000 or more**; **75%** of male main workers outside agriculture; density of **400 per sq km** or more."
+            },
+            {
+              "term": "Urban agglomeration",
+              "definition": "A continuous urban spread of a town and its outgrowths; 53 had a million or more people in 2011."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "urban-2011",
+              "claim": "Urban population, Census 2011",
+              "value": "37.7 crore; 31.16% of the population; 7,933 towns (4,041 statutory, 3,892 census towns)",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "smart",
+      "title": "Smart Cities Mission",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**25 June 2015**, Ministry of Housing and Urban Affairs, with AMRUT and PMAY-Urban."
+            },
+            {
+              "label": "Selection",
+              "text": "**100 cities** chosen in rounds between 2016 and 2018 through the 'City Challenge' competition on the quality of their proposals."
+            },
+            {
+              "label": "Idea",
+              "text": "No single definition: core infrastructure, a decent quality of life, a clean and sustainable environment and 'smart solutions'; create replicable models in compact areas."
+            },
+            {
+              "label": "Two components",
+              "text": "**Area-based development** in a chosen part of the city through **retrofitting** (improve an existing area of 500 acres or more), **redevelopment** (rebuild 50 acres or more) or **greenfield** (new area of 250 acres or more); and a **pan-city** project applying technology across the city."
+            },
+            {
+              "label": "Implementation",
+              "text": "A **Special Purpose Vehicle** under the Companies Act with 50:50 State and local body equity, headed by a chief executive."
+            },
+            {
+              "label": "Money",
+              "text": "Centre **₹48,000 crore** over five years, about **₹500 crore per city**, with an equal match; the rest from convergence with other schemes, borrowings, municipal bonds and public-private partnership."
+            },
+            {
+              "label": "Outputs",
+              "text": "**Integrated Command and Control Centres** in all 100 cities, smart roads, water and sewer projects, public spaces, smart classrooms; about 8,000 projects worth about ₹1.6 lakh crore."
+            },
+            {
+              "label": "Closure",
+              "text": "Extended several times and ended on **31 March 2025**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A smart city receives ₹500 crore from the Centre and the same from the State and local body together, and plans projects of ₹2,500 crore. What share is grant funded, and how much must come from convergence, loans and PPP?",
+          "steps": [
+            "Grant funding = 500 + 500 = ₹1,000 crore.",
+            "Share of plan = 1,000 / 2,500 = 40%.",
+            "Balance = 2,500 − 1,000 = ₹1,500 crore, or 60%."
+          ],
+          "answer": "40% from Mission grants; ₹1,500 crore must be raised from other schemes, debt and private partners, which is where many cities fell short."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Smart Cities Mission",
+            "definition": "100 selected cities; compact area projects and technology, run by city-level companies."
+          },
+          "b": {
+            "term": "AMRUT",
+            "definition": "500 cities at first and all statutory towns in the second phase; basic water, sewerage and drainage, run by urban local bodies."
+          },
+          "difference": "Smart Cities went deep in a few areas; AMRUT went wide on basic services.",
+          "test": "A Special Purpose Vehicle and a command centre indicate the Smart Cities Mission.",
+          "common_error": "Saying smart cities were new cities; nearly all projects were in existing ones."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other urban missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "AMRUT; AMRUT 2.0",
+              "2015; October 2021",
+              "Tap and sewer connections, water body rejuvenation; second phase outlay ₹2.99 lakh crore for universal water supply in all statutory towns"
+            ],
+            [
+              "Swachh Bharat Mission (Urban) 2.0",
+              "2021",
+              "Garbage-free cities; Swachh Survekshan ranking"
+            ],
+            [
+              "PMAY-Urban; PMAY-Urban 2.0",
+              "2015; 2024",
+              "Housing for all; one crore more houses in the second phase"
+            ],
+            [
+              "DAY-NULM",
+              "2013",
+              "Urban livelihoods, shelters, street vendors"
+            ],
+            [
+              "PM SVANidhi",
+              "2020",
+              "Working capital loans to street vendors"
+            ],
+            [
+              "Metro Rail Policy",
+              "2017",
+              "Metro networks in over 20 cities"
+            ],
+            [
+              "Urban Challenge Fund",
+              "Budget 2025-26",
+              "₹1 lakh crore to finance up to 25% of bankable projects for 'cities as growth hubs', redevelopment and water and sanitation, with at least half from bonds, loans and PPP"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Finance and governance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Own revenue",
+              "text": "Property tax is the main own source; municipal revenue is about 1% of GDP, far below other large countries."
+            },
+            {
+              "label": "Transfers",
+              "text": "Finance Commission grants, with the Sixteenth raising the urban share of local body grants."
+            },
+            {
+              "label": "Borrowing",
+              "text": "Municipal bonds (Pune, Indore, Vadodara and others) with a Central incentive; the Urban Infrastructure Development Fund for smaller cities."
+            },
+            {
+              "label": "Committees",
+              "text": "District Planning Committees (Article 243ZD) and Metropolitan Planning Committees (Article 243ZE)."
+            },
+            {
+              "label": "Critique of Smart Cities",
+              "text": "Small share of a city's area and people covered; Special Purpose Vehicles bypassed elected councils; uneven completion; little attention to floods and heat."
+            },
+            {
+              "label": "Global goal",
+              "text": "SDG 11: inclusive, safe, resilient and sustainable cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of the Smart Cities Mission: 25 June 2015."
+            },
+            {
+              "angle": "Number of smart cities: 100; Central support per city: about ₹500 crore."
+            },
+            {
+              "angle": "Implementing agency in each smart city: Special Purpose Vehicle."
+            },
+            {
+              "angle": "Urban share of population in 2011: 31.16%."
+            },
+            {
+              "angle": "Minimum population for a census town: 5,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

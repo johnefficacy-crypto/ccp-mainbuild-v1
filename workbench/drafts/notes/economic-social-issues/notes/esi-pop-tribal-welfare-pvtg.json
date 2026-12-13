@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-tribal-welfare-pvtg",
+  "title": "Tribal welfare and particularly vulnerable tribal groups",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "80f0b67d-e0f9-45a6-99b3-429be1e731b5",
+    "microtopic_name": "Tribal welfare and particularly vulnerable tribal groups"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM-JANMAN guidelines (Ministry of Tribal Affairs, 2023)",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "Constitution of India, Articles 244, 275(1), 338A, 342"
+  ],
+  "one_line": "Scheduled Tribes are 8.6% of the population (Census 2011); 75 of them are Particularly Vulnerable Tribal Groups, for whom PM-JANMAN (15 November 2023, ₹24,104 crore) delivers 11 basic services.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What share of India's population is Scheduled Tribe?",
+      "answer": "8.6%, about 10.45 crore people, in Census 2011.",
+      "section_key": "context"
+    },
+    {
+      "key": "pvtg",
+      "prompt": "How many PVTGs are there and where?",
+      "answer": "75 groups in 18 States and the Andaman and Nicobar Islands; Odisha has the most (13).",
+      "section_key": "pvtg"
+    },
+    {
+      "key": "criteria",
+      "prompt": "What are the criteria for a PVTG?",
+      "answer": "Pre-agricultural level of technology, low literacy, economic backwardness, and a declining or stagnant population.",
+      "section_key": "pvtg"
+    },
+    {
+      "key": "janman",
+      "prompt": "What is PM-JANMAN?",
+      "answer": "Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan, launched 15 November 2023 with ₹24,104 crore over three years for 11 interventions through 9 ministries.",
+      "section_key": "pvtg"
+    },
+    {
+      "key": "fra",
+      "prompt": "What cut-off date and land limit does the Forest Rights Act set?",
+      "answer": "Occupation before 13 December 2005; individual rights up to 4 hectares.",
+      "section_key": "law"
+    },
+    {
+      "key": "ncst",
+      "prompt": "Which article sets up the National Commission for Scheduled Tribes?",
+      "answer": "Article 338A, inserted by the 89th Amendment, 2003.",
+      "section_key": "law"
+    },
+    {
+      "key": "dajgua",
+      "prompt": "What is Dharti Aaba Janjatiya Gram Utkarsh Abhiyan?",
+      "answer": "A 2024 saturation scheme of ₹79,156 crore covering about 63,000 tribal-majority villages through 17 ministries.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The tribal population",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution does not define 'Scheduled Tribe'; **Article 342** lets the President notify tribes for each State, and Parliament amends the lists. The usual criteria, from the Lokur Committee (1965), are primitive traits, distinctive culture, geographical isolation, shyness of contact and backwardness. Census 2011 counted **10.45 crore** Scheduled Tribe persons (**8.6%**), in over 700 notified groups, concentrated in central India (Madhya Pradesh has the largest number) and the north-east (where several States are majority tribal). On literacy, health, poverty and land alienation they lag every other social group, and much of the land they live on holds forests and minerals."
+        }
+      ]
+    },
+    {
+      "key": "pvtg",
+      "title": "Particularly Vulnerable Tribal Groups",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "The **Dhebar Commission (1960-61)** noted inequality among tribes. A category of 'Primitive Tribal Groups' was created in 1975 with 52 groups; 23 were added in 1993; renamed **PVTGs** in 2006."
+            },
+            {
+              "label": "Number",
+              "text": "**75** groups in **18 States and one Union Territory**; Odisha 13, Andhra Pradesh (with Telangana) 12."
+            },
+            {
+              "label": "Criteria",
+              "text": "**Pre-agricultural technology**, **low literacy**, **economic backwardness**, **declining or stagnant population**."
+            },
+            {
+              "label": "Examples",
+              "text": "Jarawa, Onge, Sentinelese and Shompen (Andaman and Nicobar); Baiga and Sahariya (Madhya Pradesh); Birhor (Jharkhand); Bonda and Dongria Kondh (Odisha); Toda and Irula (Tamil Nadu); Chenchu (Andhra Pradesh)."
+            },
+            {
+              "label": "PM-JANMAN",
+              "text": "Launched on **15 November 2023** (Janjatiya Gaurav Divas, the birth anniversary of Birsa Munda) at Khunti. **₹24,104 crore**: Centre ₹15,336 crore, States ₹8,768 crore, over three years. **11 interventions** by **9 ministries**: pucca houses, connecting roads, piped water, mobile medical units, hostels, Anganwadis, multi-purpose centres, electrification, solar lighting, mobile towers and Van Dhan Vikas Kendras, with relaxed norms for small habitations."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "janman-outlay",
+              "claim": "PM-JANMAN outlay (2023-24 to 2025-26)",
+              "value": "₹24,104 crore: Centre ₹15,336 crore, States ₹8,768 crore",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "st-population",
+              "claim": "Scheduled Tribe population, Census 2011",
+              "value": "10.45 crore; 8.6% of the population; 75 PVTGs",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scheduled Tribe",
+            "definition": "Any tribe notified under Article 342; over 700 groups with constitutional safeguards and reservation."
+          },
+          "b": {
+            "term": "PVTG",
+            "definition": "A sub-set of 75 Scheduled Tribes identified administratively as the most vulnerable."
+          },
+          "difference": "Every PVTG is a Scheduled Tribe; PVTG status adds targeted schemes, not a separate quota.",
+          "test": "'Pre-agricultural technology' and 'stagnant population' are PVTG tests.",
+          "common_error": "Saying PVTGs are listed in the Constitution; the category is an executive classification."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitutional and legal safeguards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Article 244; Fifth and Sixth Schedules",
+              "Special administration of Scheduled and tribal areas"
+            ],
+            [
+              "Article 275(1)",
+              "Grants from the Consolidated Fund for tribal welfare and Scheduled Areas"
+            ],
+            [
+              "Articles 330, 332, 335; 15(4), 16(4)",
+              "Reserved seats, posts and admissions"
+            ],
+            [
+              "Article 338A",
+              "National Commission for Scheduled Tribes (separate from the SC Commission since 2004)"
+            ],
+            [
+              "PESA, 1996",
+              "Gram Sabha powers in Fifth Schedule areas over minor forest produce, minor minerals, liquor, land alienation and consultation on land acquisition"
+            ],
+            [
+              "Forest Rights Act, 2006",
+              "Individual rights to land occupied before **13 December 2005**, up to **4 hectares**; community rights over forest resources; other traditional forest dwellers must show 75 years (three generations); the Gram Sabha initiates claims"
+            ],
+            [
+              "SC and ST (Prevention of Atrocities) Act, 1989",
+              "Special offences, courts and relief"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Three claimants apply under the Forest Rights Act: (A) an ST family cultivating 2.5 ha of forest land since 1998; (B) an ST family occupying 6 ha since 2001; (C) a non-tribal family living in the forest village since 1960. What can each get?",
+          "steps": [
+            "A: occupation before 13 December 2005 and within 4 ha: title to 2.5 ha.",
+            "B: eligible, but the right is limited to 4 ha of the 6 ha.",
+            "C: as an 'other traditional forest dweller' must show residence for three generations (75 years) before December 2005, that is since 1930; 1960 falls short."
+          ],
+          "answer": "A gets 2.5 ha, B gets 4 ha, and C does not qualify."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Development programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Financing",
+              "text": "The Scheduled Tribe Component (earlier Tribal Sub-Plan) earmarks funds in each ministry in proportion to ST population; the Ministry of Tribal Affairs (1999) is the nodal ministry."
+            },
+            {
+              "label": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+              "text": "Launched 2 October 2024; **₹79,156 crore**; about **63,000 villages** and 5 crore tribal people; 25 interventions of **17 ministries**."
+            },
+            {
+              "label": "Livelihoods",
+              "text": "Minimum support price for minor forest produce; **Van Dhan Vikas Kendras** (2018) for value addition, through TRIFED; Tribes India outlets."
+            },
+            {
+              "label": "Education",
+              "text": "Eklavya Model Residential Schools; scholarships and fellowships."
+            },
+            {
+              "label": "Health",
+              "text": "National Sickle Cell Anaemia Elimination Mission (2023)."
+            },
+            {
+              "label": "Recognition",
+              "text": "15 November as Janjatiya Gaurav Divas since 2021; 2024-25 marked the 150th birth anniversary of Birsa Munda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Displacement",
+              "text": "Tribals are a disproportionate share of people displaced by dams, mines and sanctuaries."
+            },
+            {
+              "label": "Rights on paper",
+              "text": "High rejection of forest rights claims; PESA rules framed late or weakly by States."
+            },
+            {
+              "label": "Isolation versus integration",
+              "text": "For groups such as the Sentinelese the policy is 'eyes on, hands off'; for others, saturation of services."
+            },
+            {
+              "label": "Report",
+              "text": "The Xaxa Committee (2014) reviewed the socio-economic, health and educational status of tribes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of PVTGs: 75, in 18 States and one Union Territory."
+            },
+            {
+              "angle": "Launch date of PM-JANMAN: 15 November 2023; outlay ₹24,104 crore."
+            },
+            {
+              "angle": "Cut-off date under the Forest Rights Act: 13 December 2005."
+            },
+            {
+              "angle": "Article establishing the National Commission for Scheduled Tribes: 338A."
+            },
+            {
+              "angle": "State with the largest number of PVTGs: Odisha (13)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

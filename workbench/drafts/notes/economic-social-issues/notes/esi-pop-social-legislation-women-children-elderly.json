@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-social-legislation-women-children-elderly",
+  "title": "Social legislation for women, children and the elderly",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "67198b82-3136-4a92-8f44-676488c348d2",
+    "microtopic_name": "Social legislation on women, children and the elderly"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Protection of Women from Domestic Violence Act, 2005; Sexual Harassment of Women at Workplace Act, 2013",
+    "Protection of Children from Sexual Offences Act, 2012; Juvenile Justice (Care and Protection of Children) Act, 2015",
+    "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "Prohibition of Child Marriage Act, 2006; Medical Termination of Pregnancy Act, 1971 (amended 2021)"
+  ],
+  "one_line": "Core protective laws: the Domestic Violence Act 2005 and POSH Act 2013 for women; POCSO 2012 and the Juvenile Justice Act 2015 for children; the Parents and Senior Citizens Act 2007.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pocso",
+      "prompt": "Whom does the POCSO Act protect?",
+      "answer": "Any person below 18 years, of either sex, from sexual assault, harassment and pornography; it is gender-neutral.",
+      "section_key": "children"
+    },
+    {
+      "key": "jj",
+      "prompt": "What does the Juvenile Justice Act, 2015 allow for 16 to 18 year olds?",
+      "answer": "Trial as adults for heinous offences (minimum punishment of seven years) after assessment by the Juvenile Justice Board.",
+      "section_key": "children"
+    },
+    {
+      "key": "pcma",
+      "prompt": "What are the minimum ages of marriage?",
+      "answer": "18 for women and 21 for men under the Prohibition of Child Marriage Act, 2006.",
+      "section_key": "women"
+    },
+    {
+      "key": "posh",
+      "prompt": "What body must a workplace set up under the POSH Act?",
+      "answer": "An Internal Committee where there are 10 or more employees, headed by a senior woman, with an external member.",
+      "section_key": "women"
+    },
+    {
+      "key": "mwpsc",
+      "prompt": "What remedy does the 2007 Act give senior citizens?",
+      "answer": "A maintenance order from a tribunal headed by a Sub-Divisional Officer, to be decided within 90 days; the Act caps maintenance at ₹10,000 a month.",
+      "section_key": "elderly"
+    },
+    {
+      "key": "mtp",
+      "prompt": "Up to what gestation is abortion permitted after the 2021 amendment?",
+      "answer": "20 weeks on one doctor's opinion; 24 weeks for special categories on two doctors' opinion; beyond that for foetal abnormality with a medical board.",
+      "section_key": "women"
+    },
+    {
+      "key": "child-labour",
+      "prompt": "What does the 2016 child labour amendment prohibit?",
+      "answer": "All employment of children below 14, and of adolescents aged 14 to 18 in hazardous occupations.",
+      "section_key": "children"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Constitutional basis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Social legislation is law made to protect groups that cannot protect themselves in the market or the family. Its constitutional sources are **Article 15(3)** (special provisions for women and children), **Article 21** (life with dignity), **Articles 23 and 24** (trafficking and child labour), and the Directive Principles in **Articles 39(e) and (f), 41, 42 and 45**. Most of these laws create a **special procedure and forum** (a protection officer, a committee, a tribunal, a special court) because ordinary courts are slow and intimidating for the people concerned."
+        }
+      ]
+    },
+    {
+      "key": "women",
+      "title": "Women",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Year",
+            "Core provision"
+          ],
+          "rows": [
+            [
+              "Dowry Prohibition Act",
+              "1961",
+              "Giving, taking or demanding dowry is an offence"
+            ],
+            [
+              "Medical Termination of Pregnancy Act",
+              "1971; amended 2021",
+              "Abortion up to 20 weeks (one doctor), 24 weeks for categories such as rape survivors and minors (two doctors); unmarried women covered"
+            ],
+            [
+              "Pre-Conception and Pre-Natal Diagnostic Techniques Act",
+              "1994",
+              "Bans sex selection and regulates diagnostic clinics"
+            ],
+            [
+              "Protection of Women from Domestic Violence Act",
+              "2005",
+              "Civil remedies: protection, residence and monetary orders; covers physical, sexual, verbal, emotional and economic abuse; Protection Officers; right to reside in the shared household"
+            ],
+            [
+              "Hindu Succession (Amendment) Act",
+              "2005",
+              "Daughters are coparceners by birth with equal rights in ancestral property"
+            ],
+            [
+              "Prohibition of Child Marriage Act",
+              "2006",
+              "Marriage below 18 (women) or 21 (men) is voidable at the option of the child; Child Marriage Prohibition Officers"
+            ],
+            [
+              "Sexual Harassment of Women at Workplace Act (POSH)",
+              "2013",
+              "Internal Committee (10 or more employees) and Local Committee in each district; follows the Vishaka guidelines of 1997"
+            ],
+            [
+              "Muslim Women (Protection of Rights on Marriage) Act",
+              "2019",
+              "Instant triple talaq void and punishable"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An employee is sexually harassed at work on 1 April and files a written complaint on 10 June. Is it within time, by when must the inquiry end, and by when must the employer act on the report?",
+          "steps": [
+            "A complaint must be made within three months of the incident: by 1 July. 10 June is within time (the committee can extend by another three months for good reason).",
+            "Inquiry to be completed within 90 days of the complaint: by about 8 September.",
+            "The report goes to the employer within 10 days, and the employer must act within 60 days of receiving it."
+          ],
+          "answer": "The complaint is in time; inquiry by early September; action within 60 days of the report."
+        }
+      ]
+    },
+    {
+      "key": "children",
+      "title": "Children",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Year",
+            "Core provision"
+          ],
+          "rows": [
+            [
+              "Child and Adolescent Labour (Prohibition and Regulation) Act",
+              "1986; amended 2016",
+              "No work below 14 except in family enterprises after school hours and as child artists; 14 to 18 barred from hazardous work"
+            ],
+            [
+              "Commissions for Protection of Child Rights Act",
+              "2005",
+              "National and State Commissions for Protection of Child Rights"
+            ],
+            [
+              "Protection of Children from Sexual Offences Act (POCSO)",
+              "2012; amended 2019",
+              "Gender-neutral; child-friendly procedure and Special Courts; mandatory reporting; death penalty for aggravated penetrative assault after 2019"
+            ],
+            [
+              "Juvenile Justice (Care and Protection of Children) Act",
+              "2015; amended 2021",
+              "Children in conflict with law and in need of care; Juvenile Justice Boards and Child Welfare Committees; 16 to 18 year olds may be tried as adults for heinous offences; District Magistrates issue adoption orders after 2021; Central Adoption Resource Authority made statutory"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "POCSO Act",
+            "definition": "Protects any child below 18 who is a victim of a sexual offence."
+          },
+          "b": {
+            "term": "Juvenile Justice Act",
+            "definition": "Deals with children accused of offences and children needing care and protection, including adoption."
+          },
+          "difference": "POCSO is about the child as victim; the Juvenile Justice Act about the child as offender or in need.",
+          "test": "A Special Court tries POCSO cases; a Juvenile Justice Board deals with a child offender.",
+          "common_error": "Saying POCSO protects only girls."
+        }
+      ]
+    },
+    {
+      "key": "elderly",
+      "title": "The elderly",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+              "text": "A **senior citizen** is a person of **60 years or more**. Parents and childless seniors can claim maintenance from children or relatives who would inherit; the **Maintenance Tribunal**, headed by an officer not below Sub-Divisional Officer, must decide within **90 days**; lawyers are barred from representing parties. The Act sets a ceiling of **₹10,000 a month**."
+            },
+            {
+              "label": "Section 23",
+              "text": "A transfer of property made on condition of care can be declared **void** if the transferee fails to provide it."
+            },
+            {
+              "label": "State duties",
+              "text": "At least one old age home in each district; medical facilities; protection of life and property; abandonment is punishable."
+            },
+            {
+              "label": "Amendment Bill, 2019",
+              "text": "Proposes removing the ₹10,000 cap, widening 'children' to include sons-in-law and daughters-in-law, and regulating care homes; it has not been enacted."
+            },
+            {
+              "label": "Policy",
+              "text": "National Policy on Older Persons, 1999."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other protective laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Year",
+            "Group"
+          ],
+          "rows": [
+            [
+              "SC and ST (Prevention of Atrocities) Act",
+              "1989",
+              "Scheduled Castes and Tribes"
+            ],
+            [
+              "Rights of Persons with Disabilities Act",
+              "2016",
+              "21 disabilities recognised; 4% reservation in government jobs and 5% in higher education"
+            ],
+            [
+              "Transgender Persons (Protection of Rights) Act",
+              "2019",
+              "Prohibits discrimination; certificate of identity"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Implementation is the common weakness: low awareness, few protection officers, committees that exist on paper, delays in special courts and social pressure to compromise."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Age below which a person is a 'child' under POCSO: 18."
+            },
+            {
+              "angle": "Workplace size requiring an Internal Committee: 10 or more employees."
+            },
+            {
+              "angle": "Age of a senior citizen under the 2007 Act: 60 years."
+            },
+            {
+              "angle": "Year daughters became coparceners: 2005."
+            },
+            {
+              "angle": "Minimum age of marriage for men: 21; for women: 18."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

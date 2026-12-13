@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-census-demographic-profile",
+  "title": "Census and the demographic profile of India",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "1dc3e5ea-2950-42a3-8c79-8a45ade66003",
+    "microtopic_name": "Census and demographic profile of India"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011, Primary Census Abstract (Registrar General and Census Commissioner)",
+    "Census Act, 1948",
+    "Gazette notification of 16 June 2025 on the Population Census 2027",
+    "United Nations, World Population Prospects 2024"
+  ],
+  "one_line": "Census 2011 counted 121.09 crore people, with decadal growth of 17.7%, sex ratio 943 and density 382; the next census, with caste enumeration, has 1 March 2027 as reference date.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pop",
+      "prompt": "What was India's population in Census 2011?",
+      "answer": "121.09 crore (1,210.85 million): 62.3 crore males and 58.7 crore females.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "growth",
+      "prompt": "What was the decadal growth rate 2001 to 2011?",
+      "answer": "17.7%, down from 21.5% in 1991 to 2001.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "sexratio",
+      "prompt": "What were the sex ratio and child sex ratio in 2011?",
+      "answer": "943 females per 1,000 males; child sex ratio (0 to 6 years) 918 (919 by another tabulation).",
+      "section_key": "numbers"
+    },
+    {
+      "key": "density",
+      "prompt": "What was the population density in 2011?",
+      "answer": "382 persons per sq km; Bihar highest among States (1,106), Arunachal Pradesh lowest (17).",
+      "section_key": "numbers"
+    },
+    {
+      "key": "next",
+      "prompt": "What is the reference date of the next census?",
+      "answer": "1 March 2027 (1 October 2026 for snow-bound areas); it will be digital and include caste enumeration.",
+      "section_key": "next"
+    },
+    {
+      "key": "law",
+      "prompt": "Under which law and ministry is the census held?",
+      "answer": "The Census Act, 1948; by the Registrar General and Census Commissioner under the Ministry of Home Affairs.",
+      "section_key": "system"
+    },
+    {
+      "key": "divide",
+      "prompt": "Which year is called the 'year of the great divide'?",
+      "answer": "1921: the only census to record a fall in population; steady growth began after it.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The census system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The census is a complete count of the population every ten years. The first, non-synchronous, census was in **1872**; the first synchronous census was in **1881**, and it was held each decade until 2011. It is a **Union subject** (Entry 69) conducted under the **Census Act, 1948** by the **Registrar General and Census Commissioner**, Ministry of Home Affairs. Census 2011 was the 15th in the series and the 7th after Independence. The 2021 census was postponed, first because of the pandemic."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two phases",
+              "text": "House-listing and housing census, followed by population enumeration."
+            },
+            {
+              "label": "Confidentiality",
+              "text": "Individual data cannot be used as evidence or shared."
+            },
+            {
+              "label": "Other outputs of the office",
+              "text": "Sample Registration System, civil registration of births and deaths, and the linguistic survey."
+            },
+            {
+              "label": "1921",
+              "text": "The 1911 to 1921 decade saw population fall because of influenza and famine; afterwards mortality fell and growth accelerated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Census 2011",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "India",
+            "Highest",
+            "Lowest"
+          ],
+          "rows": [
+            [
+              "Population",
+              "121.09 crore",
+              "Uttar Pradesh (19.98 crore)",
+              "Sikkim (6.1 lakh); Lakshadweep among UTs"
+            ],
+            [
+              "Decadal growth",
+              "17.7%",
+              "Meghalaya (27.9%) among States",
+              "Nagaland (−0.6%)"
+            ],
+            [
+              "Density (per sq km)",
+              "382",
+              "Bihar (1,106)",
+              "Arunachal Pradesh (17)"
+            ],
+            [
+              "Sex ratio",
+              "943",
+              "Kerala (1,084)",
+              "Haryana (879)"
+            ],
+            [
+              "Child sex ratio (0 to 6)",
+              "918",
+              "Arunachal Pradesh (972) among States",
+              "Haryana (834)"
+            ],
+            [
+              "Literacy",
+              "74.04%",
+              "Kerala (94.0%)",
+              "Bihar (61.8%)"
+            ],
+            [
+              "Urban population",
+              "31.16%",
+              "Goa (62.2%) among States",
+              "Himachal Pradesh (10.0%)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2011",
+              "claim": "Census 2011 headline figures",
+              "value": "Population 121.09 crore; decadal growth 17.7%; density 382; sex ratio 943; literacy 74.04%; urban 31.16%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            },
+            {
+              "key": "sc-st-2011",
+              "claim": "Scheduled Castes and Scheduled Tribes, Census 2011",
+              "value": "SC 16.6% (20.14 crore); ST 8.6% (10.45 crore)",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State has 9,00,00,000 people of whom 4,65,00,000 are male, an area of 2,00,000 sq km, and had 7,80,00,000 people ten years earlier. Compute density, sex ratio and decadal growth.",
+          "steps": [
+            "Density = 9,00,00,000 / 2,00,000 = 450 persons per sq km.",
+            "Females = 9,00,00,000 − 4,65,00,000 = 4,35,00,000; sex ratio = 4,35,00,000 / 4,65,00,000 × 1,000 = 935.",
+            "Decadal growth = (9.0 − 7.8) / 7.8 × 100 = 15.4%."
+          ],
+          "answer": "Density 450; sex ratio 935 females per 1,000 males; decadal growth 15.4%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sex ratio",
+            "definition": "Females per 1,000 males in the whole population."
+          },
+          "b": {
+            "term": "Child sex ratio",
+            "definition": "Girls per 1,000 boys aged 0 to 6."
+          },
+          "difference": "The child ratio isolates recent sex selection and child neglect; the overall ratio also reflects women's longer lives and migration.",
+          "test": "Between 2001 and 2011 the overall ratio rose (933 to 943) while the child ratio fell (927 to 918).",
+          "common_error": "Expressing India's sex ratio as males per 100 females, the convention used internationally."
+        }
+      ]
+    },
+    {
+      "key": "next",
+      "title": "Census 2027",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Notification",
+              "text": "Gazette notification of **16 June 2025**."
+            },
+            {
+              "label": "Phases",
+              "text": "House-listing operations from April to September 2026; population enumeration in **February 2027**."
+            },
+            {
+              "label": "Reference date",
+              "text": "**00:00 hours of 1 March 2027**; **1 October 2026** for snow-bound areas of Ladakh, Jammu and Kashmir, Himachal Pradesh and Uttarakhand."
+            },
+            {
+              "label": "Firsts",
+              "text": "First **digital** census, with mobile applications and an option of **self-enumeration**; first to **enumerate castes** of all groups since 1931."
+            },
+            {
+              "label": "Consequences",
+              "text": "Its figures will be the basis for the next delimitation of constituencies and for women's reservation under the 106th Amendment."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2027",
+              "claim": "Population Census 2027: reference date",
+              "value": "1 March 2027; 1 October 2026 for snow-bound areas; digital, with caste enumeration",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "The picture since 2011",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wpp-2024",
+              "claim": "India's population in mid-2024 (UN World Population Prospects 2024)",
+              "value": "About 145 crore; the most populous country since 2023",
+              "as_of": "2024-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations DESA"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Size",
+              "text": "United Nations estimates show India overtaking China in **2023**."
+            },
+            {
+              "label": "Fertility",
+              "text": "Total fertility rate of 2.0 (NFHS-5), below replacement; five large States, led by Bihar and Uttar Pradesh, remain above it."
+            },
+            {
+              "label": "Age",
+              "text": "Median age about 28; two-thirds of the population are of working age, but the share of those aged 60 and above is rising fast."
+            },
+            {
+              "label": "Urbanisation",
+              "text": "About 31% in 2011; over a third now on UN estimates."
+            },
+            {
+              "label": "Regional divergence",
+              "text": "The south and west have completed the demographic transition; the north is still young, which drives migration and the politics of delimitation and tax devolution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Population of India, Census 2011: 121.09 crore."
+            },
+            {
+              "angle": "Sex ratio 2011: 943; child sex ratio: 918."
+            },
+            {
+              "angle": "State with the highest density: Bihar; highest sex ratio: Kerala."
+            },
+            {
+              "angle": "Reference date of the next census: 1 March 2027."
+            },
+            {
+              "angle": "First synchronous census: 1881 (first census: 1872)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

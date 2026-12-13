@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-gender-statistics-indicators",
+  "title": "Gender statistics and indicators",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "f5835ef2-38c9-4e7d-85ac-83cd7b134d7b",
+    "microtopic_name": "Gender statistics and indicators"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, Women and Men in India (annual)",
+    "National Family Health Survey-5 (2019-21)",
+    "UNDP Human Development Report 2025: Gender Inequality Index and Gender Development Index",
+    "Union Budget, Statement 13: Gender Budget"
+  ],
+  "one_line": "Key gender indicators: sex ratio 943 and child sex ratio 918 (Census 2011), female labour force participation 41.7% (PLFS 2023-24), and women holding 74 of 543 Lok Sabha seats after the 2024 election.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "csr",
+      "prompt": "What was the child sex ratio in Census 2011?",
+      "answer": "918 girls per 1,000 boys aged 0 to 6, the lowest since Independence.",
+      "section_key": "demography"
+    },
+    {
+      "key": "flfpr",
+      "prompt": "What is the female labour force participation rate?",
+      "answer": "41.7% in PLFS 2023-24 (usual status, 15 and above), against 78.8% for men.",
+      "section_key": "work"
+    },
+    {
+      "key": "ls",
+      "prompt": "How many women were elected to the 18th Lok Sabha?",
+      "answer": "74 of 543, about 13.6%.",
+      "section_key": "voice"
+    },
+    {
+      "key": "gii",
+      "prompt": "Who publishes the Gender Inequality Index and what does it measure?",
+      "answer": "UNDP; inequality in reproductive health, empowerment and the labour market. A higher value means more inequality.",
+      "section_key": "indices"
+    },
+    {
+      "key": "ggg",
+      "prompt": "What are the four sub-indices of the Global Gender Gap Index?",
+      "answer": "Economic participation and opportunity, educational attainment, health and survival, and political empowerment.",
+      "section_key": "indices"
+    },
+    {
+      "key": "gb",
+      "prompt": "What is gender budgeting?",
+      "answer": "Presenting and analysing the budget by its impact on women; India has published a Gender Budget Statement since 2005-06.",
+      "section_key": "voice"
+    },
+    {
+      "key": "time",
+      "prompt": "What does the Time Use Survey show about unpaid work?",
+      "answer": "Women spend several times as long as men on unpaid domestic and care work each day.",
+      "section_key": "work"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why gender statistics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gender statistics are data collected and presented separately for women and men so that gaps become visible. They cover survival, education, health, work, assets, decision-making and safety. India's main compilation is the annual **Women and Men in India** by the Ministry of Statistics; the sources behind it are the Census, the National Family Health Survey, the Periodic Labour Force Survey, the Sample Registration System, the Time Use Survey and crime records. For a descriptive answer the pattern to convey is: near-parity in school enrolment and steady gains in health, alongside wide gaps in paid work, assets and political office."
+        }
+      ]
+    },
+    {
+      "key": "demography",
+      "title": "Survival and health",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Sex ratio",
+              "943 females per 1,000 males",
+              "Census 2011"
+            ],
+            [
+              "Child sex ratio (0 to 6)",
+              "918",
+              "Census 2011"
+            ],
+            [
+              "Sex ratio at birth",
+              "929 (last five years)",
+              "NFHS-5"
+            ],
+            [
+              "Maternal mortality ratio",
+              "88 per lakh live births (2021-23)",
+              "Sample Registration System"
+            ],
+            [
+              "Anaemia among women 15 to 49",
+              "57.0%",
+              "NFHS-5"
+            ],
+            [
+              "Women aged 20 to 24 married before 18",
+              "23.3%",
+              "NFHS-5"
+            ],
+            [
+              "Life expectancy at birth",
+              "Women about three years more than men",
+              "SRS abridged life tables"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The natural sex ratio at birth is about 950 girls per 1,000 boys; values well below that indicate sex selection, which the Pre-Conception and Pre-Natal Diagnostic Techniques Act, 1994 prohibits. **Beti Bachao Beti Padhao** (22 January 2015, Panipat) targets districts with low child sex ratios."
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "title": "Education",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Literacy",
+              "text": "Female 65.46% against male 82.14% in Census 2011: a gap of 16.7 points, down from 21.6 in 2001."
+            },
+            {
+              "label": "School",
+              "text": "Girls' gross enrolment ratios now equal or exceed boys' at every school stage (UDISE+)."
+            },
+            {
+              "label": "Higher education",
+              "text": "Gender Parity Index of 1.01 in AISHE 2021-22; women are under-represented in engineering and over-represented in education and nursing."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Gender Parity Index",
+          "latex": "GPI = \\frac{\\text{Female GER}}{\\text{Male GER}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a State the higher education gross enrolment ratio is 27.0 for women and 30.0 for men; average monthly earnings of regular salaried women are ₹16,000 and of men ₹21,000. Compute the Gender Parity Index and the earnings gap.",
+          "steps": [
+            "GPI = 27.0 / 30.0 = 0.90: below parity, girls are under-enrolled.",
+            "Earnings ratio = 16,000 / 21,000 = 0.76.",
+            "Gender earnings gap = 1 − 0.76 = 24%."
+          ],
+          "answer": "GPI 0.90 and an earnings gap of 24%: women earn about 76 paise for each rupee earned by men."
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "Work and assets",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "flfpr",
+              "claim": "Female labour force participation rate, PLFS 2023-24 (usual status, age 15 and above)",
+              "value": "41.7% (rural 47.6%, urban 28.0%); 23.3% in 2017-18",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "bank-women",
+              "claim": "Women with a bank or savings account that they themselves use (NFHS-5)",
+              "value": "78.6%; 53.0% in NFHS-4",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kind of work",
+              "text": "Two-thirds of working women are self-employed, many as unpaid helpers in family enterprises; about 64% of women workers are in agriculture."
+            },
+            {
+              "label": "Unpaid work",
+              "text": "The Time Use Survey (2019 and 2024) finds women spending about five hours a day on unpaid domestic services and care, against about an hour and a half for men."
+            },
+            {
+              "label": "Assets",
+              "text": "Women are about 14% of operational landholders (Agriculture Census 2015-16); over half of Jan Dhan accounts and about two-thirds of Mudra loan accounts are women's."
+            },
+            {
+              "label": "Enterprise",
+              "text": "About a fifth of MSMEs are women-owned; nearly 10 crore women are in self-help groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "voice",
+      "title": "Voice and public spending",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Parliament",
+              "text": "74 women in the 18th Lok Sabha (78 in the 17th). The 106th Amendment reserves one-third of seats, effective after delimitation."
+            },
+            {
+              "label": "Local bodies",
+              "text": "About 46% of elected panchayat representatives are women, some 14 lakh, because of one-third (in many States 50%) reservation."
+            },
+            {
+              "label": "Gender budget",
+              "text": "Statement 13 of the Budget has Part A (schemes wholly for women), Part B (30% to 99% for women) and, since 2024-25, Part C (below 30%). The 2025-26 Gender Budget was about ₹4.49 lakh crore, 8.86% of the Budget."
+            },
+            {
+              "label": "Safety",
+              "text": "Crime in India (National Crime Records Bureau) reports crimes against women; cruelty by husband or relatives is the largest category."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "women-ls",
+              "claim": "Women elected to the 18th Lok Sabha (2024)",
+              "value": "74 of 543 (13.6%)",
+              "as_of": "2024-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "gender-budget",
+              "claim": "Gender Budget Statement, Union Budget 2025-26",
+              "value": "About ₹4.49 lakh crore; 8.86% of total expenditure",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "International indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Publisher",
+            "Components",
+            "India"
+          ],
+          "rows": [
+            [
+              "Gender Inequality Index",
+              "UNDP",
+              "Maternal mortality and adolescent births; seats in parliament and secondary education; labour force participation",
+              "Rank 102 of 172 in the 2025 report (value about 0.40)"
+            ],
+            [
+              "Gender Development Index",
+              "UNDP",
+              "Ratio of female to male HDI",
+              "About 0.87"
+            ],
+            [
+              "Global Gender Gap Index",
+              "World Economic Forum",
+              "Economy, education, health, politics",
+              "131 of 148 in 2025"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gender Inequality Index",
+            "definition": "UNDP measure of loss from inequality; 0 is equality and higher is worse."
+          },
+          "b": {
+            "term": "Global Gender Gap Index",
+            "definition": "World Economic Forum measure of the gap closed; 1 (100%) is parity and higher is better."
+          },
+          "difference": "They run in opposite directions and come from different publishers.",
+          "test": "A value near 0.4 that is 'lower than last year' and an improvement is the UNDP index.",
+          "common_error": "Saying the Gender Gap Index measures women's absolute level of development; it measures gaps relative to men."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Child sex ratio, Census 2011: 918 (distractors: 927, 943)."
+            },
+            {
+              "angle": "Female LFPR, PLFS 2023-24: 41.7%."
+            },
+            {
+              "angle": "Publisher of the Gender Inequality Index: UNDP; of the Global Gender Gap Index: WEF."
+            },
+            {
+              "angle": "Women in the 18th Lok Sabha: 74."
+            },
+            {
+              "angle": "Year India began publishing a Gender Budget Statement: 2005-06."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

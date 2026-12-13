@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 94 of 136 units; 87,945 words in all. Validator run with `--today 2026-12-13`.
+Written 108 of 136 units; 101,685 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -98,8 +98,22 @@ Written 94 of 136 units; 87,945 words in all. Validator run with `--today 2026-1
 | esi-intl-mdb-imf | Multilateral development banks and the IMF | 1054 | 8 |
 | esi-intl-un-agencies-campaigns | United Nations agencies and campaigns | 924 | 7 |
 | esi-intl-wto-trade-bodies | WTO and global trade bodies | 963 | 7 |
+| esi-pop-census-demographic-profile | Census and demographic profile of India | 869 | 6 |
+| esi-pop-employment-statistics-services | Employment statistics and employment services | 855 | 6 |
+| esi-pop-gender-statistics-indicators | Gender statistics and indicators | 1034 | 7 |
+| esi-pop-labour-laws-wages-maternity | Labour laws, wages and maternity benefit | 1096 | 8 |
+| esi-pop-multiculturalism-diversity | Multiculturalism and diversity | 1008 | 7 |
+| esi-pop-population-projections | Population projections | 862 | 6 |
+| esi-pop-theories-demographic-transition | Population theories and demographic transition | 975 | 7 |
+| esi-pop-poverty-measurement-mpi | Poverty measurement and multidimensional poverty | 1007 | 7 |
+| esi-pop-skill-development-apprenticeship | Skill development and apprenticeship | 964 | 7 |
+| esi-pop-social-legislation-women-children-elderly | Social legislation on women, children and the elderly | 1090 | 8 |
+| esi-pop-social-movements-civil-society | Social movements and civil society | 1011 | 7 |
+| esi-pop-socio-economic-caste-surveys | Socio-economic and caste surveys | 975 | 7 |
+| esi-pop-tribal-welfare-pvtg | Tribal welfare and particularly vulnerable tribal groups | 1004 | 7 |
+| esi-pop-urban-development-smart-cities | Urban development and Smart Cities | 990 | 7 |
 
-## Facts to verify (109)
+## Facts to verify (122)
 
 | note | fact | where to check |
 |---|---|---|
@@ -212,6 +226,19 @@ Written 94 of 136 units; 87,945 words in all. Validator run with `--today 2026-1
 | esi-intl-mdb-imf | IMF membership count (191) and India's quota and voting shares; current heads of the IMF, World Bank, ADB, AIIB and NDB (names omitted in the note); AIIB and NDB membership counts; India's ADB shareholding rank | imf.org; worldbank.org; adb.org; aiib.org; ndb.int |
 | esi-intl-un-agencies-campaigns | Observances proclaimed for 2026 and 2027; the next UN Secretary-General (term from 1 January 2027; not named in the note); any change in agency membership following withdrawals announced in 2025 | un.org observances; UN press releases |
 | esi-intl-wto-trade-bodies | Outcome of the 14th Ministerial Conference (Yaoundé, March 2026); status of the e-commerce moratorium; whether India has accepted the Fisheries Subsidies Agreement; WTO membership count | wto.org; Department of Commerce |
+| esi-pop-census-demographic-profile | Census 2027 schedule as notified (house-listing April to September 2026; enumeration February 2027) and any change; provisional results will not exist before 2027 | censusindia.gov.in; MHA |
+| esi-pop-employment-statistics-services | PLFS calendar-year 2024 and 2025 annual results and the latest monthly rates (new design from January 2025) should replace 2023-24 values; e-Shram registrations; outlay and terms of the 2025 employment-linked incentive scheme | mospi.gov.in PLFS; eshram.gov.in; Ministry of Labour and Employment |
+| esi-pop-gender-statistics-indicators | Gender Budget 2026-27 amount and share; UNDP GII rank and value (rank 102, value about 0.40, from memory); Global Gender Gap 2026 rank; latest PLFS female LFPR; Time Use Survey 2024 minutes | Budget Statement 13; hdr.undp.org; weforum.org; MoSPI |
+| esi-pop-labour-laws-wages-maternity | Commencement of all four Codes on 21 November 2025 and status of Central and State rules; current national floor wage amount (not stated); aggregator contribution rates as notified | Ministry of Labour and Employment; Gazette |
+| esi-pop-multiculturalism-diversity | Number of classical languages (11 after October 2024) and any later addition; the unit is conceptual, and the paragraph on banks and regulators is general description without a specific circular cited | Ministry of Culture; RBI customer service directions |
+| esi-pop-population-projections | Technical Group table values quoted from memory (urban 38%, age shares, sex ratio 952, density 463, IMR 30); UN World Population Prospects 2026 revision if released | National Commission on Population report (2020); population.un.org |
+| esi-pop-poverty-measurement-mpi | World Bank estimates for India at the US$3.00 line (5.3% in 2022-23) and any newer brief; whether NITI Aayog has issued a National MPI based on NFHS-6 or an official poverty line; HCES 2023-24 averages and Gini | World Bank Poverty and Inequality Platform; NITI Aayog; MoSPI |
+| esi-pop-skill-development-apprenticeship | Skill India Programme continuation and outlay for 2026-31; current apprenticeship stipend rates and number of apprentices engaged; details of the 2025 ITI upgradation scheme | Ministry of Skill Development and Entrepreneurship; apprenticeshipindia.gov.in |
+| esi-pop-social-legislation-women-children-elderly | Status of the Maintenance and Welfare of Parents and Senior Citizens (Amendment) Bill and of any Bill raising women's marriage age; changes to these Acts after the new criminal codes of 2023 | PRS; Ministry of Women and Child Development; Ministry of Social Justice |
+| esi-pop-social-movements-civil-society | FCRA rules and any amendment after 2020; current CSR thresholds unchanged | Ministry of Home Affairs FCRA portal; Ministry of Corporate Affairs |
+| esi-pop-socio-economic-caste-surveys | SECC rural percentages (48.5% with a deprivation; 30% landless manual labour; 39% excluded) quoted from memory; findings of the Telangana and Karnataka surveys; modalities of caste enumeration in Census 2027 | secc.gov.in; State government reports; censusindia.gov.in |
+| esi-pop-tribal-welfare-pvtg | PM-JANMAN continuation beyond 2025-26 and progress; Dharti Aaba Abhiyan village count (63,843) and outlay; any change in the number of notified Scheduled Tribes | Ministry of Tribal Affairs |
+| esi-pop-urban-development-smart-cities | Final Smart Cities Mission numbers (projects completed and value) at closure on 31 March 2025; Urban Challenge Fund operational guidelines; any successor urban mission announced in 2026 | Ministry of Housing and Urban Affairs; smartcities.gov.in |
 
 ## Overlaps
 
@@ -283,27 +310,27 @@ Written 94 of 136 units; 87,945 words in all. Validator run with `--today 2026-1
 | esi-intl-mdb-imf | economics: International Monetary Fund - quota, SDR, facilities; fin-international-bodies-iosco-bis-fatf | Institutions compared and India's position here; IMF mechanics in the economics note |
 | esi-intl-un-agencies-campaigns | esi-intl-mdb-imf; esi WTO and global trade bodies | IMF, World Bank and WTO are treated in those notes |
 | esi-intl-wto-trade-bodies | esi-agri-trade-export-policy; esi-econ-balance-of-payments-external-sector | Agreement on Agriculture boxes and the peace clause are worked through in the agricultural trade note |
+| esi-pop-census-demographic-profile | esi population projections; esi population theories; esi socio-economic and caste surveys | 2011 baseline and the 2027 census here; projections, theory and caste counts in those notes |
+| esi-pop-employment-statistics-services | economics: Unemployment types; esi-agri-share-income-employment; esi-econ-sectoral-composition | Measurement and services here; theory and sectoral shares in those notes |
+| esi-pop-gender-statistics-indicators | esi-edu-nfhs-health-indicators; esi-gov-constitutional-amendments-reservation; esi women and child welfare schemes | Indicators here; NFHS detail, the 106th Amendment and schemes in those notes |
+| esi-pop-labour-laws-wages-maternity | esi employees' provident fund, ESI and statutory social security; esi social legislation on women, children and the elderly | Codes, wages and maternity here; EPF and ESI mechanics and wider social legislation in those notes |
+| esi-pop-multiculturalism-diversity | esi-gov-fundamental-rights-articles; esi-gov-schedules-constitution; esi minority welfare schemes | Concept and constitutional accommodation here; article text, schedules and schemes in those notes |
+| esi-pop-population-projections | esi-pop-census-demographic-profile; esi population theories and demographic transition; esi welfare schemes for senior citizens | Future numbers here; baseline, theory and elder schemes in those notes |
+| esi-pop-theories-demographic-transition | esi-pop-population-projections; esi-econ-long-term-growth-vision | Theory here; projected numbers and the growth strategy that depends on the dividend in those notes |
+| esi-pop-poverty-measurement-mpi | esi poverty alleviation packages; esi socio-economic and caste surveys | Measurement here; programmes and beneficiary identification in those notes |
+| esi-pop-skill-development-apprenticeship | esi-edu-adult-vocational-nonformal; esi rural skilling and livelihood missions | Urban and national skilling framework here; adult literacy and rural skilling (DDU-GKY, RSETI) in those notes |
+| esi-pop-social-legislation-women-children-elderly | esi-pop-labour-laws-wages-maternity; esi-edu-right-to-education-act; esi welfare schemes for senior citizens; esi women and child welfare schemes | Laws here; maternity benefit, RTE and schemes in those notes |
+| esi-pop-social-movements-civil-society | esi-gov-right-to-information; esi DAY-NRLM, self-help groups; esi-bank-cooperatives-cooperative-banks | Movements and NGO regulation here; RTI law, SHGs and cooperatives in those notes |
+| esi-pop-socio-economic-caste-surveys | esi-pop-census-demographic-profile; esi-pop-poverty-measurement-mpi; esi-gov-constitutional-amendments-reservation | Surveys here; census, poverty measures and reservation law in those notes |
+| esi-pop-tribal-welfare-pvtg | esi-edu-tribal-residential-education; esi-gov-schedules-constitution | Welfare, PVTGs and rights laws here; schools and Schedule provisions in those notes |
+| esi-pop-urban-development-smart-cities | esi rural and urban housing schemes; esi Swachh Bharat and sanitation missions; esi street vendor credit | Urban missions overview here; PMAY, sanitation and PM SVANidhi detail in those notes |
 
-## Not written (42)
+## Not written (28)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Population, Employment and Social Indicators | Census and demographic profile of India | 1dc3e5ea-2950-42a3-8c79-8a45ade66003 |
-| Population, Employment and Social Indicators | Employment statistics and employment services | 67d73193-b913-40c4-9e29-eb8eeb39653f |
-| Population, Employment and Social Indicators | Gender statistics and indicators | f5835ef2-38c9-4e7d-85ac-83cd7b134d7b |
-| Population, Employment and Social Indicators | Labour laws, wages and maternity benefit | 7d090fe2-c214-431c-9408-93bdc8693ecc |
-| Population, Employment and Social Indicators | Multiculturalism and diversity | 8d4ec341-9a21-4ff4-86bb-1785004d3e64 |
-| Population, Employment and Social Indicators | Population projections | d4695b75-6241-4139-84aa-4c38b0fec44e |
-| Population, Employment and Social Indicators | Population theories and demographic transition | 2592bee0-89ec-499a-8ecc-aae6e4006afc |
-| Population, Employment and Social Indicators | Poverty measurement and multidimensional poverty | 9d57686e-05d4-4900-92f9-6c795494a8b4 |
-| Population, Employment and Social Indicators | Skill development and apprenticeship | a8e79dbb-62c4-424f-83dd-56dbf319e539 |
-| Population, Employment and Social Indicators | Social legislation on women, children and the elderly | 67198b82-3136-4a92-8f44-676488c348d2 |
-| Population, Employment and Social Indicators | Social movements and civil society | 55017e5e-7c55-4ca2-a8a4-9467526ef577 |
-| Population, Employment and Social Indicators | Socio-economic and caste surveys | 6676d0d0-39e9-465c-a1ee-e9656b7116b1 |
-| Population, Employment and Social Indicators | Tribal welfare and particularly vulnerable tribal groups | 80f0b67d-e0f9-45a6-99b3-429be1e731b5 |
-| Population, Employment and Social Indicators | Urban development and Smart Cities | 556d4723-154e-48d6-ad3f-046a8018586d |
 | Rural Development and Panchayati Raj | Aspirational Districts Programme | 68fbeaa4-4246-47f0-a9ce-cbd54986c9ba |
 | Rural Development and Panchayati Raj | DAY-NRLM, self-help groups and rural livelihoods | 6f182884-0443-48e2-ad72-601b4ad101ab |
 | Rural Development and Panchayati Raj | Drinking water supply and Jal Jeevan Mission | 310e83a2-a013-4231-a509-9290fb95ced9 |

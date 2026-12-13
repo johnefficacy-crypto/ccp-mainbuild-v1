@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-population-projections",
+  "title": "Population projections for India",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "d4695b75-6241-4139-84aa-4c38b0fec44e",
+    "microtopic_name": "Population projections"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Technical Group on Population Projections, 2011-2036 (National Commission on Population, July 2020)",
+    "United Nations, World Population Prospects 2024",
+    "UNFPA and IIPS, India Ageing Report 2023"
+  ],
+  "one_line": "The Technical Group on Population Projections expects India's population to rise from 121.1 crore in 2011 to 152.2 crore in 2036, with the share aged 60 and above nearly doubling to about 15%.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tg",
+      "prompt": "Which body makes India's official population projections?",
+      "answer": "The Technical Group on Population Projections of the National Commission on Population, Ministry of Health and Family Welfare.",
+      "section_key": "method"
+    },
+    {
+      "key": "p2036",
+      "prompt": "What population does the Technical Group project for 2036?",
+      "answer": "152.2 crore, against 121.1 crore in 2011: an increase of about 25.7%.",
+      "section_key": "official"
+    },
+    {
+      "key": "age60",
+      "prompt": "How does the share of people aged 60 and above change by 2036?",
+      "answer": "From 8.4% in 2011 to about 14.9% in 2036.",
+      "section_key": "official"
+    },
+    {
+      "key": "median",
+      "prompt": "How does the median age change?",
+      "answer": "From 24.9 years in 2011 to about 34.5 years in 2036.",
+      "section_key": "official"
+    },
+    {
+      "key": "peak",
+      "prompt": "When does the UN expect India's population to peak?",
+      "answer": "In the early 2060s at about 1.7 billion, declining slowly afterwards.",
+      "section_key": "un"
+    },
+    {
+      "key": "method",
+      "prompt": "Which method is used for projections?",
+      "answer": "The cohort component method, which projects each age-sex group using assumptions on fertility, mortality and migration.",
+      "section_key": "method"
+    },
+    {
+      "key": "urban",
+      "prompt": "What urban share is projected for 2036?",
+      "answer": "About 38%, up from about 31% in 2011.",
+      "section_key": "official"
+    }
+  ],
+  "sections": [
+    {
+      "key": "method",
+      "title": "What a projection is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **population projection** calculates the future size and age structure of a population from a base count and explicit assumptions about fertility, mortality and migration. It is conditional: if the assumptions hold, the numbers follow. Between censuses, projections supply the denominators for per capita income, enrolment ratios and vaccination coverage, and guide planning for schools, jobs and pensions."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Official source",
+              "text": "The **Technical Group on Population Projections**, set up by the **National Commission on Population**; its latest report (July 2020) covers **2011 to 2036** with Census 2011 as base."
+            },
+            {
+              "label": "Method",
+              "text": "**Cohort component method**: each five-year age group of each sex is moved forward, applying survival rates, adding births from age-specific fertility rates and adjusting for inter-State migration."
+            },
+            {
+              "label": "International source",
+              "text": "United Nations **World Population Prospects**, revised every two years, with projections to 2100 in several variants."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Projection",
+            "definition": "A calculation of future population under stated assumptions."
+          },
+          "b": {
+            "term": "Estimate",
+            "definition": "A figure for a past or current date based on recorded data such as births and deaths since the census."
+          },
+          "difference": "Projections look ahead on assumptions; estimates describe the present from data.",
+          "test": "India's 'current population' between censuses is an estimate or projection, never a count.",
+          "common_error": "Treating the medium-variant projection as a certain forecast."
+        }
+      ]
+    },
+    {
+      "key": "official",
+      "title": "Technical Group projections, 2011 to 2036",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "2011",
+            "2036"
+          ],
+          "rows": [
+            [
+              "Population",
+              "121.1 crore",
+              "152.2 crore"
+            ],
+            [
+              "Density (per sq km)",
+              "368",
+              "463"
+            ],
+            [
+              "Urban share",
+              "31.8%",
+              "About 38%"
+            ],
+            [
+              "Sex ratio (females per 1,000 males)",
+              "943",
+              "952"
+            ],
+            [
+              "Share aged 0 to 14",
+              "30.9%",
+              "About 20%"
+            ],
+            [
+              "Share aged 15 to 59",
+              "60.7%",
+              "About 65%"
+            ],
+            [
+              "Share aged 60 and above",
+              "8.4%",
+              "14.9%"
+            ],
+            [
+              "Median age",
+              "24.9 years",
+              "34.5 years"
+            ],
+            [
+              "Total fertility rate",
+              "2.37 (2011-15)",
+              "1.73 (2031-35)"
+            ],
+            [
+              "Infant mortality rate",
+              "46",
+              "About 30"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "proj-2036",
+              "claim": "Projected population of India, 2036 (Technical Group, 2020)",
+              "value": "152.2 crore; 60-plus share 14.9%; median age 34.5 years",
+              "as_of": "2020-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Commission on Population"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where growth comes from",
+              "text": "Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan and West Bengal account for over half of the increase; Uttar Pradesh alone for about a fifth."
+            },
+            {
+              "label": "Where it slows",
+              "text": "Southern States contribute very little; Kerala and Tamil Nadu will have the oldest populations."
+            },
+            {
+              "label": "Youth",
+              "text": "The 15 to 24 age group peaks and then declines in number during the projection period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "un",
+      "title": "United Nations projections",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "un-peak",
+              "claim": "UN World Population Prospects 2024: India",
+              "value": "Most populous country since 2023; about 145 crore in 2024; peak of about 170 crore in the early 2060s",
+              "as_of": "2024-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations DESA"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World",
+              "text": "About 8.2 billion in 2024, peaking at about 10.3 billion in the mid-2080s."
+            },
+            {
+              "label": "India",
+              "text": "Overtook China in **2023**; remains the most populous country through this century."
+            },
+            {
+              "label": "Ageing",
+              "text": "The India Ageing Report 2023 projects the share of those aged 60 and above to rise from about 10.5% in 2022 to about 20.8% in 2050, when the elderly will outnumber children under 15."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "arithmetic",
+      "title": "The arithmetic of growth",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Exponential growth",
+          "latex": "P_t = P_0\\,e^{rt} \\qquad \\text{doubling time} \\approx \\frac{70}{r\\,(\\%)}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A population of 121 crore grows at an average 0.92% a year. Project it 25 years ahead and find the doubling time at that rate. Compare with 1.64% a year, the 2001 to 2011 average.",
+          "steps": [
+            "P = 121 × e^(0.0092 × 25) = 121 × e^0.23 = 121 × 1.2586 = 152.3 crore.",
+            "Doubling time at 0.92% = 70 / 0.92 = 76 years.",
+            "At 1.64%: 70 / 1.64 = 43 years."
+          ],
+          "answer": "About 152 crore after 25 years, matching the official projection; doubling time has lengthened from about 43 to about 76 years, and the growth rate is still falling."
+        }
+      ]
+    },
+    {
+      "key": "implications",
+      "title": "Implications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Demographic dividend",
+              "text": "The working-age share keeps rising until about 2041; the dividend depends on jobs, skills and women's participation."
+            },
+            {
+              "label": "Ageing",
+              "text": "Pensions, health care and elder care must be built before the 2040s; southern States face this first."
+            },
+            {
+              "label": "Regional politics",
+              "text": "Delimitation of Lok Sabha seats and Finance Commission shares are sensitive to diverging State populations."
+            },
+            {
+              "label": "Urban planning",
+              "text": "Nearly all net growth to 2036 will be urban."
+            },
+            {
+              "label": "Momentum",
+              "text": "Population keeps growing for decades after fertility reaches replacement because of the large number of young adults."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Projected population in 2036: 152.2 crore."
+            },
+            {
+              "angle": "Body making official projections: Technical Group under the National Commission on Population."
+            },
+            {
+              "angle": "Projected share aged 60 and above in 2036: about 15% (8.4% in 2011)."
+            },
+            {
+              "angle": "Method of projection: cohort component."
+            },
+            {
+              "angle": "Year India became the most populous country (UN): 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
