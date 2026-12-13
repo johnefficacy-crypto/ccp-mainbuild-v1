@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-margining-initial-variation",
+  "title": "Margining: initial and variation margin",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "8725d916-ccfc-4b37-8cc8-ce931ec98592",
+    "microtopic_name": "Margining — initial and variation"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI Master Circular for Stock Exchanges and Clearing Corporations (risk management in equity derivatives)",
+    "SEBI circular on measures to strengthen the equity index derivatives framework, 1 October 2024",
+    "RBI Master Direction on margining for non-centrally cleared OTC derivatives",
+    "Hull, Options, Futures and Other Derivatives (mechanics of futures markets)"
+  ],
+  "one_line": "Initial margin is collateral posted upfront to cover a likely one-day loss; variation margin is the daily cash settlement of actual mark-to-market gains and losses.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "initial",
+      "prompt": "What is initial margin?",
+      "answer": "Collateral collected upfront before a position is opened, sized to cover potential loss over the margin period.",
+      "section_key": "types"
+    },
+    {
+      "key": "variation",
+      "prompt": "What is variation margin?",
+      "answer": "The daily mark-to-market gain or loss, settled in cash.",
+      "section_key": "types"
+    },
+    {
+      "key": "span",
+      "prompt": "What method computes initial margin on Indian derivative exchanges?",
+      "answer": "SPAN, a portfolio-based scenario method, sized to a 99% value-at-risk.",
+      "section_key": "india"
+    },
+    {
+      "key": "maintenance",
+      "prompt": "What is maintenance margin?",
+      "answer": "The minimum balance a margin account may fall to before a margin call is made.",
+      "section_key": "types"
+    },
+    {
+      "key": "call",
+      "prompt": "To what level must a margin call restore the account?",
+      "answer": "To the initial margin level, not just the maintenance level.",
+      "section_key": "types"
+    },
+    {
+      "key": "peak",
+      "prompt": "What is peak margin reporting?",
+      "answer": "Brokers must collect margin for the highest intraday position, checked through random snapshots, not just the end-of-day position.",
+      "section_key": "india"
+    },
+    {
+      "key": "premium",
+      "prompt": "What must option buyers pay upfront since 1 February 2025?",
+      "answer": "The full option premium.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why margins exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A clearing corporation guarantees every exchange trade. If a member defaults, it must close the position in the market and bear any loss. **Margins** make sure the defaulter's own money covers that loss. They also limit leverage. Two ideas do the work: collateral taken **before** a loss can occur, and daily settlement so that losses never accumulate."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The textbook margin account",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Initial margin",
+              "definition": "Deposit required to open a position. It covers the loss that could arise before the position can be closed out."
+            },
+            {
+              "term": "Maintenance margin",
+              "definition": "A lower threshold, often about 75% of initial margin. If the balance falls below it, a **margin call** is issued."
+            },
+            {
+              "term": "Variation margin",
+              "definition": "The amount paid or received each day as the position is marked to market. After a margin call, it is the amount needed to bring the balance back to the **initial** level."
+            },
+            {
+              "term": "Mark to market",
+              "definition": "Revaluing the position at the daily settlement price and settling the difference in cash."
+            },
+            {
+              "term": "Haircut",
+              "definition": "A deduction from the market value of securities posted as collateral."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Daily mark-to-market for a long futures position",
+          "latex": "\\text{MTM}_t = (F_t - F_{t-1}) \\times \\text{Contract size} \\times \\text{Number of contracts}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A trader buys one futures contract of 100 units at ₹1,000. Initial margin is ₹10,000 and maintenance margin ₹7,500. Settlement prices on the next three days are ₹990, ₹970 and ₹985. Trace the margin account.",
+          "steps": [
+            "Start: balance ₹10,000.",
+            "Day 1 (₹990): loss = 10 × 100 = ₹1,000. Balance ₹9,000, above ₹7,500. No call.",
+            "Day 2 (₹970): loss = 20 × 100 = ₹2,000. Balance ₹7,000, below the maintenance level.",
+            "Margin call: the trader must deposit ₹3,000 to restore the balance to the initial ₹10,000.",
+            "Day 3 (₹985): gain = 15 × 100 = ₹1,500. Balance ₹11,500; the ₹1,500 above initial margin can be withdrawn."
+          ],
+          "answer": "A margin call of ₹3,000 after Day 2; the account is topped up to ₹10,000, not to ₹7,500."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "How Indian exchanges do it",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Margin",
+            "Segment",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "SPAN (initial) margin",
+              "Derivatives",
+              "Portfolio-based; covers a 99% value-at-risk loss across price and volatility scenarios"
+            ],
+            [
+              "Exposure margin",
+              "Derivatives",
+              "An extra percentage of notional value on futures and short options"
+            ],
+            [
+              "Extreme loss margin",
+              "Cash; short index options on expiry day",
+              "Covers losses beyond the value-at-risk estimate"
+            ],
+            [
+              "VaR margin",
+              "Cash",
+              "Scrip-wise value-at-risk, collected upfront"
+            ],
+            [
+              "Mark-to-market",
+              "Both",
+              "Daily cash settlement on T+1"
+            ],
+            [
+              "Delivery margin",
+              "Stock derivatives near expiry",
+              "Covers physical settlement obligations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No maintenance level",
+              "text": "Indian exchanges do not use a maintenance margin. Mark-to-market losses are simply collected in cash every day, and initial margin is recomputed several times during the day."
+            },
+            {
+              "label": "Upfront and peak margin",
+              "text": "Brokers must collect initial margins **before** the trade. Since 2021 penalties apply if margin held is less than required at any of the random intraday snapshots: **peak margin**."
+            },
+            {
+              "label": "Collateral",
+              "text": "At least 50% of margin must be in cash or cash equivalents such as bank guarantees, fixed deposits and government securities; the rest may be approved shares after a haircut."
+            },
+            {
+              "label": "2024-25 measures",
+              "text": "An additional **2% extreme loss margin** on short index options on expiry day (20 November 2024); **upfront collection of option premium** from buyers and removal of calendar-spread benefit on expiry day (1 February 2025)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "expiry-elm",
+              "claim": "Additional extreme loss margin on short index options on expiry day",
+              "value": "2% of notional",
+              "as_of": "2024-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "otc",
+      "title": "Margins outside the exchange",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After the 2008 crisis the G20 required margins for over-the-counter derivatives that are not centrally cleared. RBI has issued directions requiring **variation margin** and, for the largest participants, **initial margin** on such contracts, with thresholds based on the average notional amount outstanding. Variation margin is exchanged bilaterally in cash or government securities; initial margin is held so that it is protected if either party fails."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Initial margin",
+            "definition": "Upfront collateral covering potential future loss; returned when the position is closed."
+          },
+          "b": {
+            "term": "Variation margin",
+            "definition": "Daily settlement of realised mark-to-market loss or gain; it changes hands for good."
+          },
+          "difference": "Initial margin is a deposit against what might happen; variation margin pays for what has happened.",
+          "test": "'Before taking the position' means initial; 'daily' or 'marked to market' means variation.",
+          "common_error": "Topping up only to the maintenance level after a margin call. The account must return to initial margin."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the buyer of an option pay margin?",
+              "a": "No initial margin, because the loss is limited to the premium, which is paid in full upfront. The option seller pays margin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Margin collected before a position is opened: initial margin."
+            },
+            {
+              "angle": "Margin that settles daily gains and losses: variation (mark-to-market) margin."
+            },
+            {
+              "angle": "Level to which a margin call restores the account: initial margin."
+            },
+            {
+              "angle": "System used to compute portfolio margins on derivative exchanges: SPAN."
+            },
+            {
+              "angle": "Party to an option that posts margin: the seller (writer)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

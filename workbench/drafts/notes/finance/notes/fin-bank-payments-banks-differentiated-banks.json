@@ -1,0 +1,255 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-bank-payments-banks-differentiated-banks",
+  "title": "Payments banks and other differentiated banks",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Banking Regulation & NBFCs",
+    "topic_id": "60744a81-c455-493e-9ab8-182c50e646b7",
+    "microtopic_id": "f56288ef-a26d-402b-9dc1-f1d4e141968e",
+    "microtopic_name": "Payment banks and differentiated banks"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Guidelines for Licensing of Payments Banks, 27 November 2014, and Operating Guidelines, 2016",
+    "RBI Guidelines for 'on tap' Licensing of Small Finance Banks in the Private Sector, 5 December 2019",
+    "RBI circular, Voluntary Transition of Small Finance Banks to Universal Banks, 26 April 2024"
+  ],
+  "one_line": "Differentiated banks hold a full banking licence with a restricted business: payments banks take deposits up to ₹2 lakh a customer and cannot lend; small finance banks lend mainly to small borrowers.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pb-cap",
+      "prompt": "What is the maximum balance a customer may hold in a payments bank?",
+      "answer": "₹2 lakh at the end of the day, raised from ₹1 lakh in April 2021.",
+      "section_key": "payments"
+    },
+    {
+      "key": "pb-capital",
+      "prompt": "What is the minimum paid-up equity capital of a payments bank?",
+      "answer": "₹100 crore.",
+      "section_key": "payments"
+    },
+    {
+      "key": "pb-invest",
+      "prompt": "How must a payments bank deploy its deposits?",
+      "answer": "At least 75% of demand deposit balances in government securities and Treasury bills up to one year; at most 25% in deposits with other banks.",
+      "section_key": "payments"
+    },
+    {
+      "key": "sfb-capital",
+      "prompt": "What is the minimum capital of a small finance bank under the on-tap guidelines?",
+      "answer": "₹200 crore.",
+      "section_key": "sfb"
+    },
+    {
+      "key": "sfb-small",
+      "prompt": "What share of an SFB's loan portfolio must be small loans?",
+      "answer": "At least 50% in loans and advances of up to ₹25 lakh.",
+      "section_key": "sfb"
+    },
+    {
+      "key": "sfb-psl",
+      "prompt": "What is the priority sector target for small finance banks?",
+      "answer": "60% of adjusted net bank credit from 2025-26, reduced from 75%.",
+      "section_key": "sfb"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee proposed payments banks?",
+      "answer": "The Nachiket Mor Committee on Comprehensive Financial Services for Small Businesses and Low Income Households, January 2014.",
+      "section_key": "idea"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea of differentiated licensing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **universal bank** can do every banking business. A **differentiated (niche) bank** is licensed under the same **Section 22 of the Banking Regulation Act, 1949** but for a narrower business, with rules to match. The **Nachiket Mor Committee** (January 2014) proposed the model; RBI issued guidelines for payments banks and small finance banks on **27 November 2014** and gave in-principle approvals in 2015. Older niche forms are **Regional Rural Banks** (1975) and **Local Area Banks** (1996). All are scheduled or eligible to be scheduled, and deposits with them are insured by DICGC."
+        }
+      ]
+    },
+    {
+      "key": "payments",
+      "title": "Payments banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Can do",
+              "text": "Accept demand deposits (savings and current), issue debit cards, offer payments and remittances, internet and mobile banking, act as business correspondent of another bank, and distribute mutual funds, insurance and pension products."
+            },
+            {
+              "label": "Cannot do",
+              "text": "Lend, issue credit cards, accept time deposits or NRI deposits, or set up subsidiaries for non-banking financial business."
+            },
+            {
+              "label": "Balance cap",
+              "text": "**₹2 lakh** per customer at end of day (₹1 lakh until April 2021)."
+            },
+            {
+              "label": "Capital",
+              "text": "Minimum paid-up equity **₹100 crore**; capital adequacy **15%** of risk-weighted assets; leverage ratio not less than **3%**."
+            },
+            {
+              "label": "Deployment",
+              "text": "CRR as for other banks; at least **75%** of demand deposit balances in SLR-eligible government securities and Treasury bills of up to one year; at most **25%** in deposits with scheduled commercial banks."
+            },
+            {
+              "label": "Promoters",
+              "text": "Initial promoter stake at least 40% for the first five years; foreign shareholding as for private banks."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A payments bank holds demand deposits of ₹1,000 crore. One customer's account has ₹1.9 lakh and receives a credit of ₹30,000. How must the bank invest, and what happens to the credit?",
+          "steps": [
+            "Minimum in government securities and T-bills of up to one year = 75% × ₹1,000 crore = ₹750 crore.",
+            "Maximum in deposits with other scheduled commercial banks = 25% = ₹250 crore; no loans are permitted.",
+            "The credit would take the balance to ₹2.2 lakh, above the ₹2 lakh end-of-day cap.",
+            "The excess ₹20,000 must be swept out, typically to a linked account with a partner bank."
+          ],
+          "answer": "₹750 crore in short government paper, up to ₹250 crore with banks; the customer's balance stays within ₹2 lakh."
+        }
+      ]
+    },
+    {
+      "key": "sfb",
+      "title": "Small finance banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Minimum capital",
+              "₹200 crore (₹100 crore under the 2014 guidelines)"
+            ],
+            [
+              "Capital adequacy",
+              "15% of risk-weighted assets"
+            ],
+            [
+              "Priority sector lending",
+              "60% of adjusted net bank credit from 2025-26 (75% earlier)"
+            ],
+            [
+              "Small loans",
+              "At least 50% of the portfolio in loans of up to ₹25 lakh"
+            ],
+            [
+              "Branches",
+              "At least 25% of banking outlets in unbanked rural centres"
+            ],
+            [
+              "Business",
+              "All basic banking: deposits of every type and loans; no cap on deposit size"
+            ],
+            [
+              "Path to universal bank",
+              "Listed, net worth ₹1,000 crore, five years' satisfactory record, profit in the last two years, gross NPA up to 3% and net NPA up to 1%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**AU Small Finance Bank** received in-principle approval in August 2025 to become a universal bank, the first under the 2024 transition rules."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sfb-psl",
+              "claim": "Priority sector target for small finance banks",
+              "value": "60% of ANBC (40% in specified sub-sectors plus 20% in any PSL category)",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "pb-cap",
+              "claim": "Maximum end-of-day balance per customer in a payments bank",
+              "value": "₹2 lakh",
+              "as_of": "2021-04-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Regional Rural Banks and Local Area Banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RRBs",
+              "text": "Set up under the Regional Rural Banks Act, 1976; owned by the Centre, the state and a sponsor bank in the ratio **50:15:35**; priority sector target 75%. The 'One State, One RRB' amalgamation cut their number from 43 to **28** from 1 May 2025."
+            },
+            {
+              "label": "Local Area Banks",
+              "text": "Private banks confined to **three contiguous districts**, with minimum capital of ₹5 crore; only a handful remain."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Payments bank",
+            "definition": "Takes demand deposits up to ₹2 lakh per customer; cannot lend; funds go into government securities."
+          },
+          "b": {
+            "term": "Small finance bank",
+            "definition": "Takes all deposits and lends, mostly small loans and priority sector credit."
+          },
+          "difference": "A payments bank has no credit risk business; a small finance bank is a lender.",
+          "test": "Any mention of loans, credit or priority sector targets rules out a payments bank.",
+          "common_error": "Saying payments banks are outside CRR or deposit insurance. Both apply."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum balance per customer in a payments bank: ₹2 lakh (distractors: ₹1 lakh, ₹5 lakh)."
+            },
+            {
+              "angle": "Activity a payments bank cannot undertake: lending or issuing credit cards."
+            },
+            {
+              "angle": "Minimum capital: payments bank ₹100 crore; small finance bank ₹200 crore."
+            },
+            {
+              "angle": "Share of SFB loans that must be up to ₹25 lakh: 50%."
+            },
+            {
+              "angle": "RRB ownership pattern, Centre : state : sponsor bank: 50:15:35."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

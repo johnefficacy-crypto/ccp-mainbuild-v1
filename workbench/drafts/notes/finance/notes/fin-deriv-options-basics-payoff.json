@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-options-basics-payoff",
+  "title": "Options basics and payoff",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "687cef2d-6b65-48cd-8b60-bba595cd730f",
+    "microtopic_name": "Options basics and payoff"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NISM Series VIII: Equity Derivatives workbook (options: terminology and payoffs)",
+    "Securities Contracts (Regulation) Act, 1956: Section 2(d) (option in securities)",
+    "SEBI circular on measures to strengthen the equity index derivatives framework, 1 October 2024"
+  ],
+  "one_line": "An option gives its buyer the right, not the obligation, to buy (call) or sell (put) at the strike price for a premium; the buyer's loss is limited to the premium, the seller's is not.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "call",
+      "prompt": "What right does a call option give?",
+      "answer": "The right to buy the underlying at the strike price.",
+      "section_key": "terms"
+    },
+    {
+      "key": "put",
+      "prompt": "What right does a put option give?",
+      "answer": "The right to sell the underlying at the strike price.",
+      "section_key": "terms"
+    },
+    {
+      "key": "max-loss",
+      "prompt": "What is the maximum loss of an option buyer?",
+      "answer": "The premium paid.",
+      "section_key": "payoff"
+    },
+    {
+      "key": "be-call",
+      "prompt": "What is the break-even price of a long call?",
+      "answer": "Strike price plus premium.",
+      "section_key": "payoff"
+    },
+    {
+      "key": "be-put",
+      "prompt": "What is the break-even price of a long put?",
+      "answer": "Strike price minus premium.",
+      "section_key": "payoff"
+    },
+    {
+      "key": "style",
+      "prompt": "What exercise style do Indian index and stock options follow?",
+      "answer": "European: exercisable only on the expiry date.",
+      "section_key": "india"
+    },
+    {
+      "key": "parity",
+      "prompt": "State put-call parity.",
+      "answer": "Call price plus present value of the strike equals put price plus spot price.",
+      "section_key": "value"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Call option",
+              "definition": "Right to **buy** the underlying at the strike price. The buyer expects the price to rise."
+            },
+            {
+              "term": "Put option",
+              "definition": "Right to **sell** at the strike price. The buyer expects the price to fall."
+            },
+            {
+              "term": "Premium",
+              "definition": "The price of the option, paid by the buyer to the seller (writer) at the start and not refundable."
+            },
+            {
+              "term": "Strike price",
+              "definition": "The price at which the option can be exercised."
+            },
+            {
+              "term": "European and American",
+              "definition": "A European option can be exercised only at expiry; an American option at any time up to expiry."
+            },
+            {
+              "term": "Intrinsic value",
+              "definition": "What the option would pay if exercised now: max(S − K, 0) for a call, max(K − S, 0) for a put."
+            },
+            {
+              "term": "Time value",
+              "definition": "Premium minus intrinsic value; it decays to zero at expiry."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Moneyness",
+            "Call",
+            "Put"
+          ],
+          "rows": [
+            [
+              "In the money",
+              "Spot above strike",
+              "Spot below strike"
+            ],
+            [
+              "At the money",
+              "Spot equals strike",
+              "Spot equals strike"
+            ],
+            [
+              "Out of the money",
+              "Spot below strike",
+              "Spot above strike"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "payoff",
+      "title": "Payoffs at expiry",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Long call profit",
+          "latex": "\\max(S_T - K,\\, 0) - c"
+        },
+        {
+          "type": "formula",
+          "label": "Long put profit",
+          "latex": "\\max(K - S_T,\\, 0) - p"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "View",
+            "Maximum profit",
+            "Maximum loss",
+            "Break-even"
+          ],
+          "rows": [
+            [
+              "Long call",
+              "Bullish",
+              "Unlimited",
+              "Premium",
+              "Strike + premium"
+            ],
+            [
+              "Short call",
+              "Neutral to bearish",
+              "Premium",
+              "Unlimited",
+              "Strike + premium"
+            ],
+            [
+              "Long put",
+              "Bearish",
+              "Strike − premium",
+              "Premium",
+              "Strike − premium"
+            ],
+            [
+              "Short put",
+              "Neutral to bullish",
+              "Premium",
+              "Strike − premium",
+              "Strike − premium"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Options are a zero-sum game before costs: the writer's profit is the mirror image of the buyer's. The buyer has rights and pays the premium; the writer has obligations and posts margin."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A trader buys a call with strike ₹500 for a premium of ₹20 and a put with strike ₹500 for ₹15, on the same share and expiry. Find the profit on each if the share closes at ₹540, and at ₹470.",
+          "steps": [
+            "At ₹540, call: payoff = 540 − 500 = ₹40; profit = 40 − 20 = ₹20.",
+            "At ₹540, put: out of the money, payoff 0; loss = premium ₹15.",
+            "At ₹470, call: payoff 0; loss = ₹20.",
+            "At ₹470, put: payoff = 500 − 470 = ₹30; profit = 30 − 15 = ₹15.",
+            "Break-evens: call 500 + 20 = ₹520; put 500 − 15 = ₹485. Holding both (a straddle) costs ₹35 and profits only outside ₹465 to ₹535."
+          ],
+          "answer": "At ₹540: call +₹20, put −₹15. At ₹470: call −₹20, put +₹15."
+        }
+      ]
+    },
+    {
+      "key": "value",
+      "title": "What drives the premium",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor rises",
+            "Call premium",
+            "Put premium"
+          ],
+          "rows": [
+            [
+              "Spot price",
+              "Rises",
+              "Falls"
+            ],
+            [
+              "Strike price",
+              "Falls",
+              "Rises"
+            ],
+            [
+              "Volatility",
+              "Rises",
+              "Rises"
+            ],
+            [
+              "Time to expiry",
+              "Rises",
+              "Rises (generally)"
+            ],
+            [
+              "Interest rate",
+              "Rises",
+              "Falls"
+            ],
+            [
+              "Dividend",
+              "Falls",
+              "Rises"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Put-call parity (European options, no dividend)",
+          "latex": "c + K e^{-rT} = p + S_0"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sensitivities are the **Greeks**: delta (to spot), gamma (change in delta), theta (to time), vega (to volatility) and rho (to interest rate). The Black-Scholes model prices European options from these inputs."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Options in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start",
+              "text": "Index options began in **June 2001** and stock options in **July 2001**."
+            },
+            {
+              "label": "Style",
+              "text": "Both index and stock options are **European**. Stock options are settled by physical delivery; index options in cash."
+            },
+            {
+              "label": "Weekly expiries",
+              "text": "Since 20 November 2024 each exchange may offer weekly options on only **one** benchmark index."
+            },
+            {
+              "label": "Expiry days",
+              "text": "From 1 September 2025 expiries are confined to Tuesday or Thursday: NSE uses **Tuesday** and BSE **Thursday**."
+            },
+            {
+              "label": "Premium",
+              "text": "Option buyers pay the full premium upfront; writers pay margin."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "expiry-day",
+              "claim": "Expiry day for equity derivatives",
+              "value": "NSE: Tuesday; BSE: Thursday",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India; NSE; BSE"
+            },
+            {
+              "key": "weekly-index",
+              "claim": "Weekly index option expiries allowed per exchange",
+              "value": "One benchmark index per exchange",
+              "as_of": "2024-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Option",
+            "definition": "Buyer has a right without obligation and pays a premium; loss limited to the premium."
+          },
+          "b": {
+            "term": "Futures",
+            "definition": "Both parties are obliged to transact; no premium; gains and losses are symmetric."
+          },
+          "difference": "An option buyer can walk away; a futures holder cannot.",
+          "test": "A payoff with a floor at minus the premium is an option; a straight line is a future.",
+          "common_error": "Adding the premium to the strike for a put's break-even. It is strike minus premium."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum loss of a call buyer: the premium paid."
+            },
+            {
+              "angle": "Break-even of a long put: strike − premium (distractor: strike + premium)."
+            },
+            {
+              "angle": "Position with unlimited loss potential: short call."
+            },
+            {
+              "angle": "Exercise style of Indian stock options: European."
+            },
+            {
+              "angle": "Factor that raises both call and put premiums: volatility."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-fixed-vs-floating-rate-securities",
+  "title": "Fixed versus floating rate securities",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "1cefdf19-0cb1-4bad-a0f3-d5cde6ee8c46",
+    "microtopic_name": "Fixed vs floating rate securities"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (types of government securities)",
+    "Government of India notification, Floating Rate Savings Bonds, 2020 (Taxable)",
+    "RBI circular on External Benchmark Based Lending, 4 September 2019"
+  ],
+  "one_line": "A fixed rate bond pays the same coupon for life and carries price risk; a floating rate bond resets its coupon to a benchmark plus spread, so its price stays near par but income varies.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "frb-base",
+      "prompt": "What is the base rate for Government of India floating rate bonds?",
+      "answer": "The average of the cut-off yields of the last three auctions of 182-day Treasury bills before the reset.",
+      "section_key": "frb"
+    },
+    {
+      "key": "frb-reset",
+      "prompt": "How often does the coupon on a Government FRB reset?",
+      "answer": "Every six months.",
+      "section_key": "frb"
+    },
+    {
+      "key": "spread",
+      "prompt": "What stays fixed for the life of a floating rate bond?",
+      "answer": "The spread over the benchmark, set at the auction.",
+      "section_key": "frb"
+    },
+    {
+      "key": "frsb",
+      "prompt": "To what is the RBI Floating Rate Savings Bond, 2020 linked?",
+      "answer": "The National Savings Certificate rate plus 35 basis points, reset on 1 January and 1 July.",
+      "section_key": "frb"
+    },
+    {
+      "key": "risk-fixed",
+      "prompt": "Which bond has more price (duration) risk?",
+      "answer": "The fixed rate bond; a floater's duration is roughly the time to its next reset.",
+      "section_key": "compare"
+    },
+    {
+      "key": "eblr",
+      "prompt": "Since when must new floating rate retail loans be linked to an external benchmark?",
+      "answer": "1 October 2019.",
+      "section_key": "loans"
+    },
+    {
+      "key": "cap",
+      "prompt": "What is a cap on a floating rate bond?",
+      "answer": "A maximum coupon rate; a floor is a minimum, and a collar is both.",
+      "section_key": "frb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "compare",
+      "title": "The basic difference",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Fixed rate",
+            "Floating rate"
+          ],
+          "rows": [
+            [
+              "Coupon",
+              "Constant for life",
+              "Benchmark plus spread, reset periodically"
+            ],
+            [
+              "Income",
+              "Certain",
+              "Varies with the benchmark"
+            ],
+            [
+              "Price when rates rise",
+              "Falls",
+              "Stays close to par"
+            ],
+            [
+              "Main risk to the investor",
+              "Price (interest rate) risk",
+              "Cash-flow (income) risk"
+            ],
+            [
+              "Duration",
+              "Long, depends on maturity",
+              "Short: about the time to the next reset"
+            ],
+            [
+              "Suits an investor who expects",
+              "Rates to fall",
+              "Rates to rise"
+            ],
+            [
+              "Suits an issuer who expects",
+              "Rates to rise",
+              "Rates to fall"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Neither is safer in every sense. A fixed bond locks the income but exposes its market value; a floater protects market value but passes rate changes straight into income."
+        }
+      ]
+    },
+    {
+      "key": "frb",
+      "title": "Floating rate bonds in India",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Coupon on a floating rate bond",
+          "latex": "\\text{Coupon}_t = \\text{Benchmark}_t + \\text{Spread}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Government of India FRBs",
+              "text": "First issued in **September 1995**. The base rate is the **average of the cut-off yields of the last three 182-day Treasury bill auctions**; the **spread is fixed at the auction**. The coupon resets **every six months**."
+            },
+            {
+              "label": "Floating Rate Savings Bonds, 2020 (Taxable)",
+              "text": "A retail product, not tradable, with a seven-year tenure. Interest is the **NSC rate plus 0.35%**, reset each **1 January and 1 July**; minimum ₹1,000, no maximum. It can be bought through banks or RBI Retail Direct."
+            },
+            {
+              "label": "Inflation-indexed bonds",
+              "text": "Principal is indexed to inflation and a fixed real coupon is paid on it. India issued WPI-linked bonds in 2013 and CPI-linked savings certificates soon after."
+            },
+            {
+              "label": "Caps, floors and collars",
+              "text": "A **cap** limits how high the coupon can go and a **floor** how low; a **collar** has both."
+            },
+            {
+              "label": "Inverse floater",
+              "text": "The coupon moves opposite to the benchmark: a fixed rate minus the benchmark."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "frsb-rate",
+              "claim": "Interest rate on Floating Rate Savings Bonds, 2020 (Taxable)",
+              "value": "8.05% (NSC rate 7.70% plus 0.35%)",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Reserve Bank of India; Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Government FRB has a spread of 1.22%. The last three 182-day Treasury bill auctions cleared at 6.80%, 6.90% and 7.00%. What coupon applies for the next half-year, and what is paid on ₹1 lakh face value?",
+          "steps": [
+            "Base rate = (6.80 + 6.90 + 7.00) ÷ 3 = 6.90%.",
+            "Coupon = base rate + spread = 6.90% + 1.22% = 8.12% a year.",
+            "Half-yearly payment = ₹1,00,000 × 8.12% ÷ 2 = ₹4,060.",
+            "If T-bill yields average 6.40% at the next reset, the coupon falls to 7.62%; the spread stays 1.22%."
+          ],
+          "answer": "8.12% a year; ₹4,060 for the half-year."
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "title": "The same idea in bank loans",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Benchmark",
+            "From",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Benchmark Prime Lending Rate",
+              "2003",
+              "Internal"
+            ],
+            [
+              "Base rate",
+              "1 July 2010",
+              "Internal"
+            ],
+            [
+              "Marginal Cost of Funds based Lending Rate (MCLR)",
+              "1 April 2016",
+              "Internal"
+            ],
+            [
+              "External benchmark (repo rate, T-bill yields or an FBIL benchmark)",
+              "1 October 2019",
+              "External"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "New floating rate personal, retail and micro and small enterprise loans must be linked to an **external benchmark** from **1 October 2019**, and loans to medium enterprises from 1 April 2020. The rate must reset **at least once in three months**, so a policy rate change reaches the borrower quickly. On a reset, the borrower can choose a higher instalment, a longer tenor or a switch to a fixed rate; see the note on the Key Fact Statement and fair lending."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Fixed coupon is not fixed return",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fixed rate bond",
+            "definition": "Coupon never changes; market price moves inversely with interest rates."
+          },
+          "b": {
+            "term": "Floating rate bond",
+            "definition": "Coupon resets to a benchmark plus fixed spread; price stays near par."
+          },
+          "difference": "The fixed bond's price absorbs rate changes; the floater's coupon absorbs them.",
+          "test": "If the coupon is described as 'linked to' or 'reset every six months', it is a floater.",
+          "common_error": "Saying the spread on an FRB is reset every six months. Only the base rate is."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a floating rate bond trade away from par?",
+              "a": "Yes, between resets, and whenever the market's required spread for that issuer differs from the bond's fixed spread."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Base rate of Government of India FRBs: average of the last three 182-day T-bill auction cut-off yields (distractors: repo rate, 91-day T-bill, MIBOR)."
+            },
+            {
+              "angle": "Instrument with the lower interest rate (price) risk: floating rate bond."
+            },
+            {
+              "angle": "Floating Rate Savings Bonds, 2020 are linked to: the NSC rate plus 35 basis points."
+            },
+            {
+              "angle": "Date from which new retail floating loans must use an external benchmark: 1 October 2019."
+            },
+            {
+              "angle": "A floater with both a maximum and a minimum coupon is said to have: a collar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

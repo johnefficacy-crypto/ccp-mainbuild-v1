@@ -1,0 +1,254 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secondary-circuit-breakers-trading-halts",
+  "title": "Circuit breakers and trading halts",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Secondary & Infrastructure",
+    "topic_id": "0aee0e4f-e8fd-48e1-beca-f21df2f20766",
+    "microtopic_id": "6004727f-31a9-4a63-a609-693a26becfa8",
+    "microtopic_name": "Circuit breakers and trading halts"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI circular on index-based market-wide circuit breakers, 28 June 2001, as modified on 3 September 2013",
+    "NSE and BSE circulars on market-wide circuit breakers and price bands",
+    "SEBI Master Circular for Stock Exchanges and Clearing Corporations"
+  ],
+  "one_line": "Market-wide circuit breakers halt all equity and equity-derivative trading when the Sensex or Nifty 50 moves 10%, 15% or 20% either way; the halt length depends on the trigger and the time of day.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "levels",
+      "prompt": "At what index movements do market-wide circuit breakers trigger?",
+      "answer": "10%, 15% and 20%, in either direction.",
+      "section_key": "mwcb"
+    },
+    {
+      "key": "index",
+      "prompt": "Which indices trigger the breaker?",
+      "answer": "The BSE Sensex or the Nifty 50, whichever is breached first; trading halts on all exchanges.",
+      "section_key": "mwcb"
+    },
+    {
+      "key": "since",
+      "prompt": "Since when have index-based circuit breakers applied?",
+      "answer": "2 July 2001.",
+      "section_key": "mwcb"
+    },
+    {
+      "key": "ten-early",
+      "prompt": "How long is the halt for a 10% move before 1:00 pm?",
+      "answer": "45 minutes, followed by a 15-minute pre-open call auction.",
+      "section_key": "mwcb"
+    },
+    {
+      "key": "twenty",
+      "prompt": "What happens on a 20% move?",
+      "answer": "Trading stops for the rest of the day, whatever the time.",
+      "section_key": "mwcb"
+    },
+    {
+      "key": "bands",
+      "prompt": "What price bands apply to individual stocks?",
+      "answer": "2%, 5%, 10% or 20% of the previous close, as assigned by the exchange.",
+      "section_key": "stock"
+    },
+    {
+      "key": "fno",
+      "prompt": "What limit applies to stocks that have derivatives?",
+      "answer": "No fixed band; a dynamic price band of 10% that is relaxed in steps after a cooling-off period.",
+      "section_key": "stock"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **circuit breaker** is a pre-set rule that stops trading when prices move too far, too fast. It gives the market time to absorb information, lets brokers and clearing corporations collect margins, and breaks panic selling or euphoric buying. India uses two layers: **market-wide circuit breakers (MWCB)** linked to the index, in force since **2 July 2001**, and **price bands** on individual scrips."
+        }
+      ]
+    },
+    {
+      "key": "mwcb",
+      "title": "Market-wide circuit breakers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The breaker is triggered by a movement of **10%, 15% or 20%** in either the **Sensex or the Nifty 50**, whichever comes first. It brings a **coordinated halt in all equity and equity-derivative markets nationwide**. Since 2013 the trigger levels in index points are computed **daily** from the previous day's closing value (earlier they were fixed once a quarter)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Trigger",
+            "Time of trigger",
+            "Halt",
+            "Pre-open call auction after halt"
+          ],
+          "rows": [
+            [
+              "10%",
+              "Before 1:00 pm",
+              "45 minutes",
+              "15 minutes"
+            ],
+            [
+              "10%",
+              "1:00 pm to before 2:30 pm",
+              "15 minutes",
+              "15 minutes"
+            ],
+            [
+              "10%",
+              "2:30 pm or later",
+              "No halt",
+              "Not applicable"
+            ],
+            [
+              "15%",
+              "Before 1:00 pm",
+              "1 hour 45 minutes",
+              "15 minutes"
+            ],
+            [
+              "15%",
+              "1:00 pm to before 2:00 pm",
+              "45 minutes",
+              "15 minutes"
+            ],
+            [
+              "15%",
+              "2:00 pm or later",
+              "Rest of the day",
+              "Not applicable"
+            ],
+            [
+              "20%",
+              "Any time",
+              "Rest of the day",
+              "Not applicable"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Trading resumes with a pre-open call auction so that one equilibrium price is discovered before continuous trading restarts. Normal hours are 9:15 am to 3:30 pm, after a pre-open session from 9:00 am."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lower circuit hit",
+              "text": "17 May 2004 (twice in a day), 22 January 2008, 13 March 2020 and 23 March 2020."
+            },
+            {
+              "label": "Upper circuit hit",
+              "text": "18 May 2009, when the index rose 20% after the general election result and trading closed for the day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stock",
+      "title": "Scrip-level limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of scrip",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Stocks without derivatives",
+              "Fixed price band of 2%, 5%, 10% or 20% on either side of the previous close"
+            ],
+            [
+              "Stocks with futures and options, and index constituents",
+              "No fixed band. A dynamic price band (operating range) of 10%; if the price reaches it, the band is flexed after a 15-minute cooling-off period"
+            ],
+            [
+              "First day of listing (IPO)",
+              "Price discovered in a special pre-open call auction session, then bands apply around that price"
+            ],
+            [
+              "Illiquid scrips",
+              "Traded through periodic call auctions"
+            ],
+            [
+              "Scrips under surveillance",
+              "Bands narrowed, with extra margins, under the graded and additional surveillance measures"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A price band does not halt the scrip. Orders outside the band are rejected, so trading continues only at prices within it. When the upper band is hit there are only buyers, and when the lower band is hit only sellers."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the table",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The Nifty 50 closed at 24,000 yesterday. Today it falls to 21,600 at 1:20 pm and, after trading resumes, to 20,400 at 2:10 pm. What happens each time?",
+          "steps": [
+            "Trigger levels from yesterday's close: 10% = 2,400 points (21,600); 15% = 3,600 points (20,400); 20% = 4,800 points (19,200).",
+            "1:20 pm, index at 21,600: the 10% breaker is hit between 1:00 pm and 2:30 pm, so the halt is 15 minutes, then a 15-minute pre-open session. Continuous trading restarts at 1:50 pm.",
+            "2:10 pm, index at 20,400: the 15% breaker is hit at or after 2:00 pm, so trading is halted for the remainder of the day."
+          ],
+          "answer": "A 15-minute halt at 1:20 pm; closure for the day at 2:10 pm."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Market-wide circuit breaker",
+            "definition": "Triggered by Sensex or Nifty moving 10%, 15% or 20%; halts all equity and derivative trading nationwide."
+          },
+          "b": {
+            "term": "Price band",
+            "definition": "A limit on an individual scrip's daily price range; orders beyond it are rejected."
+          },
+          "difference": "The breaker stops the whole market for a time; a band only caps one scrip's price.",
+          "test": "'Index', 'nationwide halt' or 'rest of the day' means MWCB; '5% upper circuit' on a share means price band.",
+          "common_error": "Applying 2-20% fixed bands to F&O stocks. They have a dynamic 10% band instead."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trigger levels of the market-wide circuit breaker: 10%, 15%, 20% (distractors: 5%, 10%, 20%)."
+            },
+            {
+              "angle": "Halt for a 10% move before 1:00 pm: 45 minutes (distractors: 15 minutes, 1 hour 45 minutes)."
+            },
+            {
+              "angle": "Move that always closes the market for the day: 20%."
+            },
+            {
+              "angle": "Basis for computing trigger levels: previous day's closing index value, daily."
+            },
+            {
+              "angle": "Indices used: Sensex and Nifty 50, whichever is breached earlier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

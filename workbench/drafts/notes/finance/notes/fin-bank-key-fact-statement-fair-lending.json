@@ -1,0 +1,260 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-bank-key-fact-statement-fair-lending",
+  "title": "Key Fact Statement, APR and fair lending practices",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Banking Regulation & NBFCs",
+    "topic_id": "60744a81-c455-493e-9ab8-182c50e646b7",
+    "microtopic_id": "a96131f1-d6e5-473a-9950-49bff7b7a514",
+    "microtopic_name": "Key Fact Statement and fair lending practices"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI circular, Key Facts Statement (KFS) for Loans and Advances, 15 April 2024",
+    "RBI circular, Fair Lending Practice: Penal Charges in Loan Accounts, 18 August 2023",
+    "RBI circular, Responsible Lending Conduct: Release of Movable/Immovable Property Documents, 13 September 2023",
+    "Reserve Bank of India (Pre-payment Charges on Loans) Directions, 2025"
+  ],
+  "one_line": "From 1 October 2024 every new retail and MSME term loan must carry a Key Fact Statement showing the Annual Percentage Rate, and no charge outside it can be levied without the borrower's explicit consent.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "kfs-date",
+      "prompt": "From what date is a KFS mandatory for new retail and MSME term loans?",
+      "answer": "1 October 2024.",
+      "section_key": "kfs"
+    },
+    {
+      "key": "apr",
+      "prompt": "What does the Annual Percentage Rate include?",
+      "answer": "The interest rate plus all other charges levied by the lender, including third-party charges it collects, expressed as one annual rate.",
+      "section_key": "kfs"
+    },
+    {
+      "key": "validity",
+      "prompt": "How long must a KFS stay valid for the borrower to accept?",
+      "answer": "At least three working days for loans of seven days or more; one working day for shorter loans.",
+      "section_key": "kfs"
+    },
+    {
+      "key": "penal",
+      "prompt": "How may a lender penalise a default in loan terms?",
+      "answer": "Only as penal charges, not penal interest; they cannot be capitalised or added to the interest rate.",
+      "section_key": "conduct"
+    },
+    {
+      "key": "documents",
+      "prompt": "Within how many days of full repayment must property documents be released?",
+      "answer": "30 days; delay costs the lender ₹5,000 a day.",
+      "section_key": "conduct"
+    },
+    {
+      "key": "prepay",
+      "prompt": "On which loans are pre-payment charges barred?",
+      "answer": "Floating-rate loans to individuals for non-business purposes, and from 1 January 2026 also business loans to individuals and micro and small enterprises.",
+      "section_key": "conduct"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Which product is outside the KFS circular?",
+      "answer": "Credit card receivables.",
+      "section_key": "kfs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why RBI stepped in",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Borrowers used to compare loans on the quoted interest rate while processing fees, insurance premiums and documentation charges were buried in the sanction letter. RBI's response is disclosure in a fixed format before the contract is signed, and a set of conduct rules on the charges lenders most often abused. The KFS began with microfinance and digital loans in 2022 and was extended to all retail and MSME term loans by the circular of **15 April 2024**."
+        }
+      ]
+    },
+    {
+      "key": "kfs",
+      "title": "Key Fact Statement and APR",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Applies to",
+              "text": "All regulated entities (banks, NBFCs, housing finance companies, co-operative banks) for **retail and MSME term loans** sanctioned on or after **1 October 2024**."
+            },
+            {
+              "label": "Content",
+              "text": "Loan amount, tenor, interest rate and type, every fee, the **Annual Percentage Rate (APR)**, penal and contingent charges, recovery-agent and grievance clauses, and a detailed repayment schedule."
+            },
+            {
+              "label": "Language",
+              "text": "Written in a language the borrower understands, with a summary box, and acknowledged by the borrower."
+            },
+            {
+              "label": "Validity",
+              "text": "The borrower gets at least **three working days** to accept a loan of seven days or more, and **one working day** for a shorter loan."
+            },
+            {
+              "label": "No surprise charges",
+              "text": "A fee not mentioned in the KFS cannot be charged at any stage without the borrower's explicit consent."
+            },
+            {
+              "label": "Exemption",
+              "text": "Credit card receivables are outside this circular."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "APR (simple one-year illustration)",
+          "latex": "\\text{APR} \\approx \\frac{\\text{Interest} + \\text{all fees and charges for the year}}{\\text{Net amount disbursed}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A lender sanctions a one-year loan of ₹1,00,000 at 12% repayable in one bullet. It deducts a processing fee of ₹2,000 and an insurance premium of ₹1,000 upfront. What is the approximate APR?",
+          "steps": [
+            "Interest for the year = ₹12,000.",
+            "Fees and charges = ₹2,000 + ₹1,000 = ₹3,000.",
+            "Net amount actually received = ₹1,00,000 − ₹3,000 = ₹97,000.",
+            "APR ≈ (12,000 + 3,000) ÷ 97,000 = 15.5%."
+          ],
+          "answer": "About 15.5%, against a quoted rate of 12%."
+        }
+      ]
+    },
+    {
+      "key": "conduct",
+      "title": "Other fair lending rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Requirement",
+            "Effective"
+          ],
+          "rows": [
+            [
+              "Penal charges",
+              "Penalty for breach of loan terms is a charge, not interest; no capitalisation, no compounding",
+              "Fresh loans from 1 April 2024"
+            ],
+            [
+              "Charging of interest",
+              "Interest runs from the date of disbursement, not sanction or cheque date",
+              "Circular of 29 April 2024"
+            ],
+            [
+              "Floating-rate EMI reset",
+              "On a rate reset the borrower may switch to a fixed rate or choose between higher EMI and longer tenor",
+              "Circular of 18 August 2023"
+            ],
+            [
+              "Release of property documents",
+              "Within 30 days of full repayment; compensation of ₹5,000 for each day of delay",
+              "1 December 2023"
+            ],
+            [
+              "Pre-payment charges",
+              "None on floating-rate loans to individuals; extended to business loans of individuals and MSEs",
+              "Loans sanctioned or renewed from 1 January 2026"
+            ],
+            [
+              "Digital lending",
+              "KFS before execution; cooling-off period of at least one day to exit without penalty",
+              "Digital lending guidelines, 2022; Directions, 2025"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "doc-comp",
+              "claim": "Compensation for delayed release of property documents",
+              "value": "₹5,000 per day of delay beyond 30 days",
+              "as_of": "2023-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "prepay-date",
+              "claim": "Extended bar on pre-payment charges",
+              "value": "Applies to loans sanctioned or renewed on or after 1 January 2026",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In November 2025 RBI consolidated its circulars into entity-wise Master Directions; these rules now sit in the responsible business conduct directions for each class of lender, with the substance unchanged."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Rate versus APR",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Contracted interest rate",
+            "definition": "The rate applied to the outstanding principal to compute interest."
+          },
+          "b": {
+            "term": "Annual Percentage Rate",
+            "definition": "The annual cost of credit including interest and all fees and charges."
+          },
+          "difference": "APR is always at least the interest rate; it adds every other charge.",
+          "test": "If fees are deducted upfront, compare lenders on APR, not the quoted rate.",
+          "common_error": "Treating penal charges as part of the interest rate; they are disclosed separately as contingent charges."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the KFS apply to a working-capital cash credit limit?",
+              "a": "The April 2024 circular covers retail and MSME term loans. Other facilities follow the general fair practices code, though lenders may give a KFS voluntarily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Date from which KFS is mandatory for retail and MSME term loans: 1 October 2024."
+            },
+            {
+              "angle": "KFS validity for a loan of seven days or more: three working days (distractors: one, seven)."
+            },
+            {
+              "angle": "Penal charges: cannot be capitalised (distractor: may be added to the interest rate)."
+            },
+            {
+              "angle": "Compensation for delay in returning title deeds: ₹5,000 a day after 30 days."
+            },
+            {
+              "angle": "APR includes: interest plus all charges, including third-party charges collected by the lender."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

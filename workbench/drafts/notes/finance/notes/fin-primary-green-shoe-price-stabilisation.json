@@ -1,0 +1,236 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-green-shoe-price-stabilisation",
+  "title": "Price stabilisation and the green shoe option",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "b03e876a-c647-4e6f-943b-b01260398c35",
+    "microtopic_name": "Price stabilisation and the green shoe option"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018: Regulation 57 (green shoe option) and Schedule XV",
+    "SEBI (Investor Protection and Education Fund) Regulations, 2009"
+  ],
+  "one_line": "A green shoe option lets an issuer over-allot up to 15% of the issue; a stabilising agent uses that money to buy shares if the price falls below issue price within 30 days of listing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "limit",
+      "prompt": "What is the maximum over-allotment under a green shoe option?",
+      "answer": "15% of the issue size.",
+      "section_key": "rules"
+    },
+    {
+      "key": "period",
+      "prompt": "How long can the stabilisation period last?",
+      "answer": "Not more than 30 days from the date trading permission is given.",
+      "section_key": "rules"
+    },
+    {
+      "key": "agent",
+      "prompt": "Who acts as stabilising agent?",
+      "answer": "One of the merchant bankers (lead managers) to the issue.",
+      "section_key": "rules"
+    },
+    {
+      "key": "lender",
+      "prompt": "From whom are shares borrowed for over-allotment?",
+      "answer": "Promoters or pre-issue shareholders holding more than 5% of the shares.",
+      "section_key": "rules"
+    },
+    {
+      "key": "balance",
+      "prompt": "Where does money left in the green shoe bank account finally go?",
+      "answer": "To SEBI's Investor Protection and Education Fund, after expenses of the stabilising agent.",
+      "section_key": "mechanics"
+    },
+    {
+      "key": "new-shares",
+      "prompt": "When does the issuer allot new shares under the option?",
+      "answer": "When the agent has bought back fewer shares than were over-allotted; the shortfall is allotted so lenders get their shares back.",
+      "section_key": "mechanics"
+    },
+    {
+      "key": "name",
+      "prompt": "Why is it called a green shoe?",
+      "answer": "It was first used by the Green Shoe Manufacturing Company in the United States.",
+      "section_key": "why"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "What the option is for",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "New shares often fall below the issue price in the first weeks of trading, hurting investors who subscribed. A **green shoe option (GSO)**, formally an over-allotment option, gives a mechanism for **post-listing price support**. The issuer allots more shares than the issue size, using shares borrowed from existing holders, and the extra money becomes a war chest for buying in the market if the price dips. The name comes from the **Green Shoe Manufacturing Company**, the first issuer to use it. In India the option has been available since 2003 and now sits in **Regulation 57** of the ICDR Regulations."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Conditions under Regulation 57",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Authority",
+              "text": "Shareholders must approve the option by a resolution in general meeting, and the offer document must disclose it in full."
+            },
+            {
+              "label": "Stabilising agent",
+              "text": "The issuer appoints one of the **lead managers** as stabilising agent (SA) under an agreement made before the offer document is filed."
+            },
+            {
+              "label": "Lenders",
+              "text": "The SA borrows shares from **promoters or pre-issue shareholders holding more than 5%**, under a separate agreement; the shares must be in demat form."
+            },
+            {
+              "label": "Ceiling",
+              "text": "Over-allotment cannot exceed **15% of the issue size**."
+            },
+            {
+              "label": "Period",
+              "text": "Stabilisation runs for at most **30 days from the date of trading permission**."
+            },
+            {
+              "label": "Separate accounts",
+              "text": "Over-allotment money goes into a **GSO bank account**; shares bought go into a **GSO demat account**. Both are separate from issue accounts."
+            },
+            {
+              "label": "Reporting",
+              "text": "The SA reports to the stock exchanges daily during the period and files a final report with SEBI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mechanics",
+      "title": "How it plays out",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Price after listing",
+            "What the stabilising agent does",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Stays above the issue price",
+              "Buys nothing",
+              "Issuer allots new shares equal to the over-allotment; these go to the lenders; the issuer keeps the money. The issue is in effect 15% larger"
+            ],
+            [
+              "Falls below the issue price",
+              "Buys shares in the market up to the over-allotted number",
+              "Bought shares are returned to the lenders; no new shares are issued"
+            ],
+            [
+              "Falls, but the agent buys only part",
+              "Buys part",
+              "Shares bought are returned; the issuer allots new shares for the shortfall and receives the issue price for them"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Borrowed shares must be returned to the lenders within **two working days** of the close of the stabilisation period. Because the agent buys below the issue price, cash is left over in the GSO bank account. After the agent's expenses, that balance is transferred to the **Investor Protection and Education Fund** of SEBI; neither the issuer nor the agent keeps it."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An IPO is for 1 crore shares at ₹200 with a green shoe option of 15%. After listing the price falls and the stabilising agent buys 9 lakh shares at an average of ₹190. What happens at the end of the period?",
+          "steps": [
+            "Over-allotment = 15% × 1 crore = 15 lakh shares, borrowed from the promoter; money collected = 15 lakh × ₹200 = ₹30 crore in the GSO bank account.",
+            "The agent returns the 9 lakh shares it bought to the promoter.",
+            "Shortfall = 15 lakh − 9 lakh = 6 lakh shares. The issuer allots 6 lakh new shares, which go to the promoter, and receives 6 lakh × ₹200 = ₹12 crore.",
+            "Cost of market purchases = 9 lakh × ₹190 = ₹17.10 crore.",
+            "Balance = ₹30 crore − ₹12 crore − ₹17.10 crore = ₹0.90 crore, less the agent's expenses."
+          ],
+          "answer": "The promoter gets back 15 lakh shares, the issuer raises ₹12 crore more, and about ₹90 lakh goes to the Investor Protection and Education Fund."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "What it cannot do",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The agent can only **buy** during the period; it cannot sell the shares it has bought."
+            },
+            {
+              "text": "Support is limited to the over-allotted quantity. A heavy fall can exhaust it in days."
+            },
+            {
+              "text": "It does not guarantee the issue price; the offer document must say so."
+            },
+            {
+              "text": "The option is voluntary, and few Indian issuers have used it."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Green shoe option",
+            "definition": "Post-listing support: over-allot up to 15% and buy back if the price falls below issue price."
+          },
+          "b": {
+            "term": "Underwriting",
+            "definition": "Pre-listing support: the underwriter subscribes to shares the public does not take up."
+          },
+          "difference": "Green shoe protects the market price after listing; underwriting protects the subscription before it.",
+          "test": "'Stabilising agent' and '30 days' mean green shoe; 'devolvement' means underwriting.",
+          "common_error": "Saying the leftover money goes to the issuer or the merchant banker. It goes to the IPEF."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the 'green shoe option' in government bond auctions the same thing?",
+              "a": "No. There it only means the government's right to retain extra subscription above the notified amount. No stabilising agent or share borrowing is involved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum over-allotment: 15% of the issue size (distractors: 10%, 20%, 25%)."
+            },
+            {
+              "angle": "Maximum stabilisation period: 30 days from trading permission."
+            },
+            {
+              "angle": "Stabilising agent: a merchant banker to the issue (distractors: registrar, stock exchange, promoter)."
+            },
+            {
+              "angle": "Destination of surplus in the GSO bank account: Investor Protection and Education Fund."
+            },
+            {
+              "angle": "Lenders of shares: promoters or pre-issue shareholders holding more than 5%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

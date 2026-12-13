@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-bond-yield-pricing",
+  "title": "Bond yield and pricing",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "dd67a013-938d-4ae2-b9bc-816d6a072d65",
+    "microtopic_name": "Bond yield and pricing"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (sections on yield, pricing and duration)",
+    "FIMMDA / FBIL valuation conventions for fixed income securities",
+    "Fabozzi, Bond Markets, Analysis and Strategies (standard reference)"
+  ],
+  "one_line": "A bond's price is the present value of its coupons and redemption amount discounted at the market yield, so price and yield move in opposite directions; modified duration measures how much.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "inverse",
+      "prompt": "How do bond prices respond to a rise in market yields?",
+      "answer": "They fall; price and yield are inversely related.",
+      "section_key": "price"
+    },
+    {
+      "key": "current",
+      "prompt": "What is current yield?",
+      "answer": "Annual coupon divided by the current market price.",
+      "section_key": "yields"
+    },
+    {
+      "key": "ytm",
+      "prompt": "What is yield to maturity?",
+      "answer": "The single discount rate that equates the present value of all future cash flows to the bond's price; its internal rate of return if held to maturity.",
+      "section_key": "yields"
+    },
+    {
+      "key": "par",
+      "prompt": "When does a bond trade at par?",
+      "answer": "When its coupon rate equals the market yield.",
+      "section_key": "price"
+    },
+    {
+      "key": "order",
+      "prompt": "For a discount bond, how do coupon rate, current yield and YTM rank?",
+      "answer": "Coupon rate is less than current yield, which is less than YTM.",
+      "section_key": "yields"
+    },
+    {
+      "key": "moddur",
+      "prompt": "What does modified duration measure?",
+      "answer": "The approximate percentage change in price for a 1 percentage point change in yield.",
+      "section_key": "risk"
+    },
+    {
+      "key": "dirty",
+      "prompt": "What is the dirty price?",
+      "answer": "Clean (quoted) price plus accrued interest; it is what the buyer actually pays.",
+      "section_key": "price"
+    }
+  ],
+  "sections": [
+    {
+      "key": "price",
+      "title": "Pricing a bond",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plain bond promises a fixed **coupon** each period and the **face value** at maturity. Its fair price is the present value of those cash flows, discounted at the yield the market demands for that maturity and credit risk."
+        },
+        {
+          "type": "formula",
+          "label": "Price of an annual-coupon bond",
+          "latex": "P = \\sum_{t=1}^{n} \\frac{C}{(1+y)^t} + \\frac{F}{(1+y)^n}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Coupon versus market yield",
+            "Price",
+            "Called"
+          ],
+          "rows": [
+            [
+              "Coupon = yield",
+              "Equals face value",
+              "Par bond"
+            ],
+            [
+              "Coupon < yield",
+              "Below face value",
+              "Discount bond"
+            ],
+            [
+              "Coupon > yield",
+              "Above face value",
+              "Premium bond"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inverse relation",
+              "text": "When yields rise, existing bonds with lower coupons are worth less, so prices fall; when yields fall, prices rise."
+            },
+            {
+              "label": "Semi-annual coupons",
+              "text": "Government securities pay half the coupon every six months. Use C/2, y/2 and 2n periods."
+            },
+            {
+              "label": "Clean and dirty price",
+              "text": "Prices are quoted **clean**. The buyer pays the **dirty price**: clean price plus interest accrued since the last coupon date. See the note on day-count conventions."
+            },
+            {
+              "label": "Pull to par",
+              "text": "As maturity approaches, a discount or premium bond's price converges to face value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "yields",
+      "title": "The yield measures",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Current yield",
+          "latex": "\\text{Current yield} = \\frac{\\text{Annual coupon}}{\\text{Market price}}"
+        },
+        {
+          "type": "formula",
+          "label": "Approximate yield to maturity",
+          "latex": "\\text{YTM} \\approx \\frac{C + \\dfrac{F - P}{n}}{\\dfrac{F + P}{2}}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Nominal (coupon) yield",
+              "definition": "Coupon as a percentage of face value; fixed for the bond's life."
+            },
+            {
+              "term": "Current yield",
+              "definition": "Coupon income relative to price; ignores any capital gain or loss at redemption."
+            },
+            {
+              "term": "Yield to maturity",
+              "definition": "Total return if the bond is held to maturity and every coupon is reinvested at the same rate."
+            },
+            {
+              "term": "Yield curve",
+              "definition": "A plot of YTM against maturity for similar bonds. Normally upward sloping; an inverted curve has short yields above long yields."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Bond trades at",
+            "Ranking"
+          ],
+          "rows": [
+            [
+              "Par",
+              "Coupon rate = current yield = YTM"
+            ],
+            [
+              "Discount",
+              "Coupon rate < current yield < YTM"
+            ],
+            [
+              "Premium",
+              "Coupon rate > current yield > YTM"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bond of face value ₹1,000 pays an 8% annual coupon and matures in 3 years. The market yield is 10%. Find its price, current yield and approximate YTM.",
+          "steps": [
+            "Present value of coupons = 80 ÷ 1.10 + 80 ÷ 1.21 + 80 ÷ 1.331 = 72.73 + 66.12 + 60.11 = ₹198.95.",
+            "Present value of face value = 1,000 ÷ 1.331 = ₹751.31.",
+            "Price = 198.95 + 751.31 = ₹950.26: a discount, because the coupon (8%) is below the yield (10%).",
+            "Current yield = 80 ÷ 950.26 = 8.42%.",
+            "Approximate YTM = [80 + (1,000 − 950.26) ÷ 3] ÷ [(1,000 + 950.26) ÷ 2] = 96.58 ÷ 975.13 = 9.90%, close to the true 10%."
+          ],
+          "answer": "Price ₹950.26; current yield 8.42%; YTM 10% (approximation 9.90%)."
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "Interest rate sensitivity",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Modified duration",
+          "latex": "D_{mod} = \\frac{D_{Mac}}{1 + \\dfrac{y}{k}}"
+        },
+        {
+          "type": "formula",
+          "label": "Price change for a change in yield",
+          "latex": "\\frac{\\Delta P}{P} \\approx -D_{mod} \\times \\Delta y"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Macaulay duration",
+              "text": "The weighted average time, in years, to receive the bond's cash flows, with present values as weights. For a zero-coupon bond it equals maturity."
+            },
+            {
+              "label": "Modified duration",
+              "text": "Macaulay duration divided by (1 + yield per period). A modified duration of 6 means a 1 percentage point rise in yield cuts the price by about 6%."
+            },
+            {
+              "label": "What raises duration",
+              "text": "Longer maturity, lower coupon and lower yield."
+            },
+            {
+              "label": "Convexity",
+              "text": "The price-yield curve is bowed. For large yield changes duration alone overstates the fall and understates the rise; convexity corrects this."
+            },
+            {
+              "label": "PV01",
+              "text": "The rupee change in price for a one basis point change in yield; dealers use it to size positions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two yields often mixed up",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current yield",
+            "definition": "Annual coupon divided by market price; an income measure only."
+          },
+          "b": {
+            "term": "Yield to maturity",
+            "definition": "Rate equating all future cash flows to price; includes gain or loss on redemption."
+          },
+          "difference": "YTM counts the pull to par and time value; current yield does not.",
+          "test": "If the stem mentions 'held till maturity' or gives years to maturity, it wants YTM.",
+          "common_error": "Saying a rise in yield raises the price of an existing bond. It lowers it."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do banks lose money on government securities when RBI raises rates?",
+              "a": "The securities are default-free but not free of price risk. Higher market yields reduce the present value of their fixed coupons, and holdings that are marked to market show a loss."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Relationship between bond price and yield: inverse."
+            },
+            {
+              "angle": "A bond selling at a discount has: coupon rate < current yield < YTM."
+            },
+            {
+              "angle": "Current yield formula: annual coupon ÷ market price (distractor: ÷ face value)."
+            },
+            {
+              "angle": "Duration of a zero-coupon bond: equal to its maturity."
+            },
+            {
+              "angle": "Bond with a modified duration of 5 and a yield rise of 0.5 percentage points: price falls about 2.5%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

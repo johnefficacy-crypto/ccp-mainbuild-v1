@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-callable-puttable-securities",
+  "title": "Callable and puttable securities",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "8d46438f-2c09-44b0-bd59-d09e248e1217",
+    "microtopic_name": "Callable and puttable securities"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (securities with embedded options)",
+    "RBI Master Circular, Basel III Capital Regulations (call options on Additional Tier 1 and Tier 2 instruments)",
+    "Fabozzi, Bond Markets, Analysis and Strategies (standard reference)"
+  ],
+  "one_line": "A callable bond lets the issuer redeem early and so trades below a straight bond; a puttable bond lets the investor demand early repayment and trades above it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "call-who",
+      "prompt": "Who holds the option in a callable bond?",
+      "answer": "The issuer, who may redeem before maturity at the call price.",
+      "section_key": "options"
+    },
+    {
+      "key": "put-who",
+      "prompt": "Who holds the option in a puttable bond?",
+      "answer": "The investor, who may sell the bond back to the issuer before maturity.",
+      "section_key": "options"
+    },
+    {
+      "key": "call-value",
+      "prompt": "How is a callable bond valued relative to a straight bond?",
+      "answer": "Straight bond value minus the value of the call option.",
+      "section_key": "value"
+    },
+    {
+      "key": "put-value",
+      "prompt": "How is a puttable bond valued relative to a straight bond?",
+      "answer": "Straight bond value plus the value of the put option.",
+      "section_key": "value"
+    },
+    {
+      "key": "when-call",
+      "prompt": "When is an issuer likely to call a bond?",
+      "answer": "When market interest rates fall below the bond's coupon, so it can refinance more cheaply.",
+      "section_key": "options"
+    },
+    {
+      "key": "ytw",
+      "prompt": "What is yield to worst?",
+      "answer": "The lowest of yield to maturity and the yields to each possible call date.",
+      "section_key": "value"
+    },
+    {
+      "key": "at1",
+      "prompt": "When can a bank call its Additional Tier 1 bond?",
+      "answer": "Only after at least five years, with RBI's prior approval; investors have no put option.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "options",
+      "title": "Embedded options",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A straight bond has a fixed maturity. A bond with an **embedded option** gives one side the right to end it early. The option cannot be traded separately from the bond."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Callable bond",
+            "Puttable bond"
+          ],
+          "rows": [
+            [
+              "Who holds the option",
+              "Issuer",
+              "Investor"
+            ],
+            [
+              "Exercised when",
+              "Interest rates fall",
+              "Interest rates rise or the issuer's credit weakens"
+            ],
+            [
+              "Benefit",
+              "Issuer refinances at a lower rate",
+              "Investor reinvests at a higher rate or exits"
+            ],
+            [
+              "Yield compared with a straight bond",
+              "Higher, to compensate the investor",
+              "Lower, because the investor pays for protection"
+            ],
+            [
+              "Risk to the investor",
+              "Reinvestment risk; capped price gains",
+              "Lower price risk"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Call price",
+              "definition": "The price at which the issuer redeems. It is often par plus a **call premium**."
+            },
+            {
+              "term": "Call protection",
+              "definition": "An initial period, also called the lock-out, during which the bond cannot be called."
+            },
+            {
+              "term": "Make-whole call",
+              "definition": "The issuer pays the present value of remaining cash flows, so the investor is not worse off."
+            },
+            {
+              "term": "Sinking fund",
+              "definition": "The issuer retires part of the issue each year, usually at par."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value",
+      "title": "Price and yield",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Value of a callable bond",
+          "latex": "P_{callable} = P_{straight} - \\text{Value of call option}"
+        },
+        {
+          "type": "formula",
+          "label": "Value of a puttable bond",
+          "latex": "P_{puttable} = P_{straight} + \\text{Value of put option}"
+        },
+        {
+          "type": "formula",
+          "label": "Approximate yield to call",
+          "latex": "\\text{YTC} \\approx \\frac{C + \\dfrac{CP - P}{n_c}}{\\dfrac{CP + P}{2}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Price compression",
+              "text": "As yields fall, a callable bond's price does not rise much above the call price, because a call becomes likely. This is **negative convexity**."
+            },
+            {
+              "label": "Put floor",
+              "text": "As yields rise, a puttable bond's price does not fall far below the put price."
+            },
+            {
+              "label": "Yield to call",
+              "text": "Computed like YTM, but with the call date as the horizon and the call price as the redemption value."
+            },
+            {
+              "label": "Yield to worst",
+              "text": "The lowest of YTM and every yield to call. It is the conservative yield to quote for a callable bond."
+            },
+            {
+              "label": "Volatility",
+              "text": "Higher interest-rate volatility raises the value of both options. It lowers a callable bond's price and raises a puttable bond's price."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 9% annual-coupon bond of face value ₹1,000 trades at ₹1,010. It matures in 8 years but can be called after 3 years at ₹1,030. Find the approximate yield to call and compare it with the approximate YTM.",
+          "steps": [
+            "Yield to call = [90 + (1,030 − 1,010) ÷ 3] ÷ [(1,030 + 1,010) ÷ 2] = (90 + 6.67) ÷ 1,020 = 9.48%.",
+            "Yield to maturity = [90 + (1,000 − 1,010) ÷ 8] ÷ [(1,000 + 1,010) ÷ 2] = (90 − 1.25) ÷ 1,005 = 8.83%.",
+            "Yield to worst = the lower of the two = 8.83%."
+          ],
+          "answer": "YTC 9.48%, YTM 8.83%; yield to worst is 8.83%."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Where they appear in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bank capital bonds",
+              "text": "**Additional Tier 1 (AT1)** bonds are perpetual, with an issuer call only after **five years** and with RBI's prior approval. **Tier 2** bonds may also carry a call after five years. Investors get **no put option**, and step-ups in coupon are not allowed."
+            },
+            {
+              "label": "Why investors watch the call",
+              "text": "AT1 bonds are priced to the first call date. A bank that skips the call signals stress. The write-down of Yes Bank's AT1 bonds in March 2020 showed the risk is real."
+            },
+            {
+              "label": "Government securities",
+              "text": "Almost all central government securities are plain. The **6.72% GS 2012**, issued in July 2002, carried both a call and a put exercisable after five years."
+            },
+            {
+              "label": "Corporate bonds",
+              "text": "NBFC and corporate debentures often carry put and call options at par on fixed dates, which shortens their effective maturity for mutual fund valuation."
+            },
+            {
+              "label": "Convertibles",
+              "text": "A convertible bond gives the investor the option to convert into shares; that is a different embedded option."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Keeping the two apart",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Callable bond",
+            "definition": "Issuer may redeem early; investor bears reinvestment risk and gets a higher yield."
+          },
+          "b": {
+            "term": "Puttable bond",
+            "definition": "Investor may redeem early; issuer bears refinancing risk and pays a lower yield."
+          },
+          "difference": "The call favours the issuer when rates fall; the put favours the investor when rates rise.",
+          "test": "Ask who benefits from early redemption. Issuer means call; investor means put.",
+          "common_error": "Adding the call option's value to the bond price. It is subtracted, because the investor has sold that option."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why would an investor buy a callable bond at all?",
+              "a": "For the extra yield. The investor is in effect selling an option to the issuer and is paid for it through a higher coupon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Holder of the option in a callable bond: the issuer."
+            },
+            {
+              "angle": "Callable bond price versus an identical straight bond: lower (distractor: higher)."
+            },
+            {
+              "angle": "A bond is most likely to be called when: market rates fall below the coupon."
+            },
+            {
+              "angle": "Conservative yield measure for a callable bond: yield to worst."
+            },
+            {
+              "angle": "Earliest call on a bank's AT1 bond: after five years, with RBI approval."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

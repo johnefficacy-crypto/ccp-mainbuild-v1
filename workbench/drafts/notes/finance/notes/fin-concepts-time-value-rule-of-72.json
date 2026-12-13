@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-concepts-time-value-rule-of-72",
+  "title": "Time value of money and the Rule of 72",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Concepts & Analysis",
+    "topic_id": "afca87c4-ec1f-4362-a63f-02939fea3b4d",
+    "microtopic_id": "76a71b12-9a2a-46ab-a75d-81ef300e8c3b",
+    "microtopic_name": "Time value of money and the Rule of 72"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (chapter on time value of money)",
+    "Brealey, Myers and Allen, Principles of Corporate Finance (present value)",
+    "NISM Series V-A: Mutual Fund Distributors workbook (compounding)"
+  ],
+  "one_line": "A rupee today is worth more than a rupee later; future value is PV(1 + r)^n, present value is FV ÷ (1 + r)^n, and money doubles in roughly 72 ÷ r years.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fv",
+      "prompt": "What is the future value of a single sum?",
+      "answer": "FV = PV × (1 + r)^n.",
+      "section_key": "single"
+    },
+    {
+      "key": "pv",
+      "prompt": "What is the present value of a single future sum?",
+      "answer": "PV = FV ÷ (1 + r)^n.",
+      "section_key": "single"
+    },
+    {
+      "key": "r72",
+      "prompt": "What does the Rule of 72 give?",
+      "answer": "The approximate years to double money: 72 divided by the annual interest rate in per cent.",
+      "section_key": "rules"
+    },
+    {
+      "key": "r114",
+      "prompt": "Which rules give tripling and quadrupling times?",
+      "answer": "Rule of 114 for tripling and Rule of 144 for quadrupling.",
+      "section_key": "rules"
+    },
+    {
+      "key": "ear",
+      "prompt": "How is the effective annual rate computed?",
+      "answer": "EAR = (1 + r/m)^m − 1, where m is the number of compounding periods a year.",
+      "section_key": "single"
+    },
+    {
+      "key": "perp",
+      "prompt": "What is the present value of a perpetuity?",
+      "answer": "Annual cash flow divided by the discount rate: C ÷ r.",
+      "section_key": "streams"
+    },
+    {
+      "key": "due",
+      "prompt": "How does an annuity due differ from an ordinary annuity?",
+      "answer": "Payments fall at the start of each period, so its value is the ordinary annuity's value times (1 + r).",
+      "section_key": "streams"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why money has time value",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A rupee received today can be invested to earn a return, is certain rather than promised, and buys more than it will after inflation. For these three reasons, **opportunity cost, risk and inflation**, cash flows at different dates cannot be added directly. They must first be brought to the same date: forward by **compounding** or back by **discounting**. Every valuation in finance, from a bond to a project's NPV, rests on this."
+        }
+      ]
+    },
+    {
+      "key": "single",
+      "title": "A single sum",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Future value",
+          "latex": "FV = PV (1 + r)^n"
+        },
+        {
+          "type": "formula",
+          "label": "Present value",
+          "latex": "PV = \\frac{FV}{(1 + r)^n}"
+        },
+        {
+          "type": "formula",
+          "label": "Compounding m times a year",
+          "latex": "FV = PV \\left(1 + \\frac{r}{m}\\right)^{mn}"
+        },
+        {
+          "type": "formula",
+          "label": "Continuous compounding",
+          "latex": "FV = PV \\, e^{rn}"
+        },
+        {
+          "type": "formula",
+          "label": "Effective annual rate",
+          "latex": "EAR = \\left(1 + \\frac{r}{m}\\right)^{m} - 1"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compounding factor",
+              "text": "(1 + r)^n, also called the future value interest factor."
+            },
+            {
+              "label": "Discount factor",
+              "text": "1 ÷ (1 + r)^n, the present value interest factor. It falls as the rate or the period rises."
+            },
+            {
+              "label": "Frequency",
+              "text": "More frequent compounding raises the effective rate: 12% compounded monthly is 12.68% a year."
+            },
+            {
+              "label": "Simple interest",
+              "text": "Interest on principal only: FV = PV(1 + r × n). Compound interest also earns interest on interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "streams",
+      "title": "Annuities and perpetuities",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Future value of an ordinary annuity",
+          "latex": "FV_A = A \\times \\frac{(1 + r)^n - 1}{r}"
+        },
+        {
+          "type": "formula",
+          "label": "Present value of an ordinary annuity",
+          "latex": "PV_A = A \\times \\frac{1 - (1 + r)^{-n}}{r}"
+        },
+        {
+          "type": "formula",
+          "label": "Perpetuity and growing perpetuity",
+          "latex": "PV = \\frac{C}{r} \\qquad PV = \\frac{C_1}{r - g}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ordinary annuity",
+              "definition": "Equal payments at the **end** of each period: loan EMIs, bond coupons."
+            },
+            {
+              "term": "Annuity due",
+              "definition": "Equal payments at the **beginning** of each period: rent, insurance premiums. Value = ordinary annuity value × (1 + r)."
+            },
+            {
+              "term": "Perpetuity",
+              "definition": "An annuity that never ends, such as a consol or an irredeemable preference share."
+            },
+            {
+              "term": "Growing perpetuity",
+              "definition": "Cash flow grows at a constant rate g, below r; the basis of the Gordon dividend model."
+            },
+            {
+              "term": "Sinking fund",
+              "definition": "The equal annual deposit needed to accumulate a target future sum."
+            },
+            {
+              "term": "Capital recovery",
+              "definition": "The equal annual payment that repays a loan with interest: the EMI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Shortcut rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Formula",
+            "Gives"
+          ],
+          "rows": [
+            [
+              "Rule of 72",
+              "72 ÷ r",
+              "Years to double"
+            ],
+            [
+              "Rule of 69",
+              "0.35 + 69 ÷ r",
+              "Years to double; more exact, and right for continuous compounding"
+            ],
+            [
+              "Rule of 114",
+              "114 ÷ r",
+              "Years to triple"
+            ],
+            [
+              "Rule of 144",
+              "144 ÷ r",
+              "Years to quadruple"
+            ],
+            [
+              "Rule of 70",
+              "70 ÷ inflation rate",
+              "Years for prices to double, or purchasing power to halve"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rules work in reverse too: to double money in 6 years needs about 72 ÷ 6 = 12% a year. The Rule of 72 is most accurate for rates between 6% and 10%."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) How long will ₹1 lakh take to double at 9% a year? (b) What is ₹1 lakh worth after 3 years at 12% compounded monthly, and what is the effective annual rate? (c) What is the present value of ₹10,000 a year for ever at 8%?",
+          "steps": [
+            "(a) Rule of 72: 72 ÷ 9 = 8 years. Check: 1.09^8 = 1.9926, so ₹1 lakh becomes ₹1,99,256, almost double.",
+            "(b) Monthly rate = 1%; periods = 36. FV = 1,00,000 × 1.01^36 = 1,00,000 × 1.4308 = ₹1,43,077.",
+            "Effective annual rate = 1.01^12 − 1 = 12.68%.",
+            "(c) Perpetuity: PV = 10,000 ÷ 0.08 = ₹1,25,000."
+          ],
+          "answer": "(a) 8 years; (b) ₹1,43,077, EAR 12.68%; (c) ₹1,25,000."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Rates that sound alike",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nominal (stated) rate",
+            "definition": "The annual rate quoted, ignoring compounding within the year."
+          },
+          "b": {
+            "term": "Effective annual rate",
+            "definition": "The rate actually earned in a year after intra-year compounding."
+          },
+          "difference": "Effective rate exceeds the stated rate whenever compounding is more often than once a year.",
+          "test": "'Compounded quarterly' or 'monthly' in the stem means compute the effective rate.",
+          "common_error": "Using the Rule of 72 for simple interest. It assumes compounding; at simple interest doubling takes 100 ÷ r years."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the Rule of 72 exact?",
+              "a": "No. The exact doubling time is ln 2 ÷ ln(1 + r). At 9% that is 8.04 years against the rule's 8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Years to double money at 8%: 9 (Rule of 72)."
+            },
+            {
+              "angle": "Present value of a perpetuity of ₹500 at 10%: ₹5,000."
+            },
+            {
+              "angle": "Effective annual rate for 12% compounded monthly: 12.68% (distractor: 12%)."
+            },
+            {
+              "angle": "Rule for tripling time: Rule of 114."
+            },
+            {
+              "angle": "An annuity with payments at the start of each period: annuity due."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

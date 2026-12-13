@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-ncd-ncrps-minimum-face-value",
+  "title": "Minimum face value of privately placed NCDs and NCRPS",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "1959fdbb-aa4d-4d2b-ad00-2ba2ba1da295",
+    "microtopic_name": "Minimum face value — NCD and NCRPS"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021",
+    "SEBI circular on reduction in denomination of debt securities and non-convertible redeemable preference shares, 3 July 2024",
+    "SEBI circular of 28 October 2022 reducing face value to ₹1 lakh from 1 January 2023",
+    "Companies Act, 2013: Sections 42, 55 and 71"
+  ],
+  "one_line": "A privately placed, listed NCD or NCRPS has a face value of ₹1 lakh since 1 January 2023, or ₹10,000 if a merchant banker is appointed; publicly issued NCDs are ₹1,000.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "one-lakh",
+      "prompt": "What is the standard face value of a privately placed listed NCD?",
+      "answer": "₹1 lakh, from 1 January 2023 (₹10 lakh before).",
+      "section_key": "face"
+    },
+    {
+      "key": "ten-k",
+      "prompt": "On what main condition can the face value be ₹10,000?",
+      "answer": "The issuer appoints at least one merchant banker to carry out due diligence for the issue.",
+      "section_key": "face"
+    },
+    {
+      "key": "plain",
+      "prompt": "What kind of instrument qualifies for the ₹10,000 face value?",
+      "answer": "Interest or dividend-bearing plain-vanilla securities; credit enhancement is allowed, complex structures are not.",
+      "section_key": "face"
+    },
+    {
+      "key": "public",
+      "prompt": "What is the usual face value in a public issue of NCDs?",
+      "answer": "₹1,000.",
+      "section_key": "face"
+    },
+    {
+      "key": "lot",
+      "prompt": "What is the trading lot of a listed privately placed NCD?",
+      "answer": "Equal to its face value.",
+      "section_key": "face"
+    },
+    {
+      "key": "ncrps-life",
+      "prompt": "Within how many years must preference shares be redeemed?",
+      "answer": "20 years; up to 30 years for infrastructure companies (Section 55, Companies Act, 2013).",
+      "section_key": "terms"
+    },
+    {
+      "key": "ebp",
+      "prompt": "What is the Electronic Book Provider platform?",
+      "answer": "An exchange-run bidding platform through which larger private placements of debt must be made.",
+      "section_key": "market"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "The two instruments",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "NCD",
+              "definition": "Non-convertible debenture: a debt security that cannot be converted into shares. Issued under **Section 71** of the Companies Act, 2013; needs a debenture trustee when offered to the public or to more than 500 persons."
+            },
+            {
+              "term": "NCRPS",
+              "definition": "Non-convertible redeemable preference share: carries a fixed dividend and is redeemed within **20 years** (30 years for infrastructure companies) under **Section 55**. It ranks after debt but before equity."
+            },
+            {
+              "term": "NCS Regulations",
+              "definition": "SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021, which merged the 2008 debt-listing and 2013 NCRPS regulations."
+            },
+            {
+              "term": "Private placement",
+              "definition": "An offer to a select group under **Section 42**: not more than 200 persons in a financial year, excluding QIBs and employees under ESOPs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "face",
+      "title": "Face value rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue type",
+            "Face value and trading lot",
+            "Since"
+          ],
+          "rows": [
+            [
+              "Private placement, listed",
+              "₹10 lakh",
+              "Before 2023"
+            ],
+            [
+              "Private placement, listed",
+              "₹1 lakh",
+              "1 January 2023"
+            ],
+            [
+              "Private placement, listed, with merchant banker",
+              "₹10,000",
+              "Circular of 3 July 2024"
+            ],
+            [
+              "Public issue",
+              "₹1,000 by market practice",
+              "Long-standing"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conditions for ₹10,000",
+              "text": "The issuer appoints at least **one merchant banker** who does due diligence; the security is **interest or dividend bearing** and plain vanilla. Credit enhancement such as a guarantee is allowed."
+            },
+            {
+              "label": "Why it was cut",
+              "text": "A ₹10 lakh ticket kept individuals out of the corporate bond market. Online bond platform providers, regulated since November 2022, needed smaller tickets to serve them."
+            },
+            {
+              "label": "Why not lower still",
+              "text": "Private placements carry lighter disclosure than public issues. The merchant banker's due diligence is the safeguard for the smaller investor."
+            },
+            {
+              "label": "Trading lot",
+              "text": "Always equal to the face value, so one bond can be bought and sold."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ncd-fv",
+              "claim": "Minimum face value of privately placed listed NCDs and NCRPS",
+              "value": "₹1 lakh; ₹10,000 where a merchant banker is appointed",
+              "as_of": "2024-07-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "title": "Other rules a question may attach",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Public issue",
+              "text": "Needs a credit rating, a debenture trustee, a base issue size of at least ₹100 crore and minimum subscription of **75%** of the base issue."
+            },
+            {
+              "label": "Electronic Book Provider",
+              "text": "Private placements above the threshold set by SEBI (₹50 crore from 1 January 2023, including the green shoe) go through the exchange's EBP bidding platform."
+            },
+            {
+              "label": "Recovery expense fund",
+              "text": "The issuer deposits **0.01% of the issue size**, capped at ₹25 lakh, with the exchange to fund enforcement after a default."
+            },
+            {
+              "label": "ISIN cap",
+              "text": "Limits on the number of ISINs maturing in a year push issuers to reissue under the same ISIN, which improves liquidity."
+            },
+            {
+              "label": "Large corporates",
+              "text": "Listed entities with a rating of AA and above and outstanding long-term borrowing of ₹1,000 crore or more must raise at least **25%** of incremental borrowing through debt securities."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ebp-threshold",
+              "claim": "Issue size from which the EBP platform is mandatory",
+              "value": "₹50 crore and above",
+              "as_of": "2023-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An individual has ₹4.5 lakh to invest in listed, privately placed NCDs of a company. How many could she buy (a) in 2022, (b) in 2023, (c) of a 2025 issue with a merchant banker and ₹10,000 face value? Assume issue at par.",
+          "steps": [
+            "(a) 2022: face value ₹10 lakh. ₹4.5 lakh buys none.",
+            "(b) 2023: face value ₹1 lakh. She can buy 4 NCDs (₹4 lakh), with ₹50,000 left over.",
+            "(c) Face value ₹10,000. She can buy 45 NCDs and invest the whole ₹4.5 lakh."
+          ],
+          "answer": "None, 4 and 45: the cuts turned a product for institutions into one an individual can ladder."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NCD",
+            "definition": "Debt: interest is a charge on profit, paid whether or not there is profit; holders are creditors."
+          },
+          "b": {
+            "term": "NCRPS",
+            "definition": "Preference share capital: dividend is paid only out of profits; holders rank below all creditors."
+          },
+          "difference": "Missing NCD interest is a default; skipping a preference dividend is not.",
+          "test": "'Dividend' and 'redeemed within 20 years' point to NCRPS; 'debenture trustee' points to NCD.",
+          "common_error": "Quoting ₹10 lakh as the current face value; that ended on 31 December 2022."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Face value of privately placed listed NCDs from 1 January 2023: ₹1 lakh (distractors: ₹10 lakh, ₹1,000)."
+            },
+            {
+              "angle": "Lowest permitted face value for a private placement, with a merchant banker: ₹10,000."
+            },
+            {
+              "angle": "Regulations governing NCDs and NCRPS: SEBI NCS Regulations, 2021 (distractor: ICDR, 2018)."
+            },
+            {
+              "angle": "Maximum redemption period of preference shares of a non-infrastructure company: 20 years."
+            },
+            {
+              "angle": "Minimum subscription in a public issue of debt: 75% of base issue size."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

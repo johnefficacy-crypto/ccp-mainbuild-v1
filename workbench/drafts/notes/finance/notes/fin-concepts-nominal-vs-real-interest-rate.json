@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-concepts-nominal-vs-real-interest-rate",
+  "title": "Nominal versus real interest rate",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Concepts & Analysis",
+    "topic_id": "afca87c4-ec1f-4362-a63f-02939fea3b4d",
+    "microtopic_id": "71bea6ca-785f-4374-81fd-3bca679fbcdd",
+    "microtopic_name": "Nominal vs real interest rate"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Irving Fisher, The Theory of Interest (1930): the Fisher equation",
+    "Reserve Bank of India Act, 1934: Section 45ZA (inflation target)",
+    "RBI Monetary Policy Reports (real policy rate discussion)"
+  ],
+  "one_line": "The real interest rate is the nominal rate adjusted for inflation: exactly (1 + nominal) ÷ (1 + inflation) − 1, and approximately nominal minus inflation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fisher",
+      "prompt": "State the exact Fisher equation.",
+      "answer": "(1 + nominal rate) = (1 + real rate) × (1 + inflation rate).",
+      "section_key": "fisher"
+    },
+    {
+      "key": "approx",
+      "prompt": "What is the approximate Fisher relation?",
+      "answer": "Real rate ≈ nominal rate − inflation rate.",
+      "section_key": "fisher"
+    },
+    {
+      "key": "exante",
+      "prompt": "What is the ex ante real rate?",
+      "answer": "Nominal rate minus expected inflation; it drives saving and investment decisions.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "expost",
+      "prompt": "What is the ex post real rate?",
+      "answer": "Nominal rate minus actual inflation over the period; it is the return actually realised.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "negative",
+      "prompt": "When is the real interest rate negative?",
+      "answer": "When inflation exceeds the nominal interest rate.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "effect",
+      "prompt": "What is the Fisher effect?",
+      "answer": "Nominal interest rates rise one for one with expected inflation, leaving the real rate unchanged.",
+      "section_key": "fisher"
+    },
+    {
+      "key": "target",
+      "prompt": "What is India's inflation target?",
+      "answer": "4% CPI inflation with a band of plus or minus 2 percentage points.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fisher",
+      "title": "The Fisher equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **nominal interest rate** is the rate quoted on a deposit, loan or bond: the growth of money. A **real interest rate** is the growth of **purchasing power**. If a deposit pays 7% and prices rise 5%, the saver can buy only about 2% more goods at the end of the year."
+        },
+        {
+          "type": "formula",
+          "label": "Exact Fisher equation",
+          "latex": "(1 + i) = (1 + r)(1 + \\pi) \\quad\\Rightarrow\\quad r = \\frac{1 + i}{1 + \\pi} - 1"
+        },
+        {
+          "type": "formula",
+          "label": "Approximation",
+          "latex": "r \\approx i - \\pi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here i is the nominal rate, r the real rate and π the inflation rate. The approximation ignores the cross term r × π; it is close when both rates are low and poor when inflation is high. The **Fisher effect** is the claim that lenders demand compensation for expected inflation, so nominal rates move one for one with it and the real rate is set by real forces such as productivity and thrift. The **international Fisher effect** extends this: the currency of the country with the higher nominal rate is expected to depreciate by the interest differential."
+        }
+      ]
+    },
+    {
+      "key": "kinds",
+      "title": "Ex ante, ex post and after tax",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Formula",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Ex ante real rate",
+              "Nominal rate − expected inflation",
+              "Decisions to save, borrow and invest; monetary policy stance"
+            ],
+            [
+              "Ex post real rate",
+              "Nominal rate − actual inflation",
+              "Measuring what lenders actually earned"
+            ],
+            [
+              "After-tax real rate",
+              "Nominal rate × (1 − tax rate) − inflation",
+              "The saver's true return"
+            ],
+            [
+              "Real policy rate",
+              "Policy repo rate − expected inflation one year ahead",
+              "Judging whether policy is tight or loose"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Surprise inflation",
+              "text": "If inflation turns out higher than expected, the ex post real rate is lower than agreed: borrowers gain and lenders lose."
+            },
+            {
+              "label": "Negative real rates",
+              "text": "When inflation exceeds the nominal rate, savers lose purchasing power. This pushes them towards gold, property and equities and is called **financial repression** when policy holds rates down."
+            },
+            {
+              "label": "Tax bites on the nominal rate",
+              "text": "Tax is charged on nominal interest, including the part that merely offsets inflation. At high inflation the after-tax real return can be negative even when the pre-tax real return is positive."
+            },
+            {
+              "label": "Real rate cannot be seen",
+              "text": "Only nominal rates are quoted. Real rates are estimated from surveys of inflation expectations or from inflation-indexed bonds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A one-year bank deposit pays 7%. Inflation over the year is 5%, and the depositor is in the 30% tax bracket. Find the real return by the approximation and exactly, and the after-tax real return.",
+          "steps": [
+            "Approximate real rate = 7% − 5% = 2%.",
+            "Exact real rate = 1.07 ÷ 1.05 − 1 = 1.0190 − 1 = 1.90%.",
+            "After-tax nominal return = 7% × (1 − 0.30) = 4.9%.",
+            "After-tax real return (exact) = 1.049 ÷ 1.05 − 1 = −0.10%.",
+            "The depositor ends the year slightly poorer in purchasing power despite earning 7%."
+          ],
+          "answer": "Real rate 1.90% (about 2%); after tax, −0.10%."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Why it matters for policy and markets",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Monetary policy",
+              "text": "The Monetary Policy Committee targets CPI inflation of **4% within a band of 2% to 6%**. What restrains demand is the **real** policy rate, so a repo rate cut when inflation is falling faster may still leave policy tighter."
+            },
+            {
+              "label": "Neutral rate",
+              "text": "The real policy rate consistent with growth at potential and inflation at target. RBI staff estimates have placed India's neutral real rate at roughly 1.4% to 1.9%."
+            },
+            {
+              "label": "Bond yields",
+              "text": "A nominal government bond yield can be split into the real yield, expected inflation and a risk premium."
+            },
+            {
+              "label": "Inflation-indexed bonds",
+              "text": "They pay a fixed real coupon on inflation-adjusted principal, so the investor's real return is locked in."
+            },
+            {
+              "label": "Small savings",
+              "text": "Administered rates on schemes such as PPF matter to households mainly through the real return they leave."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "inflation-target",
+              "claim": "Inflation target under the RBI Act",
+              "value": "4% CPI inflation, tolerance band 2% to 6%, for 1 April 2026 to 31 March 2031",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Government of India; Reserve Bank of India"
+            },
+            {
+              "key": "repo",
+              "claim": "Policy repo rate",
+              "value": "6.00%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-06",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Nominal versus real",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nominal interest rate",
+            "definition": "The quoted rate: percentage growth in the money amount lent or deposited."
+          },
+          "b": {
+            "term": "Real interest rate",
+            "definition": "The nominal rate adjusted for inflation: percentage growth in purchasing power."
+          },
+          "difference": "Nominal counts rupees; real counts what those rupees can buy.",
+          "test": "If the question mentions purchasing power or 'adjusted for inflation', it wants the real rate.",
+          "common_error": "Using i − π when inflation is high. At 20% nominal and 15% inflation the exact real rate is 4.35%, not 5%."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a nominal interest rate be negative?",
+              "a": "Rarely. Some central banks set slightly negative policy rates after 2014, but savers can hold cash at zero, which limits how far nominal rates can fall. Real rates are negative far more often."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Real interest rate when nominal is 7% and inflation 5%: about 2% (exactly 1.90%)."
+            },
+            {
+              "angle": "Fisher effect: nominal rates rise one for one with expected inflation."
+            },
+            {
+              "angle": "Party that gains from unexpected inflation: the borrower."
+            },
+            {
+              "angle": "Rate relevant to investment decisions: the ex ante real rate."
+            },
+            {
+              "angle": "Real rate when inflation exceeds the nominal rate: negative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

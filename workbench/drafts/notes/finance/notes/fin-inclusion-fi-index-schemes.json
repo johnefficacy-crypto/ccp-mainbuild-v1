@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-inclusion-fi-index-schemes",
+  "title": "Financial Inclusion Index and the flagship schemes",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Inclusion & Technology",
+    "topic_id": "e0f205f1-850e-4a41-9caf-63a70301e567",
+    "microtopic_id": "ffdc4541-194f-4155-a578-d0fc9d7d4c91",
+    "microtopic_name": "Financial Inclusion Index and schemes"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI press releases on the Financial Inclusion Index (17 August 2021 and annual updates)",
+    "Department of Financial Services scheme pages: PMJDY, PMJJBY, PMSBY, APY, PMMY",
+    "National Strategy for Financial Inclusion (RBI)"
+  ],
+  "one_line": "RBI's Financial Inclusion Index scores inclusion from 0 to 100 on access (35%), usage (45%) and quality (20%); it stood at 67.0 in March 2025 against 53.9 in March 2021.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "weights",
+      "prompt": "What are the three sub-indices of the FI-Index and their weights?",
+      "answer": "Access 35%, Usage 45% and Quality 20%.",
+      "section_key": "index"
+    },
+    {
+      "key": "base",
+      "prompt": "Does the FI-Index have a base year?",
+      "answer": "No. It is a cumulative score from 0 (complete exclusion) to 100 (full inclusion).",
+      "section_key": "index"
+    },
+    {
+      "key": "value",
+      "prompt": "What was the FI-Index for March 2025?",
+      "answer": "67.0, up from 64.2 in March 2024.",
+      "section_key": "index"
+    },
+    {
+      "key": "indicators",
+      "prompt": "How many indicators make up the FI-Index?",
+      "answer": "97, across banking, investments, insurance, postal and pension sectors.",
+      "section_key": "index"
+    },
+    {
+      "key": "pmjdy",
+      "prompt": "When was PMJDY launched and what overdraft does it allow?",
+      "answer": "28 August 2014; overdraft up to ₹10,000.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "pmjjby",
+      "prompt": "What are the cover and premium under PMJJBY?",
+      "answer": "Life cover of ₹2 lakh for ₹436 a year; ages 18 to 50.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "mudra",
+      "prompt": "What is the upper limit of a MUDRA loan?",
+      "answer": "₹20 lakh under Tarun Plus, from 24 October 2024; ₹10 lakh earlier.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "index",
+      "title": "The Financial Inclusion Index",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI built the **FI-Index** with the government and sectoral regulators to capture inclusion in one number. It was first published in **August 2021** for the year ended March 2021 and is released **annually in July**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Range",
+              "0 to 100; 0 is complete financial exclusion and 100 is full inclusion"
+            ],
+            [
+              "Base year",
+              "None; it reflects cumulative effort over the years"
+            ],
+            [
+              "Sub-indices",
+              "Access 35%, Usage 45%, Quality 20%"
+            ],
+            [
+              "Indicators",
+              "97"
+            ],
+            [
+              "Sectors covered",
+              "Banking, investments, insurance, postal and pension"
+            ],
+            [
+              "Quality",
+              "Financial literacy, consumer protection, and inequalities and deficiencies in services"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year ended March",
+            "FI-Index"
+          ],
+          "rows": [
+            [
+              "2017 (back-calculated)",
+              "43.4"
+            ],
+            [
+              "2021",
+              "53.9"
+            ],
+            [
+              "2022",
+              "56.4"
+            ],
+            [
+              "2023",
+              "60.1"
+            ],
+            [
+              "2024",
+              "64.2"
+            ],
+            [
+              "2025",
+              "67.0"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fi-index",
+              "claim": "RBI Financial Inclusion Index",
+              "value": "67.0 for March 2025",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Usage carries the largest weight because an opened but unused account includes no one. Recent gains have come mainly from the usage and quality dimensions."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "The flagship schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Launched",
+            "Benefit",
+            "Key numbers"
+          ],
+          "rows": [
+            [
+              "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+              "28 August 2014",
+              "Zero-balance basic savings account, RuPay debit card",
+              "Accident cover ₹2 lakh on the card (₹1 lakh for accounts opened before 28 August 2018); overdraft up to ₹10,000"
+            ],
+            [
+              "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+              "9 May 2015",
+              "One-year renewable life cover",
+              "₹2 lakh; premium ₹436 a year; age 18-50"
+            ],
+            [
+              "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+              "9 May 2015",
+              "Accident cover",
+              "₹2 lakh for death or total disability, ₹1 lakh for partial; premium ₹20 a year; age 18-70"
+            ],
+            [
+              "Atal Pension Yojana (APY)",
+              "9 May 2015",
+              "Guaranteed pension from age 60",
+              "₹1,000 to ₹5,000 a month; entry age 18-40; income-tax payers not eligible from 1 October 2022"
+            ],
+            [
+              "Pradhan Mantri MUDRA Yojana (PMMY)",
+              "8 April 2015",
+              "Collateral-free loans to non-farm micro enterprises",
+              "Shishu up to ₹50,000; Kishore up to ₹5 lakh; Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh"
+            ],
+            [
+              "Stand-Up India",
+              "5 April 2016",
+              "Bank loans for greenfield enterprises of SC/ST and women borrowers",
+              "₹10 lakh to ₹1 crore; at least one of each per bank branch"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Premium changes",
+              "text": "PMJJBY was ₹330 and PMSBY ₹12 until 31 May 2022."
+            },
+            {
+              "label": "APY administration",
+              "text": "Run by PFRDA through the National Pension System architecture; the pension-sector notes carry the detail."
+            },
+            {
+              "label": "Tarun Plus",
+              "text": "Open to borrowers who have repaid an earlier Tarun loan."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjdy-accounts",
+              "claim": "PMJDY accounts",
+              "value": "More than 56 crore accounts, about 56% held by women",
+              "as_of": "2025-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "mudra-limit",
+              "claim": "Maximum loan under PMMY",
+              "value": "₹20 lakh (Tarun Plus)",
+              "as_of": "2024-10-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "strategy",
+      "title": "Strategy documents",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Strategy for Financial Inclusion",
+              "text": "The first strategy covered 2019-24, with pillars such as universal access, a basic bouquet of services, livelihood, financial literacy and customer protection. RBI has since issued a successor strategy for the next five years."
+            },
+            {
+              "label": "National Strategy for Financial Education 2020-25",
+              "text": "Built on the '5 Cs': Content, Capacity, Community, Communication and Collaboration."
+            },
+            {
+              "label": "Institutional set-up",
+              "text": "The Financial Inclusion Advisory Committee at RBI; the Technical Group on Financial Inclusion and Financial Literacy under the FSDC; State Level Bankers' Committees and Lead District Managers on the ground."
+            },
+            {
+              "label": "Centres for Financial Literacy",
+              "text": "Run by banks with NGOs at block level, funded partly from the Depositor Education and Awareness Fund."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the scheme limits",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Ramesh, 42, a street vendor who pays no income tax, wants (a) life and accident cover, (b) a pension, and (c) a ₹3 lakh loan to buy a cart and stock. Which schemes fit and what do they cost?",
+          "steps": [
+            "(a) PMJJBY: age 18-50, eligible. ₹2 lakh life cover for ₹436 a year. PMSBY: age 18-70, eligible. ₹2 lakh accident cover for ₹20 a year. Total ₹456 a year, auto-debited from his bank account.",
+            "(b) Atal Pension Yojana: entry age is 18-40. At 42 he is not eligible.",
+            "(c) MUDRA loan: ₹3 lakh falls in the Kishore category (above ₹50,000 and up to ₹5 lakh); no collateral is required."
+          ],
+          "answer": "PMJJBY and PMSBY for ₹456 a year; no APY because of age; a Kishore loan under MUDRA."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMJJBY",
+            "definition": "Life insurance: ₹2 lakh on death from any cause; premium ₹436; age 18 to 50."
+          },
+          "b": {
+            "term": "PMSBY",
+            "definition": "Accident insurance: ₹2 lakh on accidental death or disability; premium ₹20; age 18 to 70."
+          },
+          "difference": "PMJJBY covers death from any cause; PMSBY covers accidents only and costs far less.",
+          "test": "'Jeevan' means life cover; 'Suraksha' means accident cover.",
+          "common_error": "Saying the FI-Index has a base year of 2017 or 2021. It has none."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Weight of Usage in the FI-Index: 45% (distractors: 35%, 20%)."
+            },
+            {
+              "angle": "FI-Index for March 2025: 67.0."
+            },
+            {
+              "angle": "Premium for PMSBY: ₹20 a year; for PMJJBY: ₹436 a year."
+            },
+            {
+              "angle": "Entry age for Atal Pension Yojana: 18 to 40."
+            },
+            {
+              "angle": "MUDRA category for a loan of ₹3 lakh: Kishore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

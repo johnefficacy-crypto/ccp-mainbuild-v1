@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-concepts-dilution-further-issue-capital",
+  "title": "Dilution and further issue of capital",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Concepts & Analysis",
+    "topic_id": "afca87c4-ec1f-4362-a63f-02939fea3b4d",
+    "microtopic_id": "2f212655-56e8-44f1-a4ff-04dd298e8a61",
+    "microtopic_name": "Dilution and further issue of capital"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013: Sections 42, 54, 62 and 63",
+    "SEBI (ICDR) Regulations, 2018: Chapters III (rights issue), V (preferential issue) and VI (qualified institutions placement)",
+    "Ind AS 33, Earnings per Share"
+  ],
+  "one_line": "A further issue of shares dilutes existing holders' ownership and earnings per share unless they subscribe pro rata; Section 62 of the Companies Act therefore offers new shares to them first.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s62",
+      "prompt": "Which section of the Companies Act governs further issue of share capital?",
+      "answer": "Section 62.",
+      "section_key": "routes"
+    },
+    {
+      "key": "rights",
+      "prompt": "To whom must a further issue first be offered under Section 62(1)(a)?",
+      "answer": "Existing equity shareholders, in proportion to their paid-up holding: a rights issue.",
+      "section_key": "routes"
+    },
+    {
+      "key": "pref",
+      "prompt": "What approval does a preferential allotment need?",
+      "answer": "A special resolution under Section 62(1)(c), with pricing based on a valuation or the ICDR formula.",
+      "section_key": "routes"
+    },
+    {
+      "key": "bonus",
+      "prompt": "Does a bonus issue dilute ownership?",
+      "answer": "No. Every holder receives shares pro rata, so percentage holdings are unchanged; only the number of shares rises.",
+      "section_key": "dilution"
+    },
+    {
+      "key": "terp",
+      "prompt": "What is the theoretical ex-rights price?",
+      "answer": "The weighted average of the cum-rights market price and the rights issue price.",
+      "section_key": "terp"
+    },
+    {
+      "key": "qip",
+      "prompt": "Who can subscribe to a qualified institutions placement?",
+      "answer": "Only qualified institutional buyers; it is open to listed companies only.",
+      "section_key": "routes"
+    },
+    {
+      "key": "diluted-eps",
+      "prompt": "What does diluted EPS assume?",
+      "answer": "That all dilutive potential equity shares, such as convertibles, warrants and stock options, have been converted.",
+      "section_key": "dilution"
+    }
+  ],
+  "sections": [
+    {
+      "key": "dilution",
+      "title": "What dilution means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Dilution** is the fall in an existing shareholder's stake when a company issues new shares to others. It has three faces."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ownership (control) dilution",
+              "definition": "The holder's percentage of voting shares falls."
+            },
+            {
+              "term": "Earnings dilution",
+              "definition": "Profit is spread over more shares, so earnings per share fall unless the new money earns enough."
+            },
+            {
+              "term": "Value dilution",
+              "definition": "If new shares are issued below the current market or fair value, wealth shifts from old holders to new ones."
+            },
+            {
+              "term": "Diluted EPS",
+              "definition": "Under Ind AS 33, earnings per share computed as if all **dilutive potential equity shares** (convertible debentures, warrants, employee stock options) had already been converted."
+            },
+            {
+              "term": "Anti-dilution clause",
+              "definition": "A term in venture capital agreements that adjusts an investor's conversion price if later shares are issued more cheaply."
+            },
+            {
+              "term": "Pre-emptive right",
+              "definition": "The right of existing holders to be offered new shares first, so that they can avoid dilution."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **bonus issue** and a **share split** raise the number of shares without changing anyone's percentage or bringing in money. A **buy-back** does the opposite of dilution."
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Routes for a further issue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Route",
+            "Offered to",
+            "Law",
+            "Key condition"
+          ],
+          "rows": [
+            [
+              "Rights issue",
+              "Existing equity shareholders pro rata",
+              "Section 62(1)(a); ICDR Chapter III",
+              "Holders may accept, renounce in favour of another person, or let it lapse"
+            ],
+            [
+              "Employee stock options",
+              "Employees",
+              "Section 62(1)(b)",
+              "Special resolution"
+            ],
+            [
+              "Preferential allotment",
+              "Any selected person",
+              "Section 62(1)(c) with Section 42; ICDR Chapter V",
+              "Special resolution; price by registered valuer or ICDR floor; lock-in for allottees"
+            ],
+            [
+              "Qualified institutions placement",
+              "Qualified institutional buyers only",
+              "ICDR Chapter VI",
+              "Listed company; special resolution; floor price from recent market prices, discount up to 5%"
+            ],
+            [
+              "Further public offer",
+              "The public",
+              "ICDR Chapter IV",
+              "Offer document, like an IPO"
+            ],
+            [
+              "Bonus issue",
+              "Existing holders, free",
+              "Section 63",
+              "Out of free reserves, securities premium or capital redemption reserve; not out of revaluation reserve"
+            ],
+            [
+              "Sweat equity",
+              "Directors or employees for know-how or value addition",
+              "Section 54",
+              "Special resolution; annual and overall caps"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conversion of loans",
+              "text": "Section 62(3) lets debentures or loans convert into shares if the terms were approved by special resolution when the loan was taken."
+            },
+            {
+              "label": "Government conversion",
+              "text": "Section 62(4) lets the government order conversion of its loans to equity in the public interest."
+            },
+            {
+              "label": "Why rights first",
+              "text": "The pre-emptive right in Section 62(1)(a) protects holders from dilution; departing from it needs a special resolution, that is, 75% of votes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terp",
+      "title": "Pricing a rights issue",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Theoretical ex-rights price",
+          "latex": "\\text{TERP} = \\frac{N \\times P_{cum} + n \\times P_{rights}}{N + n}"
+        },
+        {
+          "type": "formula",
+          "label": "Value of one right",
+          "latex": "\\text{Value of right} = P_{cum} - \\text{TERP}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company with 4 crore shares trading at ₹120 announces a 1-for-4 rights issue at ₹80. Ms Rao holds 4 lakh shares (1%). Find the ex-rights price, the value of a right, and her stake if she does not subscribe.",
+          "steps": [
+            "For every 4 shares at ₹120, 1 new share at ₹80: TERP = (4 × 120 + 1 × 80) ÷ 5 = 560 ÷ 5 = ₹112.",
+            "Value of the right attached to each old share = 120 − 112 = ₹8.",
+            "New shares issued = 4 crore ÷ 4 = 1 crore; total = 5 crore shares.",
+            "If she subscribes to her 1 lakh shares she holds 5 lakh of 5 crore = 1%: no dilution.",
+            "If she does nothing she holds 4 lakh of 5 crore = 0.8%, and her shares are worth ₹112 instead of ₹120. Selling the rights at ₹8 each (₹32 lakh) compensates the value loss but not the lost stake."
+          ],
+          "answer": "TERP ₹112; right worth ₹8; her stake falls from 1% to 0.8% if she does not subscribe."
+        }
+      ]
+    },
+    {
+      "key": "judge",
+      "title": "Is dilution always bad?",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Dilution of percentage is certain; dilution of value is not. If the new capital earns more than its cost, each share can be worth more after the issue."
+            },
+            {
+              "text": "An issue at a discount to market **to existing holders** (rights) moves no wealth between holders; the same discount **to outsiders** (preferential) does. That is why ICDR sets a floor price for preferential issues and QIPs."
+            },
+            {
+              "text": "Earnings per share fall at once when shares increase, and recover only as the funds are deployed."
+            },
+            {
+              "text": "Promoters watch control thresholds: 25% blocks a special resolution, and 50% decides ordinary resolutions."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rights issue",
+            "definition": "New shares offered to existing holders pro rata, for cash, usually below market price."
+          },
+          "b": {
+            "term": "Bonus issue",
+            "definition": "Free shares to existing holders pro rata by capitalising reserves; no cash raised."
+          },
+          "difference": "A rights issue raises money and can dilute those who do not subscribe; a bonus does neither.",
+          "test": "If shareholders pay, it is a rights issue; if reserves are capitalised, it is a bonus.",
+          "common_error": "Saying a bonus issue dilutes ownership. Percentage holdings stay the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a rights issue need a special resolution?",
+              "a": "No. An offer to existing holders in proportion under Section 62(1)(a) needs only a board resolution, unless the articles require more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section on further issue of share capital: Section 62 (distractors: 42, 55, 63)."
+            },
+            {
+              "angle": "Issue that needs a special resolution: preferential allotment (distractor: rights issue)."
+            },
+            {
+              "angle": "Issue that does not change percentage holdings: bonus issue."
+            },
+            {
+              "angle": "TERP for 1:4 rights at ₹80 with market price ₹120: ₹112."
+            },
+            {
+              "angle": "Eligible subscribers in a QIP: qualified institutional buyers only."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
