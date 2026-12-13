@@ -1,0 +1,381 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-fish-species-breeds-migration",
+  "title": "Fish species, improved strains and migration",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Fisheries and Aquaculture",
+    "topic_id": "6c0fe741-4bca-4d70-8fa0-9d631e768f4e",
+    "microtopic_id": "20a9a4fa-564c-48a6-bfc8-4165c754c50b",
+    "microtopic_name": "Fish species, breeds and migration"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-CIFA, Bhubaneswar: carp culture and genetic improvement publications",
+    "ICAR-CMFRI, Kochi: Marine Fish Landings in India (annual)",
+    "FishBase (scientific names and biology)"
+  ],
+  "one_line": "India's cultured fish are the three major carps, three exotic carps, catfish, tilapia and shrimp; hilsa is anadromous (sea to river to spawn) and eels are catadromous (river to sea).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "imc",
+      "prompt": "Name the three Indian major carps with their scientific names.",
+      "answer": "Catla (Labeo catla, earlier Catla catla), rohu (Labeo rohita) and mrigal (Cirrhinus mrigala).",
+      "section_key": "freshwater"
+    },
+    {
+      "key": "exotic",
+      "prompt": "Name the three exotic carps used in composite culture.",
+      "answer": "Silver carp (Hypophthalmichthys molitrix), grass carp (Ctenopharyngodon idella) and common carp (Cyprinus carpio).",
+      "section_key": "freshwater"
+    },
+    {
+      "key": "anadromous",
+      "prompt": "What is an anadromous fish? Give the Indian example.",
+      "answer": "A fish that lives in the sea and ascends rivers to spawn; hilsa (Tenualosa ilisha). Salmon is the textbook example.",
+      "section_key": "migration"
+    },
+    {
+      "key": "catadromous",
+      "prompt": "What is a catadromous fish? Give an example.",
+      "answer": "A fish that lives in fresh water and goes to the sea to spawn; freshwater eels (Anguilla).",
+      "section_key": "migration"
+    },
+    {
+      "key": "jayanti",
+      "prompt": "What is Jayanti rohu?",
+      "answer": "A genetically improved rohu developed by ICAR-CIFA through selective breeding; it grows about 17% faster per generation of selection.",
+      "section_key": "strains"
+    },
+    {
+      "key": "vannamei",
+      "prompt": "Which shrimp species dominates Indian farming and exports?",
+      "answer": "Whiteleg (Pacific white) shrimp, Litopenaeus vannamei, an exotic species permitted in 2009; the native black tiger shrimp is Penaeus monodon.",
+      "section_key": "brackish"
+    },
+    {
+      "key": "air-breathers",
+      "prompt": "Which cultured fish can breathe atmospheric air?",
+      "answer": "Magur, singhi, koi (climbing perch) and murrels; they survive in low-oxygen swamps and derelict waters.",
+      "section_key": "freshwater"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How species are grouped",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Exam questions on fish species test four things: the group a species belongs to (freshwater, brackishwater, marine, cold water), its **scientific name**, its feeding habit or niche, and its **migration type**. Fin fish are also split into **carps** (family Cyprinidae, scaled, no teeth on jaws), **catfishes** (no scales, barbels), **murrels** (snakeheads) and others. The culture practices that use these species are in the note on aquaculture systems and water quality."
+        }
+      ]
+    },
+    {
+      "key": "freshwater",
+      "title": "Freshwater and cold-water species",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Scientific name",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Catla",
+              "Labeo catla (Catla catla)",
+              "Indian major carp; surface feeder; fastest growing of the three"
+            ],
+            [
+              "Rohu",
+              "Labeo rohita",
+              "Indian major carp; column feeder; most preferred by consumers"
+            ],
+            [
+              "Mrigal",
+              "Cirrhinus mrigala",
+              "Indian major carp; bottom feeder"
+            ],
+            [
+              "Silver carp",
+              "Hypophthalmichthys molitrix",
+              "Exotic (China); surface, phytoplankton feeder"
+            ],
+            [
+              "Grass carp",
+              "Ctenopharyngodon idella",
+              "Exotic (China); eats aquatic weeds"
+            ],
+            [
+              "Common carp",
+              "Cyprinus carpio",
+              "Exotic; bottom feeder; breeds in ponds"
+            ],
+            [
+              "Magur",
+              "Clarias magur (Clarias batrachus)",
+              "Air-breathing catfish"
+            ],
+            [
+              "Singhi",
+              "Heteropneustes fossilis",
+              "Air-breathing stinging catfish"
+            ],
+            [
+              "Pangas",
+              "Pangasianodon hypophthalmus",
+              "Exotic striped catfish; high-yield monoculture, mainly Andhra Pradesh"
+            ],
+            [
+              "Nile tilapia",
+              "Oreochromis niloticus",
+              "Exotic; GIFT is its improved strain; monosex culture"
+            ],
+            [
+              "Giant freshwater prawn (scampi)",
+              "Macrobrachium rosenbergii",
+              "Grows in fresh water; larvae need brackish water"
+            ],
+            [
+              "Rainbow trout",
+              "Oncorhynchus mykiss",
+              "Exotic cold-water fish; raceways in Himalayan states"
+            ],
+            [
+              "Golden mahseer",
+              "Tor putitora",
+              "Himalayan game fish; endangered"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Indian major carps do **not breed in confined ponds**; they spawn in flowing rivers in the monsoon, so seed comes from **induced breeding** or from **bundhs** (special seasonal tanks that imitate river flow). **Larvivorous fish**, Gambusia and guppy, are released to control mosquito larvae."
+        }
+      ]
+    },
+    {
+      "key": "brackish",
+      "title": "Brackishwater and marine species",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Scientific name",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Whiteleg shrimp",
+              "Litopenaeus vannamei",
+              "Exotic; mainstay of farmed shrimp and of exports"
+            ],
+            [
+              "Black tiger shrimp",
+              "Penaeus monodon",
+              "Native; largest penaeid shrimp"
+            ],
+            [
+              "Milkfish",
+              "Chanos chanos",
+              "Brackishwater herbivore"
+            ],
+            [
+              "Grey mullet",
+              "Mugil cephalus",
+              "Brackishwater; tolerates wide salinity"
+            ],
+            [
+              "Asian seabass (bhetki)",
+              "Lates calcarifer",
+              "Carnivore; cage culture"
+            ],
+            [
+              "Pearl spot (karimeen)",
+              "Etroplus suratensis",
+              "State fish of Kerala"
+            ],
+            [
+              "Hilsa",
+              "Tenualosa ilisha",
+              "Anadromous; Hooghly and Ganga-Brahmaputra system; state fish of West Bengal"
+            ],
+            [
+              "Indian oil sardine",
+              "Sardinella longiceps",
+              "Small pelagic; south-west coast; fish oil and meal"
+            ],
+            [
+              "Indian mackerel",
+              "Rastrelliger kanagurta",
+              "Small pelagic; a top species in marine landings"
+            ],
+            [
+              "Bombay duck",
+              "Harpadon nehereus",
+              "A fish, not a bird; Gujarat and Maharashtra coast"
+            ],
+            [
+              "Skipjack and yellowfin tuna",
+              "Katsuwonus pelamis; Thunnus albacares",
+              "Oceanic; Lakshadweep pole-and-line fishery"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "landings",
+              "claim": "Marine fish landings of India, 2024 (CMFRI estimate)",
+              "value": "About 3.47 million tonnes; Indian mackerel the most landed species; Gujarat the leading state",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-Central Marine Fisheries Research Institute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "migration",
+      "title": "Migration types",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Diadromous",
+              "definition": "Fish that migrate between sea and fresh water; the umbrella term for the next three."
+            },
+            {
+              "term": "Anadromous",
+              "definition": "Adults live in the sea and ascend rivers to spawn: **hilsa**, salmon."
+            },
+            {
+              "term": "Catadromous",
+              "definition": "Adults live in fresh water and descend to the sea to spawn: **freshwater eels** (Anguilla)."
+            },
+            {
+              "term": "Amphidromous",
+              "definition": "Movement between sea and fresh water at some life stage, but not for breeding."
+            },
+            {
+              "term": "Potamodromous",
+              "definition": "Migration wholly within fresh water: Indian major carps, mahseer."
+            },
+            {
+              "term": "Oceanodromous",
+              "definition": "Migration wholly within the sea: tunas, mackerel."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dams and barrages block spawning runs; the **Farakka Barrage** (1975) cut hilsa's upstream migration in the Ganga, which is why fish passes and ranching of hilsa are now taken up."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Anadromous",
+            "definition": "Lives in the sea, migrates up rivers to breed; hilsa and salmon."
+          },
+          "b": {
+            "term": "Catadromous",
+            "definition": "Lives in fresh water, migrates down to the sea to breed; eels."
+          },
+          "difference": "The direction of the breeding journey: anadromous upstream, catadromous downstream.",
+          "test": "'Ana' means up, 'cata' means down; ask where the eggs are laid.",
+          "common_error": "Calling hilsa catadromous because it is caught in the sea and estuaries."
+        }
+      ]
+    },
+    {
+      "key": "strains",
+      "title": "Improved strains and breeding terms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jayanti rohu",
+              "text": "Selectively bred by **ICAR-CIFA**, Bhubaneswar, released in **1997**, the fiftieth year of Independence; about **17%** higher growth per generation."
+            },
+            {
+              "label": "Amrit catla",
+              "text": "Genetically improved catla from ICAR-CIFA, released in 2022."
+            },
+            {
+              "label": "GIFT",
+              "text": "**Genetically Improved Farmed Tilapia**, a fast-growing Nile tilapia strain developed by WorldFish; multiplied in India at the Rajiv Gandhi Centre for Aquaculture."
+            },
+            {
+              "label": "Hybrid and monosex seed",
+              "text": "All-male tilapia grow faster and do not overbreed in ponds."
+            },
+            {
+              "label": "Brood stock",
+              "text": "Sexually mature fish kept for breeding; **spawn, fry and fingerling** are the three seed stages."
+            },
+            {
+              "label": "SPF shrimp",
+              "text": "**Specific pathogen free** brood stock, certified free of listed diseases; imported vannamei brood stock passes through quarantine at Chennai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: placing species",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question lists hilsa, eel, rohu and yellowfin tuna and asks for the migration type of each, and which of them can be bred in a pond hatchery for composite culture.",
+          "steps": [
+            "Hilsa lives in the sea and ascends rivers to spawn: anadromous.",
+            "Eel lives in rivers and spawns in the sea: catadromous.",
+            "Rohu moves within rivers to spawn in monsoon floods: potamodromous.",
+            "Yellowfin tuna migrates only within the ocean: oceanodromous.",
+            "Only rohu, an Indian major carp, is an induced-bred composite culture species."
+          ],
+          "answer": "Hilsa anadromous; eel catadromous; rohu potamodromous; tuna oceanodromous; rohu is the hatchery-bred carp."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scientific name of rohu: Labeo rohita (distractors: Cirrhinus mrigala, Catla catla, Cyprinus carpio)."
+            },
+            {
+              "angle": "Hilsa is: anadromous (distractors: catadromous, potamodromous)."
+            },
+            {
+              "angle": "Exotic carp among the following: silver carp (distractors: catla, rohu, mrigal)."
+            },
+            {
+              "angle": "Jayanti is an improved variety of: rohu, developed by ICAR-CIFA."
+            },
+            {
+              "angle": "Air-breathing fish: magur (distractors: catla, hilsa, mackerel)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

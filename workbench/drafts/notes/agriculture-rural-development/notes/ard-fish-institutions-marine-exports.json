@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-fish-institutions-marine-exports",
+  "title": "Fisheries institutions and marine product exports",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Fisheries and Aquaculture",
+    "topic_id": "6c0fe741-4bca-4d70-8fa0-9d631e768f4e",
+    "microtopic_id": "ff8e7327-e6f5-4b63-a6e5-653a200fea23",
+    "microtopic_name": "Fisheries institutions and marine exports"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Marine Products Export Development Authority Act, 1972",
+    "MPEDA press release on marine products exports 2025-26 (1 June 2026)",
+    "Department of Fisheries, Handbook on Fisheries Statistics",
+    "Department of Fisheries and ICAR institute websites (mandates and headquarters)"
+  ],
+  "one_line": "India exported 19.72 lakh tonnes of seafood worth ₹73,890 crore (US$8.46 billion) in 2025-26, two-thirds of it by value frozen shrimp; MPEDA, Kochi, under the Commerce Ministry, promotes exports.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "mpeda",
+      "prompt": "Where is MPEDA headquartered, when was it set up and under which ministry?",
+      "answer": "Kochi; set up in 1972 under the MPEDA Act, 1972; Ministry of Commerce and Industry.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "nfdb",
+      "prompt": "Where is the National Fisheries Development Board and when was it set up?",
+      "answer": "Hyderabad; set up in 2006 under the Department of Fisheries.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "exports",
+      "prompt": "What were India's seafood exports in 2025-26?",
+      "answer": "19,72,018 tonnes worth ₹73,890.46 crore (US$8.46 billion), a record in volume and value.",
+      "section_key": "exports"
+    },
+    {
+      "key": "shrimp",
+      "prompt": "What share of seafood export earnings comes from frozen shrimp?",
+      "answer": "66.52% of dollar earnings and 40.19% of quantity in 2025-26.",
+      "section_key": "exports"
+    },
+    {
+      "key": "market",
+      "prompt": "Which country is the largest buyer of Indian seafood?",
+      "answer": "The United States, followed by China and the European Union.",
+      "section_key": "exports"
+    },
+    {
+      "key": "production",
+      "prompt": "What was India's fish production in 2024-25?",
+      "answer": "197.75 lakh tonnes (provisional): inland 151.60 lakh tonnes and marine 46.15 lakh tonnes.",
+      "section_key": "context"
+    },
+    {
+      "key": "cmfri-cifri",
+      "prompt": "Which ICAR institutes cover marine and inland capture fisheries?",
+      "answer": "CMFRI, Kochi (marine) and CIFRI, Barrackpore (inland open waters); both date from 1947.",
+      "section_key": "research"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The sector in numbers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India is the world's **second-largest fish producer** and second-largest aquaculture producer, with about **8%** of global output. Fisheries has its own department since 2019 in the **Ministry of Fisheries, Animal Husbandry and Dairying**; before that it sat in the Ministry of Agriculture. Fisheries is a **State subject** (inland fisheries and fishing within territorial waters); fishing beyond territorial waters is a Union subject. **Andhra Pradesh** is the largest fish-producing state."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fish-production",
+              "claim": "Total fish production, 2024-25 (provisional)",
+              "value": "197.75 lakh tonnes: inland 151.60 lakh tonnes (77%), marine 46.15 lakh tonnes (23%)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Fisheries, Government of India"
+            },
+            {
+              "key": "coastline",
+              "claim": "Length of India's coastline (revised measurement)",
+              "value": "11,098.81 km, against the earlier 7,516.6 km",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Home Affairs / National Hydrographic Office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Development and regulatory bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Headquarters",
+            "Set up",
+            "Parent and role"
+          ],
+          "rows": [
+            [
+              "Department of Fisheries",
+              "New Delhi",
+              "2019",
+              "Ministry of Fisheries, Animal Husbandry and Dairying; policy and schemes"
+            ],
+            [
+              "National Fisheries Development Board (NFDB)",
+              "Hyderabad",
+              "2006",
+              "Department of Fisheries; implements and coordinates development schemes"
+            ],
+            [
+              "Marine Products Export Development Authority (MPEDA)",
+              "Kochi",
+              "1972",
+              "Ministry of Commerce and Industry; statutory; export promotion, registration of exporters, plants, vessels and farms"
+            ],
+            [
+              "Coastal Aquaculture Authority (CAA)",
+              "Chennai",
+              "2005",
+              "Department of Fisheries; statutory; registers and regulates coastal farms and hatcheries"
+            ],
+            [
+              "Export Inspection Council (EIC)",
+              "New Delhi",
+              "1964",
+              "Ministry of Commerce and Industry; export quality control and health certification"
+            ],
+            [
+              "Fishery Survey of India (FSI)",
+              "Mumbai",
+              "1983 (as FSI)",
+              "Department of Fisheries; surveys marine resources of the exclusive economic zone"
+            ],
+            [
+              "CIFNET",
+              "Kochi",
+              "1963",
+              "Department of Fisheries; trains crew for fishing vessels"
+            ],
+            [
+              "FISHCOPFED",
+              "New Delhi",
+              "1980",
+              "National federation of fishers' co-operatives"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MPEDA's societies include the **Rajiv Gandhi Centre for Aquaculture (RGCA)**, its research and development arm in Tamil Nadu, **NETFISH** (extension to fishers) and **NaCSA** (clusters of small shrimp farmers). **NABARD** is not a fisheries regulator: it refinances banks for fisheries loans, is a nodal loaning entity under the Fisheries and Aquaculture Infrastructure Development Fund, and finances fishing harbours and jetties for States under the Rural Infrastructure Development Fund. See the note on fisheries schemes and sector development."
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "title": "Research institutes (ICAR)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institute",
+            "Location",
+            "Mandate"
+          ],
+          "rows": [
+            [
+              "CMFRI",
+              "Kochi",
+              "Marine capture fisheries and mariculture; annual marine landings estimate"
+            ],
+            [
+              "CIFRI",
+              "Barrackpore",
+              "Inland open waters: rivers, reservoirs, wetlands"
+            ],
+            [
+              "CIFA",
+              "Bhubaneswar",
+              "Freshwater aquaculture"
+            ],
+            [
+              "CIBA",
+              "Chennai",
+              "Brackishwater aquaculture"
+            ],
+            [
+              "CIFT",
+              "Kochi",
+              "Fishing craft, gear and fish processing"
+            ],
+            [
+              "CIFE",
+              "Mumbai",
+              "Fisheries education; deemed university"
+            ],
+            [
+              "NBFGR",
+              "Lucknow",
+              "Fish genetic resources"
+            ],
+            [
+              "DCFR",
+              "Bhimtal",
+              "Cold-water fisheries"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CMFRI",
+            "definition": "ICAR institute at Kochi for marine capture fisheries and mariculture."
+          },
+          "b": {
+            "term": "CIFRI",
+            "definition": "ICAR institute at Barrackpore for inland open-water fisheries."
+          },
+          "difference": "CMFRI is marine; CIFRI is inland rivers, reservoirs and wetlands.",
+          "test": "Sea, coast or landings point to CMFRI; river, reservoir or beel points to CIFRI.",
+          "common_error": "Placing CIFRI at Kochi, or treating CIFA (freshwater aquaculture, Bhubaneswar) as the inland capture institute."
+        }
+      ]
+    },
+    {
+      "key": "exports",
+      "title": "Marine product exports",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "seafood-exports",
+              "claim": "Seafood exports, 2025-26",
+              "value": "19,72,018 tonnes; ₹73,890.46 crore; US$8.46 billion (all-time high)",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Marine Products Export Development Authority"
+            },
+            {
+              "key": "shrimp-exports",
+              "claim": "Frozen shrimp exports, 2025-26",
+              "value": "7,92,647 tonnes; ₹49,037.93 crore; US$5,624.48 million; 40.19% of quantity, 66.52% of dollar value",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Marine Products Export Development Authority"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Top item",
+              "text": "**Frozen shrimp**, mostly farmed whiteleg shrimp (vannamei); frozen fish is the second item by quantity."
+            },
+            {
+              "label": "Markets",
+              "text": "The **United States** is the largest market, then **China** and the **European Union**; Japan and South-East Asia follow. In 2025-26 shipments to the United States fell after higher tariffs while other markets grew."
+            },
+            {
+              "label": "Trade barriers",
+              "text": "United States anti-dumping and countervailing duties on shrimp, tariff changes, and residue and traceability rules of the European Union."
+            },
+            {
+              "label": "Export hubs",
+              "text": "Andhra Pradesh leads farmed shrimp; Visakhapatnam, Kochi, Kolkata and Mumbai (JNPT) are leading ports."
+            },
+            {
+              "label": "Quality",
+              "text": "Exporting units need EIC approval and a HACCP-based system; see the note on fish processing and post-harvest handling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: unit value",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Using 2025-26 figures, find the average export price per kg of all seafood and of frozen shrimp, in US dollars.",
+          "steps": [
+            "All seafood: US$8.46 billion ÷ 19,72,018 tonnes = US$8,460 million ÷ 1.972 million tonnes ≈ US$4,290 per tonne ≈ US$4.29 per kg.",
+            "Frozen shrimp: US$5,624.48 million ÷ 7,92,647 tonnes ≈ US$7,096 per tonne ≈ US$7.10 per kg.",
+            "Check the share: 5,624.48 ÷ 8,460 ≈ 66.5% of value from 40.19% of quantity."
+          ],
+          "answer": "About US$4.29 per kg for all seafood and US$7.10 per kg for shrimp; shrimp earns two-thirds of value from two-fifths of volume."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Headquarters of MPEDA: Kochi (distractors: Chennai, Hyderabad, Mumbai)."
+            },
+            {
+              "angle": "MPEDA works under: Ministry of Commerce and Industry (distractor: Ministry of Fisheries, Animal Husbandry and Dairying)."
+            },
+            {
+              "angle": "Largest item in India's marine exports by value: frozen shrimp."
+            },
+            {
+              "angle": "Headquarters of NFDB: Hyderabad; of CAA: Chennai."
+            },
+            {
+              "angle": "Largest fish-producing state: Andhra Pradesh (distractors: West Bengal, Gujarat, Kerala)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
