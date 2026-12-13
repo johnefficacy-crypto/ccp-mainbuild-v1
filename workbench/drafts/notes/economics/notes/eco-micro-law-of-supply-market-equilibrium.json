@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-law-of-supply-market-equilibrium",
+  "title": "Law of supply and market equilibrium",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "8a9fc4ad-753c-441e-924f-059764c75ca3",
+    "microtopic_name": "Law of supply and market equilibrium"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "Quantity supplied rises with price; the market clears where demand equals supply, and a surplus or shortage pushes price back towards that equilibrium.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "State the law of supply.",
+      "answer": "Other things remaining the same, the quantity supplied of a good rises when its price rises and falls when its price falls.",
+      "section_key": "law"
+    },
+    {
+      "key": "shifters",
+      "prompt": "Name four factors that shift the supply curve.",
+      "answer": "Input prices, technology, taxes and subsidies, and the number of sellers (also expectations and prices of related goods).",
+      "section_key": "law"
+    },
+    {
+      "key": "equilibrium",
+      "prompt": "What is market equilibrium?",
+      "answer": "The price at which quantity demanded equals quantity supplied, so there is no tendency for price to change.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "surplus",
+      "prompt": "What happens when price is above equilibrium?",
+      "answer": "Quantity supplied exceeds quantity demanded (a surplus), which pushes the price down.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "both-rise",
+      "prompt": "If demand and supply both increase, what can be said for certain?",
+      "answer": "Equilibrium quantity rises; the effect on price depends on which shift is larger.",
+      "section_key": "shifts"
+    },
+    {
+      "key": "ceiling",
+      "prompt": "What does a binding price ceiling create?",
+      "answer": "A shortage, because the price is held below equilibrium.",
+      "section_key": "controls"
+    },
+    {
+      "key": "floor",
+      "prompt": "What does a binding price floor create?",
+      "answer": "A surplus, because the price is held above equilibrium; minimum support prices are an example.",
+      "section_key": "controls"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "The law of supply",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Supply** is the quantity sellers are willing and able to sell at each price in a given period. The **law of supply** says that, other things equal, **quantity supplied rises with price**, so the supply curve slopes **upward**. A higher price makes production more profitable, and rising marginal cost means firms need a higher price to produce more."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supply function",
+              "text": "A common linear form is Qs = −c + dP, with d > 0."
+            },
+            {
+              "label": "Movement",
+              "text": "A change in the good's own price moves the seller along the supply curve (extension or contraction)."
+            },
+            {
+              "label": "Shift",
+              "text": "A change in input prices, technology, taxes or subsidies, the number of sellers, expected prices, or prices of goods the firm could make instead shifts the whole curve."
+            },
+            {
+              "label": "Exceptions",
+              "text": "A backward-bending labour supply curve at high wages; fixed supply of land or rare paintings; distress sales by farmers at low prices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "equilibrium",
+      "title": "Market equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The market is in **equilibrium** where the demand and supply curves cross. At the **equilibrium price** the quantity buyers want equals the quantity sellers offer; that amount is the **equilibrium quantity**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Price is",
+            "Result",
+            "Pressure on price"
+          ],
+          "rows": [
+            [
+              "Above equilibrium",
+              "Excess supply (surplus): unsold stock builds up",
+              "Sellers cut prices"
+            ],
+            [
+              "Below equilibrium",
+              "Excess demand (shortage): buyers cannot get all they want",
+              "Buyers bid prices up"
+            ],
+            [
+              "At equilibrium",
+              "Market clears",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The equilibrium is **stable** when a departure from it sets off forces that restore it, as above. This self-correction through price is what economists mean by the **price mechanism**."
+        }
+      ]
+    },
+    {
+      "key": "shifts",
+      "title": "What happens when the curves shift",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Equilibrium price",
+            "Equilibrium quantity"
+          ],
+          "rows": [
+            [
+              "Demand increases",
+              "Rises",
+              "Rises"
+            ],
+            [
+              "Demand decreases",
+              "Falls",
+              "Falls"
+            ],
+            [
+              "Supply increases",
+              "Falls",
+              "Rises"
+            ],
+            [
+              "Supply decreases",
+              "Rises",
+              "Falls"
+            ],
+            [
+              "Both increase",
+              "Indeterminate",
+              "Rises"
+            ],
+            [
+              "Both decrease",
+              "Indeterminate",
+              "Falls"
+            ],
+            [
+              "Demand increases, supply decreases",
+              "Rises",
+              "Indeterminate"
+            ],
+            [
+              "Demand decreases, supply increases",
+              "Falls",
+              "Indeterminate"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A good monsoon raises the onion crop. In the same season, a festival raises onion demand. What happens to price and quantity?",
+          "steps": [
+            "Supply shifts right: price down, quantity up.",
+            "Demand shifts right: price up, quantity up.",
+            "Quantity rises in both cases; the price effects oppose each other."
+          ],
+          "answer": "Quantity certainly rises. Price rises, falls or stays the same depending on which shift is larger."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Change in quantity supplied",
+            "definition": "A movement along the supply curve caused by a change in the good's own price."
+          },
+          "b": {
+            "term": "Change in supply",
+            "definition": "A shift of the whole supply curve caused by a non-price factor such as input costs or technology."
+          },
+          "difference": "Own price moves you along the curve; anything else shifts it.",
+          "test": "Did the good's own price change first? Then it is a movement.",
+          "common_error": "Saying a price rise 'increases supply'."
+        }
+      ]
+    },
+    {
+      "key": "controls",
+      "title": "Price controls",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Price ceiling",
+              "text": "A legal maximum price. It binds only if set **below** equilibrium, and then creates a **shortage**, queues, rationing and black markets. Rent control is the standard example."
+            },
+            {
+              "label": "Price floor",
+              "text": "A legal minimum price. It binds only if set **above** equilibrium, and then creates a **surplus**. Minimum support prices for crops and minimum wages are examples; with an MSP the government buys the surplus."
+            },
+            {
+              "label": "Non-binding controls",
+              "text": "A ceiling above equilibrium or a floor below it has no effect."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a ceiling set above the equilibrium price do nothing?",
+              "a": "Because the market price is already lower than the legal maximum, so the limit does not stop any trade that buyers and sellers want."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An improvement in technology shifts the supply curve to the right."
+            },
+            {
+              "angle": "If demand and supply both increase, quantity rises and price is indeterminate."
+            },
+            {
+              "angle": "A price ceiling below equilibrium causes excess demand (shortage)."
+            },
+            {
+              "angle": "A minimum support price above equilibrium is a price floor and causes a surplus."
+            },
+            {
+              "angle": "Excess supply puts downward pressure on price."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

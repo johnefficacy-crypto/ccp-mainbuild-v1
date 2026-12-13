@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-tax-incidence-elasticity",
+  "title": "Tax incidence and elasticity",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "986946fd-7591-4bd6-9196-88d8c42f3f8a",
+    "microtopic_name": "Tax incidence and elasticity"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)",
+    "Musgrave and Musgrave, Public Finance in Theory and Practice (incidence)"
+  ],
+  "one_line": "Whoever pays a tax to the government, its burden falls more heavily on the side of the market that is less elastic; the more elastic the curves, the larger the deadweight loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rule",
+      "prompt": "Which side of the market bears more of a tax?",
+      "answer": "The side that is less elastic, because it responds less to the price change.",
+      "section_key": "rule"
+    },
+    {
+      "key": "statutory",
+      "prompt": "Does it matter whether the tax is collected from buyers or sellers?",
+      "answer": "No. Economic incidence is the same; only the statutory incidence differs.",
+      "section_key": "impact-incidence"
+    },
+    {
+      "key": "inelastic-demand",
+      "prompt": "Who bears a tax when demand is perfectly inelastic?",
+      "answer": "Buyers bear all of it; price rises by the full amount of the tax.",
+      "section_key": "extremes"
+    },
+    {
+      "key": "elastic-demand",
+      "prompt": "Who bears a tax when demand is perfectly elastic?",
+      "answer": "Sellers bear all of it; the market price does not rise.",
+      "section_key": "extremes"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What is the ratio of the buyers' share to the sellers' share of a tax?",
+      "answer": "Elasticity of supply divided by elasticity of demand.",
+      "section_key": "rule"
+    },
+    {
+      "key": "dwl",
+      "prompt": "When is the deadweight loss of a tax larger?",
+      "answer": "When demand and supply are more elastic, because quantity falls more.",
+      "section_key": "deadweight"
+    },
+    {
+      "key": "revenue-goods",
+      "prompt": "Why do governments tax goods like tobacco and fuel heavily?",
+      "answer": "Their demand is inelastic, so quantity falls little and revenue is high.",
+      "section_key": "deadweight"
+    }
+  ],
+  "sections": [
+    {
+      "key": "impact-incidence",
+      "title": "Impact, shifting and incidence",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Impact",
+              "definition": "The point where the tax is first collected: the person legally liable to pay it to the government."
+            },
+            {
+              "term": "Shifting",
+              "definition": "Passing the tax on through a price change: forward to buyers through a higher price, backward to suppliers of inputs through lower payments."
+            },
+            {
+              "term": "Incidence",
+              "definition": "The final resting place of the tax burden: who ends up worse off."
+            },
+            {
+              "term": "Tax wedge",
+              "definition": "The gap a tax creates between the price buyers pay and the price sellers keep."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Statutory incidence** (who writes the cheque) does not decide **economic incidence**. A per-unit tax collected from sellers and the same tax collected from buyers produce the same buyers' price, sellers' price and quantity."
+        }
+      ]
+    },
+    {
+      "key": "rule",
+      "title": "The elasticity rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A tax drives a wedge between the price buyers pay and the price sellers receive. How that wedge is split depends on **relative elasticities**: the side that can more easily leave the market escapes more of the tax."
+        },
+        {
+          "type": "formula",
+          "label": "Sharing the burden",
+          "latex": "\\frac{\\text{buyers' share}}{\\text{sellers' share}} = \\frac{e_s}{e_d}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Burden falls mainly on"
+          ],
+          "rows": [
+            [
+              "Demand less elastic than supply",
+              "Buyers"
+            ],
+            [
+              "Supply less elastic than demand",
+              "Sellers"
+            ],
+            [
+              "Equal elasticities",
+              "Shared equally"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Demand is Qd = 100 − 2P and supply is Qs = −20 + 4P (equilibrium P = 20, Q = 60). A tax of ₹6 per unit is imposed. How is it shared?",
+          "steps": [
+            "New supply: Qs = −20 + 4(P − 6). Solving 100 − 2P = −44 + 4P gives buyers' price 24.",
+            "Sellers receive 18. Buyers' burden = 4; sellers' burden = 2.",
+            "Check with slopes: supply responds twice as strongly as demand (4 versus 2), so buyers bear twice as much."
+          ],
+          "answer": "Buyers bear two-thirds (₹4) and sellers one-third (₹2)."
+        }
+      ]
+    },
+    {
+      "key": "extremes",
+      "title": "Extreme cases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Price to buyers",
+            "Who bears the tax"
+          ],
+          "rows": [
+            [
+              "Perfectly inelastic demand",
+              "Rises by the full tax",
+              "Buyers, entirely"
+            ],
+            [
+              "Perfectly elastic demand",
+              "Unchanged",
+              "Sellers, entirely"
+            ],
+            [
+              "Perfectly inelastic supply",
+              "Unchanged",
+              "Sellers, entirely"
+            ],
+            [
+              "Perfectly elastic supply",
+              "Rises by the full tax",
+              "Buyers, entirely"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Land** is the classic case of perfectly inelastic supply: a tax on land rent cannot be shifted and falls wholly on landowners. This is why Henry George argued for a single tax on land."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Tax on a good with inelastic demand",
+            "definition": "Price rises by most of the tax; buyers bear most of it; quantity falls little."
+          },
+          "b": {
+            "term": "Tax on a good with elastic demand",
+            "definition": "Price rises little; sellers bear most of it; quantity falls sharply."
+          },
+          "difference": "Inelastic demand shifts the burden to buyers; elastic demand keeps it on sellers.",
+          "test": "Ask how much quantity falls: little means buyers pay.",
+          "common_error": "Assuming sellers always pass the whole tax on to buyers."
+        }
+      ]
+    },
+    {
+      "key": "deadweight",
+      "title": "Revenue and deadweight loss",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deadweight loss",
+              "text": "A tax reduces the quantity traded. The lost gains from trades that no longer happen are the **deadweight loss** (excess burden): a triangle between the demand and supply curves over the lost quantity."
+            },
+            {
+              "label": "Size",
+              "text": "Deadweight loss is **larger when curves are more elastic**, and it rises with the **square** of the tax rate."
+            },
+            {
+              "label": "Revenue",
+              "text": "Revenue is tax per unit × quantity sold after tax. Goods with **inelastic demand** (tobacco, alcohol, fuel) give high and stable revenue."
+            },
+            {
+              "label": "Ramsey rule",
+              "text": "For a given revenue, efficiency loss is lowest when tax rates are **inversely related to elasticity of demand**. Fairness may argue otherwise, since necessities are inelastic."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the example above, quantity falls from 60 to 52 after the ₹6 tax. Find the revenue and the deadweight loss.",
+          "steps": [
+            "Revenue = 6 × 52 = 312.",
+            "Deadweight loss = ½ × tax × fall in quantity = ½ × 6 × 8."
+          ],
+          "answer": "Revenue ₹312; deadweight loss ₹24."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the incidence of a subsidy governed by the same rule?",
+              "a": "Yes, in mirror image. The benefit of a subsidy goes mainly to the less elastic side of the market."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The burden of a tax falls more on buyers when demand is relatively inelastic."
+            },
+            {
+              "angle": "With perfectly elastic supply, the whole tax is borne by buyers."
+            },
+            {
+              "angle": "A tax on land falls entirely on landowners because supply is perfectly inelastic."
+            },
+            {
+              "angle": "Incidence does not depend on whether the tax is levied on buyers or sellers."
+            },
+            {
+              "angle": "Deadweight loss increases with the elasticity of demand and supply."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

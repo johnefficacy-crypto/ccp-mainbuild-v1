@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-keynesian-effective-demand",
+  "title": "Keynesian effective demand",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "951a6794-2f87-44da-bdb0-e2989813a725",
+    "microtopic_name": "Keynesian effective demand"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)"
+  ],
+  "one_line": "Employment is set by effective demand, the point where aggregate demand equals aggregate supply; that point can lie below full employment, so the economy can rest in an underemployment equilibrium.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define effective demand.",
+      "answer": "The level of aggregate demand at the point where it equals aggregate supply; it determines employment and output.",
+      "section_key": "principle"
+    },
+    {
+      "key": "adf",
+      "prompt": "What is the aggregate demand function (aggregate demand price)?",
+      "answer": "The proceeds entrepreneurs expect to receive from the sale of output at each level of employment.",
+      "section_key": "principle"
+    },
+    {
+      "key": "asf",
+      "prompt": "What is the aggregate supply function (aggregate supply price)?",
+      "answer": "The minimum proceeds entrepreneurs must expect in order to offer each level of employment.",
+      "section_key": "principle"
+    },
+    {
+      "key": "underemployment",
+      "prompt": "What is underemployment equilibrium?",
+      "answer": "An equilibrium of AD and AS at less than full employment, with involuntary unemployment.",
+      "section_key": "underemployment"
+    },
+    {
+      "key": "components",
+      "prompt": "What determines effective demand in a closed economy without government?",
+      "answer": "Consumption and investment expenditure.",
+      "section_key": "determinants"
+    },
+    {
+      "key": "deficiency",
+      "prompt": "What causes involuntary unemployment according to Keynes?",
+      "answer": "A deficiency of effective demand.",
+      "section_key": "underemployment"
+    },
+    {
+      "key": "remedy",
+      "prompt": "What is the Keynesian remedy for deficient demand?",
+      "answer": "Raise demand through government spending, tax cuts or cheaper money.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "principle",
+      "title": "The principle of effective demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the General Theory (1936), Keynes argued that in the short run **employment depends on output, and output depends on the total demand for goods**. Firms hire the number of workers needed to produce what they expect to sell."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Aggregate demand price",
+              "definition": "The total sales proceeds entrepreneurs **expect to receive** from employing a given number of workers."
+            },
+            {
+              "term": "Aggregate supply price",
+              "definition": "The minimum proceeds they **must expect** to make it just worthwhile to employ that number."
+            },
+            {
+              "term": "Effective demand",
+              "definition": "The value of aggregate demand at the point where the two functions **intersect**. It is 'effective' because it is the demand that actually determines employment."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "What firms do"
+          ],
+          "rows": [
+            [
+              "Aggregate demand price > aggregate supply price",
+              "Expected proceeds exceed costs: expand employment"
+            ],
+            [
+              "Aggregate demand price < aggregate supply price",
+              "Contract employment"
+            ],
+            [
+              "The two are equal",
+              "Equilibrium: the point of effective demand"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the simplified textbook version, with a fixed price level, aggregate supply is the **45° line** (output equals income) and equilibrium is where planned expenditure C + I crosses it."
+        }
+      ]
+    },
+    {
+      "key": "determinants",
+      "title": "What determines effective demand",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Two-sector economy",
+          "latex": "\\text{Effective demand} = C + I"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Consumption",
+              "text": "Depends on income and the **propensity to consume**, which is stable in the short run. Since MPC < 1, a gap opens between income and consumption as income rises."
+            },
+            {
+              "label": "Investment",
+              "text": "Must fill that gap. It depends on the **marginal efficiency of capital** and the **rate of interest**, and is unstable because expectations change."
+            },
+            {
+              "label": "Rate of interest",
+              "text": "Determined by **liquidity preference** and the **quantity of money**."
+            },
+            {
+              "label": "Implication",
+              "text": "Since consumption is stable, **fluctuations in investment** drive fluctuations in employment."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Consumption is C = 200 + 0.75Y and planned investment is 300. Full-employment income is 2,400. Find equilibrium income and say whether there is a demand deficiency.",
+          "steps": [
+            "Equilibrium: Y = C + I = 200 + 0.75Y + 300.",
+            "0.25Y = 500, so Y = 2,000.",
+            "Full employment needs Y = 2,400; equilibrium is 400 short.",
+            "At Y = 2,400, planned spending = 200 + 1,800 + 300 = 2,300, which is 100 below output."
+          ],
+          "answer": "Equilibrium income is 2,000, below full employment: an underemployment equilibrium with a deflationary gap of 100."
+        }
+      ]
+    },
+    {
+      "key": "underemployment",
+      "title": "Underemployment equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nothing guarantees that effective demand is enough to employ everyone. The economy can settle where AD = AS **below full employment**, and stay there. Workers who want jobs at the going wage cannot find them: **involuntary unemployment**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it persists",
+              "text": "Money wages are sticky downward; and a general wage cut reduces workers' incomes and demand, so it need not restore employment."
+            },
+            {
+              "label": "Deflationary gap",
+              "text": "The amount by which planned spending falls short of output at full employment."
+            },
+            {
+              "label": "Inflationary gap",
+              "text": "The amount by which planned spending exceeds full-employment output; it raises prices, not output."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Classical view",
+            "definition": "Supply creates its own demand; flexible wages, prices and interest rates keep the economy at full employment."
+          },
+          "b": {
+            "term": "Keynesian view",
+            "definition": "Demand determines output; equilibrium can occur with involuntary unemployment."
+          },
+          "difference": "Classicals start from supply; Keynes starts from demand.",
+          "test": "Is full employment the only equilibrium? Classical says yes; Keynes says no.",
+          "common_error": "Saying Keynes denied that equilibrium exists; he said it need not be at full employment."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy lessons",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fiscal policy",
+              "text": "Government spending adds directly to demand; tax cuts and transfers raise consumption. The effect is magnified by the **multiplier**."
+            },
+            {
+              "label": "Monetary policy",
+              "text": "Lower interest rates encourage investment, but may be weak in a slump if investment is unresponsive or there is a **liquidity trap**."
+            },
+            {
+              "label": "Paradox of thrift",
+              "text": "If everyone tries to save more, demand and income fall, and total saving may not rise."
+            },
+            {
+              "label": "Limits",
+              "text": "The theory is short-run and assumes spare capacity; near full employment, extra demand causes inflation."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is 'effective demand' the same as aggregate demand?",
+              "a": "Not quite. Aggregate demand is a schedule showing spending at each level of employment or income. Effective demand is the single point on that schedule where it equals aggregate supply."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Effective demand is determined at the intersection of the aggregate demand and aggregate supply functions."
+            },
+            {
+              "angle": "According to Keynes, unemployment is caused by a deficiency of effective demand."
+            },
+            {
+              "angle": "Underemployment equilibrium is a Keynesian concept (distractors: classical, monetarist)."
+            },
+            {
+              "angle": "In a two-sector model, effective demand = consumption + investment."
+            },
+            {
+              "angle": "A deflationary gap is measured at the full-employment level of income."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
