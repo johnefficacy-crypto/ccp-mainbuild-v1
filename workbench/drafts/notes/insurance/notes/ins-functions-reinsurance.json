@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-functions-reinsurance",
+  "title": "Reinsurance: methods, treaties and the Indian framework",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Functions Performed by Insurers",
+    "topic_id": "e0e5b038-b3a9-4a36-945c-db01d70a7015",
+    "microtopic_id": "d6a7e1f4-1163-4afc-87dd-3c18a13937fb",
+    "microtopic_name": "Reinsurance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938, Sections 101A to 101C (reinsurance with Indian reinsurers; advisory committee)",
+    "IRDAI (Re-insurance) Regulations, 2018, as amended in 2023",
+    "IRDAI notification on obligatory cession for 2025-26"
+  ],
+  "one_line": "Reinsurance is insurance bought by insurers; it is facultative or treaty, proportional or non-proportional, and Indian general insurers must cede 4% of each policy to GIC Re.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "obligatory",
+      "prompt": "What is the obligatory cession to GIC Re?",
+      "answer": "4% of the sum insured on each general insurance policy (5% until 2021-22).",
+      "section_key": "india"
+    },
+    {
+      "key": "gic",
+      "prompt": "Which company is the national reinsurer?",
+      "answer": "General Insurance Corporation of India (GIC Re), notified as the Indian reinsurer in 2000.",
+      "section_key": "india"
+    },
+    {
+      "key": "retro",
+      "prompt": "What is retrocession?",
+      "answer": "Reinsurance bought by a reinsurer to pass on part of the risk it has accepted.",
+      "section_key": "terms"
+    },
+    {
+      "key": "facultative",
+      "prompt": "What is facultative reinsurance?",
+      "answer": "Risk-by-risk placement: the insurer may offer and the reinsurer may accept or decline each risk.",
+      "section_key": "methods"
+    },
+    {
+      "key": "quota",
+      "prompt": "What is a quota share treaty?",
+      "answer": "A fixed percentage of every risk, with the same share of premium and claims, is ceded.",
+      "section_key": "methods"
+    },
+    {
+      "key": "xol",
+      "prompt": "What is excess of loss reinsurance?",
+      "answer": "The reinsurer pays the part of a loss above the insurer's retention, up to a limit.",
+      "section_key": "methods"
+    },
+    {
+      "key": "frb",
+      "prompt": "Since when have foreign reinsurers operated branches in India?",
+      "answer": "Since 2017, following the 2015 amendment to the Insurance Act.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why insurers reinsure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A direct insurer's capital limits the size of risk it can keep. Reinsurance lets it **accept larger risks** than its capital supports, **smooth** results from year to year, protect against **catastrophes** that hit many policies at once, and draw on the reinsurer's technical expertise. The policyholder has no contract with the reinsurer: the direct insurer remains fully liable whether or not the reinsurer pays."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Vocabulary",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cedant (ceding insurer)",
+              "definition": "The direct insurer that passes on risk."
+            },
+            {
+              "term": "Cession",
+              "definition": "The portion of risk passed to the reinsurer."
+            },
+            {
+              "term": "Retention",
+              "definition": "The portion the cedant keeps for its own account."
+            },
+            {
+              "term": "Retrocession",
+              "definition": "Reinsurance of a reinsurer; the buyer is the retrocedant."
+            },
+            {
+              "term": "Reinsurance commission",
+              "definition": "Paid by the reinsurer to the cedant under proportional treaties towards acquisition costs."
+            },
+            {
+              "term": "Line",
+              "definition": "An amount equal to the cedant's retention; surplus treaty capacity is stated in lines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Methods and forms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Proportional",
+            "Non-proportional"
+          ],
+          "rows": [
+            [
+              "Basis",
+              "Reinsurer shares premium and losses in an agreed ratio",
+              "Reinsurer pays only when a loss exceeds the retention"
+            ],
+            [
+              "Treaty forms",
+              "Quota share; surplus",
+              "Excess of loss (per risk, catastrophe); stop loss (aggregate)"
+            ],
+            [
+              "Premium",
+              "Proportionate share, less commission",
+              "Separately negotiated rate"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Facultative",
+              "text": "Each risk is offered individually; both sides are free. Used for very large or unusual risks beyond treaty limits."
+            },
+            {
+              "label": "Treaty",
+              "text": "A standing agreement: the cedant must cede, and the reinsurer must accept, all risks within its terms."
+            },
+            {
+              "label": "Quota share",
+              "text": "The same percentage of **every** risk is ceded."
+            },
+            {
+              "label": "Surplus",
+              "text": "Only the amount **above the retention** is ceded, up to a number of lines; small risks are kept in full."
+            },
+            {
+              "label": "Stop loss",
+              "text": "Protects the year's result: the reinsurer pays when the aggregate loss ratio exceeds an agreed level."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An insurer has a retention of ₹10 lakh and a 9-line surplus treaty. It writes a fire risk of ₹60 lakh on which a loss of ₹12 lakh occurs. How is the risk and the loss shared?",
+          "steps": [
+            "Treaty capacity = 9 x 10 = ₹90 lakh above the retention; total automatic capacity ₹100 lakh.",
+            "Risk of ₹60 lakh: retained ₹10 lakh (1/6); ceded ₹50 lakh (5/6).",
+            "Loss shared in the same proportion: insurer 12 x 1/6 = ₹2 lakh.",
+            "Reinsurers 12 x 5/6 = ₹10 lakh."
+          ],
+          "answer": "The insurer bears ₹2 lakh and the surplus reinsurers ₹10 lakh."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "The Indian framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "GIC Re",
+              "text": "The **General Insurance Corporation of India**, parent of the four public general insurers until 2002, has been the notified **Indian reinsurer** since 2000 and was listed in 2017."
+            },
+            {
+              "label": "Obligatory cession",
+              "text": "Under **Section 101A**, every general insurer must cede a notified percentage of each policy to the Indian reinsurer: **4%** (reduced from 5% from 2022-23). There is no obligatory cession for life business."
+            },
+            {
+              "label": "Foreign Reinsurance Branches (FRBs)",
+              "text": "Allowed by the 2015 amendment; branches of global reinsurers and Lloyd's have operated since **2017**."
+            },
+            {
+              "label": "IFSC Insurance Offices (IIOs)",
+              "text": "Reinsurers' offices in GIFT City, regulated by IFSCA."
+            },
+            {
+              "label": "Cross-border reinsurers",
+              "text": "Reinsurers with no presence in India, accepted subject to rating and cession limits."
+            },
+            {
+              "label": "Order of preference",
+              "text": "The cedant must first offer business to Indian reinsurers and then to others in a prescribed order; the 2023 amendment simplified the order."
+            },
+            {
+              "label": "Retention policy",
+              "text": "Each insurer's board files a reinsurance programme that maximises retention within India."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2025 amendment of insurance laws lowered the **net owned fund** required of a foreign reinsurer opening a branch from ₹5,000 crore to **₹1,000 crore**. Risks too large or unusual for one insurer are shared through **pools**, such as the terrorism pool (2002) and the **Indian Nuclear Insurance Pool** (2015), both managed by GIC Re."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "obligatory-cession",
+              "claim": "Obligatory cession by general insurers to GIC Re",
+              "value": "4% of each policy",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "frb-nof",
+              "claim": "Net owned fund required of a foreign reinsurer to operate a branch in India",
+              "value": "₹1,000 crore (earlier ₹5,000 crore)",
+              "as_of": "2025-12-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Reinsurance against co-insurance",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reinsurance",
+            "definition": "The insurer transfers part of a risk to a reinsurer; the policyholder deals only with the insurer."
+          },
+          "b": {
+            "term": "Co-insurance",
+            "definition": "Several insurers each take a stated share of one policy directly from the policyholder."
+          },
+          "difference": "Whether the policyholder has a contract with each risk carrier.",
+          "test": "Are the other carriers named in the policy with their shares? Then co-insurance.",
+          "common_error": "Saying the policyholder can claim from the reinsurer if the insurer fails."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is quota share the same as obligatory cession?",
+              "a": "Obligatory cession works like a small compulsory quota share: a fixed 4% of every general policy goes to GIC Re. A commercial quota share is voluntary and its percentage is negotiated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Obligatory cession: 4% to GIC Re (distractors 5%, 10%, 20%)."
+            },
+            {
+              "angle": "Reinsurance of a reinsurer: retrocession."
+            },
+            {
+              "angle": "Proportional forms: quota share and surplus; non-proportional: excess of loss and stop loss."
+            },
+            {
+              "angle": "Risk-by-risk placement: facultative, not treaty."
+            },
+            {
+              "angle": "Surplus treaty arithmetic: retention, lines, proportion of loss."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

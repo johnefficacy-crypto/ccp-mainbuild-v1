@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-investment-asset-classes-e-c-g-a",
+  "title": "NPS asset classes E, C, G and A: caps and life-cycle funds",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Basics of Investment",
+    "topic_id": "4a0dad1e-d85d-4c6b-8c38-c3cc9f8f4678",
+    "microtopic_id": "2c0f28df-6ad1-4702-9008-5e671511e626",
+    "microtopic_name": "Asset classes E, C, G and A"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA investment guidelines for NPS schemes (Scheme E, C, G and A; All Citizen and Corporate models)",
+    "PFRDA circulars on Active Choice and Auto Choice (life-cycle funds LC75, LC50, LC25)",
+    "NPS Trust: scheme information and FAQs"
+  ],
+  "one_line": "Under Active Choice a non-government NPS subscriber can hold up to 75% in equity (E), 100% in corporate bonds (C) or government securities (G), and 5% in alternatives (A, Tier I only).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "e-cap",
+      "prompt": "What is the maximum equity allocation under Active Choice?",
+      "answer": "75% of the contribution.",
+      "section_key": "active"
+    },
+    {
+      "key": "a-cap",
+      "prompt": "What is the cap on asset class A, and where is it available?",
+      "answer": "5%, in Tier I only.",
+      "section_key": "active"
+    },
+    {
+      "key": "default-lc",
+      "prompt": "Which life-cycle fund is the default under Auto Choice?",
+      "answer": "LC50, the Moderate Life Cycle Fund.",
+      "section_key": "auto"
+    },
+    {
+      "key": "taper",
+      "prompt": "From what age does equity taper in LC75, LC50 and LC25?",
+      "answer": "From 35, reaching the floor at 55.",
+      "section_key": "auto"
+    },
+    {
+      "key": "lc-floor",
+      "prompt": "What is the equity share at 55 in LC75, LC50 and LC25?",
+      "answer": "15%, 10% and 5% respectively.",
+      "section_key": "auto"
+    },
+    {
+      "key": "a-contents",
+      "prompt": "What does asset class A contain?",
+      "answer": "Alternative assets: REIT and InvIT units, Category I and II AIFs, and mortgage- or asset-backed securities.",
+      "section_key": "classes"
+    },
+    {
+      "key": "switch",
+      "prompt": "How often can a subscriber change asset allocation and pension fund?",
+      "answer": "Asset allocation up to four times a financial year; pension fund once a financial year.",
+      "section_key": "active"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why four letters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NPS contributions are not pooled in one balanced fund. Each pension fund runs **separate schemes for each asset class**, each with its own NAV, and the subscriber's money is split between them. The split decides the risk and the long-run return, so the caps on each class and the way the split changes with age are the most-asked numbers in NPS investment questions. The choices described here apply to **non-government** subscribers (All Citizen and Corporate models); government employees are placed in a default scheme with a low equity share unless they opt out."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "The four asset classes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "What it holds",
+            "Risk and return",
+            "Cap under Active Choice"
+          ],
+          "rows": [
+            [
+              "E (Equity)",
+              "Listed shares, mainly large companies; index funds and ETFs",
+              "Highest risk, highest expected return",
+              "75%"
+            ],
+            [
+              "C (Corporate debt)",
+              "Bonds of companies, banks and PSUs, rated investment grade",
+              "Moderate; credit risk",
+              "100%"
+            ],
+            [
+              "G (Government securities)",
+              "Central Government bonds and State Development Loans",
+              "No credit risk; interest-rate risk",
+              "100%"
+            ],
+            [
+              "A (Alternative)",
+              "REITs, InvITs, AIFs (Category I and II), MBS and ABS",
+              "Illiquid, higher risk",
+              "5% (Tier I only)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-active-e-cap",
+              "claim": "Maximum equity (E) allocation under Active Choice, non-government subscribers",
+              "value": "75%",
+              "as_of": "2018-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "nps-active-a-cap",
+              "claim": "Maximum alternative-asset (A) allocation under Active Choice",
+              "value": "5%",
+              "as_of": "2016-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "active",
+      "title": "Active Choice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The subscriber decides the percentages, subject to the caps above, and the total must be 100%. Equity may stay at **75% up to the age of exit**; an earlier rule that forced equity to taper from age 51 was removed. The subscriber may change the **asset allocation up to four times** in a financial year and the **pension fund once** in a financial year. Tier II offers E, C and G but **not A**."
+        },
+        {
+          "type": "paragraph",
+          "text": "From **1 October 2025** PFRDA's Multiple Scheme Framework lets pension funds launch additional schemes for non-government subscribers, including high-risk variants with equity up to **100%**. These sit alongside, and do not replace, the E/C/G/A common schemes."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-msf-equity",
+              "claim": "Maximum equity in a high-risk scheme under the Multiple Scheme Framework",
+              "value": "100%",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "auto",
+      "title": "Auto Choice: life-cycle funds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A subscriber who does not want to decide picks a **life-cycle (LC) fund**. The mix is set by age and rebalanced automatically on the subscriber's birthday. Equity is held at its maximum **up to age 35**, then reduced each year until **55**. If a subscriber makes no choice at all, **LC50** applies."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Fund",
+            "Name",
+            "E / C / G up to 35",
+            "E / C / G at 55"
+          ],
+          "rows": [
+            [
+              "LC75",
+              "Aggressive",
+              "75 / 10 / 15",
+              "15 / 10 / 75"
+            ],
+            [
+              "LC50",
+              "Moderate (default)",
+              "50 / 30 / 20",
+              "10 / 10 / 80"
+            ],
+            [
+              "LC25",
+              "Conservative",
+              "25 / 45 / 30",
+              "5 / 5 / 90"
+            ]
+          ],
+          "caption": "Life-cycle funds: percentage in E / C / G"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Arjun is in LC50. What is his equity share at 45?",
+          "steps": [
+            "LC50 holds 50% equity up to 35 and 10% at 55.",
+            "Fall = 50 - 10 = 40 percentage points over 20 years = 2 points a year.",
+            "At 45, ten years have passed: 50 - (10 x 2) = 30."
+          ],
+          "answer": "30% in equity at 45 (with 20% in C and 50% in G)."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Active against Auto",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Active Choice",
+            "definition": "Subscriber sets the E/C/G/A percentages within caps (E 75%, A 5%) and rebalances by own decision."
+          },
+          "b": {
+            "term": "Auto Choice",
+            "definition": "Subscriber picks LC75, LC50 or LC25; the mix follows age and equity tapers from 35 to 55."
+          },
+          "difference": "Who decides the mix: the subscriber (Active) or the age table (Auto).",
+          "test": "Does the question mention LC funds or tapering? Then Auto Choice.",
+          "common_error": "Quoting 75% as the equity share of the default fund; the default is LC50, with 50%."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is 75% the equity limit for government employees too?",
+              "a": "No. The default government-sector scheme has a much lower equity ceiling (15%). Government subscribers who opt for a life-cycle fund are limited to the more conservative options."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cap on equity in Active Choice: 75% (distractors 50%, 100%)."
+            },
+            {
+              "angle": "Cap on asset class A: 5%, and not available in Tier II."
+            },
+            {
+              "angle": "Default option when no choice is made: LC50 (Moderate), not LC75."
+            },
+            {
+              "angle": "Equity at 55 in LC75 / LC50 / LC25: 15% / 10% / 5%."
+            },
+            {
+              "angle": "Which class holds REITs and InvITs: A, not E."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

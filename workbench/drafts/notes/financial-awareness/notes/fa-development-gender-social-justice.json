@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-development-gender-social-justice",
+  "title": "Gender issues and social justice: indicators, law and schemes",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic & Social Development",
+    "topic_id": "5a56a7cb-ca29-4ac7-b9b7-888bd75563cb",
+    "microtopic_id": "34f30d5e-67f3-4769-92d9-fa9109201d13",
+    "microtopic_name": "Gender issues and social justice"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "World Economic Forum: Global Gender Gap Report 2025; UNDP Human Development Report 2025",
+    "Constitution (One Hundred and Sixth Amendment) Act, 2023; Constitution (One Hundred and Third Amendment) Act, 2019",
+    "Ministry of Women and Child Development: Mission Shakti guidelines; Gender Budget Statement 2025-26"
+  ],
+  "one_line": "India ranked 131 of 148 in the Global Gender Gap Report 2025; the 106th Amendment reserves one-third of Lok Sabha and Assembly seats for women after the next delimitation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ggg",
+      "prompt": "What was India's rank in the Global Gender Gap Report 2025?",
+      "answer": "131 out of 148 countries.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "gii",
+      "prompt": "What was India's rank on UNDP's Gender Inequality Index in the 2025 report?",
+      "answer": "102 out of 193, with a value of 0.403.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "s106",
+      "prompt": "What does the 106th Constitutional Amendment provide?",
+      "answer": "One-third reservation for women in the Lok Sabha, State Assemblies and the Delhi Assembly, for 15 years, after delimitation following the next census.",
+      "section_key": "law"
+    },
+    {
+      "key": "ews",
+      "prompt": "Which amendment introduced the 10% EWS quota?",
+      "answer": "The 103rd Amendment, 2019.",
+      "section_key": "law"
+    },
+    {
+      "key": "bbbp",
+      "prompt": "When and where was Beti Bachao Beti Padhao launched?",
+      "answer": "22 January 2015, at Panipat, Haryana.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "maternity",
+      "prompt": "How much paid maternity leave does the law give?",
+      "answer": "26 weeks for the first two children (Maternity Benefit (Amendment) Act, 2017).",
+      "section_key": "law"
+    },
+    {
+      "key": "gender-budget",
+      "prompt": "What was the gender budget for 2025-26?",
+      "answer": "About ₹4.49 lakh crore, 8.86% of total Union expenditure.",
+      "section_key": "indicators"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two linked ideas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Gender issues** concern unequal outcomes for women and men in health, education, work and voice. **Social justice** is the wider constitutional project of removing disadvantage based on caste, tribe, class, disability and gender. Questions test three things: India's position on **international indices**, the **constitutional and legal** provisions, and the **schemes**. Gender statistics are also treated in the economic-and-social-issues subject."
+        }
+      ]
+    },
+    {
+      "key": "indicators",
+      "title": "Where India stands",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Publisher",
+            "India's latest position"
+          ],
+          "rows": [
+            [
+              "Global Gender Gap Index 2025",
+              "World Economic Forum",
+              "Rank 131 of 148; about 64% of the gap closed (rank 129 of 146 in 2024)"
+            ],
+            [
+              "Gender Inequality Index (HDR 2025)",
+              "UNDP",
+              "Rank 102 of 193; value 0.403"
+            ],
+            [
+              "Human Development Index (HDR 2025)",
+              "UNDP",
+              "Rank 130 of 193; value 0.685"
+            ],
+            [
+              "Sex ratio (Census 2011)",
+              "Registrar General",
+              "943; child sex ratio 918"
+            ],
+            [
+              "Female literacy (Census 2011)",
+              "Registrar General",
+              "64.6% against 80.9% for men"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Global Gender Gap Index",
+              "definition": "Four dimensions: economic participation and opportunity, educational attainment, health and survival, political empowerment. 1 is parity."
+            },
+            {
+              "term": "Gender Inequality Index",
+              "definition": "Three dimensions: reproductive health, empowerment, labour market. 0 is equality; a lower value is better."
+            },
+            {
+              "term": "Gender budgeting",
+              "definition": "A statement in the Union Budget, since 2005-06, of allocations that benefit women."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ggg-rank-2025",
+              "claim": "India's rank, Global Gender Gap Report 2025",
+              "value": "131 of 148",
+              "as_of": "2025-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Economic Forum"
+            },
+            {
+              "key": "gii-rank-hdr2025",
+              "claim": "India's rank, Gender Inequality Index (HDR 2025)",
+              "value": "102 of 193",
+              "as_of": "2025-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNDP"
+            },
+            {
+              "key": "gender-budget-2025-26",
+              "claim": "Gender budget, Union Budget 2025-26",
+              "value": "₹4.49 lakh crore; 8.86% of total expenditure",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitution and statute",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Articles 14, 15, 16",
+              "Equality before law; no discrimination on grounds of sex or caste; special provisions for women, children, SCs, STs and backward classes permitted"
+            ],
+            [
+              "Article 17",
+              "Abolition of untouchability"
+            ],
+            [
+              "Articles 39 and 46",
+              "Directive principles: equal pay for equal work; promotion of weaker sections' interests"
+            ],
+            [
+              "73rd and 74th Amendments",
+              "One-third of seats in panchayats and municipalities reserved for women"
+            ],
+            [
+              "103rd Amendment, 2019",
+              "10% reservation for economically weaker sections not covered by other quotas"
+            ],
+            [
+              "106th Amendment, 2023",
+              "Nari Shakti Vandan Adhiniyam: one-third of Lok Sabha and Assembly seats for women, after delimitation, for 15 years"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reservation in central jobs and education",
+              "text": "SC **15%**, ST **7.5%**, OBC **27%**, EWS **10%**."
+            },
+            {
+              "label": "Protective laws",
+              "text": "SC and ST (Prevention of Atrocities) Act, 1989; Rights of Persons with Disabilities Act, 2016 (21 disabilities; 4% job reservation); Transgender Persons (Protection of Rights) Act, 2019."
+            },
+            {
+              "label": "Workplace",
+              "text": "Sexual Harassment of Women at Workplace Act, 2013; Maternity Benefit (Amendment) Act, 2017: **26 weeks** paid leave."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Lok Sabha has 543 elected seats. If one-third are reserved for women under the 106th Amendment on the present strength, how many seats is that?",
+          "steps": [
+            "One-third of 543 = 181.",
+            "The reservation applies within the SC and ST reserved seats as well as general seats.",
+            "It takes effect only after a delimitation based on the first census after the Act, so the base number may change."
+          ],
+          "answer": "181 seats on the present strength."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Beti Bachao Beti Padhao (2015)",
+              "Arrest the fall in child sex ratio; girls' education"
+            ],
+            [
+              "Mission Shakti",
+              "Umbrella for women's safety (Sambal: One Stop Centres, helpline 181) and empowerment (Samarthya: PM Matru Vandana Yojana, hostels, creches)"
+            ],
+            [
+              "PM Matru Vandana Yojana",
+              "₹5,000 for the first child; ₹6,000 for a second child if a girl"
+            ],
+            [
+              "Sukanya Samriddhi Yojana",
+              "Small-savings account for a girl child below 10"
+            ],
+            [
+              "Lakhpati Didi",
+              "Self-help group women earning ₹1 lakh a year or more; target 3 crore"
+            ],
+            [
+              "Stand-Up India",
+              "Bank loans of ₹10 lakh to ₹1 crore for women, SC and ST entrepreneurs"
+            ],
+            [
+              "SMILE and PM-AJAY",
+              "Support for transgender persons and persons in begging; development of SC-majority villages"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two gender indices",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Global Gender Gap Index",
+            "definition": "WEF; measures the gap between women and men on four dimensions; higher score is better."
+          },
+          "b": {
+            "term": "Gender Inequality Index",
+            "definition": "UNDP; measures loss from inequality on three dimensions; lower value is better."
+          },
+          "difference": "Different publisher, dimensions and direction of scale.",
+          "test": "Is the publisher WEF or UNDP?",
+          "common_error": "Mixing the ranks: 131 belongs to WEF's index, 102 to UNDP's."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Global Gender Gap Report publisher: WEF; India's rank 131 of 148 (2025)."
+            },
+            {
+              "angle": "Women's reservation: 106th Amendment, one-third, 15 years, after delimitation."
+            },
+            {
+              "angle": "EWS quota: 103rd Amendment, 10%."
+            },
+            {
+              "angle": "Maternity leave: 26 weeks."
+            },
+            {
+              "angle": "Beti Bachao Beti Padhao launched at Panipat on 22 January 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

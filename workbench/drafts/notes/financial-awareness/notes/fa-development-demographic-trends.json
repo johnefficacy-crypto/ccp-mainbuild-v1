@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-development-demographic-trends",
+  "title": "Demographic trends: Census 2011, falling fertility and Census 2027",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic & Social Development",
+    "topic_id": "5a56a7cb-ca29-4ac7-b9b7-888bd75563cb",
+    "microtopic_id": "9f8bf02d-9a4f-441b-953b-2c7e16bd1ae5",
+    "microtopic_name": "Demographic trends"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011: Primary Census Abstract; Gazette notification of 16 June 2025 for Census 2027",
+    "National Family Health Survey-5 (2019-21); Sample Registration System statistical reports",
+    "UN World Population Prospects 2024; UNFPA India Ageing Report 2023"
+  ],
+  "one_line": "India's population was 121.08 crore in Census 2011; fertility has fallen to about replacement level (TFR 2.0 in NFHS-5), and the next census has 1 March 2027 as its reference date.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pop",
+      "prompt": "What was India's population in Census 2011?",
+      "answer": "121.08 crore.",
+      "section_key": "census"
+    },
+    {
+      "key": "growth",
+      "prompt": "What was the decadal growth rate, 2001 to 2011?",
+      "answer": "17.7%.",
+      "section_key": "census"
+    },
+    {
+      "key": "sex-ratio",
+      "prompt": "What were the sex ratio and child sex ratio in 2011?",
+      "answer": "943 females per 1,000 males; child sex ratio (0 to 6) 918.",
+      "section_key": "census"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is India's total fertility rate per NFHS-5, and what is replacement level?",
+      "answer": "2.0; replacement level is 2.1.",
+      "section_key": "transition"
+    },
+    {
+      "key": "census-2027",
+      "prompt": "What is the reference date for Census 2027?",
+      "answer": "1 March 2027 (1 October 2026 for snow-bound areas).",
+      "section_key": "next"
+    },
+    {
+      "key": "density",
+      "prompt": "What was the population density in 2011?",
+      "answer": "382 persons per sq km.",
+      "section_key": "census"
+    },
+    {
+      "key": "overtake",
+      "prompt": "When did India become the most populous country, by UN estimates?",
+      "answer": "April 2023, overtaking China.",
+      "section_key": "transition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three numbers to hold",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Demographic questions draw on three sources: the **Census** (every ten years; last held in 2011, the 2021 round having been postponed), **sample surveys** such as NFHS and SRS for fertility and mortality between censuses, and **UN projections**. The trend they show is of a population still growing but at a falling rate, ageing, and moving from villages to towns. Census detail and population theories are also covered in the economic-and-social-issues subject; this note gives the trend lines."
+        }
+      ]
+    },
+    {
+      "key": "census",
+      "title": "Census 2011 baseline",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "2011",
+            "2001"
+          ],
+          "rows": [
+            [
+              "Population",
+              "121.08 crore",
+              "102.87 crore"
+            ],
+            [
+              "Decadal growth",
+              "17.7%",
+              "21.5%"
+            ],
+            [
+              "Density (per sq km)",
+              "382",
+              "325"
+            ],
+            [
+              "Sex ratio (females per 1,000 males)",
+              "943",
+              "933"
+            ],
+            [
+              "Child sex ratio (0 to 6)",
+              "918",
+              "927"
+            ],
+            [
+              "Literacy (7 and above)",
+              "73.0% (male 80.9%, female 64.6%)",
+              "64.8%"
+            ],
+            [
+              "Urban share",
+              "31.2%",
+              "27.8%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Provisional 2011 totals, still quoted in some books, gave literacy as 74.04% and child sex ratio as 914. 2001 to 2011 was the first decade since 1911-21 in which India added **fewer** people than in the decade before."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2011-population",
+              "claim": "Population of India, Census 2011",
+              "value": "121.08 crore",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Registrar General and Census Commissioner, India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition",
+      "title": "The demographic transition",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fertility",
+              "text": "The **total fertility rate** fell from 3.4 (NFHS-1, 1992-93) to **2.0** (NFHS-5, 2019-21), below the **replacement level of 2.1**. Bihar, Uttar Pradesh, Jharkhand, Meghalaya and Manipur remained above replacement."
+            },
+            {
+              "label": "Mortality",
+              "text": "Infant mortality and death rates have fallen steadily in SRS data, raising life expectancy to about 70 years."
+            },
+            {
+              "label": "Momentum",
+              "text": "Population keeps growing after fertility reaches replacement, because of the large number of young adults. The UN (2024) estimates about **1.45 billion** in 2024 and a peak of roughly **1.7 billion** in the early 2060s."
+            },
+            {
+              "label": "Largest population",
+              "text": "By UN estimates India overtook China in **April 2023**."
+            },
+            {
+              "label": "Demographic dividend",
+              "text": "The working-age share (15 to 59) is near its peak, so the dependency ratio is low; the window lasts until about the 2040s."
+            },
+            {
+              "label": "Ageing",
+              "text": "Persons aged 60 and above: 10.5% in 2022, projected at 20.8% by 2050 (India Ageing Report 2023)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tfr-nfhs5",
+              "claim": "Total fertility rate, India",
+              "value": "2.0 (NFHS-5, 2019-21)",
+              "as_of": "2021-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State has 300 lakh people aged 0 to 14, 650 lakh aged 15 to 59 and 100 lakh aged 60 and above. Compute the dependency ratio.",
+          "steps": [
+            "Dependants = young + old = 300 + 100 = 400 lakh.",
+            "Working-age population = 650 lakh.",
+            "Dependency ratio = 400 / 650 x 100."
+          ],
+          "answer": "About 61.5 dependants per 100 persons of working age."
+        }
+      ]
+    },
+    {
+      "key": "next",
+      "title": "Census 2027",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Notification",
+              "16 June 2025, under the Census Act, 1948"
+            ],
+            [
+              "Sequence",
+              "16th census of India; 8th since Independence"
+            ],
+            [
+              "Phase 1",
+              "Houselisting and housing census: April to September 2026"
+            ],
+            [
+              "Phase 2",
+              "Population enumeration: February 2027"
+            ],
+            [
+              "Reference date",
+              "00:00 hours of 1 March 2027; 1 October 2026 for Ladakh and snow-bound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand"
+            ],
+            [
+              "New features",
+              "First digital census, with self-enumeration; includes enumeration of caste"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2027-reference",
+              "claim": "Reference date of Census 2027",
+              "value": "1 March 2027",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Sex ratio measures",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sex ratio",
+            "definition": "Females per 1,000 males in the whole population: 943 in Census 2011."
+          },
+          "b": {
+            "term": "Child sex ratio",
+            "definition": "Girls per 1,000 boys aged 0 to 6: 918 in Census 2011."
+          },
+          "difference": "The overall ratio rose from 2001 to 2011 while the child ratio fell.",
+          "test": "Does the figure refer to ages 0 to 6?",
+          "common_error": "Quoting NFHS-5's 1,020 as a census figure; it is a survey estimate on a different basis."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Population 2011: 121.08 crore; decadal growth 17.7%."
+            },
+            {
+              "angle": "Sex ratio 943; child sex ratio 918; density 382."
+            },
+            {
+              "angle": "TFR 2.0 against replacement level 2.1."
+            },
+            {
+              "angle": "Census 2027 reference date: 1 March 2027; first digital census."
+            },
+            {
+              "angle": "India overtook China in population: April 2023 (UN)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

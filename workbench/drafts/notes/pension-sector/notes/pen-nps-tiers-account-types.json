@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-nps-tiers-account-types",
+  "title": "NPS Tier I and Tier II accounts",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "National Pension System",
+    "topic_id": "e31f6def-66c2-4b18-b01d-8e1e0595b41c",
+    "microtopic_id": "97ecb58f-8832-411a-819a-fc97faac2928",
+    "microtopic_name": "NPS tiers and account types"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA Act, 2013, Section 20(2) (individual pension account; withdrawable Tier II account)",
+    "PFRDA circulars on minimum contributions (2016) and the Tier II Tax Saver Scheme, 2020",
+    "NPS Trust: Tier I and Tier II FAQs"
+  ],
+  "one_line": "Tier I is the mandatory, locked-in pension account (minimum ₹1,000 a year); Tier II is an optional, freely withdrawable investment account that needs an active Tier I.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tier1",
+      "prompt": "What is Tier I?",
+      "answer": "The non-withdrawable individual pension account; withdrawals only under the exit and partial-withdrawal rules.",
+      "section_key": "tiers"
+    },
+    {
+      "key": "tier2",
+      "prompt": "What is Tier II?",
+      "answer": "A voluntary investment account with free withdrawals, open only to holders of an active Tier I.",
+      "section_key": "tiers"
+    },
+    {
+      "key": "min",
+      "prompt": "What are the minimum opening contributions?",
+      "answer": "Tier I ₹500; Tier II ₹1,000.",
+      "section_key": "minimums"
+    },
+    {
+      "key": "annual",
+      "prompt": "Is there a minimum annual contribution in Tier II?",
+      "answer": "No. Tier I needs ₹1,000 a year; Tier II has none.",
+      "section_key": "minimums"
+    },
+    {
+      "key": "tts",
+      "prompt": "Which Tier II variant carries a tax benefit?",
+      "answer": "The Tier II Tax Saver Scheme for Central Government employees, with a three-year lock-in.",
+      "section_key": "tax"
+    },
+    {
+      "key": "class-a",
+      "prompt": "Which asset class is not offered in Tier II?",
+      "answer": "Asset class A (alternative assets).",
+      "section_key": "tiers"
+    },
+    {
+      "key": "vatsalya",
+      "prompt": "What is NPS Vatsalya?",
+      "answer": "An NPS account for a minor, opened by a parent or guardian, minimum ₹1,000 a year, launched 18 September 2024.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "One PRAN, two accounts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 20(2) of the PFRDA Act, 2013** requires NPS to give every subscriber an **individual pension account** and permits, in addition, an account from which money can be **withdrawn at will**. These are Tier I and Tier II. Both hang off the same **PRAN**; they hold separate units and can even be managed by different pension funds. Tier I builds the retirement corpus. Tier II is a low-cost savings product run on the same machinery."
+        }
+      ]
+    },
+    {
+      "key": "tiers",
+      "title": "Tier I against Tier II",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Tier I",
+            "Tier II"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Pension account; mandatory for government subscribers",
+              "Optional add-on; needs an active Tier I"
+            ],
+            [
+              "Withdrawal",
+              "Restricted: exit at 60 or superannuation, limited partial withdrawals",
+              "Any time, any amount"
+            ],
+            [
+              "Employer contribution",
+              "Yes (government and corporate models)",
+              "No"
+            ],
+            [
+              "Asset classes",
+              "E, C, G and A",
+              "E, C and G only"
+            ],
+            [
+              "Annuity at exit",
+              "Compulsory for a share of the corpus",
+              "None"
+            ],
+            [
+              "Tax deduction on contribution",
+              "Yes, under Section 80CCD",
+              "No (except the Tax Saver Scheme)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tier II money can be moved to Tier I at any time; the reverse is not allowed. When Tier I is closed at exit, Tier II closes with it."
+        }
+      ]
+    },
+    {
+      "key": "minimums",
+      "title": "Minimum contributions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Tier I",
+            "Tier II"
+          ],
+          "rows": [
+            [
+              "At account opening",
+              "₹500",
+              "₹1,000"
+            ],
+            [
+              "Each contribution",
+              "₹500",
+              "₹250"
+            ],
+            [
+              "In a financial year",
+              "₹1,000",
+              "No minimum"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Tier I annual minimum was cut from **₹6,000 to ₹1,000** in 2016. A Tier I account that misses the annual minimum is **frozen**; it is reactivated by paying the arrears of minimum contribution with a small penalty."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-tier1-min",
+              "claim": "Minimum Tier I contribution: opening / per financial year",
+              "value": "₹500 / ₹1,000",
+              "as_of": "2016-08-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "nps-tier2-min",
+              "claim": "Minimum Tier II contribution: opening / subsequent",
+              "value": "₹1,000 / ₹250",
+              "as_of": "2016-08-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Dev opens Tier I and Tier II in April with the minimum amounts and wants to keep both active for the year at the least cost. How much must he put in during the year?",
+          "steps": [
+            "Tier I: ₹500 at opening counts towards the ₹1,000 annual minimum, so a further ₹500 is needed.",
+            "Tier II: ₹1,000 at opening; there is no annual minimum afterwards.",
+            "Total = ₹1,000 (Tier I) + ₹1,000 (Tier II)."
+          ],
+          "answer": "₹2,000 in the year: ₹1,000 in each tier."
+        }
+      ]
+    },
+    {
+      "key": "tax",
+      "title": "Tax treatment in brief",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tier I contributions",
+              "text": "Deductible under Section 80CCD of the Income-tax Act, 1961: own contributions within the ₹1.5 lakh ceiling plus an exclusive ₹50,000 (old regime); employer contributions separately, up to a percentage of salary."
+            },
+            {
+              "label": "Tier II",
+              "text": "No deduction, and gains on withdrawal are taxable."
+            },
+            {
+              "label": "Tier II Tax Saver Scheme (TTS)",
+              "text": "Notified in **2020** for **Central Government employees only**: contributions qualify for deduction under Section 80C and are locked in for **three years**."
+            },
+            {
+              "label": "New Act",
+              "text": "The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026; the deductions continue under renumbered provisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Account types by sector",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Government",
+              "text": "Tier I is compulsory; contributions are deducted from salary and uploaded by the employer's nodal office."
+            },
+            {
+              "label": "Corporate",
+              "text": "Opened through the employer; employer and employee may both contribute."
+            },
+            {
+              "label": "All Citizen",
+              "text": "Opened by the individual through a POP or eNPS."
+            },
+            {
+              "label": "NPS Vatsalya",
+              "text": "For **minors**, launched **18 September 2024**. A parent or guardian contributes at least **₹1,000 a year**; at 18 the account converts into a regular Tier I account."
+            },
+            {
+              "label": "NPS Lite and APY",
+              "text": "Separate low-cost accounts; they have no Tier II."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A subscriber who changes jobs or sectors keeps the PRAN and shifts it by an inter-sector shifting request; a second PRAN is not allowed."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Tier I",
+            "definition": "Locked-in pension account with tax deduction, employer contribution and compulsory annuity at exit."
+          },
+          "b": {
+            "term": "Tier II",
+            "definition": "Freely withdrawable savings account with no tax deduction, no employer contribution, no annuity."
+          },
+          "difference": "Tier I is for retirement; Tier II is liquid savings.",
+          "test": "Can the money be taken out any day? Then it is Tier II.",
+          "common_error": "Believing Tier II can be opened on its own; it requires an active Tier I."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which tier is withdrawable at will: Tier II."
+            },
+            {
+              "angle": "Minimum annual contribution in Tier I: ₹1,000; in Tier II: none."
+            },
+            {
+              "angle": "Opening minimums: Tier I ₹500, Tier II ₹1,000 (often swapped in options)."
+            },
+            {
+              "angle": "Tier II Tax Saver Scheme: Central Government employees only, 3-year lock-in."
+            },
+            {
+              "angle": "Asset class not available in Tier II: A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

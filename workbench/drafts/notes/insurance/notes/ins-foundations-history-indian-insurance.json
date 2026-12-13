@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-foundations-history-indian-insurance",
+  "title": "History of Indian insurance: from 1818 to 100% FDI",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Foundations of Insurance",
+    "topic_id": "031d5ef4-a916-4526-acc9-2361a538d545",
+    "microtopic_id": "dbf5ff73-47b3-490b-9a19-b0832fe4da7b",
+    "microtopic_name": "History of Indian insurance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Life Insurance Corporation Act, 1956; General Insurance Business (Nationalisation) Act, 1972",
+    "Report of the Committee on Reforms in the Insurance Sector (Malhotra Committee), 1994",
+    "IRDA Act, 1999; Insurance Laws (Amendment) Act, 2015; Insurance (Amendment) Act, 2021; Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025"
+  ],
+  "one_line": "Indian insurance moved from private companies (from 1818) to nationalisation (life 1956, general 1972-73), then reopened in 2000 under IRDA, with the FDI cap rising 26%, 49%, 74% and 100%.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first-life",
+      "prompt": "Which was the first life insurance company in India?",
+      "answer": "Oriental Life Insurance Company, Calcutta, 1818.",
+      "section_key": "early"
+    },
+    {
+      "key": "first-indian",
+      "prompt": "Which was the first Indian life insurer?",
+      "answer": "Bombay Mutual Life Assurance Society, 1870.",
+      "section_key": "early"
+    },
+    {
+      "key": "lic",
+      "prompt": "When was LIC established, and from how many entities?",
+      "answer": "1 September 1956, absorbing 245 insurers and provident societies, with capital of ₹5 crore from the Government.",
+      "section_key": "nationalisation"
+    },
+    {
+      "key": "gic",
+      "prompt": "When was general insurance nationalised?",
+      "answer": "With effect from 1 January 1973: 107 insurers were grouped into four companies under GIC.",
+      "section_key": "nationalisation"
+    },
+    {
+      "key": "malhotra",
+      "prompt": "Which committee recommended opening insurance to private players?",
+      "answer": "The Malhotra Committee (R. N. Malhotra), set up 1993, report 1994.",
+      "section_key": "reform"
+    },
+    {
+      "key": "irda",
+      "prompt": "When was IRDA constituted as a statutory body?",
+      "answer": "19 April 2000, under the IRDA Act, 1999.",
+      "section_key": "reform"
+    },
+    {
+      "key": "fdi",
+      "prompt": "How has the FDI cap in insurers moved?",
+      "answer": "26% (2000), 49% (2015), 74% (2021), 100% (2025 Act).",
+      "section_key": "fdi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Four phases",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The history of Indian insurance is asked as dates, firsts and numbers. It falls into four phases: **private and largely unregulated** (1818 to 1938), **regulated private** (1938 to 1956), **nationalised** (1956 to 2000) and **liberalised** (2000 onwards). The Acts themselves are covered in the financial-sector-acts notes on the Insurance Act, 1938 and the IRDA Act, 1999; this note gives the timeline."
+        }
+      ]
+    },
+    {
+      "key": "early",
+      "title": "Before nationalisation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1818",
+              "Oriental Life Insurance Company, Calcutta: first life insurer on Indian soil"
+            ],
+            [
+              "1850",
+              "Triton Insurance Company, Calcutta: first general insurer"
+            ],
+            [
+              "1870",
+              "Bombay Mutual Life Assurance Society: first Indian life insurer"
+            ],
+            [
+              "1884",
+              "Postal Life Insurance introduced (1 February)"
+            ],
+            [
+              "1907",
+              "Indian Mercantile Insurance: first company to transact all classes of general insurance"
+            ],
+            [
+              "1912",
+              "Indian Life Assurance Companies Act: first statute to regulate life insurance"
+            ],
+            [
+              "1928",
+              "Indian Insurance Companies Act: government empowered to collect statistics on life and non-life business"
+            ],
+            [
+              "1938",
+              "Insurance Act: comprehensive law, still in force as amended"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nationalisation",
+      "title": "Nationalisation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Life, 1956",
+              "text": "An ordinance of 19 January 1956 took over management of life insurers. The **LIC Act, 1956** created the **Life Insurance Corporation of India on 1 September 1956**, absorbing **245** entities: **154 Indian insurers, 16 non-Indian insurers and 75 provident societies**. The Government contributed capital of **₹5 crore**."
+            },
+            {
+              "label": "General, 1972-73",
+              "text": "The **General Insurance Business (Nationalisation) Act, 1972** took effect on **1 January 1973**. **107 insurers** were amalgamated into four companies: **National Insurance** (Kolkata), **New India Assurance** (Mumbai), **Oriental Insurance** (New Delhi) and **United India Insurance** (Chennai), as subsidiaries of the **General Insurance Corporation of India (GIC)**, incorporated on 22 November 1972."
+            },
+            {
+              "label": "Other bodies",
+              "text": "ECGC dates from 1957; the Tariff Advisory Committee was set up in 1968 to control general insurance rates."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "LIC absorbed 154 Indian insurers, 16 non-Indian insurers and 75 provident societies. General insurance nationalisation merged 107 insurers into 4. How many entities did each exercise remove from the market?",
+          "steps": [
+            "Life: 154 + 16 + 75 = 245 entities became 1; reduction of 244.",
+            "General: 107 insurers became 4 companies; reduction of 103.",
+            "GIC was the holding company, not one of the four."
+          ],
+          "answer": "245 into 1 for life; 107 into 4 for general."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Liberalisation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1993-94",
+              "Malhotra Committee set up (1993), reports (1994): open the sector to private companies, allow foreign equity through Indian joint ventures, create an independent regulator"
+            ],
+            [
+              "1999",
+              "IRDA Act passed; monopoly of LIC and GIC ended"
+            ],
+            [
+              "2000",
+              "IRDA constituted on 19 April; first private registrations; GIC notified as the Indian reinsurer"
+            ],
+            [
+              "2002-03",
+              "The four public general insurers delinked from GIC (effective March 2003); Agriculture Insurance Company incorporated"
+            ],
+            [
+              "2007",
+              "General insurance tariffs removed from 1 January (motor third-party premium excepted)"
+            ],
+            [
+              "2015",
+              "Insurance Laws (Amendment) Act: IRDA renamed IRDAI; FDI 49%; health recognised as a separate class"
+            ],
+            [
+              "2017",
+              "Foreign reinsurers' branches begin operating; GIC Re and New India Assurance listed"
+            ],
+            [
+              "2022",
+              "LIC listed in May"
+            ],
+            [
+              "2025",
+              "Sabka Bima Sabki Raksha Act passed in December: FDI up to 100% and wider IRDAI powers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IRDAI's headquarters is in **Hyderabad**. Its stated goal is **Insurance for All by 2047**, pursued through the Bima Sugam marketplace, the Bima Vistaar composite product and Bima Vahak women-led distribution."
+        }
+      ]
+    },
+    {
+      "key": "fdi",
+      "title": "Foreign investment cap",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "insurance-fdi-cap",
+              "claim": "FDI limit in Indian insurance companies",
+              "value": "100% (74% until the 2025 Act)",
+              "as_of": "2025-12-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Cap",
+            "Instrument"
+          ],
+          "rows": [
+            [
+              "2000",
+              "26%",
+              "IRDA Act, 1999"
+            ],
+            [
+              "2015",
+              "49%",
+              "Insurance Laws (Amendment) Act, 2015"
+            ],
+            [
+              "2021",
+              "74%",
+              "Insurance (Amendment) Act, 2021"
+            ],
+            [
+              "2025",
+              "100%",
+              "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, announced in Budget 2025-26"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "LIC Act, 1956",
+            "definition": "Nationalised life insurance: 245 entities merged into one corporation on 1 September 1956."
+          },
+          "b": {
+            "term": "GIBNA, 1972",
+            "definition": "Nationalised general insurance from 1 January 1973: 107 insurers merged into four GIC subsidiaries."
+          },
+          "difference": "One life corporation in 1956; four general companies in 1973.",
+          "test": "Is the number 245 or 107? 245 is life, 107 is general.",
+          "common_error": "Dating general insurance nationalisation to 1956, or putting GIC among the four companies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First life insurer in India: Oriental Life, 1818; first Indian one: Bombay Mutual, 1870."
+            },
+            {
+              "angle": "LIC formed on 1 September 1956 from 245 entities; capital ₹5 crore."
+            },
+            {
+              "angle": "General insurance: 107 insurers into 4 companies from 1 January 1973."
+            },
+            {
+              "angle": "Malhotra Committee (1993-94) preceded IRDA; IRDA constituted 19 April 2000."
+            },
+            {
+              "angle": "FDI sequence 26, 49, 74, 100; the year of each change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

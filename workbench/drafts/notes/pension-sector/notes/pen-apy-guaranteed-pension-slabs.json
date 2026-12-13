@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-apy-guaranteed-pension-slabs",
+  "title": "Atal Pension Yojana: guaranteed pension slabs and corpus",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Atal Pension Yojana",
+    "topic_id": "1c6d99e9-42a7-4281-84a3-de733ef0a2cc",
+    "microtopic_id": "fdc5bb1d-5db1-4ed2-af97-9ef85bf45a19",
+    "microtopic_name": "Guaranteed pension slabs"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance (DFS) notification of Atal Pension Yojana, 2015: contribution chart and indicative return of corpus",
+    "PFRDA: APY scheme details and FAQs"
+  ],
+  "one_line": "APY guarantees one of five monthly pensions, ₹1,000 to ₹5,000, from age 60; the same pension continues to the spouse and the corpus (₹1.7 lakh to ₹8.5 lakh) goes to the nominee.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "slabs",
+      "prompt": "What are the five APY pension slabs?",
+      "answer": "₹1,000, ₹2,000, ₹3,000, ₹4,000 and ₹5,000 a month.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "corpus-1000",
+      "prompt": "What corpus is returned to the nominee for a ₹1,000 pension?",
+      "answer": "₹1.7 lakh.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "corpus-5000",
+      "prompt": "What corpus is returned to the nominee for a ₹5,000 pension?",
+      "answer": "₹8.5 lakh.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "guarantor",
+      "prompt": "Who guarantees the minimum APY pension?",
+      "answer": "The Government of India.",
+      "section_key": "guarantee"
+    },
+    {
+      "key": "spouse",
+      "prompt": "What does the spouse receive after the subscriber's death?",
+      "answer": "The same monthly pension for life; the spouse is the default nominee.",
+      "section_key": "triple"
+    },
+    {
+      "key": "upside",
+      "prompt": "What happens if actual returns exceed the returns assumed for the guarantee?",
+      "answer": "The excess is credited to the subscriber, giving enhanced benefits.",
+      "section_key": "guarantee"
+    },
+    {
+      "key": "start-age",
+      "prompt": "From what age is the APY pension paid?",
+      "answer": "60 years.",
+      "section_key": "slabs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A fixed benefit, bought in slabs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "APY is the only scheme in the PFRDA architecture with a **defined benefit**. The subscriber does not choose a contribution and hope for a corpus; the subscriber chooses the **pension** and the contribution follows from the chart. Eligibility, contribution modes and exit are covered in the note on APY eligibility and contribution; this note covers what is promised and how the benefit passes on death."
+        }
+      ]
+    },
+    {
+      "key": "slabs",
+      "title": "The five slabs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Monthly pension from 60",
+            "Indicative corpus returned to nominee",
+            "Monthly contribution, entry at 18",
+            "Monthly contribution, entry at 40"
+          ],
+          "rows": [
+            [
+              "₹1,000",
+              "₹1.7 lakh",
+              "₹42",
+              "₹291"
+            ],
+            [
+              "₹2,000",
+              "₹3.4 lakh",
+              "₹84",
+              "₹582"
+            ],
+            [
+              "₹3,000",
+              "₹5.1 lakh",
+              "₹126",
+              "₹873"
+            ],
+            [
+              "₹4,000",
+              "₹6.8 lakh",
+              "₹168",
+              "₹1,164"
+            ],
+            [
+              "₹5,000",
+              "₹8.5 lakh",
+              "₹210",
+              "₹1,454"
+            ]
+          ],
+          "caption": "APY slabs: pension, corpus and the two ends of the contribution chart"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two patterns make the table easy to rebuild. The corpus is **₹1.7 lakh for every ₹1,000 of pension**. At entry age 18 the contribution is **₹42 for every ₹1,000 of pension**. At 40 the instalment is about ₹291 per ₹1,000, with the ₹5,000 slab at ₹1,454 rather than an exact multiple."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "apy-pension-range",
+              "claim": "Guaranteed monthly pension under APY",
+              "value": "₹1,000 to ₹5,000 in steps of ₹1,000",
+              "as_of": "2015-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "apy-corpus-5000",
+              "claim": "Indicative corpus returned to nominee, ₹5,000 slab",
+              "value": "₹8.5 lakh",
+              "as_of": "2015-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "guarantee",
+      "title": "What exactly is guaranteed",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum pension",
+              "text": "The chosen pension is **guaranteed by the Government of India**. If the actual return on contributions over the accumulation period falls short of the return assumed, the **government funds the shortfall**."
+            },
+            {
+              "label": "Upside",
+              "text": "If actual returns are **higher** than assumed, the excess is credited to the subscriber's account and results in enhanced benefits."
+            },
+            {
+              "label": "Investment",
+              "text": "APY money is invested by the pension funds under the pattern PFRDA prescribes for government-sector schemes, mostly government securities and bonds with a limited equity share. The subscriber has **no choice** of fund or asset mix."
+            },
+            {
+              "label": "No inflation link",
+              "text": "The pension is fixed in rupees; it is not indexed to prices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "triple",
+      "title": "The triple benefit on death",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "APY's benefit has three stages, often asked as a sequence:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1. Subscriber",
+              "text": "Guaranteed monthly pension from 60 for life."
+            },
+            {
+              "label": "2. Spouse",
+              "text": "On the subscriber's death, the **same pension** to the spouse for life. The spouse is the **default nominee**."
+            },
+            {
+              "label": "3. Nominee",
+              "text": "After both have died, the **accumulated corpus as at age 60** is returned to the nominee."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the subscriber dies **before 60**, the spouse may continue contributing for the remaining period and then receive the pension, or take the accumulated amount and close the account."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sunita joins APY at 18 for the ₹3,000 slab. What does she pay each month, for how long, and what do her family receive after her?",
+          "steps": [
+            "Entry at 18: ₹42 per ₹1,000 of pension, so ₹42 x 3 = ₹126 a month.",
+            "She contributes until 60: 60 - 18 = 42 years.",
+            "From 60 she gets ₹3,000 a month for life; after her, her spouse gets ₹3,000 a month for life.",
+            "After both die, the nominee receives ₹1.7 lakh x 3 = ₹5.1 lakh."
+          ],
+          "answer": "₹126 a month for 42 years; ₹3,000 pension to her and then her spouse; ₹5.1 lakh to the nominee."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Slabs against other guaranteed pensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Pension",
+            "Entry age",
+            "Who contributes"
+          ],
+          "rows": [
+            [
+              "Atal Pension Yojana",
+              "₹1,000 to ₹5,000 a month from 60",
+              "18 to 40",
+              "Subscriber (government co-contribution only for early joiners)"
+            ],
+            [
+              "PM Shram Yogi Maan-dhan",
+              "₹3,000 a month from 60",
+              "18 to 40",
+              "Subscriber and Central Government, equally"
+            ],
+            [
+              "EPS, 1995 (minimum)",
+              "₹1,000 a month",
+              "EPF members",
+              "Employer 8.33% of wages; Central Government 1.16%"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "APY corpus",
+            "definition": "Indicative amount, ₹1.7 lakh per ₹1,000 pension, returned to the nominee after subscriber and spouse die."
+          },
+          "b": {
+            "term": "APY pension",
+            "definition": "Monthly amount, ₹1,000 to ₹5,000, paid to the subscriber and then the spouse for life."
+          },
+          "difference": "Pension is paid twice over (subscriber, spouse); corpus is paid once, last.",
+          "test": "Is the amount in lakh and paid to a nominee? It is the corpus.",
+          "common_error": "Saying the spouse receives the corpus on the subscriber's death; the spouse receives the pension."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum guaranteed pension under APY: ₹5,000 a month (distractors ₹3,000, ₹10,000)."
+            },
+            {
+              "angle": "Corpus for the ₹5,000 slab: ₹8.5 lakh; for ₹1,000: ₹1.7 lakh."
+            },
+            {
+              "angle": "Monthly contribution at 18 for ₹5,000: ₹210; at 40: ₹1,454."
+            },
+            {
+              "angle": "Default nominee: the spouse, who gets the same pension, not the corpus."
+            },
+            {
+              "angle": "Shortfall in returns is borne by the Government of India, not PFRDA or the pension fund."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

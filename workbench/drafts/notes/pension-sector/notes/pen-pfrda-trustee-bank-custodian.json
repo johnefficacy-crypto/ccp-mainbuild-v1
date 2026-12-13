@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-pfrda-trustee-bank-custodian",
+  "title": "Trustee Bank and custodian: who holds NPS cash and securities",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "PFRDA & Regulatory Architecture",
+    "topic_id": "8bb91a36-36a2-4b41-b583-dcbe232eb527",
+    "microtopic_id": "67a1336c-4f6c-4d01-a27a-c3936f3b7bee",
+    "microtopic_name": "Trustee Bank and Custodian"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA (Trustee Bank) Regulations, 2015",
+    "PFRDA (Custodian of Securities) Regulations, 2015",
+    "NPS Trust: list of intermediaries"
+  ],
+  "one_line": "The Trustee Bank (Axis Bank) holds and moves NPS cash on the CRA's instructions; the custodian holds the securities; both hold in the name of NPS Trust.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tb",
+      "prompt": "Which bank is the Trustee Bank for NPS?",
+      "answer": "Axis Bank (Bank of India held the role until 2015).",
+      "section_key": "trustee-bank"
+    },
+    {
+      "key": "tb-role",
+      "prompt": "What is the Trustee Bank's core function?",
+      "answer": "Receive contributions, pool them, and remit funds to pension funds, annuity providers and subscribers as instructed by the CRA.",
+      "section_key": "trustee-bank"
+    },
+    {
+      "key": "cust-role",
+      "prompt": "What does the custodian do?",
+      "answer": "Holds the securities bought by pension funds, settles trades and collects corporate benefits, in the name of NPS Trust.",
+      "section_key": "custodian"
+    },
+    {
+      "key": "cust-reg",
+      "prompt": "What registration must the custodian hold besides PFRDA's?",
+      "answer": "Registration with SEBI as a custodian.",
+      "section_key": "custodian"
+    },
+    {
+      "key": "name",
+      "prompt": "In whose name are NPS bank accounts and securities held?",
+      "answer": "NPS Trust.",
+      "section_key": "context"
+    },
+    {
+      "key": "instructions",
+      "prompt": "On whose instructions does the Trustee Bank transfer funds to pension funds?",
+      "answer": "The CRA's settlement instructions.",
+      "section_key": "trustee-bank"
+    },
+    {
+      "key": "first-cust",
+      "prompt": "Which entity was the original custodian of NPS?",
+      "answer": "Stock Holding Corporation of India Ltd (SHCIL).",
+      "section_key": "custodian"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Separating the money from the manager",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In NPS the entity that decides where to invest (the pension fund) never holds the cash or the securities. Cash sits with the **Trustee Bank**; securities sit with the **custodian**. Both are registered with PFRDA under **Section 27** of the PFRDA Act, both act under agreements with **NPS Trust**, and both hold assets **in the Trust's name**. The separation means that a failure or fraud at one intermediary cannot, by itself, reach subscribers' assets. Each has its own regulations of 2015."
+        }
+      ]
+    },
+    {
+      "key": "trustee-bank",
+      "title": "Trustee Bank",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Trustee Bank is a scheduled commercial bank selected by PFRDA for a fixed term. **Bank of India** was the first; **Axis Bank** has held the role since **1 July 2015**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Collection",
+              "text": "Receives contributions from government nodal offices, POPs, eNPS and D-Remit into NPS Trust collection accounts."
+            },
+            {
+              "label": "Confirmation",
+              "text": "Reports funds received to the CRA, which matches them with the contribution files."
+            },
+            {
+              "label": "Remittance to pension funds",
+              "text": "On the **CRA's settlement instruction**, transfers the pooled amount to each pension fund's scheme account for investment."
+            },
+            {
+              "label": "Outward payments",
+              "text": "Receives redemption money from pension funds and pays subscribers (lump sum, partial withdrawal) and **Annuity Service Providers**."
+            },
+            {
+              "label": "Returns",
+              "text": "Sends back unidentified or excess remittances."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-trustee-bank",
+              "claim": "Trustee Bank for NPS",
+              "value": "Axis Bank Ltd",
+              "as_of": "2015-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "custodian",
+      "title": "Custodian of securities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The custodian must be a **SEBI-registered custodian** that also holds PFRDA registration. **Stock Holding Corporation of India (SHCIL)** was the original custodian; **Deutsche Bank AG** took over the role in 2021-22."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Safekeeping",
+              "text": "Holds government securities, bonds and shares in dematerialised form for each scheme, in the name of NPS Trust."
+            },
+            {
+              "label": "Settlement",
+              "text": "Settles the pension funds' purchases and sales with clearing corporations and counterparties."
+            },
+            {
+              "label": "Corporate actions",
+              "text": "Collects interest, dividends, redemptions, bonus and rights for the schemes."
+            },
+            {
+              "label": "Reporting",
+              "text": "Reconciles holdings with pension funds and reports to NPS Trust."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-custodian",
+              "claim": "Custodian of securities for NPS",
+              "value": "Deutsche Bank AG",
+              "as_of": "2021-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "flow",
+      "title": "The fund flow, step by step",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Who acts",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1",
+              "Nodal office or POP",
+              "Uploads the contribution file to the CRA; remits money to the Trustee Bank"
+            ],
+            [
+              "2",
+              "Trustee Bank",
+              "Confirms receipt of funds to the CRA"
+            ],
+            [
+              "3",
+              "CRA",
+              "Matches funds and records; nets purchases and redemptions; issues settlement instructions"
+            ],
+            [
+              "4",
+              "Trustee Bank",
+              "Transfers funds to pension funds' scheme accounts"
+            ],
+            [
+              "5",
+              "Pension fund",
+              "Invests; securities are delivered to the custodian"
+            ],
+            [
+              "6",
+              "Pension fund and CRA",
+              "NAV declared; units credited to the PRAN"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On one day the Trustee Bank receives ₹500 crore of contributions for pension fund X, while X's subscribers have withdrawal requests of ₹120 crore. What does the Trustee Bank remit, and to whom?",
+          "steps": [
+            "The CRA nets inflows and outflows scheme-wise for X.",
+            "Net amount due to X = 500 - 120 = ₹380 crore.",
+            "The Trustee Bank transfers ₹380 crore to X's scheme accounts on the CRA's instruction.",
+            "The ₹120 crore of withdrawals is paid by the Trustee Bank to subscribers and annuity providers."
+          ],
+          "answer": "₹380 crore to pension fund X; ₹120 crore to subscribers and annuity providers."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Trustee Bank against NPS Trust",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trustee Bank",
+            "definition": "A commercial bank that provides banking services to NPS: collection and transfer of funds."
+          },
+          "b": {
+            "term": "NPS Trust",
+            "definition": "The trust that owns NPS assets and supervises intermediaries, including the Trustee Bank."
+          },
+          "difference": "The bank is a service provider; the Trust is the owner.",
+          "test": "Does the answer need a bank's name (Axis Bank)? Then Trustee Bank.",
+          "common_error": "Treating the Trustee Bank as a trustee of subscribers; trusteeship lies with the Board of NPS Trust."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the Trustee Bank earn interest on NPS money?",
+              "a": "Funds are meant to pass through within the settlement cycle, not to rest with the bank; delays beyond the prescribed time attract compensation to subscribers under PFRDA's rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trustee Bank of NPS: Axis Bank (distractors: SBI, Bank of India, HDFC Bank)."
+            },
+            {
+              "angle": "Custodian holds securities; Trustee Bank holds cash; CRA holds records."
+            },
+            {
+              "angle": "Assets are held in the name of NPS Trust, not PFRDA or the pension fund."
+            },
+            {
+              "angle": "The Trustee Bank acts on the instructions of the CRA."
+            },
+            {
+              "angle": "The custodian must be registered with SEBI as well as PFRDA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

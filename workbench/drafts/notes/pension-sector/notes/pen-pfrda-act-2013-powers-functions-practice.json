@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-pfrda-act-2013-powers-functions-practice",
+  "title": "PFRDA in practice: how the Authority uses its powers",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "PFRDA & Regulatory Architecture",
+    "topic_id": "8bb91a36-36a2-4b41-b583-dcbe232eb527",
+    "microtopic_id": "ae3d406e-d3f7-43df-95e5-78a621cfc421",
+    "microtopic_name": "PFRDA Act 2013 — powers and functions"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013): Sections 12, 14, 20 to 23, 27, 28, 36",
+    "PFRDA regulations, 2015 onwards (Pension Fund; CRA; Trustee Bank; Custodian; NPS Trust; Point of Presence; Exits and Withdrawals; Redressal of Subscriber Grievance)",
+    "PFRDA Annual Report 2024-25"
+  ],
+  "one_line": "Under Section 14 of the PFRDA Act, 2013 (in force 1 February 2014) PFRDA regulates NPS and other unregulated pension schemes, registers intermediaries and can penalise up to ₹1 crore or five times the gain.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "in-force",
+      "prompt": "When did the PFRDA Act, 2013 come into force?",
+      "answer": "1 February 2014.",
+      "section_key": "context"
+    },
+    {
+      "key": "s14",
+      "prompt": "Which section sets out PFRDA's duties, powers and functions?",
+      "answer": "Section 14.",
+      "section_key": "functions"
+    },
+    {
+      "key": "s12",
+      "prompt": "To which schemes does the Act apply (Section 12)?",
+      "answer": "NPS and any other pension scheme not regulated by any other enactment.",
+      "section_key": "context"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the maximum penalty under Section 28?",
+      "answer": "₹1 crore or five times the profits made from the default, whichever is higher.",
+      "section_key": "enforcement"
+    },
+    {
+      "key": "appeal",
+      "prompt": "Where does an appeal against a PFRDA order lie?",
+      "answer": "The Securities Appellate Tribunal, within 45 days; then the Supreme Court.",
+      "section_key": "enforcement"
+    },
+    {
+      "key": "members",
+      "prompt": "What is the composition of PFRDA?",
+      "answer": "A Chairperson, three whole-time members and three part-time members, appointed by the Central Government.",
+      "section_key": "context"
+    },
+    {
+      "key": "civil-court",
+      "prompt": "What civil-court powers does PFRDA have?",
+      "answer": "Discovery and production of books, summoning and examining persons on oath, and inspection of records of intermediaries.",
+      "section_key": "functions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From interim body to statutory regulator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PFRDA worked from **2003** as an interim regulator created by executive resolution. The **PFRDA Act, 2013** received assent in September 2013 and came into force on **1 February 2014**, giving it statutory powers. The Authority consists of a **Chairperson, three whole-time members and three part-time members** appointed by the Central Government, functions under the Department of Financial Services, Ministry of Finance, and has its head office in New Delhi. Under **Section 12** the Act applies to **NPS** and to **any other pension scheme not regulated by any other enactment**; EPF, EPS and insurers' pension plans are therefore outside it. This note looks at how the powers are used; the text of the Act is covered in the financial-sector-acts notes on PFRDA's constitution, functions, penalties and appeals."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pfrda-chairperson",
+              "claim": "Chairperson of PFRDA",
+              "value": "S. Ramann",
+              "as_of": "2025-06-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Section 14: duties and powers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 14(1) casts a duty on the Authority to **regulate, promote and ensure the orderly growth of NPS and pension schemes** and to **protect subscribers' interests**. Section 14(2) lists the powers, which fall into four groups:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulate schemes",
+              "text": "Approve schemes, their terms and the norms for managing the corpus, including investment guidelines."
+            },
+            {
+              "label": "Register intermediaries",
+              "text": "Register and regulate the CRA, pension funds, Trustee Bank, custodian, POPs and others; no intermediary may operate without a certificate under **Section 27**."
+            },
+            {
+              "label": "Protect subscribers",
+              "text": "Ensure safety of contributions, keep costs reasonable, set up grievance redressal, and educate subscribers."
+            },
+            {
+              "label": "Supervise",
+              "text": "Call for information, **inspect, inquire, investigate and audit** intermediaries; levy fees; adjudicate disputes between intermediaries and subscribers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For these purposes the Authority has the **powers of a civil court** in respect of discovery and production of books of account, summoning and examining persons on oath, and inspection of records."
+        }
+      ]
+    },
+    {
+      "key": "regulations",
+      "title": "How the powers appear as regulations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Instrument",
+            "What it fixes"
+          ],
+          "rows": [
+            [
+              "Fund management",
+              "Pension Fund Regulations, 2015; investment guidelines",
+              "Sponsor eligibility, fee caps, asset-class limits"
+            ],
+            [
+              "Recordkeeping",
+              "CRA Regulations, 2015",
+              "Functions, service standards, charges"
+            ],
+            [
+              "Money and securities",
+              "Trustee Bank and Custodian Regulations, 2015",
+              "Fund flow timelines, safekeeping"
+            ],
+            [
+              "Ownership",
+              "NPS Trust Regulations, 2015",
+              "Trustees' duties, oversight of pension funds"
+            ],
+            [
+              "Distribution",
+              "Point of Presence Regulations, 2018",
+              "Who may enrol subscribers; POP charges"
+            ],
+            [
+              "Benefits",
+              "Exits and Withdrawals Regulations, 2015",
+              "Annuity and lump-sum shares, partial withdrawals"
+            ],
+            [
+              "Complaints",
+              "Redressal of Subscriber Grievance Regulations, 2015",
+              "Timelines, escalation, Ombudsman"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A subscriber's complaint goes first to the intermediary concerned through the central grievance system, then to **NPS Trust**, and finally to the **Ombudsman** appointed by PFRDA."
+        }
+      ]
+    },
+    {
+      "key": "enforcement",
+      "title": "Enforcement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directions",
+              "text": "The Authority can issue directions to intermediaries, pass **cease-and-desist** orders, and suspend or cancel registration."
+            },
+            {
+              "label": "Penalty",
+              "text": "Under **Section 28**, a person who contravenes the Act, rules or regulations is liable to a penalty up to **₹1 crore or five times the profits made** from the contravention, **whichever is higher**, imposed by an adjudicating officer."
+            },
+            {
+              "label": "Appeal",
+              "text": "Orders are appealable to the **Securities Appellate Tribunal within 45 days** (**Section 36**), and from there to the **Supreme Court** on a question of law."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An intermediary makes a profit of ₹30 lakh by a practice that violates PFRDA regulations. A second intermediary makes ₹4 crore by a similar violation. What is the maximum penalty in each case?",
+          "steps": [
+            "Case 1: five times ₹30 lakh = ₹1.5 crore; compare with ₹1 crore; the higher is ₹1.5 crore.",
+            "Case 2: five times ₹4 crore = ₹20 crore; compare with ₹1 crore; the higher is ₹20 crore.",
+            "Had the profit been ₹10 lakh, five times is ₹50 lakh and the ₹1 crore limb would govern."
+          ],
+          "answer": "Up to ₹1.5 crore and up to ₹20 crore respectively."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "PFRDA against EPFO",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PFRDA",
+            "definition": "Statutory regulator of NPS, APY and unregulated pension schemes; it regulates intermediaries and does not itself run the funds."
+          },
+          "b": {
+            "term": "EPFO",
+            "definition": "Statutory body under the Labour Ministry that itself administers EPF, EPS and EDLI for covered establishments."
+          },
+          "difference": "PFRDA regulates others; EPFO runs its own schemes.",
+          "test": "Is the scheme identified by a PRAN (PFRDA) or a UAN (EPFO)?",
+          "common_error": "Assuming PFRDA regulates EPF because both are pensions."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does PFRDA regulate UPS and APY?",
+              "a": "It operates them: both run on the NPS architecture under PFRDA regulations, though the benefit promises are made by the Central Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PFRDA Act in force from 1 February 2014 (distractors: 2003, 1 January 2004, 2013)."
+            },
+            {
+              "angle": "Composition: Chairperson + 3 whole-time + 3 part-time members."
+            },
+            {
+              "angle": "Duties, powers and functions: Section 14; application of the Act: Section 12."
+            },
+            {
+              "angle": "Maximum penalty: ₹1 crore or five times the profit, whichever is higher."
+            },
+            {
+              "angle": "Appellate body: Securities Appellate Tribunal (not a separate pension tribunal)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

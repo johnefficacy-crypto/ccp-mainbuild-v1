@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-schemes-financial-inclusion",
+  "title": "Financial inclusion schemes: Jan Dhan, JAM and the FI-Index",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Central Government Schemes in the Financial Sector",
+    "topic_id": "c0ec6d75-0495-4bdd-b47e-1f0cb7f5f6e3",
+    "microtopic_id": "b15890c8-9099-4526-bcee-4599579ce183",
+    "microtopic_name": "Financial inclusion schemes"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Financial Services: Pradhan Mantri Jan Dhan Yojana mission document and progress reports",
+    "RBI press release on the Financial Inclusion Index for March 2025 (July 2025)",
+    "National Strategy for Financial Inclusion 2019-2024 and 2025-30"
+  ],
+  "one_line": "PMJDY, launched 28 August 2014, gives a zero-balance account with a RuPay card carrying ₹2 lakh accident cover and overdraft up to ₹10,000; RBI's FI-Index stood at 67.0 in March 2025.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PMJDY launched?",
+      "answer": "28 August 2014 (announced on 15 August 2014).",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "od",
+      "prompt": "What is the overdraft limit in a PMJDY account?",
+      "answer": "₹10,000 (earlier ₹5,000); up to ₹2,000 without conditions.",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "cover",
+      "prompt": "What accident insurance comes with the RuPay card?",
+      "answer": "₹2 lakh for accounts opened after 28 August 2018; ₹1 lakh for earlier accounts.",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "fi-index",
+      "prompt": "What was RBI's FI-Index for March 2025?",
+      "answer": "67.0 (64.2 in March 2024).",
+      "section_key": "index"
+    },
+    {
+      "key": "weights",
+      "prompt": "What are the three sub-indices of the FI-Index and their weights?",
+      "answer": "Access 35%, usage 45%, quality 20%.",
+      "section_key": "index"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and mobile numbers, linked to deliver direct benefit transfers.",
+      "section_key": "jam"
+    },
+    {
+      "key": "focus",
+      "prompt": "How did PMJDY's target change in 2018?",
+      "answer": "From every household to every unbanked adult.",
+      "section_key": "pmjdy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What inclusion means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Financial inclusion is access to, and use of, **affordable formal financial services**: a bank account, payments, credit, insurance and pension. India's approach since 2014 has been account-first: open accounts for everyone (PMJDY), link them to identity and phone (**JAM**), route government payments through them (**DBT**), and then layer insurance, pension and credit on top. Related notes: the finance note on the FI-Index and schemes and the economic-and-social-issues note on Jan Dhan; credit and insurance schemes have their own notes in this subject."
+        }
+      ]
+    },
+    {
+      "key": "pmjdy",
+      "title": "Pradhan Mantri Jan Dhan Yojana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Account",
+              "Basic savings bank deposit account; no minimum balance"
+            ],
+            [
+              "Card",
+              "RuPay debit card with accident insurance of ₹2 lakh (₹1 lakh for accounts opened up to 28 August 2018)"
+            ],
+            [
+              "Overdraft",
+              "Up to ₹10,000; first ₹2,000 without conditions; for account holders aged 18 to 65"
+            ],
+            [
+              "Target",
+              "Every household (2014); every unbanked adult (from 2018, when the scheme was extended without end date)"
+            ],
+            [
+              "Channel",
+              "Bank branches and business correspondents (Bank Mitras)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At its eleventh anniversary in **August 2025** the scheme had over **56 crore accounts** with deposits of about **₹2.68 lakh crore**; a majority of account holders are women and about two-thirds of accounts are in rural and semi-urban areas."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjdy-accounts",
+              "claim": "PMJDY accounts / deposits",
+              "value": "Over 56 crore accounts; about ₹2.68 lakh crore",
+              "as_of": "2025-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "pmjdy-overdraft",
+              "claim": "Overdraft limit in PMJDY accounts",
+              "value": "₹10,000",
+              "as_of": "2018-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jam",
+      "title": "JAM and what rides on it",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Direct Benefit Transfer",
+              "text": "Subsidies and wages paid straight into Aadhaar-seeded accounts, cutting leakage."
+            },
+            {
+              "label": "Jan Suraksha",
+              "text": "PMJJBY, PMSBY and APY, premiums auto-debited from the account (see the note on insurance and pension schemes)."
+            },
+            {
+              "label": "Credit",
+              "text": "MUDRA, Stand-Up India, PM SVANidhi and Kisan Credit Card."
+            },
+            {
+              "label": "Payments",
+              "text": "UPI, RuPay and the Aadhaar-enabled Payment System at business-correspondent points; India Post Payments Bank (2018) uses the postal network."
+            },
+            {
+              "label": "Literacy",
+              "text": "Centres for Financial Literacy and the National Strategy for Financial Education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "index",
+      "title": "Measuring inclusion: RBI's FI-Index",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI publishes a composite **Financial Inclusion Index** every July for the preceding March. It runs from **0 to 100**, covers banking, investments, insurance, postal and pension sectors, uses **97 indicators**, and has **no base year**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Sub-index",
+            "Weight",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Access",
+              "35%",
+              "Supply-side availability: branches, BCs, accounts"
+            ],
+            [
+              "Usage",
+              "45%",
+              "Actual use: savings, credit, insurance, transactions"
+            ],
+            [
+              "Quality",
+              "20%",
+              "Financial literacy, consumer protection, inequality in service"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fi-index-mar25",
+              "claim": "RBI Financial Inclusion Index",
+              "value": "67.0 (March 2025); 64.2 (March 2024)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "RBI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Suppose the sub-indices are access 75, usage 60 and quality 70. What is the weighted composite?",
+          "steps": [
+            "Access: 75 x 0.35 = 26.25.",
+            "Usage: 60 x 0.45 = 27.00.",
+            "Quality: 70 x 0.20 = 14.00.",
+            "Sum = 26.25 + 27.00 + 14.00."
+          ],
+          "answer": "67.25. Usage carries the largest weight, so it moves the index most."
+        }
+      ]
+    },
+    {
+      "key": "strategy",
+      "title": "Strategy documents",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NSFI 2019-2024",
+              "text": "Prepared by RBI under the Financial Stability and Development Council: universal access within 5 km, a basic bouquet of services, livelihood linkage, literacy, grievance redress."
+            },
+            {
+              "label": "NSFI 2025-30",
+              "text": "The successor strategy, released in December 2025, shifts emphasis from access to **usage and quality**."
+            },
+            {
+              "label": "Saturation drives",
+              "text": "Periodic campaigns to enrol account holders in the Jan Suraksha schemes and to re-verify KYC of old accounts."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMJDY account",
+            "definition": "A BSBD account opened under the scheme, with RuPay accident cover and overdraft eligibility."
+          },
+          "b": {
+            "term": "Ordinary BSBD account",
+            "definition": "The no-frills account every bank must offer under RBI rules; no scheme insurance or overdraft."
+          },
+          "difference": "The PMJDY add-ons: insurance cover and overdraft.",
+          "test": "Does the account carry the scheme's RuPay cover and ₹10,000 overdraft?",
+          "common_error": "Treating the overdraft as an entitlement for all; it is at the bank's discretion beyond ₹2,000."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMJDY launch date: 28 August 2014."
+            },
+            {
+              "angle": "Overdraft: ₹10,000; accident cover ₹2 lakh."
+            },
+            {
+              "angle": "FI-Index: published by RBI, annually in July, value 67.0 for March 2025."
+            },
+            {
+              "angle": "Highest-weighted sub-index: usage, 45%."
+            },
+            {
+              "angle": "JAM expands to Jan Dhan, Aadhaar, Mobile."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

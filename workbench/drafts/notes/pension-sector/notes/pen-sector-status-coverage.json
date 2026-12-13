@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-sector-status-coverage",
+  "title": "Pension sector in India: structure, coverage and the gap",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Pension Sector in India",
+    "topic_id": "92617163-86c0-4601-b355-3659b3ac7f0d",
+    "microtopic_id": "fb118ab0-dd76-4198-b100-b690834c337a",
+    "microtopic_name": "Status and coverage of the pension sector"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA Annual Report 2024-25 and PFRDA monthly pension bulletin",
+    "UNFPA and IIPS: India Ageing Report 2023",
+    "Project OASIS report (Dave Committee), 2000; Union Budget 2025-26 speech (forum for pension products)"
+  ],
+  "one_line": "India's pension system is fragmented across PFRDA, EPFO, insurers and tax-funded social pensions; NPS and APY together held about ₹14.4 lakh crore at March 2025, while most informal workers remain uncovered.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "aum",
+      "prompt": "What was the combined AUM of NPS and APY at 31 March 2025?",
+      "answer": "About ₹14.43 lakh crore.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "elderly",
+      "prompt": "What share of India's population is aged 60 and above, and what is projected for 2050?",
+      "answer": "About 10.5% in 2022 (149 million); about 20.8% (347 million) by 2050.",
+      "section_key": "need"
+    },
+    {
+      "key": "oasis",
+      "prompt": "Which report laid the ground for NPS?",
+      "answer": "Project OASIS (Old Age Social and Income Security), the Dave Committee report of 2000.",
+      "section_key": "history"
+    },
+    {
+      "key": "regulators",
+      "prompt": "Who regulates which pension product?",
+      "answer": "PFRDA: NPS and APY. EPFO (Labour Ministry): EPF and EPS. IRDAI: insurers' pension and annuity plans. SEBI: mutual fund retirement schemes.",
+      "section_key": "structure"
+    },
+    {
+      "key": "apy-count",
+      "prompt": "What enrolment milestone did APY cross in 2025?",
+      "answer": "8 crore gross enrolments, in July 2025.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "forum",
+      "prompt": "What did Budget 2025-26 announce for pension products?",
+      "answer": "A forum for regulatory coordination and development of pension products.",
+      "section_key": "structure"
+    },
+    {
+      "key": "pillars",
+      "prompt": "Which pillar of the World Bank framework do tax-funded social pensions such as IGNOAPS form?",
+      "answer": "Pillar zero: non-contributory basic pension.",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "need",
+      "title": "Why coverage matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India is ageing while still a lower-middle-income country. The **India Ageing Report 2023** (UNFPA and IIPS) puts persons aged **60 and above at 149 million, 10.5% of the population, in 2022**, rising to **347 million, 20.8%, by 2050**. The 2011 Census counted 10.38 crore elderly, 8.6%. Joint-family support is weakening, life expectancy at 60 is rising, and roughly **nine in ten workers are in informal employment** with no employer-run retirement plan. A pension system therefore has to reach people who have irregular incomes and no payroll through which to deduct contributions."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "india-60plus-share",
+              "claim": "Population aged 60 and above, India",
+              "value": "149 million, 10.5% of population (2022)",
+              "as_of": "2023-09-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "UNFPA / IIPS, India Ageing Report 2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "How the system evolved",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Before 2004",
+              "text": "Civil servants had a defined-benefit pension paid from current revenue; organised private workers had EPF (1952) and EPS (1995); others relied on small savings and family."
+            },
+            {
+              "label": "2000",
+              "text": "**Project OASIS**, chaired by S. A. Dave, recommended individual-account, defined-contribution pensions open to all."
+            },
+            {
+              "label": "2003-04",
+              "text": "An interim PFRDA was set up in 2003; **NPS** began for Central Government recruits from **1 January 2004**."
+            },
+            {
+              "label": "2009-15",
+              "text": "NPS opened to all citizens (1 May 2009); NPS Lite and Swavalamban (2010); PFRDA Act passed in 2013, in force **1 February 2014**; **APY** in 2015."
+            },
+            {
+              "label": "2025",
+              "text": "Unified Pension Scheme for Central Government employees from **1 April 2025**; exit rules liberalised and a Multiple Scheme Framework introduced for non-government subscribers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "A fragmented structure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Schemes",
+            "Regulator or administrator"
+          ],
+          "rows": [
+            [
+              "Pillar zero: social pension",
+              "National Social Assistance Programme (IGNOAPS and others)",
+              "Ministry of Rural Development; States"
+            ],
+            [
+              "Mandatory, organised private sector",
+              "EPF, EPS, EDLI",
+              "EPFO, Ministry of Labour and Employment"
+            ],
+            [
+              "Government employees",
+              "Old Pension Scheme; NPS; UPS",
+              "Governments; PFRDA for NPS and UPS operations"
+            ],
+            [
+              "Voluntary, individual",
+              "NPS All Citizen and Corporate, APY",
+              "PFRDA"
+            ],
+            [
+              "Voluntary, insurance and funds",
+              "Annuity and pension plans; superannuation funds; retirement mutual funds; PPF",
+              "IRDAI; SEBI; Ministry of Finance"
+            ],
+            [
+              "Contributory schemes for informal workers",
+              "PM-SYM, PM-KMY, NPS-Traders",
+              "Ministries of Labour and Agriculture"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No single regulator covers the field. PFRDA's remit under **Section 12 of the PFRDA Act** is NPS and pension schemes **not regulated by any other law**. To address overlaps, the **Union Budget 2025-26** announced a **forum for regulatory coordination and development of pension products**."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Size of the PFRDA-regulated segment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NPS and APY assets have grown at well over 20% a year, driven by government-sector contributions and market gains. Government employees hold the bulk of the **assets**; APY holds the bulk of the **accounts**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-apy-aum-mar25",
+              "claim": "Combined AUM of NPS and APY",
+              "value": "₹14.43 lakh crore",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "apy-enrolment-8cr",
+              "claim": "APY gross enrolments",
+              "value": "Crossed 8 crore",
+              "as_of": "2025-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "NPS and APY assets were about ₹11.73 lakh crore at March 2024 and ₹14.43 lakh crore at March 2025. What was the growth rate?",
+          "steps": [
+            "Increase = 14.43 - 11.73 = ₹2.70 lakh crore.",
+            "Growth = 2.70 / 11.73 = 0.230."
+          ],
+          "answer": "About 23% in the year."
+        }
+      ]
+    },
+    {
+      "key": "gap",
+      "title": "The coverage gap and the policy response",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Informal workers",
+              "text": "APY, PM-SYM and PM-KMY offer low, fixed pensions with government support, but persistency of contributions is a problem."
+            },
+            {
+              "label": "Adequacy",
+              "text": "APY's ceiling is ₹5,000 a month and is not indexed; the EPS minimum pension is ₹1,000 a month."
+            },
+            {
+              "label": "Leakage",
+              "text": "Pre-retirement withdrawals from provident funds reduce what is left at 60."
+            },
+            {
+              "label": "Annuity market",
+              "text": "Compulsory annuitisation depends on a thin annuity market with low yields; hence the 2025 easing of annuity requirements for non-government NPS subscribers."
+            },
+            {
+              "label": "Portability",
+              "text": "PRAN is portable; EPF uses the Universal Account Number; the two systems are not integrated."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coverage",
+            "definition": "The share of workers or elderly who are members of, or draw from, a pension scheme."
+          },
+          "b": {
+            "term": "Adequacy",
+            "definition": "Whether the pension paid replaces enough of pre-retirement income to sustain living standards."
+          },
+          "difference": "Coverage counts people; adequacy measures the amount each gets.",
+          "test": "Is the statistic a number of accounts, or a rupee pension or replacement rate?",
+          "common_error": "Reading 8 crore APY enrolments as proof of adequate old-age income."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Share of 60-plus population: 10.5% in 2022, projected 20.8% by 2050."
+            },
+            {
+              "angle": "Report behind NPS: Project OASIS, 2000 (distractors: Narasimham, Malhotra committees)."
+            },
+            {
+              "angle": "PFRDA Act in force from 1 February 2014; NPS began 1 January 2004."
+            },
+            {
+              "angle": "EPF and EPS are administered by EPFO, not PFRDA."
+            },
+            {
+              "angle": "Budget 2025-26: forum for regulatory coordination and development of pension products."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

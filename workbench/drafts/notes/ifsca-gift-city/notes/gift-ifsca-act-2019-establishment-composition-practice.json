@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsca-act-2019-establishment-composition-practice",
+  "title": "IFSCA: establishment and who sits on the Authority",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSCA Act & Authority",
+    "topic_id": "7f2352ff-ebfb-4ea7-b9d1-cb385da45f67",
+    "microtopic_id": "b77e7e84-163c-4a38-95b3-6c6ba6729d6d",
+    "microtopic_name": "IFSCA Act 2019 — establishment and composition"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019 (50 of 2019), Sections 4 to 6",
+    "Ministry of Finance notifications establishing IFSCA (27 April 2020) and appointing its Chairperson",
+    "IFSCA Annual Report 2024-25"
+  ],
+  "one_line": "IFSCA, established on 27 April 2020 under the IFSCA Act, 2019, has nine members: a Chairperson, one nominee each of RBI, SEBI, IRDAI and PFRDA, two Finance Ministry officials and two other members.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "assent",
+      "prompt": "When did the IFSCA Act, 2019 receive assent?",
+      "answer": "19 December 2019.",
+      "section_key": "context"
+    },
+    {
+      "key": "established",
+      "prompt": "When and where was IFSCA established?",
+      "answer": "27 April 2020; head office at GIFT City, Gandhinagar.",
+      "section_key": "context"
+    },
+    {
+      "key": "strength",
+      "prompt": "How many members does the Authority have, including the Chairperson?",
+      "answer": "Nine.",
+      "section_key": "composition"
+    },
+    {
+      "key": "nominees",
+      "prompt": "Which regulators nominate a member each?",
+      "answer": "RBI, SEBI, IRDAI and PFRDA; their nominees are ex officio members.",
+      "section_key": "composition"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the term of the Chairperson and appointed members?",
+      "answer": "Three years, with eligibility for reappointment.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "age",
+      "prompt": "What are the age limits?",
+      "answer": "Chairperson up to 65; a whole-time member up to 62.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "first-chair",
+      "prompt": "Who was the first Chairperson of IFSCA?",
+      "answer": "Injeti Srinivas, appointed in July 2020.",
+      "section_key": "tenure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A regulator built from four",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **International Financial Services Centres Authority Act, 2019** received the President's assent on **19 December 2019**. The Central Government established the Authority on **27 April 2020**, with its **head office in GIFT City, Gandhinagar**; the Act allows offices elsewhere in India and abroad. The Authority is a **body corporate** with perpetual succession and a common seal, able to hold property, contract, sue and be sued. Because it takes over work done by four sectoral regulators, its board is designed to keep each of them in the room. The text of the Act is treated in the financial-sector-acts notes on IFSCA's composition, tenure and meetings; this note concentrates on the structure as it works."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "The nine members",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Seat",
+            "Number",
+            "How filled"
+          ],
+          "rows": [
+            [
+              "Chairperson",
+              "1",
+              "Appointed by the Central Government on the recommendation of a selection committee"
+            ],
+            [
+              "Nominee of RBI",
+              "1",
+              "Ex officio"
+            ],
+            [
+              "Nominee of SEBI",
+              "1",
+              "Ex officio"
+            ],
+            [
+              "Nominee of IRDAI",
+              "1",
+              "Ex officio"
+            ],
+            [
+              "Nominee of PFRDA",
+              "1",
+              "Ex officio"
+            ],
+            [
+              "Officials of the Ministry of Finance",
+              "2",
+              "Nominated by the Central Government, ex officio"
+            ],
+            [
+              "Other members",
+              "2",
+              "Appointed by the Central Government on the selection committee's recommendation; whole-time, full-time or part-time"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So **six of nine** seats are ex officio. Appointed members must be persons of **ability, integrity and standing** with knowledge or experience of financial markets, law, finance, economics or accountancy."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At a meeting of IFSCA the Chairperson, the RBI and SEBI nominees, both Finance Ministry officials and one appointed member are present. How many members are absent, and which regulators are unrepresented?",
+          "steps": [
+            "Full strength = 1 + 4 + 2 + 2 = 9.",
+            "Present = 1 (Chairperson) + 2 (RBI, SEBI) + 2 (Ministry) + 1 (appointed) = 6.",
+            "Absent = 9 - 6 = 3: the IRDAI nominee, the PFRDA nominee and one appointed member."
+          ],
+          "answer": "Three absent; IRDAI and PFRDA are unrepresented."
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure and conditions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Term",
+              "text": "Chairperson and appointed members hold office for **three years** and may be **reappointed**."
+            },
+            {
+              "label": "Age",
+              "text": "No one holds office as Chairperson after **65**, or as a whole-time member after **62**."
+            },
+            {
+              "label": "Ex officio members",
+              "text": "Serve as long as they hold the nominating office or until replaced by the nominating body."
+            },
+            {
+              "label": "Removal",
+              "text": "By the Central Government on stated grounds: insolvency, conviction for an offence involving moral turpitude, physical or mental incapacity, conflicting financial interest, or abuse of position; the member must be heard first."
+            },
+            {
+              "label": "Post-office restriction",
+              "text": "The Chairperson and whole-time members may not, for a period after leaving office, take employment with the Central or a State Government or with a financial institution in an IFSC, without the Central Government's approval."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Chairperson",
+            "From"
+          ],
+          "rows": [
+            [
+              "Injeti Srinivas (first)",
+              "July 2020"
+            ],
+            [
+              "K. Rajaraman",
+              "August 2023"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifsca-chairperson",
+              "claim": "Chairperson of IFSCA",
+              "value": "K. Rajaraman (appointed August 2023 for three years)",
+              "as_of": "2023-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "working",
+      "title": "How the Authority works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meetings",
+              "text": "Decisions are taken by a **majority of members present and voting**; the Chairperson has a **second or casting vote** on a tie."
+            },
+            {
+              "label": "Conflict of interest",
+              "text": "A member with a direct or indirect pecuniary interest in a matter must disclose it and stay out of the decision."
+            },
+            {
+              "label": "Committees",
+              "text": "The Act provides for a **Performance Review Committee** of members to review the Authority's functioning."
+            },
+            {
+              "label": "Staff",
+              "text": "The Authority appoints its own officers and employees; departments mirror the sectors: banking, capital markets, insurance, and development."
+            },
+            {
+              "label": "Accountability",
+              "text": "Annual report and audited accounts are laid before Parliament; the Central Government may issue binding directions on questions of policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "IFSCA's board against other regulators' boards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regulator",
+            "Strength",
+            "Notable feature"
+          ],
+          "rows": [
+            [
+              "IFSCA",
+              "9",
+              "One nominee from each of four regulators"
+            ],
+            [
+              "SEBI",
+              "9",
+              "Chairman, two Finance/Corporate Affairs nominees, one RBI nominee, five others"
+            ],
+            [
+              "IRDAI",
+              "10",
+              "Chairperson, five whole-time and four part-time members"
+            ],
+            [
+              "PFRDA",
+              "7",
+              "Chairperson, three whole-time and three part-time members"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IFSCA member term",
+            "definition": "Three years, reappointment allowed; Chairperson's age limit 65."
+          },
+          "b": {
+            "term": "PFRDA member term",
+            "definition": "Five years; Chairperson's age limit 65, whole-time members 62."
+          },
+          "difference": "IFSCA's term is three years, not five.",
+          "test": "Does the question concern the IFSC regulator? Then three years.",
+          "common_error": "Carrying SEBI's or PFRDA's five-year term over to IFSCA."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total members of IFSCA: nine (distractors seven, ten)."
+            },
+            {
+              "angle": "Regulators represented on IFSCA: RBI, SEBI, IRDAI, PFRDA."
+            },
+            {
+              "angle": "Number of Finance Ministry officials on the Authority: two."
+            },
+            {
+              "angle": "Term of office: three years; Chairperson's age limit 65."
+            },
+            {
+              "angle": "IFSCA established on 27 April 2020; head office GIFT City, Gandhinagar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

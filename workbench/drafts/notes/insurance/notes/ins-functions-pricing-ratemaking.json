@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-functions-pricing-ratemaking",
+  "title": "Insurance pricing: pure premium, loadings and the combined ratio",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Functions Performed by Insurers",
+    "topic_id": "e0e5b038-b3a9-4a36-945c-db01d70a7015",
+    "microtopic_id": "263d8b96-85bb-4653-906a-e802e11dc9b2",
+    "microtopic_name": "Pricing"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IRDAI (Insurance Products) Regulations, 2024 (board-approved product management and pricing policy)",
+    "IRDAI (Expenses of Management, including Commission, of Insurers) Regulations, 2024",
+    "Motor Vehicles Act, 1988, Section 147 (third-party premium notified by the Central Government)"
+  ],
+  "one_line": "A premium is the pure (risk) premium, expected claim frequency times severity, plus loadings for expenses, commission and profit; a combined ratio above 100% means an underwriting loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pure",
+      "prompt": "What is the pure premium?",
+      "answer": "The expected claim cost per unit of exposure: claim frequency multiplied by average claim severity.",
+      "section_key": "components"
+    },
+    {
+      "key": "gross",
+      "prompt": "How is the gross (office) premium derived from the pure premium?",
+      "answer": "Pure premium divided by (1 minus the loading ratio for expenses, commission and profit).",
+      "section_key": "components"
+    },
+    {
+      "key": "life-factors",
+      "prompt": "What are the three main factors in a life premium?",
+      "answer": "Mortality, interest and expenses.",
+      "section_key": "life"
+    },
+    {
+      "key": "combined",
+      "prompt": "What is the combined ratio?",
+      "answer": "Incurred claim (loss) ratio plus expense ratio; below 100% indicates underwriting profit.",
+      "section_key": "ratios"
+    },
+    {
+      "key": "detariff",
+      "prompt": "From when were general insurance tariffs removed in India?",
+      "answer": "1 January 2007.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "motor-tp",
+      "prompt": "Who fixes motor third-party premium rates?",
+      "answer": "The Central Government (Ministry of Road Transport and Highways), in consultation with IRDAI.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "eom",
+      "prompt": "What is the expenses-of-management limit for general and standalone health insurers?",
+      "answer": "30% of gross written premium for general insurers; 35% for standalone health insurers.",
+      "section_key": "regulation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Pricing before the cost is known",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An insurer sells its product before it knows what the product will cost: claims arrive after the premium is fixed. Pricing (ratemaking) is the estimation of that future cost from past data, using the **law of large numbers**: the larger the pool of similar, independent risks, the closer actual losses come to the expected figure. A rate must be **adequate** (enough to pay claims and expenses), **not excessive** and **not unfairly discriminatory** between risks of the same class."
+        }
+      ]
+    },
+    {
+      "key": "components",
+      "title": "Building up a premium",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Exposure unit",
+              "definition": "The unit to which a rate applies: one car-year, ₹1,000 of sum insured, one life-year."
+            },
+            {
+              "term": "Frequency",
+              "definition": "Number of claims per exposure unit."
+            },
+            {
+              "term": "Severity",
+              "definition": "Average cost per claim."
+            },
+            {
+              "term": "Pure (risk) premium",
+              "definition": "Expected claim cost per exposure unit: frequency x severity. Also called burning cost."
+            },
+            {
+              "term": "Loading",
+              "definition": "Additions for expenses of management, commission, contingency margin and profit."
+            },
+            {
+              "term": "Gross (office) premium",
+              "definition": "What the policyholder is charged before tax."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Pure premium",
+          "latex": "\\text{Pure premium} = \\text{Frequency} \\times \\text{Severity} = \\frac{\\text{Total expected losses}}{\\text{Exposure units}}"
+        },
+        {
+          "type": "formula",
+          "label": "Gross premium",
+          "latex": "\\text{Gross premium} = \\frac{\\text{Pure premium}}{1 - \\text{Loading ratio}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A motor own-damage portfolio of 10,000 cars had 800 claims costing ₹2.4 crore in all. Expenses, commission and profit together are to take 25% of the gross premium. What premium should each car pay?",
+          "steps": [
+            "Frequency = 800 / 10,000 = 0.08 claims per car.",
+            "Severity = ₹2.4 crore / 800 = ₹30,000 per claim.",
+            "Pure premium = 0.08 x 30,000 = ₹2,400.",
+            "Gross premium = 2,400 / (1 - 0.25) = 2,400 / 0.75."
+          ],
+          "answer": "₹3,200 per car, before GST."
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "title": "Life insurance pricing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mortality",
+              "text": "Probability of death at each age, from a standard table (Indian Assured Lives Mortality) adjusted for the insurer's experience. For annuities the relevant risk is **longevity**, and annuitant tables are used."
+            },
+            {
+              "label": "Interest",
+              "text": "Premiums are invested, so future claims are **discounted**; a higher assumed rate lowers the premium."
+            },
+            {
+              "label": "Expenses",
+              "text": "Acquisition costs are heavy in the first year; renewal and claim expenses follow."
+            },
+            {
+              "label": "Other assumptions",
+              "text": "Lapse and surrender rates, bonus loading for participating policies, and a margin for adverse deviation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **net premium** covers mortality and interest only; adding expense and profit loadings gives the **office premium**. Premiums are usually **level**: the policyholder overpays relative to risk in early years and underpays later, which creates the reserve the insurer must hold."
+        }
+      ]
+    },
+    {
+      "key": "underwriting",
+      "title": "Underwriting and rating methods",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Class rating",
+              "text": "One rate for all risks in a class (age band, vehicle type, occupancy)."
+            },
+            {
+              "label": "Experience rating",
+              "text": "The class rate is adjusted for the individual risk's own claims record; group health and large commercial risks."
+            },
+            {
+              "label": "Bonus-malus",
+              "text": "Motor **no-claim bonus** rises from 20% to a maximum of 50% of the own-damage premium over five claim-free years."
+            },
+            {
+              "label": "Adverse selection",
+              "text": "Higher-risk persons are keener to insure; underwriting (medical tests, proposal questions, waiting periods) counters it."
+            },
+            {
+              "label": "Moral hazard",
+              "text": "Insurance weakens the incentive to avoid loss; deductibles, co-payment and no-claim bonus counter it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratios",
+      "title": "Did the price work?",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Combined ratio",
+          "latex": "\\text{Combined ratio} = \\frac{\\text{Net incurred claims}}{\\text{Net earned premium}} + \\frac{\\text{Expenses of management} + \\text{net commission}}{\\text{Net written premium}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A combined ratio **below 100%** is an underwriting profit. Above 100%, the insurer depends on **investment income** to stay profitable, which has been the usual position of Indian general insurers."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pure premium",
+            "definition": "Expected claims cost only; no expenses or profit."
+          },
+          "b": {
+            "term": "Gross premium",
+            "definition": "Pure premium plus loadings for expenses, commission, contingencies and profit."
+          },
+          "difference": "The loading: gross premium includes it, pure premium does not.",
+          "test": "Does the figure cover only expected losses? Then it is the pure premium.",
+          "common_error": "Adding the loading as a percentage of pure premium when it is stated as a percentage of gross premium."
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulatory limits on pricing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "De-tariffing",
+              "text": "General insurance rates were fixed by the Tariff Advisory Committee until **1 January 2007**; insurers now price freely on board-approved policy."
+            },
+            {
+              "label": "Motor third party",
+              "text": "Still administered: the **Central Government notifies** base premium rates in consultation with IRDAI."
+            },
+            {
+              "label": "Use and file",
+              "text": "Most products can be launched and filed afterwards; pricing must be signed off by the Appointed Actuary and the product management committee."
+            },
+            {
+              "label": "Expenses of management",
+              "text": "Overall caps replace separate commission limits: **30%** of gross written premium for general insurers and **35%** for standalone health insurers; life insurers have a formula by product type and premium year."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "eom-limit-general",
+              "claim": "Expenses-of-management limit, general insurers",
+              "value": "30% of gross written premium",
+              "as_of": "2023-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "eom-limit-sahi",
+              "claim": "Expenses-of-management limit, standalone health insurers",
+              "value": "35% of gross written premium",
+              "as_of": "2023-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pure premium = frequency x severity; compute from claims data."
+            },
+            {
+              "angle": "Three elements of a life premium: mortality, interest, expenses (distractor: morbidity for life cover)."
+            },
+            {
+              "angle": "Combined ratio above 100% means underwriting loss, not overall loss."
+            },
+            {
+              "angle": "Tariff regime ended on 1 January 2007; motor third-party rates remain notified."
+            },
+            {
+              "angle": "Maximum no-claim bonus on motor own damage: 50%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

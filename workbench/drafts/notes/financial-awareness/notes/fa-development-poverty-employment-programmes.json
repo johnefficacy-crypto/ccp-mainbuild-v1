@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-development-poverty-employment-programmes",
+  "title": "Poverty alleviation and employment generation: measures and programmes",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic & Social Development",
+    "topic_id": "5a56a7cb-ca29-4ac7-b9b7-888bd75563cb",
+    "microtopic_id": "a3da90af-8bfa-457f-94d6-fa7d072fa042",
+    "microtopic_name": "Poverty alleviation and employment generation in India"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Planning Commission press note on poverty estimates 2011-12 (July 2013); NITI Aayog discussion paper on multidimensional poverty since 2005-06 (January 2024)",
+    "Periodic Labour Force Survey Annual Report 2023-24, MoSPI",
+    "Mahatma Gandhi NREGA, 2005; Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025"
+  ],
+  "one_line": "The last official poverty ratio is 21.9% (Tendulkar, 2011-12); NITI Aayog's multidimensional poverty fell to 11.28% by 2022-23, and the rural job guarantee was recast at 125 days in December 2025.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tendulkar",
+      "prompt": "What was the poverty ratio for 2011-12 on the Tendulkar line?",
+      "answer": "21.9% (rural 25.7%, urban 13.7%).",
+      "section_key": "measures"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What does NITI Aayog estimate for multidimensional poverty in 2022-23?",
+      "answer": "11.28%, down from 29.17% in 2013-14; 24.82 crore people escaped.",
+      "section_key": "measures"
+    },
+    {
+      "key": "mgnrega",
+      "prompt": "What did MGNREGA guarantee?",
+      "answer": "100 days of unskilled wage work a year to every rural household that demands it.",
+      "section_key": "employment"
+    },
+    {
+      "key": "vbgramg",
+      "prompt": "What does the 2025 law replacing MGNREGA guarantee?",
+      "answer": "125 days of wage employment a year per rural household.",
+      "section_key": "employment"
+    },
+    {
+      "key": "pmgkay",
+      "prompt": "How long does free foodgrain under PMGKAY run?",
+      "answer": "Five years from 1 January 2024, for about 81.35 crore beneficiaries.",
+      "section_key": "poverty"
+    },
+    {
+      "key": "ur",
+      "prompt": "What was the unemployment rate in PLFS 2023-24?",
+      "answer": "3.2% (usual status, age 15 and above).",
+      "section_key": "employment"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What poverty ratio did the Rangarajan Committee estimate for 2011-12?",
+      "answer": "29.5%.",
+      "section_key": "measures"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two strategies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India attacks poverty in two ways. **Growth-mediated**: faster growth and job creation raise incomes. **Support-led**: the State provides food, work, housing, credit and cash directly. Employment programmes sit in both camps, since a public job is at once income support and work. Poverty measurement is treated in depth in the economic-and-social-issues subject; this note gives the headline measures and the current programmes."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "How poverty is measured",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Estimate"
+          ],
+          "rows": [
+            [
+              "Tendulkar Committee line (official; consumption-based)",
+              "21.9% in 2011-12: rural 25.7%, urban 13.7%; about 27 crore poor"
+            ],
+            [
+              "Rangarajan Committee (2014; not adopted)",
+              "29.5% in 2011-12"
+            ],
+            [
+              "National Multidimensional Poverty Index, NITI Aayog (health, education, living standards; 12 indicators)",
+              "24.85% (2015-16) to 14.96% (2019-21); projected 11.28% in 2022-23"
+            ],
+            [
+              "World Bank extreme poverty (US$ 3 a day, 2021 PPP)",
+              "5.3% in 2022-23, against 27.1% in 2011-12"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No official consumption-poverty ratio has been released after 2011-12. NITI Aayog's paper of January 2024 estimates that **24.82 crore** people left multidimensional poverty between 2013-14 and 2022-23."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "poverty-tendulkar-2011-12",
+              "claim": "Poverty ratio, Tendulkar methodology, 2011-12",
+              "value": "21.9%",
+              "as_of": "2013-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Planning Commission"
+            },
+            {
+              "key": "mpi-2022-23",
+              "claim": "Multidimensional poverty headcount, 2022-23 (projected)",
+              "value": "11.28%",
+              "as_of": "2024-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "poverty",
+      "title": "Poverty alleviation programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Programme",
+            "Key feature"
+          ],
+          "rows": [
+            [
+              "Food",
+              "PM Garib Kalyan Anna Yojana under the National Food Security Act, 2013",
+              "Free foodgrain for five years from 1 January 2024; about 81.35 crore people"
+            ],
+            [
+              "Housing",
+              "PMAY-Gramin and PMAY-Urban (2.0 from 2024)",
+              "Assistance for pucca houses"
+            ],
+            [
+              "Livelihoods",
+              "DAY-NRLM",
+              "Women's self-help groups, bank linkage, Lakhpati Didi"
+            ],
+            [
+              "Self-employment",
+              "PM MUDRA, PM SVANidhi, PM Vishwakarma, PMEGP",
+              "Collateral-free or subsidised credit"
+            ],
+            [
+              "Social assistance",
+              "National Social Assistance Programme",
+              "Pensions for the elderly, widows and disabled poor"
+            ],
+            [
+              "Health",
+              "Ayushman Bharat PM-JAY",
+              "₹5 lakh hospital cover per family"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgkay-coverage",
+              "claim": "PMGKAY free foodgrain: beneficiaries / period",
+              "value": "About 81.35 crore; 1 January 2024 to 31 December 2028",
+              "as_of": "2024-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Food and Public Distribution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "employment",
+      "title": "Employment generation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural wage guarantee",
+              "text": "**MGNREGA** (Act of 2005, rolled out from 2 February 2006) guaranteed **100 days** of unskilled manual work a year to each rural household on demand, with an unemployment allowance if work was not given within 15 days. In **December 2025** Parliament passed the **Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act**, replacing it with a guarantee of **125 days** and a larger cost share for States."
+            },
+            {
+              "label": "Employment-linked incentive",
+              "text": "**PM Viksit Bharat Rozgar Yojana**, from **1 August 2025**: outlay about **₹1 lakh crore**; incentive of up to **₹15,000** to first-time employees and monthly support to employers for new hires; aims at **3.5 crore** jobs in two years."
+            },
+            {
+              "label": "Skilling",
+              "text": "PM Kaushal Vikas Yojana; apprenticeship promotion; PM Internship Scheme in top companies."
+            },
+            {
+              "label": "Urban livelihoods",
+              "text": "DAY-NULM for the urban poor."
+            },
+            {
+              "label": "Labour-market data",
+              "text": "The **Periodic Labour Force Survey** (MoSPI). For 2023-24 (July to June), usual status, age 15 and above: **LFPR 60.1%**, **WPR 58.2%**, **unemployment rate 3.2%**. Monthly estimates have been published since 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rural-job-guarantee-days",
+              "claim": "Days of wage employment guaranteed per rural household a year",
+              "value": "125 (100 under MGNREGA)",
+              "as_of": "2025-12-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "plfs-ur-2023-24",
+              "claim": "Unemployment rate, PLFS 2023-24 (usual status, 15+)",
+              "value": "3.2%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a district there are 12 lakh persons aged 15 and above. Of them 6.6 lakh are employed and 0.4 lakh are seeking work. Compute LFPR, WPR and the unemployment rate.",
+          "steps": [
+            "Labour force = employed + unemployed = 6.6 + 0.4 = 7.0 lakh.",
+            "LFPR = 7.0 / 12 = 58.3%.",
+            "WPR = 6.6 / 12 = 55.0%.",
+            "Unemployment rate = 0.4 / 7.0 = 5.7% (of the labour force, not of population)."
+          ],
+          "answer": "LFPR 58.3%, WPR 55.0%, unemployment rate 5.7%."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Income poverty against multidimensional poverty",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Consumption poverty",
+            "definition": "Share of people whose monthly per capita consumption is below a poverty line (Tendulkar: 21.9% in 2011-12)."
+          },
+          "b": {
+            "term": "Multidimensional poverty",
+            "definition": "Share deprived in a weighted set of health, education and living-standard indicators (NITI: 11.28% in 2022-23)."
+          },
+          "difference": "One measures spending; the other measures deprivations.",
+          "test": "Does the figure come from a consumption survey or from NFHS indicators?",
+          "common_error": "Comparing 21.9% with 11.28% as if they were the same measure."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tendulkar poverty ratio 2011-12: 21.9% (Rangarajan 29.5% as the distractor)."
+            },
+            {
+              "angle": "Multidimensional poverty 2022-23: 11.28%; 24.82 crore escaped."
+            },
+            {
+              "angle": "MGNREGA: 100 days; successor law of 2025: 125 days."
+            },
+            {
+              "angle": "PMGKAY: free foodgrain for five years from 1 January 2024."
+            },
+            {
+              "angle": "PLFS 2023-24 unemployment rate: 3.2%; denominator is the labour force."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

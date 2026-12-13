@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsc-framework-unified-regulation",
+  "title": "IFSC framework: SEZ law, foreign-currency business and one regulator",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSC & GIFT City",
+    "topic_id": "c40088aa-3031-4652-b97c-655eb1da88f3",
+    "microtopic_id": "c5601368-743b-44df-80e0-353aeb680835",
+    "microtopic_name": "IFSC framework and unified regulation"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Special Economic Zones Act, 2005, Section 18",
+    "International Financial Services Centres Authority Act, 2019",
+    "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015"
+  ],
+  "one_line": "An IFSC is set up under Section 18 of the SEZ Act, 2005; its units deal in foreign currency as non-residents under FEMA and, since 1 October 2020, answer to a single regulator, IFSCA.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s18",
+      "prompt": "Under which provision is an IFSC set up?",
+      "answer": "Section 18 of the Special Economic Zones Act, 2005; only one IFSC is allowed in an SEZ.",
+      "section_key": "legal"
+    },
+    {
+      "key": "fema",
+      "prompt": "What is the FEMA status of an IFSC unit?",
+      "answer": "A person resident outside India.",
+      "section_key": "legal"
+    },
+    {
+      "key": "currency",
+      "prompt": "In which currency are IFSC transactions carried out?",
+      "answer": "Freely convertible foreign currency, as specified by IFSCA.",
+      "section_key": "legal"
+    },
+    {
+      "key": "unified",
+      "prompt": "From what date did IFSCA take over the four regulators' powers in the IFSC?",
+      "answer": "1 October 2020.",
+      "section_key": "unified"
+    },
+    {
+      "key": "established",
+      "prompt": "When was IFSCA established?",
+      "answer": "27 April 2020, with headquarters at GIFT City, Gandhinagar.",
+      "section_key": "unified"
+    },
+    {
+      "key": "lrs",
+      "prompt": "Up to what limit can a resident individual remit to an IFSC?",
+      "answer": "Within the Liberalised Remittance Scheme limit of US$ 250,000 a financial year.",
+      "section_key": "access"
+    },
+    {
+      "key": "before",
+      "prompt": "Who regulated IFSC units before IFSCA?",
+      "answer": "RBI, SEBI, IRDAI and PFRDA, each for its own sector.",
+      "section_key": "unified"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three layers of law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The IFSC framework rests on three statutes working together. The **SEZ Act, 2005** creates the place. **FEMA, 1999** and its 2015 IFSC regulations give units their offshore character. The **IFSCA Act, 2019** supplies the regulator. An exam question usually tests which law does what, or the date on which regulation was unified. Provisions of the IFSCA Act itself are covered in the financial-sector-acts notes; the city and its incentives are in the note on the GIFT City ecosystem."
+        }
+      ]
+    },
+    {
+      "key": "legal",
+      "title": "What makes an IFSC different",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Source",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Territory",
+              "Section 18, SEZ Act, 2005",
+              "Central Government may approve an IFSC in an SEZ; one IFSC per SEZ; SEZ fiscal benefits apply"
+            ],
+            [
+              "Residency",
+              "FEM (IFSC) Regulations, 2015",
+              "A financial institution in an IFSC is a person resident outside India; its dealings with India are cross-border transactions"
+            ],
+            [
+              "Currency",
+              "IFSCA Act, 2019",
+              "Transactions in the foreign currency IFSCA specifies; rupee dealings only through special non-resident rupee accounts for administrative expenses"
+            ],
+            [
+              "Regulator",
+              "IFSCA Act, 2019",
+              "Single authority for financial products, services and institutions in all IFSCs"
+            ],
+            [
+              "Tax",
+              "Income-tax Act; SEZ Act",
+              "Tax holiday, concessional MAT, exemptions from transaction taxes"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Financial product",
+              "definition": "Securities, insurance contracts, deposits, credit arrangements, foreign-currency contracts, and anything else the Central Government notifies (for example aircraft leases and bullion contracts)."
+            },
+            {
+              "term": "Financial service",
+              "definition": "Dealing in, managing, advising on or intermediating a financial product, and notified services such as bookkeeping, accounting and taxation support."
+            },
+            {
+              "term": "Financial institution",
+              "definition": "A unit set up in an IFSC and engaged in rendering a financial service in respect of a financial product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "unified",
+      "title": "From four regulators to one",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "From 2015 to 2020 a bank in GIFT IFSC was regulated by **RBI**, a broker or exchange by **SEBI**, an insurer by **IRDAI**, and pension activity fell to **PFRDA**. A financial group needed separate approvals from each, and no regulator owned products that cut across sectors. The **IFSCA Act, 2019** (assent December 2019) created a unified regulator."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Step"
+          ],
+          "rows": [
+            [
+              "April 2015",
+              "IFSC operational under RBI, SEBI and IRDAI frameworks"
+            ],
+            [
+              "19 December 2019",
+              "IFSCA Act receives assent"
+            ],
+            [
+              "27 April 2020",
+              "IFSCA established; headquarters GIFT City"
+            ],
+            [
+              "1 October 2020",
+              "Powers of RBI, SEBI, IRDAI and PFRDA in the IFSC vest in IFSCA"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mandate",
+              "text": "To **develop and regulate** financial products, financial services and financial institutions in IFSCs: a developmental as well as a supervisory role."
+            },
+            {
+              "label": "Reach",
+              "text": "Banking, capital markets, insurance, funds, and newer lines no domestic regulator had covered as such: aircraft and ship leasing, bullion trading, finance companies, fintech, global in-house centres."
+            },
+            {
+              "label": "Style",
+              "text": "Principle-based regulations benchmarked to other international centres, a regulatory sandbox, and a single-window IT system for applications."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifsca-unified-date",
+              "claim": "Date from which IFSCA exercises the sectoral regulators' powers in IFSCs",
+              "value": "1 October 2020",
+              "as_of": "2020-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IFSCA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "access",
+      "title": "Who can transact with the IFSC",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Non-residents",
+              "text": "Foreign investors, NRIs and overseas companies deal freely, as with any offshore centre."
+            },
+            {
+              "label": "Resident individuals",
+              "text": "May remit under the **Liberalised Remittance Scheme**, within **US$ 250,000** a financial year, to invest in IFSC securities, open foreign-currency accounts or buy insurance there, for permitted purposes."
+            },
+            {
+              "label": "Indian companies",
+              "text": "May raise foreign-currency debt from IBUs within the external commercial borrowing rules, list securities on IFSC exchanges, insure or reinsure, and lease aircraft or ships."
+            },
+            {
+              "label": "Domestic regulated entities",
+              "text": "An Indian bank, insurer or broker needs its home regulator's approval to open an IFSC unit; the unit itself is then licensed by IFSCA."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lrs-limit",
+              "claim": "Liberalised Remittance Scheme limit for resident individuals",
+              "value": "US$ 250,000 per financial year",
+              "as_of": "2015-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "RBI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each transaction as domestic or cross-border under FEMA: (a) an Indian company in Pune borrows US$ 10 million from an IBU in GIFT City; (b) the IBU lends US$ 5 million to a company in Kenya; (c) a resident in Delhi remits US$ 50,000 to buy units of a fund in the IFSC.",
+          "steps": [
+            "An IFSC unit is a person resident outside India.",
+            "(a) Resident borrowing from a non-resident: cross-border; an external commercial borrowing.",
+            "(b) Non-resident to non-resident: outside FEMA's resident-side controls altogether.",
+            "(c) Resident investing with a non-resident: cross-border; counts against the LRS limit of US$ 250,000."
+          ],
+          "answer": "(a) and (c) are cross-border (ECB and LRS rules apply); (b) is an offshore transaction."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "IFSC against an ordinary SEZ unit",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IFSC unit",
+            "definition": "A financial institution in the SEZ, licensed by IFSCA, non-resident under FEMA, dealing in foreign currency."
+          },
+          "b": {
+            "term": "Ordinary SEZ unit",
+            "definition": "An exporter of goods or services approved by the Development Commissioner; an Indian resident under FEMA."
+          },
+          "difference": "Only the IFSC unit is treated as non-resident and has a financial regulator.",
+          "test": "Is the unit providing financial services under an IFSCA licence?",
+          "common_error": "Assuming every SEZ unit is a non-resident; only IFSC financial institutions are."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "IFSC is set up under Section 18 of the SEZ Act, 2005 (distractor: IFSCA Act)."
+            },
+            {
+              "angle": "IFSC units are persons resident outside India under FEMA."
+            },
+            {
+              "angle": "IFSCA established 27 April 2020; unified powers from 1 October 2020."
+            },
+            {
+              "angle": "Regulators whose IFSC powers moved to IFSCA: RBI, SEBI, IRDAI, PFRDA (four, not three)."
+            },
+            {
+              "angle": "Resident individuals access the IFSC through LRS: US$ 250,000 a year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

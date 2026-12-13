@@ -1,0 +1,284 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-lines-valuation-and-solvency",
+  "title": "Valuation of liabilities and the solvency margin",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Insurance Lines & Products",
+    "topic_id": "fcd3b391-bd43-407a-be25-95f7327ff0af",
+    "microtopic_id": "b6274271-99d5-4993-9fed-e94769bf75b2",
+    "microtopic_name": "Valuation and solvency requirements"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938, Sections 64V (valuation of assets and liabilities) and 64VA (sufficiency of assets)",
+    "IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024",
+    "IRDAI (Appointed Actuary) provisions and Actuarial Practice Standards of the Institute of Actuaries of India"
+  ],
+  "one_line": "Every insurer must keep available solvency margin of at least 150% of the required margin under Section 64VA; liabilities are valued by the Appointed Actuary under Section 64V.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ratio",
+      "prompt": "What is the minimum solvency ratio?",
+      "answer": "1.5: available solvency margin must be at least 150% of required solvency margin.",
+      "section_key": "solvency"
+    },
+    {
+      "key": "s64va",
+      "prompt": "Which section requires insurers to maintain the solvency margin?",
+      "answer": "Section 64VA of the Insurance Act, 1938.",
+      "section_key": "solvency"
+    },
+    {
+      "key": "asm",
+      "prompt": "What is the available solvency margin?",
+      "answer": "The excess of the value of assets over the value of liabilities, as valued under the regulations.",
+      "section_key": "solvency"
+    },
+    {
+      "key": "rsm-general",
+      "prompt": "How is a general insurer's required solvency margin computed?",
+      "answer": "The higher of RSM-1 (20% of premiums) and RSM-2 (30% of incurred claims), each net of a reinsurance factor.",
+      "section_key": "solvency"
+    },
+    {
+      "key": "ibnr",
+      "prompt": "What does IBNR stand for?",
+      "answer": "Incurred but not reported: a reserve for claims that have happened but are not yet notified.",
+      "section_key": "general"
+    },
+    {
+      "key": "gpv",
+      "prompt": "Which method values life insurance liabilities?",
+      "answer": "The gross premium valuation method, with margins for adverse deviation.",
+      "section_key": "life"
+    },
+    {
+      "key": "capital",
+      "prompt": "What is the minimum paid-up capital for an insurer and for a reinsurer?",
+      "answer": "₹100 crore for life, general or health insurance business; ₹200 crore for a reinsurer.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Promises that must be reserved for",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An insurer's main liability is not a borrowed sum but an **estimate**: what it will have to pay on policies already written. If that estimate is too low, profits are overstated and the company may be unable to pay. Regulation therefore fixes **how liabilities are valued**, **how assets are valued**, and **how much surplus** must be held above liabilities. Entry capital is a separate floor: **₹100 crore** paid-up for life, general or health business and **₹200 crore** for reinsurance under Section 6 of the Insurance Act. Registration and capital provisions are treated in the financial-sector-acts note on the Insurance Act."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "insurer-min-capital",
+              "claim": "Minimum paid-up equity capital: life, general or health insurer / reinsurer",
+              "value": "₹100 crore / ₹200 crore",
+              "as_of": "2015-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "title": "Valuing life insurance liabilities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A life insurer's liabilities (the **mathematical reserves**) are valued every year by its **Appointed Actuary**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "**Gross premium valuation**: present value of future benefits and expenses less present value of future premiums, policy by policy."
+            },
+            {
+              "label": "Assumptions",
+              "text": "Mortality, morbidity, interest, expenses, inflation, lapses and, for participating business, future bonuses. Each is a best estimate plus a **margin for adverse deviation (MAD)**."
+            },
+            {
+              "label": "Floors",
+              "text": "A policy's reserve may not be negative and may not be less than its guaranteed surrender value."
+            },
+            {
+              "label": "Unit-linked",
+              "text": "Unit reserve (units x NAV) plus a non-unit reserve for guarantees and expenses."
+            },
+            {
+              "label": "Reporting",
+              "text": "The Appointed Actuary certifies the valuation in the actuarial report and abstract filed with IRDAI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "general",
+      "title": "Valuing general insurance liabilities",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Unearned premium reserve (UPR)",
+              "definition": "The part of written premium that relates to the unexpired period of cover."
+            },
+            {
+              "term": "Premium deficiency reserve",
+              "definition": "Extra reserve where expected claims and expenses on unexpired risks exceed the UPR."
+            },
+            {
+              "term": "Outstanding claims reserve",
+              "definition": "Estimated cost of claims reported but not yet paid."
+            },
+            {
+              "term": "IBNR",
+              "definition": "Incurred but not reported: claims that have occurred but have not yet been notified."
+            },
+            {
+              "term": "IBNER",
+              "definition": "Incurred but not enough reported: further development on claims already reported."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IBNR and IBNER are estimated by the actuary from the pattern of past claim development, by methods such as the chain-ladder. Long-tail lines such as motor third party need the largest reserves relative to premium."
+        }
+      ]
+    },
+    {
+      "key": "solvency",
+      "title": "Solvency margin",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Solvency ratio",
+          "latex": "\\text{Solvency ratio} = \\frac{\\text{Available solvency margin (ASM)}}{\\text{Required solvency margin (RSM)}} \\geq 1.5"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ASM",
+              "text": "Value of assets less value of liabilities, both on the regulatory basis; inadmissible assets are excluded."
+            },
+            {
+              "label": "RSM, life",
+              "text": "A factor-based sum: specified percentages of **mathematical reserves** and of **sum at risk**, varying by product."
+            },
+            {
+              "label": "RSM, general",
+              "text": "The **higher** of **RSM-1**, 20% of premium, and **RSM-2**, 30% of net incurred claims, each computed on the greater of the net amount and the gross amount multiplied by a line-wise factor."
+            },
+            {
+              "label": "Control level",
+              "text": "A ratio of **1.5** (150%). Below it the insurer must submit a financial plan to IRDAI, which may restrict new business or, in a prolonged breach, appoint an administrator."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "solvency-control-level",
+              "claim": "Minimum solvency ratio (control level of solvency)",
+              "value": "1.5 (150%)",
+              "as_of": "2015-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A general insurer has net premium of ₹1,000 crore and net incurred claims of ₹800 crore (take the net figures as the higher base). Its admissible assets exceed liabilities by ₹420 crore. Is it solvent by the regulatory test?",
+          "steps": [
+            "RSM-1 = 20% of 1,000 = ₹200 crore.",
+            "RSM-2 = 30% of 800 = ₹240 crore.",
+            "RSM = higher of the two = ₹240 crore.",
+            "Solvency ratio = 420 / 240 = 1.75."
+          ],
+          "answer": "Yes: 1.75 is above the required 1.5."
+        }
+      ]
+    },
+    {
+      "key": "future",
+      "title": "Towards risk-based capital",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The present regime is **factor-based**: capital depends on the volume of business, not on how risky the assets or products are. IRDAI is moving towards a **risk-based capital (RBC)** framework, in which required capital reflects insurance, market, credit and operational risk, alongside the adoption of **Ind AS 117** (the Indian equivalent of IFRS 17) for insurance contracts. Until RBC is notified, the 150% factor-based test remains the rule."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rbc-status",
+              "claim": "Status of risk-based capital framework for Indian insurers",
+              "value": "Under development; factor-based solvency continues",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Solvency margin",
+            "definition": "Surplus of assets over liabilities that an insurer must hold as a buffer, set at 150% of the required margin."
+          },
+          "b": {
+            "term": "Technical reserves",
+            "definition": "The liabilities themselves: mathematical reserves, UPR, outstanding claims and IBNR."
+          },
+          "difference": "Reserves meet expected claims; the margin absorbs the unexpected.",
+          "test": "Is the amount a liability estimate, or a buffer above liabilities?",
+          "common_error": "Counting reserves as part of the solvency margin."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum solvency ratio: 1.5 or 150% (distractors 1.0, 2.0, 9%)."
+            },
+            {
+              "angle": "Section on solvency margin: 64VA; on valuation of assets and liabilities: 64V."
+            },
+            {
+              "angle": "General insurer RSM: higher of 20% of premium and 30% of incurred claims."
+            },
+            {
+              "angle": "IBNR expands to incurred but not reported."
+            },
+            {
+              "angle": "Who certifies the valuation of liabilities: the Appointed Actuary."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

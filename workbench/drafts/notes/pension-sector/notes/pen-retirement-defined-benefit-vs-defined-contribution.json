@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-retirement-defined-benefit-vs-defined-contribution",
+  "title": "Defined benefit versus defined contribution",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Types of Retirement Schemes",
+    "topic_id": "eb15f9eb-536c-41ff-8f2f-2fa4b0caa21b",
+    "microtopic_id": "013c3239-7b82-4bce-9e03-48c5ee614cef",
+    "microtopic_name": "Defined benefit vs defined contribution"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Civil Services (Pension) Rules, 2021 (Old Pension Scheme)",
+    "Employees' Pension Scheme, 1995, paragraph 12 (pension formula)",
+    "PFRDA Act, 2013, Section 20 (NPS as an individual-account, contribution-based system)"
+  ],
+  "one_line": "A defined-benefit plan fixes the pension by formula and the sponsor bears investment and longevity risk; a defined-contribution plan fixes only the contribution and the member bears both.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "db",
+      "prompt": "What is fixed in a defined-benefit plan?",
+      "answer": "The benefit: a pension set by a formula using salary and years of service.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "dc",
+      "prompt": "What is fixed in a defined-contribution plan?",
+      "answer": "The contribution; the benefit depends on the accumulated corpus and annuity rates.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "risk",
+      "prompt": "Who bears investment risk in each type?",
+      "answer": "The sponsor or employer in defined benefit; the member in defined contribution.",
+      "section_key": "risk"
+    },
+    {
+      "key": "ops",
+      "prompt": "What pension does the Old Pension Scheme give?",
+      "answer": "50% of last pay drawn (or of the last ten months' average, whichever is higher), with at least 10 years' qualifying service.",
+      "section_key": "india"
+    },
+    {
+      "key": "eps",
+      "prompt": "What is the EPS, 1995 pension formula?",
+      "answer": "Pensionable salary x pensionable service / 70.",
+      "section_key": "india"
+    },
+    {
+      "key": "nps",
+      "prompt": "Which type is NPS?",
+      "answer": "Defined contribution: employee 10% and Central Government 14% of basic pay plus DA.",
+      "section_key": "india"
+    },
+    {
+      "key": "payg",
+      "prompt": "What does pay-as-you-go mean?",
+      "answer": "Current pensions are paid from current revenue or contributions; no fund is built up in advance.",
+      "section_key": "definitions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two ways to promise a pension",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every retirement scheme answers one question: what is promised, the **money going in** or the **money coming out**? The answer decides who carries the risk that investments underperform, that people live longer than expected, or that inflation erodes the pension. India's shift in 2004 from the Old Pension Scheme to NPS was a move from one type to the other, and the Unified Pension Scheme of 2025 is a partial move back."
+        }
+      ]
+    },
+    {
+      "key": "definitions",
+      "title": "The terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Defined benefit (DB)",
+              "definition": "The pension is fixed in advance by a formula, typically accrual rate x years of service x final or average salary. The sponsor must find whatever money is needed."
+            },
+            {
+              "term": "Defined contribution (DC)",
+              "definition": "The contribution rate is fixed. Each member has an individual account; the pension is whatever the accumulated corpus can buy."
+            },
+            {
+              "term": "Funded",
+              "definition": "Assets are set aside in advance to meet future pensions."
+            },
+            {
+              "term": "Pay-as-you-go (PAYG)",
+              "definition": "Unfunded: today's pensions are paid from today's taxes or contributions."
+            },
+            {
+              "term": "Replacement rate",
+              "definition": "Pension as a percentage of pre-retirement earnings."
+            },
+            {
+              "term": "Longevity risk",
+              "definition": "The risk that pensioners live longer than assumed, so pensions are paid for longer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "Who bears which risk",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Risk or feature",
+            "Defined benefit",
+            "Defined contribution"
+          ],
+          "rows": [
+            [
+              "Investment risk",
+              "Sponsor",
+              "Member"
+            ],
+            [
+              "Longevity risk",
+              "Sponsor",
+              "Member, until an annuity is bought; then the insurer"
+            ],
+            [
+              "Inflation risk",
+              "Sponsor, if pension is indexed",
+              "Member"
+            ],
+            [
+              "Benefit known in advance",
+              "Yes",
+              "No"
+            ],
+            [
+              "Cost to sponsor",
+              "Uncertain; needs actuarial valuation",
+              "Known and capped"
+            ],
+            [
+              "Portability on changing jobs",
+              "Poor; benefit tied to service with one employer",
+              "Full; the account moves with the member"
+            ],
+            [
+              "Member's investment choice",
+              "None",
+              "Usually available"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "DB schemes create a liability on the sponsor's balance sheet that grows with salaries and life expectancy; unfunded government DB pensions fall on future taxpayers. DC schemes cap the sponsor's cost but can leave members with inadequate pensions if contributions are low, markets fall near retirement, or annuity rates are poor."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian schemes classified",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Type",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Old Pension Scheme (pre-2004 recruits)",
+              "DB, unfunded (PAYG)",
+              "50% of last pay; minimum 10 years' service; no employee contribution"
+            ],
+            [
+              "Employees' Pension Scheme, 1995",
+              "DB, funded",
+              "Pensionable salary x service / 70; employer pays 8.33% of wages up to the ₹15,000 ceiling"
+            ],
+            [
+              "Employees' Provident Fund",
+              "DC, with a declared interest rate",
+              "12% each from employee and employer (employer's share net of EPS)"
+            ],
+            [
+              "NPS",
+              "DC, funded",
+              "Employee 10%, Central Government 14%; market-linked"
+            ],
+            [
+              "Atal Pension Yojana",
+              "DB, funded",
+              "Guaranteed ₹1,000 to ₹5,000 a month"
+            ],
+            [
+              "Unified Pension Scheme",
+              "Hybrid: funded, assured benefit",
+              "50% of 12-month average basic pay after 25 years; employee 10%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-govt-contribution",
+              "claim": "Central Government's contribution to NPS for its employees",
+              "value": "14% of basic pay plus DA",
+              "as_of": "2019-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            },
+            {
+              "key": "eps-wage-ceiling",
+              "claim": "Wage ceiling for EPS contribution and pensionable salary",
+              "value": "₹15,000 a month",
+              "as_of": "2014-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "EPFO"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An EPS member retires with pensionable service of 28 years and pensionable salary at the ceiling of ₹15,000. What is the monthly pension?",
+          "steps": [
+            "Formula: pensionable salary x pensionable service / 70.",
+            "= 15,000 x 28 / 70.",
+            "= 15,000 x 0.4."
+          ],
+          "answer": "₹6,000 a month. The benefit is fixed by formula whatever the fund earns: a defined benefit."
+        }
+      ]
+    },
+    {
+      "key": "hybrid",
+      "title": "Hybrids and the middle ground",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash-balance and guaranteed-return plans",
+              "text": "Individual accounts as in DC, but with a promised minimum return, so the sponsor keeps part of the investment risk."
+            },
+            {
+              "label": "UPS",
+              "text": "Individual DC-style corpus plus a government-funded pool that tops up to a DB-style assured payout."
+            },
+            {
+              "label": "Minimum assured return scheme",
+              "text": "PFRDA has examined a guaranteed-return product under NPS, as the PFRDA Act contemplates schemes offering minimum assured returns."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Defined benefit",
+            "definition": "Pension fixed by formula; sponsor bears investment and longevity risk; liability is open-ended."
+          },
+          "b": {
+            "term": "Defined contribution",
+            "definition": "Contribution fixed; individual account; member bears the risks; benefit unknown until exit."
+          },
+          "difference": "What is promised: the output (DB) or the input (DC).",
+          "test": "Is the pension computed from salary and service, or from a corpus?",
+          "common_error": "Calling EPF a defined-benefit scheme; only EPS is. EPF pays back contributions with interest."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NPS is a defined-contribution scheme; OPS is defined benefit."
+            },
+            {
+              "angle": "In a DB plan the investment risk lies with the employer or sponsor."
+            },
+            {
+              "angle": "EPS formula divisor: 70 (distractors 60, 58, 80)."
+            },
+            {
+              "angle": "Government contribution to NPS: 14% (employee 10%); the older 10% appears as a distractor."
+            },
+            {
+              "angle": "Pay-as-you-go means unfunded, not paid in instalments."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

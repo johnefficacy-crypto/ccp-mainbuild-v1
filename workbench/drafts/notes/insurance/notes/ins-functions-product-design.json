@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-functions-product-design",
+  "title": "Insurance product design: classification, filing and mandatory features",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Functions Performed by Insurers",
+    "topic_id": "e0e5b038-b3a9-4a36-945c-db01d70a7015",
+    "microtopic_id": "9d936e80-9f60-4342-9788-f57dca121812",
+    "microtopic_name": "Product design"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IRDAI (Insurance Products) Regulations, 2024",
+    "IRDAI master circulars on life, health and general insurance products, 2024",
+    "IRDAI (Protection of Policyholders' Interests, Operations and Allied Matters of Insurers) Regulations, 2024"
+  ],
+  "one_line": "Under the IRDAI (Insurance Products) Regulations, 2024, most products follow Use and File under a board-approved policy, and every policy carries a 30-day free look and a customer information sheet.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "free-look",
+      "prompt": "How long is the free-look period?",
+      "answer": "30 days from receipt of the policy document.",
+      "section_key": "features"
+    },
+    {
+      "key": "use-file",
+      "prompt": "What is Use and File?",
+      "answer": "The insurer launches a product on its own board-approved policy and files it with IRDAI afterwards, instead of waiting for prior approval.",
+      "section_key": "filing"
+    },
+    {
+      "key": "pmc",
+      "prompt": "Which internal body clears a product before launch?",
+      "answer": "The Product Management Committee, under the board-approved product management and pricing policy.",
+      "section_key": "filing"
+    },
+    {
+      "key": "uin",
+      "prompt": "What identifies each insurance product?",
+      "answer": "A Unique Identification Number (UIN) allotted on filing.",
+      "section_key": "filing"
+    },
+    {
+      "key": "ulip-lock",
+      "prompt": "What is the lock-in period of a unit-linked policy?",
+      "answer": "Five years.",
+      "section_key": "classification"
+    },
+    {
+      "key": "ped",
+      "prompt": "What is the maximum waiting period for pre-existing diseases in health policies?",
+      "answer": "36 months.",
+      "section_key": "features"
+    },
+    {
+      "key": "standard",
+      "prompt": "Name IRDAI's standard products for health, term life and home.",
+      "answer": "Arogya Sanjeevani, Saral Jeevan Bima and Bharat Griha Raksha.",
+      "section_key": "standard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From need to filed product",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Product design turns an identified need into a contract with defined benefits, a price, a distribution plan and a reinsurance arrangement. It is constrained from two sides: the insurer's capital and risk appetite, and IRDAI's product regulations, which were consolidated into a single principle-based set, the **IRDAI (Insurance Products) Regulations, 2024**, with separate **master circulars** for life, health and general business. Pricing is treated in the note on insurance pricing; this note covers what a product must contain and how it reaches the market."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Design steps",
+              "text": "Market research and need identification; benefit structure; pricing and reserving by the actuary; reinsurance support; policy wording; systems and distribution readiness; filing; post-launch monitoring of claims and persistency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "How life products are classified",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Link to investment",
+              "Linked / non-linked",
+              "Linked (ULIP): benefits depend on unit value, investment risk on the policyholder, five-year lock-in. Non-linked: benefits stated or bonus-based"
+            ],
+            [
+              "Share in surplus",
+              "Participating / non-participating",
+              "Par policies share the insurer's surplus through bonuses; non-par benefits are fixed at outset"
+            ],
+            [
+              "Purpose",
+              "Protection / savings / pension / health",
+              "Term cover; endowment and money-back; deferred and immediate annuities; fixed-benefit health"
+            ],
+            [
+              "Buyer",
+              "Individual / group",
+              "Group policies cover members of an employer or other defined group under one master policy"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "General and health products are classed as **retail** or **commercial**, and as **indemnity** or **fixed-benefit**."
+        }
+      ]
+    },
+    {
+      "key": "filing",
+      "title": "Filing: from File and Use to Use and File",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 2022 nearly every product needed IRDAI's prior clearance (**File and Use**). IRDAI then extended **Use and File** to most products, and the 2024 regulations made it the norm. The insurer's board approves a **product management and pricing policy**; a **Product Management Committee** (with the Appointed Actuary, chief risk, compliance, underwriting and distribution heads) certifies each product; the product gets a **UIN** and can be sold; IRDAI may later direct modification or withdrawal."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "product-regime",
+              "claim": "Default product-filing regime for insurers",
+              "value": "Use and File under a board-approved product management and pricing policy",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Features every design must carry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Free look",
+              "30 days to return the policy and get a refund, less risk premium, stamp duty and medical costs"
+            ],
+            [
+              "Customer Information Sheet (CIS)",
+              "A plain-language summary of cover, exclusions, waiting periods and claim procedure, given with the policy"
+            ],
+            [
+              "Grace period",
+              "30 days for premium paid yearly, half-yearly or quarterly; 15 days for monthly"
+            ],
+            [
+              "Surrender value (non-linked savings)",
+              "A special surrender value payable after the first full year's premium, under the 2024 rules"
+            ],
+            [
+              "Policy loan",
+              "To be offered under non-linked savings products"
+            ],
+            [
+              "Health: pre-existing disease",
+              "Waiting period not above 36 months; moratorium of 60 months"
+            ],
+            [
+              "Health: entry age",
+              "No upper age limit on buying a health policy, from 1 April 2024"
+            ],
+            [
+              "Health: portability",
+              "Policyholder may move to another insurer with credit for waiting periods served"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "free-look-days",
+              "claim": "Free-look period for life and health policies",
+              "value": "30 days",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "health-ped-waiting",
+              "claim": "Maximum waiting period for pre-existing diseases",
+              "value": "36 months",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A policyholder pays ₹60,000 for a health policy, receives the document on 1 June and returns it on 20 June, having made no claim. The insurer's proportionate risk premium is ₹3,000, stamp duty ₹200 and medical-test cost ₹1,800. What is refunded?",
+          "steps": [
+            "20 June is within 30 days of 1 June, so the free look applies.",
+            "Deductions = 3,000 + 200 + 1,800 = ₹5,000.",
+            "Refund = 60,000 - 5,000."
+          ],
+          "answer": "₹55,000."
+        }
+      ]
+    },
+    {
+      "key": "standard",
+      "title": "Standard products",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "Class",
+            "Since"
+          ],
+          "rows": [
+            [
+              "Arogya Sanjeevani",
+              "Standard indemnity health policy",
+              "2020"
+            ],
+            [
+              "Saral Jeevan Bima",
+              "Standard individual term life policy",
+              "2021"
+            ],
+            [
+              "Saral Pension",
+              "Standard immediate annuity",
+              "2021"
+            ],
+            [
+              "Bharat Griha Raksha",
+              "Standard home (fire and allied perils) policy",
+              "2021"
+            ],
+            [
+              "Bharat Sookshma and Laghu Udyam Suraksha",
+              "Standard fire policies for micro and small enterprises",
+              "2021"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Standard products have uniform wording across insurers so that buyers can compare on price and service. **Bima Vistaar**, a proposed composite life, health, accident and property cover for rural households, extends the idea."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Participating policy",
+            "definition": "Shares in the insurer's surplus through bonuses; benefit partly non-guaranteed."
+          },
+          "b": {
+            "term": "Unit-linked policy",
+            "definition": "Benefit follows the NAV of the units chosen; policyholder bears market risk."
+          },
+          "difference": "Par returns come as declared bonus; ULIP returns come as NAV movement.",
+          "test": "Is the return a bonus declared by the insurer, or a daily NAV?",
+          "common_error": "Calling every market-related plan participating; ULIPs are non-participating."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Free-look period: 30 days (older 15 days as a distractor)."
+            },
+            {
+              "angle": "Use and File against File and Use: which needs prior approval."
+            },
+            {
+              "angle": "ULIP lock-in: five years."
+            },
+            {
+              "angle": "Standard health product: Arogya Sanjeevani; standard term product: Saral Jeevan Bima."
+            },
+            {
+              "angle": "Grace period: 15 days for monthly mode, 30 days for others."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

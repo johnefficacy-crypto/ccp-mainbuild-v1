@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-nps-lite-swavalamban",
+  "title": "NPS Lite and Swavalamban: the co-contributory scheme APY replaced",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "National Pension System",
+    "topic_id": "e31f6def-66c2-4b18-b01d-8e1e0595b41c",
+    "microtopic_id": "136aaa1c-a7a3-461c-94fd-2ff3e358ae57",
+    "microtopic_name": "NPS Lite and Swavalamban"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA: NPS Lite guidelines and aggregator framework, 2010",
+    "Ministry of Finance: Swavalamban Scheme operational guidelines, 2010",
+    "Ministry of Finance (DFS): Atal Pension Yojana notification, 2015 (migration of Swavalamban subscribers)"
+  ],
+  "one_line": "Under Swavalamban (2010) the Centre added ₹1,000 a year to NPS Lite accounts of unorganised workers who contributed ₹1,000 to ₹12,000 a year; APY replaced it for new entrants in 2015.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "co-contribution",
+      "prompt": "How much did the government contribute under Swavalamban?",
+      "answer": "₹1,000 a year to each eligible account.",
+      "section_key": "swavalamban"
+    },
+    {
+      "key": "band",
+      "prompt": "What contribution band made a subscriber eligible for Swavalamban?",
+      "answer": "Own contribution of ₹1,000 to ₹12,000 in the financial year.",
+      "section_key": "swavalamban"
+    },
+    {
+      "key": "aggregator",
+      "prompt": "Who enrolled subscribers under NPS Lite?",
+      "answer": "Aggregators: PFRDA-approved intermediaries such as NGOs, MFIs, NBFCs and government bodies dealing with a known group.",
+      "section_key": "nps-lite"
+    },
+    {
+      "key": "launch",
+      "prompt": "When did NPS Lite and Swavalamban begin?",
+      "answer": "NPS Lite on 1 April 2010; Swavalamban was announced in Budget 2010-11 and launched on 26 September 2010.",
+      "section_key": "context"
+    },
+    {
+      "key": "migration",
+      "prompt": "What happened to Swavalamban subscribers aged 18 to 40 when APY began?",
+      "answer": "They were migrated to APY automatically, with an option to opt out.",
+      "section_key": "migration"
+    },
+    {
+      "key": "closed",
+      "prompt": "From when did NPS Lite stop taking new subscribers?",
+      "answer": "1 April 2015.",
+      "section_key": "migration"
+    },
+    {
+      "key": "exit-pension",
+      "prompt": "What was the pension aim at exit under Swavalamban?",
+      "answer": "Annuitise at least 40% of the corpus, enough to yield a pension of at least ₹1,000 a month.",
+      "section_key": "swavalamban"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The problem: small, irregular savers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The All Citizen model of 2009 drew few unorganised-sector workers: account charges were high relative to small contributions, and there was no employer to match them. PFRDA answered with **NPS Lite** from **1 April 2010**, a low-cost, group-based version of NPS. The Government added an incentive, **Swavalamban Yojana**, announced in the **Union Budget 2010-11** and launched on **26 September 2010**. Both are now closed to new entrants, but the accounts remain, and questions test them as the forerunners of APY."
+        }
+      ]
+    },
+    {
+      "key": "nps-lite",
+      "title": "NPS Lite: the delivery model",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Group servicing",
+              "text": "Subscribers were enrolled in groups through **aggregators** rather than individually through POPs. Aggregators were PFRDA-approved entities that already dealt with the target group: NGOs, microfinance institutions, NBFCs, regional rural banks, State welfare boards."
+            },
+            {
+              "label": "Low cost",
+              "text": "CRA charges were a fraction of those in the main NPS, and records were kept on a simplified platform (CRA-Lite)."
+            },
+            {
+              "label": "Investment",
+              "text": "No fund choice: money followed the pattern for government-sector schemes, managed by the public-sector pension funds."
+            },
+            {
+              "label": "Age",
+              "text": "Entry between **18 and 60**; exit at 60."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "swavalamban",
+      "title": "Swavalamban: the incentive",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Government contribution",
+              "₹1,000 a year per account"
+            ],
+            [
+              "Subscriber's own contribution",
+              "Minimum ₹1,000 and maximum ₹12,000 in the financial year"
+            ],
+            [
+              "Who qualified",
+              "Unorganised-sector workers not covered by a statutory or employer-assisted retirement scheme (EPF, government pension and the like)"
+            ],
+            [
+              "Duration",
+              "Five years of co-contribution for each eligible account"
+            ],
+            [
+              "Exit at 60",
+              "At least 40% of the corpus to be annuitised, aiming at a pension of ₹1,000 a month or more"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ceiling of ₹12,000 mattered: a worker who saved more in a year was treated as able to save without help and received **no** co-contribution for that year. Exit before 60 required a much higher share of the corpus to be annuitised."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In 2012-13 three Swavalamban subscribers contributed ₹800, ₹6,000 and ₹15,000. What did the government add to each account?",
+          "steps": [
+            "₹800 is below the ₹1,000 minimum: no co-contribution.",
+            "₹6,000 lies within ₹1,000 to ₹12,000: ₹1,000 is credited.",
+            "₹15,000 exceeds the ₹12,000 ceiling: no co-contribution."
+          ],
+          "answer": "Nil, ₹1,000 and nil respectively."
+        }
+      ]
+    },
+    {
+      "key": "migration",
+      "title": "Replacement by APY",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Swavalamban promised a contribution, not a pension, so the eventual benefit was uncertain, and coverage stayed low. The Budget of 2015-16 replaced it with **Atal Pension Yojana**, which guarantees the pension itself."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "New enrolment",
+              "text": "NPS Lite and Swavalamban stopped accepting new subscribers from **1 April 2015**."
+            },
+            {
+              "label": "Aged 18 to 40",
+              "text": "Existing Swavalamban subscribers were **migrated automatically to APY**, with an option to opt out."
+            },
+            {
+              "label": "Aged over 40",
+              "text": "Not eligible for APY; they could **continue in NPS Lite until 60** or exit with the accumulated amount."
+            },
+            {
+              "label": "Co-contribution",
+              "text": "Committed government contributions to eligible legacy accounts were honoured for their five-year period."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-lite-status",
+              "claim": "Status of NPS Lite / Swavalamban",
+              "value": "Closed to new subscribers; legacy accounts continue",
+              "as_of": "2015-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Swavalamban against APY",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Swavalamban",
+            "APY"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Defined contribution with a government top-up",
+              "Defined benefit: guaranteed pension"
+            ],
+            [
+              "Entry age",
+              "18 to 60",
+              "18 to 40"
+            ],
+            [
+              "Government money",
+              "₹1,000 a year",
+              "50% or ₹1,000 a year, whichever lower, for early joiners only"
+            ],
+            [
+              "Pension",
+              "Whatever the annuity yields",
+              "₹1,000 to ₹5,000 a month"
+            ],
+            [
+              "Enrolment channel",
+              "Aggregators",
+              "Banks and post offices"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NPS Lite",
+            "definition": "The low-cost, aggregator-based account platform for unorganised workers, started 1 April 2010."
+          },
+          "b": {
+            "term": "Swavalamban",
+            "definition": "The government co-contribution of ₹1,000 a year paid into eligible NPS Lite accounts."
+          },
+          "difference": "NPS Lite is the vehicle; Swavalamban is the subsidy riding on it.",
+          "test": "Does the question mention ₹1,000 from the government? That is Swavalamban.",
+          "common_error": "Saying Swavalamban guaranteed a ₹1,000 monthly pension; it only added ₹1,000 a year."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Government contribution under Swavalamban: ₹1,000 a year (distractors ₹500, ₹2,000, 50%)."
+            },
+            {
+              "angle": "Eligible own contribution: ₹1,000 to ₹12,000 a year."
+            },
+            {
+              "angle": "Enrolment through aggregators, not POPs or banks' APY desks."
+            },
+            {
+              "angle": "Scheme that replaced Swavalamban: Atal Pension Yojana, 2015."
+            },
+            {
+              "angle": "Subscribers aged 18 to 40 migrated to APY; those above 40 stayed until 60 or exited."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-development-urbanisation-migration",
+  "title": "Urbanisation and migration: definitions, trends and missions",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic & Social Development",
+    "topic_id": "5a56a7cb-ca29-4ac7-b9b7-888bd75563cb",
+    "microtopic_id": "4c625f60-1f43-4a4e-89b3-3b2de5a57a0f",
+    "microtopic_name": "Urbanisation and migration"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Census of India 2011: Primary Census Abstract and D-series migration tables",
+    "Constitution (Seventy-fourth Amendment) Act, 1992; Twelfth Schedule",
+    "Ministry of Housing and Urban Affairs: Smart Cities Mission, AMRUT 2.0 and PMAY-Urban 2.0 guidelines"
+  ],
+  "one_line": "Census 2011 counted 31.2% of Indians as urban and 45.36 crore as migrants; a census town needs 5,000 people, 75% of male main workers outside farming and density of 400 per sq km.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "urban-share",
+      "prompt": "What share of India's population was urban in 2011?",
+      "answer": "31.2% (37.7 crore).",
+      "section_key": "trends"
+    },
+    {
+      "key": "census-town",
+      "prompt": "What are the three tests of a census town?",
+      "answer": "Population of at least 5,000; at least 75% of male main workers in non-agricultural work; density of at least 400 per sq km.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "towns",
+      "prompt": "How many towns did Census 2011 record?",
+      "answer": "7,935: 4,041 statutory towns and 3,894 census towns.",
+      "section_key": "trends"
+    },
+    {
+      "key": "migrants",
+      "prompt": "How many migrants did Census 2011 record?",
+      "answer": "45.36 crore, about 37% of the population.",
+      "section_key": "migration"
+    },
+    {
+      "key": "reason",
+      "prompt": "What are the main reasons for migration among women and men?",
+      "answer": "Marriage for women; work and employment for men.",
+      "section_key": "migration"
+    },
+    {
+      "key": "s74",
+      "prompt": "Which amendment gave constitutional status to urban local bodies?",
+      "answer": "The 74th Amendment, 1992, with the Twelfth Schedule listing 18 functions.",
+      "section_key": "governance"
+    },
+    {
+      "key": "smart",
+      "prompt": "When was the Smart Cities Mission launched, and for how many cities?",
+      "answer": "25 June 2015, for 100 cities.",
+      "section_key": "governance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A slow but large shift",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Urbanisation is the rise in the **share** of population living in urban areas. India's share is low by world standards but the absolute numbers are vast, and cities generate most of GDP. Migration is one of three sources of urban growth, with natural increase and the reclassification of villages as towns. Census 2011 remains the only full count; the 2027 census will update it."
+        }
+      ]
+    },
+    {
+      "key": "definitions",
+      "title": "What counts as urban",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Statutory town",
+              "definition": "A place with a municipality, corporation, cantonment board or notified town area committee."
+            },
+            {
+              "term": "Census town",
+              "definition": "A place without urban local government that meets three tests: population **5,000** or more; **75%** or more of male main workers in non-agricultural pursuits; density **400 persons per sq km** or more."
+            },
+            {
+              "term": "Urban agglomeration",
+              "definition": "A continuous urban spread of a town and its outgrowths, or adjoining towns."
+            },
+            {
+              "term": "Million-plus city",
+              "definition": "An urban agglomeration or city with population of 10 lakh or more: **53** in 2011."
+            },
+            {
+              "term": "Megacity",
+              "definition": "Population above 1 crore: Greater Mumbai, Delhi and Kolkata in 2011."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Village A has 6,200 people, 80% of male main workers in non-farm work and density of 350 per sq km. Village B has 5,400 people, 78% in non-farm work and density of 450. Which is a census town?",
+          "steps": [
+            "A: population test met (6,200); workforce test met (80%); density 350 is below 400: fails.",
+            "B: population 5,400 met; workforce 78% met; density 450 met.",
+            "All three tests must be satisfied together."
+          ],
+          "answer": "Only Village B qualifies as a census town."
+        }
+      ]
+    },
+    {
+      "key": "trends",
+      "title": "Trends",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "2001",
+            "2011"
+          ],
+          "rows": [
+            [
+              "Urban population",
+              "28.6 crore",
+              "37.7 crore"
+            ],
+            [
+              "Urban share",
+              "27.8%",
+              "31.2%"
+            ],
+            [
+              "Number of towns",
+              "5,161",
+              "7,935"
+            ],
+            [
+              "Census towns",
+              "1,362",
+              "3,894"
+            ],
+            [
+              "Million-plus urban agglomerations",
+              "35",
+              "53"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the first time since Independence, the **absolute increase in urban population (9.1 crore) exceeded the rural increase** in 2001 to 2011. Much of it came from the near-tripling of census towns: villages that became urban in character without getting municipal government. The UN expects India to be about half urban by 2050. The most urbanised large States are Tamil Nadu, Kerala and Maharashtra; among all States, Goa; the least, Himachal Pradesh and Bihar."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "urban-share-2011",
+              "claim": "Urban share of India's population, Census 2011",
+              "value": "31.2%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Registrar General and Census Commissioner, India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "migration",
+      "title": "Migration",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Size",
+              "text": "Census 2011 recorded **45.36 crore** migrants by place of last residence, about **37%** of the population; most moved **within** the same State."
+            },
+            {
+              "label": "Streams",
+              "text": "Rural to rural is the largest stream, dominated by women moving on marriage; rural to urban is the stream that drives urbanisation."
+            },
+            {
+              "label": "Reasons",
+              "text": "**Marriage** for most female migrants; **work and employment** for most male migrants."
+            },
+            {
+              "label": "Recent survey",
+              "text": "The PLFS migration report for 2020-21 put the all-India migration rate at **28.9%**."
+            },
+            {
+              "label": "Push and pull",
+              "text": "Push: low farm incomes, small holdings, distress. Pull: wages, services and opportunity in cities. The Harris-Todaro model explains migration by **expected** urban income, so it can continue despite urban unemployment."
+            },
+            {
+              "label": "Portability of benefits",
+              "text": "**One Nation One Ration Card** lets migrants draw rations anywhere; the **e-Shram** portal (2021) registers unorganised workers; affordable rental housing complexes address housing."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "migrants-2011",
+              "claim": "Migrants by place of last residence, Census 2011",
+              "value": "45.36 crore",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Registrar General and Census Commissioner, India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Urban governance and missions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **74th Constitutional Amendment, 1992** created three types of municipality (nagar panchayat, municipal council, municipal corporation), reserved seats for women, SCs and STs, and added the **Twelfth Schedule** with **18 functions**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Start",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "Smart Cities Mission",
+              "25 June 2015",
+              "100 cities; area-based development and integrated command centres; mission period ended 31 March 2025"
+            ],
+            [
+              "AMRUT / AMRUT 2.0",
+              "2015 / October 2021",
+              "Water supply, sewerage, water bodies in cities"
+            ],
+            [
+              "PMAY-Urban / 2.0",
+              "2015 / September 2024",
+              "Housing for the urban poor; 1 crore more houses under 2.0"
+            ],
+            [
+              "Swachh Bharat Mission-Urban 2.0",
+              "October 2021",
+              "Garbage-free cities"
+            ],
+            [
+              "Urban Challenge Fund",
+              "Budget 2025-26",
+              "₹1 lakh crore for cities as growth hubs and redevelopment"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Statutory town",
+            "definition": "Urban because the State has notified a municipal body there."
+          },
+          "b": {
+            "term": "Census town",
+            "definition": "Urban because it meets the census's population, workforce and density tests, though governed as a village."
+          },
+          "difference": "Legal status against statistical criteria.",
+          "test": "Does the place have a municipality?",
+          "common_error": "Assuming every census town has a municipal government."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Urban share 2011: 31.2% (distractors 27.8%, 35%)."
+            },
+            {
+              "angle": "Census town tests: 5,000 / 75% / 400."
+            },
+            {
+              "angle": "Leading reason for female migration: marriage."
+            },
+            {
+              "angle": "Twelfth Schedule: 18 functions, 74th Amendment."
+            },
+            {
+              "angle": "Smart Cities Mission: 100 cities, launched 25 June 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

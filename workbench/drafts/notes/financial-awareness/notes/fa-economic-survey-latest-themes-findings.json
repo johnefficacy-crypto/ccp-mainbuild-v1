@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-economic-survey-latest-themes-findings",
+  "title": "Economic Survey: what it is and how to read the latest edition",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic Survey",
+    "topic_id": "09670e40-a4bb-43fb-bb1f-b9ceceb7621f",
+    "microtopic_id": "e2ed0952-3f31-409c-a5c3-617d9dfa7640",
+    "microtopic_name": "Themes and findings of the latest Economic Survey"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, Ministry of Finance (tabled 29 January 2026)",
+    "Economic Survey 2024-25, Ministry of Finance (tabled 31 January 2025)",
+    "Ministry of Finance: Department of Economic Affairs, Economic Division"
+  ],
+  "one_line": "The Economic Survey, prepared under the Chief Economic Adviser in the Department of Economic Affairs, is tabled just before the Budget; the 2025-26 edition projected 6.8% to 7.2% growth for 2026-27.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who prepares the Economic Survey?",
+      "answer": "The Economic Division of the Department of Economic Affairs, Ministry of Finance, under the Chief Economic Adviser.",
+      "section_key": "what"
+    },
+    {
+      "key": "when",
+      "prompt": "When is the Survey presented?",
+      "answer": "In Parliament by the Finance Minister, usually the day before the Union Budget.",
+      "section_key": "what"
+    },
+    {
+      "key": "first",
+      "prompt": "When was the first Economic Survey presented, and when was it separated from the Budget?",
+      "answer": "1950-51; presented separately from the Budget since 1964.",
+      "section_key": "what"
+    },
+    {
+      "key": "cea",
+      "prompt": "Who is the Chief Economic Adviser?",
+      "answer": "Dr V. Anantha Nageswaran (since January 2022).",
+      "section_key": "what"
+    },
+    {
+      "key": "fy27",
+      "prompt": "What growth did the Economic Survey 2025-26 project for 2026-27?",
+      "answer": "Real GDP growth of 6.8% to 7.2%.",
+      "section_key": "latest"
+    },
+    {
+      "key": "fy26-prev",
+      "prompt": "What growth range did the Economic Survey 2024-25 project for 2025-26?",
+      "answer": "6.3% to 6.8%.",
+      "section_key": "previous"
+    },
+    {
+      "key": "mandate",
+      "prompt": "Is the Economic Survey a constitutional requirement?",
+      "answer": "No; it is a convention, unlike the Annual Financial Statement under Article 112.",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Government's own report card",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Economic Survey is the Finance Ministry's annual review of the economy over the past year and its outlook for the next. It is not a policy document: its recommendations do not bind the Government, and the Budget that follows may ignore them. For exams it supplies the official growth projection, the Government's reading of risks, and each year a few coined ideas. A new Survey appears each January, so every figure here must be checked against the edition current on the exam date."
+        }
+      ]
+    },
+    {
+      "key": "what",
+      "title": "Institutional facts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Prepared by",
+              "Economic Division, Department of Economic Affairs, Ministry of Finance"
+            ],
+            [
+              "Under",
+              "The Chief Economic Adviser (CEA)"
+            ],
+            [
+              "Presented by",
+              "The Finance Minister, in both Houses of Parliament"
+            ],
+            [
+              "Timing",
+              "Usually one day before the Union Budget"
+            ],
+            [
+              "First Survey",
+              "1950-51, as part of the Budget papers; separate since 1964"
+            ],
+            [
+              "Legal status",
+              "Convention; no constitutional or statutory mandate"
+            ],
+            [
+              "Format",
+              "Formerly two volumes (analysis; sectoral review and statistics); single consolidated volume with a statistical appendix in recent years"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cea-name",
+              "claim": "Chief Economic Adviser to the Government of India",
+              "value": "Dr V. Anantha Nageswaran",
+              "as_of": "2022-01-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "latest",
+      "title": "Economic Survey 2025-26",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Survey for 2025-26 was tabled on **29 January 2026**, ahead of the Budget of **1 February 2026**. Its headline numbers:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Survey 2025-26"
+          ],
+          "rows": [
+            [
+              "Real GDP growth, 2025-26",
+              "7.4% (First Advance Estimates)"
+            ],
+            [
+              "Projected real GDP growth, 2026-27",
+              "6.8% to 7.2%"
+            ],
+            [
+              "Overall reading",
+              "Strong domestic demand and macro stability against an uncertain global trade and financial environment"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Chapter-level themes and coined terms of this edition are **not reproduced here**; they should be taken from the Survey's own overview chapter, since secondary summaries differ. Look for: the growth projection and its assumptions; the inflation and external-sector assessment; the medium-term reform agenda; and any special chapters (recent editions have carried chapters on deregulation, artificial intelligence, climate and energy transition, and labour markets)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "es-2025-26-fy27-growth",
+              "claim": "Economic Survey 2025-26 projection of real GDP growth for 2026-27",
+              "value": "6.8% to 7.2%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "es-2025-26-date",
+              "claim": "Date of tabling of the latest Economic Survey (2025-26)",
+              "value": "29 January 2026",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "previous",
+      "title": "Economic Survey 2024-25, for comparison",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tabled",
+              "text": "31 January 2025."
+            },
+            {
+              "label": "Growth",
+              "text": "Estimated 6.4% for 2024-25 (First Advance Estimates) and projected **6.3% to 6.8%** for 2025-26."
+            },
+            {
+              "label": "Central theme",
+              "text": "**Deregulation**: getting government 'out of the way' of business, with States urged to cut compliance burdens systematically."
+            },
+            {
+              "label": "Other threads",
+              "text": "India needs about **8% growth** for a decade or two and an investment rate near 35% of GDP to reach Viksit Bharat by 2047; the impact of artificial intelligence on labour; energy transition on India's own terms."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Survey of January 2025 projected 6.3% to 6.8% growth for 2025-26. The First Advance Estimates of January 2026 gave 7.4%. By how much did the outcome exceed the range?",
+          "steps": [
+            "Upper end of the projected range = 6.8%.",
+            "FAE = 7.4%.",
+            "Excess over the upper end = 7.4 - 6.8 = 0.6 percentage point.",
+            "Excess over the mid-point (6.55%) = 0.85 percentage point."
+          ],
+          "answer": "0.6 percentage point above the top of the range."
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "title": "How to revise a Survey",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Numbers",
+              "text": "Growth (current year and projection), inflation, fiscal deficit, current account deficit, forex reserves, as stated in the Survey."
+            },
+            {
+              "label": "Sector chapters",
+              "text": "Agriculture, industry, services, infrastructure, social sector, employment, external sector, monetary and financial developments."
+            },
+            {
+              "label": "Coined ideas",
+              "text": "Each CEA's Surveys carry memorable terms; earlier examples include JAM trinity (2014-15), twin balance-sheet problem (2015-16) and Thalinomics (2019-20)."
+            },
+            {
+              "label": "Cross-check",
+              "text": "Budget numbers come from the Budget documents, not from the Survey."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Economic Survey",
+            "definition": "Review and outlook prepared under the CEA; tabled before the Budget; advisory."
+          },
+          "b": {
+            "term": "Union Budget",
+            "definition": "Annual Financial Statement under Article 112 with tax and spending proposals; voted by Parliament."
+          },
+          "difference": "The Survey analyses; the Budget legislates.",
+          "test": "Does the document need Parliament's vote?",
+          "common_error": "Attributing the Survey to NITI Aayog or RBI, or calling it constitutionally mandated."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Who prepares the Economic Survey: Economic Division, DEA, under the CEA."
+            },
+            {
+              "angle": "Latest Survey's projected growth range for the coming year."
+            },
+            {
+              "angle": "First Economic Survey: 1950-51; separated from the Budget in 1964."
+            },
+            {
+              "angle": "Current CEA."
+            },
+            {
+              "angle": "Coined terms matched to the Survey year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

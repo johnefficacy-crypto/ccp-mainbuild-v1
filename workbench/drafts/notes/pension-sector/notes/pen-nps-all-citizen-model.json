@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-nps-all-citizen-model",
+  "title": "NPS All Citizen model: who can join, how, and at what cost",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "National Pension System",
+    "topic_id": "e31f6def-66c2-4b18-b01d-8e1e0595b41c",
+    "microtopic_id": "9da07a27-3e79-4b90-a203-a18816266499",
+    "microtopic_name": "All-Citizen model"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA Act, 2013, Section 20; PFRDA (Point of Presence) Regulations, 2018",
+    "PFRDA circular of 26 August 2021 raising the entry age to 70",
+    "NPS Trust: All Citizen model FAQs and charge structure"
+  ],
+  "one_line": "Since 1 May 2009 any Indian citizen aged 18 to 70, resident or non-resident, can open an NPS account voluntarily through a Point of Presence or eNPS.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "From what date was NPS opened to all citizens?",
+      "answer": "1 May 2009.",
+      "section_key": "context"
+    },
+    {
+      "key": "age",
+      "prompt": "What is the entry age band under the All Citizen model?",
+      "answer": "18 to 70 years (the upper limit was 65 until August 2021).",
+      "section_key": "eligibility"
+    },
+    {
+      "key": "who-not",
+      "prompt": "Who cannot open an NPS account under the All Citizen model?",
+      "answer": "Persons of Indian Origin who are not OCI cardholders, and Hindu Undivided Families; the account is individual.",
+      "section_key": "eligibility"
+    },
+    {
+      "key": "min-tier1",
+      "prompt": "What is the minimum Tier I contribution?",
+      "answer": "₹500 at opening and ₹1,000 in a financial year.",
+      "section_key": "contributions"
+    },
+    {
+      "key": "pop-charge",
+      "prompt": "What does a POP charge on each contribution?",
+      "answer": "Up to 0.50% of the amount, minimum ₹30 and maximum ₹25,000.",
+      "section_key": "charges"
+    },
+    {
+      "key": "pran",
+      "prompt": "What number identifies an NPS subscriber?",
+      "answer": "The 12-digit Permanent Retirement Account Number (PRAN), portable across jobs and locations.",
+      "section_key": "joining"
+    },
+    {
+      "key": "models",
+      "prompt": "Name the main NPS models.",
+      "answer": "Central Government, State Government, Corporate, All Citizen, NPS Lite, plus NPS Vatsalya for minors; APY is run on the same architecture.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From a government scheme to a citizens' scheme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NPS began on **1 January 2004** as the mandatory scheme for new Central Government recruits (other than the armed forces). State Governments adopted it for their own staff over the following years. On **1 May 2009** it was thrown open to **all citizens on a voluntary basis**; this is the All Citizen model, earlier called the unorganised-sector model. The **Corporate model** followed in December 2011 for employees enrolled through their employer, and **NPS Vatsalya**, for minors, on 18 September 2024."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Start",
+            "Who joins",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "Central Government",
+              "1 January 2004",
+              "Central employees recruited on or after that date",
+              "Employee 10%, government 14% of basic pay plus DA"
+            ],
+            [
+              "State Government",
+              "Dates vary by State",
+              "State employees",
+              "As notified by the State"
+            ],
+            [
+              "All Citizen",
+              "1 May 2009",
+              "Any citizen, voluntarily",
+              "Subscriber only"
+            ],
+            [
+              "Corporate",
+              "December 2011",
+              "Employees, through the employer",
+              "Employer, employee or both"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "title": "Who can join",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Age",
+              "text": "**18 to 70 years**. The upper limit was raised from 65 by PFRDA's circular of **26 August 2021**; a subscriber who had closed the account may reopen it within this band."
+            },
+            {
+              "label": "Citizenship",
+              "text": "Citizens of India, **resident or non-resident**. Overseas Citizens of India may also subscribe. Persons of Indian Origin without OCI status and **HUFs** cannot."
+            },
+            {
+              "label": "KYC",
+              "text": "The subscriber must comply with KYC norms; an undischarged insolvent or a person of unsound mind cannot join."
+            },
+            {
+              "label": "One account",
+              "text": "One individual, **one PRAN**. Joint accounts are not allowed."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-ac-entry-age",
+              "claim": "Entry age for NPS All Citizen and Corporate models",
+              "value": "18 to 70 years",
+              "as_of": "2021-08-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "joining",
+      "title": "How to join",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Point of Presence (POP)",
+              "definition": "A bank, NBFC or other entity registered with PFRDA to open accounts and collect contributions; its branches are POP Service Providers (POP-SPs)."
+            },
+            {
+              "term": "eNPS",
+              "definition": "Online account opening on a CRA's platform using Aadhaar-based or other paperless KYC; contributions can then be made online."
+            },
+            {
+              "term": "PRAN",
+              "definition": "The 12-digit Permanent Retirement Account Number issued by the CRA; it stays the same across employers, cities and sectors."
+            },
+            {
+              "term": "D-Remit",
+              "definition": "Direct remittance: the subscriber sends money from a bank account to the Trustee Bank using a virtual account number and gets same-day NAV."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The subscriber chooses one **pension fund** and either Active Choice or Auto Choice (see the note on asset classes E, C, G and A)."
+        }
+      ]
+    },
+    {
+      "key": "contributions",
+      "title": "Contributions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Tier I",
+            "Tier II"
+          ],
+          "rows": [
+            [
+              "Minimum at account opening",
+              "₹500",
+              "₹1,000"
+            ],
+            [
+              "Minimum per contribution",
+              "₹500",
+              "₹250"
+            ],
+            [
+              "Minimum in a financial year",
+              "₹1,000",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "There is **no upper limit** on contributions. Own contributions qualify for deduction under Section 80CCD of the Income-tax Act, 1961 (re-enacted in the Income-tax Act, 2025, in force from 1 April 2026): within the overall ₹1.5 lakh ceiling, plus an **additional ₹50,000** exclusively for NPS, available under the old tax regime."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-tier1-min-annual",
+              "claim": "Minimum Tier I contribution in a financial year",
+              "value": "₹1,000",
+              "as_of": "2016-08-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "charges",
+      "title": "Charges under the All Citizen model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Government employees' charges are largely borne by the employer; an All Citizen subscriber pays them all. They are of four kinds: **POP** charges (deducted upfront), **CRA** charges and **pension fund** fees (recovered by cancelling units or built into NAV), and small custodian and NPS Trust charges."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "POP charge",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Initial subscriber registration",
+              "₹200 to ₹400, negotiable within the slab"
+            ],
+            [
+              "Contribution processing",
+              "Up to 0.50% of the contribution; minimum ₹30, maximum ₹25,000"
+            ],
+            [
+              "Non-financial transaction",
+              "₹30"
+            ],
+            [
+              "eNPS contributions (POP-linked accounts)",
+              "0.20% of the contribution; minimum ₹15, maximum ₹10,000"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-pop-contribution-charge",
+              "claim": "POP charge on contributions, All Citizen model",
+              "value": "Up to 0.50%, minimum ₹30, maximum ₹25,000",
+              "as_of": "2022-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Kavya deposits ₹4,000 and later ₹80,000 through a bank POP that charges the maximum rate. What does the POP deduct each time?",
+          "steps": [
+            "First deposit: 0.50% of ₹4,000 = ₹20, below the ₹30 minimum, so ₹30.",
+            "Second deposit: 0.50% of ₹80,000 = ₹400, within the ₹30 to ₹25,000 band.",
+            "GST is added on the charge."
+          ],
+          "answer": "₹30 on the first deposit and ₹400 on the second, plus GST."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "All Citizen model",
+            "definition": "Individual joins voluntarily through a POP or eNPS and funds the account alone."
+          },
+          "b": {
+            "term": "Corporate model",
+            "definition": "Employee joins through an employer registered with a POP; employer may contribute and select the fund."
+          },
+          "difference": "Who sponsors the account: the individual or the employer.",
+          "test": "Is there an employer contribution? Then Corporate (or Government) model.",
+          "common_error": "Calling the All Citizen model compulsory; only the government models are mandatory."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NPS opened to all citizens on 1 May 2009 (distractors 1 January 2004, 1 June 2015)."
+            },
+            {
+              "angle": "Entry age 18 to 70; the older limit of 65 appears as a distractor."
+            },
+            {
+              "angle": "NRIs and OCIs can join; HUFs cannot."
+            },
+            {
+              "angle": "Minimum annual Tier I contribution: ₹1,000 (older figure ₹6,000)."
+            },
+            {
+              "angle": "PRAN has 12 digits and is issued by the CRA, not by the POP or pension fund."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

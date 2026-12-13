@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-annuity-nps-exit-withdrawal-deferment",
+  "title": "NPS exit: lump sum, annuity, partial withdrawal and deferment",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Annuity Plans",
+    "topic_id": "77f40383-ea4d-4610-ac4b-485dd1f50002",
+    "microtopic_id": "023e18bf-9868-4996-a2c3-24a2382589b0",
+    "microtopic_name": "Withdrawal, exit and deferment rules"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA (Exits and Withdrawals under the National Pension System) Regulations, 2015, as amended up to December 2025",
+    "PFRDA Act, 2013, Section 20 (National Pension System)",
+    "NPS Trust: exit and withdrawal FAQs"
+  ],
+  "one_line": "At normal exit a government NPS subscriber must annuitise at least 40% of the corpus; since December 2025 a non-government subscriber need annuitise only 20% and may stay invested up to age 85.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "govt-annuity",
+      "prompt": "What share of the corpus must a government-sector subscriber annuitise at superannuation?",
+      "answer": "At least 40%; up to 60% may be taken as a lump sum.",
+      "section_key": "normal-exit"
+    },
+    {
+      "key": "nongovt-annuity",
+      "prompt": "What is the minimum annuity share for a non-government subscriber at normal exit after the December 2025 amendment?",
+      "answer": "20% of the corpus (earlier 40%); up to 80% may be withdrawn.",
+      "section_key": "normal-exit"
+    },
+    {
+      "key": "premature",
+      "prompt": "What must a subscriber annuitise on premature exit?",
+      "answer": "At least 80% of the corpus; only 20% is paid as a lump sum.",
+      "section_key": "premature"
+    },
+    {
+      "key": "partial-cap",
+      "prompt": "How much can be taken in one partial withdrawal from Tier I?",
+      "answer": "Up to 25% of the subscriber's own contributions, excluding employer contributions and returns.",
+      "section_key": "partial"
+    },
+    {
+      "key": "defer-age",
+      "prompt": "Up to what age can a subscriber stay invested or defer benefits after the 2025 amendment?",
+      "answer": "Up to age 85 (earlier 75).",
+      "section_key": "deferment"
+    },
+    {
+      "key": "default-annuity",
+      "prompt": "Which annuity is the default for government subscribers?",
+      "answer": "Annuity for life of subscriber and spouse with return of purchase price to the nominee.",
+      "section_key": "annuity-types"
+    },
+    {
+      "key": "asp",
+      "prompt": "Who pays the NPS annuity?",
+      "answer": "An Annuity Service Provider: an IRDAI-registered life insurer empanelled by PFRDA, chosen by the subscriber.",
+      "section_key": "annuity-types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where exit rules sit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NPS is a defined-contribution scheme: what the subscriber gets at exit is the accumulated corpus, not a promised pension. The **PFRDA (Exits and Withdrawals under the NPS) Regulations, 2015** decide how that corpus is split between a **lump sum** and an **annuity** bought from a life insurer. An amendment notified in **December 2025** liberalised them for non-government subscribers; the pre-2025 figures are given below in brackets."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Annuity",
+              "definition": "A contract under which a life insurer pays a periodic income for life (or a fixed term) in return for a purchase price."
+            },
+            {
+              "term": "Annuity Service Provider (ASP)",
+              "definition": "An IRDAI-registered life insurer empanelled by PFRDA to sell annuities to exiting NPS subscribers."
+            },
+            {
+              "term": "Accumulated pension wealth",
+              "definition": "The market value of the subscriber's Tier I units on the date of exit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "normal-exit",
+      "title": "Normal exit (superannuation or age 60)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Subscriber",
+            "Minimum annuity",
+            "Maximum lump sum",
+            "Small-corpus rule"
+          ],
+          "rows": [
+            [
+              "Government sector (Central and State)",
+              "40%",
+              "60%",
+              "Corpus up to ₹8 lakh: full withdrawal (earlier ₹5 lakh)"
+            ],
+            [
+              "Non-government (All Citizen, Corporate)",
+              "20% (earlier 40%)",
+              "80% (earlier 60%)",
+              "Corpus up to ₹8 lakh: full withdrawal (earlier ₹5 lakh)"
+            ]
+          ],
+          "caption": "Normal exit after the December 2025 amendment"
+        },
+        {
+          "type": "paragraph",
+          "text": "For a corpus between **₹8 lakh and ₹12 lakh**, the amended regulations allow a lump sum of up to **₹6 lakh**, with the balance taken as an annuity or through phased unit redemption. Non-government subscribers may also make a normal exit after completing **15 years** in NPS, without waiting for age 60."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-exit-annuity-govt",
+              "claim": "Minimum annuitisation at superannuation, government subscribers",
+              "value": "40% of corpus",
+              "as_of": "2015-05-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "nps-exit-annuity-nongovt",
+              "claim": "Minimum annuitisation at normal exit, non-government subscribers",
+              "value": "20% of corpus",
+              "as_of": "2025-12-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "nps-exit-full-withdrawal",
+              "claim": "Corpus up to which full lump-sum withdrawal is allowed at normal exit",
+              "value": "₹8 lakh",
+              "as_of": "2025-12-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "nps-exit-max-age",
+              "claim": "Maximum age up to which a subscriber may remain in NPS",
+              "value": "85 years",
+              "as_of": "2025-12-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "premature",
+      "title": "Premature exit and death",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Premature exit",
+              "text": "Leaving before normal exit (for example, a government employee who resigns). At least **80%** of the corpus must buy an annuity; **20%** is paid as a lump sum. A small corpus (the threshold was **₹2.5 lakh** before the 2025 amendment) is paid in full."
+            },
+            {
+              "label": "Death, non-government subscriber",
+              "text": "The **entire corpus** is paid to the nominee or legal heir; buying an annuity is optional."
+            },
+            {
+              "label": "Death, government subscriber",
+              "text": "At least **80%** must buy an annuity for the spouse and dependants, unless the family opts for the service-rules family pension, in which case the government contribution returns to the government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "partial",
+      "title": "Partial withdrawal from Tier I",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Amount",
+              "text": "Up to **25% of the subscriber's own contributions**. Employer contributions and investment returns are excluded."
+            },
+            {
+              "label": "Frequency",
+              "text": "The 2025 amendment allows up to **four** withdrawals before age 60, at least four years apart (earlier three in the whole tenure, after three years in NPS)."
+            },
+            {
+              "label": "Purposes",
+              "text": "Children's higher education or marriage, purchase or construction of a first house, treatment of specified illnesses, disability, skill development or starting a venture."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Meera, a non-government subscriber, exits at 60 with a corpus of ₹50 lakh, of which ₹18 lakh is her own contributions. How much must she annuitise now, and how much would she have had to annuitise before December 2025?",
+          "steps": [
+            "Corpus exceeds ₹12 lakh, so the general split applies.",
+            "Minimum annuity now = 20% of ₹50 lakh = ₹10 lakh; lump sum up to ₹40 lakh.",
+            "Under the old rule the minimum annuity was 40% = ₹20 lakh; lump sum up to ₹30 lakh.",
+            "Her ₹18 lakh of own contributions matters only for partial withdrawals (25% = ₹4.5 lakh each), not for exit."
+          ],
+          "answer": "At least ₹10 lakh now (₹20 lakh under the old 40% rule)."
+        }
+      ]
+    },
+    {
+      "key": "deferment",
+      "title": "Deferment and phased withdrawal",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Continuation",
+              "text": "A subscriber may keep contributing after 60 and stay invested up to **age 85** (earlier 75)."
+            },
+            {
+              "label": "Deferment",
+              "text": "The lump sum, the annuity purchase, or both can be deferred. If the subscriber dies during deferment, the corpus goes to the nominee."
+            },
+            {
+              "label": "Systematic Lump sum Withdrawal (SLW)",
+              "text": "Introduced in **October 2023**: the lump-sum portion can be drawn in monthly, quarterly, half-yearly or annual instalments instead of at once."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Normal exit",
+            "definition": "Exit at superannuation or 60 (or after 15 years for non-government subscribers); most of the corpus can be a lump sum."
+          },
+          "b": {
+            "term": "Premature exit",
+            "definition": "Exit before that point; at least 80% of the corpus must buy an annuity."
+          },
+          "difference": "The annuity share flips: 20% or 40% at normal exit, 80% at premature exit.",
+          "test": "Did the subscriber reach 60, superannuation or 15 years? If not, it is premature.",
+          "common_error": "Applying the 60:40 split to a government employee who resigns at 45."
+        }
+      ]
+    },
+    {
+      "key": "annuity-types",
+      "title": "Annuity options",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The annuity is bought from an **ASP** chosen by the subscriber; the pension fund plays no part after exit. Common options are: annuity for life; annuity for life with **return of purchase price (ROP)** on death; **joint-life** annuity for subscriber and spouse, with or without ROP; and annuity guaranteed for a fixed number of years and for life thereafter. For government subscribers the **default** is the joint-life annuity with ROP, which continues to the spouse and then returns the purchase price to the nominee. Annuity income is taxable. Annuity product features are covered in the insurance note on life insurance and annuities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum annuity for a government subscriber at superannuation: 40% (distractors 20%, 60%, 80%)."
+            },
+            {
+              "angle": "Minimum annuity for a non-government subscriber after December 2025: 20%, not 40%."
+            },
+            {
+              "angle": "Annuity share on premature exit: 80%."
+            },
+            {
+              "angle": "Partial withdrawal limit: 25% of own contributions, not of total corpus."
+            },
+            {
+              "angle": "Maximum age to stay invested: 85 (earlier 75; entry age limit is a separate figure, 70)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

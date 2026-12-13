@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-budget-broad-trends",
+  "title": "Union Budget: broad fiscal trends",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Union Budget",
+    "topic_id": "0a3ab407-34ae-410a-b2ef-101aa9365728",
+    "microtopic_id": "9ce26fd0-9787-4ed3-b02e-003d2c78327f",
+    "microtopic_name": "Broad trends in the Union Budget"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2025-26: Budget at a Glance and Fiscal Policy Statements",
+    "Union Budget 2026-27: Budget at a Glance (1 February 2026)",
+    "Fiscal Responsibility and Budget Management Act, 2003, as amended"
+  ],
+  "one_line": "The Centre cut its fiscal deficit from 9.2% of GDP in 2020-21 to 4.4% in 2025-26, raised capital expenditure above ₹11 lakh crore, and targets debt near 50% of GDP by 2031.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fd-path",
+      "prompt": "How has the fiscal deficit moved since 2020-21?",
+      "answer": "9.2% (2020-21), 6.7%, 6.4%, 5.6%, 4.8% (2024-25) and 4.4% (2025-26).",
+      "section_key": "deficit"
+    },
+    {
+      "key": "fd-fy27",
+      "prompt": "What fiscal deficit does the Budget for 2026-27 target?",
+      "answer": "4.3% of GDP.",
+      "section_key": "deficit"
+    },
+    {
+      "key": "debt-anchor",
+      "prompt": "What is the Centre's debt target?",
+      "answer": "Central government debt of about 50% of GDP (plus or minus 1) by 31 March 2031.",
+      "section_key": "deficit"
+    },
+    {
+      "key": "capex",
+      "prompt": "What was budgeted capital expenditure in 2025-26?",
+      "answer": "₹11.21 lakh crore, about 3.1% of GDP.",
+      "section_key": "spending"
+    },
+    {
+      "key": "size",
+      "prompt": "What was the size of the Union Budget 2025-26?",
+      "answer": "Total expenditure of ₹50.65 lakh crore.",
+      "section_key": "spending"
+    },
+    {
+      "key": "largest-item",
+      "prompt": "Which are the two largest uses of the budget rupee?",
+      "answer": "States' share of taxes (22 paise) and interest payments (20 paise), in 2025-26.",
+      "section_key": "spending"
+    },
+    {
+      "key": "largest-source",
+      "prompt": "Which is the largest source of the budget rupee?",
+      "answer": "Borrowings and other liabilities (24 paise), followed by income tax (22 paise), in 2025-26.",
+      "section_key": "receipts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Reading a budget as a trend",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A single Budget is a set of numbers; exam questions on 'broad trends' ask how those numbers have been **moving**: the path of the deficit, the composition of spending, the sources of revenue and the level of debt. Five trends mark the Union Budgets since the pandemic year. Budget concepts and the budget process are covered in the two companion notes of this subject."
+        }
+      ]
+    },
+    {
+      "key": "deficit",
+      "title": "Trend 1: fiscal consolidation, then a debt anchor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Fiscal deficit (% of GDP)"
+          ],
+          "rows": [
+            [
+              "2020-21",
+              "9.2"
+            ],
+            [
+              "2021-22",
+              "6.7"
+            ],
+            [
+              "2022-23",
+              "6.4"
+            ],
+            [
+              "2023-24",
+              "5.6"
+            ],
+            [
+              "2024-25",
+              "4.8"
+            ],
+            [
+              "2025-26",
+              "4.4"
+            ],
+            [
+              "2026-27 (budget estimate)",
+              "4.3"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2021-22 Budget promised a deficit **below 4.5% by 2025-26**; that was met. From **2026-27** the Government has shifted its fiscal anchor from the annual deficit to the **debt-to-GDP ratio**, aiming at central debt of **50% of GDP, plus or minus 1, by 31 March 2031**, from about 56% in 2025-26."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-2025-26",
+              "claim": "Fiscal deficit, 2025-26",
+              "value": "4.4% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "fd-2026-27-be",
+              "claim": "Fiscal deficit, 2026-27 (budget estimate)",
+              "value": "4.3% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "debt-gdp-2026-27-be",
+              "claim": "Central government debt, 2026-27 (budget estimate)",
+              "value": "55.6% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spending",
+      "title": "Trends 2 and 3: bigger capex, sticky commitments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "2025-26 (budget estimate)"
+          ],
+          "rows": [
+            [
+              "Total expenditure",
+              "₹50.65 lakh crore"
+            ],
+            [
+              "Capital expenditure",
+              "₹11.21 lakh crore (3.1% of GDP)"
+            ],
+            [
+              "Effective capital expenditure (including grants for capital assets)",
+              "₹15.48 lakh crore"
+            ],
+            [
+              "Interest payments",
+              "₹12.76 lakh crore"
+            ],
+            [
+              "Fiscal deficit",
+              "₹15.69 lakh crore"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capex push",
+              "text": "Central capital expenditure has roughly **trebled** since 2019-20, with 50-year interest-free loans to States for their own capex. The 2026-27 Budget provides about ₹12.2 lakh crore."
+            },
+            {
+              "label": "Committed spending",
+              "text": "Interest, pensions, defence and transfers to States leave limited room. Of each rupee spent in 2025-26: States' share of taxes **22 paise**, interest **20**, central-sector schemes 16, defence 8, centrally sponsored schemes 8, Finance Commission and other transfers 8, subsidies 6, pensions 4, other 8."
+            },
+            {
+              "label": "Subsidies",
+              "text": "Food, fertiliser and fuel subsidies have fallen as a share of spending from their pandemic peak."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capex-2025-26-be",
+              "claim": "Capital expenditure, Union Budget 2025-26",
+              "value": "₹11.21 lakh crore",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "budget-size-2025-26",
+              "claim": "Total expenditure, Union Budget 2025-26",
+              "value": "₹50.65 lakh crore",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the 2025-26 budget estimates, find the primary deficit and the share of the fiscal deficit that goes to pay interest.",
+          "steps": [
+            "Primary deficit = fiscal deficit - interest payments.",
+            "= 15.69 - 12.76 = ₹2.93 lakh crore.",
+            "Interest as a share of the fiscal deficit = 12.76 / 15.69 = 81%."
+          ],
+          "answer": "Primary deficit ₹2.93 lakh crore (about 0.8% of GDP); about 81% of borrowing services past debt."
+        }
+      ]
+    },
+    {
+      "key": "receipts",
+      "title": "Trend 4: direct taxes lead; borrowing still a quarter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Of each rupee the Centre receives in 2025-26: **borrowings and other liabilities 24 paise**, **income tax 22**, **GST and other taxes 18**, **corporation tax 17**, non-tax receipts 9, union excise 5, customs 4, non-debt capital receipts 1."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Income tax above corporation tax",
+              "text": "Personal income tax has overtaken corporation tax as the largest tax head."
+            },
+            {
+              "label": "Tax relief",
+              "text": "The 2025-26 Budget made income up to ₹12 lakh tax-free under the new regime, forgoing about ₹1 lakh crore of revenue; GST rates were rationalised in September 2025."
+            },
+            {
+              "label": "Non-tax revenue",
+              "text": "RBI's surplus transfer and dividends from public enterprises have been large supports."
+            },
+            {
+              "label": "Market borrowing",
+              "text": "Gross borrowing through dated securities was budgeted at ₹14.82 lakh crore for 2025-26."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "title": "Trend 5: quality and transparency",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Revenue deficit falling",
+              "text": "A falling revenue deficit means a larger share of borrowing finances capital, not consumption."
+            },
+            {
+              "label": "On-budget subsidies",
+              "text": "Since 2020-21, food-subsidy arrears and off-budget borrowings have been brought on to the Budget."
+            },
+            {
+              "label": "Cooperative federalism",
+              "text": "41% tax devolution continued by the Sixteenth Finance Commission for 2026-31."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal deficit target",
+            "definition": "An annual flow: borrowing in the year as a percentage of GDP (4.4% in 2025-26)."
+          },
+          "b": {
+            "term": "Debt anchor",
+            "definition": "A stock: outstanding central debt as a percentage of GDP (about 50% by March 2031)."
+          },
+          "difference": "Deficit is a yearly flow; debt is the accumulated stock.",
+          "test": "Does the figure describe one year's borrowing or the total outstanding?",
+          "common_error": "Reading the 50% debt target as a deficit number."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fiscal deficit for the current and previous year, as a percentage of GDP."
+            },
+            {
+              "angle": "Debt anchor: 50% (plus or minus 1) by 31 March 2031."
+            },
+            {
+              "angle": "Capital expenditure in the latest Budget."
+            },
+            {
+              "angle": "Largest item of expenditure in the 'rupee goes to' chart."
+            },
+            {
+              "angle": "Largest source of receipts in the 'rupee comes from' chart."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

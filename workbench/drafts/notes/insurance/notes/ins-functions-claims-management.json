@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-functions-claims-management",
+  "title": "Claims management: process, timelines and redress",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Functions Performed by Insurers",
+    "topic_id": "e0e5b038-b3a9-4a36-945c-db01d70a7015",
+    "microtopic_id": "471d51d4-ca3e-4705-8f46-000457b5d042",
+    "microtopic_name": "Claims management"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IRDAI (Protection of Policyholders' Interests, Operations and Allied Matters of Insurers) Regulations, 2024, and master circulars of 2024 (life, health, general)",
+    "Insurance Act, 1938, Sections 45 and 64UM",
+    "Insurance Ombudsman Rules, 2017, as amended"
+  ],
+  "one_line": "Under IRDAI's 2024 framework a life death claim needing no investigation is settled within 15 days and cashless health discharge is authorised within 3 hours; delay costs the insurer bank rate plus 2%.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "life-death",
+      "prompt": "Within how long must a life death claim not needing investigation be settled?",
+      "answer": "15 days from intimation and documents.",
+      "section_key": "timelines"
+    },
+    {
+      "key": "life-invest",
+      "prompt": "What is the limit for a death claim needing investigation?",
+      "answer": "45 days.",
+      "section_key": "timelines"
+    },
+    {
+      "key": "cashless",
+      "prompt": "What are the health cashless timelines?",
+      "answer": "Pre-authorisation decision within 1 hour; final authorisation at discharge within 3 hours.",
+      "section_key": "timelines"
+    },
+    {
+      "key": "interest",
+      "prompt": "What interest is payable on a delayed claim?",
+      "answer": "Bank rate plus 2% for the period of delay.",
+      "section_key": "timelines"
+    },
+    {
+      "key": "ombudsman",
+      "prompt": "Up to what amount can the Insurance Ombudsman award?",
+      "answer": "₹50 lakh.",
+      "section_key": "redress"
+    },
+    {
+      "key": "moratorium",
+      "prompt": "After how many months can a health claim not be contested except for fraud?",
+      "answer": "60 months of continuous coverage (the moratorium period).",
+      "section_key": "health"
+    },
+    {
+      "key": "icr",
+      "prompt": "What is the incurred claim ratio?",
+      "answer": "Net incurred claims divided by net earned premium.",
+      "section_key": "ratios"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The moment of truth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A claim is the service the policyholder actually bought. Claims management has two aims that pull against each other: pay genuine claims **quickly and in full**, and **detect** inadmissible or fraudulent ones. IRDAI's **Protection of Policyholders' Interests Regulations, 2024** and the product-wise **master circulars of 2024** shortened most timelines from the 2017 regulations, and they are the figures to learn."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Stages of a claim",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Intimation",
+              "text": "The claimant informs the insurer; the insurer registers the claim and asks for all documents **at one time**, not piecemeal."
+            },
+            {
+              "label": "Assessment",
+              "text": "Life: verification of documents and, for early claims, investigation. General: a licensed **surveyor and loss assessor** inspects and reports on cause and quantum (Section 64UM of the Insurance Act requires a surveyor above a threshold loss)."
+            },
+            {
+              "label": "Decision",
+              "text": "Admit, admit in part or repudiate, with written reasons citing the policy condition."
+            },
+            {
+              "label": "Settlement",
+              "text": "Payment by electronic transfer; in indemnity classes the insurer may then pursue **subrogation** recoveries and salvage."
+            },
+            {
+              "label": "Review",
+              "text": "Repudiations are reviewed by a claims review committee before being communicated, under the 2024 circulars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "timelines",
+      "title": "Timelines to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Claim",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Life: death claim, no investigation needed",
+              "15 days"
+            ],
+            [
+              "Life: death claim with investigation",
+              "45 days"
+            ],
+            [
+              "Life: maturity and survival benefits",
+              "On the due date"
+            ],
+            [
+              "Health: cashless pre-authorisation",
+              "Decision within 1 hour"
+            ],
+            [
+              "Health: final authorisation at discharge",
+              "Within 3 hours"
+            ],
+            [
+              "General: appointment of surveyor",
+              "Within 24 hours of intimation"
+            ],
+            [
+              "General: surveyor's report",
+              "Within 15 days of appointment"
+            ],
+            [
+              "General: insurer's decision",
+              "Within 7 days of the survey report"
+            ]
+          ],
+          "caption": "Under the 2024 master circulars"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the insurer delays, it must pay **interest at the bank rate plus 2%** from the date of intimation or due date. If a hospital's discharge is held up beyond three hours, the extra charges fall on the insurer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "claim-life-death-days",
+              "claim": "Time limit to settle a life death claim not requiring investigation",
+              "value": "15 days",
+              "as_of": "2024-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "claim-health-discharge",
+              "claim": "Time limit for final cashless authorisation at discharge",
+              "value": "3 hours",
+              "as_of": "2024-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "claim-delay-interest",
+              "claim": "Interest payable on delayed claim settlement",
+              "value": "Bank rate plus 2%",
+              "as_of": "2024-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "title": "Rules that limit repudiation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Life: Section 45",
+              "text": "No life policy can be questioned on any ground after **three years**. Within three years the insurer may repudiate for fraud or material misstatement, giving written grounds."
+            },
+            {
+              "label": "Health: moratorium",
+              "text": "After **60 months** of continuous coverage (reduced from eight years in 2024) no health claim can be contested on non-disclosure or misrepresentation, except for established fraud."
+            },
+            {
+              "label": "Health: pre-existing disease",
+              "text": "The waiting period for pre-existing diseases cannot exceed **36 months** (earlier 48)."
+            },
+            {
+              "label": "Documents",
+              "text": "A claim may not be rejected for want of documents the insurer could have sought at underwriting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratios",
+      "title": "Measuring claims performance",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Incurred claim ratio",
+          "latex": "\\text{ICR} = \\frac{\\text{Net incurred claims}}{\\text{Net earned premium}} \\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Claim settlement ratio",
+          "latex": "\\text{CSR} = \\frac{\\text{Claims settled in the year}}{\\text{Claims outstanding at start} + \\text{claims received}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A health insurer earns net premium of ₹800 crore and incurs net claims of ₹680 crore. It received 1,00,000 claims, had 5,000 pending at the start, and settled 94,500. Find the two ratios.",
+          "steps": [
+            "ICR = 680 / 800 = 85%.",
+            "Claims available = 5,000 + 1,00,000 = 1,05,000.",
+            "CSR = 94,500 / 1,05,000 = 90%."
+          ],
+          "answer": "Incurred claim ratio 85%; claim settlement ratio 90%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Incurred claim ratio",
+            "definition": "Rupee measure: claims incurred as a share of premium earned; shows underwriting result."
+          },
+          "b": {
+            "term": "Claim settlement ratio",
+            "definition": "Count measure: number of claims paid as a share of claims handled; shows service to claimants."
+          },
+          "difference": "One is by amount, the other by number.",
+          "test": "Does the ratio use premium in the denominator? Then it is the incurred claim ratio.",
+          "common_error": "Reading a high incurred claim ratio as good service; above 100% it means underwriting loss."
+        }
+      ]
+    },
+    {
+      "key": "redress",
+      "title": "If the claim is disputed",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Insurer",
+              "text": "Complaint to the insurer's Grievance Redressal Officer, to be resolved within **14 days**."
+            },
+            {
+              "label": "IRDAI",
+              "text": "Escalation through the **Bima Bharosa** portal (formerly IGMS)."
+            },
+            {
+              "label": "Ombudsman",
+              "text": "Under the **Insurance Ombudsman Rules, 2017**: free of cost, for personal-lines policyholders, within **one year** of the insurer's rejection; award up to **₹50 lakh**, binding on the insurer."
+            },
+            {
+              "label": "Courts",
+              "text": "Consumer commissions and civil courts remain open."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ombudsman-award-limit",
+              "claim": "Maximum award by the Insurance Ombudsman",
+              "value": "₹50 lakh",
+              "as_of": "2023-11-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / Council for Insurance Ombudsmen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Death claim without investigation: 15 days (older figure 30 days as a distractor)."
+            },
+            {
+              "angle": "Cashless: 1 hour for pre-authorisation, 3 hours for discharge."
+            },
+            {
+              "angle": "Penal interest: bank rate + 2% (distractors: repo + 2%, 9%)."
+            },
+            {
+              "angle": "Health moratorium: 60 months; pre-existing disease waiting period: 36 months."
+            },
+            {
+              "angle": "Ombudsman's limit: ₹50 lakh; grievance turnaround at insurer: 14 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
