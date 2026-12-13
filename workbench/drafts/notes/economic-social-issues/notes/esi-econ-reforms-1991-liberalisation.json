@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-reforms-1991-liberalisation",
+  "title": "Economic reforms of 1991: crisis, measures and assessment",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "9a64933c-c2fa-4db6-aed5-2b87f33c8202",
+    "microtopic_name": "Economic reforms of 1991 and liberalisation"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Statement on Industrial Policy, 24 July 1991",
+    "Union Budget speech 1991-92 (Manmohan Singh, 24 July 1991)",
+    "Report of the High Level Committee on Balance of Payments (C. Rangarajan, 1993)",
+    "Economic Survey 1991-92"
+  ],
+  "one_line": "A balance of payments crisis in mid-1991, with reserves covering under three weeks of imports, triggered devaluation on 1 and 3 July and the New Industrial Policy of 24 July 1991: liberalisation, privatisation and globalisation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "reserves",
+      "prompt": "How low did foreign exchange reserves fall in 1991?",
+      "answer": "To about US$1.2 billion in June 1991, enough for less than three weeks of imports.",
+      "section_key": "crisis"
+    },
+    {
+      "key": "devalue",
+      "prompt": "When was the rupee devalued in 1991?",
+      "answer": "In two steps on 1 and 3 July 1991, by about 18% to 19% in all against major currencies.",
+      "section_key": "stabilise"
+    },
+    {
+      "key": "nip",
+      "prompt": "When was the New Industrial Policy announced?",
+      "answer": "24 July 1991, the day of the Budget.",
+      "section_key": "structural"
+    },
+    {
+      "key": "gold",
+      "prompt": "How much gold did India pledge in 1991?",
+      "answer": "About 67 tonnes: 47 tonnes to the Bank of England and 20 tonnes to the Union Bank of Switzerland.",
+      "section_key": "crisis"
+    },
+    {
+      "key": "lpg",
+      "prompt": "What does LPG stand for?",
+      "answer": "Liberalisation, privatisation and globalisation.",
+      "section_key": "structural"
+    },
+    {
+      "key": "who",
+      "prompt": "Who led the reforms?",
+      "answer": "Prime Minister P. V. Narasimha Rao and Finance Minister Manmohan Singh.",
+      "section_key": "crisis"
+    },
+    {
+      "key": "committees",
+      "prompt": "Which committees shaped tax and financial reform?",
+      "answer": "Raja Chelliah (tax reforms), Narasimham (financial system) and Rangarajan (balance of payments and disinvestment).",
+      "section_key": "structural"
+    }
+  ],
+  "sections": [
+    {
+      "key": "crisis",
+      "title": "The crisis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Through the 1980s growth rose to about 5.5% but was financed by widening fiscal and external deficits and short-term commercial borrowing. The Gulf War of 1990-91 raised the oil import bill and cut remittances; political instability and a downgrade of India's credit rating dried up non-resident deposits and commercial credit. By **June 1991** reserves were about **US$1.2 billion**. India pledged **gold** to borrow about US$600 million and turned to the IMF for a stand-by arrangement. The Government of **P. V. Narasimha Rao**, sworn in on 21 June 1991 with **Manmohan Singh** as Finance Minister, treated the crisis as the occasion for structural change."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indicator, 1990-91",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Gross fiscal deficit of the Centre",
+              "About 7.8% of GDP"
+            ],
+            [
+              "Current account deficit",
+              "About 3.0% of GDP"
+            ],
+            [
+              "Inflation (WPI), peak in August 1991",
+              "About 17%"
+            ],
+            [
+              "Foreign exchange reserves, June 1991",
+              "About US$1.2 billion"
+            ],
+            [
+              "External debt service ratio",
+              "About 35% of current receipts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stabilise",
+      "title": "Stabilisation: the first weeks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Devaluation",
+              "text": "**1 July** and **3 July 1991**, known within the Reserve Bank as 'hop, skip and jump'."
+            },
+            {
+              "label": "Trade policy",
+              "text": "Export subsidies (cash compensatory support) abolished; import licensing replaced by tradable Exim scrips."
+            },
+            {
+              "label": "Fiscal correction",
+              "text": "The Budget of 24 July 1991 cut the fiscal deficit by about two percentage points of GDP, including through lower fertiliser subsidy."
+            },
+            {
+              "label": "IMF and World Bank",
+              "text": "Stand-by credit and structural adjustment loan, conditional on stabilisation and reform."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stabilisation",
+            "definition": "Short-term demand management to correct inflation and the balance of payments: devaluation, fiscal and monetary tightening."
+          },
+          "b": {
+            "term": "Structural reform",
+            "definition": "Medium-term supply-side changes to raise efficiency: delicensing, trade liberalisation, financial and tax reform."
+          },
+          "difference": "Stabilisation restores balance quickly; structural reform changes how the economy works.",
+          "test": "Devaluation is stabilisation; abolishing industrial licensing is structural.",
+          "common_error": "Saying the reforms began with the IMF loan in 1981; that was an earlier, separate arrangement."
+        }
+      ]
+    },
+    {
+      "key": "structural",
+      "title": "Structural reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Industry",
+              "Industrial licensing abolished for all but 18 industries (now a handful); industries reserved for the public sector cut from 17 to 8 (now 2: atomic energy and railway operations); MRTP asset limits removed; automatic approval of foreign technology and of FDI up to 51% in 34 priority industries"
+            ],
+            [
+              "Trade",
+              "Quantitative restrictions phased out (completed 2001); peak customs duty cut from over 300% to 50% by 1995 and lower later"
+            ],
+            [
+              "Exchange rate",
+              "Dual rate under the Liberalised Exchange Rate Management System (March 1992); unified market rate (March 1993); current account convertibility (August 1994)"
+            ],
+            [
+              "Financial sector",
+              "Narasimham Committee: lower SLR and CRR, interest rate deregulation, prudential norms, new private banks; SEBI made statutory (1992); National Stock Exchange (1992 to 1994)"
+            ],
+            [
+              "Tax",
+              "Chelliah Committee: lower and fewer rates, wider base; peak income tax rate cut from 56% to 40% and later 30%"
+            ],
+            [
+              "Public sector",
+              "Disinvestment from 1991-92; memoranda of understanding; sick units referred to the Board for Industrial and Financial Reconstruction"
+            ],
+            [
+              "Foreign investment",
+              "Foreign Investment Promotion Board; portfolio investment by foreign institutional investors allowed in 1992"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Liberalisation",
+              "definition": "Removing government controls on entry, capacity, prices and trade."
+            },
+            {
+              "term": "Privatisation",
+              "definition": "Reducing the State's ownership or management role, through disinvestment, strategic sale or opening sectors to private firms."
+            },
+            {
+              "term": "Globalisation",
+              "definition": "Integrating with the world economy through trade, capital, technology and people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "results",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Reserves were about US$1.2 billion in June 1991 with monthly imports of about US$2 billion, and about US$25 billion in March 1995 with monthly imports of about US$3 billion. Compare import cover.",
+          "steps": [
+            "June 1991: 1.2 / 2 = 0.6 months, about 18 days.",
+            "March 1995: 25 / 3 = 8.3 months.",
+            "Ratio = 8.3 / 0.6, roughly a fourteen-fold improvement."
+          ],
+          "answer": "From under three weeks to over eight months of import cover in four years."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Growth",
+              "text": "Average growth rose from about 5.5% in the 1980s to over 6% in the 1990s and higher after 2003; per capita income growth roughly doubled compared with 1950 to 1980."
+            },
+            {
+              "label": "External sector",
+              "text": "Trade as a share of GDP roughly tripled; reserves rose from US$1.2 billion to several hundred billion; no external payments crisis since."
+            },
+            {
+              "label": "Structure",
+              "text": "Services, especially software, led; private and foreign investment replaced public investment as the driver."
+            },
+            {
+              "label": "Poverty",
+              "text": "The head-count ratio fell markedly, though how much is due to reform is debated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "critique",
+      "title": "Criticisms and unfinished agenda",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobless growth",
+              "text": "Organised manufacturing employment grew slowly; most new jobs were informal."
+            },
+            {
+              "label": "Agriculture",
+              "text": "Largely left out; public investment in agriculture declined."
+            },
+            {
+              "label": "Inequality",
+              "text": "Regional and income gaps widened; reforms favoured States with better infrastructure."
+            },
+            {
+              "label": "Sequencing",
+              "text": "Product markets were freed before factor markets: land, labour and power remain the hard areas, often called 'second-generation reforms'."
+            },
+            {
+              "label": "Social sector",
+              "text": "Health and education spending did not rise in step with growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Dates of the 1991 devaluation: 1 and 3 July 1991."
+            },
+            {
+              "angle": "Finance Minister who presented the 1991 Budget: Manmohan Singh."
+            },
+            {
+              "angle": "Committee on tax reforms: Raja Chelliah (distractors: Narasimham, Rangarajan)."
+            },
+            {
+              "angle": "Year the rupee became convertible on the current account: 1994."
+            },
+            {
+              "angle": "Industries now reserved for the public sector: two (atomic energy, railway operations)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

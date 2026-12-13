@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-khadi-coir-village-industries",
+  "title": "Khadi, coir and village industries",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "95a3bc72-f5d7-41c4-a800-9df6dd3dbeba",
+    "microtopic_name": "Khadi, coir and village industries"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Khadi and Village Industries Commission Act, 1956",
+    "Coir Industry Act, 1953",
+    "Prime Minister's Employment Generation Programme guidelines (2022 revision)",
+    "SFURTI revised guidelines; KVIC annual statement 2024-25"
+  ],
+  "one_line": "The Khadi and Village Industries Commission (statutory, 1957) and the Coir Board (1953) work under the MSME ministry; KVIC runs PMEGP, the main credit-linked subsidy scheme for new micro enterprises.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "kvic",
+      "prompt": "When was KVIC established and under which law?",
+      "answer": "April 1957, under the Khadi and Village Industries Commission Act, 1956.",
+      "section_key": "kvic"
+    },
+    {
+      "key": "khadi",
+      "prompt": "How does the Act define khadi?",
+      "answer": "Cloth woven on handlooms in India from cotton, silk or woollen yarn handspun in India, or from a mixture of such yarns.",
+      "section_key": "kvic"
+    },
+    {
+      "key": "vi",
+      "prompt": "What investment limit defines a village industry?",
+      "answer": "Fixed capital investment per artisan or worker of up to ₹1 lakh in plain areas and ₹1.5 lakh in hilly areas, located in a rural area.",
+      "section_key": "kvic"
+    },
+    {
+      "key": "coir",
+      "prompt": "Where is the Coir Board headquartered?",
+      "answer": "Kochi, Kerala; it was set up under the Coir Industry Act, 1953.",
+      "section_key": "coir"
+    },
+    {
+      "key": "pmegp",
+      "prompt": "What is the maximum project cost under PMEGP?",
+      "answer": "₹50 lakh for manufacturing and ₹20 lakh for services.",
+      "section_key": "pmegp"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What subsidy does PMEGP give?",
+      "answer": "General category: 15% urban, 25% rural; special categories: 25% urban, 35% rural.",
+      "section_key": "pmegp"
+    },
+    {
+      "key": "sfurti",
+      "prompt": "What is SFURTI?",
+      "answer": "Scheme of Fund for Regeneration of Traditional Industries (2005): organises artisans into clusters with common facilities.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Place in the rural economy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Khadi and village industries are labour-intensive activities that need little capital and can be run at or near home: spinning and weaving, pottery, leather, beekeeping, food processing, handmade paper, coir. For Gandhi, khadi was a programme of self-reliance. In today's policy they matter because they give **non-farm employment in villages**, largely to women and to Scheduled Caste, Scheduled Tribe and minority artisans, and reduce distress migration. **Article 43** directs the State to promote cottage industries. The nodal ministry is **Micro, Small and Medium Enterprises**."
+        }
+      ]
+    },
+    {
+      "key": "kvic",
+      "title": "Khadi and Village Industries Commission",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Status",
+              "text": "Statutory body under the **KVIC Act, 1956**; began in **April 1957**, replacing the All India Khadi and Village Industries Board; headquartered in Mumbai."
+            },
+            {
+              "label": "Objectives",
+              "text": "Social (employment), economic (saleable articles) and the wider aim of self-reliance and community spirit."
+            },
+            {
+              "label": "Functions",
+              "text": "Plan and promote khadi and village industries; supply raw material and tools; training; quality control through the **Khadi Mark**; marketing through Khadi India outlets and e-commerce; finance institutions and artisans."
+            },
+            {
+              "label": "Structure",
+              "text": "Works through State Khadi and Village Industries Boards, registered institutions, cooperatives and banks."
+            },
+            {
+              "label": "Schemes run",
+              "text": "PMEGP, Gramodyog Vikas Yojana (pottery under Kumhar Sashaktikaran, leather, agarbatti), Honey Mission (2017), Khadi Vikas Yojana, modified market development assistance, and Workshed Scheme for khadi artisans."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kvic-turnover",
+              "claim": "Turnover of khadi and village industries, 2024-25 (KVIC statement)",
+              "value": "Sales about ₹1.70 lakh crore; production about ₹1.16 lakh crore; cumulative employment about 1.94 crore",
+              "as_of": "2025-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Khadi and Village Industries Commission"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Village industries account for the bulk of the turnover; khadi cloth itself is a small part. Sales have grown several-fold over the last decade, helped by branding, government purchase and e-commerce."
+        }
+      ]
+    },
+    {
+      "key": "coir",
+      "title": "Coir",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coir Board",
+              "text": "Statutory body under the **Coir Industry Act, 1953**; headquarters **Kochi**; research institutes at Alappuzha and Bengaluru."
+            },
+            {
+              "label": "Industry",
+              "text": "Based on coconut husk; concentrated in Kerala (the Alappuzha belt), Tamil Nadu, Karnataka, Andhra Pradesh and Odisha; about 80% of workers are women. India is the largest producer of coir fibre."
+            },
+            {
+              "label": "Products",
+              "text": "Fibre, yarn, mats and matting, geotextiles for soil erosion control, and coir pith used as a growing medium, which leads exports."
+            },
+            {
+              "label": "Schemes",
+              "text": "Coir Vikas Yojana (skills, Mahila Coir Yojana, export and domestic market promotion) and Coir Udyami Yojana, a credit-linked subsidy now merged with PMEGP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmegp",
+      "title": "Prime Minister's Employment Generation Programme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "**2008**, merging the Prime Minister's Rojgar Yojana and the Rural Employment Generation Programme."
+            },
+            {
+              "label": "Agencies",
+              "text": "**KVIC** is the national nodal agency; implemented with State boards, District Industries Centres and the Coir Board through banks."
+            },
+            {
+              "label": "Project cost",
+              "text": "Up to **₹50 lakh** (manufacturing) and **₹20 lakh** (services) since 2022; earlier ₹25 lakh and ₹10 lakh."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Any individual above 18; Class 8 pass needed for projects above ₹10 lakh (manufacturing) or ₹5 lakh (services); only **new** units."
+            },
+            {
+              "label": "Second loan",
+              "text": "Well-performing units can get up to ₹1 crore for upgradation with 15% subsidy."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Own contribution",
+            "Subsidy: urban",
+            "Subsidy: rural"
+          ],
+          "rows": [
+            [
+              "General",
+              "10%",
+              "15%",
+              "25%"
+            ],
+            [
+              "Special (SC, ST, OBC, minorities, women, ex-servicemen, persons with disabilities, north-east, hill and border areas, aspirational districts)",
+              "5%",
+              "25%",
+              "35%"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A rural woman sets up a food processing unit costing ₹20 lakh under PMEGP. Work out her contribution, the bank loan and the margin money subsidy.",
+          "steps": [
+            "She is in the special category in a rural area.",
+            "Own contribution = 5% of 20 lakh = ₹1 lakh.",
+            "Bank loan = 95% = ₹19 lakh.",
+            "Subsidy = 35% of 20 lakh = ₹7 lakh, kept as a term deposit for three years and then adjusted against the loan."
+          ],
+          "answer": "Own money ₹1 lakh, bank loan ₹19 lakh, subsidy ₹7 lakh, so her net loan liability falls to ₹12 lakh."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other schemes and a comparison",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SFURTI",
+              "text": "2005; clusters of traditional artisans (khadi, coir, bamboo, honey, handicraft) get common facility centres, design and marketing support; assistance up to ₹5 crore a cluster."
+            },
+            {
+              "label": "ASPIRE",
+              "text": "A Scheme for Promotion of Innovation, Rural Industries and Entrepreneurship (2015): livelihood business incubators."
+            },
+            {
+              "label": "PM Vishwakarma",
+              "text": "2023: toolkit, training and cheap credit for artisans in 18 trades."
+            },
+            {
+              "label": "One District One Product",
+              "text": "Branding and export push for district specialities."
+            },
+            {
+              "label": "Constraints",
+              "text": "Low wages for spinners and weavers, competition from mill cloth and plastics, dated technology, and dependence on rebates and government purchase."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Khadi",
+            "definition": "Hand-spun and hand-woven cloth of cotton, silk or wool."
+          },
+          "b": {
+            "term": "Handloom",
+            "definition": "Hand-woven cloth that may use mill-spun yarn; under the textiles ministry."
+          },
+          "difference": "Khadi requires hand spinning as well as hand weaving.",
+          "test": "Mill-made yarn woven on a handloom is handloom, not khadi.",
+          "common_error": "Placing KVIC under the textiles ministry."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year KVIC was established: 1957 (Act of 1956)."
+            },
+            {
+              "angle": "Headquarters of the Coir Board: Kochi."
+            },
+            {
+              "angle": "Nodal agency for PMEGP: KVIC."
+            },
+            {
+              "angle": "Maximum PMEGP project cost in manufacturing: ₹50 lakh."
+            },
+            {
+              "angle": "PMEGP subsidy for a special-category rural beneficiary: 35%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

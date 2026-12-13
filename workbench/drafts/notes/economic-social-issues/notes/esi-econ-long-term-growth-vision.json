@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-long-term-growth-vision",
+  "title": "Long-term growth strategy: Viksit Bharat 2047 and the growth arithmetic",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "f7274ac4-dc47-482f-86f6-495e4bc87cae",
+    "microtopic_name": "Long-term growth strategy and policy vision"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NITI Aayog, Vision for Viksit Bharat @2047: An Approach Paper (2024)",
+    "Economic Survey 2024-25 and 2025-26, Chapter 1",
+    "World Bank, World Development Report 2024: The Middle-Income Trap",
+    "Union Budget speeches 2024-25 to 2026-27"
+  ],
+  "one_line": "Viksit Bharat 2047 aims to make India a developed, high-income economy by the centenary of Independence, which the Economic Survey says needs real growth of about 8% a year sustained for over a decade.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "goal",
+      "prompt": "What is the Viksit Bharat goal?",
+      "answer": "A developed India by 2047, the 100th year of Independence.",
+      "section_key": "vision"
+    },
+    {
+      "key": "size",
+      "prompt": "What economy size and income does NITI Aayog's approach paper envisage for 2047?",
+      "answer": "About US$30 trillion with per capita income of about US$18,000 to US$20,000.",
+      "section_key": "vision"
+    },
+    {
+      "key": "growth",
+      "prompt": "What growth rate does the Economic Survey consider necessary?",
+      "answer": "Around 8% a year in real terms for at least a decade, with an investment rate of about 35% of GDP.",
+      "section_key": "arithmetic"
+    },
+    {
+      "key": "gyan",
+      "prompt": "Which four groups does the strategy focus on?",
+      "answer": "The poor, youth, farmers and women: Garib, Yuva, Annadata, Nari.",
+      "section_key": "vision"
+    },
+    {
+      "key": "engines",
+      "prompt": "What four 'engines of development' did Budget 2025-26 name?",
+      "answer": "Agriculture, MSMEs, investment and exports.",
+      "section_key": "vision"
+    },
+    {
+      "key": "trap",
+      "prompt": "What is the middle-income trap?",
+      "answer": "The tendency of countries to stall at middle income, unable to move from investment-led growth to innovation-led growth.",
+      "section_key": "arithmetic"
+    },
+    {
+      "key": "rank",
+      "prompt": "Where does India stand among world economies?",
+      "answer": "Fourth-largest by nominal GDP on IMF estimates for 2025, expected to become third before 2030.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "vision",
+      "title": "The vision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's planning era ended in 2015 when **NITI Aayog** replaced the Planning Commission, and five-year plans gave way to longer horizons. The organising goal since 2023 is **Viksit Bharat @2047**: India as a developed nation by the centenary of Independence, the period up to which is called **Amrit Kaal**. NITI Aayog's approach paper describes a **US$30 trillion** economy with per capita income of **US$18,000 to US$20,000**, alongside social goals in health, education, gender and sustainability."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Focus groups",
+              "text": "**Garib, Yuva, Annadata, Nari** (the poor, youth, farmers, women), named in the Interim Budget of 2024."
+            },
+            {
+              "label": "Nine priorities, Budget 2024-25",
+              "text": "Productivity and resilience in agriculture; employment and skilling; inclusive human resource development and social justice; manufacturing and services; urban development; energy security; infrastructure; innovation and research; next-generation reforms."
+            },
+            {
+              "label": "Four engines, Budget 2025-26",
+              "text": "**Agriculture, MSMEs, investment, exports**, with reforms as the fuel."
+            },
+            {
+              "label": "Earlier milestones",
+              "text": "The US$5 trillion economy target; net zero emissions by 2070; 500 GW of non-fossil power capacity by 2030."
+            },
+            {
+              "label": "States",
+              "text": "States are preparing their own 2047 vision documents; NITI Aayog's Governing Council coordinates them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Where India starts from",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rank-gdp",
+              "claim": "India's rank by nominal GDP (IMF World Economic Outlook, 2025)",
+              "value": "Fourth, after the United States, China and Germany; about US$4.2 trillion",
+              "as_of": "2025-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "growth-fy26",
+              "claim": "Real GDP growth, 2025-26 (First Advance Estimates, cited in Economic Survey 2025-26)",
+              "value": "7.4%; 6.5% in 2024-25",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent"
+            },
+            {
+              "key": "hi-threshold",
+              "claim": "World Bank high-income threshold (GNI per capita, fiscal year 2026 classification)",
+              "value": "Above US$13,935; India is lower-middle income (US$1,136 to US$4,495)",
+              "as_of": "2025-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-07-31",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India is the fastest-growing large economy, but its per capita income is about one-fifth of the high-income threshold. That gap, not the size ranking, is what the 2047 goal is about."
+        }
+      ]
+    },
+    {
+      "key": "arithmetic",
+      "title": "The growth arithmetic",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Years to multiply income",
+          "latex": "n = \\frac{\\ln(Y_n / Y_0)}{\\ln(1 + g)}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Per capita income is about US$2,700 and the target is US$18,000 in 22 years (2025 to 2047). What annual growth in per capita dollar income is needed? Compare with what 5% growth would deliver.",
+          "steps": [
+            "Required multiple = 18,000 / 2,700 = 6.67.",
+            "Growth needed: (6.67)^(1/22) − 1 = e^(ln 6.67 / 22) − 1 = e^(0.0863) − 1 = 9.0% a year in dollar terms.",
+            "At 5%: 2,700 × (1.05)^22 = 2,700 × 2.93 = about US$7,900.",
+            "With population growth near 0.8% and some real appreciation of the rupee, 9% in dollars per head is consistent with roughly 8% real GDP growth."
+          ],
+          "answer": "About 9% a year in per capita dollar income, which is why the Economic Survey speaks of 8% real growth; at 5% India would reach under half the target."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Investment",
+              "text": "The Economic Survey 2024-25 estimates the investment rate must rise from about 31% to about **35% of GDP**."
+            },
+            {
+              "label": "Middle-income trap",
+              "text": "The World Development Report 2024 advises a '3i' sequence: **investment**, then **infusion** of foreign technology, then **innovation**. Few countries have crossed to high income since 1990."
+            },
+            {
+              "label": "Demographic dividend",
+              "text": "The working-age share peaks around 2040; the window pays off only with jobs and skills. About 78 lakh non-farm jobs a year are needed, by the Survey's estimate."
+            },
+            {
+              "label": "Deregulation",
+              "text": "The Surveys of 2024-25 and 2025-26 stress removing regulatory burdens on small firms and States' role in land, labour and power reform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pillars",
+      "title": "What the strategy relies on",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pillar",
+            "Instruments"
+          ],
+          "rows": [
+            [
+              "Physical infrastructure",
+              "Public capital expenditure, PM Gati Shakti, National Infrastructure Pipeline"
+            ],
+            [
+              "Manufacturing and exports",
+              "Production Linked Incentives, National Manufacturing Mission, trade agreements, logistics policy"
+            ],
+            [
+              "Human capital",
+              "National Education Policy 2020, skilling and internship schemes, Ayushman Bharat"
+            ],
+            [
+              "Financial deepening",
+              "Bank balance-sheet repair, bond markets, insurance and pension coverage"
+            ],
+            [
+              "Digital public infrastructure",
+              "Aadhaar, UPI, Account Aggregator, Open Network for Digital Commerce"
+            ],
+            [
+              "Energy transition",
+              "500 GW non-fossil capacity, green hydrogen, nuclear expansion to 100 GW by 2047"
+            ],
+            [
+              "Fiscal framework",
+              "Debt anchor of 50% of GDP by 2031; quality of spending"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Economic growth",
+            "definition": "Rise in real GDP or per capita income."
+          },
+          "b": {
+            "term": "Economic development",
+            "definition": "Growth together with better health, education, equity and structural change."
+          },
+          "difference": "Growth is necessary for development but does not guarantee it.",
+          "test": "'Developed India' is defined by per capita income and human development, not GDP rank.",
+          "common_error": "Equating 'third-largest economy' with 'developed country'."
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Risks and debates",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "External",
+              "text": "Trade fragmentation, tariffs and slower world growth limit the export-led route that East Asia used."
+            },
+            {
+              "label": "Jobs",
+              "text": "Automation and artificial intelligence may reduce the labour absorbed by manufacturing and services."
+            },
+            {
+              "label": "Climate",
+              "text": "Growth must be decoupled from emissions; adaptation costs are rising."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Regional divergence between southern and western States and the rest; female labour force participation; learning outcomes."
+            },
+            {
+              "label": "State capacity",
+              "text": "Judicial delays, urban governance and data quality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Target year of Viksit Bharat: 2047."
+            },
+            {
+              "angle": "Growth rate cited by the Economic Survey as necessary: about 8%."
+            },
+            {
+              "angle": "Four focus groups: poor, youth, farmers, women."
+            },
+            {
+              "angle": "Concept from the World Development Report 2024: middle-income trap and the 3i strategy."
+            },
+            {
+              "angle": "Body that replaced the Planning Commission on 1 January 2015: NITI Aayog."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

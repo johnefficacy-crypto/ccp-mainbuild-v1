@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-public-debt-external-liabilities",
+  "title": "Public debt and external liabilities",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "b039be16-869c-45c4-8272-17254bd701d7",
+    "microtopic_name": "Public debt and external liabilities"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27, Statement of Liabilities and Fiscal Policy Statements",
+    "Ministry of Finance, Status Paper on Government Debt",
+    "RBI, India's External Debt as at end-March 2025",
+    "Constitution of India, Articles 292 and 293"
+  ],
+  "one_line": "Central Government debt is budgeted at 55.6% of GDP for March 2027, almost all internal and fixed-rate; general government debt is about 80% of GDP and external debt 19.1%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "centre",
+      "prompt": "What is the Central Government's debt as a share of GDP?",
+      "answer": "Budgeted at 55.6% for 2026-27, against about 56.1% in the 2025-26 revised estimate.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "anchor",
+      "prompt": "What is the Centre's debt target?",
+      "answer": "50% of GDP, plus or minus one percentage point, by 31 March 2031.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "a292",
+      "prompt": "Which articles govern borrowing by the Centre and the States?",
+      "answer": "Article 292 (Union, on the security of the Consolidated Fund of India) and Article 293 (States).",
+      "section_key": "law"
+    },
+    {
+      "key": "internal",
+      "prompt": "What makes up most of the Centre's public debt?",
+      "answer": "Internal debt, chiefly dated government securities and Treasury bills; external debt is under 5% of the total.",
+      "section_key": "structure"
+    },
+    {
+      "key": "pa",
+      "prompt": "What are 'other liabilities' in the public account?",
+      "answer": "National Small Savings Fund, provident funds, reserve funds and deposits, for which the Government acts as banker.",
+      "section_key": "structure"
+    },
+    {
+      "key": "ext",
+      "prompt": "What was India's external debt at end-March 2025?",
+      "answer": "US$736.3 billion, 19.1% of GDP.",
+      "section_key": "external"
+    },
+    {
+      "key": "manager",
+      "prompt": "Who manages the Centre's debt?",
+      "answer": "RBI for internal market borrowing; the Finance Ministry for external debt; a Public Debt Management Cell exists as an interim arrangement.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "Concepts and legal basis",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Public debt",
+              "definition": "Liabilities contracted against the **Consolidated Fund of India** under Article 292: internal debt and external debt."
+            },
+            {
+              "term": "Other liabilities",
+              "definition": "Obligations in the **Public Account**: small savings, provident funds, deposits and reserve funds."
+            },
+            {
+              "term": "Total liabilities of the Centre",
+              "definition": "Public debt plus other liabilities; this is the 'Central Government debt' used for the fiscal anchor."
+            },
+            {
+              "term": "General government debt",
+              "definition": "Centre plus States, net of the States' debt to the Centre."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 292",
+              "text": "The Union may borrow within limits fixed by Parliament by law; the FRBM Act is that law."
+            },
+            {
+              "label": "Article 293",
+              "text": "A State may borrow only within India; if it owes money to the Centre it needs the Centre's consent, which is how borrowing ceilings are enforced."
+            },
+            {
+              "label": "Management",
+              "text": "RBI is banker and debt manager under the RBI Act and the Government Securities Act, 2006. A separate Public Debt Management Agency has been proposed; a **Public Debt Management Cell** in the finance ministry works in the interim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Structure of the Centre's liabilities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Instruments",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Internal debt: marketable",
+              "Dated securities (up to 50 years), Treasury bills of 91, 182 and 364 days, sovereign green bonds",
+              "Auctioned by RBI; the bulk of all liabilities"
+            ],
+            [
+              "Internal debt: non-marketable",
+              "Special securities issued to the National Small Savings Fund, to banks (recapitalisation bonds) and to international institutions",
+              "Not traded"
+            ],
+            [
+              "External debt",
+              "Loans from multilateral and bilateral lenders",
+              "On Government account; no sovereign foreign-currency bonds issued in markets abroad"
+            ],
+            [
+              "Public account liabilities",
+              "Small savings, provident funds, deposits",
+              "Government as trustee"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fixed rate",
+              "text": "Nearly all dated securities carry a fixed coupon, shielding the budget from interest rate changes."
+            },
+            {
+              "label": "Long maturity",
+              "text": "Weighted average residual maturity of over 12 years, so rollover risk is low."
+            },
+            {
+              "label": "Domestic and rupee",
+              "text": "Held mostly by banks, insurers, provident funds and RBI; foreign portfolio holding is small though rising after inclusion of Indian bonds in global indices in 2024."
+            },
+            {
+              "label": "Ways and Means Advances",
+              "text": "Temporary RBI credit to bridge cash mismatches; not a source of deficit finance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "centre-debt",
+              "claim": "Central Government debt, Budget Estimate 2026-27",
+              "value": "55.6% of GDP; about 56.1% in Revised Estimate 2025-26",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent of GDP"
+            },
+            {
+              "key": "debt-target",
+              "claim": "Central Government debt target",
+              "value": "50% of GDP (±1) by 31 March 2031",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "gg-debt",
+              "claim": "General government debt (Centre and States)",
+              "value": "About 80% to 82% of GDP; peaked near 89% in 2020-21",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India and International Monetary Fund"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Debt dynamics",
+          "latex": "\\Delta d = (r - g)\\,d_{-1} + pd"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Debt is 56% of GDP, the average interest rate on it is 7% and nominal GDP grows 10%. With a primary deficit of 0.8% of GDP, what happens to the debt ratio in one year? (Use the approximation: change = (r − g) × debt + primary deficit.)",
+          "steps": [
+            "Interest-growth differential = 7 − 10 = −3 percentage points.",
+            "Effect on debt ratio = −0.03 × 56 = −1.68 points.",
+            "Add primary deficit: −1.68 + 0.8 = −0.88 points.",
+            "New ratio ≈ 56 − 0.9 = 55.1%."
+          ],
+          "answer": "The ratio falls by about 0.9 points to roughly 55.1% of GDP: debt declines when nominal growth exceeds the interest rate by enough to offset the primary deficit."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is why the anchor depends on sustaining nominal growth around 10% and shrinking the primary deficit; very low inflation, as in 2025-26, slows the fall in the ratio."
+        }
+      ]
+    },
+    {
+      "key": "external",
+      "title": "External liabilities of the country",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ext-debt",
+              "claim": "India's external debt, end-March 2025",
+              "value": "US$736.3 billion; 19.1% of GDP; debt service ratio 6.6%",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who owes it",
+              "text": "Most external debt is owed by the **private sector**: non-financial corporations and banks. Government (sovereign) external debt is about a fifth."
+            },
+            {
+              "label": "Components",
+              "text": "Commercial borrowings are the largest, followed by non-resident deposits, short-term trade credit and multilateral loans."
+            },
+            {
+              "label": "Currency",
+              "text": "A little over half is in US dollars; about a third is in rupees (non-resident rupee deposits and foreign holdings of rupee bonds)."
+            },
+            {
+              "label": "Maturity",
+              "text": "Long-term debt is about four-fifths; short-term debt by original maturity is under a fifth."
+            },
+            {
+              "label": "Net international investment position",
+              "text": "India is a net debtor: foreign claims on India exceed India's claims abroad."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Public debt",
+            "definition": "What the Government owes, to residents and non-residents; mostly internal and in rupees."
+          },
+          "b": {
+            "term": "External debt",
+            "definition": "What all residents, government and private, owe to non-residents."
+          },
+          "difference": "One is classified by borrower (the State), the other by lender (foreigners).",
+          "test": "A company's foreign currency loan is external debt but not public debt.",
+          "common_error": "Adding external debt (19% of GDP) to government debt as if they did not overlap."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Sustainability",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interest burden",
+              "text": "Interest payments take roughly a quarter of the Centre's expenditure, crowding out development spending."
+            },
+            {
+              "label": "States",
+              "text": "State debt is about 27% to 28% of GDP in aggregate, with wide variation; Punjab, West Bengal, Kerala and Himachal Pradesh are among the more indebted. Guarantees to power utilities and other entities are contingent liabilities."
+            },
+            {
+              "label": "Ratings",
+              "text": "Rating agencies cite the debt ratio as India's main weakness; S&P raised India to BBB in August 2025."
+            },
+            {
+              "label": "Safeguards",
+              "text": "Domestic, long-dated, fixed-rate, rupee debt and a captive investor base make a sovereign debt crisis unlikely, at the cost of financial repression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Centre's debt target for March 2031: 50% of GDP ± 1."
+            },
+            {
+              "angle": "Article governing State borrowing: 293 (Union: 292)."
+            },
+            {
+              "angle": "External debt to GDP at end-March 2025: 19.1%."
+            },
+            {
+              "angle": "Largest component of the Centre's internal debt: dated government securities."
+            },
+            {
+              "angle": "Debt ratio falls when: nominal growth exceeds the interest rate and the primary deficit is small."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

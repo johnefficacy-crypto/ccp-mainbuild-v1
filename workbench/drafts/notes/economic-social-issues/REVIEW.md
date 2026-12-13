@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 66 of 136 units; 61,753 words in all. Validator run with `--today 2026-12-13`.
+Written 86 of 136 units; 80,421 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -70,8 +70,28 @@ Written 66 of 136 units; 61,753 words in all. Validator run with `--today 2026-1
 | esi-edu-scholarships-student-support | Scholarships and student support schemes | 1001 | 7 |
 | esi-edu-school-schemes-curriculum | School education schemes and curriculum frameworks | 887 | 6 |
 | esi-edu-tribal-residential-education | Tribal residential education | 899 | 6 |
+| esi-econ-balance-of-payments-external-sector | Balance of payments and the external sector | 880 | 6 |
+| esi-econ-ease-of-doing-business-rankings | Ease of doing business and reform rankings | 884 | 6 |
+| esi-econ-reforms-1991-liberalisation | Economic reforms of 1991 and liberalisation | 964 | 7 |
+| esi-econ-fiscal-deficit-public-finance | Fiscal deficit and public finance | 888 | 6 |
+| esi-econ-industrial-policy-manufacturing | Industrial policy and manufacturing | 857 | 6 |
+| esi-econ-industrial-production-statistical-agencies | Industrial production and statistical agencies | 929 | 7 |
+| esi-econ-inflation-measurement-price-indices | Inflation measurement and price indices | 895 | 6 |
+| esi-econ-infrastructure-transport-logistics | Infrastructure, transport and logistics | 921 | 7 |
+| esi-econ-insolvency-economic-legislation | Insolvency and economic legislation | 1016 | 7 |
+| esi-econ-khadi-coir-village-industries | Khadi, coir and village industries | 933 | 7 |
+| esi-econ-long-term-growth-vision | Long-term growth strategy and policy vision | 951 | 7 |
+| esi-econ-monetary-policy-inflation-targeting | Monetary policy framework and inflation targeting | 1019 | 7 |
+| esi-econ-msme-sector-contribution | MSME sector and its contribution | 925 | 7 |
+| esi-econ-national-income-growth-estimates | National income aggregates and growth estimates | 925 | 7 |
+| esi-econ-nip-project-dashboards | National Infrastructure Pipeline and project dashboards | 920 | 7 |
+| esi-econ-public-debt-external-liabilities | Public debt and external liabilities | 1032 | 7 |
+| esi-econ-renewable-energy-efficiency | Renewable energy targets and efficiency schemes | 1004 | 7 |
+| esi-econ-sectoral-composition | Sectoral composition of the economy | 852 | 6 |
+| esi-econ-state-regional-performance | State and regional economic performance | 884 | 6 |
+| esi-econ-union-budget-taxation | Union Budget provisions and taxation | 989 | 7 |
 
-## Facts to verify (82)
+## Facts to verify (101)
 
 | note | fact | where to check |
 |---|---|---|
@@ -157,6 +177,25 @@ Written 66 of 136 units; 61,753 words in all. Validator run with `--today 2026-1
 | esi-edu-scholarships-student-support | Current amounts and income ceilings (NMMSS ₹12,000 and ₹3.5 lakh; PM-USP amounts and ₹4.5 lakh ceiling); PM Internship Scheme status after the pilot; scheme continuations for 2026-31 | scholarships.gov.in; Ministry of Education |
 | esi-edu-school-schemes-curriculum | UDISE+ 2024-25 figures quoted from memory (24.7 crore students, 14.7 lakh schools, dropout 2.3/3.5/8.2%) and UDISE+ 2025-26 if released; Samagra Shiksha continuation and outlay for 2026-31 | udiseplus.gov.in; Ministry of Education |
 | esi-edu-tribal-residential-education | Number of EMRS sanctioned and functional in 2026; cost norms (₹38 crore, ₹48 crore, ₹1.09 lakh per student); progress of the 38,800 recruitment | nests.tribal.gov.in; Ministry of Tribal Affairs |
+| esi-econ-balance-of-payments-external-sector | All external-sector figures are for 2024-25; replace with 2025-26 values (current account, exports, remittances, external debt at end-March 2026) and latest reserves | RBI BoP and external debt press releases, June 2026; Economic Survey 2025-26 |
+| esi-econ-ease-of-doing-business-rankings | Whether India is covered in B-READY 2025 or 2026 and its scores; Global Innovation Index 2026 rank; status of Jan Vishwas 2.0; latest BRAP results | World Bank B-READY; WIPO; DPIIT |
+| esi-econ-fiscal-deficit-public-finance | Budget 2026-27 numbers quoted from memory: fiscal deficit 4.3% BE and 4.4% RE, debt 55.6% of GDP, capex about ₹12.2 lakh crore; actuals for 2025-26 released by the CGA in May 2026 | indiabudget.gov.in Budget at a Glance 2026-27; CGA |
+| esi-econ-industrial-policy-manufacturing | Manufacturing share in GVA under the 2022-23 base series; PLI disbursement and investment realised to date; National Manufacturing Mission details; number of semiconductor projects approved | MoSPI; DPIIT; MeitY |
+| esi-econ-industrial-production-statistical-agencies | Whether a new IIP series (base 2022-23) has been released in 2026 with new weights; if so the weights above are superseded; IIP release date convention | MoSPI press releases |
+| esi-econ-inflation-measurement-price-indices | Exact group weights of the CPI base-2024 series (food weight reported around 37%; not stated in the note) and the release date; latest CPI and WPI prints; whether a new WPI/PPI series has been issued | MoSPI CPI press release, February 2026; Office of the Economic Adviser |
+| esi-econ-infrastructure-transport-logistics | Budget 2026-27 capex (about ₹12.2 lakh crore, from memory) and ministry-wise allocations; current national highway length, airport and metro counts; any new Logistics Performance Index edition | Budget documents; MoRTH; MoCA; World Bank |
+| esi-econ-insolvency-economic-legislation | Whether the IBC (Amendment) Bill, 2025 has been enacted and its commencement; latest IBBI data on cases, realisation percentage and average time | IBBI newsletter; PRS |
+| esi-econ-khadi-coir-village-industries | KVIC turnover, production and employment for 2025-26 (note carries 2024-25 values from memory); PMEGP continuation and limits for 2026-31 | kvic.gov.in; Ministry of MSME |
+| esi-econ-long-term-growth-vision | IMF ranking and GDP size after the 2026 World Economic Outlook and under India's 2022-23 base series; World Bank income thresholds for FY2027; 2025-26 growth in the Provisional Estimates | IMF WEO; World Bank; MoSPI |
+| esi-econ-monetary-policy-inflation-targeting | Policy rates are the guide's standing values for December 2026 (repo 6.00, SDF 5.75, MSF 6.25, CRR 3, SLR 18): re-check after the 3 to 5 February 2027 meeting; confirm the inflation target notified for April 2026 to March 2031 is 4% ± 2%; current stance (not stated) | RBI Monetary Policy Statement; Gazette notification under Section 45ZA |
+| esi-econ-msme-sector-contribution | MSME shares for later years (GVA 2023-24 onward, exports 2024-25 and 2025-26); Udyam registration count; TReDS mandatory turnover threshold; CGTMSE ceiling | Ministry of MSME Annual Report 2025-26; udyamregistration.gov.in |
+| esi-econ-national-income-growth-estimates | Growth rates and levels under the 2022-23 base series (Second Advance and Provisional Estimates for 2025-26, and 2026-27 quarterly data) should replace the 2011-12-base figures quoted; nominal GDP level; details of the new series | MoSPI press notes of 27 February and end-May 2026 |
+| esi-econ-nip-project-dashboards | NIP outcome (actual investment against ₹111 lakh crore) and any successor pipeline; NMP achievement against ₹6 lakh crore and details of NMP 2.0; MoSPI overrun figures; name and status of the PAIMANA portal | Department of Economic Affairs; NITI Aayog; MoSPI |
+| esi-econ-public-debt-external-liabilities | Budget 2026-27 debt ratios (55.6% BE, 56.1% RE, from memory); general government debt for 2025-26; external debt at end-March 2026 and its debt service ratio; share of sovereign external debt | Budget documents; Status Paper on Government Debt; RBI external debt release June 2026 |
+| esi-econ-renewable-energy-efficiency | Latest installed capacity (total, non-fossil, solar, wind) for 2026; whether India has submitted a 2035 NDC with new targets; PM Surya Ghar installations; status of the carbon market's first trading cycle | CEA monthly installed capacity report; MNRE; MoEFCC; BEE |
+| esi-econ-sectoral-composition | Sectoral GVA shares under the 2022-23 base series for 2025-26; PLFS 2024 and 2025 employment shares; largest GVA group share | MoSPI national accounts; PLFS annual reports |
+| esi-econ-state-regional-performance | GSDP ranks and per capita figures for 2024-25 and 2025-26 (order of Tamil Nadu and Uttar Pradesh changes by year); newer editions of the SDG India Index and the Fiscal Health Index | MoSPI State Domestic Product; RBI Handbook; NITI Aayog |
+| esi-econ-union-budget-taxation | Budget 2026-27 aggregates quoted from memory (expenditure about ₹53.5 lakh crore, capex ₹12.2 lakh crore, gross borrowing ₹17.2 lakh crore, net ₹11.7 lakh crore) and any income tax or customs changes it made; Contingency Fund corpus; corporate tax window for the 15% rate | indiabudget.gov.in: Budget at a Glance, Budget speech 2026-27 |
 
 ## Overlaps
 
@@ -201,33 +240,32 @@ Written 66 of 136 units; 61,753 words in all. Validator run with `--today 2026-1
 | esi-edu-nfhs-health-indicators | esi-edu-community-health-maternal-child; esi nutrition missions; esi gender statistics | Survey and its numbers here; schemes that act on them in those notes |
 | esi-edu-school-schemes-curriculum | esi-edu-national-education-policy-2020; esi-edu-right-to-education-act; esi-edu-nutrition-missions-poshan | Scheme mechanics and data here; policy, the Act and school meals in those notes |
 | esi-edu-tribal-residential-education | esi tribal welfare and particularly vulnerable tribal groups | Schools here; PM-JANMAN and wider tribal welfare in that note |
+| esi-econ-balance-of-payments-external-sector | economics: Current account deficit; Trade deficit; Why the BoP always balances; finance FEMA note | India data and policy here; theory in the economics notes |
+| esi-econ-reforms-1991-liberalisation | esi industrial policy and manufacturing; esi-bank-public-sector-bank-reforms; esi-econ-balance-of-payments-external-sector | Crisis narrative and the reform package here; later industrial and banking policy in those notes |
+| esi-econ-fiscal-deficit-public-finance | economics: Fiscal deficit - definition and components; finance: FRBM Act targets and fiscal rules; esi public debt note | India's path and the new anchor here; definitions in economics, FRBM text in finance, debt composition in the debt note |
+| esi-econ-industrial-policy-manufacturing | esi-econ-reforms-1991-liberalisation; esi MSME sector note; esi-agri-food-processing-value-chain | 1991 package in the reforms note; MSME definition in the MSME note; food PLI in the food processing note |
+| esi-econ-industrial-production-statistical-agencies | economics: Official statistics and household surveys; esi inflation measurement note | Industrial indices and agencies here; price indices in the inflation note |
+| esi-econ-inflation-measurement-price-indices | finance: CPI components and trends; economics: demand-pull and cost-push inflation; fsa-rbi-act-mpc-inflation-targeting | Index construction here; theory and the statutory target in those notes |
+| esi-econ-infrastructure-transport-logistics | esi National Infrastructure Pipeline and project dashboards; esi-bank-sovereign-infrastructure-funds; esi rural roads and PMGSY | Frameworks and modes here; pipeline, funds and rural roads in those notes |
+| esi-econ-insolvency-economic-legislation | esi-bank-regulation-legislation; esi-gov-consumer-protection-regulatory-law; esi labour laws note | IBC in depth here; banking statutes, competition law and the labour codes are detailed in those notes |
+| esi-econ-khadi-coir-village-industries | esi-bank-mudra-micro-enterprise-credit; esi MSME sector note; esi artisan and traditional-trade schemes | PMEGP detailed here; MUDRA, MSME definition and PM Vishwakarma in those notes |
+| esi-econ-long-term-growth-vision | esi population theories and demographic transition; esi national income aggregates | Demographic dividend theory and GDP measurement are in those notes |
+| esi-econ-monetary-policy-inflation-targeting | fsa-rbi-act-mpc-inflation-targeting; fin-monetary-policy-operations-laf-sdf-vrrr; economics: Inflation targeting framework and the MPC | Operation and current rates here; statute in FSA, instruments in finance, theory in economics |
+| esi-econ-msme-sector-contribution | esi-bank-mudra-micro-enterprise-credit; esi-econ-khadi-coir-village-industries | Definition and contribution here; MUDRA and PMEGP in those notes |
+| esi-econ-national-income-growth-estimates | economics: National Income notes (GDP, GVA, methods, per capita income) | Release system, base year and current data here; concepts and computations in the economics notes |
+| esi-econ-nip-project-dashboards | esi-econ-infrastructure-transport-logistics; esi-bank-sovereign-infrastructure-funds; finance PPP and InvIT notes | Pipeline and dashboards here; sector programmes, funds and PPP models in those notes |
+| esi-econ-public-debt-external-liabilities | esi-econ-fiscal-deficit-public-finance; economics: Government borrowings classification; fin-credit-rating-agencies-sovereign-ratings | Stock of debt here; deficit path, borrowing classification and ratings in those notes |
+| esi-econ-renewable-energy-efficiency | esi-agri-solar-renewable-energy-schemes; esi-agri-biofuel-bioenergy-programmes; esi-agri-climate-change-initiatives | National targets and efficiency here; farm solar, biofuels and agriculture's emissions in those notes |
+| esi-econ-sectoral-composition | esi-agri-share-income-employment; esi-econ-industrial-policy-manufacturing; esi employment statistics note | Three-sector picture here; agriculture's productivity gap, manufacturing policy and labour statistics in those notes |
+| esi-econ-state-regional-performance | esi-gov-finance-commission-fiscal-federalism; esi Aspirational Districts Programme | Disparity data here; transfer formula and the district programme in those notes |
+| esi-econ-union-budget-taxation | economics: Indian fiscal year and budget calendar, non-tax revenue; finance: direct vs indirect taxes, GST notes; esi-econ-fiscal-deficit-public-finance | Process and 2026-27 numbers here; tax theory and GST mechanics in the finance and economics notes |
 
-## Not written (70)
+## Not written (50)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Indian Economy, Public Finance and Industry | Balance of payments and the external sector | a0b3ccef-9ea8-4bce-9a3d-1eacb5cfe165 |
-| Indian Economy, Public Finance and Industry | Ease of doing business and reform rankings | 5ea94c26-23cd-446f-b227-d4c886223566 |
-| Indian Economy, Public Finance and Industry | Economic reforms of 1991 and liberalisation | 9a64933c-c2fa-4db6-aed5-2b87f33c8202 |
-| Indian Economy, Public Finance and Industry | Fiscal deficit and public finance | a4b30fb7-a28f-4ae7-aa5c-d44da85fcb83 |
-| Indian Economy, Public Finance and Industry | Industrial policy and manufacturing | af53b54e-1844-450a-b3e2-e16020be4533 |
-| Indian Economy, Public Finance and Industry | Industrial production and statistical agencies | 1f6ed331-0ac7-4797-aff8-0272fb90b535 |
-| Indian Economy, Public Finance and Industry | Inflation measurement and price indices | 3f10cf99-c7c6-4b9a-b589-e015a8719703 |
-| Indian Economy, Public Finance and Industry | Infrastructure, transport and logistics | c433edd3-ad2d-408b-bd3e-fbf1828a030d |
-| Indian Economy, Public Finance and Industry | Insolvency and economic legislation | 541e84ce-069e-40de-b447-762fc36291f2 |
-| Indian Economy, Public Finance and Industry | Khadi, coir and village industries | 95a3bc72-f5d7-41c4-a800-9df6dd3dbeba |
-| Indian Economy, Public Finance and Industry | Long-term growth strategy and policy vision | f7274ac4-dc47-482f-86f6-495e4bc87cae |
-| Indian Economy, Public Finance and Industry | Monetary policy framework and inflation targeting | d5110ca8-291e-4287-a8ff-2cd5093ce271 |
-| Indian Economy, Public Finance and Industry | MSME sector and its contribution | edfa8f79-7e0a-4f3e-8726-dbd3a97fb1de |
-| Indian Economy, Public Finance and Industry | National income aggregates and growth estimates | f0438d84-6f03-45a4-a48e-44336c8e15e7 |
-| Indian Economy, Public Finance and Industry | National Infrastructure Pipeline and project dashboards | fac566e1-1cba-4017-9733-f13cc31b1aa6 |
-| Indian Economy, Public Finance and Industry | Public debt and external liabilities | b039be16-869c-45c4-8272-17254bd701d7 |
-| Indian Economy, Public Finance and Industry | Renewable energy targets and efficiency schemes | f225f3a4-7ad0-42d8-9ab0-acfbf821f304 |
-| Indian Economy, Public Finance and Industry | Sectoral composition of the economy | 0df931ef-2b4e-4203-bcd0-f7886f74efe8 |
-| Indian Economy, Public Finance and Industry | State and regional economic performance | c059c12d-9ad3-49fd-a46f-8d5795be868c |
-| Indian Economy, Public Finance and Industry | Union Budget provisions and taxation | fa731497-39a6-49f8-b3ff-e0f3bb19cb96 |
 | International Institutions, Indices and Reports | Global indices and India's rank | c862456b-d22b-45b5-9150-d9d1f21eb0c6 |
 | International Institutions, Indices and Reports | Global risk and outlook reports | a73b4af1-fb46-41dd-9d25-1cbb815f91cb |
 | International Institutions, Indices and Reports | Growth forecasts by international agencies | 056efd72-c34d-48ae-9c72-931959910d05 |

@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-industrial-production-statistical-agencies",
+  "title": "Index of Industrial Production and India's statistical agencies",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "1f6ed331-0ac7-4797-aff8-0272fb90b535",
+    "microtopic_name": "Industrial production and statistical agencies"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, Index of Industrial Production: base 2011-12 methodology",
+    "Office of the Economic Adviser, DPIIT: Index of Eight Core Industries",
+    "Collection of Statistics Act, 2008",
+    "Report of the National Statistical Commission (C. Rangarajan, 2001)"
+  ],
+  "one_line": "The IIP (base 2011-12), compiled monthly by the National Statistics Office, weights manufacturing 77.63%, mining 14.37% and electricity 7.99%; eight core industries carry 40.27% of it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "weights",
+      "prompt": "What are the sectoral weights in the IIP?",
+      "answer": "Manufacturing 77.63%, mining 14.37%, electricity 7.99%.",
+      "section_key": "iip"
+    },
+    {
+      "key": "core",
+      "prompt": "What is the combined weight of the eight core industries in the IIP?",
+      "answer": "40.27%.",
+      "section_key": "core"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which core industry has the highest weight?",
+      "answer": "Refinery products, 28.04% of the core index, followed by electricity (19.85%) and steel (17.92%).",
+      "section_key": "core"
+    },
+    {
+      "key": "who",
+      "prompt": "Who compiles the IIP and the core index?",
+      "answer": "The IIP by the National Statistics Office (MoSPI); the Index of Eight Core Industries by the Office of the Economic Adviser, DPIIT.",
+      "section_key": "iip"
+    },
+    {
+      "key": "nso",
+      "prompt": "How was the National Statistics Office formed?",
+      "answer": "By merging the Central Statistics Office and the National Sample Survey Office in 2019.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "nsc",
+      "prompt": "What is the National Statistical Commission?",
+      "answer": "An advisory body set up in 2005 on the Rangarajan Commission's recommendation to set statistical priorities and standards.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "release",
+      "prompt": "When is the IIP released?",
+      "answer": "On the 28th of every month for the previous month, since 2025; earlier with a six-week lag on the 12th.",
+      "section_key": "iip"
+    }
+  ],
+  "sections": [
+    {
+      "key": "iip",
+      "title": "Index of Industrial Production",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Index of Industrial Production (IIP)** measures month-to-month change in the **volume** of industrial output against a base year. It is the main high-frequency indicator of industrial activity and feeds quarterly GDP estimates."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compiler",
+              "text": "**National Statistics Office**, Ministry of Statistics and Programme Implementation, from data supplied by source agencies such as DPIIT, the Indian Bureau of Mines and the Central Electricity Authority."
+            },
+            {
+              "label": "Base year",
+              "text": "**2011-12 = 100**; a revised series with a later base year is under preparation alongside the new GDP series."
+            },
+            {
+              "label": "Coverage",
+              "text": "Mining, manufacturing and electricity; construction, gas and water supply are not covered."
+            },
+            {
+              "label": "Sectoral weights",
+              "text": "Manufacturing **77.63%**, mining **14.37%**, electricity **7.99%**."
+            },
+            {
+              "label": "Release",
+              "text": "Monthly; since April 2025 on the **28th** of the following month, with one revision."
+            },
+            {
+              "label": "Limits",
+              "text": "Fixed basket and weights that age; volatile monthly numbers; the unorganised sector is weakly captured."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Use-based category",
+            "Weight (%)"
+          ],
+          "rows": [
+            [
+              "Primary goods",
+              "34.05"
+            ],
+            [
+              "Capital goods",
+              "8.22"
+            ],
+            [
+              "Intermediate goods",
+              "17.22"
+            ],
+            [
+              "Infrastructure and construction goods",
+              "12.34"
+            ],
+            [
+              "Consumer durables",
+              "12.84"
+            ],
+            [
+              "Consumer non-durables",
+              "15.33"
+            ]
+          ],
+          "caption": "Use-based classification of the IIP, base 2011-12."
+        }
+      ]
+    },
+    {
+      "key": "core",
+      "title": "Index of Eight Core Industries",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Industry",
+            "Weight in core index (%)"
+          ],
+          "rows": [
+            [
+              "Refinery products",
+              "28.04"
+            ],
+            [
+              "Electricity",
+              "19.85"
+            ],
+            [
+              "Steel",
+              "17.92"
+            ],
+            [
+              "Coal",
+              "10.33"
+            ],
+            [
+              "Crude oil",
+              "8.98"
+            ],
+            [
+              "Natural gas",
+              "6.88"
+            ],
+            [
+              "Cement",
+              "5.37"
+            ],
+            [
+              "Fertilisers",
+              "2.63"
+            ]
+          ],
+          "caption": "Descending order of weight; together 40.27% of the IIP."
+        },
+        {
+          "type": "paragraph",
+          "text": "The core index is released by the **Office of the Economic Adviser, DPIIT** around the 20th of each month, ahead of the IIP, so it serves as a lead indicator. A memory aid for the order is 'RESCCNCF'."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a month the three IIP sectors grow as follows over a year earlier: mining 2%, manufacturing 5%, electricity 4%. Estimate overall IIP growth using the sectoral weights (treating weights as shares of the base-year index).",
+          "steps": [
+            "Mining: 14.37% × 2 = 0.287.",
+            "Manufacturing: 77.63% × 5 = 3.882.",
+            "Electricity: 7.99% × 4 = 0.320.",
+            "Sum = 0.287 + 3.882 + 0.320 = 4.49."
+          ],
+          "answer": "About 4.5%. Manufacturing contributes 3.9 of the 4.5 points, which is why the IIP is largely a manufacturing index."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IIP",
+            "definition": "Volume index of mining, manufacturing and electricity output, compiled by the National Statistics Office."
+          },
+          "b": {
+            "term": "Core index",
+            "definition": "Volume index of eight basic industries, compiled by the Office of the Economic Adviser, DPIIT."
+          },
+          "difference": "The core index is a subset (40.27%) released earlier by a different office.",
+          "test": "'Refinery products has the highest weight' is a core-index fact.",
+          "common_error": "Saying the IIP is compiled by the Reserve Bank or DPIIT."
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "The statistical system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Ministry of Statistics and Programme Implementation (MoSPI)",
+              "Nodal ministry; two wings: statistics and programme implementation"
+            ],
+            [
+              "National Statistics Office (NSO)",
+              "Formed in 2019 from the Central Statistics Office and the National Sample Survey Office; national accounts, IIP, CPI, household surveys (PLFS, consumption expenditure), Annual Survey of Industries, Economic Census"
+            ],
+            [
+              "National Statistical Commission",
+              "Set up 12 July 2005 by resolution; part-time chairperson and members; advises on standards and coordination; not yet statutory"
+            ],
+            [
+              "Chief Statistician of India",
+              "Head of the NSO and Secretary, MoSPI"
+            ],
+            [
+              "Registrar General and Census Commissioner",
+              "Ministry of Home Affairs: Census, Sample Registration System, civil registration"
+            ],
+            [
+              "Office of the Economic Adviser, DPIIT",
+              "Wholesale Price Index and core industries index"
+            ],
+            [
+              "Labour Bureau",
+              "CPI for industrial workers and for agricultural and rural labourers; wage rate index"
+            ],
+            [
+              "Reserve Bank of India",
+              "Monetary, banking and balance of payments statistics; enterprise and household surveys"
+            ],
+            [
+              "Directorate of Economics and Statistics, agriculture ministry",
+              "Crop estimates, cost of cultivation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "The **Collection of Statistics Act, 2008** empowers governments to collect data from industries and households."
+            },
+            {
+              "label": "History",
+              "text": "P. C. Mahalanobis founded the Indian Statistical Institute (1931) and the National Sample Survey (1950); **29 June**, his birthday, is National Statistics Day."
+            },
+            {
+              "label": "Recent changes",
+              "text": "A new GDP series with base 2022-23 and a new CPI series with base 2024 in 2026; a monthly PLFS from 2025; a Standing Committee on Statistics advising on surveys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other industrial indicators",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Annual Survey of Industries",
+              "definition": "The main source of data on registered factories: output, value added, employment, capital."
+            },
+            {
+              "term": "Purchasing Managers' Index",
+              "definition": "A private monthly survey of purchasing managers; a reading above 50 signals expansion. It is a sentiment index, not an output measure."
+            },
+            {
+              "term": "Capacity utilisation",
+              "definition": "From RBI's quarterly Order Books, Inventories and Capacity Utilisation Survey."
+            },
+            {
+              "term": "Annual Survey of Unincorporated Sector Enterprises",
+              "definition": "NSO survey of informal non-farm enterprises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Weight of manufacturing in the IIP: 77.63% (distractors: 64.23%, 75.5%)."
+            },
+            {
+              "angle": "Core industry with the highest weight: refinery products; lowest: fertilisers."
+            },
+            {
+              "angle": "Combined weight of core industries in the IIP: 40.27%."
+            },
+            {
+              "angle": "Office that releases the core index: Economic Adviser, DPIIT (distractor: NSO)."
+            },
+            {
+              "angle": "National Statistics Day: 29 June."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
