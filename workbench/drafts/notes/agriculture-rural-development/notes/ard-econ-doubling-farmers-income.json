@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-doubling-farmers-income",
+  "title": "Doubling farmers' income: target, Dalwai Committee and the evidence",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "f70ed015-3c73-47a4-bd11-b2ec35338ff0",
+    "microtopic_name": "Doubling farmers' income"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Committee on Doubling Farmers' Income (Chair: Ashok Dalwai), 14 volumes, 2017–2018",
+    "NITI Aayog Policy Paper No. 1/2017, Ramesh Chand: Doubling Farmers' Income: Rationale, Strategy, Prospects and Action Plan",
+    "NSO Situation Assessment of Agricultural Households, NSS 77th Round (2019) and 70th Round (2013)",
+    "NABARD All India Rural Financial Inclusion Survey (NAFIS) 2016-17 and 2021-22"
+  ],
+  "one_line": "The 2016 goal was to double farmers' real income by 2022-23 over 2015-16, needing 10.4% annual growth; the Ashok Dalwai Committee set out seven sources of income growth.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What were the base year and target year for doubling farmers' income?",
+      "answer": "Base year 2015-16; target year 2022-23, the 75th year of Independence.",
+      "section_key": "target"
+    },
+    {
+      "key": "growth",
+      "prompt": "What annual growth in real income was needed to double it in seven years?",
+      "answer": "10.4% a year, compounded.",
+      "section_key": "target"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chaired the Committee on Doubling Farmers' Income, and when was it set up?",
+      "answer": "Ashok Dalwai; inter-ministerial committee set up in April 2016, final report September 2018.",
+      "section_key": "committee"
+    },
+    {
+      "key": "sources",
+      "prompt": "How many sources of income growth did the strategy identify?",
+      "answer": "Seven: crop productivity, livestock productivity, resource-use efficiency, cropping intensity, diversification to high-value crops, better price realisation, and shift to non-farm work.",
+      "section_key": "committee"
+    },
+    {
+      "key": "sas-income",
+      "prompt": "What was the average monthly income of an agricultural household in the 77th Round survey?",
+      "answer": "₹10,218 (agricultural year 2018-19), against ₹6,426 in 2012-13.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "wages",
+      "prompt": "What was the largest source of agricultural household income in the 77th Round?",
+      "answer": "Wages and salary, ₹4,063 a month; crop production gave ₹3,798.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "nafis",
+      "prompt": "What did NABARD's NAFIS 2021-22 find for average monthly income of rural households?",
+      "answer": "₹12,698, up from ₹8,059 in 2016-17.",
+      "section_key": "evidence"
+    }
+  ],
+  "sections": [
+    {
+      "key": "target",
+      "title": "The target",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On **28 February 2016**, at a farmers' rally in Bareilly, the Prime Minister set the goal of **doubling farmers' income by 2022-23**, the 75th year of Independence, with **2015-16** as base. The target is in **real** terms (adjusted for inflation) and refers to **income**, not output: it moved policy from a production focus to a farmer-welfare focus, mirrored in the renaming of the ministry as the Ministry of Agriculture and **Farmers Welfare** in 2015. Doubling in seven years needs compound growth of **10.4% a year**; farm incomes had been growing at roughly a third of that pace."
+        }
+      ]
+    },
+    {
+      "key": "committee",
+      "title": "Dalwai Committee and the strategy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Committee",
+              "text": "An inter-ministerial committee under **Ashok Dalwai** (then Additional Secretary, Agriculture; later CEO of the National Rainfed Area Authority) was constituted in **April 2016**. It reported in **14 volumes**, the last submitted in **September 2018**."
+            },
+            {
+              "label": "Benchmark",
+              "text": "It estimated the average annual income of an agricultural household at **₹96,703 in 2015-16**, to be raised to **₹1,92,694 by 2022-23 at 2015-16 prices**, and sought to move the farm to non-farm income ratio from **60:40 to 70:30**."
+            },
+            {
+              "label": "Approach",
+              "text": "Treat agriculture as an enterprise: raise productivity, cut cost of cultivation, and secure remunerative prices through market reform, plus sustainability and risk cover."
+            },
+            {
+              "label": "Monitoring",
+              "text": "An **Empowered Body** was set up in January 2019 to review and monitor implementation."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Seven sources of income growth (NITI Aayog)",
+            "Group"
+          ],
+          "rows": [
+            [
+              "1. Improvement in crop productivity",
+              "Within agriculture"
+            ],
+            [
+              "2. Improvement in livestock productivity",
+              "Within agriculture"
+            ],
+            [
+              "3. Resource-use efficiency, or saving in cost of production",
+              "Within agriculture"
+            ],
+            [
+              "4. Increase in cropping intensity",
+              "Within agriculture"
+            ],
+            [
+              "5. Diversification towards high-value crops",
+              "Within agriculture"
+            ],
+            [
+              "6. Improvement in real prices received by farmers",
+              "Within agriculture"
+            ],
+            [
+              "7. Shift from farm to non-farm occupations",
+              "Outside agriculture"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Schemes are usually mapped to these sources: Soil Health Card and Per Drop More Crop (cost and efficiency), PM-KISAN (income support), PMFBY (risk), e-NAM and 10,000 FPOs (price realisation), MSP at **1.5 times A2+FL cost since 2018-19**, the Agriculture Infrastructure Fund and interest subvention on Kisan Credit Card loans."
+        }
+      ]
+    },
+    {
+      "key": "evidence",
+      "title": "What the surveys show",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Survey",
+            "Reference period",
+            "Average monthly income"
+          ],
+          "rows": [
+            [
+              "NSS 70th Round, Situation Assessment Survey",
+              "2012-13",
+              "₹6,426 per agricultural household"
+            ],
+            [
+              "NABARD NAFIS",
+              "2016-17",
+              "₹8,931 per agricultural household; ₹8,059 for all rural households"
+            ],
+            [
+              "NSS 77th Round, Situation Assessment Survey",
+              "2018-19",
+              "₹10,218 per agricultural household"
+            ],
+            [
+              "NABARD NAFIS",
+              "2021-22",
+              "₹13,661 per agricultural household; ₹12,698 for all rural households"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Composition, 77th Round",
+              "text": "Wages **₹4,063**, crop production **₹3,798**, farming of animals **₹1,582**, non-farm business **₹641**, leasing out land **₹134**. Wages overtook cultivation as the largest source."
+            },
+            {
+              "label": "Debt",
+              "text": "**50.2%** of agricultural households were indebted, with average outstanding loan of **₹74,121**."
+            },
+            {
+              "label": "Reading",
+              "text": "Nominal income rose about 59% between the two NSS rounds, but in real terms the rise was far smaller, so the all-India target was not met by 2022-23. No official income estimate for 2022-23 on the committee's benchmark has been published."
+            },
+            {
+              "label": "Success stories",
+              "text": "In 2022 ICAR released a compilation of **75,000 farmers** whose incomes had doubled or more."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sas-77-income",
+              "claim": "Average monthly income per agricultural household, latest Situation Assessment Survey",
+              "value": "₹10,218 (agricultural year 2018-19; NSS 77th Round)",
+              "as_of": "2021-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "National Statistics Office, MoSPI"
+            },
+            {
+              "key": "nafis-2021-22",
+              "claim": "Average monthly income of rural households, NAFIS 2021-22",
+              "value": "₹12,698 (agricultural households ₹13,661)",
+              "as_of": "2024-10-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "NABARD"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NABARD's role:** NAFIS is NABARD's own large-sample survey of rural income, savings, debt and insurance, and is the only income series between NSS rounds. NABARD also finances several of the levers: FPO promotion, the Micro Irrigation Fund, RIDF and rural non-farm refinance."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms that are mixed up",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Agricultural household (NSS 77th Round)",
+              "definition": "A household receiving more than **₹4,000** as value of produce from agricultural activities in the last 365 days and having at least one member self-employed in agriculture."
+            },
+            {
+              "term": "Real income",
+              "definition": "Money income deflated by a price index; the target is in real terms."
+            },
+            {
+              "term": "Farm income",
+              "definition": "Income from cultivation and livestock only; total household income adds wages and non-farm business."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Doubling farm output",
+            "definition": "Raising production; the aim of Green Revolution-era policy."
+          },
+          "b": {
+            "term": "Doubling farmers' income",
+            "definition": "Raising net real income of farm households from all sources."
+          },
+          "difference": "Output can rise while income stagnates if prices fall or costs rise.",
+          "test": "Look for 'income', 'welfare' or 'price realisation' in the stem.",
+          "common_error": "Citing record foodgrain output as proof that income doubled."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Required growth rate",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Income is to double between 2015-16 and 2022-23. Find the compound annual growth rate needed, and the rate if the same doubling took ten years.",
+          "steps": [
+            "Number of years = 7. Required: (1 + g)^7 = 2.",
+            "g = 2^(1/7) − 1 = 1.1041 − 1 = 10.41% a year.",
+            "For ten years: g = 2^(1/10) − 1 = 1.0718 − 1 = 7.18% a year.",
+            "Check with the rule of 72: 72 ÷ 7 ≈ 10.3; 72 ÷ 10 = 7.2."
+          ],
+          "answer": "About 10.4% a year for seven years; about 7.2% a year for ten years."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chair of the Committee on Doubling Farmers' Income: Ashok Dalwai (distractors: M.S. Swaminathan, Ramesh Chand, Shanta Kumar)."
+            },
+            {
+              "angle": "Base and target years: 2015-16 and 2022-23 (distractors: 2014-15, 2024-25)."
+            },
+            {
+              "angle": "Required annual growth: 10.4% (distractors: 7.2%, 14%)."
+            },
+            {
+              "angle": "Not among the seven sources: loan waiver or higher input subsidy (the seven are productivity, efficiency, intensity, diversification, prices, non-farm shift)."
+            },
+            {
+              "angle": "Average monthly income of agricultural households, NSS 77th Round: ₹10,218 (distractors: ₹6,426 of 70th Round, ₹8,931 of NAFIS 2016-17)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

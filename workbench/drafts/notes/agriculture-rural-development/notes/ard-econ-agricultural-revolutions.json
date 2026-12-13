@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-agricultural-revolutions",
+  "title": "Agricultural revolutions: colours, commodities and the people behind them",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "59426b01-cc08-4d8d-85b9-9668f95fbfee",
+    "microtopic_name": "Agricultural revolutions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Agriculture; DA&FW Agricultural Statistics at a Glance",
+    "National Dairy Development Board: Operation Flood (1970–1996)",
+    "Department of Fisheries: Blue Revolution scheme (2015-16) and PMMSY guidelines",
+    "DA&FW Final Estimates of foodgrain production 2024-25; DAHD Basic Animal Husbandry Statistics 2025"
+  ],
+  "one_line": "Green is foodgrains (1966-67, M.S. Swaminathan), White is milk (Operation Flood, 1970, Verghese Kurien), Blue is fish, Yellow is oilseeds, Golden is horticulture and honey, Silver is eggs.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "green-start",
+      "prompt": "Which programme and year mark the start of the Green Revolution in India?",
+      "answer": "The High Yielding Varieties Programme of kharif 1966-67, built on dwarf Mexican wheat and IR-8 rice.",
+      "section_key": "green"
+    },
+    {
+      "key": "green-people",
+      "prompt": "Who coined the term 'Green Revolution', and who led it in India?",
+      "answer": "William S. Gaud of USAID coined it in 1968; M.S. Swaminathan led it in India; Norman Borlaug is its global father.",
+      "section_key": "green"
+    },
+    {
+      "key": "white",
+      "prompt": "What was Operation Flood, and when did it run?",
+      "answer": "The dairy development programme of NDDB under Verghese Kurien, run in three phases from 1970 to 1996.",
+      "section_key": "white-blue"
+    },
+    {
+      "key": "blue",
+      "prompt": "Who is called the father of the Blue Revolution in India?",
+      "answer": "Dr Hiralal Chaudhuri (with Dr Arun Krishnan), for work on induced breeding of carps.",
+      "section_key": "white-blue"
+    },
+    {
+      "key": "yellow",
+      "prompt": "Which revolution concerns oilseeds, and which mission drove it?",
+      "answer": "Yellow Revolution; the Technology Mission on Oilseeds, 1986, associated with Sam Pitroda.",
+      "section_key": "table"
+    },
+    {
+      "key": "evergreen",
+      "prompt": "What is the Evergreen Revolution?",
+      "answer": "M.S. Swaminathan's term for raising productivity in perpetuity without ecological harm.",
+      "section_key": "second"
+    },
+    {
+      "key": "bgrei",
+      "prompt": "What is BGREI, and when did it begin?",
+      "answer": "Bringing Green Revolution to Eastern India, begun in 2010-11 in seven eastern states, mainly for rice.",
+      "section_key": "second"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why colours matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each 'revolution' is shorthand for a sharp, policy-led rise in the output of one commodity group. The exam asks the **colour–commodity–person** match, the launch year of the underlying programme, and the present production figure. Only the Green and White Revolutions were large, documented programmes; the other labels are conventions you must memorise."
+        }
+      ]
+    },
+    {
+      "key": "green",
+      "title": "Green Revolution",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Background",
+              "text": "Food shortages and PL-480 wheat imports in the mid-1960s. Earlier steps were the **Intensive Agricultural District Programme (IADP, 1960-61)**, the 'package programme' recommended by a Ford Foundation team, and the **Intensive Agricultural Area Programme (IAAP, 1964-65)**."
+            },
+            {
+              "label": "Launch",
+              "text": "The **High Yielding Varieties Programme (HYVP)** began in **kharif 1966-67**. It combined dwarf, fertiliser-responsive seed with assured irrigation, chemical fertiliser and plant protection."
+            },
+            {
+              "label": "Seed",
+              "text": "Wheat: Mexican dwarfs **Lerma Rojo 64A** and **Sonora 64**, then Indian selections **Kalyan Sona** and **Sonalika**. Rice: **IR-8** from IRRI (the 'miracle rice') and Taichung Native-1."
+            },
+            {
+              "label": "People",
+              "text": "**Norman Borlaug** (Nobel Peace Prize 1970) bred the wheat; **M.S. Swaminathan** led the Indian programme; **C. Subramaniam** was the Food and Agriculture Minister. **William S. Gaud** coined the term in **1968**."
+            },
+            {
+              "label": "Institutions",
+              "text": "Agricultural Prices Commission and Food Corporation of India (both **1965**) gave price and procurement support."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "foodgrain-2024-25",
+              "claim": "Total foodgrain production, 2024-25 (Final Estimates)",
+              "value": "357.73 million tonnes (rice 150.18, wheat 117.95)",
+              "as_of": "2025-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "white-blue",
+      "title": "White and Blue Revolutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "White Revolution",
+              "text": "**Operation Flood** was launched in **1970** by the **National Dairy Development Board** (NDDB, set up 1965 at Anand) under **Dr Verghese Kurien**. It replicated the Anand (Amul) three-tier co-operative pattern: village society, district union, state federation."
+            },
+            {
+              "label": "Phases",
+              "text": "Phase I **1970–80**, Phase II **1981–85**, Phase III **1985–96**. It was first financed by selling skimmed milk powder and butter oil gifted through the World Food Programme. India has been the world's largest milk producer since **1998**."
+            },
+            {
+              "label": "Blue Revolution",
+              "text": "Rapid growth of fish production through aquaculture, from the Fish Farmers' Development Agencies of the 1970s. **Dr Hiralal Chaudhuri** and **Dr Arun Krishnan** are its fathers. The scheme 'Blue Revolution: Integrated Development and Management of Fisheries' ran from **2015-16**; **PMMSY** succeeded it in **2020**."
+            },
+            {
+              "label": "NABARD link",
+              "text": "NABARD refinances dairy and fisheries term loans and is the nodal loaning entity for the Dairy Processing and Infrastructure Development Fund and the Fisheries and Aquaculture Infrastructure Development Fund."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "milk-2024-25",
+              "claim": "Milk production, 2024-25",
+              "value": "247.87 million tonnes; India ranks first in the world",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying (BAHS 2025)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "The colour table",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Revolution",
+            "Commodity",
+            "Associated with"
+          ],
+          "rows": [
+            [
+              "Green",
+              "Foodgrains (wheat, rice)",
+              "M.S. Swaminathan; Norman Borlaug"
+            ],
+            [
+              "White",
+              "Milk",
+              "Verghese Kurien"
+            ],
+            [
+              "Blue",
+              "Fish and aquaculture",
+              "Hiralal Chaudhuri, Arun Krishnan"
+            ],
+            [
+              "Yellow",
+              "Oilseeds (mustard, sunflower)",
+              "Sam Pitroda; Technology Mission on Oilseeds, 1986"
+            ],
+            [
+              "Golden",
+              "Horticulture (fruits) and honey",
+              "Nirpakh Tutej; period 1991–2003"
+            ],
+            [
+              "Golden Fibre",
+              "Jute",
+              "—"
+            ],
+            [
+              "Silver",
+              "Eggs and poultry",
+              "Indira Gandhi; B.V. Rao as father of the poultry industry"
+            ],
+            [
+              "Silver Fibre",
+              "Cotton",
+              "—"
+            ],
+            [
+              "Pink",
+              "Onion, prawns, pharmaceuticals",
+              "Durgesh Patel"
+            ],
+            [
+              "Red",
+              "Meat and tomato",
+              "Vishal Tewari"
+            ],
+            [
+              "Round",
+              "Potato",
+              "—"
+            ],
+            [
+              "Grey",
+              "Fertilisers",
+              "—"
+            ],
+            [
+              "Sweet",
+              "Honey and beekeeping",
+              "National Beekeeping and Honey Mission, 2020"
+            ]
+          ],
+          "caption": "Names in the third column follow standard exam references; several are conventions rather than official titles."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Golden Revolution",
+            "definition": "Growth of horticulture, chiefly fruits, and honey; period 1991–2003."
+          },
+          "b": {
+            "term": "Golden Fibre Revolution",
+            "definition": "Growth of jute, the 'golden fibre', grown mainly in West Bengal."
+          },
+          "difference": "One is horticulture and honey; the other is jute alone.",
+          "test": "The word 'fibre' in the stem decides it: jute. Cotton is 'silver fibre'.",
+          "common_error": "Marking jute for 'Golden Revolution', or fruits for 'Golden Fibre Revolution'."
+        }
+      ]
+    },
+    {
+      "key": "second",
+      "title": "Later labels",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Evergreen Revolution",
+              "definition": "M.S. Swaminathan's phrase: improving productivity in perpetuity without ecological or social harm, through integrated natural-resource management."
+            },
+            {
+              "term": "Rainbow Revolution",
+              "definition": "Used in the National Agriculture Policy, 2000, for the combined growth of all sub-sectors: crops, dairy, fisheries, poultry, horticulture."
+            },
+            {
+              "term": "Second Green Revolution",
+              "definition": "Extending yield gains to rainfed areas and eastern India, and to pulses and oilseeds."
+            },
+            {
+              "term": "BGREI",
+              "definition": "**Bringing Green Revolution to Eastern India**, begun in **2010-11** in seven states: Assam, Bihar, Chhattisgarh, Jharkhand, Odisha, eastern Uttar Pradesh and West Bengal. It is a sub-scheme of Rashtriya Krishi Vikas Yojana, aimed mainly at rice-based systems."
+            },
+            {
+              "term": "Sweet Revolution",
+              "definition": "Promotion of scientific beekeeping; the **National Beekeeping and Honey Mission** was approved in **2020** under Atmanirbhar Bharat with **₹500 crore**, implemented by the National Bee Board."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the match",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Statements: (1) HYVP began in 1960-61. (2) Operation Flood was run by NDDB. (3) The Yellow Revolution relates to pulses. (4) BGREI covers seven eastern states. Which are correct?",
+          "steps": [
+            "(1) Wrong: 1960-61 is IADP; HYVP began in kharif 1966-67.",
+            "(2) Correct: NDDB ran Operation Flood from 1970 to 1996.",
+            "(3) Wrong: Yellow is oilseeds; pulses have no standard colour.",
+            "(4) Correct: Assam, Bihar, Chhattisgarh, Jharkhand, Odisha, eastern Uttar Pradesh, West Bengal."
+          ],
+          "answer": "Statements 2 and 4 are correct."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Colour match: Yellow is oilseeds, Pink is onion and prawns, Round is potato, Grey is fertiliser (options shuffle the pairs)."
+            },
+            {
+              "angle": "Father of the White Revolution: Verghese Kurien (distractors: M.S. Swaminathan, B.V. Rao, Tribhuvandas Patel)."
+            },
+            {
+              "angle": "Year HYVP began: 1966-67 (distractors: 1960-61 IADP, 1964-65 IAAP, 1970 Operation Flood)."
+            },
+            {
+              "angle": "Who coined 'Green Revolution': William S. Gaud (distractors: Norman Borlaug, M.S. Swaminathan)."
+            },
+            {
+              "angle": "BGREI: launched 2010-11, seven eastern states, a sub-scheme of RKVY (distractor: includes Punjab or Madhya Pradesh)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

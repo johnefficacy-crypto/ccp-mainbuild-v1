@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-farm-management-cost-accounting",
+  "title": "Farm management and cost accounting: cost concepts A1 to C3",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "ef08e350-4262-4608-af88-840b81d33e3c",
+    "microtopic_name": "Farm management and cost accounting"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Commission for Agricultural Costs and Prices: Price Policy reports (cost concepts annex)",
+    "DES, DA&FW: Comprehensive Scheme for Studying Cost of Cultivation of Principal Crops in India (since 1970-71)",
+    "S.S. Johl and T.R. Kapur, Fundamentals of Farm Business Management"
+  ],
+  "one_line": "CACP cost concepts build up from paid-out cost A1 to comprehensive cost C2; MSP is fixed at no less than 1.5 times A2+FL, and farm business income equals gross income minus Cost A1.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "a2",
+      "prompt": "How is Cost A2 derived from Cost A1?",
+      "answer": "Cost A2 = Cost A1 + rent paid for leased-in land.",
+      "section_key": "costs"
+    },
+    {
+      "key": "c2",
+      "prompt": "What does Cost C2 include over Cost B2?",
+      "answer": "Cost C2 = Cost B2 + imputed value of family labour.",
+      "section_key": "costs"
+    },
+    {
+      "key": "a2fl",
+      "prompt": "What is A2+FL, and why does it matter?",
+      "answer": "Paid-out cost plus imputed value of family labour; MSPs since 2018-19 are fixed at no less than 1.5 times this cost.",
+      "section_key": "costs"
+    },
+    {
+      "key": "fbi",
+      "prompt": "How is farm business income calculated?",
+      "answer": "Gross income minus Cost A1 (Cost A2 for a tenant).",
+      "section_key": "income"
+    },
+    {
+      "key": "specialised",
+      "prompt": "When is a farm classed as specialised?",
+      "answer": "When 50% or more of its income comes from a single enterprise.",
+      "section_key": "types"
+    },
+    {
+      "key": "equi",
+      "prompt": "State the principle of equi-marginal returns.",
+      "answer": "Limited resources should be allocated so that the marginal return is equal in every use.",
+      "section_key": "principles"
+    },
+    {
+      "key": "bep",
+      "prompt": "What is the formula for break-even output?",
+      "answer": "Total fixed cost ÷ (price per unit − variable cost per unit).",
+      "section_key": "principles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What farm management covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Farm management** is the application of business and economic principles to the organisation and operation of an individual farm so as to maximise net income over time. It answers **what to produce, how much, by what method, and when to buy and sell**, using farm records, budgets and cost of cultivation data. For a banker it supplies the numbers behind the **scale of finance**, the **unit cost** of an investment and the repayment schedule."
+        }
+      ]
+    },
+    {
+      "key": "costs",
+      "title": "CACP cost concepts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cost",
+            "Build-up"
+          ],
+          "rows": [
+            [
+              "A1",
+              "All actual expenses in cash and kind of an owner-operator: hired human labour, bullock and machine labour, seed, fertiliser, manure, pesticides, irrigation charges, land revenue, depreciation on implements and farm buildings, interest on working capital, miscellaneous"
+            ],
+            [
+              "A2",
+              "A1 + rent paid for leased-in land"
+            ],
+            [
+              "B1",
+              "A1 + interest on value of owned fixed capital assets (excluding land)"
+            ],
+            [
+              "B2",
+              "B1 + rental value of owned land (net of land revenue) + rent paid for leased-in land"
+            ],
+            [
+              "C1",
+              "B1 + imputed value of family labour"
+            ],
+            [
+              "C2",
+              "B2 + imputed value of family labour"
+            ],
+            [
+              "C2*",
+              "C2 with human labour valued at the statutory minimum wage or the actual wage, whichever is higher"
+            ],
+            [
+              "C3",
+              "C2* + 10% of C2* for the farmer's managerial input"
+            ],
+            [
+              "A2+FL",
+              "A2 + imputed value of family labour"
+            ]
+          ],
+          "caption": "Cost concepts used by the Commission for Agricultural Costs and Prices (CACP)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Data come from the **Comprehensive Scheme for Studying the Cost of Cultivation of Principal Crops**, run by the Directorate of Economics and Statistics since **1970-71** through agricultural universities using the **cost accounting method**. Since **2018-19** every MSP is fixed at **no less than 1.5 times A2+FL**. The National Commission on Farmers (M.S. Swaminathan) recommended a 50% margin over cost, read by farmer groups as **C2 + 50%**. See the note on Minimum Support Price and procurement for current prices."
+        }
+      ]
+    },
+    {
+      "key": "income",
+      "title": "Measures of farm income",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross income",
+              "definition": "Value of main product and by-product at farm harvest prices."
+            },
+            {
+              "term": "Farm business income",
+              "definition": "Gross income − Cost A1 (Cost A2 for tenants). The return to the farmer's own land, capital, family labour and management."
+            },
+            {
+              "term": "Family labour income",
+              "definition": "Gross income − Cost B2. The return to family labour and management."
+            },
+            {
+              "term": "Net income",
+              "definition": "Gross income − Cost C2 (or C3). The profit over all costs, paid and imputed."
+            },
+            {
+              "term": "Farm investment income",
+              "definition": "Net income + rental value of owned land + interest on owned fixed capital. The return to investment in land and capital."
+            },
+            {
+              "term": "Benefit–cost ratio",
+              "definition": "Gross income ÷ total cost; above 1 means the enterprise covers its cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles used in farm decisions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law of diminishing returns",
+              "text": "Decides **how much** input to use: add a variable input until marginal value product equals its price."
+            },
+            {
+              "label": "Least-cost (substitution) principle",
+              "text": "Decides **how** to produce: substitute one input for another while the saving exceeds the added cost."
+            },
+            {
+              "label": "Equi-marginal returns",
+              "text": "Decides **allocation** of limited capital among enterprises: equalise marginal returns."
+            },
+            {
+              "label": "Opportunity cost",
+              "text": "The return forgone from the next-best use of a resource; the basis for imputing family labour and owned land."
+            },
+            {
+              "label": "Comparative advantage",
+              "text": "Decides **what** to produce: specialise where relative returns are highest."
+            },
+            {
+              "label": "Time comparison",
+              "text": "Compounding and discounting to compare costs and returns at different dates; the basis of **NPV, BCR and IRR** in project appraisal."
+            },
+            {
+              "label": "Cost principle",
+              "text": "In the short run, produce while price covers average variable cost."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Break-even output = total fixed cost ÷ (price per unit − variable cost per unit).** Fixed costs (land revenue, depreciation, interest on fixed capital) do not change with output; variable costs (seed, fertiliser, casual labour) do."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types and systems of farming",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Test"
+          ],
+          "rows": [
+            [
+              "Specialised farming",
+              "50% or more of income from one enterprise"
+            ],
+            [
+              "Diversified farming",
+              "No single enterprise gives 50% of income"
+            ],
+            [
+              "Mixed farming",
+              "Crops combined with livestock; livestock gives at least 10% and at most 49% of gross income"
+            ],
+            [
+              "Ranching",
+              "Grazing of livestock on natural vegetation; no cultivation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Systems of farming are classed by ownership and management: **peasant, co-operative, capitalistic, collective and state farming**. NABARD's district **Potential Linked Credit Plans** use unit costs and enterprise budgets of this kind to estimate credit potential."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost A2",
+            "definition": "Paid-out costs in cash and kind, including rent for leased-in land."
+          },
+          "b": {
+            "term": "Cost C2",
+            "definition": "A2 plus imputed family labour, rent of owned land and interest on owned capital."
+          },
+          "difference": "A2 is paid-out cost only; C2 adds all imputed costs.",
+          "test": "'Imputed rent' or 'interest on owned capital' in the stem means B or C costs, not A.",
+          "common_error": "Saying MSP is 1.5 times C2; the Government's formula uses A2+FL."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Costs and incomes from one account",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Wheat, one hectare, owner-operator: gross income ₹90,000; Cost A1 ₹32,000; no leased-in land; interest on owned fixed capital ₹3,000; rental value of owned land ₹20,000; imputed family labour ₹8,000. Find A2, A2+FL, B2, C2, the four income measures and the minimum MSP-consistent return.",
+          "steps": [
+            "A2 = A1 + rent paid = ₹32,000 + 0 = ₹32,000. A2+FL = ₹32,000 + ₹8,000 = ₹40,000.",
+            "B1 = ₹32,000 + ₹3,000 = ₹35,000. B2 = ₹35,000 + ₹20,000 = ₹55,000.",
+            "C2 = B2 + family labour = ₹55,000 + ₹8,000 = ₹63,000.",
+            "Farm business income = ₹90,000 − ₹32,000 = ₹58,000. Family labour income = ₹90,000 − ₹55,000 = ₹35,000.",
+            "Net income = ₹90,000 − ₹63,000 = ₹27,000. Farm investment income = ₹27,000 + ₹20,000 + ₹3,000 = ₹50,000.",
+            "1.5 × A2+FL = ₹60,000; gross income of ₹90,000 exceeds it."
+          ],
+          "answer": "A2 ₹32,000; A2+FL ₹40,000; B2 ₹55,000; C2 ₹63,000; farm business income ₹58,000; net income ₹27,000."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cost used for MSP: A2+FL, with a margin of at least 50% (distractors: C2, C3, A1)."
+            },
+            {
+              "angle": "C3 = C2* + 10% for managerial input (distractors: 5%, 15%)."
+            },
+            {
+              "angle": "Farm business income = gross income − Cost A1 (distractors: − Cost B2, which is family labour income; − Cost C2, which is net income)."
+            },
+            {
+              "angle": "Mixed farming: livestock contributes 10–49% of gross income (distractor: 50% or more, which is specialised)."
+            },
+            {
+              "angle": "Principle for allocating limited capital among enterprises: equi-marginal returns (distractors: diminishing returns, comparative advantage)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

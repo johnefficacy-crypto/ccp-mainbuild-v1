@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-farmer-producer-organisations",
+  "title": "Farmer Producer Organisations: legal form, the 10,000 FPO scheme and NABARD",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "f6b62626-e91b-40e0-8a6e-a9aa5c8cccee",
+    "microtopic_name": "Farmer Producer Organisations"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "DA&FW Operational Guidelines: Formation and Promotion of 10,000 Farmer Producer Organisations (2020)",
+    "Companies Act, 2013, Chapter XXIA (sections 378A–378ZU), inserted by the Companies (Amendment) Act, 2020",
+    "NABARD: PRODUCE Fund, PODF and NABSanrakshan credit guarantee scheme documents",
+    "PIB releases on the 10,000 FPO scheme, February 2025 and February 2026"
+  ],
+  "one_line": "The 2020 Central Sector Scheme to form 10,000 FPOs (₹6,865 crore) gives each FPO up to ₹18 lakh management cost, ₹15 lakh matching equity grant and credit guarantee on loans up to ₹2 crore.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "Where does the law on producer companies now sit?",
+      "answer": "Chapter XXIA of the Companies Act, 2013 (sections 378A to 378ZU), in force from 11 February 2021; earlier Part IXA of the 1956 Act.",
+      "section_key": "legal"
+    },
+    {
+      "key": "members",
+      "prompt": "What is the minimum membership to form a producer company?",
+      "answer": "Ten or more individual producers, or two or more producer institutions, or a combination.",
+      "section_key": "legal"
+    },
+    {
+      "key": "outlay",
+      "prompt": "What is the budget of the 10,000 FPO scheme?",
+      "answer": "₹6,865 crore: ₹4,496 crore for 2019-20 to 2023-24 and ₹2,369 crore of committed liability up to 2027-28.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "equity",
+      "prompt": "What equity grant does an FPO get under the scheme?",
+      "answer": "Matching grant of up to ₹2,000 per farmer member, capped at ₹15 lakh per FPO.",
+      "section_key": "support"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "How large is the Credit Guarantee Fund, and who holds it?",
+      "answer": "₹1,500 crore: ₹1,000 crore with NABARD (through NABSanrakshan) and ₹500 crore with NCDC.",
+      "section_key": "support"
+    },
+    {
+      "key": "size",
+      "prompt": "What is the minimum number of members for an FPO under the scheme?",
+      "answer": "300 in plain areas; 100 in north-eastern and hilly areas.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "ten-k",
+      "prompt": "When was the 10,000th FPO launched?",
+      "answer": "24 February 2025, at Bhagalpur, Bihar; it is registered in Khagaria district.",
+      "section_key": "scheme"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why aggregate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "About **86% of operational holdings are small or marginal** (below 2 hectares). They buy inputs at retail and sell small lots at harvest. A **Farmer Producer Organisation (FPO)** is a legal entity owned by primary producers that pools input purchase, aggregation, primary processing and marketing, and distributes the surplus among members. The idea of a company form came from the **Y.K. Alagh Committee**, which led to the producer company provisions of **2002** (in force 2003)."
+        }
+      ]
+    },
+    {
+      "key": "legal",
+      "title": "Legal forms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "FPO",
+              "definition": "Generic name. An FPO may be registered as a **producer company**, a **co-operative society** under a state Act or the Multi-State Co-operative Societies Act, 2002, a society or a trust. The 10,000 FPO scheme recognises the first two."
+            },
+            {
+              "term": "Farmer Producer Company (FPC)",
+              "definition": "A producer company under **Chapter XXIA, Companies Act, 2013** (sections **378A–378ZU**), inserted by the Companies (Amendment) Act, 2020 and in force from **11 February 2021**. Before that, Part IXA of the Companies Act, 1956 applied."
+            },
+            {
+              "term": "Formation",
+              "definition": "**Ten or more individuals** each being a producer, or **two or more producer institutions**, or a combination. Name ends with 'Producer Company Limited'."
+            },
+            {
+              "term": "Governance",
+              "definition": "**Five to fifteen directors**; **one member, one vote** for individual members whatever the shareholding; only producers can hold shares; no upper limit on the number of members; surplus shared as patronage bonus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scheme",
+      "title": "Formation and Promotion of 10,000 FPOs",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "Central Sector Scheme of the Department of Agriculture and Farmers Welfare, launched by the Prime Minister on **29 February 2020** at Chitrakoot, Uttar Pradesh."
+            },
+            {
+              "label": "Outlay",
+              "text": "**₹6,865 crore**: ₹4,496 crore for five years (2019-20 to 2023-24) and ₹2,369 crore of committed liabilities for handholding up to 2027-28."
+            },
+            {
+              "label": "Implementing agencies",
+              "text": "Initially **SFAC, NABARD and NCDC**; later NAFED, NERAMAC and state agencies were added. They engage **Cluster-Based Business Organisations (CBBOs)** to handhold each FPO for five years."
+            },
+            {
+              "label": "Approach",
+              "text": "**Produce cluster** approach, aligned with One District One Product; minimum **300 members** in plains and **100** in north-eastern and hilly areas."
+            },
+            {
+              "label": "Milestone",
+              "text": "The **10,000th FPO** was launched on **24 February 2025** at Bhagalpur, Bihar. About 30 lakh farmers are members, roughly 40% of them women."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fpo-registered",
+              "claim": "FPOs registered under the 10,000 FPO scheme",
+              "value": "All 10,000 registered (target reached; confirmed as of December 2025)",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "fpo-equity-released",
+              "claim": "Matching equity grant released under the scheme",
+              "value": "₹430.77 crore to 6,557 FPOs",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "fpo-cg-cover",
+              "claim": "Credit guarantee cover issued under the scheme",
+              "value": "₹662.71 crore to 2,671 FPOs",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Support per FPO",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Amount",
+            "Note"
+          ],
+          "rows": [
+            [
+              "FPO management cost",
+              "Up to ₹18 lakh per FPO",
+              "Spread over three years: salary of CEO and accountant, office, registration"
+            ],
+            [
+              "Matching equity grant",
+              "Up to ₹2,000 per farmer member; ceiling ₹15 lakh per FPO",
+              "Matches members' own equity"
+            ],
+            [
+              "Credit guarantee",
+              "Project loans up to ₹2 crore per FPO",
+              "Cover of 85% on loans up to ₹1 crore; 75% on loans above ₹1 crore and up to ₹2 crore"
+            ],
+            [
+              "CBBO cost",
+              "Up to ₹25 lakh per FPO",
+              "Formation and handholding over five years"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Credit Guarantee Fund** is **₹1,500 crore**: **₹1,000 crore** maintained with NABARD and operated through its subsidiary **NABSanrakshan Trustee Private Limited**, and **₹500 crore** with **NCDC**. Bank loans to FPOs count as priority sector lending under agriculture, within RBI's per-entity limit."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD and SFAC",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PODF",
+              "text": "**Producers Organisation Development Fund**, created by NABARD in **2011** from its own surplus to give credit, capacity building and market linkage support to producer organisations."
+            },
+            {
+              "label": "PRODUCE Fund",
+              "text": "**Producers Organisation Development and Upliftment Corpus**: **₹200 crore** placed with NABARD by the Union Budget **2014-15** to promote **2,000 FPOs**."
+            },
+            {
+              "label": "NABKISAN Finance",
+              "text": "NABARD's NBFC subsidiary, which lends directly to FPOs, including collateral-free loans."
+            },
+            {
+              "label": "SFAC",
+              "text": "**Small Farmers' Agribusiness Consortium**, a society set up in **1994** under the Department of Agriculture. It ran the earlier **Equity Grant and Credit Guarantee Fund Scheme (2014)** for FPCs and is also the lead agency for e-NAM."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FPO",
+            "definition": "Any registered collective of primary producers: company, co-operative, society or trust."
+          },
+          "b": {
+            "term": "FPC",
+            "definition": "An FPO registered as a producer company under Chapter XXIA, Companies Act, 2013."
+          },
+          "difference": "Every FPC is an FPO; not every FPO is an FPC.",
+          "test": "'Registrar of Companies' or 'section 378' points to FPC; 'Registrar of Co-operative Societies' to a co-operative FPO.",
+          "common_error": "Saying one share, one vote applies in a producer company; it is one member, one vote."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Equity grant and guarantee",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An FPO in a plains district has 650 farmer members who have each paid in ₹2,000 of equity. It takes a project loan of ₹1.60 crore. Find the matching equity grant and the guarantee cover.",
+          "steps": [
+            "Membership 650 exceeds the minimum of 300 for plains, so the FPO is eligible.",
+            "Equity grant at ₹2,000 per member = 650 × ₹2,000 = ₹13 lakh; this is below the ₹15 lakh ceiling, so ₹13 lakh is payable.",
+            "Loan of ₹1.60 crore falls in the above ₹1 crore and up to ₹2 crore slab: cover = 75% × ₹1.60 crore = ₹1.20 crore."
+          ],
+          "answer": "Equity grant ₹13 lakh; credit guarantee cover ₹1.20 crore."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Equity grant ceiling per FPO: ₹15 lakh at ₹2,000 per member (distractors: ₹18 lakh, which is management cost; ₹25 lakh, which is CBBO cost)."
+            },
+            {
+              "angle": "Minimum members: 300 in plains, 100 in north-eastern and hilly areas (distractors: 500 and 200)."
+            },
+            {
+              "angle": "Credit Guarantee Fund: ₹1,500 crore, ₹1,000 crore with NABARD and ₹500 crore with NCDC (options swap the two)."
+            },
+            {
+              "angle": "Producer company law: Chapter XXIA, Companies Act, 2013; minimum ten individual producers (distractors: seven, as for a public company; Part IXA as current law)."
+            },
+            {
+              "angle": "PRODUCE Fund: ₹200 crore with NABARD, 2014-15, for 2,000 FPOs (distractors: SFAC, 10,000 FPOs)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

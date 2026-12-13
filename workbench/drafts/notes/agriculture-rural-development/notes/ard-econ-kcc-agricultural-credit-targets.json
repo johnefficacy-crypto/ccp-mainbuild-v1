@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-kcc-agricultural-credit-targets",
+  "title": "Kisan Credit Card: limit, interest subvention and agricultural credit targets",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "d4887bc0-3062-4436-ae79-cacf8c09e0d2",
+    "microtopic_name": "Kisan Credit Card and agricultural credit targets"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Circular: Kisan Credit Card (KCC) Scheme (revised scheme, 2012; allied activities, February 2019)",
+    "RBI circular of 6 December 2024 on collateral-free agricultural loans (₹2 lakh from 1 January 2025)",
+    "Modified Interest Subvention Scheme (MISS) guidelines, Department of Agriculture and Farmers Welfare",
+    "PRS Demand for Grants 2026-27 Analysis: Agriculture and Farmers Welfare"
+  ],
+  "one_line": "The Kisan Credit Card (1998) gives farmers a five-year revolving limit built on the scale of finance; prompt repayers pay an effective 4% on short-term loans up to ₹3 lakh.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When was the Kisan Credit Card introduced, and on whose recommendation?",
+      "answer": "1998, on the recommendation of the R.V. Gupta Committee; NABARD prepared the model scheme.",
+      "section_key": "origin"
+    },
+    {
+      "key": "validity",
+      "prompt": "For how long is a KCC limit valid?",
+      "answer": "Five years, subject to an annual review by the bank.",
+      "section_key": "limit"
+    },
+    {
+      "key": "first-year",
+      "prompt": "How is the first-year short-term KCC limit built?",
+      "answer": "Scale of finance × area, plus 10% for post-harvest and household needs, plus 20% for farm-asset maintenance, plus insurance premia.",
+      "section_key": "limit"
+    },
+    {
+      "key": "collateral",
+      "prompt": "Up to what amount are agricultural loans collateral-free?",
+      "answer": "₹2 lakh per borrower from 1 January 2025, raised from ₹1.6 lakh.",
+      "section_key": "terms"
+    },
+    {
+      "key": "miss-rate",
+      "prompt": "What does a prompt-paying farmer pay on a short-term KCC loan under MISS?",
+      "answer": "4% a year: 7% lending rate less a 3% prompt repayment incentive, on loans up to ₹3 lakh.",
+      "section_key": "miss"
+    },
+    {
+      "key": "allied",
+      "prompt": "When was KCC extended to animal husbandry and fisheries, and what is the subvention cap there?",
+      "answer": "2018-19 (guidelines February 2019); interest subvention applies up to ₹2 lakh for allied activities alone.",
+      "section_key": "terms"
+    },
+    {
+      "key": "dltc",
+      "prompt": "Who fixes the scale of finance for each crop?",
+      "answer": "The District Level Technical Committee (DLTC), crop-wise and district-wise, every year.",
+      "section_key": "limit"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Where the KCC sits in farm credit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Kisan Credit Card (KCC)** was introduced in **1998** after the **R.V. Gupta Committee** asked for a simple, single-window channel for crop loans; **NABARD** drew up the model scheme. It was revised in **2012** on the report of a working group chaired by **T.M. Bhasin**, which turned it into an electronic, ATM-enabled (RuPay) card. Commercial banks, Regional Rural Banks, Small Finance Banks and co-operatives issue it. See the note on priority sector lending and RIDF for bank targets."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who is eligible",
+              "text": "Owner cultivators, tenant farmers, oral lessees and sharecroppers, and Self-Help Groups or Joint Liability Groups of such farmers."
+            },
+            {
+              "label": "What it covers",
+              "text": "Crop cultivation, post-harvest expenses, produce marketing loans, household consumption, working capital for maintaining farm assets and allied activities, and investment credit for agriculture and allied activities."
+            },
+            {
+              "label": "Allied activities",
+              "text": "Extended in **2018-19** to animal husbandry and fisheries for working capital. Subvention covers short-term credit only, not term loans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limit",
+      "title": "How the limit is fixed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The card carries a **five-year** limit, reviewed every year. The base is the **scale of finance**: the per-hectare (or per-animal) credit need fixed each year by the **District Level Technical Committee (DLTC)**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Short-term limit"
+          ],
+          "rows": [
+            [
+              "First year",
+              "Scale of finance × area cultivated + **10%** of that for post-harvest, household and consumption needs + **20%** of that for repair and maintenance of farm assets + crop insurance, personal accident insurance (PAIS) and asset insurance"
+            ],
+            [
+              "Years 2 to 5",
+              "First-year crop limit raised by **10%** each year for cost escalation or a larger area, plus the term-loan component estimated for the five years"
+            ],
+            [
+              "Marginal farmers",
+              "A flexible limit of **₹10,000 to ₹50,000** may be set on land holding and crops, without reference to land value"
+            ]
+          ],
+          "caption": "The fifth-year short-term limit plus the term loan is the Maximum Permissible Limit (MPL), treated as the KCC limit"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer grows paddy on 2 hectares. The DLTC scale of finance is ₹60,000 per hectare. Ignoring insurance premia, find the first-year and second-year short-term limits.",
+          "steps": [
+            "Crop component, year 1: ₹60,000 × 2 = ₹1,20,000.",
+            "Post-harvest and consumption: 10% of ₹1,20,000 = ₹12,000.",
+            "Farm-asset maintenance: 20% of ₹1,20,000 = ₹24,000.",
+            "Year 1 limit: ₹1,20,000 + ₹12,000 + ₹24,000 = ₹1,56,000.",
+            "Year 2: crop component rises 10% to ₹1,32,000; add 10% (₹13,200) and 20% (₹26,400)."
+          ],
+          "answer": "Year 1: ₹1,56,000; year 2: ₹1,71,600. Both are under ₹2 lakh, so no collateral is required."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Security, repayment and NPA rule",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Collateral-free limit",
+              "text": "**₹2 lakh** per borrower for agricultural loans, including allied activities, from **1 January 2025** (previously ₹1.6 lakh, set in 2019)."
+            },
+            {
+              "label": "Tie-up loans",
+              "text": "Collateral-free up to **₹3 lakh** where recovery is tied up with a processing unit."
+            },
+            {
+              "label": "Repayment",
+              "text": "Each withdrawal is repaid within **12 months**, fixed by the harvesting and marketing season of the crop."
+            },
+            {
+              "label": "NPA norm",
+              "text": "A crop loan turns non-performing when overdue for **two crop seasons** (short-duration crops) or **one crop season** (long-duration crops), not on the 90-day rule."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scale of finance",
+            "definition": "Per-hectare credit need for a crop, fixed yearly by the District Level Technical Committee."
+          },
+          "b": {
+            "term": "KCC limit",
+            "definition": "Total five-year drawing limit of one farmer: scale of finance times area, plus add-ons and term loan."
+          },
+          "difference": "Scale of finance is a district norm per unit; the KCC limit is one borrower's entitlement.",
+          "test": "A figure quoted 'per hectare' or 'per animal' is the scale of finance.",
+          "common_error": "Saying NABARD or the bank branch fixes the scale of finance; it is the DLTC."
+        }
+      ]
+    },
+    {
+      "key": "miss",
+      "title": "Interest subvention and credit targets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under the **Modified Interest Subvention Scheme (MISS)**, a central sector scheme of the Department of Agriculture and Farmers Welfare run through **RBI and NABARD**, banks lend short-term KCC loans up to **₹3 lakh** at **7%** and receive **1.5%** interest subvention. Farmers who repay on time get a **3%** Prompt Repayment Incentive, so they pay **4%**. For loans taken only for animal husbandry or fisheries the subvention applies up to **₹2 lakh**. The Union Budget 2025-26 announced raising the limit from ₹3 lakh to **₹5 lakh**."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each year the Government sets a **ground-level credit (GLC) target** for agriculture, with sub-targets for animal husbandry, dairy and fisheries since 2021-22; NABARD allocates it across agencies and regions and monitors achievement. Disbursement rose from about **₹8.5 lakh crore in 2014-15** to roughly **₹30 lakh crore (provisional) in 2025-26**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kcc-collateral-free",
+              "claim": "Collateral-free agricultural loan limit per borrower",
+              "value": "₹2 lakh",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "miss-terms",
+              "claim": "MISS: loan cap, lending rate, subvention to banks, prompt repayment incentive",
+              "value": "₹3 lakh; 7%; 1.5%; 3% (effective 4%)",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "miss-be",
+              "claim": "MISS allocation, Budget Estimates 2026-27",
+              "value": "₹22,600 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "kcc-active",
+              "claim": "Operative KCC accounts and amount outstanding",
+              "value": "7.72 crore accounts; over ₹10 lakh crore",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance / Department of Financial Services"
+            },
+            {
+              "key": "glc-flow",
+              "claim": "Ground-level agricultural credit disbursed in 2025-26 (provisional)",
+              "value": "About ₹30 lakh crore",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABARD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Committee behind the KCC: R.V. Gupta (distractors: Narasimham, Nachiket Mor, Bhasin, who revised it in 2012)."
+            },
+            {
+              "angle": "Add-ons to the crop component in year 1: 10% consumption and post-harvest, 20% asset maintenance (distractors: 20% and 10% swapped, 15%)."
+            },
+            {
+              "angle": "Collateral-free limit: ₹2 lakh from 1 January 2025 (distractors: ₹1.6 lakh, ₹3 lakh, ₹1 lakh)."
+            },
+            {
+              "angle": "Effective rate for prompt repayers: 4% (distractors: 7%, 5.5%, 3%); subvention to banks is 1.5%."
+            },
+            {
+              "angle": "Validity of the card and who fixes the scale of finance: five years; DLTC (distractors: three years; SLBC, NABARD)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

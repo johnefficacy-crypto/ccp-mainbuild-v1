@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-priority-sector-lending-ridf",
+  "title": "Priority sector lending to agriculture and the RIDF",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "d5196064-f334-4725-803a-7e74e1b425f8",
+    "microtopic_name": "Priority sector lending and RIDF"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Directions: Priority Sector Lending (Targets and Classification) Directions, 2025 (effective 1 April 2025; amended 19 January 2026)",
+    "NABARD: Rural Infrastructure Development Fund guidelines and Annual Report 2024-25",
+    "RBI notification of 7 April 2016 on Priority Sector Lending Certificates"
+  ],
+  "one_line": "Banks must lend 18% of ANBC to agriculture, including 10% to small and marginal farmers; shortfalls are deposited in NABARD's RIDF (set up 1995-96), which lends to states for rural infrastructure.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "agri",
+      "prompt": "What are the agriculture target and the small and marginal farmer sub-target under PSL?",
+      "answer": "18% of ANBC (or CEOBE, whichever is higher) for agriculture, within which 10% for small and marginal farmers.",
+      "section_key": "targets"
+    },
+    {
+      "key": "total",
+      "prompt": "What are the overall PSL targets for commercial banks, RRBs, SFBs and UCBs?",
+      "answer": "Commercial banks 40%; RRBs 75%; Small Finance Banks 60% (from 2025-26); Urban Co-operative Banks 60%.",
+      "section_key": "targets"
+    },
+    {
+      "key": "ridf-year",
+      "prompt": "When was RIDF set up, with what corpus and where?",
+      "answer": "1995-96, in NABARD, with an initial corpus of ₹2,000 crore (Tranche I).",
+      "section_key": "ridf"
+    },
+    {
+      "key": "ridf-source",
+      "prompt": "Where does RIDF money come from?",
+      "answer": "Deposits by scheduled commercial banks to the extent of their shortfall in priority sector lending, as allocated by RBI.",
+      "section_key": "ridf"
+    },
+    {
+      "key": "ridf-rate",
+      "prompt": "At what rate does NABARD lend to states under RIDF?",
+      "answer": "Bank Rate minus 1.5 percentage points: 4.75% with the Bank Rate at 6.25%.",
+      "section_key": "ridf"
+    },
+    {
+      "key": "ridf-share",
+      "prompt": "What share of project cost does RIDF finance?",
+      "answer": "95% for agriculture and related projects, 85% for social sector, 80% for rural connectivity; 90% in north-eastern and hilly states.",
+      "section_key": "ridf"
+    },
+    {
+      "key": "pslc",
+      "prompt": "Name the four types of Priority Sector Lending Certificates.",
+      "answer": "PSLC Agriculture, PSLC Small and Marginal Farmers, PSLC Micro Enterprises and PSLC General; traded on RBI's e-Kuber since April 2016.",
+      "section_key": "shortfall"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why agriculture has a lending quota",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Priority sector lending (PSL) directs a fixed share of bank credit to sectors that markets under-serve. The rules now sit in RBI's **Priority Sector Lending (Targets and Classification) Directions, 2025**, in force from **1 April 2025**. Targets are a percentage of **Adjusted Net Bank Credit (ANBC)** or **Credit Equivalent of Off-Balance Sheet Exposures (CEOBE)**, whichever is higher, measured on the previous year's figures. The economics and finance notes on priority sector lending cover the other categories; this note keeps to agriculture and the shortfall."
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Targets that concern agriculture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bank group",
+            "Total PSL",
+            "Agriculture",
+            "Small and marginal farmers",
+            "Weaker sections"
+          ],
+          "rows": [
+            [
+              "Domestic commercial banks; foreign banks with 20+ branches",
+              "40%",
+              "18%",
+              "10%",
+              "12%"
+            ],
+            [
+              "Regional Rural Banks",
+              "75%",
+              "18%",
+              "10%",
+              "15%"
+            ],
+            [
+              "Small Finance Banks",
+              "60%",
+              "18%",
+              "10%",
+              "12%"
+            ],
+            [
+              "Urban Co-operative Banks",
+              "60%",
+              "No separate target",
+              "No separate target",
+              "12%"
+            ]
+          ],
+          "caption": "Percentages of ANBC or CEOBE, whichever is higher; SFB total cut from 75% to 60% from 2025-26"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Non-corporate farmers",
+              "text": "Within the 18%, banks must reach a sub-target for non-corporate farmers set from the system-wide average of the last three years and notified annually (13.78% for 2023-24)."
+            },
+            {
+              "label": "Farm credit",
+              "text": "Crop and term loans to individual farmers, SHGs and JLGs, Kisan Credit Card loans, loans to corporate farmers and Farmer Producer Organisations within prescribed limits, and loans against pledge of produce."
+            },
+            {
+              "label": "Agriculture infrastructure",
+              "text": "Storage, cold chains, soil conservation and the like, up to an aggregate sanctioned limit of **₹100 crore** per borrower from the banking system."
+            },
+            {
+              "label": "Ancillary services",
+              "text": "Food and agro-processing up to **₹100 crore** per borrower, loans to PACS, Farmers' Service Societies and LAMPS for on-lending, and bank loans to MFIs for on-lending to agriculture."
+            },
+            {
+              "label": "District weights",
+              "text": "Incremental credit in districts with low per capita PSL credit counts at **125%**; in high-credit districts at **90%**."
+            },
+            {
+              "label": "2026 amendment",
+              "text": "The amendment of **19 January 2026** added on-lending through the **National Cooperative Development Corporation (NCDC)** as eligible and aligned computation rules; targets were unchanged."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "psl-agri-target",
+              "claim": "PSL agriculture target and small and marginal farmer sub-target",
+              "value": "18% and 10% of ANBC or CEOBE, whichever is higher",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "psl-totals",
+              "claim": "Overall PSL targets by bank group",
+              "value": "Commercial banks 40%; RRBs 75%; SFBs 60%; UCBs 60%",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shortfall",
+      "title": "When a bank falls short",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bank short of a target or sub-target has two routes. It can buy **Priority Sector Lending Certificates (PSLCs)** on RBI's **e-Kuber** platform (since **April 2016**): the seller transfers only the PSL credit, not the loan or its risk, and all certificates expire on **31 March**. Otherwise RBI allocates the shortfall as deposits to **RIDF with NABARD** and to funds with SIDBI, NHB and MUDRA, at rates below market."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A commercial bank has ANBC of ₹2,00,000 crore (higher than CEOBE). Its agriculture advances are ₹33,000 crore, of which ₹19,000 crore are to small and marginal farmers. Find the shortfalls.",
+          "steps": [
+            "Agriculture target: 18% of ₹2,00,000 crore = ₹36,000 crore.",
+            "Achieved ₹33,000 crore (16.5%); shortfall = ₹3,000 crore.",
+            "Small and marginal farmer sub-target: 10% of ₹2,00,000 crore = ₹20,000 crore.",
+            "Achieved ₹19,000 crore (9.5%); shortfall = ₹1,000 crore.",
+            "The bank can buy PSLC Agriculture and PSLC Small and Marginal Farmers before 31 March; any remaining gap is called up as RIDF and similar deposits."
+          ],
+          "answer": "Shortfall of ₹3,000 crore in agriculture and ₹1,000 crore in the small and marginal farmer sub-target."
+        }
+      ]
+    },
+    {
+      "key": "ridf",
+      "title": "Rural Infrastructure Development Fund",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**RIDF** was created in **1995-96** in NABARD with a corpus of **₹2,000 crore** to complete stalled rural infrastructure. Each year's allocation is a numbered **tranche**, announced through the Union Budget and funded by banks' PSL shortfall deposits. NABARD lends to **state governments** and state-owned corporations for **39 eligible activities** under three heads."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Examples",
+            "RIDF share of project cost"
+          ],
+          "rows": [
+            [
+              "Agriculture and related",
+              "Irrigation, soil conservation, flood protection, market yards, godowns, fisheries harbours",
+              "95%"
+            ],
+            [
+              "Social sector",
+              "Drinking water, rural schools, health centres, anganwadis, sanitation",
+              "85%"
+            ],
+            [
+              "Rural connectivity",
+              "Rural roads and bridges",
+              "80%"
+            ]
+          ],
+          "caption": "90% for north-eastern and hilly states across heads"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interest",
+              "text": "States pay **Bank Rate minus 1.5 percentage points**."
+            },
+            {
+              "label": "Repayment",
+              "text": "**Seven years**, including a **two-year** grace period."
+            },
+            {
+              "label": "Related NABARD funds",
+              "text": "Long Term Irrigation Fund (2016-17), Micro Irrigation Fund (2019-20), Warehouse Infrastructure Fund (2013-14), Food Processing Fund (2014-15) and NIDA (2010-11), which also lends outside the state budget."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ridf-rate",
+              "claim": "RIDF lending rate to states (Bank Rate 6.25% less 1.5 percentage points)",
+              "value": "4.75%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "NABARD / Reserve Bank of India"
+            },
+            {
+              "key": "ridf-xxx",
+              "claim": "RIDF Tranche XXX (2024-25) allocation",
+              "value": "₹35,000 crore (Tranche XXIX, 2023-24: ₹40,474.6 crore)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABARD Annual Report 2024-25"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RIDF",
+            "definition": "Fund in NABARD since 1995-96, lending to states for rural infrastructure from PSL shortfall deposits."
+          },
+          "b": {
+            "term": "UIDF",
+            "definition": "Urban Infrastructure Development Fund, set up 2023-24 and managed by NHB for tier-2 and tier-3 cities."
+          },
+          "difference": "RIDF is rural and with NABARD; UIDF is urban and with the National Housing Bank.",
+          "test": "Rural roads, irrigation, anganwadis: RIDF. Sewerage or water supply in a small city: UIDF.",
+          "common_error": "Saying RIDF is funded from the Union Budget; the Budget only announces the corpus."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agriculture target under PSL: 18% (distractors: 10% which is the small and marginal sub-target, 7.5% for micro enterprises, 12% weaker sections)."
+            },
+            {
+              "angle": "Overall PSL target of RRBs: 75% (distractors: 40%, 60%); SFBs now 60%, not 75%."
+            },
+            {
+              "angle": "Year and home of RIDF: 1995-96, NABARD (distractors: 1982, SIDBI, NHB)."
+            },
+            {
+              "angle": "RIDF share for rural connectivity projects: 80% (distractors: 95% agriculture, 85% social sector)."
+            },
+            {
+              "angle": "PSLC feature: only the PSL obligation is traded, no transfer of loan or risk; expiry 31 March."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

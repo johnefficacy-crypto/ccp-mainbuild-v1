@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-operational-holdings-farm-size",
+  "title": "Operational land holdings and farm size classes (Agriculture Census)",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "22357aa2-c8bb-4f30-95f2-36a1004236b8",
+    "microtopic_name": "Operational land holdings and farm size classification"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Agriculture Census 2015-16 (Phase I), All India Report on Number and Area of Operational Holdings, DA&FW",
+    "NSS 77th Round: Situation Assessment of Agricultural Households and Land and Livestock Holdings of Households in Rural India, 2019",
+    "NABARD All India Rural Financial Inclusion Survey (NAFIS) 2021-22"
+  ],
+  "one_line": "Agriculture Census 2015-16 counted 146.45 million operational holdings averaging 1.08 hectares; small and marginal holdings (below 2 hectares) are 86.1% of holdings but operate 46.9% of the area.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "classes",
+      "prompt": "What are the five size classes of operational holdings?",
+      "answer": "Marginal: below 1 ha; small: 1–2 ha; semi-medium: 2–4 ha; medium: 4–10 ha; large: 10 ha and above.",
+      "section_key": "classes"
+    },
+    {
+      "key": "count",
+      "prompt": "How many operational holdings did Agriculture Census 2015-16 record, and over what area?",
+      "answer": "146.45 million holdings operating 157.82 million hectares.",
+      "section_key": "census-2015-16"
+    },
+    {
+      "key": "average",
+      "prompt": "What was the average size of holding in 2015-16?",
+      "answer": "1.08 ha, down from 1.15 ha in 2010-11 and 2.28 ha in 1970-71.",
+      "section_key": "census-2015-16"
+    },
+    {
+      "key": "smf",
+      "prompt": "What share of holdings and of operated area do small and marginal farmers have?",
+      "answer": "86.1% of holdings (marginal 68.45%, small 17.62%) and 46.9% of operated area.",
+      "section_key": "census-2015-16"
+    },
+    {
+      "key": "women",
+      "prompt": "What share of operational holders were women in 2015-16?",
+      "answer": "13.96%, up from 12.79% in 2010-11.",
+      "section_key": "census-2015-16"
+    },
+    {
+      "key": "sas",
+      "prompt": "What did the Situation Assessment Survey 2019 report as average monthly income of an agricultural household?",
+      "answer": "₹10,218; 50.2% of agricultural households were indebted, with average outstanding loans of ₹74,121.",
+      "section_key": "surveys"
+    },
+    {
+      "key": "freq",
+      "prompt": "How often is the Agriculture Census held, and since when?",
+      "answer": "Every five years since 1970-71; 2015-16 was the tenth and 2021-22 is the eleventh.",
+      "section_key": "concept"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The census and its unit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Agriculture Census** is conducted by the Department of Agriculture and Farmers Welfare every **five years** since **1970-71**, with the agricultural year (July to June) as reference period. Its unit is the **operational holding**: all land used wholly or partly for agricultural production and operated as one technical unit by one person alone or with others, **regardless of title, legal form, size or location**. Leased-in land counts with the operator, not the owner."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phase I",
+              "text": "Number and area of holdings by size class, social group and gender, from land records (or by sample in states without them)."
+            },
+            {
+              "label": "Phase II",
+              "text": "Detailed data on tenancy, land use, irrigation and cropping pattern from a sample of villages."
+            },
+            {
+              "label": "Phase III",
+              "text": "Input Survey: fertiliser, seed, machinery, livestock and credit use."
+            },
+            {
+              "label": "Eleventh census",
+              "text": "Reference year **2021-22**, launched on **28 July 2022**; the first to collect data on smartphones and tablets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Size classes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Size (hectares)",
+            "Share of holdings, 2015-16",
+            "Share of operated area, 2015-16"
+          ],
+          "rows": [
+            [
+              "Marginal",
+              "Below 1.00",
+              "68.45%",
+              "24.0%"
+            ],
+            [
+              "Small",
+              "1.00–2.00",
+              "17.62%",
+              "22.9%"
+            ],
+            [
+              "Semi-medium",
+              "2.00–4.00",
+              "9.55%",
+              "23.8%"
+            ],
+            [
+              "Medium",
+              "4.00–10.00",
+              "3.80%",
+              "20.2%"
+            ],
+            [
+              "Large",
+              "10.00 and above",
+              "0.57%",
+              "9.1%"
+            ]
+          ],
+          "caption": "Agriculture Census 2015-16; marginal plus small = 86.1% of holdings, 46.9% of area"
+        },
+        {
+          "type": "paragraph",
+          "text": "The same cut-offs drive policy: RBI's priority sector norms define a **marginal farmer** as one with up to **1 hectare** and a **small farmer** as one with more than 1 and up to **2 hectares**, and banks owe them a sub-target (see the note on priority sector lending and RIDF)."
+        }
+      ]
+    },
+    {
+      "key": "census-2015-16",
+      "title": "Findings of the 2015-16 census",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "holdings-number",
+              "claim": "Operational holdings and operated area, Agriculture Census 2015-16",
+              "value": "146.45 million holdings; 157.82 million hectares",
+              "as_of": "2016-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "holdings-average",
+              "claim": "Average size of operational holding",
+              "value": "1.08 ha (2010-11: 1.15 ha; 1970-71: 2.28 ha)",
+              "as_of": "2016-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "holdings-smf",
+              "claim": "Small and marginal holdings as share of all holdings and of operated area",
+              "value": "86.1% of holdings; 46.9% of area",
+              "as_of": "2016-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "holdings-female",
+              "claim": "Female operational holders",
+              "value": "13.96% of holders (2010-11: 12.79%)",
+              "as_of": "2016-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trend",
+              "text": "Holdings rose from 138.35 million (2010-11) to **146.45 million** while operated area fell from 159.59 to **157.82 million hectares**: more, smaller farms."
+            },
+            {
+              "label": "States",
+              "text": "**Uttar Pradesh** has the most holdings (about 23.8 million), followed by Bihar and Maharashtra. **Rajasthan** has the largest operated area. Average size is highest in **Nagaland** and lowest in **Kerala**."
+            },
+            {
+              "label": "Why it matters",
+              "text": "Small farms limit mechanisation, marketable surplus and collateral. Policy responses are aggregation (Farmer Producer Organisations, Joint Liability Groups), custom hiring of machinery, land leasing reform and consolidation of holdings."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A village has 200 operational holdings: 140 of 0.5 ha each, 36 of 1.5 ha, 16 of 3 ha, 6 of 6 ha and 2 of 12 ha. Find the average holding size and the share of area with small and marginal farmers.",
+          "steps": [
+            "Area: 140 × 0.5 = 70; 36 × 1.5 = 54; 16 × 3 = 48; 6 × 6 = 36; 2 × 12 = 24 hectares.",
+            "Total area = 70 + 54 + 48 + 36 + 24 = 232 hectares.",
+            "Average size = 232 ÷ 200 = 1.16 hectares.",
+            "Small and marginal holdings = 140 + 36 = 176, or 88% of holdings.",
+            "Their area = 70 + 54 = 124 hectares; 124 ÷ 232 = 53.4%."
+          ],
+          "answer": "Average 1.16 ha; small and marginal farmers are 88% of holdings but operate 53.4% of the area."
+        }
+      ]
+    },
+    {
+      "key": "surveys",
+      "title": "Related household surveys",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Survey",
+            "Agency and year",
+            "Headline"
+          ],
+          "rows": [
+            [
+              "Situation Assessment Survey (NSS 77th round)",
+              "NSO; reference agricultural year 2018-19, survey 2019",
+              "93.09 million agricultural households; average monthly income **₹10,218**; **50.2%** indebted; average outstanding loan **₹74,121**"
+            ],
+            [
+              "NAFIS 2021-22",
+              "NABARD",
+              "Average monthly income of rural households **₹12,698**; agricultural households **₹13,661**; average landholding **0.74 ha**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The surveys count **households**, not holdings, and use their own definition: the Situation Assessment Survey treats a household as agricultural if it earned more than **₹4,000** a year from farm produce and had a member self-employed in agriculture."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Operational holding",
+            "definition": "Land operated as one unit for agriculture, whoever owns it; the Agriculture Census unit."
+          },
+          "b": {
+            "term": "Ownership holding",
+            "definition": "Land owned by a household, whether cultivated, leased out or fallow; measured by NSS land surveys."
+          },
+          "difference": "One measures who cultivates; the other who holds title.",
+          "test": "Leased-in land is in the tenant's operational holding but the landlord's ownership holding.",
+          "common_error": "Quoting Agriculture Census figures as land ownership distribution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Size class of a 3.5 ha farm: semi-medium (distractors: small, medium)."
+            },
+            {
+              "angle": "Average holding size in 2015-16: 1.08 ha (distractors: 1.15 ha of 2010-11, 1.23 ha, 0.74 ha of NAFIS)."
+            },
+            {
+              "angle": "Share of small and marginal holdings: 86.1% (distractors: 68.5%, 82.8%, 46.9% which is their area share)."
+            },
+            {
+              "angle": "Agency for the Agriculture Census: DA&FW, Ministry of Agriculture (distractors: NSO, Registrar General, NABARD)."
+            },
+            {
+              "angle": "State with most operational holdings: Uttar Pradesh; largest operated area: Rajasthan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
