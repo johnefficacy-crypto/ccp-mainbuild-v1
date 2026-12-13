@@ -34,7 +34,7 @@ them with topic-level rows.
 
   | exam | QA | GIR | ENG | GK | CK |
   |---|---|---|---|---|---|
-  | CGL, CHSL, CPO | all 11 | 9 from Batch SSC + Non-verbal Reasoning = 10 | 7 (all but Workplace and Interpersonal Communication) | all 7 | all 6, only where a Computer Knowledge section exists |
+  | CGL, CHSL, CPO | all 11 | 9 from Batch SSC + Non-verbal Reasoning = 10 | 8: all but Workplace and Interpersonal Communication, plus Grammar (COV-SSC-1-FIX1) | all 7 | all 6, only where a Computer Knowledge section exists |
   | MTS | 9 (all but Algebra, Trigonometry) | Series, Coding-Decoding, Analogy and Classification, Direction and Distance + Non-verbal Reasoning = 5 | Vocabulary, Error Spotting, Fill in the Blanks, Sentence Improvement, Reading Comprehension | History, Geography, Indian Polity and Constitution, Indian Economy, General Science | — |
   | GD | Number System, Simplification, Percentage, Ratio and Proportion, Profit and Loss, Geometry and Mensuration, Speed Time and Distance, Time and Work | Analogy and Classification, Series, Coding-Decoding, Direction and Distance + Non-verbal Reasoning = 5 | Reading Comprehension, Vocabulary, Error Spotting, Fill in the Blanks | all 7 | — |
 
@@ -215,20 +215,31 @@ pack's cycle (see P3), and come from the pack sections in `workbench/pattern/pac
 
 | exam · phase | section → rows | total |
 |---|---|---|
-| CGL Tier I | General Intelligence and Reasoning 10 · General Awareness 7 · Quantitative Aptitude 11 · English Comprehension 7 | 35 |
-| CGL Tier II | Mathematical Abilities 11 · Reasoning and General Intelligence 10 · English Language and Comprehension 7 · General Awareness 7 · Computer Knowledge Test 6 | 41 |
-| CHSL Tier I | English Language 7 · General Intelligence 10 · Quantitative Aptitude 11 · General Awareness 7 | 35 |
-| CHSL Tier II | Mathematical Abilities 11 · Reasoning and General Intelligence 10 · English Language and Comprehension 7 · General Awareness 7 · Computer Knowledge Test 6 | 41 |
-| CPO Paper I | General Intelligence and Reasoning 10 · General Knowledge and General Awareness 7 · Quantitative Aptitude 11 · English Comprehension 7 | 35 |
-| CPO Paper II | the same four sections | 35 |
+| CGL Tier I | General Intelligence and Reasoning 10 · General Awareness 7 · Quantitative Aptitude 11 · English Comprehension 8 | 36 |
+| CGL Tier II | Mathematical Abilities 11 · Reasoning and General Intelligence 10 · English Language and Comprehension 8 · General Awareness 7 · Computer Knowledge Test 6 | 42 |
+| CHSL Tier I | English Language 8 · General Intelligence 10 · Quantitative Aptitude 11 · General Awareness 7 | 36 |
+| CHSL Tier II | Mathematical Abilities 11 · Reasoning and General Intelligence 10 · English Language and Comprehension 8 · General Awareness 7 · Computer Knowledge Test 6 | 42 |
+| CPO Paper I | General Intelligence and Reasoning 10 · General Knowledge and General Awareness 7 · Quantitative Aptitude 11 · English Comprehension 8 | 36 |
+| CPO Paper II | the same four sections | 36 |
 | MTS CBT | Numerical and Mathematical Ability 9 · Reasoning Ability and Problem Solving 5 · General Awareness 5 · English Language and Comprehension 5 | 24 |
 | GD CBT | General Intelligence and Reasoning 5 · General Knowledge and General Awareness 7 · Elementary Mathematics 8 · English/ Hindi 4 | 24 |
-| **total** | | **≈ 270** |
+| **total** | | **≈ 276** |
 
 - **UNPLACED.** CPO's 6 Computer Knowledge topics: CPO has no Computer Knowledge section. Nothing else is
   expected.
 - **Skipped.** Expected 0. A topic-level row already on a phase (from earlier manual work) shows here with its id
   and status.
+- **COV-SSC-1-FIX1 re-run.** COV-SSC-1 ran live on 2026-12-13: 270 created, 69 rejected. The first run rejected CGL's
+  microtopic row "Spelling" as excluded, because its parent, english-language › Grammar
+  (`c4b8ebe3-3173-4864-9e04-16ab99470c6e`), was in no list. FIX1 adds Grammar to the CGL, CHSL and CPO English
+  lists. A re-run against that live state should:
+  - create **6** rows, Grammar on each English section: CGL Tier I and Tier II, CHSL Tier I and Tier II, CPO Paper I
+    and Paper II;
+  - show every other row as already done and the 69 rejected rows as already rejected;
+  - reject nothing.
+
+  The rejected Spelling row stays rejected. The new topic-level Grammar row covers it. A fresh run on an exam with
+  no coverage gives the 276 rows in the table above.
 - **CGL rejects.** Every one of the 69 COV-RESECT-1-placed microtopic rows is rejected:
   - "superseded" for the QA, GIR, ENG and GK parents on the list;
   - "excluded" for Puzzles, Seating Arrangement, Inequalities, Workplace and Interpersonal Communication, and any
