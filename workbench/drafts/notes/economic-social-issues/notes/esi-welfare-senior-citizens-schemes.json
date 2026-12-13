@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-senior-citizens-schemes",
+  "title": "Welfare schemes for senior citizens",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "a9893874-a4ba-4cb8-950f-c570eeb3dfad",
+    "microtopic_name": "Welfare schemes for senior citizens"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Atal Vayo Abhyuday Yojana scheme guidelines (Ministry of Social Justice and Empowerment, 2021)",
+    "Senior Citizens' Savings Scheme Rules, 2019",
+    "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "UNFPA and IIPS, India Ageing Report 2023"
+  ],
+  "one_line": "People aged 60 and above were 8.6% of the population in 2011; support comes through Atal Vayo Abhyuday Yojana, the Senior Citizens' Savings Scheme and Ayushman cover from age 70.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "How many senior citizens did Census 2011 count?",
+      "answer": "About 10.4 crore, 8.6% of the population; projected at about 15% by 2036.",
+      "section_key": "context"
+    },
+    {
+      "key": "avyay",
+      "prompt": "What is the Atal Vayo Abhyuday Yojana?",
+      "answer": "The umbrella scheme for senior citizens since April 2021, covering homes for the elderly, assistive devices, a helpline and other components.",
+      "section_key": "avyay"
+    },
+    {
+      "key": "rvy",
+      "prompt": "What does Rashtriya Vayoshri Yojana provide?",
+      "answer": "Free assisted-living devices such as walking sticks, hearing aids, spectacles and wheelchairs to poor senior citizens; launched 2017.",
+      "section_key": "avyay"
+    },
+    {
+      "key": "elderline",
+      "prompt": "What is the national helpline for senior citizens?",
+      "answer": "Elderline, 14567.",
+      "section_key": "avyay"
+    },
+    {
+      "key": "scss",
+      "prompt": "What are the terms of the Senior Citizens' Savings Scheme?",
+      "answer": "For those aged 60 and above; deposit up to ₹30 lakh for five years; interest of 8.2% paid quarterly.",
+      "section_key": "income"
+    },
+    {
+      "key": "ab70",
+      "prompt": "What health cover do those aged 70 and above get?",
+      "answer": "₹5 lakh a year under Ayushman Bharat PM-JAY, irrespective of income, through the Ayushman Vay Vandana card.",
+      "section_key": "health"
+    },
+    {
+      "key": "day",
+      "prompt": "When is the International Day of Older Persons?",
+      "answer": "1 October.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "An ageing population",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India is still young, but its elderly population is growing faster than any other age group. Census 2011 counted about **10.4 crore** people aged 60 and above (**8.6%**); the Technical Group projects about **15%** by 2036, and the India Ageing Report 2023 projects about **20%** by 2050. Women outnumber men among the old and are more often widowed and without income; most elderly live in rural areas; only a minority have a pension. The **National Policy on Older Persons, 1999** set the framework: financial security, health care, shelter, protection and participation. The nodal ministry is **Social Justice and Empowerment**; a 'senior citizen' is a person of **60 years or more**."
+        }
+      ]
+    },
+    {
+      "key": "avyay",
+      "title": "Atal Vayo Abhyuday Yojana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Integrated Programme for Senior Citizens",
+              "Grants to NGOs and local bodies to run senior citizens' homes, continuous care homes, mobile medicare units and physiotherapy clinics"
+            ],
+            [
+              "State Action Plan for Senior Citizens",
+              "Central support to States for awareness, cataract surgery, training of geriatric caregivers"
+            ],
+            [
+              "Rashtriya Vayoshri Yojana",
+              "2017: free aids and assistive devices to below-poverty-line seniors and those with low income, distributed in camps through ALIMCO; funded from the Senior Citizens' Welfare Fund"
+            ],
+            [
+              "Elderline",
+              "National toll-free helpline 14567 for information, guidance, emotional support and rescue"
+            ],
+            [
+              "SACRED portal",
+              "Senior Able Citizens for Re-Employment in Dignity: job exchange for seniors"
+            ],
+            [
+              "SAGE",
+              "Seniorcare Ageing Growth Engine: equity support to start-ups offering elder-care products and services"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Senior Citizens' Welfare Fund** (2016) is financed from unclaimed deposits in small savings, provident fund and similar accounts that have been inoperative for seven years."
+        }
+      ]
+    },
+    {
+      "key": "income",
+      "title": "Income security",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Terms"
+          ],
+          "rows": [
+            [
+              "Indira Gandhi National Old Age Pension Scheme",
+              "₹200 a month (60 to 79) and ₹500 (80 and above) from the Centre to poor elderly; States add more"
+            ],
+            [
+              "Senior Citizens' Savings Scheme",
+              "Post offices and banks; age 60 and above (55 for certain retirees); maximum deposit ₹30 lakh (raised from ₹15 lakh in 2023); five years, extendable by three; 8.2% a year paid quarterly; eligible under Section 80C"
+            ],
+            [
+              "Pradhan Mantri Vaya Vandana Yojana",
+              "LIC pension plan with assured return, open from 2017 to 31 March 2023; maximum investment ₹15 lakh"
+            ],
+            [
+              "Tax and banking",
+              "Higher basic exemption in the old regime, higher interest deduction for seniors and a TDS threshold on interest raised to ₹1 lakh in Budget 2025-26; banks usually pay 0.5% extra on fixed deposits; doorstep banking for those above 70"
+            ],
+            [
+              "Atal Pension Yojana and National Pension System",
+              "Contributory pensions for the next generation of elderly"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A retired couple, both above 60, each deposit ₹30 lakh in the Senior Citizens' Savings Scheme at 8.2%. What interest does the household receive each quarter and each year?",
+          "steps": [
+            "Annual interest on one account = 8.2% of 30,00,000 = ₹2,46,000.",
+            "Quarterly = 2,46,000 / 4 = ₹61,500.",
+            "For two accounts: ₹1,23,000 a quarter and ₹4,92,000 a year."
+          ],
+          "answer": "₹1.23 lakh a quarter, ₹4.92 lakh a year, before tax; the principal returns after five years."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "scss-rate",
+              "claim": "Senior Citizens' Savings Scheme interest rate and limit",
+              "value": "8.2% a year; maximum deposit ₹30 lakh",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent"
+            },
+            {
+              "key": "elderly-share",
+              "claim": "Population aged 60 and above",
+              "value": "8.6% in Census 2011 (about 10.4 crore); projected about 15% in 2036",
+              "as_of": "2020-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Commission on Population"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "title": "Health and protection",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ayushman Vay Vandana",
+              "text": "From **29 October 2024**, every citizen aged **70 and above** has ₹5 lakh a year of hospital cover under PM-JAY regardless of income."
+            },
+            {
+              "label": "National Programme for Health Care of the Elderly",
+              "text": "2010-11: geriatric clinics and wards in district hospitals, regional geriatric centres and two National Centres for Ageing."
+            },
+            {
+              "label": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+              "text": "Maintenance tribunals, a duty on children and heirs, voidable property transfers, and old age homes in every district."
+            },
+            {
+              "label": "Longitudinal Ageing Study in India",
+              "text": "A national panel survey of people aged 45 and above, begun in 2017-18, on health, income and social conditions."
+            },
+            {
+              "label": "UN Decade of Healthy Ageing",
+              "text": "2021 to 2030."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Senior Citizens' Savings Scheme",
+            "definition": "Government small savings deposit for those above 60: fixed interest paid quarterly; open now."
+          },
+          "b": {
+            "term": "PM Vaya Vandana Yojana",
+            "definition": "LIC annuity plan with assured return for those above 60; closed to new entrants after March 2023."
+          },
+          "difference": "One is a deposit with post offices and banks; the other was an insurance-based pension plan.",
+          "test": "A ₹30 lakh limit and quarterly interest indicate the savings scheme.",
+          "common_error": "Saying the Vaya Vandana scheme is still open for subscription."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Income",
+              "text": "Most elderly depend on family or keep working; social pensions are small."
+            },
+            {
+              "label": "Health",
+              "text": "Chronic disease, disability and dementia need long-term care that neither hospitals nor insurance provide."
+            },
+            {
+              "label": "Care",
+              "text": "Shrinking families, migration of children and feminisation of old age; few regulated care homes."
+            },
+            {
+              "label": "Abuse and isolation",
+              "text": "Under-reported; the helpline and tribunals are the main remedies."
+            },
+            {
+              "label": "Silver economy",
+              "text": "Demand for elder-care services is also a source of jobs and enterprise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Age defining a senior citizen: 60 years."
+            },
+            {
+              "angle": "Umbrella scheme for senior citizens: Atal Vayo Abhyuday Yojana."
+            },
+            {
+              "angle": "Maximum deposit in the Senior Citizens' Savings Scheme: ₹30 lakh."
+            },
+            {
+              "angle": "Helpline for senior citizens: 14567 (Elderline)."
+            },
+            {
+              "angle": "Age from which Ayushman cover is universal: 70."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

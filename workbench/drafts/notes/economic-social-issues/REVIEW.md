@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 129 of 136 units; 121,671 words in all. Validator run with `--today 2026-12-13`.
+Written 136 of 136 units; 128,845 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -133,8 +133,15 @@ Written 129 of 136 units; 121,671 words in all. Validator run with `--today 2026
 | esi-welfare-life-accident-insurance-poor | Life and accident insurance schemes for the poor | 925 | 7 |
 | esi-welfare-minority-welfare-schemes | Minority welfare schemes | 914 | 7 |
 | esi-welfare-nsap-family-benefits | National Social Assistance Programme and family benefits | 988 | 7 |
+| esi-welfare-pandemic-relief-worker-support | Pandemic relief packages and worker support | 1077 | 8 |
+| esi-welfare-pension-unorganised-farmers | Pension schemes for unorganised workers and farmers | 1008 | 7 |
+| esi-welfare-poverty-alleviation-garib-kalyan | Poverty alleviation packages and Garib Kalyan schemes | 975 | 7 |
+| esi-welfare-sanitation-worker-mechanised | Sanitation worker welfare and mechanised sanitation | 1064 | 8 |
+| esi-welfare-street-vendor-credit-livelihood | Street vendor credit and livelihood schemes | 972 | 7 |
+| esi-welfare-senior-citizens-schemes | Welfare schemes for senior citizens | 999 | 7 |
+| esi-welfare-women-child-schemes | Women and child welfare schemes | 1079 | 8 |
 
-## Facts to verify (143)
+## Facts to verify (149)
 
 | note | fact | where to check |
 |---|---|---|
@@ -281,6 +288,12 @@ Written 129 of 136 units; 121,671 words in all. Validator run with `--today 2026
 | esi-welfare-life-accident-insurance-poor | Enrolment and claim numbers for 2026; any revision of premiums or cover amounts after 2022 | jansuraksha.gov.in; Department of Financial Services |
 | esi-welfare-minority-welfare-schemes | Current status of scholarships and PM VIKAS; PMJVK criteria (25% catchment); status of the Supreme Court challenge to the Waqf (Amendment) Act, 2025; NMDFC loan terms (not stated) | minorityaffairs.gov.in; Supreme Court orders |
 | esi-welfare-nsap-family-benefits | Whether Central NSAP pension amounts or the beneficiary cap have been revised (unchanged since 2012 as far as known) | nsap.nic.in; Ministry of Rural Development |
+| esi-welfare-pension-unorganised-farmers | Atal Pension Yojana enrolment count for 2026 and any change in slabs or eligibility; PM-SYM and PM-KMY enrolments; status of a universal pension proposal | pfrda.org.in; maandhan.in; Department of Financial Services |
+| esi-welfare-poverty-alleviation-garib-kalyan | Cumulative DBT transfers and savings (not stated as numbers); any 2026 change to PMGKAY | dbtbharat.gov.in; Department of Food and Public Distribution |
+| esi-welfare-sanitation-worker-mechanised | NAMASTE continuation beyond 2025-26 and numbers of workers profiled; latest sewer-death figures reported to Parliament; tenure of the National Commission for Safai Karamcharis | Ministry of Social Justice and Empowerment; NSKFDC |
+| esi-welfare-street-vendor-credit-livelihood | 2025 restructuring terms (extension to 31 March 2030, ₹7,332 crore, tranches ₹15,000/₹25,000/₹50,000, RuPay credit card, cashback) are from memory of the Cabinet release; current loan and beneficiary counts | pmsvanidhi.mohua.gov.in; PIB Cabinet release of August 2025 |
+| esi-welfare-senior-citizens-schemes | Senior Citizens' Savings Scheme rate for the current quarter (8.2% assumed unchanged; rates are reviewed quarterly); tax thresholds for seniors under the Income-tax Act, 2025; scheme continuations for 2026-31 | Ministry of Finance small savings notification; socialjustice.gov.in |
+| esi-welfare-women-child-schemes | Sukanya Samriddhi rate for the current quarter (8.2% assumed unchanged); mission structure and outlays for 2026-31; sponsorship amount under Mission Vatsalya | Ministry of Finance small savings notification; wcd.gov.in |
 
 ## Overlaps
 
@@ -387,17 +400,14 @@ Written 129 of 136 units; 121,671 words in all. Validator run with `--today 2026
 | esi-welfare-life-accident-insurance-poor | esi-edu-ayushman-bharat-health-insurance; esi pension schemes for unorganised workers and farmers; esi-bank-financial-inclusion-jan-dhan | Life and accident cover here; health cover, Atal Pension Yojana and Jan Dhan in those notes |
 | esi-welfare-minority-welfare-schemes | esi-pop-multiculturalism-diversity; esi-edu-scholarships-student-support | Schemes here; constitutional protection and general scholarships in those notes |
 | esi-welfare-nsap-family-benefits | esi pension schemes for unorganised workers and farmers; esi welfare schemes for senior citizens; esi-gov-directive-principles | Social assistance here; contributory pensions, senior schemes and Article 41 in those notes |
+| esi-welfare-pandemic-relief-worker-support | esi-welfare-food-security-pds; esi street vendor credit; esi poverty alleviation packages and Garib Kalyan schemes | 2020 relief measures here; PMGKAY's later form, PM SVANidhi and the wider Garib Kalyan family in those notes |
+| esi-welfare-pension-unorganised-farmers | esi-welfare-epf-esi-statutory-social-security; esi-welfare-nsap-family-benefits; esi-agri-direct-income-support | Voluntary contributory pensions here; EPS, social pensions and PM-KISAN in those notes |
+| esi-welfare-poverty-alleviation-garib-kalyan | esi-welfare-pandemic-relief-worker-support; esi-pop-poverty-measurement-mpi; esi-rural-mgnrega-design-performance; esi-welfare-food-security-pds | History and the Garib Kalyan family here; 2020 package detail, measurement, MGNREGA and the food law in those notes |
+| esi-welfare-sanitation-worker-mechanised | esi-rural-swachh-bharat-sanitation; esi-pop-social-legislation-women-children-elderly | Worker safety and rehabilitation here; sanitation missions and other protective laws in those notes |
+| esi-welfare-street-vendor-credit-livelihood | esi-bank-mudra-micro-enterprise-credit; esi-pop-urban-development-smart-cities; esi-welfare-pandemic-relief-worker-support | Vendor law and credit here; MUDRA, urban missions and the 2020 package in those notes |
+| esi-welfare-senior-citizens-schemes | esi-welfare-nsap-family-benefits; esi-pop-social-legislation-women-children-elderly; esi-edu-ayushman-bharat-health-insurance; esi-pop-population-projections | Schemes for the elderly here; social pension, the 2007 Act, PM-JAY and ageing projections in those notes |
+| esi-welfare-women-child-schemes | esi-edu-nutrition-missions-poshan; esi-edu-community-health-maternal-child; esi-pop-gender-statistics-indicators; esi-pop-social-legislation-women-children-elderly | Women and child missions here; nutrition, maternal health schemes, indicators and laws in those notes |
 
-## Not written (7)
+## Not written (0)
 
-Reason: run ended before these units were reached; units are listed in catalogue order.
-
-| topic | microtopic | microtopic_id |
-|---|---|---|
-| Welfare Schemes and Social Security | Pandemic relief packages and worker support | 5a56b2a1-1651-42b1-bc1c-a9912be980c0 |
-| Welfare Schemes and Social Security | Pension schemes for unorganised workers and farmers | 75791278-f076-4df9-8099-e6456ff02b77 |
-| Welfare Schemes and Social Security | Poverty alleviation packages and Garib Kalyan schemes | 9fa06a82-fffa-48e5-8d9c-f712dfed4e93 |
-| Welfare Schemes and Social Security | Sanitation worker welfare and mechanised sanitation | 90bce223-116c-4616-9d65-9d73a844ce22 |
-| Welfare Schemes and Social Security | Street vendor credit and livelihood schemes | e8cae290-c508-4ad8-a0d5-51f6ad30195e |
-| Welfare Schemes and Social Security | Welfare schemes for senior citizens | a9893874-a4ba-4cb8-950f-c570eeb3dfad |
-| Welfare Schemes and Social Security | Women and child welfare schemes | f26292d1-d93f-42fa-863a-7049b5a8663c |
+None.

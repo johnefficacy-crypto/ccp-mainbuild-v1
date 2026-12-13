@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-street-vendor-credit-livelihood",
+  "title": "Street vendor credit and livelihood: PM SVANidhi and the 2014 Act",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "e8cae290-c508-4ad8-a0d5-51f6ad30195e",
+    "microtopic_name": "Street vendor credit and livelihood schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM Street Vendor's AtmaNirbhar Nidhi scheme guidelines (Ministry of Housing and Urban Affairs, 2020)",
+    "Union Cabinet decision of 27 August 2025 restructuring and extending PM SVANidhi",
+    "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014"
+  ],
+  "one_line": "PM SVANidhi (1 June 2020) gives street vendors collateral-free working capital loans in three rising tranches with 7% interest subsidy; the Street Vendors Act, 2014 protects vending through Town Vending Committees.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PM SVANidhi launched and by which ministry?",
+      "answer": "1 June 2020, by the Ministry of Housing and Urban Affairs, as part of the Atmanirbhar Bharat package.",
+      "section_key": "svanidhi"
+    },
+    {
+      "key": "tranches",
+      "prompt": "What were the original loan tranches?",
+      "answer": "₹10,000, then ₹20,000, then ₹50,000, each on timely repayment of the previous one.",
+      "section_key": "svanidhi"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What interest subsidy does it give?",
+      "answer": "7% a year, credited to the vendor's account on regular repayment.",
+      "section_key": "svanidhi"
+    },
+    {
+      "key": "restructure",
+      "prompt": "What did the 2025 restructuring do?",
+      "answer": "Extended lending to 31 March 2030, raised the first two tranches to ₹15,000 and ₹25,000, and added a UPI-linked RuPay credit card.",
+      "section_key": "svanidhi"
+    },
+    {
+      "key": "tvc",
+      "prompt": "What is a Town Vending Committee?",
+      "answer": "A body under the 2014 Act with at least 40% elected street vendor members, one-third of them women, that surveys vendors and issues certificates.",
+      "section_key": "act"
+    },
+    {
+      "key": "norm",
+      "prompt": "What share of a town's population can be accommodated as vendors under the Act?",
+      "answer": "Up to 2.5% of the population of the ward, zone or town.",
+      "section_key": "act"
+    },
+    {
+      "key": "partner",
+      "prompt": "Which institution is the implementation partner for PM SVANidhi?",
+      "answer": "SIDBI.",
+      "section_key": "svanidhi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who street vendors are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Street vendors sell goods and services from pavements, pushcarts and temporary stalls: vegetables, cooked food, clothes, repairs. They number perhaps a crore, supply the urban poor and middle class at low cost, and operate on daily cash borrowed at very high interest from informal lenders. They have faced eviction and harassment because vending had no legal status. Two instruments now frame policy: a **law (2014)** that recognises vending as a livelihood, and a **credit scheme (2020)** born in the pandemic, when lockdowns wiped out vendors' working capital."
+        }
+      ]
+    },
+    {
+      "key": "act",
+      "title": "Street Vendors Act, 2014",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Purpose",
+              "text": "Protect the livelihood of street vendors and regulate vending."
+            },
+            {
+              "label": "Town Vending Committee",
+              "text": "In each local authority, chaired by the municipal commissioner; **at least 40%** of members are **elected street vendors**, with **one-third women** and representation of SCs, STs, OBCs and minorities; other members from police, traffic, planning, banks and associations."
+            },
+            {
+              "label": "Survey",
+              "text": "All existing vendors to be surveyed at least once in **five years**; **no eviction** until the survey is done and certificates issued."
+            },
+            {
+              "label": "Certificate of vending",
+              "text": "Issued to every vendor identified in the survey who is above 14 years."
+            },
+            {
+              "label": "Vending zones",
+              "text": "Vending, restricted and no-vending zones in a plan; accommodation of vendors up to **2.5%** of the population of the area; natural markets protected."
+            },
+            {
+              "label": "Relocation",
+              "text": "Only as a last resort, with 30 days' notice."
+            },
+            {
+              "label": "Grievances",
+              "text": "An independent dispute redressal committee chaired by a retired judicial officer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "svanidhi",
+      "title": "PM SVANidhi",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Name",
+              "text": "PM Street Vendor's AtmaNirbhar Nidhi; a **Central Sector Scheme**."
+            },
+            {
+              "label": "Launch",
+              "text": "**1 June 2020**; lending through banks, regional rural banks, small finance banks, cooperative banks, NBFCs, microfinance institutions and self-help group banks; **SIDBI** is implementation partner; guarantee through CGTMSE."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Vendors in urban areas, including those from surrounding rural and peri-urban areas, holding a certificate of vending, an identity card or a letter of recommendation from the local body."
+            },
+            {
+              "label": "Loans",
+              "text": "Collateral-free working capital: first **₹10,000** for one year; second **₹20,000**; third **₹50,000**; each on timely or early repayment of the last, with no prepayment penalty."
+            },
+            {
+              "label": "Interest subsidy",
+              "text": "**7%** a year, credited quarterly."
+            },
+            {
+              "label": "Digital incentive",
+              "text": "Cashback for digital transactions, up to ₹1,200 a year originally."
+            },
+            {
+              "label": "SVANidhi se Samriddhi",
+              "text": "Socio-economic profiling of vendors' families and linking them to eight welfare schemes such as Jan Dhan, insurance, pension, ration portability and maternity benefit."
+            },
+            {
+              "label": "2025 restructuring",
+              "text": "Lending period extended to **31 March 2030** with an outlay of about ₹7,332 crore; first and second tranches raised to **₹15,000** and **₹25,000**; a **UPI-linked RuPay credit card** for vendors who have repaid the second loan; higher digital cashback; coverage to grow to about 1.15 crore beneficiaries."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A vendor takes the first loan of ₹10,000 at 24% a year from a microfinance lender and repays in 12 equal monthly instalments. Approximately what interest does she pay, what subsidy does she get, and what is her next entitlement?",
+          "steps": [
+            "Average outstanding principal on a loan repaid in equal instalments is about half: ₹5,000 (more precisely a little over).",
+            "Interest at 24% on about ₹5,400 average balance = about ₹1,300.",
+            "Subsidy at 7% on the same balance = about ₹380.",
+            "On timely repayment she becomes eligible for the second tranche."
+          ],
+          "answer": "About ₹1,300 of interest less about ₹380 of subsidy; she then qualifies for the next, larger loan (₹20,000, or ₹25,000 under the 2025 terms)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "svanidhi-progress",
+              "claim": "PM SVANidhi cumulative loans (to July 2025)",
+              "value": "Over 96 lakh loans worth about ₹13,800 crore to about 68 lakh vendors",
+              "as_of": "2025-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Housing and Urban Affairs"
+            },
+            {
+              "key": "svanidhi-ext",
+              "claim": "PM SVANidhi lending period after restructuring",
+              "value": "Extended to 31 March 2030; first tranche ₹15,000, second ₹25,000, third ₹50,000",
+              "as_of": "2025-08-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM SVANidhi",
+            "definition": "Working capital for urban street vendors in graded tranches with 7% interest subsidy; housing and urban affairs ministry."
+          },
+          "b": {
+            "term": "MUDRA Shishu",
+            "definition": "Loans up to ₹50,000 for any non-farm micro enterprise at the lender's rate; no interest subsidy."
+          },
+          "difference": "SVANidhi is occupation-specific and subsidised; Shishu is general.",
+          "test": "A certificate of vending or a letter of recommendation from the municipality indicates SVANidhi.",
+          "common_error": "Placing PM SVANidhi under the MSME or finance ministry."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gains",
+              "text": "Brought lakhs of vendors into formal credit for the first time and created a repayment record; a large share of borrowers are women; high adoption of QR-code payments."
+            },
+            {
+              "label": "Issues",
+              "text": "Small loan size relative to need; drop-off between first and later tranches; dependence on local bodies' surveys and letters; the 2014 Act is unevenly implemented, with vending committees not formed or vending zones not notified in many cities, so evictions continue."
+            },
+            {
+              "label": "Related",
+              "text": "The National Urban Livelihoods Mission's component for support to urban street vendors funds surveys, vending markets and training."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PM SVANidhi: 1 June 2020."
+            },
+            {
+              "angle": "Nodal ministry: Housing and Urban Affairs; implementation partner: SIDBI."
+            },
+            {
+              "angle": "Interest subsidy under PM SVANidhi: 7%."
+            },
+            {
+              "angle": "Minimum share of vendors in a Town Vending Committee: 40%."
+            },
+            {
+              "angle": "Vendor accommodation norm under the 2014 Act: 2.5% of population."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

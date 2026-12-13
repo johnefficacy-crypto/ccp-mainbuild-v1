@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-pandemic-relief-worker-support",
+  "title": "Pandemic relief packages and worker support",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "5a56b2a1-1651-42b1-bc1c-a9912be980c0",
+    "microtopic_name": "Pandemic relief packages and worker support"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance press release of 26 March 2020 on the Pradhan Mantri Garib Kalyan package",
+    "Atmanirbhar Bharat Abhiyan announcements, 13 to 17 May 2020",
+    "Emergency Credit Line Guarantee Scheme guidelines (NCGTC)",
+    "Garib Kalyan Rojgar Abhiyaan guidelines (June 2020)"
+  ],
+  "one_line": "The Covid-19 response began with the ₹1.70 lakh crore Pradhan Mantri Garib Kalyan package of 26 March 2020 and widened into the ₹20 lakh crore Atmanirbhar Bharat package announced on 12 May 2020.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pmgkp",
+      "prompt": "What was the size and date of the first relief package?",
+      "answer": "₹1.70 lakh crore, announced on 26 March 2020, two days after the national lockdown began.",
+      "section_key": "pmgkp"
+    },
+    {
+      "key": "anb",
+      "prompt": "What was the size of the Atmanirbhar Bharat package?",
+      "answer": "₹20 lakh crore, about 10% of GDP, announced on 12 May 2020 and detailed in five tranches.",
+      "section_key": "anb"
+    },
+    {
+      "key": "jandhan",
+      "prompt": "What cash transfer did women Jan Dhan account holders receive?",
+      "answer": "₹500 a month for three months, April to June 2020, to about 20 crore women.",
+      "section_key": "pmgkp"
+    },
+    {
+      "key": "eclgs",
+      "prompt": "What was the ECLGS?",
+      "answer": "The Emergency Credit Line Guarantee Scheme: fully guaranteed, collateral-free additional loans to MSMEs and other businesses, initially ₹3 lakh crore.",
+      "section_key": "anb"
+    },
+    {
+      "key": "gkra",
+      "prompt": "What was Garib Kalyan Rojgar Abhiyaan?",
+      "answer": "A 125-day employment campaign from 20 June 2020 for returned migrant workers in 116 districts of six States.",
+      "section_key": "workers"
+    },
+    {
+      "key": "insurance",
+      "prompt": "What insurance was given to health workers?",
+      "answer": "₹50 lakh cover for health workers fighting Covid-19.",
+      "section_key": "pmgkp"
+    },
+    {
+      "key": "pillars",
+      "prompt": "What are the five pillars of Atmanirbhar Bharat?",
+      "answer": "Economy, infrastructure, system, vibrant demography and demand.",
+      "section_key": "anb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The shock",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A national lockdown began on **25 March 2020**. Output contracted sharply in April to June 2020 and by 5.8% over 2020-21, the first annual contraction in four decades. The burden fell hardest on informal workers with no savings or job security: daily-wage earners, street vendors and inter-State migrants, millions of whom walked or travelled home. Relief came in two layers. The first, within days, protected consumption of the poor through free food and cash using the Jan Dhan-Aadhaar-mobile infrastructure. The second, from May 2020, mixed liquidity support for firms with structural reforms."
+        }
+      ]
+    },
+    {
+      "key": "pmgkp",
+      "title": "Pradhan Mantri Garib Kalyan package",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "PM Garib Kalyan Anna Yojana",
+              "5 kg of free wheat or rice per person a month and 1 kg of pulses per household for about 80 crore people, over and above normal entitlement; extended in phases to December 2022"
+            ],
+            [
+              "Women Jan Dhan account holders",
+              "₹500 a month for three months"
+            ],
+            [
+              "Elderly, widows and persons with disabilities",
+              "Ex gratia of ₹1,000 in two instalments to about 3 crore pensioners under the National Social Assistance Programme"
+            ],
+            [
+              "Farmers",
+              "First PM-KISAN instalment of ₹2,000 for 2020-21 paid in April"
+            ],
+            [
+              "Rural workers",
+              "MGNREGA wage raised by ₹20, from ₹182 to ₹202 a day on average"
+            ],
+            [
+              "Ujjwala households",
+              "Free LPG cylinders for three months"
+            ],
+            [
+              "Organised workers",
+              "Government paid both employer and employee provident fund contributions (24%) for small establishments with mostly low-wage staff; non-refundable advance from provident fund allowed"
+            ],
+            [
+              "Self-help groups",
+              "Collateral-free loan limit doubled from ₹10 lakh to ₹20 lakh"
+            ],
+            [
+              "Health workers",
+              "Insurance cover of ₹50 lakh"
+            ],
+            [
+              "Construction workers",
+              "States asked to use welfare cess funds for direct support"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A poor rural household of five in April to June 2020 had a woman's Jan Dhan account, a widow pensioner, a PM-KISAN registration and an Ujjwala connection. What cash and grain did the package bring in those three months?",
+          "steps": [
+            "Jan Dhan: 3 × ₹500 = ₹1,500.",
+            "Widow pensioner ex gratia: ₹1,000.",
+            "PM-KISAN instalment: ₹2,000.",
+            "Cash total = ₹4,500.",
+            "Free grain: 5 persons × 5 kg × 3 months = 75 kg, plus 3 kg of pulses and up to three LPG refills."
+          ],
+          "answer": "₹4,500 in cash, 75 kg of grain, 3 kg of pulses and free LPG refills over three months."
+        }
+      ]
+    },
+    {
+      "key": "anb",
+      "title": "Atmanirbhar Bharat package",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Announcement",
+              "text": "**12 May 2020**; **₹20 lakh crore**, counting earlier fiscal measures and the Reserve Bank's liquidity measures."
+            },
+            {
+              "label": "Five pillars",
+              "text": "Economy, infrastructure, system (technology-driven), vibrant demography and demand."
+            },
+            {
+              "label": "MSMEs",
+              "text": "**Emergency Credit Line Guarantee Scheme** of ₹3 lakh crore, later raised to ₹5 lakh crore; subordinate debt for stressed units; a fund of funds for equity; a new investment-and-turnover definition of MSMEs; no global tenders up to ₹200 crore."
+            },
+            {
+              "label": "Workers and the poor",
+              "text": "Free grain for migrants without ration cards; **One Nation One Ration Card**; **PM SVANidhi** loans for street vendors; Affordable Rental Housing Complexes; additional ₹40,000 crore for MGNREGA."
+            },
+            {
+              "label": "Agriculture",
+              "text": "**Agriculture Infrastructure Fund** of ₹1 lakh crore; formalisation of micro food enterprises; Kisan Credit Card drive."
+            },
+            {
+              "label": "Reforms",
+              "text": "Commercial coal mining, higher FDI in defence, a new public sector enterprise policy, higher State borrowing limits tied to reforms."
+            },
+            {
+              "label": "Later rounds",
+              "text": "Atmanirbhar Bharat 2.0 and 3.0 (October and November 2020) added the **Atmanirbhar Bharat Rozgar Yojana**, under which the Government paid provident fund contributions for new hires, and the first Production Linked Incentive schemes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgkp-size",
+              "claim": "Pradhan Mantri Garib Kalyan package, 26 March 2020",
+              "value": "₹1.70 lakh crore",
+              "as_of": "2020-03-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "anb-size",
+              "claim": "Atmanirbhar Bharat package, May 2020",
+              "value": "₹20 lakh crore, about 10% of GDP",
+              "as_of": "2020-05-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Garib Kalyan package",
+            "definition": "March 2020 relief of ₹1.70 lakh crore: free food and cash for the poor."
+          },
+          "b": {
+            "term": "Atmanirbhar Bharat package",
+            "definition": "May 2020 package of ₹20 lakh crore: credit guarantees, liquidity and reforms."
+          },
+          "difference": "The first was direct relief; the second was mostly credit and reform, with limited direct spending.",
+          "test": "Free grain and ₹500 transfers belong to the first; ECLGS and the infrastructure fund to the second.",
+          "common_error": "Treating ₹20 lakh crore as budget spending; most of it was loans, guarantees and RBI liquidity."
+        }
+      ]
+    },
+    {
+      "key": "workers",
+      "title": "Support for migrant and informal workers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Garib Kalyan Rojgar Abhiyaan",
+              "text": "**20 June 2020**, from Khagaria, Bihar: **125 days** of public works in **116 districts** of Bihar, Uttar Pradesh, Madhya Pradesh, Rajasthan, Jharkhand and Odisha, pooling 25 schemes worth about ₹50,000 crore."
+            },
+            {
+              "label": "Shramik Special trains",
+              "text": "Ran from 1 May 2020 to take migrants home."
+            },
+            {
+              "label": "e-Shram",
+              "text": "The August 2021 database of unorganised workers grew out of the difficulty of identifying migrants."
+            },
+            {
+              "label": "PM CARES for Children",
+              "text": "May 2021: support to children orphaned by Covid-19, including a corpus of ₹10 lakh at age 23."
+            },
+            {
+              "label": "RBI measures",
+              "text": "Loan moratorium from March to August 2020, rate cuts, targeted long-term repo operations and restructuring windows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What worked",
+              "text": "Digital public infrastructure allowed transfers to reach crores of accounts within days; free grain prevented hunger; guaranteed credit kept many small firms alive."
+            },
+            {
+              "label": "Criticism",
+              "text": "Direct fiscal support was small relative to peers; migrants and urban informal workers outside ration and bank databases were missed at first; cash amounts were modest."
+            },
+            {
+              "label": "Lasting changes",
+              "text": "Portable ration cards, e-Shram, PM SVANidhi, the Agriculture Infrastructure Fund, the revised MSME definition and free foodgrain under the food security law all trace to the 2020 response."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Size of the first relief package of 26 March 2020: ₹1.70 lakh crore."
+            },
+            {
+              "angle": "Size of the Atmanirbhar Bharat package: ₹20 lakh crore."
+            },
+            {
+              "angle": "Monthly transfer to women Jan Dhan holders: ₹500 for three months."
+            },
+            {
+              "angle": "Duration and coverage of Garib Kalyan Rojgar Abhiyaan: 125 days; 116 districts in six States."
+            },
+            {
+              "angle": "Scheme giving guaranteed emergency credit to MSMEs: ECLGS."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
