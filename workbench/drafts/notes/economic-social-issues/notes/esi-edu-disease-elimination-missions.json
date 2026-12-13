@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-disease-elimination-missions",
+  "title": "Disease elimination missions and their target years",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "0b985eb1-ba0f-43d7-9f8c-dc0650a0c91e",
+    "microtopic_name": "Disease elimination missions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Strategic Plan for Tuberculosis Elimination 2017-2025",
+    "National Framework for Malaria Elimination in India 2016-2030",
+    "National Sickle Cell Anaemia Elimination Mission guidelines (2023)",
+    "WHO Global Tuberculosis Report 2025; WHO validation announcements"
+  ],
+  "one_line": "India's target years are: tuberculosis 2025, measles-rubella 2026, lymphatic filariasis and leprosy transmission 2027, malaria 2030 and sickle cell anaemia 2047; polio-free status dates from 27 March 2014.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tb",
+      "prompt": "What is India's target year for ending tuberculosis?",
+      "answer": "2025, five years ahead of the global SDG target of 2030.",
+      "section_key": "tb"
+    },
+    {
+      "key": "nikshay",
+      "prompt": "What does Ni-kshay Poshan Yojana pay?",
+      "answer": "₹1,000 a month to TB patients for nutrition during treatment, doubled from ₹500 in November 2024.",
+      "section_key": "tb"
+    },
+    {
+      "key": "malaria",
+      "prompt": "What are the malaria targets?",
+      "answer": "Zero indigenous cases by 2027 and elimination by 2030 under the National Framework for Malaria Elimination, 2016.",
+      "section_key": "others"
+    },
+    {
+      "key": "sickle",
+      "prompt": "When was the sickle cell mission launched and what is its goal?",
+      "answer": "1 July 2023 at Shahdol; eliminate sickle cell disease as a public health problem by 2047.",
+      "section_key": "others"
+    },
+    {
+      "key": "polio",
+      "prompt": "When was India certified polio-free?",
+      "answer": "27 March 2014; the last wild poliovirus case was in Howrah on 13 January 2011.",
+      "section_key": "done"
+    },
+    {
+      "key": "leprosy",
+      "prompt": "What is the elimination threshold for leprosy, and when did India meet it nationally?",
+      "answer": "Prevalence below 1 case per 10,000 population; met in 2005.",
+      "section_key": "done"
+    },
+    {
+      "key": "trachoma",
+      "prompt": "Which disease did WHO validate India as having eliminated in October 2024?",
+      "answer": "Trachoma, as a public health problem.",
+      "section_key": "done"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Vocabulary",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Control",
+              "definition": "Reducing incidence, prevalence or deaths to a locally acceptable level; measures must continue."
+            },
+            {
+              "term": "Elimination as a public health problem",
+              "definition": "Reaching a defined low threshold, for example leprosy below 1 per 10,000."
+            },
+            {
+              "term": "Elimination of transmission",
+              "definition": "Zero incidence of infection in a defined area; measures must continue to prevent return."
+            },
+            {
+              "term": "Eradication",
+              "definition": "Permanent worldwide reduction to zero; only smallpox (certified 1980) among human diseases."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Elimination",
+            "definition": "Zero or near-zero cases in a country or region; surveillance continues."
+          },
+          "b": {
+            "term": "Eradication",
+            "definition": "Zero cases worldwide, permanently; interventions can stop."
+          },
+          "difference": "Elimination is regional and reversible; eradication is global and final.",
+          "test": "India 'eliminated' polio; the world has not yet 'eradicated' it.",
+          "common_error": "Calling the TB 2025 goal 'eradication'."
+        }
+      ]
+    },
+    {
+      "key": "tb",
+      "title": "Tuberculosis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Programme",
+              "text": "National Tuberculosis Elimination Programme, renamed from the Revised National TB Control Programme in 2020."
+            },
+            {
+              "label": "Target",
+              "text": "End TB by **2025**: an 80% fall in incidence and 90% fall in deaths from 2015 levels."
+            },
+            {
+              "label": "Ni-kshay Poshan Yojana",
+              "text": "2018: direct transfer for nutrition, **₹1,000 a month** since November 2024."
+            },
+            {
+              "label": "PM TB Mukt Bharat Abhiyaan",
+              "text": "September 2022: 'Ni-kshay Mitras' (individuals, companies, institutions) adopt patients for nutritional and diagnostic support."
+            },
+            {
+              "label": "Tools",
+              "text": "Free molecular diagnosis, shorter all-oral regimens for drug-resistant TB, the Ni-kshay portal for notification, and a 100-day intensified campaign begun in December 2024."
+            },
+            {
+              "label": "Burden",
+              "text": "India has the highest burden, over a quarter of world cases."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tb-incidence",
+              "claim": "TB incidence in India, 2024 (WHO Global TB Report 2025)",
+              "value": "187 per lakh population, a 21% fall from 237 in 2015",
+              "as_of": "2025-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Health Organization"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "TB incidence was 237 per lakh in 2015 and the End TB goal is an 80% reduction. What incidence does the goal imply, and how far is 187 per lakh from it?",
+          "steps": [
+            "Target incidence = 237 × (1 − 0.80) = 47.4 per lakh.",
+            "Reduction achieved = (237 − 187) / 237 = 21.1%.",
+            "Remaining gap = 187 − 47.4 = 139.6 per lakh."
+          ],
+          "answer": "About 47 per lakh is the goal; at 187 the fall is 21% against the 80% required, so the 2025 target is missed."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other targets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Target",
+            "Programme note"
+          ],
+          "rows": [
+            [
+              "Malaria",
+              "Zero indigenous cases by 2027; elimination by 2030",
+              "National Framework for Malaria Elimination, 2016; India left WHO's 'High Burden to High Impact' group in 2024"
+            ],
+            [
+              "Lymphatic filariasis",
+              "Elimination by 2027 (global target 2030)",
+              "Mass drug administration with triple-drug therapy"
+            ],
+            [
+              "Kala-azar",
+              "Below 1 case per 10,000 at block level",
+              "Threshold reached in all endemic blocks in 2023; WHO validation awaited"
+            ],
+            [
+              "Leprosy",
+              "Zero transmission by 2027",
+              "National Strategic Plan and Roadmap 2023-27"
+            ],
+            [
+              "Measles and rubella",
+              "Elimination by 2026",
+              "Two-dose MR vaccine coverage of 95%"
+            ],
+            [
+              "Sickle cell anaemia",
+              "Elimination by 2047",
+              "Mission launched 1 July 2023; screening of 7 crore people aged 0 to 40 in 17 tribal-concentration States"
+            ],
+            [
+              "HIV/AIDS",
+              "End the epidemic as a public health threat by 2030",
+              "National AIDS Control Programme Phase V (2021-26); 95-95-95 targets"
+            ],
+            [
+              "Viral hepatitis",
+              "Combat hepatitis by 2030",
+              "National Viral Hepatitis Control Programme, 2018"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "done",
+      "title": "What has been achieved",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Year",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Smallpox",
+              "1977",
+              "India's last case 1975; declared free 1977"
+            ],
+            [
+              "Guinea worm",
+              "2000",
+              "Certified free"
+            ],
+            [
+              "Leprosy",
+              "2005",
+              "Eliminated as a public health problem at national level"
+            ],
+            [
+              "Polio",
+              "2014",
+              "South-East Asia Region certified polio-free on 27 March 2014"
+            ],
+            [
+              "Maternal and neonatal tetanus",
+              "2015",
+              "Eliminated"
+            ],
+            [
+              "Yaws",
+              "2016",
+              "First country certified yaws-free under the 2012 WHO roadmap"
+            ],
+            [
+              "Trachoma",
+              "2024",
+              "Eliminated as a public health problem"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "What decides success",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Surveillance",
+              "text": "The last cases are the hardest to find; integrated disease surveillance and laboratory capacity matter more as cases fall."
+            },
+            {
+              "label": "Determinants",
+              "text": "Undernutrition drives TB; tribal and forest areas carry most malaria and sickle cell disease; migration spreads kala-azar and filariasis."
+            },
+            {
+              "label": "Private sector",
+              "text": "Most TB patients first go to private providers; notification by them is mandatory."
+            },
+            {
+              "label": "Money",
+              "text": "Elimination needs sustained funding precisely when the disease stops being visible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's TB elimination target year: 2025 (global: 2030)."
+            },
+            {
+              "angle": "Disease targeted for elimination by 2047: sickle cell anaemia."
+            },
+            {
+              "angle": "Monthly support under Ni-kshay Poshan Yojana: ₹1,000."
+            },
+            {
+              "angle": "Date India was certified polio-free: 27 March 2014."
+            },
+            {
+              "angle": "Disease validated as eliminated by WHO in 2024: trachoma (distractors: kala-azar, filariasis)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

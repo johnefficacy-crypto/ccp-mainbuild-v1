@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-digital-finance-technology",
+  "title": "Digital finance and technology in banking",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "1d690f05-756d-4389-b40d-5bca2d050fdd",
+    "microtopic_name": "Digital finance and technology in banking"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007",
+    "RBI Payments Vision 2025; RBI Annual Report 2025-26, Chapter IX",
+    "RBI Digital Lending Directions, 2025",
+    "RBI Concept Note on Central Bank Digital Currency (October 2022)"
+  ],
+  "one_line": "India's digital finance rests on the JAM trinity and UPI (2016), supplemented by AePS for rural cash services, e-RUPI vouchers, the e-rupee pilot (2022) and the Unified Lending Interface for frictionless credit.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "upi",
+      "prompt": "When was UPI launched and who operates it?",
+      "answer": "April 2016; the National Payments Corporation of India, a not-for-profit company owned by banks.",
+      "section_key": "payments"
+    },
+    {
+      "key": "aeps",
+      "prompt": "What does AePS allow?",
+      "answer": "Cash withdrawal, deposit, balance enquiry and transfer at a business correspondent's micro-ATM using Aadhaar number and fingerprint.",
+      "section_key": "payments"
+    },
+    {
+      "key": "erupi",
+      "prompt": "What is e-RUPI?",
+      "answer": "A person-specific and purpose-specific prepaid e-voucher sent as a QR code or SMS string, launched on 2 August 2021.",
+      "section_key": "payments"
+    },
+    {
+      "key": "cbdc",
+      "prompt": "When did the e-rupee pilots begin?",
+      "answer": "Wholesale on 1 November 2022 and retail on 1 December 2022.",
+      "section_key": "new"
+    },
+    {
+      "key": "uli",
+      "prompt": "What is the Unified Lending Interface?",
+      "answer": "A Reserve Bank Innovation Hub platform that gives lenders consent-based digital access to land records and other data for quick credit; piloted from August 2023.",
+      "section_key": "new"
+    },
+    {
+      "key": "dpi",
+      "prompt": "What does the RBI Digital Payments Index measure and what is its base?",
+      "answer": "The extent of digitisation of payments; base March 2018 = 100, published half-yearly.",
+      "section_key": "payments"
+    },
+    {
+      "key": "lite",
+      "prompt": "What are the limits of UPI Lite?",
+      "answer": "₹1,000 per transaction and a wallet balance of ₹5,000, without UPI PIN.",
+      "section_key": "payments"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Digital finance in India is built in layers that the State provides as public goods, called **digital public infrastructure**. The **identity** layer is Aadhaar and e-KYC. The **payments** layer is UPI and its sister rails run by the National Payments Corporation of India (NPCI). The **data** layer is the Account Aggregator framework and DigiLocker, through which a person shares records with consent. With Jan Dhan accounts and mobile phones (the **JAM trinity**), these let a villager open an account, receive a subsidy and repay a loan without visiting a branch. Rail-level detail of NEFT, RTGS and IMPS is in the finance notes; this note stresses use in rural and inclusive finance."
+        }
+      ]
+    },
+    {
+      "key": "payments",
+      "title": "Payment systems that matter in rural India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Year",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Aadhaar Enabled Payment System (AePS)",
+              "2011",
+              "Bank-led model: basic banking at a business correspondent's micro-ATM on fingerprint authentication"
+            ],
+            [
+              "RuPay",
+              "2012",
+              "Domestic card network; RuPay cards go with Jan Dhan accounts and Kisan Credit Cards"
+            ],
+            [
+              "Unified Payments Interface (UPI)",
+              "2016",
+              "Instant account-to-account transfer on a mobile phone using a virtual payment address or QR code; no charge to users"
+            ],
+            [
+              "Bharat Bill Payment System",
+              "2017",
+              "Interoperable bill payments, now Bharat Connect"
+            ],
+            [
+              "e-RUPI",
+              "2021",
+              "Prepaid voucher for a named beneficiary and purpose; needs no bank account or app"
+            ],
+            [
+              "UPI 123PAY",
+              "2022",
+              "UPI for feature phones through voice, missed call or proximity sound"
+            ],
+            [
+              "UPI Lite",
+              "2022",
+              "On-device wallet for small payments without PIN"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "upi-volume",
+              "claim": "UPI monthly transaction volume",
+              "value": "Above 20 billion transactions a month since August 2025",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "National Payments Corporation of India"
+            },
+            {
+              "key": "rbi-dpi",
+              "claim": "RBI Digital Payments Index, March 2025 (base March 2018 = 100)",
+              "value": "493.22",
+              "as_of": "2025-07-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NEFT** has been available round the clock since December 2019 and **RTGS** since 14 December 2020. Features added to UPI include pre-sanctioned **credit lines**, RuPay credit cards on UPI, and acceptance in several foreign countries."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A villager has ₹3,200 in a UPI Lite wallet. Can she (a) pay ₹850 for seed without entering a PIN, (b) pay ₹1,400 for fertiliser the same way, and (c) top the wallet up to ₹6,000?",
+          "steps": [
+            "Per-transaction limit is ₹1,000: ₹850 is allowed without PIN.",
+            "₹1,400 exceeds ₹1,000: it must go as a normal UPI payment with PIN.",
+            "Maximum wallet balance is ₹5,000, so a top-up to ₹6,000 is not allowed."
+          ],
+          "answer": "(a) Yes; (b) no, a PIN-based UPI payment is needed; (c) no, the balance is capped at ₹5,000."
+        }
+      ]
+    },
+    {
+      "key": "new",
+      "title": "Newer infrastructure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Central bank digital currency",
+              "text": "The **e-rupee** is legal tender issued by RBI in digital form: wholesale pilot from **1 November 2022**, retail pilot from **1 December 2022**. Offline and programmable versions are being tested, including for targeted transfers to farmers."
+            },
+            {
+              "label": "Account Aggregator",
+              "text": "NBFC-AAs, live since September 2021, move a customer's financial data between institutions with consent."
+            },
+            {
+              "label": "Unified Lending Interface",
+              "text": "Standard interfaces give lenders digitised land records, milk-pouring data and similar information; pilots began with Kisan Credit Card and dairy loans."
+            },
+            {
+              "label": "Digital lending rules",
+              "text": "RBI's guidelines of September 2022, consolidated in the **Digital Lending Directions, 2025**: loans are disbursed and repaid only between the borrower's and the regulated lender's bank accounts, a Key Fact Statement shows the annual percentage rate, and there is a cooling-off period."
+            },
+            {
+              "label": "Digital Banking Units",
+              "text": "75 units opened in October 2022 to give paperless services in districts."
+            },
+            {
+              "label": "Innovation",
+              "text": "Regulatory sandbox (2019); Reserve Bank Innovation Hub at Bengaluru; a framework for responsible artificial intelligence in finance (2025)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rural",
+      "title": "Technology in agricultural and rural credit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kisan Rin Portal",
+              "text": "2023: tracks Kisan Credit Card loans and interest subvention claims."
+            },
+            {
+              "label": "Agri Stack",
+              "text": "Farmer identity, geo-referenced village maps and a crop-sown registry under the Digital Agriculture Mission, which lenders can use to appraise loans."
+            },
+            {
+              "label": "Cooperatives",
+              "text": "Computerisation of primary agricultural credit societies on a common national software."
+            },
+            {
+              "label": "Direct benefit transfer",
+              "text": "Subsidies and PM-KISAN instalments are credited to Aadhaar-seeded accounts through the Aadhaar Payment Bridge."
+            },
+            {
+              "label": "Business correspondents",
+              "text": "Carry micro-ATMs for AePS and are the human interface for most villagers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Risks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fraud",
+              "text": "Phishing, fake loan apps and mule accounts; countered by the 1930 helpline, MuleHunter.AI and the bank.in domain."
+            },
+            {
+              "label": "Exclusion",
+              "text": "Low digital and financial literacy, patchy connectivity and biometric failures."
+            },
+            {
+              "label": "Data",
+              "text": "Privacy is governed by the Digital Personal Data Protection Act, 2023."
+            },
+            {
+              "label": "Concentration",
+              "text": "Two apps handle most UPI volume; NPCI's 30% market-share cap has been deferred."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "UPI",
+            "definition": "A payment system that moves existing bank money between accounts in real time."
+          },
+          "b": {
+            "term": "e-rupee (CBDC)",
+            "definition": "A form of money itself: a digital liability of the Reserve Bank, like a banknote."
+          },
+          "difference": "UPI is a rail; the e-rupee is currency.",
+          "test": "If the claim is on RBI and settlement is final without a bank account, it is the e-rupee.",
+          "common_error": "Calling e-RUPI the digital rupee; e-RUPI is a prepaid voucher."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Operator of UPI: NPCI (distractors: RBI, IDRBT)."
+            },
+            {
+              "angle": "Launch dates of e-rupee pilots: 1 November 2022 (wholesale), 1 December 2022 (retail)."
+            },
+            {
+              "angle": "e-RUPI is: a purpose-specific prepaid voucher (distractors: CBDC, cryptocurrency)."
+            },
+            {
+              "angle": "System for banking on fingerprint at a micro-ATM: AePS."
+            },
+            {
+              "angle": "Base of the RBI Digital Payments Index: March 2018 = 100."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

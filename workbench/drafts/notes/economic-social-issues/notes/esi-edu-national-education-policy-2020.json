@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-national-education-policy-2020",
+  "title": "National Education Policy 2020",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "05a332b6-47f0-46fc-ae4d-86f2fc883872",
+    "microtopic_name": "National Education Policy 2020"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Education Policy 2020 (Ministry of Education)",
+    "Report of the Committee for Draft National Education Policy (K. Kasturirangan, 2019)",
+    "NIPUN Bharat guidelines (2021)",
+    "National Curriculum Framework for School Education, 2023"
+  ],
+  "one_line": "NEP 2020 (approved 29 July 2020) replaces the 10+2 structure with 5+3+3+4 covering ages 3 to 18, and targets universal school enrolment by 2030 and 50% higher education GER by 2035.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When was NEP 2020 approved and which policy did it replace?",
+      "answer": "29 July 2020; it replaced the National Policy on Education, 1986 (modified 1992).",
+      "section_key": "context"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chaired the drafting committee?",
+      "answer": "K. Kasturirangan.",
+      "section_key": "context"
+    },
+    {
+      "key": "structure",
+      "prompt": "What is the 5+3+3+4 structure?",
+      "answer": "Foundational (ages 3 to 8), preparatory (8 to 11), middle (11 to 14) and secondary (14 to 18) stages.",
+      "section_key": "school"
+    },
+    {
+      "key": "nipun",
+      "prompt": "What is NIPUN Bharat?",
+      "answer": "The National Mission on Foundational Literacy and Numeracy (5 July 2021): every child to read and do basic arithmetic by the end of Grade 3, by 2026-27.",
+      "section_key": "school"
+    },
+    {
+      "key": "ger",
+      "prompt": "What enrolment targets does the policy set?",
+      "answer": "100% GER from pre-school to secondary by 2030 and 50% GER in higher education by 2035.",
+      "section_key": "targets"
+    },
+    {
+      "key": "spend",
+      "prompt": "What public spending target does the policy set?",
+      "answer": "6% of GDP on education by the Centre and States together.",
+      "section_key": "targets"
+    },
+    {
+      "key": "heci",
+      "prompt": "What single regulator does the policy propose for higher education?",
+      "answer": "The Higher Education Commission of India with four verticals: regulation, accreditation, funding and academic standards.",
+      "section_key": "higher"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The third policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has had three education policies: **1968** (following the Kothari Commission), **1986** (modified in 1992) and **2020**. The National Education Policy 2020 was drafted by a committee under **K. Kasturirangan**, approved by the Cabinet on **29 July 2020**, and renamed the Ministry of Human Resource Development as the **Ministry of Education**. Education is in the Concurrent List, so implementation depends on States. The policy's stated pillars are access, equity, quality, affordability and accountability."
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "School education",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Years",
+            "Ages",
+            "Classes"
+          ],
+          "rows": [
+            [
+              "Foundational",
+              "5",
+              "3 to 8",
+              "Three years of pre-school or Anganwadi (Bal Vatika) plus Classes 1 and 2"
+            ],
+            [
+              "Preparatory",
+              "3",
+              "8 to 11",
+              "Classes 3 to 5"
+            ],
+            [
+              "Middle",
+              "3",
+              "11 to 14",
+              "Classes 6 to 8"
+            ],
+            [
+              "Secondary",
+              "4",
+              "14 to 18",
+              "Classes 9 to 12, with choice of subjects across streams"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Early childhood",
+              "text": "Pre-school years enter the formal structure for the first time; a National Curriculum Framework for the Foundational Stage was issued in 2022."
+            },
+            {
+              "label": "Foundational literacy and numeracy",
+              "text": "**NIPUN Bharat**, launched 5 July 2021, as a mission under Samagra Shiksha."
+            },
+            {
+              "label": "Language",
+              "text": "Mother tongue or local language as medium of instruction **at least till Grade 5**, preferably till Grade 8; the three-language formula continues with no language imposed."
+            },
+            {
+              "label": "Vocational",
+              "text": "Exposure from **Grade 6** with internships and ten bagless days."
+            },
+            {
+              "label": "Assessment",
+              "text": "Board examinations made lower-stakes and offered twice a year; a national assessment centre, **PARAKH**; holistic progress cards."
+            },
+            {
+              "label": "Curriculum",
+              "text": "National Curriculum Framework for School Education, 2023; no hard separation of arts, science and commerce."
+            },
+            {
+              "label": "Teachers",
+              "text": "Four-year integrated B.Ed. as the minimum qualification by 2030."
+            },
+            {
+              "label": "Equity",
+              "text": "Gender Inclusion Fund and Special Education Zones for disadvantaged regions."
+            },
+            {
+              "label": "Exemplar schools",
+              "text": "**PM SHRI** (2022): over 14,500 schools to showcase the policy."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Under the new structure, in which stage and class is a child aged (a) 4, (b) 7, (c) 10, (d) 13 and (e) 16, assuming entry to Class 1 at age 6?",
+          "steps": [
+            "(a) Age 4: foundational stage, pre-school (Bal Vatika).",
+            "(b) Age 7: foundational stage, Class 2.",
+            "(c) Age 10: preparatory stage, Class 5.",
+            "(d) Age 13: middle stage, Class 8.",
+            "(e) Age 16: secondary stage, Class 11."
+          ],
+          "answer": "Foundational (pre-school), foundational (Class 2), preparatory (Class 5), middle (Class 8), secondary (Class 11)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "10+2 structure",
+            "definition": "Ten years of general schooling from age 6 followed by two years of higher secondary in a stream."
+          },
+          "b": {
+            "term": "5+3+3+4 structure",
+            "definition": "Fifteen years from age 3 in four stages based on child development, with subject choice in the last four."
+          },
+          "difference": "The new design adds three pre-school years and removes the break at Class 10.",
+          "test": "Ages 3 to 6 were outside 10+2; they are inside 5+3+3+4.",
+          "common_error": "Reading 5+3+3+4 as adding years after Class 12."
+        }
+      ]
+    },
+    {
+      "key": "higher",
+      "title": "Higher education",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Structure",
+              "text": "Large multidisciplinary universities and colleges; a Multidisciplinary Education and Research University in or near every district by 2030; affiliation of colleges phased out over 15 years."
+            },
+            {
+              "label": "Degree",
+              "text": "Four-year undergraduate programme with **multiple entry and exit**: certificate after one year, diploma after two, degree after three, degree with research after four."
+            },
+            {
+              "label": "Credits",
+              "text": "Academic Bank of Credits to store and transfer credits."
+            },
+            {
+              "label": "Regulation",
+              "text": "**Higher Education Commission of India** with four verticals: National Higher Education Regulatory Council, National Accreditation Council, Higher Education Grants Council and General Education Council. Medical and legal education are excluded."
+            },
+            {
+              "label": "Research",
+              "text": "A National Research Foundation, enacted in 2023 as the Anusandhan National Research Foundation."
+            },
+            {
+              "label": "Technology and internationalisation",
+              "text": "National Educational Technology Forum; top foreign universities allowed to operate in India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Targets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Target",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Foundational literacy and numeracy for all children by Grade 3",
+              "2026-27 (revised from 2025)"
+            ],
+            [
+              "100% gross enrolment ratio from pre-school to secondary",
+              "2030"
+            ],
+            [
+              "Four-year integrated B.Ed. as minimum teacher qualification",
+              "2030"
+            ],
+            [
+              "50% gross enrolment ratio in higher education",
+              "2035"
+            ],
+            [
+              "100% youth and adult literacy",
+              "2030 (ULLAS)"
+            ],
+            [
+              "Public expenditure on education",
+              "6% of GDP, 'at the earliest'"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nep-ger-target",
+              "claim": "NEP 2020 enrolment targets",
+              "value": "School GER 100% by 2030; higher education GER 50% by 2035",
+              "as_of": "2020-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengths",
+              "text": "Recognises early childhood and foundational learning; flexibility and multidisciplinary choice; one framework from pre-school to research."
+            },
+            {
+              "label": "Concerns",
+              "text": "Financing well below 6% of GDP; State resistance on language and on centralisation; capacity of Anganwadis to deliver pre-school education; multiple exit may raise dropout; teacher shortages."
+            },
+            {
+              "label": "Progress markers",
+              "text": "Curriculum frameworks of 2022 and 2023, new textbooks, PM SHRI schools, the credit bank, common entrance tests and the research foundation are in place; the single regulator awaits legislation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Date of approval of NEP 2020: 29 July 2020."
+            },
+            {
+              "angle": "New school structure: 5+3+3+4 (distractors: 5+3+2+2, 4+3+3+4)."
+            },
+            {
+              "angle": "Medium of instruction recommended till at least: Grade 5."
+            },
+            {
+              "angle": "Higher education GER target: 50% by 2035."
+            },
+            {
+              "angle": "Chairman of the drafting committee: K. Kasturirangan (distractor: T. S. R. Subramanian, who chaired an earlier committee)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

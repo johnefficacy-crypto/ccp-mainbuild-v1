@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-sovereign-infrastructure-funds",
+  "title": "NIIF and other sovereign-backed infrastructure funds",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "596728b4-72d4-4921-8260-9d6c46fb06ca",
+    "microtopic_name": "Sovereign and infrastructure funds"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Cabinet decision of 29 July 2015 on the National Investment and Infrastructure Fund",
+    "National Bank for Financing Infrastructure and Development Act, 2021",
+    "SEBI (Alternative Investment Funds) Regulations, 2012",
+    "Income-tax Act provisions on sovereign wealth and pension funds (Section 10(23FE) of the 1961 Act)"
+  ],
+  "one_line": "The National Investment and Infrastructure Fund (2015) is India's quasi-sovereign wealth fund: the Government holds 49% and investors 51%; NaBFID (2021) is the statutory development bank for infrastructure.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "niif-year",
+      "prompt": "When was NIIF set up and in what legal form?",
+      "answer": "Announced in Budget 2015-16 and approved in July 2015; a Category II Alternative Investment Fund registered with SEBI.",
+      "section_key": "niif"
+    },
+    {
+      "key": "niif-stake",
+      "prompt": "What is the Government's share in NIIF?",
+      "answer": "49%; the remaining 51% is held by domestic and international institutional investors.",
+      "section_key": "niif"
+    },
+    {
+      "key": "niif-corpus",
+      "prompt": "What was NIIF's planned corpus?",
+      "answer": "₹40,000 crore, with ₹20,000 crore from the Government.",
+      "section_key": "niif"
+    },
+    {
+      "key": "niif-funds",
+      "prompt": "Which are NIIF's main funds?",
+      "answer": "The Master Fund (core infrastructure), the Fund of Funds, the Strategic Opportunities Fund, and the India-Japan Fund.",
+      "section_key": "niif"
+    },
+    {
+      "key": "nabfid",
+      "prompt": "What is NaBFID and how was it capitalised?",
+      "answer": "A development finance institution set up by a 2021 Act with ₹20,000 crore of Government equity and a ₹5,000 crore grant.",
+      "section_key": "others"
+    },
+    {
+      "key": "swf-tax",
+      "prompt": "What tax incentive do foreign sovereign wealth funds get for investing in Indian infrastructure?",
+      "answer": "Exemption on dividend, interest and long-term capital gains from specified infrastructure investments.",
+      "section_key": "others"
+    },
+    {
+      "key": "swf-def",
+      "prompt": "What is a sovereign wealth fund?",
+      "answer": "A state-owned investment fund built from fiscal or reserve surpluses, commodity revenues or privatisation receipts, invested for long-term returns.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Sovereign funds and India's position",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **sovereign wealth fund** is an investment vehicle owned by a government, typically financed by commodity export surpluses (Norway, Abu Dhabi, Kuwait) or foreign exchange and fiscal surpluses (Singapore, China). India runs fiscal and current account deficits and its foreign exchange reserves are held by the Reserve Bank for external stability, so it has **no classic sovereign wealth fund**. Its answer to the long-term financing gap in infrastructure is a set of sovereign-sponsored vehicles that use a limited amount of public money to **crowd in** global pension and sovereign funds. The largest is the **National Investment and Infrastructure Fund (NIIF)**."
+        }
+      ]
+    },
+    {
+      "key": "niif",
+      "title": "National Investment and Infrastructure Fund",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Announced in the **Budget of 2015-16**; Cabinet approval **July 2015**; operational from 2016."
+            },
+            {
+              "label": "Form",
+              "text": "A trust registered with SEBI as a **Category II Alternative Investment Fund**; managed by **NIIF Limited**, a professionally run company."
+            },
+            {
+              "label": "Ownership",
+              "text": "**Government 49%**; **51%** with investors, so that it is not a government-controlled body and can take commercial decisions."
+            },
+            {
+              "label": "Corpus",
+              "text": "Planned at **₹40,000 crore**: ₹20,000 crore from the Government and the rest from investors."
+            },
+            {
+              "label": "Investors",
+              "text": "Abu Dhabi Investment Authority (first anchor investor, 2017), Temasek, AustralianSuper, Ontario Teachers', CPP Investments, and Indian banks and insurers."
+            },
+            {
+              "label": "Governing council",
+              "text": "Chaired by the Finance Minister."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Fund",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "Master Fund",
+              "Operating assets in core infrastructure: ports, roads, airports, renewable energy, data centres"
+            ],
+            [
+              "Fund of Funds",
+              "Invests in funds run by other managers in green energy, mid-income housing, digital and manufacturing"
+            ],
+            [
+              "Strategic Opportunities Fund (now the private markets business)",
+              "Growth equity, including the infrastructure lender NIIF IFL and Aseem Infrastructure Finance"
+            ],
+            [
+              "India-Japan Fund",
+              "2023; with the Japan Bank for International Cooperation, for sustainability and climate projects"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "NIIF's planned corpus is ₹40,000 crore. How much is the Government's commitment at 49%, and how much outside capital does each rupee of public money bring in at fund level?",
+          "steps": [
+            "Government share = 49% of 40,000 = ₹19,600 crore, rounded in policy statements to ₹20,000 crore.",
+            "Investor share = 51% = ₹20,400 crore.",
+            "Outside capital per public rupee at fund level = 20,400 / 19,600 = 1.04.",
+            "Further leverage comes at project level, where NIIF's equity is combined with debt and co-investors."
+          ],
+          "answer": "About ₹19,600 crore from the Government and ₹20,400 crore from investors: slightly more than one rupee of outside equity per public rupee, before project-level leverage."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other sovereign-backed vehicles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Vehicle",
+            "Year",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "India Infrastructure Finance Company Limited",
+              "2006",
+              "Wholly Government-owned lender giving long-term loans and refinance to infrastructure projects"
+            ],
+            [
+              "Infrastructure Debt Funds",
+              "2011",
+              "NBFC or mutual fund vehicles that refinance operating projects with long-term bonds"
+            ],
+            [
+              "National Bank for Financing Infrastructure and Development (NaBFID)",
+              "2021",
+              "Statutory development finance institution; ₹20,000 crore equity and ₹5,000 crore grant; regulated by RBI as an All India Financial Institution"
+            ],
+            [
+              "Urban Infrastructure Development Fund",
+              "2023",
+              "Priority sector shortfall money managed by NHB for tier 2 and tier 3 cities"
+            ],
+            [
+              "Maritime Development Fund",
+              "2025",
+              "₹25,000 crore corpus with up to 49% Government contribution, announced in Budget 2025-26"
+            ],
+            [
+              "Sovereign green bonds",
+              "2023",
+              "Government borrowing earmarked for green public projects; first issue in January 2023"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tax incentive",
+              "text": "Notified foreign sovereign wealth funds and pension funds are exempt from tax on dividend, interest and long-term capital gains from investments in specified Indian infrastructure, under Section 10(23FE); Budget 2025-26 extended the investment window to March 2030."
+            },
+            {
+              "label": "Asset recycling",
+              "text": "The National Monetisation Pipeline and infrastructure investment trusts give these funds operating assets to buy."
+            },
+            {
+              "label": "Why it matters",
+              "text": "The National Infrastructure Pipeline needs far more than budgets and banks can provide; banks' short-term deposits are a poor match for 20-year projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "NIIF and NaBFID",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NIIF",
+            "definition": "Equity investor structured as an alternative investment fund, 49% Government-owned."
+          },
+          "b": {
+            "term": "NaBFID",
+            "definition": "Statutory development bank that lends long-term to infrastructure, fully Government-owned at the start."
+          },
+          "difference": "NIIF takes ownership stakes; NaBFID gives loans and develops the bond market.",
+          "test": "'Category II AIF' and 'anchor investor' signal NIIF; 'Act of Parliament' and 'AIFI' signal NaBFID.",
+          "common_error": "Calling NIIF a sovereign wealth fund funded from foreign exchange reserves."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "Brought large global funds into Indian roads, ports and renewables; created platforms rather than one-off deals."
+            },
+            {
+              "label": "Limits",
+              "text": "Slow start in deploying capital; scale remains small beside need; dependence on a few foreign anchors."
+            },
+            {
+              "label": "Related terms",
+              "text": "Quasi-sovereign fund, blended finance, viability gap funding, credit enhancement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Government's stake in NIIF: 49% (distractors: 51%, 26%, 100%)."
+            },
+            {
+              "angle": "Legal form of NIIF: Category II Alternative Investment Fund registered with SEBI."
+            },
+            {
+              "angle": "First anchor investor in NIIF's Master Fund: Abu Dhabi Investment Authority."
+            },
+            {
+              "angle": "NaBFID capitalisation: ₹20,000 crore equity and ₹5,000 crore grant."
+            },
+            {
+              "angle": "Year NIIF was announced: 2015 (Budget 2015-16)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

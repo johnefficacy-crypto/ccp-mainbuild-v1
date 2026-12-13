@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-poverty-measurement-mpi",
+  "title": "Poverty measurement and multidimensional poverty",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "9d57686e-05d4-4900-92f9-6c795494a8b4",
+    "microtopic_name": "Poverty measurement and multidimensional poverty"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Expert Group to Review the Methodology for Estimation of Poverty (Tendulkar, 2009)",
+    "Report of the Expert Group (Rangarajan, 2014)",
+    "NITI Aayog, National Multidimensional Poverty Index: A Progress Review 2023",
+    "World Bank, Poverty and Equity Brief: India (2025)"
+  ],
+  "one_line": "India's last official poverty estimate (Tendulkar method) was 21.9% for 2011-12; NITI Aayog's National Multidimensional Poverty Index fell from 24.85% (2015-16) to 14.96% (2019-21).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tendulkar",
+      "prompt": "What poverty ratio did the Tendulkar method give for 2011-12?",
+      "answer": "21.9%: 25.7% rural and 13.7% urban, about 27 crore people.",
+      "section_key": "lines"
+    },
+    {
+      "key": "lines",
+      "prompt": "What were the Tendulkar poverty lines for 2011-12?",
+      "answer": "Monthly per capita expenditure of ₹816 in rural and ₹1,000 in urban areas.",
+      "section_key": "lines"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What did the Rangarajan Committee estimate?",
+      "answer": "29.5% poverty in 2011-12, with lines of ₹972 (rural) and ₹1,407 (urban) a month.",
+      "section_key": "lines"
+    },
+    {
+      "key": "mpi",
+      "prompt": "What was the National MPI headcount in 2019-21?",
+      "answer": "14.96%, down from 24.85% in 2015-16; about 13.5 crore people left multidimensional poverty.",
+      "section_key": "mpi"
+    },
+    {
+      "key": "indicators",
+      "prompt": "How many dimensions and indicators does the National MPI have?",
+      "answer": "Three equally weighted dimensions (health, education, standard of living) and 12 indicators.",
+      "section_key": "mpi"
+    },
+    {
+      "key": "cutoff",
+      "prompt": "When is a person multidimensionally poor?",
+      "answer": "When the weighted deprivation score is one-third (33.33%) or more.",
+      "section_key": "mpi"
+    },
+    {
+      "key": "wb",
+      "prompt": "What is the World Bank's international extreme poverty line?",
+      "answer": "US$3.00 a day at 2021 purchasing power parity, revised from US$2.15 in June 2025.",
+      "section_key": "global"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Absolute poverty",
+              "definition": "Income or consumption below a fixed line representing minimum needs."
+            },
+            {
+              "term": "Relative poverty",
+              "definition": "Being poor in relation to others, for example below half of median income; about inequality."
+            },
+            {
+              "term": "Head-count ratio",
+              "definition": "Share of the population below the poverty line."
+            },
+            {
+              "term": "Poverty gap",
+              "definition": "Average shortfall of the poor from the line; shows depth."
+            },
+            {
+              "term": "Multidimensional poverty",
+              "definition": "Simultaneous deprivation in health, education and living standards, measured directly rather than through income."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India measures money-metric poverty from **household consumption expenditure** surveys of the National Statistics Office, because income data are unreliable. The task of estimating was with the Planning Commission and is now with NITI Aayog."
+        }
+      ]
+    },
+    {
+      "key": "lines",
+      "title": "Poverty line committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Method",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Y. K. Alagh Task Force",
+              "1979",
+              "Calorie norms: 2,400 kcal rural, 2,100 kcal urban",
+              "First official lines"
+            ],
+            [
+              "D. T. Lakdawala Expert Group",
+              "1993",
+              "Kept calorie norms; State-specific lines updated by price indices of agricultural labourers and industrial workers",
+              "36.0% in 1993-94"
+            ],
+            [
+              "Suresh Tendulkar Expert Group",
+              "2009",
+              "Dropped the calorie anchor; mixed reference period; spending on health and education included; one basket for rural and urban",
+              "37.2% in 2004-05; 21.9% in 2011-12"
+            ],
+            [
+              "C. Rangarajan Expert Group",
+              "2014",
+              "Normative food, plus non-food from behaviour; modified mixed reference period",
+              "29.5% in 2011-12; not adopted"
+            ],
+            [
+              "NITI Aayog Task Force (Panagariya)",
+              "2015",
+              "Left the choice of line open; suggested tracking the bottom 40%",
+              "No new line"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tendulkar-2011-12",
+              "claim": "Poverty head-count ratio, 2011-12 (Tendulkar method)",
+              "value": "21.9%: rural 25.7%, urban 13.7%; about 26.9 crore people",
+              "as_of": "2013-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Planning Commission"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No official poverty line estimate has been issued since. The Household Consumption Expenditure Surveys of 2022-23 and 2023-24 show average monthly per capita expenditure of about ₹4,122 (rural) and ₹6,996 (urban) in 2023-24 and a narrowing rural-urban gap; researchers applying older lines to these data find poverty in low single digits."
+        }
+      ]
+    },
+    {
+      "key": "mpi",
+      "title": "National Multidimensional Poverty Index",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Publisher",
+              "text": "NITI Aayog, with UNDP and the Oxford Poverty and Human Development Initiative; baseline report 2021 (NFHS-4), progress review 2023 (NFHS-5)."
+            },
+            {
+              "label": "Method",
+              "text": "**Alkire-Foster**: each household gets a deprivation score; it is poor if the score is **33.33% or more**."
+            },
+            {
+              "label": "Dimensions",
+              "text": "Health, education and standard of living, **one-third weight each**."
+            },
+            {
+              "label": "Twelve indicators",
+              "text": "Health: nutrition, child and adolescent mortality, **maternal health**. Education: years of schooling, school attendance. Standard of living: cooking fuel, sanitation, drinking water, electricity, housing, assets, **bank account**. The two in bold are India's additions to the ten global indicators."
+            },
+            {
+              "label": "Results",
+              "text": "Head-count **24.85% → 14.96%** between 2015-16 and 2019-21; rural 32.59% to 19.28%; **13.5 crore** people exited. Bihar, Jharkhand and Uttar Pradesh have the highest shares; Kerala the lowest."
+            },
+            {
+              "label": "Discussion paper, January 2024",
+              "text": "Using projections, NITI Aayog estimated a fall from 29.17% in 2013-14 to 11.28% in 2022-23: 24.82 crore people."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Multidimensional Poverty Index",
+          "latex": "MPI = H \\times A"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a district 15% of people are multidimensionally poor and, on average, they are deprived in 44% of the weighted indicators. Compute the MPI. A household is deprived in nutrition (weight 1/6), cooking fuel, sanitation and housing (each 1/21). Is it poor?",
+          "steps": [
+            "MPI = H × A = 0.15 × 0.44 = 0.066.",
+            "Household score = 1/6 + 3 × (1/21) = 0.1667 + 0.1429 = 0.3095.",
+            "0.3095 is below the cut-off of 0.3333."
+          ],
+          "answer": "MPI is 0.066, close to India's national value; the household, with a score of 31%, is not counted as multidimensionally poor."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mpi-2019-21",
+              "claim": "National MPI head-count ratio (NITI Aayog, 2023)",
+              "value": "14.96% in 2019-21; 24.85% in 2015-16; about 13.5 crore exited",
+              "as_of": "2023-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Head-count ratio (H)",
+            "definition": "Proportion of people who are multidimensionally poor."
+          },
+          "b": {
+            "term": "Intensity (A)",
+            "definition": "Average share of weighted deprivations suffered by the poor."
+          },
+          "difference": "H says how many are poor; A says how poor they are. MPI is their product.",
+          "test": "Two districts with the same H can have different MPI if intensity differs.",
+          "common_error": "Quoting 14.96% as the MPI value; it is the head-count ratio."
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "International measures",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-extreme",
+              "claim": "Extreme poverty in India at US$3.00 a day, 2022-23 (World Bank, 2025)",
+              "value": "About 5.3%, down from about 27% in 2011-12",
+              "as_of": "2025-06-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World Bank line",
+              "text": "The international poverty line was raised from US$2.15 (2017 PPP) to **US$3.00 (2021 PPP)** in June 2025; the lower-middle-income line is US$4.20."
+            },
+            {
+              "label": "Global MPI",
+              "text": "UNDP and OPHI since 2010; ten indicators."
+            },
+            {
+              "label": "SDG 1",
+              "text": "End extreme poverty and halve poverty in all its dimensions by national definitions by 2030."
+            },
+            {
+              "label": "Inequality measures",
+              "text": "Lorenz curve and Gini coefficient (0 is perfect equality, 1 perfect inequality); consumption Gini in India is about 0.24 rural and 0.28 urban in 2023-24."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "debate",
+      "title": "Debates",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Line too low",
+              "text": "The Tendulkar line was criticised as a 'starvation line'."
+            },
+            {
+              "label": "Comparability",
+              "text": "Changes in survey method in 2022-23 make comparison with 2011-12 difficult."
+            },
+            {
+              "label": "Uses",
+              "text": "Poverty ratios once determined fund allocation and BPL cards; identification of beneficiaries now relies on the Socio-Economic Caste Census and scheme-specific criteria."
+            },
+            {
+              "label": "Vulnerability",
+              "text": "Many households just above any line can fall back after illness or crop failure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Poverty ratio in 2011-12, Tendulkar method: 21.9% (distractors: 29.5%, 37.2%)."
+            },
+            {
+              "angle": "Committee that dropped the calorie norm: Tendulkar."
+            },
+            {
+              "angle": "Number of indicators in the National MPI: 12 (global MPI: 10)."
+            },
+            {
+              "angle": "Cut-off deprivation score for multidimensional poverty: 33.33%."
+            },
+            {
+              "angle": "Publisher of the National MPI: NITI Aayog."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

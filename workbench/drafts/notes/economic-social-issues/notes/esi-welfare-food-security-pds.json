@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-food-security-pds",
+  "title": "Food security, PDS and free foodgrain",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "09bc3db4-a4ca-47ab-9172-142c1e7475f8",
+    "microtopic_name": "Food security, PDS and free foodgrain schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Food Security Act, 2013",
+    "Union Cabinet decisions of December 2022 and November 2023 on Pradhan Mantri Garib Kalyan Anna Yojana",
+    "Department of Food and Public Distribution: One Nation One Ration Card guidelines",
+    "Report of the High Level Committee on restructuring FCI (Shanta Kumar, 2015)"
+  ],
+  "one_line": "The National Food Security Act, 2013 entitles up to 75% of rural and 50% of urban people to 5 kg of foodgrain a person a month, free since 1 January 2023.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coverage",
+      "prompt": "What coverage does the Food Security Act provide?",
+      "answer": "Up to 75% of the rural and 50% of the urban population, about two-thirds of all people: 81.35 crore on Census 2011.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "entitle",
+      "prompt": "What are the foodgrain entitlements?",
+      "answer": "5 kg per person per month for priority households; 35 kg per household per month for Antyodaya Anna Yojana households.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "free",
+      "prompt": "Since when is the grain free?",
+      "answer": "1 January 2023; in November 2023 free supply was extended for five years from 1 January 2024.",
+      "section_key": "pmgkay"
+    },
+    {
+      "key": "prices",
+      "prompt": "What were the issue prices in the Act?",
+      "answer": "₹3 a kg for rice, ₹2 for wheat and ₹1 for coarse grains.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "head",
+      "prompt": "Who is the head of household for a ration card?",
+      "answer": "The eldest woman aged 18 or above.",
+      "section_key": "nfsa"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What is One Nation One Ration Card?",
+      "answer": "Portability of ration entitlements: a beneficiary can lift grain from any fair price shop in the country after biometric authentication.",
+      "section_key": "reform"
+    },
+    {
+      "key": "maternity",
+      "prompt": "What maternity benefit does the Act mandate?",
+      "answer": "Not less than ₹6,000 for pregnant women and lactating mothers, besides free meals.",
+      "section_key": "nfsa"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From PDS to a legal right",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Public Distribution System** began as wartime rationing, became universal in the 1960s alongside procurement by the Food Corporation of India, and was narrowed in **1997** to the **Targeted PDS** with separate prices for below and above poverty line households. **Antyodaya Anna Yojana** (December 2000) carved out the poorest. The **National Food Security Act, 2013** turned entitlements into legal rights, following the right to food litigation in the Supreme Court. The Centre procures, stores and allocates grain; States identify households, issue ration cards and run about 5.4 lakh fair price shops."
+        }
+      ]
+    },
+    {
+      "key": "nfsa",
+      "title": "National Food Security Act, 2013",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coverage",
+              "text": "Up to **75% rural** and **50% urban** population; State-wise shares fixed by the then Planning Commission from consumption survey data."
+            },
+            {
+              "label": "Two categories",
+              "text": "**Priority households**: **5 kg per person** a month. **Antyodaya Anna Yojana** households, the poorest of the poor: **35 kg per household** a month."
+            },
+            {
+              "label": "Prices in the Act",
+              "text": "Rice **₹3**, wheat **₹2**, coarse grains **₹1** a kg (Schedule I), for three years and thereafter as fixed by the Centre."
+            },
+            {
+              "label": "Women",
+              "text": "The **eldest woman of 18 or above** is head of the household for the ration card."
+            },
+            {
+              "label": "Nutrition",
+              "text": "Meals for pregnant women, lactating mothers and children up to 14 through Anganwadis and schools; **maternity benefit of at least ₹6,000**."
+            },
+            {
+              "label": "Food security allowance",
+              "text": "Payable by the State if grain or meals are not supplied."
+            },
+            {
+              "label": "Grievance redress",
+              "text": "District Grievance Redressal Officer and **State Food Commission**; vigilance committees; social audit."
+            },
+            {
+              "label": "Reforms mandated",
+              "text": "Doorstep delivery to shops, computerisation, Aadhaar seeding, preference to panchayats, self-help groups and cooperatives in licensing shops."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A priority household has five members; an Antyodaya household has three. What grain does each receive a month, and what was the monthly saving to the priority household when rice at ₹3 a kg became free?",
+          "steps": [
+            "Priority household: 5 × 5 kg = 25 kg.",
+            "Antyodaya household: 35 kg, whatever its size.",
+            "Earlier cost of 25 kg of rice at ₹3 = ₹75 a month; now nil.",
+            "Per person, the Antyodaya household gets 35 / 3 = 11.7 kg against 5 kg."
+          ],
+          "answer": "25 kg and 35 kg; the priority household saves ₹75 a month, and each Antyodaya member gets more than twice the priority entitlement."
+        }
+      ]
+    },
+    {
+      "key": "pmgkay",
+      "title": "Pradhan Mantri Garib Kalyan Anna Yojana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "What it was"
+          ],
+          "rows": [
+            [
+              "April 2020 to December 2022",
+              "Pandemic relief: an additional 5 kg per person a month free, over and above the subsidised entitlement, in seven phases"
+            ],
+            [
+              "From 1 January 2023",
+              "The additional grain ended; the regular entitlement itself was made free for one year"
+            ],
+            [
+              "From 1 January 2024",
+              "Free supply of the regular entitlement extended for five years, to December 2028, at an estimated cost of ₹11.80 lakh crore"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nfsa-coverage",
+              "claim": "Coverage under the National Food Security Act",
+              "value": "81.35 crore persons (Census 2011 base); about 80 crore actually covered",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Food and Public Distribution"
+            },
+            {
+              "key": "pmgkay-period",
+              "claim": "Free foodgrain under PMGKAY",
+              "value": "Five years from 1 January 2024; estimated cost ₹11.80 lakh crore",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Union Cabinet"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Antyodaya household",
+            "definition": "Poorest of the poor: entitlement of 35 kg a month per household."
+          },
+          "b": {
+            "term": "Priority household",
+            "definition": "Other eligible households: 5 kg a month per person."
+          },
+          "difference": "Antyodaya is per household; priority is per person.",
+          "test": "A two-member Antyodaya family still gets 35 kg.",
+          "common_error": "Saying PMGKAY today gives 5 kg extra over the Act; since 2023 it is the Act's entitlement made free."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Reforms in delivery",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "End-to-end computerisation",
+              "text": "Digitised ration cards, online allocation, supply-chain tracking."
+            },
+            {
+              "label": "Electronic point of sale",
+              "text": "Devices in almost all fair price shops; Aadhaar-based biometric authentication at sale."
+            },
+            {
+              "label": "One Nation One Ration Card",
+              "text": "Started in 2019 and operational in all States and Union Territories by June 2022; the 'Mera Ration' app shows entitlement and nearest shop; vital for migrant workers."
+            },
+            {
+              "label": "Rice fortification",
+              "text": "Rice enriched with iron, folic acid and vitamin B12 supplied through all food schemes."
+            },
+            {
+              "label": "Direct benefit transfer in kind",
+              "text": "Chandigarh, Puducherry and parts of Dadra and Nagar Haveli give cash instead of grain."
+            },
+            {
+              "label": "Model fair price shops",
+              "text": "Jan Poshan Kendras selling other nutrition items."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economics",
+      "title": "Economics and critique",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Food subsidy",
+              "text": "The gap between the Food Corporation's economic cost (procurement price plus handling, storage and distribution) and the issue price, now zero; the subsidy bill is about ₹2 lakh crore a year."
+            },
+            {
+              "label": "Coverage base",
+              "text": "Still tied to Census 2011; a new census would add beneficiaries."
+            },
+            {
+              "label": "Shanta Kumar Committee, 2015",
+              "text": "Proposed cutting coverage to about 40%, raising entitlement to 7 kg and moving gradually to cash transfers."
+            },
+            {
+              "label": "Diet quality",
+              "text": "Cereal-heavy; calls to add pulses, millets and oil."
+            },
+            {
+              "label": "Leakage",
+              "text": "Fell sharply after digitisation, though exclusion from authentication failures is reported."
+            },
+            {
+              "label": "WTO",
+              "text": "Stocks bought at administered prices raise the public stockholding issue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Coverage under the Food Security Act: 75% rural, 50% urban."
+            },
+            {
+              "angle": "Entitlement of a priority household: 5 kg per person per month."
+            },
+            {
+              "angle": "Entitlement of an Antyodaya household: 35 kg per month."
+            },
+            {
+              "angle": "Date from which the grain became free: 1 January 2023."
+            },
+            {
+              "angle": "Head of household for a ration card: eldest woman aged 18 or above."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

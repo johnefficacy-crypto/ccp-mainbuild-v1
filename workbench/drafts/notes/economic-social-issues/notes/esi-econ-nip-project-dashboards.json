@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-nip-project-dashboards",
+  "title": "National Infrastructure Pipeline, monetisation and project monitoring dashboards",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "fac566e1-1cba-4017-9733-f13cc31b1aa6",
+    "microtopic_name": "National Infrastructure Pipeline and project dashboards"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Task Force on National Infrastructure Pipeline (Department of Economic Affairs, April 2020)",
+    "NITI Aayog, National Monetisation Pipeline, Volumes I and II (August 2021)",
+    "MoSPI Infrastructure and Project Monitoring Division reports",
+    "Union Budget 2025-26 speech"
+  ],
+  "one_line": "The National Infrastructure Pipeline listed ₹111 lakh crore of projects for 2020 to 2025; the National Monetisation Pipeline targeted ₹6 lakh crore of asset leases; PRAGATI and the Project Monitoring Group track delays.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nip",
+      "prompt": "What was the size and period of the National Infrastructure Pipeline?",
+      "answer": "About ₹111 lakh crore over 2019-20 to 2024-25.",
+      "section_key": "nip"
+    },
+    {
+      "key": "task",
+      "prompt": "Who chaired the NIP task force?",
+      "answer": "Atanu Chakraborty, then Secretary, Department of Economic Affairs.",
+      "section_key": "nip"
+    },
+    {
+      "key": "shares",
+      "prompt": "How was NIP funding to be shared?",
+      "answer": "Centre 39%, States 40% and the private sector 21%.",
+      "section_key": "nip"
+    },
+    {
+      "key": "nmp",
+      "prompt": "What was the National Monetisation Pipeline target?",
+      "answer": "₹6 lakh crore from leasing brownfield Central assets over 2021-22 to 2024-25; a second plan for 2025-30 targets ₹10 lakh crore.",
+      "section_key": "nmp"
+    },
+    {
+      "key": "pragati",
+      "prompt": "What is PRAGATI?",
+      "answer": "Pro-Active Governance and Timely Implementation (2015): a platform through which the Prime Minister reviews stalled projects and grievances with the Centre and States.",
+      "section_key": "dash"
+    },
+    {
+      "key": "mospi",
+      "prompt": "Which projects does MoSPI monitor?",
+      "answer": "Central sector infrastructure projects costing ₹150 crore and above, reporting time and cost overruns.",
+      "section_key": "dash"
+    },
+    {
+      "key": "iig",
+      "prompt": "What is the India Investment Grid?",
+      "answer": "An online database of investment-ready projects, which also hosts the NIP project list.",
+      "section_key": "dash"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three questions about infrastructure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Infrastructure policy answers three questions: **what** to build (a pipeline of projects), **how to pay** (budget, borrowing, private capital, recycling of existing assets) and **how to finish on time** (monitoring). India's answers since 2019 are the National Infrastructure Pipeline, the National Monetisation Pipeline, and a set of dashboards. Sector programmes and logistics are in the infrastructure note."
+        }
+      ]
+    },
+    {
+      "key": "nip",
+      "title": "National Infrastructure Pipeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Announcement",
+              "text": "The Prime Minister announced ₹100 lakh crore of infrastructure investment on 15 August 2019; a **task force** under **Atanu Chakraborty** reported in April 2020."
+            },
+            {
+              "label": "Size",
+              "text": "**₹111 lakh crore** for **2019-20 to 2024-25**, starting with about 6,800 projects and later expanded to over 9,000."
+            },
+            {
+              "label": "Sectors",
+              "text": "Energy about 24%, roads about 18%, urban infrastructure about 17%, railways about 12%; these four make up roughly 70%."
+            },
+            {
+              "label": "Funding shares",
+              "text": "Centre **39%**, States **40%**, private sector **21%**."
+            },
+            {
+              "label": "Reform recommendations",
+              "text": "Develop the bond market, set up a development finance institution (later NaBFID), monetise assets, and strengthen contract enforcement."
+            },
+            {
+              "label": "Next step",
+              "text": "Budget 2025-26 asked each infrastructure ministry for a three-year pipeline of projects for public-private partnership, and States were encouraged to do the same."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the NIP's funding shares, how much of ₹111 lakh crore was expected from the Centre, the States and private investors, and what average annual investment does the total imply over six years?",
+          "steps": [
+            "Centre: 39% of 111 = ₹43.3 lakh crore.",
+            "States: 40% = ₹44.4 lakh crore.",
+            "Private: 21% = ₹23.3 lakh crore.",
+            "Annual average = 111 / 6 = ₹18.5 lakh crore."
+          ],
+          "answer": "About ₹43 lakh crore, ₹44 lakh crore and ₹23 lakh crore; ₹18.5 lakh crore a year, roughly double the pace of the previous six years."
+        }
+      ]
+    },
+    {
+      "key": "nmp",
+      "title": "National Monetisation Pipeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Idea",
+              "text": "**Asset recycling**: lease operating ('brownfield') public assets to private operators for a fixed period and use the upfront or periodic payments to build new assets. **Ownership stays with the Government** and the asset returns at the end of the term."
+            },
+            {
+              "label": "Size",
+              "text": "**₹6 lakh crore** over **2021-22 to 2024-25**, prepared by NITI Aayog."
+            },
+            {
+              "label": "Top sectors",
+              "text": "Roads (about 27%), railways (about 25%), power (about 15%), then oil and gas pipelines and telecom."
+            },
+            {
+              "label": "Instruments",
+              "text": "Toll-operate-transfer concessions, infrastructure investment trusts (InvITs), operate-maintain-develop contracts."
+            },
+            {
+              "label": "Second plan",
+              "text": "Budget 2025-26 announced a plan for **2025 to 2030** to plough back **₹10 lakh crore**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nip-size",
+              "claim": "National Infrastructure Pipeline, 2019-20 to 2024-25",
+              "value": "About ₹111 lakh crore; Centre 39%, States 40%, private 21%",
+              "as_of": "2020-04-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Department of Economic Affairs"
+            },
+            {
+              "key": "nmp-size",
+              "claim": "National Monetisation Pipeline",
+              "value": "₹6 lakh crore for 2021-22 to 2024-25; second plan ₹10 lakh crore for 2025-30",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monetisation",
+            "definition": "Leasing an operating asset for a period; the Government keeps ownership."
+          },
+          "b": {
+            "term": "Disinvestment",
+            "definition": "Selling the Government's shares in a company, partly or fully; ownership passes to the buyer."
+          },
+          "difference": "Monetisation transfers the right to operate; disinvestment transfers ownership.",
+          "test": "A 30-year toll concession on an existing highway is monetisation.",
+          "common_error": "Describing the monetisation pipeline as privatisation of national assets."
+        }
+      ]
+    },
+    {
+      "key": "dash",
+      "title": "Monitoring platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Run by",
+            "Function"
+          ],
+          "rows": [
+            [
+              "PRAGATI",
+              "Prime Minister's Office (2015)",
+              "Monthly video review by the Prime Minister with Union Secretaries and Chief Secretaries of stalled projects, schemes and grievances"
+            ],
+            [
+              "Project Monitoring Group",
+              "DPIIT (earlier Cabinet Secretariat)",
+              "Resolves inter-ministerial and State issues for projects of ₹500 crore and above; investors raise issues online"
+            ],
+            [
+              "Infrastructure and Project Monitoring Division",
+              "MoSPI",
+              "Monthly reports on Central sector projects of ₹150 crore and above: time and cost overruns; its online system was replaced by the PAIMANA portal"
+            ],
+            [
+              "PM Gati Shakti National Master Plan portal",
+              "DPIIT with BISAG-N",
+              "GIS layers for integrated planning; Network Planning Group appraisal"
+            ],
+            [
+              "India Investment Grid",
+              "DPIIT and Invest India",
+              "Database of investible projects, including NIP projects"
+            ],
+            [
+              "PARIVESH",
+              "Environment ministry",
+              "Single window for environment, forest and wildlife clearances"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MoSPI's reports have consistently shown that a sizeable share of monitored projects run behind schedule, with total cost overruns of several lakh crore; land acquisition, clearances and contract disputes are the leading causes."
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Financing levers that go with the pipeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Budget capital expenditure",
+              "text": "Raised every year since 2020-21; interest-free 50-year loans to States, partly tied to reforms."
+            },
+            {
+              "label": "Institutions",
+              "text": "NaBFID, NIIF, India Infrastructure Finance Company."
+            },
+            {
+              "label": "Markets",
+              "text": "InvITs and REITs, infrastructure debt funds, municipal bonds, sovereign green bonds."
+            },
+            {
+              "label": "Public-private partnership",
+              "text": "Viability gap funding of up to 40% of project cost; the India Infrastructure Project Development Fund for preparing projects."
+            },
+            {
+              "label": "Harmonised Master List",
+              "text": "The official list of infrastructure sub-sectors that decides eligibility for infrastructure lending terms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Size of the National Infrastructure Pipeline: ₹111 lakh crore (distractors: ₹100 lakh crore, ₹6 lakh crore)."
+            },
+            {
+              "angle": "Private sector's share in NIP funding: 21%."
+            },
+            {
+              "angle": "Agency that prepared the National Monetisation Pipeline: NITI Aayog."
+            },
+            {
+              "angle": "Threshold for MoSPI project monitoring: ₹150 crore."
+            },
+            {
+              "angle": "PRAGATI was launched in: 2015, chaired by the Prime Minister."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

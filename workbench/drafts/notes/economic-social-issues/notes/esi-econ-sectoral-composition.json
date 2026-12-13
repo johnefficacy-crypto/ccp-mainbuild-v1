@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-sectoral-composition",
+  "title": "Sectoral composition of the Indian economy",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "0df931ef-2b4e-4203-bcd0-f7886f74efe8",
+    "microtopic_name": "Sectoral composition of the economy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, statistical appendix",
+    "Periodic Labour Force Survey Annual Report 2023-24",
+    "MoSPI National Accounts Statistics",
+    "Kuznets, Modern Economic Growth (1966)"
+  ],
+  "one_line": "Services produce about 55% of India's gross value added, industry about 27% and agriculture about 18%, but agriculture still employs about 46% of workers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "shares",
+      "prompt": "What are the approximate shares of the three sectors in GVA?",
+      "answer": "Agriculture about 18%, industry about 27%, services about 55%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "employ",
+      "prompt": "How is employment distributed across sectors (PLFS 2023-24)?",
+      "answer": "Agriculture 46.1%, industry about 24% (manufacturing 11.4%, construction 12%), services about 30%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "sectors",
+      "prompt": "What are the primary, secondary and tertiary sectors?",
+      "answer": "Primary: agriculture, forestry, fishing, mining. Secondary: manufacturing, construction, utilities. Tertiary: services.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "eight",
+      "prompt": "Into how many industry groups does the NSO divide GVA?",
+      "answer": "Eight, from agriculture to public administration and other services.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which GVA group is the largest?",
+      "answer": "Financial, real estate and professional services, at over a fifth of GVA.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "premature",
+      "prompt": "What is 'premature deindustrialisation'?",
+      "answer": "Manufacturing's share peaking at a low level of income, earlier than in countries that industrialised before.",
+      "section_key": "pattern"
+    },
+    {
+      "key": "informal",
+      "prompt": "What share of workers is informal?",
+      "answer": "About nine in ten, counting those without social security in both the unorganised and organised sectors.",
+      "section_key": "pattern"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Classifications",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The economy can be divided by **activity** into three sectors. The Fisher-Clark-Kuznets view is that development moves output and workers from the primary to the secondary and then the tertiary sector. India's national accounts use **eight** groups, which examiners map to the three sectors."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Three-sector label",
+            "NSO group"
+          ],
+          "rows": [
+            [
+              "Primary (agriculture and allied)",
+              "1. Agriculture, forestry and fishing"
+            ],
+            [
+              "Industry",
+              "2. Mining and quarrying"
+            ],
+            [
+              "Industry",
+              "3. Manufacturing"
+            ],
+            [
+              "Industry",
+              "4. Electricity, gas, water supply and other utilities"
+            ],
+            [
+              "Industry",
+              "5. Construction"
+            ],
+            [
+              "Services",
+              "6. Trade, hotels, transport, communication and broadcasting services"
+            ],
+            [
+              "Services",
+              "7. Financial, real estate and professional services"
+            ],
+            [
+              "Services",
+              "8. Public administration, defence and other services"
+            ]
+          ],
+          "caption": "In India's convention mining is counted under industry, though in theory it is a primary activity."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Organised sector",
+              "definition": "Enterprises registered under law with regular employment terms; the Government and larger firms."
+            },
+            {
+              "term": "Unorganised sector",
+              "definition": "Small, unregistered household enterprises; most of agriculture, trade and construction."
+            },
+            {
+              "term": "Public and private sector",
+              "definition": "Classification by ownership rather than activity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Output and employment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sector",
+            "Share in GVA (approx.)",
+            "Share in employment, PLFS 2023-24"
+          ],
+          "rows": [
+            [
+              "Agriculture and allied",
+              "18%",
+              "46.1%"
+            ],
+            [
+              "Industry",
+              "27%",
+              "About 24%"
+            ],
+            [
+              "of which manufacturing",
+              "17%",
+              "11.4%"
+            ],
+            [
+              "of which construction",
+              "8% to 9%",
+              "12.0%"
+            ],
+            [
+              "Services",
+              "55%",
+              "About 30%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sector-gva",
+              "claim": "Sectoral shares in gross value added at current prices (Economic Survey 2025-26)",
+              "value": "Agriculture about 18%, industry about 27%, services about 55%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "sector-employment",
+              "claim": "Sectoral shares in employment (PLFS 2023-24, usual status)",
+              "value": "Agriculture 46.1%; manufacturing 11.4%; construction 12.0%; services about 30%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using GVA shares of 18%, 27% and 55% and employment shares of 46%, 24% and 30%, compute relative output per worker in each sector (economy average = 1).",
+          "steps": [
+            "Agriculture: 18 / 46 = 0.39.",
+            "Industry: 27 / 24 = 1.13.",
+            "Services: 55 / 30 = 1.83.",
+            "A service worker produces 1.83 / 0.39 = 4.7 times as much as a farm worker."
+          ],
+          "answer": "0.39, 1.13 and 1.83: output per worker in services is nearly five times that in agriculture."
+        }
+      ]
+    },
+    {
+      "key": "pattern",
+      "title": "India's pattern",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Agriculture",
+            "Industry",
+            "Services"
+          ],
+          "rows": [
+            [
+              "1950-51",
+              "About 52%",
+              "About 14%",
+              "About 34%"
+            ],
+            [
+              "1990-91",
+              "About 30%",
+              "About 25%",
+              "About 45%"
+            ],
+            [
+              "2011-12",
+              "About 18.5%",
+              "About 32%",
+              "About 49%"
+            ],
+            [
+              "2025-26",
+              "About 18%",
+              "About 27%",
+              "About 55%"
+            ]
+          ],
+          "caption": "Shares in GDP or GVA, rounded; series and price bases differ across years."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Services-led",
+              "text": "India skipped the classic sequence: services overtook industry early, led by trade, finance, real estate, information technology and public services."
+            },
+            {
+              "label": "Manufacturing plateau",
+              "text": "Manufacturing has stayed at 15% to 17% of output for three decades; hence the worry about **premature deindustrialisation** and the push of Make in India and PLI."
+            },
+            {
+              "label": "Employment lag",
+              "text": "Workers have left agriculture slowly and mostly for **construction** and low-end services, not factories; the pandemic even reversed the shift for some years."
+            },
+            {
+              "label": "Informality",
+              "text": "Most non-farm jobs are informal; the e-Shram portal has registered over 30 crore unorganised workers."
+            },
+            {
+              "label": "Services exports",
+              "text": "Software and business services exports, including Global Capability Centres, finance much of the goods trade deficit."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Share in GVA",
+            "definition": "What a sector contributes to the value of output."
+          },
+          "b": {
+            "term": "Share in employment",
+            "definition": "What proportion of workers the sector engages."
+          },
+          "difference": "The gap between the two measures productivity: agriculture has a large workforce share and a small output share.",
+          "test": "A question on 'disguised unemployment' is about this gap in agriculture.",
+          "common_error": "Assuming the largest sector by output (services) is also the largest employer; agriculture is."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy implications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobs",
+              "text": "Labour-intensive manufacturing (textiles, footwear, food processing, electronics assembly), construction and tourism can absorb workers leaving farms."
+            },
+            {
+              "label": "Skills",
+              "text": "Service-sector growth favours the educated; skilling and apprenticeship schemes aim to widen access."
+            },
+            {
+              "label": "Agriculture",
+              "text": "Raising farm productivity and allied activities remains necessary because the workforce cannot move quickly."
+            },
+            {
+              "label": "Balanced growth",
+              "text": "The Economic Survey argues for manufacturing and services together, with services inputs raising manufacturing competitiveness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Related terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Quaternary and quinary sectors",
+              "definition": "Knowledge-based services, and top-level decision-making, sometimes separated from the tertiary sector."
+            },
+            {
+              "term": "Structural transformation",
+              "definition": "Reallocation of labour and output across sectors as incomes rise."
+            },
+            {
+              "term": "Dual economy",
+              "definition": "Coexistence of a modern high-productivity sector and a traditional low-productivity one, as in the Lewis model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Largest sector by share in GVA: services, about 55%."
+            },
+            {
+              "angle": "Largest sector by employment: agriculture, 46.1% (PLFS 2023-24)."
+            },
+            {
+              "angle": "Share of manufacturing in employment: about 11.4%."
+            },
+            {
+              "angle": "Mining in India's national accounts is counted under: industry."
+            },
+            {
+              "angle": "Number of industry groups in GVA estimates: eight."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

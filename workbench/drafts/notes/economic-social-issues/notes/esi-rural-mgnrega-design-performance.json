@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-mgnrega-design-performance",
+  "title": "MGNREGA: design, entitlements, performance and its 2025 successor",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "a83152d6-a96e-48f8-acdd-e167db03adb9",
+    "microtopic_name": "MGNREGA design, entitlements and performance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mahatma Gandhi National Rural Employment Guarantee Act, 2005, and Schedules I and II",
+    "MGNREGA Annual Master Circular (Ministry of Rural Development)",
+    "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+    "Ministry of Rural Development MIS reports"
+  ],
+  "one_line": "MGNREGA (2005) guaranteed 100 days of unskilled wage work a year to every rural household, within 15 days of demand or an unemployment allowance; a December 2025 law replaces it with 125 days.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "days",
+      "prompt": "What did MGNREGA guarantee?",
+      "answer": "At least 100 days of unskilled manual wage employment in a financial year to every rural household whose adult members demand work.",
+      "section_key": "entitle"
+    },
+    {
+      "key": "dates",
+      "prompt": "When did MGNREGA come into force and when was it renamed?",
+      "answer": "2 February 2006 in 200 districts, all rural districts from 1 April 2008; renamed after Mahatma Gandhi on 2 October 2009.",
+      "section_key": "context"
+    },
+    {
+      "key": "allow",
+      "prompt": "What follows if work is not given within 15 days?",
+      "answer": "An unemployment allowance: at least one-fourth of the wage for the first 30 days and one-half thereafter, payable by the State.",
+      "section_key": "entitle"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What was the wage-material ratio?",
+      "answer": "60:40, with at least 60% of expenditure on wages.",
+      "section_key": "design"
+    },
+    {
+      "key": "women",
+      "prompt": "What share of beneficiaries had to be women?",
+      "answer": "At least one-third; in practice women's share of person-days has been over half.",
+      "section_key": "entitle"
+    },
+    {
+      "key": "audit",
+      "prompt": "Which section mandated social audit?",
+      "answer": "Section 17: the Gram Sabha conducts social audits of all works.",
+      "section_key": "design"
+    },
+    {
+      "key": "new",
+      "prompt": "What does the 2025 successor Act guarantee?",
+      "answer": "125 days of wage employment a year per rural household, with costs shared 60:40 between the Centre and most States.",
+      "section_key": "successor"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A rights-based programme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Earlier wage employment programmes (the National Rural Employment Programme, Jawahar Rozgar Yojana, Sampoorna Grameen Rozgar Yojana) were schemes that governments could scale up or down. The **National Rural Employment Guarantee Act, 2005** made work a **legal, demand-driven entitlement**: the State had to provide work when asked or pay an allowance. It was notified on 7 September 2005, came into force on **2 February 2006** in 200 districts, covered all rural districts from **1 April 2008**, and was renamed in 2009. For two decades it was the country's main rural safety net; in **December 2025** Parliament enacted a successor law."
+        }
+      ]
+    },
+    {
+      "key": "entitle",
+      "title": "Entitlements under MGNREGA",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Guarantee",
+              "text": "**100 days** a year per rural **household**; 50 more days in drought-notified areas and for certain forest-dwelling Scheduled Tribe households."
+            },
+            {
+              "label": "Job card",
+              "text": "Issued to every household that registers with the gram panchayat."
+            },
+            {
+              "label": "Time limit",
+              "text": "Work within **15 days** of application, else **unemployment allowance** at the State's cost."
+            },
+            {
+              "label": "Place",
+              "text": "Within **5 km** of the village, or 10% extra wages for travel."
+            },
+            {
+              "label": "Wages",
+              "text": "Notified State-wise each year, indexed to the Consumer Price Index for Agricultural Labourers; paid within 15 days into bank or post office accounts, with compensation for delay."
+            },
+            {
+              "label": "Women",
+              "text": "At least **one-third** of beneficiaries; equal wages; creche at worksites with five or more young children."
+            },
+            {
+              "label": "Worksite facilities",
+              "text": "Drinking water, shade, first aid."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A household applies for work on 1 June. Work is offered only on 16 July. The notified wage is ₹300 a day. What unemployment allowance is due?",
+          "steps": [
+            "Work should have started within 15 days: by 16 June.",
+            "Allowance is payable from 16 June to 15 July: 30 days.",
+            "Rate for the first 30 days = at least one-fourth of the wage = ₹75 a day.",
+            "Allowance = 30 × 75 = ₹2,250."
+          ],
+          "answer": "At least ₹2,250, payable by the State Government; beyond 30 days the rate rises to half the wage."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Works",
+              "Natural resource management (water conservation, drought proofing, land development), individual assets for vulnerable households, rural infrastructure; a majority of spending on agriculture and allied works"
+            ],
+            [
+              "Planning",
+              "Gram Sabha recommends works; gram panchayats execute at least 50% by cost"
+            ],
+            [
+              "Wage-material ratio",
+              "60:40"
+            ],
+            [
+              "Prohibitions",
+              "No contractors; no labour-displacing machinery"
+            ],
+            [
+              "Funding",
+              "Centre: 100% of unskilled wages and 75% of material and skilled wages; State: 25% of material, plus unemployment allowance"
+            ],
+            [
+              "Transparency",
+              "Social audit by the Gram Sabha (Section 17); management information system; geo-tagging of assets"
+            ],
+            [
+              "Payments",
+              "Electronic fund management; Aadhaar-based payment mandatory from January 2024; attendance through a mobile monitoring app"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Employment guarantee",
+            "definition": "A statutory right: work on demand within a time limit, with compensation for failure."
+          },
+          "b": {
+            "term": "Employment scheme",
+            "definition": "A budget-limited programme in which work is offered as funds permit."
+          },
+          "difference": "A guarantee is demand-driven and enforceable; a scheme is supply-driven.",
+          "test": "The unemployment allowance is the mark of a guarantee.",
+          "common_error": "Stating that the 100 days were per person; they were per household."
+        }
+      ]
+    },
+    {
+      "key": "performance",
+      "title": "Performance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "Roughly five to six crore households worked each year; over 300 crore person-days in the pandemic year 2020-21."
+            },
+            {
+              "label": "Average days",
+              "text": "About 50 days per household against the 100 guaranteed; only a small fraction of households completed 100 days."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Women provided over half of person-days; SCs and STs about a third."
+            },
+            {
+              "label": "Effects found by studies",
+              "text": "Higher rural wages, less distress migration, water and land assets, more women with bank accounts."
+            },
+            {
+              "label": "Problems",
+              "text": "Delayed wage payments, budgets below demand, wage rates below State minimum wages in places, exclusion from Aadhaar-based payment and app attendance, fake job cards, weak asset quality."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mgnrega-avg",
+              "claim": "Average days of employment per household under MGNREGA",
+              "value": "About 50 days a year, against 100 guaranteed",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "successor",
+      "title": "The 2025 successor law",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Act",
+              "text": "The **Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025**, passed by Parliament in **December 2025**, repeals and replaces MGNREGA."
+            },
+            {
+              "label": "Guarantee",
+              "text": "**125 days** of wage employment a year per rural household."
+            },
+            {
+              "label": "Funding",
+              "text": "A Centrally Sponsored pattern: **60:40** between the Centre and States, **90:10** for north-eastern and Himalayan States, with State-wise allocations set by the Centre on norms."
+            },
+            {
+              "label": "Works",
+              "text": "Grouped under water security, core rural infrastructure, livelihood infrastructure and works to mitigate extreme weather, planned through village plans."
+            },
+            {
+              "label": "Seasonal pause",
+              "text": "States may notify periods in peak sowing and harvest seasons when works are not opened, to protect farm labour supply."
+            },
+            {
+              "label": "Debate",
+              "text": "Supporters point to more days and better assets; critics say a capped allocation and State cost-sharing weaken the demand-driven right."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "successor-act",
+              "claim": "Law replacing MGNREGA",
+              "value": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025: 125 days; 60:40 cost sharing",
+              "as_of": "2025-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Days guaranteed under MGNREGA: 100 per household (successor Act: 125)."
+            },
+            {
+              "angle": "Time limit for providing work: 15 days."
+            },
+            {
+              "angle": "Wage-material ratio: 60:40."
+            },
+            {
+              "angle": "Minimum share of women beneficiaries: one-third."
+            },
+            {
+              "angle": "Date MGNREGA came into force: 2 February 2006."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

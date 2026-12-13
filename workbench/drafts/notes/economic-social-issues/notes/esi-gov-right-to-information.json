@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-right-to-information",
+  "title": "Right to Information Act, 2005",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "5ebbc083-bcd8-490d-96ad-364700dde1f5",
+    "microtopic_name": "Right to Information"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005",
+    "Right to Information (Amendment) Act, 2019 and Rules, 2019",
+    "Digital Personal Data Protection Act, 2023, Section 44(3)",
+    "Central Public Information Officer, Supreme Court v. Subhash Chandra Agarwal (2019)"
+  ],
+  "one_line": "Under the RTI Act (in force 12 October 2005) a reply is due in 30 days, or 48 hours for life or liberty; the penalty is ₹250 a day up to ₹25,000.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "When did the RTI Act come fully into force?",
+      "answer": "12 October 2005.",
+      "section_key": "context"
+    },
+    {
+      "key": "time",
+      "prompt": "What are the time limits for a reply?",
+      "answer": "30 days normally; 48 hours for life or liberty; 35 days if received through an Assistant PIO; 40 days if third-party information is involved.",
+      "section_key": "process"
+    },
+    {
+      "key": "fee",
+      "prompt": "What is the application fee and who is exempt?",
+      "answer": "₹10 for Central public authorities; persons below the poverty line pay nothing.",
+      "section_key": "process"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What penalty can an Information Commission impose on a PIO?",
+      "answer": "₹250 for each day of delay, up to ₹25,000, under Section 20.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "appeal",
+      "prompt": "What are the two appeals?",
+      "answer": "First appeal within 30 days to an officer senior to the PIO; second appeal within 90 days to the Central or State Information Commission.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "s8",
+      "prompt": "Which section lists exemptions from disclosure?",
+      "answer": "Section 8; Section 24 exempts the intelligence and security organisations in the Second Schedule.",
+      "section_key": "exempt"
+    },
+    {
+      "key": "a2019",
+      "prompt": "What did the 2019 amendment change?",
+      "answer": "Tenure, salaries and conditions of Information Commissioners are now prescribed by the Central Government; tenure is three years under the rules.",
+      "section_key": "commission"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Right to Information Act, 2005 gives every **citizen** a legal right to information held by public authorities, to promote transparency and accountability. The Supreme Court had already read the right to know into **Article 19(1)(a)**. The Act grew out of a grassroots campaign led by the Mazdoor Kisan Shakti Sangathan in Rajasthan, replaced the Freedom of Information Act, 2002, and by **Section 22** overrides the Official Secrets Act, 1923. It came fully into force on **12 October 2005**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Public authority",
+              "definition": "Section 2(h): a body set up by the Constitution, by a law of Parliament or a State legislature, or by government notification, and bodies owned, controlled or substantially financed by government, including NGOs."
+            },
+            {
+              "term": "Information",
+              "definition": "Records, documents, memos, e-mails, opinions, samples and data in any form, and information on private bodies that a public authority can access under law."
+            },
+            {
+              "term": "Proactive disclosure",
+              "definition": "Section 4 lists 17 categories every authority must publish on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Making a request",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Reply by the Public Information Officer (PIO)",
+              "30 days from receipt"
+            ],
+            [
+              "Information concerning life or liberty of a person",
+              "48 hours"
+            ],
+            [
+              "Application given to an Assistant PIO",
+              "5 more days (35 in all)"
+            ],
+            [
+              "Transfer to the correct public authority (Section 6(3))",
+              "Within 5 days"
+            ],
+            [
+              "Where a third party's information is involved (Section 11)",
+              "40 days"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fee",
+              "text": "**₹10** with the application under the Central rules, plus ₹2 a page for copies; **no fee** for applicants below the poverty line. If the deadline is missed, information is given free."
+            },
+            {
+              "label": "Reasons",
+              "text": "The applicant need **not give reasons** for seeking information."
+            },
+            {
+              "label": "Deemed refusal",
+              "text": "No reply within the period counts as refusal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals and penalties",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A citizen files an RTI application with a Central ministry on 1 March. No reply comes. Trace the remedies and their deadlines, and the maximum penalty if the Commission finds the delay unjustified after the information is finally supplied on 9 July.",
+          "steps": [
+            "Reply was due within 30 days: by 31 March.",
+            "First appeal: within 30 days of that date, to the First Appellate Authority, who should decide in 30 days (45 with reasons).",
+            "Second appeal: within 90 days of the appellate order or its due date, to the Central Information Commission.",
+            "Delay from 31 March to 9 July = 100 days; penalty = 100 × ₹250 = ₹25,000.",
+            "The cap is ₹25,000, so that is the maximum."
+          ],
+          "answer": "First appeal in 30 days, second appeal in 90 days; penalty ₹25,000, recovered from the PIO personally."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First appeal",
+            "definition": "To an officer senior in rank to the PIO within the same public authority, within 30 days."
+          },
+          "b": {
+            "term": "Second appeal",
+            "definition": "To the Central or State Information Commission, within 90 days."
+          },
+          "difference": "The first is internal; the second goes to an independent statutory commission.",
+          "test": "Only the Commission can impose the ₹250 a day penalty.",
+          "common_error": "Saying the appellate authority can fine the PIO."
+        }
+      ]
+    },
+    {
+      "key": "exempt",
+      "title": "Exemptions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 8(1)",
+              "text": "Information affecting sovereignty and security; forbidden by a court; breach of legislative privilege; commercial confidence and trade secrets; fiduciary information; information from foreign governments; that endangering life; that impeding investigation; Cabinet papers until the decision is taken; **personal information**."
+            },
+            {
+              "label": "Personal information",
+              "text": "The Digital Personal Data Protection Act, 2023 replaced Section 8(1)(j) so that personal information is exempt without the earlier 'larger public interest' test in that clause; Section 8(2) still allows disclosure where public interest outweighs harm."
+            },
+            {
+              "label": "Section 24",
+              "text": "Intelligence and security organisations in the Second Schedule are outside the Act, except for allegations of **corruption and human rights violations**."
+            },
+            {
+              "label": "Twenty-year rule",
+              "text": "Most exemptions lapse for events more than 20 years old."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "commission",
+      "title": "Information Commissions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Central Information Commission",
+              "text": "A Chief Information Commissioner and up to **ten** Information Commissioners, appointed by the President on the recommendation of a committee of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Cabinet Minister."
+            },
+            {
+              "label": "State Information Commissions",
+              "text": "Similar, appointed by the Governor."
+            },
+            {
+              "label": "2019 amendment",
+              "text": "Replaced the fixed five-year term and salaries equal to Election Commissioners with terms 'as prescribed by the Central Government'; the 2019 Rules fix a **three-year** term."
+            },
+            {
+              "label": "Key rulings",
+              "text": "The office of the Chief Justice of India is a public authority (2019). The Central Information Commission held national political parties to be public authorities in 2013, an order that remains unimplemented."
+            },
+            {
+              "label": "Problems",
+              "text": "Vacancies and large pendency in commissions, attacks on RTI users, and the widened personal-information exemption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Normal time limit for reply: 30 days; life or liberty: 48 hours."
+            },
+            {
+              "angle": "Maximum penalty on a PIO: ₹25,000 at ₹250 a day."
+            },
+            {
+              "angle": "Second appeal lies to: the Information Commission, within 90 days."
+            },
+            {
+              "angle": "Section exempting intelligence and security organisations: 24 (exemptions generally: Section 8)."
+            },
+            {
+              "angle": "Term of Information Commissioners after 2019: three years, set by rules."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

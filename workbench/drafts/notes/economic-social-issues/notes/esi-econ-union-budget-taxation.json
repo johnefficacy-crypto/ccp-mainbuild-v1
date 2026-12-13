@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-union-budget-taxation",
+  "title": "Union Budget and taxation: structure and the 2026-27 numbers",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "fa731497-39a6-49f8-b3ff-e0f3bb19cb96",
+    "microtopic_name": "Union Budget provisions and taxation"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 110, 112 to 117, 265 to 267",
+    "Union Budget 2026-27: Budget at a Glance and Receipt Budget",
+    "Income-tax Act, 2025; Finance Act, 2025",
+    "56th GST Council meeting decisions (September 2025)"
+  ],
+  "one_line": "The Budget is the Annual Financial Statement under Article 112, presented on 1 February; for 2026-27 it plans expenditure of about ₹53.5 lakh crore and a fiscal deficit of 4.3% of GDP.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "a112",
+      "prompt": "What does Article 112 require?",
+      "answer": "An Annual Financial Statement of estimated receipts and expenditure to be laid before both Houses each financial year.",
+      "section_key": "process"
+    },
+    {
+      "key": "date",
+      "prompt": "When is the Union Budget presented?",
+      "answer": "1 February, since 2017; the railway budget was merged with it the same year.",
+      "section_key": "process"
+    },
+    {
+      "key": "fd",
+      "prompt": "What is the fiscal deficit in the 2026-27 Budget?",
+      "answer": "4.3% of GDP.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Up to what income is no tax payable under the new regime?",
+      "answer": "₹12 lakh, through the Section 87A rebate; ₹12.75 lakh for salaried taxpayers with the ₹75,000 standard deduction.",
+      "section_key": "direct"
+    },
+    {
+      "key": "gst",
+      "prompt": "What are the main GST rates after September 2025?",
+      "answer": "5% and 18%, with a 40% rate for sin and luxury goods; changes took effect on 22 September 2025.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "itact",
+      "prompt": "When does the Income-tax Act, 2025 take effect?",
+      "answer": "1 April 2026, replacing the Income-tax Act, 1961.",
+      "section_key": "direct"
+    },
+    {
+      "key": "funds",
+      "prompt": "What are the three funds of the Government of India?",
+      "answer": "The Consolidated Fund (Article 266(1)), the Public Account (Article 266(2)) and the Contingency Fund (Article 267).",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "Constitutional process",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Document",
+              "text": "**Article 112**: the **Annual Financial Statement**, showing expenditure 'charged' on the Consolidated Fund separately from other expenditure, and revenue separately from capital."
+            },
+            {
+              "label": "Presentation",
+              "text": "By the Finance Minister on **1 February** (advanced from the last day of February in 2017, when the **railway budget was merged**). The Economic Survey is tabled the day before."
+            },
+            {
+              "label": "Stages",
+              "text": "General discussion; scrutiny of Demands for Grants by department-related committees; voting on demands in the Lok Sabha (Article 113); **Appropriation Bill** (Article 114); **Finance Bill** (Article 110, a Money Bill)."
+            },
+            {
+              "label": "Money Bill",
+              "text": "Introduced only in the Lok Sabha on the President's recommendation; the Rajya Sabha may only recommend changes within 14 days."
+            },
+            {
+              "label": "No tax without law",
+              "text": "**Article 265**."
+            },
+            {
+              "label": "Vote on account",
+              "text": "Article 116: advance grant for part of the year, used when a full budget cannot be passed, as in an election year (interim budget)."
+            },
+            {
+              "label": "Funds",
+              "text": "Consolidated Fund, Public Account and Contingency Fund (₹30,000 crore, held by the Finance Secretary for the President)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Budget term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Budget Estimates (BE)",
+              "Estimates for the coming year"
+            ],
+            [
+              "Revised Estimates (RE)",
+              "Mid-year revision for the current year"
+            ],
+            [
+              "Actuals",
+              "Audited figures for the year before"
+            ],
+            [
+              "Revenue budget",
+              "Tax and non-tax revenue; expenditure that creates no assets"
+            ],
+            [
+              "Capital budget",
+              "Borrowings, loan recoveries, disinvestment; expenditure on assets and loans"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Budget 2026-27 at a glance",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "be-expenditure",
+              "claim": "Total expenditure, Budget Estimate 2026-27",
+              "value": "About ₹53.5 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "be-fd",
+              "claim": "Fiscal deficit, Budget Estimate 2026-27",
+              "value": "4.3% of GDP; Revised Estimate 2025-26: 4.4%",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent of GDP"
+            },
+            {
+              "key": "be-capex",
+              "claim": "Capital expenditure, Budget Estimate 2026-27",
+              "value": "About ₹12.2 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "be-borrowing",
+              "claim": "Market borrowing through dated securities, Budget Estimate 2026-27",
+              "value": "Gross about ₹17.2 lakh crore; net about ₹11.7 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "On the receipts side, borrowing and other liabilities are the largest single source of each rupee, followed by income tax, GST and corporation tax. On the spending side, the States' share of taxes and interest payments are the two largest items. The Sixteenth Finance Commission's award applies from this Budget."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Budget shows total expenditure of ₹53.5 lakh crore, of which capital expenditure is ₹12.2 lakh crore and interest payments ₹14.0 lakh crore. What share goes to capital expenditure and to interest, and what is revenue expenditure?",
+          "steps": [
+            "Capital expenditure share = 12.2 / 53.5 = 22.8%.",
+            "Interest share = 14.0 / 53.5 = 26.2%.",
+            "Revenue expenditure = 53.5 − 12.2 = ₹41.3 lakh crore, of which interest is about a third."
+          ],
+          "answer": "About 23% is capital expenditure and 26% interest; revenue expenditure is ₹41.3 lakh crore (the interest figure is illustrative)."
+        }
+      ]
+    },
+    {
+      "key": "direct",
+      "title": "Direct taxes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Income slab (new regime, from 2025-26)",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "Up to ₹4 lakh",
+              "Nil"
+            ],
+            [
+              "₹4 lakh to ₹8 lakh",
+              "5%"
+            ],
+            [
+              "₹8 lakh to ₹12 lakh",
+              "10%"
+            ],
+            [
+              "₹12 lakh to ₹16 lakh",
+              "15%"
+            ],
+            [
+              "₹16 lakh to ₹20 lakh",
+              "20%"
+            ],
+            [
+              "₹20 lakh to ₹24 lakh",
+              "25%"
+            ],
+            [
+              "Above ₹24 lakh",
+              "30%"
+            ]
+          ],
+          "caption": "The new regime is the default; the old regime with deductions remains optional."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rebate",
+              "text": "Section 87A rebate makes tax **nil up to ₹12 lakh** of income (excluding special-rate income such as capital gains)."
+            },
+            {
+              "label": "Corporate tax",
+              "text": "22% for domestic companies not claiming exemptions; 15% for new manufacturing companies set up within the notified window; plus surcharge and cess."
+            },
+            {
+              "label": "Income-tax Act, 2025",
+              "text": "In force from **1 April 2026**: simpler language, fewer sections, a single **'tax year'** in place of previous year and assessment year; rates unchanged."
+            },
+            {
+              "label": "Administration",
+              "text": "Central Board of Direct Taxes; faceless assessment and appeals."
+            },
+            {
+              "label": "Trend",
+              "text": "Direct taxes are a little over half of gross tax revenue; personal income tax collections now exceed corporation tax."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indirect",
+      "title": "Indirect taxes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "GST",
+              "text": "Introduced on **1 July 2017** by the 101st Amendment; destination-based; Central GST, State GST and Integrated GST on inter-State supply."
+            },
+            {
+              "label": "Rate rationalisation",
+              "text": "The GST Council's September 2025 decision moved most goods to **5%** and **18%**, ended the 12% and 28% slabs, set **40%** for sin and luxury goods, and exempted individual life and health insurance premiums; effective **22 September 2025**. The compensation cess is being wound down."
+            },
+            {
+              "label": "Customs",
+              "text": "Levied by the Centre under the Customs Act, 1962; tariff slabs rationalised in Budget 2025-26."
+            },
+            {
+              "label": "Excise",
+              "text": "Now mainly on petroleum products and tobacco; alcohol for human consumption is taxed by States."
+            },
+            {
+              "label": "Administration",
+              "text": "Central Board of Indirect Taxes and Customs; the GST Council decides rates."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Direct tax",
+            "definition": "Burden falls on the person who pays it to the Government: income tax, corporation tax."
+          },
+          "b": {
+            "term": "Indirect tax",
+            "definition": "Collected from one person but passed on in prices: GST, customs duty."
+          },
+          "difference": "Incidence and impact coincide for direct taxes and separate for indirect taxes.",
+          "test": "Direct taxes can be progressive; indirect taxes are regressive in effect.",
+          "common_error": "Calling the cess and surcharge part of the divisible pool shared with States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Article requiring the Annual Financial Statement: 112."
+            },
+            {
+              "angle": "Date of Budget presentation: 1 February."
+            },
+            {
+              "angle": "Income up to which no tax is payable under the new regime: ₹12 lakh."
+            },
+            {
+              "angle": "Standard GST rates after September 2025: 5% and 18% (40% for sin goods)."
+            },
+            {
+              "angle": "Fund from which unforeseen expenditure is met pending Parliament's approval: Contingency Fund, Article 267."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-ease-of-doing-business-rankings",
+  "title": "Ease of doing business and reform rankings",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "5ea94c26-23cd-446f-b227-d4c886223566",
+    "microtopic_name": "Ease of doing business and reform rankings"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "World Bank, Doing Business 2020",
+    "World Bank, Business Ready (B-READY) 2024 methodology",
+    "DPIIT, Business Reforms Action Plan",
+    "Jan Vishwas (Amendment of Provisions) Act, 2023"
+  ],
+  "one_line": "India rose from 142nd to 63rd in the World Bank's Doing Business ranking between 2014 and 2019; the report was discontinued in 2021 and replaced by Business Ready (B-READY) from 2024.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rank",
+      "prompt": "What was India's rank in Doing Business 2020?",
+      "answer": "63rd of 190 economies, up from 142nd in the 2015 report.",
+      "section_key": "db"
+    },
+    {
+      "key": "stop",
+      "prompt": "When and why was Doing Business discontinued?",
+      "answer": "September 2021, after an external review found data irregularities in the 2018 and 2020 reports.",
+      "section_key": "db"
+    },
+    {
+      "key": "bready",
+      "prompt": "What replaced Doing Business?",
+      "answer": "Business Ready (B-READY), first published in October 2024, assessing ten topics under three pillars.",
+      "section_key": "db"
+    },
+    {
+      "key": "brap",
+      "prompt": "What is BRAP?",
+      "answer": "The Business Reforms Action Plan of DPIIT, which assesses and groups States and Union Territories on reform implementation since 2014.",
+      "section_key": "states"
+    },
+    {
+      "key": "janvishwas",
+      "prompt": "What did the Jan Vishwas Act, 2023 do?",
+      "answer": "Decriminalised 183 provisions in 42 Central Acts administered by 19 ministries.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "nsws",
+      "prompt": "What is the National Single Window System?",
+      "answer": "A DPIIT portal, live since September 2021, to identify and apply for Central and State approvals in one place.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "gii",
+      "prompt": "What was India's rank in the Global Innovation Index 2025?",
+      "answer": "38th of 139 economies.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why rankings matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Ease of doing business' means how simple, quick and cheap regulation makes it to start, run and close a firm. Investors use comparative rankings as a signal, and governments use them to set reform targets. India adopted the World Bank's Doing Business ranking as an explicit goal in 2014 (to reach the top 50) and built a State-level competition around it. The lesson of the following decade is twofold: targeted reform moves rankings quickly, and a ranking measures rules in a few cities rather than every firm's experience."
+        }
+      ]
+    },
+    {
+      "key": "db",
+      "title": "From Doing Business to B-READY",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report year",
+            "India's rank"
+          ],
+          "rows": [
+            [
+              "2015",
+              "142"
+            ],
+            [
+              "2017",
+              "130"
+            ],
+            [
+              "2018",
+              "100"
+            ],
+            [
+              "2019",
+              "77"
+            ],
+            [
+              "2020",
+              "63"
+            ]
+          ],
+          "caption": "World Bank Doing Business; data for India covered Delhi and Mumbai."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "Ten indicators: starting a business, construction permits, getting electricity, registering property, getting credit, protecting minority investors, paying taxes, trading across borders, enforcing contracts, resolving insolvency."
+            },
+            {
+              "label": "India's gains",
+              "text": "Largest in resolving insolvency (after the 2016 Code), construction permits and trading across borders; weakest in **enforcing contracts** (163rd) and registering property."
+            },
+            {
+              "label": "Discontinued",
+              "text": "**16 September 2021**."
+            },
+            {
+              "label": "B-READY",
+              "text": "Three pillars (regulatory framework, public services, operational efficiency) across ten topics covering a firm's life cycle; it adds labour, market competition and firm-level surveys and does not give a single aggregate rank. Coverage is being expanded in stages to about 180 economies."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "India moved from rank 142 to rank 63 among 190 economies. By how many places did it rise, and in which percentile band did it start and end (rank divided by number of economies)?",
+          "steps": [
+            "Places gained = 142 − 63 = 79.",
+            "Start: 142 / 190 = 74.7, so in the bottom 26% of economies.",
+            "End: 63 / 190 = 33.2, so within the top third."
+          ],
+          "answer": "A rise of 79 places, from the bottom quarter to the top third."
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "State-level rankings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Business Reforms Action Plan",
+              "text": "DPIIT with States since **2014**; hundreds of reform points on single-window clearance, labour, land, environment, inspections and contract enforcement, verified by feedback from users. Since 2020 States are placed in categories (top achievers, achievers, aspirers, emerging ecosystems) rather than ranked."
+            },
+            {
+              "label": "District level",
+              "text": "A district reform plan extends the exercise to local approvals."
+            },
+            {
+              "label": "LEADS",
+              "text": "Logistics Ease Across Different States, an annual index by the commerce ministry."
+            },
+            {
+              "label": "Start-up ranking",
+              "text": "DPIIT's States' Start-up Ranking."
+            },
+            {
+              "label": "Export Preparedness Index",
+              "text": "NITI Aayog."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reforms",
+      "title": "Reforms behind the numbers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Insolvency and Bankruptcy Code, 2016",
+              "text": "Time-bound resolution."
+            },
+            {
+              "label": "Goods and Services Tax, 2017",
+              "text": "One indirect tax in place of many."
+            },
+            {
+              "label": "Company law",
+              "text": "Online incorporation through the SPICe+ form; decriminalisation of minor offences under the Companies Act."
+            },
+            {
+              "label": "Jan Vishwas Act, 2023",
+              "text": "**183 provisions** in **42 Acts** decriminalised; a second Jan Vishwas Bill was introduced in 2025."
+            },
+            {
+              "label": "National Single Window System",
+              "text": "September 2021."
+            },
+            {
+              "label": "Compliance reduction",
+              "text": "Tens of thousands of compliances removed or simplified across the Centre and States; faceless tax assessment; commercial courts; labour codes in force from November 2025."
+            },
+            {
+              "label": "Budget 2025-26",
+              "text": "Announced a high-level committee for regulatory reforms in the non-financial sector and an Investment Friendliness Index of States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other global rankings examiners cite",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gii-2025",
+              "claim": "India in the Global Innovation Index 2025 (WIPO)",
+              "value": "38th of 139 economies; first among lower-middle-income economies",
+              "as_of": "2025-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Intellectual Property Organization"
+            },
+            {
+              "key": "lpi-2023",
+              "claim": "India in the World Bank Logistics Performance Index 2023",
+              "value": "38th of 139 countries",
+              "as_of": "2023-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Publisher",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Business Ready",
+              "World Bank",
+              "Business regulation and public services"
+            ],
+            [
+              "Global Innovation Index",
+              "World Intellectual Property Organization",
+              "Innovation inputs and outputs"
+            ],
+            [
+              "Logistics Performance Index",
+              "World Bank",
+              "Customs, infrastructure, shipments, tracking, timeliness"
+            ],
+            [
+              "World Competitiveness Ranking",
+              "IMD, Lausanne",
+              "Economic performance, government and business efficiency, infrastructure"
+            ],
+            [
+              "Index of Economic Freedom",
+              "Heritage Foundation",
+              "Rule of law, government size, regulatory efficiency, open markets"
+            ],
+            [
+              "Corruption Perceptions Index",
+              "Transparency International",
+              "Perceived public sector corruption"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Doing Business",
+            "definition": "World Bank's 2003 to 2020 ranking of regulation on ten indicators with a single rank."
+          },
+          "b": {
+            "term": "B-READY",
+            "definition": "Its 2024 successor: adds public services and firm surveys, covers labour and competition, and gives no single rank."
+          },
+          "difference": "Doing Business ranked laws on paper; B-READY also measures how they work in practice.",
+          "test": "A question citing rank 63 refers to Doing Business 2020.",
+          "common_error": "Quoting a current Doing Business rank for India; none exists after 2020."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's rank in Doing Business 2020: 63 (distractors: 77, 100, 142)."
+            },
+            {
+              "angle": "Organisation that published Doing Business: World Bank (distractors: IMF, WEF)."
+            },
+            {
+              "angle": "Number of provisions decriminalised by the Jan Vishwas Act, 2023: 183 in 42 Acts."
+            },
+            {
+              "angle": "Agency running BRAP and the single window: DPIIT."
+            },
+            {
+              "angle": "Publisher of the Global Innovation Index: WIPO."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

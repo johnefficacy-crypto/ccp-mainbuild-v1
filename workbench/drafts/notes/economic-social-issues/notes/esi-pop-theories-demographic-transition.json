@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-theories-demographic-transition",
+  "title": "Population theories and the demographic transition",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "2592bee0-89ec-499a-8ecc-aae6e4006afc",
+    "microtopic_name": "Population theories and demographic transition"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "T. R. Malthus, An Essay on the Principle of Population (1798)",
+    "Warren Thompson (1929) and Frank Notestein (1945) on demographic transition",
+    "National Population Policy, 2000",
+    "Economic Survey 2018-19, Chapter 7: India's Demography at 2040"
+  ],
+  "one_line": "Malthus (1798) held that population grows geometrically and food arithmetically; demographic transition theory describes the move from high to low birth and death rates, during which a demographic dividend opens.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "malthus",
+      "prompt": "What did Malthus argue?",
+      "answer": "Population tends to grow in geometric progression and food supply in arithmetic progression, so population outruns subsistence unless checked.",
+      "section_key": "malthus"
+    },
+    {
+      "key": "checks",
+      "prompt": "What are Malthus's two kinds of checks?",
+      "answer": "Positive checks that raise deaths (famine, disease, war) and preventive checks that lower births (late marriage, moral restraint).",
+      "section_key": "malthus"
+    },
+    {
+      "key": "dtt",
+      "prompt": "Who proposed demographic transition theory?",
+      "answer": "Warren Thompson (1929) and Frank Notestein (1945).",
+      "section_key": "transition"
+    },
+    {
+      "key": "stage2",
+      "prompt": "What happens in the second stage of the transition?",
+      "answer": "Death rates fall sharply while birth rates stay high, producing a population explosion.",
+      "section_key": "transition"
+    },
+    {
+      "key": "dividend",
+      "prompt": "What is the demographic dividend?",
+      "answer": "The growth potential created when the working-age share of the population rises and the dependency ratio falls.",
+      "section_key": "dividend"
+    },
+    {
+      "key": "npp",
+      "prompt": "What did the National Population Policy, 2000 aim at?",
+      "answer": "Replacement-level fertility (TFR 2.1) by 2010 and a stable population by 2045.",
+      "section_key": "india"
+    },
+    {
+      "key": "optimum",
+      "prompt": "What is the optimum theory of population?",
+      "answer": "There is a population size at which per capita income is highest; below it a country is under-populated, above it over-populated.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "malthus",
+      "title": "Malthusian theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Thomas Robert Malthus**, in his *Essay on the Principle of Population* (1798), reasoned from two postulates: food is necessary, and 'passion between the sexes' is constant. Unchecked, population doubles every 25 years (1, 2, 4, 8, 16…), while food can at best increase by a fixed amount each period (1, 2, 3, 4, 5…). Population therefore presses on subsistence and is held down by checks."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Positive checks",
+              "text": "Raise the death rate: famine, epidemics, war, 'misery and vice'."
+            },
+            {
+              "label": "Preventive checks",
+              "text": "Lower the birth rate: late marriage, celibacy, moral restraint. Malthus did not favour contraception."
+            },
+            {
+              "label": "Criticisms",
+              "text": "He did not foresee the agricultural and industrial revolutions, the opening of new lands, contraception, or the fall in fertility as incomes rise; the two ratios have no empirical basis."
+            },
+            {
+              "label": "Neo-Malthusians",
+              "text": "Accept the concern but advocate birth control; the Club of Rome's *Limits to Growth* (1972) and Paul Ehrlich's *Population Bomb* (1968) revived the argument for resources and environment."
+            },
+            {
+              "label": "Marx",
+              "text": "Saw 'surplus population' as a product of capitalism, not of nature."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A population of 10 lakh has food for 10 lakh. On Malthus's assumptions, with population doubling each 25-year period and food rising by the initial amount each period, how do the two stand after 100 years?",
+          "steps": [
+            "Four periods of 25 years.",
+            "Population: 10 → 20 → 40 → 80 → 160 lakh.",
+            "Food (in persons fed): 10 → 20 → 30 → 40 → 50 lakh.",
+            "Ratio of population to food = 160 / 50 = 3.2."
+          ],
+          "answer": "Population is 160 lakh but food supports only 50 lakh: over three people for every ration, which Malthus said positive checks would prevent."
+        }
+      ]
+    },
+    {
+      "key": "transition",
+      "title": "Demographic transition theory",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Birth rate",
+            "Death rate",
+            "Growth",
+            "Typical of"
+          ],
+          "rows": [
+            [
+              "1. High stationary",
+              "High",
+              "High and fluctuating",
+              "Slow",
+              "Pre-industrial societies; India before 1921"
+            ],
+            [
+              "2. Early expanding",
+              "High",
+              "Falling fast",
+              "Rapid ('population explosion')",
+              "India 1951 to 1981"
+            ],
+            [
+              "3. Late expanding",
+              "Falling",
+              "Low",
+              "Slowing",
+              "India since 1981"
+            ],
+            [
+              "4. Low stationary",
+              "Low",
+              "Low",
+              "Stable or zero",
+              "Western Europe, Japan, Kerala"
+            ],
+            [
+              "5. Declining (added later)",
+              "Very low, below deaths",
+              "Low",
+              "Negative",
+              "Japan, Italy, South Korea"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Death rates fall first because public health, vaccines and food security are easier to spread than a change in family-size norms. Birth rates follow as child survival improves, women are educated, children cost more to raise and old-age security no longer depends on sons."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stage 2",
+            "definition": "Death rate falls, birth rate stays high: the gap widens and population explodes."
+          },
+          "b": {
+            "term": "Stage 3",
+            "definition": "Birth rate also falls: the gap narrows and growth slows."
+          },
+          "difference": "What separates them is whether fertility has started to decline.",
+          "test": "India's decadal growth peaked at 24.8% in 1961-71 and has fallen since 1981, marking the shift to stage 3.",
+          "common_error": "Saying population falls in stage 3; it still grows, only more slowly."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's four phases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Label",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "1901 to 1921",
+              "Stagnant population",
+              "High births and deaths; 1921 the 'great divide'"
+            ],
+            [
+              "1921 to 1951",
+              "Steady growth",
+              "Mortality begins to fall"
+            ],
+            [
+              "1951 to 1981",
+              "Rapid high growth",
+              "Population explosion; growth above 2% a year"
+            ],
+            [
+              "1981 onwards",
+              "High growth with definite signs of slowing",
+              "Fertility decline; TFR 2.0 by 2019-21"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy",
+              "text": "India began the world's first national family planning programme in **1952**. The National Population Policy of 1976 raised the marriage age; the **National Population Policy, 2000** set the goals of TFR 2.1 by 2010 and a stable population by **2045**, with a voluntary, target-free approach."
+            },
+            {
+              "label": "Status",
+              "text": "Replacement fertility was reached nationally around 2020; States such as Bihar and Uttar Pradesh remain above it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dividend",
+      "title": "Demographic dividend",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Dependency ratio",
+          "latex": "DR = \\frac{\\text{Population aged 0 to 14} + \\text{Population aged 65 and above}}{\\text{Population aged 15 to 64}} \\times 100"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "In stage 3 the share of working-age people rises: fewer dependants per worker, higher savings and potentially faster growth, as East Asia showed between 1965 and 1990."
+            },
+            {
+              "label": "India's window",
+              "text": "Opened around 2005 and lasts to about 2055; the Economic Survey 2018-19 projects the working-age share to peak around **2041**."
+            },
+            {
+              "label": "Conditions",
+              "text": "Jobs, health, education and skills, and women's participation in the labour force; otherwise the dividend becomes a liability of unemployed youth."
+            },
+            {
+              "label": "Second dividend",
+              "text": "Higher savings by an ageing workforce can sustain growth if invested productively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other theories",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Optimum population (Edwin Cannan)",
+              "definition": "The population at which output per head is maximum, given resources and technology; the optimum shifts as technology improves."
+            },
+            {
+              "term": "Boserup's thesis",
+              "definition": "Population pressure stimulates agricultural innovation: 'necessity is the mother of invention', the reverse of Malthus."
+            },
+            {
+              "term": "Leibenstein's critical minimum effort",
+              "definition": "A big push is needed to break the low-income trap in which population growth absorbs small income gains."
+            },
+            {
+              "term": "Epidemiological transition",
+              "definition": "The shift in causes of death from infectious to chronic disease that accompanies the demographic transition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Author of the Essay on the Principle of Population: Malthus, 1798."
+            },
+            {
+              "angle": "Stage with falling death rate and high birth rate: stage 2."
+            },
+            {
+              "angle": "World's first national family planning programme: India, 1952."
+            },
+            {
+              "angle": "Target of the National Population Policy, 2000: stable population by 2045."
+            },
+            {
+              "angle": "Formula of the dependency ratio: dependants (0 to 14 and 65+) over working-age population."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

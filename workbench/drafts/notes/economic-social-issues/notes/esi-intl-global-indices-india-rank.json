@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-global-indices-india-rank",
+  "title": "Global indices and India's rank",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "c862456b-d22b-45b5-9150-d9d1f21eb0c6",
+    "microtopic_name": "Global indices and India's rank"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNDP, Human Development Report 2025",
+    "WIPO, Global Innovation Index 2025",
+    "World Economic Forum, Global Gender Gap Report 2025",
+    "Global Hunger Index 2025; Sustainable Development Report 2025"
+  ],
+  "one_line": "India ranks 130th of 193 on the Human Development Index (value 0.685, 2025 report), 38th on the Global Innovation Index 2025 and 131st of 148 on the Global Gender Gap Index 2025.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hdi",
+      "prompt": "What are India's HDI rank and value in the 2025 report?",
+      "answer": "Rank 130 of 193 countries and territories; value 0.685 (data for 2023), in the medium human development category.",
+      "section_key": "hdi"
+    },
+    {
+      "key": "hdi-dims",
+      "prompt": "What are the three dimensions and four indicators of the HDI?",
+      "answer": "Health (life expectancy at birth), education (expected and mean years of schooling) and standard of living (GNI per capita in PPP dollars).",
+      "section_key": "hdi"
+    },
+    {
+      "key": "gii",
+      "prompt": "What was India's rank in the Global Innovation Index 2025 and who publishes it?",
+      "answer": "38th; the World Intellectual Property Organization.",
+      "section_key": "table"
+    },
+    {
+      "key": "ggg",
+      "prompt": "What was India's rank in the Global Gender Gap Index 2025?",
+      "answer": "131st of 148 countries; published by the World Economic Forum.",
+      "section_key": "table"
+    },
+    {
+      "key": "ghi",
+      "prompt": "Who publishes the Global Hunger Index?",
+      "answer": "Concern Worldwide and Welthungerhilfe; India ranked 102nd of 123 in 2025.",
+      "section_key": "table"
+    },
+    {
+      "key": "sdg",
+      "prompt": "What was India's rank in the Sustainable Development Report 2025?",
+      "answer": "99th of 167, entering the top 100 for the first time; published by the UN Sustainable Development Solutions Network.",
+      "section_key": "table"
+    },
+    {
+      "key": "mahbub",
+      "prompt": "Who devised the HDI?",
+      "answer": "Mahbub ul Haq with Amartya Sen, for UNDP's first Human Development Report in 1990.",
+      "section_key": "hdi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How to study rankings",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions on indices ask four things: the **publisher**, the **components**, India's **latest rank** and the **top country**. Ranks change every year and the number of countries covered changes too, so a rank must always be quoted with its year. For descriptive answers, know the method of the Human Development Index and the standard criticisms of perception-based indices: small expert samples, weights chosen by the publisher, and data that lag by two or three years."
+        }
+      ]
+    },
+    {
+      "key": "hdi",
+      "title": "Human Development Index",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Publisher",
+              "text": "United Nations Development Programme, in the annual **Human Development Report** since **1990**."
+            },
+            {
+              "label": "Dimensions",
+              "text": "A long and healthy life, knowledge, and a decent standard of living; each converted to an index between 0 and 1."
+            },
+            {
+              "label": "Aggregation",
+              "text": "**Geometric mean** of the three dimension indices (since 2010)."
+            },
+            {
+              "label": "Categories",
+              "text": "Very high (0.800 and above), high (0.700 to 0.799), medium (0.550 to 0.699), low (below 0.550)."
+            },
+            {
+              "label": "Companion indices",
+              "text": "Inequality-adjusted HDI, Gender Development Index, Gender Inequality Index, Multidimensional Poverty Index (with Oxford's OPHI), and Planetary pressures-adjusted HDI."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdi-2025",
+              "claim": "India in the Human Development Report 2025 (data for 2023)",
+              "value": "Rank 130 of 193; HDI 0.685; life expectancy 72.0 years; GNI per capita about US$9,047 (2021 PPP)",
+              "as_of": "2025-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations Development Programme"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Human Development Index",
+          "latex": "HDI = (I_{health} \\times I_{education} \\times I_{income})^{1/3}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Compute an HDI from: life expectancy 72 years; expected years of schooling 13; mean years of schooling 6.9; GNI per capita US$9,047. Goalposts: life expectancy 20 to 85; expected schooling 0 to 18; mean schooling 0 to 15; income US$100 to US$75,000 in logarithms.",
+          "steps": [
+            "Health index = (72 − 20) / (85 − 20) = 0.800.",
+            "Education index = average of 13/18 = 0.722 and 6.9/15 = 0.460, that is 0.591.",
+            "Income index = (ln 9,047 − ln 100) / (ln 75,000 − ln 100) = (9.110 − 4.605) / (11.225 − 4.605) = 0.680.",
+            "HDI = (0.800 × 0.591 × 0.680)^(1/3) = (0.3215)^(1/3) = 0.685."
+          ],
+          "answer": "0.685, matching India's published value; education is the weakest of the three dimensions."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HDI",
+            "definition": "Average achievement in health, education and income."
+          },
+          "b": {
+            "term": "Inequality-adjusted HDI",
+            "definition": "HDI discounted for inequality in the distribution of each dimension."
+          },
+          "difference": "The gap between the two is the 'loss' due to inequality; India loses about 30%.",
+          "test": "If everyone had the same achievements the two would be equal.",
+          "common_error": "Saying the HDI is published by the World Bank."
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "Other indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index (edition)",
+            "Publisher",
+            "India's rank",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Global Innovation Index 2025",
+              "WIPO",
+              "38 of 139",
+              "Innovation inputs and outputs"
+            ],
+            [
+              "Global Gender Gap Index 2025",
+              "World Economic Forum",
+              "131 of 148",
+              "Economic participation, education, health, political empowerment"
+            ],
+            [
+              "Global Hunger Index 2025",
+              "Concern Worldwide and Welthungerhilfe",
+              "102 of 123",
+              "Undernourishment, child stunting, wasting and mortality"
+            ],
+            [
+              "Sustainable Development Report 2025",
+              "UN Sustainable Development Solutions Network",
+              "99 of 167",
+              "Progress on the 17 SDGs"
+            ],
+            [
+              "World Happiness Report 2025",
+              "Wellbeing Research Centre, Oxford, with Gallup and SDSN",
+              "118 of 147",
+              "Life evaluation"
+            ],
+            [
+              "World Press Freedom Index 2025",
+              "Reporters Without Borders",
+              "151 of 180",
+              "Media freedom"
+            ],
+            [
+              "Corruption Perceptions Index 2024",
+              "Transparency International",
+              "96 of 180 (score 38)",
+              "Perceived public sector corruption"
+            ],
+            [
+              "Logistics Performance Index 2023",
+              "World Bank",
+              "38 of 139",
+              "Trade logistics"
+            ],
+            [
+              "World Competitiveness Ranking 2025",
+              "IMD",
+              "41 of 69",
+              "Competitiveness"
+            ],
+            [
+              "Environmental Performance Index 2024",
+              "Yale and Columbia Universities",
+              "176 of 180",
+              "Environmental health and ecosystem vitality"
+            ],
+            [
+              "Climate Change Performance Index 2026",
+              "Germanwatch, NewClimate Institute, CAN",
+              "23",
+              "Emissions, renewables, energy use, climate policy"
+            ],
+            [
+              "Global Peace Index 2025",
+              "Institute for Economics and Peace",
+              "115 of 163",
+              "Peacefulness"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gii-ggg-2025",
+              "claim": "India in the Global Innovation Index 2025 and the Global Gender Gap Index 2025",
+              "value": "GII: 38th of 139; Gender Gap: 131st of 148",
+              "as_of": "2025-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "WIPO; World Economic Forum"
+            },
+            {
+              "key": "ghi-sdg-2025",
+              "claim": "India in the Global Hunger Index 2025 and the Sustainable Development Report 2025",
+              "value": "GHI: 102nd of 123 (score 25.8); SDG rank 99th of 167",
+              "as_of": "2025-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Concern Worldwide and Welthungerhilfe; SDSN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "domestic",
+      "title": "Indian indices built on the same idea",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NITI Aayog",
+              "text": "SDG India Index, National Multidimensional Poverty Index, State Health Index, Fiscal Health Index, Export Preparedness Index, India Innovation Index."
+            },
+            {
+              "label": "Purpose",
+              "text": "Rank States and districts to drive competitive federalism, using administrative data and national surveys."
+            },
+            {
+              "label": "Government's stance on global indices",
+              "text": "It engages with publishers on methodology and has contested the Global Hunger Index and the press freedom and democracy rankings as perception-based or reliant on small samples."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Publisher of the Human Development Report: UNDP (distractors: World Bank, WEF)."
+            },
+            {
+              "angle": "India's HDI rank in the 2025 report: 130 (distractors: 132, 134)."
+            },
+            {
+              "angle": "Publisher of the Global Gender Gap Report: World Economic Forum."
+            },
+            {
+              "angle": "Method of aggregating the HDI: geometric mean of three dimension indices."
+            },
+            {
+              "angle": "Publisher of the Global Innovation Index: WIPO; India's 2025 rank: 38."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

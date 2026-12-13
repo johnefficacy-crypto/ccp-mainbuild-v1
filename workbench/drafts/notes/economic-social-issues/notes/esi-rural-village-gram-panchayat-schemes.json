@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-village-gram-panchayat-schemes",
+  "title": "Village and gram panchayat development schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "1106691f-e920-413b-a884-59bdd7da3007",
+    "microtopic_name": "Village and Gram Panchayat development schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Saansad Adarsh Gram Yojana guidelines (Ministry of Rural Development, 2014)",
+    "Revamped Rashtriya Gram Swaraj Abhiyan guidelines (Ministry of Panchayati Raj, 2022)",
+    "Pradhan Mantri Adarsh Gram Yojana guidelines under PM-AJAY",
+    "Vibrant Villages Programme guidelines (Ministry of Home Affairs, 2023)"
+  ],
+  "one_line": "Saansad Adarsh Gram Yojana (11 October 2014) asks each MP to develop model gram panchayats through convergence without new funds; Rashtriya Gram Swaraj Abhiyan builds panchayat capacity and Gram Panchayat Development Plans guide spending.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sagy",
+      "prompt": "When was SAGY launched and what does it ask of MPs?",
+      "answer": "11 October 2014; each MP adopts gram panchayats to develop as model villages: three by 2019 and one more each year to 2024.",
+      "section_key": "sagy"
+    },
+    {
+      "key": "funds",
+      "prompt": "What funds does SAGY provide?",
+      "answer": "None of its own; it works through convergence of existing schemes, MPLADS, panchayat revenue and corporate social responsibility.",
+      "section_key": "sagy"
+    },
+    {
+      "key": "size",
+      "prompt": "What population should a SAGY panchayat have?",
+      "answer": "3,000 to 5,000 in plains and 1,000 to 3,000 in hilly, tribal and difficult areas.",
+      "section_key": "sagy"
+    },
+    {
+      "key": "rgsa",
+      "prompt": "What is RGSA?",
+      "answer": "Rashtriya Gram Swaraj Abhiyan: the scheme to strengthen panchayati raj institutions through training, infrastructure and e-governance; revamped for 2022-23 to 2025-26.",
+      "section_key": "panchayat"
+    },
+    {
+      "key": "gpdp",
+      "prompt": "What is a GPDP?",
+      "answer": "The Gram Panchayat Development Plan, prepared annually by the Gram Sabha for economic development and social justice using all available resources.",
+      "section_key": "panchayat"
+    },
+    {
+      "key": "pmagy",
+      "prompt": "Which villages does PM Adarsh Gram Yojana cover?",
+      "answer": "Villages with a Scheduled Caste population of 40% or more (earlier over 50%) and total population of 500 or more; gap-filling funds of ₹20 lakh per village.",
+      "section_key": "others"
+    },
+    {
+      "key": "vvp",
+      "prompt": "What is the Vibrant Villages Programme?",
+      "answer": "A 2023 scheme of ₹4,800 crore for comprehensive development of villages along the northern border in 19 districts.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The village as the unit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most rural schemes are sectoral: each ministry delivers its own service. Village-level development schemes take the **gram panchayat** as the unit and ask what a whole village needs, then **converge** the sectoral schemes on it. They rest on the constitutional mandate of **Article 243G**, which lets States empower panchayats to plan for economic development and social justice on the 29 subjects of the Eleventh Schedule."
+        }
+      ]
+    },
+    {
+      "key": "sagy",
+      "title": "Saansad Adarsh Gram Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**11 October 2014**, the birth anniversary of Jayaprakash Narayan; Ministry of Rural Development."
+            },
+            {
+              "label": "Idea",
+              "text": "Each **Member of Parliament** guides the development of selected gram panchayats as **Adarsh Grams**, a demonstration for neighbouring villages. The goal was three by March 2019 and five more by 2024."
+            },
+            {
+              "label": "Choice",
+              "text": "A Lok Sabha member picks a panchayat in the constituency; a Rajya Sabha member one in the State of election; nominated members anywhere. **Not the MP's own village or that of the spouse.**"
+            },
+            {
+              "label": "Size",
+              "text": "**3,000 to 5,000** people in plains; **1,000 to 3,000** in hilly, tribal and difficult areas."
+            },
+            {
+              "label": "Method",
+              "text": "A **Village Development Plan** prepared with the community under the District Collector; **no separate budget**; resources from convergence of Central and State schemes, **MPLADS**, the panchayat's own revenue, Finance Commission grants and corporate social responsibility."
+            },
+            {
+              "label": "Values",
+              "text": "Beyond infrastructure: personal, human, social and economic development, including hygiene, education, and people's participation."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "If all 543 Lok Sabha members and 245 Rajya Sabha members had adopted the full number of gram panchayats under SAGY by 2024, how many Adarsh Grams would there be, and what share of about 2.55 lakh gram panchayats is that?",
+          "steps": [
+            "Members = 543 + 245 = 788.",
+            "Each adopts 3 by 2019 and 5 more by 2024: 8 panchayats.",
+            "Total = 788 × 8 = 6,304.",
+            "Share = 6,304 / 2,55,000 = about 2.5%."
+          ],
+          "answer": "About 6,300 panchayats, or 2.5% of the total: SAGY was meant to demonstrate, not to cover every village. Actual adoption fell well short of this number."
+        }
+      ]
+    },
+    {
+      "key": "panchayat",
+      "title": "Strengthening panchayats",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme or tool",
+            "Ministry",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Rashtriya Gram Swaraj Abhiyan",
+              "Panchayati Raj",
+              "Launched 2018; revamped for 2022-23 to 2025-26 with ₹5,911 crore: training of elected representatives, panchayat buildings, computers, institutional support, awards"
+            ],
+            [
+              "Gram Panchayat Development Plan",
+              "Panchayati Raj",
+              "Annual plan by the Gram Sabha; prepared in the People's Plan Campaign from 2 October; uploaded on eGramSwaraj"
+            ],
+            [
+              "Localisation of Sustainable Development Goals",
+              "Panchayati Raj",
+              "Nine themes, such as poverty-free, healthy, child-friendly, water-sufficient, clean and green, and women-friendly village; the Panchayat Advancement Index scores panchayats on them"
+            ],
+            [
+              "eGramSwaraj and online audit",
+              "Panchayati Raj",
+              "Planning, accounting and payment through the Public Financial Management System; audit of Finance Commission grants"
+            ],
+            [
+              "SVAMITVA",
+              "Panchayati Raj",
+              "Property cards for village inhabited areas"
+            ],
+            [
+              "Mission Antyodaya",
+              "Rural Development",
+              "Annual survey and ranking of gram panchayats to guide convergence"
+            ],
+            [
+              "Finance Commission grants",
+              "Finance",
+              "Untied and tied grants direct to panchayats; tied grants for water and sanitation"
+            ],
+            [
+              "National Panchayat Awards",
+              "Panchayati Raj",
+              "Given on 24 April for performance on the nine themes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other village development schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Villages",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Pradhan Mantri Adarsh Gram Yojana",
+              "2009-10",
+              "SC population of 40% or more",
+              "Now a component of PM-AJAY (2021-22); gap-filling of ₹20 lakh per village on 50 monitorable indicators"
+            ],
+            [
+              "Pradhan Mantri Adi Adarsh Gram Yojana",
+              "2021-22",
+              "About 36,000 villages with at least 50% ST population",
+              "Gap-filling of about ₹20 lakh per village; now aligned with the Dharti Aaba saturation scheme"
+            ],
+            [
+              "Vibrant Villages Programme",
+              "February 2023",
+              "Northern border villages in Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh",
+              "₹4,800 crore: roads, livelihoods, tourism and services to stop out-migration; a second phase for other land borders was approved in 2025"
+            ],
+            [
+              "Rurban Mission",
+              "2016",
+              "300 clusters",
+              "Urban amenities in village clusters"
+            ],
+            [
+              "BharatNet",
+              "2011; amended 2023",
+              "All gram panchayats and villages",
+              "Optical fibre broadband"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rgsa-outlay",
+              "claim": "Revamped Rashtriya Gram Swaraj Abhiyan outlay, 2022-23 to 2025-26",
+              "value": "₹5,911 crore (Central share ₹3,700 crore)",
+              "as_of": "2022-04-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Panchayati Raj"
+            },
+            {
+              "key": "vvp-outlay",
+              "claim": "Vibrant Villages Programme (first phase) outlay",
+              "value": "₹4,800 crore for 2022-23 to 2025-26",
+              "as_of": "2023-02-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Saansad Adarsh Gram Yojana",
+            "definition": "MP-led model village scheme with no dedicated funds; any gram panchayat of suitable size."
+          },
+          "b": {
+            "term": "PM Adarsh Gram Yojana",
+            "definition": "Scheme for villages with a high Scheduled Caste population, with gap-filling funds per village."
+          },
+          "difference": "SAGY is about leadership and convergence; PMAGY is targeted at SC-majority villages with money.",
+          "test": "A named MP and no budget indicate SAGY; '40% SC population' indicates PMAGY.",
+          "common_error": "Saying SAGY gives each adopted village a fixed Central grant."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SAGY",
+              "text": "Uneven interest among MPs and falling adoption in later phases; without funds, results depended on the Collector and convergence; studies found gains in infrastructure but little change in many villages."
+            },
+            {
+              "label": "Panchayat planning",
+              "text": "Plans are often wish-lists of works; quality improves where panchayats have staff, data and own revenue."
+            },
+            {
+              "label": "Direction",
+              "text": "Thematic, outcome-based plans tied to the Sustainable Development Goals, with indices and awards to drive competition among panchayats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of Saansad Adarsh Gram Yojana: 11 October 2014."
+            },
+            {
+              "angle": "Dedicated funds under SAGY: none; it relies on convergence."
+            },
+            {
+              "angle": "Scheme for capacity building of panchayats: Rashtriya Gram Swaraj Abhiyan."
+            },
+            {
+              "angle": "Ministry running the Vibrant Villages Programme: Home Affairs."
+            },
+            {
+              "angle": "SC population threshold under PM Adarsh Gram Yojana: 40%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

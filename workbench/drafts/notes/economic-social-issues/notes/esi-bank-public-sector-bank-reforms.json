@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-public-sector-bank-reforms",
+  "title": "Public sector bank reforms: nationalisation to consolidation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "65c6b4bb-b6fc-4351-a9ea-e09a179d12da",
+    "microtopic_name": "Public sector bank reforms"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Companies (Acquisition and Transfer of Undertakings) Acts, 1970 and 1980",
+    "Reports of the Committee on the Financial System (1991) and on Banking Sector Reforms (1998), chaired by M. Narasimham",
+    "Report of the Committee to Review Governance of Boards of Banks in India (P. J. Nayak, 2014)",
+    "Department of Financial Services: Indradhanush plan (2015); EASE Reforms Index"
+  ],
+  "one_line": "Reform of public sector banks has run from nationalisation (1969, 1980) through the Narasimham committees, Indradhanush (2015), recapitalisation and the mergers that cut their number from 27 to 12 by April 2020.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nat",
+      "prompt": "When were banks nationalised and how many?",
+      "answer": "14 banks on 19 July 1969 (deposits of ₹50 crore or more) and 6 banks on 15 April 1980 (₹200 crore or more).",
+      "section_key": "history"
+    },
+    {
+      "key": "count",
+      "prompt": "How many public sector banks are there after the 2020 mergers?",
+      "answer": "12, down from 27 in 2017.",
+      "section_key": "consolidation"
+    },
+    {
+      "key": "indra",
+      "prompt": "What was Indradhanush?",
+      "answer": "A seven-point plan of August 2015: appointments, Bank Board Bureau, capitalisation, de-stressing, empowerment, framework of accountability and governance reforms.",
+      "section_key": "governance"
+    },
+    {
+      "key": "fsib",
+      "prompt": "Which body recommends whole-time directors of public sector banks?",
+      "answer": "The Financial Services Institutions Bureau, which replaced the Bank Board Bureau on 1 July 2022.",
+      "section_key": "governance"
+    },
+    {
+      "key": "recap",
+      "prompt": "What recapitalisation was announced in October 2017?",
+      "answer": "₹2.11 lakh crore, of which ₹1.35 lakh crore through recapitalisation bonds.",
+      "section_key": "capital"
+    },
+    {
+      "key": "fourr",
+      "prompt": "What are the 4Rs?",
+      "answer": "Recognition, resolution, recapitalisation and reforms.",
+      "section_key": "capital"
+    },
+    {
+      "key": "nayak",
+      "prompt": "What did the P. J. Nayak Committee recommend?",
+      "answer": "Transfer the Government's shares to a Bank Investment Company, cut its stake below 50%, and set up a Bank Board Bureau for appointments.",
+      "section_key": "governance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "From nationalisation to reform",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1955",
+              "Imperial Bank of India becomes the State Bank of India"
+            ],
+            [
+              "1969",
+              "14 banks with deposits of ₹50 crore or more nationalised on 19 July"
+            ],
+            [
+              "1980",
+              "6 more banks with deposits of ₹200 crore or more nationalised on 15 April"
+            ],
+            [
+              "1991",
+              "Narasimham Committee I: lower SLR and CRR, interest rate deregulation, prudential norms, new private banks, a four-tier structure"
+            ],
+            [
+              "1998",
+              "Narasimham Committee II: stronger capital, mergers of strong banks, narrow banking for weak banks, asset reconstruction companies, lower government holding"
+            ],
+            [
+              "2014",
+              "P. J. Nayak Committee on governance of bank boards"
+            ],
+            [
+              "2015",
+              "Indradhanush; asset quality review by RBI"
+            ],
+            [
+              "2016",
+              "Insolvency and Bankruptcy Code; Bank Board Bureau begins"
+            ],
+            [
+              "2017 to 2020",
+              "Recapitalisation and three rounds of mergers"
+            ],
+            [
+              "2021",
+              "National Asset Reconstruction Company for legacy bad loans"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nationalisation spread branches into rural areas and mobilised savings, but directed lending, weak governance and political interference left the banks with low profitability and, after the credit boom of 2008 to 2014, a large stock of bad loans."
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Governance reforms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indradhanush, August 2015",
+              "text": "Seven elements (A to G): **A**ppointments (splitting the posts of chairman and managing director), **B**ank Board Bureau, **C**apitalisation, **D**e-stressing, **E**mpowerment, **F**ramework of accountability, **G**overnance reforms."
+            },
+            {
+              "label": "Bank Board Bureau to FSIB",
+              "text": "The Bureau began work in April 2016 to recommend heads of public sector banks. It was replaced on **1 July 2022** by the **Financial Services Institutions Bureau**, which also covers public sector insurers and financial institutions."
+            },
+            {
+              "label": "EASE",
+              "text": "Enhanced Access and Service Excellence, an annual reform agenda and index for public sector banks since 2018, run through the Indian Banks' Association."
+            },
+            {
+              "label": "Prompt Corrective Action",
+              "text": "RBI's framework restricting weak banks; eleven public sector banks were under it in 2018, and all have since exited."
+            },
+            {
+              "label": "Ownership rule",
+              "text": "Government holding cannot fall below 51% under the nationalisation Acts; FDI in public sector banks is capped at 20%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capital",
+      "title": "Cleaning up and recapitalising",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "4R strategy",
+              "text": "**Recognition** of stressed assets transparently, **resolution** and recovery, **recapitalisation**, and **reforms**."
+            },
+            {
+              "label": "Recapitalisation",
+              "text": "**₹2.11 lakh crore** announced in **October 2017**: ₹1.35 lakh crore of recapitalisation bonds and the rest from the budget and markets. In all, over ₹3 lakh crore was infused between 2016-17 and 2020-21."
+            },
+            {
+              "label": "Bad bank",
+              "text": "National Asset Reconstruction Company Limited (2021), majority-owned by public sector banks, with a Government guarantee of ₹30,600 crore on its security receipts; India Debt Resolution Company manages the assets."
+            },
+            {
+              "label": "Result",
+              "text": "The gross NPA ratio of public sector banks fell from a peak of about 14.6% in March 2018 to under 3% by March 2025, and the banks returned to record profits."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "psb-profit-fy25",
+              "claim": "Aggregate net profit of public sector banks, 2024-25",
+              "value": "About ₹1.78 lakh crore, a record at the time",
+              "as_of": "2025-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "psb-count",
+              "claim": "Number of public sector banks",
+              "value": "12",
+              "as_of": "2020-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "consolidation",
+      "title": "Consolidation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Effective",
+            "Merger",
+            "Anchor bank"
+          ],
+          "rows": [
+            [
+              "1 April 2017",
+              "Five associate banks and Bharatiya Mahila Bank",
+              "State Bank of India"
+            ],
+            [
+              "1 April 2019",
+              "Vijaya Bank and Dena Bank",
+              "Bank of Baroda"
+            ],
+            [
+              "1 April 2020",
+              "Oriental Bank of Commerce and United Bank of India",
+              "Punjab National Bank"
+            ],
+            [
+              "1 April 2020",
+              "Syndicate Bank",
+              "Canara Bank"
+            ],
+            [
+              "1 April 2020",
+              "Andhra Bank and Corporation Bank",
+              "Union Bank of India"
+            ],
+            [
+              "1 April 2020",
+              "Allahabad Bank",
+              "Indian Bank"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "There were 27 public sector banks in early 2017 (SBI, its five associates, Bharatiya Mahila Bank and 20 others, counting IDBI Bank). Trace the count to April 2020.",
+          "steps": [
+            "2017: SBI absorbs five associates and Bharatiya Mahila Bank: 27 − 6 = 21.",
+            "January 2019: IDBI Bank is reclassified as a private bank after LIC takes 51%: 21 − 1 = 20.",
+            "April 2019: Vijaya and Dena merge into Bank of Baroda: 20 − 2 = 18.",
+            "April 2020: ten banks become four, removing six: 18 − 6 = 12."
+          ],
+          "answer": "12 public sector banks from 1 April 2020."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Budget of 2021-22 announced privatisation of two public sector banks, which has not been carried out; strategic sale of IDBI Bank is in process. Regional rural banks sponsored by these banks were consolidated to 28 in 2025."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Merger",
+            "definition": "Two or more public sector banks combine; ownership stays with the Government."
+          },
+          "b": {
+            "term": "Privatisation",
+            "definition": "Government sells control, bringing its stake below 51%; needs amendment of the nationalisation Acts."
+          },
+          "difference": "A merger changes the number of banks; privatisation changes the owner.",
+          "test": "The 2017 to 2020 changes were all mergers.",
+          "common_error": "Counting IDBI Bank among the 12 public sector banks."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of banks nationalised in 1969 and 1980: 14 and 6."
+            },
+            {
+              "angle": "Public sector banks after April 2020: 12 (distractors: 10, 19, 21)."
+            },
+            {
+              "angle": "Body that replaced the Bank Board Bureau: FSIB, from 1 July 2022."
+            },
+            {
+              "angle": "Bank merged into Canara Bank: Syndicate Bank; into Indian Bank: Allahabad Bank."
+            },
+            {
+              "angle": "Committee that proposed a Bank Investment Company: P. J. Nayak."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

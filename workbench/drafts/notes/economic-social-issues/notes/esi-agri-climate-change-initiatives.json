@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-climate-change-initiatives",
+  "title": "Climate change and agriculture: NICRA, NMSA and adaptation funds",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "8bf48843-7b68-4295-9097-6087e269eb01",
+    "microtopic_name": "Climate change initiatives in agriculture"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Action Plan on Climate Change (2008)",
+    "ICAR, National Innovations in Climate Resilient Agriculture (NICRA) programme documents",
+    "India's Fourth Biennial Update Report to the UNFCCC (December 2024)",
+    "India's Updated Nationally Determined Contribution (August 2022)"
+  ],
+  "one_line": "Agriculture causes about 13.7% of India's greenhouse gas emissions and is highly exposed to warming; NICRA (ICAR, 2011), the National Mission for Sustainable Agriculture and the NABARD-run adaptation fund are the core responses.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "napcc",
+      "prompt": "When was the National Action Plan on Climate Change released and how many missions has it?",
+      "answer": "30 June 2008; eight national missions, one of which is the National Mission for Sustainable Agriculture.",
+      "section_key": "framework"
+    },
+    {
+      "key": "nicra",
+      "prompt": "What is NICRA and who runs it?",
+      "answer": "National Innovations in Climate Resilient Agriculture, a network project of ICAR launched in February 2011.",
+      "section_key": "nicra"
+    },
+    {
+      "key": "share",
+      "prompt": "What share of India's greenhouse gas emissions comes from agriculture?",
+      "answer": "About 13.7% in 2020 (Fourth Biennial Update Report), second after energy at about 75.7%.",
+      "section_key": "emissions"
+    },
+    {
+      "key": "risk",
+      "prompt": "How many districts did ICAR's risk assessment find vulnerable to climate change?",
+      "answer": "310 of 651 mainly agricultural districts: 109 'very high' and 201 'high' risk.",
+      "section_key": "nicra"
+    },
+    {
+      "key": "nafcc",
+      "prompt": "Which institution is the National Implementing Entity for the National Adaptation Fund for Climate Change?",
+      "answer": "NABARD; the fund was set up in August 2015.",
+      "section_key": "funds"
+    },
+    {
+      "key": "ndc",
+      "prompt": "What are India's 2030 targets in the updated NDC?",
+      "answer": "Cut emissions intensity of GDP by 45% from 2005 levels and have about 50% of installed power capacity from non-fossil sources.",
+      "section_key": "framework"
+    },
+    {
+      "key": "yield",
+      "prompt": "What yield loss does ICAR project for rain-fed rice without adaptation?",
+      "answer": "20% by 2050 and 47% by 2080.",
+      "section_key": "impact"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Agriculture as victim and source",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture stands on both sides of the climate problem. It is a **victim**: over half of the net sown area is rain-fed, and heat, erratic monsoon and extreme events cut yields. It is also a **source** of methane and nitrous oxide. Indian policy therefore stresses **adaptation** (resilient varieties, water management, insurance) first and treats mitigation in farming as a co-benefit, a position India maintains in UN climate negotiations."
+        }
+      ]
+    },
+    {
+      "key": "impact",
+      "title": "Projected impact",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Yield change by 2050",
+            "By 2080"
+          ],
+          "rows": [
+            [
+              "Rain-fed rice",
+              "−20%",
+              "−47%"
+            ],
+            [
+              "Irrigated rice",
+              "−3.5%",
+              "−5%"
+            ],
+            [
+              "Wheat",
+              "−19.3%",
+              "−40%"
+            ],
+            [
+              "Kharif maize",
+              "−18%",
+              "−23%"
+            ]
+          ],
+          "caption": "ICAR projections under NICRA in the absence of adaptation measures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Losses come through heat stress at grain filling (the March 2022 heatwave cut wheat output), shifting rainfall, more pests and lower nutritional quality of grain."
+        }
+      ]
+    },
+    {
+      "key": "emissions",
+      "title": "Emissions from agriculture",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ghg-agri",
+              "claim": "Share of agriculture in India's gross GHG emissions, 2020 (Fourth Biennial Update Report)",
+              "value": "13.72%; energy 75.66%, industrial processes 8.06%, waste 2.56%",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Enteric fermentation",
+              "text": "Methane from the digestion of cattle and buffalo; the largest farm source."
+            },
+            {
+              "label": "Rice cultivation",
+              "text": "Methane from flooded paddy fields."
+            },
+            {
+              "label": "Agricultural soils",
+              "text": "Nitrous oxide from nitrogen fertiliser."
+            },
+            {
+              "label": "Residue burning and manure management",
+              "text": "Smaller shares, but residue burning is a major air-pollution source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "framework",
+      "title": "Policy framework",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Action Plan on Climate Change (NAPCC)**, released on **30 June 2008**, has eight missions. The **National Mission for Sustainable Agriculture (NMSA)**, operational from 2014-15, covers rain-fed area development, soil health, water-use efficiency and agroforestry. India's **updated NDC (August 2022)** commits to a 45% cut in emissions intensity by 2030 from 2005, about 50% non-fossil power capacity by 2030 and **net zero by 2070**. The Fourth Biennial Update Report records a 36% fall in emissions intensity between 2005 and 2020."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "India's emissions intensity of GDP in 2005 is taken as 100. The NDC target is a 45% cut by 2030, and a 36% cut was recorded by 2020. How much further must intensity fall, in index points and as a percentage of the 2020 level?",
+          "steps": [
+            "Target level in 2030 = 100 − 45 = 55.",
+            "Level in 2020 = 100 − 36 = 64.",
+            "Further fall needed = 64 − 55 = 9 index points.",
+            "As a share of the 2020 level = 9 / 64 = 14.1%."
+          ],
+          "answer": "Nine index points, or about 14% below the 2020 intensity, between 2020 and 2030."
+        }
+      ]
+    },
+    {
+      "key": "nicra",
+      "title": "NICRA",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**February 2011**, Indian Council of Agricultural Research."
+            },
+            {
+              "label": "Components",
+              "text": "Strategic research on adaptation and mitigation; technology demonstration on farmers' fields through Krishi Vigyan Kendras in climatically vulnerable districts; capacity building; sponsored and competitive grants."
+            },
+            {
+              "label": "Risk assessment",
+              "text": "District-level assessment of **651** mainly agricultural districts found **310** vulnerable: **109 'very high'** and **201 'high'** risk."
+            },
+            {
+              "label": "Outputs",
+              "text": "Climate-resilient villages, district agriculture contingency plans, and stress-tolerant varieties. In **August 2024** the Prime Minister released **109** high-yielding, climate-resilient and biofortified varieties of 61 crops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Funds and allied schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NAFCC",
+              "text": "National Adaptation Fund for Climate Change, **August 2015**; **NABARD** is the National Implementing Entity; funds State adaptation projects in agriculture, water and forestry."
+            },
+            {
+              "label": "Global funds",
+              "text": "NABARD is also the accredited national entity for the Adaptation Fund and the Green Climate Fund."
+            },
+            {
+              "label": "Crop residue management",
+              "text": "Central scheme since 2018-19 subsidising machines such as the Happy Seeder in Punjab, Haryana, Uttar Pradesh and Delhi."
+            },
+            {
+              "label": "Practices promoted",
+              "text": "Direct seeded rice, alternate wetting and drying, zero tillage, micro-irrigation, neem-coated urea, agroforestry, millets (2023 was the International Year of Millets)."
+            },
+            {
+              "label": "Carbon markets",
+              "text": "A framework for a voluntary carbon market in agriculture was issued in January 2024; the Green Credit Programme was notified in October 2023."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adaptation",
+            "definition": "Adjusting farming to actual or expected climate so that damage is reduced."
+          },
+          "b": {
+            "term": "Mitigation",
+            "definition": "Reducing emissions or increasing carbon sinks so that warming itself is limited."
+          },
+          "difference": "Adaptation treats the effect; mitigation treats the cause.",
+          "test": "A drought-tolerant variety is adaptation; alternate wetting and drying to cut methane is mitigation.",
+          "common_error": "Listing NAFCC as a mitigation fund."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency implementing NICRA: ICAR (distractors: NABARD, IMD, MoEFCC)."
+            },
+            {
+              "angle": "National Implementing Entity for NAFCC: NABARD (distractors: SIDBI, IREDA)."
+            },
+            {
+              "angle": "Number of NAPCC missions: eight; year: 2008."
+            },
+            {
+              "angle": "Largest source of agricultural methane in India: enteric fermentation (distractor: rice cultivation)."
+            },
+            {
+              "angle": "India's net zero year: 2070; emissions intensity target: 45% by 2030 over 2005."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

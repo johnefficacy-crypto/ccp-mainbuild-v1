@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-mdb-imf",
+  "title": "Multilateral development banks and the IMF",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "8aed2166-9ae9-4125-8e4b-ca0c82bd3f27",
+    "microtopic_name": "Multilateral development banks and the IMF"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IMF Articles of Agreement; IMF quota and governance fact sheets",
+    "World Bank Group: IBRD Articles of Agreement; IDA, IFC, MIGA, ICSID conventions",
+    "Agreement Establishing the Asian Development Bank (1966)",
+    "AIIB Articles of Agreement (2015); Agreement on the New Development Bank (Fortaleza, 2014)"
+  ],
+  "one_line": "The IMF (191 members) lends for balance of payments support and the World Bank Group for development; India is the second-largest shareholder of the AIIB and a founder of the New Development Bank.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "bw",
+      "prompt": "When and where were the IMF and World Bank conceived?",
+      "answer": "At the Bretton Woods conference, New Hampshire, in July 1944.",
+      "section_key": "context"
+    },
+    {
+      "key": "imf-quota",
+      "prompt": "What is India's quota share in the IMF?",
+      "answer": "About 2.75%, the eighth largest.",
+      "section_key": "imf"
+    },
+    {
+      "key": "sdr",
+      "prompt": "Which currencies are in the SDR basket?",
+      "answer": "US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+      "section_key": "imf"
+    },
+    {
+      "key": "wbg",
+      "prompt": "Which five institutions form the World Bank Group?",
+      "answer": "IBRD, IDA, IFC, MIGA and ICSID; India is not a member of ICSID.",
+      "section_key": "wb"
+    },
+    {
+      "key": "adb",
+      "prompt": "Where is the ADB headquartered and when was it founded?",
+      "answer": "Manila; 1966.",
+      "section_key": "regional"
+    },
+    {
+      "key": "aiib",
+      "prompt": "What is India's position in the AIIB?",
+      "answer": "Second-largest shareholder after China and one of the largest borrowers; the bank is headquartered in Beijing and began in 2016.",
+      "section_key": "regional"
+    },
+    {
+      "key": "ndb",
+      "prompt": "Where is the New Development Bank and who founded it?",
+      "answer": "Shanghai; the five BRICS countries with equal shares, under the 2014 Fortaleza agreement.",
+      "section_key": "regional"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two kinds of institution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The post-war financial order created at **Bretton Woods (1944)** has two pillars. The **International Monetary Fund** looks after the international monetary system: exchange stability, surveillance of members' policies and short-to-medium-term loans to countries with balance of payments problems. The **World Bank** and the regional **multilateral development banks** lend long-term for development projects and policy reform. Both are owned by member governments, with voting power tied to capital subscribed. The IMF's quotas, SDRs and facilities are treated in detail in the economics note; here the emphasis is on the institutions side by side and India's position."
+        }
+      ]
+    },
+    {
+      "key": "imf",
+      "title": "International Monetary Fund",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Basics",
+              "text": "Began operations in 1947; headquarters Washington DC; **191 members**; headed by a Managing Director, by convention a European."
+            },
+            {
+              "label": "Quota",
+              "text": "A member's quota decides its subscription, its access to loans and its votes. India's share is about **2.75%** (eighth); the United States holds about 17.4%, enough to veto decisions needing 85%."
+            },
+            {
+              "label": "Special Drawing Right",
+              "text": "An international reserve asset created in 1969; valued against a basket of **five currencies**, reviewed every five years (weights from 2022: dollar 43.38%, euro 29.31%, renminbi 12.28%, yen 7.59%, pound 7.44%)."
+            },
+            {
+              "label": "Lending",
+              "text": "Stand-By Arrangement, Extended Fund Facility, Rapid Financing Instrument, Flexible Credit Line; concessional lending through the Poverty Reduction and Growth Trust; the Resilience and Sustainability Trust (2022)."
+            },
+            {
+              "label": "Surveillance",
+              "text": "Annual Article IV consultations; the World Economic Outlook, Global Financial Stability Report and Fiscal Monitor."
+            },
+            {
+              "label": "India and the IMF",
+              "text": "India is a founder member; it borrowed in 1981 and 1991 and has been a creditor since; the Finance Minister is Governor and the RBI Governor is Alternate Governor."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imf-quota",
+              "claim": "India's quota share in the IMF",
+              "value": "About 2.75% (eighth largest); voting share about 2.63%",
+              "as_of": "2023-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "sdr-basket",
+              "claim": "SDR basket weights (2022 review)",
+              "value": "US dollar 43.38%, euro 29.31%, renminbi 12.28%, yen 7.59%, pound 7.44%",
+              "as_of": "2022-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-07-31",
+              "institution": "International Monetary Fund"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wb",
+      "title": "World Bank Group",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "International Bank for Reconstruction and Development (IBRD)",
+              "1944",
+              "Loans to middle-income and creditworthy low-income countries; raises funds by issuing bonds"
+            ],
+            [
+              "International Development Association (IDA)",
+              "1960",
+              "Concessional credits and grants to the poorest countries; funded by donor replenishments. India graduated from IDA borrowing in 2014 and is now a donor"
+            ],
+            [
+              "International Finance Corporation (IFC)",
+              "1956",
+              "Lends to and invests in the private sector"
+            ],
+            [
+              "Multilateral Investment Guarantee Agency (MIGA)",
+              "1988",
+              "Political risk insurance for foreign investors"
+            ],
+            [
+              "International Centre for Settlement of Investment Disputes (ICSID)",
+              "1966",
+              "Arbitration of investor-State disputes; India is not a member"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "'The World Bank' strictly means IBRD and IDA together. Headquarters are in Washington DC; the President is by convention an American nominee. India is among the Bank's largest cumulative borrowers, and the Bank's Country Partnership Framework sets its lending priorities in India."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IMF",
+            "definition": "Monetary institution: short-to-medium-term balance of payments support to governments, with policy conditions."
+          },
+          "b": {
+            "term": "World Bank",
+            "definition": "Development institution: long-term project and policy loans for poverty reduction and growth."
+          },
+          "difference": "The Fund stabilises; the Bank develops.",
+          "test": "A loan for a rural roads project is from the Bank; a loan in a currency crisis is from the Fund.",
+          "common_error": "Saying SDRs are issued by the World Bank."
+        }
+      ]
+    },
+    {
+      "key": "regional",
+      "title": "Regional and new development banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bank",
+            "Founded",
+            "Headquarters",
+            "Notes for India"
+          ],
+          "rows": [
+            [
+              "Asian Development Bank",
+              "1966",
+              "Manila",
+              "Japan and the United States are the largest shareholders; India is a founding member, the fourth-largest shareholder and a leading borrower"
+            ],
+            [
+              "Asian Infrastructure Investment Bank",
+              "2016",
+              "Beijing",
+              "China holds the largest share; India is second; over 100 members"
+            ],
+            [
+              "New Development Bank",
+              "2015",
+              "Shanghai",
+              "Founded by BRICS with equal shares; membership since widened to countries such as Bangladesh, the UAE and Egypt; India's regional office is in GIFT City"
+            ],
+            [
+              "African Development Bank",
+              "1964",
+              "Abidjan",
+              "India is a non-regional member"
+            ],
+            [
+              "European Bank for Reconstruction and Development",
+              "1991",
+              "London",
+              "India became a member in 2018"
+            ],
+            [
+              "International Fund for Agricultural Development",
+              "1977",
+              "Rome",
+              "UN specialised agency and financial institution for rural poverty; India is a founder member"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank has 100 units of voting power. Decisions on changing its capital need a 75% special majority. Shareholder A holds 26.5% of votes and shareholder B 7.6%. Can A alone block such a decision? Can B?",
+          "steps": [
+            "A decision passes only with at least 75% in favour, so 25.01% opposed is enough to block.",
+            "A's 26.5% exceeds 25%: A alone can block.",
+            "B's 7.6% is below 25%: B cannot block alone and would need allies holding a further 17.4%."
+          ],
+          "answer": "A has an effective veto on special-majority decisions; B does not. This mirrors China's position in the AIIB and the United States' 85% rule in the IMF."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Reform debates",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Voice",
+              "text": "Emerging economies are under-represented relative to their weight; the IMF's 16th quota review (2023) raised quotas by 50% without changing shares."
+            },
+            {
+              "label": "Bigger and better banks",
+              "text": "India's G20 presidency commissioned an expert group (N. K. Singh and Lawrence Summers) that called for tripling sustainable lending by 2030 and adding global public goods to mandates."
+            },
+            {
+              "label": "Capital adequacy",
+              "text": "Balance-sheet measures let the banks lend more against existing capital."
+            },
+            {
+              "label": "Conditionality",
+              "text": "Criticised as intrusive; programmes now include social spending floors."
+            },
+            {
+              "label": "Debt",
+              "text": "The G20 Common Framework for debt treatment of low-income countries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Conference that created the IMF and World Bank: Bretton Woods, 1944."
+            },
+            {
+              "angle": "Headquarters: ADB Manila; AIIB Beijing; NDB Shanghai."
+            },
+            {
+              "angle": "World Bank Group arm for the poorest countries: IDA."
+            },
+            {
+              "angle": "Number of currencies in the SDR basket: five."
+            },
+            {
+              "angle": "World Bank Group institution India has not joined: ICSID."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

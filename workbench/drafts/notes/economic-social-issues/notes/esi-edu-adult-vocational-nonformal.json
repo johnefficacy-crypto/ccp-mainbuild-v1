@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-adult-vocational-nonformal",
+  "title": "Adult, vocational and non-formal education: ULLAS and its predecessors",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "749a4d1c-5502-4cf7-b31e-52fd1b673e2f",
+    "microtopic_name": "Adult, vocational and non-formal education"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "New India Literacy Programme (Nav Bharat Saaksharta Karyakram) guidelines, Ministry of Education, 2022",
+    "National Education Policy 2020, Chapter 21",
+    "Census of India 2011; Periodic Labour Force Survey 2023-24",
+    "Jan Shikshan Sansthan guidelines (Ministry of Skill Development and Entrepreneurship)"
+  ],
+  "one_line": "ULLAS, the New India Literacy Programme (2022 to 2027, ₹1,037.90 crore), targets five crore non-literates aged 15 and above through volunteers; Census 2011 literacy was 74.04%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ullas",
+      "prompt": "What is ULLAS and what period does it cover?",
+      "answer": "Understanding of Lifelong Learning for All in Society: the New India Literacy Programme for 2022-23 to 2026-27.",
+      "section_key": "ullas"
+    },
+    {
+      "key": "target",
+      "prompt": "What is the ULLAS target and outlay?",
+      "answer": "Five crore non-literates aged 15 and above; ₹1,037.90 crore, of which the Centre gives ₹700 crore.",
+      "section_key": "ullas"
+    },
+    {
+      "key": "five",
+      "prompt": "What are the five components of ULLAS?",
+      "answer": "Foundational literacy and numeracy, critical life skills, vocational skills, basic education and continuing education.",
+      "section_key": "ullas"
+    },
+    {
+      "key": "census",
+      "prompt": "What was the literacy rate in Census 2011?",
+      "answer": "74.04% for age 7 and above: male 82.14%, female 65.46%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "nlm",
+      "prompt": "When was the National Literacy Mission launched?",
+      "answer": "5 May 1988, for the 15 to 35 age group.",
+      "section_key": "history"
+    },
+    {
+      "key": "jss",
+      "prompt": "What are Jan Shikshan Sansthans?",
+      "answer": "NGO-run institutes giving vocational training to non-literates, neo-literates and school dropouts; started in 1967 as Shramik Vidyapeeth and now under the skill ministry.",
+      "section_key": "vocational"
+    },
+    {
+      "key": "full",
+      "prompt": "What level counts as 'full literacy' under ULLAS?",
+      "answer": "95% literacy; Ladakh was the first unit declared fully literate, in June 2024.",
+      "section_key": "ullas"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three kinds of education outside school",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Adult education",
+              "definition": "Literacy and continuing education for those aged 15 and above who missed school. The National Education Policy 2020 prefers the phrase 'Education for All'."
+            },
+            {
+              "term": "Non-formal education",
+              "definition": "Organised learning outside the regular school system with flexible timing and place, for working children, dropouts and adults: open schooling, bridge courses, night schools."
+            },
+            {
+              "term": "Vocational education",
+              "definition": "Training for a specific trade or occupation, in school (from Grade 6 under the 2020 policy), in Industrial Training Institutes, or in short courses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Illiteracy among adults holds back health, financial inclusion and productivity, and it is concentrated among women, Scheduled Castes and Tribes and in a few States. SDG target 4.6 asks that all youth and a substantial proportion of adults achieve literacy and numeracy by 2030."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Programmes over time",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Programme",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "1978",
+              "National Adult Education Programme",
+              "First nationwide programme, ages 15 to 35"
+            ],
+            [
+              "1979-80",
+              "Non-Formal Education scheme",
+              "Centres for out-of-school children aged 6 to 14 in educationally backward States"
+            ],
+            [
+              "1988",
+              "National Literacy Mission",
+              "Total Literacy Campaigns run by district societies with volunteers"
+            ],
+            [
+              "1989",
+              "National Open School, now the National Institute of Open Schooling",
+              "Secondary and senior secondary courses by distance mode"
+            ],
+            [
+              "2009",
+              "Saakshar Bharat",
+              "Focus on women; ran to March 2018"
+            ],
+            [
+              "2020-21",
+              "Padhna Likhna Abhiyan",
+              "One-year bridge scheme"
+            ],
+            [
+              "2022",
+              "ULLAS: New India Literacy Programme",
+              "Volunteer-based, online, five components"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ullas",
+      "title": "ULLAS",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Period and funds",
+              "text": "**2022-23 to 2026-27**; **₹1,037.90 crore**: Centre ₹700 crore, States ₹337.90 crore. Centrally Sponsored."
+            },
+            {
+              "label": "Target",
+              "text": "**Five crore** learners aged 15 and above, one crore a year, identified by door-to-door survey and a mobile app."
+            },
+            {
+              "label": "Delivery",
+              "text": "**Volunteerism**: students of schools and colleges, teachers, Anganwadi and ASHA workers teach without payment; material is on the ULLAS app and the DIKSHA portal in regional languages."
+            },
+            {
+              "label": "Assessment",
+              "text": "Foundational Literacy and Numeracy Assessment Test held periodically; certificates are issued jointly with the National Institute of Open Schooling."
+            },
+            {
+              "label": "Components",
+              "text": "Foundational literacy and numeracy; critical life skills (financial, digital, legal, health literacy); vocational skills; basic education (equivalency to Grades 3, 5 and 8 and beyond); continuing education."
+            },
+            {
+              "label": "Full literacy",
+              "text": "A State or Union Territory reaching **95%** is treated as fully literate. **Ladakh** was declared first (June 2024), followed by Mizoram, Goa, Tripura and Himachal Pradesh in 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Literacy numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "literacy-2011",
+              "claim": "Literacy rate, Census 2011 (age 7 and above)",
+              "value": "74.04%: male 82.14%, female 65.46%; Kerala highest at 94.0%, Bihar lowest at 61.8%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            },
+            {
+              "key": "literacy-plfs",
+              "claim": "Literacy rate, PLFS 2023-24 (age 7 and above)",
+              "value": "About 80.9%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using Census 2011, find the gender gap in literacy. If a district has 8,00,000 people aged 7 and above of whom 5,60,000 are literate, what is its literacy rate and how many more literates does it need to reach the 95% mark?",
+          "steps": [
+            "Gender gap = 82.14 − 65.46 = 16.68 percentage points.",
+            "District rate = 5,60,000 / 8,00,000 = 70%.",
+            "Literates needed for 95% = 0.95 × 8,00,000 = 7,60,000.",
+            "Additional literates = 7,60,000 − 5,60,000 = 2,00,000."
+          ],
+          "answer": "The national gender gap was 16.68 points; the district is at 70% and needs two lakh more literates."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Literacy rate",
+            "definition": "Share of population aged 7 and above who can read and write with understanding in any language; used by the Census."
+          },
+          "b": {
+            "term": "Adult literacy rate",
+            "definition": "The same measure for population aged 15 and above; used in international comparisons."
+          },
+          "difference": "The age cut-off differs: 7 and above versus 15 and above.",
+          "test": "ULLAS targets the 15-plus group even though the headline census rate is for 7-plus.",
+          "common_error": "Dividing literates by total population including children below 7."
+        }
+      ]
+    },
+    {
+      "key": "vocational",
+      "title": "Vocational and skill routes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jan Shikshan Sansthan",
+              "text": "Vocational skills at the doorstep for non-literates, neo-literates and dropouts aged 15 to 45, with priority to women, SCs, STs and minorities; transferred from the education ministry to the **Ministry of Skill Development and Entrepreneurship** in 2018."
+            },
+            {
+              "label": "School",
+              "text": "The 2020 policy wants vocational exposure from **Grade 6**, including ten 'bagless' days of internship, funded under Samagra Shiksha."
+            },
+            {
+              "label": "Industrial Training Institutes",
+              "text": "About 15,000 institutes offer certificate courses under the Craftsmen Training Scheme; a national scheme to upgrade 1,000 government institutes in a hub-and-spoke model was approved in 2025."
+            },
+            {
+              "label": "Framework",
+              "text": "The National Skills Qualifications Framework sets levels; the National Council for Vocational Education and Training regulates awarding bodies; the National Credit Framework lets vocational credits count towards academic qualifications."
+            },
+            {
+              "label": "Open schooling",
+              "text": "The National Institute of Open Schooling offers Open Basic Education at three levels equivalent to Grades 3, 5 and 8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Full form and period of ULLAS: Understanding of Lifelong Learning for All in Society; 2022 to 2027."
+            },
+            {
+              "angle": "Age group targeted by ULLAS: 15 and above (distractors: 7 and above, 15 to 35)."
+            },
+            {
+              "angle": "Census 2011 literacy: 74.04% (distractors: 64.8%, 77.7%)."
+            },
+            {
+              "angle": "First fully literate unit under ULLAS: Ladakh."
+            },
+            {
+              "angle": "Ministry running Jan Shikshan Sansthans: Skill Development and Entrepreneurship."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

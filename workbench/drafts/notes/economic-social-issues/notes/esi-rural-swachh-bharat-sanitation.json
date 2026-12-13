@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-swachh-bharat-sanitation",
+  "title": "Swachh Bharat Mission and sanitation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "08bb405d-9517-4fd2-9841-1412bd5b2f11",
+    "microtopic_name": "Swachh Bharat and sanitation missions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Swachh Bharat Mission (Grameen) guidelines, Phase I (2014) and Phase II (2020)",
+    "Swachh Bharat Mission (Urban) 2.0 operational guidelines (2021)",
+    "Department of Drinking Water and Sanitation dashboard",
+    "GOBARdhan scheme guidelines"
+  ],
+  "one_line": "Swachh Bharat Mission (2 October 2014) gave ₹12,000 per household toilet and declared rural India open-defecation free on 2 October 2019; Phase II targets 'ODF Plus' villages with solid and liquid waste management.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was Swachh Bharat Mission launched and what was its deadline?",
+      "answer": "2 October 2014; an open-defecation-free India by 2 October 2019, the 150th birth anniversary of Mahatma Gandhi.",
+      "section_key": "phase1"
+    },
+    {
+      "key": "incentive",
+      "prompt": "What incentive was given for an individual household latrine?",
+      "answer": "₹12,000, shared 60:40 by the Centre and State (90:10 for north-eastern and Himalayan States).",
+      "section_key": "phase1"
+    },
+    {
+      "key": "toilets",
+      "prompt": "How many toilets were built in the first phase?",
+      "answer": "Over 10 crore; rural sanitation coverage rose from about 39% in 2014 to 100% in 2019.",
+      "section_key": "phase1"
+    },
+    {
+      "key": "odfplus",
+      "prompt": "What is an ODF Plus village?",
+      "answer": "One that sustains open-defecation-free status and manages solid and liquid waste and is visually clean.",
+      "section_key": "phase2"
+    },
+    {
+      "key": "p2",
+      "prompt": "What is the outlay and period of SBM (Grameen) Phase II?",
+      "answer": "About ₹1.40 lakh crore; 2020-21 to 2024-25, extended to 2025-26.",
+      "section_key": "phase2"
+    },
+    {
+      "key": "ministries",
+      "prompt": "Which ministries run the rural and urban missions?",
+      "answer": "Jal Shakti (Department of Drinking Water and Sanitation) for rural; Housing and Urban Affairs for urban.",
+      "section_key": "urban"
+    },
+    {
+      "key": "twin",
+      "prompt": "Which toilet technology does the rural mission prefer?",
+      "answer": "The twin leach pit pour-flush toilet, which turns waste into manure on site.",
+      "section_key": "phase1"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Before the Mission",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 2014 about 55 crore Indians defecated in the open, with consequences for diarrhoeal disease, child stunting, women's safety and dignity. Earlier programmes, the Central Rural Sanitation Programme (1986), the Total Sanitation Campaign (1999) and Nirmal Bharat Abhiyan (2012), built toilets that often went unused. The **Swachh Bharat Mission (SBM)** combined a higher incentive with a campaign for **behaviour change**, political leadership and village-level verification. It has two parts: **SBM (Grameen)** and **SBM (Urban)**."
+        }
+      ]
+    },
+    {
+      "key": "phase1",
+      "title": "SBM (Grameen), Phase I: 2014 to 2019",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**2 October 2014**."
+            },
+            {
+              "label": "Goal",
+              "text": "**Open Defecation Free (ODF)** India by **2 October 2019**."
+            },
+            {
+              "label": "Incentive",
+              "text": "**₹12,000** for an individual household latrine for all below-poverty-line households and identified above-poverty-line households (SC, ST, small and marginal farmers, landless labourers, women-headed households, persons with disabilities)."
+            },
+            {
+              "label": "Approach",
+              "text": "Community-led total sanitation; trained motivators (**Swachhagrahis**); villages declare themselves ODF and are verified; geo-tagged toilets."
+            },
+            {
+              "label": "Technology",
+              "text": "**Twin-pit** pour-flush toilets suited to rural areas without sewers."
+            },
+            {
+              "label": "Result",
+              "text": "**Over 10 crore** toilets; all villages, districts and States declared ODF by October 2019."
+            },
+            {
+              "label": "Studies",
+              "text": "A WHO estimate credited the Mission with averting about three lakh diarrhoea and malnutrition deaths by 2019; a 2024 study in a scientific journal linked it with 60,000 to 70,000 fewer infant deaths a year."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A general-category State builds 5 lakh household toilets in a year under SBM (Grameen). What is the incentive outgo, and how is it shared?",
+          "steps": [
+            "Incentive = 5,00,000 × ₹12,000 = ₹600 crore.",
+            "Centre's share at 60% = ₹360 crore (₹7,200 per toilet).",
+            "State's share at 40% = ₹240 crore (₹4,800 per toilet)."
+          ],
+          "answer": "₹600 crore: ₹360 crore from the Centre and ₹240 crore from the State."
+        }
+      ]
+    },
+    {
+      "key": "phase2",
+      "title": "SBM (Grameen), Phase II: ODF Plus",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Period and outlay",
+              "text": "**2020-21 to 2024-25**, extended to 2025-26; about **₹1.40 lakh crore**, pooling Mission funds with Finance Commission grants and MGNREGA."
+            },
+            {
+              "label": "Aim",
+              "text": "**ODF Plus**: sustain toilet use and add **solid and liquid waste management**."
+            },
+            {
+              "label": "Three categories",
+              "text": "**Aspiring** (ODF sustained and arrangements for either solid or liquid waste), **Rising** (both solid and liquid waste) and **Model** (both, plus visual cleanliness and awareness messages)."
+            },
+            {
+              "label": "Components",
+              "text": "Toilets for new and left-out households; community sanitary complexes; compost pits and segregation sheds; soak pits and grey water treatment; plastic waste management units at block level; faecal sludge management; **GOBARdhan** biogas plants."
+            },
+            {
+              "label": "Status",
+              "text": "A large majority of villages have declared themselves ODF Plus, most in the model category."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sbm-toilets",
+              "claim": "Household toilets built under SBM (Grameen)",
+              "value": "Over 10 crore in Phase I; rural coverage from about 39% (2014) to 100% (2019)",
+              "as_of": "2019-10-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Department of Drinking Water and Sanitation"
+            },
+            {
+              "key": "sbm-odfplus",
+              "claim": "Villages declared ODF Plus",
+              "value": "Over 5.6 lakh villages, more than 95%",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ODF",
+            "definition": "No visible faeces in the environment and every household and institution uses a safe toilet."
+          },
+          "b": {
+            "term": "ODF Plus",
+            "definition": "ODF status sustained, with solid and liquid waste managed and the village visually clean."
+          },
+          "difference": "ODF is about toilets; ODF Plus adds waste management.",
+          "test": "'Aspiring, Rising, Model' are ODF Plus categories.",
+          "common_error": "Using the urban terms ODF+ and ODF++ for villages."
+        }
+      ]
+    },
+    {
+      "key": "urban",
+      "title": "SBM (Urban)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry",
+              "text": "**Housing and Urban Affairs**."
+            },
+            {
+              "label": "Phase I",
+              "text": "2014 to 2021: household and community toilets; urban India declared ODF; door-to-door collection and processing of waste."
+            },
+            {
+              "label": "SBM (Urban) 2.0",
+              "text": "From **1 October 2021** for five years, about ₹1.41 lakh crore: **garbage-free cities**, source segregation, remediation of legacy dumpsites, used water management in smaller cities."
+            },
+            {
+              "label": "Urban protocols",
+              "text": "ODF, ODF+ (toilets usable and maintained) and ODF++ (faecal sludge and sewage safely managed); Water+; star rating of garbage-free cities."
+            },
+            {
+              "label": "Swachh Survekshan",
+              "text": "Annual cleanliness survey of cities since 2016; Indore has topped it repeatedly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Allied points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Campaigns",
+              "text": "Swachhata Hi Seva (17 September to 2 October); Swachh Bharat Diwas on 2 October; World Toilet Day on 19 November."
+            },
+            {
+              "label": "Finance",
+              "text": "Swachh Bharat Kosh for corporate and individual contributions; a Swachh Bharat cess was levied from 2015 to 2017."
+            },
+            {
+              "label": "Sanitation workers",
+              "text": "The NAMASTE scheme for mechanised cleaning of sewers and septic tanks."
+            },
+            {
+              "label": "SDG",
+              "text": "Goal 6.2: adequate and equitable sanitation for all and an end to open defecation by 2030."
+            },
+            {
+              "label": "Challenges",
+              "text": "Sustained use, water for toilets, emptying of pits, slip-back, and treatment capacity for sewage and faecal sludge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of Swachh Bharat Mission: 2 October 2014."
+            },
+            {
+              "angle": "Incentive per household toilet: ₹12,000."
+            },
+            {
+              "angle": "Nodal ministry for SBM (Grameen): Jal Shakti; for SBM (Urban): Housing and Urban Affairs."
+            },
+            {
+              "angle": "Categories of ODF Plus villages: Aspiring, Rising, Model."
+            },
+            {
+              "angle": "Launch of SBM (Urban) 2.0: 1 October 2021."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

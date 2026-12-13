@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-national-income-growth-estimates",
+  "title": "National income estimates: releases, base year and current growth",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "f0438d84-6f03-45a4-a48e-44336c8e15e7",
+    "microtopic_name": "National income aggregates and growth estimates"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI press note: First Advance Estimates of GDP 2025-26 (January 2026)",
+    "MoSPI: new series of National Accounts, base 2022-23 (February 2026)",
+    "Economic Survey 2025-26, Chapter 1",
+    "Central Statistics Office, National Accounts Statistics: Sources and Methods"
+  ],
+  "one_line": "The National Statistics Office releases GDP estimates in a fixed cycle starting with First Advance Estimates in January; 2025-26 growth was put at 7.4% and the base year moved to 2022-23.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fae",
+      "prompt": "When are the First Advance Estimates released and why?",
+      "answer": "In the first week of January, to feed the Union Budget.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "growth",
+      "prompt": "What was real GDP growth in 2025-26 on the First Advance Estimates?",
+      "answer": "7.4%, against 6.5% in 2024-25.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "base",
+      "prompt": "What is the base year of the new national accounts series?",
+      "answer": "2022-23, replacing 2011-12; the new series was released in February 2026.",
+      "section_key": "base"
+    },
+    {
+      "key": "identity",
+      "prompt": "How is GDP at market prices related to GVA at basic prices?",
+      "answer": "GDP = GVA at basic prices + taxes on products − subsidies on products.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "who",
+      "prompt": "Who compiles national income in India?",
+      "answer": "The National Statistics Office (earlier the Central Statistics Office) under MoSPI.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "pfce",
+      "prompt": "Which is the largest expenditure component of GDP?",
+      "answer": "Private final consumption expenditure, about 60% of GDP.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "fy",
+      "prompt": "What period does India's national accounts year cover?",
+      "answer": "The financial year, 1 April to 31 March; quarterly estimates are released about two months after each quarter.",
+      "section_key": "cycle"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cycle",
+      "title": "The release cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "National income is estimated by the **National Statistics Office**. Because complete data arrive slowly, each year's GDP is published several times, each release replacing the last. The concepts (GDP, GNP, NNP, factor cost) are in the economics notes; this note covers India's release system, base-year change and current numbers."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Release",
+            "When",
+            "Based on"
+          ],
+          "rows": [
+            [
+              "First Advance Estimates",
+              "First week of January",
+              "Seven to eight months of data, extrapolated; used for the Budget"
+            ],
+            [
+              "Second Advance Estimates",
+              "End of February, with the third-quarter estimate",
+              "Nine months of data"
+            ],
+            [
+              "Provisional Estimates",
+              "End of May, with the fourth-quarter estimate",
+              "Full-year data from most sources"
+            ],
+            [
+              "First Revised Estimates",
+              "End of February of the next year",
+              "Detailed data including Annual Survey of Industries and corporate filings"
+            ],
+            [
+              "Second and Third Revised (final) Estimates",
+              "Following years",
+              "Final accounts of governments and enterprises"
+            ],
+            [
+              "Quarterly estimates",
+              "About 60 days after each quarter",
+              "High-frequency indicators"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Advance estimates",
+            "definition": "Early extrapolations for the current year, issued before the year ends."
+          },
+          "b": {
+            "term": "Revised estimates",
+            "definition": "Later estimates for a completed year as fuller data replace indicators."
+          },
+          "difference": "Advance estimates look forward within the year; revised estimates look back.",
+          "test": "A growth figure quoted in the Budget speech is an advance estimate.",
+          "common_error": "Treating the First Advance Estimate as the final growth number."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Current numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp-growth-fy26",
+              "claim": "Real GDP growth, 2025-26 (First Advance Estimates, base 2011-12)",
+              "value": "7.4%; nominal growth about 8%",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office",
+              "unit": "per cent"
+            },
+            {
+              "key": "gdp-growth-fy25",
+              "claim": "Real GDP growth, 2024-25 (Provisional Estimates, base 2011-12)",
+              "value": "6.5%",
+              "as_of": "2025-05-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office",
+              "unit": "per cent"
+            },
+            {
+              "key": "fy27-projection",
+              "claim": "Economic Survey 2025-26 projection of real GDP growth for 2026-27",
+              "value": "6.8% to 7.2%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Growth in 2025-26 was led by services and by private consumption and public investment, with very low inflation making nominal growth unusually close to real growth. That matters for the Budget, because tax revenue and deficit ratios depend on **nominal** GDP."
+        }
+      ]
+    },
+    {
+      "key": "concepts",
+      "title": "Three views of the same total",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "What is added up",
+            "India's presentation"
+          ],
+          "rows": [
+            [
+              "Production",
+              "Gross value added by each industry",
+              "GVA at basic prices for agriculture, industry and services (eight sectors)"
+            ],
+            [
+              "Expenditure",
+              "Final spending",
+              "Private consumption, government consumption, gross fixed capital formation, changes in stocks, valuables, net exports, and 'discrepancies'"
+            ],
+            [
+              "Income",
+              "Compensation of employees, operating surplus, mixed income",
+              "Used for parts of the accounts; not a separate headline estimate"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "GDP and GVA",
+          "latex": "GDP_{mp} = GVA_{bp} + \\text{Product taxes} - \\text{Product subsidies}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year GVA at basic prices is ₹320 lakh crore, taxes on products are ₹42 lakh crore and subsidies on products are ₹6 lakh crore. Find GDP at market prices. If real GDP grows 7.4% and the GDP deflator rises 0.6%, what is nominal growth?",
+          "steps": [
+            "GDP = 320 + 42 − 6 = ₹356 lakh crore.",
+            "Nominal growth ≈ real growth + deflator change = 7.4 + 0.6.",
+            "= about 8.0% (exactly 1.074 × 1.006 − 1 = 8.04%)."
+          ],
+          "answer": "GDP at market prices is ₹356 lakh crore; nominal growth is about 8%."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Per capita income",
+              "definition": "Net national income divided by mid-year population; the official measure of average income."
+            },
+            {
+              "term": "Gross fixed capital formation",
+              "definition": "Investment in fixed assets; about 30% of GDP."
+            },
+            {
+              "term": "Discrepancies",
+              "definition": "The gap between production-side GDP and the sum of expenditure components; a sign of data gaps, not a real quantity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "base",
+      "title": "Base-year revision",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why",
+              "text": "Weights and data sources age as the economy's structure and prices change; international practice is to revise every five to ten years."
+            },
+            {
+              "label": "History of base years",
+              "text": "1948-49, 1960-61, 1970-71, 1980-81, 1993-94, 1999-2000, 2004-05, 2011-12 and now **2022-23**."
+            },
+            {
+              "label": "2011-12 series (January 2015)",
+              "text": "Moved the headline to GDP at market prices and GVA at basic prices, and used the corporate affairs ministry's company database; it drew criticism for the deflators used and the treatment of the informal sector."
+            },
+            {
+              "label": "2022-23 series (February 2026)",
+              "text": "Uses newer sources such as GST data, the Annual Survey of Unincorporated Sector Enterprises and the Household Consumption Expenditure Survey 2023-24, with wider use of double deflation; an advisory committee under Biswanath Goldar guided it."
+            },
+            {
+              "label": "Related revisions",
+              "text": "New CPI (base 2024) and new IIP series in the same cycle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Reading growth numbers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Real versus nominal",
+              "text": "Real growth strips out price change; nominal GDP is the denominator for deficit and debt ratios."
+            },
+            {
+              "label": "Year-on-year versus sequential",
+              "text": "India reports year-on-year growth; base effects matter after unusual years such as 2020-21."
+            },
+            {
+              "label": "GDP versus GVA",
+              "text": "GDP can grow faster than GVA when net product taxes rise, as with a fall in subsidies."
+            },
+            {
+              "label": "Limits",
+              "text": "The informal sector is estimated indirectly; quarterly estimates rely on listed-company results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency compiling GDP: National Statistics Office (distractors: RBI, NITI Aayog)."
+            },
+            {
+              "angle": "Month of the First Advance Estimates: January."
+            },
+            {
+              "angle": "New base year of national accounts: 2022-23 (earlier 2011-12)."
+            },
+            {
+              "angle": "Real GDP growth 2025-26, First Advance Estimates: 7.4%."
+            },
+            {
+              "angle": "GDP at market prices equals: GVA at basic prices plus net taxes on products."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

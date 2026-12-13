@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-clean-cooking-energy-access",
+  "title": "Clean cooking fuel and energy access: Ujjwala, PAHAL and Saubhagya",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "d0f1a72a-037f-403c-96a2-f510bdb1c9f4",
+    "microtopic_name": "Clean cooking fuel and energy access schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Ujjwala Yojana scheme guidelines (Ministry of Petroleum and Natural Gas)",
+    "Union Cabinet decisions on Ujjwala subsidy (2023 to 2025)",
+    "PAHAL (Direct Benefit Transfer for LPG) scheme guidelines",
+    "Saubhagya scheme guidelines (Ministry of Power, 2017)"
+  ],
+  "one_line": "Pradhan Mantri Ujjwala Yojana (1 May 2016) gives deposit-free LPG connections to women of poor households, over 10.3 crore so far, with a targeted subsidy of ₹300 per 14.2 kg cylinder.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When and where was Ujjwala launched?",
+      "answer": "1 May 2016 at Ballia, Uttar Pradesh.",
+      "section_key": "pmuy"
+    },
+    {
+      "key": "who",
+      "prompt": "In whose name is an Ujjwala connection issued?",
+      "answer": "An adult woman of a poor household that has no LPG connection.",
+      "section_key": "pmuy"
+    },
+    {
+      "key": "u2",
+      "prompt": "What did Ujjwala 2.0 add?",
+      "answer": "From 10 August 2021: free first refill and stove, and self-declaration of address for migrant households.",
+      "section_key": "pmuy"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What targeted subsidy do Ujjwala consumers get?",
+      "answer": "₹300 per 14.2 kg cylinder, for a limited number of refills a year.",
+      "section_key": "pmuy"
+    },
+    {
+      "key": "pahal",
+      "prompt": "What is PAHAL?",
+      "answer": "Direct Benefit Transfer of LPG subsidy into consumers' bank accounts, launched nationwide on 1 January 2015.",
+      "section_key": "others"
+    },
+    {
+      "key": "saubhagya",
+      "prompt": "What did Saubhagya do?",
+      "answer": "Pradhan Mantri Sahaj Bijli Har Ghar Yojana (25 September 2017) gave electricity connections to about 2.86 crore unelectrified households.",
+      "section_key": "power"
+    },
+    {
+      "key": "ministry",
+      "prompt": "Which ministry runs Ujjwala?",
+      "answer": "Petroleum and Natural Gas, through the public sector oil marketing companies.",
+      "section_key": "pmuy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why clean cooking fuel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cooking with firewood, dung cakes and coal fills homes with smoke: household air pollution is a leading cause of respiratory disease and early death, falling mainly on women and young children. Collecting fuel also costs women hours each day. **Liquefied petroleum gas (LPG)** is clean at the point of use, but the upfront cost of a connection kept poor households out. **Ujjwala** removes that cost; **PAHAL** changed how the subsidy on refills is paid; SDG 7 calls for universal access to affordable, clean energy by 2030."
+        }
+      ]
+    },
+    {
+      "key": "pmuy",
+      "title": "Pradhan Mantri Ujjwala Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**1 May 2016**, **Ballia**; Ministry of Petroleum and Natural Gas."
+            },
+            {
+              "label": "Benefit",
+              "text": "A **deposit-free LPG connection**: the Government bears the security deposit for cylinder and regulator and installation charges (support of about ₹1,600 for a 14.2 kg connection, more under later phases)."
+            },
+            {
+              "label": "Beneficiary",
+              "text": "An **adult woman** of a poor household, first from the Socio Economic and Caste Census list, then from seven categories (SC and ST households, PMAY-Gramin and Antyodaya beneficiaries, forest dwellers, most backward classes, tea garden and island residents), and finally any poor household."
+            },
+            {
+              "label": "Targets",
+              "text": "5 crore connections, raised to **8 crore**, achieved in September 2019."
+            },
+            {
+              "label": "Ujjwala 2.0",
+              "text": "**10 August 2021**, Mahoba: 1.6 crore more connections with a **free first refill and stove**; migrants can self-declare address."
+            },
+            {
+              "label": "Later additions",
+              "text": "75 lakh connections for 2023-24 to 2025-26 and a further 25 lakh approved in 2025."
+            },
+            {
+              "label": "Targeted subsidy",
+              "text": "**₹300** per 14.2 kg cylinder credited to Ujjwala consumers' bank accounts, for up to 12 refills a year when introduced and nine refills in 2025-26."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmuy-connections",
+              "claim": "Ujjwala connections released",
+              "value": "Over 10.3 crore; a further 25 lakh approved in 2025",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            },
+            {
+              "key": "pmuy-subsidy",
+              "claim": "Targeted subsidy for Ujjwala consumers, 2025-26",
+              "value": "₹300 per 14.2 kg cylinder for up to nine refills a year",
+              "as_of": "2025-08-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Ujjwala household uses seven 14.2 kg cylinders in a year when the retail price is ₹850. What does it pay net of the targeted subsidy, and what would the subsidy be if it used ten cylinders with a cap of nine?",
+          "steps": [
+            "Subsidy = 7 × 300 = ₹2,100.",
+            "Gross cost = 7 × 850 = ₹5,950; net cost = 5,950 − 2,100 = ₹3,850, or ₹550 a cylinder.",
+            "With ten cylinders, subsidy is paid on nine: 9 × 300 = ₹2,700."
+          ],
+          "answer": "Net outgo ₹3,850 for seven cylinders; the subsidy tops out at ₹2,700 a year under a nine-refill cap."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "PAHAL and related LPG measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PAHAL",
+              "text": "Pratyaksh Hanstantrit Labh: consumers buy cylinders at market price and the subsidy is credited to their bank accounts. Launched in 54 districts in November 2014 and across the country on **1 January 2015**; recognised as the world's largest cash transfer programme of its kind. It removed duplicate and ghost connections."
+            },
+            {
+              "label": "Give It Up",
+              "text": "A 2015 campaign under which over a crore better-off consumers surrendered their subsidy."
+            },
+            {
+              "label": "General subsidy",
+              "text": "Since 2020 the subsidy on domestic LPG for non-Ujjwala consumers has been negligible; support is now targeted."
+            },
+            {
+              "label": "Refill gap",
+              "text": "Ujjwala households consume fewer cylinders a year than other consumers (about four against six to seven), because of refill cost and free availability of biomass; the targeted subsidy and smaller 5 kg cylinders address this."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ujjwala",
+            "definition": "Gives a poor woman a free LPG connection, removing the entry cost."
+          },
+          "b": {
+            "term": "PAHAL",
+            "definition": "Delivers LPG subsidy on refills by direct transfer to the bank account of any eligible consumer."
+          },
+          "difference": "Ujjwala is about access; PAHAL is about how subsidy is paid.",
+          "test": "A security deposit borne by the Government is Ujjwala; 'DBTL' is PAHAL.",
+          "common_error": "Saying Ujjwala gives free cylinders every month."
+        }
+      ]
+    },
+    {
+      "key": "power",
+      "title": "Electricity access",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+              "2014",
+              "Village electrification, feeder separation; all census villages electrified by 28 April 2018"
+            ],
+            [
+              "Saubhagya",
+              "25 September 2017",
+              "Last-mile connections to all willing households, free for the poor; about 2.86 crore households connected by March 2022"
+            ],
+            [
+              "UJALA",
+              "2015",
+              "Low-cost LED bulbs"
+            ],
+            [
+              "Revamped Distribution Sector Scheme",
+              "2021",
+              "Smart prepaid meters and loss reduction"
+            ],
+            [
+              "PM Surya Ghar: Muft Bijli Yojana",
+              "2024",
+              "Rooftop solar for one crore households; up to 300 units of free power a month"
+            ],
+            [
+              "PM-JANMAN and Dharti Aaba electrification",
+              "2023 to 2024",
+              "Connections for remaining tribal households, including off-grid solar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A village is counted as electrified when basic infrastructure exists and at least 10% of households are connected, which is why household electrification under Saubhagya was a separate goal."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gains",
+              "text": "LPG coverage rose from about 62% of households in 2016 to near-universal; NFHS-5 shows households using clean cooking fuel rising to 58.6%."
+            },
+            {
+              "label": "Gaps",
+              "text": "Sustained use: many households 'stack' LPG with firewood; price sensitivity; distribution in remote areas."
+            },
+            {
+              "label": "Alternatives",
+              "text": "Piped natural gas in cities, biogas, electric and solar cooking."
+            },
+            {
+              "label": "Fiscal side",
+              "text": "Oil companies' under-recoveries on LPG are periodically compensated by the Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date and place of Ujjwala: 1 May 2016, Ballia."
+            },
+            {
+              "angle": "Ujjwala connection is in the name of: an adult woman of the household."
+            },
+            {
+              "angle": "Targeted subsidy per cylinder for Ujjwala consumers: ₹300."
+            },
+            {
+              "angle": "Scheme for direct transfer of LPG subsidy: PAHAL (1 January 2015)."
+            },
+            {
+              "angle": "Scheme for household electricity connections: Saubhagya (25 September 2017)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-pension-unorganised-farmers",
+  "title": "Pension schemes for unorganised workers and farmers",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "75791278-f076-4df9-8099-e6456ff02b77",
+    "microtopic_name": "Pension schemes for unorganised workers and farmers"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Atal Pension Yojana scheme details (PFRDA; Department of Financial Services)",
+    "Pradhan Mantri Shram Yogi Maan-dhan scheme notification (February 2019)",
+    "Pradhan Mantri Kisan Maan-Dhan Yojana guidelines (2019)",
+    "PFRDA (National Pension System) regulations; NPS Vatsalya guidelines (2024)"
+  ],
+  "one_line": "Atal Pension Yojana (2015) guarantees ₹1,000 to ₹5,000 a month after 60 to subscribers who join between 18 and 40; PM-SYM and PM-KMY give ₹3,000 a month with matching Government contributions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "apy",
+      "prompt": "What pension does the Atal Pension Yojana guarantee?",
+      "answer": "₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 a month from age 60, depending on contribution.",
+      "section_key": "apy"
+    },
+    {
+      "key": "apy-age",
+      "prompt": "Who can join the Atal Pension Yojana?",
+      "answer": "Savings account holders aged 18 to 40; income tax payers are not eligible since 1 October 2022.",
+      "section_key": "apy"
+    },
+    {
+      "key": "apy-admin",
+      "prompt": "Who administers the Atal Pension Yojana?",
+      "answer": "The Pension Fund Regulatory and Development Authority, through the National Pension System architecture.",
+      "section_key": "apy"
+    },
+    {
+      "key": "sym",
+      "prompt": "Who is eligible for PM-SYM?",
+      "answer": "Unorganised workers aged 18 to 40 with monthly income up to ₹15,000 who are not members of EPF, ESI or NPS.",
+      "section_key": "maandhan"
+    },
+    {
+      "key": "match",
+      "prompt": "How are PM-SYM and PM-KMY funded?",
+      "answer": "The subscriber pays ₹55 to ₹200 a month according to entry age and the Central Government contributes an equal amount.",
+      "section_key": "maandhan"
+    },
+    {
+      "key": "kmy",
+      "prompt": "Who is eligible for PM-KMY?",
+      "answer": "Small and marginal farmers with cultivable land up to 2 hectares, aged 18 to 40.",
+      "section_key": "maandhan"
+    },
+    {
+      "key": "family",
+      "prompt": "What does the spouse get after the subscriber's death?",
+      "answer": "Under the Atal Pension Yojana the same pension and then the corpus to the nominee; under the Maan-dhan schemes a family pension of 50%.",
+      "section_key": "apy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The gap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "About nine in ten Indian workers are outside the formal pension systems of the Government and the provident fund. With longer lives and smaller families, old-age income cannot rest on children alone, and the Central social pension under the assistance programme is only ₹200 to ₹500 a month. Since 2015 the Government has offered **voluntary, contributory, defined-benefit pensions** for the unorganised sector, co-funded or guaranteed by the Centre. They replace the earlier **Swavalamban** scheme (2010), which had no guaranteed benefit."
+        }
+      ]
+    },
+    {
+      "key": "apy",
+      "title": "Atal Pension Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**9 May 2015**, effective 1 June 2015; Department of Financial Services; administered by **PFRDA**."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Any citizen aged **18 to 40** with a savings bank or post office account; from **1 October 2022** a person who is or has been an income tax payer cannot join."
+            },
+            {
+              "label": "Benefit",
+              "text": "A **guaranteed** minimum pension of **₹1,000 to ₹5,000** a month from age 60, in five slabs."
+            },
+            {
+              "label": "Contribution",
+              "text": "Fixed by entry age and chosen pension, by auto-debit monthly, quarterly or half-yearly. For a ₹5,000 pension: ₹210 a month at entry age 18 and ₹1,454 at 40. For ₹1,000: ₹42 at 18 and ₹291 at 40."
+            },
+            {
+              "label": "After death",
+              "text": "The **spouse** receives the same pension; on the death of both, the **accumulated corpus** (up to ₹8.5 lakh for the ₹5,000 slab) goes to the nominee."
+            },
+            {
+              "label": "Guarantee",
+              "text": "If returns fall short the Government makes up the gap; if they exceed, subscribers benefit."
+            },
+            {
+              "label": "Minimum period",
+              "text": "20 years of contribution."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A worker joins the Atal Pension Yojana at 18 for a ₹5,000 pension, paying ₹210 a month until 60. What does she contribute in all, and in how many months of pension does she recover it?",
+          "steps": [
+            "Contribution period = 60 − 18 = 42 years = 504 months.",
+            "Total contribution = 504 × 210 = ₹1,05,840.",
+            "Pension = ₹5,000 a month.",
+            "Months to recover = 1,05,840 / 5,000 = about 21 months."
+          ],
+          "answer": "She pays about ₹1.06 lakh over 42 years and recovers it in under two years of pension; her spouse continues to receive it and the nominee gets the corpus."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "apy-subscribers",
+              "claim": "Atal Pension Yojana gross enrolments",
+              "value": "Over 8 crore",
+              "as_of": "2025-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Pension Fund Regulatory and Development Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "maandhan",
+      "title": "The Maan-dhan schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Launched",
+            "For whom",
+            "Pension"
+          ],
+          "rows": [
+            [
+              "PM Shram Yogi Maan-dhan (PM-SYM)",
+              "February 2019 (Interim Budget)",
+              "Unorganised workers with income up to ₹15,000 a month: street vendors, domestic and construction workers, rickshaw pullers, agricultural labourers",
+              "₹3,000 a month after 60"
+            ],
+            [
+              "PM Kisan Maan-Dhan Yojana (PM-KMY)",
+              "12 September 2019, Ranchi",
+              "Small and marginal farmers with up to 2 hectares",
+              "₹3,000 a month after 60"
+            ],
+            [
+              "National Pension Scheme for Traders and Self-Employed Persons",
+              "September 2019",
+              "Shopkeepers and traders with annual turnover up to ₹1.5 crore",
+              "₹3,000 a month after 60"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common design",
+              "text": "Entry age **18 to 40**; monthly contribution of **₹55 to ₹200** depending on age; the **Central Government matches** it rupee for rupee; **Life Insurance Corporation** is the pension fund manager; enrolment at Common Service Centres."
+            },
+            {
+              "label": "Exclusions",
+              "text": "Members of EPF, ESI or NPS and income tax payers."
+            },
+            {
+              "label": "Family pension",
+              "text": "**50%** to the spouse only."
+            },
+            {
+              "label": "Exit",
+              "text": "Savings returned with interest on early exit."
+            },
+            {
+              "label": "Take-up",
+              "text": "Enrolment has been far below the target, particularly for the traders' scheme."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Atal Pension Yojana",
+            "definition": "Open to any non-taxpayer aged 18 to 40; choice of ₹1,000 to ₹5,000; no matching contribution now."
+          },
+          "b": {
+            "term": "PM Shram Yogi Maan-dhan",
+            "definition": "Only for unorganised workers earning up to ₹15,000; fixed ₹3,000; equal Government contribution."
+          },
+          "difference": "The Atal scheme offers choice and a Government guarantee; Maan-dhan offers a fixed pension with matching funds.",
+          "test": "An income ceiling of ₹15,000 and '50:50' identify PM-SYM.",
+          "common_error": "Saying the Government co-contributes to all Atal Pension accounts; that applied only to early joiners for five years."
+        }
+      ]
+    },
+    {
+      "key": "nps",
+      "title": "National Pension System",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Mandatory for Central Government recruits from 1 January 2004; opened to all citizens in 2009; regulated by **PFRDA** under the 2013 Act."
+            },
+            {
+              "label": "Nature",
+              "text": "**Defined contribution**: pension depends on accumulated corpus; at 60, up to 60% can be withdrawn tax-free and at least 40% must buy an annuity."
+            },
+            {
+              "label": "NPS Vatsalya",
+              "text": "**18 September 2024**: parents open an account for a minor with at least ₹1,000 a year; it converts to a regular account at 18."
+            },
+            {
+              "label": "Unified Pension Scheme",
+              "text": "From 1 April 2025, an assured-pension option for Central Government employees under the NPS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Adequacy",
+              "text": "₹3,000 or ₹5,000 fixed in nominal terms will buy much less after 20 to 40 years; there is no inflation indexation."
+            },
+            {
+              "label": "Persistence",
+              "text": "Irregular incomes lead to missed contributions and dormant accounts."
+            },
+            {
+              "label": "Awareness and trust",
+              "text": "Long lock-in deters poor workers; banks have little incentive beyond targets."
+            },
+            {
+              "label": "Coverage",
+              "text": "Even with over eight crore Atal Pension enrolments, most informal workers remain uncovered; women are close to half of new subscribers."
+            },
+            {
+              "label": "Policy direction",
+              "text": "Proposals for a universal pension framework combining existing schemes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pension range under the Atal Pension Yojana: ₹1,000 to ₹5,000 a month."
+            },
+            {
+              "angle": "Entry age for the Atal Pension Yojana and the Maan-dhan schemes: 18 to 40."
+            },
+            {
+              "angle": "Monthly pension under PM-SYM and PM-KMY: ₹3,000."
+            },
+            {
+              "angle": "Income ceiling for PM-SYM: ₹15,000 a month."
+            },
+            {
+              "angle": "Administrator of the Atal Pension Yojana: PFRDA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

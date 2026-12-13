@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-fiscal-deficit-public-finance",
+  "title": "Fiscal deficit and India's public finances",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "a4b30fb7-a28f-4ae7-aa5c-d44da85fcb83",
+    "microtopic_name": "Fiscal deficit and public finance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget 2026-27: Budget at a Glance; Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement",
+    "Fiscal Responsibility and Budget Management Act, 2003 (as amended 2018)",
+    "FRBM Review Committee Report (N. K. Singh, 2017)",
+    "RBI, State Finances: A Study of Budgets"
+  ],
+  "one_line": "The Centre's fiscal deficit fell from 9.2% of GDP in 2020-21 to a budgeted 4.3% in 2026-27; the fiscal anchor from 2026-27 is the debt-to-GDP ratio, targeted at 50% (±1) by March 2031.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fd",
+      "prompt": "What is the Centre's fiscal deficit target for 2026-27?",
+      "answer": "4.3% of GDP (budget estimate), against 4.4% in the revised estimate for 2025-26.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "anchor",
+      "prompt": "What is the new fiscal anchor?",
+      "answer": "Central Government debt as a share of GDP, to be brought to 50% (plus or minus one percentage point) by 31 March 2031.",
+      "section_key": "rules"
+    },
+    {
+      "key": "define",
+      "prompt": "How is fiscal deficit defined?",
+      "answer": "Total expenditure minus revenue receipts and non-debt capital receipts; it equals the Government's borrowing requirement.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "primary",
+      "prompt": "What is the primary deficit?",
+      "answer": "Fiscal deficit minus interest payments.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "frbm",
+      "prompt": "What did the FRBM Act originally target?",
+      "answer": "A fiscal deficit of 3% of GDP and elimination of the revenue deficit; the 2018 amendment added debt ceilings of 40% for the Centre and 60% for general government.",
+      "section_key": "rules"
+    },
+    {
+      "key": "peak",
+      "prompt": "What was the fiscal deficit in the pandemic year?",
+      "answer": "9.2% of GDP in 2020-21.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "states",
+      "prompt": "What fiscal deficit limit applies to States?",
+      "answer": "Normally 3% of gross State domestic product, enforced through the Centre's consent to borrowing under Article 293.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Deficit concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Revenue deficit",
+              "definition": "Revenue expenditure minus revenue receipts: borrowing to meet current consumption."
+            },
+            {
+              "term": "Effective revenue deficit",
+              "definition": "Revenue deficit minus grants given for creation of capital assets."
+            },
+            {
+              "term": "Fiscal deficit",
+              "definition": "Total expenditure minus (revenue receipts + recoveries of loans + other non-debt capital receipts such as disinvestment)."
+            },
+            {
+              "term": "Primary deficit",
+              "definition": "Fiscal deficit minus interest payments: the deficit caused by current policy, excluding the legacy of past debt."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Fiscal deficit",
+          "latex": "FD = \\text{Total expenditure} - (\\text{Revenue receipts} + \\text{Non-debt capital receipts})"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the Centre's total expenditure is ₹53.5 lakh crore, revenue receipts are ₹35.3 lakh crore, non-debt capital receipts are ₹1.2 lakh crore, interest payments are ₹14.0 lakh crore and nominal GDP is ₹395 lakh crore. Find the fiscal and primary deficits as shares of GDP.",
+          "steps": [
+            "Fiscal deficit = 53.5 − (35.3 + 1.2) = ₹17.0 lakh crore.",
+            "As a share of GDP = 17.0 / 395 = 4.3%.",
+            "Primary deficit = 17.0 − 14.0 = ₹3.0 lakh crore = 0.76% of GDP."
+          ],
+          "answer": "Fiscal deficit 4.3% of GDP; primary deficit about 0.8% of GDP. Interest absorbs over four-fifths of the borrowing (figures are rounded for illustration)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Definitions and components are treated fully in the economics note on fiscal deficit; this note concentrates on India's path, rules and current numbers."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "The path",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Fiscal deficit (% of GDP)"
+          ],
+          "rows": [
+            [
+              "2007-08",
+              "2.5"
+            ],
+            [
+              "2008-09",
+              "6.0"
+            ],
+            [
+              "2019-20",
+              "4.6"
+            ],
+            [
+              "2020-21",
+              "9.2"
+            ],
+            [
+              "2021-22",
+              "6.7"
+            ],
+            [
+              "2022-23",
+              "6.4"
+            ],
+            [
+              "2023-24",
+              "5.6"
+            ],
+            [
+              "2024-25",
+              "4.8"
+            ],
+            [
+              "2025-26 (revised estimate)",
+              "4.4"
+            ],
+            [
+              "2026-27 (budget estimate)",
+              "4.3"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-2026-27",
+              "claim": "Fiscal deficit of the Centre, Budget Estimate 2026-27",
+              "value": "4.3% of GDP; Revised Estimate 2025-26: 4.4%",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent of GDP"
+            },
+            {
+              "key": "debt-gdp-2026-27",
+              "claim": "Central Government debt, Budget Estimate 2026-27",
+              "value": "55.6% of GDP; target 50% ± 1 by March 2031",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent of GDP"
+            },
+            {
+              "key": "capex-2026-27",
+              "claim": "Capital expenditure of the Centre, Budget Estimate 2026-27",
+              "value": "About ₹12.2 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The consolidation after 2020-21 came with a deliberate rise in the **quality of expenditure**: capital expenditure roughly tripled from 2019-20 while revenue spending was restrained, so the revenue deficit fell faster than the fiscal deficit."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Fiscal rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FRBM Act, 2003",
+              "text": "Required the Centre to cut the fiscal deficit to **3% of GDP** and eliminate the revenue deficit; targets were repeatedly deferred, including after the 2008 crisis."
+            },
+            {
+              "label": "N. K. Singh Committee, 2017",
+              "text": "Recommended debt as the primary anchor (60% for general government: 40% Centre, 20% States), a fiscal council, and an escape clause allowing deviation of up to 0.5% of GDP."
+            },
+            {
+              "label": "2018 amendment",
+              "text": "Wrote the debt targets and the escape clause into the Act; the clause was invoked in 2019-20 and 2020-21."
+            },
+            {
+              "label": "Glide path",
+              "text": "Budget 2021-22 promised a deficit below 4.5% by 2025-26, which was met."
+            },
+            {
+              "label": "From 2026-27",
+              "text": "The Centre steers by the **debt-to-GDP ratio**, on a declining path to **50% (±1)** by **31 March 2031**, choosing each year's deficit accordingly."
+            },
+            {
+              "label": "States",
+              "text": "Net borrowing ceiling of **3% of GSDP**, with additional 0.5% tied to power sector reforms; 50-year interest-free loans from the Centre for capital expenditure."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal deficit target",
+            "definition": "A flow rule: limit on each year's borrowing, such as 3% of GDP."
+          },
+          "b": {
+            "term": "Debt anchor",
+            "definition": "A stock rule: limit on accumulated debt, such as 50% of GDP by 2031."
+          },
+          "difference": "The deficit is the yearly addition; debt is the total. The new framework targets the stock.",
+          "test": "'Debt-to-GDP on a declining path' signals the post-2026 framework.",
+          "common_error": "Saying the FRBM Act targets a zero fiscal deficit; the zero target was for the revenue deficit."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues for a descriptive answer",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interest burden",
+              "text": "Interest payments take about a quarter of the Centre's total expenditure and over a third of revenue receipts."
+            },
+            {
+              "label": "Crowding out",
+              "text": "Large government borrowing can raise interest rates for private borrowers; a lower deficit helps monetary policy."
+            },
+            {
+              "label": "Off-budget borrowing",
+              "text": "Now largely brought on budget (for example food subsidy arrears paid in 2020-21)."
+            },
+            {
+              "label": "General government",
+              "text": "Centre and States together run a deficit of roughly 7% to 8% of GDP and debt of about 80% of GDP."
+            },
+            {
+              "label": "Twin deficit",
+              "text": "Fiscal deficit together with the current account deficit; both widened in 2012-13."
+            },
+            {
+              "label": "Fiscal council",
+              "text": "Recommended by the Thirteenth and Fourteenth Finance Commissions and the Singh Committee; not yet set up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fiscal deficit, Budget Estimate 2026-27: 4.3% of GDP (distractors: 4.4%, 4.8%, 5.1%)."
+            },
+            {
+              "angle": "Peak fiscal deficit in 2020-21: 9.2%."
+            },
+            {
+              "angle": "Fiscal deficit minus interest payments: primary deficit."
+            },
+            {
+              "angle": "Chairman of the FRBM Review Committee: N. K. Singh."
+            },
+            {
+              "angle": "Debt target for March 2031: 50% of GDP, plus or minus one."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

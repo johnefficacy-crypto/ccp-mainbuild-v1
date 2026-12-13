@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-social-movements-civil-society",
+  "title": "Social movements and civil society",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "55017e5e-7c55-4ca2-a8a4-9467526ef577",
+    "microtopic_name": "Social movements and civil society"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Contribution (Regulation) Act, 2010, as amended in 2020",
+    "Companies Act, 2013, Section 135 and Schedule VII",
+    "Societies Registration Act, 1860; Indian Trusts Act, 1882",
+    "Ghanshyam Shah, Social Movements in India: A Review of Literature (2004)"
+  ],
+  "one_line": "Movements such as Chipko (1973), Narmada Bachao Andolan (1985) and the MKSS campaign behind the RTI Act changed policy through collective action; NGOs are regulated by registration laws and the FCRA, 2010.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is a social movement?",
+      "answer": "Sustained, organised collective action by people outside established institutions to bring about or resist social change.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "chipko",
+      "prompt": "When and where did the Chipko movement begin?",
+      "answer": "1973 in Chamoli district of present-day Uttarakhand; villagers, led by women, hugged trees to stop felling.",
+      "section_key": "examples"
+    },
+    {
+      "key": "nba",
+      "prompt": "What is the Narmada Bachao Andolan?",
+      "answer": "A movement from 1985, led by Medha Patkar, against displacement by the Sardar Sarovar and other dams on the Narmada.",
+      "section_key": "examples"
+    },
+    {
+      "key": "mkss",
+      "prompt": "Which organisation led the campaign for the right to information?",
+      "answer": "The Mazdoor Kisan Shakti Sangathan, founded in Rajasthan in 1990 by Aruna Roy and others.",
+      "section_key": "examples"
+    },
+    {
+      "key": "csr",
+      "prompt": "Which companies must spend on CSR and how much?",
+      "answer": "Companies with net worth of ₹500 crore, turnover of ₹1,000 crore or net profit of ₹5 crore must spend 2% of average net profit of the last three years.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "fcra",
+      "prompt": "What did the 2020 FCRA amendment change?",
+      "answer": "Capped administrative expenses at 20%, banned transfer of foreign funds to other organisations, and required receipt in an SBI account in New Delhi.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "sewa",
+      "prompt": "What is SEWA?",
+      "answer": "The Self Employed Women's Association, a trade union of informal women workers founded by Ela Bhatt in Ahmedabad in 1972.",
+      "section_key": "examples"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Social movement",
+              "definition": "Collective, sustained effort with shared goals, some organisation and a repertoire of protest, aimed at change in society, law or policy."
+            },
+            {
+              "term": "Civil society",
+              "definition": "The space between the family, the State and the market: voluntary associations, NGOs, unions, cooperatives, community and faith groups, media and advocacy networks."
+            },
+            {
+              "term": "Non-governmental organisation",
+              "definition": "A formal, non-profit, voluntary body that delivers services or advocates for causes."
+            },
+            {
+              "term": "Pressure group",
+              "definition": "An organised group that seeks to influence policy without contesting elections."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type (David Aberle)",
+            "Aim",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Reformative",
+              "Partial change in society",
+              "Right to information campaign"
+            ],
+            [
+              "Revolutionary",
+              "Total change of the social order",
+              "Naxalite movement"
+            ],
+            [
+              "Redemptive",
+              "Total change in individuals",
+              "Religious and temperance movements"
+            ],
+            [
+              "Alternative",
+              "Limited change in individuals' habits",
+              "Anti-tobacco campaigns"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Old social movements",
+            "definition": "Class-based and about material interests: peasant and workers' movements, organised through parties and unions."
+          },
+          "b": {
+            "term": "New social movements",
+            "definition": "About identity, environment, rights and quality of life: women's, ecological, Dalit and transparency movements, organised in loose networks."
+          },
+          "difference": "Old movements sought redistribution of economic power; new ones seek recognition, rights and autonomy.",
+          "test": "Chipko and Narmada Bachao Andolan are classed as new social movements.",
+          "common_error": "Treating every NGO as a social movement; many only deliver services."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Movements to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Movement",
+            "Year and place",
+            "Leaders and point"
+          ],
+          "rows": [
+            [
+              "Peasant",
+              "Champaran; Tebhaga; Telangana",
+              "1917 Bihar; 1946 Bengal; 1946 to 1951",
+              "Indigo tenants; sharecroppers' two-thirds share; armed struggle against landlords"
+            ],
+            [
+              "Land",
+              "Bhoodan",
+              "1951, Pochampally",
+              "Vinoba Bhave: voluntary gift of land"
+            ],
+            [
+              "Farmers",
+              "Bharatiya Kisan Union; Shetkari Sanghatana; farm laws protest",
+              "1980s; 2020 to 2021",
+              "Mahendra Singh Tikait; Sharad Joshi; repeal of three farm laws"
+            ],
+            [
+              "Tribal",
+              "Santhal hul; Munda ulgulan",
+              "1855; 1899 to 1900",
+              "Sidhu and Kanhu; Birsa Munda"
+            ],
+            [
+              "Environment",
+              "Chipko; Silent Valley; Appiko; Narmada Bachao Andolan",
+              "1973 Uttarakhand; 1970s Kerala; 1983 Karnataka; 1985",
+              "Gaura Devi, Chandi Prasad Bhatt, Sunderlal Bahuguna; Medha Patkar"
+            ],
+            [
+              "Women",
+              "SEWA; anti-arrack movement",
+              "1972 Ahmedabad; 1992 Andhra Pradesh",
+              "Ela Bhatt; rural women against liquor"
+            ],
+            [
+              "Dalit",
+              "Mahad satyagraha; Dalit Panthers",
+              "1927; 1972 Maharashtra",
+              "B. R. Ambedkar; assertion against untouchability"
+            ],
+            [
+              "Transparency",
+              "Right to information; India Against Corruption",
+              "1990s Rajasthan; 2011",
+              "MKSS and jan sunwais; Anna Hazare, leading to the Lokpal and Lokayuktas Act, 2013"
+            ],
+            [
+              "Cooperative",
+              "Amul",
+              "1946, Anand",
+              "Tribhuvandas Patel and Verghese Kurien"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Several movements ended in law: the Forest Rights Act, 2006, the Right to Information Act, 2005, MGNREGA, 2005, the Right to Education Act, 2009 and the Land Acquisition Act, 2013 all followed sustained campaigns."
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulation of civil society organisations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal forms",
+              "text": "A **society** under the Societies Registration Act, 1860; a **public trust** under State trust laws; a **Section 8 company** under the Companies Act, 2013; cooperatives and trade unions under their own laws."
+            },
+            {
+              "label": "Tax",
+              "text": "Registration under Section 12A/12AB exempts income; Section 80G gives donors a deduction."
+            },
+            {
+              "label": "Foreign funds",
+              "text": "The **Foreign Contribution (Regulation) Act, 2010** requires registration or prior permission from the Ministry of Home Affairs. The **2020 amendment**: administrative expenses capped at **20%** (earlier 50%); no transfer of foreign contribution to another entity; Aadhaar of office-bearers; receipt only in a designated account at the State Bank of India, New Delhi main branch; public servants barred from receiving."
+            },
+            {
+              "label": "Corporate social responsibility",
+              "text": "**Section 135** of the Companies Act: qualifying companies must spend **2% of average net profit** of the three preceding years on Schedule VII activities; unspent amounts go to a special account or a specified fund."
+            },
+            {
+              "label": "Public funding and listing",
+              "text": "NGOs seeking Government grants register on NITI Aayog's NGO Darpan portal; the Social Stock Exchange lets non-profits raise funds."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company's net profits in the last three years were ₹8 crore, ₹10 crore and ₹12 crore; its net worth is ₹200 crore and turnover ₹700 crore. Must it spend on CSR, and how much?",
+          "steps": [
+            "Thresholds: net worth ₹500 crore, or turnover ₹1,000 crore, or net profit ₹5 crore in the preceding year. Net profit of ₹12 crore crosses the third.",
+            "Average net profit = (8 + 10 + 12) / 3 = ₹10 crore.",
+            "CSR obligation = 2% of 10 crore = ₹20 lakh."
+          ],
+          "answer": "Yes; at least ₹20 lakh in the year, on activities listed in Schedule VII."
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "Role and critique",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roles",
+              "text": "Service delivery where the State is absent; mobilising the poor (self-help groups); watchdog and social audit; innovation later scaled up by government, such as ASHA-like workers and microcredit; giving voice in policy consultation."
+            },
+            {
+              "label": "Partnerships",
+              "text": "NGOs implement parts of watershed, livelihood, health and literacy schemes; NABARD promotes self-help groups and farmer producer organisations through them."
+            },
+            {
+              "label": "Criticisms",
+              "text": "Weak accountability and transparency of some organisations, donor-driven agendas, urban and elite leadership, and fragmentation."
+            },
+            {
+              "label": "State-civil society tension",
+              "text": "Debates over foreign funding rules, cancellation of registrations and the space for protest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Leader associated with the Narmada Bachao Andolan: Medha Patkar."
+            },
+            {
+              "angle": "Founder of SEWA: Ela Bhatt."
+            },
+            {
+              "angle": "CSR spending requirement: 2% of average net profit of three years (Section 135)."
+            },
+            {
+              "angle": "Cap on administrative expenses from foreign contribution: 20%."
+            },
+            {
+              "angle": "Movement in which villagers hugged trees: Chipko, 1973."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-msme-sector-contribution",
+  "title": "MSME sector: definition, contribution and support",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "edfa8f79-7e0a-4f3e-8726-dbd3a97fb1de",
+    "microtopic_name": "MSME sector and its contribution"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Micro, Small and Medium Enterprises Development Act, 2006",
+    "Ministry of MSME notification of 21 March 2025 revising classification criteria",
+    "Ministry of MSME Annual Report 2025-26",
+    "Report of the Expert Committee on MSMEs (U. K. Sinha, 2019)"
+  ],
+  "one_line": "From 1 April 2025 the micro, small and medium limits are investment of ₹2.5 crore, ₹25 crore and ₹125 crore and turnover of ₹10 crore, ₹100 crore and ₹500 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "micro",
+      "prompt": "What are the limits for a micro enterprise from 1 April 2025?",
+      "answer": "Investment in plant and machinery up to ₹2.5 crore and turnover up to ₹10 crore.",
+      "section_key": "definition"
+    },
+    {
+      "key": "small",
+      "prompt": "What are the limits for a small enterprise?",
+      "answer": "Investment up to ₹25 crore and turnover up to ₹100 crore.",
+      "section_key": "definition"
+    },
+    {
+      "key": "medium",
+      "prompt": "What are the limits for a medium enterprise?",
+      "answer": "Investment up to ₹125 crore and turnover up to ₹500 crore.",
+      "section_key": "definition"
+    },
+    {
+      "key": "udyam",
+      "prompt": "What is Udyam?",
+      "answer": "The free, paperless, self-declared online registration for MSMEs, in place since 1 July 2020.",
+      "section_key": "definition"
+    },
+    {
+      "key": "share",
+      "prompt": "What do MSMEs contribute to the economy?",
+      "answer": "About 30% of gross value added, about 45% of exports and the largest non-farm employment.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "delay",
+      "prompt": "Within how many days must a buyer pay a micro or small supplier?",
+      "answer": "45 days at most under Section 15 of the MSMED Act; delayed payment carries compound interest at three times the Bank Rate.",
+      "section_key": "support"
+    },
+    {
+      "key": "treds",
+      "prompt": "What is TReDS?",
+      "answer": "Trade Receivables Discounting System: online platforms where MSME invoices on large buyers are discounted by financiers.",
+      "section_key": "support"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Micro, Small and Medium Enterprises Development Act, 2006** defines the sector. Until 2020 the test was investment alone, with separate limits for manufacturing and services. From **1 July 2020** a **composite criterion** of investment **and** turnover applies to both, and from **1 April 2025** the investment limits were raised 2.5 times and turnover limits doubled, as announced in Budget 2025-26."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Investment in plant and machinery or equipment",
+            "Annual turnover",
+            "Limits from July 2020 to March 2025"
+          ],
+          "rows": [
+            [
+              "Micro",
+              "Up to ₹2.5 crore",
+              "Up to ₹10 crore",
+              "₹1 crore; ₹5 crore"
+            ],
+            [
+              "Small",
+              "Up to ₹25 crore",
+              "Up to ₹100 crore",
+              "₹10 crore; ₹50 crore"
+            ],
+            [
+              "Medium",
+              "Up to ₹125 crore",
+              "Up to ₹500 crore",
+              "₹50 crore; ₹250 crore"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Both tests",
+              "text": "An enterprise moves to the higher class if it crosses **either** limit; it moves down only if it falls below both."
+            },
+            {
+              "label": "Exports",
+              "text": "Export turnover is excluded when counting turnover."
+            },
+            {
+              "label": "Registration",
+              "text": "**Udyam** portal, based on Aadhaar and PAN, with data pulled from income tax and GST systems; the **Udyam Assist Platform** (2023) registers informal micro enterprises without GST."
+            },
+            {
+              "label": "Traders",
+              "text": "Retail and wholesale traders can register on Udyam for priority sector lending only."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify these enterprises under the 2025 criteria: (a) investment ₹2 crore, turnover ₹12 crore; (b) investment ₹30 crore, turnover ₹80 crore; (c) investment ₹20 crore, turnover ₹90 crore, of which ₹30 crore is exports; (d) investment ₹140 crore, turnover ₹300 crore.",
+          "steps": [
+            "(a) Investment is within micro but turnover exceeds ₹10 crore: small.",
+            "(b) Turnover is within small but investment exceeds ₹25 crore: medium.",
+            "(c) Counted turnover = 90 − 30 = ₹60 crore; investment ₹20 crore: small.",
+            "(d) Investment exceeds ₹125 crore: not an MSME."
+          ],
+          "answer": "Small, medium, small, and outside the MSME definition."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Contribution",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme-gva",
+              "claim": "Share of MSME gross value added in all-India GDP, 2022-23",
+              "value": "About 30.1%",
+              "as_of": "2024-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "msme-exports",
+              "claim": "Share of MSME-specified products in India's exports, 2023-24",
+              "value": "About 45.7%",
+              "as_of": "2024-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of MSME"
+            },
+            {
+              "key": "msme-mfg",
+              "claim": "Share of MSMEs in manufacturing output",
+              "value": "About 35%",
+              "as_of": "2024-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of MSME"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Over 99% of registered MSMEs are **micro** enterprises. Registrations on Udyam, including the Assist Platform, run into several crore, and reported employment exceeds 25 crore. The sector's weight in jobs is why credit, payment and compliance problems of small firms are a macroeconomic issue."
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Support framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Need",
+            "Measure"
+          ],
+          "rows": [
+            [
+              "Credit",
+              "Priority sector status; 7.5% sub-target for micro enterprises; MUDRA; Credit Guarantee Fund Trust for MSEs with cover up to ₹10 crore; Emergency Credit Line Guarantee Scheme during the pandemic; a new credit assessment model based on digital footprints"
+            ],
+            [
+              "Equity",
+              "Self Reliant India Fund of ₹50,000 crore (fund of funds)"
+            ],
+            [
+              "Payments",
+              "45-day rule; MSME Samadhaan and Facilitation Councils; TReDS, mandatory for companies above a turnover threshold; Section 43B(h) of the Income-tax Act allows buyers a deduction only on actual payment"
+            ],
+            [
+              "Markets",
+              "Public procurement of 25% from micro and small enterprises (4% SC/ST-owned, 3% women-owned); Government e-Marketplace; Open Network for Digital Commerce"
+            ],
+            [
+              "Competitiveness",
+              "ZED certification; RAMP programme with the World Bank; cluster development; technology centres"
+            ],
+            [
+              "Stress",
+              "Pre-packaged insolvency; restructuring schemes; Champions portal for grievances"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Micro and small enterprise",
+            "definition": "Eligible for the 45-day payment protection, public procurement preference and credit guarantee."
+          },
+          "b": {
+            "term": "Medium enterprise",
+            "definition": "Within the MSME definition and priority sector, but outside the delayed-payment protection and procurement quota."
+          },
+          "difference": "Several statutory protections cover only micro and small units.",
+          "test": "A delayed-payment complaint under Section 15 requires the supplier to be micro or small.",
+          "common_error": "Classifying by investment alone, the pre-2020 rule."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit gap",
+              "text": "A large part of the sector's credit need is unmet by formal lenders; the U. K. Sinha Committee (2019) proposed a distressed asset fund and wider collateral-free lending."
+            },
+            {
+              "label": "Delayed payments",
+              "text": "Large buyers, including public sector units, stretch payments; working capital is locked up."
+            },
+            {
+              "label": "Dwarfism",
+              "text": "Firms stay small to keep benefits and avoid compliance, which lowers productivity; the Economic Survey calls for deregulation rather than more schemes."
+            },
+            {
+              "label": "Formalisation",
+              "text": "GST, Udyam and digital payments are bringing informal units into view, opening cash-flow-based lending."
+            },
+            {
+              "label": "Exports and tariffs",
+              "text": "Labour-intensive MSME exports such as textiles, gems and leather are exposed to trade barriers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dates",
+      "title": "Dates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The MSMED Act came into force on 2 October 2006. International MSME Day is **27 June**. The Ministry of MSME was formed in 2007 by merging two ministries."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Investment limit for a micro enterprise from April 2025: ₹2.5 crore (distractors: ₹1 crore, ₹25 lakh)."
+            },
+            {
+              "angle": "Turnover limit for a medium enterprise: ₹500 crore (earlier ₹250 crore)."
+            },
+            {
+              "angle": "MSME share in exports: about 45%."
+            },
+            {
+              "angle": "Maximum credit period for payments to micro and small suppliers: 45 days."
+            },
+            {
+              "angle": "MSME registration portal since July 2020: Udyam."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

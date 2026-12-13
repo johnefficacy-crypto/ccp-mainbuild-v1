@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-rbi-committees-working-groups",
+  "title": "RBI committees and working groups on banking and credit",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "57d7c155-4004-4fc9-9037-a8b4e01d6ca6",
+    "microtopic_name": "RBI committees and working groups"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reports of the Narasimham Committees (1991, 1998)",
+    "Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (Urjit Patel, 2014)",
+    "Report of the Committee on Comprehensive Financial Services for Small Businesses and Low Income Households (Nachiket Mor, 2014)",
+    "RBI website: committee reports"
+  ],
+  "one_line": "Examiners match committees to subjects: Narasimham (banking reform, 1991 and 1998), Urjit Patel (monetary framework, 2014), Nachiket Mor (differentiated banks, 2013), Malegam (microfinance, 2011) and Usha Thorat (Lead Bank Scheme, 2009).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nar1",
+      "prompt": "What did Narasimham Committee I (1991) recommend?",
+      "answer": "Cut SLR and CRR, deregulate interest rates, introduce prudential norms for income recognition and provisioning, allow new private banks, and set up recovery tribunals.",
+      "section_key": "reform"
+    },
+    {
+      "key": "nar2",
+      "prompt": "What did Narasimham Committee II (1998) add?",
+      "answer": "Higher capital adequacy, mergers of strong banks, 'narrow banking' for weak banks, asset reconstruction companies and review of the RBI's supervisory role.",
+      "section_key": "reform"
+    },
+    {
+      "key": "patel",
+      "prompt": "What did the Urjit Patel Committee recommend?",
+      "answer": "CPI as the nominal anchor, an inflation target of 4% with a band of ±2%, and a Monetary Policy Committee.",
+      "section_key": "monetary"
+    },
+    {
+      "key": "mor",
+      "prompt": "Which committee led to payments banks and small finance banks?",
+      "answer": "The Nachiket Mor Committee, which reported in January 2014.",
+      "section_key": "inclusion"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "Which committee defined financial inclusion?",
+      "answer": "The Rangarajan Committee on Financial Inclusion, 2008.",
+      "section_key": "inclusion"
+    },
+    {
+      "key": "sinha",
+      "prompt": "Which committee reviewed the MSME sector for RBI in 2019?",
+      "answer": "The U. K. Sinha Committee.",
+      "section_key": "credit"
+    },
+    {
+      "key": "jalan",
+      "prompt": "Which committee reviewed RBI's economic capital framework?",
+      "answer": "The Bimal Jalan Committee, 2019; it set the contingent risk buffer at 5.5% to 6.5% of the balance sheet.",
+      "section_key": "monetary"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How to use this list",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Reserve Bank works through committees and working groups, some of outside experts and some internal, whose reports are published for comment before rules are made. Questions are of two kinds: matching a chairperson to a subject, and recalling the one or two recommendations that became policy. The tables group the committees by subject; learn the bold link in each row. Committees appointed by the Government (for example N. K. Singh on fiscal responsibility) are in the notes for their subjects."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Banking structure and reform",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Subject and outcome"
+          ],
+          "rows": [
+            [
+              "M. Narasimham (I)",
+              "1991",
+              "Committee on the Financial System: lower pre-emptions, prudential norms, new private banks, Debts Recovery Tribunals"
+            ],
+            [
+              "M. Narasimham (II)",
+              "1998",
+              "Banking Sector Reforms: capital to 10%, mergers, narrow banking, asset reconstruction companies"
+            ],
+            [
+              "Goiporia",
+              "1990",
+              "Customer service in banks"
+            ],
+            [
+              "Damodaran",
+              "2010",
+              "Customer service: led to basic 'no-frills' norms and the internal ombudsman idea"
+            ],
+            [
+              "Bimal Jalan",
+              "2013",
+              "High Level Advisory Committee that screened applications for new bank licences"
+            ],
+            [
+              "P. J. Nayak",
+              "2014",
+              "Governance of bank boards: Bank Board Bureau, Bank Investment Company"
+            ],
+            [
+              "P. K. Mohanty (Internal Working Group)",
+              "2020",
+              "Ownership and corporate structure of private banks: promoter cap of 26%"
+            ],
+            [
+              "N. S. Vishwanathan",
+              "2021",
+              "Urban cooperative banks: four-tier regulation"
+            ],
+            [
+              "Sudarshan Sen",
+              "2021",
+              "Asset reconstruction companies"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Narasimham I (1991)",
+            "definition": "Committee on the Financial System: liberalise and introduce prudential norms after the 1991 crisis."
+          },
+          "b": {
+            "term": "Narasimham II (1998)",
+            "definition": "Committee on Banking Sector Reforms: strengthen capital, consolidate, and handle weak banks."
+          },
+          "difference": "The first opened and deregulated; the second strengthened and consolidated.",
+          "test": "'Narrow banking' and 'mergers' belong to 1998; 'reduce SLR and CRR' to 1991.",
+          "common_error": "Attributing asset reconstruction companies to the 1991 report."
+        }
+      ]
+    },
+    {
+      "key": "monetary",
+      "title": "Monetary policy and the central bank",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Subject and outcome"
+          ],
+          "rows": [
+            [
+              "Sukhamoy Chakravarty",
+              "1985",
+              "Working of the monetary system: monetary targeting with feedback"
+            ],
+            [
+              "Vaghul",
+              "1987",
+              "Money market: led to commercial paper and certificates of deposit"
+            ],
+            [
+              "Tarapore (I and II)",
+              "1997, 2006",
+              "Capital account convertibility and fuller convertibility"
+            ],
+            [
+              "Deepak Mohanty (Working Group)",
+              "2010",
+              "Benchmark prime lending rate replaced by the base rate; in 2011, the operating procedure of monetary policy"
+            ],
+            [
+              "Urjit Patel",
+              "2014",
+              "Monetary policy framework: flexible inflation targeting on CPI, 4% ± 2%, Monetary Policy Committee"
+            ],
+            [
+              "Janak Raj (Internal Study Group)",
+              "2017",
+              "External benchmark for loan pricing in place of MCLR"
+            ],
+            [
+              "Bimal Jalan",
+              "2019",
+              "Economic capital framework: surplus transfer rules; contingent risk buffer 5.5% to 6.5%, widened to 4.5% to 7.5% in the 2025 review"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "RBI's balance sheet is ₹76 lakh crore. Under the Jalan framework the contingent risk buffer had to be between 5.5% and 6.5% of the balance sheet. What range of buffer does that imply, and what does holding it at the lower bound mean for the surplus transferred?",
+          "steps": [
+            "Lower bound = 5.5% of 76 = ₹4.18 lakh crore.",
+            "Upper bound = 6.5% of 76 = ₹4.94 lakh crore.",
+            "Choosing the lower bound keeps ₹0.76 lakh crore less in reserves than the upper bound."
+          ],
+          "answer": "Between ₹4.18 lakh crore and ₹4.94 lakh crore; at the lower bound up to ₹76,000 crore more is available to transfer to the Government."
+        }
+      ]
+    },
+    {
+      "key": "inclusion",
+      "title": "Financial inclusion and rural credit",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Subject and outcome"
+          ],
+          "rows": [
+            [
+              "Gadgil Study Group; Nariman",
+              "1969",
+              "Area approach and the Lead Bank Scheme"
+            ],
+            [
+              "M. Narasimham (Working Group)",
+              "1975",
+              "Regional Rural Banks"
+            ],
+            [
+              "B. Sivaraman (CRAFICARD)",
+              "1981",
+              "NABARD"
+            ],
+            [
+              "A. M. Khusro",
+              "1989",
+              "Agricultural Credit Review Committee"
+            ],
+            [
+              "R. V. Gupta",
+              "1998",
+              "Agricultural credit: Kisan Credit Card"
+            ],
+            [
+              "V. S. Vyas",
+              "2004",
+              "Flow of credit to agriculture; amalgamation of RRBs"
+            ],
+            [
+              "H. R. Khan",
+              "2005",
+              "Rural credit and microfinance: business correspondent model"
+            ],
+            [
+              "C. Rangarajan",
+              "2008",
+              "Financial inclusion: definition and mission approach"
+            ],
+            [
+              "Usha Thorat",
+              "2009",
+              "Review of the Lead Bank Scheme"
+            ],
+            [
+              "Y. H. Malegam",
+              "2011",
+              "Microfinance institutions: NBFC-MFI category"
+            ],
+            [
+              "Nachiket Mor",
+              "2014",
+              "Differentiated banks: payments banks and small finance banks"
+            ],
+            [
+              "Deepak Mohanty",
+              "2015",
+              "Medium-term path on financial inclusion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Credit, MSME and digital",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Year",
+            "Subject and outcome"
+          ],
+          "rows": [
+            [
+              "Tandon",
+              "1974",
+              "Working capital norms: maximum permissible bank finance"
+            ],
+            [
+              "Chore",
+              "1979",
+              "Cash credit system review"
+            ],
+            [
+              "M. V. Nair",
+              "2012",
+              "Priority sector lending guidelines"
+            ],
+            [
+              "U. K. Sinha",
+              "2019",
+              "MSMEs: ₹5,000 crore distressed asset fund, collateral-free loan limit, adoption of clusters"
+            ],
+            [
+              "Nandan Nilekani",
+              "2019",
+              "Deepening digital payments"
+            ],
+            [
+              "Jayant Kumar Dash (Working Group)",
+              "2021",
+              "Digital lending through apps: basis of the 2022 guidelines"
+            ],
+            [
+              "B. P. Kanungo",
+              "2023",
+              "Customer service standards in regulated entities"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Working groups are usually internal and narrower than committees, but their reports go through the same cycle: draft report, public comments, then directions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Committee on monetary policy framework (CPI target 4% ± 2%): Urjit Patel (distractors: Chakravarty, Tarapore)."
+            },
+            {
+              "angle": "Committee behind the Kisan Credit Card: R. V. Gupta."
+            },
+            {
+              "angle": "Committee on capital account convertibility: Tarapore."
+            },
+            {
+              "angle": "Committee on microfinance after the Andhra Pradesh crisis: Malegam."
+            },
+            {
+              "angle": "Committee on working capital finance norms: Tandon (distractors: Chore, Vaghul)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

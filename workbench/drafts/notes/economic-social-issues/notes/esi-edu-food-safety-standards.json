@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-food-safety-standards",
+  "title": "Food safety and standards: the FSS Act and FSSAI",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "c0a7c245-3fb1-4a85-9f8e-2c3399bf68af",
+    "microtopic_name": "Food safety and standards"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Food Safety and Standards Act, 2006",
+    "Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011",
+    "FSSAI State Food Safety Index reports",
+    "Food Safety and Standards (Fortification of Foods) Regulations, 2018"
+  ],
+  "one_line": "The Food Safety and Standards Act, 2006 created FSSAI under the health ministry; food businesses need registration (turnover up to ₹12 lakh), a State licence (up to ₹20 crore) or a Central licence.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which Act governs food safety and when did it come into force?",
+      "answer": "The Food Safety and Standards Act, 2006, operational from 5 August 2011; it replaced the Prevention of Food Adulteration Act, 1954 and other orders.",
+      "section_key": "law"
+    },
+    {
+      "key": "fssai",
+      "prompt": "Under which ministry does FSSAI work?",
+      "answer": "The Ministry of Health and Family Welfare; it was established in 2008 and is headquartered in New Delhi.",
+      "section_key": "law"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What are the three tiers of permission for food businesses?",
+      "answer": "Registration up to ₹12 lakh turnover; State licence above ₹12 lakh up to ₹20 crore; Central licence above ₹20 crore.",
+      "section_key": "licence"
+    },
+    {
+      "key": "digits",
+      "prompt": "How many digits has an FSSAI licence number?",
+      "answer": "14.",
+      "section_key": "licence"
+    },
+    {
+      "key": "transfat",
+      "prompt": "What is the limit on industrial trans fat?",
+      "answer": "Not more than 2% by mass of total oils and fats in a product, from 1 January 2022.",
+      "section_key": "standards"
+    },
+    {
+      "key": "f-logo",
+      "prompt": "What does the '+F' logo indicate?",
+      "answer": "Fortified food: staples such as rice, wheat flour, oil, milk and salt with added micronutrients.",
+      "section_key": "standards"
+    },
+    {
+      "key": "death",
+      "prompt": "What is the punishment for unsafe food that causes death?",
+      "answer": "Imprisonment of not less than seven years, extendable to life, and fine of not less than ₹10 lakh.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why a single law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 2006 food was regulated by eight different laws and orders run by several ministries, the oldest being the **Prevention of Food Adulteration Act, 1954**. The **Food Safety and Standards Act, 2006** consolidated them, moved from policing adulteration to **science-based standards** and self-compliance, and created one regulator. Safe food matters for public health (food-borne disease, obesity, micronutrient deficiency) and for trade, since importing countries test Indian spices, rice and marine products against **Codex Alimentarius** standards."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The Act and the Authority",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FSSAI",
+              "text": "**Food Safety and Standards Authority of India**, a statutory body set up in **2008**; a chairperson and 22 members; **Ministry of Health and Family Welfare**."
+            },
+            {
+              "label": "Functions",
+              "text": "Lays down standards for food articles, additives and contaminants; licenses food businesses; accredits laboratories; advises government; collects data on contaminants and emerging risks; coordinates with Codex."
+            },
+            {
+              "label": "Enforcement",
+              "text": "State Commissioners of Food Safety, Designated Officers and Food Safety Officers; adjudicating officers for civil penalties; Food Safety Appellate Tribunals."
+            },
+            {
+              "label": "Imports",
+              "text": "FSSAI clears food imports at ports."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Contravention",
+            "Maximum penalty"
+          ],
+          "rows": [
+            [
+              "Sub-standard food",
+              "₹5 lakh"
+            ],
+            [
+              "Misbranded food",
+              "₹3 lakh"
+            ],
+            [
+              "Misleading advertisement",
+              "₹10 lakh"
+            ],
+            [
+              "Food containing extraneous matter",
+              "₹1 lakh"
+            ],
+            [
+              "Unsafe food not causing injury",
+              "Imprisonment up to 6 months and fine up to ₹1 lakh"
+            ],
+            [
+              "Unsafe food causing death",
+              "Imprisonment of 7 years to life and fine of at least ₹10 lakh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "licence",
+      "title": "Licensing and registration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tier",
+            "Annual turnover",
+            "Issued by"
+          ],
+          "rows": [
+            [
+              "Registration",
+              "Up to ₹12 lakh (petty food businesses: hawkers, small retailers, tiny manufacturers)",
+              "Registering authority of the State"
+            ],
+            [
+              "State licence",
+              "Above ₹12 lakh and up to ₹20 crore",
+              "State licensing authority"
+            ],
+            [
+              "Central licence",
+              "Above ₹20 crore; also importers, exporters, operations in more than one State, and units at airports and seaports",
+              "Central licensing authority of FSSAI"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Decide the permission needed: (a) a tea stall with turnover of ₹6 lakh; (b) a sweet shop with ₹1.8 crore; (c) a packaged snack maker with ₹45 crore; (d) a firm with ₹3 crore turnover that imports olive oil.",
+          "steps": [
+            "(a) Up to ₹12 lakh: registration.",
+            "(b) Between ₹12 lakh and ₹20 crore: State licence.",
+            "(c) Above ₹20 crore: Central licence.",
+            "(d) Importers need a Central licence whatever the turnover."
+          ],
+          "answer": "Registration, State licence, Central licence and Central licence."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Portal",
+              "text": "Applications are made on the Food Safety Compliance System; the **14-digit** number must appear on labels, premises and invoices."
+            },
+            {
+              "label": "Hygiene rating and training",
+              "text": "Food Safety Training and Certification requires trained supervisors; hygiene ratings are displayed by restaurants."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registration",
+            "definition": "Basic permission for petty food businesses with turnover up to ₹12 lakh."
+          },
+          "b": {
+            "term": "Licence",
+            "definition": "Permission for larger businesses, from the State or Central authority according to turnover and activity."
+          },
+          "difference": "Turnover of ₹12 lakh separates registration from licence; ₹20 crore separates State from Central.",
+          "test": "An importer or exporter always needs a Central licence.",
+          "common_error": "Placing FSSAI under the food processing or consumer affairs ministry."
+        }
+      ]
+    },
+    {
+      "key": "standards",
+      "title": "Standards and campaigns",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Labelling",
+              "text": "The 2020 labelling regulations require nutritional information, allergen declaration, vegetarian (green) and non-vegetarian (brown) marks, and date marking."
+            },
+            {
+              "label": "Trans fat",
+              "text": "Industrial trans fatty acids limited to **2%** from January 2022, a year ahead of the WHO goal."
+            },
+            {
+              "label": "Fortification",
+              "text": "The **+F** logo marks fortified staples. Fortified rice is supplied through all food-security schemes, and the Cabinet has extended this to December 2028."
+            },
+            {
+              "label": "Organic",
+              "text": "The Jaivik Bharat logo under the 2017 organic food regulations."
+            },
+            {
+              "label": "Eat Right India",
+              "text": "FSSAI's umbrella movement: Eat Right Campus and Station, Clean Street Food Hubs, 'Repurpose Used Cooking Oil', and Food Safety on Wheels mobile laboratories."
+            },
+            {
+              "label": "State Food Safety Index",
+              "text": "Annual ranking of States since 2018-19 on human resources, compliance, testing, training and consumer empowerment."
+            },
+            {
+              "label": "Day",
+              "text": "World Food Safety Day is 7 June."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Related marks and bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mark or body",
+            "Law",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "FSSAI licence",
+              "Food Safety and Standards Act, 2006",
+              "Mandatory for all food businesses"
+            ],
+            [
+              "AGMARK",
+              "Agricultural Produce (Grading and Marking) Act, 1937",
+              "Quality grades for farm produce; voluntary except for some blended oils"
+            ],
+            [
+              "ISI mark",
+              "Bureau of Indian Standards Act, 2016",
+              "Product standards; mandatory for packaged drinking water and some foods"
+            ],
+            [
+              "Codex Alimentarius Commission",
+              "FAO and WHO, 1963",
+              "International food standards; FSSAI is India's contact point"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Parent ministry of FSSAI: Health and Family Welfare (distractors: Food Processing, Consumer Affairs)."
+            },
+            {
+              "angle": "Turnover limit for registration: ₹12 lakh; for State licence: ₹20 crore."
+            },
+            {
+              "angle": "Trans fat limit from 2022: 2%."
+            },
+            {
+              "angle": "Logo for fortified food: +F."
+            },
+            {
+              "angle": "Act replaced by the Food Safety and Standards Act: Prevention of Food Adulteration Act, 1954."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-microfinance-sector-regulation",
+  "title": "Microfinance: delivery models and RBI's 2022 regulatory framework",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "2c53a1a0-e2e8-4952-9b7b-d44a297b110b",
+    "microtopic_name": "Microfinance sector and its regulation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction: Regulatory Framework for Microfinance Loans, 2022 (14 March 2022)",
+    "Report of the Malegam Committee on the MFI sector (January 2011)",
+    "NABARD, Status of Microfinance in India 2023-24",
+    "RBI circular of 6 June 2025 on qualifying assets of NBFC-MFIs"
+  ],
+  "one_line": "RBI's 2022 framework defines a microfinance loan as a collateral-free loan to a household with annual income up to ₹3 lakh, caps loan repayments at 50% of monthly income and removes the interest rate ceiling.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "How does RBI define a microfinance loan?",
+      "answer": "A collateral-free loan given to a household having annual income up to ₹3 lakh, whatever the end use or mode of delivery.",
+      "section_key": "framework"
+    },
+    {
+      "key": "foir",
+      "prompt": "What is the cap on a microfinance borrower's repayment obligations?",
+      "answer": "All loan repayments together must not exceed 50% of monthly household income.",
+      "section_key": "framework"
+    },
+    {
+      "key": "price",
+      "prompt": "Is there a ceiling on microfinance interest rates?",
+      "answer": "No, not since April 2022; each lender follows a board-approved pricing policy and must not charge usurious rates.",
+      "section_key": "framework"
+    },
+    {
+      "key": "qa",
+      "prompt": "What share of an NBFC-MFI's assets must be microfinance loans?",
+      "answer": "At least 60% of total assets, reduced from 75% in June 2025.",
+      "section_key": "framework"
+    },
+    {
+      "key": "shg",
+      "prompt": "When did NABARD start the SHG-Bank Linkage Programme?",
+      "answer": "1992, as a pilot linking 500 self-help groups.",
+      "section_key": "models"
+    },
+    {
+      "key": "malegam",
+      "prompt": "Which committee led to the NBFC-MFI category?",
+      "answer": "The Malegam Committee, 2011, set up after the Andhra Pradesh crisis of 2010.",
+      "section_key": "history"
+    },
+    {
+      "key": "sro",
+      "prompt": "Which are the RBI-recognised self-regulatory organisations for NBFC-MFIs?",
+      "answer": "Microfinance Institutions Network (MFIN) and Sa-Dhan.",
+      "section_key": "framework"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What microfinance is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Microfinance is the supply of small loans, and with them savings, insurance and remittance services, to low-income households that lack collateral. Peer pressure within a group replaces physical security. The borrowers are overwhelmingly rural and semi-urban **women**. In India two models grew side by side: the bank-led **self-help group** model promoted by NABARD, and the **microfinance institution** model in which NBFCs and others lend to joint liability groups."
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Delivery models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Self-help group (SHG)",
+            "Joint liability group (JLG) / MFI"
+          ],
+          "rows": [
+            [
+              "Size",
+              "10 to 20 members",
+              "4 to 10 members"
+            ],
+            [
+              "Savings",
+              "Members save first and lend among themselves",
+              "Usually no savings; credit only"
+            ],
+            [
+              "Lender",
+              "Bank lends to the group under the SHG-Bank Linkage Programme",
+              "MFI, small finance bank or bank lends to each member on mutual guarantee"
+            ],
+            [
+              "Promoter",
+              "NABARD, NGOs, State rural livelihood missions",
+              "Lender's field staff"
+            ],
+            [
+              "Repayment",
+              "Monthly, flexible",
+              "Weekly, fortnightly or monthly at centre meetings"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shg-blp",
+              "claim": "SHG-Bank Linkage Programme, 31 March 2024 (NABARD, Status of Microfinance 2023-24)",
+              "value": "About 144 lakh savings-linked SHGs covering about 17.8 crore households; bank loans outstanding about ₹2.59 lakh crore",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NABARD"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The SHG programme, begun in **1992**, is the world's largest microfinance programme. Lenders in the MFI channel are NBFC-MFIs, banks, small finance banks (most of which were MFIs), other NBFCs and non-profit MFIs."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "From crisis to regulation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Andhra Pradesh, 2010",
+              "text": "Rapid growth, multiple lending and coercive recovery were linked to borrower suicides; the State's ordinance of October 2010 all but stopped MFI operations and collections collapsed."
+            },
+            {
+              "label": "Malegam Committee, 2011",
+              "text": "Recommended a separate category of **NBFC-MFI**, margin and interest caps, limits on indebtedness and a code of conduct. RBI created the category in **December 2011**."
+            },
+            {
+              "label": "2015 onwards",
+              "text": "Bandhan became a universal bank; eight MFIs became small finance banks."
+            },
+            {
+              "label": "2022",
+              "text": "RBI replaced lender-specific rules with one activity-based framework for all regulated entities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "framework",
+      "title": "The 2022 framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "A **collateral-free** loan to a household with **annual income up to ₹3 lakh** (earlier ₹1.25 lakh rural and ₹2 lakh urban). Household means husband, wife and unmarried children."
+            },
+            {
+              "label": "Repayment cap",
+              "text": "Outflow on all loans of the household, existing and proposed, is limited to **50% of monthly household income**."
+            },
+            {
+              "label": "Pricing",
+              "text": "No interest cap or margin cap. The lender must have a board-approved policy and disclose pricing in a standard **fact sheet**; RBI may scrutinise usurious rates."
+            },
+            {
+              "label": "Conduct",
+              "text": "No prepayment penalty; no collateral or lien on deposits; flexible repayment frequency; recovery only at a designated place, with no harsh methods; the lender is responsible for outsourced agents."
+            },
+            {
+              "label": "NBFC-MFI",
+              "text": "Minimum **60%** of total assets in microfinance loans from June 2025 (75% earlier); other NBFCs may hold up to **25%** of assets in microfinance (10% earlier)."
+            },
+            {
+              "label": "Net owned funds",
+              "text": "NBFC-MFIs must reach ₹10 crore (₹7 crore in the north-east) by March 2027 under scale-based regulation."
+            },
+            {
+              "label": "Self-regulation",
+              "text": "**MFIN** and **Sa-Dhan** are recognised self-regulatory organisations; MFIN's guardrails limit the number of lenders per borrower."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A household earns ₹2,40,000 a year and already pays EMIs of ₹6,500 a month on two loans. Is it eligible for a microfinance loan, and what is the largest additional monthly instalment a lender may fix?",
+          "steps": [
+            "Annual income of ₹2.4 lakh is within ₹3 lakh: eligible.",
+            "Monthly income = 2,40,000 / 12 = ₹20,000.",
+            "Cap on total repayments = 50% of 20,000 = ₹10,000.",
+            "Room for a new instalment = 10,000 − 6,500 = ₹3,500."
+          ],
+          "answer": "Eligible; the new instalment cannot exceed ₹3,500 a month."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Self-help group",
+            "definition": "Savings-first group of 10 to 20 members that borrows from a bank as a group."
+          },
+          "b": {
+            "term": "Joint liability group",
+            "definition": "Credit-first group of 4 to 10 members who each borrow and guarantee one another."
+          },
+          "difference": "SHGs save and lend internally before borrowing; JLGs only borrow.",
+          "test": "If the loan is to the group and members rotate their own savings, it is an SHG.",
+          "common_error": "Quoting the old 26% interest cap as still in force."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Current issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Over-indebtedness",
+              "text": "Multiple lending pushed up delinquencies in 2024-25; lenders tightened norms and the loan portfolio shrank."
+            },
+            {
+              "label": "Concentration",
+              "text": "A few States (Bihar, Tamil Nadu, Uttar Pradesh, Karnataka, West Bengal) hold most of the portfolio."
+            },
+            {
+              "label": "State laws",
+              "text": "Some States have legislated against coercive recovery by unregulated lenders."
+            },
+            {
+              "label": "Funding",
+              "text": "MFIs depend on bank loans; refinance and guarantee support comes from MUDRA, SIDBI and NABARD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Household income limit for a microfinance loan: ₹3 lakh a year (distractors: ₹1.25 lakh, ₹2 lakh)."
+            },
+            {
+              "angle": "Repayment cap: 50% of monthly household income."
+            },
+            {
+              "angle": "Minimum microfinance assets of an NBFC-MFI: 60% of total assets (earlier 75%)."
+            },
+            {
+              "angle": "Committee after the Andhra Pradesh crisis: Malegam (distractors: Nachiket Mor, Usha Thorat)."
+            },
+            {
+              "angle": "Year and agency of the SHG-Bank Linkage pilot: 1992, NABARD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

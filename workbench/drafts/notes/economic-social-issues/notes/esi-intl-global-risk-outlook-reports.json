@@ -1,0 +1,421 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-global-risk-outlook-reports",
+  "title": "Global risk and outlook reports: who publishes what",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "a73b4af1-fb46-41dd-9d25-1cbb815f91cb",
+    "microtopic_name": "Global risk and outlook reports"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IMF, World Economic Outlook; Global Financial Stability Report; Fiscal Monitor",
+    "World Bank, Global Economic Prospects; World Development Report",
+    "World Economic Forum, Global Risks Report",
+    "United Nations DESA, World Economic Situation and Prospects"
+  ],
+  "one_line": "The IMF publishes the World Economic Outlook in April and October, the World Bank the Global Economic Prospects in January and June, and the World Economic Forum the Global Risks Report each January.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "weo",
+      "prompt": "Who publishes the World Economic Outlook and when?",
+      "answer": "The International Monetary Fund, in April and October, with updates in January and July.",
+      "section_key": "economic"
+    },
+    {
+      "key": "gep",
+      "prompt": "Who publishes Global Economic Prospects and when?",
+      "answer": "The World Bank, in January and June.",
+      "section_key": "economic"
+    },
+    {
+      "key": "grr",
+      "prompt": "Who publishes the Global Risks Report and when?",
+      "answer": "The World Economic Forum, each January before the Davos meeting.",
+      "section_key": "risk"
+    },
+    {
+      "key": "wesp",
+      "prompt": "Who publishes World Economic Situation and Prospects?",
+      "answer": "The United Nations Department of Economic and Social Affairs, with UNCTAD and the regional commissions, in January.",
+      "section_key": "economic"
+    },
+    {
+      "key": "gfsr",
+      "prompt": "Which IMF report assesses the stability of global financial markets?",
+      "answer": "The Global Financial Stability Report, twice a year.",
+      "section_key": "economic"
+    },
+    {
+      "key": "sofi",
+      "prompt": "Which agencies publish The State of Food Security and Nutrition in the World?",
+      "answer": "FAO, IFAD, UNICEF, WFP and WHO jointly.",
+      "section_key": "sector"
+    },
+    {
+      "key": "wir",
+      "prompt": "Who publishes the World Investment Report?",
+      "answer": "UNCTAD.",
+      "section_key": "sector"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why these reports are tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "International organisations publish flagship reports that set the vocabulary of economic debate: growth projections, risk rankings, poverty counts. Examiners ask the publisher, the frequency and, for the latest edition, the title theme or headline finding. In descriptive answers these reports are the standard citations. The safest way to learn them is by publisher."
+        }
+      ]
+    },
+    {
+      "key": "economic",
+      "title": "Economic outlook reports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Publisher",
+            "Frequency"
+          ],
+          "rows": [
+            [
+              "World Economic Outlook",
+              "IMF",
+              "April and October; updates in January and July"
+            ],
+            [
+              "Global Financial Stability Report",
+              "IMF",
+              "April and October"
+            ],
+            [
+              "Fiscal Monitor",
+              "IMF",
+              "April and October"
+            ],
+            [
+              "External Sector Report",
+              "IMF",
+              "Annual"
+            ],
+            [
+              "Global Economic Prospects",
+              "World Bank",
+              "January and June"
+            ],
+            [
+              "World Development Report",
+              "World Bank",
+              "Annual, on a theme; 2024 was on the middle-income trap"
+            ],
+            [
+              "International Debt Report",
+              "World Bank",
+              "Annual"
+            ],
+            [
+              "World Economic Situation and Prospects",
+              "UN DESA",
+              "January, with a mid-year update"
+            ],
+            [
+              "Economic Outlook",
+              "OECD",
+              "Twice a year, with interim reports"
+            ],
+            [
+              "Asian Development Outlook",
+              "Asian Development Bank",
+              "April, with updates in July, September and December"
+            ],
+            [
+              "Trade and Development Report",
+              "UNCTAD",
+              "Annual"
+            ],
+            [
+              "Annual Economic Report",
+              "Bank for International Settlements",
+              "June"
+            ],
+            [
+              "Global Trade Outlook and Statistics",
+              "WTO",
+              "April, with an autumn update"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "World Economic Outlook",
+            "definition": "IMF's twice-yearly projections for world and country growth, inflation and current accounts."
+          },
+          "b": {
+            "term": "Global Economic Prospects",
+            "definition": "World Bank's twice-yearly outlook with emphasis on emerging and developing economies."
+          },
+          "difference": "Different institutions and months: IMF in April and October, World Bank in January and June.",
+          "test": "A growth forecast dated January from a Bretton Woods body is the World Bank's (or an IMF update).",
+          "common_error": "Confusing the IMF's World Economic Outlook with the IEA's World Energy Outlook."
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "Risk reports",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Global Risks Report",
+              "text": "World Economic Forum, **January**; based on a perception survey of experts; ranks risks over the immediate, two-year and ten-year horizons in five categories: economic, environmental, geopolitical, societal and technological."
+            },
+            {
+              "label": "Recent findings",
+              "text": "In the 2025 edition **state-based armed conflict** was the top immediate risk, **misinformation and disinformation** the top two-year risk, and **extreme weather events** the top ten-year risk. Environmental risks have dominated the ten-year list for several editions."
+            },
+            {
+              "label": "Other WEF reports",
+              "text": "Global Gender Gap Report, Future of Jobs Report, Energy Transition Index, Travel and Tourism Development Index, Global Cybersecurity Outlook; the old Global Competitiveness Report was paused after 2020."
+            },
+            {
+              "label": "Financial risk",
+              "text": "IMF Global Financial Stability Report; Financial Stability Board reports to the G20; RBI's Financial Stability Report for India."
+            },
+            {
+              "label": "Climate risk",
+              "text": "IPCC assessment reports; UNEP Emissions Gap and Adaptation Gap Reports; WMO State of the Global Climate."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "grr-2025",
+              "claim": "Top risks in the WEF Global Risks Report 2025",
+              "value": "Immediate: state-based armed conflict; two-year: misinformation and disinformation; ten-year: extreme weather events",
+              "as_of": "2025-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Economic Forum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector",
+      "title": "Sector reports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Publisher"
+          ],
+          "rows": [
+            [
+              "Human Development Report",
+              "UNDP"
+            ],
+            [
+              "World Investment Report",
+              "UNCTAD"
+            ],
+            [
+              "World Employment and Social Outlook; Global Wage Report",
+              "ILO"
+            ],
+            [
+              "The State of Food Security and Nutrition in the World",
+              "FAO, IFAD, UNICEF, WFP, WHO"
+            ],
+            [
+              "The State of Food and Agriculture",
+              "FAO"
+            ],
+            [
+              "Global Report on Food Crises",
+              "Global Network Against Food Crises"
+            ],
+            [
+              "World Energy Outlook",
+              "International Energy Agency"
+            ],
+            [
+              "World Health Statistics",
+              "WHO"
+            ],
+            [
+              "State of World Population",
+              "UNFPA"
+            ],
+            [
+              "State of the World's Children",
+              "UNICEF"
+            ],
+            [
+              "World Migration Report",
+              "International Organization for Migration"
+            ],
+            [
+              "Global Education Monitoring Report",
+              "UNESCO"
+            ],
+            [
+              "Emissions Gap Report",
+              "UNEP"
+            ],
+            [
+              "Poverty, Prosperity and Planet Report",
+              "World Bank"
+            ],
+            [
+              "Global Findex Database",
+              "World Bank"
+            ],
+            [
+              "World Inequality Report",
+              "World Inequality Lab"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match the report to its publisher: (a) Fiscal Monitor; (b) World Investment Report; (c) Global Risks Report; (d) State of World Population; (e) Asian Development Outlook; (f) World Employment and Social Outlook.",
+          "steps": [
+            "(a) IMF.",
+            "(b) UNCTAD.",
+            "(c) World Economic Forum.",
+            "(d) UNFPA.",
+            "(e) Asian Development Bank.",
+            "(f) ILO."
+          ],
+          "answer": "IMF, UNCTAD, WEF, UNFPA, ADB, ILO."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian counterparts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Publisher",
+            "When"
+          ],
+          "rows": [
+            [
+              "Economic Survey",
+              "Department of Economic Affairs (Chief Economic Adviser)",
+              "Day before the Budget"
+            ],
+            [
+              "Monetary Policy Report",
+              "RBI",
+              "April and October"
+            ],
+            [
+              "Financial Stability Report",
+              "RBI",
+              "June and December"
+            ],
+            [
+              "Report on Trend and Progress of Banking",
+              "RBI",
+              "December"
+            ],
+            [
+              "Report on Currency and Finance",
+              "RBI",
+              "Annual, thematic"
+            ],
+            [
+              "State Finances: A Study of Budgets",
+              "RBI",
+              "Annual"
+            ],
+            [
+              "Annual Report",
+              "RBI",
+              "End of May"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A good descriptive answer pairs a global report with its Indian counterpart: the World Economic Outlook with the Economic Survey, the Global Financial Stability Report with RBI's Financial Stability Report."
+        }
+      ]
+    },
+    {
+      "key": "caution",
+      "title": "Reading them critically",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forecasts are revised",
+              "text": "Each edition changes the last; quote the edition."
+            },
+            {
+              "label": "Perception versus data",
+              "text": "The Global Risks Report is a survey of opinion, not a statistical forecast."
+            },
+            {
+              "label": "Fiscal year",
+              "text": "International bodies report India on a fiscal-year basis; see the growth forecasts note."
+            },
+            {
+              "label": "Lagged data",
+              "text": "Indices in reports often use data two years old."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Publisher of the Global Risks Report: World Economic Forum (distractors: IMF, UNDP)."
+            },
+            {
+              "angle": "Months of the World Economic Outlook: April and October."
+            },
+            {
+              "angle": "Publisher of Global Economic Prospects: World Bank."
+            },
+            {
+              "angle": "Publisher of the World Investment Report: UNCTAD (distractor: World Bank)."
+            },
+            {
+              "angle": "Report published jointly by FAO, IFAD, UNICEF, WFP and WHO: State of Food Security and Nutrition in the World."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

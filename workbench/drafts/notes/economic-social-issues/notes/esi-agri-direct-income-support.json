@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-direct-income-support",
+  "title": "Direct income support to farmers: PM-KISAN and State schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "4008bcdf-83aa-4c26-a7b2-568b79ef0d11",
+    "microtopic_name": "Direct income support to farmers"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM-KISAN Operational Guidelines (DA&FW), as revised",
+    "Union Cabinet decision on continuation of PM-KISAN, 2026-27 to 2030-31",
+    "PIB fact sheet on the 23rd instalment (20 June 2026)",
+    "WTO Agreement on Agriculture, Annex 2"
+  ],
+  "one_line": "PM-KISAN pays every landholding farmer family ₹6,000 a year in three instalments of ₹2,000 by direct transfer; the 23rd instalment in June 2026 reached about 9.44 crore farmers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "amount",
+      "prompt": "How much does PM-KISAN pay and how?",
+      "answer": "₹6,000 a year in three equal instalments of ₹2,000, every four months, by direct benefit transfer to Aadhaar-seeded bank accounts.",
+      "section_key": "design"
+    },
+    {
+      "key": "dates",
+      "prompt": "When was PM-KISAN launched and from what date did it take effect?",
+      "answer": "Launched 24 February 2019 at Gorakhpur; effective from 1 December 2018.",
+      "section_key": "design"
+    },
+    {
+      "key": "funding",
+      "prompt": "What type of scheme is PM-KISAN?",
+      "answer": "A Central Sector Scheme with 100% funding from the Government of India.",
+      "section_key": "design"
+    },
+    {
+      "key": "coverage",
+      "prompt": "Who is covered after the June 2019 revision?",
+      "answer": "All landholding farmer families irrespective of the size of holding; originally only those with up to 2 hectares.",
+      "section_key": "design"
+    },
+    {
+      "key": "family",
+      "prompt": "How is 'family' defined?",
+      "answer": "Husband, wife and minor children.",
+      "section_key": "design"
+    },
+    {
+      "key": "latest",
+      "prompt": "What did the 23rd instalment release?",
+      "answer": "About ₹18,880 crore to about 9.44 crore farmers on 20 June 2026; cumulative transfers exceeded ₹4.46 lakh crore.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "wto",
+      "prompt": "Why is PM-KISAN compatible with WTO rules?",
+      "answer": "It is decoupled income support not linked to production or prices, which falls in the Green Box (Annex 2).",
+      "section_key": "economics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian farm support has traditionally worked through **prices** (minimum support prices) and **inputs** (fertiliser, power, water and credit subsidies). Both distort crop choice, favour larger farmers and surplus regions, and are constrained by WTO limits. **Direct income support** pays the farmer a fixed sum unrelated to what or how much is grown. Telangana's Rythu Bandhu (2018) and Odisha's KALIA (2018) showed it could be done at scale through bank transfers; the Centre followed with **Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)** in the Interim Budget of 1 February 2019."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "PM-KISAN design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefit",
+              "text": "**₹6,000 a year** in three instalments of **₹2,000**: April to July, August to November, December to March."
+            },
+            {
+              "label": "Start",
+              "text": "Effective **1 December 2018**; launched **24 February 2019**."
+            },
+            {
+              "label": "Type",
+              "text": "**Central Sector Scheme**, wholly funded by the Centre; Department of Agriculture and Farmers Welfare."
+            },
+            {
+              "label": "Eligibility",
+              "text": "All **landholding farmer families** (from June 2019). Land must be in the family's name in State records as on the cut-off date of 1 February 2019, except for succession on death."
+            },
+            {
+              "label": "Family",
+              "text": "Husband, wife and minor children; one benefit per family."
+            },
+            {
+              "label": "Identification",
+              "text": "States and UTs identify beneficiaries; e-KYC, Aadhaar seeding and land seeding are mandatory. A face-authentication feature was added to the mobile app in 2023."
+            },
+            {
+              "label": "Continuation",
+              "text": "The Cabinet has approved continuation from **2026-27 to 2030-31** with an outlay of ₹3.15 lakh crore."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Excluded category",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Institutional landholders",
+              "All"
+            ],
+            [
+              "Constitutional post holders; present and former ministers, legislators, mayors, district panchayat chairpersons",
+              "All"
+            ],
+            [
+              "Government employees",
+              "Serving and retired officers and employees of Central and State governments and public sector bodies, except Multi-Tasking Staff, Class IV and Group D"
+            ],
+            [
+              "Pensioners",
+              "Monthly pension of ₹10,000 or more, except the same lower grades"
+            ],
+            [
+              "Income tax payers",
+              "Paid income tax in the last assessment year"
+            ],
+            [
+              "Professionals",
+              "Registered doctors, engineers, lawyers, chartered accountants and architects in practice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmk-23",
+              "claim": "PM-KISAN 23rd instalment, released 20 June 2026 at Tarakeswar, West Bengal",
+              "value": "About ₹18,880 crore to about 9.44 crore farmers, including over 2.18 crore women",
+              "as_of": "2026-06-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pmk-cumulative",
+              "claim": "Cumulative PM-KISAN transfers since 2019, after the 23rd instalment",
+              "value": "More than ₹4.46 lakh crore",
+              "as_of": "2026-06-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pmk-be",
+              "claim": "PM-KISAN allocation, Union Budget 2026-27",
+              "value": "₹60,000 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "State schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "State",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Rythu Bandhu, now Rythu Bharosa",
+              "Telangana (2018)",
+              "Per acre per season to landowners; ₹12,000 an acre a year under Rythu Bharosa from January 2025"
+            ],
+            [
+              "KALIA",
+              "Odisha (2018)",
+              "Per family; also covers sharecroppers and landless agricultural households"
+            ],
+            [
+              "Krishak Bandhu",
+              "West Bengal (2019)",
+              "Per acre with a minimum; includes death benefit"
+            ],
+            [
+              "Namo Shetkari Mahasanman Nidhi",
+              "Maharashtra (2023)",
+              "₹6,000 a year top-up to PM-KISAN beneficiaries"
+            ],
+            [
+              "Annadata Sukhibhava",
+              "Andhra Pradesh",
+              "State top-up to PM-KISAN"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Farmer A's family owns 0.5 hectare and farmer B's family owns 4 hectares. Both are eligible for PM-KISAN. Compare the annual benefit per hectare. What would B get under a scheme paying ₹12,000 an acre a year (1 hectare = 2.47 acres)?",
+          "steps": [
+            "PM-KISAN pays ₹6,000 per family regardless of area.",
+            "A: 6,000 / 0.5 = ₹12,000 per hectare. B: 6,000 / 4 = ₹1,500 per hectare.",
+            "Per-acre scheme for B: 4 × 2.47 = 9.88 acres × 12,000 = ₹1,18,560."
+          ],
+          "answer": "PM-KISAN is worth eight times more per hectare to the marginal farmer; a per-acre scheme pays the larger farmer far more in absolute terms."
+        }
+      ]
+    },
+    {
+      "key": "economics",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "For",
+              "text": "Non-distorting; simple; reaches rain-fed and non-procurement regions; **Green Box** under the WTO (decoupled income support); supplements liquidity before sowing."
+            },
+            {
+              "label": "Against",
+              "text": "Excludes **tenants, sharecroppers and landless labourers** because it is tied to land title; the amount is small relative to cultivation cost and is not indexed to inflation; land records are incomplete in several States."
+            },
+            {
+              "label": "Related",
+              "text": "PM Kisan Maan Dhan Yojana gives a ₹3,000 monthly pension to small and marginal farmers; see the pension schemes note."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM-KISAN",
+            "definition": "Fixed ₹6,000 a year per landholding family, irrespective of area."
+          },
+          "b": {
+            "term": "Rythu Bandhu type",
+            "definition": "Payment per acre owned, each crop season."
+          },
+          "difference": "PM-KISAN is per family; Rythu Bandhu is per acre.",
+          "test": "If the benefit rises with land area, it is the per-acre State model.",
+          "common_error": "Saying PM-KISAN covers tenant farmers."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PM-KISAN annual benefit and instalments: ₹6,000 in three instalments (distractors: ₹8,000, four instalments)."
+            },
+            {
+              "angle": "Effective date of PM-KISAN: 1 December 2018 (distractor: 24 February 2019, the launch date)."
+            },
+            {
+              "angle": "Funding pattern: 100% Central (distractors: 60:40, 50:50)."
+            },
+            {
+              "angle": "Who is excluded: income tax payers, institutional landholders, pensioners of ₹10,000 or more."
+            },
+            {
+              "angle": "State scheme that covers landless agricultural households: KALIA, Odisha."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

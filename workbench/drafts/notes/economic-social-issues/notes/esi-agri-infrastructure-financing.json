@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-infrastructure-financing",
+  "title": "Agriculture Infrastructure Fund and other farm infrastructure funds",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "6e297230-1512-4dc6-bb69-926c59273145",
+    "microtopic_name": "Agriculture infrastructure financing"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Agriculture Infrastructure Fund scheme guidelines (DA&FW), as modified August 2024",
+    "Union Cabinet decisions of 8 July 2020 and 28 August 2024",
+    "NABARD Annual Report 2025-26"
+  ],
+  "one_line": "The Agriculture Infrastructure Fund (2020) is a ₹1 lakh crore loan facility for post-harvest assets with 3% interest subvention on loans up to ₹2 crore for seven years, running to 2032-33.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "size",
+      "prompt": "What is the size and nature of the Agriculture Infrastructure Fund?",
+      "answer": "₹1 lakh crore of medium to long-term debt financing by banks and financial institutions; a Central Sector Scheme.",
+      "section_key": "aif"
+    },
+    {
+      "key": "subvention",
+      "prompt": "What interest subvention does AIF give?",
+      "answer": "3% a year on loans up to ₹2 crore, for a maximum of seven years.",
+      "section_key": "aif"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "Who provides credit guarantee cover under AIF?",
+      "answer": "CGTMSE for loans up to ₹2 crore, with the fee paid by the Government; FPOs can also use NABSanrakshan.",
+      "section_key": "aif"
+    },
+    {
+      "key": "period",
+      "prompt": "What is the operational period of AIF?",
+      "answer": "2020-21 to 2032-33, with loan disbursement up to 2025-26 as originally extended in 2021.",
+      "section_key": "aif"
+    },
+    {
+      "key": "expansion",
+      "prompt": "What did the August 2024 expansion add to AIF?",
+      "answer": "Viable community farming assets, integrated processing projects, convergence with PM-KUSUM Component A and NABSanrakshan guarantee for FPOs.",
+      "section_key": "aif"
+    },
+    {
+      "key": "ahidf",
+      "prompt": "What is the size of the Animal Husbandry Infrastructure Development Fund after its 2024 realignment?",
+      "answer": "₹29,610 crore, after the Dairy Processing and Infrastructure Development Fund was merged into it.",
+      "section_key": "others"
+    },
+    {
+      "key": "ridf",
+      "prompt": "How does RIDF differ from AIF in borrower?",
+      "answer": "RIDF lends to State Governments out of banks' priority-sector shortfall deposits with NABARD; AIF loans go to farmers, PACS, FPOs and agri-entrepreneurs.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The gap being filled",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian agriculture loses a significant share of output after harvest because storage, cold chains, grading and primary processing are thin, especially near the farm gate. Private investment is deterred by long payback periods and seasonal use. The Government's answer since 2014 has been a set of **dedicated funds**, most of them housed in NABARD or routed through banks, which lower the cost of credit for infrastructure rather than give capital grants. The largest is the **Agriculture Infrastructure Fund (AIF)**, part of the Atmanirbhar Bharat package of 2020."
+        }
+      ]
+    },
+    {
+      "key": "aif",
+      "title": "Agriculture Infrastructure Fund",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Approval",
+              "text": "Union Cabinet on **8 July 2020**; launched by the Prime Minister on 9 August 2020. Central Sector Scheme of the Department of Agriculture and Farmers Welfare."
+            },
+            {
+              "label": "Size",
+              "text": "**₹1 lakh crore** to be lent by banks, cooperative banks, RRBs, small finance banks, NBFCs and NCDC."
+            },
+            {
+              "label": "Period",
+              "text": "**2020-21 to 2032-33** (originally to 2029-30)."
+            },
+            {
+              "label": "Subvention",
+              "text": "**3% a year** on loans up to **₹2 crore**, for up to **seven years**. A larger loan gets subvention only on the first ₹2 crore."
+            },
+            {
+              "label": "Guarantee",
+              "text": "Cover under **CGTMSE** for loans up to ₹2 crore; the Government pays the fee."
+            },
+            {
+              "label": "Moratorium",
+              "text": "Six months to two years on repayment."
+            },
+            {
+              "label": "Borrowers",
+              "text": "Farmers, primary agricultural credit societies (PACS), farmer producer organisations (FPOs), self-help groups, joint liability groups, agri-entrepreneurs, start-ups, marketing cooperatives, APMCs and State agencies."
+            },
+            {
+              "label": "Project cap",
+              "text": "A private entity can claim benefits for up to **25 projects** in different locations; the cap does not apply to State agencies, cooperatives and FPOs."
+            },
+            {
+              "label": "Eligible assets",
+              "text": "Warehouses, silos, cold stores, pack houses, sorting and grading units, primary processing, ripening chambers, e-marketing platforms and community farming assets."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **August 2024** modification widened eligible projects to all viable community farming assets and integrated processing projects, allowed convergence with **PM-KUSUM Component A**, and let FPOs use **NABSanrakshan** for credit guarantee."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aif-sanction",
+              "claim": "AIF cumulative sanctions since 2020-21",
+              "value": "More than ₹1.04 lakh crore for over 2.33 lakh projects; Madhya Pradesh has the most projects",
+              "as_of": "2026-12-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An FPO borrows ₹1.5 crore and an agri-entrepreneur borrows ₹3 crore under AIF, both at 9% a year. What is the annual interest subvention for each in the first year?",
+          "steps": [
+            "FPO: whole loan is within ₹2 crore. Subvention = 3% of ₹1.5 crore = ₹4.5 lakh; effective rate 6%.",
+            "Entrepreneur: subvention applies only to the first ₹2 crore. Subvention = 3% of ₹2 crore = ₹6 lakh.",
+            "Entrepreneur's effective rate = (27 lakh − 6 lakh) / 3 crore = 7%."
+          ],
+          "answer": "₹4.5 lakh for the FPO and ₹6 lakh for the entrepreneur; subvention continues for at most seven years."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other dedicated funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fund",
+            "Year",
+            "Size",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Rural Infrastructure Development Fund (RIDF)",
+              "1995-96",
+              "Annual tranches",
+              "Loans to States for rural infrastructure, at NABARD"
+            ],
+            [
+              "Warehouse Infrastructure Fund",
+              "2013-14",
+              "Annual allocation",
+              "Scientific storage, at NABARD"
+            ],
+            [
+              "Food Processing Fund",
+              "2014-15",
+              "₹2,000 crore",
+              "Units in designated food parks, at NABARD"
+            ],
+            [
+              "Long Term Irrigation Fund",
+              "2016-17",
+              "₹20,000 crore initial",
+              "99 priority irrigation projects, at NABARD"
+            ],
+            [
+              "Micro Irrigation Fund",
+              "2018-19",
+              "₹5,000 crore; doubling announced in Budget 2021-22",
+              "State top-up for drip and sprinkler, at NABARD"
+            ],
+            [
+              "Fisheries and Aquaculture Infrastructure Development Fund",
+              "2018-19",
+              "₹7,522.48 crore",
+              "Harbours, landing centres, hatcheries"
+            ],
+            [
+              "Agri-Market Infrastructure Fund",
+              "2018-19",
+              "₹2,000 crore",
+              "Gramin Agricultural Markets, at NABARD"
+            ],
+            [
+              "Animal Husbandry Infrastructure Development Fund",
+              "2020",
+              "₹15,000 crore; ₹29,610 crore after 2024 merger with the dairy fund",
+              "Dairy and meat processing, feed plants; 3% subvention"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Alongside, the **computerisation of 63,000 PACS** (2022, ₹2,516 crore) and the cooperative-sector **grain storage plan** (2023) aim to make PACS the owners of village-level storage financed through AIF."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "AIF and RIDF",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "AIF",
+            "definition": "Bank loans to farmers, PACS, FPOs and private entities with 3% Central interest subvention."
+          },
+          "b": {
+            "term": "RIDF",
+            "definition": "NABARD loans to State Governments funded by banks' priority-sector shortfall deposits."
+          },
+          "difference": "AIF finances private and community assets; RIDF finances public infrastructure built by States.",
+          "test": "Ask who borrows: an individual or FPO means AIF; a State Government means RIDF.",
+          "common_error": "Describing AIF as a ₹1 lakh crore budget grant; it is a loan facility with subvention."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Size of AIF: ₹1 lakh crore (distractors: ₹10,000 crore, ₹15,000 crore, ₹50,000 crore)."
+            },
+            {
+              "angle": "Interest subvention and loan limit: 3% up to ₹2 crore for seven years (distractors: 2%, ₹1 crore, five years)."
+            },
+            {
+              "angle": "Guarantee institution under AIF: CGTMSE (distractors: NCGTC, ECGC, DICGC)."
+            },
+            {
+              "angle": "AIF operational till: 2032-33 (distractor: 2029-30, the original date)."
+            },
+            {
+              "angle": "Fund merged into AHIDF in 2024: Dairy Processing and Infrastructure Development Fund."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

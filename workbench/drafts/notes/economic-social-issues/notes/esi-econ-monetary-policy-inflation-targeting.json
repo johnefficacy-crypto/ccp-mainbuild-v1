@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-monetary-policy-inflation-targeting",
+  "title": "Monetary policy framework in practice: targets, corridor and current rates",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "d5110ca8-291e-4287-a8ff-2cd5093ce271",
+    "microtopic_name": "Monetary policy framework and inflation targeting"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, Chapter IIIF (Sections 45Z to 45ZO)",
+    "Monetary Policy Framework Agreement, 20 February 2015",
+    "RBI Monetary Policy Statement, December 2026",
+    "RBI Revised Liquidity Management Framework (2020; reviewed 2025)"
+  ],
+  "one_line": "RBI targets CPI inflation of 4% (band 2% to 6%) through a six-member MPC; in December 2026 the repo rate is 6.00%, SDF 5.75% and MSF 6.25%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What is the inflation target and band?",
+      "answer": "4% CPI inflation with a tolerance band of ±2 percentage points: 2% to 6%.",
+      "section_key": "framework"
+    },
+    {
+      "key": "mpc",
+      "prompt": "How is the MPC composed?",
+      "answer": "Six members: the Governor (chair), the Deputy Governor in charge of monetary policy, one RBI officer, and three external members appointed by the Government for four years.",
+      "section_key": "framework"
+    },
+    {
+      "key": "repo",
+      "prompt": "What is the repo rate after the December 2026 policy?",
+      "answer": "6.00%.",
+      "section_key": "rates"
+    },
+    {
+      "key": "corridor",
+      "prompt": "What forms the liquidity adjustment facility corridor?",
+      "answer": "The Standing Deposit Facility rate as the floor (repo minus 25 basis points) and the Marginal Standing Facility rate as the ceiling (repo plus 25).",
+      "section_key": "corridor"
+    },
+    {
+      "key": "fail",
+      "prompt": "When is the target considered missed?",
+      "answer": "When average inflation stays above 6% or below 2% for three consecutive quarters; RBI must then report to the Government.",
+      "section_key": "framework"
+    },
+    {
+      "key": "wacr",
+      "prompt": "What is the operating target of monetary policy?",
+      "answer": "The weighted average call money rate, to be kept close to the repo rate.",
+      "section_key": "corridor"
+    },
+    {
+      "key": "crr",
+      "prompt": "What are CRR and SLR at present?",
+      "answer": "CRR 3% and SLR 18% of net demand and time liabilities.",
+      "section_key": "rates"
+    }
+  ],
+  "sections": [
+    {
+      "key": "framework",
+      "title": "The framework",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India adopted **flexible inflation targeting** on the recommendation of the Urjit Patel Committee (2014). A Monetary Policy Framework Agreement between the Government and the Reserve Bank was signed on **20 February 2015**, and the RBI Act was amended in **2016** to give it statutory force. The primary objective is 'price stability while keeping in mind the objective of growth'. The statutory provisions are covered in the financial-sector-acts note on the MPC; this note covers how the framework operates."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Target",
+              "text": "Set by the **Central Government in consultation with RBI** every five years: **4% ± 2%** for 2016 to 2021 and again for 2021 to 31 March 2026; the same target has been continued for the next five-year period."
+            },
+            {
+              "label": "Committee",
+              "text": "**Six members**; quorum four; each has one vote and the Governor a casting vote; meets at least four times a year and in practice **six times**, every two months."
+            },
+            {
+              "label": "Transparency",
+              "text": "Resolution on the day of the meeting; minutes on the 14th day; a **Monetary Policy Report** every six months."
+            },
+            {
+              "label": "Accountability",
+              "text": "Three consecutive quarters outside the band is a failure: RBI must explain the reasons, remedial actions and the time needed. This happened once, for January to September 2022."
+            },
+            {
+              "label": "Stance",
+              "text": "The committee also signals direction: accommodative, neutral, or tightening ('withdrawal of accommodation'; 'calibrated tightening')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "title": "Current policy rates",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "repo-rate",
+              "claim": "Policy repo rate",
+              "value": "6.00%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "unit": "per cent"
+            },
+            {
+              "key": "sdf-msf",
+              "claim": "Standing Deposit Facility and Marginal Standing Facility rates",
+              "value": "SDF 5.75%; MSF and Bank Rate 6.25%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "unit": "per cent"
+            },
+            {
+              "key": "crr-slr",
+              "claim": "Cash Reserve Ratio and Statutory Liquidity Ratio",
+              "value": "CRR 3%; SLR 18%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "unit": "per cent of NDTL"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The next meeting of the Monetary Policy Committee is scheduled for **3 to 5 February 2027**. Rates are re-checked after every meeting; examiners ask the latest values and the direction of the last change."
+        }
+      ]
+    },
+    {
+      "key": "corridor",
+      "title": "Operating procedure",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Repo rate",
+              "definition": "Rate at which RBI lends overnight to banks against government securities; the policy rate."
+            },
+            {
+              "term": "Standing Deposit Facility (SDF)",
+              "definition": "Introduced April 2022: banks place surplus funds with RBI without collateral; the **floor** of the corridor, replacing the fixed-rate reverse repo."
+            },
+            {
+              "term": "Marginal Standing Facility (MSF)",
+              "definition": "Banks borrow overnight above the repo rate by dipping into SLR holdings; the **ceiling**."
+            },
+            {
+              "term": "Weighted average call rate",
+              "definition": "The **operating target**; liquidity operations aim to keep it near the repo rate."
+            },
+            {
+              "term": "Variable rate repo and reverse repo auctions",
+              "definition": "Main tools for injecting or absorbing liquidity for one to fourteen days or longer."
+            },
+            {
+              "term": "Open market operations and forex swaps",
+              "definition": "Durable liquidity tools."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With the repo rate at 6.00%, state the corridor. If the call money rate trades at 5.80%, what does that indicate and what would RBI typically do?",
+          "steps": [
+            "Floor (SDF) = 6.00 − 0.25 = 5.75%.",
+            "Ceiling (MSF) = 6.00 + 0.25 = 6.25%; corridor width 50 basis points.",
+            "A call rate of 5.80% is 20 basis points below the repo rate and near the floor: the system has surplus liquidity.",
+            "RBI would absorb liquidity through variable rate reverse repo auctions to pull the rate back towards 6.00%."
+          ],
+          "answer": "Corridor 5.75% to 6.25%; a call rate of 5.80% signals surplus liquidity, to be absorbed through reverse repo auctions."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Policy rate change",
+            "definition": "A change in the repo rate decided by the Monetary Policy Committee; signals the price of money."
+          },
+          "b": {
+            "term": "Liquidity operation",
+            "definition": "RBI's daily injection or absorption of funds; decides whether market rates sit at the floor, middle or ceiling of the corridor."
+          },
+          "difference": "The committee sets the rate; RBI's liquidity management makes it effective.",
+          "test": "CRR and open market operations are decided by RBI, not voted by the committee.",
+          "common_error": "Calling the reverse repo rate the floor of the corridor after April 2022."
+        }
+      ]
+    },
+    {
+      "key": "transmission",
+      "title": "Transmission and constraints",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lending rates",
+              "text": "Since October 2019 new floating-rate retail and MSME loans are linked to an **external benchmark**, mostly the repo rate, which speeds transmission; older loans are on the marginal cost based rate."
+            },
+            {
+              "label": "Channels",
+              "text": "Interest rate, credit, exchange rate, asset price and expectations channels; the full effect of a rate change takes several quarters."
+            },
+            {
+              "label": "Supply shocks",
+              "text": "Food has a large weight in the CPI and monsoon or vegetable price shocks are outside the reach of interest rates; hence the debate on targeting core inflation, which the Economic Survey 2023-24 raised."
+            },
+            {
+              "label": "Fiscal dominance",
+              "text": "Large government borrowing can blunt monetary tightening; fiscal consolidation helps the framework."
+            },
+            {
+              "label": "Global spillovers",
+              "text": "Capital flows respond to interest differentials with the United States; RBI uses reserves and forex operations alongside rates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "record",
+      "title": "Record",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Average CPI inflation in the decade after 2016 was lower and less volatile than in the decade before, and inflation expectations became better anchored, which supporters credit to the framework. Critics note the 2022 breach and argue that growth is under-weighted when inflation is driven by food. A review of the framework preceded the renewal of the target for the period from April 2026."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Inflation target and band: 4% ± 2%."
+            },
+            {
+              "angle": "Number of MPC members and external members: six; three."
+            },
+            {
+              "angle": "Floor of the corridor since April 2022: Standing Deposit Facility."
+            },
+            {
+              "angle": "Repo rate after the December 2026 policy: 6.00%; next meeting: 3 to 5 February 2027."
+            },
+            {
+              "angle": "Operating target of monetary policy: weighted average call rate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

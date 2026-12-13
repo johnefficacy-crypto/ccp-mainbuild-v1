@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-crop-insurance-schemes",
+  "title": "Crop insurance: PMFBY and the weather-based scheme",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "cc4e608e-7e27-4c7d-b695-9807b8bdc76d",
+    "microtopic_name": "Crop insurance schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Fasal Bima Yojana Revamped Operational Guidelines (2020, as amended)",
+    "Union Cabinet decision of 1 January 2025 on continuation of PMFBY and RWBCIS",
+    "Union Budget 2026-27, Demand for Grants, DA&FW"
+  ],
+  "one_line": "Under PMFBY (from Kharif 2016) the farmer pays at most 2% of sum insured for kharif, 1.5% for rabi and 5% for commercial and horticultural crops; enrolment is voluntary since Kharif 2020.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "premium",
+      "prompt": "What is the maximum premium a farmer pays under PMFBY?",
+      "answer": "2% of sum insured for kharif food and oilseed crops, 1.5% for rabi, and 5% for annual commercial and horticultural crops.",
+      "section_key": "terms"
+    },
+    {
+      "key": "launch",
+      "prompt": "When did PMFBY begin and what did it replace?",
+      "answer": "Kharif 2016 (launched 18 February 2016); it replaced NAIS and Modified NAIS.",
+      "section_key": "history"
+    },
+    {
+      "key": "voluntary",
+      "prompt": "Since when is PMFBY voluntary for loanee farmers?",
+      "answer": "Kharif 2020, under the revamp approved in February 2020.",
+      "section_key": "revamp"
+    },
+    {
+      "key": "sharing",
+      "prompt": "How is the premium subsidy shared between Centre and States?",
+      "answer": "50:50 in general; 90:10 for north-eastern and Himalayan States.",
+      "section_key": "terms"
+    },
+    {
+      "key": "cap",
+      "prompt": "Up to what premium rate does the Centre share subsidy after the 2020 revamp?",
+      "answer": "Up to 30% for unirrigated and 25% for irrigated areas or crops; anything above is borne by the State.",
+      "section_key": "revamp"
+    },
+    {
+      "key": "tech",
+      "prompt": "What are YES-TECH and WINDS?",
+      "answer": "Yield Estimation System based on Technology (remote-sensing yield estimates) and Weather Information Network and Data System (automatic weather stations and rain gauges).",
+      "section_key": "tech"
+    },
+    {
+      "key": "post-harvest",
+      "prompt": "For how long are post-harvest losses covered?",
+      "answer": "Up to 14 days from harvesting for crops left in the field in cut-and-spread or small bundled condition.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "From CCIS to PMFBY",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Start",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Comprehensive Crop Insurance Scheme",
+              "1985",
+              "First nationwide scheme, linked to crop loans"
+            ],
+            [
+              "National Agricultural Insurance Scheme (NAIS)",
+              "Rabi 1999-2000",
+              "Area approach; claims beyond premium borne by governments"
+            ],
+            [
+              "Weather Based Crop Insurance Scheme",
+              "2007",
+              "Payout on weather index, not yield"
+            ],
+            [
+              "Modified NAIS",
+              "Rabi 2010-11",
+              "Actuarial premium with upfront subsidy"
+            ],
+            [
+              "PMFBY and Restructured WBCIS",
+              "Kharif 2016",
+              "Low uniform farmer premium, no cap on subsidy or sum insured"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PMFBY is administered by the Department of Agriculture and Farmers Welfare and implemented by the Agriculture Insurance Company of India (set up 2002) and empanelled general insurers chosen by States through bidding."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Core terms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Farmer premium",
+              "text": "**2%** kharif, **1.5%** rabi, **5%** annual commercial and horticultural crops. The gap between this and the actuarial premium is the subsidy."
+            },
+            {
+              "label": "Subsidy sharing",
+              "text": "Centre and State **50:50**; **90:10** for north-eastern States (from Kharif 2020) and Himalayan States."
+            },
+            {
+              "label": "Coverage",
+              "text": "All farmers, including sharecroppers and tenants, growing notified crops in notified areas."
+            },
+            {
+              "label": "Risks covered",
+              "text": "Prevented sowing; yield loss in the standing crop from non-preventable risks (drought, flood, pests, disease); **post-harvest losses up to 14 days**; localised calamities such as hailstorm, landslide, inundation, cloudburst and natural fire."
+            },
+            {
+              "label": "Exclusions",
+              "text": "War, nuclear risks, malicious damage and other preventable risks."
+            },
+            {
+              "label": "Approach",
+              "text": "**Area approach**: the insurance unit is the village or gram panchayat for major crops. Localised and post-harvest losses are assessed on the individual farm."
+            },
+            {
+              "label": "Delay",
+              "text": "Insurers pay **12% a year** penal interest on claims delayed beyond the stipulated period."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Claim under the area approach",
+          "latex": "\\text{Claim} = \\frac{\\text{Threshold yield} - \\text{Actual yield}}{\\text{Threshold yield}} \\times \\text{Sum insured}"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Threshold yield** is the average yield of the best five of the last seven years multiplied by the indemnity level (70%, 80% or 90%) of the area."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Paddy is insured in kharif for ₹60,000 a hectare at an actuarial premium rate of 10%. Threshold yield is 30 quintals a hectare and actual yield in the insurance unit is 21 quintals. Find the farmer's premium, the subsidy, and the claim per hectare.",
+          "steps": [
+            "Farmer premium = 2% of 60,000 = ₹1,200.",
+            "Actuarial premium = 10% of 60,000 = ₹6,000; subsidy = ₹4,800, shared ₹2,400 each by Centre and State.",
+            "Shortfall = (30 − 21) / 30 = 30%.",
+            "Claim = 30% of 60,000 = ₹18,000."
+          ],
+          "answer": "The farmer pays ₹1,200, governments pay ₹4,800, and the claim is ₹18,000 a hectare for every insured farmer in the unit."
+        }
+      ]
+    },
+    {
+      "key": "revamp",
+      "title": "The 2020 revamp",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Voluntary",
+              "text": "Enrolment made voluntary for all farmers from **Kharif 2020**; earlier it was compulsory for farmers with crop loans."
+            },
+            {
+              "label": "Central cap",
+              "text": "Central subsidy limited to premium rates up to **30%** (unirrigated) and **25%** (irrigated)."
+            },
+            {
+              "label": "Tenure",
+              "text": "Insurers allotted to a cluster for three years."
+            },
+            {
+              "label": "State flexibility",
+              "text": "States may choose risk covers and alternative risk-sharing models such as 'cup and cap' (80:110 and 60:130), under which insurers refund surplus to the State in good years and the State bears losses above the cap."
+            },
+            {
+              "label": "Defaulting States",
+              "text": "States that delay their subsidy share beyond set dates are barred from later seasons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "Technology and money",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "YES-TECH",
+              "definition": "Yield Estimation System based on Technology: remote-sensing estimates blended with crop cutting experiments, with at least 30% weight."
+            },
+            {
+              "term": "WINDS",
+              "definition": "Weather Information Network and Data System: automatic weather stations at block level and rain gauges at panchayat level."
+            },
+            {
+              "term": "DigiClaim",
+              "definition": "Claims settlement module on the National Crop Insurance Portal, with payment through the Public Financial Management System."
+            },
+            {
+              "term": "FIAT",
+              "definition": "Fund for Innovation and Technology, ₹824.77 crore, approved January 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmfby-outlay",
+              "claim": "PMFBY and RWBCIS outlay approved for 2021-22 to 2025-26",
+              "value": "₹69,515.71 crore",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet"
+            },
+            {
+              "key": "pmfby-be",
+              "claim": "PMFBY allocation, Union Budget 2026-27",
+              "value": "₹12,200 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMFBY",
+            "definition": "Pays when measured yield in the insurance unit falls below threshold yield."
+          },
+          "b": {
+            "term": "RWBCIS",
+            "definition": "Pays when a weather index (rainfall, temperature, humidity) crosses a trigger, used as a proxy for loss."
+          },
+          "difference": "PMFBY is yield-indexed; RWBCIS is weather-indexed and needs no crop cutting.",
+          "test": "Horticultural crops and 'trigger' or 'weather station' point to RWBCIS.",
+          "common_error": "Quoting the 5% rate as PMFBY's kharif premium."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Farmer's premium for rabi crops: 1.5% (distractors: 2%, 5%, 2.5%)."
+            },
+            {
+              "angle": "PMFBY became voluntary for loanee farmers from: Kharif 2020."
+            },
+            {
+              "angle": "Subsidy sharing for north-eastern States: 90:10."
+            },
+            {
+              "angle": "Threshold yield uses: best five of the last seven years, multiplied by the indemnity level."
+            },
+            {
+              "angle": "Post-harvest cover period: 14 days; penal interest on delayed claims: 12%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

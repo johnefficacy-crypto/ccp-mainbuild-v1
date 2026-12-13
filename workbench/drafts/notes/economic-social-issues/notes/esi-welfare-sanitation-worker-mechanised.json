@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-sanitation-worker-mechanised",
+  "title": "Sanitation worker welfare and mechanised sanitation: NAMASTE",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "90bce223-116c-4616-9d65-9d73a844ce22",
+    "microtopic_name": "Sanitation worker welfare and mechanised sanitation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013",
+    "NAMASTE scheme guidelines (Ministry of Social Justice and Empowerment with Ministry of Housing and Urban Affairs, 2023)",
+    "Safai Karamchari Andolan v. Union of India (2014); Dr Balram Singh v. Union of India (2023)",
+    "National Safai Karamcharis Finance and Development Corporation annual report"
+  ],
+  "one_line": "Manual scavenging is banned by the 2013 Act; the NAMASTE scheme (2023-24 to 2025-26, ₹349.73 crore) aims at zero deaths in sewer and septic tank cleaning through mechanisation, protective gear and worker profiling.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which law bans manual scavenging?",
+      "answer": "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013, which replaced a 1993 Act.",
+      "section_key": "law"
+    },
+    {
+      "key": "namaste",
+      "prompt": "What does NAMASTE stand for and which ministries run it?",
+      "answer": "National Action for Mechanised Sanitation Ecosystem; Social Justice and Empowerment with Housing and Urban Affairs.",
+      "section_key": "namaste"
+    },
+    {
+      "key": "outlay",
+      "prompt": "What is NAMASTE's outlay and period?",
+      "answer": "₹349.73 crore for 2023-24 to 2025-26; it replaced the Self Employment Scheme for Rehabilitation of Manual Scavengers.",
+      "section_key": "namaste"
+    },
+    {
+      "key": "comp",
+      "prompt": "What compensation did the Supreme Court order for sewer deaths in 2023?",
+      "answer": "₹30 lakh for death, ₹20 lakh for permanent disability and up to ₹10 lakh for other disability.",
+      "section_key": "law"
+    },
+    {
+      "key": "nskfdc",
+      "prompt": "What is the NSKFDC?",
+      "answer": "The National Safai Karamcharis Finance and Development Corporation (1997), which gives concessional loans and is NAMASTE's implementing agency.",
+      "section_key": "namaste"
+    },
+    {
+      "key": "ncsk",
+      "prompt": "What is the National Commission for Safai Karamcharis?",
+      "answer": "A body set up under a 1993 Act that became non-statutory after the Act lapsed in 2004; it monitors welfare and implementation of the 2013 law.",
+      "section_key": "law"
+    },
+    {
+      "key": "helpline",
+      "prompt": "What is the helpline for sewer and septic tank cleaning?",
+      "answer": "14420, linked to Emergency Response Sanitation Units in cities.",
+      "section_key": "namaste"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Manual scavenging** is the manual cleaning, carrying or disposal of human excreta from insanitary latrines, open drains or pits. A related danger is **hazardous cleaning** of sewers and septic tanks, where workers enter without protective gear and die from toxic gases. The work is done almost entirely by people from particular Scheduled Castes, so it is both a question of dignity under **Article 17** (abolition of untouchability) and **Article 21**, and a question of occupational safety. Policy has moved from prohibition and rehabilitation to **mechanisation**: changing the method so that no person needs to enter a sewer."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Law and court orders",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1993 Act",
+              "text": "The Employment of Manual Scavengers and Construction of Dry Latrines (Prohibition) Act: weak penalties and few prosecutions."
+            },
+            {
+              "label": "2013 Act",
+              "text": "Prohibits employment of manual scavengers, construction of insanitary latrines and **hazardous manual cleaning of sewers and septic tanks without protective gear**; offences are cognisable and non-bailable (imprisonment up to two years for the first offence in hazardous cleaning); mandates survey, identification and rehabilitation; vigilance committees at district and State level."
+            },
+            {
+              "label": "Safai Karamchari Andolan, 2014",
+              "text": "The Supreme Court directed **₹10 lakh** compensation for every sewer death since 1993 and treated entering sewers without safety gear as a crime."
+            },
+            {
+              "label": "Balram Singh, 2023",
+              "text": "Raised compensation to **₹30 lakh** for death, **₹20 lakh** for permanent disablement and up to **₹10 lakh** for other disablement, and directed complete eradication of manual sewer cleaning in a phased manner."
+            },
+            {
+              "label": "National Commission for Safai Karamcharis",
+              "text": "Set up in 1994; functioning as a non-statutory body under the social justice ministry, with tenure extended periodically."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Three workers enter a septic tank without gear at a private housing society. One dies, one is permanently disabled and one recovers after hospital treatment with partial disability. What compensation is due under the 2023 directions, and who is liable?",
+          "steps": [
+            "Death: ₹30 lakh to the family.",
+            "Permanent disablement: not less than ₹20 lakh.",
+            "Other disablement: up to ₹10 lakh.",
+            "Total up to ₹60 lakh; the employer or contractor who engaged them is liable, and the local authority must ensure payment and prosecution under the 2013 Act."
+          ],
+          "answer": "₹30 lakh, ₹20 lakh and up to ₹10 lakh; the person who engaged the workers is liable and also faces criminal prosecution."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Manual scavenging",
+            "definition": "Manually handling human excreta from insanitary latrines, drains or pits; wholly prohibited."
+          },
+          "b": {
+            "term": "Hazardous cleaning",
+            "definition": "Entering a sewer or septic tank without protective gear and safety precautions; prohibited unless safeguards are met."
+          },
+          "difference": "The first is banned outright; the second is banned when done without prescribed equipment.",
+          "test": "Dry latrines indicate manual scavenging; sewer deaths indicate hazardous cleaning.",
+          "common_error": "Saying sewer entry with full protective equipment is an offence in all cases."
+        }
+      ]
+    },
+    {
+      "key": "namaste",
+      "title": "NAMASTE",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nature",
+              "text": "Central Sector Scheme for **2023-24 to 2025-26**, **₹349.73 crore**, of the Ministry of Social Justice and Empowerment with the Ministry of Housing and Urban Affairs; implemented by the **National Safai Karamcharis Finance and Development Corporation** in all urban local bodies."
+            },
+            {
+              "label": "Replaces",
+              "text": "The **Self Employment Scheme for Rehabilitation of Manual Scavengers** (2007), which gave identified manual scavengers one-time cash assistance of ₹40,000, skill training with stipend and subsidised loans."
+            },
+            {
+              "label": "Goals",
+              "text": "**Zero fatalities** in sanitation work; all work by skilled workers; no worker in direct contact with faecal matter; workers organised into self-help groups and enterprises; access to alternative livelihoods."
+            },
+            {
+              "label": "Profiling",
+              "text": "Digital enumeration of **sewer and septic tank workers** in every city; **waste pickers** were added as a target group in 2024."
+            },
+            {
+              "label": "Support",
+              "text": "Occupational safety training; **personal protective equipment** kits; health insurance under **Ayushman Bharat**; capital subsidy on sanitation machines and vehicles so that workers become 'sanipreneurs'."
+            },
+            {
+              "label": "Emergency Response Sanitation Units",
+              "text": "In each city, with trained staff and equipment, reachable on helpline **14420**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "namaste-outlay",
+              "claim": "NAMASTE scheme outlay, 2023-24 to 2025-26",
+              "value": "₹349.73 crore",
+              "as_of": "2023-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Social Justice and Empowerment"
+            },
+            {
+              "key": "sc-compensation",
+              "claim": "Compensation for sewer and septic tank deaths (Supreme Court, October 2023)",
+              "value": "₹30 lakh for death; ₹20 lakh for permanent disability",
+              "as_of": "2023-10-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Allied measures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Swachh Bharat Mission",
+              "Conversion of insanitary latrines to sanitary ones removes the source of manual scavenging; the urban mission funds desludging machines"
+            ],
+            [
+              "Safaimitra Suraksha Challenge (2020)",
+              "Competition among cities to mechanise sewer and septic tank cleaning"
+            ],
+            [
+              "AMRUT and Swachh Bharat Mission (Urban) 2.0",
+              "Sewerage, faecal sludge and septage management"
+            ],
+            [
+              "National Safai Karamcharis Finance and Development Corporation",
+              "Concessional loans for sanitation machines, education loans, skill training"
+            ],
+            [
+              "Surveys of manual scavengers (2013 and 2018)",
+              "Identified about 58,000 eligible manual scavengers, most of whom received the one-time cash assistance"
+            ],
+            [
+              "Scholarships",
+              "Pre-matric scholarship for children of those in unclean and hazardous occupations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deaths continue",
+              "text": "Several hundred deaths in sewers and septic tanks have been reported to Parliament over recent five-year periods, mostly of contract workers."
+            },
+            {
+              "label": "Denial",
+              "text": "Many districts declare themselves free of manual scavenging while civil society counts differ."
+            },
+            {
+              "label": "Contracting",
+              "text": "Outsourcing blurs who the employer is and weakens enforcement; convictions under the 2013 Act are rare."
+            },
+            {
+              "label": "Machines",
+              "text": "Small towns lack machines and trained operators; narrow lanes need smaller equipment."
+            },
+            {
+              "label": "Rehabilitation",
+              "text": "Alternative livelihoods and social acceptance lag behind cash assistance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year of the Act banning manual scavenging: 2013 (earlier Act: 1993)."
+            },
+            {
+              "angle": "Full form of NAMASTE: National Action for Mechanised Sanitation Ecosystem."
+            },
+            {
+              "angle": "Compensation for a sewer death after the 2023 judgment: ₹30 lakh."
+            },
+            {
+              "angle": "Implementing agency of NAMASTE: NSKFDC."
+            },
+            {
+              "angle": "Helpline for sewer and septic tank emergencies: 14420."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-regulated-licensed-crops",
+  "title": "Regulated and licensed crop cultivation: opium, cannabis, tobacco and GM crops",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "f5707177-c3d8-4262-8468-28edff1a570c",
+    "microtopic_name": "Regulated and licensed crop cultivation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Narcotic Drugs and Psychotropic Substances Act, 1985, Sections 8, 9, 10 and 14; NDPS Rules, 1985",
+    "Tobacco Board Act, 1975",
+    "Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms, Genetically Engineered Organisms or Cells, 1989",
+    "Sugarcane (Control) Order, 1966"
+  ],
+  "one_line": "A few crops can be grown only under licence or approval: opium poppy (Central Bureau of Narcotics, NDPS Act 1985), hemp (State licence), Virginia tobacco (Tobacco Board) and GM crops (GEAC; only Bt cotton approved).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "opium-auth",
+      "prompt": "Which authority licenses opium poppy cultivation?",
+      "answer": "The Central Bureau of Narcotics, headquartered at Gwalior, under the Department of Revenue.",
+      "section_key": "opium"
+    },
+    {
+      "key": "opium-states",
+      "prompt": "In which States is licensed opium poppy cultivation permitted?",
+      "answer": "Notified tracts of Madhya Pradesh, Rajasthan and Uttar Pradesh.",
+      "section_key": "opium"
+    },
+    {
+      "key": "mqy",
+      "prompt": "What is the Minimum Qualifying Yield?",
+      "answer": "The minimum yield a licensed opium cultivator must tender to the Government to stay eligible for a licence next year.",
+      "section_key": "opium"
+    },
+    {
+      "key": "hemp",
+      "prompt": "Which State first licensed industrial hemp cultivation?",
+      "answer": "Uttarakhand, in 2018, for cannabis with low THC content.",
+      "section_key": "cannabis"
+    },
+    {
+      "key": "tobacco",
+      "prompt": "Which tobacco is regulated by the Tobacco Board?",
+      "answer": "Flue-cured Virginia (FCV) tobacco: growers are registered, crop size is fixed each year and sale is on the Board's auction platforms.",
+      "section_key": "tobacco"
+    },
+    {
+      "key": "geac",
+      "prompt": "Which body approves environmental release of GM crops?",
+      "answer": "The Genetic Engineering Appraisal Committee in the environment ministry, under the 1989 Rules framed under the Environment (Protection) Act, 1986.",
+      "section_key": "gm"
+    },
+    {
+      "key": "btcotton",
+      "prompt": "Which is the only GM crop approved for commercial cultivation in India?",
+      "answer": "Bt cotton, approved in 2002.",
+      "section_key": "gm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why some crops need permission",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farmers in India are generally free to grow what they choose. The exceptions fall in three groups: crops that yield **narcotic drugs** (opium poppy, cannabis, coca), where cultivation is prohibited unless licensed; crops whose **supply is managed** to protect prices or a processing industry (Virginia tobacco, sugarcane); and crops raising **biosafety** questions (genetically modified varieties). Each has its own statute and authority."
+        }
+      ]
+    },
+    {
+      "key": "opium",
+      "title": "Opium poppy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Section 8 of the **NDPS Act, 1985** prohibits cultivation of opium poppy, cannabis and coca except for medical or scientific purposes and as permitted by rules. Section 9 lets the Centre permit and regulate poppy cultivation."
+            },
+            {
+              "label": "Authority",
+              "text": "**Central Bureau of Narcotics (CBN)**, Gwalior, issues licences to individual farmers each crop year under the annual opium policy notified by the Department of Revenue."
+            },
+            {
+              "label": "Area",
+              "text": "Notified tracts in **Madhya Pradesh, Rajasthan and Uttar Pradesh**. India is the only country that legally produces opium gum for export."
+            },
+            {
+              "label": "Minimum Qualifying Yield",
+              "text": "Each licensee must tender the whole crop to the Government and meet a minimum yield, expressed in kilograms of morphine per hectare, to qualify for a licence next season."
+            },
+            {
+              "label": "Processing",
+              "text": "Government Opium and Alkaloid Works at **Ghazipur** and **Neemuch**."
+            },
+            {
+              "label": "Penalty",
+              "text": "Illicit cultivation is punishable with rigorous imprisonment up to ten years and fine."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An opium policy fixes the Minimum Qualifying Yield at 4.2 kg of morphine per hectare. A cultivator is licensed for 0.10 hectare and tenders opium containing 0.39 kg of morphine. Does the cultivator qualify for renewal?",
+          "steps": [
+            "Required morphine = 4.2 × 0.10 = 0.42 kg.",
+            "Tendered = 0.39 kg, a shortfall of 0.03 kg.",
+            "Yield achieved = 0.39 / 0.10 = 3.9 kg per hectare, below 4.2."
+          ],
+          "answer": "No. The yield of 3.9 kg per hectare is below the qualifying level, so the licence is not renewed on the normal terms (the 4.2 figure is illustrative; the policy fixes it each year)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Opium gum method",
+            "definition": "Capsules are lanced; the latex (opium) is collected by the farmer and tendered to the Government."
+          },
+          "b": {
+            "term": "Concentrate of poppy straw",
+            "definition": "Capsules are left unlanced; alkaloids are extracted from the dry straw in a factory."
+          },
+          "difference": "Gum is collected on the farm; poppy straw is processed industrially with less risk of diversion.",
+          "test": "'Unlanced capsule' in a question signals the poppy-straw licence.",
+          "common_error": "Naming the Narcotics Control Bureau, an enforcement agency, as the licensing authority."
+        }
+      ]
+    },
+    {
+      "key": "cannabis",
+      "title": "Cannabis and hemp",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "The NDPS Act covers charas (resin) and ganja (flowering or fruiting tops). **Seeds and leaves** not accompanying the tops are excluded, which is why bhang is regulated by State excise laws."
+            },
+            {
+              "label": "Power",
+              "text": "Under **Section 10**, **State Governments** may permit and regulate cannabis cultivation; Section 14 lets Government allow cultivation for **industrial purposes** (fibre, seed) or horticulture."
+            },
+            {
+              "label": "Practice",
+              "text": "**Uttarakhand** was the first State to license industrial hemp (2018); Madhya Pradesh and Himachal Pradesh have moved in the same direction for industrial and medicinal use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tobacco",
+      "title": "Tobacco and sugarcane",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tobacco Board",
+              "text": "Statutory body under the **Tobacco Board Act, 1975**, working from 1 January 1976, headquartered at **Guntur**, under the Ministry of Commerce."
+            },
+            {
+              "label": "Controls",
+              "text": "Only **flue-cured Virginia** tobacco is regulated: growers and curing barns are registered, an authorised **crop size** is fixed for Andhra Pradesh and Karnataka each season, and leaf is sold only on the Board's e-auction platforms. Excess production attracts penalty."
+            },
+            {
+              "label": "Sugarcane",
+              "text": "The **Sugarcane (Control) Order, 1966**, issued under the Essential Commodities Act, lets States reserve cane areas for particular mills, sets a minimum distance of 15 km between mills, and obliges mills to pay the Fair and Remunerative Price within 14 days."
+            },
+            {
+              "label": "Plantations",
+              "text": "Tea, coffee and rubber estates are registered with their commodity boards under the Tea Act, 1953, the Coffee Act, 1942 and the Rubber Act, 1947."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gm",
+      "title": "Genetically modified crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Bt cotton",
+              "Approved for commercial cultivation in 2002; the only GM crop grown legally"
+            ],
+            [
+              "Bt brinjal",
+              "Cleared by the appraisal committee in 2009; indefinite moratorium since February 2010"
+            ],
+            [
+              "GM mustard DMH-11",
+              "Environmental release recommended in October 2022; the Supreme Court gave a split verdict on 23 July 2024 and asked the Centre to frame a national policy on GM crops"
+            ],
+            [
+              "Genome-edited plants (SDN-1 and SDN-2)",
+              "Exempted from GM biosafety rules in March 2022 as they carry no foreign DNA; two genome-edited rice varieties were announced in May 2025"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Genetic Engineering Appraisal Committee (GEAC)** works under the 1989 Rules. Growing an unapproved GM variety, such as herbicide-tolerant Bt cotton, is an offence under the Environment (Protection) Act, 1986. Seed quality is separately regulated by the Seeds Act, 1966, and breeders' and farmers' rights by the Protection of Plant Varieties and Farmers' Rights Act, 2001."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Headquarters of the Central Bureau of Narcotics: Gwalior (distractors: New Delhi, Neemuch, Ghazipur)."
+            },
+            {
+              "angle": "States with licensed opium cultivation: Madhya Pradesh, Rajasthan, Uttar Pradesh (distractor: Punjab)."
+            },
+            {
+              "angle": "Tobacco Board headquarters and Act: Guntur; Tobacco Board Act, 1975."
+            },
+            {
+              "angle": "Only GM crop approved for cultivation: Bt cotton (distractors: Bt brinjal, GM mustard)."
+            },
+            {
+              "angle": "Parent Act of the GEAC rules: Environment (Protection) Act, 1986."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

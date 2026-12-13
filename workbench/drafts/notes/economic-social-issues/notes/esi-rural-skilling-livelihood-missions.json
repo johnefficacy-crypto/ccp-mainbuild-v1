@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-skilling-livelihood-missions",
+  "title": "Rural skilling: DDU-GKY, RSETIs and livelihood missions",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "e9bb182f-0be0-4bc0-9d0b-6aaa76bbeb6d",
+    "microtopic_name": "Rural skilling and livelihood missions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Deen Dayal Upadhyaya Grameen Kaushalya Yojana guidelines and Standard Operating Procedures (Ministry of Rural Development)",
+    "RSETI guidelines",
+    "Mahila Kisan Sashaktikaran Pariyojana guidelines",
+    "Project UNNATI guidelines under MGNREGA"
+  ],
+  "one_line": "DDU-GKY (25 September 2014) gives placement-linked skill training to rural poor youth aged 15 to 35, with half of funds earmarked for SCs and STs and one-third of seats for women.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was DDU-GKY launched?",
+      "answer": "25 September 2014, restructuring the Aajeevika Skills programme under the National Rural Livelihoods Mission.",
+      "section_key": "ddugky"
+    },
+    {
+      "key": "age",
+      "prompt": "Who is eligible for DDU-GKY?",
+      "answer": "Rural poor youth aged 15 to 35; up to 45 for women, particularly vulnerable tribal groups, persons with disabilities and other special groups.",
+      "section_key": "ddugky"
+    },
+    {
+      "key": "quota",
+      "prompt": "What social inclusion norms does DDU-GKY set?",
+      "answer": "50% of funds for SCs and STs, 15% for minorities, one-third of candidates women, and 3% persons with disabilities.",
+      "section_key": "ddugky"
+    },
+    {
+      "key": "place",
+      "prompt": "What placement must a training partner achieve?",
+      "answer": "At least 70% of trained candidates placed in wage employment, at or above the minimum wage, traditionally a floor of ₹6,000 a month.",
+      "section_key": "ddugky"
+    },
+    {
+      "key": "roshni",
+      "prompt": "What are Roshni and Himayat?",
+      "answer": "Special DDU-GKY components for extremism-affected districts and for Jammu and Kashmir.",
+      "section_key": "ddugky"
+    },
+    {
+      "key": "unnati",
+      "prompt": "What is Project UNNATI?",
+      "answer": "Skilling for one adult member of households that completed 100 days of work under MGNREGA, with a stipend.",
+      "section_key": "others"
+    },
+    {
+      "key": "mksp",
+      "prompt": "What is MKSP?",
+      "answer": "Mahila Kisan Sashaktikaran Pariyojana (2011): a DAY-NRLM component to build the capacity of women farmers.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two routes out of rural poverty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural livelihood policy offers poor households two routes besides farming. One is **wage employment** in the organised economy, which needs marketable skills and a bridge to employers, often in another State. The other is **self-employment**, which needs skills, credit and local demand. The rural development ministry runs a programme for each under the umbrella of **DAY-NRLM**: DDU-GKY for placement-linked skilling, and RSETIs for self-employment. Both draw candidates from poor households identified by the Mission, and both are distinct from the skill ministry's PMKVY, which is open to all."
+        }
+      ]
+    },
+    {
+      "key": "ddugky",
+      "title": "DDU-GKY",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**25 September 2014**, the birth anniversary of Deen Dayal Upadhyaya (Antyodaya Diwas)."
+            },
+            {
+              "label": "Target group",
+              "text": "Rural youth aged **15 to 35** from poor families: households of MGNREGA workers, Antyodaya card holders, self-help group members and those in the deprivation list. Upper age **45** for women and special groups."
+            },
+            {
+              "label": "Model",
+              "text": "Training by empanelled **Project Implementing Agencies** (private and public) in residential or non-residential centres; courses of three months to a year aligned with the National Skills Qualifications Framework; the agency is paid in tranches linked to **placement and retention**."
+            },
+            {
+              "label": "Placement",
+              "text": "At least **70%** placement in jobs paying the minimum wage or more; post-placement support and tracking for a year; migration support centres."
+            },
+            {
+              "label": "Inclusion",
+              "text": "**50%** of funds for SCs and STs, **15%** for minorities, **one-third** women, **3%** persons with disabilities."
+            },
+            {
+              "label": "Special components",
+              "text": "**Roshni** for districts affected by left-wing extremism (longer residential courses); **Himayat** for Jammu and Kashmir, fully Centrally funded."
+            },
+            {
+              "label": "Funding",
+              "text": "60:40 with States; 90:10 for north-eastern and Himalayan States."
+            },
+            {
+              "label": "Portal",
+              "text": "Kaushal Panjee for registration of candidates; Kaushal Bharat for monitoring."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A training partner is sanctioned 1,000 candidates under DDU-GKY. How many should be SC or ST, minority and women by the norms (applying fund shares to candidates for illustration), and how many must it place to earn its full payment?",
+          "steps": [
+            "SC and ST: 50% = 500.",
+            "Minorities: 15% = 150.",
+            "Women: one-third = 334 (overlapping with the other categories).",
+            "Minimum placement = 70% of those trained = 700."
+          ],
+          "answer": "About 500 SC and ST, 150 minority and 334 women candidates; at least 700 must be placed and retained."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ddugky-progress",
+              "claim": "DDU-GKY cumulative progress",
+              "value": "About 17 lakh candidates trained and about 11 lakh placed since 2014",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rseti",
+      "title": "RSETIs in brief",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Rural Self Employment Training Institutes** are run by lead banks in each district on the RUDSETI model: free residential courses of a few weeks for youth aged 18 to 45, followed by two years of handholding and bank credit. Their performance measure is the **settlement rate**: the share of trainees who start an enterprise or find work. Detail is in the rural entrepreneurship note."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DDU-GKY",
+            "definition": "Placement-linked skilling for wage jobs, delivered by project implementing agencies."
+          },
+          "b": {
+            "term": "RSETI",
+            "definition": "Short entrepreneurship training for self-employment, delivered by bank-run institutes."
+          },
+          "difference": "DDU-GKY ends in a salaried job, often outside the district; RSETI ends in a local enterprise.",
+          "test": "A 70% placement mandate identifies DDU-GKY.",
+          "common_error": "Placing DDU-GKY under the skill development ministry; it is under Rural Development."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other livelihood missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Mahila Kisan Sashaktikaran Pariyojana",
+              "2011",
+              "Women in agriculture: sustainable practices, livestock, forest produce; community resource persons such as Krishi Sakhis and Pashu Sakhis"
+            ],
+            [
+              "Start-up Village Entrepreneurship Programme",
+              "2016",
+              "Non-farm enterprises of self-help group households"
+            ],
+            [
+              "Project UNNATI",
+              "2019-20",
+              "Skilling of MGNREGA households that completed 100 days, through DDU-GKY, RSETIs and Krishi Vigyan Kendras, with stipend"
+            ],
+            [
+              "Lakhpati Didi",
+              "2023",
+              "Multiple livelihoods to reach ₹1 lakh annual household income"
+            ],
+            [
+              "Krishi Sakhi Convergence Programme",
+              "2023",
+              "Certified para-extension workers from self-help groups"
+            ],
+            [
+              "PM Vishwakarma",
+              "2023",
+              "Traditional artisans in 18 trades"
+            ],
+            [
+              "Samarth",
+              "2017",
+              "Skill development in the textile sector"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Farm livelihoods",
+              "text": "Agro-ecological practices, custom hiring centres and producer groups under the Mission's farm vertical."
+            },
+            {
+              "label": "Non-farm livelihoods",
+              "text": "Micro-enterprise development, clusters and marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Retention",
+              "text": "Many placed candidates leave within months because of low starting wages and the cost of living in cities."
+            },
+            {
+              "label": "Quality",
+              "text": "Training quality and genuine placement vary across agencies; fund release is tied to verification, which delays payments."
+            },
+            {
+              "label": "Women",
+              "text": "Mobility and safety constraints lower women's take-up of distant jobs."
+            },
+            {
+              "label": "Demand",
+              "text": "Courses must follow local and regional labour demand, including in the gig and care economies."
+            },
+            {
+              "label": "Convergence",
+              "text": "Linking skilling with MGNREGA, self-help group credit and apprenticeship gives better results than standalone courses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of DDU-GKY: 25 September 2014."
+            },
+            {
+              "angle": "Age group under DDU-GKY: 15 to 35 (45 for women and special groups)."
+            },
+            {
+              "angle": "Share of DDU-GKY funds earmarked for SCs and STs: 50%."
+            },
+            {
+              "angle": "Component for extremism-affected districts: Roshni; for Jammu and Kashmir: Himayat."
+            },
+            {
+              "angle": "Minimum placement under DDU-GKY: 70%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

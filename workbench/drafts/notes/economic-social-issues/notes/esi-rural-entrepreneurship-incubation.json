@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-entrepreneurship-incubation",
+  "title": "Rural entrepreneurship and business incubation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "13d98721-2736-444f-82db-ecb3bb0fdddc",
+    "microtopic_name": "Rural entrepreneurship and business incubation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Start-up Village Entrepreneurship Programme guidelines (Ministry of Rural Development, 2016)",
+    "ASPIRE scheme guidelines (Ministry of MSME, revised 2021)",
+    "Agri-Clinics and Agri-Business Centres scheme guidelines (DA&FW, NABARD, MANAGE)",
+    "RSETI guidelines (Ministry of Rural Development)"
+  ],
+  "one_line": "Rural enterprise is promoted through SVEP under DAY-NRLM, bank-run RSETIs in each district, ASPIRE livelihood incubators and the Agri-Clinics and Agri-Business Centres scheme with 36% or 44% subsidy.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "svep",
+      "prompt": "What is SVEP?",
+      "answer": "The Start-up Village Entrepreneurship Programme (2016), a sub-scheme of DAY-NRLM that helps SHG households start non-farm enterprises in selected blocks.",
+      "section_key": "svep"
+    },
+    {
+      "key": "crp-ep",
+      "prompt": "Who supports entrepreneurs under SVEP?",
+      "answer": "Community Resource Persons for Enterprise Promotion, working from a Block Resource Centre run by the SHG federation.",
+      "section_key": "svep"
+    },
+    {
+      "key": "rseti",
+      "prompt": "What are RSETIs?",
+      "answer": "Rural Self Employment Training Institutes: bank-sponsored institutes, one in each district, giving free residential training and follow-up for self-employment.",
+      "section_key": "rseti"
+    },
+    {
+      "key": "rudseti",
+      "prompt": "On which model are RSETIs based?",
+      "answer": "RUDSETI, set up in 1982 at Ujire, Karnataka by the Dharmasthala trust with Syndicate Bank and Canara Bank.",
+      "section_key": "rseti"
+    },
+    {
+      "key": "aspire",
+      "prompt": "What does ASPIRE fund?",
+      "answer": "Livelihood Business Incubators and Technology Business Incubators for rural and agro-based enterprise; Ministry of MSME, 2015.",
+      "section_key": "incubation"
+    },
+    {
+      "key": "acabc",
+      "prompt": "What subsidy does the Agri-Clinics and Agri-Business Centres scheme give?",
+      "answer": "36% of project cost, and 44% for women, SC, ST and north-eastern and hill State candidates, on bank loans up to ₹20 lakh.",
+      "section_key": "agri"
+    },
+    {
+      "key": "agrisure",
+      "prompt": "What is AgriSURE?",
+      "answer": "A ₹750 crore fund for agri start-ups and rural enterprises launched in 2024, managed by NABARD's venture arm.",
+      "section_key": "agri"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why rural enterprise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture cannot absorb the rural workforce, and wage employment programmes only tide people over. Non-farm enterprise (processing, repair, retail, transport, services, crafts) raises incomes and keeps value in the village. Rural entrepreneurs face four gaps: **skills**, **credit**, **mentoring** and **markets**. Programmes address them with training institutes, subsidy-linked loans, community-based business support and incubators. A **business incubator** gives a new enterprise shared workspace or machinery, technical and business advice, and access to finance during its first years."
+        }
+      ]
+    },
+    {
+      "key": "svep",
+      "title": "Start-up Village Entrepreneurship Programme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Status",
+              "text": "Sub-scheme of **DAY-NRLM**, announced in Budget 2014-15 and implemented from **2016** in selected blocks."
+            },
+            {
+              "label": "Who",
+              "text": "Members of self-help groups and their families starting or expanding **non-farm** enterprises."
+            },
+            {
+              "label": "How",
+              "text": "A **Block Resource Centre** owned by the cluster federation; **Community Resource Persons for Enterprise Promotion (CRP-EP)** help with business plans, bookkeeping and market links."
+            },
+            {
+              "label": "Finance",
+              "text": "A **Community Enterprise Fund** lends through the federation; larger needs go to banks and MUDRA."
+            },
+            {
+              "label": "Target",
+              "text": "Each block project supports a few thousand enterprises over four years; technical support from the Entrepreneurship Development Institute of India and Kudumbashree's resource organisation."
+            },
+            {
+              "label": "Companion",
+              "text": "**Aajeevika Grameen Express Yojana** (2017) funds SHG-run transport; One Stop Facility centres support existing nano enterprises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rseti",
+      "title": "Rural Self Employment Training Institutes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "The **RUDSETI** model (1982); the rural development ministry asked banks in **2009** to set up one RSETI in every district."
+            },
+            {
+              "label": "Sponsor",
+              "text": "The lead bank of the district runs the institute; the Centre gives a grant for the building and meets training cost for poor trainees; State Governments give land."
+            },
+            {
+              "label": "Training",
+              "text": "Free, short residential courses of one to six weeks for rural youth aged 18 to 45 in farm, product, process and general entrepreneurship trades, chosen by local demand."
+            },
+            {
+              "label": "Follow-up",
+              "text": "Two years of handholding and credit linkage; settlement rate is the measure of success."
+            },
+            {
+              "label": "Scale",
+              "text": "About 600 institutes; over half the trainees are women."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RSETI",
+            "definition": "Bank-run institute that trains rural youth to start their own enterprise, with credit linkage."
+          },
+          "b": {
+            "term": "DDU-GKY",
+            "definition": "Placement-linked skilling for wage employment in firms."
+          },
+          "difference": "RSETI ends in self-employment; DDU-GKY ends in a job.",
+          "test": "'Settlement rate' is an RSETI measure; 'placement rate' a DDU-GKY measure.",
+          "common_error": "Saying RSETIs are run by NABARD; banks sponsor them, and NABARD supports RUDSETI-type institutes."
+        }
+      ]
+    },
+    {
+      "key": "incubation",
+      "title": "Incubation schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Ministry",
+            "Content"
+          ],
+          "rows": [
+            [
+              "ASPIRE (2015)",
+              "MSME",
+              "A Scheme for Promotion of Innovation, Rural Industries and Entrepreneurship: Livelihood Business Incubators (grant up to ₹1 crore for plant and machinery to government bodies, less for private ones) and Technology Business Incubators"
+            ],
+            [
+              "MSME Innovative scheme (incubation)",
+              "MSME",
+              "Support to host institutes for nurturing ideas, up to ₹15 lakh per idea"
+            ],
+            [
+              "Atal Innovation Mission",
+              "NITI Aayog",
+              "Atal Incubation Centres and Atal Community Innovation Centres in underserved regions"
+            ],
+            [
+              "RKVY Innovation and Agri-entrepreneurship programme",
+              "Agriculture",
+              "Agri-business incubators in agricultural universities; seed grants to agri start-ups"
+            ],
+            [
+              "Startup India Seed Fund",
+              "DPIIT",
+              "Seed money through incubators"
+            ],
+            [
+              "NABARD support",
+              "NABARD",
+              "Rural business incubation centres in universities; NABVENTURES fund; Rural Haats and Rural Marts; skill programmes (MEDP and LEDP) for self-help group members"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agri",
+      "title": "Agri-entrepreneurship",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agri-Clinics and Agri-Business Centres",
+              "text": "Launched **2002**: agriculture graduates and diploma holders get free two-month training through **MANAGE**, Hyderabad, and then bank loans to set up extension, input, soil testing or custom hiring ventures. **NABARD** channels a back-ended **composite subsidy of 36%**, or **44%** for women, SC and ST candidates and those in north-eastern and hill States, on projects up to **₹20 lakh** (individual) and ₹100 lakh (group)."
+            },
+            {
+              "label": "AgriSURE",
+              "text": "Agri Fund for Start-ups and Rural Enterprises, **₹750 crore**, 2024, a blended fund with contributions from the agriculture ministry and NABARD."
+            },
+            {
+              "label": "Agriculture Infrastructure Fund",
+              "text": "3% interest subvention for post-harvest ventures."
+            },
+            {
+              "label": "PMFME",
+              "text": "35% credit-linked subsidy for micro food processing units."
+            },
+            {
+              "label": "Farmer producer organisations",
+              "text": "Collective enterprises with equity grant and credit guarantee."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An agriculture graduate, a woman, completes MANAGE training and sets up a soil-testing and input-supply centre costing ₹20 lakh, financed by a bank loan with 10% margin. What subsidy is she eligible for, and what would a male general-category graduate get?",
+          "steps": [
+            "She qualifies for the higher rate: 44% of ₹20 lakh = ₹8.8 lakh.",
+            "A general-category man gets 36% = ₹7.2 lakh.",
+            "The subsidy is back-ended: kept in a reserve account and adjusted against the loan after the lock-in period.",
+            "Her effective loan to repay = 18 lakh − 8.8 lakh = ₹9.2 lakh."
+          ],
+          "answer": "₹8.8 lakh for her (₹7.2 lakh for the general candidate), credited against the bank loan at the end of the lock-in."
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Credit and markets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Need",
+            "Instrument"
+          ],
+          "rows": [
+            [
+              "Start-up capital",
+              "MUDRA loans up to ₹20 lakh; PMEGP margin money subsidy of 15% to 35%; Stand-Up India successor scheme"
+            ],
+            [
+              "Guarantee",
+              "Credit Guarantee Fund Trust for Micro and Small Enterprises"
+            ],
+            [
+              "Artisans",
+              "PM Vishwakarma: toolkit, training and loans at 5%"
+            ],
+            [
+              "Markets",
+              "Government e-Marketplace, SARAS fairs, One District One Product, Open Network for Digital Commerce, Rural Marts"
+            ],
+            [
+              "Registration",
+              "Udyam and Udyam Assist"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Common weaknesses are small scale, thin working capital, seasonal demand and distance from markets; the schemes that work best combine training, credit and a mentor over two to three years rather than a one-time subsidy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Parent mission of SVEP: DAY-NRLM (Ministry of Rural Development)."
+            },
+            {
+              "angle": "Institutes sponsored by lead banks for self-employment training: RSETIs."
+            },
+            {
+              "angle": "Ministry running ASPIRE: MSME."
+            },
+            {
+              "angle": "Subsidy for women under the Agri-Clinics scheme: 44% (general: 36%)."
+            },
+            {
+              "angle": "Training agency for the Agri-Clinics scheme: MANAGE, Hyderabad."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

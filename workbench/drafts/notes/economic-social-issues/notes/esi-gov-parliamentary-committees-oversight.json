@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-parliamentary-committees-oversight",
+  "title": "Parliamentary committees and financial oversight",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "3f0b1528-a75b-45e9-8356-2a2022a10ae4",
+    "microtopic_name": "Parliamentary committees and oversight"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Rules of Procedure and Conduct of Business in Lok Sabha; Rules of Procedure in the Council of States",
+    "Constitution of India, Articles 105, 118, 148 to 151",
+    "Lok Sabha Secretariat, Parliamentary Committees: an overview"
+  ],
+  "one_line": "Parliament scrutinises the executive through committees: Public Accounts (22 members), Estimates (30, Lok Sabha only), Public Undertakings (22) and 24 department-related committees of 31 members each.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pac",
+      "prompt": "What is the composition of the Public Accounts Committee?",
+      "answer": "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha, elected for one year; by convention the chairman is from the Opposition.",
+      "section_key": "financial"
+    },
+    {
+      "key": "estimates",
+      "prompt": "What is distinctive about the Estimates Committee?",
+      "answer": "It has 30 members, all from the Lok Sabha, and suggests economies and alternative policies in the estimates.",
+      "section_key": "financial"
+    },
+    {
+      "key": "copu",
+      "prompt": "What does the Committee on Public Undertakings examine?",
+      "answer": "Reports, accounts and CAG reports on public sector undertakings; 22 members (15 Lok Sabha, 7 Rajya Sabha).",
+      "section_key": "financial"
+    },
+    {
+      "key": "drsc",
+      "prompt": "How many department-related standing committees are there and how are they composed?",
+      "answer": "24, each with 31 members: 21 from the Lok Sabha and 10 from the Rajya Sabha; 16 serviced by the Lok Sabha and 8 by the Rajya Sabha.",
+      "section_key": "drsc"
+    },
+    {
+      "key": "minister",
+      "prompt": "Can a minister be a member of a financial or department-related committee?",
+      "answer": "No.",
+      "section_key": "context"
+    },
+    {
+      "key": "cag",
+      "prompt": "What is the CAG's relation to the Public Accounts Committee?",
+      "answer": "The Comptroller and Auditor General's audit reports are the basis of its work; the CAG is called its friend, philosopher and guide.",
+      "section_key": "financial"
+    },
+    {
+      "key": "jpc",
+      "prompt": "What is a Joint Parliamentary Committee?",
+      "answer": "An ad hoc committee of both Houses set up by a motion to examine a Bill or inquire into a specific matter.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why committees",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Parliament sits for limited days and cannot scrutinise complex budgets and Bills on the floor. It delegates detailed work to committees, which meet in private, hear officials and experts, work across party lines and report to the House. They derive authority from **Article 105** (privileges) and **Article 118** (rules of procedure). A minister cannot be a member of the financial committees or the department-related committees; a member who becomes a minister ceases to belong."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Nature",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Standing committees",
+              "Permanent; reconstituted every year",
+              "Financial committees, department-related committees, Business Advisory, Petitions, Privileges, Ethics, Subordinate Legislation, Government Assurances, Welfare of SCs and STs"
+            ],
+            [
+              "Ad hoc committees",
+              "For a task; cease on reporting",
+              "Select and Joint Committees on Bills; Joint Parliamentary Committees of inquiry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "financial",
+      "title": "The three financial committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Since",
+            "Members",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Public Accounts Committee",
+              "1921",
+              "22 (15 Lok Sabha + 7 Rajya Sabha)",
+              "Examines appropriation and finance accounts and the CAG's reports: whether money was spent as authorised, with economy and propriety"
+            ],
+            [
+              "Estimates Committee",
+              "1950",
+              "30 (Lok Sabha only)",
+              "Examines budget estimates; suggests economies, efficiency and alternative policies"
+            ],
+            [
+              "Committee on Public Undertakings",
+              "1964",
+              "22 (15 + 7)",
+              "Examines accounts and autonomy of public sector undertakings; not day-to-day management"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Election",
+              "text": "Members are elected each year by proportional representation by single transferable vote; the Speaker appoints the chairman."
+            },
+            {
+              "label": "Convention",
+              "text": "Since 1967 the chairman of the Public Accounts Committee has come from the Opposition."
+            },
+            {
+              "label": "Limits",
+              "text": "The Public Accounts Committee conducts a post-mortem: it examines expenditure after it is incurred and cannot question policy. Recommendations are advisory, though Government must report action taken."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Public Accounts Committee",
+            "definition": "Examines spending already made, on the basis of CAG reports; 22 members from both Houses."
+          },
+          "b": {
+            "term": "Estimates Committee",
+            "definition": "Examines estimates and suggests economy and policy alternatives; 30 members, Lok Sabha only."
+          },
+          "difference": "One looks back at accounts; the other looks at estimates and efficiency.",
+          "test": "Rajya Sabha members and CAG reports mean the Public Accounts Committee.",
+          "common_error": "Saying the Estimates Committee approves the Budget; it reports after the Budget is voted."
+        }
+      ]
+    },
+    {
+      "key": "drsc",
+      "title": "Department-related standing committees",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "17 committees were set up in **1993**; increased to **24** in 2004."
+            },
+            {
+              "label": "Composition",
+              "text": "**31 members**: 21 nominated by the Speaker and 10 by the Chairman of the Rajya Sabha; term one year."
+            },
+            {
+              "label": "Servicing",
+              "text": "**16** by the Lok Sabha Secretariat and **8** by the Rajya Sabha Secretariat."
+            },
+            {
+              "label": "Functions",
+              "text": "Examine **Demands for Grants** of their ministries during the Budget recess, without proposing cut motions; examine Bills referred to them; consider annual reports and long-term policy documents."
+            },
+            {
+              "label": "Relevant to this paper",
+              "text": "Committees on Finance; on Agriculture, Animal Husbandry and Food Processing; on Rural Development and Panchayati Raj; on Labour, Textiles and Skill Development; on Social Justice and Empowerment."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Budget is presented on 1 February and the House goes into recess from mid-February to mid-March. Trace how the Demand for Grants of the Ministry of Rural Development is scrutinised and voted.",
+          "steps": [
+            "General discussion on the Budget takes place before the recess.",
+            "During the recess the Standing Committee on Rural Development and Panchayati Raj examines the ministry's Demand for Grants and reports to both Houses.",
+            "After the recess the Lok Sabha discusses selected demands; members may move cut motions (policy, economy or token cuts).",
+            "Demands not discussed are put to vote together on the last day (the guillotine).",
+            "The Appropriation Bill and Finance Bill are then passed."
+          ],
+          "answer": "Committee scrutiny in the recess, then discussion and voting in the Lok Sabha, guillotine for the rest, and the Appropriation Bill."
+        }
+      ]
+    },
+    {
+      "key": "oversight",
+      "title": "Other instruments of oversight",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Comptroller and Auditor General",
+              "definition": "Articles 148 to 151: audits Union and State accounts; reports are laid before Parliament and referred to the Public Accounts Committee."
+            },
+            {
+              "term": "Question Hour and Zero Hour",
+              "definition": "Daily questioning of ministers; raising matters without notice."
+            },
+            {
+              "term": "Cut motions",
+              "definition": "Policy cut (reduce the demand to ₹1), economy cut (reduce by a specified amount), token cut (reduce by ₹100 to ventilate a grievance)."
+            },
+            {
+              "term": "Motions",
+              "definition": "No-confidence motion, adjournment motion, calling attention."
+            },
+            {
+              "term": "Committee on Subordinate Legislation",
+              "definition": "Checks that rules made by the executive stay within the powers delegated by Parliament."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Concerns include fewer Bills being referred to committees, short tenures of one year that limit expertise, and low attendance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Committee with members only from the Lok Sabha: Estimates Committee."
+            },
+            {
+              "angle": "Strength of the Public Accounts Committee: 22 (15 + 7)."
+            },
+            {
+              "angle": "Number of department-related standing committees: 24, with 31 members each."
+            },
+            {
+              "angle": "Token cut reduces a demand by: ₹100; policy cut: to ₹1."
+            },
+            {
+              "angle": "Year the department-related committee system began: 1993."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-artisan-traditional-trades",
+  "title": "PM Vishwakarma and schemes for artisans and traditional trades",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "a2706471-81ca-4d3a-959f-a696fdf4c4f3",
+    "microtopic_name": "Artisan and traditional-trade schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM Vishwakarma scheme guidelines (Ministry of MSME, 2023)",
+    "Union Cabinet decision of 16 August 2023",
+    "National Handloom Development Programme and National Handicrafts Development Programme guidelines (Ministry of Textiles)"
+  ],
+  "one_line": "PM Vishwakarma (17 September 2023, ₹13,000 crore) supports artisans in 18 trades with a ₹15,000 toolkit incentive, training with stipend, and collateral-free loans of ₹1 lakh and ₹2 lakh at 5% interest.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PM Vishwakarma launched and with what outlay?",
+      "answer": "17 September 2023 (Vishwakarma Jayanti); ₹13,000 crore for 2023-24 to 2027-28.",
+      "section_key": "design"
+    },
+    {
+      "key": "trades",
+      "prompt": "How many trades does it cover?",
+      "answer": "18 traditional trades, such as carpenter, blacksmith, goldsmith, potter, cobbler, mason, tailor, barber and washerman.",
+      "section_key": "design"
+    },
+    {
+      "key": "loan",
+      "prompt": "What credit does it give?",
+      "answer": "Collateral-free loans of ₹1 lakh (18 months) and then ₹2 lakh (30 months) at 5% interest to the borrower.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "toolkit",
+      "prompt": "What is the toolkit incentive?",
+      "answer": "Up to ₹15,000 as an e-voucher after basic training.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "stipend",
+      "prompt": "What stipend is paid during training?",
+      "answer": "₹500 a day during basic (5 to 7 days) and advanced (15 days or more) training.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "ministry",
+      "prompt": "Which ministries run the scheme?",
+      "answer": "MSME as nodal ministry, with Skill Development and Entrepreneurship and the Department of Financial Services.",
+      "section_key": "design"
+    },
+    {
+      "key": "subvention",
+      "prompt": "How much interest does the Government bear?",
+      "answer": "Up to 8%, so that the artisan pays a concessional 5%.",
+      "section_key": "benefits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who the Vishwakarmas are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has millions of self-employed artisans and craftspeople who work with their hands and tools in family-based trades passed down through the **guru-shishya** tradition: carpenters, blacksmiths, potters, cobblers, masons, tailors, barbers. Most are in the informal sector, belong largely to Other Backward Classes, Scheduled Castes and minorities, use dated tools, have no formal certification and borrow from moneylenders. Their products compete with factory goods. **PM Vishwakarma** treats them as a distinct group needing recognition, skills, tools, credit and markets together."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**17 September 2023**; Central Sector Scheme; **₹13,000 crore** over five years to 2027-28."
+            },
+            {
+              "label": "Coverage",
+              "text": "Artisans and craftspeople in **18 trades**, in rural and urban areas."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Age 18 or above; self-employed in one of the trades in the unorganised sector; **one member per family**; should not have taken loans under PMEGP, PM SVANidhi or MUDRA in the past five years (unless fully repaid, for the latter two); government employees and their families excluded."
+            },
+            {
+              "label": "Registration",
+              "text": "Free, through Common Service Centres with Aadhaar-based biometric authentication; three-step verification by the gram panchayat or urban local body, the District Implementation Committee and a screening committee."
+            },
+            {
+              "label": "Recognition",
+              "text": "**PM Vishwakarma certificate and identity card**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Trades"
+          ],
+          "rows": [
+            [
+              "Wood and metal",
+              "Carpenter, boat maker, armourer, blacksmith, hammer and tool kit maker, locksmith"
+            ],
+            [
+              "Gold, clay and stone",
+              "Goldsmith, potter, sculptor and stone breaker"
+            ],
+            [
+              "Leather and construction",
+              "Cobbler and footwear artisan, mason"
+            ],
+            [
+              "Others",
+              "Basket, mat and broom maker and coir weaver; doll and toy maker; barber; garland maker; washerman; tailor; fishing net maker"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "benefits",
+      "title": "Benefits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "Skill upgradation",
+              "Basic training of 5 to 7 days and advanced training of 15 days or more, with a stipend of ₹500 a day"
+            ],
+            [
+              "Toolkit incentive",
+              "Up to ₹15,000 as an e-voucher at the start of basic training"
+            ],
+            [
+              "Credit, first tranche",
+              "Up to ₹1 lakh, repayable in 18 months"
+            ],
+            [
+              "Credit, second tranche",
+              "Up to ₹2 lakh, repayable in 30 months, for those who repaid the first, adopted digital transactions or took advanced training"
+            ],
+            [
+              "Interest",
+              "5% to the beneficiary; Government subvention up to 8%; credit guarantee fee borne by the Government"
+            ],
+            [
+              "Digital transactions",
+              "Incentive of ₹1 per transaction, up to 100 transactions a month"
+            ],
+            [
+              "Marketing",
+              "Quality certification, branding, e-commerce onboarding (ONDC and Government e-Marketplace), trade fairs"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A potter takes both tranches under PM Vishwakarma. Compare his interest cost with a 13% market loan, using simple interest on the full amount for the full term for illustration.",
+          "steps": [
+            "First loan: ₹1,00,000 for 1.5 years. At 5%: 1,00,000 × 0.05 × 1.5 = ₹7,500. At 13%: ₹19,500.",
+            "Second loan: ₹2,00,000 for 2.5 years. At 5%: ₹25,000. At 13%: ₹65,000.",
+            "Total at 5% = ₹32,500; at 13% = ₹84,500.",
+            "Saving = ₹52,000."
+          ],
+          "answer": "About ₹52,000 less interest on ₹3 lakh of credit; with repayment in instalments the actual figures are lower but in the same proportion."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "vishwakarma-outlay",
+              "claim": "PM Vishwakarma outlay and period",
+              "value": "₹13,000 crore; 2023-24 to 2027-28; 18 trades",
+              "as_of": "2023-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of MSME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other schemes for artisans and weavers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Ministry",
+            "Content"
+          ],
+          "rows": [
+            [
+              "National Handloom Development Programme",
+              "Textiles",
+              "Cluster development, raw material supply, concessional credit (weaver MUDRA loans at 6%), Handloom Mark and India Handloom Brand"
+            ],
+            [
+              "National Handicrafts Development Programme",
+              "Textiles",
+              "Design and technology, marketing, artisan identity cards ('Pehchan'), mega clusters"
+            ],
+            [
+              "SFURTI",
+              "MSME",
+              "Clusters of traditional industries with common facility centres"
+            ],
+            [
+              "PMEGP",
+              "MSME (KVIC)",
+              "Margin money subsidy for new micro enterprises"
+            ],
+            [
+              "PM VIKAS",
+              "Minority Affairs",
+              "Skilling and support for minority artisans, absorbing USTTAD and related schemes"
+            ],
+            [
+              "One District One Product",
+              "Commerce and Industry; States",
+              "Branding and market access for district specialities"
+            ],
+            [
+              "Geographical Indications",
+              "DPIIT",
+              "Protection of origin-linked crafts such as Banarasi sarees and Channapatna toys"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "National Handloom Day is **7 August**, marking the Swadeshi movement of 1905."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "How it differs from other credit schemes",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM Vishwakarma",
+            "definition": "For artisans in 18 listed trades: recognition, training, toolkit and loans of ₹3 lakh at 5%."
+          },
+          "b": {
+            "term": "MUDRA",
+            "definition": "For any non-farm micro enterprise: loans up to ₹20 lakh at the lender's rate, no training or toolkit."
+          },
+          "difference": "Vishwakarma is trade-specific and bundled with skilling and subsidy; MUDRA is general credit.",
+          "test": "A fixed 5% rate and an identity card point to PM Vishwakarma.",
+          "common_error": "Calling PM Vishwakarma a scheme of the Skill Development ministry; MSME is the nodal ministry."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengths",
+              "text": "Bundles what artisans lack; uses existing delivery channels (Common Service Centres, skill institutes, banks); brings invisible workers into databases and formal credit."
+            },
+            {
+              "label": "Concerns",
+              "text": "Verification through local bodies can be slow or captured; loan sanction lags registration; fixed trade list leaves out some crafts; demand for hand-made products must be built through markets, not only supply-side support."
+            },
+            {
+              "label": "Link to wider policy",
+              "text": "Complements khadi and village industries programmes and the handloom and handicraft schemes; fits the push to formalise micro enterprises through Udyam Assist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PM Vishwakarma: 17 September 2023."
+            },
+            {
+              "angle": "Number of trades covered: 18."
+            },
+            {
+              "angle": "Interest rate paid by the artisan: 5%."
+            },
+            {
+              "angle": "Loan tranches: ₹1 lakh and ₹2 lakh."
+            },
+            {
+              "angle": "Toolkit incentive: up to ₹15,000; training stipend: ₹500 a day."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

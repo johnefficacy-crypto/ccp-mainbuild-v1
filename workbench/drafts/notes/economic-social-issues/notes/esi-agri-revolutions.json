@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-revolutions",
+  "title": "Agricultural revolutions in India: colours, products and people",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "b89cdc5c-bd1b-413a-b94c-8ac0370a496e",
+    "microtopic_name": "Agricultural revolutions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Council of Agricultural Research, Handbook of Agriculture",
+    "National Dairy Development Board, Operation Flood history",
+    "National Agriculture Policy, 2000",
+    "Agricultural Statistics at a Glance (Directorate of Economics and Statistics)"
+  ],
+  "one_line": "India's Green Revolution (from 1966-67, HYV wheat and rice) and White Revolution (Operation Flood, 1970 to 1996) are the two that changed output; the other colour labels name a product each.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "green-who",
+      "prompt": "Who are called the father of the Green Revolution in the world and in India?",
+      "answer": "Norman Borlaug in the world; M. S. Swaminathan in India.",
+      "section_key": "green"
+    },
+    {
+      "key": "green-when",
+      "prompt": "Which programme of 1966-67 marks the start of the Green Revolution in India?",
+      "answer": "The High Yielding Varieties Programme (HYVP), built on the Intensive Agricultural District Programme of 1960-61.",
+      "section_key": "green"
+    },
+    {
+      "key": "white",
+      "prompt": "What was Operation Flood and who led it?",
+      "answer": "The dairy development programme of the National Dairy Development Board, run in three phases from 1970 to 1996 under Verghese Kurien.",
+      "section_key": "white"
+    },
+    {
+      "key": "yellow",
+      "prompt": "Which revolution relates to oilseeds and which mission drove it?",
+      "answer": "The Yellow Revolution, through the Technology Mission on Oilseeds launched in 1986.",
+      "section_key": "colours"
+    },
+    {
+      "key": "blue",
+      "prompt": "Which revolution relates to fish production?",
+      "answer": "The Blue Revolution; its present vehicle is the Pradhan Mantri Matsya Sampada Yojana (2020).",
+      "section_key": "colours"
+    },
+    {
+      "key": "evergreen",
+      "prompt": "Who coined 'Evergreen Revolution' and what does it mean?",
+      "answer": "M. S. Swaminathan: raising productivity in perpetuity without ecological harm.",
+      "section_key": "beyond"
+    },
+    {
+      "key": "rainbow",
+      "prompt": "Which policy document spoke of a Rainbow Revolution?",
+      "answer": "The National Agriculture Policy, 2000, which sought over 4% annual growth across all farm sub-sectors together.",
+      "section_key": "beyond"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the label means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An 'agricultural revolution' is a short period in which new technology, inputs and institutions lift output of a commodity far above its earlier trend. In India the term began with the **Green Revolution** of the mid-1960s; later successes and later plans were given colours by analogy. Two of them, green and white, are major economic events with dated programmes and measurable results. The rest are mostly labels that examiners match with a product."
+        }
+      ]
+    },
+    {
+      "key": "green",
+      "title": "Green Revolution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two droughts in 1965-66 and 1966-67 left India dependent on wheat imports under the US PL-480 programme. The response was a package of **high yielding variety (HYV) seeds**, chemical fertiliser, assured irrigation and price support."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Seeds",
+              "text": "Semi-dwarf Mexican wheats (Lerma Rojo 64A, Sonora 64) bred by Norman Borlaug, adapted in India as Kalyan Sona and Sonalika; the rice variety IR-8 from the International Rice Research Institute."
+            },
+            {
+              "label": "Programmes",
+              "text": "Intensive Agricultural District Programme (**1960-61**), Intensive Agricultural Area Programme (1964-65) and the High Yielding Varieties Programme (**1966-67**)."
+            },
+            {
+              "label": "Institutions",
+              "text": "The Agricultural Prices Commission and the Food Corporation of India, both set up in **1965**, gave price and procurement support."
+            },
+            {
+              "label": "People",
+              "text": "M. S. Swaminathan (scientific lead; Bharat Ratna, 2024), C. Subramaniam (Food and Agriculture Minister). The term was coined by William Gaud of USAID in 1968."
+            },
+            {
+              "label": "Limits",
+              "text": "Confined at first to wheat and rice and to Punjab, Haryana and western Uttar Pradesh; it widened regional and farm-size inequality and led to groundwater depletion, soil salinity and heavy fertiliser use."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Foodgrain output (million tonnes)",
+            "Wheat (million tonnes)"
+          ],
+          "rows": [
+            [
+              "1950-51",
+              "50.8",
+              "6.5"
+            ],
+            [
+              "1965-66",
+              "72.3",
+              "10.4"
+            ],
+            [
+              "1970-71",
+              "108.4",
+              "23.8"
+            ]
+          ],
+          "caption": "Output before and after the first phase of the Green Revolution."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Wheat output was 10.4 million tonnes in 1965-66 and 23.8 million tonnes in 1970-71. By what percentage did it rise?",
+          "steps": [
+            "Increase = 23.8 − 10.4 = 13.4 million tonnes.",
+            "Percentage rise = 13.4 / 10.4 × 100.",
+            "= 128.8%."
+          ],
+          "answer": "Wheat output rose by about 129% in five years, that is, it more than doubled."
+        }
+      ]
+    },
+    {
+      "key": "white",
+      "title": "White Revolution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Operation Flood** (1970 to 1996) was run by the **National Dairy Development Board** (NDDB, set up 1965 at Anand) on the Amul model of village cooperatives owned by milk producers. It was first financed by selling skimmed milk powder and butter oil donated by the European Economic Community through the World Food Programme."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phases",
+              "text": "Phase I 1970-80, Phase II 1981-85, Phase III 1985-96."
+            },
+            {
+              "label": "Structure",
+              "text": "Three tiers: village dairy cooperative society, district milk union, State federation."
+            },
+            {
+              "label": "Result",
+              "text": "India became the world's largest milk producer in **1998** and remains so, with about a quarter of world output."
+            },
+            {
+              "label": "Person",
+              "text": "Verghese Kurien, the 'Milkman of India'; his birthday, 26 November, is National Milk Day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "colours",
+      "title": "The colour list",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Revolution",
+            "Product",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Green",
+              "Foodgrains (wheat, rice)",
+              "M. S. Swaminathan; 1966-67"
+            ],
+            [
+              "White",
+              "Milk",
+              "Verghese Kurien; Operation Flood 1970"
+            ],
+            [
+              "Blue",
+              "Fish and aquaculture",
+              "Hiralal Chaudhuri and Arun Krishnan"
+            ],
+            [
+              "Yellow",
+              "Oilseeds",
+              "Technology Mission on Oilseeds, 1986; Sam Pitroda"
+            ],
+            [
+              "Golden",
+              "Horticulture and honey",
+              "1991 to 2003; Nirpakh Tutej"
+            ],
+            [
+              "Golden fibre",
+              "Jute",
+              ""
+            ],
+            [
+              "Silver",
+              "Eggs and poultry",
+              ""
+            ],
+            [
+              "Silver fibre",
+              "Cotton",
+              ""
+            ],
+            [
+              "Pink",
+              "Onion, prawn, pharmaceuticals",
+              "Durgesh Patel"
+            ],
+            [
+              "Red",
+              "Meat and tomato",
+              "Vishal Tewari"
+            ],
+            [
+              "Round",
+              "Potato",
+              ""
+            ],
+            [
+              "Grey",
+              "Fertilisers",
+              ""
+            ],
+            [
+              "Black",
+              "Petroleum",
+              ""
+            ],
+            [
+              "Brown",
+              "Leather, cocoa",
+              ""
+            ],
+            [
+              "Sweet",
+              "Honey",
+              "National Beekeeping and Honey Mission, 2020"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beyond",
+      "title": "Second-generation ideas",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Evergreen Revolution",
+              "definition": "Swaminathan's term for productivity growth in perpetuity without ecological or social harm, using organic and integrated methods alongside science."
+            },
+            {
+              "term": "Rainbow Revolution",
+              "definition": "The National Agriculture Policy, 2000 aimed at growth above 4% a year across crops, livestock, fisheries and horticulture together."
+            },
+            {
+              "term": "Second Green Revolution",
+              "definition": "Extending gains to rain-fed and eastern India; the programme Bringing Green Revolution to Eastern India began in 2010-11 in seven eastern States."
+            },
+            {
+              "term": "Protein Revolution",
+              "definition": "A 2014 Budget idea to raise output of pulses, milk, eggs, meat and fish."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Green Revolution",
+            "definition": "Input-intensive rise in wheat and rice yields from 1966-67 using HYV seeds, fertiliser and irrigation."
+          },
+          "b": {
+            "term": "Evergreen Revolution",
+            "definition": "Swaminathan's later call for yield growth that is ecologically sustainable in perpetuity."
+          },
+          "difference": "Green is a historical event; Evergreen is a prescription that corrects its ecological costs.",
+          "test": "'Without ecological harm' or 'in perpetuity' signals Evergreen.",
+          "common_error": "Attributing 'Evergreen Revolution' to Borlaug."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Father of the Green Revolution in India: M. S. Swaminathan (distractors: Norman Borlaug, Verghese Kurien, C. Subramaniam)."
+            },
+            {
+              "angle": "Yellow Revolution relates to: oilseeds (distractors: pulses, turmeric, horticulture)."
+            },
+            {
+              "angle": "Operation Flood period and agency: 1970 to 1996, National Dairy Development Board."
+            },
+            {
+              "angle": "Pink Revolution relates to: onion, prawn and pharmaceuticals; Round Revolution: potato; Grey: fertilisers."
+            },
+            {
+              "angle": "Policy that used the phrase Rainbow Revolution: National Agriculture Policy, 2000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

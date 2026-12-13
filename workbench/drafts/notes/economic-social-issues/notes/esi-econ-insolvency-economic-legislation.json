@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-insolvency-economic-legislation",
+  "title": "Insolvency and Bankruptcy Code and recent economic legislation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "541e84ce-069e-40de-b447-762fc36291f2",
+    "microtopic_name": "Insolvency and economic legislation"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, as amended up to 2021",
+    "Insolvency and Bankruptcy Board of India, Quarterly Newsletter",
+    "Report of the Bankruptcy Law Reforms Committee (T. K. Viswanathan, 2015)",
+    "Committee of Creditors of Essar Steel v. Satish Kumar Gupta (2019)"
+  ],
+  "one_line": "The Insolvency and Bankruptcy Code, 2016 puts creditors in control of a defaulting company: default of ₹1 crore triggers resolution within 330 days, with plans approved by 66% of the committee of creditors.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "threshold",
+      "prompt": "What is the minimum default to start corporate insolvency?",
+      "answer": "₹1 crore, raised from ₹1 lakh on 24 March 2020.",
+      "section_key": "process"
+    },
+    {
+      "key": "time",
+      "prompt": "What is the time limit for a corporate insolvency resolution process?",
+      "answer": "180 days, extendable by 90, with an outer limit of 330 days including litigation.",
+      "section_key": "process"
+    },
+    {
+      "key": "vote",
+      "prompt": "What vote is needed in the committee of creditors to approve a resolution plan?",
+      "answer": "66% of voting share.",
+      "section_key": "process"
+    },
+    {
+      "key": "ibbi",
+      "prompt": "When was the Insolvency and Bankruptcy Board of India established?",
+      "answer": "1 October 2016.",
+      "section_key": "pillars"
+    },
+    {
+      "key": "aa",
+      "prompt": "Which are the adjudicating authorities under the Code?",
+      "answer": "The National Company Law Tribunal for companies and LLPs; the Debts Recovery Tribunal for individuals and partnership firms.",
+      "section_key": "pillars"
+    },
+    {
+      "key": "s29a",
+      "prompt": "What does Section 29A do?",
+      "answer": "Bars wilful defaulters, promoters of accounts that have been NPAs for over a year and other disqualified persons from submitting resolution plans.",
+      "section_key": "process"
+    },
+    {
+      "key": "prepack",
+      "prompt": "What is the pre-packaged insolvency process?",
+      "answer": "A 2021 debtor-in-possession process for MSMEs with default up to ₹1 crore, to be completed in 120 days.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the Code was needed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 2016 insolvency law was scattered across the Sick Industrial Companies Act, the Companies Act, SARFAESI and the recovery tribunals; cases took over four years and recovered about a quarter of dues, and promoters stayed in control throughout. The **Bankruptcy Law Reforms Committee** under **T. K. Viswanathan** proposed one code. The **Insolvency and Bankruptcy Code, 2016** consolidates the law for companies, LLPs, partnerships and individuals; its central ideas are a **time limit**, a shift from 'debtor in possession' to **'creditor in control'**, and resolution as a going concern in preference to liquidation."
+        }
+      ]
+    },
+    {
+      "key": "pillars",
+      "title": "Four pillars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pillar",
+            "Who",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Regulator",
+              "Insolvency and Bankruptcy Board of India (1 October 2016)",
+              "Regulates professionals, agencies and utilities; writes regulations"
+            ],
+            [
+              "Adjudicating authority",
+              "National Company Law Tribunal; appeal to the National Company Law Appellate Tribunal, then the Supreme Court",
+              "Admits cases, approves plans, orders liquidation"
+            ],
+            [
+              "Insolvency professionals",
+              "Licensed individuals enrolled with insolvency professional agencies",
+              "Run the debtor during the process as interim and then resolution professional"
+            ],
+            [
+              "Information utilities",
+              "National E-Governance Services Limited is the first",
+              "Store authenticated records of debt and default"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Corporate insolvency resolution process",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who can apply",
+              "text": "A financial creditor (Section 7), an operational creditor (Section 9) or the corporate debtor itself (Section 10)."
+            },
+            {
+              "label": "Threshold",
+              "text": "Default of **₹1 crore**."
+            },
+            {
+              "label": "Moratorium",
+              "text": "On admission, suits and recovery actions are stayed (Section 14); the board is suspended and an **interim resolution professional** takes charge."
+            },
+            {
+              "label": "Committee of creditors",
+              "text": "Financial creditors, voting by share of debt; decisions on the resolution plan need **66%**."
+            },
+            {
+              "label": "Timeline",
+              "text": "**180 days + 90 days**; overall **330 days** including legal proceedings."
+            },
+            {
+              "label": "Section 29A",
+              "text": "Disqualifies defaulting promoters and connected persons from bidding (inserted in 2017)."
+            },
+            {
+              "label": "Outcome",
+              "text": "An approved plan binds all stakeholders; if none is approved in time, the company goes into **liquidation**."
+            },
+            {
+              "label": "Section 12A",
+              "text": "Withdrawal of an admitted case with 90% approval of the committee."
+            },
+            {
+              "label": "Pre-pack",
+              "text": "For MSMEs since April 2021: the debtor stays in possession, base plan from the promoter, **120 days**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Priority in liquidation (Section 53)",
+            "Claim"
+          ],
+          "rows": [
+            [
+              "1",
+              "Insolvency resolution process and liquidation costs"
+            ],
+            [
+              "2",
+              "Workmen's dues for 24 months and secured creditors who relinquish security, ranked equally"
+            ],
+            [
+              "3",
+              "Other employees' wages for 12 months"
+            ],
+            [
+              "4",
+              "Unsecured financial creditors"
+            ],
+            [
+              "5",
+              "Government dues for two years and unpaid part of secured debt after enforcing security"
+            ],
+            [
+              "6",
+              "Remaining debts"
+            ],
+            [
+              "7",
+              "Preference shareholders"
+            ],
+            [
+              "8",
+              "Equity shareholders"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company in liquidation realises ₹500 crore. Claims are: process costs ₹20 crore; workmen's dues (24 months) ₹40 crore; secured creditors who relinquished security ₹600 crore; unsecured financial creditors ₹200 crore; government dues ₹100 crore. Distribute the proceeds.",
+          "steps": [
+            "Costs are paid first: ₹20 crore, leaving ₹480 crore.",
+            "Workmen and secured creditors rank equally: claims total 40 + 600 = ₹640 crore against ₹480 crore.",
+            "Each gets 480 / 640 = 75% of its claim: workmen ₹30 crore, secured creditors ₹450 crore.",
+            "Nothing is left for unsecured creditors, government or shareholders."
+          ],
+          "answer": "Costs ₹20 crore; workmen ₹30 crore; secured creditors ₹450 crore (75% each); others receive nothing."
+        }
+      ]
+    },
+    {
+      "key": "record",
+      "title": "Record and reform",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Behavioural change",
+              "text": "A large amount of debt is settled before admission because promoters fear losing control."
+            },
+            {
+              "label": "Recovery",
+              "text": "Creditors have realised roughly a third of admitted claims through resolution plans, well above liquidation value on average."
+            },
+            {
+              "label": "Problems",
+              "text": "Delays far beyond 330 days, tribunal vacancies, large haircuts, and many cases ending in liquidation."
+            },
+            {
+              "label": "Landmark ruling",
+              "text": "**Essar Steel (2019)**: the commercial wisdom of the committee of creditors is paramount, and financial and operational creditors may be treated differently."
+            },
+            {
+              "label": "Pending and recent amendments",
+              "text": "A 2025 amendment Bill proposes a creditor-initiated out-of-court process and frameworks for group and cross-border insolvency."
+            },
+            {
+              "label": "Not covered",
+              "text": "Banks and financial firms need notification; personal insolvency is in force only for personal guarantors to corporate debtors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other recent economic legislation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Fugitive Economic Offenders Act",
+              "2018",
+              "Confiscation of property of offenders who flee, for offences of ₹100 crore or more"
+            ],
+            [
+              "Jan Vishwas (Amendment of Provisions) Act",
+              "2023",
+              "Decriminalised 183 provisions in 42 Acts"
+            ],
+            [
+              "Competition (Amendment) Act",
+              "2023",
+              "Deal-value threshold of ₹2,000 crore; settlements and commitments; penalties on global turnover"
+            ],
+            [
+              "Mediation Act",
+              "2023",
+              "Pre-litigation mediation and the Mediation Council of India"
+            ],
+            [
+              "Banking Laws (Amendment) Act",
+              "2025",
+              "Four nominees; substantial interest raised to ₹2 crore"
+            ],
+            [
+              "Income-tax Act",
+              "2025",
+              "Replaces the 1961 Act from 1 April 2026 with simpler language and a single 'tax year'"
+            ],
+            [
+              "Four Labour Codes",
+              "2019-20; in force 21 November 2025",
+              "Wages, industrial relations, social security, occupational safety"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Resolution",
+            "definition": "The company continues as a going concern under a plan approved by 66% of creditors."
+          },
+          "b": {
+            "term": "Liquidation",
+            "definition": "The company's assets are sold and proceeds distributed by the Section 53 waterfall; the company is dissolved."
+          },
+          "difference": "Resolution saves the business; liquidation ends it.",
+          "test": "Liquidation follows only if no plan is approved in time or creditors so decide.",
+          "common_error": "Quoting the default threshold as ₹1 lakh, the pre-2020 figure."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum default under the Code: ₹1 crore (distractor: ₹1 lakh)."
+            },
+            {
+              "angle": "Outer time limit for resolution: 330 days."
+            },
+            {
+              "angle": "Voting threshold in the committee of creditors: 66% (distractors: 51%, 75%)."
+            },
+            {
+              "angle": "Adjudicating authority for corporate insolvency: NCLT (distractor: DRT)."
+            },
+            {
+              "angle": "Committee whose report led to the Code: T. K. Viswanathan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

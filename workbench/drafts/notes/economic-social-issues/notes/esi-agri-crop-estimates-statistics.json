@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-crop-estimates-statistics",
+  "title": "Crop production estimates and agricultural statistics",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "afe864dd-13da-4bb1-a63e-afceaa14fe6a",
+    "microtopic_name": "Crop production estimates and agricultural statistics"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Final Estimates of Production of Foodgrains 2025-26, Department of Agriculture and Farmers Welfare (26 November 2026)",
+    "Agriculture Census 2015-16, All India Report",
+    "Digital Agriculture Mission, Cabinet decision of 2 September 2024",
+    "20th Livestock Census, 2019"
+  ],
+  "one_line": "The agriculture ministry releases three advance estimates and a final estimate of crop output each July-June year; final estimates put 2025-26 foodgrain output at a record 378.54 million tonnes.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Which office compiles crop production estimates?",
+      "answer": "The Directorate of Economics and Statistics in the Department of Agriculture and Farmers Welfare.",
+      "section_key": "system"
+    },
+    {
+      "key": "schedule",
+      "prompt": "How many advance estimates are issued from 2023-24 onwards?",
+      "answer": "Three advance estimates followed by final estimates; the fourth advance estimate was dropped and summer crops are shown as a separate season.",
+      "section_key": "system"
+    },
+    {
+      "key": "year",
+      "prompt": "What is the agricultural year?",
+      "answer": "1 July to 30 June.",
+      "section_key": "system"
+    },
+    {
+      "key": "record",
+      "prompt": "What was foodgrain production in 2025-26 (final estimates)?",
+      "answer": "378.54 million tonnes, a record; rice 155.15 and wheat 122.06 million tonnes.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "cce",
+      "prompt": "How is crop yield estimated?",
+      "answer": "Through crop cutting experiments on randomly selected plots under the General Crop Estimation Surveys.",
+      "section_key": "method"
+    },
+    {
+      "key": "agcensus",
+      "prompt": "How often is the Agriculture Census held and what is its unit?",
+      "answer": "Every five years since 1970-71; the unit is the operational holding, not the ownership holding.",
+      "section_key": "censuses"
+    },
+    {
+      "key": "livestock",
+      "prompt": "Which is the latest completed Livestock Census with published results?",
+      "answer": "The 20th Livestock Census, 2019: total livestock 535.78 million. Fieldwork for the 21st began in October 2024.",
+      "section_key": "censuses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why estimates matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Decisions on procurement, export bans, import duties, stock limits and monetary policy all depend on how much the country is expected to harvest. Because the final count comes months after harvest, the Government issues **advance estimates** during the year and revises them as better data arrive. Food prices have a weight of over a third in the consumer price index, so the Reserve Bank's inflation projections also rest on these numbers."
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "title": "The release system",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compiler",
+              "text": "**Directorate of Economics and Statistics (DES)**, Department of Agriculture and Farmers Welfare, from data sent by State agricultural statistics authorities."
+            },
+            {
+              "label": "Agricultural year",
+              "text": "**July to June**; seasons are kharif (monsoon sown), rabi (winter sown) and summer or zaid."
+            },
+            {
+              "label": "Schedule from 2023-24",
+              "text": "First advance estimates (about October, kharif only); second (about February or March, kharif and rabi); third (about May or June, adding summer crops); **final estimates** (after the year ends). Earlier there were four advance estimates."
+            },
+            {
+              "label": "Horticulture",
+              "text": "Estimated separately; horticulture output has exceeded foodgrain output every year since 2012-13."
+            },
+            {
+              "label": "Portal",
+              "text": "The Unified Portal for Agricultural Statistics (UPAg), launched in 2023, brings prices, production, trade and procurement data together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Latest numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "foodgrain-2025-26",
+              "claim": "Total foodgrain production, final estimates 2025-26",
+              "value": "378.54 million tonnes (record); 357.73 million tonnes in 2024-25",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "rice-wheat-2025-26",
+              "claim": "Rice and wheat production, final estimates 2025-26",
+              "value": "Rice 155.15 million tonnes; wheat 122.06 million tonnes (both records)",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pulses-maize-2025-26",
+              "claim": "Pulses and maize production, final estimates 2025-26",
+              "value": "Pulses about 27.24 million tonnes; maize 55.03 million tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foodgrains are cereals (rice, wheat, coarse cereals or Shree Anna) plus pulses. Oilseeds, sugarcane, cotton and jute are reported separately as commercial crops."
+        }
+      ]
+    },
+    {
+      "key": "method",
+      "title": "How area and yield are measured",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Production estimate",
+          "latex": "\\text{Production} = \\text{Area sown} \\times \\text{Yield per hectare}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Area",
+              "text": "Complete enumeration by village revenue staff (girdawari) in States with land records, speeded up by the **Timely Reporting Scheme** on a 20% sample of villages; sample surveys under **EARAS** in Kerala, Odisha and West Bengal."
+            },
+            {
+              "label": "Yield",
+              "text": "**Crop cutting experiments (CCEs)** under the General Crop Estimation Surveys: a plot of fixed size is harvested, threshed and weighed."
+            },
+            {
+              "label": "Checks",
+              "text": "Improvement of Crop Statistics scheme supervised by the National Statistical Office."
+            },
+            {
+              "label": "Remote sensing",
+              "text": "FASAL forecasts and the **Mahalanobis National Crop Forecast Centre** (2012)."
+            },
+            {
+              "label": "Digital",
+              "text": "The **Digital Agriculture Mission** (September 2024, ₹2,817 crore) funds the Digital Crop Survey, the Digital General Crop Estimation Survey and Agri Stack farmer registries."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A crop cutting experiment on a 5 m × 5 m plot yields 12.5 kg of dry grain. The district has 2 lakh hectares under the crop. Estimate yield per hectare and district production, taking this plot as representative.",
+          "steps": [
+            "Plot area = 25 sq m; one hectare = 10,000 sq m, so the multiplier is 400.",
+            "Yield = 12.5 × 400 = 5,000 kg, that is 5 tonnes (50 quintals) a hectare.",
+            "Production = 2,00,000 ha × 5 tonnes = 10,00,000 tonnes."
+          ],
+          "answer": "50 quintals a hectare; 10 lakh tonnes for the district. In practice many plots are averaged."
+        }
+      ]
+    },
+    {
+      "key": "censuses",
+      "title": "Censuses and surveys",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Frequency",
+            "Key fact"
+          ],
+          "rows": [
+            [
+              "Agriculture Census",
+              "Five-yearly since 1970-71",
+              "2015-16: 14.65 crore operational holdings, average size 1.08 ha. The 11th round (reference year 2021-22) is the first collected on smartphones"
+            ],
+            [
+              "Livestock Census",
+              "Five-yearly since 1919",
+              "20th (2019): 535.78 million livestock; 21st fieldwork from October 2024"
+            ],
+            [
+              "Situation Assessment Survey",
+              "About ten-yearly (NSS)",
+              "77th Round, 2018-19: income, debt and holdings of agricultural households"
+            ],
+            [
+              "Cost of Cultivation Scheme",
+              "Annual since 1970-71",
+              "Cost data used by the Commission for Agricultural Costs and Prices"
+            ],
+            [
+              "Input Survey",
+              "With each Agriculture Census",
+              "Use of fertiliser, seed, credit and machinery"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Advance estimates",
+            "definition": "Provisional forecasts issued during the crop year from partial area and yield data."
+          },
+          "b": {
+            "term": "Final estimates",
+            "definition": "The settled figure issued after the year ends, based on complete crop cutting results."
+          },
+          "difference": "Advance estimates are revised; final estimates are the official record.",
+          "test": "A figure dated before June of the crop year is an advance estimate.",
+          "common_error": "Quoting the third advance estimate as the year's final output."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agricultural year in India: July to June (distractors: April to March, October to September)."
+            },
+            {
+              "angle": "Number of advance estimates now issued: three (distractor: four, the earlier practice)."
+            },
+            {
+              "angle": "Record foodgrain output, final estimates 2025-26: 378.54 million tonnes."
+            },
+            {
+              "angle": "Method for yield estimation: crop cutting experiments (distractors: girdawari, which gives area)."
+            },
+            {
+              "angle": "Average operational holding, Agriculture Census 2015-16: 1.08 ha."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
