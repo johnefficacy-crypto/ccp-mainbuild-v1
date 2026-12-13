@@ -2906,7 +2906,7 @@ V("gov-ministries-organisation", "Any ministry created, merged or renamed in 202
 
 N("gov-parliamentary-committees-oversight", "Parliamentary committees and financial oversight",
   "3f0b1528-a75b-45e9-8356-2a2022a10ae4",
-  "Parliament scrutinises the executive through committees: the Public Accounts Committee (22 members), the Estimates Committee (30, Lok Sabha only), the Committee on Public Undertakings (22) and 24 department-related committees of 31 members each.",
+  "Parliament scrutinises the executive through committees: Public Accounts (22 members), Estimates (30, Lok Sabha only), Public Undertakings (22) and 24 department-related committees of 31 members each.",
   ["Rules of Procedure and Conduct of Business in Lok Sabha; Rules of Procedure in the Council of States", "Constitution of India, Articles 105, 118, 148 to 151",
    "Lok Sabha Secretariat, Parliamentary Committees: an overview"],
   [("pac", "What is the composition of the Public Accounts Committee?", "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha, elected for one year; by convention the chairman is from the Opposition.", "financial"),

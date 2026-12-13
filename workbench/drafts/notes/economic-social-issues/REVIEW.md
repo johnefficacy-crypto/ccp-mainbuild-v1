@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 52 of 136 units; 49,113 words in all. Validator run with `--today 2026-12-13`.
+Written 52 of 136 units; 49,106 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Written 52 of 136 units; 49,113 words in all. Validator run with `--today 2026-1
 | esi-gov-finance-commission-fiscal-federalism | Finance Commission and fiscal federalism | 911 | 7 |
 | esi-gov-fundamental-rights-articles | Fundamental Rights articles | 1015 | 7 |
 | esi-gov-ministries-organisation | Ministries and organisation of government | 1021 | 7 |
-| esi-gov-parliamentary-committees-oversight | Parliamentary committees and oversight | 958 | 7 |
+| esi-gov-parliamentary-committees-oversight | Parliamentary committees and oversight | 951 | 7 |
 | esi-gov-right-to-information | Right to Information | 969 | 7 |
 | esi-gov-schedules-constitution | Schedules of the Constitution | 998 | 7 |
 
