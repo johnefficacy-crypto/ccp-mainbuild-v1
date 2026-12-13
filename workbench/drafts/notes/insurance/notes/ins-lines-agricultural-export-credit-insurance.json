@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-lines-agricultural-export-credit-insurance",
+  "title": "Crop insurance (PMFBY) and export credit insurance (ECGC)",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Insurance Lines & Products",
+    "topic_id": "fcd3b391-bd43-407a-be25-95f7327ff0af",
+    "microtopic_id": "a91ae85c-9a36-400b-84d5-2be30725ecfe",
+    "microtopic_name": "Agricultural and export credit guarantee insurance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Fasal Bima Yojana: revamped operational guidelines, Ministry of Agriculture and Farmers Welfare",
+    "Union Cabinet decision of 1 January 2025 continuing PMFBY and RWBCIS to 2025-26",
+    "ECGC Ltd: annual report and product literature; Ministry of Commerce and Industry"
+  ],
+  "one_line": "Under PMFBY farmers pay at most 2% of sum insured for kharif, 1.5% for rabi and 5% for commercial and horticultural crops; ECGC, set up in 1957, insures exporters against buyers' default.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "premium",
+      "prompt": "What are the farmer's premium rates under PMFBY?",
+      "answer": "2% for kharif food and oilseed crops, 1.5% for rabi, 5% for annual commercial and horticultural crops.",
+      "section_key": "pmfby"
+    },
+    {
+      "key": "launch",
+      "prompt": "When did PMFBY begin?",
+      "answer": "Launched 18 February 2016; operational from kharif 2016.",
+      "section_key": "pmfby"
+    },
+    {
+      "key": "voluntary",
+      "prompt": "Since when is PMFBY voluntary for loanee farmers?",
+      "answer": "Kharif 2020.",
+      "section_key": "pmfby"
+    },
+    {
+      "key": "aic",
+      "prompt": "Which is the specialised public-sector crop insurer?",
+      "answer": "Agriculture Insurance Company of India Ltd, incorporated on 20 December 2002.",
+      "section_key": "context"
+    },
+    {
+      "key": "ecgc",
+      "prompt": "When was ECGC established, and under which ministry does it work?",
+      "answer": "1957; Ministry of Commerce and Industry.",
+      "section_key": "ecgc"
+    },
+    {
+      "key": "threshold",
+      "prompt": "How is threshold yield defined under PMFBY?",
+      "answer": "Average yield of the notified area multiplied by the indemnity level (70%, 80% or 90%).",
+      "section_key": "claims"
+    },
+    {
+      "key": "neia",
+      "prompt": "What is the National Export Insurance Account?",
+      "answer": "A government trust, operated through ECGC since 2006, covering medium and long-term project exports too risky for ECGC's own account.",
+      "section_key": "ecgc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two lines the market will not supply alone",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Crop losses and overseas buyers' defaults share a feature: losses are **correlated**. A drought hits every farmer in a district; a foreign-exchange crisis stops payments from every buyer in a country. Private insurers price such risks high or avoid them, so the State steps in with subsidy or its own balance sheet. The specialised public carriers are the **Agriculture Insurance Company of India (AIC)**, incorporated on **20 December 2002** and operating from April 2003, and **ECGC Ltd**. Scheme detail on crop insurance also appears in the agriculture and economic-and-social-issues subjects; this note takes the insurance mechanics."
+        }
+      ]
+    },
+    {
+      "key": "pmfby",
+      "title": "Pradhan Mantri Fasal Bima Yojana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Start",
+              "Launched 18 February 2016; from kharif 2016; replaced NAIS and Modified NAIS"
+            ],
+            [
+              "Farmer's share of premium",
+              "Kharif 2%; rabi 1.5%; annual commercial and horticultural crops 5% of sum insured"
+            ],
+            [
+              "Balance of actuarial premium",
+              "Shared by Centre and State, generally 50:50; 90:10 for North-Eastern and Himalayan States"
+            ],
+            [
+              "Enrolment",
+              "Voluntary for all farmers, including loanee farmers, since kharif 2020"
+            ],
+            [
+              "Approach",
+              "Area approach: the insurance unit is the village or village panchayat for major crops"
+            ],
+            [
+              "Risks covered",
+              "Prevented sowing, standing-crop yield loss, post-harvest loss, localised calamities"
+            ],
+            [
+              "Companion scheme",
+              "Restructured Weather Based Crop Insurance Scheme (RWBCIS): pays on weather-index triggers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the 2020 revamp the Centre's subsidy is limited to premium rates of **30% for unirrigated** and **25% for irrigated** areas, and States choose insurers for multi-year terms. In **January 2025** the Cabinet continued PMFBY and RWBCIS up to **2025-26** with an outlay of **₹69,515.71 crore** for 2021-22 to 2025-26, and created a Fund for Innovation and Technology (FIAT) for remote-sensing-based yield estimation (YES-TECH) and weather data (WINDS)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmfby-farmer-premium",
+              "claim": "Maximum farmer premium under PMFBY: kharif / rabi / commercial and horticultural",
+              "value": "2% / 1.5% / 5% of sum insured",
+              "as_of": "2016-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pmfby-outlay",
+              "claim": "Approved outlay for PMFBY and RWBCIS, 2021-22 to 2025-26",
+              "value": "₹69,515.71 crore",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet / Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "claims",
+      "title": "How a yield claim is computed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yield claims are settled for the **whole insurance unit**, not farm by farm. The actual yield comes from crop-cutting experiments, increasingly supplemented by technology."
+        },
+        {
+          "type": "formula",
+          "label": "Threshold yield",
+          "latex": "\\text{Threshold yield} = \\text{Average yield of the unit} \\times \\text{Indemnity level}"
+        },
+        {
+          "type": "formula",
+          "label": "Claim",
+          "latex": "\\text{Claim} = \\frac{\\text{Threshold yield} - \\text{Actual yield}}{\\text{Threshold yield}} \\times \\text{Sum insured}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A village's average paddy yield is 2,500 kg per hectare and the indemnity level is 80%. This kharif the actual yield is 1,500 kg. A farmer has insured one hectare for ₹40,000. Find his premium and claim.",
+          "steps": [
+            "Premium = 2% of 40,000 = ₹800.",
+            "Threshold yield = 2,500 x 80% = 2,000 kg.",
+            "Shortfall = 2,000 - 1,500 = 500 kg; shortfall ratio = 500 / 2,000 = 25%.",
+            "Claim = 25% of 40,000."
+          ],
+          "answer": "He pays ₹800 and receives ₹10,000."
+        }
+      ]
+    },
+    {
+      "key": "ecgc",
+      "title": "Export credit insurance: ECGC",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ECGC began in **1957** as the Export Risks Insurance Corporation, became the Export Credit and Guarantee Corporation in 1964 and **ECGC Ltd** in 2014. It is wholly owned by the Government of India, works under the **Ministry of Commerce and Industry**, has its head office in **Mumbai**, and is regulated by IRDAI as a specialised insurer."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policies to exporters",
+              "text": "Cover non-payment by overseas buyers. **Commercial risks**: buyer's insolvency, protracted default, refusal to accept goods. **Political risks**: war, import restrictions, transfer delays. Cover is a percentage of the loss, commonly up to 90%, so the exporter keeps a stake."
+            },
+            {
+              "label": "Export Credit Insurance for Banks (ECIB)",
+              "text": "Covers banks against exporters' default on **pre-shipment (packing credit)** and **post-shipment** finance, so that banks lend more freely."
+            },
+            {
+              "label": "National Export Insurance Account (NEIA)",
+              "text": "A trust set up in **2006** and run through ECGC for medium and long-term **project exports** that are strategically important but beyond ECGC's own underwriting capacity."
+            },
+            {
+              "label": "Capital support",
+              "text": "The Government approved an infusion of **₹4,400 crore** over 2021-22 to 2025-26 to expand ECGC's underwriting capacity."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ecgc-capital-infusion",
+              "claim": "Capital infusion into ECGC approved for 2021-22 to 2025-26",
+              "value": "₹4,400 crore",
+              "as_of": "2021-09-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Yield-based against weather-based cover",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMFBY",
+            "definition": "Indemnifies shortfall of actual yield below threshold yield in the notified area, measured by crop-cutting."
+          },
+          "b": {
+            "term": "RWBCIS",
+            "definition": "Pays when a weather index (rainfall, temperature, humidity) breaches a trigger at the reference station."
+          },
+          "difference": "PMFBY measures the crop; RWBCIS measures the weather.",
+          "test": "Does the payout depend on crop-cutting experiments? Then PMFBY.",
+          "common_error": "Assuming PMFBY assesses each farm individually; it does so only for localised and post-harvest losses."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Farmer's premium: kharif 2%, rabi 1.5%, commercial and horticultural 5%."
+            },
+            {
+              "angle": "PMFBY made voluntary for all farmers from kharif 2020."
+            },
+            {
+              "angle": "ECGC: 1957, Ministry of Commerce and Industry (distractor: Ministry of Finance, EXIM Bank)."
+            },
+            {
+              "angle": "Cover to banks for export credit: ECIB; project exports: NEIA."
+            },
+            {
+              "angle": "Threshold yield and claim computation for a notified area."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

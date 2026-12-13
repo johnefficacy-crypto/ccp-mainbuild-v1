@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-lines-property-and-liability-insurance",
+  "title": "Property and liability insurance: fire, marine, motor and legal liability",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Insurance Lines & Products",
+    "topic_id": "fcd3b391-bd43-407a-be25-95f7327ff0af",
+    "microtopic_id": "7f29a8bb-6ef5-41af-b75d-93a2bc9cca65",
+    "microtopic_name": "Property and liability insurance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Motor Vehicles Act, 1988, Sections 146, 147 and 161 to 164",
+    "Marine Insurance Act, 1963; Public Liability Insurance Act, 1991",
+    "IRDAI standard products: Bharat Griha Raksha, Bharat Sookshma Udyam Suraksha, Bharat Laghu Udyam Suraksha (2021)"
+  ],
+  "one_line": "Property insurance indemnifies loss to the insured's own assets; liability insurance pays what the insured legally owes others, and motor third-party cover is compulsory under Section 146 of the Motor Vehicles Act.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s146",
+      "prompt": "Which provision makes motor third-party insurance compulsory?",
+      "answer": "Section 146 of the Motor Vehicles Act, 1988.",
+      "section_key": "motor"
+    },
+    {
+      "key": "long-term",
+      "prompt": "For how long must third-party cover be bought with a new vehicle?",
+      "answer": "Three years for a new car and five years for a new two-wheeler (since 1 September 2018).",
+      "section_key": "motor"
+    },
+    {
+      "key": "pa",
+      "prompt": "What is the compulsory personal accident cover for an owner-driver?",
+      "answer": "₹15 lakh.",
+      "section_key": "motor"
+    },
+    {
+      "key": "tp-property",
+      "prompt": "What is the limit of third-party property damage cover under a motor policy?",
+      "answer": "₹7.5 lakh; death and injury liability is unlimited.",
+      "section_key": "motor"
+    },
+    {
+      "key": "pli",
+      "prompt": "What does the Public Liability Insurance Act, 1991 require?",
+      "answer": "Owners handling hazardous substances must insure to give immediate no-fault relief to accident victims.",
+      "section_key": "liability"
+    },
+    {
+      "key": "sme",
+      "prompt": "Which standard fire products cover small businesses?",
+      "answer": "Bharat Sookshma Udyam Suraksha (value at risk up to ₹5 crore) and Bharat Laghu Udyam Suraksha (above ₹5 crore to ₹50 crore).",
+      "section_key": "property"
+    },
+    {
+      "key": "idv",
+      "prompt": "What is Insured's Declared Value?",
+      "answer": "The vehicle's current value (listed price less depreciation): the sum insured for own damage and the maximum payable on total loss or theft.",
+      "section_key": "motor"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "First party and third party",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "General (non-life) insurance divides into cover for the insured's **own property** (first-party) and cover for the insured's **legal liability to others** (third-party). Both are contracts of **indemnity**, so insurable interest, average, subrogation and contribution apply (see the note on principles of insurance). Policies are usually annual."
+        }
+      ]
+    },
+    {
+      "key": "property",
+      "title": "Property insurance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Line",
+            "Covers",
+            "Points to remember"
+          ],
+          "rows": [
+            [
+              "Fire and allied perils",
+              "Buildings, plant, stock against fire, lightning, explosion, storm, flood, earthquake, riot and similar perils",
+              "Standard products since 1 April 2021: Bharat Griha Raksha (homes), Bharat Sookshma Udyam Suraksha, Bharat Laghu Udyam Suraksha"
+            ],
+            [
+              "Business interruption (loss of profits)",
+              "Loss of gross profit after an insured fire",
+              "Sold with a fire policy; needs an indemnity period"
+            ],
+            [
+              "Marine cargo",
+              "Goods in transit by sea, air, rail or road",
+              "Governed by the Marine Insurance Act, 1963; Institute Cargo Clauses A, B, C"
+            ],
+            [
+              "Marine hull",
+              "Ships and their machinery",
+              "Includes collision liability"
+            ],
+            [
+              "Engineering",
+              "Contractors' all risks, erection all risks, machinery breakdown",
+              "Project and operational phases"
+            ],
+            [
+              "Burglary, money, fidelity",
+              "Theft, cash in transit, employee dishonesty",
+              "Miscellaneous class"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Reinstatement value",
+              "definition": "Cost of replacing with new property of the same kind; no deduction for depreciation."
+            },
+            {
+              "term": "Market value",
+              "definition": "Replacement cost less depreciation."
+            },
+            {
+              "term": "Deductible (excess)",
+              "definition": "The first part of each loss, borne by the insured."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A factory building with a reinstatement value of ₹2 crore is insured for ₹1.5 crore under a policy with a deductible of ₹1 lakh. Fire causes damage of ₹40 lakh. What does the insurer pay?",
+          "steps": [
+            "Under-insurance: 1.5 / 2 = 75%, so average applies.",
+            "Loss after average = 40 x 75% = ₹30 lakh.",
+            "Less deductible ₹1 lakh."
+          ],
+          "answer": "₹29 lakh."
+        }
+      ]
+    },
+    {
+      "key": "motor",
+      "title": "Motor insurance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Motor is the largest property-and-liability line and combines both kinds of cover."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Nature",
+            "Key rules"
+          ],
+          "rows": [
+            [
+              "Third-party liability",
+              "Compulsory under Section 146, Motor Vehicles Act, 1988",
+              "Unlimited for death and bodily injury; property damage up to ₹7.5 lakh; premium notified by the Central Government"
+            ],
+            [
+              "Own damage",
+              "Optional",
+              "Sum insured is the IDV; priced by the insurer; no-claim bonus up to 50%"
+            ],
+            [
+              "Personal accident, owner-driver",
+              "Compulsory",
+              "₹15 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Long-term cover",
+              "text": "Since **1 September 2018**, new cars need **three years'** and new two-wheelers **five years'** third-party cover at purchase."
+            },
+            {
+              "label": "Claims forum",
+              "text": "Third-party victims claim before the **Motor Accident Claims Tribunal**."
+            },
+            {
+              "label": "Hit and run",
+              "text": "Compensation from the solatium scheme: **₹2 lakh** for death and **₹50,000** for grievous hurt."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "motor-pa-owner-driver",
+              "claim": "Compulsory personal accident cover for owner-driver",
+              "value": "₹15 lakh",
+              "as_of": "2019-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "motor-tp-property-limit",
+              "claim": "Third-party property damage limit under motor policy",
+              "value": "₹7.5 lakh",
+              "as_of": "2018-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "hit-and-run-death",
+              "claim": "Compensation for death in a hit-and-run motor accident",
+              "value": "₹2 lakh",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Road Transport and Highways"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liability",
+      "title": "Liability insurance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Policy",
+            "Covers",
+            "Law or trigger"
+          ],
+          "rows": [
+            [
+              "Public liability (Act policy)",
+              "Immediate relief to persons affected by accidents with hazardous substances",
+              "Public Liability Insurance Act, 1991: compulsory; no-fault"
+            ],
+            [
+              "Employees' compensation",
+              "Employer's liability for employees' death or injury at work",
+              "Employees' Compensation Act, 1923"
+            ],
+            [
+              "Product liability",
+              "Injury or damage caused by defective products",
+              "Consumer Protection Act, 2019"
+            ],
+            [
+              "Professional indemnity",
+              "Negligence of doctors, lawyers, accountants, brokers",
+              "Errors and omissions"
+            ],
+            [
+              "Directors' and officers' (D&O)",
+              "Personal liability of directors for wrongful acts in management",
+              "Company and securities law claims"
+            ],
+            [
+              "Cyber liability",
+              "Third-party claims and own costs after a data breach",
+              "Data-protection obligations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Liability policies carry a **limit of indemnity** per accident and per period instead of a sum insured based on asset value. They are written on an **occurrence** basis (event during the period) or a **claims-made** basis (claim first made during the period)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Property insurance",
+            "definition": "First-party: pays for loss or damage to the insured's own assets, up to the sum insured."
+          },
+          "b": {
+            "term": "Liability insurance",
+            "definition": "Third-party: pays damages and defence costs the insured legally owes others, up to a limit of indemnity."
+          },
+          "difference": "Whose loss is paid: the insured's own, or a third party's.",
+          "test": "Is there a claimant other than the policyholder?",
+          "common_error": "Thinking a comprehensive motor policy is wholly optional; its third-party part is compulsory."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Compulsory motor cover: third-party, Section 146 (distractor: own damage)."
+            },
+            {
+              "angle": "New vehicle third-party term: 3 years cars, 5 years two-wheelers."
+            },
+            {
+              "angle": "Owner-driver personal accident cover: ₹15 lakh."
+            },
+            {
+              "angle": "No-fault relief for hazardous-substance accidents: Public Liability Insurance Act, 1991."
+            },
+            {
+              "angle": "Standard home policy: Bharat Griha Raksha."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
