@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-life-accident-insurance-poor",
+  "title": "Life and accident insurance schemes for the poor: PMJJBY and PMSBY",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "ec1c423a-d5ab-42aa-b03e-26d3a74e72fb",
+    "microtopic_name": "Life and accident insurance schemes for the poor"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana rules (Department of Financial Services)",
+    "Pradhan Mantri Suraksha Bima Yojana rules",
+    "Department of Financial Services press release of 31 May 2022 on premium revision"
+  ],
+  "one_line": "PMJJBY gives ₹2 lakh life cover for ₹436 a year (ages 18 to 50) and PMSBY ₹2 lakh accident cover for ₹20 a year (ages 18 to 70); both began on 9 May 2015.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When were PMJJBY and PMSBY launched?",
+      "answer": "9 May 2015, at Kolkata, along with the Atal Pension Yojana.",
+      "section_key": "context"
+    },
+    {
+      "key": "jj",
+      "prompt": "What does PMJJBY cover and for whom?",
+      "answer": "₹2 lakh on death from any cause; bank or post office account holders aged 18 to 50, with cover continuing to 55.",
+      "section_key": "pmjjby"
+    },
+    {
+      "key": "jj-prem",
+      "prompt": "What is the PMJJBY premium?",
+      "answer": "₹436 a year since 1 June 2022 (earlier ₹330).",
+      "section_key": "pmjjby"
+    },
+    {
+      "key": "sb",
+      "prompt": "What does PMSBY cover?",
+      "answer": "₹2 lakh for accidental death or total permanent disability and ₹1 lakh for partial permanent disability.",
+      "section_key": "pmsby"
+    },
+    {
+      "key": "sb-prem",
+      "prompt": "What is the PMSBY premium and age band?",
+      "answer": "₹20 a year since 1 June 2022 (earlier ₹12); ages 18 to 70.",
+      "section_key": "pmsby"
+    },
+    {
+      "key": "period",
+      "prompt": "What is the cover period?",
+      "answer": "1 June to 31 May, renewed each year by auto-debit from the account.",
+      "section_key": "context"
+    },
+    {
+      "key": "lien",
+      "prompt": "What is the lien period in PMJJBY?",
+      "answer": "For new enrolments, death from causes other than accident is not covered in the first 30 days.",
+      "section_key": "pmjjby"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Jan Suraksha",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 2015 most Indians had no life or accident insurance: a breadwinner's death or disability could push a family into poverty. On **9 May 2015** the Government launched three **Jan Suraksha** schemes built on the Jan Dhan accounts opened the year before: **Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)** for life cover, **Pradhan Mantri Suraksha Bima Yojana (PMSBY)** for accident cover, and the Atal Pension Yojana. The first two are group insurance products with a single flat premium, sold through banks and post offices and renewed by **auto-debit**. The cover year runs from **1 June to 31 May**. The Department of Financial Services is the nodal department."
+        }
+      ]
+    },
+    {
+      "key": "pmjjby",
+      "title": "PM Jeevan Jyoti Bima Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cover",
+              "text": "**₹2 lakh** on death due to **any cause**."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Savings bank or post office account holders aged **18 to 50**; a person who joins before 50 can continue to **55**."
+            },
+            {
+              "label": "Premium",
+              "text": "**₹436** a year (₹330 before 1 June 2022), about ₹1.20 a day; pro-rata lower premium for joining later in the year."
+            },
+            {
+              "label": "Insurers",
+              "text": "Life Insurance Corporation and other life insurers tied up with banks."
+            },
+            {
+              "label": "Lien",
+              "text": "No claim for non-accidental death in the first **30 days** after enrolment."
+            },
+            {
+              "label": "One policy",
+              "text": "A person with several accounts can be covered through only one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmsby",
+      "title": "PM Suraksha Bima Yojana",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cover",
+              "text": "**₹2 lakh** for accidental death or **total and irrecoverable loss** of both eyes, both hands or feet, or one eye and one hand or foot; **₹1 lakh** for loss of one eye or one hand or foot."
+            },
+            {
+              "label": "Eligibility",
+              "text": "Account holders aged **18 to 70**."
+            },
+            {
+              "label": "Premium",
+              "text": "**₹20** a year (₹12 before 1 June 2022)."
+            },
+            {
+              "label": "Insurers",
+              "text": "Public sector general insurers and others tied up with banks."
+            },
+            {
+              "label": "Exclusions",
+              "text": "Suicide is not covered; death by murder is."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 35-year-old street vendor enrols in both schemes. What does she pay in a year, what is the cost per day, and what does her family receive if she dies (a) of illness and (b) in a road accident?",
+          "steps": [
+            "Annual premium = 436 + 20 = ₹456.",
+            "Per day = 456 / 365 = about ₹1.25.",
+            "(a) Death from illness: PMJJBY pays ₹2 lakh; PMSBY pays nothing.",
+            "(b) Accidental death: PMJJBY ₹2 lakh + PMSBY ₹2 lakh = ₹4 lakh."
+          ],
+          "answer": "₹456 a year, about ₹1.25 a day; ₹2 lakh on death from illness and ₹4 lakh on accidental death."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMJJBY",
+            "definition": "Life insurance: ₹2 lakh on death from any cause; ages 18 to 50; ₹436 a year."
+          },
+          "b": {
+            "term": "PMSBY",
+            "definition": "Accident insurance: ₹2 lakh for accidental death or disability; ages 18 to 70; ₹20 a year."
+          },
+          "difference": "Jeevan Jyoti covers life; Suraksha covers accidents only.",
+          "test": "A premium of ₹20 and an upper age of 70 mean PMSBY.",
+          "common_error": "Quoting the old premiums of ₹330 and ₹12."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjjby-enrol",
+              "claim": "Cumulative enrolments under PMJJBY",
+              "value": "About 23 crore",
+              "as_of": "2025-05-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "pmsby-enrol",
+              "claim": "Cumulative enrolments under PMSBY",
+              "value": "About 51 crore",
+              "as_of": "2025-05-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "premiums",
+              "claim": "Annual premiums since 1 June 2022",
+              "value": "PMJJBY ₹436; PMSBY ₹20",
+              "as_of": "2022-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The premium revision of 2022, the first since launch, was made because claims had exceeded premiums. A large share of subscribers are women and rural account holders; saturation drives at gram panchayat level continue to add enrolments."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other insurance cover available to the poor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cover",
+            "Amount",
+            "Who"
+          ],
+          "rows": [
+            [
+              "RuPay card accident insurance with Jan Dhan accounts",
+              "₹2 lakh (₹1 lakh for older accounts)",
+              "Jan Dhan account holders with active cards"
+            ],
+            [
+              "e-Shram accident cover",
+              "₹2 lakh for death or total disability; ₹1 lakh for partial",
+              "Registered unorganised workers"
+            ],
+            [
+              "Ayushman Bharat PM-JAY",
+              "₹5 lakh hospitalisation per family a year",
+              "Poor families and all aged 70 and above"
+            ],
+            [
+              "PM Fasal Bima Yojana",
+              "Crop loss",
+              "Farmers"
+            ],
+            [
+              "Employees' Deposit Linked Insurance",
+              "Up to ₹7 lakh",
+              "EPFO members"
+            ],
+            [
+              "Postal Life and Rural Postal Life Insurance",
+              "Varied",
+              "Government employees; rural population"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulatory push",
+              "text": "The insurance regulator's goal of 'Insurance for All by 2047', with Bima Sugam (a digital marketplace), Bima Vistaar (a simple bundled product) and Bima Vahak (women-centric distribution)."
+            },
+            {
+              "label": "Penetration",
+              "text": "Insurance premium is about 4% of GDP, below the world average; the 2025 law raised the FDI limit in insurance to 100%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Awareness",
+              "text": "Nominees often do not know of the cover; claims are low relative to enrolment."
+            },
+            {
+              "label": "Renewal",
+              "text": "Auto-debit fails when accounts have insufficient balance on 1 June."
+            },
+            {
+              "label": "Adequacy",
+              "text": "₹2 lakh has not been revised since 2015."
+            },
+            {
+              "label": "Claims",
+              "text": "Must be filed with the bank within the time limit, with death certificate and, for accidents, police or post-mortem reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Annual premium of PMJJBY: ₹436; of PMSBY: ₹20."
+            },
+            {
+              "angle": "Age band for PMSBY: 18 to 70; for PMJJBY: 18 to 50."
+            },
+            {
+              "angle": "Cover under each scheme: ₹2 lakh."
+            },
+            {
+              "angle": "Launch date of both schemes: 9 May 2015."
+            },
+            {
+              "angle": "Cover period: 1 June to 31 May."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

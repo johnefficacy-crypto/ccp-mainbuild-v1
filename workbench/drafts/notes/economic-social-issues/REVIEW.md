@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 122 of 136 units; 114,846 words in all. Validator run with `--today 2026-12-13`.
+Written 129 of 136 units; 121,671 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -126,8 +126,15 @@ Written 122 of 136 units; 114,846 words in all. Validator run with `--today 2026
 | esi-rural-rurban-cluster-development | Rurban clusters and rural cluster development | 921 | 7 |
 | esi-rural-swachh-bharat-sanitation | Swachh Bharat and sanitation missions | 897 | 6 |
 | esi-rural-village-gram-panchayat-schemes | Village and Gram Panchayat development schemes | 1044 | 7 |
+| esi-welfare-artisan-traditional-trades | Artisan and traditional-trade schemes | 971 | 7 |
+| esi-welfare-clean-cooking-energy-access | Clean cooking fuel and energy access schemes | 975 | 7 |
+| esi-welfare-epf-esi-statutory-social-security | Employees' provident fund, ESI and statutory social security | 1062 | 8 |
+| esi-welfare-food-security-pds | Food security, PDS and free foodgrain schemes | 990 | 7 |
+| esi-welfare-life-accident-insurance-poor | Life and accident insurance schemes for the poor | 925 | 7 |
+| esi-welfare-minority-welfare-schemes | Minority welfare schemes | 914 | 7 |
+| esi-welfare-nsap-family-benefits | National Social Assistance Programme and family benefits | 988 | 7 |
 
-## Facts to verify (136)
+## Facts to verify (143)
 
 | note | fact | where to check |
 |---|---|---|
@@ -267,6 +274,13 @@ Written 122 of 136 units; 114,846 words in all. Validator run with `--today 2026
 | esi-rural-rurban-cluster-development | Whether any successor to the Rurban Mission has been approved; Central outlay figure (about ₹5,142 crore) and closure date | rurban.gov.in; Ministry of Rural Development |
 | esi-rural-swachh-bharat-sanitation | ODF Plus village count and share; whether SBM (Grameen) Phase II has been extended or succeeded beyond 2025-26; latest Swachh Survekshan results | sbm.gov.in dashboard; MoHUA |
 | esi-rural-village-gram-panchayat-schemes | A new scheme reported in 2026 as 'Pradhan Mantri Viksit Gram Swaraj Yojana' with ₹7,395 crore (seen only as a headline; likely the successor to RGSA) is NOT covered and must be checked and added; Vibrant Villages second phase details; PMAGY thresholds | PIB Cabinet releases 2026; Ministry of Panchayati Raj |
+| esi-welfare-artisan-traditional-trades | Current registrations, loans sanctioned and any change in loan size or trade list under PM Vishwakarma | pmvishwakarma.gov.in; Ministry of MSME |
+| esi-welfare-clean-cooking-energy-access | Ujjwala connection count and whether the ₹300 subsidy and nine-refill cap continue in 2026-27; any new Ujjwala phase | Ministry of Petroleum and Natural Gas; PPAC |
+| esi-welfare-epf-esi-statutory-social-security | EPF interest rate for 2025-26; any revision of the ₹15,000 EPF and ₹21,000 ESI wage ceilings or the ₹1,000 minimum pension in 2026; changes on commencement of the Social Security Code | epfindia.gov.in; esic.gov.in; Ministry of Labour and Employment |
+| esi-welfare-food-security-pds | Food subsidy allocation for 2026-27; number of beneficiaries actually covered; any revision of coverage after Census 2027 planning | Department of Food and Public Distribution; Budget documents |
+| esi-welfare-life-accident-insurance-poor | Enrolment and claim numbers for 2026; any revision of premiums or cover amounts after 2022 | jansuraksha.gov.in; Department of Financial Services |
+| esi-welfare-minority-welfare-schemes | Current status of scholarships and PM VIKAS; PMJVK criteria (25% catchment); status of the Supreme Court challenge to the Waqf (Amendment) Act, 2025; NMDFC loan terms (not stated) | minorityaffairs.gov.in; Supreme Court orders |
+| esi-welfare-nsap-family-benefits | Whether Central NSAP pension amounts or the beneficiary cap have been revised (unchanged since 2012 as far as known) | nsap.nic.in; Ministry of Rural Development |
 
 ## Overlaps
 
@@ -366,20 +380,20 @@ Written 122 of 136 units; 114,846 words in all. Validator run with `--today 2026
 | esi-rural-rurban-cluster-development | esi-pop-urban-development-smart-cities; esi village and gram panchayat development schemes | Cluster approach here; Smart Cities and SAGY detail in those notes |
 | esi-rural-swachh-bharat-sanitation | esi-rural-drinking-water-jal-jeevan; esi sanitation worker welfare and mechanised sanitation; esi-agri-biofuel-bioenergy-programmes | Sanitation missions here; water supply, NAMASTE and GOBARdhan's energy side in those notes |
 | esi-rural-village-gram-panchayat-schemes | esi-rural-panchayati-raj-institutions; esi-rural-rurban-cluster-development; esi-rural-land-records-property-rights | Village schemes here; constitutional design, Rurban and SVAMITVA detail in those notes |
+| esi-welfare-artisan-traditional-trades | esi-econ-khadi-coir-village-industries; esi-bank-mudra-micro-enterprise-credit | Artisan scheme here; KVIC/PMEGP and MUDRA in those notes |
+| esi-welfare-clean-cooking-energy-access | esi-econ-renewable-energy-efficiency; esi-agri-biofuel-bioenergy-programmes | Household access here; energy targets and bioenergy in those notes |
+| esi-welfare-epf-esi-statutory-social-security | esi-pop-labour-laws-wages-maternity; esi pension schemes for unorganised workers and farmers | Organised-sector schemes here; Labour Codes and unorganised-sector pensions in those notes |
+| esi-welfare-food-security-pds | esi-agri-msp-procurement; esi-edu-nutrition-missions-poshan; esi poverty alleviation packages | Entitlements and delivery here; procurement, nutrition schemes and relief packages in those notes |
+| esi-welfare-life-accident-insurance-poor | esi-edu-ayushman-bharat-health-insurance; esi pension schemes for unorganised workers and farmers; esi-bank-financial-inclusion-jan-dhan | Life and accident cover here; health cover, Atal Pension Yojana and Jan Dhan in those notes |
+| esi-welfare-minority-welfare-schemes | esi-pop-multiculturalism-diversity; esi-edu-scholarships-student-support | Schemes here; constitutional protection and general scholarships in those notes |
+| esi-welfare-nsap-family-benefits | esi pension schemes for unorganised workers and farmers; esi welfare schemes for senior citizens; esi-gov-directive-principles | Social assistance here; contributory pensions, senior schemes and Article 41 in those notes |
 
-## Not written (14)
+## Not written (7)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Welfare Schemes and Social Security | Artisan and traditional-trade schemes | a2706471-81ca-4d3a-959f-a696fdf4c4f3 |
-| Welfare Schemes and Social Security | Clean cooking fuel and energy access schemes | d0f1a72a-037f-403c-96a2-f510bdb1c9f4 |
-| Welfare Schemes and Social Security | Employees' provident fund, ESI and statutory social security | ad865cb6-a145-45e4-b368-f6aa999f9b6c |
-| Welfare Schemes and Social Security | Food security, PDS and free foodgrain schemes | 09bc3db4-a4ca-47ab-9172-142c1e7475f8 |
-| Welfare Schemes and Social Security | Life and accident insurance schemes for the poor | ec1c423a-d5ab-42aa-b03e-26d3a74e72fb |
-| Welfare Schemes and Social Security | Minority welfare schemes | 01534867-865e-4720-ae7a-fc57ff1502c8 |
-| Welfare Schemes and Social Security | National Social Assistance Programme and family benefits | 45ebecd1-22f4-4aa9-b682-0893187488cd |
 | Welfare Schemes and Social Security | Pandemic relief packages and worker support | 5a56b2a1-1651-42b1-bc1c-a9912be980c0 |
 | Welfare Schemes and Social Security | Pension schemes for unorganised workers and farmers | 75791278-f076-4df9-8099-e6456ff02b77 |
 | Welfare Schemes and Social Security | Poverty alleviation packages and Garib Kalyan schemes | 9fa06a82-fffa-48e5-8d9c-f712dfed4e93 |

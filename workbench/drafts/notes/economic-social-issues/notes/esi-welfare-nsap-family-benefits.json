@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-nsap-family-benefits",
+  "title": "National Social Assistance Programme and family benefits",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "45ebecd1-22f4-4aa9-b682-0893187488cd",
+    "microtopic_name": "National Social Assistance Programme and family benefits"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Social Assistance Programme guidelines (Ministry of Rural Development, 2014)",
+    "Constitution of India, Article 41",
+    "Report of the Task Force on Proposal for Comprehensive Social Assistance Programme (Mihir Shah, 2013)"
+  ],
+  "one_line": "The National Social Assistance Programme (15 August 1995) gives Central pensions of ₹200 to ₹500 a month to poor elderly, widows and persons with disabilities, and ₹20,000 to a family on the breadwinner's death.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was NSAP launched and which article does it fulfil?",
+      "answer": "15 August 1995; Article 41, on public assistance in old age, sickness, disablement and want.",
+      "section_key": "context"
+    },
+    {
+      "key": "old",
+      "prompt": "What does the old age pension scheme pay?",
+      "answer": "₹200 a month for ages 60 to 79 and ₹500 a month for 80 and above, to persons below the poverty line.",
+      "section_key": "components"
+    },
+    {
+      "key": "widow",
+      "prompt": "What does the widow pension scheme pay?",
+      "answer": "₹300 a month to widows aged 40 to 79 below the poverty line; ₹500 at 80 and above.",
+      "section_key": "components"
+    },
+    {
+      "key": "disab",
+      "prompt": "What does the disability pension scheme pay?",
+      "answer": "₹300 a month to persons aged 18 to 79 with 80% or more disability, below the poverty line; ₹500 at 80 and above.",
+      "section_key": "components"
+    },
+    {
+      "key": "nfbs",
+      "prompt": "What is the National Family Benefit Scheme?",
+      "answer": "A lump sum of ₹20,000 to a poor household on the death of its primary breadwinner aged 18 to 59.",
+      "section_key": "components"
+    },
+    {
+      "key": "annapurna",
+      "prompt": "What does the Annapurna scheme give?",
+      "answer": "10 kg of free foodgrain a month to destitute elderly who are eligible for but not receiving old age pension.",
+      "section_key": "components"
+    },
+    {
+      "key": "ministry",
+      "prompt": "Which ministry runs NSAP and how is it funded?",
+      "answer": "The Ministry of Rural Development; fully funded by the Centre as a 'core of the core' scheme, with States adding their own top-ups.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Social assistance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Social assistance** is non-contributory support paid from taxes to people who cannot work or have lost their earner, as distinct from **social insurance**, which is financed by contributions. **Article 41** directs the State to provide public assistance in cases of unemployment, old age, sickness and disablement. The **National Social Assistance Programme (NSAP)**, launched on **15 August 1995**, was the first national step: a minimum standard of pension and family benefit funded by the Centre, on which States build. It is a **Centrally Sponsored 'core of the core' scheme** of the **Ministry of Rural Development**, though it operates in urban areas too, and States select beneficiaries from below-poverty-line lists."
+        }
+      ]
+    },
+    {
+      "key": "components",
+      "title": "Five components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Eligibility",
+            "Central assistance"
+          ],
+          "rows": [
+            [
+              "Indira Gandhi National Old Age Pension Scheme",
+              "Below poverty line, aged 60 and above",
+              "₹200 a month (60 to 79); ₹500 a month (80 and above)"
+            ],
+            [
+              "Indira Gandhi National Widow Pension Scheme",
+              "Below poverty line widows aged 40 and above",
+              "₹300 a month (40 to 79); ₹500 a month (80 and above)"
+            ],
+            [
+              "Indira Gandhi National Disability Pension Scheme",
+              "Below poverty line, aged 18 and above, with severe or multiple disability of 80% or more",
+              "₹300 a month (18 to 79); ₹500 a month (80 and above)"
+            ],
+            [
+              "National Family Benefit Scheme",
+              "Below poverty line household on death of the primary breadwinner aged 18 to 59",
+              "₹20,000 lump sum"
+            ],
+            [
+              "Annapurna",
+              "Destitute elderly eligible for but not getting old age pension",
+              "10 kg of foodgrain a month free"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "History",
+              "text": "Started in 1995 with old age pension, family benefit and maternity benefit; Annapurna added in 2000; widow and disability pensions in 2009; maternity benefit moved to the health ministry (Janani Suraksha Yojana)."
+            },
+            {
+              "label": "State top-ups",
+              "text": "States are urged to add at least an equal amount; actual pensions range from a few hundred rupees to ₹3,000 or more a month depending on the State."
+            },
+            {
+              "label": "Payment",
+              "text": "By direct benefit transfer to bank or post office accounts; doorstep payment for those unable to travel."
+            },
+            {
+              "label": "Cap",
+              "text": "The Centre funds a fixed number of beneficiaries per State, about three crore in all."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A below-poverty-line family has a grandfather aged 82, a widowed daughter-in-law aged 45, and a son aged 30 with 85% disability. What Central pension does the family receive each month? If the State adds ₹800 to each pension, what is the total?",
+          "steps": [
+            "Grandfather (80 and above): ₹500.",
+            "Widow (40 to 79): ₹300.",
+            "Son with 80% or more disability (18 to 79): ₹300.",
+            "Central total = ₹1,100; State top-up = 3 × 800 = ₹2,400; total = ₹3,500 a month."
+          ],
+          "answer": "₹1,100 from the Centre; ₹3,500 a month with the State's top-up."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nsap-amounts",
+              "claim": "Central assistance under NSAP pensions",
+              "value": "Old age ₹200 (₹500 at 80+); widow ₹300; disability ₹300 a month; family benefit ₹20,000",
+              "as_of": "2012-10-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "nsap-beneficiaries",
+              "claim": "Beneficiaries funded by the Centre under NSAP",
+              "value": "About 3 crore",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Assistance and insurance",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NSAP old age pension",
+            "definition": "Non-contributory social assistance for the poor elderly, paid from the budget."
+          },
+          "b": {
+            "term": "Atal Pension Yojana",
+            "definition": "Contributory pension: the subscriber pays during working life for a guaranteed pension after 60."
+          },
+          "difference": "One is a transfer based on need; the other is earned by contributions.",
+          "test": "No contribution and a below-poverty-line test indicate NSAP.",
+          "common_error": "Stating the Central old age pension as ₹1,000; the Central share is ₹200, and States add to it."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and reform proposals",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Adequacy",
+              "text": "Central amounts have not been revised since 2012 and are not indexed to inflation; ₹200 is a small fraction of the poverty line."
+            },
+            {
+              "label": "Coverage",
+              "text": "Tied to dated below-poverty-line lists and a fixed cap, so many eligible people are excluded; the Socio Economic and Caste Census has been proposed as the base."
+            },
+            {
+              "label": "Task force, 2013",
+              "text": "The Mihir Shah task force recommended higher pensions indexed to prices, lower eligibility ages for widows and disabled persons, and near-universal coverage with exclusion criteria."
+            },
+            {
+              "label": "Delivery",
+              "text": "Delays and biometric failures; old or disabled persons have difficulty reaching banks."
+            },
+            {
+              "label": "Ageing",
+              "text": "With the share of elderly rising towards 15% by 2036 and most workers outside formal pensions, the fiscal and social stakes of social pensions are growing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related entitlements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Need",
+            "Scheme"
+          ],
+          "rows": [
+            [
+              "Death of an earner",
+              "National Family Benefit Scheme; PM Jeevan Jyoti Bima Yojana (₹2 lakh, contributory)"
+            ],
+            [
+              "Maternity",
+              "PM Matru Vandana Yojana; Janani Suraksha Yojana"
+            ],
+            [
+              "Disability",
+              "Rights of Persons with Disabilities Act, 2016; unique disability identity card; assistive devices under ADIP"
+            ],
+            [
+              "Elderly",
+              "Rashtriya Vayoshri Yojana; Ayushman Vay Vandana card for those aged 70 and above"
+            ],
+            [
+              "Food",
+              "National Food Security Act; Annapurna"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of NSAP: 15 August 1995."
+            },
+            {
+              "angle": "Central old age pension for ages 60 to 79: ₹200 a month."
+            },
+            {
+              "angle": "Amount under the National Family Benefit Scheme: ₹20,000."
+            },
+            {
+              "angle": "Minimum disability for the disability pension: 80%."
+            },
+            {
+              "angle": "Directive Principle behind NSAP: Article 41."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
