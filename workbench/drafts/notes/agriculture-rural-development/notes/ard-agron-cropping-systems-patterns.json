@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-cropping-systems-patterns",
+  "title": "Cropping systems and patterns: intercropping, sequence cropping and indices",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "126804dc-0695-4dfb-86b2-4fd6a38dc761",
+    "microtopic_name": "Cropping systems and cropping patterns"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reddy, T. Y. and Reddi, G. H. S., Principles of Agronomy (cropping systems chapter)",
+    "ICAR-Indian Institute of Farming Systems Research, Modipuram: cropping systems research",
+    "Directorate of Economics and Statistics, Land Use Statistics at a Glance"
+  ],
+  "one_line": "A cropping pattern is the crop sequence and layout; a cropping system adds management. Cropping intensity is gross over net sown area times 100; a land equivalent ratio above 1 shows intercropping advantage.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ci",
+      "prompt": "Give the formula for cropping intensity.",
+      "answer": "Gross cropped area divided by net sown area, multiplied by 100.",
+      "section_key": "indices"
+    },
+    {
+      "key": "ler",
+      "prompt": "What is the land equivalent ratio and what does a value of 1.4 mean?",
+      "answer": "Sum of intercrop yield over sole yield for each crop; 1.4 means sole crops would need 40% more land for the same output.",
+      "section_key": "indices"
+    },
+    {
+      "key": "relay",
+      "prompt": "What is relay cropping? Give an Indian example.",
+      "answer": "Sowing the next crop before the standing crop is harvested; paira or utera cropping of lathyrus or lentil in standing rice.",
+      "section_key": "types"
+    },
+    {
+      "key": "seasons",
+      "prompt": "Give the months of kharif, rabi and zaid seasons.",
+      "answer": "Kharif June to October; rabi October to March; zaid March to June.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "rice-wheat",
+      "prompt": "Which is the most extensive cropping system of the Indo-Gangetic plains?",
+      "answer": "Rice-wheat, on roughly 10 million hectares.",
+      "section_key": "systems"
+    },
+    {
+      "key": "mixed-inter",
+      "prompt": "How does mixed cropping differ from intercropping?",
+      "answer": "Mixed cropping has no distinct row arrangement (seeds often mixed and broadcast); intercropping keeps crops in definite rows and ratio.",
+      "section_key": "types"
+    },
+    {
+      "key": "iifsr",
+      "prompt": "Which ICAR institute leads farming systems research?",
+      "answer": "ICAR-Indian Institute of Farming Systems Research, Modipuram (Meerut), Uttar Pradesh.",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cropping pattern",
+              "definition": "The yearly sequence and spatial arrangement of crops, or crops and fallow, on a given area. Also used for the proportion of area under different crops in a region."
+            },
+            {
+              "term": "Cropping system",
+              "definition": "The cropping pattern on a farm together with its interaction with farm resources, other enterprises and available technology."
+            },
+            {
+              "term": "Farming system",
+              "definition": "The whole farm as a unit: crops, livestock, fishery, trees and the household."
+            },
+            {
+              "term": "Monocropping",
+              "definition": "Growing the same crop on the same land year after year."
+            },
+            {
+              "term": "Multiple cropping",
+              "definition": "Two or more crops on the same field in a year; intensification in time and space."
+            },
+            {
+              "term": "Crop rotation",
+              "definition": "A planned, recurring succession of different crops on the same land."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seasons",
+      "title": "Crop seasons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Season",
+            "Sown",
+            "Harvested",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Kharif",
+              "June-July, with the south-west monsoon",
+              "September-October",
+              "Rice, maize, sorghum, pearl millet, cotton, soybean, groundnut, pigeon pea, moong, urad"
+            ],
+            [
+              "Rabi",
+              "October-December",
+              "March-April",
+              "Wheat, barley, gram, lentil, peas, rapeseed-mustard, linseed"
+            ],
+            [
+              "Zaid (summer)",
+              "March",
+              "June",
+              "Watermelon, muskmelon, cucumber, fodder, summer moong"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rice is grown in all three seasons in the east and south (aus, aman and boro in West Bengal). The Advance Estimates now report summer crops as a separate season."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of multiple cropping",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Definition",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Mixed cropping",
+              "Two or more crops together with no row arrangement",
+              "Wheat with mustard, seed mixed"
+            ],
+            [
+              "Row intercropping",
+              "Crops in alternate rows at a fixed ratio",
+              "Sorghum + pigeon pea (2:1); groundnut + pigeon pea"
+            ],
+            [
+              "Strip cropping",
+              "Crops in strips wide enough for separate cultivation; erosion-resisting with erosion-permitting",
+              "Groundnut strips with sorghum on slopes"
+            ],
+            [
+              "Relay cropping",
+              "Second crop sown before the first is harvested",
+              "Paira or utera: lathyrus in standing rice"
+            ],
+            [
+              "Sequence cropping",
+              "One crop after another in the same year: double, triple, quadruple",
+              "Rice-wheat; rice-rice-pulse"
+            ],
+            [
+              "Ratoon cropping",
+              "Regrowth from stubble after harvest",
+              "Sugarcane, sorghum fodder"
+            ],
+            [
+              "Alley cropping",
+              "Food crops in alleys between hedgerows of trees or shrubs",
+              "Maize between subabul rows"
+            ],
+            [
+              "Multi-storeyed cropping",
+              "Crops of different heights on the same land",
+              "Coconut + pepper + cocoa + pineapple"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Additive series",
+              "text": "The intercrop is added to a full population of the base crop; total plant population exceeds the sole crop."
+            },
+            {
+              "label": "Replacement series",
+              "text": "Some rows of one crop are replaced by the other; populations of both are below their sole-crop levels."
+            },
+            {
+              "label": "Why intercrop",
+              "text": "Insurance against failure in rainfed areas, better use of light and water, and a legume component fixes nitrogen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Formula",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "Cropping intensity",
+              "Gross cropped area / net sown area x 100",
+              "200% means every field is cropped twice"
+            ],
+            [
+              "Land equivalent ratio (LER)",
+              "Sum of (intercrop yield / sole crop yield) for each crop",
+              "Above 1 advantage; 1 no gain; below 1 disadvantage"
+            ],
+            [
+              "Multiple cropping index",
+              "Sum of area under each crop / net cultivated area x 100",
+              "Same idea as cropping intensity at farm level"
+            ],
+            [
+              "Crop equivalent yield",
+              "Yields of all crops converted to one crop using price ratios",
+              "Compares systems in one unit"
+            ],
+            [
+              "Land use efficiency",
+              "Days the field is under crop / 365 x 100",
+              "Share of the year the land is used"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cropping-intensity",
+              "claim": "All-India cropping intensity",
+              "value": "About 156% (gross cropped area about 219 million ha on net sown area about 141 million ha)",
+              "as_of": "2024-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics (Land Use Statistics 2022-23)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sole sorghum yields 40 q/ha and sole pigeon pea 15 q/ha. Intercropped, they yield 32 q/ha and 9 q/ha. A village has net sown area 500 ha and gross cropped area 720 ha. Find LER and cropping intensity.",
+          "steps": [
+            "Partial LER of sorghum = 32 / 40 = 0.80.",
+            "Partial LER of pigeon pea = 9 / 15 = 0.60.",
+            "LER = 0.80 + 0.60 = 1.40.",
+            "Cropping intensity = 720 / 500 x 100 = 144%."
+          ],
+          "answer": "LER 1.40 (a 40% land-use advantage); cropping intensity 144%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cropping pattern",
+            "definition": "Which crops are grown, in what sequence and arrangement, on an area in a year."
+          },
+          "b": {
+            "term": "Cropping system",
+            "definition": "The pattern plus its management and interaction with farm resources and technology."
+          },
+          "difference": "Pattern describes what and where; system includes how.",
+          "test": "A list of crops or area shares is a pattern; mention of inputs, resources or management makes it a system.",
+          "common_error": "Using cropping intensity (area-based) and LER (yield-based) interchangeably."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Major systems in India and their issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rice-wheat",
+              "text": "Indo-Gangetic plains, about **10 million ha**. Problems: falling water table, residue burning, declining factor productivity. Remedies: direct seeded rice, zero tillage, diversification to maize, pulses and oilseeds."
+            },
+            {
+              "label": "Rice-rice",
+              "text": "Coastal and delta areas of the south and east with irrigation."
+            },
+            {
+              "label": "Cotton-wheat",
+              "text": "Punjab, Haryana, north Rajasthan."
+            },
+            {
+              "label": "Soybean-wheat or soybean-gram",
+              "text": "Madhya Pradesh, Maharashtra, on black soils."
+            },
+            {
+              "label": "Pearl millet-mustard or wheat",
+              "text": "Rajasthan, Haryana, Gujarat."
+            },
+            {
+              "label": "Rice-pulse (rice fallows)",
+              "text": "Eastern India; targeted for rabi pulses and oilseeds."
+            },
+            {
+              "label": "Sugarcane-ratoon-wheat",
+              "text": "Western Uttar Pradesh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Crop Diversification Programme** (2013-14) in Punjab, Haryana and western Uttar Pradesh moves area from paddy to alternative crops. The ICAR-IIFSR at Modipuram develops **integrated farming system** models that combine crops with dairy, fishery and horticulture for small holdings. See the notes on rainfed farming and on crop production statistics for related detail."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cropping intensity formula: gross cropped area / net sown area x 100 (distractor: net / gross)."
+            },
+            {
+              "angle": "LER greater than 1 indicates: yield advantage of intercropping."
+            },
+            {
+              "angle": "Paira or utera cropping is an example of: relay cropping (distractors: mixed, ratoon)."
+            },
+            {
+              "angle": "Identify the season: wheat, gram and mustard are rabi; cotton and soybean kharif; watermelon zaid."
+            },
+            {
+              "angle": "Additive versus replacement series: additive keeps the full base-crop population."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-agro-climatic-zones-crop-regions",
+  "title": "Agro-climatic zones: 15 regions, 127 NARP zones and 20 agro-ecological regions",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "14635d68-7b45-4941-86f5-ef405aac6d43",
+    "microtopic_name": "Agro-climatic zones and crop regions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Planning Commission, Agro-Climatic Regional Planning: An Overview (1989)",
+    "ICAR, National Agricultural Research Project (NARP) zoning, 1979",
+    "ICAR-NBSS&LUP, Agro-Ecological Regions of India (1992) and Agro-Ecological Sub-Regions (1999)"
+  ],
+  "one_line": "India has three zoning systems to keep apart: the Planning Commission's 15 agro-climatic regions (1989), ICAR's 127 NARP zones (1979) and NBSS&LUP's 20 agro-ecological regions with 60 sub-regions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pc-zones",
+      "prompt": "How many agro-climatic regions did the Planning Commission delineate, and when?",
+      "answer": "15 regions, in 1989 (Seventh Plan mid-term appraisal), sub-divided into 73 sub-regions.",
+      "section_key": "systems"
+    },
+    {
+      "key": "narp",
+      "prompt": "How many agro-climatic zones did ICAR identify under NARP?",
+      "answer": "127 zones, delineated within State boundaries under the National Agricultural Research Project started in 1979.",
+      "section_key": "systems"
+    },
+    {
+      "key": "aer",
+      "prompt": "How many agro-ecological regions and sub-regions has NBSS&LUP mapped?",
+      "answer": "20 agro-ecological regions and 60 agro-ecological sub-regions.",
+      "section_key": "systems"
+    },
+    {
+      "key": "lgp",
+      "prompt": "Which extra criterion distinguishes agro-ecological from agro-climatic zoning?",
+      "answer": "Length of growing period (LGP), used with soil-scape and bioclimate.",
+      "section_key": "aer"
+    },
+    {
+      "key": "zone6",
+      "prompt": "Which Planning Commission region covers Punjab and Haryana?",
+      "answer": "Region 6, the Trans-Gangetic Plains (Punjab, Haryana, Delhi, Chandigarh and Ganganagar district of Rajasthan).",
+      "section_key": "fifteen"
+    },
+    {
+      "key": "zone14",
+      "prompt": "Which region is the Western Dry Region and what is its number?",
+      "answer": "Region 14: Rajasthan west of the Aravallis, the hot arid zone.",
+      "section_key": "fifteen"
+    },
+    {
+      "key": "nbss",
+      "prompt": "Where is ICAR-NBSS&LUP headquartered?",
+      "answer": "Nagpur, Maharashtra.",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why zoning exists",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Crop choice, sowing time and input response depend on climate, soil and water together, so research and planning are organised by zones rather than by administrative units. An **agro-climatic zone** is a land unit uniform in major climate and suitable for a certain range of crops and cultivars. An **agro-ecological zone** is carved out of an agro-climatic zone by superimposing landform and soil, which together decide the **length of growing period**. India has three official systems, built for different purposes; examiners test the numbers and the agency behind each."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "The three systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Agency and year",
+            "Units",
+            "Basis and purpose"
+          ],
+          "rows": [
+            [
+              "Agro-climatic regions",
+              "Planning Commission, 1989",
+              "15 regions, 73 sub-regions",
+              "Physiography, soils, climate, cropping pattern, irrigation; regional planning (Agro-Climatic Regional Planning project, 1988)"
+            ],
+            [
+              "NARP agro-climatic zones",
+              "ICAR, from 1979",
+              "127 zones",
+              "Rainfall, temperature, soil, cropping, drawn inside each State; location-specific research through zonal research stations of agricultural universities"
+            ],
+            [
+              "Agro-ecological regions",
+              "ICAR-NBSS&LUP, Nagpur, 1992",
+              "20 regions; 60 sub-regions (1999)",
+              "Physiography, soil-scape, bioclimate and length of growing period; land-use planning"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 15 regions cut across State lines; **14** are on the mainland and **one** covers the islands. The NARP zones are the working unit for State agricultural universities and Krishi Vigyan Kendras, and contingency crop plans are prepared district by district within them."
+        }
+      ]
+    },
+    {
+      "key": "fifteen",
+      "title": "The 15 Planning Commission regions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "Region",
+            "Main area",
+            "Typical crops"
+          ],
+          "rows": [
+            [
+              "1",
+              "Western Himalayan",
+              "Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand",
+              "Apple, maize, rice, saffron"
+            ],
+            [
+              "2",
+              "Eastern Himalayan",
+              "North-eastern States, Sikkim, Darjeeling hills",
+              "Rice, tea, jhum crops"
+            ],
+            [
+              "3",
+              "Lower Gangetic Plains",
+              "West Bengal plains",
+              "Rice, jute"
+            ],
+            [
+              "4",
+              "Middle Gangetic Plains",
+              "Eastern Uttar Pradesh, Bihar",
+              "Rice, wheat, maize"
+            ],
+            [
+              "5",
+              "Upper Gangetic Plains",
+              "Central and western Uttar Pradesh",
+              "Wheat, sugarcane, rice"
+            ],
+            [
+              "6",
+              "Trans-Gangetic Plains",
+              "Punjab, Haryana, Delhi, Chandigarh, Ganganagar",
+              "Rice-wheat, cotton"
+            ],
+            [
+              "7",
+              "Eastern Plateau and Hills",
+              "Chhota Nagpur, Chhattisgarh, interior Odisha",
+              "Rainfed rice, millets, lac"
+            ],
+            [
+              "8",
+              "Central Plateau and Hills",
+              "Bundelkhand, Baghelkhand, Malwa, eastern Rajasthan",
+              "Wheat, gram, soybean"
+            ],
+            [
+              "9",
+              "Western Plateau and Hills",
+              "Maharashtra Deccan, southern Malwa",
+              "Cotton, sorghum, sugarcane"
+            ],
+            [
+              "10",
+              "Southern Plateau and Hills",
+              "Interior Karnataka, Telangana, Andhra Pradesh, Tamil Nadu uplands",
+              "Millets, groundnut, cotton"
+            ],
+            [
+              "11",
+              "East Coast Plains and Hills",
+              "Coasts of Odisha, Andhra Pradesh, Tamil Nadu",
+              "Rice, pulses, aquaculture"
+            ],
+            [
+              "12",
+              "West Coast Plains and Ghats",
+              "Konkan, Goa, coastal Karnataka, Kerala",
+              "Rice, coconut, spices, rubber"
+            ],
+            [
+              "13",
+              "Gujarat Plains and Hills",
+              "Gujarat",
+              "Groundnut, cotton, tobacco"
+            ],
+            [
+              "14",
+              "Western Dry",
+              "Rajasthan west of the Aravallis",
+              "Pearl millet, guar, moth bean"
+            ],
+            [
+              "15",
+              "Islands",
+              "Andaman and Nicobar, Lakshadweep",
+              "Coconut, rice, arecanut"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aer",
+      "title": "Agro-ecological regions and growing period",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Length of growing period (LGP)",
+              "definition": "Number of days in a year when soil moisture and temperature allow crop growth; begins when rainfall exceeds half of potential evapotranspiration."
+            },
+            {
+              "term": "Bioclimate",
+              "definition": "Arid, semi-arid, sub-humid, humid or per-humid, set by the moisture index."
+            },
+            {
+              "term": "Soil-scape",
+              "definition": "The dominant soil group on a landform, for example deep black soils on the Deccan plateau."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Bioclimate",
+            "LGP (days)",
+            "Farming implication"
+          ],
+          "rows": [
+            [
+              "Arid",
+              "Below 90",
+              "One short-duration rainfed crop or pasture; pearl millet, guar"
+            ],
+            [
+              "Semi-arid",
+              "90 to 150",
+              "One assured kharif crop; sorghum, groundnut, cotton, pulses"
+            ],
+            [
+              "Sub-humid",
+              "150 to 210",
+              "Double cropping possible on stored moisture; rice then pulses"
+            ],
+            [
+              "Humid and per-humid",
+              "Above 210",
+              "Two or more crops; rice, jute, plantation crops"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Of the 20 regions, the first group is arid (cold arid Ladakh and the hot arid west), the largest group is semi-arid (Deccan and central India), and the remainder are sub-humid to per-humid plains, hills, coasts and islands. NBSS&LUP refined them into **60 sub-regions** in 1999 using finer LGP classes."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A district on the Deccan plateau has deep black soil, annual rainfall of 750 mm and a growing period of 135 days. Classify it under the agro-ecological scheme and under the Planning Commission scheme, and name a suitable system.",
+          "steps": [
+            "LGP of 135 days lies between 90 and 150 days, so the bioclimate is semi-arid.",
+            "Landform plus soil-scape: Deccan plateau with Vertisols, giving a hot semi-arid agro-ecological region.",
+            "Planning Commission scheme: Maharashtra Deccan falls in Region 9, Western Plateau and Hills.",
+            "One assured rainy-season crop: cotton or sorghum intercropped with pigeon pea fits a 135-day window."
+          ],
+          "answer": "Semi-arid agro-ecological region; Planning Commission Region 9; cotton or sorghum with pigeon pea."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Agro-climatic zone",
+            "definition": "Area uniform in major climate, suited to a range of crops; 15 regions (Planning Commission) or 127 zones (NARP)."
+          },
+          "b": {
+            "term": "Agro-ecological region",
+            "definition": "Agro-climatic unit refined by landform, soil and length of growing period; 20 regions, 60 sub-regions (NBSS&LUP)."
+          },
+          "difference": "Agro-ecological zoning adds soil and growing period to climate.",
+          "test": "If the stem mentions LGP, soil-scape or NBSS&LUP, the answer is agro-ecological (20/60).",
+          "common_error": "Attributing the 20 agro-ecological regions to the Planning Commission, or the 15 regions to ICAR."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of agro-climatic regions by the Planning Commission: 15 (distractors: 20, 60, 127)."
+            },
+            {
+              "angle": "Agency behind the 20 agro-ecological regions: ICAR-NBSS&LUP, Nagpur (distractors: Planning Commission, IMD, CRIDA)."
+            },
+            {
+              "angle": "NARP zones: 127, drawn within State boundaries by ICAR."
+            },
+            {
+              "angle": "Match the region to the State: Trans-Gangetic Plains is Punjab-Haryana; Lower Gangetic Plains is West Bengal; Western Dry Region is western Rajasthan."
+            },
+            {
+              "angle": "Criterion unique to agro-ecological zoning: length of growing period; semi-arid means 90 to 150 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

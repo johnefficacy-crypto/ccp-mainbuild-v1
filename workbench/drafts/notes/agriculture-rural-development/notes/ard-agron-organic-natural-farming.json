@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-organic-natural-farming",
+  "title": "Organic and natural farming: NPOP, PGS-India, PKVY and NMNF",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "2fd2d779-63c9-4129-9436-0afbe836c6f9",
+    "microtopic_name": "Organic and natural farming"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Programme for Organic Production (NPOP), Ministry of Commerce and Industry, 2001 (eighth edition, 2025)",
+    "DA&FW: PKVY guidelines; MOVCDNER guidelines; National Mission on Natural Farming, Cabinet approval of 25 November 2024",
+    "Food Safety and Standards (Organic Foods) Regulations, 2017",
+    "APEDA, organic certification data under NPOP 2025-26; PIB release of 24 March 2026 on NMNF progress"
+  ],
+  "one_line": "Organic farming is certified under NPOP (APEDA, third-party) or PGS-India (agriculture ministry, peer-based); natural farming uses no purchased inputs and is promoted by the National Mission on Natural Farming approved in November 2024.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "npop",
+      "prompt": "Which body implements NPOP and under which ministry?",
+      "answer": "APEDA, under the Ministry of Commerce and Industry; NPOP began in 2001 and uses third-party certification.",
+      "section_key": "certification"
+    },
+    {
+      "key": "pgs",
+      "prompt": "What is PGS-India and who runs it?",
+      "answer": "Participatory Guarantee System: peer-group certification for the domestic market, run by the agriculture ministry through the National Centre for Organic and Natural Farming, Ghaziabad.",
+      "section_key": "certification"
+    },
+    {
+      "key": "pkvy",
+      "prompt": "When did PKVY start and what is the assistance per hectare?",
+      "answer": "2015-16; Rs 31,500 per hectare over three years, of which Rs 15,000 goes to the farmer by DBT for organic inputs.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "nmnf",
+      "prompt": "When was the National Mission on Natural Farming approved, and with what outlay?",
+      "answer": "25 November 2024; Rs 2,481 crore (Centre Rs 1,584 crore, States Rs 897 crore) up to 2025-26.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "nmnf-target",
+      "prompt": "What are the headline targets of NMNF?",
+      "answer": "1 crore farmers, 7.5 lakh hectares, 15,000 clusters and 10,000 Bio-input Resource Centres.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "sikkim",
+      "prompt": "Which was India's first fully organic State?",
+      "answer": "Sikkim, declared in January 2016.",
+      "section_key": "status"
+    },
+    {
+      "key": "pillars",
+      "prompt": "What are the four pillars of Zero Budget Natural Farming?",
+      "answer": "Jeevamrit, Beejamrit, Acchadana (mulching) and Whapasa (soil moisture and aeration).",
+      "section_key": "natural"
+    }
+  ],
+  "sections": [
+    {
+      "key": "defs",
+      "title": "Two systems, one aim",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both systems avoid synthetic fertilisers and pesticides to restore soil health and cut input costs. **Organic farming** relies on organic inputs, which may be bought (vermicompost, biofertilisers, approved bio-pesticides), and its produce is sold as organic only if certified. **Natural farming** (Bharatiya Prakritik Krishi Paddhati) is a chemical-free system based on desi cow dung and urine preparations made on the farm, mulching and mixed cropping, with no purchased inputs. A field needs a **conversion period** before produce is organic: **two years** for annual crops and **three years** for perennials under NPOP."
+        }
+      ]
+    },
+    {
+      "key": "certification",
+      "title": "Certification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "NPOP",
+            "PGS-India"
+          ],
+          "rows": [
+            [
+              "Started",
+              "2001",
+              "2011"
+            ],
+            [
+              "Ministry",
+              "Commerce and Industry",
+              "Agriculture and Farmers Welfare"
+            ],
+            [
+              "Secretariat",
+              "APEDA",
+              "National Centre for Organic and Natural Farming (NCONF), Ghaziabad"
+            ],
+            [
+              "Method",
+              "Third-party inspection by accredited certification bodies",
+              "Peer appraisal by local farmer groups; documentation-light"
+            ],
+            [
+              "Market",
+              "Exports and domestic",
+              "Domestic only"
+            ],
+            [
+              "Traceability",
+              "TraceNet",
+              "PGS-India portal"
+            ],
+            [
+              "Label",
+              "India Organic logo",
+              "PGS-India Organic and PGS-India Green (in conversion)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**FSSAI** regulates organic food sold in India under its 2017 Regulations: it must be certified under NPOP or PGS-India and carry the **Jaivik Bharat** logo. **Large Area Certification** under PGS fast-tracks areas with no history of chemical use; Car Nicobar and Nancowry islands were the first. The eighth edition of NPOP was released in January 2025."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Paramparagat Krishi Vikas Yojana (PKVY)",
+              "text": "Launched **2015-16**, all States other than the North-East; cluster approach (20 ha clusters) with PGS certification. **Rs 31,500 per ha for three years**, including **Rs 15,000 by DBT** for inputs. Centrally sponsored; 60:40."
+            },
+            {
+              "label": "MOVCDNER",
+              "text": "Mission Organic Value Chain Development for North Eastern Region, **2015-16**; builds certified value chains through FPOs. **Rs 46,500 per ha for three years**."
+            },
+            {
+              "label": "BPKP",
+              "text": "Bharatiya Prakritik Krishi Paddhati, a PKVY sub-scheme from 2020-21 at Rs 12,200 per ha for three years; now subsumed by NMNF."
+            },
+            {
+              "label": "National Mission on Natural Farming (NMNF)",
+              "text": "Standalone centrally sponsored scheme approved by the Cabinet on **25 November 2024**; outlay **Rs 2,481 crore**. Targets: **15,000 clusters** in willing gram panchayats, **1 crore farmers**, **7.5 lakh ha**, **10,000 Bio-input Resource Centres**, about 2,000 model demonstration farms and 30,000 Krishi Sakhis as community resource persons."
+            },
+            {
+              "label": "NABARD",
+              "text": "Supports organic and natural farming through FPO promotion and credit, and its **JIVA** agro-ecology programme in completed watershed and Wadi projects."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmnf-progress",
+              "claim": "NMNF progress",
+              "value": "18,786 clusters formed; 8.80 lakh ha covered; 18.19 lakh farmers enrolled",
+              "as_of": "2026-03-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare (PIB, 24 March 2026)"
+            },
+            {
+              "key": "nmnf-outlay",
+              "claim": "NMNF approved outlay up to 2025-26",
+              "value": "Rs 2,481 crore (Centre Rs 1,584 crore; States Rs 897 crore)",
+              "as_of": "2024-11-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Union Cabinet"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A PKVY cluster of 20 ha has 40 farmers with 0.5 ha each. What is the total assistance over three years, and how much reaches each farmer directly?",
+          "steps": [
+            "Total: 20 ha x Rs 31,500 = Rs 6,30,000.",
+            "DBT component: 20 ha x Rs 15,000 = Rs 3,00,000.",
+            "Per farmer: 0.5 ha x Rs 15,000 = Rs 7,500 over three years.",
+            "Balance of Rs 3,30,000 funds training, certification, value addition and marketing."
+          ],
+          "answer": "Rs 6.30 lakh for the cluster; Rs 7,500 by DBT to each farmer."
+        }
+      ]
+    },
+    {
+      "key": "natural",
+      "title": "Natural farming practices",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Jeevamrit",
+              "definition": "Fermented mix of desi cow dung, cow urine, jaggery, pulse flour and a handful of soil; a microbial culture applied to soil."
+            },
+            {
+              "term": "Beejamrit",
+              "definition": "Seed treatment with cow dung, urine and lime."
+            },
+            {
+              "term": "Acchadana",
+              "definition": "Mulching with crop residue, live cover or soil mulch."
+            },
+            {
+              "term": "Whapasa",
+              "definition": "Maintaining a mix of air and water vapour in soil; less irrigation."
+            },
+            {
+              "term": "Plant protection",
+              "definition": "Neemastra, Brahmastra and Agniastra, made from neem and other leaves, chilli and garlic."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Zero Budget Natural Farming was popularised by **Subhash Palekar**; Andhra Pradesh Community Managed Natural Farming is the largest State programme. Budget 2019-20 first endorsed it nationally."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Organic farming",
+            "definition": "No synthetic chemicals; off-farm organic inputs allowed; certification under NPOP or PGS needed to sell as organic."
+          },
+          "b": {
+            "term": "Natural farming",
+            "definition": "No synthetic chemicals and no purchased inputs; on-farm cow-based preparations, mulching, minimal tillage."
+          },
+          "difference": "Organic permits bought-in organic inputs; natural farming does not.",
+          "test": "Vermicompost or biofertiliser purchase points to organic; Jeevamrit and Beejamrit point to natural farming.",
+          "common_error": "Calling PKVY a natural farming scheme; it is the organic cluster scheme, NMNF is for natural farming."
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Where India stands",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "npop-area-2526",
+              "claim": "Area certified under NPOP, 2025-26",
+              "value": "Cultivated organic 17.87 lakh ha; in conversion 9.78 lakh ha; wild harvest collection 17.55 lakh ha",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA (TraceNet)",
+              "source_url": "https://npop.apeda.gov.in/organic-certification-data-under-npop-2025-26"
+            },
+            {
+              "key": "organic-exports-2425",
+              "claim": "Organic food exports, 2024-25",
+              "value": "USD 665.96 million",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "APEDA"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "States",
+              "text": "**Madhya Pradesh** has the largest certified organic area, followed by Maharashtra and Rajasthan. **Sikkim** became the first fully organic State in **January 2016**."
+            },
+            {
+              "label": "World",
+              "text": "India has the largest number of organic producers of any country (FiBL-IFOAM survey)."
+            },
+            {
+              "label": "Exports",
+              "text": "Main items are oilseeds, cereals and millets, sugar, tea, spices and pulses; main markets the USA and the European Union."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NPOP is implemented by APEDA under the Ministry of Commerce (distractors: FSSAI, agriculture ministry)."
+            },
+            {
+              "angle": "PKVY assistance: Rs 31,500 per ha for three years; DBT part Rs 15,000 (distractors: Rs 46,500, which is MOVCDNER; Rs 12,200, BPKP)."
+            },
+            {
+              "angle": "First fully organic State: Sikkim, 2016; largest organic area: Madhya Pradesh."
+            },
+            {
+              "angle": "NMNF targets: 1 crore farmers, 7.5 lakh ha, 15,000 clusters, 10,000 Bio-input Resource Centres."
+            },
+            {
+              "angle": "Jaivik Bharat logo is issued under FSSAI's organic food regulations, 2017."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

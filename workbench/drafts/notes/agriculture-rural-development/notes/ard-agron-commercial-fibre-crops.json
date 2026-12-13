@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-commercial-fibre-crops",
+  "title": "Commercial and fibre crops: cotton, jute, sugarcane and tobacco",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "b321c194-cd25-4d6a-add2-272ac27075cb",
+    "microtopic_name": "Commercial and fibre crops"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Directorate of Economics and Statistics, DA&FW: Final Estimates 2025-26 and Third Advance Estimates 2025-26",
+    "Sugarcane (Control) Order, 1966; Jute Packaging Materials (Compulsory Use in Packing Commodities) Act, 1987",
+    "ICAR-CICR Nagpur, ICAR-CRIJAF Barrackpore and ICAR-SBI Coimbatore crop profiles"
+  ],
+  "one_line": "India grows all four cultivated cotton species, leads the world in jute and is second in sugarcane; a cotton bale is 170 kg, a jute bale 180 kg, and sugarcane is priced by FRP.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "species",
+      "prompt": "Which are the four cultivated cotton species?",
+      "answer": "Gossypium arboreum and G. herbaceum (desi, diploid); G. hirsutum (American upland) and G. barbadense (Egyptian), both tetraploid. India grows all four.",
+      "section_key": "cotton"
+    },
+    {
+      "key": "bale",
+      "prompt": "What is the weight of one bale of cotton and of jute in India?",
+      "answer": "Cotton: 170 kg. Jute: 180 kg.",
+      "section_key": "cotton"
+    },
+    {
+      "key": "bt",
+      "prompt": "When was Bt cotton approved for commercial cultivation in India?",
+      "answer": "2002 (Bollgard I); Bollgard II followed in 2006. It is India's only approved genetically modified crop.",
+      "section_key": "cotton"
+    },
+    {
+      "key": "jute-species",
+      "prompt": "Which two species give jute fibre?",
+      "answer": "Corchorus capsularis (white jute) and Corchorus olitorius (tossa jute); a bast fibre obtained by retting.",
+      "section_key": "jute"
+    },
+    {
+      "key": "frp",
+      "prompt": "Who fixes the Fair and Remunerative Price of sugarcane, and under which order?",
+      "answer": "The Central Government (CCEA) on CACP's recommendation, under the Sugarcane (Control) Order, 1966; States may announce a higher State Advised Price.",
+      "section_key": "sugarcane"
+    },
+    {
+      "key": "cane-states",
+      "prompt": "Which States lead in sugarcane production?",
+      "answer": "Uttar Pradesh, followed by Maharashtra and Karnataka.",
+      "section_key": "sugarcane"
+    },
+    {
+      "key": "jpm",
+      "prompt": "What does the Jute Packaging Materials Act, 1987 require currently?",
+      "answer": "100% of foodgrains and 20% of sugar to be packed in jute bags.",
+      "section_key": "jute"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where these crops sit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Commercial (cash) crops** are grown for sale to industry rather than for the farm household: cotton, jute, sugarcane and tobacco are the four counted with foodgrains and oilseeds in the Advance Estimates. They link agriculture to textiles, sugar, ethanol and packaging, and each has its own price mechanism and board."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Fibre type",
+            "Plant part",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Seed (surface) fibre",
+              "Epidermal hairs of seed",
+              "Cotton"
+            ],
+            [
+              "Bast (stem) fibre",
+              "Phloem of stem",
+              "Jute, mesta, sunnhemp, flax, ramie"
+            ],
+            [
+              "Leaf fibre",
+              "Leaf",
+              "Sisal, manila hemp"
+            ],
+            [
+              "Fruit fibre",
+              "Husk",
+              "Coir (coconut)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cotton",
+      "title": "Cotton",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Botany",
+              "text": "Genus Gossypium, family Malvaceae. Old World diploids (2n = 26): **G. arboreum**, **G. herbaceum**. New World tetraploids (2n = 52): **G. hirsutum** (over 90% of Indian area), **G. barbadense** (extra-long staple)."
+            },
+            {
+              "label": "Where",
+              "text": "Black cotton soil (regur) of the Deccan and irrigated north-west. Zones: northern (Punjab, Haryana, Rajasthan), central (Gujarat, Maharashtra, Madhya Pradesh), southern (Telangana, Andhra Pradesh, Karnataka, Tamil Nadu). Leading States: **Gujarat, Maharashtra, Telangana**."
+            },
+            {
+              "label": "Milestones",
+              "text": "**H-4**, the world's first commercial cotton hybrid (C. T. Patel, Surat, 1970); **Varalaxmi**, first interspecific hybrid (1972); **Bt cotton** approved 2002."
+            },
+            {
+              "label": "Economics",
+              "text": "India has the world's largest cotton area but yields below the world average, largely because the crop is rainfed and pink bollworm has developed resistance to Bt. The **Cotton Corporation of India** (1970) buys at MSP, fixed separately for medium staple and long staple."
+            },
+            {
+              "label": "Recent",
+              "text": "Union Budget 2025-26 announced a five-year **Mission for Cotton Productivity**, with emphasis on extra-long staple varieties."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cotton-prod",
+              "claim": "Cotton production, Third Advance Estimates 2025-26",
+              "value": "290.24 lakh bales of 170 kg each",
+              "as_of": "2026-05-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Lint",
+              "definition": "Fibre separated from seed by ginning."
+            },
+            {
+              "term": "Ginning percentage",
+              "definition": "Lint weight as a percentage of seed cotton (kapas) weight; usually 33 to 36%."
+            },
+            {
+              "term": "Staple length",
+              "definition": "Length of fibre; classes run from short to extra-long (32.5 mm and above)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jute",
+      "title": "Jute and allied fibres",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Botany",
+              "text": "**Corchorus capsularis** (white jute, tolerates waterlogging) and **C. olitorius** (tossa jute, finer, higher yield). Called the **golden fibre**."
+            },
+            {
+              "label": "Process",
+              "text": "Harvested at small-pod stage, then **retting** in slow-moving water lets microbes loosen the fibre from the stem."
+            },
+            {
+              "label": "Where",
+              "text": "Hot, humid lower Gangetic plain with alluvial soil: **West Bengal** produces about three-quarters, then Bihar and Assam. India is the largest producer; Bangladesh the largest exporter of raw jute."
+            },
+            {
+              "label": "Institutions",
+              "text": "Jute Corporation of India (1971, Kolkata) for MSP purchase; National Jute Board; ICAR-CRIJAF, Barrackpore."
+            },
+            {
+              "label": "Law",
+              "text": "The **Jute Packaging Materials Act, 1987** reserves packaging: currently **100% foodgrains and 20% sugar**."
+            },
+            {
+              "label": "Allied",
+              "text": "Mesta (Hibiscus cannabinus, H. sabdariffa) and sunnhemp (Crotalaria juncea), the latter also a green manure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sugarcane",
+      "title": "Sugarcane and tobacco",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Botany",
+              "text": "Saccharum officinarum (noble cane), a C4 grass propagated by setts. Duration 10 to 18 months; in Maharashtra **adsali** is an 18-month crop, pre-seasonal 15 months, **suru** 12 months. Ratooning is common."
+            },
+            {
+              "label": "Where",
+              "text": "Sub-tropical belt (**Uttar Pradesh**, Bihar, Punjab, Haryana) has larger area; tropical belt (**Maharashtra, Karnataka**, Tamil Nadu) has higher yield and recovery. India is second to Brazil."
+            },
+            {
+              "label": "Pricing",
+              "text": "**FRP** under the Sugarcane (Control) Order, 1966 (replaced Statutory Minimum Price in 2009-10) is linked to a basic recovery of 10.25%, with a premium for each 0.1 percentage point above it. Sugar season runs October to September."
+            },
+            {
+              "label": "By-products",
+              "text": "Bagasse (co-generation), molasses (ethanol), press mud. See the note on crop residue and by-products."
+            },
+            {
+              "label": "Institutes",
+              "text": "ICAR-Sugarcane Breeding Institute, Coimbatore (1912); ICAR-IISR, Lucknow."
+            },
+            {
+              "label": "Tobacco",
+              "text": "Nicotiana tabacum and N. rusticum. Flue-cured Virginia in Andhra Pradesh and Karnataka; bidi tobacco in Gujarat. Tobacco Board, Guntur (1976); ICAR-CTRI, Rajahmundry."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cane-prod",
+              "claim": "Sugarcane production, Final Estimates 2025-26",
+              "value": "5,037.29 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+            },
+            {
+              "key": "cane-frp",
+              "claim": "FRP of sugarcane, sugar season 2025-26",
+              "value": "Rs 355 per quintal at 10.25% basic recovery",
+              "as_of": "2025-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Cabinet Committee on Economic Affairs"
+            },
+            {
+              "key": "cane-fae",
+              "claim": "Sugarcane production, First Advance Estimates 2026-27",
+              "value": "4,543.39 lakh tonnes",
+              "as_of": "2026-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer harvests 18 quintals of seed cotton per hectare from 2 ha. Ginning percentage is 35%. How many bales of lint does the farm yield?",
+          "steps": [
+            "Seed cotton: 18 x 2 = 36 quintals = 3,600 kg.",
+            "Lint: 3,600 x 0.35 = 1,260 kg.",
+            "Bales: 1,260 / 170 = 7.4."
+          ],
+          "answer": "About 7.4 bales of 170 kg; the remaining 2,340 kg is cottonseed."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FRP",
+            "definition": "Minimum cane price fixed by the Centre under the Sugarcane (Control) Order, 1966, linked to sugar recovery."
+          },
+          "b": {
+            "term": "SAP",
+            "definition": "State Advised Price announced by some States, such as Uttar Pradesh, Punjab and Haryana, usually above FRP."
+          },
+          "difference": "FRP is central and statutory nationwide; SAP is a State add-on.",
+          "test": "CACP and CCEA point to FRP; a State Cabinet announcement points to SAP.",
+          "common_error": "Saying sugarcane has an MSP; mills, not Government, pay FRP to farmers."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Weight of a cotton bale: 170 kg (distractors: 180 kg, which is jute; 100 kg)."
+            },
+            {
+              "angle": "Only country growing all four cultivated cotton species: India."
+            },
+            {
+              "angle": "Golden fibre: jute; white gold: cotton."
+            },
+            {
+              "angle": "Jute fibre is obtained from: phloem of the stem (bast) by retting (distractors: seed hair, leaf)."
+            },
+            {
+              "angle": "Leading sugarcane State: Uttar Pradesh; price instrument: FRP at 10.25% recovery."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
