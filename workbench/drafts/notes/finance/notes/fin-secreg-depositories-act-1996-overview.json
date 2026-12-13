@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secreg-depositories-act-1996-overview",
+  "title": "Depositories Act 1996: a map of the Act and the 2018 Regulations",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Securities Market Regulation",
+    "topic_id": "0a9b836d-96c3-4e0a-9bc1-46faa09ea536",
+    "microtopic_id": "02b4dbdd-768a-4293-9414-f92460fcfe85",
+    "microtopic_name": "Depositories Act 1996"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Depositories Act, 1996",
+    "SEBI (Depositories and Participants) Regulations, 2018",
+    "Securities and Exchange Board of India Act, 1992: Section 12(1A)"
+  ],
+  "one_line": "The Depositories Act, 1996 makes the depository the registered owner and the investor the beneficial owner of dematerialised securities; SEBI registers depositories, which need a net worth of ₹100 crore.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "From what date is the Depositories Act deemed to have come into force?",
+      "answer": "20 September 1995, the date of the original Ordinance.",
+      "section_key": "map"
+    },
+    {
+      "key": "s10",
+      "prompt": "Who is the registered owner of securities held in a depository?",
+      "answer": "The depository, for the purpose of effecting transfer; the investor is the beneficial owner (Section 10).",
+      "section_key": "map"
+    },
+    {
+      "key": "vote",
+      "prompt": "Does the depository have voting rights on securities it holds?",
+      "answer": "No. All rights and benefits, including voting, belong to the beneficial owner.",
+      "section_key": "map"
+    },
+    {
+      "key": "s9",
+      "prompt": "What does Section 9 provide?",
+      "answer": "Securities held in a depository are in fungible form.",
+      "section_key": "map"
+    },
+    {
+      "key": "s16",
+      "prompt": "Who indemnifies a beneficial owner for loss caused by negligence?",
+      "answer": "The depository, which may recover the loss from the participant at fault (Section 16).",
+      "section_key": "map"
+    },
+    {
+      "key": "networth",
+      "prompt": "What minimum net worth must a depository have?",
+      "answer": "₹100 crore, under the 2018 Regulations.",
+      "section_key": "regs"
+    },
+    {
+      "key": "appeal",
+      "prompt": "Where does an appeal lie against an order of SEBI under the Act?",
+      "answer": "The Securities Appellate Tribunal, within 45 days (Section 23A).",
+      "section_key": "map"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scheme",
+      "title": "Scheme of the Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Depositories Act, 1996** provides the legal basis for holding and transferring securities electronically. It replaced an Ordinance and is deemed to have come into force on **20 September 1995**. It made consequential changes to the Companies Act, the SEBI Act, the Securities Contracts (Regulation) Act, the Stamp Act and the Income-tax Act. Four financial-sector-acts notes take the sections in detail, and the note on depositories and dematerialisation covers day-to-day working; this note is the one-page map."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Chapter",
+            "Sections",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "I",
+              "1-2",
+              "Short title, commencement, definitions"
+            ],
+            [
+              "II",
+              "3",
+              "Certificate of commencement of business"
+            ],
+            [
+              "III",
+              "4-17",
+              "Rights and obligations of depositories, participants, issuers and beneficial owners"
+            ],
+            [
+              "IV",
+              "18-19",
+              "Enquiry and inspection; SEBI's power to give directions"
+            ],
+            [
+              "V",
+              "19A-23",
+              "Penalties, adjudication and offences"
+            ],
+            [
+              "VI",
+              "23A-31",
+              "Appeals, regulations, bye-laws and miscellaneous"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "map",
+      "title": "Sections to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "2(1)(a)",
+              "Beneficial owner: the person whose name is recorded as such with a depository"
+            ],
+            [
+              "2(1)(e)",
+              "Depository: a company formed under the Companies Act and registered with SEBI under Section 12(1A) of the SEBI Act"
+            ],
+            [
+              "3",
+              "No depository shall act as one without a certificate of commencement of business from SEBI"
+            ],
+            [
+              "8",
+              "An investor may choose to hold a security in physical form or in a depository"
+            ],
+            [
+              "9",
+              "Securities in a depository are fungible; Sections of company law on distinctive numbers do not apply"
+            ],
+            [
+              "10",
+              "The depository is the registered owner only to effect transfers and has no voting or other rights; the beneficial owner has all rights and liabilities"
+            ],
+            [
+              "11",
+              "The depository's register and index of beneficial owners is part of the company's register of members"
+            ],
+            [
+              "12",
+              "A beneficial owner may pledge or hypothecate securities with the depository's prior approval"
+            ],
+            [
+              "14",
+              "A beneficial owner may opt out; the issuer must issue certificates within 30 days"
+            ],
+            [
+              "16",
+              "The depository indemnifies the beneficial owner for loss due to its own or a participant's negligence"
+            ],
+            [
+              "19A-19G",
+              "Monetary penalties for specified failures, such as not furnishing information, not entering into agreements, not redressing grievances, delay in dematerialisation"
+            ],
+            [
+              "20",
+              "Offences: imprisonment up to ten years, or fine up to ₹25 crore, or both"
+            ],
+            [
+              "23A, 23F",
+              "Appeal to the Securities Appellate Tribunal within 45 days; then to the Supreme Court on a question of law within 60 days"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regs",
+      "title": "The 2018 Regulations in brief",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two-step entry",
+              "text": "SEBI first grants a **certificate of registration** to the depository and then a **certificate of commencement of business** after checking systems, safeguards and agreements."
+            },
+            {
+              "label": "Net worth",
+              "text": "A depository must have a minimum **net worth of ₹100 crore**."
+            },
+            {
+              "label": "Sponsor",
+              "text": "A depository is set up by a sponsor from specified classes, such as a bank, a public financial institution, a recognised stock exchange or a large financial company, which holds at least **51%** of its equity."
+            },
+            {
+              "label": "Shareholding limits",
+              "text": "No other person may hold more than **5%**; specified institutions such as stock exchanges, banks and insurers may hold up to **15%**."
+            },
+            {
+              "label": "Investor protection",
+              "text": "An Investor Protection Fund, system audits, reconciliation of records with issuers, and grievance redress through SEBI's SCORES platform."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "depository-networth",
+              "claim": "Minimum net worth of a depository",
+              "value": "₹100 crore",
+              "as_of": "2018-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying Sections 10 and 16",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An investor holds 1,000 shares of X Ltd in a demat account. (a) Whose name is in X Ltd's register of members, and who votes at the AGM? (b) Her depository participant wrongly transfers 200 shares to another account through negligence. Who compensates her?",
+          "steps": [
+            "(a) Under Section 10 the depository is the registered owner only to effect transfers. Under Section 11 the register of beneficial owners kept by the depository is deemed to be part of the company's register of members.",
+            "She, as beneficial owner, is entitled to all rights and benefits: dividend, bonus, rights and the vote. The depository has no voting right.",
+            "(b) Under Section 16 the depository must indemnify her for the loss caused by the participant's negligence.",
+            "The depository can then recover the amount from the participant at fault."
+          ],
+          "answer": "(a) She is the member and votes. (b) The depository indemnifies her and recovers from the participant."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registered owner",
+            "definition": "The depository, whose name appears in the issuer's records only to enable transfer."
+          },
+          "b": {
+            "term": "Beneficial owner",
+            "definition": "The investor recorded with the depository; holds every right and liability attached to the securities."
+          },
+          "difference": "Registered ownership is a legal device for transfers; beneficial ownership is real ownership.",
+          "test": "Voting, dividends and liability for calls point to the beneficial owner.",
+          "common_error": "Saying the depository participant indemnifies the investor under Section 16. The depository does, then recovers from the participant."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in the Lok Sabha on **18 December 2025**. It would repeal the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996 and replace them with one code. The Standing Committee on Finance reported on the Bill on **23 July 2026**. It has not been enacted, so the three Acts and their section numbers remain the law to cite in an answer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Bill pending in Parliament; not enacted",
+              "as_of": "2026-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Registered owner of dematerialised securities: the depository."
+            },
+            {
+              "angle": "Section making securities in a depository fungible: Section 9."
+            },
+            {
+              "angle": "Time for an issuer to issue certificates when an investor opts out: 30 days."
+            },
+            {
+              "angle": "Appellate body against SEBI orders under the Act: Securities Appellate Tribunal."
+            },
+            {
+              "angle": "Minimum net worth of a depository: ₹100 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

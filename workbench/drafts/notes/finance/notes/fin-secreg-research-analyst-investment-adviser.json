@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secreg-research-analyst-investment-adviser",
+  "title": "Research analyst and investment adviser regulations",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Securities Market Regulation",
+    "topic_id": "0a9b836d-96c3-4e0a-9bc1-46faa09ea536",
+    "microtopic_id": "b40455eb-5470-4a6a-a540-db75843698ba",
+    "microtopic_name": "Research analyst and investment adviser regulations"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Investment Advisers) Regulations, 2013",
+    "SEBI (Research Analysts) Regulations, 2014",
+    "SEBI (Investment Advisers) (Second Amendment) Regulations, 2024 and SEBI (Research Analysts) (Third Amendment) Regulations, 2024, 16 December 2024",
+    "SEBI circulars of January 2025 on guidelines for investment advisers and research analysts"
+  ],
+  "one_line": "Investment advisers (2013 Regulations) give personalised advice for a fee; research analysts (2014 Regulations) publish research and recommendations. After the December 2024 amendments both need only a graduate degree, NISM certification and a client-based deposit.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "ia-regs",
+      "prompt": "Which regulations govern investment advisers?",
+      "answer": "SEBI (Investment Advisers) Regulations, 2013.",
+      "section_key": "who"
+    },
+    {
+      "key": "ra-regs",
+      "prompt": "Which regulations govern research analysts?",
+      "answer": "SEBI (Research Analysts) Regulations, 2014.",
+      "section_key": "who"
+    },
+    {
+      "key": "qual",
+      "prompt": "What is the minimum qualification after the December 2024 amendments?",
+      "answer": "A graduate degree in any discipline, plus the relevant NISM certification.",
+      "section_key": "entry"
+    },
+    {
+      "key": "deposit",
+      "prompt": "What replaced the net worth requirement?",
+      "answer": "A deposit with a bank, lien-marked to the supervisory body, in slabs from ₹1 lakh to ₹10 lakh by number of clients.",
+      "section_key": "entry"
+    },
+    {
+      "key": "aua",
+      "prompt": "What is the fee cap under the assets-under-advice mode?",
+      "answer": "2.5% of assets under advice per year per family.",
+      "section_key": "conduct"
+    },
+    {
+      "key": "seg",
+      "prompt": "What separation must an investment adviser maintain?",
+      "answer": "Advice and distribution must be segregated at client level: a client cannot be both advised and sold products by the same group.",
+      "section_key": "conduct"
+    },
+    {
+      "key": "ra-trade",
+      "prompt": "What trading restriction applies to a research analyst?",
+      "answer": "No dealing in a security 30 days before and 5 days after publishing a report on it.",
+      "section_key": "conduct"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Two kinds of intermediary",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Investment adviser (IA)",
+            "Research analyst (RA)"
+          ],
+          "rows": [
+            [
+              "Regulations",
+              "SEBI (Investment Advisers) Regulations, 2013",
+              "SEBI (Research Analysts) Regulations, 2014"
+            ],
+            [
+              "Service",
+              "Personalised advice on buying, selling or dealing in securities and on portfolios, for consideration",
+              "Research reports, price targets and buy/sell/hold recommendations on securities or public offers"
+            ],
+            [
+              "Client relationship",
+              "Fiduciary duty to each client; risk profiling and suitability assessment",
+              "Recommendations to clients or the public; no individual suitability assessment"
+            ],
+            [
+              "Also covers",
+              "Financial planning",
+              "Proxy advisers; research entities; model portfolios"
+            ],
+            [
+              "Supervisory body",
+              "BSE Ltd, recognised as the Investment Adviser Administration and Supervisory Body",
+              "BSE Ltd, recognised as the Research Analyst Administration and Supervisory Body"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both register with SEBI under **Section 12** of the SEBI Act. Giving investment advice or publishing recommendations for a fee without registration is an offence. A mutual fund distributor, an insurance agent or a professional such as a chartered accountant giving incidental advice is exempt."
+        }
+      ]
+    },
+    {
+      "key": "entry",
+      "title": "Entry norms after December 2024",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "Before",
+            "After 16 December 2024"
+          ],
+          "rows": [
+            [
+              "Qualification",
+              "Postgraduate degree or professional qualification in finance",
+              "Graduate degree in any discipline"
+            ],
+            [
+              "Experience",
+              "Five years for IAs",
+              "Not required"
+            ],
+            [
+              "Certification",
+              "NISM certifications, renewed by re-examination",
+              "NISM Series X-A and X-B (IA) or Series XV (RA); a single base examination and then a continuing education route"
+            ],
+            [
+              "Financial requirement",
+              "Net worth: ₹5 lakh individual, ₹50 lakh non-individual IA",
+              "A deposit with a scheduled bank, lien-marked to the supervisory body"
+            ],
+            [
+              "Part-time practice",
+              "Not allowed",
+              "Allowed for persons in unrelated professions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Number of clients",
+            "Deposit"
+          ],
+          "rows": [
+            [
+              "Up to 150",
+              "₹1 lakh"
+            ],
+            [
+              "151 to 300",
+              "₹2 lakh"
+            ],
+            [
+              "301 to 1,000",
+              "₹5 lakh"
+            ],
+            [
+              "More than 1,000",
+              "₹10 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An individual investment adviser must apply to become a non-individual (company or LLP) once the client count crosses **300** or fee collection crosses **₹3 crore** in a year."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ia-deposit",
+              "claim": "Deposit requirement for investment advisers and research analysts",
+              "value": "₹1 lakh to ₹10 lakh by number of clients",
+              "as_of": "2024-12-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "conduct",
+      "title": "Conduct rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fees: IA",
+              "text": "Either **assets under advice** mode, up to **2.5%** of AUA a year per family, or **fixed fee** mode up to the ceiling set by SEBI per family per year. The mode can be changed for a client only after 12 months. Fees may be taken in advance for up to one year."
+            },
+            {
+              "label": "Fees: RA",
+              "text": "A ceiling per family per year for individual and HUF clients; none for institutional and accredited investors. Advance fee up to one year."
+            },
+            {
+              "label": "Segregation",
+              "text": "An IA cannot earn distribution commission from a client it advises. Advice and distribution are separated at **client level** across the group, with an arm's-length division."
+            },
+            {
+              "label": "Agreements and records",
+              "text": "A written agreement or terms and conditions with each client; records, including call recordings, kept for five years."
+            },
+            {
+              "label": "Disclosure",
+              "text": "An RA discloses its own and associates' holdings of **1% or more**, conflicts of interest, and compensation received from the subject company."
+            },
+            {
+              "label": "Trading limits",
+              "text": "An RA and its associates may not deal in a recommended security **30 days before and 5 days after** publication, nor trade contrary to their own recommendation."
+            },
+            {
+              "label": "Compensation",
+              "text": "A research analyst's pay cannot be linked to specific merchant banking or brokerage transactions."
+            },
+            {
+              "label": "New tools",
+              "text": "Use of artificial intelligence in advice or research must be disclosed, and responsibility stays with the registered person."
+            },
+            {
+              "label": "Finfluencers",
+              "text": "SEBI-regulated entities may not associate with unregistered persons who give advice or make return claims."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An individual investment adviser has 420 clients. One family has ₹40 lakh of assets under advice. What deposit is required, what is the maximum fee from that family under the AUA mode, and what must the adviser do about her status?",
+          "steps": [
+            "Deposit: 420 clients fall in the 301 to 1,000 slab, so ₹5 lakh must be kept as a lien-marked bank deposit.",
+            "Maximum AUA fee = 2.5% × ₹40,00,000 = ₹1,00,000 a year for the family.",
+            "She may collect it up to one year in advance if the client agrees.",
+            "Having crossed 300 clients, she must apply for registration as a non-individual investment adviser within the time SEBI allows.",
+            "She cannot also earn commission by selling regular-plan mutual funds to this family."
+          ],
+          "answer": "Deposit ₹5 lakh; fee cap ₹1 lakh a year; she must migrate to a non-individual registration."
+        }
+      ]
+    },
+    {
+      "key": "enforce",
+      "title": "Enforcement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalty",
+              "text": "Section **15EB** of the SEBI Act: for default by an investment adviser or research analyst, not less than ₹1 lakh and up to ₹1 lakh for each day, subject to a maximum of ₹1 crore."
+            },
+            {
+              "label": "Other action",
+              "text": "Suspension or cancellation of registration, debarment and disgorgement of fees under Sections 11 and 11B."
+            },
+            {
+              "label": "Common violations",
+              "text": "Assured-return promises, charging fees beyond the cap, advice without risk profiling, and operating without registration."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Investment adviser",
+            "definition": "Advises a particular client on that client's investments after assessing suitability; fiduciary."
+          },
+          "b": {
+            "term": "Research analyst",
+            "definition": "Produces research and recommendations on securities, not tailored to one client's circumstances."
+          },
+          "difference": "An adviser personalises; an analyst publishes a view on the security.",
+          "test": "'Risk profiling' or 'portfolio' means adviser; 'report', 'target price' or 'rating' means analyst.",
+          "common_error": "Quoting a postgraduate degree and ₹50 lakh net worth as current entry norms. Both were replaced in December 2024."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulations for investment advisers: 2013; for research analysts: 2014."
+            },
+            {
+              "angle": "Minimum qualification for registration after December 2024: graduation."
+            },
+            {
+              "angle": "Deposit for an adviser with 200 clients: ₹2 lakh."
+            },
+            {
+              "angle": "Fee cap in AUA mode: 2.5% of assets under advice a year."
+            },
+            {
+              "angle": "Penalty section for defaults by advisers and analysts: Section 15EB of the SEBI Act."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

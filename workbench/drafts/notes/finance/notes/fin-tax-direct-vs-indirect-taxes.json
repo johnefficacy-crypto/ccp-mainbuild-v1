@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-direct-vs-indirect-taxes",
+  "title": "Direct versus indirect taxes",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "b041bc06-7b41-46ec-b04a-01a1c05e7e74",
+    "microtopic_name": "Direct vs indirect taxes"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 246, 246A, 265, 269A and 270; Seventh Schedule",
+    "Income-tax Act, 1961 / Income-tax Act, 2025; Finance Act, 2025 (rates)",
+    "Central Goods and Services Tax Act, 2017; Customs Act, 1962",
+    "Central Boards of Revenue Act, 1963"
+  ],
+  "one_line": "A direct tax is borne by the person on whom it is levied and is usually progressive; an indirect tax is passed on to the consumer in the price and is regressive.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "impact",
+      "prompt": "What is the difference between impact and incidence of a tax?",
+      "answer": "Impact falls on the person who pays the tax to the government; incidence on the person who finally bears it.",
+      "section_key": "concept"
+    },
+    {
+      "key": "direct",
+      "prompt": "What defines a direct tax?",
+      "answer": "Impact and incidence fall on the same person; the burden cannot be shifted.",
+      "section_key": "concept"
+    },
+    {
+      "key": "indirect",
+      "prompt": "What defines an indirect tax?",
+      "answer": "The person who pays it to the government shifts the burden to another, usually the consumer, through the price.",
+      "section_key": "concept"
+    },
+    {
+      "key": "boards",
+      "prompt": "Which boards administer direct and indirect taxes?",
+      "answer": "CBDT for direct taxes and CBIC for indirect taxes, both under the Department of Revenue.",
+      "section_key": "india"
+    },
+    {
+      "key": "gst-date",
+      "prompt": "When was GST introduced?",
+      "answer": "1 July 2017, by the Constitution (101st Amendment) Act, 2016.",
+      "section_key": "india"
+    },
+    {
+      "key": "rebate",
+      "prompt": "Up to what income is no tax payable under the new regime for 2025-26?",
+      "answer": "₹12 lakh, because of the rebate under Section 87A; ₹12.75 lakh for salaried taxpayers with the standard deduction.",
+      "section_key": "rates"
+    },
+    {
+      "key": "corp",
+      "prompt": "What is the base corporate tax rate for a domestic company opting for Section 115BAA?",
+      "answer": "22%, about 25.17% with surcharge and cess.",
+      "section_key": "rates"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The distinction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every tax has an **impact** (who hands the money to the government) and an **incidence** (who is poorer because of it). When the two fall on the same person the tax is **direct**. When the payer can shift the burden to someone else through the price it is **indirect**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Direct tax",
+            "Indirect tax"
+          ],
+          "rows": [
+            [
+              "Burden",
+              "Cannot be shifted",
+              "Shifted to the buyer"
+            ],
+            [
+              "Levied on",
+              "Income, profits, wealth",
+              "Production, sale, import of goods and services"
+            ],
+            [
+              "Equity",
+              "Progressive: rate rises with ability to pay",
+              "Regressive: the poor spend a larger share of income on taxed goods"
+            ],
+            [
+              "Effect on prices",
+              "None directly",
+              "Raises prices; can be inflationary"
+            ],
+            [
+              "Collection",
+              "Costlier; evasion through concealed income",
+              "Easier; collected at a few points"
+            ],
+            [
+              "Elasticity",
+              "Revenue rises faster than income",
+              "Revenue follows consumption"
+            ],
+            [
+              "Examples in India",
+              "Income tax, corporation tax, securities transaction tax",
+              "GST, customs duty, excise on petroleum and tobacco"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Progressive tax",
+              "definition": "The average rate rises as the base rises."
+            },
+            {
+              "term": "Proportional tax",
+              "definition": "The same rate on every base."
+            },
+            {
+              "term": "Regressive tax",
+              "definition": "The burden as a share of income falls as income rises."
+            },
+            {
+              "term": "Canons of taxation",
+              "definition": "Adam Smith's four: equality, certainty, convenience and economy."
+            },
+            {
+              "term": "Pigouvian tax",
+              "definition": "A tax on an activity with harmful spillovers, such as tobacco or carbon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's tax structure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional rule",
+              "text": "**Article 265**: no tax shall be levied or collected except by authority of law. The Seventh Schedule divides taxing powers; **Article 246A** gives the Union and states concurrent power over GST."
+            },
+            {
+              "label": "Direct taxes of the Union",
+              "text": "Income tax and corporation tax; securities transaction tax. Wealth tax was abolished from 2015-16 and estate duty in 1985. Agricultural income is taxable only by states."
+            },
+            {
+              "label": "Indirect taxes",
+              "text": "**GST** from **1 July 2017** replaced central excise, service tax, VAT, entry tax and others. It is destination-based: CGST and SGST on supplies within a state, IGST on inter-state supplies and imports. Customs duty continues; central excise and state VAT survive on petroleum products and alcohol for human consumption."
+            },
+            {
+              "label": "Administration",
+              "text": "The **Central Board of Direct Taxes (CBDT)** and the **Central Board of Indirect Taxes and Customs (CBIC)**, both created under the Central Boards of Revenue Act, 1963, work under the Department of Revenue, Ministry of Finance. The **GST Council** under Article 279A recommends GST rates."
+            },
+            {
+              "label": "Mix",
+              "text": "Direct taxes have exceeded half of the Centre's gross tax revenue in recent years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "title": "Current headline rates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Income slab, new regime, 2025-26",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "Up to ₹4 lakh",
+              "Nil"
+            ],
+            [
+              "₹4 lakh to ₹8 lakh",
+              "5%"
+            ],
+            [
+              "₹8 lakh to ₹12 lakh",
+              "10%"
+            ],
+            [
+              "₹12 lakh to ₹16 lakh",
+              "15%"
+            ],
+            [
+              "₹16 lakh to ₹20 lakh",
+              "20%"
+            ],
+            [
+              "₹20 lakh to ₹24 lakh",
+              "25%"
+            ],
+            [
+              "Above ₹24 lakh",
+              "30%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rebate",
+              "text": "Under Section 87A a resident with income up to **₹12 lakh** pays no tax under the new regime (rebate up to ₹60,000); with the ₹75,000 standard deduction a salaried person pays nothing up to ₹12.75 lakh."
+            },
+            {
+              "label": "Cess",
+              "text": "Health and education cess of 4% on tax; surcharge on high incomes."
+            },
+            {
+              "label": "Companies",
+              "text": "Domestic companies may opt for **22%** under Section 115BAA without exemptions; the normal rates are 25% or 30%."
+            },
+            {
+              "label": "GST",
+              "text": "Since 22 September 2025 the main rates are **5%** and **18%**, with **40%** on a short list of sin and luxury goods."
+            },
+            {
+              "label": "New Act",
+              "text": "The Income-tax Act, 2025 applies from 1 April 2026 and uses 'tax year' in place of assessment year."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "it-rebate",
+              "claim": "Income up to which no tax is payable under the new regime",
+              "value": "₹12 lakh (₹12.75 lakh for salaried taxpayers)",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Finance Act, 2025"
+            },
+            {
+              "key": "gst-slabs",
+              "claim": "Main GST rate slabs",
+              "value": "5% and 18%, with 40% on specified goods",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "GST Council; CBIC"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A salaried person has taxable income of ₹16 lakh after the standard deduction in 2025-26 under the new regime. Compute income tax. She also buys a ₹50,000 appliance taxed at 18% GST. Who bears each tax?",
+          "steps": [
+            "Up to ₹4 lakh: nil. ₹4-8 lakh: 5% × 4,00,000 = ₹20,000.",
+            "₹8-12 lakh: 10% × 4,00,000 = ₹40,000. ₹12-16 lakh: 15% × 4,00,000 = ₹60,000.",
+            "Tax = ₹1,20,000. Income exceeds ₹12 lakh, so no rebate. Cess at 4% = ₹4,800. Total ₹1,24,800.",
+            "She pays this herself and cannot pass it on: a direct tax. Average rate = 1,24,800 ÷ 16,00,000 = 7.8%.",
+            "GST on the appliance = 18% × 50,000 = ₹9,000. The dealer deposits it with the government (impact) but she bears it in the price (incidence): an indirect tax."
+          ],
+          "answer": "Income tax ₹1,24,800, borne by her directly; GST ₹9,000, paid by the dealer but borne by her."
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measures used in questions",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Tax buoyancy",
+          "latex": "\\text{Buoyancy} = \\frac{\\%\\ \\text{change in tax revenue}}{\\%\\ \\text{change in nominal GDP}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tax-to-GDP ratio",
+              "text": "Tax revenue as a percentage of GDP; the Centre's gross tax revenue is a little under 12% of GDP."
+            },
+            {
+              "label": "Buoyancy and elasticity",
+              "text": "Buoyancy counts all revenue growth, including from rate changes; elasticity counts only growth from the automatic response of the base."
+            },
+            {
+              "label": "Laffer curve",
+              "text": "Beyond some rate, a higher rate lowers revenue by discouraging the activity or encouraging evasion."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Impact of a tax",
+            "definition": "The initial money burden on the person legally liable to pay the tax."
+          },
+          "b": {
+            "term": "Incidence of a tax",
+            "definition": "The final resting place of the burden after any shifting."
+          },
+          "difference": "Impact is where the tax first falls; incidence is where it finally stays.",
+          "test": "For GST, the supplier has the impact and the consumer the incidence.",
+          "common_error": "Classifying securities transaction tax as indirect. It is counted as a direct tax, administered by CBDT."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tax whose burden cannot be shifted: direct tax."
+            },
+            {
+              "angle": "Example of an indirect tax: GST (distractors: corporation tax, securities transaction tax)."
+            },
+            {
+              "angle": "Board administering income tax: CBDT."
+            },
+            {
+              "angle": "Article requiring authority of law for any tax: Article 265."
+            },
+            {
+              "angle": "Nature of indirect taxes in relation to income: regressive."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

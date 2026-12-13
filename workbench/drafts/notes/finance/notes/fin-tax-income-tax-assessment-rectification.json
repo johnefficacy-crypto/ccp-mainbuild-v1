@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-income-tax-assessment-rectification",
+  "title": "Income-tax: assessment and rectification",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "033fa30b-ae86-4b44-8a16-5b64de7eb0e3",
+    "microtopic_name": "Income-tax — assessment and rectification"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Income-tax Act, 1961: Sections 139, 143, 144, 144B, 147 to 149, 153, 154, 246A, 253, 263 and 264",
+    "Finance (No. 2) Act, 2024 (reassessment time limits) and Finance Act, 2025 (updated return)",
+    "Income-tax Act, 2025 (in force from 1 April 2026)"
+  ],
+  "one_line": "Under the Income-tax Act, 1961 a return is processed under Section 143(1), may be scrutinised under Section 143(3), and an apparent mistake can be rectified under Section 154 within four years.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s1431",
+      "prompt": "What happens under Section 143(1)?",
+      "answer": "The return is processed by computer for arithmetical errors and incorrect claims, and an intimation is sent.",
+      "section_key": "types"
+    },
+    {
+      "key": "s1431-time",
+      "prompt": "What is the time limit for an intimation under Section 143(1)?",
+      "answer": "Nine months from the end of the financial year in which the return is filed.",
+      "section_key": "types"
+    },
+    {
+      "key": "s1432",
+      "prompt": "Within what time must a scrutiny notice under Section 143(2) be served?",
+      "answer": "Three months from the end of the financial year in which the return is furnished.",
+      "section_key": "types"
+    },
+    {
+      "key": "s144",
+      "prompt": "What is a best judgment assessment?",
+      "answer": "An assessment under Section 144 made on available material when the taxpayer fails to file a return or comply with notices.",
+      "section_key": "types"
+    },
+    {
+      "key": "s154",
+      "prompt": "What can be rectified under Section 154?",
+      "answer": "A mistake apparent from the record, within four years from the end of the financial year in which the order was passed.",
+      "section_key": "rectify"
+    },
+    {
+      "key": "s148",
+      "prompt": "What is the normal time limit for a reassessment notice under Section 148?",
+      "answer": "Three years and three months from the end of the assessment year; five years and three months if escaped income is ₹50 lakh or more.",
+      "section_key": "types"
+    },
+    {
+      "key": "updated",
+      "prompt": "Within what time can an updated return be filed?",
+      "answer": "48 months from the end of the relevant assessment year, with additional tax.",
+      "section_key": "returns"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scope",
+      "title": "Which Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Income-tax Act, 2025** replaced the 1961 Act from **1 April 2026** and renumbered every provision without changing most of the substance. Section numbers in this note are those of the **Income-tax Act, 1961**, which still governs proceedings for earlier years and is what most question banks cite."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "it-act-2025",
+              "claim": "Income-tax law in force",
+              "value": "Income-tax Act, 2025 from 1 April 2026; the 1961 Act continues for earlier years",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance; CBDT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Assessment** is the process by which the Income Tax Department determines a person's total income and tax. Since 2020 most assessments are **faceless** under Section 144B."
+        }
+      ]
+    },
+    {
+      "key": "returns",
+      "title": "The return comes first",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Return",
+            "Section",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Original return",
+              "139(1)",
+              "31 July for individuals not liable to audit; 31 October for audit cases and companies; 30 November where transfer pricing applies"
+            ],
+            [
+              "Belated return",
+              "139(4)",
+              "31 December of the assessment year, with a late fee under Section 234F"
+            ],
+            [
+              "Revised return",
+              "139(5)",
+              "31 December of the assessment year, to correct an omission or wrong statement"
+            ],
+            [
+              "Updated return",
+              "139(8A)",
+              "Within 48 months from the end of the assessment year, on payment of additional tax of 25% to 70%; only to declare more income"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Section",
+            "What it is",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Summary assessment (intimation)",
+              "143(1)",
+              "Computerised processing: arithmetical errors, incorrect claims apparent from the return, mismatch with tax audit report or TDS data",
+              "Nine months from the end of the financial year of filing"
+            ],
+            [
+              "Scrutiny assessment",
+              "143(3)",
+              "Detailed examination after a notice under Section 143(2) to verify that income is not understated",
+              "Notice: three months from the end of the financial year of filing. Order: 12 months from the end of the assessment year"
+            ],
+            [
+              "Best judgment assessment",
+              "144",
+              "Made ex parte when no return is filed or notices are ignored; a show-cause notice must be given first",
+              "Same as scrutiny"
+            ],
+            [
+              "Income escaping assessment",
+              "147, with 148 and 148A",
+              "Reopening when the officer has information that income has escaped assessment; an inquiry and hearing under Section 148A precede the notice",
+              "Notice: three years and three months from the end of the assessment year; five years and three months if escaped income is ₹50 lakh or more"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rectify",
+      "title": "Rectification under Section 154",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What",
+              "text": "An income-tax authority may amend its own order or intimation to rectify a **mistake apparent from the record**: an obvious error of fact or law, such as an arithmetical slip, a TDS credit not given, or a clear misapplication of a provision. A debatable point of law is **not** such a mistake."
+            },
+            {
+              "label": "Time limit",
+              "text": "Within **four years** from the end of the financial year in which the order sought to be amended was passed."
+            },
+            {
+              "label": "Disposal",
+              "text": "An application must be decided within **six months** from the end of the month in which it is received."
+            },
+            {
+              "label": "Hearing",
+              "text": "If rectification increases the tax or reduces a refund, the taxpayer must first get notice and a reasonable opportunity of being heard."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An assessment order is passed on 10 November 2023. The taxpayer notices in June 2026 that TDS of ₹40,000 shown in her tax credit statement was not given. She applies for rectification on 18 June 2026. Is it in time, and by when must it be decided?",
+          "steps": [
+            "The order was passed in financial year 2023-24, which ends on 31 March 2024.",
+            "Four years from that date end on 31 March 2028. An application on 18 June 2026 is within time.",
+            "Omission to give credit for TDS appearing in the record is a mistake apparent from the record.",
+            "The application was received in June 2026; six months from the end of that month end on 31 December 2026.",
+            "The rectification reduces her tax, so no prior hearing is needed; the excess ₹40,000 is refunded with interest."
+          ],
+          "answer": "In time (limit 31 March 2028); to be decided by 31 December 2026."
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "Revision and appeal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Remedy",
+            "Section",
+            "Who",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "Revision of orders prejudicial to revenue",
+              "263",
+              "Principal Commissioner or Commissioner",
+              "Two years from the end of the financial year of the order"
+            ],
+            [
+              "First appeal",
+              "246A",
+              "Joint Commissioner (Appeals) or Commissioner (Appeals)",
+              "30 days from the notice of demand or order"
+            ],
+            [
+              "Second appeal",
+              "253",
+              "Income Tax Appellate Tribunal",
+              "Two months from the end of the month in which the order is communicated"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rectification (Section 154)",
+            "definition": "Corrects an obvious mistake apparent from the record; by the same authority; four-year limit."
+          },
+          "b": {
+            "term": "Reassessment (Section 147)",
+            "definition": "Reopens a completed year because income escaped assessment; needs information and prior inquiry."
+          },
+          "difference": "Rectification fixes a patent error in the order; reassessment brings new income to tax.",
+          "test": "'Arithmetical error' or 'TDS credit not given' means Section 154; 'income escaped' means Section 147.",
+          "common_error": "Using Section 154 for a debatable legal issue. That needs an appeal or revision."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section for summary processing of a return: 143(1)."
+            },
+            {
+              "angle": "Time limit for rectification under Section 154: four years from the end of the financial year of the order."
+            },
+            {
+              "angle": "Assessment made when the taxpayer does not respond to notices: best judgment assessment, Section 144."
+            },
+            {
+              "angle": "Time limit for serving a scrutiny notice under Section 143(2): three months from the end of the financial year of filing."
+            },
+            {
+              "angle": "Authority for second appeal: Income Tax Appellate Tribunal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

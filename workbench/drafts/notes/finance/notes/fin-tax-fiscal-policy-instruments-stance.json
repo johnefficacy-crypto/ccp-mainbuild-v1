@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-fiscal-policy-instruments-stance",
+  "title": "Fiscal policy: instruments and stance",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "0c61f5f4-a798-4f91-ba11-c8d3e9755f5c",
+    "microtopic_name": "Fiscal policy — instruments and stance"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Union Budget documents: Budget at a Glance; Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement",
+    "Fiscal Responsibility and Budget Management Act, 2003",
+    "Economic Survey (chapters on fiscal developments)"
+  ],
+  "one_line": "Fiscal policy uses taxation, public expenditure and borrowing to steer demand; it is expansionary when the government spends more or taxes less in a slowdown and contractionary in the reverse case.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "instruments",
+      "prompt": "What are the three instruments of fiscal policy?",
+      "answer": "Taxation, public expenditure and public borrowing (debt management).",
+      "section_key": "tools"
+    },
+    {
+      "key": "expansionary",
+      "prompt": "What is expansionary fiscal policy?",
+      "answer": "Higher government spending or lower taxes to raise aggregate demand; the deficit widens.",
+      "section_key": "stance"
+    },
+    {
+      "key": "stabiliser",
+      "prompt": "What are automatic stabilisers?",
+      "answer": "Features such as progressive taxes and unemployment-linked spending that offset the cycle without new decisions.",
+      "section_key": "stance"
+    },
+    {
+      "key": "multiplier",
+      "prompt": "What is the government expenditure multiplier?",
+      "answer": "1 ÷ (1 − MPC).",
+      "section_key": "multiplier"
+    },
+    {
+      "key": "bbm",
+      "prompt": "What is the balanced budget multiplier?",
+      "answer": "One: an equal rise in spending and taxes raises income by the same amount.",
+      "section_key": "multiplier"
+    },
+    {
+      "key": "fd",
+      "prompt": "How is the fiscal deficit defined?",
+      "answer": "Total expenditure minus total receipts excluding borrowings; it equals the government's borrowing requirement.",
+      "section_key": "deficits"
+    },
+    {
+      "key": "pd",
+      "prompt": "What is the primary deficit?",
+      "answer": "Fiscal deficit minus interest payments.",
+      "section_key": "deficits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "tools",
+      "title": "Instruments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Fiscal policy** is the government's use of its budget to influence output, employment, prices and distribution. The Ministry of Finance conducts it; monetary policy is the central bank's. Its goals are stabilisation, allocation of resources to public goods, and redistribution."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "How it works",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Taxation",
+              "Changes disposable income and relative prices",
+              "Income tax slabs, GST rates, customs duties, incentives"
+            ],
+            [
+              "Public expenditure",
+              "Adds directly to demand and builds capacity",
+              "Revenue expenditure (salaries, subsidies, interest) and capital expenditure (roads, railways)"
+            ],
+            [
+              "Public borrowing",
+              "Finances the gap between spending and receipts",
+              "Dated securities, Treasury bills, small savings, external loans"
+            ],
+            [
+              "Deficit financing",
+              "Borrowing from the central bank, which creates money",
+              "Ended in India with the phasing out of ad hoc Treasury bills in 1997"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **quality** of spending matters: capital expenditure has a larger and longer-lasting effect on output than revenue expenditure."
+        }
+      ]
+    },
+    {
+      "key": "stance",
+      "title": "Stance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stance",
+            "Action",
+            "Used when",
+            "Effect on deficit"
+          ],
+          "rows": [
+            [
+              "Expansionary",
+              "Raise spending, cut taxes",
+              "Recession or weak demand",
+              "Widens"
+            ],
+            [
+              "Contractionary",
+              "Cut spending, raise taxes",
+              "Overheating, high inflation",
+              "Narrows"
+            ],
+            [
+              "Neutral",
+              "Deficit moves only with the cycle",
+              "Economy near potential",
+              "Unchanged in structural terms"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Counter-cyclical policy",
+              "definition": "Leans against the cycle: expands in a slowdown and tightens in a boom."
+            },
+            {
+              "term": "Pro-cyclical policy",
+              "definition": "Moves with the cycle and amplifies it, for example cutting spending in a downturn because revenue fell."
+            },
+            {
+              "term": "Automatic stabilisers",
+              "definition": "Progressive taxes take more in booms and less in slumps; some spending rises on its own in slumps."
+            },
+            {
+              "term": "Discretionary policy",
+              "definition": "Deliberate changes in tax rates or spending programmes."
+            },
+            {
+              "term": "Fiscal consolidation",
+              "definition": "A planned reduction of the deficit and debt."
+            },
+            {
+              "term": "Crowding out",
+              "definition": "Government borrowing raises interest rates and displaces private investment. **Crowding in** is the opposite: public investment raises private returns."
+            },
+            {
+              "term": "Fiscal drag",
+              "definition": "Inflation pushes taxpayers into higher brackets, raising the tax take without a change in law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "multiplier",
+      "title": "Fiscal multipliers",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Government expenditure multiplier",
+          "latex": "k_G = \\frac{1}{1 - c}"
+        },
+        {
+          "type": "formula",
+          "label": "Tax multiplier",
+          "latex": "k_T = \\frac{-c}{1 - c}"
+        },
+        {
+          "type": "formula",
+          "label": "Balanced budget multiplier",
+          "latex": "k_G + k_T = 1"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The marginal propensity to consume is 0.8. Find the change in income from (a) a rise in government spending of ₹100 crore, (b) a tax cut of ₹100 crore, (c) a rise of ₹100 crore in both spending and taxes.",
+          "steps": [
+            "Expenditure multiplier = 1 ÷ (1 − 0.8) = 5. (a) Income rises by 5 × 100 = ₹500 crore.",
+            "Tax multiplier = −0.8 ÷ 0.2 = −4. (b) A tax cut of ₹100 crore raises income by ₹400 crore.",
+            "The tax cut is weaker because households save 20% of the extra disposable income in the first round.",
+            "(c) Spending raises income by ₹500 crore and the tax rise lowers it by ₹400 crore: net +₹100 crore. The balanced budget multiplier is 1."
+          ],
+          "answer": "(a) +₹500 crore; (b) +₹400 crore; (c) +₹100 crore."
+        },
+        {
+          "type": "paragraph",
+          "text": "These are closed-economy textbook values. With imports, income-related taxes and crowding out, real multipliers are much smaller; estimates for India put the capital expenditure multiplier well above the revenue expenditure multiplier."
+        }
+      ]
+    },
+    {
+      "key": "deficits",
+      "title": "Reading the stance from the Budget",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "Revenue deficit",
+              "Revenue expenditure − revenue receipts"
+            ],
+            [
+              "Effective revenue deficit",
+              "Revenue deficit − grants given for creation of capital assets"
+            ],
+            [
+              "Fiscal deficit",
+              "Total expenditure − (revenue receipts + non-debt capital receipts) = total borrowing requirement"
+            ],
+            [
+              "Primary deficit",
+              "Fiscal deficit − interest payments"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fiscal impulse",
+              "text": "The change in the cyclically adjusted primary deficit shows whether policy is adding to or withdrawing demand."
+            },
+            {
+              "label": "Recent path",
+              "text": "After a pandemic peak of 9.2% of GDP in 2020-21, the Centre reduced the fiscal deficit each year while raising capital expenditure: consolidation with a better spending mix."
+            },
+            {
+              "label": "New anchor",
+              "text": "From 2026-27 the Centre targets the **debt-to-GDP ratio**, aiming for about 50% by March 2031, in place of an annual fiscal deficit target. See the note on the FRBM Act."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-2526",
+              "claim": "Centre's fiscal deficit, 2025-26",
+              "value": "4.4% of GDP (revised estimate)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "fd-2627",
+              "claim": "Centre's fiscal deficit, 2026-27",
+              "value": "4.3% of GDP (budget estimate)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal policy",
+            "definition": "Government's use of taxes, spending and borrowing; set in the Budget by the Ministry of Finance."
+          },
+          "b": {
+            "term": "Monetary policy",
+            "definition": "Central bank's use of interest rates and liquidity; set by the Monetary Policy Committee."
+          },
+          "difference": "Fiscal policy works through the budget; monetary policy through the cost and quantity of money.",
+          "test": "Taxes, subsidies or capital expenditure mean fiscal; repo rate or CRR mean monetary.",
+          "common_error": "Treating the tax multiplier as equal to the spending multiplier. It is smaller by one."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Instrument that is not fiscal: repo rate (fiscal: taxation, expenditure, borrowing)."
+            },
+            {
+              "angle": "Policy used to fight a recession: expansionary fiscal policy."
+            },
+            {
+              "angle": "Expenditure multiplier when MPC is 0.75: 4."
+            },
+            {
+              "angle": "Balanced budget multiplier: 1."
+            },
+            {
+              "angle": "Fiscal deficit minus interest payments: primary deficit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
