@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-management-community-forestry",
+  "title": "Forest management, JFM and community forest rights",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "2c6282c0-9d24-4452-82d4-57fe6495bfea",
+    "microtopic_name": "Forest management and community forestry"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Forest Policy, 1988 and the Ministry of Environment and Forests circular of 1 June 1990 on Joint Forest Management",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "Indian Forest Act, 1927",
+    "National Working Plan Code, 2023"
+  ],
+  "one_line": "Forests are managed under working plans by silvicultural systems; Joint Forest Management (circular of 1 June 1990) shares protection and produce with villagers, and the Forest Rights Act, 2006 vests rights in forest dwellers.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "jfm-date",
+      "prompt": "When was Joint Forest Management formally introduced?",
+      "answer": "By the Central Government circular of 1 June 1990, following the National Forest Policy, 1988.",
+      "section_key": "jfm"
+    },
+    {
+      "key": "arabari",
+      "prompt": "Where did Joint Forest Management originate?",
+      "answer": "Arabari in Midnapore district, West Bengal, in the early 1970s; Sukhomajri in Haryana is the other early model.",
+      "section_key": "jfm"
+    },
+    {
+      "key": "fra-limit",
+      "prompt": "What is the ceiling on individual forest land rights under the Forest Rights Act?",
+      "answer": "Four hectares, for land under occupation before 13 December 2005.",
+      "section_key": "fra"
+    },
+    {
+      "key": "fra-otfd",
+      "prompt": "What must other traditional forest dwellers prove under the Forest Rights Act?",
+      "answer": "Residence in and dependence on the forest for three generations, that is 75 years, before 13 December 2005.",
+      "section_key": "fra"
+    },
+    {
+      "key": "fra-nodal",
+      "prompt": "Which ministry is nodal for the Forest Rights Act, and which body starts the claims process?",
+      "answer": "Ministry of Tribal Affairs; the Gram Sabha initiates and verifies claims.",
+      "section_key": "fra"
+    },
+    {
+      "key": "classes",
+      "prompt": "What are the three legal classes of forest under the Indian Forest Act, 1927?",
+      "answer": "Reserved forests, protected forests and village forests.",
+      "section_key": "context"
+    },
+    {
+      "key": "mai",
+      "prompt": "What is the rotation of maximum volume production?",
+      "answer": "The age at which mean annual increment (MAI) peaks, which is where it equals current annual increment (CAI).",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Legal classes and the working plan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Forest management** applies silviculture, economics and law to get a sustained flow of produce and services from a forest. Under the **Indian Forest Act, 1927** forests are **reserved** (most protected: every activity is prohibited unless permitted), **protected** (activities allowed unless prohibited) or **village forests** (reserved forest assigned to a village community). Each forest division is run by a **working plan**, normally written for **10 years** under the **National Working Plan Code, 2023**, which replaced the 2014 code. The governing principle is **sustained yield**: remove no more than the forest grows."
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Silvicultural systems and yield terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "How the crop is removed and renewed",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Clear felling",
+              "Whole crop felled at once; regenerated artificially",
+              "Teak and eucalyptus plantations"
+            ],
+            [
+              "Shelterwood (uniform)",
+              "Mature crop removed in two or more fellings; seedlings grow under the shelter of remaining trees",
+              "Sal, chir pine, deodar"
+            ],
+            [
+              "Selection",
+              "Scattered mature trees removed over the whole area; uneven-aged forest results",
+              "Evergreen and hill forests; protects soil"
+            ],
+            [
+              "Coppice",
+              "Crop renewed from stump shoots",
+              "Sal, eucalyptus, fuelwood crops"
+            ],
+            [
+              "Coppice with standards",
+              "Coppice below, with selected seed-origin trees kept for larger timber",
+              "Village fuel and small timber"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Rotation",
+              "definition": "The planned number of years between regeneration of a crop and its final felling."
+            },
+            {
+              "term": "Mean annual increment (MAI)",
+              "definition": "Total volume of a stand divided by its age."
+            },
+            {
+              "term": "Current annual increment (CAI)",
+              "definition": "Volume added in one particular year."
+            },
+            {
+              "term": "Pollarding and lopping",
+              "definition": "Cutting the stem at a height (pollarding) or the branches (lopping) for fodder and fuel while the tree stands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jfm",
+      "title": "Joint Forest Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Joint Forest Management (JFM)** is a partnership in which the State forest department and a village committee jointly protect and regenerate (mostly degraded) forest, and the community receives usufructs: grass, fuelwood, non-timber produce and a share of timber revenue. Ownership of the land stays with the State."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "**Arabari**, West Bengal (early 1970s, forester A. K. Banerjee), where villagers protecting sal coppice got 25% of the revenue; **Sukhomajri**, Haryana, linked watershed protection to water sharing."
+            },
+            {
+              "label": "Policy base",
+              "text": "**National Forest Policy, 1988** called for people's involvement; the circular of **1 June 1990** asked States to adopt JFM; guidelines were revised in 2000 and 2002."
+            },
+            {
+              "label": "Institution",
+              "text": "The **Joint Forest Management Committee (JFMC)**, called Van Suraksha Samiti or Forest Protection Committee in some States; a micro-plan guides its work."
+            },
+            {
+              "label": "Funding",
+              "text": "National Afforestation Programme, now merged with the **National Mission for a Green India**; compensatory afforestation funds; externally aided projects."
+            },
+            {
+              "label": "Older community models",
+              "text": "**Van Panchayats** of Uttarakhand, dating from 1931, manage village forests under their own rules."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jfmc",
+              "claim": "Joint Forest Management Committees in India",
+              "value": "About 1.18 lakh committees",
+              "as_of": "2019-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fra",
+      "title": "Forest Rights Act, 2006 and minor forest produce",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who",
+              "text": "**Forest-dwelling Scheduled Tribes** and **other traditional forest dwellers** (OTFDs); OTFDs must show **three generations (75 years)** of residence before **13 December 2005**."
+            },
+            {
+              "label": "Individual rights",
+              "text": "Title to forest land under occupation, up to **4 hectares**; heritable but not transferable."
+            },
+            {
+              "label": "Community rights",
+              "text": "Grazing, fishing, collection and sale of **minor forest produce**, and the right to protect and manage a **community forest resource**."
+            },
+            {
+              "label": "Process",
+              "text": "**Gram Sabha** receives and verifies claims; Sub-Divisional and District Level Committees decide. Nodal ministry: **Ministry of Tribal Affairs**."
+            },
+            {
+              "label": "PESA, 1996",
+              "text": "Gives Gram Sabhas in Fifth Schedule areas ownership of minor forest produce."
+            },
+            {
+              "label": "Price support",
+              "text": "Minimum support price for minor forest produce since **2013-14**, implemented by **TRIFED**; **Van Dhan Vikas Kendras** (2018) add value through tribal self-help groups."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Joint Forest Management",
+            "definition": "Administrative arrangement: forest department shares management and produce with a village committee; State keeps ownership."
+          },
+          "b": {
+            "term": "Community forest rights",
+            "definition": "Statutory rights under the Forest Rights Act, 2006, vested in the Gram Sabha to use and manage its forest."
+          },
+          "difference": "JFM is a benefit-sharing programme by executive order; community rights are legal entitlements.",
+          "test": "'Circular of 1990' or 'JFMC' points to JFM; 'Gram Sabha', '2006' or 'title' points to the Act.",
+          "common_error": "Stating that JFM transfers ownership of forest land to the village, or that the Environment Ministry administers the Forest Rights Act."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NABARD supports forest-fringe livelihoods rather than forest administration: orchard-based **wadi** projects under its **Tribal Development Fund**, watershed projects, self-help groups processing forest produce, and refinance for farm forestry. It is also the **National Implementing Entity** for the Adaptation Fund and the National Adaptation Fund for Climate Change, and a **Direct Access Entity** of the Green Climate Fund, through which forest and coastal ecosystem projects are funded."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: rotation from MAI",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A teak plantation has standing volume per hectare of 150 cubic metres at 20 years, 240 at 30 years, 300 at 40 years and 340 at 50 years. At which of these ages is MAI highest, and what does that imply?",
+          "steps": [
+            "MAI = volume ÷ age.",
+            "20 years: 150 ÷ 20 = 7.5 cubic metres per ha per year.",
+            "30 years: 240 ÷ 30 = 8.0.",
+            "40 years: 300 ÷ 40 = 7.5.",
+            "50 years: 340 ÷ 50 = 6.8."
+          ],
+          "answer": "MAI peaks at 30 years (8.0 cubic metres/ha/year), so the rotation of maximum volume production is about 30 years."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "JFM circular was issued on: 1 June 1990 (distractors: 1988, 1980, 2006)."
+            },
+            {
+              "angle": "Birthplace of JFM: Arabari, West Bengal (distractors: Sukhomajri, Chipko villages, Bastar)."
+            },
+            {
+              "angle": "Maximum land under individual forest rights: 4 hectares (distractors: 2, 2.5, 5 hectares)."
+            },
+            {
+              "angle": "Nodal ministry for the Forest Rights Act: Tribal Affairs (distractor: Environment, Forest and Climate Change)."
+            },
+            {
+              "angle": "System that produces an uneven-aged forest: selection system (distractors: clear felling, coppice)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

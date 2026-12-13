@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-regeneration-nursery-practice",
+  "title": "Forest regeneration and nursery practice",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "7f7fd3ee-56d0-408c-b195-dccb14e2eeb0",
+    "microtopic_name": "Forest regeneration and nursery practice"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "L. S. Khanna, Principles and Practice of Silviculture",
+    "ICFRE and Forest Research Institute, Dehradun: nursery and plantation manuals",
+    "National Mission for a Green India: Mission Document"
+  ],
+  "one_line": "Forests are renewed naturally (seed, coppice, root suckers) or artificially (sowing, planting); nursery stock is raised in beds, polybags or root trainers, and 2 m × 2 m spacing needs 2,500 plants per hectare.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "What are the two kinds of forest regeneration?",
+      "answer": "Natural regeneration (from seed, coppice or root suckers) and artificial regeneration (by sowing or planting).",
+      "section_key": "regen"
+    },
+    {
+      "key": "coppice",
+      "prompt": "What is coppice?",
+      "answer": "Shoots arising from the stump of a felled tree; sal, teak and eucalyptus coppice well, most conifers do not.",
+      "section_key": "regen"
+    },
+    {
+      "key": "teak-stump",
+      "prompt": "What planting stock is standard for teak?",
+      "answer": "Stumps (root-shoot cuttings): seedlings cut to about 15–20 cm of root and 2–3 cm of shoot.",
+      "section_key": "nursery"
+    },
+    {
+      "key": "root-trainer",
+      "prompt": "Why are root trainers preferred to polybags?",
+      "answer": "Their ribs and open base prevent root coiling and air-prune the roots, giving a fibrous root system; they are reusable.",
+      "section_key": "nursery"
+    },
+    {
+      "key": "spacing",
+      "prompt": "How many plants per hectare at 2 m × 2 m spacing in a square layout?",
+      "answer": "10,000 ÷ (2 × 2) = 2,500 plants.",
+      "section_key": "example"
+    },
+    {
+      "key": "recalcitrant",
+      "prompt": "What is a recalcitrant seed? Give forestry examples.",
+      "answer": "A seed that cannot survive drying or cold storage and loses viability quickly: sal, neem, jackfruit.",
+      "section_key": "seed"
+    },
+    {
+      "key": "beating-up",
+      "prompt": "What is beating up?",
+      "answer": "Replacing dead plants (casualties) in a young plantation, usually in the first and second year.",
+      "section_key": "tending"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where regeneration fits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Regeneration** is the renewal of a forest crop. It decides the choice of silvicultural system (see the note on forest management and community forestry) and is the largest cost in any plantation or farm-forestry project that a bank appraises. Planting targets under the **National Mission for a Green India**, compensatory afforestation and agroforestry all depend on **quality planting material**, which is why nursery practice is examined."
+        }
+      ]
+    },
+    {
+      "key": "regen",
+      "title": "Natural and artificial regeneration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Source",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Natural: seed",
+              "Seed falling from mother trees",
+              "Needs seed years, a receptive seed bed and protection from fire and grazing"
+            ],
+            [
+              "Natural: coppice",
+              "Shoots from stumps",
+              "Fast early growth; sal, teak, eucalyptus, khair; most conifers do not coppice"
+            ],
+            [
+              "Natural: root suckers",
+              "Shoots from roots",
+              "Shisham (Dalbergia sissoo), tendu"
+            ],
+            [
+              "Artificial: direct sowing",
+              "Seed sown on site",
+              "Broadcast, line, patch or dibbling; cheap but uncertain"
+            ],
+            [
+              "Artificial: planting",
+              "Nursery-raised seedlings, stumps or cuttings",
+              "Costlier but reliable; standard for plantations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Assisted natural regeneration** protects and tends existing seedlings and rootstock in degraded forest and fills gaps by planting; it is cheaper than full planting and is the main method in Joint Forest Management areas."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Natural regeneration",
+            "definition": "Renewal of the crop by self-sown seed, coppice or root suckers, with tending."
+          },
+          "b": {
+            "term": "Artificial regeneration",
+            "definition": "Renewal by sowing seed or planting nursery stock; also called a plantation."
+          },
+          "difference": "Natural uses what the site produces; artificial brings in seed or plants.",
+          "test": "'Nursery', 'spacing' or 'pits' point to artificial; 'seed trees', 'coppice' or 'advance growth' point to natural.",
+          "common_error": "Classing coppice as artificial because the trees were felled by people."
+        }
+      ]
+    },
+    {
+      "key": "seed",
+      "title": "Seed and pre-treatment",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Orthodox seed",
+              "definition": "Can be dried to low moisture and stored cold for years: teak, acacias, pines, eucalyptus."
+            },
+            {
+              "term": "Recalcitrant seed",
+              "definition": "Dies if dried; must be sown within days or weeks: **sal, neem, jackfruit**."
+            },
+            {
+              "term": "Plus tree",
+              "definition": "A phenotypically superior tree selected as a seed or clone source."
+            },
+            {
+              "term": "Seed orchard",
+              "definition": "Plantation of selected clones or seedlings managed only for seed; **clonal** or **seedling** seed orchards."
+            },
+            {
+              "term": "Provenance",
+              "definition": "The geographic source of a seed lot; local or proven provenances grow best."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Treatment",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "Hot or boiling water soak",
+              "Hard-coated legumes: subabul, acacias"
+            ],
+            [
+              "Acid scarification (sulphuric acid)",
+              "Very hard seed coats"
+            ],
+            [
+              "Alternate wetting and drying",
+              "Teak fruits (drupes)"
+            ],
+            [
+              "Cold moist stratification",
+              "Temperate species with dormant embryos"
+            ],
+            [
+              "Cold-water soak for 24 hours",
+              "Many species, to hasten germination"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nursery",
+      "title": "Nursery practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Temporary and permanent nurseries",
+              "text": "A temporary (flying) nursery serves one planting site for a few years; a permanent nursery has assured water, fencing and structures."
+            },
+            {
+              "label": "Beds",
+              "text": "**Raised beds** where rainfall is high (drainage); **sunken beds** in dry areas (to hold water); a standard bed is about **10 m × 1 m**."
+            },
+            {
+              "label": "Pricking out",
+              "text": "Lifting young seedlings from the germination bed and transplanting them to containers or transplant beds."
+            },
+            {
+              "label": "Polybags",
+              "text": "Polythene bags filled with soil, sand and manure; cheap, but roots coil and bags are heavy to carry."
+            },
+            {
+              "label": "Root trainers",
+              "text": "Rigid, ribbed, tapering cells with an open base, kept on raised stands; roots are **air-pruned**, do not coil, and the potting medium is light."
+            },
+            {
+              "label": "Hardening",
+              "text": "Cutting water and shade for the last few weeks so plants survive field conditions."
+            },
+            {
+              "label": "Vegetative stock",
+              "text": "**Teak stumps** (15–20 cm root, 2–3 cm shoot); **poplar** entire transplants raised from cuttings; **clonal eucalyptus** and casuarina from rooted cuttings in mist chambers; bamboo from rhizomes, offsets and culm cuttings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tending",
+      "title": "Planting out and tending",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pits and spacing",
+              "text": "Pits of **30 cm × 30 cm × 30 cm** are common, larger on poor sites; spacing follows the purpose: about 2 m × 2 m for fuel and pulp, wider for timber and agroforestry."
+            },
+            {
+              "label": "Season",
+              "text": "Planting at the onset of the monsoon; stumps and bare-root stock go out first."
+            },
+            {
+              "label": "Beating up",
+              "text": "Replacement of casualties, normally budgeted at 10–20% of plants."
+            },
+            {
+              "label": "Weeding and cleaning",
+              "text": "Removing competing weeds and climbers in the first three years."
+            },
+            {
+              "label": "Thinning",
+              "text": "Removing some trees from an immature stand to give the rest growing space; it yields intermediate income."
+            },
+            {
+              "label": "Pruning",
+              "text": "Removing lower branches to produce knot-free timber."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: plants and nursery beds",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farm-forestry project will plant 4 ha of eucalyptus at 2 m × 2 m. Casualty replacement is budgeted at 15% and 20% of nursery plants are culled as unfit. How many seedlings must be raised?",
+          "steps": [
+            "Plants per ha = 10,000 ÷ (2 × 2) = 2,500.",
+            "For 4 ha = 2,500 × 4 = 10,000 plants.",
+            "Add 15% for beating up: 10,000 × 1.15 = 11,500 plantable seedlings.",
+            "Allow for 20% culling: 11,500 ÷ 0.80 = 14,375 seedlings."
+          ],
+          "answer": "About 14,400 seedlings must be raised to field-plant and maintain 10,000 trees."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Teak is usually planted as: stumps (distractors: branch cuttings, grafts, direct broadcast)."
+            },
+            {
+              "angle": "Plants per hectare at 3 m × 3 m: 1,111 (distractors: 3,333; 900; 2,500)."
+            },
+            {
+              "angle": "Recalcitrant seed among the following: sal (distractors: teak, subabul, chir pine)."
+            },
+            {
+              "angle": "Replacement of dead seedlings in a plantation: beating up (distractors: thinning, pricking out, cleaning)."
+            },
+            {
+              "angle": "Species regenerating by root suckers: shisham (distractors: chir pine, deodar)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
