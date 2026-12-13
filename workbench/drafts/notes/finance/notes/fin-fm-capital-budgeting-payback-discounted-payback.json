@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-capital-budgeting-payback-discounted-payback",
+  "title": "Capital budgeting: payback and discounted payback",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "1832335f-2c9e-460c-8d7b-fd2b80dc767f",
+    "microtopic_name": "Capital budgeting — payback and discounted payback"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "Payback period is the time taken to recover the initial outlay from cash inflows; discounted payback uses present values, so it is always longer. Both ignore cash flows after the cut-off.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is the payback period?",
+      "answer": "The time required for cumulative cash inflows to equal the initial investment.",
+      "section_key": "payback"
+    },
+    {
+      "key": "even",
+      "prompt": "How is payback computed when annual cash inflows are equal?",
+      "answer": "Initial investment divided by annual cash inflow.",
+      "section_key": "payback"
+    },
+    {
+      "key": "rule",
+      "prompt": "What is the payback decision rule?",
+      "answer": "Accept if the payback period is not longer than the maximum period set by management; among alternatives, prefer the shortest.",
+      "section_key": "payback"
+    },
+    {
+      "key": "dpb",
+      "prompt": "What is discounted payback?",
+      "answer": "The time for cumulative discounted cash inflows to equal the initial outlay.",
+      "section_key": "discounted"
+    },
+    {
+      "key": "longer",
+      "prompt": "Which is longer, simple or discounted payback?",
+      "answer": "Discounted payback, because discounting shrinks each inflow.",
+      "section_key": "discounted"
+    },
+    {
+      "key": "flaw",
+      "prompt": "What is the main weakness of both methods?",
+      "answer": "They ignore cash flows after the payback period, so they do not measure profitability.",
+      "section_key": "limits"
+    },
+    {
+      "key": "reciprocal",
+      "prompt": "What does the payback reciprocal approximate?",
+      "answer": "The IRR, when annual inflows are equal and the project's life is at least twice the payback period.",
+      "section_key": "payback"
+    }
+  ],
+  "sections": [
+    {
+      "key": "payback",
+      "title": "Simple payback",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **payback period** answers one question: how soon does the project return the money put into it? It is the oldest and still the most widely used screening tool, especially where liquidity is tight or the future beyond a few years is very uncertain."
+        },
+        {
+          "type": "formula",
+          "label": "Equal annual inflows",
+          "latex": "\\text{Payback} = \\frac{\\text{Initial investment}}{\\text{Annual cash inflow}}"
+        },
+        {
+          "type": "formula",
+          "label": "Unequal inflows",
+          "latex": "\\text{Payback} = A + \\frac{\\text{Unrecovered amount at end of year } A}{\\text{Cash inflow in year } A + 1}"
+        },
+        {
+          "type": "formula",
+          "label": "Payback reciprocal",
+          "latex": "\\frac{\\text{Annual cash inflow}}{\\text{Initial investment}} \\approx IRR"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash flow, not profit",
+              "text": "Use cash inflow after tax, that is, profit after tax plus depreciation."
+            },
+            {
+              "label": "Decision rule",
+              "text": "Accept if payback is within the **cut-off period** fixed by management. For mutually exclusive projects choose the shortest."
+            },
+            {
+              "label": "Within-year assumption",
+              "text": "Cash is assumed to arrive evenly through the year, which allows the fraction of a year."
+            },
+            {
+              "label": "Payback reciprocal",
+              "text": "A rough estimate of IRR when inflows are level and the life is long."
+            },
+            {
+              "label": "Bail-out payback",
+              "text": "Counts the salvage value at each date along with cumulative inflows; used for risky projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "discounted",
+      "title": "Discounted payback",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Discounted payback** repairs one flaw: it discounts each inflow at the cost of capital before adding them up. It is the time at which the project's cumulative NPV turns from negative to zero. If a project has a discounted payback within its life, its NPV is positive."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine costs ₹1,00,000 and yields cash inflows of ₹40,000, ₹50,000 and ₹40,000 in years 1 to 3. The cost of capital is 10%. Find the simple and discounted payback periods.",
+          "steps": [
+            "Simple: cumulative inflows are ₹40,000 after year 1 and ₹90,000 after year 2. Unrecovered = ₹10,000.",
+            "Year 3 inflow = ₹40,000. Payback = 2 + 10,000 ÷ 40,000 = 2.25 years.",
+            "Discounted inflows at 10%: 36,364; 41,322; 30,053.",
+            "Cumulative discounted: ₹36,364 after year 1; ₹77,686 after year 2. Unrecovered = ₹22,314.",
+            "Discounted payback = 2 + 22,314 ÷ 30,053 = 2.74 years.",
+            "Total discounted inflow (₹1,07,739) exceeds the outlay, so NPV is positive (₹7,739)."
+          ],
+          "answer": "Simple payback 2.25 years; discounted payback 2.74 years."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Merits and limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Simple payback",
+            "Discounted payback"
+          ],
+          "rows": [
+            [
+              "Time value of money",
+              "Ignored",
+              "Recognised"
+            ],
+            [
+              "Cash flows after the cut-off",
+              "Ignored",
+              "Ignored"
+            ],
+            [
+              "Measures",
+              "Liquidity and, roughly, risk",
+              "Liquidity, with time value"
+            ],
+            [
+              "Cut-off period",
+              "Arbitrary",
+              "Arbitrary"
+            ],
+            [
+              "Link to wealth",
+              "None",
+              "Partial: recovery within life implies positive NPV"
+            ],
+            [
+              "Ease",
+              "Very simple",
+              "Needs the cost of capital"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Merits",
+              "text": "Simple to compute and explain; favours projects that return cash early, which suits firms short of funds or facing rapid technological change; a crude guard against risk, since distant cash flows are the least certain."
+            },
+            {
+              "label": "Limits",
+              "text": "It is a measure of capital **recovery**, not **profitability**. A project that pays back in two years and then stops ranks above one that pays back in three and earns for ten more."
+            },
+            {
+              "label": "Timing within the period",
+              "text": "Simple payback treats ₹90,000 in year 1 and ₹10,000 in year 2 the same as the reverse."
+            },
+            {
+              "label": "Use in practice",
+              "text": "As a first screen or a constraint alongside NPV, not as the sole criterion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "arr",
+      "title": "A related non-DCF method",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Accounting rate of return",
+          "latex": "ARR = \\frac{\\text{Average annual profit after tax}}{\\text{Average (or initial) investment}} \\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **accounting rate of return** uses accounting profit, not cash flow, and also ignores the time value of money. Average investment is usually (initial cost + salvage value) ÷ 2. It is compared with a target rate. Its only advantage is that it uses figures already in the accounts."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Payback period",
+            "definition": "Time to recover the outlay from undiscounted cash inflows."
+          },
+          "b": {
+            "term": "Discounted payback",
+            "definition": "Time to recover the outlay from cash inflows discounted at the cost of capital."
+          },
+          "difference": "Discounting makes the second longer and consistent with the time value of money.",
+          "test": "If a discount rate is supplied and the question asks 'how long', it wants discounted payback.",
+          "common_error": "Using profit after depreciation instead of cash inflow to compute payback."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a project have a payback but no discounted payback?",
+              "a": "Yes. If total discounted inflows are less than the outlay, the project never recovers its cost in present value terms: its NPV is negative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Payback for an outlay of ₹2,00,000 and level inflows of ₹50,000: 4 years."
+            },
+            {
+              "angle": "Method that ignores cash flows after recovery of the investment: payback."
+            },
+            {
+              "angle": "Relationship: discounted payback is longer than simple payback."
+            },
+            {
+              "angle": "Payback primarily measures: liquidity, not profitability."
+            },
+            {
+              "angle": "Reciprocal of payback approximates: the IRR."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

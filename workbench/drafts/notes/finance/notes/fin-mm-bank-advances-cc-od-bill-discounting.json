@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-bank-advances-cc-od-bill-discounting",
+  "title": "Bank advances: cash credit, overdraft and bill discounting",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "177b68be-4bce-4c12-bc99-f7fabcbc1de6",
+    "microtopic_name": "Bank advances — cash credit, overdraft, bill discounting"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Guidelines on Loan System for Delivery of Bank Credit, 5 December 2018",
+    "Reports of the Tandon Committee (1975) and the Nayak Committee (1992) on working capital finance",
+    "Indian Institute of Banking and Finance, Principles and Practices of Banking"
+  ],
+  "one_line": "Cash credit is a running limit against stocks and debtors, overdraft a running limit on a current account, bill discounting an advance against trade bills; large borrowers take 60% as a loan.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cc",
+      "prompt": "What is a cash credit facility?",
+      "answer": "A running account limit against hypothecation or pledge of stocks and book debts; interest is charged only on the amount drawn.",
+      "section_key": "forms"
+    },
+    {
+      "key": "od",
+      "prompt": "What is an overdraft?",
+      "answer": "Permission to overdraw a current account up to a limit, usually against fixed deposits, securities or as clean credit.",
+      "section_key": "forms"
+    },
+    {
+      "key": "bill",
+      "prompt": "What is bill discounting?",
+      "answer": "The bank pays the seller the bill amount less discount before the due date and collects from the buyer at maturity.",
+      "section_key": "forms"
+    },
+    {
+      "key": "dp",
+      "prompt": "How is drawing power computed?",
+      "answer": "Value of paid stock and eligible debtors less the stipulated margins, capped at the sanctioned limit.",
+      "section_key": "dp"
+    },
+    {
+      "key": "loan60",
+      "prompt": "What minimum loan component applies to large working capital borrowers?",
+      "answer": "60% of the sanctioned fund-based limit, for borrowers with limits of ₹150 crore and above, from 1 July 2019.",
+      "section_key": "loan"
+    },
+    {
+      "key": "nayak",
+      "prompt": "What does the Nayak Committee turnover method prescribe?",
+      "answer": "Working capital need at 25% of projected turnover: 20% as bank finance and 5% as the borrower's margin.",
+      "section_key": "assess"
+    },
+    {
+      "key": "hypo",
+      "prompt": "How does hypothecation differ from pledge?",
+      "answer": "In hypothecation the borrower keeps possession of the goods; in pledge the bank holds them.",
+      "section_key": "forms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "forms",
+      "title": "The three forms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Cash credit",
+            "Overdraft",
+            "Bill discounting"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Running account with a limit",
+              "Running account on a current account",
+              "Advance against a specific trade bill"
+            ],
+            [
+              "Security",
+              "Hypothecation or pledge of stock; book debts",
+              "Fixed deposits, shares, insurance policies, or unsecured (clean)",
+              "The bill itself, drawn on the buyer"
+            ],
+            [
+              "Purpose",
+              "Working capital of traders and manufacturers",
+              "Temporary mismatches",
+              "Financing credit sales"
+            ],
+            [
+              "Interest",
+              "On the daily outstanding balance",
+              "On the daily outstanding balance",
+              "Discount deducted upfront for the unexpired period"
+            ],
+            [
+              "Repayment",
+              "Repayable on demand; renewed yearly",
+              "On demand",
+              "Self-liquidating when the buyer pays"
+            ],
+            [
+              "Monitoring",
+              "Monthly stock statements; drawing power",
+              "Value of the security",
+              "Each bill's due date"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hypothecation",
+              "definition": "A charge on movable goods that stay in the borrower's **possession**."
+            },
+            {
+              "term": "Pledge",
+              "definition": "Goods are delivered to the bank's possession as security; a bailment under the Contract Act."
+            },
+            {
+              "term": "Mortgage",
+              "definition": "A charge on immovable property."
+            },
+            {
+              "term": "Lien",
+              "definition": "The right to retain goods or securities until dues are paid."
+            },
+            {
+              "term": "Assignment",
+              "definition": "Transfer of a right or actionable claim, such as book debts or a life policy."
+            },
+            {
+              "term": "Bill purchase",
+              "definition": "Used for demand bills; 'discounting' is used for usance bills payable after a period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dp",
+      "title": "Drawing power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sanctioned limit is the ceiling. What the borrower may actually draw at any time is the **drawing power (DP)**, recomputed from the periodic stock statement. Stocks bought on credit are not the borrower's own money at stake, so trade creditors are deducted first."
+        },
+        {
+          "type": "formula",
+          "label": "Drawing power",
+          "latex": "DP = (\\text{Stock} - \\text{Creditors}) \\times (1 - m_s) + \\text{Eligible debtors} \\times (1 - m_d)"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm has a cash credit limit of ₹60 lakh. Its stock statement shows stock of ₹80 lakh, trade creditors of ₹20 lakh and debtors of ₹50 lakh, of which ₹10 lakh are older than 90 days. Margins are 25% on stock and 40% on debtors. How much can it draw?",
+          "steps": [
+            "Paid stock = 80 − 20 = ₹60 lakh. Advance value = 60 × (1 − 0.25) = ₹45 lakh.",
+            "Eligible debtors (up to 90 days) = 50 − 10 = ₹40 lakh. Advance value = 40 × (1 − 0.40) = ₹24 lakh.",
+            "Drawing power = 45 + 24 = ₹69 lakh.",
+            "The sanctioned limit is ₹60 lakh, which is lower, so the firm can draw ₹60 lakh.",
+            "If stock fell to ₹50 lakh, DP would be 30 × 0.75 + 24 = ₹46.5 lakh and drawings would have to come down."
+          ],
+          "answer": "₹60 lakh: the lower of drawing power (₹69 lakh) and the limit."
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Assessing the limit",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Turnover method (Nayak Committee)",
+              "For limits up to ₹5 crore: working capital requirement = 25% of projected annual turnover; bank finance 20%; borrower's margin 5%"
+            ],
+            [
+              "Tandon Committee, first method",
+              "Maximum permissible bank finance = 75% of (current assets − current liabilities other than bank borrowing)"
+            ],
+            [
+              "Tandon Committee, second method",
+              "MPBF = 75% of current assets − current liabilities other than bank borrowing; implies a current ratio of 1.33"
+            ],
+            [
+              "Cash budget method",
+              "For seasonal and contract businesses: finance the peak cash deficit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Banks are now free to choose their own assessment method under board-approved policies; the committee methods remain the reference for examinations and for small borrowers."
+        }
+      ]
+    },
+    {
+      "key": "loan",
+      "title": "The loan system for large borrowers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cash credit puts the burden of cash management on the bank: the borrower draws and repays at will, and the bank must keep funds ready. To instil discipline RBI issued the **loan system for delivery of bank credit** in **December 2018**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who",
+              "text": "Borrowers with aggregate fund-based working capital limits of **₹150 crore and above** from the banking system."
+            },
+            {
+              "label": "Loan component",
+              "text": "A **working capital loan** of at least **40%** of the sanctioned limit from 1 April 2019 and **60%** from 1 July 2019. Drawings up to that share must be as a loan; only the balance can be cash credit."
+            },
+            {
+              "label": "Tenor",
+              "text": "The loan has a fixed tenor of not less than **seven days**, set by the bank with the borrower."
+            },
+            {
+              "label": "Capital on undrawn limits",
+              "text": "The undrawn part of a cash credit or overdraft limit of such borrowers attracts a **credit conversion factor of 20%**, so unused limits cost the bank capital."
+            },
+            {
+              "label": "Bills",
+              "text": "Bill finance and export credit are outside the computation."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "loan-component",
+              "claim": "Minimum loan component in working capital limits of ₹150 crore and above",
+              "value": "60% of the sanctioned fund-based limit",
+              "as_of": "2019-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cash credit",
+            "definition": "Running limit against stocks and debtors; drawings governed by drawing power."
+          },
+          "b": {
+            "term": "Overdraft",
+            "definition": "Running limit on a current account against deposits or securities, or unsecured."
+          },
+          "difference": "Cash credit is tied to trading stock and receivables; overdraft is not.",
+          "test": "Stock statements and drawing power mean cash credit; a limit against a fixed deposit means overdraft.",
+          "common_error": "Computing drawing power on total stock without deducting creditors and margin."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Facility secured by hypothecation of stocks with drawings linked to stock statements: cash credit."
+            },
+            {
+              "angle": "Charge in which the borrower retains possession of goods: hypothecation."
+            },
+            {
+              "angle": "Bank finance under the Nayak turnover method: 20% of projected turnover."
+            },
+            {
+              "angle": "Minimum loan component for working capital limits of ₹150 crore and above: 60%."
+            },
+            {
+              "angle": "Self-liquidating advance against trade receivables: bill discounting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

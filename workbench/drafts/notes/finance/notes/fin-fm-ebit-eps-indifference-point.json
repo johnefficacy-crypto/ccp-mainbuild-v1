@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-ebit-eps-indifference-point",
+  "title": "EBIT-EPS analysis and the financial indifference point",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "8452a0fa-bdaf-4952-934c-47538fb82a5d",
+    "microtopic_name": "EBIT–EPS analysis and financial indifference point"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "The indifference point is the EBIT at which two financing plans give the same EPS; above it the plan with more debt gives higher EPS, below it the plan with more equity does.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "eps",
+      "prompt": "How is EPS computed in EBIT-EPS analysis?",
+      "answer": "[(EBIT − interest) × (1 − tax rate) − preference dividend] ÷ number of equity shares.",
+      "section_key": "eps"
+    },
+    {
+      "key": "indiff",
+      "prompt": "What is the indifference point?",
+      "answer": "The level of EBIT at which EPS is the same under two alternative financing plans.",
+      "section_key": "indiff"
+    },
+    {
+      "key": "above",
+      "prompt": "Which plan is better if expected EBIT is above the indifference point?",
+      "answer": "The plan with more debt (higher financial leverage).",
+      "section_key": "indiff"
+    },
+    {
+      "key": "below",
+      "prompt": "Which plan is better if expected EBIT is below the indifference point?",
+      "answer": "The plan with more equity.",
+      "section_key": "indiff"
+    },
+    {
+      "key": "fbep",
+      "prompt": "What is the financial break-even point?",
+      "answer": "The EBIT at which EPS is zero: interest plus preference dividend grossed up for tax.",
+      "section_key": "eps"
+    },
+    {
+      "key": "limit",
+      "prompt": "What does EBIT-EPS analysis ignore?",
+      "answer": "Risk: higher debt raises the variability of EPS and the chance of financial distress.",
+      "section_key": "limits"
+    },
+    {
+      "key": "tax",
+      "prompt": "Does the tax rate change the indifference EBIT between a debt plan and an equity plan?",
+      "answer": "No, when neither plan has preference shares; (1 − t) cancels on both sides.",
+      "section_key": "indiff"
+    }
+  ],
+  "sections": [
+    {
+      "key": "eps",
+      "title": "The tool",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**EBIT-EPS analysis** compares ways of financing a given investment by their effect on **earnings per share** at different levels of operating profit. It shows the working of financial leverage: fixed-cost funds magnify EPS when EBIT is high and depress it when EBIT is low."
+        },
+        {
+          "type": "formula",
+          "label": "Earnings per share",
+          "latex": "EPS = \\frac{(EBIT - I)(1 - t) - PD}{N}"
+        },
+        {
+          "type": "formula",
+          "label": "Financial break-even point",
+          "latex": "EBIT = I + \\frac{PD}{1 - t}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "I",
+              "text": "Interest on debt under the plan."
+            },
+            {
+              "label": "PD",
+              "text": "Preference dividend. It is paid out of after-tax profit, so it is divided by (1 − t) to express it before tax."
+            },
+            {
+              "label": "N",
+              "text": "Number of equity shares outstanding under the plan."
+            },
+            {
+              "label": "Financial break-even",
+              "text": "Below this EBIT the plan gives a negative EPS. An all-equity plan has a financial break-even of zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indiff",
+      "title": "The indifference point",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Indifference EBIT between plans 1 and 2",
+          "latex": "\\frac{(EBIT - I_1)(1 - t) - PD_1}{N_1} = \\frac{(EBIT - I_2)(1 - t) - PD_2}{N_2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Plotted on a chart with EBIT on the x-axis and EPS on the y-axis, each plan is a straight line. The debt plan starts lower (it must cover interest first) but rises more steeply because it has fewer shares. The lines cross at the **indifference point**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Expected EBIT",
+            "Better plan",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Above the indifference point",
+              "More debt",
+              "Return on investment exceeds the cost of debt; the surplus goes to fewer shares"
+            ],
+            [
+              "Equal to it",
+              "Either",
+              "EPS is identical"
+            ],
+            [
+              "Below it",
+              "More equity",
+              "Fixed interest eats a larger share of a small profit"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company with 1,00,000 equity shares needs ₹10 lakh for expansion. Plan A: issue 1,00,000 new shares at ₹10. Plan B: borrow ₹10 lakh at 10%. The tax rate is 30%. Find the indifference EBIT, the EPS there, and the EPS under each plan if EBIT is ₹4,00,000.",
+          "steps": [
+            "Plan A: no interest; shares = 2,00,000. Plan B: interest = ₹1,00,000; shares = 1,00,000.",
+            "Set EPS equal: EBIT × 0.7 ÷ 2,00,000 = (EBIT − 1,00,000) × 0.7 ÷ 1,00,000.",
+            "EBIT = 2 × (EBIT − 1,00,000), so EBIT = ₹2,00,000.",
+            "EPS at that EBIT: Plan A = 2,00,000 × 0.7 ÷ 2,00,000 = ₹0.70; Plan B = 1,00,000 × 0.7 ÷ 1,00,000 = ₹0.70.",
+            "At EBIT ₹4,00,000: Plan A = 4,00,000 × 0.7 ÷ 2,00,000 = ₹1.40; Plan B = 3,00,000 × 0.7 ÷ 1,00,000 = ₹2.10.",
+            "Expected EBIT is above the indifference point, so the debt plan gives the higher EPS."
+          ],
+          "answer": "Indifference EBIT ₹2,00,000 (EPS ₹0.70); at EBIT ₹4,00,000, EPS is ₹1.40 under equity and ₹2.10 under debt."
+        }
+      ]
+    },
+    {
+      "key": "short",
+      "title": "A shortcut and a check",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Debt plan versus all-equity plan, no preference shares",
+          "latex": "EBIT^{*} = \\frac{I \\times N_E}{N_E - N_D}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shortcut",
+              "text": "N_E is the number of shares under the equity plan and N_D under the debt plan. In the example: 1,00,000 × 2,00,000 ÷ (2,00,000 − 1,00,000) = ₹2,00,000."
+            },
+            {
+              "label": "Meaning",
+              "text": "At the indifference point the return on total capital employed equals the interest rate on debt. Check: ₹2,00,000 on capital of ₹20 lakh is 10%."
+            },
+            {
+              "label": "Tax",
+              "text": "With only debt and equity, (1 − t) cancels, so the tax rate does not move the indifference point. It does when preference shares are involved."
+            },
+            {
+              "label": "Uncommitted EPS",
+              "text": "Some analysts deduct sinking fund payments as well, to compare earnings actually available to shareholders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "It maximises EPS, not share price. More debt raises EPS but also its variability; if the market applies a lower P/E to riskier earnings, the price may fall."
+            },
+            {
+              "text": "It says nothing about the firm's capacity to service debt. Cash flow coverage must be checked separately."
+            },
+            {
+              "text": "It assumes EBIT is unaffected by the financing choice."
+            },
+            {
+              "text": "It is a single-period comparison at assumed EBIT levels; the probability of EBIT falling below the indifference point matters."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Indifference point",
+            "definition": "EBIT at which two financing plans yield equal EPS."
+          },
+          "b": {
+            "term": "Financial break-even point",
+            "definition": "EBIT at which a plan's EPS is zero: just enough to cover interest and preference dividend."
+          },
+          "difference": "Indifference compares two plans; financial break-even is for one plan.",
+          "test": "'Same EPS under both alternatives' means indifference; 'EPS equals zero' means financial break-even.",
+          "common_error": "Choosing the debt plan whenever EBIT is positive. It wins only above the indifference EBIT."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the plan with the highest EPS always the best?",
+              "a": "No. The aim is to maximise shareholder wealth. A plan with slightly lower EPS but much lower risk can give a higher share price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EBIT level at which two plans give equal EPS: indifference point."
+            },
+            {
+              "angle": "Preferred plan when expected EBIT exceeds the indifference level: debt financing."
+            },
+            {
+              "angle": "Financial break-even EBIT for a plan with interest ₹50,000 and no preference capital: ₹50,000."
+            },
+            {
+              "angle": "EPS formula numerator: (EBIT − interest)(1 − t) − preference dividend."
+            },
+            {
+              "angle": "Main limitation of EBIT-EPS analysis: it ignores financial risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-capital-structure-theories",
+  "title": "Capital structure theories: NI, NOI, traditional and MM",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "d070faa7-ae0a-4c14-9eef-f7fea9d26c43",
+    "microtopic_name": "Capital structure theories — NI, NOI, traditional and MM"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice",
+    "Modigliani and Miller, American Economic Review, 1958 and 1963"
+  ],
+  "one_line": "The NI approach says debt raises firm value, NOI and MM (no tax) say capital structure is irrelevant, the traditional view finds an optimal mix, and MM with tax adds the tax shield on debt.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ni",
+      "prompt": "What does the Net Income approach conclude?",
+      "answer": "More debt lowers the overall cost of capital and raises firm value; the optimal structure is maximum debt.",
+      "section_key": "four"
+    },
+    {
+      "key": "noi",
+      "prompt": "What does the Net Operating Income approach conclude?",
+      "answer": "Overall cost of capital and firm value are constant whatever the debt-equity mix; there is no optimal structure.",
+      "section_key": "four"
+    },
+    {
+      "key": "traditional",
+      "prompt": "What does the traditional approach say?",
+      "answer": "A judicious mix of debt and equity minimises the overall cost of capital; an optimal structure exists.",
+      "section_key": "four"
+    },
+    {
+      "key": "mm1",
+      "prompt": "State MM Proposition I without taxes.",
+      "answer": "The value of a levered firm equals the value of an unlevered firm in the same risk class.",
+      "section_key": "mm"
+    },
+    {
+      "key": "mm2",
+      "prompt": "State MM Proposition II without taxes.",
+      "answer": "Cost of equity rises linearly with the debt-equity ratio: Ke = Ko + (Ko − Kd) × D/E.",
+      "section_key": "mm"
+    },
+    {
+      "key": "mm-tax",
+      "prompt": "What is the value of a levered firm under MM with corporate tax?",
+      "answer": "Value of the unlevered firm plus the tax rate times debt.",
+      "section_key": "mm"
+    },
+    {
+      "key": "arbitrage",
+      "prompt": "What process supports MM's irrelevance result?",
+      "answer": "Arbitrage through home-made (personal) leverage by investors.",
+      "section_key": "mm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "question",
+      "title": "The question",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Does the mix of debt and equity affect the **value of the firm** and its **overall cost of capital (Ko)**? Debt is cheaper than equity, but more debt makes equity riskier. The theories differ on whether the second effect cancels the first. All assume, to start with, only two sources (perpetual debt and equity), no taxes, 100% payout, constant operating income and constant business risk."
+        },
+        {
+          "type": "formula",
+          "label": "Value and overall cost of capital",
+          "latex": "V = E + D, \\qquad K_o = \\frac{EBIT}{V} = K_e \\frac{E}{V} + K_d \\frac{D}{V}"
+        }
+      ]
+    },
+    {
+      "key": "four",
+      "title": "The four views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Cost of debt (Kd)",
+            "Cost of equity (Ke)",
+            "Overall cost (Ko)",
+            "Optimal structure"
+          ],
+          "rows": [
+            [
+              "Net Income (Durand)",
+              "Constant",
+              "Constant",
+              "Falls as debt rises",
+              "Maximum debt"
+            ],
+            [
+              "Net Operating Income (Durand)",
+              "Constant",
+              "Rises linearly with leverage",
+              "Constant",
+              "None: every mix is as good"
+            ],
+            [
+              "Traditional",
+              "Constant, then rises at high debt",
+              "Rises slowly, then sharply",
+              "U-shaped: falls, flattens, rises",
+              "At the lowest point of Ko"
+            ],
+            [
+              "MM without tax (1958)",
+              "Constant",
+              "Rises linearly with leverage",
+              "Constant",
+              "None"
+            ],
+            [
+              "MM with corporate tax (1963)",
+              "Constant",
+              "Rises, but less steeply",
+              "Falls as debt rises",
+              "Maximum debt"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NI approach",
+              "text": "Value the equity first: E = net income ÷ Ke. Add debt. Cheaper debt replaces dearer equity, so V rises."
+            },
+            {
+              "label": "NOI approach",
+              "text": "Value the firm first: V = EBIT ÷ Ko. Subtract debt to get equity. The gain from cheap debt is exactly offset by a higher Ke."
+            },
+            {
+              "label": "Traditional approach",
+              "text": "A middle path. Moderate debt lowers Ko because Ke rises only a little; beyond a point financial risk pushes up both Ke and Kd."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mm",
+      "title": "Modigliani and Miller",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Proposition I, no tax",
+          "latex": "V_L = V_U = \\frac{EBIT}{K_o}"
+        },
+        {
+          "type": "formula",
+          "label": "Proposition II, no tax",
+          "latex": "K_e = K_o + (K_o - K_d) \\frac{D}{E}"
+        },
+        {
+          "type": "formula",
+          "label": "With corporate tax",
+          "latex": "V_L = V_U + tD, \\qquad K_e = K_o + (K_o - K_d)(1 - t) \\frac{D}{E}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assumptions",
+              "text": "Perfect capital markets, no transaction costs, investors borrow at the same rate as firms, homogeneous risk classes, no taxes (in the 1958 paper), all earnings distributed."
+            },
+            {
+              "label": "Arbitrage",
+              "text": "If a levered firm were valued higher, investors would sell its shares, borrow on personal account (**home-made leverage**) and buy the unlevered firm's shares for the same income at lower outlay. Their trades equalise values."
+            },
+            {
+              "label": "Tax correction",
+              "text": "Interest is deductible, so debt creates a **tax shield** worth t × D. Taken alone this implies 100% debt."
+            },
+            {
+              "label": "What stops 100% debt",
+              "text": "Financial distress and bankruptcy costs, agency costs and loss of flexibility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "NI and NOI on the same data",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A firm earns EBIT of ₹2,00,000 and has ₹5,00,000 of 10% debt. (a) Under NI, with Ke = 16%, find V and Ko. (b) Under NOI, with Ko = 12.5%, find V and Ke. (c) Under MM with tax at 30%, if the unlevered value is ₹11,20,000, find the levered value.",
+          "steps": [
+            "Interest = 10% × 5,00,000 = ₹50,000. Net income to equity = 2,00,000 − 50,000 = ₹1,50,000.",
+            "(a) NI: E = 1,50,000 ÷ 0.16 = ₹9,37,500. V = 9,37,500 + 5,00,000 = ₹14,37,500. Ko = 2,00,000 ÷ 14,37,500 = 13.91%.",
+            "(b) NOI: V = 2,00,000 ÷ 0.125 = ₹16,00,000. E = 16,00,000 − 5,00,000 = ₹11,00,000. Ke = 1,50,000 ÷ 11,00,000 = 13.64%.",
+            "Check with Proposition II: Ke = 12.5 + (12.5 − 10) × 5 ÷ 11 = 13.64%.",
+            "(c) MM with tax: V_L = 11,20,000 + 0.30 × 5,00,000 = ₹12,70,000."
+          ],
+          "answer": "(a) V ₹14,37,500, Ko 13.91%; (b) V ₹16,00,000, Ke 13.64%; (c) V_L ₹12,70,000."
+        }
+      ]
+    },
+    {
+      "key": "later",
+      "title": "Later theories",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Trade-off theory",
+              "definition": "The firm balances the tax shield of debt against expected costs of financial distress; value peaks at a target debt ratio."
+            },
+            {
+              "term": "Pecking order (Myers and Majluf, 1984)",
+              "definition": "Firms prefer internal funds, then debt, and issue equity last, because managers know more than investors."
+            },
+            {
+              "term": "Agency theory (Jensen and Meckling, 1976)",
+              "definition": "Debt disciplines managers but creates conflicts between shareholders and lenders."
+            },
+            {
+              "term": "Signalling",
+              "definition": "Taking on debt signals managers' confidence in future cash flows."
+            },
+            {
+              "term": "Miller (1977)",
+              "definition": "Personal taxes on interest income can offset the corporate tax advantage of debt."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net Income approach",
+            "definition": "Ke and Kd constant; more debt lowers Ko and raises value."
+          },
+          "b": {
+            "term": "Net Operating Income approach",
+            "definition": "Ko constant; Ke rises with debt so value does not change."
+          },
+          "difference": "NI holds Ke fixed; NOI holds Ko fixed.",
+          "test": "If the data give Ke and ask for V, use NI; if they give Ko, use NOI.",
+          "common_error": "Saying MM always claims irrelevance. With corporate tax MM says debt adds value."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Approach under which capital structure is relevant and maximum debt is optimal: Net Income."
+            },
+            {
+              "angle": "Approach with constant overall cost of capital: NOI (and MM without tax)."
+            },
+            {
+              "angle": "MM value of a levered firm with tax: V_U + tD."
+            },
+            {
+              "angle": "Mechanism behind MM Proposition I: arbitrage and home-made leverage."
+            },
+            {
+              "angle": "Theory that ranks internal funds, then debt, then equity: pecking order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

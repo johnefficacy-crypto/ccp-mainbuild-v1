@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-risk-basel-norms-capital-adequacy",
+  "title": "Basel norms and capital adequacy",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Risk Management",
+    "topic_id": "1c222942-b446-4201-84fd-12282ab68771",
+    "microtopic_id": "e6ae56a5-8fb5-4dab-a838-59ac2c665fc0",
+    "microtopic_name": "Basel norms and capital adequacy"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Circular, Basel III Capital Regulations",
+    "Basel Committee on Banking Supervision, Basel III: A global regulatory framework (December 2010) and Basel III: Finalising post-crisis reforms (December 2017)",
+    "RBI circular on risk weights for consumer credit and bank credit to NBFCs, 16 November 2023"
+  ],
+  "one_line": "Under Basel III as applied by RBI, a bank must hold total capital of 9% of risk-weighted assets, including CET1 of 5.5%, plus a 2.5% capital conservation buffer: 11.5% in all.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "crar",
+      "prompt": "What is the minimum total capital ratio for Indian banks?",
+      "answer": "9% of risk-weighted assets, against the Basel minimum of 8%.",
+      "section_key": "ratios"
+    },
+    {
+      "key": "cet1",
+      "prompt": "What is the minimum CET1 ratio in India?",
+      "answer": "5.5% of risk-weighted assets, against the Basel minimum of 4.5%.",
+      "section_key": "ratios"
+    },
+    {
+      "key": "ccb",
+      "prompt": "What is the capital conservation buffer?",
+      "answer": "2.5% of risk-weighted assets in CET1, taking the total requirement to 11.5%.",
+      "section_key": "ratios"
+    },
+    {
+      "key": "pillars",
+      "prompt": "What are the three pillars of Basel II and III?",
+      "answer": "Minimum capital requirements, supervisory review, and market discipline through disclosure.",
+      "section_key": "history"
+    },
+    {
+      "key": "basel1",
+      "prompt": "When was Basel I issued and what did it require?",
+      "answer": "1988; capital of 8% of risk-weighted assets, for credit risk.",
+      "section_key": "history"
+    },
+    {
+      "key": "rwa-market",
+      "prompt": "How is a market or operational risk capital charge converted into RWA?",
+      "answer": "Multiply the capital charge by 12.5.",
+      "section_key": "rwa"
+    },
+    {
+      "key": "consumer",
+      "prompt": "What risk weight applies to unsecured consumer credit since November 2023?",
+      "answer": "125%, raised from 100%; credit card receivables of banks 150%.",
+      "section_key": "rwa"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "From Basel I to Basel III",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Basel Committee on Banking Supervision (BCBS)**, set up in 1974 and hosted by the Bank for International Settlements in Basel, sets non-binding standards that national regulators adopt. RBI is a member."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Accord",
+            "Issued",
+            "Core idea",
+            "India"
+          ],
+          "rows": [
+            [
+              "Basel I",
+              "1988",
+              "Capital of 8% of risk-weighted assets for credit risk; market risk added in 1996",
+              "Adopted from 1992 on the Narasimham Committee's advice; RBI set 9% from 2000"
+            ],
+            [
+              "Basel II",
+              "2004",
+              "Three pillars; risk weights by external rating; operational risk added",
+              "Standardised approaches fully in force by March 2009"
+            ],
+            [
+              "Basel III",
+              "2010",
+              "More and better capital, buffers, leverage ratio, liquidity ratios",
+              "Phased from 1 April 2013; last buffer tranche from 1 October 2021"
+            ],
+            [
+              "Basel III final reforms",
+              "2017",
+              "Revised standardised approaches; output floor of 72.5% on internal models",
+              "RBI drafts issued; implementation pending"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pillar 1",
+              "definition": "Minimum capital for credit, market and operational risk."
+            },
+            {
+              "term": "Pillar 2",
+              "definition": "Supervisory review: the bank's Internal Capital Adequacy Assessment Process (ICAAP) and the supervisor's evaluation of risks not covered in Pillar 1."
+            },
+            {
+              "term": "Pillar 3",
+              "definition": "Market discipline through public disclosures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratios",
+      "title": "The capital ratios",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Capital to risk-weighted assets ratio",
+          "latex": "CRAR = \\frac{\\text{Tier 1 capital} + \\text{Tier 2 capital}}{\\text{Credit RWA} + \\text{Market RWA} + \\text{Operational RWA}} \\times 100"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Requirement, % of RWA",
+            "BCBS",
+            "RBI"
+          ],
+          "rows": [
+            [
+              "Common Equity Tier 1 (CET1)",
+              "4.5",
+              "5.5"
+            ],
+            [
+              "Tier 1 (CET1 + Additional Tier 1)",
+              "6.0",
+              "7.0"
+            ],
+            [
+              "Total capital (Tier 1 + Tier 2)",
+              "8.0",
+              "9.0"
+            ],
+            [
+              "Capital conservation buffer (CCB), in CET1",
+              "2.5",
+              "2.5"
+            ],
+            [
+              "Total capital including CCB",
+              "10.5",
+              "11.5"
+            ],
+            [
+              "Countercyclical capital buffer",
+              "0 to 2.5",
+              "0 to 2.5; not activated so far"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "CET1",
+              "text": "Paid-up equity, share premium, statutory and free reserves, less deductions such as goodwill and deferred tax assets."
+            },
+            {
+              "label": "Additional Tier 1",
+              "text": "Perpetual non-cumulative preference shares and perpetual debt that can absorb losses while the bank is a going concern."
+            },
+            {
+              "label": "Tier 2",
+              "text": "Gone-concern capital: subordinated debt of at least five years, general provisions up to a limit."
+            },
+            {
+              "label": "Buffer bite",
+              "text": "A bank that dips into the CCB faces limits on dividends and bonuses."
+            },
+            {
+              "label": "D-SIBs and leverage",
+              "text": "Systemically important banks hold extra CET1, and all banks meet a leverage ratio. See the finance note on capital and leverage norms and D-SIBs."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "crar-min",
+              "claim": "Minimum total capital including the capital conservation buffer",
+              "value": "11.5% of risk-weighted assets",
+              "as_of": "2021-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ccyb",
+              "claim": "Countercyclical capital buffer in India",
+              "value": "Not activated",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rwa",
+      "title": "Risk-weighted assets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exposure",
+            "Risk weight under the standardised approach"
+          ],
+          "rows": [
+            [
+              "Cash; claims on the Central Government and RBI",
+              "0%"
+            ],
+            [
+              "Claims on scheduled banks meeting capital norms",
+              "20%"
+            ],
+            [
+              "Corporates rated AAA / AA / A / BBB / BB and below",
+              "20% / 30% / 50% / 100% / 150%"
+            ],
+            [
+              "Unrated corporates",
+              "100% (higher for large unrated exposures)"
+            ],
+            [
+              "Housing loans to individuals",
+              "Lower weights linked to loan-to-value ratio"
+            ],
+            [
+              "Regulatory retail",
+              "75%"
+            ],
+            [
+              "Consumer credit (personal loans), excluding housing, education, vehicle and gold loans",
+              "125% since November 2023 (100% earlier)"
+            ],
+            [
+              "Credit card receivables of banks",
+              "150% (125% earlier)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit risk",
+              "text": "Indian banks use the **standardised approach** with ratings from accredited agencies."
+            },
+            {
+              "label": "Market risk",
+              "text": "Standardised method on the trading book; capital charge × 12.5 = RWA."
+            },
+            {
+              "label": "Operational risk",
+              "text": "Basic indicator approach: 15% of average positive gross income of the last three years; charge × 12.5 = RWA."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank has credit RWA of ₹8,000 crore, a market risk capital charge of ₹80 crore and an operational risk capital charge of ₹80 crore. Its CET1 is ₹850 crore, Additional Tier 1 ₹100 crore and Tier 2 ₹200 crore. Does it meet RBI's requirements?",
+          "steps": [
+            "Market RWA = 80 × 12.5 = ₹1,000 crore. Operational RWA = 80 × 12.5 = ₹1,000 crore.",
+            "Total RWA = 8,000 + 1,000 + 1,000 = ₹10,000 crore.",
+            "CET1 ratio = 850 ÷ 10,000 = 8.5%. Required with CCB = 5.5 + 2.5 = 8.0%. Met.",
+            "Tier 1 ratio = 950 ÷ 10,000 = 9.5%. Required with CCB = 9.5%. Just met.",
+            "CRAR = 1,150 ÷ 10,000 = 11.5%. Required = 11.5%. Just met."
+          ],
+          "answer": "Yes, with no headroom: CET1 8.5%, Tier 1 9.5%, CRAR 11.5%."
+        }
+      ]
+    },
+    {
+      "key": "liquidity",
+      "title": "The non-capital standards",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liquidity Coverage Ratio",
+              "text": "High-quality liquid assets at least **100%** of net cash outflows over a 30-day stress; in full force from 1 January 2019."
+            },
+            {
+              "label": "Net Stable Funding Ratio",
+              "text": "Available stable funding at least **100%** of required stable funding over one year; from 1 October 2021."
+            },
+            {
+              "label": "Coming changes",
+              "text": "RBI has moved towards an expected credit loss provisioning framework and revised standardised approaches for credit risk from 2027."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Capital conservation buffer",
+            "definition": "Fixed 2.5% CET1 buffer above the minimum, always required; breaching it restricts payouts."
+          },
+          "b": {
+            "term": "Countercyclical capital buffer",
+            "definition": "Variable 0-2.5% buffer switched on by the regulator when credit growth is excessive."
+          },
+          "difference": "CCB is permanent; the countercyclical buffer is turned on and off with the credit cycle.",
+          "test": "'Credit-to-GDP gap' or 'activated by RBI' points to the countercyclical buffer.",
+          "common_error": "Quoting 8% as India's minimum CRAR. RBI requires 9%, and 11.5% with the buffer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum CRAR under RBI's Basel III rules, excluding buffer: 9% (distractors: 8%, 10.5%, 11.5%)."
+            },
+            {
+              "angle": "Minimum CET1 in India: 5.5%."
+            },
+            {
+              "angle": "Capital conservation buffer: 2.5% of RWA."
+            },
+            {
+              "angle": "Pillar 2 of Basel: supervisory review."
+            },
+            {
+              "angle": "Multiplier converting a capital charge to RWA: 12.5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

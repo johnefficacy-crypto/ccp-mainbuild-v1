@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-fema-framework-master-directions",
+  "title": "FEMA framework and Master Directions",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "a3ea6cd9-eb80-4bf0-a4fd-3043d8749d00",
+    "microtopic_name": "FEMA framework and Master Directions"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999: Sections 3, 5, 6, 10, 11, 46 and 47",
+    "Foreign Exchange Management (Current Account Transactions) Rules, 2000",
+    "RBI Master Directions on foreign exchange (FED series), first issued 1 January 2016",
+    "RBI Master Direction, Liberalised Remittance Scheme"
+  ],
+  "one_line": "FEMA, 1999, in force from 1 June 2000, works through layers: the Act, Rules by the Central Government, Regulations by RBI, and directions to authorised persons, consolidated since January 2016 in Master Directions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When did FEMA come into force?",
+      "answer": "1 June 2000, replacing the Foreign Exchange Regulation Act, 1973.",
+      "section_key": "layers"
+    },
+    {
+      "key": "rules-regs",
+      "prompt": "Who makes Rules and who makes Regulations under FEMA?",
+      "answer": "The Central Government makes Rules (Section 46); RBI makes Regulations (Section 47).",
+      "section_key": "layers"
+    },
+    {
+      "key": "md",
+      "prompt": "Since when does RBI issue Master Directions?",
+      "answer": "1 January 2016; they replaced annual Master Circulars and are updated as rules change.",
+      "section_key": "layers"
+    },
+    {
+      "key": "s10",
+      "prompt": "Under which sections does RBI authorise and direct authorised persons?",
+      "answer": "Section 10 (authorisation) and Section 11 (directions).",
+      "section_key": "ap"
+    },
+    {
+      "key": "split",
+      "prompt": "How is the capital account divided between the Centre and RBI?",
+      "answer": "Since 15 October 2019 the Centre regulates non-debt instruments and RBI regulates debt instruments.",
+      "section_key": "layers"
+    },
+    {
+      "key": "lrs",
+      "prompt": "What is the Liberalised Remittance Scheme limit?",
+      "answer": "USD 250,000 per financial year for a resident individual.",
+      "section_key": "lrs"
+    },
+    {
+      "key": "adcat",
+      "prompt": "Who is an Authorised Dealer Category I?",
+      "answer": "A commercial bank authorised to handle all current and capital account transactions.",
+      "section_key": "ap"
+    }
+  ],
+  "sections": [
+    {
+      "key": "layers",
+      "title": "How FEMA is layered",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Foreign Exchange Management Act, 1999** replaced FERA, 1973 from **1 June 2000**. Its aim is to facilitate external trade and payments and to develop the foreign exchange market in an orderly way, not to conserve foreign exchange. The Act is short and is filled in by subordinate instruments. The financial-sector-acts notes take FEMA section by section; this note is about how the framework works in practice."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Made by",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Act",
+              "Parliament",
+              "Section 3 (dealing in foreign exchange), 5 (current account), 6 (capital account), 10-12 (authorised persons)"
+            ],
+            [
+              "Rules",
+              "Central Government, Section 46",
+              "Current Account Transactions Rules, 2000; Non-debt Instruments Rules, 2019; Overseas Investment Rules, 2022"
+            ],
+            [
+              "Regulations",
+              "RBI, Section 47",
+              "Debt Instruments Regulations, 2019; Export of Goods and Services Regulations; Borrowing and Lending Regulations, 2018"
+            ],
+            [
+              "Directions",
+              "RBI, Sections 10(4) and 11(1)",
+              "A.P. (DIR Series) circulars addressed to authorised persons"
+            ],
+            [
+              "Master Directions",
+              "RBI",
+              "One per subject, consolidating all directions; issued from 1 January 2016"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Current account",
+              "text": "Freely permitted, subject to reasonable restrictions by the Centre in consultation with RBI: Schedule I transactions are prohibited, Schedule II need government approval and Schedule III need RBI approval."
+            },
+            {
+              "label": "Capital account",
+              "text": "Permitted only as specified. The **Finance Act, 2015**, in force from **15 October 2019**, gave the Centre power over **non-debt instruments** and left **debt instruments** with RBI."
+            },
+            {
+              "label": "Master Directions",
+              "text": "Before 2016 RBI reissued Master Circulars every 1 July. A Master Direction is updated at once when a rule changes, so it is always current. FAQs explain them but have no legal force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ap",
+      "title": "Authorised persons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Who",
+            "What they may do"
+          ],
+          "rows": [
+            [
+              "Authorised Dealer Category I",
+              "Commercial banks, and some co-operative and state banks",
+              "All current and capital account transactions permitted under FEMA"
+            ],
+            [
+              "Authorised Dealer Category II",
+              "Upgraded full-fledged money changers, some co-operative banks, regional rural banks",
+              "Specified non-trade current account transactions such as travel, education and medical remittances"
+            ],
+            [
+              "Authorised Dealer Category III",
+              "Select financial institutions",
+              "Forex transactions incidental to their own business"
+            ],
+            [
+              "Full-fledged money changers",
+              "Authorised companies and the Department of Posts",
+              "Buy foreign currency from the public; sell for private and business travel"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Individuals deal in foreign exchange only through an authorised person. RBI supervises them and may revoke the authorisation; the bank at the counter is the first line of FEMA compliance, which is why most RBI directions are addressed to authorised dealers rather than to the public. Contraventions are investigated by the **Directorate of Enforcement**; most can be compounded by RBI."
+        }
+      ]
+    },
+    {
+      "key": "lrs",
+      "title": "The LRS as an example of the layers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scheme",
+              "text": "Under the **Liberalised Remittance Scheme** a resident individual, including a minor, may remit up to **USD 250,000 in a financial year** for any permitted current or capital account transaction or both."
+            },
+            {
+              "label": "Legal basis",
+              "text": "The current account limit sits in Schedule III of the 2000 Rules (Central Government); capital account purposes are permitted by RBI; operating instructions are in the LRS Master Direction."
+            },
+            {
+              "label": "Not allowed",
+              "text": "Remittances for prohibited items such as lottery tickets, margin trading abroad, or to countries identified as non-cooperative by the FATF."
+            },
+            {
+              "label": "Tax collected at source",
+              "text": "The authorised dealer collects income-tax at source on remittances above the threshold in the Income-tax Act; this is a tax rule, not a FEMA rule."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lrs-limit",
+              "claim": "LRS limit per resident individual per financial year",
+              "value": "USD 250,000",
+              "as_of": "2015-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "lrs-tcs",
+              "claim": "TCS threshold on LRS remittances",
+              "value": "₹10 lakh per financial year; 20% above it for purposes other than education and medical treatment",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance (Income-tax)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A resident individual remits USD 150,000 in June to buy US shares and wants to send USD 120,000 in January of the same financial year to buy a flat abroad. The second remittance is worth ₹1 crore. What does FEMA allow, and what TCS applies to the permitted amount if the ₹10 lakh threshold is already used?",
+          "steps": [
+            "LRS limit for the financial year = USD 250,000; used in June = USD 150,000.",
+            "Balance available = USD 100,000. The second remittance of USD 120,000 exceeds it by USD 20,000.",
+            "The excess needs RBI's prior approval, or must wait for the next financial year, or be sent by another family member within their own limit as a co-owner.",
+            "Permitted remittance of USD 100,000 is worth ₹1 crore × 100 ÷ 120 = ₹83.33 lakh.",
+            "TCS at 20% (investment purpose, threshold exhausted) = ₹16.67 lakh, adjustable against her income-tax liability."
+          ],
+          "answer": "USD 100,000 may go; USD 20,000 needs approval or the next year's limit; TCS about ₹16.67 lakh."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Rules versus Regulations",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FEMA Rules",
+            "definition": "Made by the Central Government under Section 46; cover current account and non-debt capital account."
+          },
+          "b": {
+            "term": "FEMA Regulations",
+            "definition": "Made by RBI under Section 47; cover debt instruments, exports, accounts and other matters."
+          },
+          "difference": "Rules come from the government; Regulations come from RBI.",
+          "test": "'Non-debt Instruments' are Rules; 'Debt Instruments' are Regulations.",
+          "common_error": "Citing a Master Direction or FAQ as the source of law. The Act, Rules and Regulations are; directions implement them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "FEMA came into force on: 1 June 2000."
+            },
+            {
+              "angle": "Authority that makes Rules under FEMA: Central Government (Regulations: RBI)."
+            },
+            {
+              "angle": "LRS limit: USD 250,000 per financial year."
+            },
+            {
+              "angle": "Master Directions were introduced from: 1 January 2016."
+            },
+            {
+              "angle": "Entities to which RBI's A.P. (DIR Series) circulars are addressed: authorised persons."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

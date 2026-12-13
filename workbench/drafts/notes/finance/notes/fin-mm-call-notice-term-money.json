@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-call-notice-term-money",
+  "title": "Call, notice and term money",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "8fa1dcd2-aabb-4340-b70a-c98ab28a6679",
+    "microtopic_name": "Call, notice and term money"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+    "RBI press release on revised market trading hours, June 2025",
+    "RBI Monetary Policy Statements (operating framework)"
+  ],
+  "one_line": "Call money is unsecured overnight borrowing among banks and primary dealers; notice money runs 2 to 14 days and term money 15 days to one year. The weighted average call rate is RBI's operating target.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "call",
+      "prompt": "What is the tenor of call money?",
+      "answer": "Overnight: one day.",
+      "section_key": "segments"
+    },
+    {
+      "key": "notice",
+      "prompt": "What is the tenor of notice money?",
+      "answer": "2 to 14 days.",
+      "section_key": "segments"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the tenor of term money?",
+      "answer": "15 days to one year.",
+      "section_key": "segments"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can participate in the call money market?",
+      "answer": "Scheduled commercial banks including small finance and payments banks, co-operative banks, regional rural banks and primary dealers, as both borrowers and lenders.",
+      "section_key": "who"
+    },
+    {
+      "key": "wacr",
+      "prompt": "What is the operating target of monetary policy?",
+      "answer": "The weighted average call rate (WACR), which RBI aligns with the policy repo rate.",
+      "section_key": "policy"
+    },
+    {
+      "key": "platform",
+      "prompt": "On which platform is call money traded?",
+      "answer": "NDS-Call, run by the Clearing Corporation of India group; other deals must be reported on it.",
+      "section_key": "who"
+    },
+    {
+      "key": "hours",
+      "prompt": "Until what time does the call money market trade since 1 July 2025?",
+      "answer": "7:00 pm, extended from 5:00 pm.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "segments",
+      "title": "The three segments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **call, notice and term money market** is the market for **unsecured** funds among banks and primary dealers. Banks use it to square daily mismatches and meet the cash reserve ratio. Because there is no collateral, access is limited to regulated institutions and borrowing is subject to prudential limits."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Tenor",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Call money",
+              "Overnight (1 day)",
+              "Repaid the next working day; the most active unsecured segment"
+            ],
+            [
+              "Notice money",
+              "2 to 14 days",
+              "Either side gives notice before repayment"
+            ],
+            [
+              "Term money",
+              "15 days to 1 year",
+              "Fixed tenor; thin market in India"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unsecured",
+              "text": "No collateral changes hands, unlike market repo and tri-party repo, which now carry most overnight volume."
+            },
+            {
+              "label": "Interest",
+              "text": "Market-determined, computed on an **Actual/365** basis and paid at maturity."
+            },
+            {
+              "label": "Benchmark",
+              "text": "FBIL's Overnight MIBOR is computed from call trades on NDS-Call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Participants, limits and platform",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Participant",
+            "Role",
+            "Prudential limit on call and notice borrowing"
+          ],
+          "rows": [
+            [
+              "Scheduled commercial banks (including small finance banks)",
+              "Borrow and lend",
+              "Board-approved internal limits, within the regulatory limits on inter-bank liabilities"
+            ],
+            [
+              "Payments banks, regional rural banks",
+              "Borrow and lend",
+              "Linked to capital funds"
+            ],
+            [
+              "Co-operative banks",
+              "Borrow and lend",
+              "A small percentage of aggregate deposits"
+            ],
+            [
+              "Primary dealers",
+              "Borrow and lend",
+              "Multiples of net owned funds on a fortnightly average basis"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who is out",
+              "text": "Mutual funds, insurance companies and financial institutions were **phased out** of the call market by **August 2005**; they lend through repo and tri-party repo instead."
+            },
+            {
+              "label": "Platform",
+              "text": "Deals are done on **NDS-Call**, an electronic order-matching screen, or over the counter. OTC deals must be reported on NDS-Call within the time RBI prescribes."
+            },
+            {
+              "label": "Trading hours",
+              "text": "From **1 July 2025** the call money market closes at **7:00 pm** (5:00 pm earlier). Market repo and tri-party repo hours were extended to 4:00 pm from 1 August 2025."
+            },
+            {
+              "label": "Settlement",
+              "text": "Funds move across current accounts with RBI through RTGS."
+            },
+            {
+              "label": "Inter-bank liability limit",
+              "text": "A bank's total inter-bank liabilities are capped as a percentage of its net worth, with a higher cap for well-capitalised banks."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "call-hours",
+              "claim": "Closing time of the call money market",
+              "value": "7:00 pm",
+              "as_of": "2025-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Link with monetary policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI does not fix the call rate. It steers the **weighted average call rate (WACR)**, its **operating target**, towards the policy repo rate by adding or absorbing liquidity. The rate moves within the **liquidity adjustment facility corridor**: the Standing Deposit Facility rate is the floor and the Marginal Standing Facility rate the ceiling. The finance note on monetary policy operations (LAF, SDF, VRRR) explains the tools."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "corridor",
+              "claim": "Policy corridor",
+              "value": "SDF 5.75%; repo 6.00%; MSF and Bank Rate 6.25%",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-06",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tight liquidity",
+              "text": "Banks borrow more in the call market; WACR drifts up towards the MSF rate."
+            },
+            {
+              "label": "Surplus liquidity",
+              "text": "Banks have excess reserves; WACR falls towards the SDF rate."
+            },
+            {
+              "label": "Reporting fortnight",
+              "text": "Demand rises near the end of the CRR maintenance period as banks cover reserve shortfalls."
+            },
+            {
+              "label": "Seasonality",
+              "text": "Advance tax outflows, GST payments and the end of the financial year tighten liquidity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Interest on call money",
+          "latex": "\\text{Interest} = P \\times r \\times \\frac{n}{365}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Bank A borrows ₹50 crore in the call market on Friday at 5.90% and repays on Monday. On the same day it could have borrowed from RBI under the MSF at 6.25%. What interest does it pay, and how much did the call market save?",
+          "steps": [
+            "Friday to Monday is 3 days, since Saturday and Sunday are counted.",
+            "Call interest = 50,00,00,000 × 5.90% × 3 ÷ 365 = ₹2,42,466.",
+            "MSF interest = 50,00,00,000 × 6.25% × 3 ÷ 365 = ₹2,56,849.",
+            "Saving = 2,56,849 − 2,42,466 = ₹14,383.",
+            "No collateral was needed in the call market; the MSF would have required eligible government securities."
+          ],
+          "answer": "Interest ₹2,42,466; saving of ₹14,383 against the MSF."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Call money versus repo",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Call money",
+            "definition": "Unsecured overnight borrowing among banks and primary dealers only."
+          },
+          "b": {
+            "term": "Market repo",
+            "definition": "Overnight or term borrowing against government securities; open to a wider set of participants."
+          },
+          "difference": "Call money has no collateral and a restricted membership; repo is collateralised.",
+          "test": "'Unsecured' or 'NDS-Call' means call money; 'collateral' or 'CROMS' means repo.",
+          "common_error": "Saying RBI fixes the call rate. It is market-determined; RBI targets its weighted average."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company or mutual fund lend in the call market?",
+              "a": "No. Non-bank participants other than primary dealers have been excluded since 2005."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tenor of notice money: 2 to 14 days (distractors: 1 day; 15 days to 1 year)."
+            },
+            {
+              "angle": "Operating target of RBI's monetary policy: weighted average call rate."
+            },
+            {
+              "angle": "Call money is: unsecured (distractor: collateralised by government securities)."
+            },
+            {
+              "angle": "Non-bank entities permitted in the call market: primary dealers."
+            },
+            {
+              "angle": "Floor of the policy corridor: Standing Deposit Facility rate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

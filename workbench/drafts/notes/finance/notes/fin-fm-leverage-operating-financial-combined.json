@@ -1,0 +1,284 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-leverage-operating-financial-combined",
+  "title": "Leverage: operating, financial and combined",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "5741c2e1-d033-43ff-adc8-c493b8fb9528",
+    "microtopic_name": "Leverage — operating, financial and combined"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "Operating leverage (contribution ÷ EBIT) arises from fixed operating costs, financial leverage (EBIT ÷ EBT) from fixed financing costs, and combined leverage is their product (contribution ÷ EBT).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dol",
+      "prompt": "What is the degree of operating leverage?",
+      "answer": "Contribution ÷ EBIT; equally, percentage change in EBIT ÷ percentage change in sales.",
+      "section_key": "three"
+    },
+    {
+      "key": "dfl",
+      "prompt": "What is the degree of financial leverage?",
+      "answer": "EBIT ÷ EBT; equally, percentage change in EPS ÷ percentage change in EBIT.",
+      "section_key": "three"
+    },
+    {
+      "key": "dcl",
+      "prompt": "What is the degree of combined leverage?",
+      "answer": "DOL × DFL = contribution ÷ EBT; percentage change in EPS ÷ percentage change in sales.",
+      "section_key": "three"
+    },
+    {
+      "key": "source-ol",
+      "prompt": "What causes operating leverage?",
+      "answer": "Fixed operating costs such as rent, salaries and depreciation.",
+      "section_key": "three"
+    },
+    {
+      "key": "source-fl",
+      "prompt": "What causes financial leverage?",
+      "answer": "Fixed financial charges: interest on debt and preference dividend.",
+      "section_key": "three"
+    },
+    {
+      "key": "toe",
+      "prompt": "What is trading on equity?",
+      "answer": "Using fixed-cost funds so that returns above their cost raise the return to equity shareholders.",
+      "section_key": "use"
+    },
+    {
+      "key": "bep",
+      "prompt": "What is DOL at the operating break-even point?",
+      "answer": "Undefined (infinite), because EBIT is zero.",
+      "section_key": "three"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "Leverage as magnification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In finance, **leverage** means that a fixed cost magnifies the effect of a change in one variable on another. A firm with fixed costs does not see profit move in step with sales: a small rise in sales produces a larger rise in profit, and a small fall a larger fall. There are two fixed-cost layers in the income statement, and so two leverages. (The accounting ratios called leverage ratios, such as debt-equity, and the Basel leverage ratio for banks are different measures; see the notes on those.)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Income statement",
+            "Leverage that works here"
+          ],
+          "rows": [
+            [
+              "Sales − variable cost = contribution",
+              "None"
+            ],
+            [
+              "Contribution − fixed operating cost = EBIT",
+              "Operating leverage"
+            ],
+            [
+              "EBIT − interest = EBT",
+              "Financial leverage"
+            ],
+            [
+              "EBT − tax − preference dividend = earnings for equity; ÷ shares = EPS",
+              "Combined effect"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "three",
+      "title": "The three measures",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Degree of operating leverage",
+          "latex": "DOL = \\frac{\\text{Contribution}}{EBIT} = \\frac{\\%\\Delta EBIT}{\\%\\Delta \\text{Sales}}"
+        },
+        {
+          "type": "formula",
+          "label": "Degree of financial leverage",
+          "latex": "DFL = \\frac{EBIT}{EBT} = \\frac{EBIT}{EBIT - I - \\dfrac{PD}{1 - t}} = \\frac{\\%\\Delta EPS}{\\%\\Delta EBIT}"
+        },
+        {
+          "type": "formula",
+          "label": "Degree of combined leverage",
+          "latex": "DCL = DOL \\times DFL = \\frac{\\text{Contribution}}{EBT} = \\frac{\\%\\Delta EPS}{\\%\\Delta \\text{Sales}}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Operating leverage",
+            "Financial leverage"
+          ],
+          "rows": [
+            [
+              "Arises from",
+              "Fixed operating costs",
+              "Fixed financing costs: interest, preference dividend"
+            ],
+            [
+              "Relates",
+              "Sales to EBIT",
+              "EBIT to EPS"
+            ],
+            [
+              "Risk measured",
+              "Business risk",
+              "Financial risk"
+            ],
+            [
+              "Decided by",
+              "Asset and cost structure; investment decision",
+              "Capital structure; financing decision"
+            ],
+            [
+              "Tax",
+              "Not relevant",
+              "Relevant where preference dividend exists"
+            ],
+            [
+              "Minimum value",
+              "1, when there are no fixed operating costs",
+              "1, when there is no debt or preference capital"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "At break-even",
+              "text": "EBIT is zero, so DOL is undefined; just above break-even it is very high and falls as sales grow."
+            },
+            {
+              "label": "Margin of safety",
+              "text": "DOL = 1 ÷ margin of safety ratio. High DOL means a thin margin of safety."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A firm has sales of ₹10,00,000, variable costs of ₹6,00,000, fixed operating costs of ₹2,00,000 and interest of ₹1,00,000. Compute the three leverages. What happens to EBIT and EPS if sales rise by 10%?",
+          "steps": [
+            "Contribution = 10,00,000 − 6,00,000 = ₹4,00,000.",
+            "EBIT = 4,00,000 − 2,00,000 = ₹2,00,000. EBT = 2,00,000 − 1,00,000 = ₹1,00,000.",
+            "DOL = 4,00,000 ÷ 2,00,000 = 2. DFL = 2,00,000 ÷ 1,00,000 = 2. DCL = 2 × 2 = 4.",
+            "Sales up 10%: EBIT rises by 10% × 2 = 20%; EPS rises by 10% × 4 = 40%.",
+            "Check: new contribution = ₹4,40,000; EBIT = ₹2,40,000 (+20%); EBT = ₹1,40,000 (+40%)."
+          ],
+          "answer": "DOL 2, DFL 2, DCL 4; a 10% rise in sales lifts EBIT by 20% and EPS by 40%. A 10% fall would cut them by the same percentages."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Using leverage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trading on equity",
+              "text": "If the return on capital employed exceeds the after-tax cost of debt, borrowing raises the return on equity. This is **favourable financial leverage**. If the return falls below the cost of debt, leverage is unfavourable and shareholders lose more."
+            },
+            {
+              "label": "Balancing the two",
+              "text": "Total risk is what matters. A firm with high operating leverage (steel, airlines, telecom) should keep financial leverage low; a firm with stable sales and low fixed costs can carry more debt."
+            },
+            {
+              "label": "Combinations",
+              "text": "High DOL with high DFL is the riskiest position. Low DOL with high DFL is often considered the ideal: steady operating profit, magnified for shareholders."
+            },
+            {
+              "label": "Break-even",
+              "text": "The operating break-even is where EBIT is zero; the financial break-even is where EPS is zero (see the note on EBIT-EPS analysis)."
+            },
+            {
+              "label": "Not a measure of profit",
+              "text": "Leverage measures sensitivity. A high DCL says nothing about whether the firm is profitable, only how fast profit changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two leverages",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Operating leverage",
+            "definition": "Sensitivity of EBIT to sales, caused by fixed operating costs; reflects business risk."
+          },
+          "b": {
+            "term": "Financial leverage",
+            "definition": "Sensitivity of EPS to EBIT, caused by interest and preference dividend; reflects financial risk."
+          },
+          "difference": "Operating leverage sits above the EBIT line, financial leverage below it.",
+          "test": "Rent, depreciation or salaries in the stem mean operating; interest or debentures mean financial.",
+          "common_error": "Adding DOL and DFL to get combined leverage. They are multiplied."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can DFL be less than 1?",
+              "a": "Not for a firm earning a profit with fixed charges. It is exactly 1 with no debt, and above 1 otherwise. A negative figure arises when EBT is negative and has no useful meaning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Formula for DOL: contribution ÷ EBIT."
+            },
+            {
+              "angle": "Formula for DFL: EBIT ÷ EBT."
+            },
+            {
+              "angle": "If DOL = 3 and DFL = 2, a 5% rise in sales raises EPS by: 30%."
+            },
+            {
+              "angle": "Leverage linked to capital structure: financial leverage."
+            },
+            {
+              "angle": "Risk measured by operating leverage: business risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
