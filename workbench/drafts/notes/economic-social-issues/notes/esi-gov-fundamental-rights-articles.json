@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-fundamental-rights-articles",
+  "title": "Fundamental Rights: the articles",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "c215d7bb-a63e-4a06-bcb3-a64fc6184045",
+    "microtopic_name": "Fundamental Rights articles"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Part III, Articles 12 to 35",
+    "Constitution (Forty-fourth Amendment) Act, 1978; Constitution (Eighty-sixth Amendment) Act, 2002",
+    "Maneka Gandhi v. Union of India (1978); K. S. Puttaswamy v. Union of India (2017)"
+  ],
+  "one_line": "Part III (Articles 12 to 35) guarantees six groups of rights enforceable under Article 32; Articles 15, 16, 19, 29 and 30 are for citizens only, and Articles 20 and 21 cannot be suspended.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "groups",
+      "prompt": "What are the six groups of Fundamental Rights?",
+      "answer": "Equality (14 to 18), freedom (19 to 22), against exploitation (23, 24), freedom of religion (25 to 28), cultural and educational rights (29, 30), and constitutional remedies (32).",
+      "section_key": "list"
+    },
+    {
+      "key": "citizens",
+      "prompt": "Which rights are available only to citizens?",
+      "answer": "Articles 15, 16, 19, 29 and 30.",
+      "section_key": "who"
+    },
+    {
+      "key": "a17",
+      "prompt": "Which article abolishes untouchability?",
+      "answer": "Article 17.",
+      "section_key": "list"
+    },
+    {
+      "key": "a21a",
+      "prompt": "Which article gives the right to education and which amendment added it?",
+      "answer": "Article 21A, for children of 6 to 14 years; the 86th Amendment, 2002.",
+      "section_key": "list"
+    },
+    {
+      "key": "a24",
+      "prompt": "What does Article 24 prohibit?",
+      "answer": "Employment of children below 14 years in factories, mines or other hazardous work.",
+      "section_key": "list"
+    },
+    {
+      "key": "a32",
+      "prompt": "Which writs can the Supreme Court issue under Article 32?",
+      "answer": "Habeas corpus, mandamus, prohibition, certiorari and quo warranto.",
+      "section_key": "remedies"
+    },
+    {
+      "key": "property",
+      "prompt": "What happened to the right to property?",
+      "answer": "The 44th Amendment, 1978 removed Articles 19(1)(f) and 31; it is now a legal right under Article 300A.",
+      "section_key": "list"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Nature of Part III",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fundamental Rights are the justiciable guarantees in **Part III**, modelled on the US Bill of Rights. **Article 12** defines 'the State' against which they run: Parliament, legislatures, governments and local or other authorities. **Article 13** makes laws inconsistent with them void, which is the basis of judicial review. They are not absolute: each is subject to reasonable restrictions, and Parliament can amend them, short of damaging the **basic structure** (Kesavananda Bharati, 1973)."
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "The articles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Right"
+          ],
+          "rows": [
+            [
+              "14",
+              "Equality before law and equal protection of the laws"
+            ],
+            [
+              "15",
+              "No discrimination on grounds of religion, race, caste, sex or place of birth; special provisions for women, children, backward classes and economically weaker sections"
+            ],
+            [
+              "16",
+              "Equality of opportunity in public employment; reservation"
+            ],
+            [
+              "17",
+              "Abolition of untouchability"
+            ],
+            [
+              "18",
+              "Abolition of titles"
+            ],
+            [
+              "19",
+              "Six freedoms: speech and expression; assembly; association (including cooperatives); movement; residence; profession, trade or business"
+            ],
+            [
+              "20",
+              "Protection in respect of conviction: no ex post facto law, double jeopardy or self-incrimination"
+            ],
+            [
+              "21",
+              "Protection of life and personal liberty"
+            ],
+            [
+              "21A",
+              "Free and compulsory education for children of 6 to 14 years"
+            ],
+            [
+              "22",
+              "Protection against arrest and detention"
+            ],
+            [
+              "23",
+              "Prohibition of traffic in human beings and forced labour"
+            ],
+            [
+              "24",
+              "No child below 14 in factories, mines or hazardous employment"
+            ],
+            [
+              "25 to 28",
+              "Freedom of conscience and religion; management of religious affairs; no tax for promotion of a religion; no religious instruction in State-funded institutions"
+            ],
+            [
+              "29",
+              "Protection of language, script and culture of any section of citizens"
+            ],
+            [
+              "30",
+              "Right of minorities to establish and administer educational institutions"
+            ],
+            [
+              "32",
+              "Right to move the Supreme Court for enforcement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **right to property** (Articles 19(1)(f) and 31) was deleted by the **44th Amendment, 1978** and survives as a legal right in **Article 300A**. Articles 33 to 35 let Parliament modify rights for the armed forces, during martial law, and legislate to give effect to Part III."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who holds the right, and when it can be suspended",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A foreign national working in India is (a) denied admission to a State-run college on grounds of nationality, (b) detained without being told the grounds, and (c) stopped from holding a protest meeting. Which Fundamental Rights can she invoke?",
+          "steps": [
+            "(a) Article 15 bars discrimination only against citizens, and Article 29(2) on admissions is also for citizens: no claim. She can still invoke Article 14 against arbitrary treatment.",
+            "(b) Articles 21 and 22 protect every 'person': she can challenge the detention.",
+            "(c) The freedom of assembly under Article 19 belongs only to citizens: no claim."
+          ],
+          "answer": "She can rely on Articles 14, 21 and 22, but not on 15, 19 or 29."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Citizens only",
+              "text": "Articles **15, 16, 19, 29 and 30**. All others are available to any person, including companies in some cases."
+            },
+            {
+              "label": "Emergency",
+              "text": "Under Article 358, Article 19 is suspended automatically in an emergency declared for war or external aggression. Under Article 359 the President may suspend enforcement of other rights, **except Articles 20 and 21** (44th Amendment)."
+            },
+            {
+              "label": "Against private persons",
+              "text": "Articles 15(2), 17, 23 and 24 apply to private conduct as well as to the State."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "remedies",
+      "title": "Remedies and expansion",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Writ",
+            "Meaning",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Habeas corpus",
+              "'You may have the body'",
+              "Release from unlawful detention; lies against private persons too"
+            ],
+            [
+              "Mandamus",
+              "'We command'",
+              "Orders a public authority to perform a public duty"
+            ],
+            [
+              "Prohibition",
+              "To forbid",
+              "Stops a lower court or tribunal from exceeding jurisdiction"
+            ],
+            [
+              "Certiorari",
+              "'To be certified'",
+              "Quashes an order already passed without jurisdiction or in error of law"
+            ],
+            [
+              "Quo warranto",
+              "'By what authority'",
+              "Questions a person's right to hold a public office"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 21 enlarged",
+              "text": "Since **Maneka Gandhi (1978)** the procedure must be just, fair and reasonable. The right to life now includes livelihood, health, shelter, clean environment, legal aid and **privacy** (Puttaswamy, 2017)."
+            },
+            {
+              "label": "Ambedkar",
+              "text": "Called Article 32 the 'heart and soul' of the Constitution."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 32",
+            "definition": "Supreme Court's writ power; itself a Fundamental Right; only for enforcing Fundamental Rights."
+          },
+          "b": {
+            "term": "Article 226",
+            "definition": "High Court's writ power; a constitutional but not fundamental right; for Fundamental Rights and any other purpose."
+          },
+          "difference": "Article 226 is wider in scope; Article 32 is narrower but guaranteed.",
+          "test": "A writ to enforce a statutory right goes to the High Court.",
+          "common_error": "Listing Article 21A among the original rights; it was added in 2002."
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Rights most relevant to social issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 17",
+              "text": "Enforced through the Protection of Civil Rights Act, 1955 and the SC and ST (Prevention of Atrocities) Act, 1989."
+            },
+            {
+              "label": "Article 21A",
+              "text": "Enforced through the Right to Education Act, 2009."
+            },
+            {
+              "label": "Article 23",
+              "text": "Bonded Labour System (Abolition) Act, 1976; laws against trafficking."
+            },
+            {
+              "label": "Article 24",
+              "text": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 as amended in 2016."
+            },
+            {
+              "label": "Articles 15(3) and 15(4)",
+              "text": "Basis of special laws and schemes for women, children and backward classes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Rights available only to citizens: 15, 16, 19, 29, 30 (distractor: 14, 21)."
+            },
+            {
+              "angle": "Articles that cannot be suspended during emergency: 20 and 21."
+            },
+            {
+              "angle": "Article abolishing untouchability: 17; prohibiting child labour: 24."
+            },
+            {
+              "angle": "Amendment that removed the right to property from Part III: 44th."
+            },
+            {
+              "angle": "Writ questioning the authority to hold public office: quo warranto."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

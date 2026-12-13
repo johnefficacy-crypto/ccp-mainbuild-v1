@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-schedules-constitution",
+  "title": "Schedules of the Constitution",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "bec57881-d538-4f40-a08f-c3ef57043803",
+    "microtopic_name": "Schedules of the Constitution"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Schedules I to XII",
+    "Constitution (Seventy-third Amendment) Act, 1992; Constitution (Seventy-fourth Amendment) Act, 1992",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "I. R. Coelho v. State of Tamil Nadu (2007)"
+  ],
+  "one_line": "The Constitution has 12 Schedules: eight original and four added by amendment (Ninth 1951, Tenth 1985, Eleventh 1992, Twelfth 1992); the Fifth and Sixth govern tribal areas and the Seventh divides legislative power.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many Schedules does the Constitution have and how many were original?",
+      "answer": "Twelve; eight were in the original Constitution.",
+      "section_key": "table"
+    },
+    {
+      "key": "seventh",
+      "prompt": "What does the Seventh Schedule contain?",
+      "answer": "The Union List (100 subjects), State List (61) and Concurrent List (52), dividing legislative powers under Article 246.",
+      "section_key": "seventh"
+    },
+    {
+      "key": "fifth",
+      "prompt": "Which States have Fifth Schedule areas?",
+      "answer": "Ten: Andhra Pradesh, Telangana, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha and Rajasthan.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "sixth",
+      "prompt": "Which States are covered by the Sixth Schedule?",
+      "answer": "Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "eleventh",
+      "prompt": "How many subjects are in the Eleventh and Twelfth Schedules?",
+      "answer": "29 for panchayats and 18 for municipalities.",
+      "section_key": "local"
+    },
+    {
+      "key": "eighth",
+      "prompt": "How many languages are in the Eighth Schedule?",
+      "answer": "22.",
+      "section_key": "table"
+    },
+    {
+      "key": "ninth",
+      "prompt": "What is the Ninth Schedule and what did I. R. Coelho hold?",
+      "answer": "Laws placed there are shielded from challenge; the 2007 ruling made laws added after 24 April 1973 open to basic structure review.",
+      "section_key": "table"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What Schedules are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Schedules are lists and tables appended to the Constitution so that the articles are not burdened with detail. They are part of the Constitution and can be changed only by amendment, though the procedure varies with the subject. Examiners ask the number, the subject of each Schedule, and the amendment that added the last four. For economic and social issues the **Fifth, Sixth, Seventh, Eleventh and Twelfth** matter most."
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "The twelve Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Subject",
+            "Note"
+          ],
+          "rows": [
+            [
+              "First",
+              "Names and territories of States and Union Territories",
+              "28 States and 8 Union Territories"
+            ],
+            [
+              "Second",
+              "Salaries and allowances of the President, Governors, presiding officers, judges and the CAG",
+              ""
+            ],
+            [
+              "Third",
+              "Forms of oaths and affirmations",
+              ""
+            ],
+            [
+              "Fourth",
+              "Allocation of Rajya Sabha seats to States and Union Territories",
+              ""
+            ],
+            [
+              "Fifth",
+              "Administration of Scheduled Areas and Scheduled Tribes",
+              "States other than the four Sixth Schedule States"
+            ],
+            [
+              "Sixth",
+              "Administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram",
+              "Autonomous District Councils"
+            ],
+            [
+              "Seventh",
+              "Union, State and Concurrent Lists",
+              "Article 246"
+            ],
+            [
+              "Eighth",
+              "Recognised languages",
+              "22; originally 14"
+            ],
+            [
+              "Ninth",
+              "Validation of certain Acts and Regulations",
+              "Added by the 1st Amendment, 1951, for land reform laws; Article 31B"
+            ],
+            [
+              "Tenth",
+              "Disqualification on ground of defection",
+              "52nd Amendment, 1985"
+            ],
+            [
+              "Eleventh",
+              "Powers of panchayats: 29 subjects",
+              "73rd Amendment, 1992; Article 243G"
+            ],
+            [
+              "Twelfth",
+              "Powers of municipalities: 18 subjects",
+              "74th Amendment, 1992; Article 243W"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Languages were added to the Eighth Schedule by the 21st Amendment (Sindhi, 1967), the 71st (Konkani, Manipuri, Nepali, 1992) and the 92nd (Bodo, Dogri, Maithili, Santhali, 2003)."
+        }
+      ]
+    },
+    {
+      "key": "seventh",
+      "title": "Seventh Schedule: who legislates on what",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Place these subjects in the correct list: agriculture; banking; education; forests; public health; cooperative societies; economic and social planning; stock exchanges; land; electricity; markets and fairs; labour welfare.",
+          "steps": [
+            "State List: agriculture (Entry 14), land (18), public health and sanitation (6), cooperative societies (32), markets and fairs (28).",
+            "Union List: banking (45), stock exchanges and futures markets (48).",
+            "Concurrent List: education (25) and forests (17A), both moved from the State List by the 42nd Amendment; economic and social planning (20); electricity (38); labour welfare (24)."
+          ],
+          "answer": "Five in the State List, two in the Union List and five in the Concurrent List."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Counts",
+              "text": "Union List 100 subjects (numbered to 97), State List 61 (numbered to 66), Concurrent List 52 (numbered to 47)."
+            },
+            {
+              "label": "42nd Amendment",
+              "text": "Moved five subjects to the Concurrent List: education, forests, protection of wild animals and birds, weights and measures, and administration of justice."
+            },
+            {
+              "label": "Conflict",
+              "text": "On a Concurrent subject the Central law prevails (Article 254), unless the State law has the President's assent."
+            },
+            {
+              "label": "Residuary power",
+              "text": "With Parliament (Article 248)."
+            },
+            {
+              "label": "Why it matters",
+              "text": "It explains why farm marketing and land reform need State action, and why the Centre works through model laws and cost-shared schemes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tribal",
+      "title": "Fifth and Sixth Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Fifth Schedule",
+            "Sixth Schedule"
+          ],
+          "rows": [
+            [
+              "Applies to",
+              "Scheduled Areas in ten States",
+              "Tribal areas of Assam, Meghalaya, Tripura and Mizoram"
+            ],
+            [
+              "Basis",
+              "Article 244(1)",
+              "Articles 244(2) and 275(1)"
+            ],
+            [
+              "Institution",
+              "Tribes Advisory Council of up to 20 members, three-fourths of them ST legislators",
+              "Autonomous District Councils of up to 30 members (4 nominated) and Regional Councils"
+            ],
+            [
+              "Powers",
+              "Governor may direct that a law shall not apply or apply with changes, and make regulations on land transfer and money-lending",
+              "Councils make laws on land, forests, shifting cultivation, village administration, inheritance and customs; run courts; collect taxes"
+            ],
+            [
+              "Report",
+              "Governor reports annually to the President",
+              "Not in the same form"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PESA",
+              "text": "The Panchayats (Extension to the Scheduled Areas) Act, 1996 extends panchayati raj to Fifth Schedule areas with special powers for the Gram Sabha over minor forest produce, minor minerals, land alienation and consultation before land acquisition."
+            },
+            {
+              "label": "Number of councils",
+              "text": "Ten Autonomous District Councils: three each in Assam, Meghalaya and Mizoram and one in Tripura."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifth Schedule",
+            "definition": "Scheduled Areas in ten States; advisory council; power rests mainly with the Governor."
+          },
+          "b": {
+            "term": "Sixth Schedule",
+            "definition": "Tribal areas in four north-eastern States; elected councils with legislative, judicial and financial powers."
+          },
+          "difference": "The Sixth gives real self-government; the Fifth gives protection through the Governor.",
+          "test": "'Autonomous District Council' always means the Sixth Schedule.",
+          "common_error": "Placing Manipur, Nagaland or Arunachal Pradesh under the Sixth Schedule."
+        }
+      ]
+    },
+    {
+      "key": "local",
+      "title": "Eleventh and Twelfth Schedules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Eleventh (29 subjects)",
+              "text": "Agriculture, land improvement, minor irrigation, animal husbandry, fisheries, social forestry, small-scale industries, rural housing, drinking water, roads, rural electrification, poverty alleviation programmes, education, health and sanitation, family welfare, women and child development, social welfare, the public distribution system, and maintenance of community assets."
+            },
+            {
+              "label": "Twelfth (18 subjects)",
+              "text": "Urban planning, land use, roads and bridges, water supply, public health and solid waste, fire services, urban forestry, slum improvement, urban poverty alleviation, parks, burial grounds, street lighting, and registration of births and deaths."
+            },
+            {
+              "label": "Devolution",
+              "text": "The lists are indicative: State legislatures decide how many functions, funds and functionaries actually pass to local bodies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of Schedules: 12 (distractors: 8, 10, 22)."
+            },
+            {
+              "angle": "Schedule on anti-defection: Tenth, added by the 52nd Amendment, 1985."
+            },
+            {
+              "angle": "Subjects in the Eleventh Schedule: 29; Twelfth: 18."
+            },
+            {
+              "angle": "States under the Sixth Schedule: Assam, Meghalaya, Tripura, Mizoram."
+            },
+            {
+              "angle": "List in which 'agriculture' falls: State List; 'education': Concurrent List."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-consumer-protection-regulatory-law",
+  "title": "Consumer Protection Act, 2019 and the Central Consumer Protection Authority",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "86322d71-cd5d-4b53-b444-abb76387cb54",
+    "microtopic_name": "Consumer protection and regulatory law"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Consumer Protection Act, 2019",
+    "Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021",
+    "Consumer Protection (E-Commerce) Rules, 2020",
+    "Guidelines for Prevention and Regulation of Dark Patterns, 2023"
+  ],
+  "one_line": "The Consumer Protection Act, 2019 (in force 20 July 2020) created the Central Consumer Protection Authority and a three-tier commission system: District up to ₹50 lakh, State up to ₹2 crore, National above ₹2 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "When did the Consumer Protection Act, 2019 come into force?",
+      "answer": "20 July 2020, replacing the 1986 Act.",
+      "section_key": "context"
+    },
+    {
+      "key": "ccpa",
+      "prompt": "What is the CCPA and when was it set up?",
+      "answer": "The Central Consumer Protection Authority, a regulator established on 24 July 2020 to protect consumer rights as a class.",
+      "section_key": "ccpa"
+    },
+    {
+      "key": "juris",
+      "prompt": "What is the pecuniary jurisdiction of the three commissions?",
+      "answer": "District: consideration paid up to ₹50 lakh; State: above ₹50 lakh up to ₹2 crore; National: above ₹2 crore.",
+      "section_key": "redress"
+    },
+    {
+      "key": "ads",
+      "prompt": "What penalty can the CCPA impose for a misleading advertisement?",
+      "answer": "Up to ₹10 lakh on the manufacturer or endorser, ₹50 lakh for repeat offences; endorsers can be barred for one year, three years on repetition.",
+      "section_key": "ccpa"
+    },
+    {
+      "key": "rights",
+      "prompt": "How many consumer rights does the Act list?",
+      "answer": "Six: safety, information, choice, to be heard, redressal and consumer awareness.",
+      "section_key": "context"
+    },
+    {
+      "key": "limit",
+      "prompt": "What is the limitation period for a consumer complaint?",
+      "answer": "Two years from the date the cause of action arises.",
+      "section_key": "redress"
+    },
+    {
+      "key": "liability",
+      "prompt": "What is product liability under the Act?",
+      "answer": "The responsibility of a manufacturer, service provider or seller to compensate for harm caused by a defective product or deficient service.",
+      "section_key": "new"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From the 1986 Act to the 2019 Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Consumer Protection Act, 1986 gave India a cheap, three-tier forum for consumer disputes but had no regulator and predated e-commerce. The **Consumer Protection Act, 2019** replaced it from **20 July 2020**. A 'consumer' is a person who buys goods or avails services for consideration, **including online and through teleshopping or direct selling**, but not for resale or commercial purposes. The Act is administered by the Department of Consumer Affairs."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Six rights",
+              "text": "Protection against hazardous goods and services; information on quality, quantity, purity, standard and price; assured access to variety at competitive prices; to be heard; redressal against unfair or restrictive trade practices; consumer awareness."
+            },
+            {
+              "label": "Days",
+              "text": "National Consumer Day is 24 December; World Consumer Rights Day is 15 March."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ccpa",
+      "title": "Central Consumer Protection Authority",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nature",
+              "text": "A **regulator**, set up on **24 July 2020**, with a Chief Commissioner and Commissioners and an investigation wing headed by a Director General. It acts for consumers **as a class**; it does not decide individual compensation."
+            },
+            {
+              "label": "Powers",
+              "text": "Inquire into violations of consumer rights and unfair trade practices on complaint, on reference or on its own motion; order **recall** of unsafe goods and refund; order discontinuance of unfair practices; file class complaints before the commissions."
+            },
+            {
+              "label": "Misleading advertisements",
+              "text": "Penalty up to **₹10 lakh**, and up to **₹50 lakh** for a subsequent contravention, on manufacturers and endorsers; an endorser can be prohibited from endorsing for up to **one year**, three years on repetition. An endorser who exercised due diligence is protected."
+            },
+            {
+              "label": "Guidelines issued",
+              "text": "Misleading advertisements and endorsements (2022), **dark patterns** (2023, listing 13 deceptive design practices such as false urgency, basket sneaking and drip pricing), and greenwashing (2024)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "redress",
+      "title": "Consumer Disputes Redressal Commissions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commission",
+            "Value of goods or services paid as consideration",
+            "Appeal"
+          ],
+          "rows": [
+            [
+              "District Commission",
+              "Up to ₹50 lakh",
+              "To the State Commission within 45 days"
+            ],
+            [
+              "State Commission",
+              "Above ₹50 lakh and up to ₹2 crore",
+              "To the National Commission within 30 days"
+            ],
+            [
+              "National Commission",
+              "Above ₹2 crore",
+              "To the Supreme Court within 30 days"
+            ]
+          ],
+          "caption": "Limits under the 2021 Rules; the Act as passed had ₹1 crore and ₹10 crore."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Basis",
+              "text": "Jurisdiction depends on the **consideration paid**, not on the compensation claimed (the rule under the 1986 Act)."
+            },
+            {
+              "label": "Where to file",
+              "text": "Where the complainant resides or works, as well as where the opposite party is or the cause arose."
+            },
+            {
+              "label": "Limitation",
+              "text": "**Two years**; delay can be condoned."
+            },
+            {
+              "label": "Procedure",
+              "text": "E-filing through the e-Daakhil portal (now e-Jagriti), hearing by video conference, and **mediation cells** attached to each commission; no fee for claims up to ₹5 lakh."
+            },
+            {
+              "label": "Helpline",
+              "text": "National Consumer Helpline 1915."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A buyer pays ₹65 lakh for a car that proves defective and claims ₹3 crore as refund and damages. Which commission hears the complaint, and where would an appeal lie?",
+          "steps": [
+            "Jurisdiction is fixed by the consideration paid: ₹65 lakh.",
+            "₹65 lakh is above ₹50 lakh and within ₹2 crore: State Commission.",
+            "The ₹3 crore claimed is irrelevant to jurisdiction.",
+            "Appeal lies to the National Commission within 30 days."
+          ],
+          "answer": "The State Commission; appeal to the National Commission."
+        }
+      ]
+    },
+    {
+      "key": "new",
+      "title": "New concepts in the 2019 Act",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Product liability",
+              "definition": "Chapter VI: a manufacturer is liable for manufacturing defect, design defect, deviation from specifications, breach of express warranty or inadequate instructions; sellers and service providers are liable in defined cases."
+            },
+            {
+              "term": "Unfair contract",
+              "definition": "A contract with terms causing significant change in consumer rights, such as excessive security deposits or one-sided termination; State and National Commissions can declare such terms void."
+            },
+            {
+              "term": "E-commerce rules",
+              "definition": "2020 Rules: marketplaces must display country of origin, appoint a grievance officer who acknowledges complaints within 48 hours and resolves them in one month, and must not manipulate prices."
+            },
+            {
+              "term": "Offences",
+              "definition": "Adulterated or spurious goods causing death: imprisonment of at least seven years, up to life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Allied regulatory laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Authority",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Competition Act, 2002",
+              "Competition Commission of India",
+              "Anti-competitive agreements, abuse of dominance, combinations; the 2023 amendment added a deal-value threshold of ₹2,000 crore and penalties on global turnover"
+            ],
+            [
+              "Bureau of Indian Standards Act, 2016",
+              "BIS",
+              "Standards, hallmarking, compulsory certification"
+            ],
+            [
+              "Legal Metrology Act, 2009",
+              "Department of Consumer Affairs",
+              "Weights, measures and packaged commodity declarations"
+            ],
+            [
+              "Food Safety and Standards Act, 2006",
+              "FSSAI",
+              "Food standards and licensing"
+            ],
+            [
+              "Reserve Bank - Integrated Ombudsman Scheme, 2021",
+              "RBI",
+              "Complaints against banks, NBFCs and payment system operators"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CCPA",
+            "definition": "A regulator that acts on behalf of consumers as a class; can order recall and penalise misleading advertisements."
+          },
+          "b": {
+            "term": "Consumer Commission",
+            "definition": "A quasi-judicial forum that decides an individual consumer's complaint and awards compensation."
+          },
+          "difference": "The Authority regulates; the Commission adjudicates.",
+          "test": "'Recall', 'class action' and 'endorser' point to the CCPA.",
+          "common_error": "Stating the District Commission limit as ₹1 crore, the figure before the 2021 Rules."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Date the 2019 Act came into force: 20 July 2020."
+            },
+            {
+              "angle": "District Commission limit: ₹50 lakh (distractors: ₹20 lakh, ₹1 crore)."
+            },
+            {
+              "angle": "First-offence penalty for a misleading advertisement: up to ₹10 lakh."
+            },
+            {
+              "angle": "Jurisdiction is decided by: consideration paid (distractor: compensation claimed)."
+            },
+            {
+              "angle": "National Consumer Day: 24 December (distractor: 15 March)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

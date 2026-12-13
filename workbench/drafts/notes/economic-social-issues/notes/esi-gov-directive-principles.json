@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-directive-principles",
+  "title": "Directive Principles of State Policy",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "658df156-83f0-4af0-8ba3-4ca897740136",
+    "microtopic_name": "Directive Principles of State Policy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Part IV, Articles 36 to 51",
+    "Constitution (Forty-second Amendment) Act, 1976; Constitution (Forty-fourth Amendment) Act, 1978",
+    "Minerva Mills Ltd. v. Union of India (1980)"
+  ],
+  "one_line": "Part IV (Articles 36 to 51) lists non-justiciable principles, borrowed from Ireland, that are 'fundamental in the governance of the country'; most welfare schemes trace to Articles 38 to 48A.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "part",
+      "prompt": "Where are the Directive Principles and from which constitution were they borrowed?",
+      "answer": "Part IV, Articles 36 to 51; from the Irish Constitution.",
+      "section_key": "context"
+    },
+    {
+      "key": "a37",
+      "prompt": "What does Article 37 say?",
+      "answer": "The principles are not enforceable by any court but are fundamental in governance, and the State has a duty to apply them in making laws.",
+      "section_key": "context"
+    },
+    {
+      "key": "a39",
+      "prompt": "Which article directs equal pay for equal work and prevention of concentration of wealth?",
+      "answer": "Article 39 (clauses (d), and (b) and (c)).",
+      "section_key": "list"
+    },
+    {
+      "key": "a40",
+      "prompt": "Which article directs the organisation of village panchayats?",
+      "answer": "Article 40.",
+      "section_key": "list"
+    },
+    {
+      "key": "a42nd",
+      "prompt": "Which principles were added by the 42nd Amendment?",
+      "answer": "Articles 39A (free legal aid), 43A (workers' participation in management), 48A (environment), and the child development clause 39(f).",
+      "section_key": "amend"
+    },
+    {
+      "key": "a43b",
+      "prompt": "Which article promotes cooperative societies?",
+      "answer": "Article 43B, added by the 97th Amendment, 2011.",
+      "section_key": "amend"
+    },
+    {
+      "key": "minerva",
+      "prompt": "What did Minerva Mills (1980) hold on rights and principles?",
+      "answer": "The Constitution is founded on a balance between Parts III and IV; giving absolute primacy to one destroys the basic structure.",
+      "section_key": "relation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Nature",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Directive Principles are instructions to the State, meaning legislatures and governments at every level, on the kind of society they must work towards. Dr Ambedkar called them a 'novel feature'; they resemble the Instrument of Instructions under the 1935 Act. **Article 37** makes them **non-justiciable** yet 'fundamental in the governance of the country'. They express the ideal of a **welfare state** and of economic and social democracy, and for this paper they are the constitutional source of most social legislation and schemes."
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "Article by article",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Directive",
+            "Group"
+          ],
+          "rows": [
+            [
+              "38",
+              "Promote welfare; social order with justice; minimise inequalities of income, status and opportunity",
+              "Socialist"
+            ],
+            [
+              "39",
+              "Adequate livelihood; distribution of material resources for the common good; no concentration of wealth; equal pay for equal work; health of workers; healthy development of children",
+              "Socialist"
+            ],
+            [
+              "39A",
+              "Equal justice and free legal aid",
+              "Socialist"
+            ],
+            [
+              "40",
+              "Organise village panchayats as units of self-government",
+              "Gandhian"
+            ],
+            [
+              "41",
+              "Right to work, to education and to public assistance in unemployment, old age, sickness and disablement",
+              "Socialist"
+            ],
+            [
+              "42",
+              "Just and humane conditions of work; maternity relief",
+              "Socialist"
+            ],
+            [
+              "43",
+              "Living wage; cottage industries in rural areas",
+              "Socialist and Gandhian"
+            ],
+            [
+              "43A",
+              "Participation of workers in management of industries",
+              "Socialist"
+            ],
+            [
+              "43B",
+              "Promotion of cooperative societies",
+              "Gandhian"
+            ],
+            [
+              "44",
+              "Uniform civil code",
+              "Liberal"
+            ],
+            [
+              "45",
+              "Early childhood care and education up to six years",
+              "Liberal"
+            ],
+            [
+              "46",
+              "Educational and economic interests of SCs, STs and weaker sections",
+              "Gandhian"
+            ],
+            [
+              "47",
+              "Raise nutrition and public health; prohibit intoxicating drinks and drugs",
+              "Socialist and Gandhian"
+            ],
+            [
+              "48",
+              "Organise agriculture and animal husbandry on scientific lines; prohibit slaughter of cows and milch cattle",
+              "Liberal and Gandhian"
+            ],
+            [
+              "48A",
+              "Protect environment, forests and wildlife",
+              "Liberal"
+            ],
+            [
+              "49",
+              "Protect monuments of national importance",
+              "Liberal"
+            ],
+            [
+              "50",
+              "Separate judiciary from executive",
+              "Liberal"
+            ],
+            [
+              "51",
+              "International peace and security",
+              "Liberal"
+            ]
+          ],
+          "caption": "The socialist, Gandhian and liberal-intellectual grouping is a textbook convention, not in the Constitution."
+        }
+      ]
+    },
+    {
+      "key": "amend",
+      "title": "Amendments to Part IV",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "42nd Amendment, 1976",
+              "text": "Added **39A**, **43A** and **48A**; rewrote **39(f)** on opportunities for children."
+            },
+            {
+              "label": "44th Amendment, 1978",
+              "text": "Added **Article 38(2)**: minimise inequalities in income, status, facilities and opportunities."
+            },
+            {
+              "label": "86th Amendment, 2002",
+              "text": "Changed **Article 45** to early childhood care below six years, as elementary education became a fundamental right under Article 21A."
+            },
+            {
+              "label": "97th Amendment, 2011",
+              "text": "Added **Article 43B** on cooperatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "application",
+      "title": "Principles turned into law and schemes",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match each measure to the Directive Principle it implements: (a) MGNREGA; (b) National Food Security Act and POSHAN; (c) Maternity Benefit Act; (d) 73rd Amendment; (e) Legal Services Authorities Act, 1987; (f) National Social Assistance Programme; (g) Code on Wages.",
+          "steps": [
+            "(a) Right to work: Article 41.",
+            "(b) Raising the level of nutrition: Article 47.",
+            "(c) Maternity relief: Article 42.",
+            "(d) Village panchayats: Article 40.",
+            "(e) Free legal aid: Article 39A.",
+            "(f) Public assistance in old age and disablement: Article 41.",
+            "(g) Equal pay and living wage: Articles 39(d) and 43."
+          ],
+          "answer": "41, 47, 42, 40, 39A, 41, and 39(d) with 43."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other examples",
+              "text": "Land reforms and bank nationalisation (Article 39(b) and (c)); Environment (Protection) Act (48A); khadi and village industries bodies (43); Uttarakhand's Uniform Civil Code, in force from January 2025 (44)."
+            },
+            {
+              "label": "Unfulfilled",
+              "text": "A national uniform civil code, prohibition, and full separation of the judiciary from the executive at lower levels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "relation",
+      "title": "Relation with Fundamental Rights",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Champakam Dorairajan, 1951",
+              "text": "In a conflict the Fundamental Right prevails; the principles run subsidiary."
+            },
+            {
+              "label": "Article 31C",
+              "text": "Inserted by the 25th Amendment (1971): laws giving effect to Article 39(b) and (c) cannot be challenged under Article 14 or 19. Upheld in Kesavananda Bharati (1973), subject to judicial review."
+            },
+            {
+              "label": "Minerva Mills, 1980",
+              "text": "Struck down the 42nd Amendment's extension of Article 31C to all the principles; **harmony and balance** between Parts III and IV is part of the basic structure."
+            },
+            {
+              "label": "Later approach",
+              "text": "Courts read the principles into Article 21: livelihood, health, education, clean environment."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fundamental Rights",
+            "definition": "Justiciable limits on the State, enforceable in court under Articles 32 and 226; mostly negative."
+          },
+          "b": {
+            "term": "Directive Principles",
+            "definition": "Non-justiciable positive duties of the State to create conditions of welfare."
+          },
+          "difference": "Rights restrain the State and can be enforced; principles direct it and cannot.",
+          "test": "If a citizen can move the Supreme Court directly for its breach, it is a Fundamental Right.",
+          "common_error": "Placing the right to education (Article 21A) in Part IV; only early childhood care (Article 45) is there."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Source of the Directive Principles: Irish Constitution (distractors: US, Weimar, Canadian)."
+            },
+            {
+              "angle": "Article on village panchayats: 40; on uniform civil code: 44; on environment: 48A."
+            },
+            {
+              "angle": "Article added by the 42nd Amendment: 39A (also 43A and 48A)."
+            },
+            {
+              "angle": "Case stressing balance between Parts III and IV: Minerva Mills, 1980."
+            },
+            {
+              "angle": "Article providing maternity relief: 42 (distractors: 39, 41, 47)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-ministries-organisation",
+  "title": "Ministries and the organisation of the Union Government",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "817f838b-9908-4dae-811a-8e56b388bf25",
+    "microtopic_name": "Ministries and organisation of government"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 74, 75 and 77",
+    "Government of India (Allocation of Business) Rules, 1961; Government of India (Transaction of Business) Rules, 1961",
+    "Constitution (Ninety-first Amendment) Act, 2003",
+    "Cabinet Secretariat notifications on ministries and Cabinet Committees"
+  ],
+  "one_line": "Business of the Union Government is distributed among ministries by the Allocation of Business Rules, 1961 under Article 77(3); the Council of Ministers cannot exceed 15% of the Lok Sabha's strength.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rules",
+      "prompt": "Which rules allocate subjects among ministries?",
+      "answer": "The Government of India (Allocation of Business) Rules, 1961, made by the President under Article 77(3).",
+      "section_key": "structure"
+    },
+    {
+      "key": "limit",
+      "prompt": "What is the ceiling on the size of the Council of Ministers?",
+      "answer": "15% of the total strength of the Lok Sabha, including the Prime Minister (Article 75(1A), 91st Amendment, 2003).",
+      "section_key": "structure"
+    },
+    {
+      "key": "mgnrega",
+      "prompt": "Which ministry runs MGNREGA, PMAY-Gramin, PMGSY and DAY-NRLM?",
+      "answer": "The Ministry of Rural Development.",
+      "section_key": "nodal"
+    },
+    {
+      "key": "jjm",
+      "prompt": "Which ministry runs the Jal Jeevan Mission and Swachh Bharat Mission (Grameen)?",
+      "answer": "The Ministry of Jal Shakti, through its Department of Drinking Water and Sanitation.",
+      "section_key": "nodal"
+    },
+    {
+      "key": "dfs",
+      "prompt": "Which department handles banks, insurance and Jan Dhan, MUDRA and Atal Pension Yojana?",
+      "answer": "The Department of Financial Services in the Ministry of Finance.",
+      "section_key": "nodal"
+    },
+    {
+      "key": "coop",
+      "prompt": "Which ministries were created in 2019 and 2021?",
+      "answer": "Jal Shakti, and Fisheries, Animal Husbandry and Dairying in 2019; Cooperation in July 2021.",
+      "section_key": "structure"
+    },
+    {
+      "key": "css",
+      "prompt": "How does a Central Sector Scheme differ from a Centrally Sponsored Scheme?",
+      "answer": "A Central Sector Scheme is fully funded and implemented by the Centre; a Centrally Sponsored Scheme is cost-shared with States and implemented by them.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "How the executive is organised",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Executive power of the Union vests in the President and is exercised on the advice of the **Council of Ministers** headed by the Prime Minister (Articles 74 and 75). Under **Article 77(3)** the President makes rules for convenient transaction of business: the **Allocation of Business Rules, 1961** list every ministry and department and the subjects assigned to it, and the **Transaction of Business Rules, 1961** say which matters go to the Cabinet or its committees."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ranks",
+              "text": "Cabinet Ministers; Ministers of State with independent charge; Ministers of State. Only Cabinet Ministers attend Cabinet meetings as of right."
+            },
+            {
+              "label": "Size",
+              "text": "The Council cannot exceed **15%** of the Lok Sabha's strength."
+            },
+            {
+              "label": "Ministry and department",
+              "text": "A ministry may have several departments, each under a Secretary. The Ministry of Finance has six: Economic Affairs, Expenditure, Revenue, Financial Services, Investment and Public Asset Management, and Public Enterprises."
+            },
+            {
+              "label": "Coordination",
+              "text": "The **Cabinet Secretariat**, under the Cabinet Secretary, serves the Cabinet and its committees; the Prime Minister's Office assists the Prime Minister."
+            },
+            {
+              "label": "Cabinet Committees",
+              "text": "Eight standing committees, including Appointments, Economic Affairs (which fixes MSP and approves large schemes), Political Affairs, Security, and Investment and Growth."
+            },
+            {
+              "label": "Recent changes",
+              "text": "Ministry of Jal Shakti and Ministry of Fisheries, Animal Husbandry and Dairying (2019); Ministry of Education renamed (2020); **Ministry of Cooperation** (6 July 2021)."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Policy think tank that replaced the Planning Commission on 1 January 2015; chaired by the Prime Minister."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Lok Sabha has 543 seats. What is the maximum size of the Union Council of Ministers? What is the minimum for a State with a 60-member Assembly, where the same 15% rule applies with a floor of 12?",
+          "steps": [
+            "Union: 15% of 543 = 81.45, so at most 81 ministers including the Prime Minister.",
+            "State: 15% of 60 = 9, which is below the floor.",
+            "Article 164(1A) sets a minimum of 12 ministers including the Chief Minister for States."
+          ],
+          "answer": "At most 81 at the Centre; the small State may have up to 12."
+        }
+      ]
+    },
+    {
+      "key": "nodal",
+      "title": "Nodal ministries for schemes in this paper",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ministry or department",
+            "Schemes"
+          ],
+          "rows": [
+            [
+              "Agriculture and Farmers Welfare",
+              "PM-KISAN, PM Fasal Bima Yojana, e-NAM, Agriculture Infrastructure Fund, Soil Health Card"
+            ],
+            [
+              "Rural Development (Department of Rural Development)",
+              "MGNREGA and its successor law, PMAY-Gramin, PMGSY, DAY-NRLM, National Social Assistance Programme, DDU-GKY"
+            ],
+            [
+              "Rural Development (Department of Land Resources)",
+              "Watershed component of PMKSY, Digital India Land Records Modernisation Programme"
+            ],
+            [
+              "Panchayati Raj",
+              "SVAMITVA, Rashtriya Gram Swaraj Abhiyan"
+            ],
+            [
+              "Jal Shakti",
+              "Jal Jeevan Mission, Swachh Bharat Mission (Grameen), PMKSY irrigation components, Atal Bhujal Yojana"
+            ],
+            [
+              "Housing and Urban Affairs",
+              "PMAY-Urban, Smart Cities, AMRUT, Swachh Bharat Mission (Urban), PM SVANidhi"
+            ],
+            [
+              "Finance (Financial Services)",
+              "Jan Dhan, MUDRA, Stand-Up India, Atal Pension Yojana, PM Jeevan Jyoti and Suraksha Bima"
+            ],
+            [
+              "Health and Family Welfare",
+              "Ayushman Bharat, National Health Mission"
+            ],
+            [
+              "Women and Child Development",
+              "Mission POSHAN 2.0, Mission Shakti, Mission Vatsalya"
+            ],
+            [
+              "Education",
+              "Samagra Shiksha, PM POSHAN (mid-day meal), PM SHRI"
+            ],
+            [
+              "Consumer Affairs, Food and Public Distribution",
+              "National Food Security Act, PM Garib Kalyan Anna Yojana"
+            ],
+            [
+              "Labour and Employment",
+              "e-Shram, EPFO, ESIC, PM Shram Yogi Maan-dhan"
+            ],
+            [
+              "Micro, Small and Medium Enterprises",
+              "PM Vishwakarma, PMEGP, credit guarantee"
+            ],
+            [
+              "New and Renewable Energy",
+              "PM-KUSUM, PM Surya Ghar"
+            ],
+            [
+              "Petroleum and Natural Gas",
+              "PM Ujjwala Yojana"
+            ],
+            [
+              "Skill Development and Entrepreneurship",
+              "PM Kaushal Vikas Yojana, apprenticeship"
+            ],
+            [
+              "Tribal Affairs",
+              "PM-JANMAN, Eklavya Model Residential Schools"
+            ],
+            [
+              "Social Justice and Empowerment",
+              "NAMASTE, scholarships for SCs and OBCs, senior citizens' schemes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Types of schemes",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Central Sector Scheme",
+            "definition": "Fully funded by the Centre and implemented by its own agencies; subjects mainly in the Union List."
+          },
+          "b": {
+            "term": "Centrally Sponsored Scheme",
+            "definition": "Funded jointly, usually 60:40 (90:10 for north-eastern and Himalayan States), and implemented by States."
+          },
+          "difference": "The test is who pays the whole cost and who implements.",
+          "test": "PM-KISAN is Central Sector; PMAY-Gramin and the Jal Jeevan Mission are Centrally Sponsored.",
+          "common_error": "Calling every scheme with 'Pradhan Mantri' in its name a Central Sector Scheme."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Core of the core",
+              "text": "Six Centrally Sponsored Schemes, such as MGNREGA and the National Social Assistance Programme, are 'core of the core' with the highest priority."
+            },
+            {
+              "label": "Umbrella schemes",
+              "text": "Since 2016 Centrally Sponsored Schemes are grouped into a limited number of umbrella schemes following a Chief Ministers' sub-group."
+            },
+            {
+              "label": "Fund flow",
+              "text": "Through the Public Financial Management System and single nodal agency accounts in each State."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "civil-service",
+      "title": "Administrative machinery",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Secretary",
+              "text": "Administrative head of a department and principal adviser to the minister."
+            },
+            {
+              "label": "Attached and subordinate offices",
+              "text": "Attached offices give executive direction (for example the Commission for Agricultural Costs and Prices); subordinate offices carry out field work."
+            },
+            {
+              "label": "Statutory and autonomous bodies",
+              "text": "NABARD, FCI, FSSAI and similar bodies work under a ministry's administrative control."
+            },
+            {
+              "label": "Mission Karmayogi",
+              "text": "National Programme for Civil Services Capacity Building, 2020."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Article under which business is allocated among ministries: 77(3)."
+            },
+            {
+              "angle": "Maximum size of the Council of Ministers: 15% of Lok Sabha strength (91st Amendment)."
+            },
+            {
+              "angle": "Nodal ministry for PM SVANidhi: Housing and Urban Affairs (distractors: MSME, Finance)."
+            },
+            {
+              "angle": "Nodal ministry for the Jal Jeevan Mission: Jal Shakti (distractor: Rural Development)."
+            },
+            {
+              "angle": "Ministry of Cooperation created in: July 2021."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

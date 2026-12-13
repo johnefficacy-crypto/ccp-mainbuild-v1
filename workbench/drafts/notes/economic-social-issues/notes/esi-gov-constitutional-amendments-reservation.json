@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-constitutional-amendments-reservation",
+  "title": "Constitutional amendments on reservation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "f7deb105-9d9d-49b6-a74a-d4f431e10c0c",
+    "microtopic_name": "Constitutional amendments and reservation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 15, 16, 330 to 334A, 338 to 342A, 368",
+    "Constitution (One Hundred and Third Amendment) Act, 2019; Constitution (One Hundred and Sixth Amendment) Act, 2023",
+    "Indra Sawhney v. Union of India (1992); Janhit Abhiyan v. Union of India (2022); State of Punjab v. Davinder Singh (2024)"
+  ],
+  "one_line": "Reservation rests on Articles 15, 16, 330 and 332 as shaped by amendments: the 103rd (2019) added 10% for economically weaker sections and the 106th (2023) reserves one-third of legislative seats for women.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "a103",
+      "prompt": "What did the 103rd Amendment do?",
+      "answer": "Inserted Articles 15(6) and 16(6): up to 10% reservation for economically weaker sections not covered by existing reservation; in force January 2019.",
+      "section_key": "table"
+    },
+    {
+      "key": "a106",
+      "prompt": "What does the 106th Amendment provide?",
+      "answer": "One-third of seats in the Lok Sabha, State Assemblies and the Delhi Assembly reserved for women for 15 years, after a delimitation following the next census.",
+      "section_key": "women"
+    },
+    {
+      "key": "cap",
+      "prompt": "Which case set the 50% ceiling on reservation?",
+      "answer": "Indra Sawhney v. Union of India, 1992, which also upheld 27% for OBCs and introduced the creamy layer.",
+      "section_key": "cases"
+    },
+    {
+      "key": "a102-105",
+      "prompt": "How do the 102nd and 105th Amendments differ?",
+      "answer": "The 102nd (2018) gave constitutional status to the National Commission for Backward Classes; the 105th (2021) restored States' power to identify their own backward classes.",
+      "section_key": "table"
+    },
+    {
+      "key": "a104",
+      "prompt": "What did the 104th Amendment do?",
+      "answer": "Extended reservation of seats for SCs and STs in legislatures to 25 January 2030 and ended nomination of Anglo-Indians.",
+      "section_key": "table"
+    },
+    {
+      "key": "shares",
+      "prompt": "What are the reservation percentages in Central direct recruitment?",
+      "answer": "Scheduled Castes 15%, Scheduled Tribes 7.5%, Other Backward Classes 27% and economically weaker sections 10%.",
+      "section_key": "context"
+    },
+    {
+      "key": "subclass",
+      "prompt": "What did the Supreme Court hold in Davinder Singh (2024)?",
+      "answer": "States may sub-classify Scheduled Castes to give preference to the more backward among them.",
+      "section_key": "cases"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The constitutional base",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Reservation is the Constitution's main instrument for substantive equality. **Article 15(4)** permits special provisions for socially and educationally backward classes and for Scheduled Castes and Tribes; **Article 16(4)** permits reservation in public employment for backward classes inadequately represented; **Articles 330 and 332** reserve seats in the Lok Sabha and State Assemblies for SCs and STs; **Article 46** directs the State to promote weaker sections; **Article 335** requires their claims to be balanced with efficiency of administration. Because courts read these as exceptions to equality, most extensions have needed **constitutional amendments** under **Article 368** (a majority of total membership and two-thirds of members present and voting in each House, with ratification by half the States for federal matters)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Central direct recruitment",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Scheduled Castes",
+              "15%",
+              "Article 16(4)"
+            ],
+            [
+              "Scheduled Tribes",
+              "7.5%",
+              "Article 16(4)"
+            ],
+            [
+              "Other Backward Classes",
+              "27%",
+              "Mandal Commission; Office Memorandum of 1990"
+            ],
+            [
+              "Economically weaker sections",
+              "10%",
+              "Article 16(6)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "The amendments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Amendment",
+            "Year",
+            "Change"
+          ],
+          "rows": [
+            [
+              "1st",
+              "1951",
+              "Article 15(4), after Champakam Dorairajan struck down communal quotas in colleges"
+            ],
+            [
+              "77th",
+              "1995",
+              "Article 16(4A): reservation in promotion for SCs and STs"
+            ],
+            [
+              "81st",
+              "2000",
+              "Article 16(4B): unfilled reserved vacancies carried forward are outside the 50% limit"
+            ],
+            [
+              "82nd",
+              "2000",
+              "Proviso to Article 335: relaxation of qualifying marks for SCs and STs in promotion"
+            ],
+            [
+              "85th",
+              "2001",
+              "Consequential seniority in promotion, with effect from 1995"
+            ],
+            [
+              "93rd",
+              "2005",
+              "Article 15(5): reservation in educational institutions, including private unaided ones, except minority institutions"
+            ],
+            [
+              "102nd",
+              "2018",
+              "Article 338B: National Commission for Backward Classes; Article 342A: President notifies backward classes"
+            ],
+            [
+              "103rd",
+              "2019",
+              "Articles 15(6) and 16(6): 10% for economically weaker sections"
+            ],
+            [
+              "104th",
+              "2020",
+              "SC and ST seats in legislatures extended to 25 January 2030; Anglo-Indian nomination ended"
+            ],
+            [
+              "105th",
+              "2021",
+              "States and Union Territories may maintain their own lists of backward classes"
+            ],
+            [
+              "106th",
+              "2023",
+              "Women's reservation in the Lok Sabha and Assemblies"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "102nd Amendment",
+            "definition": "Gave the backward classes commission constitutional status and created a Central list notified by the President."
+          },
+          "b": {
+            "term": "105th Amendment",
+            "definition": "Clarified that States keep the power to identify backward classes for their own lists."
+          },
+          "difference": "The 102nd centralised identification, as read in the Maratha case; the 105th undid that reading.",
+          "test": "'State list' restored after the 2021 Maratha judgment means the 105th.",
+          "common_error": "Saying the 103rd Amendment covers OBCs; it covers only those outside existing reservation."
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "title": "Leading cases",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indra Sawhney, 1992",
+              "text": "Upheld 27% for OBCs; **50% ceiling** save in extraordinary situations; **creamy layer** to be excluded from OBCs; no reservation in promotion (later overcome by the 77th Amendment)."
+            },
+            {
+              "label": "M. Nagaraj, 2006",
+              "text": "Upheld the promotion amendments but required data on backwardness, inadequate representation and efficiency."
+            },
+            {
+              "label": "Jarnail Singh, 2018",
+              "text": "Removed the need to prove backwardness of SCs and STs afresh, but applied the creamy layer to promotions."
+            },
+            {
+              "label": "Maratha case, 2021",
+              "text": "Struck down Maharashtra's Maratha quota as breaching 50%."
+            },
+            {
+              "label": "Janhit Abhiyan, 2022",
+              "text": "Upheld the 103rd Amendment by 3:2; the 10% is over and above the 50% ceiling."
+            },
+            {
+              "label": "Davinder Singh, 2024",
+              "text": "A seven-judge bench (6:1) allowed **sub-classification** of Scheduled Castes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "women",
+      "title": "Women's reservation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Local bodies",
+              "text": "The 73rd and 74th Amendments (1992) reserve not less than one-third of seats and chairpersons' posts in panchayats and municipalities for women; many States have raised this to 50%."
+            },
+            {
+              "label": "106th Amendment",
+              "text": "The **Nari Shakti Vandan Adhiniyam**, assented to on 28 September 2023, inserts Articles 330A, 332A and 334A and amends Article 239AA. **One-third** of all seats, including those reserved for SCs and STs, go to women; seats rotate after each delimitation; the reservation lasts **15 years** from commencement unless extended."
+            },
+            {
+              "label": "Trigger",
+              "text": "It takes effect only after a **delimitation** based on the first census held after the Act. A Constitution amendment Bill to advance and restructure delimitation was defeated in the Lok Sabha in April 2026, and a further Bill has been proposed."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "women-quota-status",
+              "claim": "Status of women's reservation in the Lok Sabha and Assemblies",
+              "value": "Enacted (106th Amendment, 2023) but not yet in operation; awaits delimitation",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Lok Sabha has 543 elected seats, of which 84 are reserved for Scheduled Castes and 47 for Scheduled Tribes. How many seats would be reserved for women under the 106th Amendment, and how many of those within the SC and ST quotas?",
+          "steps": [
+            "One-third of 543 = 181 seats.",
+            "Within SC seats: one-third of 84 = 28.",
+            "Within ST seats: one-third of 47 = 15.67, about 16.",
+            "The remaining 181 − 28 − 16 = 137 come from general seats."
+          ],
+          "answer": "181 seats in all: about 28 from SC seats, 16 from ST seats and 137 from general seats, on the present strength."
+        }
+      ]
+    },
+    {
+      "key": "ews",
+      "title": "The EWS criteria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under the Central rules, a person qualifies as economically weaker section if **gross annual family income is below ₹8 lakh** and the family does not own five acres or more of agricultural land, a residential flat of 1,000 square feet or more, or residential plots above prescribed sizes. The 10% applies in Central educational institutions and posts; States decide their own criteria."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Amendment that introduced the EWS quota: 103rd (distractors: 102nd, 104th, 105th)."
+            },
+            {
+              "angle": "Case that fixed the 50% ceiling: Indra Sawhney, 1992."
+            },
+            {
+              "angle": "Share of legislative seats for women under the 106th Amendment: one-third, for 15 years."
+            },
+            {
+              "angle": "Article on reservation in promotion: 16(4A), inserted by the 77th Amendment."
+            },
+            {
+              "angle": "SC and ST seat reservation in legislatures now runs to: 25 January 2030."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-gov-finance-commission-fiscal-federalism",
+  "title": "Finance Commission and fiscal federalism",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Constitution, Governance and Institutions",
+    "topic_id": "2fca2943-1d3e-4fa3-bf8c-aea76e1cd026",
+    "microtopic_id": "b39657a7-6206-4b1d-9b39-cf64ff7902a3",
+    "microtopic_name": "Finance Commission and fiscal federalism"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 268 to 281, 293; Finance Commission (Miscellaneous Provisions) Act, 1951",
+    "Report of the Sixteenth Finance Commission (tabled 1 February 2026)",
+    "Report of the Fifteenth Finance Commission for 2021-26",
+    "Constitution (One Hundred and First Amendment) Act, 2016"
+  ],
+  "one_line": "The Finance Commission (Article 280) recommends how Central taxes are shared; the Sixteenth, for 2026-27 to 2030-31, kept the States' share at 41% and added contribution to GDP as a criterion.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "article",
+      "prompt": "Under which article is the Finance Commission constituted and how often?",
+      "answer": "Article 280; by the President every fifth year or earlier.",
+      "section_key": "body"
+    },
+    {
+      "key": "members",
+      "prompt": "What is the composition of the Finance Commission?",
+      "answer": "A chairman and four other members; qualifications are laid down in the 1951 Act.",
+      "section_key": "body"
+    },
+    {
+      "key": "fc16",
+      "prompt": "Who chairs the Sixteenth Finance Commission and what period does it cover?",
+      "answer": "Arvind Panagariya; 1 April 2026 to 31 March 2031.",
+      "section_key": "fc16"
+    },
+    {
+      "key": "vertical",
+      "prompt": "What share of the divisible pool goes to States under the Sixteenth Finance Commission?",
+      "answer": "41%, unchanged from the Fifteenth.",
+      "section_key": "fc16"
+    },
+    {
+      "key": "new",
+      "prompt": "Which new horizontal criterion did the Sixteenth Finance Commission introduce?",
+      "answer": "A State's contribution to national GDP, with 10% weight; tax and fiscal effort was dropped.",
+      "section_key": "fc16"
+    },
+    {
+      "key": "pool",
+      "prompt": "What is excluded from the divisible pool?",
+      "answer": "Cesses, surcharges and the cost of collection.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "gst",
+      "prompt": "Which article creates the GST Council?",
+      "answer": "Article 279A, inserted by the 101st Amendment, 2016.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "The problem: two imbalances",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In India the Centre collects most of the buoyant taxes while States carry most spending on health, education, agriculture and police. This gap is the **vertical fiscal imbalance**. States also differ widely in their capacity to raise revenue: the **horizontal imbalance**. The Constitution's answer is a periodic, independent **Finance Commission** which recommends how to share Central taxes and what grants to give."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Divisible pool",
+              "definition": "Gross tax revenue of the Centre less cesses, surcharges and cost of collection (Article 270). The growing share of cesses and surcharges is the States' main complaint."
+            },
+            {
+              "term": "Vertical devolution",
+              "definition": "The share of the divisible pool given to all States together."
+            },
+            {
+              "term": "Horizontal devolution",
+              "definition": "The formula distributing that share among States."
+            },
+            {
+              "term": "Grants-in-aid",
+              "definition": "Article 275 grants recommended by the Commission; Article 282 covers discretionary grants, which is how scheme funds flow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "body",
+      "title": "The Commission",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "**Article 280**; appointed by the **President** every five years or earlier; a chairman and **four members**. The first, under K. C. Neogy, was set up in 1951."
+            },
+            {
+              "label": "Duties",
+              "text": "Recommend distribution of net tax proceeds between the Union and the States and among States; principles for grants-in-aid from the Consolidated Fund; measures to augment State funds for panchayats and municipalities (added by the 73rd and 74th Amendments); any other matter referred in the interests of sound finance."
+            },
+            {
+              "label": "Status",
+              "text": "Recommendations are advisory; by convention the tax-sharing award is accepted. The report is laid before Parliament with an explanatory memorandum under Article 281."
+            },
+            {
+              "label": "States",
+              "text": "Each State has a State Finance Commission under Article 243-I."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fc16",
+      "title": "Sixteenth Finance Commission",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constituted",
+              "text": "31 December 2023; chairman **Arvind Panagariya**; report submitted in November 2025 and laid in Parliament on **1 February 2026**; the Government accepted the tax-sharing recommendations."
+            },
+            {
+              "label": "Award period",
+              "text": "**2026-27 to 2030-31**."
+            },
+            {
+              "label": "Vertical share",
+              "text": "**41%** of the divisible pool, as under the Fifteenth; States had asked for 50%."
+            },
+            {
+              "label": "Grants",
+              "text": "Revenue deficit grants discontinued; a larger share of local body grants for urban local bodies; disaster management funds continued."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Criterion",
+            "Fifteenth (2021-26)",
+            "Sixteenth (2026-31)"
+          ],
+          "rows": [
+            [
+              "Income distance",
+              "45%",
+              "42.5%"
+            ],
+            [
+              "Population (2011)",
+              "15%",
+              "17.5%"
+            ],
+            [
+              "Area",
+              "15%",
+              "10%"
+            ],
+            [
+              "Forest and ecology",
+              "10%",
+              "10%"
+            ],
+            [
+              "Demographic performance",
+              "12.5%",
+              "10%"
+            ],
+            [
+              "Tax and fiscal effort",
+              "2.5%",
+              "Dropped"
+            ],
+            [
+              "Contribution to GDP",
+              "Not used",
+              "10%"
+            ]
+          ],
+          "caption": "Weights in the horizontal devolution formula."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc16-vertical",
+              "claim": "States' share in the divisible pool, Sixteenth Finance Commission (2026-27 to 2030-31)",
+              "value": "41%",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Finance Commission of India"
+            },
+            {
+              "key": "fc16-weights",
+              "claim": "Horizontal criteria weights, Sixteenth Finance Commission",
+              "value": "Income distance 42.5; population 17.5; area 10; forest 10; demographic performance 10; contribution to GDP 10",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-10",
+              "institution": "Finance Commission of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the Centre's gross tax revenue is ₹45 lakh crore, of which cesses, surcharges and collection costs are ₹7 lakh crore. A State's share in horizontal devolution is 5%. How much does it receive?",
+          "steps": [
+            "Divisible pool = 45 − 7 = ₹38 lakh crore.",
+            "States' share at 41% = 0.41 × 38 = ₹15.58 lakh crore.",
+            "The State's share at 5% = 0.05 × 15.58 = ₹0.779 lakh crore.",
+            "Effective share of States in gross tax revenue = 15.58 / 45 = 34.6%."
+          ],
+          "answer": "About ₹77,900 crore. Because of cesses and surcharges, States as a whole get about 34.6% of gross tax revenue, not 41%."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other pillars of fiscal federalism",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "GST Council",
+              "text": "**Article 279A**: chaired by the Union Finance Minister with State finance ministers; decisions need three-fourths of weighted votes, with the Centre holding one-third and States two-thirds."
+            },
+            {
+              "label": "Borrowing",
+              "text": "**Article 293**: a State indebted to the Centre needs its consent to borrow; the Centre uses this to set net borrowing ceilings, normally 3% of gross State domestic product."
+            },
+            {
+              "label": "Schemes",
+              "text": "Centrally Sponsored Schemes are shared 60:40 with general States and 90:10 with north-eastern and Himalayan States; Central Sector Schemes are fully Central."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Replaced the Planning Commission on 1 January 2015; it advises and does not allocate funds."
+            },
+            {
+              "label": "Debates",
+              "text": "Southern States' loss from population-based criteria, the equity versus efficiency trade-off behind the new GDP criterion, cesses outside the pool, and conditional borrowing."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Finance Commission",
+            "definition": "Constitutional body under Article 280 that recommends sharing of Central taxes every five years."
+          },
+          "b": {
+            "term": "GST Council",
+            "definition": "Permanent constitutional body under Article 279A that decides GST rates, exemptions and rules."
+          },
+          "difference": "The Commission shares revenue; the Council designs a tax.",
+          "test": "A question on 'weights' or 'devolution' is the Commission; 'rate slabs' is the Council.",
+          "common_error": "Saying Finance Commission recommendations are binding."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Article constituting the Finance Commission: 280 (distractors: 279A, 275, 263)."
+            },
+            {
+              "angle": "Vertical devolution under the Sixteenth Finance Commission: 41% (distractors: 42%, 50%)."
+            },
+            {
+              "angle": "Criterion with the highest weight: income distance, 42.5%."
+            },
+            {
+              "angle": "New criterion in the Sixteenth Finance Commission: contribution to GDP."
+            },
+            {
+              "angle": "Chairman of the Sixteenth Finance Commission: Arvind Panagariya (distractor: N. K. Singh, Fifteenth)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

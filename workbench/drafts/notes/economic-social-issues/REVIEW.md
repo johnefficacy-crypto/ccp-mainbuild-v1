@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 43 of 136 units; 40,173 words in all. Validator run with `--today 2026-12-13`.
+Written 52 of 136 units; 49,113 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -47,8 +47,17 @@ Written 43 of 136 units; 40,173 words in all. Validator run with `--today 2026-1
 | esi-bank-public-sector-bank-reforms | Public sector bank reforms | 948 | 7 |
 | esi-bank-rbi-committees-working-groups | RBI committees and working groups | 974 | 7 |
 | esi-bank-sovereign-infrastructure-funds | Sovereign and infrastructure funds | 932 | 7 |
+| esi-gov-constitutional-amendments-reservation | Constitutional amendments and reservation | 1097 | 8 |
+| esi-gov-consumer-protection-regulatory-law | Consumer protection and regulatory law | 1024 | 7 |
+| esi-gov-directive-principles | Directive Principles of State Policy | 947 | 7 |
+| esi-gov-finance-commission-fiscal-federalism | Finance Commission and fiscal federalism | 911 | 7 |
+| esi-gov-fundamental-rights-articles | Fundamental Rights articles | 1015 | 7 |
+| esi-gov-ministries-organisation | Ministries and organisation of government | 1021 | 7 |
+| esi-gov-parliamentary-committees-oversight | Parliamentary committees and oversight | 958 | 7 |
+| esi-gov-right-to-information | Right to Information | 969 | 7 |
+| esi-gov-schedules-constitution | Schedules of the Constitution | 998 | 7 |
 
-## Facts to verify (61)
+## Facts to verify (68)
 
 | note | fact | where to check |
 |---|---|---|
@@ -113,6 +122,13 @@ Written 43 of 136 units; 40,173 words in all. Validator run with `--today 2026-1
 | esi-bank-public-sector-bank-reforms | PSB aggregate net profit for 2025-26; any further merger or privatisation decision in 2026; status of IDBI Bank sale; the Budget 2026-27 high-level committee on banking (not included in the note) | DFS; PIB; Budget 2026-27 speech |
 | esi-bank-rbi-committees-working-groups | Jalan framework buffer range after the 2025 review (4.5% to 7.5%); Damodaran and Kanungo committee outcomes as summarised; any major RBI committee report of 2026 | RBI press releases; RBI Annual Report 2025-26 |
 | esi-bank-sovereign-infrastructure-funds | NIIF assets under management and current fund names; Maritime Development Fund terms; any new infrastructure guarantee or fund announced in Budget 2026-27; Section 10(23FE) equivalent in the Income-tax Act, 2025 | niifindia.in; Budget 2026-27 documents; CBDT |
+| esi-gov-constitutional-amendments-reservation | Status of the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill (special session from 30 Nov 2026): if passed, the women's reservation trigger and seat arithmetic in this note must be rewritten | PRS Legislative Research bill tracker; Lok Sabha |
+| esi-gov-constitutional-amendments-reservation | Any amendment enacted after the 106th (for example the 130th Amendment Bill of 2025) that should be listed | legislative.gov.in |
+| esi-gov-consumer-protection-regulatory-law | Any 2025-26 amendment to the pecuniary jurisdiction rules or the Consumer Protection Act; current name of the e-filing portal | Department of Consumer Affairs |
+| esi-gov-finance-commission-fiscal-federalism | Sixteenth Finance Commission weights by criterion (values from memory match an unlabelled ICRA exhibit: 42.5/17.5/10/10/10/10); grants (local bodies, disaster management) and fiscal deficit path | PRS summary of the 16th FC report; fincomindia.nic.in |
+| esi-gov-ministries-organisation | Any ministry created, merged or renamed in 2026; current list of Cabinet Committees; nodal ministry of the law replacing MGNREGA | Cabinet Secretariat: Allocation of Business Rules (latest amendment) |
+| esi-gov-right-to-information | Commencement of DPDP Act Section 44(3) amending RTI Section 8(1)(j) (DPDP Rules notified November 2025) and any later RTI amendment | Gazette notifications; DoPT |
+| esi-gov-schedules-constitution | No change to Fifth or Sixth Schedule coverage (for example Ladakh's demand) or to the count of States and Union Territories in 2026 | Ministry of Home Affairs; legislative.gov.in |
 
 ## Overlaps
 
@@ -149,22 +165,14 @@ Written 43 of 136 units; 40,173 words in all. Validator run with `--today 2026-1
 | esi-bank-public-sector-bank-reforms | esi RBI committees and working groups; fin-asset-classification-npa-divergence | Committee list is in the committees note; NPA norms in the finance note |
 | esi-bank-rbi-committees-working-groups | esi-bank-public-sector-bank-reforms; esi-bank-lead-bank-scheme-district-credit; fsa-rbi-act-mpc-inflation-targeting | List note; substance of each reform is in its own note |
 | esi-bank-sovereign-infrastructure-funds | fin-dfis-nabard-sidbi-nhb-nabfid-exim; esi National Infrastructure Pipeline note; finance InvITs note | NIIF structure here; NaBFID detail in the finance DFI note; pipeline in the NIP note |
+| esi-gov-finance-commission-fiscal-federalism | finance: Finance Commission and devolution criteria | Constitutional design and federal debate here; criteria definitions in the finance note |
 
-## Not written (93)
+## Not written (84)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Constitution, Governance and Institutions | Constitutional amendments and reservation | f7deb105-9d9d-49b6-a74a-d4f431e10c0c |
-| Constitution, Governance and Institutions | Consumer protection and regulatory law | 86322d71-cd5d-4b53-b444-abb76387cb54 |
-| Constitution, Governance and Institutions | Directive Principles of State Policy | 658df156-83f0-4af0-8ba3-4ca897740136 |
-| Constitution, Governance and Institutions | Finance Commission and fiscal federalism | b39657a7-6206-4b1d-9b39-cf64ff7902a3 |
-| Constitution, Governance and Institutions | Fundamental Rights articles | c215d7bb-a63e-4a06-bcb3-a64fc6184045 |
-| Constitution, Governance and Institutions | Ministries and organisation of government | 817f838b-9908-4dae-811a-8e56b388bf25 |
-| Constitution, Governance and Institutions | Parliamentary committees and oversight | 3f0b1528-a75b-45e9-8356-2a2022a10ae4 |
-| Constitution, Governance and Institutions | Right to Information | 5ebbc083-bcd8-490d-96ad-364700dde1f5 |
-| Constitution, Governance and Institutions | Schedules of the Constitution | bec57881-d538-4f40-a08f-c3ef57043803 |
 | Education, Health and Human Development | Adult, vocational and non-formal education | 749a4d1c-5502-4cf7-b31e-52fd1b673e2f |
 | Education, Health and Human Development | Ayushman Bharat and health insurance | bd23f639-354b-49e1-a8be-be068316153d |
 | Education, Health and Human Development | Community health workers and maternal-child health programmes | 311bedc8-f9af-49ae-bc73-316190ebc302 |
