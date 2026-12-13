@@ -1,0 +1,243 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-insurance-act-s45-indisputability-s64vb-premium",
+  "title": "Insurance Act: Section 45 indisputability and Section 64VB premium in advance",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Act, 1938",
+    "topic_id": "63d9cd92-8ca9-4888-b044-a99685b4aeba",
+    "microtopic_id": "ca431e57-bcd4-44a4-94a4-d35975b698b7",
+    "microtopic_name": "Insurance Act — s.45 indisputability and s.64VB premium in advance"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Insurance Act, 1938, Sections 45 and 64VB",
+    "Insurance Rules, 1939, Rules 58 and 59"
+  ],
+  "one_line": "A life policy cannot be questioned on any ground after three years (Section 45), and no insurer can assume a risk until the premium is received or guaranteed (Section 64VB).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s45-period",
+      "prompt": "After what period can a life policy not be called in question?",
+      "answer": "Three years, on any ground whatsoever.",
+      "section_key": "s45"
+    },
+    {
+      "key": "s45-start",
+      "prompt": "From which date do the three years in Section 45 run?",
+      "answer": "The date of issue of the policy, commencement of risk, revival of the policy or the rider, whichever is later.",
+      "section_key": "s45"
+    },
+    {
+      "key": "s45-refund",
+      "prompt": "What happens to premiums when a policy is repudiated for misstatement that is not fraud?",
+      "answer": "Premiums collected up to the date of repudiation are refunded within 90 days.",
+      "section_key": "s45"
+    },
+    {
+      "key": "s45-old",
+      "prompt": "What was the period under Section 45 before the 2015 amendment?",
+      "answer": "Two years, after which the insurer could still repudiate for fraudulent suppression of a material fact.",
+      "section_key": "s45"
+    },
+    {
+      "key": "s64vb-rule",
+      "prompt": "What does Section 64VB(1) require before an insurer assumes a risk?",
+      "answer": "The premium must be received, or guaranteed to be paid, or a deposit made in advance, in the prescribed manner.",
+      "section_key": "s64vb"
+    },
+    {
+      "key": "s64vb-agent",
+      "prompt": "Within what time must an agent hand over premium collected?",
+      "answer": "Within 24 hours of collection, excluding bank and postal holidays, in full and without deducting commission.",
+      "section_key": "s64vb"
+    },
+    {
+      "key": "s64vb-post",
+      "prompt": "When may risk be assumed if the premium is sent by post?",
+      "answer": "On the date the money order is booked or the cheque is posted.",
+      "section_key": "s64vb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two timing rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 45** (Part II, life insurance) fixes the date after which the **insurer** can no longer dispute a policy. **Section 64VB** (Part IIB) fixes the date before which the **insurer** cannot be on risk. The first protects policyholders from late repudiation; the second stops insurance on credit."
+        }
+      ]
+    },
+    {
+      "key": "s45",
+      "title": "Section 45: policy not to be called in question after three years",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 45 was substituted by the Insurance Laws (Amendment) Act, 2015. Under **Section 45(1)** no policy of life insurance can be called in question **on any ground whatsoever** after **three years** from the **later** of: the date of issue of the policy, the date of commencement of risk, the date of revival, or the date of the rider."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Within three years",
+            "Ground",
+            "Insurer's duty",
+            "Premiums"
+          ],
+          "rows": [
+            [
+              "Section 45(2)",
+              "**Fraud**",
+              "Communicate in writing the grounds and materials for the decision to the insured, legal representatives, nominees or assignees",
+              "Not refundable under the section"
+            ],
+            [
+              "Section 45(4)",
+              "**Misstatement or suppression of a fact material to the expectancy of life**, made in the proposal or other document, without fraud",
+              "Communicate the grounds in writing",
+              "Refund premiums collected up to the date of repudiation **within 90 days**"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fraud",
+              "definition": "An act by the insured or the insured's agent, with intent to deceive the insurer: asserting as fact what is untrue and not believed true; active concealment; any other act fitted to deceive."
+            },
+            {
+              "term": "Mere silence",
+              "definition": "Not fraud, unless the circumstances make it the insured's duty to speak or silence is equivalent to speech."
+            },
+            {
+              "term": "Material",
+              "definition": "A misstatement is material only if it has a **direct bearing on the risk** undertaken. The insurer must show that, had it known the fact, it would not have issued the policy."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 45(3)",
+              "text": "The insurer cannot repudiate for fraud if the insured proves the statement was **true to the best of their knowledge and belief**, that there was **no deliberate intention** to suppress, or that the fact was **within the insurer's knowledge**."
+            },
+            {
+              "label": "Proof of age",
+              "text": "The insurer may call for proof of age at any time. Adjusting the policy terms on later proof of age is not calling the policy in question (Section 45(5))."
+            },
+            {
+              "label": "Before 2015",
+              "text": "The period was **two years**, and even after it the insurer could repudiate by proving fraudulent suppression of a material fact."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A life policy is issued on 10 January 2021. It lapses and is revived on 5 June 2023. The insured dies in March 2026 and the insurer finds an undisclosed heart condition in the 2021 proposal. Can it repudiate, and what if there was no fraud?",
+          "steps": [
+            "The three years run from the later of issue, commencement of risk, revival or rider: here revival, 5 June 2023.",
+            "Three years end on 5 June 2026, so in March 2026 the policy can still be questioned.",
+            "If it repudiates for material misstatement without fraud, Section 45(4) requires a refund of premiums within 90 days."
+          ],
+          "answer": "Yes, it can repudiate until 5 June 2026; without fraud it must refund the premiums within 90 days of repudiation."
+        }
+      ]
+    },
+    {
+      "key": "s64vb",
+      "title": "Section 64VB: no risk without premium in advance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "(1)",
+              "No insurer shall assume any risk in India unless the premium is **received**, or is **guaranteed to be paid** in the prescribed manner and time, or a **deposit** of the prescribed amount is made in advance"
+            ],
+            [
+              "(2)",
+              "Where the premium can be ascertained in advance, risk may be assumed **not earlier than the date the premium is paid** in cash or by cheque. If sent by post, risk may be assumed on the date the **money order is booked or the cheque is posted**"
+            ],
+            [
+              "(3)",
+              "A **refund of premium** must be paid by the insurer **directly to the insured** by crossed or order cheque or postal money order, never credited to the agent's account"
+            ],
+            [
+              "(4)",
+              "An **agent** who collects premium must deposit it with, or despatch it by post to, the insurer **in full, without deducting commission, within 24 hours**, excluding bank and postal holidays"
+            ],
+            [
+              "(5)",
+              "The Central Government may by rules **relax** sub-section (1) for particular categories of policies"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The relaxations sit in **Rules 58 and 59 of the Insurance Rules, 1939**, for example policies issued to government bodies and risks backed by a bank guarantee or cash deposit."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Telling them apart",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fraud, Section 45(2)",
+            "definition": "Deliberate deception by the insured; the insurer can repudiate within three years and the Act requires no refund."
+          },
+          "b": {
+            "term": "Misstatement, Section 45(4)",
+            "definition": "Incorrect or suppressed material fact without intent to deceive; repudiation within three years with refund of premiums."
+          },
+          "difference": "Only non-fraudulent misstatement earns a refund of premiums within 90 days.",
+          "test": "Was there intent to deceive the insurer?",
+          "common_error": "Saying the insurer can still repudiate for fraud after three years, as under the pre-2015 text."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Period after which a life policy is indisputable: three years (distractors: two years, five years, one year)."
+            },
+            {
+              "angle": "Starting date: the later of issue, commencement of risk, revival or rider (distractor: date of proposal)."
+            },
+            {
+              "angle": "Refund on repudiation for non-fraudulent misstatement: within 90 days (distractors: 30 days, 60 days, no refund)."
+            },
+            {
+              "angle": "Agent must remit premium within 24 hours, without deducting commission (distractors: 48 hours, 7 days)."
+            },
+            {
+              "angle": "Section that bars assuming risk before premium is received: 64VB (distractors: 64VA solvency margin, 64UM surveyors)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

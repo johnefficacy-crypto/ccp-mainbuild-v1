@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-insurance-act-registration-capital-foreign-insurers",
+  "title": "Insurance Act: registration, capital and foreign insurer restrictions",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Act, 1938",
+    "topic_id": "63d9cd92-8ca9-4888-b044-a99685b4aeba",
+    "microtopic_id": "486e05e6-c9fb-4223-a81d-15e0f3178b0e",
+    "microtopic_name": "Insurance Act — registration, capital and foreign insurer restrictions"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Insurance Act, 1938, Sections 2(7A), 2(9), 2C, 2CB, 3, 3A, 6 and 6A",
+    "Ministry of Finance notification S.O. 490(E), 3 February 2026 (commencement of the 2025 Act)",
+    "Indian Insurance Companies (Foreign Investment) Rules, 2015"
+  ],
+  "one_line": "No one can carry on insurance business without IRDAI registration under Section 3; minimum paid-up equity is ₹100 crore (₹200 crore for reinsurers), and foreign investment is allowed up to 100% from 5 February 2026.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s3",
+      "prompt": "What does Section 3 require before a person carries on insurance business?",
+      "answer": "A certificate of registration from IRDAI for the particular class of insurance business.",
+      "section_key": "registration"
+    },
+    {
+      "key": "capital",
+      "prompt": "What is the minimum paid-up equity capital under Section 6?",
+      "answer": "₹100 crore for life, general or health insurance business; ₹200 crore for business exclusively as a reinsurer.",
+      "section_key": "capital"
+    },
+    {
+      "key": "frb",
+      "prompt": "What net owned fund must a foreign reinsurer have to open a branch in India?",
+      "answer": "₹1,000 crore, reduced from ₹5,000 crore by the 2025 amendment.",
+      "section_key": "capital"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the foreign investment limit in an Indian insurance company?",
+      "answer": "100% of paid-up equity capital from 5 February 2026; it was 26% (1999), 49% (2015) and 74% (2021).",
+      "section_key": "foreign"
+    },
+    {
+      "key": "s2cb",
+      "prompt": "What does Section 2CB prohibit, and what is the penalty?",
+      "answer": "Insuring property in India, or an Indian-registered ship or aircraft, with an insurer based outside India without IRDAI's permission; penalty up to ₹5 crore.",
+      "section_key": "foreign"
+    },
+    {
+      "key": "s103",
+      "prompt": "What is the punishment for carrying on insurance business without registration?",
+      "answer": "Penalty up to ₹25 crore and imprisonment up to 10 years (Section 103).",
+      "section_key": "registration"
+    },
+    {
+      "key": "transfer",
+      "prompt": "When does a transfer of an insurer's shares need IRDAI's prior approval under Section 6A?",
+      "answer": "When the transferee's holding would exceed 5% of paid-up capital; the separate transfer-size threshold was raised from 1% to 5% in 2025.",
+      "section_key": "capital"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who may be an insurer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 1999 life insurance was a monopoly of LIC and general insurance of GIC and its subsidiaries. The IRDA Act, 1999 amended the Insurance Act to let private companies in, on three conditions: **registration** with the regulator, **minimum capital**, and a cap on **foreign ownership**. The cap has since moved from 26% to 100%."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Insurer, Section 2(9)",
+              "definition": "An **Indian insurance company**, a **statutory body** established by an Act of Parliament to carry on insurance business, an **insurance co-operative society**, or a **foreign company engaged in re-insurance business through a branch established in India** (the last added in 2015)."
+            },
+            {
+              "term": "Indian insurance company, Section 2(7A)",
+              "definition": "A company limited by shares, formed under the Companies Act, whose **sole purpose** is life, general or health insurance business or re-insurance business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "registration",
+      "title": "Registration (Sections 2C, 3, 3A)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 2C",
+              "text": "Only the kinds of insurer listed in the Act may transact insurance business in India."
+            },
+            {
+              "label": "Section 3",
+              "text": "No person may begin or carry on **any class of insurance business** without a **certificate of registration** from IRDAI. IRDAI weighs the applicant's finances, management, capital structure and the public interest."
+            },
+            {
+              "label": "Refusal",
+              "text": "If registration is refused, the applicant may appeal to the **Securities Appellate Tribunal within 30 days** of receiving the order."
+            },
+            {
+              "label": "Section 3A",
+              "text": "Registration is no longer renewed each year. Since 2015 the insurer pays an **annual fee**; the certificate continues unless suspended or cancelled."
+            },
+            {
+              "label": "Section 103",
+              "text": "Carrying on insurance business **without registration** attracts a penalty of up to **₹25 crore** and imprisonment of up to **10 years**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capital",
+      "title": "Capital and shareholding (Sections 6, 6A)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class of business",
+            "Minimum requirement"
+          ],
+          "rows": [
+            [
+              "Life insurance",
+              "Paid-up equity capital of **₹100 crore**"
+            ],
+            [
+              "General insurance",
+              "Paid-up equity capital of **₹100 crore**"
+            ],
+            [
+              "Health insurance (exclusively)",
+              "Paid-up equity capital of **₹100 crore**"
+            ],
+            [
+              "Re-insurance (exclusively)",
+              "Paid-up equity capital of **₹200 crore**"
+            ],
+            [
+              "Branch of a foreign reinsurer",
+              "**Net owned fund of ₹1,000 crore** (₹5,000 crore before the 2025 amendment)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 6A",
+              "text": "Capital consists of **equity shares of a single face value** and such other forms as regulations allow. Voting rights are in proportion to paid-up equity."
+            },
+            {
+              "label": "Transfer of shares",
+              "text": "IRDAI's prior approval is needed to register a transfer after which the transferee would hold **more than 5%** of paid-up capital. The 2025 Act also raised the threshold based on the size of the shares transferred from **1% to 5%**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "min-capital",
+              "claim": "Minimum paid-up equity capital: life, general or health insurer; reinsurer",
+              "value": "₹100 crore; ₹200 crore",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI / Ministry of Finance"
+            },
+            {
+              "key": "frb-nof",
+              "claim": "Net owned fund required of a foreign reinsurer operating through a branch in India",
+              "value": "₹1,000 crore",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "foreign",
+      "title": "Foreign investment and foreign insurers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Foreign investment cap",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "IRDA Act, 1999",
+              "26%",
+              "Foreign company as joint-venture partner"
+            ],
+            [
+              "Insurance Laws (Amendment) Act, 2015",
+              "49%",
+              "Company must be Indian owned and controlled"
+            ],
+            [
+              "Insurance (Amendment) Act, 2021",
+              "74%",
+              "Indian ownership and control condition dropped; safeguards moved to rules"
+            ],
+            [
+              "Sabka Bima Sabki Raksha Act, 2025",
+              "100%",
+              "In force from 5 February 2026"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **foreign insurer cannot sell direct insurance in India** except through an Indian insurance company. A foreign **reinsurer** may operate through a **branch**. Under **Section 2CB**, no person may insure property in India, or a ship, vessel or aircraft registered in India, with an insurer whose principal place of business is **outside India**, without IRDAI's prior permission; the penalty is up to **₹5 crore**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi-cap",
+              "claim": "Foreign investment limit in an Indian insurance company",
+              "value": "100% of paid-up equity capital",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A foreign insurer holds 49% of an Indian life insurer formed in 2016; an Indian group holds 51%. In March 2026 the foreign partner wants to buy the Indian group's whole stake. Is that within the Insurance Act?",
+          "steps": [
+            "In 2016 the cap was 49% and the company had to be Indian owned and controlled.",
+            "From 2021 the cap rose to 74%, so a move to 74% became possible.",
+            "From 5 February 2026 the cap is 100% of paid-up equity capital.",
+            "The transferee's holding will exceed 5%, so the transfer needs IRDAI's prior approval under Section 6A."
+          ],
+          "answer": "Yes. The foreign partner can go to 100%, with IRDAI's prior approval for the share transfer and subject to the foreign investment rules."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Foreign direct insurer",
+            "definition": "Cannot operate through a branch; must invest in an Indian insurance company registered under Section 3."
+          },
+          "b": {
+            "term": "Foreign reinsurer branch",
+            "definition": "A foreign company doing re-insurance through a branch in India; counts as an insurer under Section 2(9)(d)."
+          },
+          "difference": "Branches are allowed only for re-insurance, with a net owned fund test.",
+          "test": "Is the business direct insurance or re-insurance?",
+          "common_error": "Applying the ₹100 crore paid-up capital rule to a foreign reinsurer's branch."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum paid-up equity capital of a reinsurer: ₹200 crore (distractors: ₹100 crore, ₹500 crore, ₹1,000 crore)."
+            },
+            {
+              "angle": "FDI limit in insurance from February 2026: 100% (distractors: 49%, 74%, 26%)."
+            },
+            {
+              "angle": "Sequence of FDI caps: 26%, 49%, 74%, 100%, matched to 1999, 2015, 2021, 2025."
+            },
+            {
+              "angle": "Punishment for unregistered insurance business: up to ₹25 crore and 10 years (Section 103)."
+            },
+            {
+              "angle": "Net owned fund for a foreign reinsurance branch: ₹1,000 crore, down from ₹5,000 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

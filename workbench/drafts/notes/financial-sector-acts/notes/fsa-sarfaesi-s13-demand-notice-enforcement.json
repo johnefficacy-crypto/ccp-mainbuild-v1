@@ -1,0 +1,258 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-sarfaesi-s13-demand-notice-enforcement",
+  "title": "SARFAESI: Section 13 demand notice, representation and enforcement",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+    "topic_id": "ad7560a1-d3ef-4749-8eb1-6942a264e675",
+    "microtopic_id": "d60fa0cd-ae2b-4186-9f04-7b202a066eff",
+    "microtopic_name": "SARFAESI — s.13 demand notice, representation and enforcement measures"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SARFAESI Act, 2002, Section 13",
+    "Security Interest (Enforcement) Rules, 2002, Rules 8 and 9",
+    "Mardia Chemicals Ltd v. Union of India (Supreme Court, 2004)",
+    "Celir LLP v. Bafna Motors (Mumbai) Pvt Ltd (Supreme Court, 2023)"
+  ],
+  "one_line": "After an account turns NPA the secured creditor gives a 60-day notice under Section 13(2), must answer the borrower's objections within 15 days, and can then take possession under Section 13(4).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "notice",
+      "prompt": "What notice does Section 13(2) require?",
+      "answer": "A written notice calling on the borrower to discharge the full liability within 60 days, after the account is classified as an NPA.",
+      "section_key": "notice"
+    },
+    {
+      "key": "reply",
+      "prompt": "How soon must the creditor answer the borrower's representation?",
+      "answer": "Within 15 days of receiving it, giving reasons if it is not accepted (Section 13(3A)); it was one week before 2013.",
+      "section_key": "notice"
+    },
+    {
+      "key": "measures",
+      "prompt": "What measures does Section 13(4) allow?",
+      "answer": "Take possession and sell, lease or assign; take over management; appoint a manager; and require the borrower's debtors to pay the creditor.",
+      "section_key": "measures"
+    },
+    {
+      "key": "s13-13",
+      "prompt": "What can the borrower not do after receiving the notice?",
+      "answer": "Transfer any secured asset by sale, lease or otherwise, except in the ordinary course of business, without the creditor's written consent (Section 13(13)).",
+      "section_key": "notice"
+    },
+    {
+      "key": "redeem",
+      "prompt": "Until when can the borrower redeem under Section 13(8)?",
+      "answer": "By paying all dues before the date of publication of the notice for public auction, tender or private treaty (2016 amendment).",
+      "section_key": "sale"
+    },
+    {
+      "key": "sale-notice",
+      "prompt": "What notice must the borrower get before sale of immovable property?",
+      "answer": "30 days under Rule 8(6); 15 days for a later sale.",
+      "section_key": "sale"
+    },
+    {
+      "key": "deposit",
+      "prompt": "How does an auction purchaser pay?",
+      "answer": "25% of the price at once, and the balance within 15 days of confirmation, extendable by written agreement up to three months.",
+      "section_key": "sale"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Enforcement without a court",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 13(1)** lets a secured creditor enforce its security interest **without the intervention of a court or tribunal**, despite Sections 69 and 69A of the Transfer of Property Act. The Supreme Court upheld this in **Mardia Chemicals v. Union of India (2004)**. Which loans fall outside the Act is in the FSA note on Section 31; consortium consent and the magistrate's help are in the note on Sections 13(9) and 14."
+        }
+      ]
+    },
+    {
+      "key": "notice",
+      "title": "Demand notice and representation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "13(2)",
+              "On default, with the account classified as a **non-performing asset**, the creditor may by written notice require the borrower to discharge its **full liabilities within 60 days**. NPA classification is not needed for debt securities (2016)"
+            ],
+            [
+              "13(3)",
+              "The notice must state the **amount payable** and the **secured assets** the creditor intends to enforce"
+            ],
+            [
+              "13(3A)",
+              "The borrower may make a **representation or objection**. The creditor must consider it and, if it is not acceptable, communicate **reasons within 15 days** of receipt. The reply gives no right to approach the DRT at that stage"
+            ],
+            [
+              "13(13)",
+              "After receiving the notice the borrower cannot **transfer** secured assets by sale, lease or otherwise, except in the ordinary course of business, without prior written consent"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Section 13(3A) was inserted in **2004** after Mardia Chemicals, with a one-week reply period. The **2012 Amendment Act** made it **15 days** from 15 January 2013. The rights are exercised by an **authorised officer** of the creditor (Section 13(12))."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s13-periods",
+              "claim": "Notice period / reply to representation under Section 13",
+              "value": "60 days / 15 days",
+              "as_of": "2013-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "Measures under Section 13(4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the borrower does not pay in full within 60 days, the creditor may take **one or more** of these measures:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "(a) Possession",
+              "text": "Take **possession of the secured assets**, with the right to transfer them by lease, assignment or sale."
+            },
+            {
+              "label": "(b) Management",
+              "text": "Take over the **management of the borrower's business**, with the same right to transfer; only where a substantial part of the business is held as security."
+            },
+            {
+              "label": "(c) Manager",
+              "text": "Appoint a person to manage the assets taken."
+            },
+            {
+              "label": "(d) Third parties",
+              "text": "Require any person who has acquired a secured asset from the borrower, and who owes the borrower money, to pay the creditor instead; such payment is a valid discharge (Section 13(5))."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Guarantors",
+              "text": "The creditor may proceed against guarantors or sell pledged assets without first using Section 13(4) against the borrower (Section 13(11))."
+            },
+            {
+              "label": "Possession notice",
+              "text": "Under Rule 8 the authorised officer delivers a possession notice to the borrower and publishes it in **two leading newspapers**, one in the local language, within **seven days**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 13(2) notice",
+            "definition": "Demand to pay the full dues within 60 days; no possession yet; cannot be challenged before the DRT."
+          },
+          "b": {
+            "term": "Section 13(4) measure",
+            "definition": "Actual possession or takeover after the 60 days; can be challenged before the DRT under Section 17."
+          },
+          "difference": "The first is a demand; the second is action and opens the DRT remedy.",
+          "test": "Has the lender done anything beyond writing to the borrower?",
+          "common_error": "Counting the 45 days for a DRT application from the demand notice."
+        }
+      ]
+    },
+    {
+      "key": "sale",
+      "title": "Sale and the right to redeem",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Notice of sale",
+              "text": "The borrower gets **30 days'** notice before sale of immovable property; **15 days** for a subsequent sale (Rule 8(6))."
+            },
+            {
+              "label": "Payment by purchaser",
+              "text": "**25%** of the price immediately, including earnest money; the balance within **15 days** of confirmation, or a longer period agreed in writing, not beyond **three months** (Rule 9)."
+            },
+            {
+              "label": "Redemption (Section 13(8))",
+              "text": "If all dues and costs are tendered **before the date of publication of the notice** for public auction, tender or private treaty, the asset cannot be transferred. Before 2016 the borrower had until the date fixed for sale. **Celir LLP v. Bafna Motors (2023)** confirmed that the right ends on publication."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A loan is classified NPA and the bank issues a Section 13(2) notice dated 1 March. The borrower's objection reaches the bank on 20 March. By when must the bank reply, and from when can it take possession?",
+          "steps": [
+            "Reply under Section 13(3A): 15 days from 20 March ends on 4 April.",
+            "The 60 days run from the date of the notice, 1 March, and end on 30 April.",
+            "The objection does not stop the 60 days from running."
+          ],
+          "answer": "Reply by 4 April; Section 13(4) measures from 1 May if the dues remain unpaid."
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "After possession",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A borrower or other aggrieved person may apply to the DRT under **Section 17** within 45 days of the measure; see the FSA note on Sections 17 and 18. A security interest must also be registered with the Central Registry before enforcement (Section 26D); see the note on asset reconstruction companies and CERSAI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Notice period under Section 13(2): 60 days (distractors: 30, 45, 90 days)."
+            },
+            {
+              "angle": "Time to reply to the borrower's representation: 15 days (distractors: 7 days, the old rule; 30 days)."
+            },
+            {
+              "angle": "Precondition for the notice: account classified as NPA."
+            },
+            {
+              "angle": "Borrower's right to redeem ends: on publication of the sale notice (distractor: on the date of sale)."
+            },
+            {
+              "angle": "Notice to the borrower before sale of immovable property: 30 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

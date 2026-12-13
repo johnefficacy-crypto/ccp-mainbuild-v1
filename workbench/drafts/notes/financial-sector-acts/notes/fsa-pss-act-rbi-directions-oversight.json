@@ -1,0 +1,226 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pss-act-rbi-directions-oversight",
+  "title": "PSS Act: RBI directions and oversight of payment systems",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Payment and Settlement Systems Act, 2007",
+    "topic_id": "240a7b80-fd63-4d68-8360-13b0e2c958d3",
+    "microtopic_id": "0559e64f-b137-4432-9844-4566fa1c5895",
+    "microtopic_name": "PSS Act — RBI directions and oversight (s.17)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007, Chapter IV (Sections 10 to 19)",
+    "Payment and Settlement Systems Act, 2007, Section 26(5)",
+    "RBI circular on Storage of Payment System Data, 6 April 2018 (issued under Sections 10(2) and 18)"
+  ],
+  "one_line": "RBI oversees payment systems by setting standards (Section 10), inspecting (Sections 12 to 16) and issuing cease-and-desist or remedial directions when systemic risk is inadequately controlled (Section 17).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s17",
+      "prompt": "When can RBI issue directions under Section 17?",
+      "answer": "When a payment system or participant's conduct is likely to leave systemic risk inadequately controlled, or to affect the payment system, monetary policy or credit policy.",
+      "section_key": "s17"
+    },
+    {
+      "key": "s17-what",
+      "prompt": "What can a Section 17 direction require?",
+      "answer": "To cease and desist from the act, omission or course of conduct, and to perform acts needed to remedy the situation.",
+      "section_key": "s17"
+    },
+    {
+      "key": "s18",
+      "prompt": "What does Section 18 empower RBI to do?",
+      "answer": "Lay down policies for regulating payment systems and give written directions generally to system providers, participants or any other person.",
+      "section_key": "s18"
+    },
+    {
+      "key": "s11",
+      "prompt": "What must a system provider do before changing its payment system?",
+      "answer": "Obtain RBI's prior approval and give system participants at least 30 days' notice (Section 11).",
+      "section_key": "standards"
+    },
+    {
+      "key": "s14",
+      "prompt": "Which section lets RBI officers enter and inspect premises?",
+      "answer": "Section 14; Section 16 adds audits and inspections of the system and its participants.",
+      "section_key": "supervision"
+    },
+    {
+      "key": "s15",
+      "prompt": "Is information RBI collects under Sections 12 to 14 public?",
+      "answer": "No. It is confidential, but RBI may disclose it to protect the integrity, effectiveness or security of the payment system (Section 15).",
+      "section_key": "supervision"
+    },
+    {
+      "key": "s26-5",
+      "prompt": "What follows if an RBI direction is not complied with?",
+      "answer": "An offence under Section 26(5): imprisonment from one month to ten years, or fine up to ₹1 crore, or both.",
+      "section_key": "s18"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Chapter IV in outline",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Authorisation under Section 4 is only the entry gate. **Chapter IV** (**Sections 10 to 19**), headed 'Regulation and supervision by the Reserve Bank', gives RBI its continuing powers over an authorised system. They fall into three groups: **standards** (Sections 10 and 11), **information and inspection** (Sections 12 to 16) and **directions** (Sections 17 to 19). The Payments Regulatory Board exercises these powers for RBI; see the note on Section 3."
+        }
+      ]
+    },
+    {
+      "key": "standards",
+      "title": "Standards and changes (Sections 10 and 11)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 10(1)",
+              "text": "RBI may prescribe the **format of payment instructions**, the **timings** of payment systems, the **manner of transfer of funds**, the **criteria for membership** including continuation, termination and rejection, and other standards."
+            },
+            {
+              "label": "Section 10(2)",
+              "text": "RBI may issue **guidelines** for the proper and efficient management of payment systems generally or for a particular system."
+            },
+            {
+              "label": "Section 11",
+              "text": "A system provider may not make any change that affects the **structure or operation** of the system without RBI's **prior approval** and without giving system participants **at least 30 days'** notice after that approval. RBI may dispense with the notice in the public interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "supervision",
+      "title": "Information, inspection and audit (Sections 12 to 16)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Power"
+          ],
+          "rows": [
+            [
+              "12",
+              "Call for **returns, documents or other information** from a system provider"
+            ],
+            [
+              "13",
+              "**Access** to any information relating to the operation of a payment system; providers and participants must give it"
+            ],
+            [
+              "14",
+              "Authorised officers may **enter and inspect** premises, equipment including computer systems, and documents, and question employees"
+            ],
+            [
+              "15",
+              "Information so obtained is **confidential**; RBI may disclose it where necessary to protect the integrity, effectiveness or security of the system"
+            ],
+            [
+              "16",
+              "RBI may conduct, or cause to be conducted, **audits and inspections** of a payment system or its participants; they must assist"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s17",
+      "title": "Directions to a payment system (Section 17)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI may issue written directions to a payment system or a system participant where it is of the opinion that the system or participant:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Systemic risk",
+              "text": "is engaging in, or is about to engage in, any act, omission or course of conduct that results, or is likely to result, in **systemic risk being inadequately controlled**; or"
+            },
+            {
+              "label": "Wider effect",
+              "text": "is engaging in, or is about to engage in, any act, omission or course of conduct that is likely to affect the **payment system, the monetary policy or the credit policy** of the country."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The direction may require it, within the time specified, to **cease and desist** from the conduct, or to ensure that system participants do so, and to **perform such acts as are necessary to remedy the situation**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 17",
+            "definition": "Specific direction to one system or participant to cease and desist or remedy conduct that raises systemic risk."
+          },
+          "b": {
+            "term": "Section 18",
+            "definition": "General power to lay down policy and direct providers, participants or any person on the conduct of payment business."
+          },
+          "difference": "Section 17 is remedial and entity-specific; Section 18 is policy-making and general.",
+          "test": "A circular addressed to all operators is Section 18; an order to one entity is Section 17.",
+          "common_error": "Citing Section 17 as the source of RBI's master directions on payments."
+        }
+      ]
+    },
+    {
+      "key": "s18",
+      "title": "General directions and compliance (Sections 18 and 19)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under **Section 18**, RBI may **lay down policies** for the regulation of payment systems, including electronic, non-electronic, domestic and international systems affecting domestic transactions, and give **directions in writing** to system providers, system participants or **any other person**, generally or to a particular agency. It must be satisfied that this is needed in the **public interest**, to regulate payment systems, or in the interest of their management or operation. Most RBI payment circulars cite **Section 10(2) read with Section 18**; the data-storage direction of **6 April 2018**, requiring payment data to be stored only in India, is an example. **Section 19** obliges every recipient to comply. Non-compliance within the stipulated period is an offence under **Section 26(5)**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An authorised card network plans to change its settlement cycle from T+1 to same-day, which alters how participant banks fund their positions. RBI approves the change on 1 June. What is the earliest date it can take effect?",
+          "steps": [
+            "A change to the settlement cycle affects the operation of the system: Section 11 applies.",
+            "RBI's prior approval is needed: obtained on 1 June.",
+            "Participants must then get at least 30 days' notice. Notice given on 1 June runs to 1 July."
+          ],
+          "answer": "Not before 1 July, assuming notice goes out on the day of approval and RBI does not waive it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section empowering cease-and-desist directions on systemic risk: Section 17 (distractors: Sections 10, 18, 23)."
+            },
+            {
+              "angle": "Notice to participants before changing a payment system: at least 30 days after RBI approval (distractors: 15, 60, 90 days)."
+            },
+            {
+              "angle": "Power to enter and inspect: Section 14 (distractors: Sections 12, 17, 30)."
+            },
+            {
+              "angle": "Statutory basis usually cited for RBI's payment circulars: Section 10(2) read with Section 18."
+            },
+            {
+              "angle": "Consequence of ignoring an RBI direction: Section 26(5), up to ten years or ₹1 crore (distractor: only a Section 30 penalty)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

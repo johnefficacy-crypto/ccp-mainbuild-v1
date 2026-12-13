@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-llp-act-winding-up-dissolution",
+  "title": "LLP Act: winding up and dissolution",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Limited Liability Partnership Act, 2008",
+    "topic_id": "e3c82b7c-220b-411f-8859-e6e5888df717",
+    "microtopic_id": "10f7f6eb-282c-4742-ab0a-3b2505a89b73",
+    "microtopic_name": "LLP Act — winding up and dissolution"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Limited Liability Partnership Act, 2008, Sections 63 to 65 and 75",
+    "Limited Liability Partnership (Winding up and Dissolution) Rules, 2012; LLP Rules, 2009, Rule 37",
+    "Insolvency and Bankruptcy Code, 2016, Sections 3(7), 59 and the Tenth Schedule"
+  ],
+  "one_line": "An LLP is wound up voluntarily or by the Tribunal (Section 63); Section 64 grounds include fewer than two partners for over six months and five consecutive years of filing default.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s63",
+      "prompt": "What are the two modes of winding up an LLP under Section 63?",
+      "answer": "Voluntary winding up, or winding up by the Tribunal.",
+      "section_key": "modes"
+    },
+    {
+      "key": "tribunal",
+      "prompt": "Which body is the 'Tribunal' under the LLP Act?",
+      "answer": "The National Company Law Tribunal; appeals go to the National Company Law Appellate Tribunal.",
+      "section_key": "modes"
+    },
+    {
+      "key": "partners",
+      "prompt": "Which Section 64 ground relates to the number of partners?",
+      "answer": "The number of partners is reduced below two for a period of more than six months.",
+      "section_key": "grounds"
+    },
+    {
+      "key": "five-years",
+      "prompt": "Which filing default is a ground for winding up by the Tribunal?",
+      "answer": "Default in filing the Statement of Account and Solvency or the annual return for any five consecutive financial years.",
+      "section_key": "grounds"
+    },
+    {
+      "key": "debts",
+      "prompt": "Is inability to pay debts still a ground under Section 64?",
+      "answer": "No. The Insolvency and Bankruptcy Code, 2016 omitted that clause; an insolvent LLP is dealt with under the Code.",
+      "section_key": "grounds"
+    },
+    {
+      "key": "s65",
+      "prompt": "Under which section does the Central Government make rules for winding up?",
+      "answer": "Section 65; the LLP (Winding up and Dissolution) Rules, 2012 are made under it.",
+      "section_key": "modes"
+    },
+    {
+      "key": "strike-off",
+      "prompt": "Under which provision can the Registrar strike off a defunct LLP?",
+      "answer": "Section 75 read with Rule 37 of the LLP Rules, 2009; the LLP itself applies in Form 24.",
+      "section_key": "strike-off"
+    }
+  ],
+  "sections": [
+    {
+      "key": "modes",
+      "title": "Two ideas, three provisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Winding up** is the process of realising the LLP's assets, paying its creditors and distributing any surplus to partners. **Dissolution** is the end of the LLP's legal existence, which follows. **Chapter XIII** of the Limited Liability Partnership Act, 2008 is short: **Section 63** gives the modes, **Section 64** the grounds for the Tribunal, and **Section 65** leaves the procedure to rules."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 63",
+              "text": "The winding up of an LLP may be either **voluntary** or **by the Tribunal**, and an LLP so wound up may be dissolved."
+            },
+            {
+              "label": "Tribunal",
+              "text": "The **National Company Law Tribunal** (Section 2(1)(u)); appeals lie to the **National Company Law Appellate Tribunal** (Section 72)."
+            },
+            {
+              "label": "Section 65",
+              "text": "Procedure is left to rules: the **LLP (Winding up and Dissolution) Rules, 2012**."
+            },
+            {
+              "label": "Interaction with the Code",
+              "text": "An LLP is a **'corporate person'** under Section 3(7) of the Insolvency and Bankruptcy Code, 2016, so insolvency resolution and liquidation of an LLP in default, and voluntary liquidation of a solvent one, now run under the Code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grounds",
+      "title": "Winding up by the Tribunal (Section 64)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Ground"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "The LLP **decides** that it be wound up by the Tribunal"
+            ],
+            [
+              "(b)",
+              "For a period of **more than six months**, the number of partners is **reduced below two**"
+            ],
+            [
+              "(c)",
+              "Omitted. It read 'the LLP is unable to pay its debts' and was removed by the Tenth Schedule to the Insolvency and Bankruptcy Code, 2016"
+            ],
+            [
+              "(d)",
+              "The LLP has acted against the **sovereignty and integrity of India, the security of the State or public order**"
+            ],
+            [
+              "(e)",
+              "The LLP has defaulted in filing the **Statement of Account and Solvency or the annual return** with the Registrar for any **five consecutive financial years**"
+            ],
+            [
+              "(f)",
+              "The Tribunal is of the opinion that it is **just and equitable** that the LLP be wound up"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Clause (b) mirrors **Section 6** (personal liability of a sole remaining partner after six months), covered in the note on partners."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "K LLP last filed its annual return and Statement of Account and Solvency for financial year 2019-20. Nothing has been filed for 2020-21 to 2024-25. It has two partners and no unpaid creditors. Can the Registrar seek its winding up, and on what ground?",
+          "steps": [
+            "Unfiled years: 2020-21, 2021-22, 2022-23, 2023-24 and 2024-25, which is five consecutive financial years.",
+            "Section 64(e): default in filing the statement or the annual return for any five consecutive financial years is a ground.",
+            "Clause (b) does not apply (two partners remain). Inability to pay debts is no longer a ground and is not in issue."
+          ],
+          "answer": "Yes, under Section 64(e). With four defaulted years the ground would not be made out."
+        }
+      ]
+    },
+    {
+      "key": "voluntary",
+      "title": "Voluntary route and insolvency",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Law",
+            "Key steps"
+          ],
+          "rows": [
+            [
+              "Solvent LLP wants to close with assets to distribute",
+              "Voluntary liquidation under **Section 59** of the Code",
+              "Declaration of solvency by a **majority of designated partners**; partners' resolution within **four weeks** appointing a liquidator; if there are debts, approval of creditors holding **two-thirds in value** within seven days; NCLT passes the dissolution order"
+            ],
+            [
+              "LLP defaults on a debt at or above the Code's threshold",
+              "Corporate insolvency resolution, then liquidation, under Part II of the Code",
+              "Application to the NCLT by a financial creditor, operational creditor or the LLP itself"
+            ],
+            [
+              "Statutory grounds unrelated to insolvency",
+              "**Section 64**, LLP Act, and the 2012 Rules",
+              "Petition to the NCLT; winding-up order; liquidator; dissolution order"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ibc-threshold",
+              "claim": "Minimum default to trigger insolvency resolution of a corporate person, including an LLP",
+              "value": "₹1 crore (raised from ₹1 lakh)",
+              "as_of": "2020-03-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "strike-off",
+      "title": "Striking off a defunct LLP (Section 75)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Power",
+              "text": "Where the Registrar has reasonable cause to believe that an LLP is **not carrying on business or operation**, its name may be struck off the register after it is given an opportunity of being heard (Section 75, Rule 37)."
+            },
+            {
+              "label": "On the LLP's application",
+              "text": "An LLP that is not carrying on business may itself apply, with the **consent of all partners**, in **Form 24**."
+            },
+            {
+              "label": "Effect",
+              "text": "On publication of the notice in the Official Gazette the LLP stands **dissolved**. The liability of every designated partner continues and may be enforced as if the LLP had not been dissolved."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "strike-off-period",
+              "claim": "Period of no business before strike-off under Rule 37",
+              "value": "Two years or more for action on the Registrar's own motion; one year or more for an application by the LLP in Form 24",
+              "as_of": "2017-05-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Winding up",
+            "definition": "A process: a liquidator realises assets, pays creditors and distributes surplus under the Tribunal or the Code."
+          },
+          "b": {
+            "term": "Striking off",
+            "definition": "An administrative removal of a defunct LLP's name by the Registrar, without a liquidator."
+          },
+          "difference": "Winding up settles assets and debts first; striking off assumes there is nothing to settle.",
+          "test": "Assets or creditors to deal with point to winding up. A dormant shell points to Form 24.",
+          "common_error": "Using 'dissolution' for the process. Dissolution is the end result of either route."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Modes of winding up under Section 63: voluntary or by the Tribunal (distractor: by the Registrar)."
+            },
+            {
+              "angle": "Tribunal under the LLP Act: NCLT (distractors: High Court, Debts Recovery Tribunal)."
+            },
+            {
+              "angle": "Filing default that is a ground for winding up: five consecutive financial years (distractors: two, three)."
+            },
+            {
+              "angle": "Partners below two as a ground: for more than six months (distractor: more than one year)."
+            },
+            {
+              "angle": "Not a ground under Section 64 today: inability to pay debts, omitted by the Insolvency and Bankruptcy Code, 2016."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

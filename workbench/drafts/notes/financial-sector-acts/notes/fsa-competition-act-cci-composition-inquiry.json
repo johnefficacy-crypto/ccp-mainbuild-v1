@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-cci-composition-inquiry",
+  "title": "Competition Act: CCI composition and inquiry process",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "77f53538-bb0d-4577-aa1b-0aead32d7ac3",
+    "microtopic_name": "Competition Act — CCI composition and inquiry process"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 7 to 12, 16 to 19, 22, 26, 33, 36 and 41",
+    "Competition (Amendment) Act, 2023",
+    "Competition Commission of India v. Steel Authority of India Ltd. (2010) 10 SCC 744"
+  ],
+  "one_line": "The CCI has a Chairperson and two to six Members serving five-year terms up to age 65; an inquiry starts with a prima facie order under Section 26(1) and a Director General investigation.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "strength",
+      "prompt": "What is the composition of the CCI under Section 8?",
+      "answer": "A Chairperson and not less than two and not more than six other Members, appointed by the Central Government.",
+      "section_key": "composition"
+    },
+    {
+      "key": "experience",
+      "prompt": "What experience must a Chairperson or Member have?",
+      "answer": "At least fifteen years of special knowledge and professional experience in fields such as economics, law, finance, competition matters or, since 2023, technology.",
+      "section_key": "composition"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the term and age limit?",
+      "answer": "Five years, eligible for reappointment; no one holds office after the age of 65.",
+      "section_key": "composition"
+    },
+    {
+      "key": "selection",
+      "prompt": "Who heads the Selection Committee under Section 9?",
+      "answer": "The Chief Justice of India or his nominee.",
+      "section_key": "composition"
+    },
+    {
+      "key": "dg",
+      "prompt": "Who appoints the Director General after the 2023 amendment?",
+      "answer": "The CCI, with the prior approval of the Central Government; earlier the Central Government appointed the Director General.",
+      "section_key": "dg"
+    },
+    {
+      "key": "limitation",
+      "prompt": "What limitation period did the 2023 amendment add to Section 19?",
+      "answer": "Information or a reference must be filed within three years of the cause of action; the CCI may condone delay.",
+      "section_key": "inquiry"
+    },
+    {
+      "key": "sail",
+      "prompt": "What did the Supreme Court hold in CCI v. SAIL (2010)?",
+      "answer": "A Section 26(1) direction to investigate is an administrative order: no prior hearing is required and it is not appealable.",
+      "section_key": "inquiry"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Commission",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 7** establishes the Competition Commission of India (CCI) as a **body corporate** with its head office in **New Delhi**. It was established on **14 October 2003** and began enforcement on 20 May 2009. **Section 18** sets its duty: to eliminate practices having an adverse effect on competition, promote and sustain competition, protect the interests of consumers and ensure freedom of trade in the markets of India."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition and tenure (Sections 8 to 12)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule",
+            "Section"
+          ],
+          "rows": [
+            [
+              "Strength",
+              "A Chairperson and **not less than two and not more than six** other Members, all whole-time, appointed by the Central Government",
+              "8"
+            ],
+            [
+              "Qualification",
+              "Ability, integrity and standing, with **at least 15 years'** special knowledge and professional experience in international trade, economics, business, commerce, law, finance, accountancy, management, industry, public affairs, competition matters or **technology** (added in 2023)",
+              "8"
+            ],
+            [
+              "Selection",
+              "On the recommendation of a Selection Committee: the **Chief Justice of India or nominee** as chair, the Secretaries of Corporate Affairs and of Law and Justice, and two experts",
+              "9"
+            ],
+            [
+              "Term",
+              "**Five years**, eligible for reappointment; maximum age **65** for the Chairperson and for Members",
+              "10"
+            ],
+            [
+              "Meetings",
+              "Quorum of **three** Members; decisions by majority, with a casting vote for the Chairperson",
+              "22"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cci-chair",
+              "claim": "Chairperson of the CCI",
+              "value": "Ravneet Kaur (took charge in May 2023)",
+              "as_of": "2023-05-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dg",
+      "title": "The Director General (Sections 16 and 41)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "As amended by the Competition (Amendment) Act, 2023, the **CCI appoints** the Director General with the **prior approval of the Central Government**. Before 2023 the Central Government made the appointment."
+            },
+            {
+              "label": "Role",
+              "text": "The Director General investigates contraventions **only when directed by the CCI**; there is no power to start an investigation on his own."
+            },
+            {
+              "label": "Powers",
+              "text": "Powers of a civil court to summon, examine on oath and require documents; the 2023 amendment also sets out powers of search and seizure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inquiry",
+      "title": "Inquiry into agreements and dominance (Sections 19 and 26)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under **Section 19(1)** the CCI may inquire **on its own motion**, on **information** from any person, consumer or association, or on a **reference** from the Central Government, a State Government or a statutory authority. Since the 2023 amendment, information or a reference must be filed within **three years** of the cause of action, though the CCI may condone delay."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "1",
+              "CCI forms a **prima facie opinion** and directs the Director General to investigate",
+              "26(1)"
+            ],
+            [
+              "2",
+              "If there is no prima facie case, the CCI closes the matter",
+              "26(2)"
+            ],
+            [
+              "3",
+              "Director General investigates and submits a report within the time set by the CCI",
+              "26(3)"
+            ],
+            [
+              "4",
+              "CCI forwards the report to the parties and invites objections",
+              "26(4) to 26(6)"
+            ],
+            [
+              "5",
+              "CCI may close the case, order further investigation, or inquire further itself",
+              "26(7), 26(8)"
+            ],
+            [
+              "6",
+              "Final order: cease and desist, penalty, modification of agreements, division of enterprise",
+              "27, 28"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interim relief",
+              "text": "**Section 33** lets the CCI restrain a party temporarily while the inquiry is pending."
+            },
+            {
+              "label": "Procedure",
+              "text": "Under **Section 36** the CCI is guided by the **principles of natural justice** and has civil-court powers on summons, discovery and evidence."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A distributor's cause of action against a manufacturer arises on 1 July 2023. It files information with the CCI on 15 September 2026. The CCI finds a prima facie case. What follows?",
+          "steps": [
+            "Limitation: three years from 1 July 2023 ends on 30 June 2026, so the filing is late; the CCI must first be satisfied there was sufficient cause and condone the delay.",
+            "If delay is condoned, the CCI passes an order under Section 26(1) directing the Director General to investigate.",
+            "The manufacturer has no right to be heard before that order and cannot appeal it (CCI v. SAIL).",
+            "The Director General reports; the CCI shares the report, hears objections and passes a final order under Section 27."
+          ],
+          "answer": "The filing needs condonation of delay; after that the Section 26(1) direction issues without a hearing and is not appealable."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 26(1) order",
+            "definition": "Prima facie opinion directing investigation. Administrative; no hearing; not appealable."
+          },
+          "b": {
+            "term": "Section 27 order",
+            "definition": "Final order after inquiry finding a contravention. Adjudicatory; appealable to the NCLAT."
+          },
+          "difference": "One opens the investigation; the other ends the inquiry.",
+          "test": "Has the Director General reported yet? If not, it is Section 26(1).",
+          "common_error": "Saying an appeal lies to the NCLAT against a Section 26(1) direction."
+        }
+      ]
+    },
+    {
+      "key": "other-roles",
+      "title": "Other functions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "References",
+              "text": "Under **Section 21** a statutory authority may refer a competition issue to the CCI, and under **Section 21A** the CCI may refer an issue to a statutory authority; the opinion is to be given within **60 days**."
+            },
+            {
+              "label": "Advocacy",
+              "text": "**Section 49** covers competition advocacy: the Central or a State Government may refer a policy or law to the CCI for its opinion, which is not binding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Strength of the CCI: Chairperson plus two to six Members (distractors: one to ten, three to five)."
+            },
+            {
+              "angle": "Term and age limit: five years, up to 65 years (distractors: three years, 62, 70)."
+            },
+            {
+              "angle": "Chair of the Selection Committee: Chief Justice of India or nominee (distractors: Cabinet Secretary, Finance Minister)."
+            },
+            {
+              "angle": "Who appoints the Director General since 2023: the CCI with prior approval of the Central Government."
+            },
+            {
+              "angle": "Time limit for filing information: three years from the cause of action, delay condonable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

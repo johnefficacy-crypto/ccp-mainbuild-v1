@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ibc-cirp-initiation-threshold-applicants",
+  "title": "IBC: who can start CIRP and the ₹1 crore default threshold",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insolvency and Bankruptcy Code, 2016",
+    "topic_id": "65c6b768-c582-43f3-8d70-70bd7271868c",
+    "microtopic_id": "6f8ee474-a97a-4e4a-adbe-26eab6355ecb",
+    "microtopic_name": "IBC — CIRP initiation, default threshold and applicants (s.4, 7, 9, 10)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, Sections 4, 6 to 11 and 238A",
+    "MCA notification S.O. 1205(E), 24 March 2020 (default threshold)",
+    "Insolvency and Bankruptcy Code (Amendment) Act, 2020 (Sections 7 provisos, 10A)",
+    "Insolvency and Bankruptcy Code (Amendment) Act, 2026"
+  ],
+  "one_line": "A financial creditor, an operational creditor or the corporate debtor itself can ask the NCLT to start CIRP once the default is at least ₹1 crore (₹1 lakh before 24 March 2020).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "threshold",
+      "prompt": "What is the minimum default for CIRP under Section 4?",
+      "answer": "₹1 crore since 24 March 2020; it was ₹1 lakh before. The Central Government cannot notify more than ₹1 crore.",
+      "section_key": "threshold"
+    },
+    {
+      "key": "applicants",
+      "prompt": "Who may initiate CIRP under Section 6?",
+      "answer": "A financial creditor (Section 7), an operational creditor (Section 9) or the corporate applicant (Section 10).",
+      "section_key": "routes"
+    },
+    {
+      "key": "demand-notice",
+      "prompt": "What must an operational creditor do before filing under Section 9?",
+      "answer": "Deliver a demand notice under Section 8 and wait 10 days for payment or notice of a pre-existing dispute.",
+      "section_key": "routes"
+    },
+    {
+      "key": "fourteen-days",
+      "prompt": "Within how many days must the NCLT admit or reject an application?",
+      "answer": "14 days of receipt; before rejecting it must give the applicant 7 days to cure defects.",
+      "section_key": "routes"
+    },
+    {
+      "key": "allottees",
+      "prompt": "How many home buyers must join a Section 7 application?",
+      "answer": "At least 100 allottees of the same project or 10% of its allottees, whichever is less (2020 amendment).",
+      "section_key": "class-creditors"
+    },
+    {
+      "key": "s10a",
+      "prompt": "What does Section 10A bar?",
+      "answer": "Any application, ever, for a default arising between 25 March 2020 and 24 March 2021.",
+      "section_key": "bars"
+    },
+    {
+      "key": "limitation",
+      "prompt": "What limitation period applies to a CIRP application?",
+      "answer": "Three years from default, because Section 238A applies the Limitation Act, 1963.",
+      "section_key": "bars"
+    }
+  ],
+  "sections": [
+    {
+      "key": "threshold",
+      "title": "Where CIRP sits and the threshold (Section 4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Part II of the Code deals with insolvency resolution and liquidation of **corporate persons** (companies and LLPs). The **corporate insolvency resolution process (CIRP)** begins only when the **Adjudicating Authority**, the **National Company Law Tribunal (NCLT)**, admits an application. Under **Section 4**, Part II applies only where the default is at least the notified minimum."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cirp-threshold",
+              "claim": "Minimum default for CIRP (Section 4)",
+              "value": "₹1 crore (₹1 lakh before 24 March 2020); statutory ceiling ₹1 crore",
+              "as_of": "2020-03-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "ppirp-threshold",
+              "claim": "Minimum default for the pre-packaged process for MSMEs",
+              "value": "₹10 lakh",
+              "as_of": "2021-04-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Financial service providers** (banks, NBFCs, insurers) are outside the definition of corporate person. Only NBFCs with assets of **₹500 crore or more** can be taken to the NCLT, and only on an application by the **RBI**, under rules notified in November 2019 under **Section 227**."
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Three routes to admission",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Financial creditor (Section 7)",
+            "Operational creditor (Sections 8, 9)",
+            "Corporate applicant (Section 10)"
+          ],
+          "rows": [
+            [
+              "Debt",
+              "Money lent against time value: loans, bonds, guarantees, home buyers' advances",
+              "Dues for goods, services, employment, or statutory dues",
+              "Its own default"
+            ],
+            [
+              "Step before filing",
+              "None",
+              "**Demand notice** or invoice under Section 8; wait **10 days**",
+              "**Special resolution** of members, or three-fourths of partners"
+            ],
+            [
+              "What the NCLT checks",
+              "Default exists, shown by information utility records or other evidence",
+              "Unpaid debt, and **no pre-existing dispute**",
+              "Default, and the resolution"
+            ],
+            [
+              "Interim resolution professional",
+              "Must be proposed",
+              "May be proposed",
+              "Must be proposed"
+            ],
+            [
+              "Time to decide",
+              "14 days",
+              "14 days",
+              "14 days"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Default to anyone",
+              "text": "A financial creditor may file even if the default is to **another** financial creditor (Explanation to Section 7(1)). An operational creditor can rely only on its own unpaid debt."
+            },
+            {
+              "label": "Dispute",
+              "text": "In **Mobilox Innovations v. Kirusa Software (2017)** the Supreme Court held that a Section 9 application must be rejected if a plausible dispute existed before the demand notice."
+            },
+            {
+              "label": "Defects",
+              "text": "Before rejecting an incomplete application, the NCLT gives the applicant **7 days** to rectify it."
+            },
+            {
+              "label": "Commencement",
+              "text": "CIRP commences on the **date of admission**, called the insolvency commencement date."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Financial creditor",
+            "definition": "Lends money against time value; files under Section 7; sits and votes on the committee of creditors."
+          },
+          "b": {
+            "term": "Operational creditor",
+            "definition": "Supplies goods or services, or is owed wages or taxes; must first send a Section 8 demand notice."
+          },
+          "difference": "Only the operational creditor's claim fails on a pre-existing dispute.",
+          "test": "Was money disbursed against the time value of money? Then financial.",
+          "common_error": "Sending a Section 8 demand notice for a bank loan default."
+        }
+      ]
+    },
+    {
+      "key": "class-creditors",
+      "title": "Home buyers and debenture holders",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Allottees of a real estate project are **financial creditors** since 2018. The **2020 Amendment Act** added a minimum headcount so that a single allottee cannot push a developer into CIRP. The Supreme Court upheld it in **Manish Kumar v. Union of India (2021)**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class of financial creditor",
+            "Minimum joint applicants"
+          ],
+          "rows": [
+            [
+              "Allottees under a real estate project",
+              "**100** allottees of the **same project**, or **10%** of its allottees, whichever is less"
+            ],
+            [
+              "Debenture holders, depositors and other creditors represented by a trustee or agent",
+              "**100** creditors of the same class, or **10%** of that class, whichever is less"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A developer defaults on refunds of ₹4 crore in a project with 640 allottees. How many allottees must join the Section 7 application, and is the threshold met?",
+          "steps": [
+            "Threshold: ₹4 crore is above ₹1 crore, so Section 4 is satisfied.",
+            "10% of 640 allottees = 64.",
+            "Compare with 100; the lesser number applies."
+          ],
+          "answer": "At least 64 allottees of that project must file jointly."
+        }
+      ]
+    },
+    {
+      "key": "bars",
+      "title": "Who cannot file, and when",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 10A",
+              "text": "Inserted in 2020 for the pandemic. No application under Sections 7, 9 or 10 can **ever** be filed for a default arising on or after **25 March 2020** up to **24 March 2021** (six months, extended to one year)."
+            },
+            {
+              "label": "Section 11",
+              "text": "No application by a corporate debtor already in CIRP or a pre-packaged process, one that completed CIRP in the preceding **12 months**, a debtor or creditor that breached an approved plan, or a debtor under a liquidation order."
+            },
+            {
+              "label": "Limitation",
+              "text": "**Section 238A** (2018) applies the Limitation Act: **three years** from the date of default, extended by a written acknowledgment of debt."
+            },
+            {
+              "label": "Discretion",
+              "text": "**Innoventive Industries v. ICICI Bank (2017)** said the NCLT only has to find a default under Section 7. **Vidarbha Industries (2022)** read the word 'may' as giving it discretion to refuse."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ibc-2026-act",
+              "claim": "Insolvency and Bankruptcy Code (Amendment) Act, 2026",
+              "value": "Assented 6 April 2026; some provisions in force 26 May 2026, reportedly including a stricter 14-day rule in Section 7(5)",
+              "as_of": "2026-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum default for CIRP: ₹1 crore (distractors: ₹1 lakh, the old figure; ₹10 lakh, the pre-pack figure)."
+            },
+            {
+              "angle": "Days the corporate debtor has to reply to a Section 8 demand notice: 10 (distractors: 7, 14, 30)."
+            },
+            {
+              "angle": "Minimum allottees for a joint application: 100 or 10% of the project, whichever is less."
+            },
+            {
+              "angle": "Period covered by Section 10A: defaults from 25 March 2020 to 24 March 2021."
+            },
+            {
+              "angle": "Who can file against an NBFC with assets of ₹500 crore: only the RBI (distractors: any financial creditor, SEBI)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

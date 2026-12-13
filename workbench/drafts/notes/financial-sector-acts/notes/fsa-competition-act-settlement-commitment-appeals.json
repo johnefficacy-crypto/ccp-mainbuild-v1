@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-competition-act-settlement-commitment-appeals",
+  "title": "Competition Act: settlement, commitment and appeals",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Competition Act, 2002",
+    "topic_id": "b563332c-9c53-4c5f-aefe-5221e342adf4",
+    "microtopic_id": "f49567cd-a6cb-4163-a509-9b58843df642",
+    "microtopic_name": "Competition Act — settlement, commitment and appeals"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Competition Act, 2002, Sections 48A to 48C, 53A, 53B, 53N and 53T",
+    "Competition (Amendment) Act, 2023",
+    "CCI (Settlement) Regulations, 2024 and CCI (Commitment) Regulations, 2024"
+  ],
+  "one_line": "Since March 2024, vertical-restraint and dominance cases can end by commitment or settlement, but not cartels; appeals go to the NCLAT in 60 days with a 25% deposit, then to the Supreme Court.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scope",
+      "prompt": "Which contraventions can be settled or closed by commitment?",
+      "answer": "Alleged contraventions of Section 3(4) (vertical agreements) and Section 4 (abuse of dominance); cartels under Section 3(3) are excluded.",
+      "section_key": "two-routes"
+    },
+    {
+      "key": "commit-when",
+      "prompt": "When can a commitment application be filed under Section 48B?",
+      "answer": "After the Section 26(1) prima facie order and before the party receives the Director General's report.",
+      "section_key": "two-routes"
+    },
+    {
+      "key": "settle-when",
+      "prompt": "When can a settlement application be filed under Section 48A?",
+      "answer": "After the party receives the Director General's report and before the CCI's final order under Section 27 or 28.",
+      "section_key": "two-routes"
+    },
+    {
+      "key": "no-appeal",
+      "prompt": "Can a settlement or commitment order be appealed?",
+      "answer": "No. No appeal lies under Section 53B against an order under Section 48A or 48B.",
+      "section_key": "two-routes"
+    },
+    {
+      "key": "nclat",
+      "prompt": "Which body hears appeals from the CCI, and since when?",
+      "answer": "The National Company Law Appellate Tribunal (NCLAT), since 26 May 2017; it replaced the Competition Appellate Tribunal.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "deposit",
+      "prompt": "What deposit is needed to appeal a penalty order since 2023?",
+      "answer": "25% of the amount imposed, deposited in the manner the NCLAT directs.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "sc",
+      "prompt": "What is the time limit for a further appeal to the Supreme Court?",
+      "answer": "60 days from communication of the NCLAT's order (Section 53T).",
+      "section_key": "appeals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why these routes exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 2023 every CCI inquiry ran to a final order and, often, years of appeals. The **Competition (Amendment) Act, 2023** inserted **Sections 48A, 48B and 48C** so that cases can close early on negotiated terms. They came into force on **6 March 2024** with the CCI's Settlement and Commitment Regulations. The same Act added a pre-deposit for appeals. Cartels stay outside: their route to a lighter penalty is disclosure under Section 46, covered in the penalties note."
+        }
+      ]
+    },
+    {
+      "key": "two-routes",
+      "title": "Commitment and settlement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Commitment (Section 48B)",
+            "Settlement (Section 48A)"
+          ],
+          "rows": [
+            [
+              "Cases covered",
+              "Section 3(4) and Section 4",
+              "Section 3(4) and Section 4"
+            ],
+            [
+              "Window",
+              "After the **Section 26(1)** order and **before** the party receives the Director General's report",
+              "**After** the party receives the Director General's report and before the final order under Section 27 or 28"
+            ],
+            [
+              "Time under regulations",
+              "Within **45 days** of receiving the prima facie order",
+              "Within **45 days** of receiving the Director General's report"
+            ],
+            [
+              "Money",
+              "No payment; the party offers behavioural or structural commitments",
+              "A **settlement amount**, with a discount of up to **15%**"
+            ],
+            [
+              "Appeal",
+              "None under Section 53B",
+              "None under Section 53B"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How the CCI decides",
+              "text": "It considers the **nature, gravity and impact** of the alleged contravention and the effectiveness of the terms, after hearing the applicant, the Director General and any other party it thinks fit. It may accept or reject the proposal."
+            },
+            {
+              "label": "Revocation (Section 48C)",
+              "text": "If the applicant **fails to comply**, or the order was obtained on **incomplete or false disclosure**, or facts have materially changed, the order stands revoked. The CCI may restore or begin the inquiry, and the applicant is liable for the CCI's legal costs of up to **₹1 crore**."
+            },
+            {
+              "label": "First use",
+              "text": "The first settlement was in the **Google Android TV** case in April 2025, with a settlement amount of **₹20.24 crore** after the 15% discount."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "settle-discount",
+              "claim": "Maximum settlement discount",
+              "value": "Up to 15% of the amount otherwise leviable",
+              "as_of": "2024-03-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            },
+            {
+              "key": "window",
+              "claim": "Time to apply for commitment or settlement",
+              "value": "45 days from the prima facie order (commitment) or from the Director General's report (settlement)",
+              "as_of": "2024-03-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Competition Commission of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commitment",
+            "definition": "Offered before the investigation report. Party changes conduct; no payment."
+          },
+          "b": {
+            "term": "Settlement",
+            "definition": "Offered after the investigation report. Party pays a settlement amount and may accept terms."
+          },
+          "difference": "Commitment comes before the Director General's report; settlement after.",
+          "test": "Has the party received the Director General's report? If yes, only settlement is open.",
+          "common_error": "Saying a cartel member can settle under Section 48A."
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Forum",
+            "Time limit",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "First appeal",
+              "**NCLAT**, the Appellate Tribunal under Section 53A",
+              "**60 days** from receipt of the CCI's direction, decision or order; delay may be condoned for sufficient cause",
+              "53B"
+            ],
+            [
+              "Second appeal",
+              "**Supreme Court**",
+              "**60 days** from communication of the NCLAT's order; extendable for sufficient cause",
+              "53T"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who may appeal",
+              "text": "The Central Government, a State Government, a local authority, an enterprise or **any person aggrieved**."
+            },
+            {
+              "label": "Pre-deposit",
+              "text": "As amended in 2023, a person required to pay any amount under a CCI order must deposit **25%** of it, in the manner the NCLAT directs, before the appeal is entertained. Earlier no deposit was required by the Act."
+            },
+            {
+              "label": "Disposal",
+              "text": "The NCLAT is to try to dispose of the appeal within **six months**."
+            },
+            {
+              "label": "What is appealable",
+              "text": "Orders listed in Section 53A, such as those under Sections 26(2), 27, 28, 31, 33 and 43A. A Section 26(1) direction to investigate is not on the list."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 April the CCI serves an order under Section 27 imposing a penalty of ₹40 crore on an enterprise. What must it do to appeal?",
+          "steps": [
+            "Forum: the NCLAT under Section 53B.",
+            "Time: within 60 days of receipt, that is by 31 May (29 days left in April plus 31 days of May).",
+            "Deposit: 25% of ₹40 crore is ₹10 crore, in the manner the NCLAT directs.",
+            "Next step: against the NCLAT's order, the Supreme Court within 60 days under Section 53T."
+          ],
+          "answer": "File before the NCLAT by 31 May and deposit ₹10 crore."
+        }
+      ]
+    },
+    {
+      "key": "compensation",
+      "title": "Compensation and civil courts",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 53N",
+              "text": "A person who suffers loss from a contravention found by the CCI or the NCLAT may apply to the **NCLAT** for **compensation**. The 2023 amendment extends this to cases closed by a settlement order."
+            },
+            {
+              "label": "Section 61",
+              "text": "**Civil courts have no jurisdiction** over matters the CCI or the NCLAT can decide, and no injunction lies against action taken under the Act."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why would a party settle if the order cannot be appealed?",
+              "a": "It gets certainty, a discount of up to 15% and an early end to the inquiry. The price is giving up the right to appeal and remaining exposed to compensation claims under Section 53N."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cases that cannot be settled: cartels under Section 3(3) (distractors: abuse of dominance, tie-in arrangements)."
+            },
+            {
+              "angle": "Commitment is offered before the Director General's report; settlement after it."
+            },
+            {
+              "angle": "Appellate body over the CCI: NCLAT (distractors: COMPAT, SAT, High Court)."
+            },
+            {
+              "angle": "Pre-deposit for appeal: 25% (distractors: 10%, 50%)."
+            },
+            {
+              "angle": "Time limit for appeal to the NCLAT and then the Supreme Court: 60 days each (distractors: 45 days, 90 days)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

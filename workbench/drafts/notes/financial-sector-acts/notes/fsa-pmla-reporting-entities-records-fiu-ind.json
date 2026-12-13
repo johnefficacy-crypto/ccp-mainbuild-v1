@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pmla-reporting-entities-records-fiu-ind",
+  "title": "PMLA: reporting entities, record-keeping and FIU-IND",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Prevention of Money-laundering Act, 2002",
+    "topic_id": "32e769f8-1ecb-4aa3-b939-79f419c14005",
+    "microtopic_id": "b4e1e1df-1921-4e5a-99b6-7f513ee11dc1",
+    "microtopic_name": "PMLA — reporting entities, record-keeping and FIU-IND"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Money-laundering Act, 2002, Sections 2(1)(sa), 2(1)(wa), 11A to 15",
+    "Prevention of Money-laundering (Maintenance of Records) Rules, 2005, Rules 3, 8 and 9",
+    "Ministry of Finance notifications of 7 March 2023, 3 May 2023 and 9 May 2023",
+    "Financial Intelligence Unit-India: Office Memorandum of 18 November 2004"
+  ],
+  "one_line": "Reporting entities verify clients, keep records for five years and report cash transactions above ₹10 lakh and all suspicious transactions to FIU-IND, which can fine up to ₹1 lakh per failure.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "re",
+      "prompt": "Who is a reporting entity under Section 2(1)(wa)?",
+      "answer": "A banking company, financial institution, intermediary, or a person carrying on a designated business or profession.",
+      "section_key": "who"
+    },
+    {
+      "key": "five",
+      "prompt": "For how long must transaction records be kept under Section 12?",
+      "answer": "Five years from the date of the transaction.",
+      "section_key": "duties"
+    },
+    {
+      "key": "kyc",
+      "prompt": "For how long must client identity records be kept?",
+      "answer": "Five years after the business relationship ends or the account is closed, whichever is later.",
+      "section_key": "duties"
+    },
+    {
+      "key": "ctr",
+      "prompt": "What cash transactions must be reported?",
+      "answer": "Cash transactions above ₹10 lakh, and connected series below ₹10 lakh that exceed ₹10 lakh in a month; reported by the 15th of the next month.",
+      "section_key": "reports"
+    },
+    {
+      "key": "str",
+      "prompt": "By when must a suspicious transaction report be filed?",
+      "answer": "Within seven working days of being satisfied that the transaction is suspicious, whatever the amount.",
+      "section_key": "reports"
+    },
+    {
+      "key": "s13",
+      "prompt": "What monetary penalty can the Director impose under Section 13?",
+      "answer": "Not less than ₹10,000 and up to ₹1 lakh for each failure.",
+      "section_key": "fiu"
+    },
+    {
+      "key": "fiu",
+      "prompt": "When was FIU-IND set up and to whom does it report?",
+      "answer": "By an Office Memorandum of 18 November 2004; it reports to the Economic Intelligence Council headed by the Finance Minister.",
+      "section_key": "fiu"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Who must report",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter IV of the Act turns financial businesses into gatekeepers. The **2012 amendment** (in force 15 February 2013) introduced the single term **reporting entity** in **Section 2(1)(wa)**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Banking company",
+              "definition": "A bank or co-operative bank to which the Banking Regulation Act applies."
+            },
+            {
+              "term": "Financial institution",
+              "definition": "Includes a chit fund company, housing finance institution, authorised person under FEMA, payment system operator, non-banking financial company and the Department of Posts."
+            },
+            {
+              "term": "Intermediary",
+              "definition": "Stock brokers, merchant bankers, portfolio managers and other SEBI-registered intermediaries; pension fund intermediaries; recognised stock exchanges."
+            },
+            {
+              "term": "Designated business or profession",
+              "definition": "Section 2(1)(sa): casinos, registrars of property, real estate agents, dealers in precious metals and stones, safe-keepers of cash and securities, and others notified by the Central Government."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "7 March 2023",
+              "text": "**Virtual digital asset service providers** brought in: exchange, transfer, safekeeping and related financial services."
+            },
+            {
+              "label": "3 May 2023",
+              "text": "Practising **chartered accountants, company secretaries and cost accountants** when they carry out specified financial transactions for clients, such as buying property or managing client money."
+            },
+            {
+              "label": "9 May 2023",
+              "text": "**Company formation agents**, nominee directors, registered-office providers and trustees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duties",
+      "title": "Duties under the Act",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Duty"
+          ],
+          "rows": [
+            [
+              "11A",
+              "Verify the identity of clients and beneficial owners: Aadhaar authentication (banks), offline verification, passport or other notified documents (added 2019)"
+            ],
+            [
+              "12(1)(a)",
+              "Maintain a record of **all transactions** so that individual transactions can be reconstructed"
+            ],
+            [
+              "12(3), 12(4)",
+              "Keep transaction records **five years** from the transaction; identity records **five years** after the relationship ends or the account closes"
+            ],
+            [
+              "12AA",
+              "Enhanced due diligence before **specified transactions** (large cash or foreign exchange dealings, high-value remittances); refuse the transaction if the client does not comply"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under **Rule 9**, a **beneficial owner** of a company or a partnership firm is a natural person holding **more than 10%** of shares, capital or profits (reduced from 25% and 15% in 2023), or controlling it by other means. Each entity appoints a **Principal Officer** and a **Designated Director** answerable for compliance."
+        }
+      ]
+    },
+    {
+      "key": "reports",
+      "title": "Reports under the 2005 Rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Trigger (Rule 3)",
+            "Due (Rule 8)"
+          ],
+          "rows": [
+            [
+              "Cash transaction report",
+              "Cash transactions above **₹10 lakh**; integrally connected cash transactions below ₹10 lakh that exceed ₹10 lakh in a month",
+              "15th of the next month"
+            ],
+            [
+              "Cross-border wire transfer report",
+              "Wire transfers above **₹5 lakh** into or out of India",
+              "15th of the next month"
+            ],
+            [
+              "Immovable property report",
+              "Purchase or sale of property valued at **₹50 lakh** or more, registered by the reporting entity",
+              "15th of the month after the quarter"
+            ],
+            [
+              "Suspicious transaction report",
+              "Any suspicious transaction, in cash or not, including attempts",
+              "**Seven working days** from being satisfied"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pml-thresholds",
+              "claim": "Reporting thresholds under the PML (Maintenance of Records) Rules, 2005",
+              "value": "Cash ₹10 lakh; cross-border wire ₹5 lakh; property ₹50 lakh; beneficial owner above 10% (company, partnership)",
+              "as_of": "2023-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Revenue, Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In one month a customer deposits cash of ₹4 lakh, ₹3.5 lakh and ₹3 lakh in linked accounts at one bank, and sends a ₹6 lakh wire transfer abroad. What must the bank report?",
+          "steps": [
+            "No single cash deposit exceeds ₹10 lakh.",
+            "The deposits are integrally connected and total ₹4 + ₹3.5 + ₹3 = ₹10.5 lakh in the month, above ₹10 lakh: cash transaction report.",
+            "The wire transfer exceeds ₹5 lakh and crosses the border: cross-border wire transfer report.",
+            "Both are due by the 15th of the following month. If the splitting looks deliberate, a suspicious transaction report is also due."
+          ],
+          "answer": "A cash transaction report and a cross-border wire transfer report, and a suspicious transaction report if structuring is suspected."
+        }
+      ]
+    },
+    {
+      "key": "fiu",
+      "title": "FIU-IND and the Director's powers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Financial Intelligence Unit-India (FIU-IND)** was set up by an Office Memorandum of **18 November 2004**. It is the central national agency for **receiving, processing, analysing and disseminating** information on suspect financial transactions. It sits in the **Department of Revenue**, reports to the **Economic Intelligence Council** headed by the Finance Minister, and is a member of the **Egmont Group**. It does not investigate or prosecute. In Chapter IV, \"Director\" means the Director of FIU-IND."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 13(1)",
+              "text": "The Director may inquire into compliance and direct a special **audit**."
+            },
+            {
+              "label": "Section 13(2)",
+              "text": "For a failure, the Director may issue a **written warning**, direct compliance or periodic reports, or impose a penalty of **not less than ₹10,000 and up to ₹1 lakh for each failure** on the entity, its designated director or its employees."
+            },
+            {
+              "label": "Appeal",
+              "text": "A penalty order is appealable to the Appellate Tribunal within 45 days (Section 26)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India's standing with the FATF is covered in the finance note on international bodies."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FIU-IND",
+            "definition": "Receives and analyses reports from reporting entities and passes intelligence to agencies; penalises reporting failures."
+          },
+          "b": {
+            "term": "Enforcement Directorate",
+            "definition": "Investigates the offence of money laundering, attaches property, arrests and prosecutes before the Special Court."
+          },
+          "difference": "FIU-IND handles intelligence and compliance; the ED handles investigation and prosecution.",
+          "test": "Does the question involve a report or a compliance penalty? Then FIU-IND.",
+          "common_error": "Saying banks file suspicious transaction reports with the ED or the RBI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Record retention under Section 12: five years (distractors: three, eight, ten)."
+            },
+            {
+              "angle": "Cash transaction reporting threshold: above ₹10 lakh (distractors: ₹5 lakh, ₹50 lakh)."
+            },
+            {
+              "angle": "Suspicious transaction report: seven working days (distractor: 15th of the next month)."
+            },
+            {
+              "angle": "FIU-IND reports to the Economic Intelligence Council headed by the Finance Minister (distractors: RBI Governor, Home Minister)."
+            },
+            {
+              "angle": "Maximum penalty per failure under Section 13: ₹1 lakh; minimum ₹10,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

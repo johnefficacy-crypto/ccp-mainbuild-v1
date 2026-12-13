@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ifsca-act-central-government-powers-overriding",
+  "title": "IFSCA Act: Central Government powers and overriding provisions",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "International Financial Services Centres Authority Act, 2019",
+    "topic_id": "2f84b5fa-9ef9-4c8a-befa-9b87c59720db",
+    "microtopic_id": "f2dc8d39-c792-442e-b4ed-7c59ed14ad77",
+    "microtopic_name": "IFSCA Act — Central Government powers and overriding provisions"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Financial Services Centres Authority Act, 2019, Sections 21 to 34",
+    "International Financial Services Centres Authority Act, 2019, Second Schedule",
+    "Special Economic Zones Act, 2005, Section 18"
+  ],
+  "one_line": "The Central Government can bind the Authority by written policy directions (Section 21) and supersede it (Section 22); Section 31 gives the Act overriding effect over any inconsistent law.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s21",
+      "prompt": "What kind of directions can the Central Government give the Authority under Section 21?",
+      "answer": "Written directions on questions of policy. The Authority is bound by them.",
+      "section_key": "directions"
+    },
+    {
+      "key": "policy-final",
+      "prompt": "Who decides whether a question is one of policy?",
+      "answer": "The Central Government; its decision is final.",
+      "section_key": "directions"
+    },
+    {
+      "key": "views",
+      "prompt": "What must the Authority be given before a direction is issued?",
+      "answer": "An opportunity to express its views, as far as practicable.",
+      "section_key": "directions"
+    },
+    {
+      "key": "s22",
+      "prompt": "Which section lets the Central Government supersede the Authority?",
+      "answer": "Section 22.",
+      "section_key": "supersession"
+    },
+    {
+      "key": "s31",
+      "prompt": "What does Section 31 provide?",
+      "answer": "The Act has effect notwithstanding anything inconsistent in any other law in force.",
+      "section_key": "overriding"
+    },
+    {
+      "key": "s33",
+      "prompt": "What does Section 33 do?",
+      "answer": "It amends the enactments listed in the Second Schedule so that the domestic regulators' powers do not extend to an IFSC.",
+      "section_key": "overriding"
+    },
+    {
+      "key": "s24",
+      "prompt": "What is the legal status of the Authority's members, officers and employees?",
+      "answer": "They are deemed public servants (Section 24); Section 25 protects action taken in good faith.",
+      "section_key": "other-powers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the Centre keeps levers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Authority is an independent statutory regulator, but it regulates an enclave that the Central Government itself approves under **Section 18 of the SEZ Act, 2005**, and it was carved out of four older regulators. **Chapter VI (Sections 21 to 34)** therefore gives the Central Government the usual controls over a regulator (policy directions, supersession, rules, laying before Parliament) and adds two provisions that make the carve-out work: **Section 31** (overriding effect) and **Section 33** (amendments to other Acts). Appointment and removal of Members are covered in the note on composition; grants, audit and reports in the note on finance and accountability."
+        }
+      ]
+    },
+    {
+      "key": "directions",
+      "title": "Policy directions (Section 21)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Binding",
+              "text": "In exercising its powers and functions the Authority is **bound by directions on questions of policy** that the Central Government gives **in writing** from time to time."
+            },
+            {
+              "label": "Hearing",
+              "text": "The Authority must, **as far as practicable**, be given an opportunity to express its views before a direction is given."
+            },
+            {
+              "label": "Who decides",
+              "text": "The Central Government's decision on **whether a question is one of policy** is **final**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "supersession",
+      "title": "Supersession (Section 22)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 22** lets the Central Government **supersede the Authority by notification**, for the period stated in the notification."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Grounds",
+              "A grave emergency leaves the Authority unable to discharge its functions; or it persistently defaults in complying with Central Government directions or in discharging its functions; or public interest requires it"
+            ],
+            [
+              "On supersession",
+              "The Chairperson and Members vacate office; the Authority's powers are exercised by the person or persons the Central Government appoints; its property vests in the Central Government"
+            ],
+            [
+              "Before the period ends",
+              "The Central Government reconstitutes the Authority by fresh appointments"
+            ],
+            [
+              "Parliament",
+              "The notification and a report on the action taken are laid before each House"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Central Government writes to the Authority directing that IFSC units be allowed to offer a new category of product. The Authority replies that this is an operational matter, not policy, and declines. What is the legal position, and what can follow?",
+          "steps": [
+            "Section 21: the Authority is bound by written directions on questions of policy.",
+            "Whether the question is one of policy is decided by the Central Government, and that decision is final. The Authority's view does not prevail.",
+            "The Authority was entitled to be heard before the direction, as far as practicable, but not to refuse afterwards.",
+            "Persistent default in complying with directions is a ground for supersession under Section 22."
+          ],
+          "answer": "The direction binds the Authority; continued refusal exposes it to supersession under Section 22."
+        }
+      ]
+    },
+    {
+      "key": "other-powers",
+      "title": "Other powers of the Central Government",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Power",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Notify products and services",
+              "Add to 'financial product' and 'financial service' under Section 3, and notify further products, services or institutions for the Authority to regulate under Section 12"
+            ],
+            [
+              "Amend the First Schedule",
+              "By notification, add or omit a financial sector regulator and the law it administers"
+            ],
+            [
+              "Make rules",
+              "On matters such as salaries of Members, the Selection Committee, the form of accounts and returns; the Authority makes **regulations** separately"
+            ],
+            [
+              "Laying",
+              "Every rule and regulation is laid before each House of Parliament, which may modify or annul it"
+            ],
+            [
+              "Remove difficulties",
+              "By order published in the Official Gazette, not inconsistent with the Act (Section 34)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 23",
+              "text": "The **Authority** (not the Government) may delegate its powers to a Member, officer or other person by general or special written order."
+            },
+            {
+              "label": "Section 24",
+              "text": "Members, officers and employees are deemed **public servants** within the meaning of the Indian Penal Code."
+            },
+            {
+              "label": "Section 25",
+              "text": "No suit, prosecution or other legal proceeding lies against the Central Government, the Authority or its Members and staff for anything done **in good faith** under the Act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overriding",
+      "title": "Overriding effect and consequential amendments (Sections 31 and 33)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 31**: the provisions of the Act have effect **notwithstanding anything inconsistent** in any other law for the time being in force. In an IFSC, the IFSCA Act prevails over a conflicting provision of, say, the SEBI Act or the Banking Regulation Act."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 33** amends the enactments listed in the **Second Schedule**. Each amended Act gains a provision stating that the powers of its regulator do **not extend to an IFSC** and are exercised there by the Authority. Section 33 came into force with Section 13 on **1 October 2020**. The note on functions sets out how Section 13 transfers those powers."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 21 direction",
+            "definition": "A written policy instruction; the Authority continues to function and must comply."
+          },
+          "b": {
+            "term": "Section 22 supersession",
+            "definition": "The Authority is displaced for a notified period; its powers pass to Central Government appointees."
+          },
+          "difference": "A direction steers the Authority; supersession replaces it.",
+          "test": "Do the Chairperson and Members stay in office? If yes, it is Section 21.",
+          "common_error": "Treating any Government direction as binding. Only policy directions in writing bind."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section 21: directions must be on questions of policy and in writing (distractors: any matter; oral)."
+            },
+            {
+              "angle": "Final authority on whether a question is one of policy: the Central Government (distractors: the Authority, Securities Appellate Tribunal, High Court)."
+            },
+            {
+              "angle": "Section giving the Act overriding effect: Section 31 (distractors: 13, 21, 33)."
+            },
+            {
+              "angle": "Effect of supersession: Members vacate office and powers pass to persons the Central Government appoints (distractor: powers revert to RBI and SEBI)."
+            },
+            {
+              "angle": "Section 33 read with the Second Schedule: amends other Acts so their regulators' powers do not extend to IFSCs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

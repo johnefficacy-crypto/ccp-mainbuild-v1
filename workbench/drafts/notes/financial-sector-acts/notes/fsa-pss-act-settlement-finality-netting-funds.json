@@ -1,0 +1,245 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pss-act-settlement-finality-netting-funds",
+  "title": "PSS Act: settlement finality, netting and protection of customer funds",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Payment and Settlement Systems Act, 2007",
+    "topic_id": "240a7b80-fd63-4d68-8360-13b0e2c958d3",
+    "microtopic_id": "4b622ce4-5003-4ea1-afea-1f1280c4662d",
+    "microtopic_name": "PSS Act — settlement finality, netting and customer funds (s.23, s.23A)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007, Sections 2(1)(e), 23 and 23A",
+    "Payment and Settlement Systems (Amendment) Act, 2015",
+    "Payment and Settlement Systems Act, 2007, Section 24 (settlement of disputes)"
+  ],
+  "one_line": "A settlement under an RBI-approved gross or netting procedure is final and irrevocable and survives a participant's insolvency (Section 23); customers get first charge on funds ring-fenced under Section 23A.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "final",
+      "prompt": "When does a settlement become final and irrevocable?",
+      "answer": "As soon as the money, securities or foreign exchange payable is determined under the approved procedure, whether or not it is actually paid.",
+      "section_key": "finality"
+    },
+    {
+      "key": "insolvency",
+      "prompt": "What is the effect of a participant's insolvency on a settlement that is already final?",
+      "answer": "None. The insolvency or winding-up order cannot affect it, nor the system provider's right to appropriate the participant's collateral (Section 23(4)).",
+      "section_key": "finality"
+    },
+    {
+      "key": "netting",
+      "prompt": "How does the Act define netting?",
+      "answer": "The system provider's determination of amounts due after setting off or adjusting payment or delivery obligations among system participants.",
+      "section_key": "netting"
+    },
+    {
+      "key": "s23a",
+      "prompt": "What can RBI require of a designated payment system under Section 23A?",
+      "answer": "To keep a specified percentage of customer funds in a separate account with a scheduled commercial bank, or in liquid assets.",
+      "section_key": "funds"
+    },
+    {
+      "key": "charge",
+      "prompt": "Who has first claim on the Section 23A balance if the provider fails?",
+      "answer": "The customers entitled to payment: they have a first and paramount charge; the liquidator must pay them first.",
+      "section_key": "funds"
+    },
+    {
+      "key": "y2015",
+      "prompt": "Which amendment added Section 23A and the central counterparty provisions?",
+      "answer": "The Payment and Settlement Systems (Amendment) Act, 2015.",
+      "section_key": "funds"
+    },
+    {
+      "key": "s24",
+      "prompt": "Who decides a dispute between a system participant and the system provider?",
+      "answer": "RBI, whose decision is final and binding; if RBI is itself a party, the Central Government decides.",
+      "section_key": "disputes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why finality needs a statute",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under general insolvency law a liquidator can try to **unwind** payments made by a failed bank shortly before its collapse. In a payment system, where each bank's outgoing payments depend on incoming ones, unwinding one bank's payments would recalculate everyone's positions and could bring down healthy banks. **Section 23** removes this risk by making settlement **final and irrevocable** and by giving **netting** legal force. **Section 23A**, added in **2015**, protects money that customers leave with payment companies."
+        }
+      ]
+    },
+    {
+      "key": "netting",
+      "title": "Gross and net settlement",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Netting (Section 2(1)(e))",
+              "definition": "The determination by the **system provider** of the amount of money or securities due, payable or deliverable as a result of **setting off or adjusting** the payment or delivery obligations among system participants."
+            },
+            {
+              "term": "Gross settlement",
+              "definition": "Each payment instruction is settled **individually**, without set-off. **RTGS** works this way."
+            },
+            {
+              "term": "Central counterparty",
+              "definition": "A system provider that, by **novation**, stands between participants and becomes the buyer to every seller and the seller to every buyer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 23(1)** says the payment obligations and settlement instructions of participants are determined under the **gross or netting procedure approved by RBI**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In one netting cycle, Bank A owes B ₹50 crore and C ₹20 crore; B owes A ₹30 crore and C ₹40 crore; C owes A ₹10 crore and B ₹25 crore. Find each bank's multilateral net position. If C is ordered to be wound up after the positions are determined but before it pays, can the liquidator reopen them?",
+          "steps": [
+            "A: receives 30 + 10 = 40; pays 50 + 20 = 70. Net pay ₹30 crore.",
+            "B: receives 50 + 25 = 75; pays 30 + 40 = 70. Net receive ₹5 crore.",
+            "C: receives 20 + 40 = 60; pays 10 + 25 = 35. Net receive ₹25 crore.",
+            "Check: −30 + 5 + 25 = 0. Gross payments of ₹175 crore settle with ₹30 crore.",
+            "Settlement was final once the amounts were determined (Explanation to Section 23)."
+          ],
+          "answer": "A pays ₹30 crore; B receives ₹5 crore; C receives ₹25 crore. The liquidator cannot reopen the settlement."
+        }
+      ]
+    },
+    {
+      "key": "finality",
+      "title": "Finality and insolvency (Section 23)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Final and irrevocable",
+              "text": "A settlement effected under the approved procedure is **final and irrevocable**."
+            },
+            {
+              "label": "When",
+              "text": "It becomes final **as soon as the amount payable is determined**, whether or not the money, securities or foreign exchange is actually paid (Explanation)."
+            },
+            {
+              "label": "Participant's insolvency",
+              "text": "If a participant is declared insolvent, dissolved or wound up, then **notwithstanding** the Banking Regulation Act, the Companies Act or any other law, the order does **not affect** a settlement that has become final, or the system provider's right to **appropriate collateral** the participant contributed."
+            },
+            {
+              "label": "Central counterparty's failure",
+              "text": "Added in 2015: if a central counterparty fails, obligations between it and participants, including trades admitted for future settlement, are **determined forthwith** under the approved procedure, and that determination is final. The liquidator **cannot reopen** it."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gross settlement",
+            "definition": "Each instruction settles one by one in real time; no set-off; high liquidity need, no unwinding risk."
+          },
+          "b": {
+            "term": "Net settlement",
+            "definition": "Obligations are set off and only net positions settle at intervals; low liquidity need; relies on legal finality."
+          },
+          "difference": "Gross settles every payment; netting settles only the balance after set-off.",
+          "test": "'Transaction by transaction' means gross; 'batches' or 'net position' means netting.",
+          "common_error": "Thinking net settlement becomes final only when the money actually moves."
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Protection of customer funds (Section 23A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some payment systems **collect money from customers** before paying it onward, such as prepaid wallets. Under **Section 23A**, inserted by the **Payment and Settlement Systems (Amendment) Act, 2015**, RBI may, in the public interest or the interest of customers, require the system provider of a **designated payment system** to:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Separate account",
+              "text": "deposit and keep in a **separate account with a scheduled commercial bank**, or"
+            },
+            {
+              "label": "Liquid assets",
+              "text": "maintain **liquid assets** in the form RBI specifies,"
+            },
+            {
+              "label": "How much",
+              "text": "equal to the **percentage RBI specifies** of the amounts collected from customers and remaining outstanding."
+            },
+            {
+              "label": "Use",
+              "text": "The balance may be used **only to discharge liabilities to customers**."
+            },
+            {
+              "label": "Priority",
+              "text": "Customers entitled to payment have a **first and paramount charge** on the balance. Notwithstanding any other law, a liquidator or receiver must pay them **first**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disputes",
+      "title": "Disputes about settlement (Section 24)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Between participants",
+              "text": "Decided by a **panel** under the system's rules, of at least three system participants other than the parties."
+            },
+            {
+              "label": "Involving the provider",
+              "text": "A dispute between a participant and the system provider, between providers, or left unresolved by the panel goes to **RBI**; its decision is **final and binding**."
+            },
+            {
+              "label": "RBI as party",
+              "text": "Where RBI is itself the system provider or a participant in the dispute, the **Central Government** decides, through an officer not below **Joint Secretary**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Settlement is final when the amount payable is determined (distractors: when funds are credited, at day end, after RBI confirms)."
+            },
+            {
+              "angle": "Section on protection of customer funds: Section 23A (distractors: Sections 17, 23, 25)."
+            },
+            {
+              "angle": "Section 23A was added by the 2015 amendment (distractors: Finance Act, 2017; original 2007 Act)."
+            },
+            {
+              "angle": "System that settles on a gross basis: RTGS (distractors: cheque clearing, NACH)."
+            },
+            {
+              "angle": "Customers' right over the Section 23A balance: first and paramount charge (distractors: pari passu with creditors, floating charge)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

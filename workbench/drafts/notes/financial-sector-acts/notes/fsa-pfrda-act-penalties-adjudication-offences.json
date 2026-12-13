@@ -1,0 +1,230 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pfrda-act-penalties-adjudication-offences",
+  "title": "PFRDA Act: penalties, adjudication and offences",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Pension Fund Regulatory and Development Authority Act, 2013",
+    "topic_id": "958d412f-6a4c-4fac-96bb-ecc66957a89a",
+    "microtopic_id": "393758be-0981-4a12-8954-6bf33be5c90d",
+    "microtopic_name": "PFRDA Act — penalties, adjudication and offences"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013)",
+    "PFRDA Act, 2013, Sections 28 to 35",
+    "PFRDA (Procedure for Inquiry by Adjudicating Officer) Regulations, 2015"
+  ],
+  "one_line": "Section 28 penalties run up to ₹1 crore or five times the profit made, whichever is higher; Section 32 offences carry up to 10 years' imprisonment or fine up to ₹25 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s28-general",
+      "prompt": "What is the penalty for failing to comply with the Act, rules, regulations or directions?",
+      "answer": "Up to ₹1 crore or five times the profits made or losses avoided, whichever is higher (Section 28).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s28-unreg",
+      "prompt": "What is the penalty for acting as an intermediary without registration?",
+      "answer": "₹1 lakh for each day of the failure or ₹1 crore, whichever is less.",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s29",
+      "prompt": "Where are penalty amounts credited?",
+      "answer": "To the Subscriber Education and Protection Fund (Section 29 read with Section 41).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s30",
+      "prompt": "What three factors does the adjudicating officer weigh under Section 30?",
+      "answer": "Disproportionate gain or unfair advantage made, loss caused to subscribers, and the repetitive nature of the default.",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "s32",
+      "prompt": "What is the punishment for an offence under Section 32?",
+      "answer": "Imprisonment up to 10 years, or fine up to ₹25 crore, or both.",
+      "section_key": "offences"
+    },
+    {
+      "key": "s32-nonpay",
+      "prompt": "What follows if a person does not pay a penalty or comply with directions?",
+      "answer": "Imprisonment of at least one month, extendable to 10 years, or fine up to ₹25 crore, or both.",
+      "section_key": "offences"
+    },
+    {
+      "key": "cognizance",
+      "prompt": "On whose complaint can a court take cognizance of an offence under the Act?",
+      "answer": "Only on a complaint made by the Authority.",
+      "section_key": "offences"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Civil penalty first, prosecution second",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter VII of the PFRDA Act follows the model of the SEBI Act. Most breaches are met with a **monetary penalty** decided inside the regulator by an **adjudicating officer** (Sections 28 to 30). The Authority can also protect subscribers' money by **attaching assets** or replacing an intermediary's management (Section 31). **Criminal prosecution** before a court (Section 32) is separate and is 'without prejudice' to any penalty, so both can follow from the same conduct. Appeals against penalty orders go to the Securities Appellate Tribunal; see the note on appeals, funds and oversight."
+        }
+      ]
+    },
+    {
+      "key": "penalties",
+      "title": "Penalties (Sections 28, 29)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Default",
+            "Penalty"
+          ],
+          "rows": [
+            [
+              "Carrying on an activity that needs a certificate of registration **without one**",
+              "**₹1 lakh for each day** the failure continues or **₹1 crore**, whichever is **less**"
+            ],
+            [
+              "Failing to **comply with the Act, rules, regulations or directions** of the Authority",
+              "Up to **₹1 crore** or **five times the profits made or losses avoided**, whichever is **higher**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under **Section 29**, all sums realised as penalties are credited to the **Subscriber Education and Protection Fund** constituted under Section 41. They do not go to the Authority's own fund or, as under the SEBI Act, to the Consolidated Fund of India."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s28-cap",
+              "claim": "Maximum penalty for non-compliance under Section 28 of the PFRDA Act",
+              "value": "₹1 crore or five times the profits made or losses avoided, whichever is higher",
+              "as_of": "2014-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "PFRDA / Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A pension fund breaches the investment guidelines and makes a profit of ₹60 lakh from the breach. Separately, a firm acts as a point of presence without registration for 150 days. What is the maximum penalty in each case?",
+          "steps": [
+            "Pension fund: the cap is the higher of ₹1 crore and five times the profit. Five times ₹60 lakh = ₹3 crore, so the cap is ₹3 crore.",
+            "Unregistered firm: ₹1 lakh x 150 days = ₹1.5 crore, but the rule takes the lesser of that and ₹1 crore.",
+            "So the firm's penalty is capped at ₹1 crore."
+          ],
+          "answer": "Up to ₹3 crore for the pension fund; ₹1 crore for the unregistered firm."
+        }
+      ]
+    },
+    {
+      "key": "adjudication",
+      "title": "Adjudication and protective orders (Sections 30, 31)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who decides",
+              "text": "The Authority appoints one of its **officers** as **adjudicating officer** to hold an inquiry in the prescribed manner, after giving the person a **reasonable opportunity of being heard**."
+            },
+            {
+              "label": "Factors",
+              "text": "In fixing the amount the officer has due regard to: (a) the **disproportionate gain or unfair advantage** made, where quantifiable; (b) the **loss caused to subscribers**; and (c) the **repetitive nature** of the default."
+            },
+            {
+              "label": "Section 31: attachment",
+              "text": "To protect subscribers, the Authority may order the **retention, preservation, interim custody or sale** of assets under an intermediary's control, **secure** the pension fund amounts in dispute, or grant an **interim injunction**."
+            },
+            {
+              "label": "Section 31: management",
+              "text": "Where an intermediary's governing board has persistently defaulted, the Authority may **supersede the board** and appoint an **administrator** to manage the intermediary's affairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "offences",
+      "title": "Offences (Sections 32 to 35)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 32(1)",
+              "text": "Without prejudice to any penalty, a person who **contravenes, attempts to contravene or abets** the contravention of the Act, rules or regulations is punishable with **imprisonment up to 10 years**, or **fine up to ₹25 crore**, or both."
+            },
+            {
+              "label": "Section 32(2)",
+              "text": "A person who **fails to pay the penalty** imposed by the adjudicating officer, or to comply with directions or orders, is punishable with imprisonment of **not less than one month**, extendable to **10 years**, or fine up to **₹25 crore**, or both."
+            },
+            {
+              "label": "Companies",
+              "text": "Where a company commits the offence, every person **in charge of and responsible for** its business is also liable, unless they prove lack of knowledge or due diligence."
+            },
+            {
+              "label": "Immunity",
+              "text": "The Central Government may, on the Authority's recommendation, grant **immunity from prosecution** to a person who makes a full and true disclosure of the violation."
+            },
+            {
+              "label": "Cognizance",
+              "text": "No court takes cognizance of an offence under the Act **except on a complaint made by the Authority**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Penalty (Section 28)",
+            "definition": "Civil money liability imposed by an adjudicating officer of the Authority; appeal to the Securities Appellate Tribunal."
+          },
+          "b": {
+            "term": "Offence (Section 32)",
+            "definition": "Crime tried by a court on the Authority's complaint; imprisonment up to 10 years or fine up to ₹25 crore."
+          },
+          "difference": "A penalty is imposed by the regulator; an offence is punished by a court.",
+          "test": "Is imprisonment possible? Then it is Section 32.",
+          "common_error": "Reading 'whichever is less' into the general non-compliance penalty; there it is 'whichever is higher'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "General non-compliance penalty: ₹1 crore or five times the profit, whichever is higher (distractors: three times, ₹25 crore, whichever is less)."
+            },
+            {
+              "angle": "Maximum imprisonment under Section 32: 10 years (distractors: 3, 5, 7 years)."
+            },
+            {
+              "angle": "Maximum fine under Section 32: ₹25 crore (distractors: ₹1 crore, ₹5 crore, ₹10 crore)."
+            },
+            {
+              "angle": "Penalties are credited to: Subscriber Education and Protection Fund."
+            },
+            {
+              "angle": "Not a factor under Section 30: the size of the intermediary (factors: gain, loss to subscribers, repetition)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

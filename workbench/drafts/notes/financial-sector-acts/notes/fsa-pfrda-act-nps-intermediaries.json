@@ -1,0 +1,255 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pfrda-act-nps-intermediaries",
+  "title": "PFRDA Act: National Pension System and its intermediaries",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Pension Fund Regulatory and Development Authority Act, 2013",
+    "topic_id": "958d412f-6a4c-4fac-96bb-ecc66957a89a",
+    "microtopic_id": "13db228c-d1ca-42e5-a64a-fba69c7e8a92",
+    "microtopic_name": "PFRDA Act — National Pension System and intermediaries"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013)",
+    "PFRDA Act, 2013, Sections 2 and 20 to 27",
+    "Ministry of Finance notification of 22 December 2003 introducing the National Pension System"
+  ],
+  "one_line": "Section 20 gives the National Pension System its statutory features: an individual pension account, no assured benefit, withdrawals capped at 25% of the subscriber's contributions, and annuity purchase at exit, run through registered intermediaries.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s20-withdraw",
+      "prompt": "What is the statutory cap on withdrawals from the individual pension account?",
+      "answer": "Not more than 25% of the contributions made by the subscriber, for purposes and at frequencies set by regulations.",
+      "section_key": "features"
+    },
+    {
+      "key": "s20-gsec",
+      "prompt": "What investment option must every subscriber have under Section 20?",
+      "answer": "The option to invest up to 100% of funds in Government securities, and an option of schemes with minimum assured returns notified by the Authority.",
+      "section_key": "features"
+    },
+    {
+      "key": "s20-assure",
+      "prompt": "Does the National Pension System assure benefits?",
+      "answer": "No implicit or explicit assurance, except a market-based guarantee mechanism the subscriber may purchase.",
+      "section_key": "features"
+    },
+    {
+      "key": "s23",
+      "prompt": "What must at least one pension fund be?",
+      "answer": "A Government company (Section 23).",
+      "section_key": "intermediaries"
+    },
+    {
+      "key": "s24",
+      "prompt": "What is the statutory limit on foreign holding in a pension fund?",
+      "answer": "26% of paid-up capital, or the percentage approved for an Indian insurance company under the Insurance Act, 1938, whichever is higher (Section 24).",
+      "section_key": "foreign"
+    },
+    {
+      "key": "s25",
+      "prompt": "Can a pension fund invest subscribers' money abroad?",
+      "answer": "No. Section 25 prohibits investing subscribers' funds outside India, directly or indirectly.",
+      "section_key": "foreign"
+    },
+    {
+      "key": "s27",
+      "prompt": "What does Section 27 require of intermediaries?",
+      "answer": "A certificate of registration from the Authority before commencing any activity relating to a pension fund.",
+      "section_key": "intermediaries"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From a notification to a statute",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The National Pension System (NPS) began as an executive scheme: a Ministry of Finance notification of **22 December 2003** applied it to Central Government recruits (other than the armed forces) joining on or after **1 January 2004**. **Section 20(1)** of the PFRDA Act treats that scheme as the NPS under the Act. Chapter V (Sections 20 to 25) then fixes its basic design in law, and Chapter VI (Sections 26 and 27) requires every entity that runs it to be registered. The pension-sector notes on the Central Recordkeeping Agency, pension fund managers, NPS Trust and Trustee Bank cover who these entities are and how they work; this note covers what the Act says."
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Basic features of the NPS (Section 20)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Individual pension account",
+              "text": "Every subscriber has an **individual pension account**; contributions accumulate in it."
+            },
+            {
+              "label": "Withdrawals",
+              "text": "Withdrawals **not exceeding 25% of the contributions made by the subscriber** may be permitted, subject to conditions on purpose, frequency and limits set by regulations."
+            },
+            {
+              "label": "Recordkeeping",
+              "text": "Recordkeeping, accounting and switching of options are done by the **central recordkeeping agency**."
+            },
+            {
+              "label": "Choice",
+              "text": "There is a choice of **multiple pension funds and multiple schemes**. The subscriber must have an option to invest **up to 100% in Government securities**, and an option of schemes giving **minimum assured returns** as notified by the Authority."
+            },
+            {
+              "label": "Portability",
+              "text": "The account is **portable** across employment."
+            },
+            {
+              "label": "Collection",
+              "text": "Contributions and instructions are collected through **points of presence** and passed to the central recordkeeping agency."
+            },
+            {
+              "label": "No assurance",
+              "text": "There is **no implicit or explicit assurance of benefits**, except a **market-based guarantee** mechanism the subscriber may purchase."
+            },
+            {
+              "label": "Exit",
+              "text": "A subscriber cannot exit except as regulations specify, and at exit must **purchase an annuity from a life insurance company** as regulations require."
+            },
+            {
+              "label": "Tier II",
+              "text": "Besides the pension account, a subscriber may open an additional **withdrawable account** (Section 20(3))."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A subscriber has an NPS corpus of ₹12 lakh: ₹5 lakh is her own contribution, ₹5 lakh her employer's and ₹2 lakh is investment return. What is the most she can take as a partial withdrawal under Section 20?",
+          "steps": [
+            "The statutory cap is 25% of the contributions made by the subscriber, not of the corpus.",
+            "Her own contributions are ₹5 lakh; the employer's share and returns are excluded.",
+            "25% of ₹5 lakh = ₹1.25 lakh."
+          ],
+          "answer": "₹1.25 lakh, and only for the purposes and number of times the exit regulations allow."
+        }
+      ]
+    },
+    {
+      "key": "intermediaries",
+      "title": "Intermediaries and registration (Sections 2, 21 to 23, 27)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Intermediary** is defined in Section 2 to include a pension fund, central recordkeeping agency, National Pension System Trust, pension fund adviser, retirement adviser, point of presence and any other entity connected with collecting, managing, recordkeeping and distributing accumulations."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Intermediary",
+            "What the Act says"
+          ],
+          "rows": [
+            [
+              "21",
+              "Central recordkeeping agency",
+              "Appointed by the Authority through a certificate of registration; more than one may be appointed. Its assets and systems are **regulated assets**, which the Authority may take over when the registration ends"
+            ],
+            [
+              "22",
+              "Points of presence",
+              "Registered to **receive contributions and instructions** and transmit them to the Trustee Bank or the central recordkeeping agency"
+            ],
+            [
+              "23",
+              "Pension funds",
+              "Registered to **receive contributions, accumulate them and make payments** to subscribers. Their number is set by regulations. **At least one must be a Government company**"
+            ],
+            [
+              "27",
+              "All intermediaries",
+              "**No intermediary** may commence any activity relating to a pension fund except under a **certificate of registration**; the Authority may suspend or cancel it after a hearing"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pension fund",
+            "definition": "Intermediary registered under Section 27 to receive, accumulate and invest contributions and pay subscribers."
+          },
+          "b": {
+            "term": "Point of presence",
+            "definition": "Intermediary registered to collect contributions and instructions and pass them on; it does not invest."
+          },
+          "difference": "The pension fund manages money; the point of presence is the collection window.",
+          "test": "Does the entity take investment decisions? Then it is a pension fund.",
+          "common_error": "Calling a bank branch that opens NPS accounts a pension fund."
+        }
+      ]
+    },
+    {
+      "key": "foreign",
+      "title": "Foreign holding and overseas investment (Sections 24, 25)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 24",
+              "text": "The aggregate holding of equity shares by a **foreign company**, by itself or through subsidiaries or nominees, or by an individual or association registered outside India, in a pension fund shall not exceed **26%** of its paid-up capital **or such percentage as may be approved for an Indian insurance company** under the Insurance Act, 1938, **whichever is higher**."
+            },
+            {
+              "label": "Effect",
+              "text": "The pension cap is tied by statute to the insurance cap. The foreign investment rules under FEMA separately state a sectoral cap for pension funds, which stood at **49%** when last confirmed; check the current rules before quoting a single figure."
+            },
+            {
+              "label": "Section 25",
+              "text": "No pension fund shall, directly or indirectly, **invest outside India** the funds of subscribers."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pension-fdi",
+              "claim": "Sectoral cap on foreign investment in pension funds under the foreign investment rules",
+              "value": "49%",
+              "as_of": "2015-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "DPIIT / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Withdrawal cap in Section 20: 25% of the subscriber's own contributions (distractors: 25% of corpus, 60% of corpus, 40%)."
+            },
+            {
+              "angle": "At least one pension fund must be: a Government company (distractors: a bank, an insurer, a foreign company)."
+            },
+            {
+              "angle": "Section 25 prohibits: investing subscribers' funds outside India."
+            },
+            {
+              "angle": "Section 24 links the foreign holding limit in pension funds to: the limit for Indian insurance companies."
+            },
+            {
+              "angle": "Benefits under NPS: not assured, except a market-based guarantee purchased by the subscriber (distractor: guaranteed by the Central Government)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

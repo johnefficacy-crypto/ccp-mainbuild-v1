@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-insurance-act-surveyors-penalties-appeals",
+  "title": "Insurance Act: surveyors, penalties and appeals",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Act, 1938",
+    "topic_id": "63d9cd92-8ca9-4888-b044-a99685b4aeba",
+    "microtopic_id": "bb1395a1-072f-4ea2-af34-51d1c87d16f2",
+    "microtopic_name": "Insurance Act — surveyors, penalties and appeals"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Insurance Act, 1938, Sections 42D, 64UM, 102 to 105D and 110",
+    "IRDAI (Insurance Surveyors and Loss Assessors) Regulations, 2015",
+    "Insurance Ombudsman Rules, 2017"
+  ],
+  "one_line": "Large general insurance claims need a surveyor's report (Section 64UM); the Section 102 penalty is ₹1 lakh a day up to ₹10 crore; IRDAI orders go on appeal to SAT within 45 days.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s64um",
+      "prompt": "When must an insurer obtain a surveyor's report before settling a claim?",
+      "answer": "When the loss is at or above the amount IRDAI specifies by regulations: ₹50,000 for motor claims and ₹1 lakh for other claims.",
+      "section_key": "surveyors"
+    },
+    {
+      "key": "differ",
+      "prompt": "Is the insurer bound by the surveyor's assessment?",
+      "answer": "No. It may pay or settle the claim at an amount different from the one the surveyor assessed.",
+      "section_key": "surveyors"
+    },
+    {
+      "key": "s102",
+      "prompt": "What is the penalty under Section 102?",
+      "answer": "₹1 lakh for each day of default, up to a maximum of ₹10 crore (raised from ₹1 crore by the 2025 amendment).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s103",
+      "prompt": "What is the punishment for carrying on insurance business without registration?",
+      "answer": "Penalty up to ₹25 crore and imprisonment up to 10 years (Section 103).",
+      "section_key": "penalties"
+    },
+    {
+      "key": "s110",
+      "prompt": "Where does an appeal against an IRDAI order lie, and within what time?",
+      "answer": "To the Securities Appellate Tribunal, within 45 days of receiving the order (Section 110).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "sc",
+      "prompt": "Where does a further appeal from the Securities Appellate Tribunal lie?",
+      "answer": "To the Supreme Court, on a question of law, within 60 days.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "disgorge",
+      "prompt": "What new remedy did the 2025 amendment give IRDAI?",
+      "answer": "Power to disgorge wrongful gains made, or losses averted, by insurers and intermediaries.",
+      "section_key": "penalties"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three enforcement layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act polices claims and conduct at three levels. **Surveyors and loss assessors** give an independent assessment of general insurance losses. **Monetary penalties**, adjudicated by IRDAI officers, punish breaches by insurers and intermediaries. **Appeals** go to a specialist tribunal, not the civil courts or the Central Government as before 2015. The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, in force from **5 February 2026**, raised the penalty ceiling and brought surveyors within the definition of insurance intermediary."
+        }
+      ]
+    },
+    {
+      "key": "surveyors",
+      "title": "Surveyors and loss assessors (Section 64UM)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who may act",
+              "text": "Only a person with the qualifications IRDAI specifies by regulations, who is a member of the professional body of surveyors, the **Indian Institute of Insurance Surveyors and Loss Assessors**. Before 2015 the Act itself set licence terms."
+            },
+            {
+              "label": "When a report is mandatory",
+              "text": "A claim for a loss in India at or above the amount specified in regulations cannot be admitted or settled without a **surveyor's report**, unless IRDAI directs otherwise. The pre-2015 statutory figure was **₹20,000**."
+            },
+            {
+              "label": "Insurer not bound",
+              "text": "The insurer keeps the right to **pay or settle at an amount different** from the surveyor's assessment."
+            },
+            {
+              "label": "Second opinion",
+              "text": "IRDAI may call for an **independent report** from another surveyor and direct the insurer to settle on that basis."
+            },
+            {
+              "label": "Code of conduct",
+              "text": "Surveyors must follow the code of conduct IRDAI specifies; framing it is a listed function under Section 14(2)(d) of the IRDA Act."
+            },
+            {
+              "label": "2025 change",
+              "text": "Surveyors and loss assessors are now included in the definition of **insurance intermediary**, and intermediaries move to a one-time registration kept alive by fees."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "survey-threshold",
+              "claim": "Claim size at or above which a surveyor's report is mandatory: motor claims; other general insurance claims",
+              "value": "₹50,000; ₹1 lakh",
+              "as_of": "2015-11-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "penalties",
+      "title": "Penalties (Sections 102 to 105D)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Default",
+            "Maximum"
+          ],
+          "rows": [
+            [
+              "102",
+              "Failing to furnish a document, statement or return; to comply with directions; to maintain the solvency margin; or to comply with directions on re-insurance treaties",
+              "**₹1 lakh per day**, capped at **₹10 crore** (cap was ₹1 crore before 5 February 2026)"
+            ],
+            [
+              "103",
+              "Carrying on insurance business without a certificate of registration",
+              "**₹25 crore** and imprisonment up to **10 years**"
+            ],
+            [
+              "104",
+              "Contravening the investment provisions",
+              "**₹25 crore**"
+            ],
+            [
+              "105",
+              "Director, officer or employee wrongfully obtaining or withholding the insurer's property",
+              "**₹1 crore**"
+            ],
+            [
+              "105B",
+              "Failing the rural, social sector or motor third-party obligations (Sections 32B to 32D)",
+              "**₹25 crore**"
+            ],
+            [
+              "41",
+              "Giving or accepting a rebate",
+              "**₹10 lakh**"
+            ],
+            [
+              "2CB",
+              "Insuring Indian property with an insurer outside India without permission",
+              "**₹5 crore**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Penalties are imposed by an **adjudicating officer** of IRDAI after an inquiry and a reasonable opportunity to be heard (**Section 105C**). **Section 105D** lists what the officer weighs: the disproportionate gain or unfair advantage made, the loss caused to policyholders, and whether the default is repetitive. The 2025 Act adds a power to **disgorge** an amount equal to the wrongful gain made or loss averted."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s102-cap",
+              "claim": "Maximum penalty under Section 102 of the Insurance Act",
+              "value": "₹1 lakh per day, up to ₹10 crore",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI / Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An insurer fails to file a prescribed return for 130 days. What is the maximum penalty under Section 102 if the default ended (a) in 2024 and (b) in mid-2026?",
+          "steps": [
+            "Daily penalty: ₹1 lakh x 130 days = ₹1.3 crore.",
+            "(a) Before 5 February 2026 the cap was ₹1 crore, so the penalty stops at ₹1 crore.",
+            "(b) After the 2025 amendment the cap is ₹10 crore, so the full ₹1.3 crore can be imposed."
+          ],
+          "answer": "(a) ₹1 crore; (b) ₹1.3 crore."
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals (Section 110)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forum",
+              "text": "Any person aggrieved by an **order of IRDAI**, including an adjudication order, may appeal to the **Securities Appellate Tribunal (SAT)**, the tribunal set up under the SEBI Act, 1992."
+            },
+            {
+              "label": "Time",
+              "text": "Within **45 days** of receiving the order; SAT may admit a late appeal for sufficient cause."
+            },
+            {
+              "label": "Refusal of registration",
+              "text": "An applicant refused registration under Section 3 appeals to SAT within **30 days**."
+            },
+            {
+              "label": "Further appeal",
+              "text": "From SAT to the **Supreme Court** on a **question of law**, within **60 days**."
+            },
+            {
+              "label": "Before 2015",
+              "text": "Appeals lay to the Central Government or the courts, depending on the section."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Appeal to SAT",
+            "definition": "Statutory appeal under Section 110 by a person aggrieved by an IRDAI order; mostly insurers and intermediaries."
+          },
+          "b": {
+            "term": "Insurance Ombudsman",
+            "definition": "Complaint forum under the Insurance Ombudsman Rules, 2017 for a policyholder's dispute with an insurer, up to ₹50 lakh."
+          },
+          "difference": "SAT reviews the regulator's orders; the Ombudsman settles policyholder claims disputes.",
+          "test": "Whose decision is challenged: IRDAI's or the insurer's?",
+          "common_error": "Sending a policyholder's claim dispute to SAT."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ombudsman-limit",
+              "claim": "Maximum value of a dispute the Insurance Ombudsman can decide",
+              "value": "₹50 lakh",
+              "as_of": "2023-11-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance / Council for Insurance Ombudsmen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appellate forum against IRDAI orders: Securities Appellate Tribunal (distractors: Insurance Ombudsman, High Court, Central Government)."
+            },
+            {
+              "angle": "Time limit for appeal under Section 110: 45 days (distractors: 30, 60, 90 days)."
+            },
+            {
+              "angle": "Section 102 cap after the 2025 amendment: ₹10 crore (distractors: ₹1 crore, ₹5 crore, ₹25 crore)."
+            },
+            {
+              "angle": "Surveyor's report threshold: ₹50,000 motor, ₹1 lakh others (distractor: ₹20,000, the pre-2015 statutory figure)."
+            },
+            {
+              "angle": "Insurer may settle at a figure different from the surveyor's assessment: true."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

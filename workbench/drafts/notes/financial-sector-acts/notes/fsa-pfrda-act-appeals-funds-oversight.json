@@ -1,0 +1,254 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pfrda-act-appeals-funds-oversight",
+  "title": "PFRDA Act: appeals, funds and Central Government oversight",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Pension Fund Regulatory and Development Authority Act, 2013",
+    "topic_id": "958d412f-6a4c-4fac-96bb-ecc66957a89a",
+    "microtopic_id": "646496a4-74a4-455c-a27f-32d8f6982054",
+    "microtopic_name": "PFRDA Act — appeals, funds and oversight"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013)",
+    "PFRDA Act, 2013, Sections 36 to 46",
+    "PFRDA (Subscriber Education and Protection Fund) Regulations, 2015"
+  ],
+  "one_line": "PFRDA orders are appealed to the Securities Appellate Tribunal within 45 days and then to the Supreme Court within 60 days; penalties go to the Subscriber Education and Protection Fund, not to PFRDA's own fund.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sat",
+      "prompt": "Where does an appeal against a PFRDA order lie, and within what time?",
+      "answer": "To the Securities Appellate Tribunal, within 45 days of receiving the order (Section 36).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "sc",
+      "prompt": "What is the further appeal from the Securities Appellate Tribunal?",
+      "answer": "To the Supreme Court within 60 days, only on a question of law (Section 38).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "civil",
+      "prompt": "Can a civil court hear a matter that PFRDA or the Tribunal is empowered to decide?",
+      "answer": "No. Section 37 bars civil court jurisdiction and injunctions against action under the Act.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "sepf",
+      "prompt": "Where are penalties realised by PFRDA credited?",
+      "answer": "To the Subscriber Education and Protection Fund set up under Section 41.",
+      "section_key": "funds"
+    },
+    {
+      "key": "fund",
+      "prompt": "What goes into the Pension Regulatory and Development Fund under Section 40?",
+      "answer": "Government grants, fees and charges received by the Authority, and sums from other sources the Central Government decides.",
+      "section_key": "funds"
+    },
+    {
+      "key": "audit",
+      "prompt": "Who audits PFRDA's accounts?",
+      "answer": "The Comptroller and Auditor-General of India (Section 42).",
+      "section_key": "funds"
+    },
+    {
+      "key": "pac",
+      "prompt": "What is the maximum size of the Pension Advisory Committee?",
+      "answer": "Not more than 25 members, excluding ex officio members (Section 45).",
+      "section_key": "oversight"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three kinds of check",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The later chapters of the PFRDA Act check the regulator from three sides. **Chapter VIII** lets regulated entities and subscribers **appeal** its orders. **Chapter IX** sets up its **funds** and puts its accounts under the CAG. **Chapter X** keeps the **Central Government** in the picture through directions, supersession and reports. The Act received assent on **18 September 2013** and came into force on **1 February 2014**."
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals (Sections 36 to 38)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Forum",
+            "Time limit",
+            "Section"
+          ],
+          "rows": [
+            [
+              "First appeal against an order of the Authority or an adjudicating officer",
+              "**Securities Appellate Tribunal (SAT)**",
+              "**45 days** from receipt of the order; SAT may condone delay for sufficient cause",
+              "36"
+            ],
+            [
+              "Second appeal, on a **question of law** only",
+              "**Supreme Court**",
+              "**60 days** from communication of SAT's decision; extendable by up to 60 days more",
+              "38"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Same tribunal as SEBI",
+              "text": "SAT is constituted under the SEBI Act, 1992. It also hears appeals against IRDAI orders under Section 110 of the Insurance Act, 1938."
+            },
+            {
+              "label": "Section 37",
+              "text": "**No civil court** has jurisdiction over any matter the Authority, an adjudicating officer or SAT is empowered to decide, and no court may grant an **injunction** against action taken under the Act."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An adjudicating officer of PFRDA imposes a penalty on a point of presence. The order is received on 1 April. SAT dismisses the appeal and its decision is communicated on 1 September. What are the last dates for each appeal?",
+          "steps": [
+            "Appeal to SAT: 45 days from 1 April, that is 16 May.",
+            "Appeal to the Supreme Court: 60 days from 1 September, that is 31 October, and only on a question of law.",
+            "The Supreme Court may allow up to 60 further days for sufficient cause."
+          ],
+          "answer": "SAT by 16 May; Supreme Court by 31 October (question of law only)."
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Grants, funds and audit (Sections 39 to 42)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "39",
+              "The Central Government may make **grants** to the Authority after due appropriation by Parliament"
+            ],
+            [
+              "40",
+              "**Pension Regulatory and Development Fund**: credited with Government grants, **fees and charges** received by the Authority and sums from other sources the Central Government decides; applied for salaries, allowances and expenses"
+            ],
+            [
+              "41",
+              "**Subscriber Education and Protection Fund (SEPF)**: credited with grants and donations from governments, companies or institutions, **interest or income** on its investments, and **sums realised as penalties** by the Authority; used to protect subscribers' interests under regulations"
+            ],
+            [
+              "42",
+              "Annual accounts in the form prescribed in consultation with the CAG; **audit by the Comptroller and Auditor-General**; audited accounts laid before each House of Parliament"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Regulatory and Development Fund",
+            "definition": "PFRDA's operating fund under Section 40: grants, fees and charges in; salaries and expenses out."
+          },
+          "b": {
+            "term": "SEPF",
+            "definition": "Fund under Section 41: penalties, donations and investment income in; subscriber education and protection out."
+          },
+          "difference": "Fees run the regulator; penalties go to subscribers' education and protection.",
+          "test": "Is the receipt a fee or a penalty?",
+          "common_error": "Saying PFRDA penalties go to the Consolidated Fund of India, as SEBI penalties do."
+        }
+      ]
+    },
+    {
+      "key": "oversight",
+      "title": "Central Government oversight (Sections 43 to 46)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 43: directions",
+              "text": "The Authority is bound by written directions of the Central Government on **questions of policy**, not on technical and administrative matters. The Government's decision on whether a question is one of policy is final."
+            },
+            {
+              "label": "Section 44: supersession",
+              "text": "The Central Government may supersede the Authority by notification, for **not more than six months**, if it cannot discharge its functions, has persistently defaulted in complying with directions or discharging its functions, or the public interest requires. The notification and a report are laid before Parliament."
+            },
+            {
+              "label": "Section 45: Pension Advisory Committee",
+              "text": "Established by the Authority by notification, with **not more than 25 members** excluding ex officio members, representing employees' associations, subscribers, commerce and industry, intermediaries and pension research bodies. It advises the Authority on **making regulations**."
+            },
+            {
+              "label": "Section 46: returns and reports",
+              "text": "The Authority furnishes returns and an **annual report** of its activities to the Central Government, which lays the report before each House."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sat-appeal-days",
+              "claim": "Time to appeal a PFRDA order to the Securities Appellate Tribunal",
+              "value": "45 days",
+              "as_of": "2014-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "pfrda-supersession",
+              "claim": "Maximum period for which the Central Government can supersede PFRDA",
+              "value": "Six months",
+              "as_of": "2014-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appellate forum for PFRDA orders: Securities Appellate Tribunal (distractors: a pension tribunal, High Court, Central Government)."
+            },
+            {
+              "angle": "Time to appeal to SAT: 45 days; to the Supreme Court: 60 days."
+            },
+            {
+              "angle": "Penalties realised by PFRDA are credited to: Subscriber Education and Protection Fund (distractors: Consolidated Fund of India, PFRDA's own fund)."
+            },
+            {
+              "angle": "Auditor of PFRDA: Comptroller and Auditor-General of India."
+            },
+            {
+              "angle": "Pension Advisory Committee: up to 25 members; advises on regulations (distractor: approves investment guidelines)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

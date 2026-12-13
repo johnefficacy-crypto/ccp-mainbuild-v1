@@ -1,0 +1,282 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-irda-act-central-government-control-advisory-committee",
+  "title": "IRDA Act: Central Government control and the Insurance Advisory Committee",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Regulatory and Development Authority Act, 1999",
+    "topic_id": "d5ade9cb-5628-41a5-ae6d-8ff9a58944f1",
+    "microtopic_id": "b5aad87c-237f-4ee3-909f-0f43bc82b744",
+    "microtopic_name": "IRDA Act — Central Government control and advisory committee"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Regulatory and Development Authority Act, 1999 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "IRDA Act, 1999, Sections 18, 19, 24, 25, 26 and 27"
+  ],
+  "one_line": "The Central Government can bind IRDAI by policy directions (Section 18) and supersede it for up to six months (Section 19); a 25-member Insurance Advisory Committee advises on regulations (Section 25).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s18",
+      "prompt": "What kind of directions bind IRDAI under Section 18?",
+      "answer": "Written directions of the Central Government on questions of policy, other than technical and administrative matters.",
+      "section_key": "directions"
+    },
+    {
+      "key": "s18-final",
+      "prompt": "Who decides whether a question is one of policy?",
+      "answer": "The Central Government; its decision is final.",
+      "section_key": "directions"
+    },
+    {
+      "key": "s19-period",
+      "prompt": "For how long can the Central Government supersede IRDAI?",
+      "answer": "Not more than six months, by notification.",
+      "section_key": "supersession"
+    },
+    {
+      "key": "s19-who",
+      "prompt": "Who exercises IRDAI's powers during supersession?",
+      "answer": "The Controller of Insurance appointed under Section 2B of the Insurance Act, 1938.",
+      "section_key": "supersession"
+    },
+    {
+      "key": "s25-size",
+      "prompt": "How many members can the Insurance Advisory Committee have?",
+      "answer": "Not more than 25, excluding ex officio members.",
+      "section_key": "advisory"
+    },
+    {
+      "key": "s25-role",
+      "prompt": "What is the Insurance Advisory Committee's main object?",
+      "answer": "To advise IRDAI on making regulations under Section 26, and on other prescribed matters.",
+      "section_key": "advisory"
+    },
+    {
+      "key": "rules-regs",
+      "prompt": "Who makes rules and who makes regulations under the Act?",
+      "answer": "The Central Government makes rules (Section 24); IRDAI makes regulations in consultation with the Insurance Advisory Committee (Section 26).",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "An autonomous regulator, with a leash",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "IRDAI is a statutory body corporate, but Chapter VI of the IRDA Act keeps the Central Government in the background. It **appoints and removes** the members (Sections 4 and 6, covered in the note on establishment, composition and tenure), **directs** the Authority on policy, can **supersede** it, makes the **rules**, and receives its returns and reports (see the note on funds, accounts and reports). The **Insurance Advisory Committee** is the counterweight on the other side: a consultative body that gives the industry and consumers a voice in regulations."
+        }
+      ]
+    },
+    {
+      "key": "directions",
+      "title": "Policy directions (Section 18)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Binding",
+              "text": "In exercising its powers and functions, IRDAI is **bound by directions on questions of policy** that the Central Government gives it in writing from time to time."
+            },
+            {
+              "label": "Limit",
+              "text": "The power does not extend to directions on **technical and administrative matters**."
+            },
+            {
+              "label": "Hearing",
+              "text": "IRDAI must, as far as practicable, be given an **opportunity to express its views** before a direction is given."
+            },
+            {
+              "label": "Final word",
+              "text": "The Central Government's decision on **whether a question is one of policy is final**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "supersession",
+      "title": "Supersession (Section 19)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Grounds",
+              "(a) IRDAI is **unable to discharge its functions** because of circumstances beyond its control; (b) it has **persistently defaulted** in complying with a Central Government direction or in discharging its functions, and its financial position or administration has suffered; (c) circumstances make it necessary **in the public interest**"
+            ],
+            [
+              "How",
+              "By **notification** in the Official Gazette"
+            ],
+            [
+              "Maximum period",
+              "**Six months**, as specified in the notification"
+            ],
+            [
+              "Who takes over",
+              "A person appointed as **Controller of Insurance** under **Section 2B of the Insurance Act, 1938**, if not already appointed"
+            ],
+            [
+              "Effect",
+              "The Chairperson and members **vacate office**; the Controller exercises all powers, functions and duties; IRDAI's property vests in the Central Government"
+            ],
+            [
+              "Afterwards",
+              "Before the period ends, the Central Government **reconstitutes** the Authority by fresh appointments; earlier members are not disqualified from reappointment"
+            ],
+            [
+              "Parliament",
+              "The notification and a **full report** of the action are laid before **each House** at the earliest"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Central Government supersedes IRDAI by a notification dated 1 March, citing persistent default. What is the last date by which the Authority must be reconstituted, and who regulates insurers in the meantime?",
+          "steps": [
+            "Section 19 allows supersession for a period not exceeding six months.",
+            "Six months from 1 March end on 31 August.",
+            "During that period the Controller of Insurance exercises IRDAI's powers and functions.",
+            "The members who vacated office may be appointed again."
+          ],
+          "answer": "The Authority must be reconstituted by 31 August; until then the Controller of Insurance acts in its place."
+        }
+      ]
+    },
+    {
+      "key": "advisory",
+      "title": "Insurance Advisory Committee (Section 25)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Set up by",
+              "text": "**IRDAI itself**, by notification, not the Central Government."
+            },
+            {
+              "label": "Size",
+              "text": "**Not more than 25 members**, excluding ex officio members."
+            },
+            {
+              "label": "Who is represented",
+              "text": "Commerce, industry, transport, agriculture, consumer fora, surveyors, agents, intermediaries, organisations engaged in safety and loss prevention, research bodies and employees' associations in the insurance sector."
+            },
+            {
+              "label": "Ex officio",
+              "text": "The **Chairperson and members of IRDAI** are the ex officio Chairperson and ex officio members of the Committee."
+            },
+            {
+              "label": "Object",
+              "text": "To advise IRDAI on **making regulations under Section 26**, and on any other matter that may be prescribed."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "iac-size",
+              "claim": "Maximum members of the Insurance Advisory Committee, excluding ex officio members",
+              "value": "25",
+              "as_of": "2000-04-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI / Ministry of Finance"
+            },
+            {
+              "key": "supersession-period",
+              "claim": "Maximum period for which the Central Government can supersede IRDAI",
+              "value": "Six months",
+              "as_of": "2000-04-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules, regulations and Parliament (Sections 24, 26, 27)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 24",
+              "text": "The **Central Government** makes **rules**, for example on members' salaries, the form of the annual accounts and the returns IRDAI must furnish."
+            },
+            {
+              "label": "Section 26",
+              "text": "**IRDAI** makes **regulations**, in consultation with the Insurance Advisory Committee, consistent with the Act and the rules. The 2025 amendment lets it skip publishing a draft where a regulation concerns only its internal functioning or the public interest requires."
+            },
+            {
+              "label": "Section 27",
+              "text": "Every rule and regulation is laid before each House of Parliament for **30 days**."
+            },
+            {
+              "label": "Delegation",
+              "text": "Under Section 23 IRDAI may delegate its powers to the Chairperson, a member or an officer, but **not the power to make regulations**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rules (Section 24)",
+            "definition": "Made by the Central Government by notification, to carry out the purposes of the Act."
+          },
+          "b": {
+            "term": "Regulations (Section 26)",
+            "definition": "Made by IRDAI, in consultation with the Insurance Advisory Committee, consistent with the Act and rules."
+          },
+          "difference": "Government makes rules; the Authority makes regulations.",
+          "test": "Who issued the instrument: the Ministry of Finance or IRDAI?",
+          "common_error": "Saying the Advisory Committee must approve regulations; it only advises."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum period of supersession of IRDAI: six months (distractors: three months, one year, two years)."
+            },
+            {
+              "angle": "Directions under Section 18 cover questions of policy, not technical and administrative matters."
+            },
+            {
+              "angle": "Insurance Advisory Committee strength: not more than 25, excluding ex officio members (distractors: 15, 20, 30)."
+            },
+            {
+              "angle": "Who constitutes the Insurance Advisory Committee: IRDAI (distractors: Central Government, Parliament, Life Insurance Council)."
+            },
+            {
+              "angle": "Who acts during supersession: Controller of Insurance (distractors: Finance Secretary, RBI Governor, an Administrator)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-residential-status-s2v",
+  "title": "FEMA: residential status under Section 2(v)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "b4f76104-88e2-4af6-b491-b99fa5dfc58d",
+    "microtopic_name": "FEMA — residential status under s.2(v)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Sections 2(u), 2(v) and 2(w)",
+    "Income-tax Act, 1961, Section 6 (for contrast only; re-enacted in the Income-tax Act, 2025)",
+    "RBI A.P. (DIR Series) Circular No. 45 dated 8 December 2003 (students going abroad)"
+  ],
+  "one_line": "Under Section 2(v) a person is resident in India on staying more than 182 days in the preceding financial year, but purpose overrides the count: leaving for employment abroad makes one non-resident immediately.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "test",
+      "prompt": "What is the basic stay test in Section 2(v)(i)?",
+      "answer": "Residing in India for more than 182 days during the course of the preceding financial year.",
+      "section_key": "individuals"
+    },
+    {
+      "key": "going-out",
+      "prompt": "Which persons going out of India are not resident, whatever their days of stay?",
+      "answer": "Those who leave for employment abroad, for business or vocation abroad, or in circumstances showing an intention to stay outside India for an uncertain period.",
+      "section_key": "individuals"
+    },
+    {
+      "key": "coming-in",
+      "prompt": "Which persons coming to India are not resident despite the stay test?",
+      "answer": "Those who come otherwise than for employment in India, business or vocation in India, or with an intention to stay for an uncertain period.",
+      "section_key": "individuals"
+    },
+    {
+      "key": "entities",
+      "prompt": "Which entities are persons resident in India?",
+      "answer": "Any person or body corporate registered or incorporated in India.",
+      "section_key": "entities"
+    },
+    {
+      "key": "branches",
+      "prompt": "How are branches treated?",
+      "answer": "An Indian branch of a non-resident and a foreign branch of a resident are both persons resident in India.",
+      "section_key": "entities"
+    },
+    {
+      "key": "proi",
+      "prompt": "How is 'person resident outside India' defined?",
+      "answer": "A person who is not resident in India (Section 2(w)).",
+      "section_key": "individuals"
+    },
+    {
+      "key": "tax-contrast",
+      "prompt": "How does the income-tax test differ?",
+      "answer": "It counts 182 days or more in the same year and ignores purpose; FEMA counts more than 182 days in the preceding year and looks at purpose.",
+      "section_key": "contrast"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why residence matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "FEMA regulates by **residence, not citizenship**. Whether a person may open a particular bank account, hold foreign assets, invest in India under a given route or use the Liberalised Remittance Scheme depends on whether he is a **person resident in India** or a **person resident outside India**. **Section 2(u)** defines 'person' widely: an individual, a Hindu undivided family, a company, a firm, an association of persons, an artificial juridical person, and any agency, office or branch owned or controlled by them."
+        }
+      ]
+    },
+    {
+      "key": "individuals",
+      "title": "Individuals: Section 2(v)(i)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person **residing in India for more than 182 days during the course of the preceding financial year** is resident in India, subject to two exclusions that turn on **purpose**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Excluded from 'resident' if",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "(A) Person who has **gone out of India** or stays outside India",
+              "For or on taking up **employment** outside India; for carrying on a **business or vocation** outside India; or for any other purpose showing an intention to stay outside India for an **uncertain period**",
+              "Becomes a person resident outside India from departure, even if he was in India for more than 182 days last year"
+            ],
+            [
+              "(B) Person who has **come to or stays in India**",
+              "**Otherwise than** for taking up **employment** in India, carrying on a **business or vocation** in India, or any purpose showing an intention to stay in India for an **uncertain period**",
+              "A tourist or short-term visitor stays non-resident however long the previous year's stay"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Person resident outside India",
+              "text": "Under **Section 2(w)**, simply a person who is **not** resident in India."
+            },
+            {
+              "label": "Non-resident Indian",
+              "text": "Not defined in the Act itself; the rules and regulations use it for a person resident outside India who is a **citizen of India**."
+            },
+            {
+              "label": "Students",
+              "text": "RBI treats Indian students who go abroad for studies as **non-residents**, since their stay abroad is for an uncertain period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "entities",
+      "title": "Entities and branches: Section 2(v)(ii) to (iv)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Person resident in India"
+          ],
+          "rows": [
+            [
+              "(ii)",
+              "Any person or body corporate **registered or incorporated in India**"
+            ],
+            [
+              "(iii)",
+              "An office, branch or agency **in India** owned or controlled by a person resident **outside** India"
+            ],
+            [
+              "(iv)",
+              "An office, branch or agency **outside India** owned or controlled by a person resident **in** India"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Clause (iv) is why FEMA reaches the foreign branches of Indian banks and companies: **Section 1(3)** applies the Act to all branches, offices and agencies outside India owned or controlled by a person resident in India. Control and place of incorporation decide the status of an entity; the nationality of shareholders does not."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the test",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An engineer lives in India throughout financial year 2025-26. On 1 October 2026 she leaves for the United Arab Emirates on a three-year employment contract. What is her status under FEMA on 2 October 2026?",
+          "steps": [
+            "Stay test: she resided in India for more than 182 days in the preceding financial year (2025-26), so she would otherwise be resident for 2026-27.",
+            "Exclusion (A): she has gone out of India for taking up employment outside India.",
+            "The exclusion overrides the stay test from the date of departure."
+          ],
+          "answer": "She is a person resident outside India from her departure. Her resident savings account must be redesignated as a Non-Resident Ordinary account."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a person returning to India for good have to wait 182 days to be resident?",
+              "a": "In practice no. RBI and authorised dealers treat a person who returns to take up employment, carry on business or settle for an uncertain period as resident from the date of return. The literal wording still refers to stay in the preceding financial year, so treat this as the accepted reading and not as express text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "contrast",
+      "title": "FEMA and income-tax residence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "FEMA, Section 2(v)",
+            "Income-tax law"
+          ],
+          "rows": [
+            [
+              "Days",
+              "**More than 182** days",
+              "**182 days or more**, or the alternative 60-day test"
+            ],
+            [
+              "Year counted",
+              "**Preceding** financial year",
+              "The **same** year for which status is decided"
+            ],
+            [
+              "Purpose or intention",
+              "**Decisive**",
+              "Not relevant"
+            ],
+            [
+              "Categories",
+              "Resident in India; resident outside India",
+              "Resident and ordinarily resident; resident but not ordinarily resident; non-resident"
+            ],
+            [
+              "Change during a year",
+              "Status can change on the day of departure or arrival",
+              "One status for the whole year"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Resident under FEMA",
+            "definition": "Depends on stay in the preceding financial year and on the purpose of leaving or coming."
+          },
+          "b": {
+            "term": "Resident under income-tax law",
+            "definition": "Depends only on days of physical stay in the relevant year."
+          },
+          "difference": "FEMA looks at intention; income-tax counts days.",
+          "test": "Is the question about accounts and remittances, or about taxable income?",
+          "common_error": "Using the 182-days-or-more income-tax count for a FEMA question."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stay test in FEMA: more than 182 days in the preceding financial year (distractors: 182 days or more, current year, 180 days)."
+            },
+            {
+              "angle": "Person leaving India for employment abroad: resident outside India from departure (distractor: only from the next financial year)."
+            },
+            {
+              "angle": "Foreign branch of an Indian company: person resident in India (distractor: resident outside India)."
+            },
+            {
+              "angle": "Indian branch of a foreign company: person resident in India."
+            },
+            {
+              "angle": "FEMA residence turns on: stay and purpose, not citizenship (distractors: citizenship, domicile)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
