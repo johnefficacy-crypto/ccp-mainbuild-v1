@@ -7,7 +7,7 @@ the review endpoint (any status) and the edit endpoint (review_notes).
 
 The fixture mirrors the five SSC pattern packs (sections and subjects as in
 ``workbench/pattern/packs/*ssc*``) and the real data file, so the full-plan test
-checks the runbook's expected shape: 270 rows.
+checks the runbook's expected shape: 276 rows.
 """
 from __future__ import annotations
 
@@ -115,6 +115,7 @@ def _cgl_micro():
         _cov("m-gir", CGL, _tid(GIR, "Series") + "/m1", phase=t1, section=f"{t1}-GIR"),
         _cov("m-eng", CGL, _tid(ENG, "Vocabulary") + "/m1", phase=t1, section=f"{t1}-ENG"),
         _cov("m-gk", CGL, _tid(GK, "History") + "/m1", phase=t1, section=f"{t1}-GA"),
+        _cov("m-spell", CGL, _tid(ENG, "Grammar") + "/m1", phase=t1, section=f"{t1}-ENG"),
         _cov("m-puz", CGL, _tid(GIR, "Puzzles") + "/m1", phase=t1, section=f"{t1}-GIR"),
         _cov("m-seat", CGL, _tid(GIR, "Seating Arrangement") + "/m1", phase=t1, section=f"{t1}-GIR"),
         _cov("m-ineq", CGL, _tid(GIR, "Inequalities") + "/m1", phase=t1, section=f"{t1}-GIR"),
@@ -207,15 +208,15 @@ def _rows_per_phase(plan, kinds=("create",)):
 # ── Shape ──────────────────────────────────────────────────────────────────
 
 
-def test_expected_shape_270_rows():
+def test_expected_shape_276_rows():
     plan, _ = _plan(FakeApi(_db()))
     assert _rows_per_phase(plan) == {
-        (CGL, "tier-i"): 35, (CGL, "tier-ii"): 41,
-        (CHSL, "tier-i"): 35, (CHSL, "tier-ii"): 41,
-        (CPO, "paper-i"): 35, (CPO, "paper-ii"): 35,
+        (CGL, "tier-i"): 36, (CGL, "tier-ii"): 42,
+        (CHSL, "tier-i"): 36, (CHSL, "tier-ii"): 42,
+        (CPO, "paper-i"): 36, (CPO, "paper-ii"): 36,
         (MTS, "cbt"): 24, (GD, "cbt"): 24,
     }
-    assert sum(_rows_per_phase(plan).values()) == 270
+    assert sum(_rows_per_phase(plan).values()) == 276
 
 
 def test_one_row_per_phase_with_a_matching_section_on_the_primary_section():
@@ -273,7 +274,7 @@ def test_microtopic_with_a_listed_name_is_not_a_match():
     topics = _topics() + [{"id": "leaf-pct", "subject_id": QA, "parent_topic_id": _tid(QA, "Algebra"),
                            "name": "Percentage", "is_active": True}]
     plan, _ = _plan(FakeApi(_db(topics=topics)))
-    assert sum(_rows_per_phase(plan).values()) == 270
+    assert sum(_rows_per_phase(plan).values()) == 276
 
 
 def test_inactive_topic_and_missing_subject_stop():
@@ -338,7 +339,7 @@ def test_existing_row_on_phase_is_skipped_and_ours_is_resumed():
     assert on_t1[_tid(QA, "Percentage")].kind == "resume"
     assert on_t1[_tid(QA, "Percentage")].steps == ["reviewed", "notes", "locked"]
     assert on_t1[_tid(QA, "Simplification")].kind == "done"
-    assert _rows_per_phase(plan)[(CHSL, "tier-i")] == 31
+    assert _rows_per_phase(plan)[(CHSL, "tier-i")] == 32
 
 
 # ── CGL microtopic rejects ─────────────────────────────────────────────────
@@ -348,6 +349,7 @@ def test_cgl_microtopic_rejects():
     plan, world = _plan(FakeApi(_db()))
     rej = {a.target["id"]: a.reason for a in plan.actions if a.kind == "reject"}
     assert rej == {"m-qa": "superseded", "m-gir": "superseded", "m-eng": "superseded", "m-gk": "superseded",
+                   "m-spell": "superseded",
                    "m-puz": "excluded", "m-seat": "excluded", "m-ineq": "excluded", "m-work": "excluded"}
     assert not any(a.kind == "reject" for a in plan.actions if a.exam_slug != CGL)
 
@@ -387,7 +389,7 @@ def test_live_applies_everything_then_nothing_is_left(tmp_path):
     assert not api.writes
     assert _run(api, tmp_path, "--live", "--workers", "4") == 0
     ours = [c for c in api.db["coverage"] if c["metadata"].get("ticket") == cs.TICKET]
-    assert len(ours) == 270
+    assert len(ours) == 276
     assert {c["reviewer_status"] for c in ours} == {"locked"}
     assert {c["review_notes"] for c in ours} == {CAT.review_notes}
     assert {c["source_basis"] for c in ours} == {"official_syllabus"}
@@ -400,7 +402,7 @@ def test_live_applies_everything_then_nothing_is_left(tmp_path):
     plan, _ = _plan(api)
     kinds = Counter(a.kind for a in plan.actions)
     assert kinds["create"] == kinds["resume"] == kinds["reject"] == 0
-    assert kinds["done"] == 270 and kinds["rejected_done"] == 8
+    assert kinds["done"] == 276 and kinds["rejected_done"] == 9
 
 
 def test_live_refuses_on_plan_sha_drift(tmp_path):
@@ -441,10 +443,10 @@ def test_resume_after_a_partial_run(tmp_path):
     assert _run(api, tmp_path) == 0
     plan = json.loads((tmp_path / "plan.json").read_text())
     kinds = Counter(a["kind"] for a in plan["actions"])
-    assert kinds["create"] == 1 and kinds["resume"] == 41 and kinds["reject"] == 1
+    assert kinds["create"] == 1 and kinds["resume"] == 42 and kinds["reject"] == 1
     assert _run(api, tmp_path, "--live") == 0
     ours = [c for c in api.db["coverage"] if c["metadata"].get("ticket") == cs.TICKET]
-    assert len(ours) == 270 and {c["reviewer_status"] for c in ours} == {"locked"}
+    assert len(ours) == 276 and {c["reviewer_status"] for c in ours} == {"locked"}
     assert {c["id"]: c["reviewer_status"] for c in api.db["coverage"]}["m-qa"] == "rejected"
 
 
@@ -452,8 +454,51 @@ def test_dry_run_outputs(tmp_path):
     api = FakeApi(_db())
     assert _run(api, tmp_path) == 0
     txt = (tmp_path / "plan.txt").read_text(encoding="utf-8")
-    assert "TOTAL  to create 270" in txt and "to reject 8" in txt
+    assert "TOTAL  to create 276" in txt and "to reject 9" in txt
     assert "current cycle  cyc-" in txt
     lines = (tmp_path / "plan.csv").read_text(encoding="utf-8").splitlines()
     assert lines[0].split(",")[:3] == ["exam_slug", "action", "coverage_id"]
-    assert sum(1 for line in lines if ",create," in line) == 270
+    assert sum(1 for line in lines if ",create," in line) == 276
+
+
+# ── COV-SSC-1-FIX1: Grammar on the CGL / CHSL / CPO English lists ──────────
+
+
+def test_grammar_is_on_cgl_chsl_cpo_english_only():
+    lists = {e.slug: e.topics.get("english-language", []) for e in CAT.exams}
+    assert all("Grammar" in lists[s] for s in (CGL, CHSL, CPO))
+    assert "Grammar" not in lists[MTS] and "Grammar" not in lists[GD]
+
+
+def test_fix1_rerun_after_the_first_live_run_creates_only_grammar(tmp_path):
+    """State after COV-SSC-1 ran with the pre-FIX1 lists (Grammar absent: CGL's Spelling
+    row rejected as excluded); the FIX1 re-run creates one Grammar row per English
+    section and touches nothing else."""
+    old = json.loads(json.dumps(RAW))
+    old["topic_sets"]["ENG_SSC"].remove("Grammar")
+    old_path = tmp_path / "old_topics.json"
+    old_path.write_text(json.dumps(old), encoding="utf-8")
+    api = FakeApi(_db())
+    first = tmp_path / "first"
+    assert cs.main(["--out-dir", str(first), "--topics", str(old_path)], api=api) == 0
+    assert cs.main(["--out-dir", str(first), "--topics", str(old_path), "--live"], api=api) == 0
+    status = {c["id"]: (c["reviewer_status"], c["review_notes"]) for c in api.db["coverage"]}
+    assert status["m-spell"] == ("rejected", CAT.reject_notes["excluded"])
+    assert sum(1 for c in api.db["coverage"] if c["metadata"].get("ticket") == cs.TICKET) == 270
+
+    api.writes.clear()
+    rerun = tmp_path / "rerun"
+    assert _run(api, rerun) == 0
+    assert not api.writes
+    plan = json.loads((rerun / "plan.json").read_text())
+    kinds = Counter(a["kind"] for a in plan["actions"])
+    creates = [a for a in plan["actions"] if a["kind"] == "create"]
+    assert len(creates) == 6 and {a["topic_id"] for a in creates} == {_tid(ENG, "Grammar")}
+    assert Counter(a["exam_id"] for a in creates) == {f"exam-{CGL}": 2, f"exam-{CHSL}": 2, f"exam-{CPO}": 2}
+    assert {a["section_id"].rsplit("-", 1)[1] for a in creates} == {"ENG"}       # one per English section
+    assert kinds["reject"] == kinds["resume"] == kinds["skip_exists"] == 0
+    assert kinds["done"] == 270 and kinds["rejected_done"] == 9
+
+    assert _run(api, rerun, "--live") == 0
+    assert sum(1 for c in api.db["coverage"] if c["metadata"].get("ticket") == cs.TICKET) == 276
+    assert {c["id"]: c["reviewer_status"] for c in api.db["coverage"]}["m-spell"] == "rejected"
