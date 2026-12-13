@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-pfrda-central-recordkeeping-agency",
+  "title": "Central Recordkeeping Agency: PRAN, records and charges",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "PFRDA & Regulatory Architecture",
+    "topic_id": "8bb91a36-36a2-4b41-b583-dcbe232eb527",
+    "microtopic_id": "e36fe7d1-24c8-44a7-833c-faf3a2e6feff",
+    "microtopic_name": "Central Recordkeeping Agency"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA Act, 2013, Section 21 (Central Recordkeeping Agency)",
+    "PFRDA (Central Recordkeeping Agency) Regulations, 2015",
+    "PFRDA circular on revised CRA charges effective 1 October 2025"
+  ],
+  "one_line": "A CRA issues the 12-digit PRAN, keeps every subscriber's unit records and tells the Trustee Bank and pension funds where money must go; three CRAs operate: Protean, KFintech and CAMS.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "section",
+      "prompt": "Which section of the PFRDA Act provides for the CRA?",
+      "answer": "Section 21.",
+      "section_key": "context"
+    },
+    {
+      "key": "three",
+      "prompt": "Name the three CRAs.",
+      "answer": "Protean eGov Technologies (formerly NSDL e-Governance), KFin Technologies and Computer Age Management Services (CAMS).",
+      "section_key": "who"
+    },
+    {
+      "key": "pran",
+      "prompt": "What does the CRA issue to each subscriber?",
+      "answer": "The 12-digit Permanent Retirement Account Number (PRAN), with login credentials.",
+      "section_key": "functions"
+    },
+    {
+      "key": "no-money",
+      "prompt": "Does the CRA handle subscribers' money?",
+      "answer": "No. It handles records and instructions; money moves through the Trustee Bank.",
+      "section_key": "functions"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was the first CRA?",
+      "answer": "NSDL e-Governance Infrastructure Ltd (now Protean), operating since 2008.",
+      "section_key": "who"
+    },
+    {
+      "key": "recovery",
+      "prompt": "How are CRA charges recovered from the subscriber?",
+      "answer": "By cancellation of units in the subscriber's account.",
+      "section_key": "charges"
+    },
+    {
+      "key": "amc-govt",
+      "prompt": "What is the CRA's annual maintenance charge for a government-sector account after the October 2025 revision?",
+      "answer": "₹100 per account.",
+      "section_key": "charges"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The hub of the unbundled architecture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NPS separates functions that a mutual fund or insurer performs in-house: distribution (POPs), fund management (pension funds), banking (Trustee Bank), safekeeping (custodian) and recordkeeping. The **Central Recordkeeping Agency (CRA)** is the hub that joins them. **Section 21 of the PFRDA Act, 2013** requires the Authority to appoint a CRA (and permits more than one), and makes all records and data held by it the property of the Authority, not of the agency. The detailed rules are in the **PFRDA (Central Recordkeeping Agency) Regulations, 2015**. The Act-level provisions on intermediaries are covered in the financial-sector-acts note on NPS and intermediaries."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "The three CRAs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "CRA",
+            "Background",
+            "Since"
+          ],
+          "rows": [
+            [
+              "Protean eGov Technologies Ltd",
+              "Formerly NSDL e-Governance Infrastructure Ltd; the first and largest CRA; also runs CRA services for APY",
+              "2008"
+            ],
+            [
+              "KFin Technologies Ltd",
+              "Formerly Karvy Computershare; the second CRA",
+              "2017"
+            ],
+            [
+              "Computer Age Management Services Ltd (CAMS)",
+              "Mutual fund registrar; the third CRA",
+              "2022"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Non-government subscribers may **choose their CRA** when joining and may shift later; for government employees the choice lies with the employer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cra-count",
+              "claim": "Number of registered Central Recordkeeping Agencies",
+              "value": "3 (Protean, KFintech, CAMS)",
+              "as_of": "2022-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "What a CRA does",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Registration",
+              "text": "Opens the account, issues the **PRAN** and login credentials, and records nominations and scheme choices."
+            },
+            {
+              "label": "Recordkeeping",
+              "text": "Maintains each subscriber's unit holdings scheme-wise and issues the statement of transactions."
+            },
+            {
+              "label": "Instruction flow",
+              "text": "Matches contribution files uploaded by nodal offices and POPs with funds received at the Trustee Bank, nets them, and issues **settlement instructions**: to the Trustee Bank to pay each pension fund, and to each pension fund on amounts to invest."
+            },
+            {
+              "label": "Unit allotment",
+              "text": "Receives the day's NAV from pension funds and credits or cancels units."
+            },
+            {
+              "label": "Service",
+              "text": "Processes changes of scheme, pension fund or details; partial withdrawals and exits; runs the Central Grievance Management System (CGMS)."
+            },
+            {
+              "label": "Reporting",
+              "text": "Supplies data to PFRDA and NPS Trust for supervision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The CRA **never holds subscribers' money or securities**. It is an information utility: funds lie with the Trustee Bank and assets with the custodian in the name of NPS Trust."
+        }
+      ]
+    },
+    {
+      "key": "charges",
+      "title": "CRA charges",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CRA charges are flat rupee amounts per account, fixed by PFRDA, and recovered by **cancelling units** from the subscriber's holding (the employer bears them for most government accounts). PFRDA revised them with effect from **1 October 2025**: per-transaction charges were dropped and the annual charge for non-government subscribers was linked to corpus size."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Government sector",
+            "APY and NPS Lite"
+          ],
+          "rows": [
+            [
+              "PRAN opening",
+              "₹18 (e-PRAN kit); ₹40 (physical card)",
+              "₹15"
+            ],
+            [
+              "Annual maintenance charge",
+              "₹100 per account",
+              "₹15"
+            ],
+            [
+              "Per-transaction charge",
+              "Nil",
+              "Nil"
+            ]
+          ],
+          "caption": "CRA charges from 1 October 2025"
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cra-amc-govt",
+              "claim": "CRA annual maintenance charge, government-sector NPS account",
+              "value": "₹100",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "cra-amc-apy",
+              "claim": "CRA annual maintenance charge, APY and NPS Lite account",
+              "value": "₹15",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A government-sector subscriber's units have an NAV of ₹40. How many units does the CRA cancel to recover one year's maintenance charge of ₹100, ignoring GST?",
+          "steps": [
+            "Charge to recover = ₹100.",
+            "Units cancelled = charge / NAV = 100 / 40."
+          ],
+          "answer": "2.5 units are cancelled from the holding."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "CRA against the other intermediaries",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CRA",
+            "definition": "Keeps subscriber records, issues PRAN, generates settlement instructions; handles no money."
+          },
+          "b": {
+            "term": "Trustee Bank",
+            "definition": "Receives contributions and moves funds to pension funds and back, acting on CRA instructions."
+          },
+          "difference": "CRA moves information; the Trustee Bank moves money.",
+          "test": "Does the function involve a bank account or a database?",
+          "common_error": "Saying contributions are deposited with the CRA; they go to the Trustee Bank."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who owns the data held by a CRA?",
+              "a": "PFRDA. Section 21 of the Act vests the records, data and intellectual property of the CRA's NPS work in the Authority, so a CRA can be replaced without loss of subscriber records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PRAN is issued by the CRA and has 12 digits."
+            },
+            {
+              "angle": "First CRA: NSDL e-Governance Infrastructure (Protean); distractors NSDL depository, CDSL, SHCIL."
+            },
+            {
+              "angle": "Number of CRAs: three; the latest is CAMS."
+            },
+            {
+              "angle": "CRA charges are recovered by unit cancellation, not NAV deduction (that is the pension fund's fee)."
+            },
+            {
+              "angle": "CRA is provided for in Section 21 of the PFRDA Act."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

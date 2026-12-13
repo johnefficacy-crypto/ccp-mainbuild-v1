@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-retirement-schemes-india-types-features",
+  "title": "Retirement schemes in India: types and headline features",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Types of Retirement Schemes",
+    "topic_id": "eb15f9eb-536c-41ff-8f2f-2fa4b0caa21b",
+    "microtopic_id": "a3a46ed8-70dd-4651-800e-37e03f6d7b5e",
+    "microtopic_name": "Types and features of retirement schemes in India"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Employees' Provident Funds and Miscellaneous Provisions Act, 1952; EPF Scheme, 1952; EPS, 1995",
+    "Payment of Gratuity Act, 1972; Code on Social Security, 2020",
+    "Public Provident Fund Scheme, 2019; Ministry of Finance small savings rate notifications"
+  ],
+  "one_line": "India's retirement schemes fall into provident funds (EPF, PPF, GPF), pensions (EPS, NPS, APY, PM-SYM), gratuity and insurer annuities; EPF takes 12% of wages from each side.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "epf-rate",
+      "prompt": "What is the EPF contribution rate?",
+      "answer": "12% of basic wages plus DA from the employee, and 12% from the employer.",
+      "section_key": "provident"
+    },
+    {
+      "key": "eps-split",
+      "prompt": "How is the employer's 12% split?",
+      "answer": "8.33% to EPS (on wages up to ₹15,000) and the balance, 3.67%, to EPF.",
+      "section_key": "provident"
+    },
+    {
+      "key": "coverage",
+      "prompt": "Which establishments must join EPF?",
+      "answer": "Those employing 20 or more persons.",
+      "section_key": "provident"
+    },
+    {
+      "key": "ppf",
+      "prompt": "What are the PPF tenure and annual deposit limits?",
+      "answer": "15 years; minimum ₹500 and maximum ₹1.5 lakh in a financial year.",
+      "section_key": "provident"
+    },
+    {
+      "key": "gratuity",
+      "prompt": "How is gratuity computed under the Payment of Gratuity Act?",
+      "answer": "15 days' wages for each completed year of service (15/26 x last drawn wages x years), after five years' service; ceiling ₹20 lakh.",
+      "section_key": "gratuity"
+    },
+    {
+      "key": "pmsym",
+      "prompt": "What does PM Shram Yogi Maan-dhan provide?",
+      "answer": "₹3,000 a month from 60 to unorganised workers earning up to ₹15,000 a month who joined between 18 and 40.",
+      "section_key": "informal"
+    },
+    {
+      "key": "eps-min",
+      "prompt": "What is the minimum pension under EPS, 1995?",
+      "answer": "₹1,000 a month.",
+      "section_key": "provident"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A map of the field",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Retirement provision in India has grown scheme by scheme, each with its own law, administrator and target group. A useful way to hold them together is by **what they pay**: a **lump sum** (provident funds, gratuity), a **periodic pension** (EPS, NPS annuity, APY), or both. NPS, APY and UPS are treated in their own notes; this note sets out the rest and how they compare. The four labour codes, including the **Code on Social Security, 2020**, were brought into force in **November 2025** and subsume the EPF and gratuity statutes, with the existing schemes continuing."
+        }
+      ]
+    },
+    {
+      "key": "provident",
+      "title": "Provident funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "For whom",
+            "Contribution",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "Employees' Provident Fund (EPF)",
+              "Employees of establishments with 20 or more persons; mandatory up to the ₹15,000 wage ceiling",
+              "Employee 12%; employer 12% (3.67% to EPF, 8.33% to EPS)",
+              "Lump sum with interest declared yearly"
+            ],
+            [
+              "Employees' Pension Scheme (EPS), 1995",
+              "EPF members",
+              "8.33% from the employer's share; Central Government adds 1.16%",
+              "Pension from 58 after 10 years' service; minimum ₹1,000 a month"
+            ],
+            [
+              "EDLI, 1976",
+              "EPF members",
+              "Employer 0.5%",
+              "Life cover up to ₹7 lakh"
+            ],
+            [
+              "General Provident Fund (GPF)",
+              "Government employees recruited before 2004",
+              "Employee only",
+              "Lump sum with notified interest"
+            ],
+            [
+              "Public Provident Fund (PPF)",
+              "Any resident individual",
+              "₹500 to ₹1.5 lakh a year",
+              "Lump sum after 15 years; extendable in 5-year blocks"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "epf-interest-2024-25",
+              "claim": "EPF interest rate declared for 2024-25",
+              "value": "8.25%",
+              "as_of": "2025-05-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "EPFO / Ministry of Labour and Employment"
+            },
+            {
+              "key": "ppf-interest",
+              "claim": "PPF interest rate",
+              "value": "7.1% a year",
+              "as_of": "2020-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance (small savings)"
+            },
+            {
+              "key": "epf-wage-ceiling",
+              "claim": "Statutory wage ceiling for mandatory EPF coverage",
+              "value": "₹15,000 a month",
+              "as_of": "2014-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "EPFO"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An employee's basic wages plus DA are ₹15,000 a month. How much goes to EPF and EPS each month?",
+          "steps": [
+            "Employee's share: 12% of 15,000 = ₹1,800, all to EPF.",
+            "Employer's share: 12% of 15,000 = ₹1,800.",
+            "Of this, 8.33% of 15,000 = ₹1,250 goes to EPS.",
+            "Balance 1,800 - 1,250 = ₹550 goes to EPF.",
+            "EPF total = 1,800 + 550."
+          ],
+          "answer": "₹2,350 to EPF and ₹1,250 to EPS each month."
+        }
+      ]
+    },
+    {
+      "key": "gratuity",
+      "title": "Gratuity and superannuation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gratuity",
+              "text": "A lump sum from the employer under the **Payment of Gratuity Act, 1972**: **15 days' wages for every completed year** of service, payable after **five years** of continuous service (not required on death or disablement), with a ceiling of **₹20 lakh**. The Social Security Code extends gratuity to fixed-term employees after one year."
+            },
+            {
+              "label": "Superannuation funds",
+              "text": "Employer-sponsored trusts, usually defined contribution, managed in-house or through an insurer; at retirement the corpus buys an annuity."
+            },
+            {
+              "label": "Insurer pension plans",
+              "text": "Deferred and immediate annuity plans sold by life insurers, regulated by IRDAI; see the insurance note on life insurance and annuities."
+            },
+            {
+              "label": "Senior Citizens' Savings Scheme",
+              "text": "For those aged 60 and above: deposit up to ₹30 lakh for five years with quarterly interest."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gratuity-ceiling",
+              "claim": "Ceiling on gratuity under the Payment of Gratuity Act",
+              "value": "₹20 lakh",
+              "as_of": "2018-03-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "informal",
+      "title": "Schemes for informal workers and the elderly poor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Target group",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "PM Shram Yogi Maan-dhan (PM-SYM)",
+              "2019",
+              "Unorganised workers, income up to ₹15,000 a month, entry age 18 to 40",
+              "₹3,000 a month from 60; contribution ₹55 to ₹200 matched by the Centre"
+            ],
+            [
+              "PM Kisan Maan-dhan (PM-KMY)",
+              "2019",
+              "Small and marginal farmers, entry age 18 to 40",
+              "₹3,000 a month from 60; matched contribution"
+            ],
+            [
+              "NPS-Traders",
+              "2019",
+              "Small traders and self-employed, entry age 18 to 40",
+              "₹3,000 a month from 60; matched contribution"
+            ],
+            [
+              "IGNOAPS (under NSAP)",
+              "1995; renamed 2007",
+              "Elderly in below-poverty-line households",
+              "Central assistance ₹200 a month (60 to 79) and ₹500 (80 and above); non-contributory"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PM-SYM, PM-KMY and NPS-Traders are voluntary and contributory, with **LIC as the pension fund manager**; they are not regulated by PFRDA."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Provident fund against pension",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Provident fund",
+            "definition": "Accumulates contributions with interest and pays a lump sum at retirement (EPF, PPF, GPF)."
+          },
+          "b": {
+            "term": "Pension scheme",
+            "definition": "Pays a periodic income for life after retirement (EPS, NPS annuity, APY)."
+          },
+          "difference": "Lump sum against lifelong income.",
+          "test": "Does the benefit stop being paid once drawn, or continue monthly?",
+          "common_error": "Treating the whole 24% EPF contribution as provident fund; 8.33% is diverted to pension."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EPF contribution: 12% each; employer's split 8.33% EPS and 3.67% EPF."
+            },
+            {
+              "angle": "EPF applies to establishments with 20 or more employees (distractors 10, 50)."
+            },
+            {
+              "angle": "PPF: 15 years, ₹500 to ₹1.5 lakh a year."
+            },
+            {
+              "angle": "Gratuity: 15 days' wages per year, 5 years' service, ceiling ₹20 lakh."
+            },
+            {
+              "angle": "PM-SYM pension ₹3,000 a month; entry 18 to 40; income up to ₹15,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

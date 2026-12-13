@@ -1,0 +1,231 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-pfrda-nps-trust",
+  "title": "NPS Trust: owner of the assets, watchdog of the intermediaries",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "PFRDA & Regulatory Architecture",
+    "topic_id": "8bb91a36-36a2-4b41-b583-dcbe232eb527",
+    "microtopic_id": "dfa493be-d63f-40fe-b98b-da3c998a3aef",
+    "microtopic_name": "NPS Trust"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA (National Pension System Trust) Regulations, 2015",
+    "NPS Trust Deed dated 27 February 2008",
+    "Union Budget 2019-20 speech (separation of NPS Trust from PFRDA)"
+  ],
+  "one_line": "NPS Trust, set up by PFRDA on 27 February 2008 under the Indian Trusts Act, 1882, is the registered owner of all NPS assets, held for subscribers as beneficial owners.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When was NPS Trust established?",
+      "answer": "27 February 2008.",
+      "section_key": "context"
+    },
+    {
+      "key": "law",
+      "prompt": "Under which law was NPS Trust created?",
+      "answer": "The Indian Trusts Act, 1882.",
+      "section_key": "context"
+    },
+    {
+      "key": "settlor",
+      "prompt": "Who is the settlor of NPS Trust?",
+      "answer": "PFRDA.",
+      "section_key": "context"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who is the registered owner of NPS assets, and who the beneficial owner?",
+      "answer": "NPS Trust is the registered owner; the subscribers are the beneficial owners.",
+      "section_key": "ownership"
+    },
+    {
+      "key": "monitors",
+      "prompt": "Which intermediaries does NPS Trust oversee?",
+      "answer": "Pension funds, the Trustee Bank, the custodian, and CRAs and POPs to the extent PFRDA assigns.",
+      "section_key": "functions"
+    },
+    {
+      "key": "budget",
+      "prompt": "What did Budget 2019-20 propose about NPS Trust?",
+      "answer": "Separating NPS Trust from PFRDA.",
+      "section_key": "separation"
+    },
+    {
+      "key": "ceo",
+      "prompt": "Who heads the Trust's day-to-day work?",
+      "answer": "A Chief Executive Officer, under a Board of Trustees appointed by PFRDA.",
+      "section_key": "functions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why a trust",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A pension fund invests subscribers' money for decades. If the fund manager owned the securities, a failure of the manager would endanger the assets. NPS therefore keeps the assets in a **trust** separate from every commercial intermediary. **NPS Trust** was established by PFRDA, as **settlor**, through a trust deed dated **27 February 2008** under the **Indian Trusts Act, 1882**. Its working is governed by the **PFRDA (National Pension System Trust) Regulations, 2015**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Settlor",
+              "definition": "The person who creates a trust and places property in it; here, PFRDA."
+            },
+            {
+              "term": "Trustee",
+              "definition": "The person who holds the property and administers it for the beneficiaries; here, the Board of Trustees."
+            },
+            {
+              "term": "Beneficiary",
+              "definition": "The person for whose benefit the property is held; here, each NPS subscriber."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ownership",
+      "title": "Legal and beneficial ownership",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every security bought with NPS money is purchased by a pension fund **on behalf of, and in the name of, NPS Trust**. The Trust is the **registered (legal) owner**; the **subscribers are the beneficial owners**. The pension fund has only a mandate to manage; the custodian holds the securities for the Trust; the Trustee Bank holds the cash for the Trust. A creditor of a pension fund, a CRA or a bank therefore has **no claim** on NPS assets."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "What the Trust does",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agreements",
+              "text": "Executes the investment management agreement with each pension fund and agreements with the Trustee Bank and the custodian."
+            },
+            {
+              "label": "Monitoring pension funds",
+              "text": "Reviews portfolios, compliance with PFRDA's investment guidelines, valuation and NAV; receives periodic reports and compliance certificates; conducts performance reviews."
+            },
+            {
+              "label": "Audit",
+              "text": "Appoints auditors for the schemes and gets the pension funds' scheme accounts audited."
+            },
+            {
+              "label": "Trustee Bank and custodian",
+              "text": "Checks that funds are remitted on time and securities are held and reconciled correctly."
+            },
+            {
+              "label": "Subscriber protection",
+              "text": "Handles escalated grievances, runs subscriber-awareness material and scheme-performance disclosure on its website."
+            },
+            {
+              "label": "Exit claims",
+              "text": "Authorises withdrawal and death claims in the government and other sectors as assigned."
+            },
+            {
+              "label": "Reporting",
+              "text": "Reports to PFRDA and recommends action against a defaulting intermediary."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trust is run by a **Board of Trustees** appointed by PFRDA, with a **Chief Executive Officer** for daily administration. Its expenses are met by a small charge recovered from scheme NAV."
+        }
+      ]
+    },
+    {
+      "key": "flow",
+      "title": "Where the Trust sits in a transaction",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bank POP collects ₹10,000 from a subscriber who has chosen pension fund X, scheme E. Trace who holds what.",
+          "steps": [
+            "The POP uploads the contribution details to the CRA and remits ₹10,000 to the Trustee Bank's NPS Trust account.",
+            "The CRA matches record and funds, and instructs the Trustee Bank to pay pension fund X's scheme E account.",
+            "Pension fund X buys shares; they are held by the custodian in the name of NPS Trust, scheme E.",
+            "X declares the NAV; the CRA credits units to the subscriber's PRAN.",
+            "NPS Trust monitors X's investment compliance and the timeliness of each step."
+          ],
+          "answer": "Cash: Trustee Bank; securities: custodian; both in the name of NPS Trust; units: recorded by the CRA; the subscriber is the beneficial owner."
+        }
+      ]
+    },
+    {
+      "key": "separation",
+      "title": "Relationship with PFRDA",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PFRDA is both the regulator of NPS and the settlor that appoints the trustees. To keep an **arm's-length relationship** between regulator and trust, the **Union Budget 2019-20** proposed to **separate NPS Trust from PFRDA**. Complete separation needs amendments to the PFRDA Act, 2013, which were still pending at the time of drafting; in the meantime the Trust regulations have been amended to strengthen the Board's independence."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nps-trust-separation",
+              "claim": "Status of statutory separation of NPS Trust from PFRDA",
+              "value": "Announced in Budget 2019-20; PFRDA Act amendment pending",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance / PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PFRDA",
+            "definition": "Statutory regulator under the 2013 Act: registers intermediaries, makes regulations, penalises."
+          },
+          "b": {
+            "term": "NPS Trust",
+            "definition": "Trust under the 1882 Act: holds the assets and supervises intermediaries day to day for subscribers."
+          },
+          "difference": "PFRDA regulates; NPS Trust owns and monitors.",
+          "test": "Is the function law-making or penalty? PFRDA. Holding assets or reviewing a fund? The Trust.",
+          "common_error": "Stating that PFRDA or the pension fund owns NPS assets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NPS Trust was established on 27 February 2008 under the Indian Trusts Act, 1882 (distractor: under the PFRDA Act, 2013)."
+            },
+            {
+              "angle": "Settlor of NPS Trust: PFRDA (distractors: Government of India, RBI)."
+            },
+            {
+              "angle": "Registered owner of NPS assets: NPS Trust; beneficial owners: subscribers."
+            },
+            {
+              "angle": "Budget that proposed separating NPS Trust from PFRDA: 2019-20."
+            },
+            {
+              "angle": "Who appoints scheme auditors and reviews pension fund performance: NPS Trust."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

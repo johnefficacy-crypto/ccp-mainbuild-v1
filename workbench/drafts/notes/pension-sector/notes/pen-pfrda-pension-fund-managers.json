@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-pfrda-pension-fund-managers",
+  "title": "Pension funds under NPS: role, limits and fees",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "PFRDA & Regulatory Architecture",
+    "topic_id": "8bb91a36-36a2-4b41-b583-dcbe232eb527",
+    "microtopic_id": "970269b7-0d99-4a0b-a239-fb4d5a6b26eb",
+    "microtopic_name": "Pension Fund Managers"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PFRDA Act, 2013, Section 23 (pension funds) and Section 27 (registration)",
+    "PFRDA (Pension Fund) Regulations, 2015, as amended",
+    "PFRDA circular on investment management fee slabs effective 1 April 2021"
+  ],
+  "one_line": "Pension funds registered under Section 23 of the PFRDA Act invest NPS money scheme-wise for a slab-based fee of 0.03% to 0.09% of assets, without guaranteeing returns.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "section",
+      "prompt": "Which section of the PFRDA Act deals with pension funds?",
+      "answer": "Section 23; registration of intermediaries is under Section 27.",
+      "section_key": "context"
+    },
+    {
+      "key": "public-three",
+      "prompt": "Which three public-sector-sponsored pension funds manage the default government schemes?",
+      "answer": "SBI Pension Funds, LIC Pension Fund and UTI Pension Fund.",
+      "section_key": "who"
+    },
+    {
+      "key": "fee-first",
+      "prompt": "What is the investment management fee on the first ₹10,000 crore of AUM?",
+      "answer": "0.09% a year.",
+      "section_key": "fees"
+    },
+    {
+      "key": "fee-last",
+      "prompt": "What is the fee on AUM above ₹1,50,000 crore?",
+      "answer": "0.03% a year.",
+      "section_key": "fees"
+    },
+    {
+      "key": "recovery",
+      "prompt": "How is the investment management fee recovered?",
+      "answer": "It is charged to the scheme and reflected in the NAV; no units are cancelled.",
+      "section_key": "fees"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "Do pension funds guarantee returns?",
+      "answer": "No. Returns are market-linked; the subscriber bears the investment risk.",
+      "section_key": "role"
+    },
+    {
+      "key": "change",
+      "prompt": "How often can a subscriber change pension fund?",
+      "answer": "Once in a financial year.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The asset manager in the NPS chain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A pension fund (often called a pension fund manager, PFM) is the intermediary that **receives contributions, accumulates them and invests them** in the schemes PFRDA approves. **Section 23 of the PFRDA Act** provides for pension funds; like every intermediary they need a certificate of **registration under Section 27**. The **PFRDA (Pension Fund) Regulations, 2015** set eligibility: the pension fund is a **separate company** promoted by a **sponsor** (a bank, insurer, asset manager or similar financial entity) that meets net-worth and track-record tests, and its only business is managing pension schemes."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who the pension funds are",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Pension funds"
+          ],
+          "rows": [
+            [
+              "Public-sector sponsored",
+              "SBI Pension Funds; LIC Pension Fund; UTI Pension Fund"
+            ],
+            [
+              "Private-sector sponsored",
+              "HDFC Pension; ICICI Prudential Pension; Kotak Mahindra Pension; Aditya Birla Sun Life Pension; Tata Pension; Axis Max Life Pension; Axis Pension; DSP Pension"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Government sector",
+              "text": "By default, contributions of government employees are split among the **three public-sector pension funds**; since 2019 Central Government employees may instead choose any one pension fund."
+            },
+            {
+              "label": "Non-government sector",
+              "text": "The subscriber chooses one pension fund and may change it **once in a financial year**."
+            },
+            {
+              "label": "APY and NPS Lite",
+              "text": "Managed by the public-sector pension funds under the government-sector pattern."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pf-count",
+              "claim": "Number of pension funds registered with PFRDA",
+              "value": "11",
+              "as_of": "2023-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "What a pension fund may and may not do",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Invest",
+              "text": "Runs separate schemes for asset classes E, C, G and A (and Tier I and Tier II separately) within PFRDA's investment guidelines on eligible securities, ratings and exposure limits."
+            },
+            {
+              "label": "Value",
+              "text": "Declares a **NAV for each scheme every business day**."
+            },
+            {
+              "label": "Disclose",
+              "text": "Publishes portfolios and reports to NPS Trust; maintains investment and risk committees."
+            },
+            {
+              "label": "No custody",
+              "text": "Securities are held by the custodian in the name of **NPS Trust**; the pension fund never owns them."
+            },
+            {
+              "label": "No guarantee",
+              "text": "It may not promise or guarantee a return. The exception in the architecture is APY, where the guarantee is the government's, not the fund's."
+            },
+            {
+              "label": "No distribution",
+              "text": "It does not open accounts or collect money from subscribers; that is the POP's role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fees",
+      "title": "Investment management fee",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The investment management fee (IMF) is the pension fund's only income from NPS. It is a percentage of assets under management, **charged to the scheme and built into the NAV**. From **1 April 2021** PFRDA replaced the earlier flat 0.01% with slabs on the pension fund's **aggregate AUM**, each rate applying to the assets in that slab. The fee includes brokerage up to a small limit. PFRDA has since notified a separate, somewhat higher scale for non-government schemes from 1 April 2026; the 2021 slabs remain the reference for government-sector schemes."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Slab of AUM managed by the pension fund",
+            "Maximum fee a year"
+          ],
+          "rows": [
+            [
+              "Up to ₹10,000 crore",
+              "0.09%"
+            ],
+            [
+              "₹10,001 crore to ₹50,000 crore",
+              "0.06%"
+            ],
+            [
+              "₹50,001 crore to ₹1,50,000 crore",
+              "0.05%"
+            ],
+            [
+              "Above ₹1,50,000 crore",
+              "0.03%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pf-imf-slab-1",
+              "claim": "Investment management fee, AUM up to ₹10,000 crore",
+              "value": "0.09% a year",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "pf-imf-slab-4",
+              "claim": "Investment management fee, AUM above ₹1,50,000 crore",
+              "value": "0.03% a year",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "PFRDA"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A pension fund manages ₹60,000 crore and charges the maximum rate in each slab. What is its fee for the year?",
+          "steps": [
+            "First ₹10,000 crore at 0.09% = ₹9 crore.",
+            "Next ₹40,000 crore (₹10,001 to ₹50,000 crore) at 0.06% = ₹24 crore.",
+            "Remaining ₹10,000 crore at 0.05% = ₹5 crore.",
+            "Total = 9 + 24 + 5."
+          ],
+          "answer": "₹38 crore, about 0.063% of assets."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Pension fund against asset management company",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NPS pension fund",
+            "definition": "Registered with PFRDA; manages only pension schemes; assets held in NPS Trust; fee capped at 0.03% to 0.09%."
+          },
+          "b": {
+            "term": "Mutual fund AMC",
+            "definition": "Registered with SEBI; manages mutual fund schemes; assets held by the fund's trustees; expense ratio many times higher."
+          },
+          "difference": "Different regulator, different trust, and a far lower fee cap for NPS.",
+          "test": "Is the product identified by a PRAN and regulated by PFRDA? Then it is a pension fund.",
+          "common_error": "Assuming SBI Mutual Fund and SBI Pension Funds are the same entity; they are separate companies."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why are NPS fund-management fees so low?",
+              "a": "Fees were discovered through competitive bidding and are capped by PFRDA; distribution and recordkeeping are paid for separately through POP and CRA charges rather than loaded on to the fund fee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pension funds are provided for in Section 23 of the PFRDA Act; registration under Section 27."
+            },
+            {
+              "angle": "Fee slabs: 0.09%, 0.06%, 0.05%, 0.03% (older flat rate 0.01% as a distractor)."
+            },
+            {
+              "angle": "Default pension funds for government employees: SBI, LIC and UTI."
+            },
+            {
+              "angle": "Who holds the securities: custodian in the name of NPS Trust, not the pension fund."
+            },
+            {
+              "angle": "Frequency of change of pension fund: once a financial year (asset allocation: four times)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

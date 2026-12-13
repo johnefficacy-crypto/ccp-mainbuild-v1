@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-nps-unified-pension-scheme",
+  "title": "Unified Pension Scheme: assured payout under NPS",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "National Pension System",
+    "topic_id": "e31f6def-66c2-4b18-b01d-8e1e0595b41c",
+    "microtopic_id": "1ef2f19a-fc69-4cb8-9018-1fe593a6d2b0",
+    "microtopic_name": "Unified Pension Scheme"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance (Department of Expenditure) notification F. No. FX-1/3/2024-PR dated 24 January 2025",
+    "PFRDA (Operationalisation of Unified Pension Scheme under National Pension System) Regulations, 2025",
+    "Union Cabinet decision of 24 August 2024 (PIB release)"
+  ],
+  "one_line": "UPS, effective 1 April 2025, assures Central Government employees 50% of average basic pay of the last 12 months after 25 years' service, with a minimum of ₹10,000 a month after 10 years.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "payout",
+      "prompt": "What is the full assured payout under UPS?",
+      "answer": "50% of the average basic pay of the last 12 months before superannuation, for at least 25 years of qualifying service.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "minimum",
+      "prompt": "What is the minimum assured payout?",
+      "answer": "₹10,000 a month on superannuation after at least 10 years of qualifying service.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "family",
+      "prompt": "What is the family payout?",
+      "answer": "60% of the payout admissible to the employee immediately before death, to the legally wedded spouse.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "contrib",
+      "prompt": "What are the contribution rates under UPS?",
+      "answer": "Employee 10% and government 10% of basic pay plus DA to the individual corpus; government a further estimated 8.5% to the pool corpus.",
+      "section_key": "funding"
+    },
+    {
+      "key": "dates",
+      "prompt": "When was UPS approved, notified and made effective?",
+      "answer": "Cabinet approval 24 August 2024; notification 24 January 2025; effective 1 April 2025.",
+      "section_key": "context"
+    },
+    {
+      "key": "lumpsum",
+      "prompt": "What lump sum is paid at superannuation?",
+      "answer": "One-tenth of monthly emoluments (basic pay plus DA) for every completed six months of qualifying service.",
+      "section_key": "benefits"
+    },
+    {
+      "key": "proportion",
+      "prompt": "How is the payout fixed for 10 to 25 years of service?",
+      "answer": "Proportionately: 50% x (qualifying service in months / 300).",
+      "section_key": "benefits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why UPS was created",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Central Government staff recruited since 1 January 2004 are in NPS, a defined-contribution scheme with no assured pension, and pressed for a return to the Old Pension Scheme. A committee under the then Finance Secretary **T. V. Somanathan** examined the issue. On **24 August 2024** the Union Cabinet approved the **Unified Pension Scheme (UPS)**; the Department of Expenditure notified it on **24 January 2025**, and it took effect on **1 April 2025**. PFRDA issued operational regulations in **March 2025**. UPS is an **option under NPS**, not a separate system: contributions still flow through the CRA, pension funds and NPS Trust, but the government stands behind a defined payout."
+        }
+      ]
+    },
+    {
+      "key": "benefits",
+      "title": "The assured benefits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Benefit",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Assured payout",
+              "50% of the average basic pay of the last 12 months before superannuation, for qualifying service of 25 years or more"
+            ],
+            [
+              "Proportionate payout",
+              "For 10 to 25 years of service, reduced in proportion to service"
+            ],
+            [
+              "Minimum assured payout",
+              "₹10,000 a month on superannuation after 10 years or more"
+            ],
+            [
+              "Family payout",
+              "60% of the employee's payout, to the spouse, on the employee's death"
+            ],
+            [
+              "Dearness relief",
+              "On assured, minimum and family payouts, on the same basis as dearness allowance of serving employees"
+            ],
+            [
+              "Lump sum at superannuation",
+              "One-tenth of monthly emoluments (basic pay plus DA) for every completed six months of service; it does not reduce the payout"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ups-assured-rate",
+              "claim": "Assured payout under UPS at 25 years of qualifying service",
+              "value": "50% of average basic pay of last 12 months",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Expenditure, Ministry of Finance"
+            },
+            {
+              "key": "ups-minimum-payout",
+              "claim": "Minimum assured payout under UPS",
+              "value": "₹10,000 a month",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Expenditure, Ministry of Finance"
+            },
+            {
+              "key": "ups-family-rate",
+              "claim": "Family payout under UPS",
+              "value": "60% of the employee's payout",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Expenditure, Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An employee who takes **voluntary retirement** after at least 25 years of service gets the payout from the date on which he or she **would have superannuated**, not from the date of retirement. There is **no assured payout** on resignation, removal or dismissal."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An employee retires on superannuation under UPS after 20 years of qualifying service. Average basic pay over the last 12 months is ₹60,000. What is the monthly assured payout before dearness relief?",
+          "steps": [
+            "Full payout = 50% of ₹60,000 = ₹30,000.",
+            "Service is 240 months against the 300 months needed for the full rate.",
+            "Proportionate payout = ₹30,000 x 240 / 300 = ₹24,000.",
+            "₹24,000 exceeds the ₹10,000 minimum, so no top-up applies."
+          ],
+          "answer": "₹24,000 a month, plus dearness relief."
+        }
+      ]
+    },
+    {
+      "key": "funding",
+      "title": "How it is funded",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Individual corpus",
+              "definition": "The employee's own account: employee 10% and matching government 10% of basic pay plus DA. The employee may choose the investment pattern for this corpus."
+            },
+            {
+              "term": "Pool corpus",
+              "definition": "A common fund built from the **additional government contribution, estimated at 8.5%** of basic pay plus DA, used to meet the assured payouts."
+            },
+            {
+              "term": "Benchmark corpus",
+              "definition": "The corpus the individual account would hold had contributions been regular and invested in the default pattern. If the individual corpus is lower, the payout is reduced proportionately."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The government's total contribution thus rises from **14% under NPS to 18.5% under UPS**. At superannuation the employee may withdraw **up to 60% of the individual corpus**, but the assured payout is then **reduced in proportion**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ups-govt-contribution",
+              "claim": "Total government contribution under UPS (matching plus pool)",
+              "value": "18.5% of basic pay plus DA (10% + 8.5%)",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Expenditure, Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "option",
+      "title": "Who is covered and how they opt",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coverage",
+              "text": "Central Government employees covered by NPS, including new recruits from 1 April 2025; about **23 lakh** employees were eligible at launch. States may adopt UPS for their staff."
+            },
+            {
+              "label": "Past retirees",
+              "text": "NPS subscribers who retired before 1 April 2025 with at least 10 years of service can claim UPS benefits, with arrears adjusted against what they drew under NPS."
+            },
+            {
+              "label": "Choice",
+              "text": "The option for UPS was to be exercised within a window that was extended more than once in 2025. Employees who do not opt remain in NPS."
+            },
+            {
+              "label": "Switch back",
+              "text": "A one-time, one-way switch from UPS to NPS is permitted before retirement, subject to conditions notified in 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "OPS, NPS and UPS",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "OPS",
+            "NPS",
+            "UPS"
+          ],
+          "rows": [
+            [
+              "Type",
+              "Defined benefit, unfunded",
+              "Defined contribution, funded",
+              "Funded, with assured benefit"
+            ],
+            [
+              "Employee contribution",
+              "Nil",
+              "10%",
+              "10%"
+            ],
+            [
+              "Government contribution",
+              "Pays pensions from revenue",
+              "14%",
+              "18.5%"
+            ],
+            [
+              "Pension",
+              "50% of last pay drawn",
+              "Depends on corpus and annuity rates",
+              "50% of 12-month average basic pay"
+            ],
+            [
+              "Minimum",
+              "₹9,000 a month",
+              "None",
+              "₹10,000 a month"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "OPS pension",
+            "definition": "50% of last pay (or 10-month average), after 10 years' service, with no employee contribution."
+          },
+          "b": {
+            "term": "UPS payout",
+            "definition": "50% of the 12-month average basic pay, full rate only after 25 years, with a 10% employee contribution."
+          },
+          "difference": "UPS is contributory and needs 25 years for the full 50%.",
+          "test": "Is there an employee contribution and a 12-month average? Then UPS.",
+          "common_error": "Saying UPS gives 50% after 10 years; 10 years earns only the ₹10,000 minimum or a proportionate payout."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assured payout: 50% of average basic pay of last 12 months (distractors: last pay drawn, 10 months, 60%)."
+            },
+            {
+              "angle": "Qualifying service for full payout: 25 years; for minimum payout: 10 years."
+            },
+            {
+              "angle": "Minimum assured payout ₹10,000; family payout 60%."
+            },
+            {
+              "angle": "Government contribution: 18.5% (10% + 8.5%), against 14% in NPS."
+            },
+            {
+              "angle": "Effective date 1 April 2025; Cabinet approval 24 August 2024."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
