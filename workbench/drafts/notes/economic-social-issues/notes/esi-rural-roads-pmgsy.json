@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-roads-pmgsy",
+  "title": "Rural roads and PMGSY",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "60ac26fb-8223-4672-9303-d9bf13382889",
+    "microtopic_name": "Rural roads and PMGSY"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Gram Sadak Yojana guidelines (Ministry of Rural Development)",
+    "Union Cabinet decision of 11 September 2024 on PMGSY-IV",
+    "National Rural Infrastructure Development Agency: OMMAS reports"
+  ],
+  "one_line": "PMGSY (25 December 2000) gives all-weather road connectivity to unconnected habitations; Phase IV (2024-29) will build 62,500 km to connect 25,000 habitations at a cost of ₹70,125 crore.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PMGSY launched?",
+      "answer": "25 December 2000.",
+      "section_key": "phases"
+    },
+    {
+      "key": "norm",
+      "prompt": "Which habitations did PMGSY-I aim to connect?",
+      "answer": "Unconnected habitations of 500 or more people in plains and 250 or more in hill, desert, tribal and north-eastern areas (Census 2001).",
+      "section_key": "phases"
+    },
+    {
+      "key": "four",
+      "prompt": "What does PMGSY-IV provide?",
+      "answer": "62,500 km of roads to about 25,000 unconnected habitations during 2024-25 to 2028-29, costing ₹70,125 crore.",
+      "section_key": "phases"
+    },
+    {
+      "key": "three",
+      "prompt": "What was PMGSY-III for?",
+      "answer": "Consolidating 1.25 lakh km of through routes and major rural links to agricultural markets, higher secondary schools and hospitals; launched 2019.",
+      "section_key": "phases"
+    },
+    {
+      "key": "share",
+      "prompt": "What is the funding pattern since 2015-16?",
+      "answer": "60:40 between the Centre and States; 90:10 for north-eastern and Himalayan States.",
+      "section_key": "design"
+    },
+    {
+      "key": "agency",
+      "prompt": "Which agency gives technical and management support?",
+      "answer": "The National Rural Infrastructure Development Agency, earlier the National Rural Roads Development Agency.",
+      "section_key": "design"
+    },
+    {
+      "key": "maint",
+      "prompt": "How long must the contractor maintain a PMGSY road?",
+      "answer": "Five years after construction, as part of the same contract.",
+      "section_key": "design"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why rural roads",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An all-weather road changes a village's economy: farm produce reaches markets, inputs and services come in, children reach secondary schools and patients reach hospitals. Before 2000 about 40% of habitations had no such road, and rural roads, a State subject, were under-funded. The **Pradhan Mantri Gram Sadak Yojana (PMGSY)** made connectivity a national programme with uniform standards, initially funded wholly by the Centre from a cess on diesel."
+        }
+      ]
+    },
+    {
+      "key": "phases",
+      "title": "The phases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Year",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "PMGSY-I",
+              "2000",
+              "New connectivity: habitations of 500+ (plains) and 250+ (special category States, deserts, tribal areas) by Census 2001; later 100+ in the most extremism-affected blocks"
+            ],
+            [
+              "PMGSY-II",
+              "2013",
+              "Upgradation of 50,000 km of existing rural roads chosen for economic potential"
+            ],
+            [
+              "Road Connectivity Project for Left Wing Extremism Affected Areas",
+              "2016",
+              "Roads and bridges of strategic importance in affected districts"
+            ],
+            [
+              "PMGSY-III",
+              "2019",
+              "Consolidation of 1,25,000 km of through routes and major rural links connecting habitations to Gramin Agricultural Markets, higher secondary schools and hospitals"
+            ],
+            [
+              "PMGSY-IV",
+              "September 2024",
+              "62,500 km to about 25,000 unconnected habitations by Census 2011: 500+ in plains, 250+ in north-eastern and hill States and special areas, 100+ in extremism-affected districts; 2024-25 to 2028-29"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgsy-iv",
+              "claim": "PMGSY-IV outlay and targets",
+              "value": "₹70,125 crore (Central share ₹49,087.50 crore); 62,500 km; about 25,000 habitations",
+              "as_of": "2024-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "pmgsy-iii-ext",
+              "claim": "PMGSY-III completion period",
+              "value": "Extended to March 2028 with a revised outlay of about ₹83,977 crore",
+              "as_of": "2026-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet"
+            },
+            {
+              "key": "pmgsy-length",
+              "claim": "Road length completed under PMGSY since 2000",
+              "value": "About 7.8 lakh km",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Under PMGSY-IV norms (Census 2011), which of these unconnected habitations qualify: (a) 620 people in the Punjab plains; (b) 300 people in the Punjab plains; (c) 270 people in Arunachal Pradesh; (d) 130 people in an extremism-affected district of Chhattisgarh?",
+          "steps": [
+            "(a) Plains threshold is 500: 620 qualifies.",
+            "(b) 300 is below 500: does not qualify.",
+            "(c) North-eastern States threshold is 250: 270 qualifies.",
+            "(d) Extremism-affected districts threshold is 100: 130 qualifies."
+          ],
+          "answer": "(a), (c) and (d) qualify; (b) does not."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design features",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry",
+              "text": "**Rural Development**; executed by State rural roads agencies."
+            },
+            {
+              "label": "Funding",
+              "text": "100% Central till 2014-15; since **2015-16** shared **60:40** (**90:10** for north-eastern and Himalayan States)."
+            },
+            {
+              "label": "Unit",
+              "text": "The **habitation**, not the revenue village; 'all-weather' means usable in all seasons with necessary culverts and drainage."
+            },
+            {
+              "label": "Planning",
+              "text": "District Rural Roads Plan and Core Network; panchayats consulted on alignment."
+            },
+            {
+              "label": "Quality",
+              "text": "Three tiers: the executing unit, State quality monitors and independent **National Quality Monitors**."
+            },
+            {
+              "label": "Maintenance",
+              "text": "**Five-year** defect liability and routine maintenance built into the construction contract; States fund upkeep after that."
+            },
+            {
+              "label": "Transparency",
+              "text": "Online Management, Monitoring and Accounting System (OMMAS); the 'Meri Sadak' app for complaints; e-procurement."
+            },
+            {
+              "label": "Green technology",
+              "text": "Waste plastic, cold mix, fly ash and full-depth reclamation used on a large length of roads."
+            },
+            {
+              "label": "Agency",
+              "text": "**National Rural Infrastructure Development Agency**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "New connectivity",
+            "definition": "Building a road to a habitation that has no all-weather road: PMGSY-I and PMGSY-IV."
+          },
+          "b": {
+            "term": "Upgradation and consolidation",
+            "definition": "Improving existing rural roads and through routes: PMGSY-II and PMGSY-III."
+          },
+          "difference": "The first adds habitations to the network; the second raises the quality of the network.",
+          "test": "A population threshold signals a connectivity phase.",
+          "common_error": "Placing PMGSY under the road transport ministry; it is under Rural Development."
+        }
+      ]
+    },
+    {
+      "key": "impact",
+      "title": "Impact and issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Evidence",
+              "text": "Evaluations find more workers moving out of agriculture, better access to schools and health facilities and higher farm-gate prices in connected villages."
+            },
+            {
+              "label": "NABARD link",
+              "text": "States borrow from the Rural Infrastructure Development Fund for their share and for other rural roads."
+            },
+            {
+              "label": "Issues",
+              "text": "Maintenance after five years; overloading; habitations below the population norm; forest clearances and difficult terrain; cost escalation in remote areas."
+            },
+            {
+              "label": "Related",
+              "text": "Gramin Agricultural Markets, Bharatmala feeder routes and the Vibrant Villages Programme for border roads."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dates",
+      "title": "Dates to remember",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "PMGSY was launched on **25 December 2000**, the birthday of Atal Bihari Vajpayee, observed as Good Governance Day. PMGSY-IV was approved on **11 September 2024**."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PMGSY: 25 December 2000."
+            },
+            {
+              "angle": "Population norm for plains under PMGSY: 500."
+            },
+            {
+              "angle": "Road length under PMGSY-IV: 62,500 km for about 25,000 habitations."
+            },
+            {
+              "angle": "Funding pattern: 60:40 (90:10 for north-eastern and Himalayan States)."
+            },
+            {
+              "angle": "Maintenance period built into PMGSY contracts: five years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

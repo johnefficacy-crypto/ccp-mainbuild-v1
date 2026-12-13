@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-aspirational-districts-programme",
+  "title": "Aspirational Districts and Aspirational Blocks Programmes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "68fbeaa4-4246-47f0-a9ce-cbd54986c9ba",
+    "microtopic_name": "Aspirational Districts Programme"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NITI Aayog, Aspirational Districts Programme: baseline ranking and real-time monitoring dashboard (2018)",
+    "NITI Aayog, Aspirational Blocks Programme framework (2023)",
+    "UNDP, Aspirational Districts Programme: An Appraisal (2021)"
+  ],
+  "one_line": "The Aspirational Districts Programme (January 2018) tracks 112 lagging districts on 49 indicators in five themes, ranking them monthly by improvement; the Aspirational Blocks Programme (January 2023) extends it to 500 blocks.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was the Aspirational Districts Programme launched and by whom is it steered?",
+      "answer": "January 2018; NITI Aayog, with Central ministries and States.",
+      "section_key": "design"
+    },
+    {
+      "key": "count",
+      "prompt": "How many aspirational districts are there?",
+      "answer": "112, across 26 States and one Union Territory.",
+      "section_key": "design"
+    },
+    {
+      "key": "three-c",
+      "prompt": "What are the three Cs of the programme?",
+      "answer": "Convergence of schemes, collaboration among officials at all levels, and competition among districts.",
+      "section_key": "design"
+    },
+    {
+      "key": "weights",
+      "prompt": "What are the five themes and their weights?",
+      "answer": "Health and nutrition 30%, education 30%, agriculture and water resources 20%, financial inclusion and skill development 10%, basic infrastructure 10%.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "delta",
+      "prompt": "What is delta ranking?",
+      "answer": "Monthly ranking of districts by incremental progress on the indicators, not by absolute level.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "abp",
+      "prompt": "What is the Aspirational Blocks Programme?",
+      "answer": "A January 2023 extension to 500 blocks in 329 districts, tracked on about 40 indicators in five themes.",
+      "section_key": "blocks"
+    },
+    {
+      "key": "dash",
+      "prompt": "What is the programme's dashboard called?",
+      "answer": "Champions of Change.",
+      "section_key": "indicators"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "National averages hide pockets of deep backwardness. The **Aspirational Districts Programme (ADP)** picks the districts that pull the averages down and concentrates administrative attention, not new money, on them. Its premise is that schemes and funds already exist; what is missing is convergence, data and accountability at district level. The name deliberately replaces 'backward' with 'aspirational'."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**January 2018**, anchored by **NITI Aayog**."
+            },
+            {
+              "label": "Districts",
+              "text": "**112** (117 were identified; some did not join at the start), chosen on a composite index of deprivation from the Socio Economic and Caste Census, health and nutrition, education and basic infrastructure, with at least one district from almost every State. Ministries selected some districts, including those affected by left-wing extremism."
+            },
+            {
+              "label": "Three Cs",
+              "text": "**Convergence** of Central and State schemes; **collaboration** of Central 'Prabhari' officers, State nodal officers and District Collectors; **competition** among districts through ranking."
+            },
+            {
+              "label": "No separate budget",
+              "text": "Districts use existing scheme funds, corporate social responsibility and small challenge grants awarded to top performers."
+            },
+            {
+              "label": "Partners",
+              "text": "Development partners such as foundations help with data and capacity."
+            },
+            {
+              "label": "Driver",
+              "text": "The **District Collector** is the pivot; States are the main drivers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicators",
+      "title": "Indicators and ranking",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "Weight",
+            "Examples of indicators"
+          ],
+          "rows": [
+            [
+              "Health and nutrition",
+              "30%",
+              "Antenatal care, institutional deliveries, immunisation, stunting and wasting, TB notification"
+            ],
+            [
+              "Education",
+              "30%",
+              "Transition rates, learning outcomes, girls' toilets, pupil-teacher ratio"
+            ],
+            [
+              "Agriculture and water resources",
+              "20%",
+              "Micro-irrigation, crop insurance, soil health cards, yields, animal vaccination"
+            ],
+            [
+              "Financial inclusion and skill development",
+              "10%",
+              "Jan Dhan accounts, Mudra loans, insurance enrolment, youth certified in skills"
+            ],
+            [
+              "Basic infrastructure",
+              "10%",
+              "Household electricity, toilets, rural roads, drinking water, internet in panchayats"
+            ]
+          ],
+          "caption": "49 key performance indicators (81 data points)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dashboard",
+              "text": "**Champions of Change**: districts enter data; a baseline ranking was published in March 2018."
+            },
+            {
+              "label": "Delta ranking",
+              "text": "Published monthly from the change in scores, so that a very poor district that improves fast can top the list."
+            },
+            {
+              "label": "Validation",
+              "text": "Third-party household surveys check self-reported data."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A district's theme scores (out of 100) are: health and nutrition 60, education 50, agriculture and water 40, financial inclusion and skills 70, basic infrastructure 80. Compute its composite score. If next month health rises to 66 and others are unchanged, what is the delta?",
+          "steps": [
+            "Composite = 0.30 × 60 + 0.30 × 50 + 0.20 × 40 + 0.10 × 70 + 0.10 × 80.",
+            "= 18 + 15 + 8 + 7 + 8 = 56.",
+            "New composite = 0.30 × 66 + 15 + 8 + 7 + 8 = 57.8.",
+            "Delta = 57.8 − 56 = 1.8 points."
+          ],
+          "answer": "Composite 56; a six-point gain in health lifts it by 1.8 points because health carries a 30% weight."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Baseline rank",
+            "definition": "A district's position by absolute level of the indicators at the start."
+          },
+          "b": {
+            "term": "Delta rank",
+            "definition": "Its position by improvement over the previous period."
+          },
+          "difference": "Baseline shows where a district stands; delta shows how fast it is moving.",
+          "test": "The monthly 'most improved district' announcement is a delta rank.",
+          "common_error": "Saying the programme gives each district a large special grant."
+        }
+      ]
+    },
+    {
+      "key": "blocks",
+      "title": "Aspirational Blocks Programme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "Announced in Budget 2022-23 and launched on **7 January 2023**."
+            },
+            {
+              "label": "Coverage",
+              "text": "**500 blocks** in **329 districts** across 27 States and 4 Union Territories; over half are in six States."
+            },
+            {
+              "label": "Indicators",
+              "text": "About **40** in five themes: health and nutrition; education; agriculture and allied services; basic infrastructure; social development."
+            },
+            {
+              "label": "Tools",
+              "text": "Block development strategies, quarterly ranking, capacity building of block officials (Chintan Shivirs)."
+            },
+            {
+              "label": "Sampoornata Abhiyan",
+              "text": "July to September 2024: a three-month drive to saturate six indicators each in aspirational districts and blocks."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "adp-count",
+              "claim": "Aspirational districts and blocks",
+              "value": "112 districts (since 2018); 500 blocks in 329 districts (since 2023)",
+              "as_of": "2023-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Evidence",
+              "text": "A **UNDP appraisal (2021)** called the programme a successful model of local area development and recommended replication; health, nutrition and financial inclusion indicators improved faster than in comparable districts."
+            },
+            {
+              "label": "Strengths",
+              "text": "Real-time data, competition, focus on outcomes rather than spending, ownership by Collectors."
+            },
+            {
+              "label": "Limits",
+              "text": "Reliance on self-reported data; frequent transfer of Collectors; little role for elected panchayats; indicators can be gamed; gains depend on the same thin staff."
+            },
+            {
+              "label": "Wider use",
+              "text": "The model has shaped PM Dhan-Dhaanya Krishi Yojana (100 agricultural districts) and saturation drives in tribal villages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency steering the Aspirational Districts Programme: NITI Aayog."
+            },
+            {
+              "angle": "Number of aspirational districts: 112; blocks: 500."
+            },
+            {
+              "angle": "Themes with the highest weight: health and nutrition, and education, 30% each."
+            },
+            {
+              "angle": "Ranking by incremental progress is called: delta ranking."
+            },
+            {
+              "angle": "Three Cs: convergence, collaboration, competition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

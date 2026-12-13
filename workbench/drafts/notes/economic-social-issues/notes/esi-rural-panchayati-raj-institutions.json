@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-panchayati-raj-institutions",
+  "title": "Panchayati Raj institutions and rural governance",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "6693626c-4ed5-45f9-ae4a-150f7d7d0489",
+    "microtopic_name": "Panchayati Raj institutions and rural governance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution (Seventy-third Amendment) Act, 1992; Constitution of India, Part IX, Articles 243 to 243-O",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "Report of the Team for the Study of Community Projects and National Extension Service (Balwant Rai Mehta, 1957)",
+    "Ministry of Panchayati Raj Annual Report"
+  ],
+  "one_line": "The 73rd Amendment (in force 24 April 1993) added Part IX and the Eleventh Schedule: a three-tier panchayat system with five-year terms, one-third seats for women, State Election Commissions and State Finance Commissions.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When did the 73rd Amendment come into force?",
+      "answer": "24 April 1993, observed as National Panchayati Raj Day.",
+      "section_key": "amend"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What structure does Article 243B prescribe?",
+      "answer": "Panchayats at village, intermediate and district levels; States with population under 20 lakh may omit the intermediate tier.",
+      "section_key": "amend"
+    },
+    {
+      "key": "women",
+      "prompt": "What reservation for women does Part IX require?",
+      "answer": "Not less than one-third of seats and of chairpersons' offices; many States provide 50%.",
+      "section_key": "amend"
+    },
+    {
+      "key": "sfc",
+      "prompt": "Which article provides for the State Finance Commission?",
+      "answer": "Article 243-I: constituted by the Governor every five years.",
+      "section_key": "amend"
+    },
+    {
+      "key": "mehta",
+      "prompt": "What did the Balwant Rai Mehta Committee recommend?",
+      "answer": "Democratic decentralisation through a three-tier system; Rajasthan inaugurated the first panchayat at Nagaur on 2 October 1959.",
+      "section_key": "history"
+    },
+    {
+      "key": "gram-sabha",
+      "prompt": "What is the Gram Sabha?",
+      "answer": "The body of all persons registered as voters in a village within a panchayat (Article 243(b)).",
+      "section_key": "amend"
+    },
+    {
+      "key": "subjects",
+      "prompt": "How many subjects are in the Eleventh Schedule?",
+      "answer": "29.",
+      "section_key": "amend"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Road to constitutional status",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1952",
+              "Community Development Programme"
+            ],
+            [
+              "1957",
+              "Balwant Rai Mehta Committee: three-tier panchayati raj (gram panchayat, panchayat samiti, zila parishad)"
+            ],
+            [
+              "1959",
+              "First panchayat under the new system inaugurated at Nagaur, Rajasthan, on 2 October; Andhra Pradesh followed"
+            ],
+            [
+              "1977",
+              "Ashok Mehta Committee: two-tier system with the district as the key unit"
+            ],
+            [
+              "1985",
+              "G. V. K. Rao Committee: district as the unit of planning; regular elections"
+            ],
+            [
+              "1986",
+              "L. M. Singhvi Committee: constitutional recognition of panchayats"
+            ],
+            [
+              "1989",
+              "64th Amendment Bill passed by the Lok Sabha but defeated in the Rajya Sabha"
+            ],
+            [
+              "1992",
+              "73rd Amendment passed; in force 24 April 1993"
+            ],
+            [
+              "1996",
+              "PESA extends the system to Fifth Schedule areas"
+            ],
+            [
+              "2004",
+              "Ministry of Panchayati Raj created"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Article 40 of the Directive Principles had asked the State to organise village panchayats, but before 1993 elections were irregular and bodies were often superseded."
+        }
+      ]
+    },
+    {
+      "key": "amend",
+      "title": "What the 73rd Amendment requires",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision",
+            "Compulsory or enabling"
+          ],
+          "rows": [
+            [
+              "243A",
+              "Gram Sabha with powers given by State law",
+              "Body compulsory; powers enabling"
+            ],
+            [
+              "243B",
+              "Three tiers",
+              "Compulsory"
+            ],
+            [
+              "243C",
+              "Direct election of all members; chairpersons of intermediate and district panchayats elected indirectly",
+              "Compulsory"
+            ],
+            [
+              "243D",
+              "Reservation for SCs and STs in proportion to population; one-third for women, including chairpersons",
+              "Compulsory; reservation for backward classes enabling"
+            ],
+            [
+              "243E",
+              "Five-year term; fresh election within six months of dissolution",
+              "Compulsory"
+            ],
+            [
+              "243F",
+              "Minimum age of 21 to contest",
+              "Compulsory"
+            ],
+            [
+              "243G and 243H",
+              "Devolution of powers over the 29 subjects; power to levy taxes and receive grants",
+              "Enabling"
+            ],
+            [
+              "243-I",
+              "State Finance Commission every five years",
+              "Compulsory"
+            ],
+            [
+              "243K",
+              "State Election Commission",
+              "Compulsory"
+            ],
+            [
+              "243ZD (74th Amendment)",
+              "District Planning Committee to consolidate panchayat and municipal plans",
+              "Compulsory"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exemptions",
+              "text": "Article 243M: Nagaland, Meghalaya, Mizoram and certain hill and Sixth Schedule areas."
+            },
+            {
+              "label": "PESA, 1996",
+              "text": "Gives Gram Sabhas in Scheduled Areas power over minor forest produce, minor minerals, land alienation, money-lending and consultation before land acquisition."
+            },
+            {
+              "label": "Courts",
+              "text": "Article 243-O bars courts from interfering in electoral matters except through election petitions."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A gram panchayat has 15 seats. Scheduled Castes are 20% and Scheduled Tribes 13% of its population. How many seats are reserved for each, and how many for women in all under the one-third rule?",
+          "steps": [
+            "SC seats = 20% of 15 = 3.",
+            "ST seats = 13% of 15 = 1.95, rounded to 2.",
+            "Women's seats = not less than one-third of 15 = 5, including one-third of the SC and ST seats (1 SC and at least 1 ST by rounding).",
+            "So at least 3 of the 5 women's seats are from general seats."
+          ],
+          "answer": "3 SC seats, 2 ST seats, and at least 5 seats for women overall; in a State with 50% reservation, 8 seats."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Scale",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pri-count",
+              "claim": "Panchayats and elected representatives",
+              "value": "About 2.55 lakh gram panchayats; about 31 lakh elected representatives, roughly 46% women",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Panchayati Raj"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gram Sabha",
+            "definition": "All registered voters of the village: the general body; approves plans and conducts social audit."
+          },
+          "b": {
+            "term": "Gram Panchayat",
+            "definition": "The elected executive of ward members headed by the sarpanch."
+          },
+          "difference": "The Sabha is the whole electorate; the Panchayat is its elected committee.",
+          "test": "Selection of beneficiaries and social audit are Gram Sabha functions.",
+          "common_error": "Saying the sarpanch is always directly elected; the mode is left to State law."
+        }
+      ]
+    },
+    {
+      "key": "devolution",
+      "title": "Funds, functions and functionaries",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Functions",
+              "text": "The Eleventh Schedule's 29 subjects are transferred unevenly; Kerala, Karnataka and Maharashtra lead, as the Ministry's devolution reports show."
+            },
+            {
+              "label": "Funds",
+              "text": "Own revenue (property tax, fees) is tiny; panchayats rely on Central Finance Commission grants, State Finance Commission transfers and scheme funds. The Fifteenth Finance Commission gave rural local bodies about ₹2.37 lakh crore for 2021-26, 60% tied to water and sanitation."
+            },
+            {
+              "label": "Functionaries",
+              "text": "Few own staff; dependence on line departments."
+            },
+            {
+              "label": "Planning",
+              "text": "Gram Panchayat Development Plans prepared in the annual People's Plan Campaign."
+            },
+            {
+              "label": "Digital",
+              "text": "eGramSwaraj for planning and accounting, online audit, and the Panchayat Advancement Index on nine themes of localised Sustainable Development Goals."
+            },
+            {
+              "label": "Capacity",
+              "text": "Rashtriya Gram Swaraj Abhiyan trains elected representatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Proxy representation",
+              "text": "Male relatives acting for elected women ('sarpanch pati')."
+            },
+            {
+              "label": "Parallel bodies",
+              "text": "Scheme-specific committees and Special Purpose Vehicles bypass panchayats."
+            },
+            {
+              "label": "Irregular State Finance Commissions and delayed elections",
+              "text": "In several States."
+            },
+            {
+              "label": "Achievement",
+              "text": "The largest body of elected women anywhere; regular elections; a local platform for MGNREGA, water and sanitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "National Panchayati Raj Day: 24 April."
+            },
+            {
+              "angle": "Committee that recommended three-tier panchayati raj: Balwant Rai Mehta, 1957."
+            },
+            {
+              "angle": "Minimum age to contest panchayat elections: 21."
+            },
+            {
+              "angle": "Article on the State Finance Commission: 243-I; State Election Commission: 243K."
+            },
+            {
+              "angle": "First State to inaugurate panchayati raj: Rajasthan (Nagaur, 2 October 1959)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

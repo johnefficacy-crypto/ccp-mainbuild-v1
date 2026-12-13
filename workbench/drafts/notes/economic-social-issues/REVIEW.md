@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 108 of 136 units; 101,685 words in all. Validator run with `--today 2026-12-13`.
+Written 122 of 136 units; 114,846 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -112,8 +112,22 @@ Written 108 of 136 units; 101,685 words in all. Validator run with `--today 2026
 | esi-pop-socio-economic-caste-surveys | Socio-economic and caste surveys | 975 | 7 |
 | esi-pop-tribal-welfare-pvtg | Tribal welfare and particularly vulnerable tribal groups | 1004 | 7 |
 | esi-pop-urban-development-smart-cities | Urban development and Smart Cities | 990 | 7 |
+| esi-rural-aspirational-districts-programme | Aspirational Districts Programme | 860 | 6 |
+| esi-rural-day-nrlm-shg-livelihoods | DAY-NRLM, self-help groups and rural livelihoods | 934 | 7 |
+| esi-rural-drinking-water-jal-jeevan | Drinking water supply and Jal Jeevan Mission | 943 | 7 |
+| esi-rural-mgnrega-design-performance | MGNREGA design, entitlements and performance | 972 | 7 |
+| esi-rural-panchayati-raj-institutions | Panchayati Raj institutions and rural governance | 893 | 6 |
+| esi-rural-urban-housing-schemes | Rural and urban housing schemes | 964 | 7 |
+| esi-rural-development-outreach-campaigns | Rural development outreach campaigns | 885 | 6 |
+| esi-rural-entrepreneurship-incubation | Rural entrepreneurship and business incubation | 1051 | 8 |
+| esi-rural-land-records-property-rights | Rural land records and property rights | 1046 | 7 |
+| esi-rural-roads-pmgsy | Rural roads and PMGSY | 826 | 6 |
+| esi-rural-skilling-livelihood-missions | Rural skilling and livelihood missions | 925 | 7 |
+| esi-rural-rurban-cluster-development | Rurban clusters and rural cluster development | 921 | 7 |
+| esi-rural-swachh-bharat-sanitation | Swachh Bharat and sanitation missions | 897 | 6 |
+| esi-rural-village-gram-panchayat-schemes | Village and Gram Panchayat development schemes | 1044 | 7 |
 
-## Facts to verify (122)
+## Facts to verify (136)
 
 | note | fact | where to check |
 |---|---|---|
@@ -239,6 +253,20 @@ Written 108 of 136 units; 101,685 words in all. Validator run with `--today 2026
 | esi-pop-socio-economic-caste-surveys | SECC rural percentages (48.5% with a deprivation; 30% landless manual labour; 39% excluded) quoted from memory; findings of the Telangana and Karnataka surveys; modalities of caste enumeration in Census 2027 | secc.gov.in; State government reports; censusindia.gov.in |
 | esi-pop-tribal-welfare-pvtg | PM-JANMAN continuation beyond 2025-26 and progress; Dharti Aaba Abhiyan village count (63,843) and outlay; any change in the number of notified Scheduled Tribes | Ministry of Tribal Affairs |
 | esi-pop-urban-development-smart-cities | Final Smart Cities Mission numbers (projects completed and value) at closure on 31 March 2025; Urban Challenge Fund operational guidelines; any successor urban mission announced in 2026 | Ministry of Housing and Urban Affairs; smartcities.gov.in |
+| esi-rural-aspirational-districts-programme | Current counts and indicator numbers for ADP and ABP; latest delta-ranking toppers (not stated) | NITI Aayog Champions of Change dashboard |
+| esi-rural-day-nrlm-shg-livelihoods | Current coverage (households, SHGs), number of Lakhpati Didis achieved, interest subvention terms for 2026-27 and DAY-NRLM continuation for 2026-31 | aajeevika.gov.in; RBI Master Circular on DAY-NRLM |
+| esi-rural-drinking-water-jal-jeevan | Current tap coverage (number and percentage), revised outlay for the extension to 2028, and the list of 100% States and UTs | ejalshakti.gov.in JJM dashboard; Budget 2026-27 |
+| esi-rural-mgnrega-design-performance | The 2025 successor Act: exact title, assent and commencement dates, 125 days, 60:40 funding, seasonal pause, work categories and 2026-27 allocation are written from memory of December 2025 reports and must be checked against the Gazette; latest MGNREGA performance data for 2025-26 | Gazette of India; Ministry of Rural Development; PRS |
+| esi-rural-panchayati-raj-institutions | Counts of panchayats and elected representatives; Sixteenth Finance Commission grants to rural local bodies for 2026-31 (not stated) | Ministry of Panchayati Raj; 16th Finance Commission report |
+| esi-rural-urban-housing-schemes | Houses completed to date under PMAY-G and PMAY-U; whether PMAY-G unit assistance has been revised; PMAY-U 2.0 assistance per house (₹2.50 lakh) and income slabs | pmayg.nic.in; pmay-urban.gov.in |
+| esi-rural-development-outreach-campaigns | The catalogue unit is broad: the list of campaigns is a selection from memory; dates of Gram Swaraj Abhiyan phases, Viksit Krishi Sankalp Abhiyan (2025) and any 2026 campaigns should be checked and added | PIB; Ministry of Rural Development; Ministry of Panchayati Raj |
+| esi-rural-entrepreneurship-incubation | ASPIRE grant ceilings and current status; number of RSETIs; SVEP coverage; AgriSURE corpus and manager | Ministry of MSME; Ministry of Rural Development; NABARD |
+| esi-rural-land-records-property-rights | Current SVAMITVA numbers (villages surveyed, property cards) and scheme end date; DILRMP coverage percentages and continuation beyond 2025-26; NAKSHA town count | svamitva.nic.in; dolr.gov.in |
+| esi-rural-roads-pmgsy | PMGSY-III extension to March 2028 and revised outlay ₹83,977 crore (press report of April 2026 Cabinet decision); cumulative length completed; PMGSY-IV progress | PIB Cabinet release; omms.nic.in |
+| esi-rural-skilling-livelihood-missions | DDU-GKY cumulative trained and placed numbers (from memory), placement threshold under the current guidelines (DDU-GKY 2.0), and minimum salary floor | ddugky.gov.in; Ministry of Rural Development |
+| esi-rural-rurban-cluster-development | Whether any successor to the Rurban Mission has been approved; Central outlay figure (about ₹5,142 crore) and closure date | rurban.gov.in; Ministry of Rural Development |
+| esi-rural-swachh-bharat-sanitation | ODF Plus village count and share; whether SBM (Grameen) Phase II has been extended or succeeded beyond 2025-26; latest Swachh Survekshan results | sbm.gov.in dashboard; MoHUA |
+| esi-rural-village-gram-panchayat-schemes | A new scheme reported in 2026 as 'Pradhan Mantri Viksit Gram Swaraj Yojana' with ₹7,395 crore (seen only as a headline; likely the successor to RGSA) is NOT covered and must be checked and added; Vibrant Villages second phase details; PMAGY thresholds | PIB Cabinet releases 2026; Ministry of Panchayati Raj |
 
 ## Overlaps
 
@@ -324,27 +352,27 @@ Written 108 of 136 units; 101,685 words in all. Validator run with `--today 2026
 | esi-pop-socio-economic-caste-surveys | esi-pop-census-demographic-profile; esi-pop-poverty-measurement-mpi; esi-gov-constitutional-amendments-reservation | Surveys here; census, poverty measures and reservation law in those notes |
 | esi-pop-tribal-welfare-pvtg | esi-edu-tribal-residential-education; esi-gov-schedules-constitution | Welfare, PVTGs and rights laws here; schools and Schedule provisions in those notes |
 | esi-pop-urban-development-smart-cities | esi rural and urban housing schemes; esi Swachh Bharat and sanitation missions; esi street vendor credit | Urban missions overview here; PMAY, sanitation and PM SVANidhi detail in those notes |
+| esi-rural-aspirational-districts-programme | esi-econ-state-regional-performance; esi-agri-sustainable-agriculture-missions | Programme method here; State disparities and PM Dhan-Dhaanya in those notes |
+| esi-rural-day-nrlm-shg-livelihoods | esi-bank-microfinance-sector-regulation; esi rural skilling and livelihood missions; esi rural entrepreneurship | Mission structure and credit here; microfinance regulation, DDU-GKY and SVEP detail in those notes |
+| esi-rural-drinking-water-jal-jeevan | esi-agri-irrigation-water-river-linking; esi Swachh Bharat and sanitation missions | Drinking water here; irrigation, groundwater and sanitation in those notes |
+| esi-rural-mgnrega-design-performance | esi-gov-directive-principles; esi poverty alleviation packages | Guarantee design and the successor law here; Article 41 and relief packages in those notes |
+| esi-rural-panchayati-raj-institutions | esi-gov-schedules-constitution; esi village and gram panchayat development schemes | Constitutional design here; Eleventh Schedule list and panchayat schemes in those notes |
+| esi-rural-urban-housing-schemes | esi-bank-housing-finance-price-indices; esi-pop-urban-development-smart-cities | Scheme design here; housing finance norms and urban missions in those notes |
+| esi-rural-development-outreach-campaigns | esi-rural-aspirational-districts-programme; esi village and gram panchayat development schemes | Campaign method here; ADP ranking and panchayat schemes in those notes |
+| esi-rural-entrepreneurship-incubation | esi-rural-day-nrlm-shg-livelihoods; esi-bank-mudra-micro-enterprise-credit; esi-econ-khadi-coir-village-industries | Enterprise support and incubation here; NRLM, MUDRA and PMEGP detail in those notes |
+| esi-rural-land-records-property-rights | esi-agri-farming-systems-land-holdings; esi-rural-panchayati-raj-institutions | Records and titling here; holdings data and panchayat finance in those notes |
+| esi-rural-roads-pmgsy | esi-econ-infrastructure-transport-logistics; esi-bank-nabard-ridf-development-finance | Rural roads here; national transport programmes and RIDF in those notes |
+| esi-rural-skilling-livelihood-missions | esi-pop-skill-development-apprenticeship; esi-rural-entrepreneurship-incubation; esi-rural-day-nrlm-shg-livelihoods | Rural placement skilling here; national skill framework, RSETI and SVEP detail, and the parent Mission in those notes |
+| esi-rural-rurban-cluster-development | esi-pop-urban-development-smart-cities; esi village and gram panchayat development schemes | Cluster approach here; Smart Cities and SAGY detail in those notes |
+| esi-rural-swachh-bharat-sanitation | esi-rural-drinking-water-jal-jeevan; esi sanitation worker welfare and mechanised sanitation; esi-agri-biofuel-bioenergy-programmes | Sanitation missions here; water supply, NAMASTE and GOBARdhan's energy side in those notes |
+| esi-rural-village-gram-panchayat-schemes | esi-rural-panchayati-raj-institutions; esi-rural-rurban-cluster-development; esi-rural-land-records-property-rights | Village schemes here; constitutional design, Rurban and SVAMITVA detail in those notes |
 
-## Not written (28)
+## Not written (14)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Rural Development and Panchayati Raj | Aspirational Districts Programme | 68fbeaa4-4246-47f0-a9ce-cbd54986c9ba |
-| Rural Development and Panchayati Raj | DAY-NRLM, self-help groups and rural livelihoods | 6f182884-0443-48e2-ad72-601b4ad101ab |
-| Rural Development and Panchayati Raj | Drinking water supply and Jal Jeevan Mission | 310e83a2-a013-4231-a509-9290fb95ced9 |
-| Rural Development and Panchayati Raj | MGNREGA design, entitlements and performance | a83152d6-a96e-48f8-acdd-e167db03adb9 |
-| Rural Development and Panchayati Raj | Panchayati Raj institutions and rural governance | 6693626c-4ed5-45f9-ae4a-150f7d7d0489 |
-| Rural Development and Panchayati Raj | Rural and urban housing schemes | a406cb7b-b61d-4987-8afe-2039eef3133b |
-| Rural Development and Panchayati Raj | Rural development outreach campaigns | e964c391-e97b-48d3-8321-c140b0a30260 |
-| Rural Development and Panchayati Raj | Rural entrepreneurship and business incubation | 13d98721-2736-444f-82db-ecb3bb0fdddc |
-| Rural Development and Panchayati Raj | Rural land records and property rights | a8897de4-e7e9-4db4-9883-f4daba7a9c31 |
-| Rural Development and Panchayati Raj | Rural roads and PMGSY | 60ac26fb-8223-4672-9303-d9bf13382889 |
-| Rural Development and Panchayati Raj | Rural skilling and livelihood missions | e9bb182f-0be0-4bc0-9d0b-6aaa76bbeb6d |
-| Rural Development and Panchayati Raj | Rurban clusters and rural cluster development | 9c5607da-8834-4331-9fe3-9b3518a0a493 |
-| Rural Development and Panchayati Raj | Swachh Bharat and sanitation missions | 08bb405d-9517-4fd2-9841-1412bd5b2f11 |
-| Rural Development and Panchayati Raj | Village and Gram Panchayat development schemes | 1106691f-e920-413b-a884-59bdd7da3007 |
 | Welfare Schemes and Social Security | Artisan and traditional-trade schemes | a2706471-81ca-4d3a-959f-a696fdf4c4f3 |
 | Welfare Schemes and Social Security | Clean cooking fuel and energy access schemes | d0f1a72a-037f-403c-96a2-f510bdb1c9f4 |
 | Welfare Schemes and Social Security | Employees' provident fund, ESI and statutory social security | ad865cb6-a145-45e4-b368-f6aa999f9b6c |
