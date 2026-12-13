@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 24 of 136 units; 22,045 words in all. Validator run with `--today 2026-12-13`.
+Written 43 of 136 units; 40,173 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -28,8 +28,27 @@ Written 24 of 136 units; 22,045 words in all. Validator run with `--today 2026-1
 | esi-agri-solar-renewable-energy-schemes | Solar and renewable energy schemes in agriculture | 890 | 6 |
 | esi-agri-sustainable-agriculture-missions | Sustainable agriculture missions | 932 | 7 |
 | esi-agri-watershed-development | Watershed development | 866 | 6 |
+| esi-bank-fraud-prevention-early-warning | Bank fraud prevention and early warning | 1058 | 8 |
+| esi-bank-regulation-legislation | Banking regulation and legislation | 1075 | 8 |
+| esi-bank-capital-market-instruments | Capital market instruments and regulation | 952 | 7 |
+| esi-bank-cooperatives-cooperative-banks | Cooperatives and cooperative banks | 972 | 7 |
+| esi-bank-credit-schemes-sc-st-women | Credit schemes for SC, ST and women entrepreneurs | 1043 | 7 |
+| esi-bank-differentiated-banks-rural-banking | Differentiated banks and rural banking | 947 | 7 |
+| esi-bank-digital-finance-technology | Digital finance and technology in banking | 990 | 7 |
+| esi-bank-financial-inclusion-jan-dhan | Financial inclusion and Jan Dhan | 826 | 6 |
+| esi-bank-financial-stability-reporting | Financial stability assessment and reporting | 944 | 7 |
+| esi-bank-housing-finance-price-indices | Housing finance and house price indices | 934 | 7 |
+| esi-bank-kcc-agricultural-credit | Kisan Credit Card and agricultural credit | 886 | 6 |
+| esi-bank-lead-bank-scheme-district-credit | Lead Bank Scheme and district credit planning | 907 | 7 |
+| esi-bank-microfinance-sector-regulation | Microfinance sector and its regulation | 923 | 7 |
+| esi-bank-mudra-micro-enterprise-credit | MUDRA and micro-enterprise credit | 1003 | 7 |
+| esi-bank-nabard-ridf-development-finance | NABARD, RIDF and development finance | 830 | 6 |
+| esi-bank-priority-sector-lending-norms | Priority sector lending norms | 984 | 7 |
+| esi-bank-public-sector-bank-reforms | Public sector bank reforms | 948 | 7 |
+| esi-bank-rbi-committees-working-groups | RBI committees and working groups | 974 | 7 |
+| esi-bank-sovereign-infrastructure-funds | Sovereign and infrastructure funds | 932 | 7 |
 
-## Facts to verify (42)
+## Facts to verify (61)
 
 | note | fact | where to check |
 |---|---|---|
@@ -75,6 +94,25 @@ Written 24 of 136 units; 22,045 words in all. Validator run with `--today 2026-1
 | esi-agri-solar-renewable-energy-schemes | PM-KUSUM progress (13.11 GW by 31 Mar 2026; 11.49 lakh pumps by Aug 2026) and whether PM-KUSUM 2.0 has been approved, with its outlay and targets | MNRE physical progress; PIB Cabinet releases |
 | esi-agri-sustainable-agriculture-missions | PM-RKVY and Krishonnati Yojana outlays for the 2026-31 cycle; urea bag price unchanged at ₹242 per 45 kg | PIB Cabinet releases; Department of Fertilizers |
 | esi-agri-watershed-development | Successor to WDC-PMKSY 2.0 for 2026-31 (targets, cost norms); WDF cumulative sanctions | Department of Land Resources; NABARD Annual Report 2025-26 |
+| esi-bank-fraud-prevention-early-warning | Fraud statistics for 2025-26 (RBI Annual Report 2025-26, May 2026) should replace the 2024-25 numbers; any 2025-26 amendments to the fraud Master Directions or to the 2017 customer liability circular | RBI Annual Report 2025-26 ch. VI; RBI notifications |
+| esi-bank-regulation-legislation | Commencement dates of each provision of the Banking Laws (Amendment) Act, 2025; current IBC default threshold and any 2025-26 IBC amendment | Gazette notifications; DFS |
+| esi-bank-capital-market-instruments | Securities Markets Code status (the guide's standing flag): confirm still not enacted; the guide's verbatim 'pending-code' section was not present in the exemplars, so the section was written fresh with figure key smc-status | Parliament / PRS Legislative Research |
+| esi-bank-cooperatives-cooperative-banks | Counts of StCBs, DCCBs, UCBs and PACS (latest Trend and Progress report, Dec 2025/2026); PACS computerisation coverage; cooperative count 8.5 lakh and members 30 crore | RBI Trend and Progress of Banking; Ministry of Cooperation national database |
+| esi-bank-credit-schemes-sc-st-women | Stand-Up India closing figures (about ₹60,000 crore, 2.7 lakh accounts) and the name, launch date and terms of the Budget 2025-26 successor scheme for first-time entrepreneurs | DFS / standupmitra portal; PIB |
+| esi-bank-differentiated-banks-rural-banking | RRB count (28 from 1 May 2025; a January 2026 DFS notification on further amalgamation was reported in the press and needs checking); status of the first SFB-to-universal conversion | DFS notifications; RBI press releases |
+| esi-bank-digital-finance-technology | Latest UPI monthly volume and RBI-DPI (September 2025 and March 2026 values); UPI Lite limits; status of the NPCI market-share cap | NPCI statistics; RBI press releases |
+| esi-bank-financial-inclusion-jan-dhan | PMJDY figures after 19 August 2026 (weekly on pmjdy.gov.in); women's and rural shares; NSFI 2025-30 release date and pillars | pmjdy.gov.in; RBI |
+| esi-bank-financial-stability-reporting | December 2026 FSR (due late December 2026): September 2026 GNPA, CRAR and stress-test projections should replace the June 2026 values; current D-SIB buckets | RBI FSR December 2026; RBI D-SIB press release |
+| esi-bank-housing-finance-price-indices | RBI HPI revised series (base year 2022-23, number of cities) and latest RESIDEX coverage; PMAY-U 2.0 interest subsidy terms | RBI press release on HPI; residex.nhbonline.org.in; MoHUA guidelines |
+| esi-bank-kcc-agricultural-credit | Whether the MISS limit is now ₹5 lakh (Budget 2025-26 announcement; RBI's 2025-26 circular still said ₹3 lakh) and MISS terms for 2026-27; ground-level credit target and achievement for 2025-26 and 2026-27 | RBI MISS circular 2026-27; Budget documents; NABARD |
+| esi-bank-lead-bank-scheme-district-credit | Current RBI Master Circular on Lead Bank Scheme (April 2026): chairmanship of SLBC and CD-ratio thresholds unchanged | RBI Master Circular, Lead Bank Scheme |
+| esi-bank-microfinance-sector-regulation | SHG-BLP figures for March 2025 and March 2026 (Status of Microfinance reports); NBFC-MFI qualifying-asset threshold (60% from June 2025) and NOF glide path | NABARD Status of Microfinance in India; RBI directions |
+| esi-bank-mudra-micro-enterprise-credit | PMMY cumulative figures after September 2026; women's and SC/ST/OBC shares; CGTMSE ceiling of ₹10 crore | mudra.org.in; DFS; PIB |
+| esi-bank-nabard-ridf-development-finance | RIDF corpus for 2026-27 and cumulative sanctions; NABARD balance sheet size at 31 March 2026 (not stated in the note); Bank Rate after the February 2027 MPC | NABARD Annual Report 2025-26; Union Budget 2026-27; RBI |
+| esi-bank-priority-sector-lending-norms | 2025 Master Directions values: UCB target 60%, education ₹25 lakh, renewable energy ₹35 crore, district weight thresholds; any 2026 amendment | RBI Master Directions on PSL (updated) |
+| esi-bank-public-sector-bank-reforms | PSB aggregate net profit for 2025-26; any further merger or privatisation decision in 2026; status of IDBI Bank sale; the Budget 2026-27 high-level committee on banking (not included in the note) | DFS; PIB; Budget 2026-27 speech |
+| esi-bank-rbi-committees-working-groups | Jalan framework buffer range after the 2025 review (4.5% to 7.5%); Damodaran and Kanungo committee outcomes as summarised; any major RBI committee report of 2026 | RBI press releases; RBI Annual Report 2025-26 |
+| esi-bank-sovereign-infrastructure-funds | NIIF assets under management and current fund names; Maritime Development Fund terms; any new infrastructure guarantee or fund announced in Budget 2026-27; Section 10(23FE) equivalent in the Income-tax Act, 2025 | niifindia.in; Budget 2026-27 documents; CBDT |
 
 ## Overlaps
 
@@ -94,32 +132,30 @@ Written 24 of 136 units; 22,045 words in all. Validator run with `--today 2026-1
 | esi-agri-solar-renewable-energy-schemes | esi renewable energy targets and efficiency schemes; esi-agri-biofuel-bioenergy-programmes | Farm-level solar only; national capacity targets are in the renewable energy note |
 | esi-agri-sustainable-agriculture-missions | esi-agri-climate-change-initiatives; esi-agri-organic-natural-farming; esi Aspirational Districts Programme | NICRA and climate numbers, PKVY terms and the ADP method are in those notes |
 | esi-agri-watershed-development | esi-agri-irrigation-water-river-linking; esi NABARD, RIDF and development finance | PMKSY's other components are in the irrigation note; NABARD's wider funds in the NABARD note |
+| esi-bank-regulation-legislation | fsa-br-act-* and fsa-rbi-act-* notes; fin-br-act-licensing-35a-scheduled-banks | Statute map and the 2025 amendment only; section detail is in the FSA notes |
+| esi-bank-capital-market-instruments | fsa-sebi-act-* notes; finance capital market notes (IPO process, clearing, depositories) | Overview of instruments and segments for ESI; mechanics are in the finance and FSA notes |
+| esi-bank-cooperatives-cooperative-banks | fsa-br-act-moratorium-amalgamation-coop-banks | Structure and policy here; Part V of the BR Act in the FSA note |
+| esi-bank-credit-schemes-sc-st-women | esi MUDRA note; esi DAY-NRLM note; esi street vendor credit note | Only loans above the MUDRA band and group-targeted institutions are detailed here |
+| esi-bank-differentiated-banks-rural-banking | finance: Payment banks and differentiated banks | Rural reach, RRB consolidation and PSL targets here; licensing conditions in the finance note |
+| esi-bank-digital-finance-technology | finance: NPCI systems, CBDC, Account Aggregator, ULI, India Stack notes | Rural and inclusion use-cases here; system mechanics in the finance notes |
+| esi-bank-financial-inclusion-jan-dhan | finance: Financial Inclusion Index and schemes; Business correspondents | PMJDY design and data here; BC model in the finance note |
+| esi-bank-financial-stability-reporting | fin-fsdc-regulatory-coordination; fin-capital-leverage-norms-dsib; fin-asset-classification-npa-divergence | Reports and current readings here; FSDC structure, capital rules and NPA norms in the finance notes |
+| esi-bank-housing-finance-price-indices | esi rural and urban housing schemes; fin-dfis-nabard-sidbi-nhb-nabfid-exim | Finance and price indices here; PMAY design in the housing schemes note |
+| esi-bank-kcc-agricultural-credit | esi priority sector lending norms; esi NABARD note | PSL sub-targets and refinance are only referenced |
+| esi-bank-microfinance-sector-regulation | esi DAY-NRLM, self-help groups and rural livelihoods; finance: Priority sector lending and microfinance | Regulation and models here; NRLM institutions and interest subvention in the NRLM note |
+| esi-bank-mudra-micro-enterprise-credit | esi MSME sector and its contribution; esi street vendor credit; esi artisan schemes | MSME definition and sector data are in the MSME note; PM SVANidhi and PM Vishwakarma have their own notes |
+| esi-bank-nabard-ridf-development-finance | fin-dfis-nabard-sidbi-nhb-nabfid-exim; esi-agri-infrastructure-financing | RIDF mechanics and NABARD's rural functions here; the DFI comparison is in the finance note |
+| esi-bank-priority-sector-lending-norms | finance: Priority sector lending and microfinance; esi housing finance note | Targets and PSLC mechanics here; housing limits repeated only as a row |
+| esi-bank-public-sector-bank-reforms | esi RBI committees and working groups; fin-asset-classification-npa-divergence | Committee list is in the committees note; NPA norms in the finance note |
+| esi-bank-rbi-committees-working-groups | esi-bank-public-sector-bank-reforms; esi-bank-lead-bank-scheme-district-credit; fsa-rbi-act-mpc-inflation-targeting | List note; substance of each reform is in its own note |
+| esi-bank-sovereign-infrastructure-funds | fin-dfis-nabard-sidbi-nhb-nabfid-exim; esi National Infrastructure Pipeline note; finance InvITs note | NIIF structure here; NaBFID detail in the finance DFI note; pipeline in the NIP note |
 
-## Not written (112)
+## Not written (93)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| Banking, Credit and Financial Inclusion | Bank fraud prevention and early warning | 5dbf06cd-9975-4aed-b9a2-c480190d381b |
-| Banking, Credit and Financial Inclusion | Banking regulation and legislation | 1bd0a377-4a34-45f9-b7d1-2f39bf0f1b28 |
-| Banking, Credit and Financial Inclusion | Capital market instruments and regulation | 6543f906-3a5b-4e9d-9672-3628cc7a032c |
-| Banking, Credit and Financial Inclusion | Cooperatives and cooperative banks | 403dd039-d92f-48c0-ad12-a98061fd936b |
-| Banking, Credit and Financial Inclusion | Credit schemes for SC, ST and women entrepreneurs | be073866-6a94-4a6a-8c29-741a50707d66 |
-| Banking, Credit and Financial Inclusion | Differentiated banks and rural banking | a2db3cb7-0c21-4406-a745-adc9d09d8e75 |
-| Banking, Credit and Financial Inclusion | Digital finance and technology in banking | 1d690f05-756d-4389-b40d-5bca2d050fdd |
-| Banking, Credit and Financial Inclusion | Financial inclusion and Jan Dhan | 2069e64c-0914-4339-bcf1-8d5582ddc6e1 |
-| Banking, Credit and Financial Inclusion | Financial stability assessment and reporting | 0893cd2f-eb6e-4259-ab1b-d5e7784f3de8 |
-| Banking, Credit and Financial Inclusion | Housing finance and house price indices | 8a64f844-7e04-436c-ab9a-5fa2e9ceb99d |
-| Banking, Credit and Financial Inclusion | Kisan Credit Card and agricultural credit | 37a6c1ba-a15d-4d85-baff-09ffe944f42e |
-| Banking, Credit and Financial Inclusion | Lead Bank Scheme and district credit planning | 2fd51d77-80f5-48e6-9dd7-a56a0dbdd59c |
-| Banking, Credit and Financial Inclusion | Microfinance sector and its regulation | 2c53a1a0-e2e8-4952-9b7b-d44a297b110b |
-| Banking, Credit and Financial Inclusion | MUDRA and micro-enterprise credit | c07b3f29-e87e-4721-8dfe-257793aae9e3 |
-| Banking, Credit and Financial Inclusion | NABARD, RIDF and development finance | a4080599-f494-4ece-9642-8c11fa396d1a |
-| Banking, Credit and Financial Inclusion | Priority sector lending norms | a9454c10-00ae-4e32-82b2-0b5bca9ca1d4 |
-| Banking, Credit and Financial Inclusion | Public sector bank reforms | 65c6b4bb-b6fc-4351-a9ea-e09a179d12da |
-| Banking, Credit and Financial Inclusion | RBI committees and working groups | 57d7c155-4004-4fc9-9037-a8b4e01d6ca6 |
-| Banking, Credit and Financial Inclusion | Sovereign and infrastructure funds | 596728b4-72d4-4921-8260-9d6c46fb06ca |
 | Constitution, Governance and Institutions | Constitutional amendments and reservation | f7deb105-9d9d-49b6-a74a-d4f431e10c0c |
 | Constitution, Governance and Institutions | Consumer protection and regulatory law | 86322d71-cd5d-4b53-b444-abb76387cb54 |
 | Constitution, Governance and Institutions | Directive Principles of State Policy | 658df156-83f0-4af0-8ba3-4ca897740136 |

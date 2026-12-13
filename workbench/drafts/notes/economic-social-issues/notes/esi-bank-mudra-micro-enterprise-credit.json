@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-mudra-micro-enterprise-credit",
+  "title": "MUDRA and micro-enterprise credit",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "c07b3f29-e87e-4721-8dfe-257793aae9e3",
+    "microtopic_name": "MUDRA and micro-enterprise credit"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Mudra Yojana guidelines (Department of Financial Services); notification of 24 October 2024 on Tarun Plus",
+    "Credit Guarantee Fund for Micro Units (CGFMU) scheme, NCGTC",
+    "PIB release on 11 years of PMMY (8 April 2026)",
+    "Prime Minister's Employment Generation Programme guidelines (KVIC)"
+  ],
+  "one_line": "Pradhan Mantri Mudra Yojana (8 April 2015) gives collateral-free loans up to ₹20 lakh to non-farm micro enterprises in four bands: Shishu, Kishor, Tarun and Tarun Plus.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was Pradhan Mantri Mudra Yojana launched?",
+      "answer": "8 April 2015.",
+      "section_key": "pmmy"
+    },
+    {
+      "key": "bands",
+      "prompt": "What are the four loan categories under PMMY?",
+      "answer": "Shishu up to ₹50,000; Kishor ₹50,000 to ₹5 lakh; Tarun ₹5 lakh to ₹10 lakh; Tarun Plus ₹10 lakh to ₹20 lakh.",
+      "section_key": "pmmy"
+    },
+    {
+      "key": "plus",
+      "prompt": "Who is eligible for Tarun Plus?",
+      "answer": "Entrepreneurs who have availed and successfully repaid a Tarun loan; introduced on 24 October 2024.",
+      "section_key": "pmmy"
+    },
+    {
+      "key": "mudra-ltd",
+      "prompt": "What is MUDRA Ltd?",
+      "answer": "Micro Units Development and Refinance Agency, a wholly owned subsidiary of SIDBI that refinances lenders; it does not lend directly to borrowers.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "Which fund guarantees Mudra loans?",
+      "answer": "The Credit Guarantee Fund for Micro Units, operated by the National Credit Guarantee Trustee Company.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "total",
+      "prompt": "How much has been sanctioned under PMMY since launch?",
+      "answer": "Over 60 crore loans amounting to about ₹43.3 lakh crore by September 2026.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pmegp",
+      "prompt": "What subsidy does PMEGP give?",
+      "answer": "15% to 35% of project cost depending on category and location; project ceiling ₹50 lakh in manufacturing and ₹20 lakh in services.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "'Funding the unfunded'",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Micro enterprises (small shops, repair units, tailors, food stalls, transport operators) are the largest employers outside agriculture, yet most had no formal credit because they lack collateral and accounts. **Pradhan Mantri Mudra Yojana (PMMY)**, announced in the 2015-16 Budget, labels and guarantees loans that banks and other lenders already make to this segment, sets annual targets and refinances the lenders. Its slogan is 'funding the unfunded'."
+        }
+      ]
+    },
+    {
+      "key": "pmmy",
+      "title": "PMMY design",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Loan size",
+            "Meant for"
+          ],
+          "rows": [
+            [
+              "Shishu",
+              "Up to ₹50,000",
+              "Start-up stage"
+            ],
+            [
+              "Kishor",
+              "Above ₹50,000 and up to ₹5 lakh",
+              "Units needing to stabilise or grow"
+            ],
+            [
+              "Tarun",
+              "Above ₹5 lakh and up to ₹10 lakh",
+              "Established units expanding"
+            ],
+            [
+              "Tarun Plus",
+              "Above ₹10 lakh and up to ₹20 lakh",
+              "Borrowers who have repaid a Tarun loan"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Borrower",
+              "text": "**Non-corporate, non-farm** small and micro enterprises in manufacturing, trading and services; activities allied to agriculture (poultry, dairy, beekeeping, food processing) were added in 2016-17. Crop loans and land improvement are excluded."
+            },
+            {
+              "label": "Lenders",
+              "text": "Member Lending Institutions: public and private sector banks, regional rural banks, small finance banks, cooperative banks, NBFCs and microfinance institutions."
+            },
+            {
+              "label": "Security",
+              "text": "**No collateral**; the loan is covered by the guarantee fund."
+            },
+            {
+              "label": "Interest",
+              "text": "Not fixed by the scheme; decided by the lender within RBI's rules."
+            },
+            {
+              "label": "Form",
+              "text": "Term loan or working capital; a **MUDRA Card** (RuPay) gives a working capital limit."
+            },
+            {
+              "label": "Limit doubled",
+              "text": "Budget of July 2024 raised the ceiling from ₹10 lakh to **₹20 lakh**, given effect through **Tarun Plus** from 24 October 2024."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify these loans under PMMY: (a) ₹40,000 to a vegetable vendor; (b) ₹3.5 lakh to a tailoring unit; (c) ₹8 lakh to a printing press; (d) ₹15 lakh to a bakery that has repaid an earlier ₹9 lakh Mudra loan; (e) ₹2 lakh crop loan to a farmer.",
+          "steps": [
+            "(a) Up to ₹50,000: Shishu.",
+            "(b) Between ₹50,000 and ₹5 lakh: Kishor.",
+            "(c) Between ₹5 lakh and ₹10 lakh: Tarun.",
+            "(d) Between ₹10 lakh and ₹20 lakh with a repaid Tarun loan: Tarun Plus.",
+            "(e) Crop loan: a farm activity, not eligible; it belongs under the Kisan Credit Card."
+          ],
+          "answer": "Shishu, Kishor, Tarun, Tarun Plus, and not eligible."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions behind the scheme",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "MUDRA Ltd",
+              "definition": "Micro Units Development and Refinance Agency, set up in 2015 as a subsidiary of **SIDBI** and registered as an NBFC. It **refinances** banks and microfinance institutions and develops the sector; it does not lend to the final borrower."
+            },
+            {
+              "term": "CGFMU",
+              "definition": "Credit Guarantee Fund for Micro Units, managed by the **National Credit Guarantee Trustee Company (NCGTC)**; guarantees portfolios of Mudra loans against default."
+            },
+            {
+              "term": "Mudra Mitra and Jan Samarth",
+              "definition": "Portals for applications and tracking."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MUDRA Ltd",
+            "definition": "The refinance institution under SIDBI that funds lenders."
+          },
+          "b": {
+            "term": "PMMY",
+            "definition": "The scheme under which lenders give loans up to ₹20 lakh to micro units."
+          },
+          "difference": "MUDRA is an institution; PMMY is a loan scheme delivered by banks and others.",
+          "test": "A borrower applies to a bank or MFI, never to MUDRA Ltd.",
+          "common_error": "Saying Mudra loans carry a subsidy; there is none, except the 2% Shishu interest subvention given in 2020."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmmy-cumulative",
+              "claim": "PMMY cumulative sanctions since April 2015",
+              "value": "More than 60.36 crore loans; ₹43.34 lakh crore",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "pmmy-women",
+              "claim": "PMMY loans to women entrepreneurs (June 2026)",
+              "value": "39.16 crore loan accounts; ₹17.57 lakh crore",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "About **two-thirds** of loan accounts are held by women and about half by Scheduled Caste, Scheduled Tribe and Other Backward Class borrowers. Shishu loans dominate by number, though the average loan size has been rising as Kishor's share grows. Questions asked of the scheme are how many loans create new enterprises rather than refinance existing ones, and the quality of the Shishu portfolio."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other micro-enterprise credit schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Agency",
+            "Core feature"
+          ],
+          "rows": [
+            [
+              "Credit Guarantee Fund Trust for Micro and Small Enterprises (2000)",
+              "Ministry of MSME and SIDBI",
+              "Guarantee on collateral-free loans to micro and small enterprises; ceiling raised to ₹10 crore from April 2025"
+            ],
+            [
+              "Prime Minister's Employment Generation Programme (2008)",
+              "KVIC, through banks",
+              "Margin money subsidy of 15% to 35%; project up to ₹50 lakh (manufacturing) or ₹20 lakh (services)"
+            ],
+            [
+              "PM SVANidhi (2020)",
+              "Ministry of Housing and Urban Affairs",
+              "Working capital loans to street vendors in rising tranches"
+            ],
+            [
+              "PM Vishwakarma (2023)",
+              "Ministry of MSME",
+              "Loans of ₹1 lakh and ₹2 lakh at 5% to artisans in 18 trades"
+            ],
+            [
+              "Stand-Up India (2016)",
+              "Department of Financial Services",
+              "₹10 lakh to ₹1 crore for SC, ST and women"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Udyam and Udyam Assist",
+              "text": "Free online registration of MSMEs; the Udyam Assist platform brings informal micro units into the formal definition so that their loans count as priority sector."
+            },
+            {
+              "label": "Priority sector",
+              "text": "Loans to micro enterprises have a sub-target of 7.5% of adjusted net bank credit."
+            },
+            {
+              "label": "Budget 2025-26",
+              "text": "Customised credit cards with a ₹5 lakh limit for micro enterprises registered on the Udyam portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PMMY: 8 April 2015."
+            },
+            {
+              "angle": "Upper limit of Kishor: ₹5 lakh; of Tarun Plus: ₹20 lakh."
+            },
+            {
+              "angle": "MUDRA Ltd is a subsidiary of: SIDBI (distractors: NABARD, RBI)."
+            },
+            {
+              "angle": "Guarantee fund for Mudra loans: CGFMU under NCGTC (distractor: CGTMSE)."
+            },
+            {
+              "angle": "Not eligible under PMMY: crop loans and corporate borrowers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

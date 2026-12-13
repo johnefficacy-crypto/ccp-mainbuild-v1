@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-lead-bank-scheme-district-credit",
+  "title": "Lead Bank Scheme and district credit planning",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "2fd51d77-80f5-48e6-9dd7-a56a0dbdd59c",
+    "microtopic_name": "Lead Bank Scheme and district credit planning"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Circular on Lead Bank Scheme (issued each April)",
+    "Report of the Study Group on Organisational Framework for Implementation of Social Objectives (Gadgil, 1969)",
+    "Report of the High Level Committee to Review Lead Bank Scheme (Usha Thorat, 2009)",
+    "NABARD guidelines on Potential Linked Credit Plans"
+  ],
+  "one_line": "The Lead Bank Scheme (December 1969) assigns each district to one bank that coordinates credit planning through the DCC, with the SLBC at State level; NABARD's Potential Linked Credit Plan feeds the Annual Credit Plan.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "origin",
+      "prompt": "Which two committees led to the Lead Bank Scheme?",
+      "answer": "The Gadgil Study Group (area approach) and the Nariman Committee of bankers, both 1969.",
+      "section_key": "origin"
+    },
+    {
+      "key": "when",
+      "prompt": "When was the Lead Bank Scheme introduced?",
+      "answer": "December 1969.",
+      "section_key": "origin"
+    },
+    {
+      "key": "dcc",
+      "prompt": "Who chairs the District Consultative Committee and who convenes it?",
+      "answer": "The District Collector chairs it; the Lead District Manager of the lead bank convenes it.",
+      "section_key": "forums"
+    },
+    {
+      "key": "slbc",
+      "prompt": "What is the SLBC and how often does it meet?",
+      "answer": "The State Level Bankers' Committee, the apex inter-institutional forum in a State, convened by a designated bank; it meets quarterly.",
+      "section_key": "forums"
+    },
+    {
+      "key": "plp",
+      "prompt": "Who prepares the Potential Linked Credit Plan?",
+      "answer": "NABARD's District Development Manager, for each district every year.",
+      "section_key": "planning"
+    },
+    {
+      "key": "thorat",
+      "prompt": "Which committee reviewed the Lead Bank Scheme in 2009?",
+      "answer": "The High Level Committee chaired by Usha Thorat.",
+      "section_key": "origin"
+    },
+    {
+      "key": "cd",
+      "prompt": "At what credit-deposit ratio must a district set up a special sub-committee?",
+      "answer": "Below 40%; the Special Sub-Committee of the DCC draws up a monitorable action plan.",
+      "section_key": "planning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and evolution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After social control of banks in 1968, the National Credit Council set up a study group under **D. R. Gadgil**, which in October 1969 recommended an **area approach**: banks should plan credit for defined areas, with the district as the unit. The **Nariman Committee** of bankers endorsed it and proposed that each public sector bank concentrate on certain districts as 'lead bank'. The Reserve Bank introduced the **Lead Bank Scheme in December 1969**, five months after nationalisation of 14 banks."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Development"
+          ],
+          "rows": [
+            [
+              "1969",
+              "Scheme introduced; districts allotted to lead banks"
+            ],
+            [
+              "1976-77",
+              "District Consultative Committees and State Level Bankers' Committees constituted"
+            ],
+            [
+              "1989",
+              "Service Area Approach: each rural branch assigned villages (relaxed in 2004 except for government-sponsored schemes)"
+            ],
+            [
+              "2009",
+              "Usha Thorat Committee: keep the scheme, focus on financial inclusion, bring in private banks, banking outlet in every village above 2,000 population"
+            ],
+            [
+              "2013",
+              "Scheme extended to districts in metropolitan areas"
+            ],
+            [
+              "2018",
+              "Revamp of SLBC meetings: steering sub-committee, standard data flow, focus on policy issues"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "forums",
+      "title": "The forums",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Forum",
+            "Chair",
+            "Convenor",
+            "Meets"
+          ],
+          "rows": [
+            [
+              "State",
+              "State Level Bankers' Committee (SLBC)",
+              "Chairman or Executive Director of the convenor bank; co-chaired by the Additional Chief Secretary or Development Commissioner",
+              "SLBC convenor bank",
+              "Quarterly"
+            ],
+            [
+              "District",
+              "District Consultative Committee (DCC)",
+              "District Collector",
+              "Lead District Manager",
+              "Quarterly"
+            ],
+            [
+              "District",
+              "District Level Review Committee (DLRC)",
+              "District Collector, with public representatives",
+              "Lead District Manager",
+              "Quarterly"
+            ],
+            [
+              "Block",
+              "Block Level Bankers' Committee (BLBC)",
+              "Lead District Manager",
+              "Lead bank",
+              "Quarterly"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lead District Manager",
+              "text": "Officer of the lead bank who runs the district machinery, the financial literacy effort and liaison with government."
+            },
+            {
+              "label": "Lead District Officer",
+              "text": "RBI's officer for the district; NABARD is represented by its **District Development Manager**."
+            },
+            {
+              "label": "Members",
+              "text": "All banks in the district, NABARD, RBI and line departments of the State Government."
+            },
+            {
+              "label": "Allied institutions",
+              "text": "Rural Self Employment Training Institutes run by lead banks, and Financial Literacy Centres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "planning",
+      "title": "District credit planning",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Potential Linked Credit Plan (PLP)",
+              "text": "Prepared by **NABARD** for every district: maps physical potential, infrastructure and absorptive capacity into sector-wise credit potential."
+            },
+            {
+              "label": "Annual Credit Plan (ACP)",
+              "text": "The lead bank aggregates branch credit plans, guided by the PLP, into block and district plans, approved by the DCC. District plans add up to the State ACP launched by the SLBC."
+            },
+            {
+              "label": "State Focus Paper",
+              "text": "NABARD's State-level aggregation of PLPs, presented at the State Credit Seminar."
+            },
+            {
+              "label": "Monitoring",
+              "text": "Achievement under the ACP, priority sector, government-sponsored schemes, Kisan Credit Cards, self-help group linkage and the **credit-deposit (CD) ratio**."
+            },
+            {
+              "label": "CD ratio rule",
+              "text": "Districts with a CD ratio **below 40%** need a Special Sub-Committee of the DCC; ratios between 40% and 60% are monitored by the DCC, and the State-wide ratio by the SLBC. Banks are expected to reach **60%** in rural and semi-urban branches."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Credit-deposit ratio",
+          "latex": "CD = \\frac{\\text{Total advances}}{\\text{Total deposits}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Banks in a district hold deposits of ₹8,000 crore and advances of ₹2,960 crore. What is the CD ratio, what follows, and how much more credit is needed to reach 60%?",
+          "steps": [
+            "CD ratio = 2,960 / 8,000 × 100 = 37%.",
+            "Below 40%: a Special Sub-Committee of the DCC must be formed and a monitorable action plan drawn up.",
+            "Credit needed for 60% = 0.60 × 8,000 = ₹4,800 crore; additional credit = 4,800 − 2,960 = ₹1,840 crore."
+          ],
+          "answer": "37%; the special sub-committee is triggered, and ₹1,840 crore more credit is needed to reach 60% at the same deposit level."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "Branch expansion into unbanked areas, a standing bank-government forum in every district, and a delivery channel for Jan Dhan, MUDRA, self-help group and KCC targets."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Plans driven by targets rather than potential; poor attendance of senior officials; weak data; frequent transfer of Lead District Managers; private banks' limited role."
+            },
+            {
+              "label": "Present focus",
+              "text": "Financial inclusion and digital saturation of districts, and credit for the Aspirational Districts."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Potential Linked Credit Plan",
+            "definition": "NABARD's assessment of how much credit a district can productively absorb, by sector."
+          },
+          "b": {
+            "term": "Annual Credit Plan",
+            "definition": "The lead bank's operational plan allocating credit targets to banks and branches for the year."
+          },
+          "difference": "The PLP estimates potential; the ACP commits banks to targets.",
+          "test": "NABARD prepares the first, the lead bank the second.",
+          "common_error": "Saying the District Collector convenes the DCC; the Collector chairs, the Lead District Manager convenes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year of the Lead Bank Scheme: 1969 (distractors: 1975, 1980)."
+            },
+            {
+              "angle": "Study group that proposed the area approach: Gadgil (distractors: Narasimham, Nariman)."
+            },
+            {
+              "angle": "Chair of the District Consultative Committee: District Collector."
+            },
+            {
+              "angle": "Document prepared by NABARD for district credit planning: Potential Linked Credit Plan."
+            },
+            {
+              "angle": "CD ratio below which a special sub-committee is formed: 40%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

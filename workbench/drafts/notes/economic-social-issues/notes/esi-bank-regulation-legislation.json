@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-regulation-legislation",
+  "title": "Banking legislation in India: the statute map and the 2025 amendment",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "1bd0a377-4a34-45f9-b7d1-2f39bf0f1b28",
+    "microtopic_name": "Banking regulation and legislation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Regulation Act, 1949; Reserve Bank of India Act, 1934",
+    "Banking Laws (Amendment) Act, 2025 (assent 15 April 2025)",
+    "SARFAESI Act, 2002; Recovery of Debts and Bankruptcy Act, 1993",
+    "Regional Rural Banks Act, 1976; NABARD Act, 1981"
+  ],
+  "one_line": "Indian banking rests on the RBI Act 1934 and the Banking Regulation Act 1949; the Banking Laws (Amendment) Act, 2025 allows up to four nominees and raises 'substantial interest' from ₹5 lakh to ₹2 crore.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "nominee",
+      "prompt": "How many nominees can a depositor now name?",
+      "answer": "Up to four, simultaneously or successively for deposits, and successively for lockers and articles in safe custody.",
+      "section_key": "amend"
+    },
+    {
+      "key": "substantial",
+      "prompt": "What is the new threshold of 'substantial interest' under the Banking Regulation Act?",
+      "answer": "₹2 crore or 10% of paid-up capital, whichever is less; it was ₹5 lakh since 1968.",
+      "section_key": "amend"
+    },
+    {
+      "key": "coop-tenure",
+      "prompt": "What is the maximum tenure of a director of a cooperative bank after the 2025 amendment?",
+      "answer": "Ten years, raised from eight; the chairman and whole-time directors are excluded.",
+      "section_key": "amend"
+    },
+    {
+      "key": "sarfaesi",
+      "prompt": "What are the threshold and notice period under SARFAESI?",
+      "answer": "Secured debt above ₹1 lakh classified as NPA; 60 days' notice under Section 13(2) before taking possession.",
+      "section_key": "recovery"
+    },
+    {
+      "key": "drt",
+      "prompt": "What is the minimum debt for a case before a Debts Recovery Tribunal?",
+      "answer": "₹20 lakh.",
+      "section_key": "recovery"
+    },
+    {
+      "key": "s35-6",
+      "prompt": "Under which provision does NABARD inspect cooperative banks and RRBs?",
+      "answer": "Section 35(6) of the Banking Regulation Act, 1949.",
+      "section_key": "map"
+    },
+    {
+      "key": "s56",
+      "prompt": "Which part of the Banking Regulation Act applies it to cooperative banks?",
+      "answer": "Part V (Section 56), inserted in 1966 and widened by the 2020 amendment.",
+      "section_key": "map"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How to read the statute book",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Banking is a Union subject (Entry 45, Union List), so Parliament makes the law and the Reserve Bank regulates under it. A descriptive answer should sort the statutes into four groups: laws that **create the regulator and its powers**, laws that **create particular institutions**, laws on **recovery and resolution**, and laws on **payments and information**. Section-level detail of the RBI Act, the Banking Regulation Act, the DICGC Act and the Credit Information Companies Act is in the financial-sector-acts notes; this note gives the map and the latest amendment."
+        }
+      ]
+    },
+    {
+      "key": "map",
+      "title": "The map",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Statute",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Regulator",
+              "Reserve Bank of India Act, 1934",
+              "Central bank, note issue, monetary policy, NBFC regulation"
+            ],
+            [
+              "Regulator",
+              "Banking Regulation Act, 1949",
+              "Licensing, capital, management, inspection, directions, amalgamation; Part V applies it to cooperative banks"
+            ],
+            [
+              "Institutions",
+              "State Bank of India Act, 1955",
+              "Constitutes SBI"
+            ],
+            [
+              "Institutions",
+              "Banking Companies (Acquisition and Transfer of Undertakings) Acts, 1970 and 1980",
+              "Nationalised banks"
+            ],
+            [
+              "Institutions",
+              "Regional Rural Banks Act, 1976",
+              "RRBs; capital shared 50:15:35 by Centre, State and sponsor bank"
+            ],
+            [
+              "Institutions",
+              "NABARD Act, 1981",
+              "Apex rural development bank"
+            ],
+            [
+              "Recovery",
+              "Recovery of Debts and Bankruptcy Act, 1993",
+              "Debts Recovery Tribunals and Appellate Tribunals"
+            ],
+            [
+              "Recovery",
+              "SARFAESI Act, 2002",
+              "Enforcement of security without court; asset reconstruction companies; central registry (CERSAI)"
+            ],
+            [
+              "Recovery",
+              "Insolvency and Bankruptcy Code, 2016",
+              "Time-bound corporate insolvency resolution"
+            ],
+            [
+              "Payments and information",
+              "Negotiable Instruments Act, 1881",
+              "Cheques; Section 138 on dishonour"
+            ],
+            [
+              "Payments and information",
+              "Payment and Settlement Systems Act, 2007",
+              "RBI authorises and oversees payment systems"
+            ],
+            [
+              "Payments and information",
+              "DICGC Act, 1961; Credit Information Companies (Regulation) Act, 2005",
+              "Deposit insurance of ₹5 lakh; credit bureaus"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Supervision is split for rural lenders: the Reserve Bank regulates, while **NABARD** inspects State cooperative banks, district central cooperative banks and RRBs under **Section 35(6)** of the Banking Regulation Act. The **Banking Regulation (Amendment) Act, 2020** brought management, audit, capital and reconstruction of cooperative banks under RBI's control."
+        }
+      ]
+    },
+    {
+      "key": "amend",
+      "title": "Banking Laws (Amendment) Act, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act received assent on **15 April 2025** and amends five laws: the RBI Act, the Banking Regulation Act, the SBI Act and the two bank nationalisation Acts. Provisions were brought into force in stages during 2025, with the nomination changes from 1 November 2025."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Subject",
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Nominees for deposits and lockers",
+              "One",
+              "Up to four; simultaneous (with shares) or successive for deposits; successive only for lockers"
+            ],
+            [
+              "'Substantial interest' of a director in a company",
+              "₹5 lakh or 10% of paid-up capital, whichever is less",
+              "₹2 crore or 10%, whichever is less"
+            ],
+            [
+              "Tenure of cooperative bank directors (other than chairman and whole-time directors)",
+              "8 years",
+              "10 years, aligning with the 97th Constitutional Amendment"
+            ],
+            [
+              "Director of a central cooperative bank on a State cooperative bank board",
+              "Not permitted",
+              "Permitted"
+            ],
+            [
+              "Reporting dates for statutory returns",
+              "Alternate Fridays",
+              "15th and last day of each month"
+            ],
+            [
+              "Unclaimed dividends, shares and bond money in public sector banks",
+              "Stayed with the bank",
+              "Transferred to the Investor Education and Protection Fund after seven years"
+            ],
+            [
+              "Remuneration of statutory auditors of public sector banks",
+              "Fixed by RBI in consultation with Government",
+              "Fixed by the bank"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A director of a bank holds shares worth ₹1.2 crore in a company whose paid-up capital is ₹50 crore. Does the director have a 'substantial interest' in the company (a) under the old rule and (b) under the 2025 amendment?",
+          "steps": [
+            "10% of paid-up capital = ₹5 crore.",
+            "(a) Old threshold = lower of ₹5 lakh and ₹5 crore = ₹5 lakh. ₹1.2 crore exceeds it: substantial interest exists, so the bank could not lend to the company.",
+            "(b) New threshold = lower of ₹2 crore and ₹5 crore = ₹2 crore. ₹1.2 crore is below it."
+          ],
+          "answer": "Substantial interest under the old rule, none under the new one; the bar on lending under Section 20 no longer applies on this count."
+        }
+      ]
+    },
+    {
+      "key": "recovery",
+      "title": "Recovery laws compared",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SARFAESI",
+              "text": "For **secured** creditors; debt above **₹1 lakh** and classified NPA; **60 days'** notice under Section 13(2); then possession, management or sale of the secured asset. It does not apply to **agricultural land** or where less than 20% of the debt is outstanding. The borrower's appeal lies to the Debts Recovery Tribunal under Section 17."
+            },
+            {
+              "label": "Debts Recovery Tribunals",
+              "text": "For debts of **₹20 lakh** and above; appeal to the Appellate Tribunal on deposit of part of the amount."
+            },
+            {
+              "label": "Lok Adalats",
+              "text": "For small dues, up to ₹20 lakh, by compromise."
+            },
+            {
+              "label": "Insolvency Code",
+              "text": "Minimum default of ₹1 crore for corporate debtors; resolution within 330 days including litigation."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SARFAESI route",
+            "definition": "The secured lender itself enforces the security after 60 days' notice, without a court."
+          },
+          "b": {
+            "term": "DRT route",
+            "definition": "The lender files a recovery application and the tribunal adjudicates and issues a recovery certificate."
+          },
+          "difference": "SARFAESI is self-help against security; the DRT is adjudication of the debt.",
+          "test": "Unsecured loans and agricultural land cannot go the SARFAESI way.",
+          "common_error": "Giving the DRT threshold as ₹10 lakh; it was raised to ₹20 lakh in 2018."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum nominees after the 2025 amendment: four (distractors: two, three)."
+            },
+            {
+              "angle": "New 'substantial interest' limit: ₹2 crore or 10% (distractors: ₹5 lakh, ₹1 crore, ₹5 crore)."
+            },
+            {
+              "angle": "SARFAESI notice period: 60 days; not applicable to agricultural land."
+            },
+            {
+              "angle": "NABARD's inspection power over cooperative banks and RRBs: Section 35(6), Banking Regulation Act."
+            },
+            {
+              "angle": "Returns under the amended law are reported as on: the 15th and last day of the month."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

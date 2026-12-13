@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-financial-stability-reporting",
+  "title": "Financial stability assessment: the Financial Stability Report and allied reports",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "0893cd2f-eb6e-4259-ab1b-d5e7784f3de8",
+    "microtopic_name": "Financial stability assessment and reporting"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Financial Stability Report, June 2026",
+    "Banking Regulation Act, 1949, Section 36(2); RBI Act, 1934, Sections 45ZM and 53(2)",
+    "RBI Framework for dealing with Domestic Systemically Important Banks (2014) and 2025 D-SIB list",
+    "IMF Financial System Stability Assessment for India (2025)"
+  ],
+  "one_line": "RBI publishes the Financial Stability Report every June and December for the FSDC Sub-Committee; the June 2026 issue put banks' gross NPA ratio at 1.8% and capital adequacy at 17.7% in March 2026.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fsr",
+      "prompt": "How often is the Financial Stability Report published and by whom?",
+      "answer": "Twice a year, in June and December, by RBI; it reflects the assessment of the Sub-Committee of the Financial Stability and Development Council.",
+      "section_key": "fsr"
+    },
+    {
+      "key": "gnpa",
+      "prompt": "What was the gross NPA ratio of scheduled commercial banks in March 2026?",
+      "answer": "1.8%, a multi-decade low.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "crar",
+      "prompt": "What were banks' CRAR and CET1 ratios in March 2026?",
+      "answer": "17.7% and 15.3%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "fsdc",
+      "prompt": "Who chairs the FSDC and its Sub-Committee?",
+      "answer": "The Union Finance Minister chairs the Council; the RBI Governor chairs the Sub-Committee.",
+      "section_key": "fsr"
+    },
+    {
+      "key": "tp",
+      "prompt": "Under which provision is the Report on Trend and Progress of Banking published?",
+      "answer": "Section 36(2) of the Banking Regulation Act, 1949; it is annual.",
+      "section_key": "reports"
+    },
+    {
+      "key": "dsib",
+      "prompt": "Which banks are domestic systemically important banks?",
+      "answer": "State Bank of India, HDFC Bank and ICICI Bank.",
+      "section_key": "tools"
+    },
+    {
+      "key": "stress",
+      "prompt": "What does the macro stress test in the FSR project?",
+      "answer": "The gross NPA ratio and capital ratios of banks under a baseline and adverse macroeconomic scenarios.",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What financial stability means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Financial stability is the condition in which banks, markets and payment systems keep working through shocks, so that savings are safe and credit keeps flowing. It is a wider idea than the soundness of each bank, because failures spread through interconnection (**systemic risk**). After the 2008 crisis every major jurisdiction created a body to watch the system as a whole and a regular public report. India's are the **Financial Stability and Development Council (FSDC)**, set up in December 2010, and the Reserve Bank's **Financial Stability Report (FSR)**, first issued in March 2010."
+        }
+      ]
+    },
+    {
+      "key": "fsr",
+      "title": "The Financial Stability Report",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Frequency",
+              "text": "Half-yearly: **June** and **December**."
+            },
+            {
+              "label": "Ownership",
+              "text": "Published by RBI; reflects the collective assessment of the **FSDC Sub-Committee**, chaired by the Governor, on risks to stability and the resilience of the system. The FSDC itself is chaired by the Finance Minister and includes the heads of SEBI, IRDAI, PFRDA, IFSCA and IBBI."
+            },
+            {
+              "label": "Contents",
+              "text": "Global and domestic macro-financial risks; soundness of banks, NBFCs, urban cooperative banks, mutual funds and insurers; stress tests; network (contagion) analysis; regulatory developments; and the **Systemic Risk Survey** of experts."
+            },
+            {
+              "label": "Use",
+              "text": "Signals where regulation may tighten, for example higher risk weights on unsecured consumer credit in November 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Latest readings",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gnpa-mar26",
+              "claim": "Gross NPA ratio of scheduled commercial banks, March 2026 (FSR June 2026)",
+              "value": "1.8%, a multi-decade low; baseline projection 1.9% by March 2028",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "crar-mar26",
+              "claim": "Capital ratios of scheduled commercial banks, March 2026 (FSR June 2026)",
+              "value": "CRAR 17.7%; CET1 15.3%",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "agri-gnpa",
+              "claim": "Sector with the highest gross NPA ratio, March 2026 (FSR June 2026)",
+              "value": "Agriculture, 5.1%",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The gross NPA ratio peaked at about 11.5% in March 2018 after the asset quality review. The June 2026 report flags rapid growth of gold loans, household debt, and cyber risk including threats enabled by artificial intelligence. The December 2026 issue is due at the end of the month."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Indicators and tools",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross NPA ratio",
+              "definition": "Gross non-performing advances as a percentage of gross advances."
+            },
+            {
+              "term": "Net NPA ratio",
+              "definition": "Gross NPAs less provisions, as a percentage of net advances."
+            },
+            {
+              "term": "Provision coverage ratio",
+              "definition": "Provisions held as a percentage of gross NPAs."
+            },
+            {
+              "term": "CRAR",
+              "definition": "Capital to risk-weighted assets ratio; minimum 9% in India, 11.5% with the capital conservation buffer."
+            },
+            {
+              "term": "Slippage ratio",
+              "definition": "Fresh NPAs during a period as a percentage of standard advances at its start."
+            },
+            {
+              "term": "Liquidity coverage ratio",
+              "definition": "High-quality liquid assets over net cash outflows in a 30-day stress; minimum 100%."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank has gross advances of ₹2,00,000 crore, gross NPAs of ₹5,000 crore and provisions against NPAs of ₹3,800 crore. Compute the gross NPA ratio, provision coverage ratio and net NPA ratio.",
+          "steps": [
+            "Gross NPA ratio = 5,000 / 2,00,000 = 2.5%.",
+            "Provision coverage ratio = 3,800 / 5,000 = 76%.",
+            "Net NPAs = 5,000 − 3,800 = ₹1,200 crore; net advances = 2,00,000 − 3,800 = ₹1,96,200 crore.",
+            "Net NPA ratio = 1,200 / 1,96,200 = 0.61%."
+          ],
+          "answer": "Gross NPA 2.5%, provision coverage 76%, net NPA about 0.6%."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Macro stress tests",
+              "text": "Project the gross NPA ratio and capital under baseline and adverse scenarios for growth, inflation and interest rates."
+            },
+            {
+              "label": "D-SIBs",
+              "text": "**State Bank of India, HDFC Bank and ICICI Bank** hold extra CET1 capital by bucket: 0.80%, 0.40% and 0.20% of risk-weighted assets respectively."
+            },
+            {
+              "label": "Prompt Corrective Action",
+              "text": "Restrictions on weak banks triggered by capital, net NPA and leverage thresholds."
+            },
+            {
+              "label": "External review",
+              "text": "The IMF and World Bank's Financial Sector Assessment Program; the latest India assessment was published in 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reports",
+      "title": "Allied reports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Frequency",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Financial Stability Report",
+              "Half-yearly (June, December)",
+              "FSDC Sub-Committee assessment"
+            ],
+            [
+              "Report on Trend and Progress of Banking in India",
+              "Annual (December)",
+              "Section 36(2), Banking Regulation Act, 1949"
+            ],
+            [
+              "RBI Annual Report",
+              "Annual (May)",
+              "Section 53(2), RBI Act, 1934; RBI's year is April to March"
+            ],
+            [
+              "Monetary Policy Report",
+              "Half-yearly (April, October)",
+              "Section 45ZM, RBI Act"
+            ],
+            [
+              "State Finances: A Study of Budgets",
+              "Annual",
+              "RBI study"
+            ],
+            [
+              "Global Financial Stability Report",
+              "Half-yearly",
+              "International Monetary Fund"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Financial Stability Report",
+            "definition": "Forward-looking assessment of systemic risks with stress tests, twice a year."
+          },
+          "b": {
+            "term": "Trend and Progress Report",
+            "definition": "Statutory annual review of the banking sector's performance in the previous year."
+          },
+          "difference": "The FSR looks ahead at risk; Trend and Progress records what happened.",
+          "test": "A statutory section number (36(2)) goes with Trend and Progress.",
+          "common_error": "Saying the FSR is published by the Ministry of Finance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Frequency of the FSR: half-yearly (distractors: quarterly, annual)."
+            },
+            {
+              "angle": "Chair of the FSDC Sub-Committee: RBI Governor (distractor: Finance Minister, who chairs the FSDC)."
+            },
+            {
+              "angle": "Gross NPA ratio in March 2026: 1.8%; CRAR: 17.7%."
+            },
+            {
+              "angle": "D-SIBs in India: SBI, HDFC Bank, ICICI Bank (distractor: Axis Bank)."
+            },
+            {
+              "angle": "Statutory basis of the Trend and Progress report: Section 36(2), Banking Regulation Act."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
