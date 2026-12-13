@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-scope-definition-agronomy",
+  "title": "Agronomy: definition, scope, classification of crops and basic measures",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "a25f874a-bed3-4919-b328-551a9b8ba918",
+    "microtopic_name": "Scope and definition of agronomy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reddy, T. Y. and Reddy, G. H. S., Principles of Agronomy (standard text)",
+    "ICAR Handbook of Agriculture",
+    "Land Use Statistics at a Glance, Directorate of Economics and Statistics, Ministry of Agriculture and Farmers Welfare"
+  ],
+  "one_line": "Agronomy (Greek agros, field; nomos, to manage) is the science of soil, water and crop management for field crops; crops are classed by season, use and purpose, and India's cropping intensity is about 155%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "etymology",
+      "prompt": "From which words is 'agronomy' derived?",
+      "answer": "Greek agros (field) and nomos (to manage).",
+      "section_key": "definition"
+    },
+    {
+      "key": "father-tillage",
+      "prompt": "Who is called the father of tillage?",
+      "answer": "Jethro Tull, author of Horse Hoeing Husbandry (1731) and inventor of the seed drill.",
+      "section_key": "definition"
+    },
+    {
+      "key": "seasons",
+      "prompt": "Give the three crop seasons with months.",
+      "answer": "Kharif (June-October), rabi (October-March) and zaid or summer (March-June).",
+      "section_key": "classification"
+    },
+    {
+      "key": "c4",
+      "prompt": "Name four C4 crops.",
+      "answer": "Maize, sorghum, sugarcane and pearl millet; rice, wheat and pulses are C3.",
+      "section_key": "classification"
+    },
+    {
+      "key": "ci",
+      "prompt": "How is cropping intensity calculated?",
+      "answer": "Gross cropped area ÷ net sown area × 100.",
+      "section_key": "measures"
+    },
+    {
+      "key": "hi",
+      "prompt": "What is harvest index?",
+      "answer": "Economic yield ÷ biological yield × 100.",
+      "section_key": "measures"
+    },
+    {
+      "key": "liebig",
+      "prompt": "Who gave the law of the minimum?",
+      "answer": "Justus von Liebig (1840): growth is limited by the nutrient in shortest supply.",
+      "section_key": "definition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition and landmarks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Agriculture** comes from the Latin *ager* (field) and *cultura* (cultivation). **Agronomy**, from the Greek **agros** (field) and **nomos** (to manage), is the branch of agricultural science that deals with the principles and practices of **soil, water and crop management** to obtain the highest sustained yield of field crops at least cost. It draws on soil science, plant physiology, meteorology, genetics and economics, and its unit of study is the field, not the single plant."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Name",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Pietro de Crescenzi",
+              "Father of agronomy"
+            ],
+            [
+              "Jethro Tull",
+              "Father of tillage; seed drill; Horse Hoeing Husbandry (1731)"
+            ],
+            [
+              "Justus von Liebig",
+              "Law of the minimum (1840); father of agricultural chemistry"
+            ],
+            [
+              "F. F. Blackman",
+              "Law of limiting factors (1905)"
+            ],
+            [
+              "E. A. Mitscherlich",
+              "Law of diminishing returns applied to plant nutrients"
+            ],
+            [
+              "Norman Borlaug",
+              "Father of the Green Revolution"
+            ],
+            [
+              "M. S. Swaminathan",
+              "Father of the Green Revolution in India"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scope",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crop management",
+              "text": "Choice of crop and variety, time and method of sowing, seed rate, spacing and plant population."
+            },
+            {
+              "label": "Soil management",
+              "text": "Tillage, soil fertility, manures and fertilisers. See the note on tillage systems and practices."
+            },
+            {
+              "label": "Water management",
+              "text": "Irrigation scheduling, drainage and dryland practices."
+            },
+            {
+              "label": "Weed management",
+              "text": "Cultural, mechanical and chemical control; the critical period of crop-weed competition."
+            },
+            {
+              "label": "Cropping and farming systems",
+              "text": "Rotations, intercropping and integrated farming. See the note on cropping systems and cropping patterns."
+            },
+            {
+              "label": "Why bankers need it",
+              "text": "The **scale of finance** for crop loans, unit costs and the district Potential Linked Credit Plan prepared by NABARD all rest on agronomic packages of practice: recommended seed rate, fertiliser dose, irrigation and expected yield."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "Classification of crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Classes",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Season",
+              "Kharif (June-October)",
+              "Rice, maize, sorghum, cotton, soybean, groundnut"
+            ],
+            [
+              "Season",
+              "Rabi (October-March)",
+              "Wheat, barley, gram, mustard, lentil"
+            ],
+            [
+              "Season",
+              "Zaid / summer (March-June)",
+              "Watermelon, cucumber, summer moong, fodder"
+            ],
+            [
+              "Agronomic use",
+              "Cereals, millets, pulses, oilseeds, fibre, sugar, forage crops",
+              "Wheat; pearl millet; gram; mustard; cotton; sugarcane; berseem"
+            ],
+            [
+              "Life cycle",
+              "Annual, biennial, perennial",
+              "Rice; sugar beet; sugarcane"
+            ],
+            [
+              "Photosynthetic pathway",
+              "C3, C4, CAM",
+              "C3: rice, wheat, pulses. C4: maize, sorghum, sugarcane, pearl millet. CAM: pineapple"
+            ],
+            [
+              "Day length",
+              "Short-day, long-day, day-neutral",
+              "Rice, soybean; wheat, barley; sunflower"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Catch crop",
+              "definition": "A short-duration crop grown between two main crops or after a main crop fails, to use the gap."
+            },
+            {
+              "term": "Cover crop",
+              "definition": "Grown to cover the soil and check erosion, such as cowpea."
+            },
+            {
+              "term": "Green manure crop",
+              "definition": "Grown and ploughed in to add organic matter and nitrogen: sunnhemp, dhaincha."
+            },
+            {
+              "term": "Trap crop",
+              "definition": "Planted to attract a pest away from the main crop: marigold in tomato, okra in cotton."
+            },
+            {
+              "term": "Nurse crop",
+              "definition": "Protects a slower crop in its early stage, such as mustard sown with berseem."
+            },
+            {
+              "term": "Ratoon crop",
+              "definition": "Regrowth harvested from the stubble of the previous crop, as in sugarcane."
+            },
+            {
+              "term": "Cash crop",
+              "definition": "Grown for sale, not home use: cotton, sugarcane, tobacco."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Catch crop",
+            "definition": "Quick crop that fills a time gap between main crops or replaces a failed crop."
+          },
+          "b": {
+            "term": "Trap crop",
+            "definition": "Crop sown to lure pests away from the main crop; it is not grown for its own harvest."
+          },
+          "difference": "Catch crop uses spare time; trap crop protects against pests.",
+          "test": "If the purpose is pest diversion, it is a trap crop; if it is an extra short harvest, it is a catch crop.",
+          "common_error": "Confusing either with a cash crop, which is defined by sale, not by timing or pests."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "Basic measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cropping intensity",
+              "text": "**Gross cropped area ÷ net sown area × 100**. Net sown area counts land once; gross cropped area counts it each time it is sown in the year."
+            },
+            {
+              "label": "Harvest index",
+              "text": "**Economic yield ÷ biological yield × 100**; the share of total dry matter that is the useful product."
+            },
+            {
+              "label": "Plant population",
+              "text": "Plants per hectare = **10,000 m² ÷ (row spacing × plant spacing in metres)**."
+            },
+            {
+              "label": "Seed rate",
+              "text": "Depends on spacing, test weight and germination percentage."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Maize is sown at 60 cm × 20 cm. A district has a net sown area of 4 lakh ha and a gross cropped area of 6.2 lakh ha. Find the plant population per hectare and the cropping intensity.",
+          "steps": [
+            "Area per plant = 0.60 m × 0.20 m = 0.12 m².",
+            "Plants per hectare = 10,000 ÷ 0.12 = 83,333.",
+            "Cropping intensity = 6.2 ÷ 4.0 × 100 = 155%."
+          ],
+          "answer": "83,333 plants per hectare; cropping intensity 155%, meaning 55% of the net sown area is cropped more than once."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "land-use",
+              "claim": "India: net sown area, gross cropped area and cropping intensity",
+              "value": "About 141 million ha; about 219 million ha; about 155%",
+              "as_of": "2022-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Meaning of 'nomos' in agronomy: to manage (distractors: field, soil, crop)."
+            },
+            {
+              "angle": "Father of tillage: Jethro Tull (distractors: Liebig, Borlaug, de Crescenzi)."
+            },
+            {
+              "angle": "Which is a C4 crop: rice, wheat, maize, gram. Answer: maize."
+            },
+            {
+              "angle": "Formula of cropping intensity: gross cropped area ÷ net sown area × 100 (distractor: the inverse)."
+            },
+            {
+              "angle": "Marigold grown around tomato is a: trap crop (distractors: catch crop, cover crop, nurse crop)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

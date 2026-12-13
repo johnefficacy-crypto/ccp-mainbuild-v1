@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-farm-power-rural-electrification",
+  "title": "Farm power sources and rural electrification: kW/ha, DDUGJY, Saubhagya, RDSS",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "69b1932f-2a22-418a-a1c0-eb371101df0d",
+    "microtopic_name": "Farm power and rural electrification"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standing Committee on Agriculture, Report on Farm Mechanisation for Small and Marginal Farmers (2023)",
+    "Ministry of Power: DDUGJY, Saubhagya and Revamped Distribution Sector Scheme guidelines",
+    "ICAR Handbook of Agricultural Engineering"
+  ],
+  "one_line": "Farm power availability is about 2.5 kW/ha against a 4 kW/ha target for 2030; every census village was electrified by 28 April 2018 and household connections followed under Saubhagya.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "kw-ha",
+      "prompt": "What is India's farm power availability and the target?",
+      "answer": "About 2.5 kW per hectare; the target is 4 kW per hectare by 2030.",
+      "section_key": "availability"
+    },
+    {
+      "key": "hp",
+      "prompt": "How many watts make one horsepower?",
+      "answer": "746 watts (0.746 kW).",
+      "section_key": "sources"
+    },
+    {
+      "key": "pto",
+      "prompt": "What are the standard tractor PTO speeds?",
+      "answer": "540 rpm and 1,000 rpm.",
+      "section_key": "sources"
+    },
+    {
+      "key": "village-def",
+      "prompt": "When is a village counted as electrified?",
+      "answer": "Basic infrastructure in the inhabited locality and Dalit basti, electricity in public places, and at least 10% of households electrified (definition effective 2004-05).",
+      "section_key": "electrification"
+    },
+    {
+      "key": "all-villages",
+      "prompt": "When were all census villages electrified, and which was the last?",
+      "answer": "On 28 April 2018; Leisang in Manipur.",
+      "section_key": "electrification"
+    },
+    {
+      "key": "saubhagya",
+      "prompt": "What did Saubhagya target and when was it launched?",
+      "answer": "Electricity connections to all remaining un-electrified households; launched 25 September 2017.",
+      "section_key": "electrification"
+    },
+    {
+      "key": "rec",
+      "prompt": "When was REC set up and what is it now?",
+      "answer": "In 1969 as the Rural Electrification Corporation; now REC Limited, a Maharatna under the Ministry of Power and a subsidiary of Power Finance Corporation.",
+      "section_key": "electrification"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Power as an input",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Farm power** is the power available for field operations, irrigation, threshing and transport. Yield and cropping intensity rise with power available per hectare, which is why it is tracked as a single indicator, **kW/ha**. Electricity matters twice: it runs irrigation pumps, and reliable rural supply supports cold storage, processing and non-farm work. See the note on farm implements and mechanisation for machines and subsidy schemes, and the note on solar energy schemes in agriculture for PM-KUSUM."
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Sources of farm power",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Typical output",
+            "Use and remark"
+          ],
+          "rows": [
+            [
+              "Human",
+              "About 0.1 hp per adult",
+              "Sowing, weeding, harvesting; costliest per unit of work"
+            ],
+            [
+              "Draught animal",
+              "About 0.5 hp per bullock; 1 hp per pair",
+              "Tillage and transport on small farms; declining"
+            ],
+            [
+              "Power tiller",
+              "8-12 hp, walk-behind two-wheel tractor",
+              "Small and wet-land (paddy) holdings, hills"
+            ],
+            [
+              "Tractor",
+              "Mostly 30-50 hp in India",
+              "Tillage, haulage, and stationary work through the PTO"
+            ],
+            [
+              "Diesel engine",
+              "5-10 hp typical",
+              "Pump sets, threshers"
+            ],
+            [
+              "Electric motor",
+              "3-10 hp typical",
+              "Pump sets, threshers, chaff cutters; cheapest to run"
+            ],
+            [
+              "Renewable",
+              "Solar pumps, biogas, biomass gasifiers",
+              "Growing through PM-KUSUM"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Horsepower",
+              "definition": "**1 hp = 746 W**. A tractor's size is quoted in engine hp."
+            },
+            {
+              "term": "Indicated and brake horsepower",
+              "definition": "**IHP** is power developed inside the cylinder; **BHP** is power at the crankshaft. Mechanical efficiency = BHP ÷ IHP."
+            },
+            {
+              "term": "Drawbar horsepower",
+              "definition": "Power available at the drawbar for pulling implements; lower than PTO power because of transmission and wheel-slip losses."
+            },
+            {
+              "term": "Power take-off (PTO)",
+              "definition": "Splined shaft at the rear of the tractor that drives implements such as rotavators and threshers; standard speeds **540** and **1,000 rpm**."
+            },
+            {
+              "term": "Four-stroke cycle",
+              "definition": "Suction, compression, power, exhaust: one power stroke in two crankshaft revolutions. Diesel engines ignite by compression and have higher compression ratios than petrol engines."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A pump must lift 10 litres per second against a total head of 20 m. Pump efficiency is 60%. What motor is needed?",
+          "steps": [
+            "Water power = 9.81 × discharge (m³/s) × head (m) = 9.81 × 0.010 × 20 = 1.96 kW.",
+            "Shaft power = 1.96 ÷ 0.60 = 3.27 kW.",
+            "In horsepower: 3.27 ÷ 0.746 = 4.4 hp.",
+            "Choose the next standard motor size."
+          ],
+          "answer": "A 5 hp (3.7 kW) motor."
+        }
+      ]
+    },
+    {
+      "key": "availability",
+      "title": "How much power Indian farms have",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At independence nearly all farm power came from people and animals. Tractors, diesel engines and electric motors now supply the bulk, and animate power has shrunk to a small residual share. Availability is uneven: Punjab has around **6 kW/ha** while some north-eastern States are below **1 kW/ha**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "farm-power",
+              "claim": "Average farm power availability, India",
+              "value": "About 2.5 kW/ha; target 4 kW/ha by 2030",
+              "as_of": "2022-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare / Standing Committee on Agriculture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electrification",
+      "title": "Rural electrification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Programme or event",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1969",
+              "Rural Electrification Corporation set up",
+              "Finances rural power; now REC Limited"
+            ],
+            [
+              "2005",
+              "Rajiv Gandhi Grameen Vidyutikaran Yojana",
+              "Village electrification and free connections to below-poverty-line households"
+            ],
+            [
+              "2014",
+              "Deendayal Upadhyaya Gram Jyoti Yojana (DDUGJY)",
+              "Launched December 2014; separation of agricultural and non-agricultural feeders, strengthening of rural distribution; subsumed the 2005 scheme; REC nodal agency"
+            ],
+            [
+              "2017",
+              "Saubhagya (Pradhan Mantri Sahaj Bijli Har Ghar Yojana)",
+              "Launched 25 September 2017; last-mile household connections"
+            ],
+            [
+              "2018",
+              "All inhabited census villages electrified",
+              "28 April 2018; Leisang, Manipur"
+            ],
+            [
+              "2021",
+              "Revamped Distribution Sector Scheme (RDSS)",
+              "Outlay ₹3,03,758 crore, 2021-22 to 2025-26; smart metering and loss reduction; includes agricultural feeder segregation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why feeder separation matters",
+              "text": "A separate agricultural feeder lets the utility give farms rostered three-phase supply for pumps while villages get round-the-clock single-phase supply; it also allows the feeder to be solarised."
+            },
+            {
+              "label": "Farm tariff",
+              "text": "Most States supply power to agriculture free or at subsidised flat rates, which encourages groundwater over-extraction and strains distribution companies."
+            },
+            {
+              "label": "NABARD's role",
+              "text": "NABARD does not run electrification schemes. It lends to State entities for rural infrastructure, including power transmission and renewable energy projects, under the **NABARD Infrastructure Development Assistance (NIDA)** window, and refinances bank loans for pump sets and solar pumps."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "saubhagya-hh",
+              "claim": "Households electrified under Saubhagya (including DDUGJY additional households) to scheme closure",
+              "value": "About 2.86 crore",
+              "as_of": "2022-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Power"
+            },
+            {
+              "key": "rdss-outlay",
+              "claim": "RDSS outlay and period",
+              "value": "₹3,03,758 crore; 2021-22 to 2025-26",
+              "as_of": "2021-07-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Power"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DDUGJY",
+            "definition": "2014 scheme for rural distribution infrastructure: feeder separation, lines, transformers and village electrification."
+          },
+          "b": {
+            "term": "Saubhagya",
+            "definition": "2017 scheme giving last-mile electricity connections to every un-electrified household, rural and urban poor."
+          },
+          "difference": "DDUGJY builds village-level infrastructure; Saubhagya connects individual households.",
+          "test": "'Feeder separation' means DDUGJY; 'har ghar' or household connection means Saubhagya.",
+          "common_error": "Treating an 'electrified village' as one where every house has power; the definition needs only 10% of households."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Farm power target for 2030: 4 kW/ha (distractors: 2.5, 3, 5 kW/ha)."
+            },
+            {
+              "angle": "Minimum households for a village to count as electrified: 10% (distractors: 25%, 50%, 100%)."
+            },
+            {
+              "angle": "Date all villages were electrified: 28 April 2018; last village Leisang, Manipur."
+            },
+            {
+              "angle": "Standard PTO speed: 540 rpm (distractors: 450, 746, 1,440 rpm)."
+            },
+            {
+              "angle": "Scheme for feeder separation: DDUGJY (distractors: Saubhagya, UDAY, PM-KUSUM)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

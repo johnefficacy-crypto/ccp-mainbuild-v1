@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-tillage-systems-practices",
+  "title": "Tillage: primary, secondary, zero and conservation tillage",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "a7723c1a-4bd3-4660-a04f-48f45f7c48c6",
+    "microtopic_name": "Tillage systems and practices"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reddy, T. Y. and Reddy, G. H. S., Principles of Agronomy (chapter on tillage)",
+    "FAO, Conservation Agriculture: three principles",
+    "Crop Residue Management scheme guidelines, Department of Agriculture and Farmers Welfare"
+  ],
+  "one_line": "Tillage is mechanical manipulation of soil for good tilth; conservation tillage keeps at least 30% of the surface under residue, and zero tillage sows directly into untilled, stubble-covered soil.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Define tillage and tilth.",
+      "answer": "Tillage is the mechanical manipulation of soil with tools and implements; tilth is the physical condition of soil that results from it.",
+      "section_key": "context"
+    },
+    {
+      "key": "primary",
+      "prompt": "What is primary tillage and which implements do it?",
+      "answer": "The first opening and loosening of soil after harvest, by mould board, disc or country plough.",
+      "section_key": "types"
+    },
+    {
+      "key": "puddling",
+      "prompt": "What is puddling and why is it done?",
+      "answer": "Tillage in standing water for transplanted rice; it destroys structure to cut percolation losses and eases transplanting.",
+      "section_key": "types"
+    },
+    {
+      "key": "cons-30",
+      "prompt": "What residue cover defines conservation tillage?",
+      "answer": "At least 30% of the soil surface covered by crop residue after planting.",
+      "section_key": "modern"
+    },
+    {
+      "key": "ca-three",
+      "prompt": "State the three principles of conservation agriculture.",
+      "answer": "Minimum soil disturbance, permanent soil cover and crop diversification (rotation).",
+      "section_key": "modern"
+    },
+    {
+      "key": "furrow-slice",
+      "prompt": "What is the weight of a hectare furrow slice?",
+      "answer": "About 2 million kg (2,000 tonnes) for 15 cm depth at bulk density 1.33 g/cm³.",
+      "section_key": "apply"
+    },
+    {
+      "key": "hardpan",
+      "prompt": "What breaks a hard pan below the plough layer?",
+      "answer": "Subsoiling or chiselling, without inverting the soil.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Definition and objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Tillage** is the mechanical manipulation of soil with tools and implements to create conditions favourable for seed germination and crop growth. **Tilth** is the resulting physical condition of the soil: good tilth is mellow, friable and crumbly, with a balance of large and small pores. **Jethro Tull** is called the father of tillage. Objectives: prepare a seed-bed, control weeds, improve infiltration and aeration, incorporate manure and residues, and expose soil-borne pests. Soil is tilled best when friable, at roughly **60% of field capacity**; tilling wet clay compacts it, and tilling dry soil produces clods. See the note on farm implements and mechanisation for the implements named here."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Conventional tillage operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "When and what",
+            "Implements"
+          ],
+          "rows": [
+            [
+              "Primary tillage",
+              "First operation after harvest; opens and loosens compact soil, inverts it with some ploughs",
+              "Mould board plough, disc plough, country plough, chisel plough"
+            ],
+            [
+              "Secondary tillage",
+              "Lighter, finer operations that break clods, level and firm the seed-bed",
+              "Harrows, cultivator, rotavator, planker"
+            ],
+            [
+              "Inter-tillage (after-cultivation)",
+              "Operations in the standing crop: hoeing, weeding, earthing up",
+              "Hoes, weeders, ridger"
+            ],
+            [
+              "Summer (off-season) ploughing",
+              "Deep ploughing in the hot months to expose pests and weeds and take in early rain",
+              "Mould board or disc plough"
+            ],
+            [
+              "Subsoiling and chiselling",
+              "Breaking a hard pan below the plough layer without inversion",
+              "Subsoiler, chisel plough"
+            ],
+            [
+              "Puddling",
+              "Wet tillage in standing water for transplanted rice",
+              "Puddler, rotavator, cage wheels"
+            ],
+            [
+              "Blind tillage",
+              "Light tillage after sowing, before or just after emergence, to kill weed seedlings without harming the crop",
+              "Light harrow"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Depth",
+              "text": "Shallow ploughing is about 5-6 cm, medium 15-20 cm and deep 25-30 cm; deep ploughing suits deep-rooted crops and dryland moisture storage."
+            },
+            {
+              "label": "Plough sole",
+              "text": "Ploughing at the same depth every year compacts the layer just below, forming a **hard pan** that blocks roots and water."
+            },
+            {
+              "label": "Puddling trade-off",
+              "text": "It saves water for rice and controls weeds, but the destroyed structure delays and weakens the following wheat crop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "modern",
+      "title": "Minimum, zero and conservation tillage",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Minimum tillage",
+              "definition": "Tillage reduced to the least needed for a seed-bed and stand, for example row-zone tillage or plough-plant, to save time, fuel and soil structure."
+            },
+            {
+              "term": "Zero tillage (no-till)",
+              "definition": "Seed is drilled into untilled soil through the previous crop's stubble; weeds are controlled by herbicides. Widely used for **wheat after rice** in the Indo-Gangetic plains with a zero-till drill or Happy Seeder."
+            },
+            {
+              "term": "Stubble mulch tillage",
+              "definition": "Soil is stirred below the surface with sweeps or blades so that residue stays on top as a mulch against erosion."
+            },
+            {
+              "term": "Conservation tillage",
+              "definition": "Any system leaving **at least 30%** of the soil surface covered with residue after planting."
+            },
+            {
+              "term": "Conservation agriculture",
+              "definition": "FAO's three principles: **minimum mechanical soil disturbance, permanent soil organic cover, and species diversification**."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gains from zero-till wheat",
+              "text": "Sowing advanced by about a week, lower fuel and labour cost, less water in the first irrigation, and no need to burn paddy straw."
+            },
+            {
+              "label": "Limits",
+              "text": "Heavier reliance on herbicides, shifts in weed flora, and the need for special drills."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minimum tillage",
+            "definition": "Reduced number of tillage operations; some soil is still tilled, usually in the seed row."
+          },
+          "b": {
+            "term": "Zero tillage",
+            "definition": "No tillage before sowing; soil disturbed only by the drill's narrow furrow opener."
+          },
+          "difference": "Minimum tillage reduces ploughing; zero tillage removes it and depends on herbicides.",
+          "test": "If the seed is drilled straight into stubble with no prior operation, it is zero tillage.",
+          "common_error": "Treating zero tillage and conservation agriculture as the same; the latter also needs residue cover and rotation."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Furrow-slice calculation",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Find the weight of soil in the plough layer of one hectare, 15 cm deep, with a bulk density of 1.33 g/cm³.",
+          "steps": [
+            "Area of one hectare = 10,000 m².",
+            "Volume = 10,000 m² × 0.15 m = 1,500 m³.",
+            "Bulk density 1.33 g/cm³ = 1.33 tonnes per m³.",
+            "Weight = 1,500 × 1.33 = 1,995 tonnes."
+          ],
+          "answer": "About 2,000 tonnes, or 2 million kg: the 'hectare furrow slice' used to convert soil-test values in ppm to kg/ha (ppm × 2)."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy link and NABARD's role",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Burning of paddy straw in Punjab, Haryana and western Uttar Pradesh is a tillage problem: the short gap before wheat sowing leaves little time to clear residue. The central **Crop Residue Management** scheme (since **2018-19**) subsidises Happy Seeders, Super Seeders, mulchers and balers at **50%** for individual farmers and **80%** for custom hiring centres, so that wheat can be sown without tillage or burning. Laser land levelling and direct seeded rice are promoted alongside. **NABARD's role** is indirect: banks finance these machines and custom hiring centres as agricultural term loans eligible for NABARD refinance, and NABARD's climate and watershed projects promote conservation tillage practices on project farms."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "crm-subsidy",
+              "claim": "Crop Residue Management scheme: subsidy on machinery",
+              "value": "50% for individual farmers; 80% for custom hiring centres and co-operatives",
+              "as_of": "2018-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does zero tillage mean no weed control?",
+              "a": "No. Weeds that tillage would have buried are instead controlled with a pre-plant non-selective herbicide and post-emergence herbicides, with residue mulch suppressing later flushes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum residue cover for conservation tillage: 30% (distractors: 10%, 50%, 75%)."
+            },
+            {
+              "angle": "Tillage operation specific to transplanted rice: puddling (distractors: subsoiling, blind tillage, ridging)."
+            },
+            {
+              "angle": "Implement used to break a hard pan: subsoiler or chisel plough (distractors: harrow, rotavator, planker)."
+            },
+            {
+              "angle": "Not a principle of conservation agriculture: deep summer ploughing (the three are minimum disturbance, soil cover, diversification)."
+            },
+            {
+              "angle": "Weight of a hectare furrow slice: about 2 million kg (distractors: 1 million, 2.5 million, 4 million kg)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
