@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-cheque-truncation-system",
+  "title": "Cheque Truncation System",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "1b09d755-6303-4c32-84b6-caae5d7f5b94",
+    "microtopic_name": "Cheque Truncation System"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881: Section 6 and Section 131 (as amended in 2002)",
+    "RBI circular on Positive Pay System for CTS, 25 September 2020",
+    "RBI circular, Introduction of Continuous Clearing and Settlement on Realisation in CTS, 13 August 2025",
+    "RBI / NPCI Procedural Guidelines for the Cheque Truncation System; CTS-2010 standards"
+  ],
+  "one_line": "Under CTS the physical cheque stops at the presenting bank and only its image and MICR data travel to the drawee bank; since 4 October 2025 cheques clear continuously through the day.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "truncate",
+      "prompt": "What does truncation of a cheque mean?",
+      "answer": "Stopping the physical movement of the cheque at the presenting bank and sending its electronic image and data instead.",
+      "section_key": "what"
+    },
+    {
+      "key": "first",
+      "prompt": "Where and when did CTS start?",
+      "answer": "New Delhi, February 2008; then Chennai (2011) and Mumbai (2013).",
+      "section_key": "what"
+    },
+    {
+      "key": "pps",
+      "prompt": "From what amount does the Positive Pay System apply?",
+      "answer": "Cheques of ₹50,000 and above; banks may make it mandatory for ₹5 lakh and above.",
+      "section_key": "safe"
+    },
+    {
+      "key": "pps-date",
+      "prompt": "When did the Positive Pay System start?",
+      "answer": "1 January 2021.",
+      "section_key": "safe"
+    },
+    {
+      "key": "continuous",
+      "prompt": "What changed on 4 October 2025?",
+      "answer": "Batch clearing gave way to continuous clearing: cheques are scanned and sent through the day and settled as the drawee bank confirms them.",
+      "section_key": "continuous"
+    },
+    {
+      "key": "keep",
+      "prompt": "For how long must the presenting bank keep the physical cheque?",
+      "answer": "10 years.",
+      "section_key": "what"
+    },
+    {
+      "key": "micr",
+      "prompt": "How many digits does the MICR code have?",
+      "answer": "Nine: three each for city, bank and branch.",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What CTS is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In paper clearing, every cheque travelled from the bank where it was deposited to the bank on which it was drawn. **Cheque truncation** stops that journey. The **presenting bank** scans the cheque and sends the **image and MICR data** electronically through the clearing house to the **drawee bank**, which pays or returns it on the image. The **Negotiable Instruments (Amendment and Miscellaneous Provisions) Act, 2002** made this lawful by adding 'a cheque in the electronic form' and 'a truncated cheque' to **Section 6** of the Negotiable Instruments Act."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roll-out",
+              "text": "New Delhi in **February 2008**, Chennai in 2011 and Mumbai in 2013. Three grids then absorbed other clearing houses, and by **September 2021** every bank branch in the country was under image-based clearing."
+            },
+            {
+              "label": "Operator",
+              "text": "The **National Payments Corporation of India** runs the clearing house under RBI's oversight."
+            },
+            {
+              "label": "CTS-2010 standard",
+              "text": "Cheque leaves must carry set security features: a 'CTS-INDIA' watermark, a VOID pantograph, the bank's logo in ultraviolet ink and standard field positions. No alterations are allowed except in the date."
+            },
+            {
+              "label": "MICR line",
+              "text": "Cheque number (6 digits), **MICR code (9 digits: city 3, bank 3, branch 3)**, account identifier (6 digits) and transaction code (2 digits)."
+            },
+            {
+              "label": "Custody",
+              "text": "The presenting bank preserves the physical cheque for **10 years** and must produce it if required."
+            },
+            {
+              "label": "Validity",
+              "text": "A cheque is valid for **three months** from its date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "safe",
+      "title": "Positive Pay System",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Image clearing made it harder to detect physical tampering, so RBI introduced the **Positive Pay System (PPS)** from **1 January 2021**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How",
+              "text": "The issuer of a high-value cheque gives the bank its key details: date, payee's name, amount and cheque number, by SMS, app, internet banking or ATM."
+            },
+            {
+              "label": "Check",
+              "text": "When the cheque is presented, CTS matches the image data with these details. A mismatch is flagged to both banks."
+            },
+            {
+              "label": "Threshold",
+              "text": "Available for cheques of **₹50,000 and above**. It is optional for the customer, but banks may make it **mandatory for ₹5 lakh and above**."
+            },
+            {
+              "label": "Disputes",
+              "text": "Only cheques registered in PPS are accepted under the dispute resolution mechanism at the CTS grids."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pps-threshold",
+              "claim": "Positive Pay System threshold",
+              "value": "Cheques of ₹50,000 and above; banks may mandate it from ₹5 lakh",
+              "as_of": "2021-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "continuous",
+      "title": "Continuous clearing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until October 2025 CTS worked in batches, and the customer usually got credit on the next working day (T+1) or later. RBI's circular of **13 August 2025** moved CTS to **continuous clearing with settlement on realisation**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Phase 1, from 4 October 2025",
+            "Phase 2"
+          ],
+          "rows": [
+            [
+              "Presentation",
+              "One session, 10:00 am to 4:00 pm; cheques scanned and sent continuously",
+              "Same"
+            ],
+            [
+              "Drawee bank's confirmation",
+              "Positive or negative confirmation by 7:00 pm on the same day",
+              "Within three hours of receiving the image"
+            ],
+            [
+              "If no confirmation",
+              "Cheque treated as approved and included in settlement",
+              "Treated as approved at the end of three hours"
+            ],
+            [
+              "Settlement",
+              "Hourly, from 11:00 am, for cheques confirmed so far",
+              "Hourly"
+            ],
+            [
+              "Credit to customer",
+              "Within one hour of settlement",
+              "Within one hour of settlement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Phase 2 was scheduled for **3 January 2026**; RBI deferred it to give banks more time. The aim is realisation of a cheque within hours on the day of deposit."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cts-phase2",
+              "claim": "Phase 2 of continuous cheque clearing (three-hour confirmation)",
+              "value": "Deferred from 3 January 2026; revised date to be notified",
+              "as_of": "2025-12-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "cts-phase1",
+              "claim": "Phase 1 of continuous cheque clearing",
+              "value": "In force from 4 October 2025: confirmation by 7:00 pm, same-day settlement",
+              "as_of": "2025-10-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Under Phase 1, a customer deposits a ₹7 lakh cheque at 10:40 am. The presenting bank scans and sends it at 11:05 am. The drawee bank confirms it at 1:20 pm. When is the customer credited? What if the drawee bank does nothing all day?",
+          "steps": [
+            "The cheque is for ₹5 lakh or more, so the drawee bank may insist on Positive Pay details; assume the drawer registered them and they match.",
+            "Confirmation at 1:20 pm falls in the settlement cycle at 2:00 pm.",
+            "The presenting bank must release the funds within one hour of settlement, so the customer is credited by 3:00 pm the same day.",
+            "If the drawee bank sends no confirmation by 7:00 pm, the cheque is deemed approved and settled at the end of the day; credit follows within an hour of that settlement.",
+            "Under batch clearing the same cheque would normally have been credited on the next working day."
+          ],
+          "answer": "Credited by about 3:00 pm the same day; by deemed approval after 7:00 pm if the drawee bank is silent."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "CTS versus MICR clearing",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MICR clearing",
+            "definition": "Physical cheques moved to the clearing house and were sorted by magnetic ink code readers."
+          },
+          "b": {
+            "term": "CTS",
+            "definition": "The cheque stays with the presenting bank; its image and data move electronically."
+          },
+          "difference": "MICR mechanised sorting of paper; CTS removed the paper movement.",
+          "test": "'Image-based' or 'truncation' means CTS.",
+          "common_error": "Saying the drawee bank keeps the physical cheque under CTS. The presenting bank keeps it."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does truncation change the legal position of the parties?",
+              "a": "No. The drawee bank is entitled to demand the physical cheque if it suspects fraud or alteration, and the electronic image is evidence of the instrument."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In CTS the physical cheque is retained by: the presenting bank."
+            },
+            {
+              "angle": "Positive Pay System applies to cheques of: ₹50,000 and above."
+            },
+            {
+              "angle": "Date continuous clearing began: 4 October 2025."
+            },
+            {
+              "angle": "Number of digits in the MICR code: nine."
+            },
+            {
+              "angle": "First CTS centre: New Delhi (2008)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

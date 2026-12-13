@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-npci-systems-upi-imps-neft-rtgs",
+  "title": "Retail and large-value payment systems: UPI, IMPS, NEFT and RTGS",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "390cb8c4-537c-469c-b3d1-14d9194d8cea",
+    "microtopic_name": "NPCI systems — UPI, IMPS, NEFT, RTGS"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007",
+    "RBI circulars on 24x7 NEFT (16 December 2019) and 24x7 RTGS (14 December 2020)",
+    "NPCI product circulars on UPI and IMPS transaction limits",
+    "RBI Annual Report 2024-25, chapter on payment and settlement systems"
+  ],
+  "one_line": "NPCI runs UPI and IMPS; RBI itself runs NEFT and RTGS. RTGS settles each transfer of ₹2 lakh or more at once, NEFT settles in half-hourly batches, and all four work round the clock.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "npci",
+      "prompt": "What is NPCI?",
+      "answer": "National Payments Corporation of India: a not-for-profit company set up in December 2008 by RBI and the Indian Banks' Association to run retail payment systems.",
+      "section_key": "who"
+    },
+    {
+      "key": "who-runs",
+      "prompt": "Who operates NEFT and RTGS?",
+      "answer": "The Reserve Bank of India, not NPCI.",
+      "section_key": "who"
+    },
+    {
+      "key": "rtgs-min",
+      "prompt": "What is the minimum amount for RTGS?",
+      "answer": "₹2 lakh; there is no upper limit.",
+      "section_key": "compare"
+    },
+    {
+      "key": "neft",
+      "prompt": "How does NEFT settle?",
+      "answer": "In half-hourly batches, 48 a day, on a deferred net basis; no minimum or maximum amount.",
+      "section_key": "compare"
+    },
+    {
+      "key": "imps-limit",
+      "prompt": "What is the per-transaction limit in IMPS?",
+      "answer": "₹5 lakh, raised from ₹2 lakh in 2021.",
+      "section_key": "compare"
+    },
+    {
+      "key": "upi-limit",
+      "prompt": "What is the general per-transaction limit in UPI?",
+      "answer": "₹1 lakh, with higher limits for specified categories such as tax payments, hospitals, education and IPO applications.",
+      "section_key": "compare"
+    },
+    {
+      "key": "dates",
+      "prompt": "When did NEFT and RTGS become available 24x7?",
+      "answer": "NEFT on 16 December 2019; RTGS on 14 December 2020.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Who runs what",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's payment systems are authorised and regulated by RBI under the **Payment and Settlement Systems Act, 2007**. Two operators matter most. **RBI** itself runs the systems that settle in central bank money: **RTGS** and **NEFT**. The **National Payments Corporation of India (NPCI)**, incorporated in **December 2008** as a not-for-profit company promoted by RBI and the Indian Banks' Association and owned by banks, runs the retail systems. A common error is to credit NPCI with NEFT and RTGS."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Operator",
+            "Systems"
+          ],
+          "rows": [
+            [
+              "Reserve Bank of India",
+              "RTGS (2004), NEFT (2005), the e-Kuber core banking system"
+            ],
+            [
+              "NPCI",
+              "UPI, IMPS, RuPay, NACH, Aadhaar-enabled Payment System, National Electronic Toll Collection (FASTag), Cheque Truncation System, *99# USSD"
+            ],
+            [
+              "NPCI subsidiaries",
+              "NPCI International Payments (overseas acceptance), NPCI Bharat BillPay (Bharat Connect bill payments), NPCI BHIM Services (BHIM app)"
+            ],
+            [
+              "CCIL",
+              "Settlement of government securities, forex and money market trades"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The four systems compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "UPI",
+            "IMPS",
+            "NEFT",
+            "RTGS"
+          ],
+          "rows": [
+            [
+              "Operator",
+              "NPCI",
+              "NPCI",
+              "RBI",
+              "RBI"
+            ],
+            [
+              "Launched",
+              "11 April 2016",
+              "22 November 2010",
+              "November 2005",
+              "26 March 2004"
+            ],
+            [
+              "Settlement to customer",
+              "Instant",
+              "Instant",
+              "Half-hourly batches (48 a day)",
+              "Real time, transaction by transaction"
+            ],
+            [
+              "Inter-bank settlement",
+              "Deferred net, several cycles a day",
+              "Deferred net",
+              "Deferred net, each batch",
+              "Gross, in RBI's books"
+            ],
+            [
+              "Minimum amount",
+              "None",
+              "None",
+              "None",
+              "₹2 lakh"
+            ],
+            [
+              "Maximum amount",
+              "₹1 lakh generally; higher for specified categories",
+              "₹5 lakh",
+              "None",
+              "None"
+            ],
+            [
+              "Availability",
+              "24x7",
+              "24x7",
+              "24x7 since 16 December 2019",
+              "24x7 since 14 December 2020"
+            ],
+            [
+              "Identifier",
+              "Virtual payment address or QR code",
+              "Account and IFSC, or mobile number and MMID",
+              "Account and IFSC",
+              "Account and IFSC"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Charges",
+              "text": "RBI levies no processing charge on banks for NEFT and RTGS since July 2019. Online NEFT from savings accounts is free; UPI person-to-person payments are free to users."
+            },
+            {
+              "label": "RTGS",
+              "text": "'Real time' means no waiting; 'gross' means each transaction settles individually without netting. It is the systemically important large-value system."
+            },
+            {
+              "label": "Name check",
+              "text": "A beneficiary name look-up before sending money, long available in UPI and IMPS, was extended to NEFT and RTGS in 2025."
+            },
+            {
+              "label": "Non-bank access",
+              "text": "Authorised non-bank payment system providers can be direct members of RTGS and NEFT."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imps-limit",
+              "claim": "IMPS per-transaction limit",
+              "value": "₹5 lakh",
+              "as_of": "2021-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "NPCI; Reserve Bank of India"
+            },
+            {
+              "key": "rtgs-min",
+              "claim": "Minimum amount for an RTGS transfer",
+              "value": "₹2 lakh",
+              "as_of": "2004-03-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "upi",
+      "title": "UPI in more detail",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Design",
+              "text": "A single mobile interface to any bank account, built on IMPS rails. Banks are payment service providers; apps such as PhonePe and Google Pay are **third-party application providers**."
+            },
+            {
+              "label": "Limits",
+              "text": "**₹1 lakh** per transaction in general. **₹5 lakh** for tax payments, hospitals, educational institutions, IPO applications and RBI Retail Direct. From September 2025 higher limits apply to verified merchants in categories such as capital markets and insurance."
+            },
+            {
+              "label": "UPI Lite",
+              "text": "An on-device wallet for small payments without a PIN: up to ₹1,000 a transaction within a ₹5,000 wallet."
+            },
+            {
+              "label": "Other features",
+              "text": "UPI AutoPay for recurring mandates, credit lines and RuPay credit cards on UPI, UPI 123PAY for feature phones, and Circle for delegated payments."
+            },
+            {
+              "label": "Market share cap",
+              "text": "NPCI's 30% cap on any one third-party app's share of volume has been deferred to the end of December 2026."
+            },
+            {
+              "label": "Scale",
+              "text": "UPI handles the great majority of India's retail digital payment volume."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "upi-volume",
+              "claim": "UPI transactions in 2024-25",
+              "value": "About 186 billion transactions worth about ₹261 lakh crore",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NPCI; Reserve Bank of India"
+            },
+            {
+              "key": "upi-cap",
+              "claim": "Deadline for the 30% volume cap on third-party UPI apps",
+              "value": "31 December 2026",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "NPCI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Choosing the system",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which system fits each transfer? (a) ₹800 to a shopkeeper; (b) ₹3.5 lakh to a relative at 11 pm on a Sunday, needed at once; (c) ₹80,000 to a supplier, not urgent; (d) ₹4 crore to buy property, needed today.",
+          "steps": [
+            "(a) UPI: small, instant, by QR code. UPI Lite would even skip the PIN.",
+            "(b) IMPS (limit ₹5 lakh, instant, 24x7) or RTGS (minimum ₹2 lakh, 24x7). UPI's general ₹1 lakh limit rules it out.",
+            "(c) NEFT: no minimum, settles in the next half-hourly batch. RTGS is not available below ₹2 lakh.",
+            "(d) RTGS: no upper limit and immediate gross settlement. IMPS and UPI limits are too low; NEFT would also work but in batches."
+          ],
+          "answer": "(a) UPI; (b) IMPS or RTGS; (c) NEFT; (d) RTGS."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Gross versus net",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RTGS",
+            "definition": "Each transaction of ₹2 lakh or more settles individually and at once in RBI's books."
+          },
+          "b": {
+            "term": "NEFT",
+            "definition": "Transactions of any amount are bunched into half-hourly batches and settled net."
+          },
+          "difference": "RTGS is real-time gross; NEFT is batched net.",
+          "test": "A minimum of ₹2 lakh or 'gross settlement' means RTGS; 'batches' means NEFT.",
+          "common_error": "Saying NPCI operates NEFT and RTGS. RBI does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Operator of NEFT and RTGS: RBI (distractor: NPCI)."
+            },
+            {
+              "angle": "Minimum amount in RTGS: ₹2 lakh."
+            },
+            {
+              "angle": "Per-transaction limit in IMPS: ₹5 lakh."
+            },
+            {
+              "angle": "Number of NEFT batches in a day: 48 (half-hourly)."
+            },
+            {
+              "angle": "Date UPI was launched: 11 April 2016."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

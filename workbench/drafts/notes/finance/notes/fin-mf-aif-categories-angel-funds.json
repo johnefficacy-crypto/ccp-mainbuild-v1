@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mf-aif-categories-angel-funds",
+  "title": "AIF categories and Angel Funds",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Mutual Funds & Pooled Vehicles",
+    "topic_id": "9ad4bd0b-8718-46cb-9841-b5b31042f723",
+    "microtopic_id": "70c3de96-dbae-425f-806f-ef5ae35eacd8",
+    "microtopic_name": "AIF categories and Angel Funds"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Alternative Investment Funds) Regulations, 2012",
+    "SEBI (AIF) (Second Amendment) Regulations, 2025 and circular on the revised framework for Angel Funds, September 2025",
+    "SEBI Master Circular for Alternative Investment Funds"
+  ],
+  "one_line": "Alternative Investment Funds are privately pooled vehicles in three categories: I (venture, SME, social, infrastructure, angel), II (private equity and debt) and III (hedge funds); the minimum investment is ₹1 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "regs",
+      "prompt": "Which regulations govern AIFs?",
+      "answer": "SEBI (Alternative Investment Funds) Regulations, 2012.",
+      "section_key": "what"
+    },
+    {
+      "key": "cat1",
+      "prompt": "What does Category I include?",
+      "answer": "Venture capital funds including angel funds, SME funds, social impact funds, infrastructure funds and special situation funds.",
+      "section_key": "cats"
+    },
+    {
+      "key": "cat2",
+      "prompt": "What is Category II?",
+      "answer": "Funds not in Category I or III, such as private equity and debt funds; no leverage except for day-to-day operations.",
+      "section_key": "cats"
+    },
+    {
+      "key": "cat3",
+      "prompt": "What is Category III?",
+      "answer": "Funds using diverse or complex trading strategies, such as hedge funds; may use leverage and may be open-ended.",
+      "section_key": "cats"
+    },
+    {
+      "key": "ticket",
+      "prompt": "What is the minimum investment in an AIF?",
+      "answer": "₹1 crore per investor; ₹25 lakh for employees and directors of the manager.",
+      "section_key": "limits"
+    },
+    {
+      "key": "corpus",
+      "prompt": "What is the minimum corpus of an AIF scheme?",
+      "answer": "₹20 crore.",
+      "section_key": "limits"
+    },
+    {
+      "key": "angel",
+      "prompt": "Who can invest in an angel fund after the 2025 changes?",
+      "answer": "Only accredited investors.",
+      "section_key": "angel"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What an AIF is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **Alternative Investment Fund (AIF)** is a fund established in India as a trust, company, LLP or body corporate that **privately pools** money from sophisticated investors, Indian or foreign, and invests it under a defined policy. It is outside the mutual fund and collective investment scheme regulations. AIFs raise money only by **private placement**, through a placement memorandum, and register with SEBI under the **AIF Regulations, 2012**."
+        }
+      ]
+    },
+    {
+      "key": "cats",
+      "title": "The three categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Category I",
+            "Category II",
+            "Category III"
+          ],
+          "rows": [
+            [
+              "Invests in",
+              "Start-ups, early-stage ventures, SMEs, social ventures, infrastructure; sectors the government sees as desirable",
+              "Mainly unlisted companies: private equity, debt funds, funds of funds",
+              "Listed or unlisted securities and derivatives, with complex strategies: hedge funds, PIPE funds"
+            ],
+            [
+              "Leverage",
+              "Not allowed, except for temporary needs",
+              "Not allowed, except for day-to-day operations",
+              "Allowed, within limits set by SEBI"
+            ],
+            [
+              "Structure",
+              "Closed-ended",
+              "Closed-ended",
+              "Open-ended or closed-ended"
+            ],
+            [
+              "Minimum tenure",
+              "Three years",
+              "Three years",
+              "None for open-ended"
+            ],
+            [
+              "Concentration limit",
+              "25% of investible funds in one investee",
+              "25%",
+              "10%"
+            ],
+            [
+              "Tax",
+              "Pass-through: income taxed in investors' hands (except business income)",
+              "Pass-through",
+              "Taxed at fund level"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sub-categories of Category I are venture capital funds (including **angel funds**), SME funds, **social impact funds**, infrastructure funds and special situation funds. The note on the Social Stock Exchange covers social impact funds."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Common conditions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum corpus",
+              "text": "**₹20 crore** for each scheme."
+            },
+            {
+              "label": "Minimum investment",
+              "text": "**₹1 crore** per investor; **₹25 lakh** for employees and directors of the fund or manager."
+            },
+            {
+              "label": "Investors",
+              "text": "Not more than **1,000** investors in a scheme."
+            },
+            {
+              "label": "Sponsor's continuing interest",
+              "text": "Category I and II: the lower of **2.5% of corpus or ₹5 crore**. Category III: the lower of **5% of corpus or ₹10 crore**."
+            },
+            {
+              "label": "Large value funds",
+              "text": "Schemes in which each investor is an accredited investor committing a large minimum amount get relaxations, such as a higher concentration limit."
+            },
+            {
+              "label": "Governance",
+              "text": "A custodian for larger funds, a compliance test report, valuation by an independent valuer, units in demat form, and due-diligence duties to prevent AIFs being used to bypass other regulations."
+            },
+            {
+              "label": "Listing",
+              "text": "Units of closed-ended AIFs may be listed after the final close, with a minimum tradable lot of ₹1 crore."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aif-ticket",
+              "claim": "Minimum investment in an AIF",
+              "value": "₹1 crore per investor",
+              "as_of": "2012-05-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "angel",
+      "title": "Angel funds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **angel fund** is a sub-category of venture capital fund under Category I that pools money from angel investors and invests in **start-ups**. SEBI rewrote the framework in **September 2025**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Earlier",
+            "After the 2025 amendments"
+          ],
+          "rows": [
+            [
+              "Who can invest",
+              "Angel investors meeting net tangible asset or experience tests",
+              "Only accredited investors"
+            ],
+            [
+              "Investment in one start-up",
+              "₹25 lakh to ₹10 crore",
+              "₹10 lakh to ₹25 crore"
+            ],
+            [
+              "Minimum corpus",
+              "₹5 crore",
+              "No minimum corpus; at least five accredited investors before the first close"
+            ],
+            [
+              "Lock-in of investment",
+              "One year",
+              "One year; six months if the exit is a sale to a third party"
+            ],
+            [
+              "Approval for each deal",
+              "Investors opt in deal by deal",
+              "Investors still opt in deal by deal; no scheme-wise launch"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accredited investor",
+              "text": "A person certified by an accreditation agency as meeting income or net worth tests: for an individual, annual income of at least ₹2 crore, or net worth of at least ₹7.5 crore with half in financial assets, or a combination of ₹1 crore income and ₹5 crore net worth."
+            },
+            {
+              "label": "Eligible investee",
+              "text": "A start-up recognised by DPIIT, not promoted by or related to an industrial group above a turnover threshold."
+            },
+            {
+              "label": "Why the change",
+              "text": "Raising money from many small 'angels' looked like a public offer; restricting to accredited investors keeps the vehicle private while widening the investment range."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "angel-range",
+              "claim": "Investment by an angel fund in one start-up",
+              "value": "₹10 lakh to ₹25 crore",
+              "as_of": "2025-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Category II AIF has a corpus of ₹400 crore and investible funds of ₹380 crore after expenses. What is the sponsor's minimum continuing interest, the most it can put in one company, and can it borrow to buy a stake?",
+          "steps": [
+            "Continuing interest = lower of 2.5% of corpus (₹10 crore) and ₹5 crore = ₹5 crore.",
+            "Concentration limit = 25% of investible funds = 25% × 380 = ₹95 crore in one investee company.",
+            "Borrowing: Category II funds cannot leverage for investment; they may borrow only for short-term operational needs within SEBI's limits.",
+            "Had it been Category III, the single-investee limit would be 10% = ₹38 crore, the sponsor's interest the lower of 5% (₹20 crore) and ₹10 crore = ₹10 crore, and leverage would be allowed."
+          ],
+          "answer": "Sponsor ₹5 crore; single-investee cap ₹95 crore; no leverage for investment."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "AIF versus mutual fund",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alternative Investment Fund",
+            "definition": "Privately placed fund for sophisticated investors; ₹1 crore minimum; lighter portfolio rules."
+          },
+          "b": {
+            "term": "Mutual fund",
+            "definition": "Publicly offered fund for retail investors; small minimum; tight diversification, valuation and expense rules."
+          },
+          "difference": "An AIF is private and high-ticket; a mutual fund is public and retail.",
+          "test": "A minimum of ₹1 crore or a placement memorandum means AIF.",
+          "common_error": "Placing hedge funds in Category II. They are Category III; Category II is the residual class for private equity and debt."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Category of a hedge fund: Category III."
+            },
+            {
+              "angle": "Category of a private equity fund: Category II."
+            },
+            {
+              "angle": "Minimum investment in an AIF: ₹1 crore (distractors: ₹25 lakh, ₹50 lakh)."
+            },
+            {
+              "angle": "Category that may use leverage: Category III."
+            },
+            {
+              "angle": "Angel funds fall under: Category I, as a sub-category of venture capital funds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

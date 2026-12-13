@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mf-fund-of-funds-for-startups",
+  "title": "Fund of Funds for Startups",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Mutual Funds & Pooled Vehicles",
+    "topic_id": "9ad4bd0b-8718-46cb-9841-b5b31042f723",
+    "microtopic_id": "4d006fea-73a6-4926-bd63-2d02b64af242",
+    "microtopic_name": "Fund of Funds for Startups"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cabinet approval of the Fund of Funds for Startups, June 2016; Startup India Action Plan, 16 January 2016",
+    "DPIIT notification G.S.R. 127(E), 19 February 2019 (definition of start-up)",
+    "SIDBI, Fund of Funds for Startups operating guidelines",
+    "Union Budget 2025-26 speech"
+  ],
+  "one_line": "The Fund of Funds for Startups, a ₹10,000 crore corpus managed by SIDBI since 2016, invests in SEBI-registered AIFs, which must in turn invest at least twice that contribution in recognised start-ups.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "Under which initiative was the FFS created?",
+      "answer": "Startup India, launched on 16 January 2016.",
+      "section_key": "what"
+    },
+    {
+      "key": "corpus",
+      "prompt": "What is the corpus of the FFS?",
+      "answer": "₹10,000 crore, to be built up over the 14th and 15th Finance Commission cycles.",
+      "section_key": "what"
+    },
+    {
+      "key": "manager",
+      "prompt": "Who manages the FFS?",
+      "answer": "SIDBI; DPIIT is the monitoring agency.",
+      "section_key": "what"
+    },
+    {
+      "key": "route",
+      "prompt": "Does the FFS invest directly in start-ups?",
+      "answer": "No. It contributes to SEBI-registered Category I and II AIFs, which invest in start-ups.",
+      "section_key": "how"
+    },
+    {
+      "key": "twice",
+      "prompt": "How much must a supported AIF invest in start-ups?",
+      "answer": "At least twice the amount contributed by the FFS.",
+      "section_key": "how"
+    },
+    {
+      "key": "def",
+      "prompt": "What is a start-up under the 2019 DPIIT definition?",
+      "answer": "An entity up to 10 years old with turnover not above ₹100 crore in any year, working on innovation or a scalable model.",
+      "section_key": "def"
+    },
+    {
+      "key": "new",
+      "prompt": "What did Budget 2025-26 announce?",
+      "answer": "A new Fund of Funds for start-ups with a fresh government contribution of ₹10,000 crore.",
+      "section_key": "new"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What the FFS is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian start-ups depended heavily on foreign venture capital. The **Fund of Funds for Startups (FFS)** was set up under **Startup India** (16 January 2016) to build a domestic pool of risk capital. It has a corpus of **₹10,000 crore**, contributed by the government over the 14th and 15th Finance Commission cycles through budgetary support. **SIDBI** manages it; the **Department for Promotion of Industry and Internal Trade (DPIIT)** monitors it. A 'fund of funds' does not pick companies. It commits money to other funds and leaves selection to their managers."
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How it works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Daughter funds",
+              "text": "The FFS contributes to the corpus of **SEBI-registered Category I and Category II AIFs**: venture capital and private equity funds."
+            },
+            {
+              "label": "Multiplier",
+              "text": "Each supported AIF must invest in **DPIIT-recognised start-ups** at least **two times** the amount the FFS contributes. Public money is thus matched by private money raised by the fund manager."
+            },
+            {
+              "label": "Selection",
+              "text": "A Venture Capital Investment Committee of external experts screens AIF proposals; SIDBI commits and disburses as the AIF draws down."
+            },
+            {
+              "label": "No direct stake",
+              "text": "The government does not hold shares in start-ups or sit on their boards; returns flow back through the AIFs' distributions."
+            },
+            {
+              "label": "Reach",
+              "text": "It has helped first-time fund managers and funds focused on early-stage, women-led and smaller-city start-ups to reach their first close."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "SIDBI commits ₹60 crore from the FFS to a Category I venture fund whose total corpus is ₹300 crore. How much must the fund invest in recognised start-ups? If it invests ₹210 crore in recognised start-ups and ₹70 crore elsewhere, is the condition met, and what multiple of public money has reached start-ups?",
+          "steps": [
+            "Minimum investment in DPIIT-recognised start-ups = 2 × ₹60 crore = ₹120 crore.",
+            "Actual investment in recognised start-ups = ₹210 crore, above ₹120 crore: condition met.",
+            "Multiple of the FFS contribution = 210 ÷ 60 = 3.5 times.",
+            "Private money mobilised alongside = 300 − 60 = ₹240 crore, four rupees for every public rupee."
+          ],
+          "answer": "Minimum ₹120 crore; the fund is compliant, and ₹60 crore of public money has drawn ₹210 crore into start-ups."
+        }
+      ]
+    },
+    {
+      "key": "def",
+      "title": "Who counts as a start-up",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Condition (DPIIT notification, 19 February 2019)",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Form",
+              "Private limited company, registered partnership firm or LLP, incorporated in India"
+            ],
+            [
+              "Age",
+              "Up to 10 years from incorporation"
+            ],
+            [
+              "Turnover",
+              "Not more than ₹100 crore in any financial year since incorporation"
+            ],
+            [
+              "Activity",
+              "Working towards innovation, development or improvement of products, processes or services, or a scalable business model with high potential for jobs or wealth"
+            ],
+            [
+              "Exclusion",
+              "Not formed by splitting up or reconstructing an existing business"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "startup-def",
+              "claim": "Start-up definition: age and turnover limits",
+              "value": "Up to 10 years; turnover up to ₹100 crore (2019 notification)",
+              "as_of": "2019-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department for Promotion of Industry and Internal Trade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "new",
+      "title": "Related schemes and the new fund",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Startup India Seed Fund Scheme (2021)",
+              "Grants and convertible funding through incubators for proof of concept and market entry; outlay ₹945 crore"
+            ],
+            [
+              "Credit Guarantee Scheme for Startups",
+              "Guarantee to lenders on collateral-free loans to recognised start-ups"
+            ],
+            [
+              "Tax holiday, Section 80-IAC of the Income-tax Act, 1961",
+              "Deduction of profits for three consecutive years out of the first ten, for eligible start-ups incorporated within the notified window"
+            ],
+            [
+              "Abolition of 'angel tax'",
+              "The tax on share premium received above fair value was removed for all investors from 2025-26 assessment year"
+            ],
+            [
+              "SIDBI Fund of Funds for MSMEs (SRI Fund)",
+              "A separate fund of funds for growth capital to MSMEs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Budget 2025-26",
+              "text": "Announced a **new Fund of Funds** with an expanded scope and a fresh contribution of **₹10,000 crore**, and said a deep-tech fund of funds would be explored."
+            },
+            {
+              "label": "Why RBI and SEBI aspirants need it",
+              "text": "The FFS shows how public money is routed through SEBI-regulated AIFs, and SIDBI, an RBI-supervised financial institution, is the manager."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ffs-new",
+              "claim": "New Fund of Funds for start-ups",
+              "value": "Announced with a fresh contribution of ₹10,000 crore",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2025-26"
+            },
+            {
+              "key": "ffs-corpus",
+              "claim": "Corpus of the original Fund of Funds for Startups",
+              "value": "₹10,000 crore",
+              "as_of": "2016-06-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "DPIIT; SIDBI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Three vehicles with similar names",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fund of Funds for Startups",
+            "definition": "Government corpus that invests in AIFs, which then invest in start-ups; managed by SIDBI."
+          },
+          "b": {
+            "term": "Startup India Seed Fund",
+            "definition": "Government grants routed through incubators directly to very early-stage start-ups."
+          },
+          "difference": "FFS gives equity capital through AIFs; the Seed Fund gives early support through incubators.",
+          "test": "'Daughter funds' or 'AIFs' means FFS; 'incubators' or 'proof of concept' means Seed Fund.",
+          "common_error": "Saying SIDBI invests FFS money directly in start-ups. It invests in funds."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the FFS a mutual fund 'fund of funds' scheme?",
+              "a": "No. A mutual fund fund-of-funds is a retail scheme investing in other mutual fund schemes under SEBI's mutual fund regulations. The FFS is a government corpus investing in AIFs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Manager of the Fund of Funds for Startups: SIDBI (distractors: NABARD, DPIIT, SEBI)."
+            },
+            {
+              "angle": "Corpus of the FFS: ₹10,000 crore."
+            },
+            {
+              "angle": "Vehicles through which FFS money reaches start-ups: SEBI-registered Category I and II AIFs."
+            },
+            {
+              "angle": "Minimum investment by a supported AIF in start-ups: twice the FFS contribution."
+            },
+            {
+              "angle": "Maximum age of a start-up under the 2019 definition: 10 years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

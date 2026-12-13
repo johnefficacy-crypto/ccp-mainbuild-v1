@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mf-total-expense-ratio-limits-etfs",
+  "title": "Total expense ratio limits and ETFs",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Mutual Funds & Pooled Vehicles",
+    "topic_id": "9ad4bd0b-8718-46cb-9841-b5b31042f723",
+    "microtopic_id": "afedc75c-5124-4bac-8651-2d3004cd8c4e",
+    "microtopic_name": "Total expense ratio limits and ETFs"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Mutual Funds) Regulations, 1996: Regulation 52 (as amended in 2018)",
+    "SEBI board decision of December 2025 and SEBI (Mutual Funds) Regulations, 2026 (base expense ratio)",
+    "SEBI Master Circular for Mutual Funds (ETFs: market making, direct transactions with the AMC)"
+  ],
+  "one_line": "SEBI caps scheme expenses in slabs that fall as assets rise: under the 2018 slabs, 2.25% on an equity scheme's first ₹500 crore down to 1.05%; index funds and ETFs 1%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ter",
+      "prompt": "What is the total expense ratio?",
+      "answer": "Annual scheme expenses as a percentage of average daily net assets; it is deducted from NAV every day.",
+      "section_key": "what"
+    },
+    {
+      "key": "first",
+      "prompt": "What was the TER cap on the first ₹500 crore of an equity scheme under the 2018 slabs?",
+      "answer": "2.25%.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "last",
+      "prompt": "What was the cap on equity assets above ₹50,000 crore?",
+      "answer": "1.05%.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "index",
+      "prompt": "What was the TER cap for index funds and ETFs under Regulation 52?",
+      "answer": "1.00%.",
+      "section_key": "slabs"
+    },
+    {
+      "key": "direct",
+      "prompt": "Why is a direct plan's TER lower than a regular plan's?",
+      "answer": "It carries no distribution commission.",
+      "section_key": "what"
+    },
+    {
+      "key": "first-etf",
+      "prompt": "Which was India's first ETF?",
+      "answer": "Nifty BeES, launched in December 2001.",
+      "section_key": "etf"
+    },
+    {
+      "key": "etf-25",
+      "prompt": "What is the threshold for transacting directly with the AMC in an ETF?",
+      "answer": "More than ₹25 crore; smaller investors trade on the exchange.",
+      "section_key": "etf"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What TER is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **total expense ratio (TER)** is the annual cost of running a scheme (management fee, registrar, custody, audit, marketing and distributor commission) as a percentage of its average daily net assets. It is charged by accruing a small amount each day, so the **NAV an investor sees is already net of expenses**. A 1 percentage point difference in TER compounds into a large difference in wealth over long periods. Every scheme has a **regular plan** and a **direct plan**; the direct plan has a lower TER because it pays no distribution commission."
+        }
+      ]
+    },
+    {
+      "key": "slabs",
+      "title": "The regulatory ceiling",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Assets under management slab",
+            "Equity-oriented schemes",
+            "Other schemes"
+          ],
+          "rows": [
+            [
+              "First ₹500 crore",
+              "2.25%",
+              "2.00%"
+            ],
+            [
+              "Next ₹250 crore",
+              "2.00%",
+              "1.75%"
+            ],
+            [
+              "Next ₹1,250 crore",
+              "1.75%",
+              "1.50%"
+            ],
+            [
+              "Next ₹3,000 crore",
+              "1.60%",
+              "1.35%"
+            ],
+            [
+              "Next ₹5,000 crore",
+              "1.50%",
+              "1.25%"
+            ],
+            [
+              "Next ₹40,000 crore",
+              "Falls 0.05% for every ₹5,000 crore",
+              "Falls 0.05% for every ₹5,000 crore"
+            ],
+            [
+              "Above ₹50,000 crore",
+              "1.05%",
+              "0.80%"
+            ]
+          ],
+          "caption": "Regulation 52 slabs for open-ended schemes, in force from April 2019 to March 2026"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Passive and special schemes",
+              "text": "Index funds and ETFs: **1.00%**. Fund of funds investing in liquid, index or ETF schemes: 1.00%; other funds of funds: 2.25% for equity-oriented and 2.00% for others, including the underlying schemes' costs. Close-ended and interval schemes: 1.25% for equity-oriented, 1.00% for others."
+            },
+            {
+              "label": "Why slabs fall",
+              "text": "Economies of scale: SEBI makes fund houses share them with investors."
+            },
+            {
+              "label": "Add-ons under the old framework",
+              "text": "Limited extra charges were allowed above the slab, such as GST on the management fee and brokerage within a cap."
+            },
+            {
+              "label": "2026 overhaul",
+              "text": "SEBI replaced the 1996 Regulations with new mutual fund regulations from **April 2026**. The ceiling is now expressed as a **base expense ratio** that excludes statutory levies such as GST, securities transaction tax and stamp duty, which are charged on actuals. Slab rates were reduced, and brokerage caps were cut."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ter-framework",
+              "claim": "Expense ceiling framework for mutual fund schemes",
+              "value": "Base expense ratio, excluding statutory levies, under the SEBI (Mutual Funds) Regulations, 2026",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "ter-2018",
+              "claim": "Ceiling on the first ₹500 crore of an equity scheme under Regulation 52 of the 1996 Regulations",
+              "value": "2.25%",
+              "as_of": "2019-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Computing a blended ceiling",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Blended TER ceiling",
+          "latex": "\\text{TER}_{max} = \\frac{\\sum (\\text{AUM in slab} \\times \\text{slab rate})}{\\text{Total AUM}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An open-ended equity scheme has average assets of ₹2,000 crore. Using the Regulation 52 slabs, find the maximum TER. If the regular plan charges this ceiling and the direct plan 0.90% less, how much more does a ₹10 lakh investment cost each year in the regular plan?",
+          "steps": [
+            "First ₹500 crore at 2.25% = ₹11.25 crore.",
+            "Next ₹250 crore at 2.00% = ₹5.00 crore.",
+            "Next ₹1,250 crore at 1.75% = ₹21.875 crore. (Total AUM covered = ₹2,000 crore.)",
+            "Maximum expenses = 11.25 + 5.00 + 21.875 = ₹38.125 crore.",
+            "Blended ceiling = 38.125 ÷ 2,000 = 1.906%.",
+            "Extra cost in the regular plan = 0.90% × ₹10,00,000 = ₹9,000 a year, deducted through a lower NAV."
+          ],
+          "answer": "Ceiling about 1.91%; the regular plan costs about ₹9,000 a year more on ₹10 lakh."
+        }
+      ]
+    },
+    {
+      "key": "etf",
+      "title": "Exchange-traded funds",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What it is",
+              "text": "An **ETF** is a passive scheme whose units are listed and traded on a stock exchange like a share. It tracks an index, a commodity such as gold or silver, or a basket of bonds."
+            },
+            {
+              "label": "First ETF",
+              "text": "**Nifty BeES**, December 2001. Gold ETFs followed in 2007; CPSE ETF in 2014 and Bharat Bond ETF in 2019 were government-sponsored."
+            },
+            {
+              "label": "Creation and redemption",
+              "text": "Units are created and redeemed with the fund house only in large blocks called **creation units**, in exchange for the underlying basket or cash. **Market makers** (authorised participants) do this and provide quotes on the exchange."
+            },
+            {
+              "label": "Price and iNAV",
+              "text": "The exchange price can differ from NAV; the fund house publishes an **indicative NAV** during the day, and arbitrage by market makers keeps the two close."
+            },
+            {
+              "label": "Direct dealing",
+              "text": "Since 2023 an investor can transact directly with the fund house only for amounts **above ₹25 crore**; everyone else buys and sells on the exchange."
+            },
+            {
+              "label": "Needs",
+              "text": "A demat and trading account; costs are brokerage plus the bid-ask spread."
+            },
+            {
+              "label": "Limits",
+              "text": "Tracking error within SEBI's ceiling; at least two market makers."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "ETF",
+            "Index fund"
+          ],
+          "rows": [
+            [
+              "Bought and sold",
+              "On the exchange, at market price, during trading hours",
+              "With the fund house, at end-of-day NAV"
+            ],
+            [
+              "Account needed",
+              "Demat and trading",
+              "None beyond a folio"
+            ],
+            [
+              "Liquidity depends on",
+              "Market makers and trading volume",
+              "The fund house"
+            ],
+            [
+              "Systematic investment plans",
+              "Not built in",
+              "Available"
+            ],
+            [
+              "Typical cost",
+              "Lowest expense ratio, plus brokerage and spread",
+              "Slightly higher expense ratio"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two plans, two prices",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Regular plan",
+            "definition": "Bought through a distributor; TER includes distribution commission; lower NAV."
+          },
+          "b": {
+            "term": "Direct plan",
+            "definition": "Bought from the fund house; no commission; lower TER and higher NAV."
+          },
+          "difference": "Same portfolio; the only difference is the commission embedded in the expense ratio.",
+          "test": "A higher NAV for the same scheme means the direct plan.",
+          "common_error": "Thinking TER is billed separately. It is deducted from NAV daily."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the exit load part of TER?",
+              "a": "No. Exit load is charged on redemption and credited back to the scheme; TER covers running costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "TER ceiling on the first ₹500 crore of an equity scheme under Regulation 52: 2.25%."
+            },
+            {
+              "angle": "TER ceiling for index funds and ETFs under Regulation 52: 1.00%."
+            },
+            {
+              "angle": "India's first ETF: Nifty BeES (2001)."
+            },
+            {
+              "angle": "Minimum amount for dealing directly with the AMC in an ETF: above ₹25 crore."
+            },
+            {
+              "angle": "Plan with the lower expense ratio: direct plan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
