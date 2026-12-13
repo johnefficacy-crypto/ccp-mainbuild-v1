@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-biofuel-bioenergy-programmes",
+  "title": "Biofuels: National Policy 2018, ethanol blending and bioenergy schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "b142e4cf-993d-4b2d-bbbe-601efdfc7af4",
+    "microtopic_name": "Biofuel and bioenergy programmes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Policy on Biofuels, 2018 and the 2022 amendments (Ministry of Petroleum and Natural Gas)",
+    "NITI Aayog, Roadmap for Ethanol Blending in India 2020-25 (June 2021)",
+    "Pradhan Mantri JI-VAN Yojana notification (2019) and modification (August 2024)",
+    "MNRE National Bioenergy Programme guidelines (November 2022)"
+  ],
+  "one_line": "The National Policy on Biofuels, 2018 (amended 2022) advanced the 20% ethanol blending target from 2030 to Ethanol Supply Year 2025-26, a level India reached in 2025-26.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "e20",
+      "prompt": "What is the ethanol blending target under the amended biofuel policy and by when?",
+      "answer": "20% blending of ethanol in petrol (E20) by Ethanol Supply Year 2025-26, advanced from 2030.",
+      "section_key": "policy"
+    },
+    {
+      "key": "esy",
+      "prompt": "What is the Ethanol Supply Year?",
+      "answer": "1 November to 31 October, from ESY 2023-24 onwards (earlier 1 December to 30 November).",
+      "section_key": "ebp"
+    },
+    {
+      "key": "ebp-start",
+      "prompt": "When was the Ethanol Blended Petrol Programme launched?",
+      "answer": "January 2003; 10% blending was reached in June 2022, five months ahead of target.",
+      "section_key": "ebp"
+    },
+    {
+      "key": "jivan",
+      "prompt": "What does PM JI-VAN Yojana support?",
+      "answer": "Viability gap funding for second-generation (2G) ethanol plants using lignocellulosic biomass; launched 2019 and extended to 2028-29 with advanced biofuels included.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "satat",
+      "prompt": "What is SATAT?",
+      "answer": "Sustainable Alternative Towards Affordable Transportation (October 2018): oil companies buy compressed biogas from entrepreneurs, with a target of 5,000 plants.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "gba",
+      "prompt": "When and where was the Global Biofuels Alliance launched?",
+      "answer": "9 September 2023 at the G20 New Delhi summit; India, the United States and Brazil are founding members.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "biodiesel",
+      "prompt": "What is the policy target for biodiesel blending?",
+      "answer": "5% blending of biodiesel in diesel by 2030.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why biofuels are farm policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Biofuels are liquid or gaseous fuels made from biomass. For India they serve three aims at once: cutting crude oil imports (over 85% of crude is imported), lowering vehicle emissions, and creating a second market for sugarcane, maize, surplus or damaged grain and crop residue. Policy sits with the **Ministry of Petroleum and Natural Gas**; the Ministry of New and Renewable Energy runs the bioenergy programmes and the food department manages feedstock from sugar and grain."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "National Policy on Biofuels, 2018",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Basic biofuels",
+              "definition": "First-generation (1G) ethanol from sugar and starch, and biodiesel from non-edible oilseeds and used cooking oil."
+            },
+            {
+              "term": "Advanced biofuels",
+              "definition": "Second-generation (2G) ethanol from crop residue and other lignocellulosic biomass, drop-in fuels, algae-based third-generation fuels, bio-CNG, bio-methanol, bio-hydrogen."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Feedstock widened",
+              "text": "Sugarcane juice, B-heavy molasses, sugar beet, sweet sorghum, maize, cassava, damaged foodgrain unfit for consumption, and surplus foodgrain with approval of the National Biofuel Coordination Committee."
+            },
+            {
+              "label": "2022 amendments",
+              "text": "Approved by the Cabinet in **May 2022**: E20 target advanced from 2030 to **ESY 2025-26**; more feedstocks allowed; production under Make in India in special economic zones and export units; export of biofuels in specific cases."
+            },
+            {
+              "label": "Biodiesel",
+              "text": "Indicative target of **5%** blending in diesel by 2030."
+            },
+            {
+              "label": "Coordination",
+              "text": "National Biofuel Coordination Committee chaired by the Minister of Petroleum and Natural Gas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ebp",
+      "title": "Ethanol Blended Petrol Programme",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Date"
+          ],
+          "rows": [
+            [
+              "Programme launched (5% blending in nine States and four UTs)",
+              "January 2003"
+            ],
+            [
+              "Roadmap for Ethanol Blending 2020-25 released",
+              "June 2021"
+            ],
+            [
+              "10% blending achieved",
+              "June 2022"
+            ],
+            [
+              "E20 fuel launched at select outlets",
+              "February 2023"
+            ],
+            [
+              "Ethanol Supply Year redefined as November to October",
+              "ESY 2023-24"
+            ],
+            [
+              "About 20% blending achieved",
+              "ESY 2025-26"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ebp-blend",
+              "claim": "Average ethanol blending in petrol, ESY 2025-26",
+              "value": "About 20% (industry data 19.99%); 19.2% in ESY 2024-25",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Oil marketing companies buy ethanol at administered prices that differ by feedstock. Grain, chiefly maize and rice, now supplies more ethanol than sugarcane. No decision has been announced on a blending mandate above 20%; the Government is promoting flex-fuel vehicles for higher blends."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Oil companies expect to sell 5,250 crore litres of blended petrol in a supply year. How much ethanol is needed for E20, and how much petrol does it displace?",
+          "steps": [
+            "Ethanol required = 20% of 5,250 crore litres = 1,050 crore litres.",
+            "Petrol component = 80% = 4,200 crore litres.",
+            "Without blending, all 5,250 crore litres would be petrol, so 1,050 crore litres of petrol is displaced by volume."
+          ],
+          "answer": "1,050 crore litres of ethanol; the same volume of petrol is displaced."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and alliances",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM JI-VAN Yojana",
+              "text": "Pradhan Mantri Jaiv Indhan-Vatavaran Anukool fasal awashesh Nivaran Yojana, **2019**: viability gap funding for commercial and demonstration 2G ethanol projects. Modified in **August 2024**: extended to **2028-29** and opened to advanced biofuels. Indian Oil's 2G plant at Panipat was dedicated in August 2022."
+            },
+            {
+              "label": "SATAT",
+              "text": "October 2018: assured offtake of compressed biogas (CBG) by oil companies; target 5,000 plants. A **CBG blending obligation** on city gas entities is mandatory from 2025-26: 1%, then 3% in 2026-27, 4% in 2027-28 and 5% from 2028-29."
+            },
+            {
+              "label": "GOBARdhan",
+              "text": "Galvanizing Organic Bio-Agro Resources Dhan, 2018, under Swachh Bharat Mission (Grameen): cattle dung and farm waste to biogas and compost. Budget 2023-24 announced 500 new 'waste to wealth' plants."
+            },
+            {
+              "label": "National Bioenergy Programme",
+              "text": "MNRE, notified **November 2022** for 2021-22 to 2025-26: waste-to-energy, biomass (briquettes, pellets, cogeneration) and biogas sub-schemes."
+            },
+            {
+              "label": "Global Biofuels Alliance",
+              "text": "Launched **9 September 2023** at the G20 summit in New Delhi."
+            },
+            {
+              "label": "Sustainable aviation fuel",
+              "text": "Indicative blending targets of 1% in 2027, 2% in 2028 (international flights first) and 5% by 2030."
+            },
+            {
+              "label": "RUCO",
+              "text": "Repurpose Used Cooking Oil, an FSSAI initiative of 2018 to divert used oil to biodiesel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "debate",
+      "title": "Food versus fuel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The main criticism is diversion of grain, cane and water. Sugarcane is water-intensive and maize demand for ethanol has turned India from a maize exporter to an occasional importer and raised feed costs for poultry. The policy answer is to push **2G ethanol from residue**, which also addresses stubble burning, and to keep foodgrain use subject to committee approval. **World Biofuel Day** is observed on 10 August."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "1G ethanol",
+            "definition": "Made from food-based feedstock: molasses, cane juice, maize, rice."
+          },
+          "b": {
+            "term": "2G ethanol",
+            "definition": "Made from non-food lignocellulosic biomass such as paddy straw and bagasse."
+          },
+          "difference": "1G competes with food; 2G uses residue and needs costlier technology.",
+          "test": "'Crop residue', 'lignocellulosic' or 'PM JI-VAN' points to 2G.",
+          "common_error": "Classifying ethanol from damaged foodgrain as 2G; it is 1G."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year to which the E20 target was advanced: ESY 2025-26 (distractors: 2030, 2022, 2027)."
+            },
+            {
+              "angle": "Nodal ministry for the National Policy on Biofuels: Petroleum and Natural Gas (distractors: MNRE, Agriculture)."
+            },
+            {
+              "angle": "Global Biofuels Alliance launch: G20 New Delhi, September 2023; founders India, US, Brazil."
+            },
+            {
+              "angle": "Scheme for 2G ethanol viability gap funding: PM JI-VAN (distractors: SATAT, GOBARdhan)."
+            },
+            {
+              "angle": "Biodiesel blending target: 5% by 2030; World Biofuel Day: 10 August."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

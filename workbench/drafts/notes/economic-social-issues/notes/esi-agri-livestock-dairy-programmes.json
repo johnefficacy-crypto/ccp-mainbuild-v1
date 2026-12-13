@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-livestock-dairy-programmes",
+  "title": "Livestock and dairy development programmes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "9a47e1ff-bf0f-4e89-b7c7-82657dad304e",
+    "microtopic_name": "Livestock and dairy development programmes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Basic Animal Husbandry Statistics 2025 (Department of Animal Husbandry and Dairying)",
+    "20th Livestock Census, 2019",
+    "Rashtriya Gokul Mission and National Programme for Dairy Development revised guidelines (March 2025)",
+    "National Livestock Mission operational guidelines (2021, amended 2024)"
+  ],
+  "one_line": "India is the largest milk producer (247.87 million tonnes in 2024-25, 485 g per person a day); Rashtriya Gokul Mission, the National Livestock Mission, NPDD and the disease control programme are the main schemes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "milk",
+      "prompt": "What was India's milk production and per capita availability in 2024-25?",
+      "answer": "247.87 million tonnes and 485 grams per person per day (Basic Animal Husbandry Statistics 2025).",
+      "section_key": "numbers"
+    },
+    {
+      "key": "rgm",
+      "prompt": "What is the Rashtriya Gokul Mission?",
+      "answer": "A scheme launched in December 2014 to conserve and develop indigenous bovine breeds and raise productivity through breed improvement.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "nadcp",
+      "prompt": "What does the National Animal Disease Control Programme target?",
+      "answer": "Foot and Mouth Disease and Brucellosis: control through vaccination by 2025 and eradication by 2030; launched September 2019 with full Central funding.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "census",
+      "prompt": "What was the total livestock population in the 20th Livestock Census?",
+      "answer": "535.78 million in 2019, up 4.6% over 2012.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "nlm",
+      "prompt": "What does the realigned National Livestock Mission subsidise?",
+      "answer": "50% capital subsidy for entrepreneurs in poultry, sheep, goat, pig and fodder ventures; breed, feed and extension sub-missions.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "wr2",
+      "prompt": "What is the target of White Revolution 2.0?",
+      "answer": "Raise milk procurement by dairy cooperatives by 50% in five years, to about 1,007 lakh kg a day by 2028-29.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "days",
+      "prompt": "Which days are National Milk Day and World Milk Day?",
+      "answer": "26 November (Verghese Kurien's birthday) and 1 June.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Place in the farm economy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Livestock contributes about **30%** of the gross value added of agriculture and allied sectors and has grown at over 7% a year in the last decade, twice as fast as crops. It is more evenly owned than land: landless and marginal households own most small ruminants and much of the milch herd, and women do most of the work, so livestock income is steadier and more pro-poor than crop income. The **Ministry of Fisheries, Animal Husbandry and Dairying** was created in 2019. **National Milk Day** is 26 November and **World Milk Day** is 1 June."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "milk-2024-25",
+              "claim": "Milk production, 2024-25 (Basic Animal Husbandry Statistics 2025)",
+              "value": "247.87 million tonnes; India is the largest producer with about a quarter of world output",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "milk-percap",
+              "claim": "Per capita availability of milk, 2024-25",
+              "value": "485 grams a day",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "egg-meat-2024-25",
+              "claim": "Egg and meat production, 2024-25",
+              "value": "Eggs 149.11 billion; meat 10.50 million tonnes",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "livestock-census",
+              "claim": "Total livestock, 20th Livestock Census (2019)",
+              "value": "535.78 million: cattle about 193, buffalo about 110, goats about 149, sheep about 74 million; poultry about 852 million",
+              "as_of": "2019-10-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Uttar Pradesh is the largest milk-producing State, followed by Rajasthan, Madhya Pradesh, Gujarat and Maharashtra. India ranks second in egg production. Yield per animal remains low by world standards, which is why the schemes concentrate on breed, feed and health."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Check the per capita availability figure: milk output is 247.87 million tonnes and population is taken as 140 crore.",
+          "steps": [
+            "Output in grams = 247.87 million tonnes × 10^12 grams per million tonnes = 2.4787 × 10^14 g.",
+            "Person-days = 1.40 × 10^9 × 365 = 5.11 × 10^11.",
+            "Availability = 2.4787 × 10^14 / 5.11 × 10^11 = 485 g."
+          ],
+          "answer": "About 485 grams per person per day, matching the official figure."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Start",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "Rashtriya Gokul Mission",
+              "December 2014",
+              "Indigenous cattle and buffalo breeds: Gokul Grams, nationwide artificial insemination, sex-sorted semen, IVF, breed multiplication farms. Outlay raised to ₹3,400 crore for 2021-26 in March 2025"
+            ],
+            [
+              "National Programme for Dairy Development",
+              "2014; revised 2021 and 2025",
+              "Milk testing, chilling and processing infrastructure for cooperatives; revised outlay ₹2,790 crore"
+            ],
+            [
+              "National Livestock Mission",
+              "2014-15; realigned 2021",
+              "Entrepreneurship with 50% capital subsidy; sub-missions on breed development, feed and fodder, innovation and extension; camel, horse and donkey added in 2024"
+            ],
+            [
+              "Livestock Health and Disease Control Programme",
+              "2021 (umbrella)",
+              "Includes NADCP (September 2019) for Foot and Mouth Disease and Brucellosis, mobile veterinary units, and from 2025 a 'Pashu Aushadhi' generic medicine component"
+            ],
+            [
+              "Animal Husbandry Infrastructure Development Fund",
+              "2020",
+              "₹29,610 crore after merger of the dairy fund; 3% interest subvention"
+            ],
+            [
+              "Kisan Credit Card extension",
+              "2019",
+              "KCC for working capital of animal husbandry and fisheries farmers"
+            ],
+            [
+              "White Revolution 2.0",
+              "September 2024",
+              "Ministry of Cooperation: 50% rise in cooperative milk procurement in five years; new dairy cooperatives in uncovered villages"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Digital",
+              "text": "Bharat Pashudhan (National Digital Livestock Mission) database with a 12-digit ear-tag identity for each animal; e-Gopala app (2020)."
+            },
+            {
+              "label": "Institutions",
+              "text": "National Dairy Development Board, Anand (1965; statutory under the NDDB Act, 1987); Rashtriya Kamdhenu Aayog (2019)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues for a descriptive answer",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low productivity",
+              "text": "Average yield per milch animal is well below the world average; fodder deficit and poor genetics."
+            },
+            {
+              "label": "Disease",
+              "text": "Foot and Mouth Disease and Lumpy Skin Disease (2022 outbreak) cause large losses and block exports."
+            },
+            {
+              "label": "Unorganised marketing",
+              "text": "Only about a third of marketable milk is handled by cooperatives and organised private dairies."
+            },
+            {
+              "label": "Environment",
+              "text": "Enteric methane makes livestock the largest source of farm emissions."
+            },
+            {
+              "label": "Credit and insurance",
+              "text": "Livestock gets a small share of agricultural credit and few animals are insured."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rashtriya Gokul Mission",
+            "definition": "Breed improvement and conservation of indigenous bovines (cattle and buffalo)."
+          },
+          "b": {
+            "term": "National Livestock Mission",
+            "definition": "Entrepreneurship, feed and breed development for poultry, sheep, goat, pig and other species."
+          },
+          "difference": "Gokul is bovine and genetics-led; NLM is mainly non-bovine and enterprise-led.",
+          "test": "Gokul Gram or sex-sorted semen means RGM; 50% capital subsidy for a goat unit means NLM.",
+          "common_error": "Placing NADCP vaccination under Rashtriya Gokul Mission."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's rank in milk production: first; share of world output: about a quarter."
+            },
+            {
+              "angle": "Per capita milk availability 2024-25: 485 g a day (distractors: 394 g, 459 g, 471 g)."
+            },
+            {
+              "angle": "Diseases targeted by NADCP: Foot and Mouth Disease and Brucellosis (distractor: Lumpy Skin Disease)."
+            },
+            {
+              "angle": "Largest milk-producing State: Uttar Pradesh (distractors: Gujarat, Rajasthan)."
+            },
+            {
+              "angle": "Livestock Census 2019 total: 535.78 million; ministry created in 2019: Fisheries, Animal Husbandry and Dairying."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

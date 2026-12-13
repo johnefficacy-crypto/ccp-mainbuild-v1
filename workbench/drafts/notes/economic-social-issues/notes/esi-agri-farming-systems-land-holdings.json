@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-farming-systems-land-holdings",
+  "title": "Farming systems and operational land holdings",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "ccb35433-91ab-4bbe-b188-9cc1671add79",
+    "microtopic_name": "Farming systems and operational land holdings"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Agriculture Census 2015-16, All India Report on Number and Area of Operational Holdings (DA&FW, 2019)",
+    "Land Use Statistics at a Glance (Directorate of Economics and Statistics)",
+    "NITI Aayog, Model Agricultural Land Leasing Act, 2016"
+  ],
+  "one_line": "Agriculture Census 2015-16 counted 14.65 crore operational holdings averaging 1.08 hectares; small and marginal holdings are 86.1% of the number but operate only 46.9% of the area.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "avg",
+      "prompt": "What was the average size of operational holding in 2015-16?",
+      "answer": "1.08 hectares, down from 1.15 hectares in 2010-11 and 2.28 hectares in 1970-71.",
+      "section_key": "census"
+    },
+    {
+      "key": "sm",
+      "prompt": "What share of holdings and of area do small and marginal farmers have?",
+      "answer": "86.1% of holdings (below 2 hectares) and 46.9% of operated area.",
+      "section_key": "census"
+    },
+    {
+      "key": "classes",
+      "prompt": "What are the five size classes of holdings?",
+      "answer": "Marginal (below 1 ha), small (1 to 2), semi-medium (2 to 4), medium (4 to 10) and large (10 ha and above).",
+      "section_key": "census"
+    },
+    {
+      "key": "number",
+      "prompt": "How many operational holdings were counted in 2015-16?",
+      "answer": "14.65 crore (146.45 million), up 5.9% from 13.83 crore in 2010-11.",
+      "section_key": "census"
+    },
+    {
+      "key": "women",
+      "prompt": "What share of operational holders were women in 2015-16?",
+      "answer": "13.96%, up from 12.79% in 2010-11.",
+      "section_key": "census"
+    },
+    {
+      "key": "ci",
+      "prompt": "How is cropping intensity defined?",
+      "answer": "Gross cropped area divided by net sown area, multiplied by 100; about 155% for India.",
+      "section_key": "systems"
+    },
+    {
+      "key": "ifs",
+      "prompt": "What is an Integrated Farming System?",
+      "answer": "Combining crops with livestock, fishery, poultry, horticulture or agroforestry on one farm so that the waste of one enterprise is the input of another.",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two ways of describing a farm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A farm can be described by **how much land it operates** (the holding) and by **how it is run** (the farming system). India's defining fact is the small holding: it limits mechanisation and bargaining power, and it shapes every scheme, from PM-KISAN to farmer producer organisations. The source is the **Agriculture Census**, a five-yearly count run by the Department of Agriculture and Farmers Welfare since 1970-71."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Operational holding",
+              "definition": "All land used wholly or partly for agricultural production and operated as one technical unit by one person alone or with others, without regard to title, legal form, size or location."
+            },
+            {
+              "term": "Operated area",
+              "definition": "Land owned and self-operated plus land leased in, less land leased out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "census",
+      "title": "Agriculture Census 2015-16",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Size class",
+            "Range (ha)",
+            "Share of holdings",
+            "Share of operated area"
+          ],
+          "rows": [
+            [
+              "Marginal",
+              "Below 1",
+              "68.45%",
+              "24.0%"
+            ],
+            [
+              "Small",
+              "1 to 2",
+              "17.62%",
+              "22.9%"
+            ],
+            [
+              "Semi-medium",
+              "2 to 4",
+              "9.55%",
+              "23.8%"
+            ],
+            [
+              "Medium",
+              "4 to 10",
+              "3.80%",
+              "20.2%"
+            ],
+            [
+              "Large",
+              "10 and above",
+              "0.57%",
+              "9.1%"
+            ]
+          ],
+          "caption": "Tenth Agriculture Census, reference year 2015-16."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "holdings-count",
+              "claim": "Operational holdings and operated area, Agriculture Census 2015-16",
+              "value": "146.45 million holdings operating 157.82 million hectares; average 1.08 ha",
+              "as_of": "2018-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "holdings-women",
+              "claim": "Female operational holders, Agriculture Census 2015-16",
+              "value": "13.96% of holders (12.79% in 2010-11)",
+              "as_of": "2018-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trend",
+              "text": "Holdings rose from 7.1 crore in 1970-71 to 14.65 crore while operated area stayed near 16 crore hectares, so the average fell from **2.28 ha** to **1.08 ha**."
+            },
+            {
+              "label": "States",
+              "text": "Uttar Pradesh has the most holdings; Nagaland has the largest average size and Kerala the smallest."
+            },
+            {
+              "label": "Types",
+              "text": "Holdings are classed as individual, joint or institutional."
+            },
+            {
+              "label": "Next round",
+              "text": "The eleventh census (reference year 2021-22) is the first to collect data on smartphones and tablets."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a district 68,000 marginal holdings operate 30,600 ha and 500 large holdings operate 7,500 ha. Find the average size in each class and the ratio between them.",
+          "steps": [
+            "Marginal: 30,600 / 68,000 = 0.45 ha.",
+            "Large: 7,500 / 500 = 15 ha.",
+            "Ratio = 15 / 0.45 = 33.3."
+          ],
+          "answer": "0.45 ha and 15 ha; a large holding is about 33 times a marginal one, close to the all-India pattern (0.38 ha and 17.1 ha)."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Why holdings shrink and what follows",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes",
+              "text": "Population pressure, inheritance laws that divide land among heirs, slow growth of non-farm jobs, and ceiling laws that cap consolidation."
+            },
+            {
+              "label": "Effects",
+              "text": "Fragmentation into scattered plots, under-use of machinery, weak access to credit and markets, and low marketable surplus. Yield per hectare is often higher on small farms (the inverse farm size-productivity relation) but income per family is low."
+            },
+            {
+              "label": "Responses",
+              "text": "Consolidation of holdings; farmer producer organisations and cooperatives; custom hiring centres for machinery; land leasing reform. NITI Aayog's **Model Agricultural Land Leasing Act, 2016** (T. Haque committee) proposes legal leasing with security for the owner and access to credit and insurance for the tenant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Farming systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Feature",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Subsistence",
+              "Output mainly for the family; little surplus",
+              "Rain-fed central and eastern India"
+            ],
+            [
+              "Shifting (jhum)",
+              "Forest plot cleared, cropped for a few years and left fallow",
+              "North-eastern hills"
+            ],
+            [
+              "Intensive",
+              "High input and labour per hectare, multiple cropping",
+              "Punjab, Haryana, deltas"
+            ],
+            [
+              "Plantation",
+              "Single perennial crop on estates with processing",
+              "Tea in Assam, coffee in Karnataka, rubber in Kerala"
+            ],
+            [
+              "Mixed",
+              "Crops and livestock on the same farm",
+              "Most of India"
+            ],
+            [
+              "Dry-land",
+              "Rainfall below 750 mm, moisture conservation",
+              "Western and peninsular India"
+            ],
+            [
+              "Integrated Farming System",
+              "Linked enterprises recycling residues",
+              "Promoted by ICAR for small farms"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Cropping intensity",
+          "latex": "CI = \\frac{\\text{Gross cropped area}}{\\text{Net sown area}} \\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "With a net sown area of about **141 million hectares** and gross cropped area of about **219 million hectares**, India's cropping intensity is about **155%**. Related terms: mono-cropping, multiple cropping, inter-cropping (two crops in rows together), relay cropping (second crop sown before the first is harvested) and crop rotation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Operational holding",
+            "definition": "Land a household actually cultivates, including leased-in land; counted by the Agriculture Census."
+          },
+          "b": {
+            "term": "Ownership holding",
+            "definition": "Land a household owns, whether or not it cultivates it; surveyed by the NSS land surveys."
+          },
+          "difference": "Operation counts use; ownership counts title.",
+          "test": "A tenant has an operational holding but may have no ownership holding.",
+          "common_error": "Using the 1.08 ha average as land owned per rural household."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Average holding size, Agriculture Census 2015-16: 1.08 ha (distractors: 1.15, 1.23, 2.28)."
+            },
+            {
+              "angle": "Share of small and marginal holdings: 86.1% (distractors: 68.5%, 78%, 92%)."
+            },
+            {
+              "angle": "Upper limit of a 'small' holding: 2 ha; 'marginal': below 1 ha."
+            },
+            {
+              "angle": "Agency conducting the Agriculture Census: Department of Agriculture and Farmers Welfare (distractors: NSO, Registrar General)."
+            },
+            {
+              "angle": "Cropping intensity formula: gross cropped area over net sown area × 100."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-food-processing-value-chain",
+  "title": "Food processing schemes: Kisan SAMPADA, PMFME and the PLI scheme",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "f36e118c-31e6-42b2-a5f9-27c3af609569",
+    "microtopic_name": "Food processing and value-chain schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Kisan SAMPADA Yojana guidelines; Cabinet decision of 31 July 2025 (outlay ₹6,520 crore)",
+    "PM Formalisation of Micro Food Processing Enterprises Scheme guidelines (2020)",
+    "Production Linked Incentive Scheme for Food Processing Industry guidelines (2021)",
+    "Ministry of Food Processing Industries Annual Report 2025-26"
+  ],
+  "one_line": "Three schemes of the Ministry of Food Processing Industries carry the sector: PM Kisan SAMPADA Yojana (infrastructure), PMFME (35% credit-linked subsidy up to ₹10 lakh for micro units) and the ₹10,900 crore PLI scheme.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sampada",
+      "prompt": "What does SAMPADA stand for and what is its outlay?",
+      "answer": "Scheme for Agro-Marine Processing and Development of Agro-Processing Clusters; ₹6,520 crore for the 15th Finance Commission cycle after ₹1,920 crore was added in July 2025.",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "pmfme",
+      "prompt": "What subsidy does PMFME give an individual micro unit?",
+      "answer": "Credit-linked capital subsidy of 35% of eligible project cost, up to ₹10 lakh.",
+      "section_key": "pmfme"
+    },
+    {
+      "key": "odop",
+      "prompt": "What approach does PMFME use to pick products?",
+      "answer": "One District One Product (ODOP).",
+      "section_key": "pmfme"
+    },
+    {
+      "key": "pli",
+      "prompt": "What is the outlay and period of the PLI scheme for food processing?",
+      "answer": "₹10,900 crore, 2021-22 to 2026-27.",
+      "section_key": "pli"
+    },
+    {
+      "key": "greens",
+      "prompt": "What is Operation Greens?",
+      "answer": "A Budget 2018-19 scheme (₹500 crore) for tomato, onion and potato value chains, widened in 2020 to 22 perishables ('TOP to TOTAL').",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the FDI limit in food processing?",
+      "answer": "100% under the automatic route; 100% with Government approval for retail trading of food products made or produced in India.",
+      "section_key": "context"
+    },
+    {
+      "key": "mfp",
+      "prompt": "What is the Mega Food Park model?",
+      "answer": "A hub-and-spoke cluster on at least 50 acres with collection centres, primary processing centres and a central processing centre; grant up to ₹50 crore.",
+      "section_key": "pmksy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why processing matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Food processing links farm to factory: it reduces post-harvest loss, evens out seasonal gluts, adds value near the farm and creates non-farm rural jobs. India processes only a small part of what it grows compared with other large producers, so the sector is a priority under Make in India. The **Ministry of Food Processing Industries (MoFPI)**, created in 1988, runs the schemes. **100% FDI** is allowed under the automatic route in food processing, and 100% under the Government route for retail trading, including e-commerce, of food products manufactured or produced in India."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Approximate level of processing"
+          ],
+          "rows": [
+            [
+              "Fruit and vegetables",
+              "About 4.5%"
+            ],
+            [
+              "Milk",
+              "About 21%"
+            ],
+            [
+              "Meat",
+              "About 34%"
+            ],
+            [
+              "Fish",
+              "About 15%"
+            ]
+          ],
+          "caption": "MoFPI-commissioned study; values widely quoted in official replies."
+        }
+      ]
+    },
+    {
+      "key": "pmksy",
+      "title": "PM Kisan SAMPADA Yojana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Approved in **May 2017** as SAMPADA and renamed in August 2017, it is a **Central Sector** umbrella scheme that gives capital grants for infrastructure from farm gate to retail."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outlay",
+              "text": "₹6,000 crore for 2016-20; ₹4,600 crore for 2021-22 to 2025-26, raised by **₹1,920 crore to ₹6,520 crore** in July 2025. The addition funds **50 multi-product food irradiation units** and **100 food testing laboratories**."
+            },
+            {
+              "label": "Mega Food Parks",
+              "text": "Hub-and-spoke clusters; grant up to ₹50 crore. No new parks are sanctioned after 1 April 2021; approved ones continue."
+            },
+            {
+              "label": "Integrated Cold Chain and Value Addition Infrastructure",
+              "text": "Unbroken cold chain from farm to consumer, including irradiation."
+            },
+            {
+              "label": "Agro-Processing Clusters",
+              "text": "Smaller clusters with at least five units."
+            },
+            {
+              "label": "Creation and Expansion of Food Processing and Preservation Capacities",
+              "text": "Grants to individual processing units."
+            },
+            {
+              "label": "Food Safety and Quality Assurance Infrastructure",
+              "text": "Testing laboratories and HACCP support."
+            },
+            {
+              "label": "Operation Greens",
+              "text": "**Budget 2018-19**, ₹500 crore, for **tomato, onion and potato**; extended in 2020 to 22 perishables with a 50% subsidy on transport and storage in gluts, plus long-term value chain projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmfme",
+      "title": "PMFME",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**29 June 2020**, under Atmanirbhar Bharat; Centrally Sponsored, shared **60:40** (90:10 for north-eastern and Himalayan States)."
+            },
+            {
+              "label": "Outlay and target",
+              "text": "**₹10,000 crore** for 2020-21 to 2024-25 to support **2 lakh** micro food enterprises; the scheme has since run on extensions."
+            },
+            {
+              "label": "Individual units",
+              "text": "Credit-linked capital subsidy of **35%** of eligible project cost, ceiling **₹10 lakh**; the beneficiary contributes at least 10%."
+            },
+            {
+              "label": "Self-help groups",
+              "text": "Seed capital of **₹40,000 per member** for working capital and small tools."
+            },
+            {
+              "label": "Groups",
+              "text": "35% credit-linked grant for common infrastructure of FPOs, SHGs and cooperatives, up to ₹3 crore; 50% grant for branding and marketing."
+            },
+            {
+              "label": "ODOP",
+              "text": "States identify one product per district; support for common facilities and marketing is built around it."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Under PMFME, entrepreneur A sets up a pickle unit with eligible project cost of ₹24 lakh and entrepreneur B a millet snack unit costing ₹40 lakh. What capital subsidy does each get?",
+          "steps": [
+            "A: 35% of ₹24 lakh = ₹8.4 lakh, which is below the ceiling.",
+            "B: 35% of ₹40 lakh = ₹14 lakh, which exceeds the ceiling of ₹10 lakh.",
+            "B therefore gets ₹10 lakh, an effective rate of 25%."
+          ],
+          "answer": "₹8.4 lakh for A and ₹10 lakh for B; the subsidy is credit-linked and released through the lending bank."
+        }
+      ]
+    },
+    {
+      "key": "pli",
+      "title": "PLI scheme for food processing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Approval",
+              "text": "**31 March 2021**; Central Sector; **₹10,900 crore**; **2021-22 to 2026-27**."
+            },
+            {
+              "label": "Category I",
+              "text": "Incentive on incremental sales and committed investment in four segments: ready-to-cook and ready-to-eat foods including millet products, processed fruit and vegetables, marine products, and mozzarella cheese."
+            },
+            {
+              "label": "Category II",
+              "text": "Innovative and organic products of small and medium enterprises."
+            },
+            {
+              "label": "Category III",
+              "text": "Support for branding and marketing abroad."
+            },
+            {
+              "label": "Millets",
+              "text": "A separate PLI component for millet-based products (₹800 crore) was added in 2022."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmksy-outlay",
+              "claim": "PM Kisan SAMPADA Yojana outlay, 15th Finance Commission cycle (to 2025-26)",
+              "value": "₹6,520 crore, including ₹1,920 crore added in July 2025",
+              "as_of": "2025-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Food Processing Industries"
+            },
+            {
+              "key": "pmfme-status",
+              "claim": "PMFME scheme period",
+              "value": "Originally 2020-21 to 2024-25; extended in stages, latest reported to 30 September 2026",
+              "as_of": "2026-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Food Processing Industries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and a confusion to avoid",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Institutes of Food Technology, Entrepreneurship and Management** at Kundli (Haryana) and Thanjavur (Tamil Nadu) are Institutes of National Importance under the NIFTEM Act, 2021; Budget 2025-26 announced a third in Bihar. **World Food India** is MoFPI's investment event."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMKSY (Kisan SAMPADA)",
+            "definition": "Food processing infrastructure scheme of MoFPI, 2017."
+          },
+          "b": {
+            "term": "PMKSY (Krishi Sinchayee)",
+            "definition": "Irrigation scheme of 2015: 'Har Khet Ko Pani' and 'Per Drop More Crop'."
+          },
+          "difference": "Same abbreviation; one is processing, the other irrigation.",
+          "test": "Mega Food Park or cold chain means SAMPADA; AIBP or micro-irrigation means Sinchayee.",
+          "common_error": "Attributing Operation Greens to the Agriculture Ministry."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMFME subsidy rate and cap: 35%, ₹10 lakh (distractors: 25%, ₹25 lakh)."
+            },
+            {
+              "angle": "PLI scheme for food processing outlay: ₹10,900 crore (distractors: ₹6,000 crore, ₹10,000 crore)."
+            },
+            {
+              "angle": "Operation Greens originally covered: tomato, onion, potato."
+            },
+            {
+              "angle": "PMFME funding pattern: Centrally Sponsored 60:40 (distractor: Central Sector)."
+            },
+            {
+              "angle": "Minimum land for a Mega Food Park: 50 acres; model: hub and spoke."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

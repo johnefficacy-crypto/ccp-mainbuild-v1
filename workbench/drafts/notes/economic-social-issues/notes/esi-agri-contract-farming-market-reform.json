@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-contract-farming-market-reform",
+  "title": "Contract farming: models, the 2018 Model Act and FPOs",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "b84af26b-d828-4c6b-adcd-3d59f6e7187d",
+    "microtopic_name": "Contract farming and market reform"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Model Agriculture Produce and Livestock Contract Farming and Services (Promotion and Facilitation) Act, 2018",
+    "Farmers (Empowerment and Protection) Agreement on Price Assurance and Farm Services Act, 2020 (repealed 2021)",
+    "Operational Guidelines, Formation and Promotion of 10,000 FPOs (2020)",
+    "FAO, Contract Farming: Partnerships for Growth (Eaton and Shepherd, 2001)"
+  ],
+  "one_line": "Contract farming is a pre-agreed supply arrangement between farmers and a sponsor; the Model Contract Farming Act, 2018 keeps it outside APMC control and bars any transfer of the farmer's land.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is contract farming?",
+      "answer": "Production under an agreement made before sowing between farmers and a buyer (sponsor) fixing price, quality, quantity and often input supply.",
+      "section_key": "context"
+    },
+    {
+      "key": "model-act",
+      "prompt": "What is the key structural change in the Model Contract Farming Act, 2018?",
+      "answer": "Contract farming is kept outside the APMC Act; agreements are recorded with a registering and agreement recording committee at district or taluka level.",
+      "section_key": "law"
+    },
+    {
+      "key": "land",
+      "prompt": "What protection does the 2018 Model Act give on land?",
+      "answer": "No transfer of ownership, lease or permanent structure on the farmer's land; the sponsor has rights only over the produce.",
+      "section_key": "law"
+    },
+    {
+      "key": "tn",
+      "prompt": "Which State first enacted a contract farming law on the lines of the model Act?",
+      "answer": "Tamil Nadu, in 2019.",
+      "section_key": "law"
+    },
+    {
+      "key": "period",
+      "prompt": "What agreement period did the repealed 2020 central Act allow?",
+      "answer": "A minimum of one crop season or one livestock production cycle and a maximum of five years.",
+      "section_key": "law"
+    },
+    {
+      "key": "fpo",
+      "prompt": "What is the 10,000 FPOs scheme?",
+      "answer": "A Central Sector Scheme launched on 29 February 2020 with an outlay of ₹6,865 crore; the 10,000th FPO was registered in February 2025.",
+      "section_key": "fpo"
+    },
+    {
+      "key": "fpo-support",
+      "prompt": "What financial support does an FPO get under the scheme?",
+      "answer": "Up to ₹18 lakh for three years, matching equity grant up to ₹15 lakh, and credit guarantee on loans up to ₹2 crore.",
+      "section_key": "fpo"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What it is and why it is used",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Contract farming** is agricultural production carried out under an agreement, made before sowing, between farmers and a **sponsor** (processor, exporter or retailer). The sponsor commits to buy at a pre-agreed price and usually supplies seed, inputs and technical advice; the farmer commits land and labour and delivers produce of a stated quality. For the small farmer it offers an assured market, price certainty and access to technology and credit. For the firm it secures raw material of uniform quality without owning land. Indian examples are PepsiCo's potato and tomato contracts in Punjab (from 1989), poultry integrators in the south, and seed production in Andhra Pradesh and Telangana."
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Five models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Centralised",
+              "A processor buys from many small farmers under tight quality control and quotas; common in poultry, sugarcane and dairy"
+            ],
+            [
+              "Nucleus estate",
+              "The sponsor also runs its own estate or farm and buys the rest from surrounding outgrowers"
+            ],
+            [
+              "Multipartite",
+              "Government body, private firm and farmers (often with a bank) are joint parties"
+            ],
+            [
+              "Informal",
+              "Seasonal, simple contracts by small firms, usually for fresh vegetables"
+            ],
+            [
+              "Intermediary",
+              "The sponsor contracts through collectors or farmer groups, who deal with farmers"
+            ]
+          ],
+          "caption": "Classification from the FAO guide by Eaton and Shepherd (2001)."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Model APMC Act, 2003",
+              "text": "First recognised contract farming; sponsors registered with the APMC, which also settled disputes. The APMC was thus both competitor and regulator."
+            },
+            {
+              "label": "Model Contract Farming Act, 2018",
+              "text": "Removes contract farming from APMC jurisdiction; a **registering and agreement recording committee** or officer at district, block or taluka level; contracted produce is covered by crop or livestock insurance; no market fee; dispute settlement by negotiation, then conciliation, then a dispute settlement authority. **No right, title or lease** over land passes to the sponsor and no permanent structure may be built."
+            },
+            {
+              "label": "States",
+              "text": "**Tamil Nadu** enacted the first State law on these lines in 2019. Punjab has had a Contract Farming Act since 2013."
+            },
+            {
+              "label": "Central Act of 2020",
+              "text": "The Farmers (Empowerment and Protection) Agreement on Price Assurance and Farm Services Act gave a national framework: agreement for **one crop season to five years**, price stated in the agreement, disputes to a conciliation board and then the Sub-Divisional Magistrate. It was repealed with the other farm laws in **December 2021**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Problems and a worked case",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Side-selling",
+              "text": "Farmers sell in the open market when prices rise above the contract price."
+            },
+            {
+              "label": "Rejection",
+              "text": "Sponsors reject produce on quality grounds when market prices fall."
+            },
+            {
+              "label": "Monopsony",
+              "text": "A single buyer in an area can dictate terms."
+            },
+            {
+              "label": "Exclusion",
+              "text": "Firms prefer larger farmers to reduce transaction cost."
+            },
+            {
+              "label": "Ecology",
+              "text": "Monoculture and overuse of water and chemicals."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer contracts to supply 200 quintals of potato at ₹1,200 a quintal. At harvest the market price is (a) ₹900 and (b) ₹1,500. Who has an incentive to default and by how much?",
+          "steps": [
+            "Contract value = 200 × 1,200 = ₹2,40,000.",
+            "(a) Market value = 200 × 900 = ₹1,80,000. The sponsor could save ₹60,000 by buying outside, so the sponsor may reject produce.",
+            "(b) Market value = 200 × 1,500 = ₹3,00,000. The farmer could earn ₹60,000 more by side-selling."
+          ],
+          "answer": "At ₹900 the sponsor gains ₹60,000 from default; at ₹1,500 the farmer does. This is why enforceable dispute settlement matters."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Contract farming",
+            "definition": "Farmer keeps ownership and control of land and sells produce under a prior agreement."
+          },
+          "b": {
+            "term": "Corporate farming",
+            "definition": "A company owns or leases land and cultivates it directly with hired labour."
+          },
+          "difference": "Land stays with the farmer in contract farming; the company holds it in corporate farming.",
+          "test": "If the question mentions land ceiling laws as the hurdle, it is corporate farming.",
+          "common_error": "Saying the 2018 Model Act lets sponsors lease the land."
+        }
+      ]
+    },
+    {
+      "key": "fpo",
+      "title": "Farmer producer organisations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aggregation through **farmer producer organisations (FPOs)** answers the exclusion problem: the FPO, not the individual smallholder, contracts with the buyer."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scheme",
+              "text": "Formation and Promotion of 10,000 FPOs, Central Sector Scheme, launched **29 February 2020** at Chitrakoot; outlay **₹6,865 crore**."
+            },
+            {
+              "label": "Agencies",
+              "text": "Small Farmers' Agribusiness Consortium, NABARD, NCDC and others, working through cluster-based business organisations."
+            },
+            {
+              "label": "Support",
+              "text": "Management cost up to **₹18 lakh** per FPO over three years; matching equity grant up to ₹2,000 per member, maximum **₹15 lakh**; credit guarantee for project loans up to **₹2 crore**."
+            },
+            {
+              "label": "Membership",
+              "text": "Minimum 300 members in plains and 100 in hilly and north-eastern areas."
+            },
+            {
+              "label": "Form",
+              "text": "Registered as producer companies under the Companies Act or as cooperatives."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fpo-count",
+              "claim": "FPOs registered under the 10,000 FPOs scheme",
+              "value": "10,000; the 10,000th was launched in February 2025 at Khagaria, Bihar",
+              "as_of": "2025-02-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Model Contract Farming Act year: 2018 (distractors: 2003, 2017, 2020)."
+            },
+            {
+              "angle": "First State with a contract farming law on the model Act: Tamil Nadu."
+            },
+            {
+              "angle": "Under the 2018 Model Act, disputes go first to: negotiation and conciliation, not the APMC."
+            },
+            {
+              "angle": "Outlay and target of the FPO scheme: ₹6,865 crore, 10,000 FPOs."
+            },
+            {
+              "angle": "Minimum members for an FPO in plains: 300; in hills and the north-east: 100."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

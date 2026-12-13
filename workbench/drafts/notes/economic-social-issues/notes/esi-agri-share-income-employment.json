@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-share-income-employment",
+  "title": "Agriculture's share in national income and employment",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "5059c599-1a0d-4318-baaa-c917b62757b8",
+    "microtopic_name": "Agriculture's share in income and employment"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, chapter on agriculture and food management",
+    "Periodic Labour Force Survey Annual Report 2023-24 (MoSPI)",
+    "Census of India 2011, Primary Census Abstract",
+    "NSS 77th Round, Situation Assessment of Agricultural Households (2019)"
+  ],
+  "one_line": "Agriculture and allied activities produce under one-fifth of India's gross value added but employ about 46% of workers, so output per farm worker is roughly a quarter of that outside agriculture.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gva",
+      "prompt": "What share of gross value added comes from agriculture and allied activities?",
+      "answer": "Under one-fifth: about 18% at current prices (Economic Survey 2025-26), against over 50% in 1950-51.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "workforce",
+      "prompt": "What share of the workforce is in agriculture according to PLFS 2023-24?",
+      "answer": "46.1%, up from 42.5% in 2018-19.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "census",
+      "prompt": "How many cultivators and agricultural labourers did Census 2011 count?",
+      "answer": "11.88 crore cultivators and 14.43 crore agricultural labourers; together 54.6% of all workers.",
+      "section_key": "census"
+    },
+    {
+      "key": "growth",
+      "prompt": "What has been the average growth of agriculture and allied sectors in recent years?",
+      "answer": "Around 4.4% a year at constant prices over the last five years (Economic Survey 2025-26).",
+      "section_key": "numbers"
+    },
+    {
+      "key": "allied",
+      "prompt": "Which sub-sectors have grown fastest within agriculture?",
+      "answer": "Fisheries and livestock, well ahead of crops.",
+      "section_key": "composition"
+    },
+    {
+      "key": "lewis",
+      "prompt": "What does the Lewis model predict about farm labour?",
+      "answer": "Surplus labour moves from low-productivity agriculture to industry until the surplus is exhausted; India's movement has been slow.",
+      "section_key": "why"
+    },
+    {
+      "key": "sas",
+      "prompt": "What was the average monthly income of an agricultural household in the NSS 77th Round?",
+      "answer": "₹10,218 in 2018-19, of which wages were the largest component.",
+      "section_key": "census"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The structural gap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As an economy develops, agriculture's share in output and in employment both fall (the **Fisher-Clark** thesis; Kuznets' structural transformation). In India the share in output has fallen much faster than the share in employment. The result is a wide gap in output per worker between the farm and the rest of the economy, which lies behind rural distress, demands for price support and the political weight of farm policy."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Current numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gva-share",
+              "claim": "Share of agriculture and allied activities in GVA at current prices (Economic Survey 2025-26)",
+              "value": "About 18%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "workforce-share",
+              "claim": "Share of workforce in agriculture (PLFS 2023-24, usual status)",
+              "value": "46.1%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "agri-growth",
+              "claim": "Average annual growth of agriculture and allied GVA at constant prices, last five years (Economic Survey 2025-26)",
+              "value": "About 4.4%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Share in GDP or GVA",
+            "Share in employment"
+          ],
+          "rows": [
+            [
+              "1950-51",
+              "Over 50%",
+              "About 70%"
+            ],
+            [
+              "1990-91",
+              "About 30%",
+              "About 64% (1993-94)"
+            ],
+            [
+              "2018-19",
+              "About 18%",
+              "42.5%"
+            ],
+            [
+              "2023-24",
+              "About 18%",
+              "46.1%"
+            ]
+          ],
+          "caption": "Long-run trend; rounded values."
+        },
+        {
+          "type": "paragraph",
+          "text": "The employment share fell steadily until **2018-19**, then rose during the pandemic as workers returned to villages, and has stayed near 46% since. Among women workers the dependence is higher: about **64%** of working women were in agriculture in 2023-24, a pattern called the feminisation of agriculture."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "What 'agriculture and allied' contains",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crops",
+              "text": "A little over half of the sector's GVA; growth is the most volatile because it depends on the monsoon."
+            },
+            {
+              "label": "Livestock",
+              "text": "About 30% of sector GVA and rising; the main source of growth in the last decade."
+            },
+            {
+              "label": "Forestry and logging",
+              "text": "About 7 to 8%."
+            },
+            {
+              "label": "Fishing and aquaculture",
+              "text": "About 7%; the fastest-growing sub-sector."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Economic Survey 2025-26 notes that growth in the sector has been driven by livestock and fisheries rather than crops, and that horticulture now accounts for about a third of agricultural GVA."
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why workers have not moved out",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lewis model",
+              "text": "Predicts transfer of surplus labour to industry at a constant wage. India's manufacturing has not absorbed labour at the scale required."
+            },
+            {
+              "label": "Disguised unemployment",
+              "text": "Workers whose marginal product is near zero; removing them would not reduce output."
+            },
+            {
+              "label": "Skill and location",
+              "text": "Construction and low-end services, not factories, have absorbed most leavers."
+            },
+            {
+              "label": "Holdings",
+              "text": "Average holding of 1.08 hectares (Agriculture Census 2015-16) keeps incomes low but ties families to land."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Agriculture produces 18% of GVA with 46% of workers. Compare output per worker in agriculture with the rest of the economy.",
+          "steps": [
+            "Relative productivity in agriculture = 18 / 46 = 0.39 of the national average.",
+            "Rest of economy: 82% of GVA with 54% of workers = 82 / 54 = 1.52.",
+            "Ratio = 1.52 / 0.39 = 3.9."
+          ],
+          "answer": "A worker outside agriculture produces about 3.9 times as much as a farm worker; a farm worker produces about a quarter as much."
+        }
+      ]
+    },
+    {
+      "key": "census",
+      "title": "Census and survey facts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Census 2011",
+              "Total workers 48.17 crore; cultivators 11.88 crore (24.6%); agricultural labourers 14.43 crore (30.0%)"
+            ],
+            [
+              "Census 2001 to 2011",
+              "Cultivators fell by about 86 lakh; agricultural labourers rose by about 3.75 crore"
+            ],
+            [
+              "NSS 77th Round (2018-19)",
+              "9.3 crore agricultural households; average monthly income ₹10,218"
+            ],
+            [
+              "Agriculture Census 2015-16",
+              "14.65 crore operational holdings; 86.1% small and marginal"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cultivator",
+            "definition": "Works on land owned or held on lease and bears the risk of cultivation."
+          },
+          "b": {
+            "term": "Agricultural labourer",
+            "definition": "Works on another person's land for wages, with no risk and no right of lease."
+          },
+          "difference": "The cultivator bears risk; the labourer earns wages.",
+          "test": "Census 2011 was the first census in which labourers outnumbered cultivators.",
+          "common_error": "Adding the two and calling the total 'farmers'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Share of workforce in agriculture, PLFS 2023-24: 46.1% (distractors: 42.5%, 54.6%, 38%)."
+            },
+            {
+              "angle": "Census 2011 share of workers in agriculture (cultivators plus labourers): 54.6%."
+            },
+            {
+              "angle": "Which is larger in Census 2011: agricultural labourers (14.43 crore) exceed cultivators (11.88 crore)."
+            },
+            {
+              "angle": "Thesis that agriculture's share falls with development: Fisher-Clark (distractors: Engel, Malthus)."
+            },
+            {
+              "angle": "Fastest-growing allied sub-sector: fisheries, then livestock."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

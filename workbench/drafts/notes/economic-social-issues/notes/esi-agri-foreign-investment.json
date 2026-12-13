@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-foreign-investment",
+  "title": "Foreign investment in agriculture: what the FDI policy allows",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "7fc989d6-d552-4150-b021-fd564531a3bd",
+    "microtopic_name": "Foreign investment in agriculture"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Consolidated FDI Policy Circular, 2020 (DPIIT), paragraphs 5.2.1 and 5.2.2, as amended by later Press Notes",
+    "Foreign Exchange Management (Non-debt Instruments) Rules, 2019",
+    "DPIIT FDI Statistics (quarterly fact sheet)"
+  ],
+  "one_line": "FDI up to 100% under the automatic route is allowed only in listed farm activities (controlled-condition cultivation, seeds, animal husbandry, aquaculture, agro services) and five plantation crops; ordinary crop farming is closed.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "allowed",
+      "prompt": "In which agricultural activities is 100% FDI allowed under the automatic route?",
+      "answer": "Floriculture, horticulture, vegetables and mushrooms under controlled conditions; seeds and planting material; animal husbandry, pisciculture, aquaculture, apiculture; agro-related services.",
+      "section_key": "policy"
+    },
+    {
+      "key": "closed",
+      "prompt": "Is FDI allowed in general crop cultivation?",
+      "answer": "No. Beyond the listed activities, FDI is not allowed in any other agricultural sector or activity.",
+      "section_key": "policy"
+    },
+    {
+      "key": "plantation",
+      "prompt": "Which plantation crops are open to 100% FDI?",
+      "answer": "Tea, coffee, rubber, cardamom, palm oil tree and olive oil tree plantations, under the automatic route.",
+      "section_key": "policy"
+    },
+    {
+      "key": "land",
+      "prompt": "Can a non-resident Indian buy agricultural land in India?",
+      "answer": "No. NRIs and OCIs may not acquire agricultural land, plantation property or a farmhouse except by inheritance.",
+      "section_key": "land"
+    },
+    {
+      "key": "fp",
+      "prompt": "What is the FDI limit in food processing and in retail of Indian-made food?",
+      "answer": "100% automatic in food processing; 100% under the Government route for retail trading of food products manufactured or produced in India.",
+      "section_key": "downstream"
+    },
+    {
+      "key": "mbrt",
+      "prompt": "What is the FDI cap in multi-brand retail trading?",
+      "answer": "51% under the Government route, with conditions on minimum investment, back-end infrastructure and State consent.",
+      "section_key": "downstream"
+    },
+    {
+      "key": "pn3",
+      "prompt": "What does Press Note 3 of 2020 require?",
+      "answer": "Investment from countries sharing a land border with India needs Government approval in every sector.",
+      "section_key": "routes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the door is only partly open",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture is treated differently from industry in India's foreign investment policy. Land is scarce, holdings are small and livelihoods of nearly half the workforce depend on it, so the State has kept **ownership and cultivation of farmland** closed to foreign capital while opening the technology-intensive and downstream segments. Foreign capital therefore enters the farm economy mainly through seeds, inputs, plantations, food processing, cold chains and retail, not through farming itself. The policy is issued by the **Department for Promotion of Industry and Internal Trade (DPIIT)** and given legal force through rules under the Foreign Exchange Management Act, 1999."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "The sectoral rule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Activity",
+            "FDI cap",
+            "Route"
+          ],
+          "rows": [
+            [
+              "Floriculture, horticulture, cultivation of vegetables and mushrooms under controlled conditions",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Development and production of seeds and planting material",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Animal husbandry (including dog breeding), pisciculture, aquaculture, apiculture",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Services related to agro and allied sectors",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Tea, coffee, rubber, cardamom, palm oil tree and olive oil tree plantations",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Any other agricultural or plantation activity",
+              "Not permitted",
+              "Closed"
+            ]
+          ],
+          "caption": "Consolidated FDI Policy, paragraphs 5.2.1 and 5.2.2."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Controlled conditions",
+              "definition": "Cultivation in which rainfall, temperature, solar radiation, humidity and the culture medium are controlled artificially, as in greenhouses, net houses, polyhouses or any other improved infrastructure where micro-climate is regulated."
+            },
+            {
+              "term": "Plantation condition",
+              "definition": "Prior approval of the State Government is needed for any future change in land use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "downstream",
+      "title": "Upstream and downstream sectors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sector",
+            "FDI cap",
+            "Route"
+          ],
+          "rows": [
+            [
+              "Food processing",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Retail trading, including e-commerce, of food products manufactured or produced in India",
+              "100%",
+              "Government"
+            ],
+            [
+              "Single-brand retail trading",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Multi-brand retail trading",
+              "51%",
+              "Government; at least US$100 million, half of it in back-end infrastructure; States decide whether to allow outlets"
+            ],
+            [
+              "Cash-and-carry wholesale trading",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Marketplace model of e-commerce",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "Fertiliser, pesticides, farm machinery manufacture",
+              "100%",
+              "Automatic"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi-food-processing",
+              "claim": "Cumulative FDI equity inflow in food processing industries since April 2000 (DPIIT)",
+              "value": "About US$13 billion",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department for Promotion of Industry and Internal Trade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Routes and restrictions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Automatic route",
+              "text": "No prior approval; the investee company only reports to the Reserve Bank after the investment."
+            },
+            {
+              "label": "Government route",
+              "text": "Prior approval of the administrative ministry through the Foreign Investment Facilitation Portal."
+            },
+            {
+              "label": "Press Note 3 (April 2020)",
+              "text": "An entity of a country sharing a **land border** with India, or whose beneficial owner is from such a country, can invest only under the Government route."
+            },
+            {
+              "label": "Prohibited sectors",
+              "text": "Lottery, gambling, chit funds, Nidhi companies, trading in transferable development rights, real estate business or **construction of farmhouses**, and manufacture of cigars and cigarettes of tobacco."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify four proposals: (1) a Dutch firm wants 100% of a polyhouse rose farm; (2) a US fund wants 49% of a company growing wheat on leased land; (3) a Singapore firm wants 100% of a coffee estate; (4) a foreign retailer wants 100% of stores selling only food made in India.",
+          "steps": [
+            "(1) Floriculture under controlled conditions: 100% automatic.",
+            "(2) Open-field cereal cultivation is not a listed activity: not permitted at any percentage.",
+            "(3) Coffee plantation: 100% automatic; State approval needed for later change in land use.",
+            "(4) Food product retail: 100% allowed, but under the Government route."
+          ],
+          "answer": "Proposals 1 and 3 go through automatically, 4 needs approval, and 2 is prohibited."
+        }
+      ]
+    },
+    {
+      "key": "land",
+      "title": "Land and the debate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under the Non-debt Instruments Rules, 2019, a person resident outside India, including an **NRI or OCI**, cannot acquire **agricultural land, plantation property or a farmhouse** in India other than by inheritance. Foreign-owned Indian companies in the permitted activities operate on leased or purchased land subject to State land laws."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Case for more FDI",
+              "text": "Capital and technology for cold chains, seeds and precision farming; export links; lower post-harvest loss."
+            },
+            {
+              "label": "Case against",
+              "text": "Displacement of smallholders, monoculture, control of seed by a few firms, and loss of food sovereignty."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Automatic route",
+            "definition": "Investment needs no prior approval; post-facto reporting to the Reserve Bank."
+          },
+          "b": {
+            "term": "Government route",
+            "definition": "Investment needs prior approval of the concerned ministry."
+          },
+          "difference": "The route decides procedure; the cap decides how much.",
+          "test": "Food processing is automatic; food retail is Government route, both at 100%.",
+          "common_error": "Assuming '100% FDI in agriculture' covers crop farming."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "FDI in open-field cultivation of cereals: not permitted (distractors: 49% automatic, 100% Government route)."
+            },
+            {
+              "angle": "Plantation crops open to FDI: tea, coffee, rubber, cardamom, palm oil tree, olive oil tree (distractor: sugarcane, cotton)."
+            },
+            {
+              "angle": "Route for retail of food products manufactured in India: Government route, 100%."
+            },
+            {
+              "angle": "Multi-brand retail cap: 51%."
+            },
+            {
+              "angle": "Can an OCI purchase a farmhouse: no; only inheritance is allowed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

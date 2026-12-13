@@ -1,0 +1,215 @@
+# REVIEW: Economic and Social Issues notes
+
+Written 24 of 136 units; 22,045 words in all. Validator run with `--today 2026-12-13`.
+
+| card_code | microtopic | words | minutes |
+|---|---|---|---|
+| esi-agri-marketing-reform-indices | Agricultural marketing reform and indices | 1049 | 7 |
+| esi-agri-revolutions | Agricultural revolutions | 925 | 7 |
+| esi-agri-trade-export-policy | Agricultural trade and export policy | 935 | 7 |
+| esi-agri-infrastructure-financing | Agriculture infrastructure financing | 919 | 7 |
+| esi-agri-share-income-employment | Agriculture's share in income and employment | 820 | 6 |
+| esi-agri-biofuel-bioenergy-programmes | Biofuel and bioenergy programmes | 978 | 7 |
+| esi-agri-climate-change-initiatives | Climate change initiatives in agriculture | 892 | 6 |
+| esi-agri-contract-farming-market-reform | Contract farming and market reform | 1025 | 7 |
+| esi-agri-crop-insurance-schemes | Crop insurance schemes | 890 | 6 |
+| esi-agri-crop-estimates-statistics | Crop production estimates and agricultural statistics | 862 | 6 |
+| esi-agri-direct-income-support | Direct income support to farmers | 880 | 6 |
+| esi-agri-doubling-farmers-income | Doubling farmers' income and its committees | 830 | 6 |
+| esi-agri-enam-electronic-markets | e-NAM and electronic agricultural markets | 872 | 6 |
+| esi-agri-farming-systems-land-holdings | Farming systems and operational land holdings | 932 | 7 |
+| esi-agri-food-processing-value-chain | Food processing and value-chain schemes | 976 | 7 |
+| esi-agri-foreign-investment | Foreign investment in agriculture | 946 | 7 |
+| esi-agri-irrigation-water-river-linking | Irrigation, water resources and river linking | 873 | 6 |
+| esi-agri-livestock-dairy-programmes | Livestock and dairy development programmes | 906 | 7 |
+| esi-agri-msp-procurement | Minimum Support Price and procurement | 993 | 7 |
+| esi-agri-organic-natural-farming | Organic and natural farming schemes | 856 | 6 |
+| esi-agri-regulated-licensed-crops | Regulated and licensed crop cultivation | 998 | 7 |
+| esi-agri-solar-renewable-energy-schemes | Solar and renewable energy schemes in agriculture | 890 | 6 |
+| esi-agri-sustainable-agriculture-missions | Sustainable agriculture missions | 932 | 7 |
+| esi-agri-watershed-development | Watershed development | 866 | 6 |
+
+## Facts to verify (42)
+
+| note | fact | where to check |
+|---|---|---|
+| esi-agri-marketing-reform-indices | Draft National Policy Framework on Agricultural Marketing (Nov 2024): whether finalised | DA&FW website / PIB |
+| esi-agri-marketing-reform-indices | RBI farmer's share estimates (tomato 33%, onion 36%, potato 37%) | RBI Working Paper Series, October 2024 |
+| esi-agri-revolutions | Persons attached to Blue, Golden, Pink and Red revolutions are coaching-standard attributions with no official source | Keep or drop at reviewer's discretion |
+| esi-agri-trade-export-policy | Agricultural exports 2025-26: US$52.55 bn vs 51.12 bn in 2024-25 (press reports of Commerce data; APEDA basket figures differ) | Department of Commerce / APEDA AgriExchange |
+| esi-agri-trade-export-policy | India's share in world agri exports 2.4%, rank 8 (WTO 2022 data); check for a newer WTO edition | WTO World Trade Statistical Review |
+| esi-agri-infrastructure-financing | AIF sanctions (₹1.04 lakh crore, 2.33 lakh projects, Dec 2026 press report); whether disbursement window beyond 2025-26 was extended | agriinfra.dac.gov.in dashboard / PIB |
+| esi-agri-infrastructure-financing | Micro Irrigation Fund corpus actually augmented to ₹10,000 crore; FIDF extension period | NABARD Annual Report 2025-26 |
+| esi-agri-share-income-employment | Agriculture share in GVA under the new 2022-23 base series; ES 2025-26 exact figure (press reports cite about 18%); FY26 sector growth (3.1% vs 4.6% reported) | Economic Survey 2025-26 ch. on agriculture; MoSPI PE May 2026 |
+| esi-agri-share-income-employment | PLFS 2024 and 2025 calendar-year agriculture share (new PLFS design from Jan 2025); women's share 64.4% | PLFS annual report, MoSPI |
+| esi-agri-biofuel-bioenergy-programmes | ESY 2025-26 final blending percentage (20% per MoPNG table; 19.99% per AIDA provisional); any decision on blending beyond E20 | MoPNG / PPAC |
+| esi-agri-biofuel-bioenergy-programmes | National Bioenergy Programme continuation beyond 2025-26; CBG blending obligation schedule unchanged | MNRE and MoPNG notifications |
+| esi-agri-climate-change-initiatives | Whether India has submitted a new NDC for 2035 (due under the Paris cycle) changing the headline targets | MoEFCC / UNFCCC NDC registry |
+| esi-agri-climate-change-initiatives | ICAR risk assessment counts (651 districts; 310 vulnerable; 109 very high, 201 high) | ICAR-CRIDA NICRA risk atlas; PIB replies |
+| esi-agri-contract-farming-market-reform | FPO scheme: current count and whether the scheme period/outlay was revised after 2025 | DA&FW FPO dashboard / PIB |
+| esi-agri-crop-insurance-schemes | PMFBY continuation beyond 2025-26 (no multi-year approval found); States implementing in 2026-27; cumulative claims paid | PIB / pmfby.gov.in |
+| esi-agri-crop-insurance-schemes | Himalayan States' 90:10 sharing and YES-TECH minimum 30% weight | PMFBY operational guidelines, latest revision |
+| esi-agri-crop-estimates-statistics | Final estimates 2025-26 (378.54 mt; rice 155.15; wheat 122.06; maize 55.03; pulses 27.24) taken from press reports of the 26 Nov 2026 release | DA&FW press release PRID 2342093 / desagri.gov.in |
+| esi-agri-crop-estimates-statistics | Agriculture Census 2021-22 and 21st Livestock Census results: whether published | agcensus.gov.in; DAHD |
+| esi-agri-direct-income-support | Whether the 24th instalment (Aug-Nov 2026 cycle) has been released, with amount and beneficiaries; replace the 23rd-instalment figures if so | pmkisan.gov.in / PIB |
+| esi-agri-direct-income-support | Continuation 2026-27 to 2030-31 with ₹3.15 lakh crore (press reports of Cabinet approval); State scheme amounts (Rythu Bharosa ₹12,000 per acre) | PIB Cabinet release; State government orders |
+| esi-agri-doubling-farmers-income | Dalwai base income ₹96,703 (2015-16) and 60:40 to 70:30 farm/non-farm ratio | DFI Committee Report Vol. II |
+| esi-agri-doubling-farmers-income | Whether a newer Situation Assessment Survey or official DFI outcome estimate has been published | MoSPI; DA&FW |
+| esi-agri-enam-electronic-markets | e-NAM counts as of March 2026 (1,656 mandis; 1.80 crore farmers; ₹4.84 lakh crore) and commodity count (over 230) | enam.gov.in dashboard; PIB PRID 2251543 |
+| esi-agri-farming-systems-land-holdings | Whether Agriculture Census 2021-22 (11th) results are out; if so replace 2015-16 headline numbers | agcensus.gov.in |
+| esi-agri-farming-systems-land-holdings | Latest Land Use Statistics: net sown area about 141 m ha, gross cropped about 219 m ha, cropping intensity about 155% | DES Land Use Statistics at a Glance |
+| esi-agri-food-processing-value-chain | PMFME continuation beyond 30 Sep 2026 and PMKSY (SAMPADA) approval for 2026-27 onwards; PLISFPI end date | MoFPI / PIB Cabinet releases |
+| esi-agri-food-processing-value-chain | Levels of processing (F&V 4.5%, milk 21%, meat 34%, fish 15%) are from an older MoFPI study | MoFPI Annual Report 2025-26 |
+| esi-agri-foreign-investment | No Press Note since 2020 has altered paragraphs 5.2.1 and 5.2.2; cumulative FDI in food processing (about US$13 bn to March 2025) | DPIIT Consolidated FDI Policy and FDI fact sheet |
+| esi-agri-irrigation-water-river-linking | PMKSY continuation for 2026-27 to 2030-31 (reported proposal of about ₹46,000 crore Central assistance; no Cabinet approval found); Atal Bhujal Yojana end date | PIB Cabinet releases; Ministry of Jal Shakti |
+| esi-agri-irrigation-water-river-linking | CGWB 2025 assessment (stage of extraction, over-exploited units) if released; per capita water availability 1,486 cu m | CGWB Dynamic Ground Water Resources report |
+| esi-agri-livestock-dairy-programmes | Basic Animal Husbandry Statistics 2026 (released around 26 Nov 2026): milk, per capita availability, eggs and meat for 2025-26 should replace 2024-25 values | dahd.gov.in BAHS 2026 |
+| esi-agri-livestock-dairy-programmes | 21st Livestock Census results; scheme outlays for the 2026-31 cycle (RGM, NPDD, NLM, LHDCP) | DAHD / PIB |
+| esi-agri-msp-procurement | MSP figures (paddy ₹2,441; wheat ₹2,610; barley ₹2,286; safflower ₹7,215) from press reports of CCEA decisions of 13 May and 30 Sep 2026 | PIB CCEA releases; CACP price policy reports |
+| esi-agri-msp-procurement | Sugarcane FRP for sugar season 2026-27 (note carries 2025-26: ₹355); PM-AASHA continuation and outlay beyond 2025-26 | PIB CCEA releases |
+| esi-agri-organic-natural-farming | NMNF continuation beyond 2025-26 and enrolment (20.9 lakh to 24 lakh farmers reported in 2026) | naturalfarming.dac.gov.in; PIB |
+| esi-agri-organic-natural-farming | FiBL World of Organic Agriculture latest edition: India's area and rank; MOVCDNER per-hectare assistance | FiBL yearbook; DA&FW guidelines |
+| esi-agri-regulated-licensed-crops | Current opium policy (crop year 2026-27): MQY value, licence numbers, poppy-straw licences; the note uses an illustrative MQY | Department of Revenue notification; cbn.nic.in |
+| esi-agri-regulated-licensed-crops | Status of GM mustard after the July 2024 Supreme Court split verdict and of the national GM policy; State hemp policies (Himachal Pradesh, Madhya Pradesh) | Supreme Court orders; MoEFCC; State notifications |
+| esi-agri-regulated-licensed-crops | Whether Tea Act planting-permission provisions remain suspended; the note only says estates are registered | Tea Board |
+| esi-agri-solar-renewable-energy-schemes | PM-KUSUM progress (13.11 GW by 31 Mar 2026; 11.49 lakh pumps by Aug 2026) and whether PM-KUSUM 2.0 has been approved, with its outlay and targets | MNRE physical progress; PIB Cabinet releases |
+| esi-agri-sustainable-agriculture-missions | PM-RKVY and Krishonnati Yojana outlays for the 2026-31 cycle; urea bag price unchanged at ₹242 per 45 kg | PIB Cabinet releases; Department of Fertilizers |
+| esi-agri-watershed-development | Successor to WDC-PMKSY 2.0 for 2026-31 (targets, cost norms); WDF cumulative sanctions | Department of Land Resources; NABARD Annual Report 2025-26 |
+
+## Overlaps
+
+| note | neighbour | angle taken |
+|---|---|---|
+| esi-agri-marketing-reform-indices | esi e-NAM note; esi contract farming note | Law and indices here; platform numbers and contract farming models left to those notes |
+| esi-agri-infrastructure-financing | esi NABARD, RIDF and development finance; fin-dfis-nabard-sidbi-nhb-nabfid-exim | AIF terms and the fund list here; RIDF mechanics left to the NABARD note |
+| esi-agri-share-income-employment | esi sectoral composition of the economy; economics national income notes | Productivity gap and census counts here; three-sector GVA table left to the sectoral note |
+| esi-agri-climate-change-initiatives | esi sustainable agriculture missions | Impact, emissions and NICRA here; NMSA components and soil health left to that note |
+| esi-agri-contract-farming-market-reform | esi-agri-marketing-reform-indices | Farm-law chronology is in the marketing note; this note covers contract models, the 2018 Act and FPOs |
+| esi-agri-direct-income-support | esi pension schemes for unorganised workers and farmers | PM-KMY pension only cross-referenced here |
+| esi-agri-doubling-farmers-income | esi MSP and procurement note | Cost concepts (A2, A2+FL, C2) explained in the MSP note |
+| esi-agri-foreign-investment | finance: FDI caps and sectoral limits | Only the agriculture, plantation and food rows are covered here; general caps and FEMA mechanics are in the finance note |
+| esi-agri-irrigation-water-river-linking | esi watershed development; esi food processing (PMKSY name clash) | Watershed component only named here |
+| esi-agri-livestock-dairy-programmes | esi-agri-revolutions; esi-agri-infrastructure-financing | Operation Flood history and AHIDF terms are in those notes |
+| esi-agri-msp-procurement | esi food security, PDS and free foodgrain schemes | Issue prices, NFSA entitlements and food subsidy are left to that note |
+| esi-agri-solar-renewable-energy-schemes | esi renewable energy targets and efficiency schemes; esi-agri-biofuel-bioenergy-programmes | Farm-level solar only; national capacity targets are in the renewable energy note |
+| esi-agri-sustainable-agriculture-missions | esi-agri-climate-change-initiatives; esi-agri-organic-natural-farming; esi Aspirational Districts Programme | NICRA and climate numbers, PKVY terms and the ADP method are in those notes |
+| esi-agri-watershed-development | esi-agri-irrigation-water-river-linking; esi NABARD, RIDF and development finance | PMKSY's other components are in the irrigation note; NABARD's wider funds in the NABARD note |
+
+## Not written (112)
+
+Reason: run ended before these units were reached; units are listed in catalogue order.
+
+| topic | microtopic | microtopic_id |
+|---|---|---|
+| Banking, Credit and Financial Inclusion | Bank fraud prevention and early warning | 5dbf06cd-9975-4aed-b9a2-c480190d381b |
+| Banking, Credit and Financial Inclusion | Banking regulation and legislation | 1bd0a377-4a34-45f9-b7d1-2f39bf0f1b28 |
+| Banking, Credit and Financial Inclusion | Capital market instruments and regulation | 6543f906-3a5b-4e9d-9672-3628cc7a032c |
+| Banking, Credit and Financial Inclusion | Cooperatives and cooperative banks | 403dd039-d92f-48c0-ad12-a98061fd936b |
+| Banking, Credit and Financial Inclusion | Credit schemes for SC, ST and women entrepreneurs | be073866-6a94-4a6a-8c29-741a50707d66 |
+| Banking, Credit and Financial Inclusion | Differentiated banks and rural banking | a2db3cb7-0c21-4406-a745-adc9d09d8e75 |
+| Banking, Credit and Financial Inclusion | Digital finance and technology in banking | 1d690f05-756d-4389-b40d-5bca2d050fdd |
+| Banking, Credit and Financial Inclusion | Financial inclusion and Jan Dhan | 2069e64c-0914-4339-bcf1-8d5582ddc6e1 |
+| Banking, Credit and Financial Inclusion | Financial stability assessment and reporting | 0893cd2f-eb6e-4259-ab1b-d5e7784f3de8 |
+| Banking, Credit and Financial Inclusion | Housing finance and house price indices | 8a64f844-7e04-436c-ab9a-5fa2e9ceb99d |
+| Banking, Credit and Financial Inclusion | Kisan Credit Card and agricultural credit | 37a6c1ba-a15d-4d85-baff-09ffe944f42e |
+| Banking, Credit and Financial Inclusion | Lead Bank Scheme and district credit planning | 2fd51d77-80f5-48e6-9dd7-a56a0dbdd59c |
+| Banking, Credit and Financial Inclusion | Microfinance sector and its regulation | 2c53a1a0-e2e8-4952-9b7b-d44a297b110b |
+| Banking, Credit and Financial Inclusion | MUDRA and micro-enterprise credit | c07b3f29-e87e-4721-8dfe-257793aae9e3 |
+| Banking, Credit and Financial Inclusion | NABARD, RIDF and development finance | a4080599-f494-4ece-9642-8c11fa396d1a |
+| Banking, Credit and Financial Inclusion | Priority sector lending norms | a9454c10-00ae-4e32-82b2-0b5bca9ca1d4 |
+| Banking, Credit and Financial Inclusion | Public sector bank reforms | 65c6b4bb-b6fc-4351-a9ea-e09a179d12da |
+| Banking, Credit and Financial Inclusion | RBI committees and working groups | 57d7c155-4004-4fc9-9037-a8b4e01d6ca6 |
+| Banking, Credit and Financial Inclusion | Sovereign and infrastructure funds | 596728b4-72d4-4921-8260-9d6c46fb06ca |
+| Constitution, Governance and Institutions | Constitutional amendments and reservation | f7deb105-9d9d-49b6-a74a-d4f431e10c0c |
+| Constitution, Governance and Institutions | Consumer protection and regulatory law | 86322d71-cd5d-4b53-b444-abb76387cb54 |
+| Constitution, Governance and Institutions | Directive Principles of State Policy | 658df156-83f0-4af0-8ba3-4ca897740136 |
+| Constitution, Governance and Institutions | Finance Commission and fiscal federalism | b39657a7-6206-4b1d-9b39-cf64ff7902a3 |
+| Constitution, Governance and Institutions | Fundamental Rights articles | c215d7bb-a63e-4a06-bcb3-a64fc6184045 |
+| Constitution, Governance and Institutions | Ministries and organisation of government | 817f838b-9908-4dae-811a-8e56b388bf25 |
+| Constitution, Governance and Institutions | Parliamentary committees and oversight | 3f0b1528-a75b-45e9-8356-2a2022a10ae4 |
+| Constitution, Governance and Institutions | Right to Information | 5ebbc083-bcd8-490d-96ad-364700dde1f5 |
+| Constitution, Governance and Institutions | Schedules of the Constitution | bec57881-d538-4f40-a08f-c3ef57043803 |
+| Education, Health and Human Development | Adult, vocational and non-formal education | 749a4d1c-5502-4cf7-b31e-52fd1b673e2f |
+| Education, Health and Human Development | Ayushman Bharat and health insurance | bd23f639-354b-49e1-a8be-be068316153d |
+| Education, Health and Human Development | Community health workers and maternal-child health programmes | 311bedc8-f9af-49ae-bc73-316190ebc302 |
+| Education, Health and Human Development | Disease elimination missions | 0b985eb1-ba0f-43d7-9f8c-dc0650a0c91e |
+| Education, Health and Human Development | Education sector market and online learning | de46c277-f402-4137-8f97-aebe2fbe3fa6 |
+| Education, Health and Human Development | Food safety and standards | c0a7c245-3fb1-4a85-9f8e-2c3399bf68af |
+| Education, Health and Human Development | Higher education, enrolment and AISHE | 3b29fc1a-f888-4188-8f85-a828933d644e |
+| Education, Health and Human Development | National Education Policy 2020 | 05a332b6-47f0-46fc-ae4d-86f2fc883872 |
+| Education, Health and Human Development | National family health surveys and health indicators | 179feef8-e17e-4adc-a782-c7a24a84ead1 |
+| Education, Health and Human Development | Nutrition missions and POSHAN | a019a036-4990-494f-ba26-4d7d73152c85 |
+| Education, Health and Human Development | Right to Education Act | 88076255-4d18-4da2-9791-782e06adf825 |
+| Education, Health and Human Development | Scholarships and student support schemes | 572d0eaa-691a-4172-aa52-98a315b3f558 |
+| Education, Health and Human Development | School education schemes and curriculum frameworks | e7ca4271-6ec8-4a73-be40-7e7dd799da28 |
+| Education, Health and Human Development | Tribal residential education | c5dad17a-4e02-4d2e-9dc2-2734e2313497 |
+| Indian Economy, Public Finance and Industry | Balance of payments and the external sector | a0b3ccef-9ea8-4bce-9a3d-1eacb5cfe165 |
+| Indian Economy, Public Finance and Industry | Ease of doing business and reform rankings | 5ea94c26-23cd-446f-b227-d4c886223566 |
+| Indian Economy, Public Finance and Industry | Economic reforms of 1991 and liberalisation | 9a64933c-c2fa-4db6-aed5-2b87f33c8202 |
+| Indian Economy, Public Finance and Industry | Fiscal deficit and public finance | a4b30fb7-a28f-4ae7-aa5c-d44da85fcb83 |
+| Indian Economy, Public Finance and Industry | Industrial policy and manufacturing | af53b54e-1844-450a-b3e2-e16020be4533 |
+| Indian Economy, Public Finance and Industry | Industrial production and statistical agencies | 1f6ed331-0ac7-4797-aff8-0272fb90b535 |
+| Indian Economy, Public Finance and Industry | Inflation measurement and price indices | 3f10cf99-c7c6-4b9a-b589-e015a8719703 |
+| Indian Economy, Public Finance and Industry | Infrastructure, transport and logistics | c433edd3-ad2d-408b-bd3e-fbf1828a030d |
+| Indian Economy, Public Finance and Industry | Insolvency and economic legislation | 541e84ce-069e-40de-b447-762fc36291f2 |
+| Indian Economy, Public Finance and Industry | Khadi, coir and village industries | 95a3bc72-f5d7-41c4-a800-9df6dd3dbeba |
+| Indian Economy, Public Finance and Industry | Long-term growth strategy and policy vision | f7274ac4-dc47-482f-86f6-495e4bc87cae |
+| Indian Economy, Public Finance and Industry | Monetary policy framework and inflation targeting | d5110ca8-291e-4287-a8ff-2cd5093ce271 |
+| Indian Economy, Public Finance and Industry | MSME sector and its contribution | edfa8f79-7e0a-4f3e-8726-dbd3a97fb1de |
+| Indian Economy, Public Finance and Industry | National income aggregates and growth estimates | f0438d84-6f03-45a4-a48e-44336c8e15e7 |
+| Indian Economy, Public Finance and Industry | National Infrastructure Pipeline and project dashboards | fac566e1-1cba-4017-9733-f13cc31b1aa6 |
+| Indian Economy, Public Finance and Industry | Public debt and external liabilities | b039be16-869c-45c4-8272-17254bd701d7 |
+| Indian Economy, Public Finance and Industry | Renewable energy targets and efficiency schemes | f225f3a4-7ad0-42d8-9ab0-acfbf821f304 |
+| Indian Economy, Public Finance and Industry | Sectoral composition of the economy | 0df931ef-2b4e-4203-bcd0-f7886f74efe8 |
+| Indian Economy, Public Finance and Industry | State and regional economic performance | c059c12d-9ad3-49fd-a46f-8d5795be868c |
+| Indian Economy, Public Finance and Industry | Union Budget provisions and taxation | fa731497-39a6-49f8-b3ff-e0f3bb19cb96 |
+| International Institutions, Indices and Reports | Global indices and India's rank | c862456b-d22b-45b5-9150-d9d1f21eb0c6 |
+| International Institutions, Indices and Reports | Global risk and outlook reports | a73b4af1-fb46-41dd-9d25-1cbb815f91cb |
+| International Institutions, Indices and Reports | Growth forecasts by international agencies | 056efd72-c34d-48ae-9c72-931959910d05 |
+| International Institutions, Indices and Reports | International economic forums and summit declarations | 8d5f6ccc-0a62-47df-8c75-c1d5240fc43f |
+| International Institutions, Indices and Reports | International groupings and their membership | 163beae2-2624-4605-8851-b6ca21acf6f4 |
+| International Institutions, Indices and Reports | Multilateral development banks and the IMF | 8aed2166-9ae9-4125-8e4b-ca0c82bd3f27 |
+| International Institutions, Indices and Reports | United Nations agencies and campaigns | ba4a8915-89b4-4e26-87de-9573d8c40bc4 |
+| International Institutions, Indices and Reports | WTO and global trade bodies | dcf342df-0b93-4e2c-91a1-42e0781cd12c |
+| Population, Employment and Social Indicators | Census and demographic profile of India | 1dc3e5ea-2950-42a3-8c79-8a45ade66003 |
+| Population, Employment and Social Indicators | Employment statistics and employment services | 67d73193-b913-40c4-9e29-eb8eeb39653f |
+| Population, Employment and Social Indicators | Gender statistics and indicators | f5835ef2-38c9-4e7d-85ac-83cd7b134d7b |
+| Population, Employment and Social Indicators | Labour laws, wages and maternity benefit | 7d090fe2-c214-431c-9408-93bdc8693ecc |
+| Population, Employment and Social Indicators | Multiculturalism and diversity | 8d4ec341-9a21-4ff4-86bb-1785004d3e64 |
+| Population, Employment and Social Indicators | Population projections | d4695b75-6241-4139-84aa-4c38b0fec44e |
+| Population, Employment and Social Indicators | Population theories and demographic transition | 2592bee0-89ec-499a-8ecc-aae6e4006afc |
+| Population, Employment and Social Indicators | Poverty measurement and multidimensional poverty | 9d57686e-05d4-4900-92f9-6c795494a8b4 |
+| Population, Employment and Social Indicators | Skill development and apprenticeship | a8e79dbb-62c4-424f-83dd-56dbf319e539 |
+| Population, Employment and Social Indicators | Social legislation on women, children and the elderly | 67198b82-3136-4a92-8f44-676488c348d2 |
+| Population, Employment and Social Indicators | Social movements and civil society | 55017e5e-7c55-4ca2-a8a4-9467526ef577 |
+| Population, Employment and Social Indicators | Socio-economic and caste surveys | 6676d0d0-39e9-465c-a1ee-e9656b7116b1 |
+| Population, Employment and Social Indicators | Tribal welfare and particularly vulnerable tribal groups | 80f0b67d-e0f9-45a6-99b3-429be1e731b5 |
+| Population, Employment and Social Indicators | Urban development and Smart Cities | 556d4723-154e-48d6-ad3f-046a8018586d |
+| Rural Development and Panchayati Raj | Aspirational Districts Programme | 68fbeaa4-4246-47f0-a9ce-cbd54986c9ba |
+| Rural Development and Panchayati Raj | DAY-NRLM, self-help groups and rural livelihoods | 6f182884-0443-48e2-ad72-601b4ad101ab |
+| Rural Development and Panchayati Raj | Drinking water supply and Jal Jeevan Mission | 310e83a2-a013-4231-a509-9290fb95ced9 |
+| Rural Development and Panchayati Raj | MGNREGA design, entitlements and performance | a83152d6-a96e-48f8-acdd-e167db03adb9 |
+| Rural Development and Panchayati Raj | Panchayati Raj institutions and rural governance | 6693626c-4ed5-45f9-ae4a-150f7d7d0489 |
+| Rural Development and Panchayati Raj | Rural and urban housing schemes | a406cb7b-b61d-4987-8afe-2039eef3133b |
+| Rural Development and Panchayati Raj | Rural development outreach campaigns | e964c391-e97b-48d3-8321-c140b0a30260 |
+| Rural Development and Panchayati Raj | Rural entrepreneurship and business incubation | 13d98721-2736-444f-82db-ecb3bb0fdddc |
+| Rural Development and Panchayati Raj | Rural land records and property rights | a8897de4-e7e9-4db4-9883-f4daba7a9c31 |
+| Rural Development and Panchayati Raj | Rural roads and PMGSY | 60ac26fb-8223-4672-9303-d9bf13382889 |
+| Rural Development and Panchayati Raj | Rural skilling and livelihood missions | e9bb182f-0be0-4bc0-9d0b-6aaa76bbeb6d |
+| Rural Development and Panchayati Raj | Rurban clusters and rural cluster development | 9c5607da-8834-4331-9fe3-9b3518a0a493 |
+| Rural Development and Panchayati Raj | Swachh Bharat and sanitation missions | 08bb405d-9517-4fd2-9841-1412bd5b2f11 |
+| Rural Development and Panchayati Raj | Village and Gram Panchayat development schemes | 1106691f-e920-413b-a884-59bdd7da3007 |
+| Welfare Schemes and Social Security | Artisan and traditional-trade schemes | a2706471-81ca-4d3a-959f-a696fdf4c4f3 |
+| Welfare Schemes and Social Security | Clean cooking fuel and energy access schemes | d0f1a72a-037f-403c-96a2-f510bdb1c9f4 |
+| Welfare Schemes and Social Security | Employees' provident fund, ESI and statutory social security | ad865cb6-a145-45e4-b368-f6aa999f9b6c |
+| Welfare Schemes and Social Security | Food security, PDS and free foodgrain schemes | 09bc3db4-a4ca-47ab-9172-142c1e7475f8 |
+| Welfare Schemes and Social Security | Life and accident insurance schemes for the poor | ec1c423a-d5ab-42aa-b03e-26d3a74e72fb |
+| Welfare Schemes and Social Security | Minority welfare schemes | 01534867-865e-4720-ae7a-fc57ff1502c8 |
+| Welfare Schemes and Social Security | National Social Assistance Programme and family benefits | 45ebecd1-22f4-4aa9-b682-0893187488cd |
+| Welfare Schemes and Social Security | Pandemic relief packages and worker support | 5a56b2a1-1651-42b1-bc1c-a9912be980c0 |
+| Welfare Schemes and Social Security | Pension schemes for unorganised workers and farmers | 75791278-f076-4df9-8099-e6456ff02b77 |
+| Welfare Schemes and Social Security | Poverty alleviation packages and Garib Kalyan schemes | 9fa06a82-fffa-48e5-8d9c-f712dfed4e93 |
+| Welfare Schemes and Social Security | Sanitation worker welfare and mechanised sanitation | 90bce223-116c-4616-9d65-9d73a844ce22 |
+| Welfare Schemes and Social Security | Street vendor credit and livelihood schemes | e8cae290-c508-4ad8-a0d5-51f6ad30195e |
+| Welfare Schemes and Social Security | Welfare schemes for senior citizens | a9893874-a4ba-4cb8-950f-c570eeb3dfad |
+| Welfare Schemes and Social Security | Women and child welfare schemes | f26292d1-d93f-42fa-863a-7049b5a8663c |
