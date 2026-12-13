@@ -1,6 +1,6 @@
 # REVIEW: Economic and Social Issues notes
 
-Written 86 of 136 units; 80,421 words in all. Validator run with `--today 2026-12-13`.
+Written 94 of 136 units; 87,945 words in all. Validator run with `--today 2026-12-13`.
 
 | card_code | microtopic | words | minutes |
 |---|---|---|---|
@@ -90,8 +90,16 @@ Written 86 of 136 units; 80,421 words in all. Validator run with `--today 2026-1
 | esi-econ-sectoral-composition | Sectoral composition of the economy | 852 | 6 |
 | esi-econ-state-regional-performance | State and regional economic performance | 884 | 6 |
 | esi-econ-union-budget-taxation | Union Budget provisions and taxation | 989 | 7 |
+| esi-intl-global-indices-india-rank | Global indices and India's rank | 911 | 7 |
+| esi-intl-global-risk-outlook-reports | Global risk and outlook reports | 949 | 7 |
+| esi-intl-growth-forecasts-agencies | Growth forecasts by international agencies | 915 | 7 |
+| esi-intl-economic-forums-summits | International economic forums and summit declarations | 935 | 7 |
+| esi-intl-groupings-membership | International groupings and their membership | 873 | 6 |
+| esi-intl-mdb-imf | Multilateral development banks and the IMF | 1054 | 8 |
+| esi-intl-un-agencies-campaigns | United Nations agencies and campaigns | 924 | 7 |
+| esi-intl-wto-trade-bodies | WTO and global trade bodies | 963 | 7 |
 
-## Facts to verify (101)
+## Facts to verify (109)
 
 | note | fact | where to check |
 |---|---|---|
@@ -196,6 +204,14 @@ Written 86 of 136 units; 80,421 words in all. Validator run with `--today 2026-1
 | esi-econ-sectoral-composition | Sectoral GVA shares under the 2022-23 base series for 2025-26; PLFS 2024 and 2025 employment shares; largest GVA group share | MoSPI national accounts; PLFS annual reports |
 | esi-econ-state-regional-performance | GSDP ranks and per capita figures for 2024-25 and 2025-26 (order of Tamil Nadu and Uttar Pradesh changes by year); newer editions of the SDG India Index and the Fiscal Health Index | MoSPI State Domestic Product; RBI Handbook; NITI Aayog |
 | esi-econ-union-budget-taxation | Budget 2026-27 aggregates quoted from memory (expenditure about ₹53.5 lakh crore, capex ₹12.2 lakh crore, gross borrowing ₹17.2 lakh crore, net ₹11.7 lakh crore) and any income tax or customs changes it made; Contingency Fund corpus; corporate tax window for the 15% rate | indiabudget.gov.in: Budget at a Glance, Budget speech 2026-27 |
+| esi-intl-global-indices-india-rank | Every rank in the table is the edition known at drafting (mostly 2025, from memory); 2026 editions of HDR, GII, Gender Gap, GHI, SDR, Happiness, Press Freedom, CPI 2025, CCPI 2027 must be substituted | Publishers' sites: hdr.undp.org, wipo.int, weforum.org, globalhungerindex.org, sdgindex.org |
+| esi-intl-global-risk-outlook-reports | Headline findings of the Global Risks Report 2026 (January 2026) should replace the 2025 findings; themes of World Development Report 2025 and 2026 and of the 2026 Human Development Report | weforum.org; worldbank.org; imf.org |
+| esi-intl-growth-forecasts-agencies | ALL forecast numbers are from late 2025 or January 2026 and recalled from memory (IMF Oct 2025: 6.6/6.2; World Bank Jan 2026: 7.2/6.5; ADB Dec 2025: 7.2/6.5; RBI Dec 2025: 7.3). Replace with the October 2026 WEO, June 2026 GEP, ADO December 2026, RBI December 2026 and the Provisional Estimates for 2025-26 | imf.org WEO; worldbank.org GEP; adb.org ADO; RBI policy statement; MoSPI |
+| esi-intl-economic-forums-summits | 2026 events not known at drafting: venue, dates and outcome of the G20 summit under the US presidency; BRICS summit hosted by India; COP31 venue and outcome (November 2026); WTO MC14 (Yaoundé, March 2026) outcome; G7 Evian summit | g20.org; brics2026 site; unfccc.int; wto.org |
+| esi-intl-groupings-membership | Membership counts current at drafting (BRICS 11 including Saudi Arabia's unclear status; SCO 10; ASEAN 11; OPEC 12; OECD 38; CPTPP 12) and any 2026 accession or exit | Official sites of each grouping; MEA |
+| esi-intl-mdb-imf | IMF membership count (191) and India's quota and voting shares; current heads of the IMF, World Bank, ADB, AIIB and NDB (names omitted in the note); AIIB and NDB membership counts; India's ADB shareholding rank | imf.org; worldbank.org; adb.org; aiib.org; ndb.int |
+| esi-intl-un-agencies-campaigns | Observances proclaimed for 2026 and 2027; the next UN Secretary-General (term from 1 January 2027; not named in the note); any change in agency membership following withdrawals announced in 2025 | un.org observances; UN press releases |
+| esi-intl-wto-trade-bodies | Outcome of the 14th Ministerial Conference (Yaoundé, March 2026); status of the e-commerce moratorium; whether India has accepted the Fisheries Subsidies Agreement; WTO membership count | wto.org; Department of Commerce |
 
 ## Overlaps
 
@@ -259,21 +275,21 @@ Written 86 of 136 units; 80,421 words in all. Validator run with `--today 2026-1
 | esi-econ-sectoral-composition | esi-agri-share-income-employment; esi-econ-industrial-policy-manufacturing; esi employment statistics note | Three-sector picture here; agriculture's productivity gap, manufacturing policy and labour statistics in those notes |
 | esi-econ-state-regional-performance | esi-gov-finance-commission-fiscal-federalism; esi Aspirational Districts Programme | Disparity data here; transfer formula and the district programme in those notes |
 | esi-econ-union-budget-taxation | economics: Indian fiscal year and budget calendar, non-tax revenue; finance: direct vs indirect taxes, GST notes; esi-econ-fiscal-deficit-public-finance | Process and 2026-27 numbers here; tax theory and GST mechanics in the finance and economics notes |
+| esi-intl-global-indices-india-rank | esi-econ-ease-of-doing-business-rankings; esi-edu-nutrition-missions-poshan; esi gender statistics | All-index table here; business rankings, hunger and gender indices are discussed in those notes |
+| esi-intl-global-risk-outlook-reports | esi-intl-global-indices-india-rank; esi growth forecasts by international agencies; esi-bank-financial-stability-reporting | Publisher-report map here; ranks, forecast numbers and RBI's reports in those notes |
+| esi-intl-growth-forecasts-agencies | esi-econ-national-income-growth-estimates; esi-intl-global-risk-outlook-reports | Agency forecasts here; official estimates and the report calendar in those notes |
+| esi-intl-economic-forums-summits | esi international groupings and their membership; esi WTO and global trade bodies | Summits and declarations here; membership lists and WTO agreements in those notes |
+| esi-intl-groupings-membership | esi-intl-economic-forums-summits; fin-international-bodies-iosco-bis-fatf | Membership here; summit outcomes and financial standard-setters in those notes |
+| esi-intl-mdb-imf | economics: International Monetary Fund - quota, SDR, facilities; fin-international-bodies-iosco-bis-fatf | Institutions compared and India's position here; IMF mechanics in the economics note |
+| esi-intl-un-agencies-campaigns | esi-intl-mdb-imf; esi WTO and global trade bodies | IMF, World Bank and WTO are treated in those notes |
+| esi-intl-wto-trade-bodies | esi-agri-trade-export-policy; esi-econ-balance-of-payments-external-sector | Agreement on Agriculture boxes and the peace clause are worked through in the agricultural trade note |
 
-## Not written (50)
+## Not written (42)
 
 Reason: run ended before these units were reached; units are listed in catalogue order.
 
 | topic | microtopic | microtopic_id |
 |---|---|---|
-| International Institutions, Indices and Reports | Global indices and India's rank | c862456b-d22b-45b5-9150-d9d1f21eb0c6 |
-| International Institutions, Indices and Reports | Global risk and outlook reports | a73b4af1-fb46-41dd-9d25-1cbb815f91cb |
-| International Institutions, Indices and Reports | Growth forecasts by international agencies | 056efd72-c34d-48ae-9c72-931959910d05 |
-| International Institutions, Indices and Reports | International economic forums and summit declarations | 8d5f6ccc-0a62-47df-8c75-c1d5240fc43f |
-| International Institutions, Indices and Reports | International groupings and their membership | 163beae2-2624-4605-8851-b6ca21acf6f4 |
-| International Institutions, Indices and Reports | Multilateral development banks and the IMF | 8aed2166-9ae9-4125-8e4b-ca0c82bd3f27 |
-| International Institutions, Indices and Reports | United Nations agencies and campaigns | ba4a8915-89b4-4e26-87de-9573d8c40bc4 |
-| International Institutions, Indices and Reports | WTO and global trade bodies | dcf342df-0b93-4e2c-91a1-42e0781cd12c |
 | Population, Employment and Social Indicators | Census and demographic profile of India | 1dc3e5ea-2950-42a3-8c79-8a45ade66003 |
 | Population, Employment and Social Indicators | Employment statistics and employment services | 67d73193-b913-40c4-9e29-eb8eeb39653f |
 | Population, Employment and Social Indicators | Gender statistics and indicators | f5835ef2-38c9-4e7d-85ac-83cd7b134d7b |

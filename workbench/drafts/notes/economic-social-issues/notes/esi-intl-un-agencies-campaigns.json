@@ -1,0 +1,435 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-un-agencies-campaigns",
+  "title": "United Nations agencies and campaigns",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "ba4a8915-89b4-4e26-87de-9573d8c40bc4",
+    "microtopic_name": "United Nations agencies and campaigns"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945)",
+    "UN General Assembly resolution 70/1, Transforming our world: the 2030 Agenda for Sustainable Development (2015)",
+    "UN System Chart (Department of Global Communications)",
+    "UN General Assembly resolutions proclaiming international years"
+  ],
+  "one_line": "The UN (24 October 1945, 193 members) works through specialised agencies such as FAO, ILO and WHO and programmes such as UNDP, UNICEF and WFP; its 17 SDGs run to 2030.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "un",
+      "prompt": "When did the UN come into existence and how many members has it?",
+      "answer": "24 October 1945; 193 member States.",
+      "section_key": "context"
+    },
+    {
+      "key": "sdg",
+      "prompt": "How many SDGs and targets are there and when do they end?",
+      "answer": "17 goals and 169 targets, adopted in September 2015, to be met by 2030.",
+      "section_key": "sdg"
+    },
+    {
+      "key": "rome",
+      "prompt": "Which three UN food agencies are based in Rome?",
+      "answer": "FAO, IFAD and WFP.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "ilo",
+      "prompt": "When was the ILO founded and what is special about its structure?",
+      "answer": "1919; it is tripartite, with governments, employers and workers represented.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "unep",
+      "prompt": "Where is UNEP headquartered?",
+      "answer": "Nairobi, Kenya; UN-Habitat is also there.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "year2026",
+      "prompt": "What has the UN declared 2026 to be?",
+      "answer": "The International Year of the Woman Farmer, among other observances.",
+      "section_key": "years"
+    },
+    {
+      "key": "millets",
+      "prompt": "Which year was the International Year of Millets?",
+      "answer": "2023, on India's proposal.",
+      "section_key": "years"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The UN system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The United Nations was founded on **24 October 1945** (UN Day) when its Charter came into force; it has **193 members** and headquarters in New York. Its six principal organs are the General Assembly, the Security Council, the Economic and Social Council, the Trusteeship Council (inactive), the International Court of Justice (The Hague) and the Secretariat. Around them is the **UN system**: bodies of different legal types that examiners expect candidates to tell apart."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Specialised agencies",
+              "definition": "Legally independent organisations with their own members, budgets and governing bodies, linked to the UN by agreement through the Economic and Social Council. There are 15, including the IMF and the World Bank Group."
+            },
+            {
+              "term": "Funds and programmes",
+              "definition": "Created by the General Assembly and financed mainly by voluntary contributions: UNDP, UNICEF, WFP, UNEP, UNFPA, UN-Habitat."
+            },
+            {
+              "term": "Related organisations",
+              "definition": "Such as the WTO, the IAEA and the International Organization for Migration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "Agencies to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Type",
+            "Founded",
+            "Headquarters",
+            "Work"
+          ],
+          "rows": [
+            [
+              "FAO",
+              "Specialised agency",
+              "1945",
+              "Rome",
+              "Food and agriculture; World Food Day on 16 October"
+            ],
+            [
+              "ILO",
+              "Specialised agency",
+              "1919",
+              "Geneva",
+              "Labour standards; tripartite; Nobel Peace Prize 1969"
+            ],
+            [
+              "WHO",
+              "Specialised agency",
+              "1948",
+              "Geneva",
+              "Health; World Health Day on 7 April"
+            ],
+            [
+              "UNESCO",
+              "Specialised agency",
+              "1945",
+              "Paris",
+              "Education, science, culture; World Heritage"
+            ],
+            [
+              "IFAD",
+              "Specialised agency",
+              "1977",
+              "Rome",
+              "Finance for rural poverty reduction"
+            ],
+            [
+              "UNIDO",
+              "Specialised agency",
+              "1966",
+              "Vienna",
+              "Industrial development"
+            ],
+            [
+              "WIPO",
+              "Specialised agency",
+              "1967",
+              "Geneva",
+              "Intellectual property"
+            ],
+            [
+              "UNICEF",
+              "Fund",
+              "1946",
+              "New York",
+              "Children"
+            ],
+            [
+              "UNDP",
+              "Programme",
+              "1965",
+              "New York",
+              "Development; Human Development Report"
+            ],
+            [
+              "WFP",
+              "Programme",
+              "1961",
+              "Rome",
+              "Food assistance; Nobel Peace Prize 2020"
+            ],
+            [
+              "UNEP",
+              "Programme",
+              "1972",
+              "Nairobi",
+              "Environment; World Environment Day on 5 June"
+            ],
+            [
+              "UNFPA",
+              "Fund",
+              "1969",
+              "New York",
+              "Population and reproductive health"
+            ],
+            [
+              "UN Women",
+              "Entity",
+              "2010",
+              "New York",
+              "Gender equality"
+            ],
+            [
+              "UNCTAD",
+              "Organ of the General Assembly",
+              "1964",
+              "Geneva",
+              "Trade and development"
+            ],
+            [
+              "UNHCR",
+              "Office",
+              "1950",
+              "Geneva",
+              "Refugees"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FAO",
+            "definition": "Specialised agency for knowledge, standards and policy on food and agriculture."
+          },
+          "b": {
+            "term": "WFP",
+            "definition": "Programme that delivers food assistance in emergencies and school feeding."
+          },
+          "difference": "FAO advises and sets norms; WFP delivers food; IFAD lends for rural development.",
+          "test": "'Emergency food aid' is WFP; 'The State of Food and Agriculture' is FAO.",
+          "common_error": "Listing UNICEF or UNDP as specialised agencies."
+        }
+      ]
+    },
+    {
+      "key": "sdg",
+      "title": "Sustainable Development Goals",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Adoption",
+              "text": "September 2015, as the **2030 Agenda**; they succeeded the eight Millennium Development Goals (2000 to 2015)."
+            },
+            {
+              "label": "Scale",
+              "text": "**17 goals, 169 targets**, universal for all countries; the principle is 'leave no one behind'."
+            },
+            {
+              "label": "Review",
+              "text": "High-level Political Forum each July; countries present Voluntary National Reviews. India presented reviews in 2017, 2020 and 2025."
+            },
+            {
+              "label": "In India",
+              "text": "NITI Aayog coordinates and publishes the SDG India Index; MoSPI maintains the National Indicator Framework."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Goal",
+            "Subject",
+            "Goal",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "1",
+              "No poverty",
+              "10",
+              "Reduced inequalities"
+            ],
+            [
+              "2",
+              "Zero hunger",
+              "11",
+              "Sustainable cities"
+            ],
+            [
+              "3",
+              "Good health",
+              "12",
+              "Responsible consumption and production"
+            ],
+            [
+              "4",
+              "Quality education",
+              "13",
+              "Climate action"
+            ],
+            [
+              "5",
+              "Gender equality",
+              "14",
+              "Life below water"
+            ],
+            [
+              "6",
+              "Clean water and sanitation",
+              "15",
+              "Life on land"
+            ],
+            [
+              "7",
+              "Affordable and clean energy",
+              "16",
+              "Peace, justice and strong institutions"
+            ],
+            [
+              "8",
+              "Decent work and economic growth",
+              "17",
+              "Partnerships for the goals"
+            ],
+            [
+              "9",
+              "Industry, innovation and infrastructure",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Map each Indian scheme to the SDG it chiefly serves: (a) Jal Jeevan Mission; (b) PM POSHAN; (c) Ayushman Bharat; (d) PM-KUSUM; (e) Beti Bachao Beti Padhao; (f) MGNREGA.",
+          "steps": [
+            "(a) Goal 6, clean water and sanitation.",
+            "(b) Goal 2, zero hunger (also Goal 4).",
+            "(c) Goal 3, good health.",
+            "(d) Goal 7, affordable and clean energy.",
+            "(e) Goal 5, gender equality.",
+            "(f) Goal 1, no poverty, and Goal 8, decent work."
+          ],
+          "answer": "Goals 6, 2, 3, 7, 5 and 1 with 8."
+        }
+      ]
+    },
+    {
+      "key": "years",
+      "title": "International years, decades and campaigns",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Observance",
+            "Period",
+            "Lead"
+          ],
+          "rows": [
+            [
+              "International Year of Millets",
+              "2023",
+              "FAO; proposed by India"
+            ],
+            [
+              "International Year of Camelids",
+              "2024",
+              "FAO"
+            ],
+            [
+              "International Year of Cooperatives",
+              "2025",
+              "UN DESA; theme 'Cooperatives Build a Better World'"
+            ],
+            [
+              "International Year of Glaciers' Preservation; of Quantum Science and Technology",
+              "2025",
+              "UNESCO and WMO; UNESCO"
+            ],
+            [
+              "International Year of the Woman Farmer; of Rangelands and Pastoralists",
+              "2026",
+              "FAO"
+            ],
+            [
+              "UN Decade of Family Farming",
+              "2019 to 2028",
+              "FAO and IFAD"
+            ],
+            [
+              "UN Decade on Ecosystem Restoration",
+              "2021 to 2030",
+              "UNEP and FAO"
+            ],
+            [
+              "UN Decade of Healthy Ageing",
+              "2021 to 2030",
+              "WHO"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Campaigns",
+              "text": "HeForShe (UN Women, 2014); UNiTE to End Violence against Women; Zero Hunger; ActNow for climate action; Race to Zero."
+            },
+            {
+              "label": "Days",
+              "text": "International Women's Day 8 March; World Population Day 11 July; International Day of Rural Women 15 October; International Day for the Eradication of Poverty 17 October; International Day of Yoga 21 June (India's proposal, 2014)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "UN Day: 24 October; number of members: 193."
+            },
+            {
+              "angle": "Number of SDGs and targets: 17 and 169."
+            },
+            {
+              "angle": "Headquarters of UNEP: Nairobi (distractors: Geneva, New York)."
+            },
+            {
+              "angle": "Agency that is tripartite in structure: ILO."
+            },
+            {
+              "angle": "International Year of Millets: 2023; International Year of Cooperatives: 2025."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

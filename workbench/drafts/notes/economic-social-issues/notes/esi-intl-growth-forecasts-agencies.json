@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-growth-forecasts-agencies",
+  "title": "Growth forecasts for India by international agencies",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "056efd72-c34d-48ae-9c72-931959910d05",
+    "microtopic_name": "Growth forecasts by international agencies"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IMF, World Economic Outlook, October 2025 and January 2026 Update",
+    "World Bank, Global Economic Prospects, January 2026",
+    "Asian Development Bank, Asian Development Outlook, December 2025",
+    "RBI Monetary Policy Statements; Economic Survey 2025-26"
+  ],
+  "one_line": "The IMF, World Bank, ADB and OECD forecast India's growth by fiscal year and revise often; around January 2026 forecasts for 2025-26 lay between about 6.6% and 7.4%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Which international bodies regularly forecast India's growth?",
+      "answer": "The IMF, the World Bank, the Asian Development Bank, the OECD and the United Nations; rating agencies also publish forecasts.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "fy",
+      "prompt": "On what basis do they report India?",
+      "answer": "On the fiscal year (April to March); the IMF labels fiscal 2025-26 as '2025' in its tables.",
+      "section_key": "reading"
+    },
+    {
+      "key": "official",
+      "prompt": "Which are the official domestic projections?",
+      "answer": "RBI's projection in each monetary policy statement and the Economic Survey's range for the coming year.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "es",
+      "prompt": "What range did the Economic Survey 2025-26 give for 2026-27?",
+      "answer": "6.8% to 7.2%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "fae",
+      "prompt": "What did the First Advance Estimates give for 2025-26?",
+      "answer": "7.4% real GDP growth.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "potential",
+      "prompt": "What is potential growth?",
+      "answer": "The rate an economy can sustain without rising inflation; the Economic Survey 2025-26 put India's at about 7%.",
+      "section_key": "reading"
+    },
+    {
+      "key": "why",
+      "prompt": "Why do forecasts differ across agencies?",
+      "answer": "Different cut-off dates, models, assumptions on oil, monsoon, trade policy and global growth, and calendar versus fiscal year conventions.",
+      "section_key": "reading"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why forecasts matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Growth forecasts shape budgets, monetary policy, investor sentiment and sovereign ratings. For India they are produced by the Government and the Reserve Bank, by multilateral institutions and by private forecasters. Examiners ask the **latest number from a named agency**, so this is a topic to refresh just before the examination: every figure below carries its date, and the agencies' calendars tell you when a newer one will exist."
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "Who forecasts and when",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forecaster",
+            "Vehicle",
+            "Months"
+          ],
+          "rows": [
+            [
+              "IMF",
+              "World Economic Outlook; Article IV consultation report on India",
+              "April, October; updates January, July"
+            ],
+            [
+              "World Bank",
+              "Global Economic Prospects; India Development Update",
+              "January, June; South Asia updates in April and October"
+            ],
+            [
+              "Asian Development Bank",
+              "Asian Development Outlook",
+              "April; updates July, September, December"
+            ],
+            [
+              "OECD",
+              "Economic Outlook",
+              "June and December; interim reports March and September"
+            ],
+            [
+              "United Nations",
+              "World Economic Situation and Prospects",
+              "January; mid-year update"
+            ],
+            [
+              "Reserve Bank of India",
+              "Monetary policy statement; Survey of Professional Forecasters",
+              "Every two months"
+            ],
+            [
+              "Ministry of Finance",
+              "Economic Survey",
+              "Late January"
+            ],
+            [
+              "National Statistics Office",
+              "Advance and provisional estimates (not forecasts, but early official estimates)",
+              "January, February, May"
+            ],
+            [
+              "Rating agencies and banks",
+              "S&P, Moody's, Fitch, and investment banks",
+              "Ad hoc"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers around the turn of 2026",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Date",
+            "2025-26",
+            "2026-27"
+          ],
+          "rows": [
+            [
+              "First Advance Estimates (NSO)",
+              "January 2026",
+              "7.4%",
+              "n.a."
+            ],
+            [
+              "Economic Survey 2025-26",
+              "January 2026",
+              "7.4%",
+              "6.8% to 7.2%"
+            ],
+            [
+              "Reserve Bank of India",
+              "December 2025",
+              "7.3%",
+              "n.a."
+            ],
+            [
+              "IMF, World Economic Outlook",
+              "October 2025",
+              "6.6%",
+              "6.2%"
+            ],
+            [
+              "World Bank, Global Economic Prospects",
+              "January 2026",
+              "7.2%",
+              "6.5%"
+            ],
+            [
+              "Asian Development Bank",
+              "December 2025",
+              "7.2%",
+              "6.5%"
+            ]
+          ],
+          "caption": "Real GDP growth, fiscal years. All were on the 2011-12 base; the national accounts moved to a 2022-23 base in February 2026."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "es-fy27",
+              "claim": "Economic Survey 2025-26 projection for real GDP growth in 2026-27",
+              "value": "6.8% to 7.2%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent"
+            },
+            {
+              "key": "imf-oct25",
+              "claim": "IMF World Economic Outlook, October 2025: India",
+              "value": "6.6% for 2025-26 and 6.2% for 2026-27",
+              "as_of": "2025-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "International Monetary Fund",
+              "unit": "per cent"
+            },
+            {
+              "key": "wb-jan26",
+              "claim": "World Bank Global Economic Prospects, January 2026: India",
+              "value": "7.2% for 2025-26 and 6.5% for 2026-27",
+              "as_of": "2026-01-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "World Bank",
+              "unit": "per cent"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Through 2025 forecasts were revised **up** as growth in the first half of 2025-26 beat expectations and inflation fell, even after higher United States tariffs on Indian goods from August 2025. Later 2026 editions have updated these numbers."
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "title": "How to read a forecast",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fiscal-year convention",
+              "definition": "India's numbers are for April to March. The IMF's table column '2025' means 2025-26."
+            },
+            {
+              "term": "Calendar-year basis",
+              "definition": "Some tables, including the OECD's and private banks', convert to calendar years, which changes the number."
+            },
+            {
+              "term": "Revision",
+              "definition": "The change from the previous edition, often more informative than the level."
+            },
+            {
+              "term": "Baseline and risks",
+              "definition": "A central projection with upside and downside risks listed."
+            },
+            {
+              "term": "Potential growth and output gap",
+              "definition": "Trend growth, and the gap between actual and potential output."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An agency forecasts India's growth at 6.4% in one edition and 6.6% six months later, while world growth is 3.2%. State the revision, India's margin over world growth, and India's approximate share in world growth if it is 8% of world GDP at purchasing power parity.",
+          "steps": [
+            "Revision = 6.6 − 6.4 = +0.2 percentage point.",
+            "Margin over world growth = 6.6 − 3.2 = 3.4 points, roughly double the world rate.",
+            "Contribution = share × growth = 0.08 × 6.6 = 0.53 point of world growth.",
+            "As a share of world growth = 0.53 / 3.2 = about 16%."
+          ],
+          "answer": "An upward revision of 0.2 point; India grows about twice as fast as the world and contributes roughly a sixth of world growth."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Forecast",
+            "definition": "An agency's projection of future growth based on models and judgement."
+          },
+          "b": {
+            "term": "Advance estimate",
+            "definition": "The statistical office's early measurement of the current year from partial data."
+          },
+          "difference": "A forecast predicts; an estimate measures.",
+          "test": "The National Statistics Office never issues a forecast for next year.",
+          "common_error": "Quoting an IMF number as 'the Government's estimate'."
+        }
+      ]
+    },
+    {
+      "key": "drivers",
+      "title": "What moves India's forecasts",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Domestic",
+              "text": "Monsoon and rural demand, public capital expenditure, private investment, inflation and interest rates, credit growth."
+            },
+            {
+              "label": "External",
+              "text": "Oil prices, global growth, tariffs and trade agreements, capital flows."
+            },
+            {
+              "label": "Statistical",
+              "text": "Base-year revisions and deflator behaviour: with very low inflation, real growth can look high while nominal growth is modest."
+            },
+            {
+              "label": "Medium term",
+              "text": "The IMF's medium-term projection for India has been around 6.5%; Viksit Bharat needs about 8%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Publisher of the World Economic Outlook: IMF; of Global Economic Prospects: World Bank."
+            },
+            {
+              "angle": "Economic Survey 2025-26 projection for 2026-27: 6.8% to 7.2%."
+            },
+            {
+              "angle": "First Advance Estimate of growth for 2025-26: 7.4%."
+            },
+            {
+              "angle": "The IMF's column '2025' for India refers to: fiscal year 2025-26."
+            },
+            {
+              "angle": "Institution publishing the Asian Development Outlook: ADB, Manila."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

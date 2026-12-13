@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-wto-trade-bodies",
+  "title": "WTO and global trade bodies",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "dcf342df-0b93-4e2c-91a1-42e0781cd12c",
+    "microtopic_name": "WTO and global trade bodies"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Marrakesh Agreement Establishing the World Trade Organization (1994)",
+    "WTO Agreement on Fisheries Subsidies (2022)",
+    "Customs Tariff Act, 1975, Sections 8B, 9 and 9A",
+    "WTO Trade Facilitation Agreement (2017)"
+  ],
+  "one_line": "The WTO (1 January 1995, Geneva, 166 members) administers the GATT, GATS and TRIPS agreements on the principles of most-favoured-nation and national treatment; its Appellate Body has not functioned since December 2019.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When was the WTO established and what did it replace?",
+      "answer": "1 January 1995, under the Marrakesh Agreement; it replaced the GATT of 1947 as an institution.",
+      "section_key": "basics"
+    },
+    {
+      "key": "members",
+      "prompt": "How many members has the WTO?",
+      "answer": "166, after Comoros and Timor-Leste joined in 2024.",
+      "section_key": "basics"
+    },
+    {
+      "key": "mfn",
+      "prompt": "What is the most-favoured-nation principle?",
+      "answer": "A trade advantage given to one member must be extended immediately and unconditionally to all members.",
+      "section_key": "principles"
+    },
+    {
+      "key": "nt",
+      "prompt": "What is national treatment?",
+      "answer": "Imported goods, once they have crossed the border, must be treated no less favourably than like domestic goods.",
+      "section_key": "principles"
+    },
+    {
+      "key": "ab",
+      "prompt": "Why is the WTO dispute system impaired?",
+      "answer": "The Appellate Body has lacked a quorum since December 2019 because the United States has blocked appointments.",
+      "section_key": "disputes"
+    },
+    {
+      "key": "fish",
+      "prompt": "What does the Agreement on Fisheries Subsidies prohibit?",
+      "answer": "Subsidies for illegal, unreported and unregulated fishing, for overfished stocks and for unregulated high-seas fishing; it entered into force in September 2025.",
+      "section_key": "agreements"
+    },
+    {
+      "key": "dgtr",
+      "prompt": "Which Indian body investigates dumping and subsidised imports?",
+      "answer": "The Directorate General of Trade Remedies in the Department of Commerce.",
+      "section_key": "remedies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "From GATT to WTO",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **General Agreement on Tariffs and Trade (GATT)** of 1947 was a provisional treaty that cut tariffs on goods through eight rounds of negotiation. The last, the **Uruguay Round (1986 to 1994)**, ended with the **Marrakesh Agreement** of April 1994, which created the **World Trade Organization** from **1 January 1995**. Unlike the GATT, the WTO is a permanent organisation, covers services and intellectual property as well as goods, and has a binding dispute settlement system."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Seat and size",
+              "text": "Geneva; **166 members**; India is a founder member of both GATT and WTO."
+            },
+            {
+              "label": "Structure",
+              "text": "The **Ministerial Conference**, meeting about every two years, is the highest body; the General Council acts between conferences and also sits as the Dispute Settlement Body and the Trade Policy Review Body."
+            },
+            {
+              "label": "Decisions",
+              "text": "By **consensus**; one member, one vote if voting is ever used."
+            },
+            {
+              "label": "Rounds",
+              "text": "The **Doha Development Round**, launched in 2001, remains unfinished."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Most-favoured-nation (MFN)",
+              "definition": "Non-discrimination between trading partners. Exceptions: free trade agreements and customs unions, and preferences for developing countries."
+            },
+            {
+              "term": "National treatment",
+              "definition": "Non-discrimination between imported and domestic products after entry."
+            },
+            {
+              "term": "Binding and transparency",
+              "definition": "Tariffs are 'bound' at ceilings in schedules; trade policies are notified and reviewed."
+            },
+            {
+              "term": "Special and differential treatment",
+              "definition": "Longer transition periods and flexibilities for developing and least-developed countries."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Most-favoured-nation",
+            "definition": "No discrimination among foreign suppliers: the best treatment given to one goes to all."
+          },
+          "b": {
+            "term": "National treatment",
+            "definition": "No discrimination between foreign and domestic goods once imports are inside the market."
+          },
+          "difference": "MFN applies at the border between countries; national treatment applies behind the border.",
+          "test": "A higher sales tax on imported goods than on local ones breaches national treatment.",
+          "common_error": "Reading MFN as special favour; it means equal treatment."
+        }
+      ]
+    },
+    {
+      "key": "agreements",
+      "title": "Agreements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agreement",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "GATT 1994",
+              "Trade in goods"
+            ],
+            [
+              "Agreement on Agriculture",
+              "Market access, domestic support (amber, blue, green boxes), export competition"
+            ],
+            [
+              "GATS",
+              "Trade in services, in four modes of supply"
+            ],
+            [
+              "TRIPS",
+              "Minimum standards for patents, copyright, trademarks, geographical indications"
+            ],
+            [
+              "SPS and TBT",
+              "Food safety and animal and plant health measures; technical standards"
+            ],
+            [
+              "TRIMS",
+              "Investment measures that distort trade, such as local content requirements"
+            ],
+            [
+              "Subsidies and Countervailing Measures",
+              "Prohibited and actionable subsidies"
+            ],
+            [
+              "Trade Facilitation Agreement",
+              "Simplified customs procedures; in force February 2017"
+            ],
+            [
+              "Agreement on Fisheries Subsidies",
+              "Adopted at the 12th Ministerial Conference, Geneva, 2022; in force September 2025"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's positions",
+              "text": "A **permanent solution on public stockholding** for food security; policy space for farm support; opposition to making the customs-duty moratorium on electronic transmissions permanent; protection for small fishers; resistance to bringing investment, labour and environment into the WTO; with South Africa, the TRIPS waiver for Covid vaccines (2022)."
+            },
+            {
+              "label": "Recent conferences",
+              "text": "The 12th (Geneva, June 2022) delivered the fisheries agreement; the 13th (Abu Dhabi, 2024) extended the e-commerce moratorium but settled little else."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disputes",
+      "title": "Dispute settlement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stages",
+              "text": "Consultations (60 days); a **panel** of three; appeal to the seven-member **Appellate Body**; adoption by the Dispute Settlement Body by 'negative consensus' (adopted unless all oppose); retaliation if rulings are not implemented."
+            },
+            {
+              "label": "Crisis",
+              "text": "The Appellate Body has been without a quorum since **December 2019**. A losing party can now appeal 'into the void' and block adoption."
+            },
+            {
+              "label": "Stop-gap",
+              "text": "Some members use the Multi-Party Interim Appeal Arbitration Arrangement; India has not joined it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "remedies",
+      "title": "Trade remedies and other bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Used against",
+            "Indian law"
+          ],
+          "rows": [
+            [
+              "Anti-dumping duty",
+              "Imports sold below normal value (the exporter's home price) that injure domestic industry",
+              "Section 9A, Customs Tariff Act"
+            ],
+            [
+              "Countervailing duty",
+              "Imports subsidised by the exporting government",
+              "Section 9"
+            ],
+            [
+              "Safeguard duty",
+              "A sudden surge in imports, even if fairly traded",
+              "Section 8B"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A foreign firm sells steel at home for US$600 a tonne and exports it to India at US$480. Indian producers show injury, and the price needed to remove injury is US$540. What is the dumping margin and, applying the lesser-duty rule, the duty?",
+          "steps": [
+            "Dumping margin = normal value − export price = 600 − 480 = US$120 a tonne (25% of export price).",
+            "Injury margin = 540 − 480 = US$60 a tonne.",
+            "Lesser-duty rule: duty is the lower of the two margins."
+          ],
+          "answer": "Dumping margin US$120; anti-dumping duty US$60 a tonne, imposed by the Finance Ministry on the recommendation of the Directorate General of Trade Remedies."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Headquarters",
+            "Role"
+          ],
+          "rows": [
+            [
+              "UNCTAD",
+              "Geneva",
+              "UN body on trade and development; voice of developing countries; World Investment Report"
+            ],
+            [
+              "International Trade Centre",
+              "Geneva",
+              "Joint WTO-UN agency helping small firms export"
+            ],
+            [
+              "World Customs Organization",
+              "Brussels",
+              "Harmonized System of tariff classification"
+            ],
+            [
+              "WIPO",
+              "Geneva",
+              "Intellectual property treaties"
+            ],
+            [
+              "UNCITRAL",
+              "Vienna",
+              "Model laws on trade, arbitration and insolvency"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wto-members",
+              "claim": "WTO membership",
+              "value": "166 members",
+              "as_of": "2024-08-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Trade Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Date the WTO came into being: 1 January 1995."
+            },
+            {
+              "angle": "Highest decision-making body of the WTO: Ministerial Conference."
+            },
+            {
+              "angle": "Principle breached by taxing imports more than like domestic goods: national treatment."
+            },
+            {
+              "angle": "Duty used against subsidised imports: countervailing duty (distractor: anti-dumping)."
+            },
+            {
+              "angle": "Appellate Body non-functional since: December 2019."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
