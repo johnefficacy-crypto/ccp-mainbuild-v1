@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-liquidity-current-and-quick",
+  "title": "Liquidity ratios: current and quick",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "41a1e4c0-7341-49ce-8574-50943dcd1292",
+    "microtopic_name": "Liquidity ratios — current and quick"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "Companies Act, 2013, Schedule III (ratio disclosures, effective 1 April 2021)"
+  ],
+  "one_line": "Liquidity ratios test the ability to meet short-term obligations: the current ratio compares current assets with current liabilities, and the quick ratio leaves out inventories and prepaid expenses.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "current",
+      "prompt": "Give the current ratio formula.",
+      "answer": "Current assets ÷ current liabilities.",
+      "section_key": "current"
+    },
+    {
+      "key": "quick",
+      "prompt": "Give the quick (acid-test) ratio formula.",
+      "answer": "Quick assets ÷ current liabilities, where quick assets = current assets − inventories − prepaid expenses.",
+      "section_key": "quick"
+    },
+    {
+      "key": "ideal-c",
+      "prompt": "What is the conventional ideal current ratio?",
+      "answer": "2 : 1.",
+      "section_key": "current"
+    },
+    {
+      "key": "ideal-q",
+      "prompt": "What is the conventional ideal quick ratio?",
+      "answer": "1 : 1.",
+      "section_key": "quick"
+    },
+    {
+      "key": "cash",
+      "prompt": "Give the absolute liquid (cash) ratio formula.",
+      "answer": "(Cash and bank + marketable securities) ÷ current liabilities; norm 0.5 : 1.",
+      "section_key": "quick"
+    },
+    {
+      "key": "wc",
+      "prompt": "How is net working capital computed?",
+      "answer": "Current assets − current liabilities.",
+      "section_key": "current"
+    },
+    {
+      "key": "high",
+      "prompt": "What does a very high current ratio suggest?",
+      "answer": "Idle funds: excess stock, slow debtors or unused cash.",
+      "section_key": "interpret"
+    }
+  ],
+  "sections": [
+    {
+      "key": "current",
+      "title": "Current ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Current ratio",
+          "latex": "\\frac{\\text{Current assets}}{\\text{Current liabilities}}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Current assets",
+            "Current liabilities"
+          ],
+          "rows": [
+            [
+              "Inventories",
+              "Trade payables (creditors, bills payable)"
+            ],
+            [
+              "Trade receivables (debtors, bills receivable)",
+              "Short-term borrowings, bank overdraft"
+            ],
+            [
+              "Cash and bank balances",
+              "Outstanding expenses"
+            ],
+            [
+              "Current investments (marketable securities)",
+              "Short-term provisions (tax, dividend)"
+            ],
+            [
+              "Short-term loans and advances; prepaid expenses",
+              "Current maturities of long-term debt; unclaimed dividends"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It measures **short-term solvency**: the rupees of current assets available for each rupee of current liability. The textbook norm is **2 : 1**, giving a margin for shrinkage in the value of stock and debtors. **Net working capital** = current assets − current liabilities."
+        }
+      ]
+    },
+    {
+      "key": "quick",
+      "title": "Quick ratio and cash ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Quick (acid-test, liquid) ratio",
+          "latex": "\\frac{\\text{Current assets} - \\text{Inventories} - \\text{Prepaid expenses}}{\\text{Current liabilities}}"
+        },
+        {
+          "type": "formula",
+          "label": "Absolute liquid (cash) ratio",
+          "latex": "\\frac{\\text{Cash and bank} + \\text{Marketable securities}}{\\text{Current liabilities}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Inventories** are excluded because they take time to sell and may not fetch book value; **prepaid expenses** because they cannot be turned into cash. The norm is **1 : 1**. Some texts use **quick liabilities** (current liabilities less bank overdraft and cash credit) in the denominator; follow the question. The **cash ratio** norm is **0.5 : 1**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Inventories ₹4,00,000; debtors ₹3,00,000; cash ₹60,000; marketable securities ₹40,000; prepaid expenses ₹20,000; creditors ₹2,50,000; bank overdraft ₹1,00,000; outstanding expenses ₹60,000. Compute the three ratios.",
+          "steps": [
+            "Current assets = 4,00,000 + 3,00,000 + 60,000 + 40,000 + 20,000 = ₹8,20,000.",
+            "Current liabilities = 2,50,000 + 1,00,000 + 60,000 = ₹4,10,000.",
+            "Current ratio = 8,20,000 ÷ 4,10,000 = 2 : 1.",
+            "Quick assets = 8,20,000 − 4,00,000 − 20,000 = ₹4,00,000; quick ratio = 0.98 : 1.",
+            "Cash ratio = 1,00,000 ÷ 4,10,000 = 0.24 : 1."
+          ],
+          "answer": "Current ratio 2 : 1; quick ratio 0.98 : 1; cash ratio 0.24 : 1. Liquidity is adequate overall but depends on collecting debtors."
+        }
+      ]
+    },
+    {
+      "key": "interpret",
+      "title": "Interpretation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Reading",
+            "Possible meaning"
+          ],
+          "rows": [
+            [
+              "Current ratio well above 2",
+              "Idle cash, over-stocking or slow collection: safe but unproductive"
+            ],
+            [
+              "Current ratio below 1",
+              "Negative working capital: short-term funds financing long-term assets"
+            ],
+            [
+              "High current ratio, low quick ratio",
+              "Heavy investment in inventories"
+            ],
+            [
+              "Quick ratio below 1",
+              "Reliance on selling stock to pay current dues"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Industry matters",
+              "text": "Retailers and firms with fast-moving stock and cash sales operate safely on low ratios; heavy engineering needs more."
+            },
+            {
+              "label": "Quality matters",
+              "text": "A ratio of 2 built on obsolete stock or doubtful debtors gives no comfort."
+            },
+            {
+              "label": "Window dressing",
+              "text": "Paying creditors just before year end raises a current ratio above 1; delaying purchases has a similar effect."
+            },
+            {
+              "label": "Point in time",
+              "text": "The balance sheet date may not be typical of the year."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm has current assets of ₹6,00,000 and current liabilities of ₹3,00,000. It pays creditors of ₹1,00,000 on the last day of the year. What happens to the current ratio and to working capital?",
+          "steps": [
+            "Before: 6,00,000 ÷ 3,00,000 = 2 : 1; working capital ₹3,00,000.",
+            "After: 5,00,000 ÷ 2,00,000 = 2.5 : 1; working capital still ₹3,00,000."
+          ],
+          "answer": "The ratio improves from 2 to 2.5 with no real change in liquidity: a common form of window dressing."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Transaction (ratio above 1)",
+            "Current ratio"
+          ],
+          "rows": [
+            [
+              "Pay a creditor",
+              "Rises"
+            ],
+            [
+              "Buy goods on credit",
+              "Falls"
+            ],
+            [
+              "Collect from a debtor",
+              "No change"
+            ],
+            [
+              "Sell a fixed asset for cash",
+              "Rises"
+            ],
+            [
+              "Issue shares for cash",
+              "Rises"
+            ],
+            [
+              "Buy a fixed asset for cash",
+              "Falls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related measures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Formula",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Net working capital",
+              "Current assets − current liabilities",
+              "Absolute cushion"
+            ],
+            [
+              "Basic defence interval",
+              "(Cash + receivables + marketable securities) ÷ daily cash operating expenses",
+              "Days the firm can run without sales receipts"
+            ],
+            [
+              "Working capital to sales",
+              "Net working capital ÷ sales",
+              "Working capital intensity"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current ratio",
+            "definition": "All current assets against current liabilities; a broad test."
+          },
+          "b": {
+            "term": "Quick ratio",
+            "definition": "Only assets quickly convertible to cash; a stricter test."
+          },
+          "difference": "Inventories and prepaid expenses are left out of the quick ratio.",
+          "test": "Quick ratio can never exceed the current ratio.",
+          "common_error": "Including stock in quick assets."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a higher current ratio always better?",
+              "a": "No. Beyond what is needed for safety, a high ratio means money tied up in stock, debtors or idle cash, which lowers return on capital."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ideal current ratio: 2 : 1; ideal quick ratio: 1 : 1."
+            },
+            {
+              "angle": "Quick assets = current assets − inventories − prepaid expenses."
+            },
+            {
+              "angle": "The quick ratio is also called the acid-test ratio."
+            },
+            {
+              "angle": "Payment of a creditor raises a current ratio that is above 1."
+            },
+            {
+              "angle": "Collection from debtors leaves the current ratio unchanged."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-market-eps-bvps-dividend-yield-pe",
+  "title": "Market ratios: EPS, book value per share, dividend yield, P/E",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "61fcfac5-b29c-4a0a-a9bc-32e33563312a",
+    "microtopic_name": "Market ratios — EPS, book value per share, dividend yield, P/E"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "AS 20 / Ind AS 33, Earnings per Share"
+  ],
+  "one_line": "Market ratios relate a share's price to what it earns, pays and owns: earnings per share, price-earnings ratio, dividend per share, yield and payout, and book value per share.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "eps",
+      "prompt": "Give the EPS formula.",
+      "answer": "(Profit after tax − preference dividend) ÷ weighted average number of equity shares.",
+      "section_key": "eps"
+    },
+    {
+      "key": "pe",
+      "prompt": "Give the P/E ratio formula.",
+      "answer": "Market price per share ÷ earnings per share.",
+      "section_key": "pe"
+    },
+    {
+      "key": "yield",
+      "prompt": "Give the dividend yield formula.",
+      "answer": "Dividend per share ÷ market price per share × 100.",
+      "section_key": "dividend"
+    },
+    {
+      "key": "payout",
+      "prompt": "Give the dividend payout ratio.",
+      "answer": "Dividend per share ÷ earnings per share × 100; retention ratio = 1 − payout.",
+      "section_key": "dividend"
+    },
+    {
+      "key": "bv",
+      "prompt": "Give the book value per share formula.",
+      "answer": "Equity shareholders' funds ÷ number of equity shares.",
+      "section_key": "book"
+    },
+    {
+      "key": "pb",
+      "prompt": "Give the price-to-book ratio.",
+      "answer": "Market price per share ÷ book value per share.",
+      "section_key": "book"
+    },
+    {
+      "key": "ey",
+      "prompt": "What is the earnings yield?",
+      "answer": "EPS ÷ market price × 100: the reciprocal of the P/E ratio.",
+      "section_key": "pe"
+    }
+  ],
+  "sections": [
+    {
+      "key": "eps",
+      "title": "Earnings per share",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Basic EPS",
+          "latex": "\\text{EPS} = \\frac{\\text{Profit after tax} - \\text{Preference dividend}}{\\text{Weighted average number of equity shares}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Weighted average",
+              "text": "Shares outstanding are weighted by the time they were outstanding in the year."
+            },
+            {
+              "label": "Bonus issue and share split",
+              "text": "Treated as if made at the start of the earliest period reported; prior EPS is restated."
+            },
+            {
+              "label": "Diluted EPS",
+              "text": "Adjusts for potential equity shares: convertible debentures, options, warrants."
+            },
+            {
+              "label": "Disclosure",
+              "text": "AS 20 and Ind AS 33 require basic and diluted EPS on the face of the statement of profit and loss."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit after tax ₹24,00,000; preference dividend ₹2,00,000. Equity shares: 1,00,000 outstanding on 1 April; 40,000 issued for cash on 1 October. Compute EPS.",
+          "steps": [
+            "Earnings for equity = ₹22,00,000.",
+            "Weighted shares = 1,00,000 + 40,000 × 6 ÷ 12 = 1,20,000.",
+            "EPS = 22,00,000 ÷ 1,20,000."
+          ],
+          "answer": "EPS = ₹18.33."
+        }
+      ]
+    },
+    {
+      "key": "pe",
+      "title": "Price-earnings ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "P/E ratio",
+          "latex": "\\frac{\\text{Market price per share}}{\\text{Earnings per share}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **P/E ratio** is the price the market pays for each rupee of current earnings: the number of years' earnings in the price. A **high P/E** reflects expectations of growth, or low risk, or an overvalued share; a **low P/E** the opposite. Its reciprocal is the **earnings yield**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Variant",
+            "Earnings used"
+          ],
+          "rows": [
+            [
+              "Trailing P/E",
+              "Last twelve months' EPS"
+            ],
+            [
+              "Forward P/E",
+              "Forecast EPS"
+            ],
+            [
+              "PEG ratio",
+              "P/E ÷ expected earnings growth rate (%)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A share with EPS of ₹18.33 trades at ₹275. Find the P/E ratio and earnings yield. If the industry P/E is 12, what price does that imply?",
+          "steps": [
+            "P/E = 275 ÷ 18.33 = 15.",
+            "Earnings yield = 18.33 ÷ 275 = 6.67%.",
+            "Implied price at 12 times = 12 × 18.33 = ₹220."
+          ],
+          "answer": "P/E 15; earnings yield 6.67%. The share trades at a premium to its industry."
+        }
+      ]
+    },
+    {
+      "key": "dividend",
+      "title": "Dividend ratios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Formula",
+            "Shows"
+          ],
+          "rows": [
+            [
+              "Dividend per share (DPS)",
+              "Equity dividend ÷ number of equity shares",
+              "Cash return per share"
+            ],
+            [
+              "Dividend yield",
+              "DPS ÷ market price × 100",
+              "Current income return on the price paid"
+            ],
+            [
+              "Dividend payout ratio",
+              "DPS ÷ EPS × 100",
+              "Share of earnings distributed"
+            ],
+            [
+              "Retention ratio",
+              "1 − payout ratio",
+              "Share of earnings ploughed back"
+            ],
+            [
+              "Dividend cover",
+              "EPS ÷ DPS",
+              "Safety of the dividend"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "EPS ₹18.33; dividend ₹5.50 a share; market price ₹275. Compute payout, yield and cover.",
+          "steps": [
+            "Payout = 5.50 ÷ 18.33 = 30%.",
+            "Yield = 5.50 ÷ 275 = 2%.",
+            "Cover = 18.33 ÷ 5.50 = 3.33 times."
+          ],
+          "answer": "Payout 30%; yield 2%; cover 3.33 times; retention 70%."
+        },
+        {
+          "type": "paragraph",
+          "text": "Total shareholder return = dividend yield + capital gain. Growing firms pay little and retain much; mature firms pay more."
+        }
+      ]
+    },
+    {
+      "key": "book",
+      "title": "Book value and market value",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Book value per share",
+          "latex": "\\frac{\\text{Equity share capital} + \\text{Reserves and surplus} - \\text{Fictitious assets}}{\\text{Number of equity shares}}"
+        },
+        {
+          "type": "formula",
+          "label": "Price-to-book ratio",
+          "latex": "\\frac{\\text{Market price per share}}{\\text{Book value per share}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Book value per share** (net asset value per share) is what each share would receive if assets realised their book values. **P/B above 1** means the market values the business above its recorded net assets, because of earning power and intangibles not on the balance sheet. P/B is widely used for **banks and financial companies**, whose assets are close to market value."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Equity capital ₹14,00,000 (₹10 shares); reserves ₹28,00,000; market price ₹275. Compute book value per share and P/B.",
+          "steps": [
+            "Net worth = ₹42,00,000; shares = 1,40,000.",
+            "Book value per share = ₹30.",
+            "P/B = 275 ÷ 30."
+          ],
+          "answer": "Book value ₹30 a share; P/B 9.2 times."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other ratio",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Market capitalisation",
+              "Market price × number of shares outstanding"
+            ],
+            [
+              "Enterprise value to EBITDA",
+              "(Market capitalisation + debt − cash) ÷ EBITDA"
+            ],
+            [
+              "Tobin's Q",
+              "Market value of assets ÷ replacement cost of assets"
+            ],
+            [
+              "Yield gap",
+              "Earnings yield − government bond yield"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dividend yield",
+            "definition": "Dividend as a percentage of market price: the investor's return."
+          },
+          "b": {
+            "term": "Dividend payout",
+            "definition": "Dividend as a percentage of earnings: the company's policy."
+          },
+          "difference": "The denominator: price versus earnings.",
+          "test": "Yield changes daily with price; payout is set by the board.",
+          "common_error": "Computing yield on face value: that is the dividend rate."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a low P/E share a bargain?",
+              "a": "Not necessarily. The market may be expecting earnings to fall, or seeing risks. P/E is a starting point for comparison within an industry, not a verdict."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EPS = (PAT − preference dividend) ÷ number of equity shares."
+            },
+            {
+              "angle": "P/E ratio = market price per share ÷ EPS."
+            },
+            {
+              "angle": "Dividend yield = DPS ÷ market price × 100."
+            },
+            {
+              "angle": "Payout ratio = DPS ÷ EPS."
+            },
+            {
+              "angle": "Earnings yield is the reciprocal of the P/E ratio."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-qualitative-characteristics-financial-information",
+  "title": "Qualitative characteristics of financial information",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "b416791b-fcf7-4c7e-9e6e-3fcff96bb52d",
+    "microtopic_name": "Qualitative characteristics of financial information"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI, Framework for the Preparation and Presentation of Financial Statements (2000)",
+    "Conceptual Framework for Financial Reporting under Indian Accounting Standards (ICAI, 2020)"
+  ],
+  "one_line": "The 2000 ICAI Framework lists understandability, relevance, reliability and comparability; the Conceptual Framework under Ind AS has two fundamental characteristics, relevance and faithful representation, and four enhancing ones.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "old",
+      "prompt": "List the four principal characteristics in the ICAI Framework (2000).",
+      "answer": "Understandability, relevance, reliability and comparability.",
+      "section_key": "icai"
+    },
+    {
+      "key": "fundamental",
+      "prompt": "Name the fundamental characteristics in the Conceptual Framework.",
+      "answer": "Relevance and faithful representation.",
+      "section_key": "cf"
+    },
+    {
+      "key": "enhancing",
+      "prompt": "Name the enhancing characteristics.",
+      "answer": "Comparability, verifiability, timeliness and understandability.",
+      "section_key": "cf"
+    },
+    {
+      "key": "faithful",
+      "prompt": "What are the three attributes of faithful representation?",
+      "answer": "Complete, neutral and free from error.",
+      "section_key": "cf"
+    },
+    {
+      "key": "relevance",
+      "prompt": "When is information relevant?",
+      "answer": "When it can make a difference to users' decisions: it has predictive value, confirmatory value or both.",
+      "section_key": "cf"
+    },
+    {
+      "key": "materiality",
+      "prompt": "What is materiality?",
+      "answer": "Information is material if omitting, misstating or obscuring it could reasonably influence users' decisions.",
+      "section_key": "cf"
+    },
+    {
+      "key": "constraint",
+      "prompt": "What is the pervasive constraint?",
+      "answer": "Cost: the benefits of reporting information should justify the cost.",
+      "section_key": "cf"
+    }
+  ],
+  "sections": [
+    {
+      "key": "icai",
+      "title": "ICAI Framework (2000): for AS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Framework for the Preparation and Presentation of Financial Statements** issued by ICAI in **2000** applies to entities following **Accounting Standards (AS)**. It names **four principal qualitative characteristics**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Characteristic",
+            "Meaning",
+            "Components"
+          ],
+          "rows": [
+            [
+              "Understandability",
+              "Readily understood by users with reasonable knowledge and diligence",
+              "—"
+            ],
+            [
+              "Relevance",
+              "Influences users' economic decisions",
+              "Predictive and confirmatory roles; materiality"
+            ],
+            [
+              "Reliability",
+              "Free from material error and bias",
+              "Faithful representation, substance over form, neutrality, prudence, completeness"
+            ],
+            [
+              "Comparability",
+              "Over time and between enterprises",
+              "Consistency; disclosure of accounting policies"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constraints",
+              "text": "Timeliness; balance between benefit and cost; balance between characteristics."
+            },
+            {
+              "label": "Result",
+              "text": "Applying these with the standards normally gives a **true and fair view**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cf",
+      "title": "Conceptual Framework under Ind AS (2020)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Entities applying **Ind AS** use the **Conceptual Framework for Financial Reporting under Indian Accounting Standards**, aligned with the IASB's 2018 framework. It divides the characteristics into two tiers."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tier",
+            "Characteristic",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Fundamental",
+              "Relevance",
+              "Capable of making a difference to decisions: predictive value, confirmatory value; **materiality** is an entity-specific aspect"
+            ],
+            [
+              "Fundamental",
+              "Faithful representation",
+              "Depicts the substance of what it purports to represent: **complete, neutral, free from error**"
+            ],
+            [
+              "Enhancing",
+              "Comparability",
+              "Users can identify similarities and differences; consistency helps achieve it"
+            ],
+            [
+              "Enhancing",
+              "Verifiability",
+              "Independent, knowledgeable observers could reach consensus that it is faithfully represented"
+            ],
+            [
+              "Enhancing",
+              "Timeliness",
+              "Available in time to influence decisions"
+            ],
+            [
+              "Enhancing",
+              "Understandability",
+              "Classified, characterised and presented clearly and concisely"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Neutrality and prudence",
+              "text": "Neutrality is supported by **prudence**: caution under uncertainty, without understating or overstating."
+            },
+            {
+              "label": "Substance over form",
+              "text": "Implied by faithful representation."
+            },
+            {
+              "label": "Free from error",
+              "text": "Does not mean perfectly accurate; estimates are acceptable if described and made properly."
+            },
+            {
+              "label": "Cost constraint",
+              "text": "Reporting imposes costs; benefits must justify them."
+            },
+            {
+              "label": "Order of application",
+              "text": "Information must be both relevant and faithfully represented; enhancing characteristics cannot make useless information useful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The two frameworks compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "ICAI Framework 2000",
+            "Conceptual Framework (Ind AS)"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "Four principal characteristics",
+              "Two fundamental, four enhancing"
+            ],
+            [
+              "Reliability",
+              "A principal characteristic",
+              "Replaced by faithful representation"
+            ],
+            [
+              "Prudence",
+              "A component of reliability",
+              "Supports neutrality"
+            ],
+            [
+              "Understandability",
+              "Principal",
+              "Enhancing"
+            ],
+            [
+              "Timeliness",
+              "A constraint",
+              "Enhancing characteristic"
+            ],
+            [
+              "Verifiability",
+              "Not separately named",
+              "Enhancing characteristic"
+            ],
+            [
+              "Underlying assumptions",
+              "Going concern, accrual, consistency",
+              "Going concern"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Relevance",
+            "definition": "Whether the information matters to a decision."
+          },
+          "b": {
+            "term": "Faithful representation",
+            "definition": "Whether the information correctly depicts the underlying event."
+          },
+          "difference": "What is reported versus how truthfully it is reported.",
+          "test": "A relevant figure that is badly estimated fails faithful representation.",
+          "common_error": "Calling reliability a fundamental characteristic under Ind AS."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the ideas",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A company leases a machine for nearly all of its useful life; legally the lessor owns it. Separately, it omits disclosure of a lawsuit whose loss could be 30% of profit. Which characteristics are involved?",
+          "steps": [
+            "Lease: showing the machine and the lease liability on the balance sheet reflects **substance over form**: faithful representation.",
+            "Lawsuit: the item is **material**; omitting it makes the statements incomplete and less **relevant**."
+          ],
+          "answer": "Faithful representation requires the lease to be recognised; relevance and completeness require the lawsuit to be disclosed."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trade-offs",
+              "text": "A more timely figure may be less verifiable; a more relevant measure (fair value) may be harder to verify than cost."
+            },
+            {
+              "label": "Comparability is not uniformity",
+              "text": "Like things must look alike and different things different."
+            },
+            {
+              "label": "Consistency",
+              "text": "Using the same methods from period to period helps comparability but is not the same thing."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which answer should I give if a question does not say which framework?",
+              "a": "If the options include 'reliability' with understandability, relevance and comparability, the question follows the ICAI Framework of 2000. If it speaks of fundamental and enhancing characteristics, it follows the Conceptual Framework."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fundamental qualitative characteristics: relevance and faithful representation."
+            },
+            {
+              "angle": "Enhancing characteristics: comparability, verifiability, timeliness, understandability."
+            },
+            {
+              "angle": "Faithful representation: complete, neutral, free from error."
+            },
+            {
+              "angle": "ICAI Framework (2000): understandability, relevance, reliability, comparability."
+            },
+            {
+              "angle": "Materiality is an aspect of relevance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

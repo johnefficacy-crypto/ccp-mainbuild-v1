@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-cash-conversion-cycle",
+  "title": "Cash conversion cycle",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "7c7ba47b-59c8-4bd1-bf85-be8d1f7fa7ce",
+    "microtopic_name": "Cash conversion cycle"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis; chapter on Management of Working Capital",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)"
+  ],
+  "one_line": "The cash conversion cycle is the time between paying for inputs and collecting from customers: inventory holding period plus receivables collection period minus payables deferral period.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "formula",
+      "prompt": "Give the cash conversion cycle formula.",
+      "answer": "Inventory conversion period + receivables collection period − payables deferral period.",
+      "section_key": "formula"
+    },
+    {
+      "key": "gross",
+      "prompt": "What is the gross operating cycle?",
+      "answer": "Inventory conversion period + receivables collection period.",
+      "section_key": "formula"
+    },
+    {
+      "key": "detailed",
+      "prompt": "State the detailed operating cycle formula.",
+      "answer": "Raw material period + WIP period + finished goods period + debtors period − creditors period.",
+      "section_key": "detailed"
+    },
+    {
+      "key": "shorter",
+      "prompt": "What does a shorter cycle mean?",
+      "answer": "Less working capital is needed and liquidity is better.",
+      "section_key": "manage"
+    },
+    {
+      "key": "negative",
+      "prompt": "What does a negative cycle mean?",
+      "answer": "The firm collects from customers before it pays suppliers; suppliers finance its operations.",
+      "section_key": "manage"
+    },
+    {
+      "key": "cycles",
+      "prompt": "How is the number of operating cycles in a year found?",
+      "answer": "365 ÷ operating cycle in days.",
+      "section_key": "wc"
+    },
+    {
+      "key": "wc",
+      "prompt": "How is working capital estimated from the cycle?",
+      "answer": "Annual operating cost × cycle days ÷ 365.",
+      "section_key": "wc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formula",
+      "title": "The formula",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cash conversion cycle (net operating cycle)",
+          "latex": "\\text{CCC} = \\text{ICP} + \\text{RCP} - \\text{PDP}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Formula",
+            "Also called"
+          ],
+          "rows": [
+            [
+              "Inventory conversion period (ICP)",
+              "Average inventory ÷ cost of goods sold × 365",
+              "Days inventory outstanding (DIO)"
+            ],
+            [
+              "Receivables collection period (RCP)",
+              "Average receivables ÷ credit sales × 365",
+              "Days sales outstanding (DSO)"
+            ],
+            [
+              "Payables deferral period (PDP)",
+              "Average payables ÷ credit purchases × 365",
+              "Days payables outstanding (DPO)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **gross operating cycle** is ICP + RCP: the time from buying materials to collecting cash. Suppliers give credit, so cash is tied up only for the **net** period, the **cash conversion cycle (CCC)**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Cost of goods sold ₹36,50,000; credit sales ₹45,62,500; credit purchases ₹29,20,000; average inventory ₹6,00,000; average receivables ₹5,00,000; average payables ₹3,20,000. Compute the cycle.",
+          "steps": [
+            "ICP = 6,00,000 ÷ 36,50,000 × 365 = 60 days.",
+            "RCP = 5,00,000 ÷ 45,62,500 × 365 = 40 days.",
+            "PDP = 3,20,000 ÷ 29,20,000 × 365 = 40 days.",
+            "Gross operating cycle = 100 days; CCC = 60 + 40 − 40."
+          ],
+          "answer": "Cash conversion cycle = 60 days: the firm needs finance for 60 days of operations."
+        }
+      ]
+    },
+    {
+      "key": "detailed",
+      "title": "Detailed cycle for a manufacturer",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Operating cycle",
+          "latex": "O = R + W + F + D - C"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Symbol",
+            "Stage",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "R",
+              "Raw material storage period",
+              "Average raw material stock ÷ raw material consumed per day"
+            ],
+            [
+              "W",
+              "Work-in-progress (conversion) period",
+              "Average WIP ÷ cost of production per day"
+            ],
+            [
+              "F",
+              "Finished goods storage period",
+              "Average finished goods ÷ cost of goods sold per day"
+            ],
+            [
+              "D",
+              "Debtors collection period",
+              "Average debtors ÷ credit sales per day"
+            ],
+            [
+              "C",
+              "Creditors payment period",
+              "Average creditors ÷ credit purchases per day"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Raw material period 30 days; WIP 15 days; finished goods 20 days; debtors 45 days; creditors 35 days. Find the operating cycle and the number of cycles a year.",
+          "steps": [
+            "Gross cycle = 30 + 15 + 20 + 45 = 110 days.",
+            "Net cycle = 110 − 35 = 75 days.",
+            "Cycles a year = 365 ÷ 75 = 4.87."
+          ],
+          "answer": "Net operating cycle 75 days; about 4.9 cycles a year."
+        }
+      ]
+    },
+    {
+      "key": "wc",
+      "title": "Link to working capital",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Working capital requirement",
+          "latex": "\\text{Working capital} = \\frac{\\text{Annual operating cost}}{365} \\times \\text{Operating cycle (days)}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Annual operating cost is ₹73,00,000 and the net operating cycle is 75 days. A cash balance of ₹1,00,000 is also wanted. Estimate working capital.",
+          "steps": [
+            "Daily cost = 73,00,000 ÷ 365 = ₹20,000.",
+            "Working capital = 20,000 × 75 = ₹15,00,000.",
+            "Add desired cash ₹1,00,000."
+          ],
+          "answer": "Working capital requirement = ₹16,00,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cutting the cycle by 15 days here would release 15 × 20,000 = **₹3,00,000** of funds."
+        }
+      ]
+    },
+    {
+      "key": "manage",
+      "title": "Managing the cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lever",
+            "Action",
+            "Risk"
+          ],
+          "rows": [
+            [
+              "Shorten inventory period",
+              "Just-in-time purchasing, better forecasting, faster production",
+              "Stock-outs"
+            ],
+            [
+              "Shorten collection period",
+              "Tighter credit terms, cash discounts, follow-up, factoring",
+              "Lost sales"
+            ],
+            [
+              "Lengthen payment period",
+              "Negotiate longer credit",
+              "Lost discounts, strained supplier relations; MSME payment rules cap delay at 45 days"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cycle",
+            "Meaning",
+            "Typical of"
+          ],
+          "rows": [
+            [
+              "Long, positive",
+              "Large working capital need",
+              "Heavy engineering, construction, jewellery"
+            ],
+            [
+              "Short",
+              "Low working capital need",
+              "Fast-moving consumer goods"
+            ],
+            [
+              "Negative",
+              "Customers pay before suppliers are paid",
+              "Supermarkets, e-commerce, airlines, firms taking advances"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A retailer holds stock for 20 days, sells for cash (collection period 2 days) and pays suppliers in 45 days. Find the cycle.",
+          "steps": [
+            "CCC = 20 + 2 − 45 = −23 days."
+          ],
+          "answer": "A negative cycle of 23 days: suppliers' credit more than finances the stock, and the business generates cash as it grows."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Operating cycle (gross)",
+            "definition": "From purchase of materials to collection from customers."
+          },
+          "b": {
+            "term": "Cash conversion cycle (net)",
+            "definition": "From payment to suppliers to collection from customers."
+          },
+          "difference": "The net cycle deducts the credit period from suppliers.",
+          "test": "CCC = operating cycle − payables period.",
+          "common_error": "Adding the creditors period instead of deducting it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trend and peers",
+              "text": "Compare with past years and with competitors; a lengthening cycle warns of stock or collection problems."
+            },
+            {
+              "label": "Limits",
+              "text": "Based on balance sheet averages, which may not be typical; seasonal firms need monthly data."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a shorter cycle always better?",
+              "a": "Usually, because it frees cash. But squeezing stock too far causes stock-outs, tight credit loses customers, and stretching suppliers too far damages supply. The aim is the shortest cycle consistent with smooth operations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CCC = inventory period + receivables period − payables period."
+            },
+            {
+              "angle": "Gross operating cycle = inventory period + receivables period."
+            },
+            {
+              "angle": "A longer payables period shortens the cash conversion cycle."
+            },
+            {
+              "angle": "A negative cash conversion cycle means suppliers finance operations."
+            },
+            {
+              "angle": "Number of operating cycles = 365 ÷ operating cycle days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

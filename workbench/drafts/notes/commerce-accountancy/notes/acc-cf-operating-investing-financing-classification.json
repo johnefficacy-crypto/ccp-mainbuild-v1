@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-cf-operating-investing-financing-classification",
+  "title": "Operating, investing and financing classification",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Cash Flow & Fund Flow",
+    "topic_id": "ca2c4ce8-2670-4cbb-a09b-3012cb1df8a4",
+    "microtopic_id": "f4e477a4-fd16-44ef-82c4-86adb47255ce",
+    "microtopic_name": "Operating, investing and financing classification"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 3 (Revised), Cash Flow Statements",
+    "Ind AS 7, Statement of Cash Flows",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Cash flows are grouped by activity: operating flows come from the main revenue-producing business, investing flows from buying and selling long-term assets, and financing flows from changes in equity and borrowings.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "operating",
+      "prompt": "Define operating activities.",
+      "answer": "The principal revenue-producing activities of the enterprise and other activities that are not investing or financing.",
+      "section_key": "three"
+    },
+    {
+      "key": "investing",
+      "prompt": "Define investing activities.",
+      "answer": "The acquisition and disposal of long-term assets and other investments not included in cash equivalents.",
+      "section_key": "three"
+    },
+    {
+      "key": "financing",
+      "prompt": "Define financing activities.",
+      "answer": "Activities that change the size and composition of owners' capital and borrowings.",
+      "section_key": "three"
+    },
+    {
+      "key": "dep",
+      "prompt": "How is depreciation treated in the indirect method?",
+      "answer": "Added back to profit: a non-cash charge, not a cash flow.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "wc",
+      "prompt": "How does an increase in debtors affect operating cash flow?",
+      "answer": "It reduces it; an increase in creditors increases it.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "bank",
+      "prompt": "How does a bank classify interest received on loans?",
+      "answer": "Operating activity.",
+      "section_key": "tricky"
+    },
+    {
+      "key": "loans",
+      "prompt": "How does a non-financial company classify a loan given to another company?",
+      "answer": "Investing activity; its interest received is also investing.",
+      "section_key": "tricky"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "The three heads",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Inflows",
+            "Outflows"
+          ],
+          "rows": [
+            [
+              "Operating",
+              "Cash sales and collections from customers; royalties, fees, commission; refunds of income tax",
+              "Payments to suppliers; wages and salaries; operating expenses; income tax"
+            ],
+            [
+              "Investing",
+              "Sale of property, plant and equipment and intangibles; sale of investments; repayment of loans given; interest and dividends received",
+              "Purchase of fixed assets, including capitalised development cost; purchase of investments; loans and advances given"
+            ],
+            [
+              "Financing",
+              "Issue of shares; issue of debentures; loans raised",
+              "Redemption of preference shares and debentures; buy-back; repayment of loans; interest and dividends paid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The split shows **where cash came from and where it went**: whether operations fund themselves, how much is being reinvested, and how the gap is financed. A healthy mature business typically shows **positive operating**, **negative investing** and **negative financing** cash flow."
+        }
+      ]
+    },
+    {
+      "key": "indirect",
+      "title": "Operating cash flow by the indirect method",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Start with net profit before tax and extraordinary items",
+            "Adjustment"
+          ],
+          "rows": [
+            [
+              "Depreciation, amortisation, provisions",
+              "Add back: non-cash"
+            ],
+            [
+              "Loss on sale of fixed assets or investments",
+              "Add back; profit is deducted"
+            ],
+            [
+              "Interest expense",
+              "Add back: shown under financing"
+            ],
+            [
+              "Interest and dividend income",
+              "Deduct: shown under investing"
+            ],
+            [
+              "Increase in current assets (stock, debtors, prepaid)",
+              "Deduct"
+            ],
+            [
+              "Decrease in current assets",
+              "Add"
+            ],
+            [
+              "Increase in current liabilities (creditors, outstanding expenses)",
+              "Add"
+            ],
+            [
+              "Decrease in current liabilities",
+              "Deduct"
+            ],
+            [
+              "Income tax paid",
+              "Deduct at the end"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit before tax ₹8,00,000 after depreciation ₹1,20,000, loss on sale of furniture ₹10,000, interest paid ₹60,000 and interest received ₹25,000. Stock rose by ₹70,000, debtors fell by ₹40,000, creditors fell by ₹30,000. Tax paid ₹2,00,000. Find net cash from operating activities.",
+          "steps": [
+            "8,00,000 + 1,20,000 + 10,000 + 60,000 − 25,000 = ₹9,65,000 (operating profit before working capital changes).",
+            "Working capital: −70,000 + 40,000 − 30,000 = −₹60,000.",
+            "Cash generated from operations = ₹9,05,000.",
+            "Less tax paid ₹2,00,000."
+          ],
+          "answer": "Net cash from operating activities = ₹7,05,000."
+        }
+      ]
+    },
+    {
+      "key": "tricky",
+      "title": "Items that need care",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Non-financial company",
+            "Financial company (bank, NBFC)"
+          ],
+          "rows": [
+            [
+              "Interest paid",
+              "Financing",
+              "Operating"
+            ],
+            [
+              "Interest and dividends received",
+              "Investing",
+              "Operating"
+            ],
+            [
+              "Dividends paid",
+              "Financing",
+              "Financing"
+            ],
+            [
+              "Loans given",
+              "Investing",
+              "Operating: its main business"
+            ],
+            [
+              "Securities held for trading",
+              "Operating",
+              "Operating"
+            ],
+            [
+              "Bank overdraft",
+              "Financing under AS 3; cash equivalent under Ind AS 7 if integral to cash management",
+              "Same"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Transaction",
+            "Head"
+          ],
+          "rows": [
+            [
+              "Sale of an old machine for cash",
+              "Investing: the whole proceeds, not the profit"
+            ],
+            [
+              "Purchase of goodwill or patents",
+              "Investing"
+            ],
+            [
+              "Proposed dividend",
+              "No flow until paid; then financing"
+            ],
+            [
+              "Tax on profit from sale of a fixed asset, separately identifiable",
+              "Investing"
+            ],
+            [
+              "Insurance claim for loss of stock",
+              "Operating"
+            ],
+            [
+              "Insurance claim for loss of plant",
+              "Investing"
+            ],
+            [
+              "Bonus shares; conversion of debentures into shares; assets bought by issuing shares",
+              "Non-cash: excluded"
+            ],
+            [
+              "Rent received by a manufacturing company from let-out property",
+              "Investing if from an investment property; operating if incidental to business"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Investing activity",
+            "definition": "Deals with the assets side: long-term assets and investments."
+          },
+          "b": {
+            "term": "Financing activity",
+            "definition": "Deals with the capital and long-term liabilities side."
+          },
+          "difference": "Where the money is put versus where it is raised.",
+          "test": "Loan given: investing. Loan taken: financing.",
+          "common_error": "Treating interest received and interest paid alike."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Putting a statement together",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "During the year a trading company had net cash from operations of ₹7,05,000; bought machinery for ₹5,00,000; sold furniture for ₹40,000; received interest ₹25,000; issued shares for ₹3,00,000; repaid a loan of ₹2,00,000; paid interest ₹60,000 and dividend ₹1,00,000. Opening cash was ₹90,000. Prepare the summary.",
+          "steps": [
+            "Investing: −5,00,000 + 40,000 + 25,000 = −₹4,35,000.",
+            "Financing: 3,00,000 − 2,00,000 − 60,000 − 1,00,000 = −₹60,000.",
+            "Net increase = 7,05,000 − 4,35,000 − 60,000 = ₹2,10,000.",
+            "Closing cash = 90,000 + 2,10,000."
+          ],
+          "answer": "Closing cash and cash equivalents = ₹3,00,000."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Free cash flow",
+              "text": "Operating cash flow less capital expenditure; here 7,05,000 − 5,00,000 = ₹2,05,000."
+            },
+            {
+              "label": "Quality of earnings",
+              "text": "Operating cash flow persistently below profit is a warning sign."
+            },
+            {
+              "label": "Uses",
+              "text": "Assessing liquidity, dividend capacity and the need for outside finance."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is the profit on sale of a machine deducted in operating activities?",
+              "a": "Because the whole sale proceeds, including the profit, are shown under investing activities. Leaving the profit in operating cash flow would count it twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Purchase of fixed assets is an investing activity."
+            },
+            {
+              "angle": "Issue of shares is a financing activity."
+            },
+            {
+              "angle": "Depreciation is added back under the indirect method."
+            },
+            {
+              "angle": "Interest received by a bank is an operating activity."
+            },
+            {
+              "angle": "An increase in trade receivables reduces cash from operations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

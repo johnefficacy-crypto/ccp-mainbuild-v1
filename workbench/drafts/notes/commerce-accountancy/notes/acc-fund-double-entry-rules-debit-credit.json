@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-double-entry-rules-debit-credit",
+  "title": "Double entry and rules of debit and credit",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "056a48dc-4269-4973-8cd8-946badaf7689",
+    "microtopic_name": "Double entry and rules of debit and credit"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "Under double entry every transaction is recorded as an equal debit and credit; the golden rules apply by type of account (personal, real, nominal), and the modern rules by asset, liability, capital, income and expense.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "principle",
+      "prompt": "State the principle of double entry.",
+      "answer": "Every debit has an equal and corresponding credit.",
+      "section_key": "system"
+    },
+    {
+      "key": "personal",
+      "prompt": "State the rule for personal accounts.",
+      "answer": "Debit the receiver; credit the giver.",
+      "section_key": "golden"
+    },
+    {
+      "key": "real",
+      "prompt": "State the rule for real accounts.",
+      "answer": "Debit what comes in; credit what goes out.",
+      "section_key": "golden"
+    },
+    {
+      "key": "nominal",
+      "prompt": "State the rule for nominal accounts.",
+      "answer": "Debit all expenses and losses; credit all incomes and gains.",
+      "section_key": "golden"
+    },
+    {
+      "key": "modern",
+      "prompt": "State the modern rule for assets and expenses.",
+      "answer": "Increases are debited; decreases are credited.",
+      "section_key": "modern"
+    },
+    {
+      "key": "modern2",
+      "prompt": "State the modern rule for liabilities, capital and income.",
+      "answer": "Increases are credited; decreases are debited.",
+      "section_key": "modern"
+    },
+    {
+      "key": "pacioli",
+      "prompt": "Who first published the double-entry system?",
+      "answer": "Luca Pacioli, in 1494.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **double-entry system** records the **two-fold effect** of every transaction: one account is **debited** and another **credited** with the same amount. It was first set out in print by the Italian friar **Luca Pacioli** in *Summa de Arithmetica* (**1494**)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Complete record",
+              "text": "Personal, real and nominal accounts are all kept."
+            },
+            {
+              "label": "Arithmetical check",
+              "text": "Total debits must equal total credits: the trial balance."
+            },
+            {
+              "label": "Profit and position",
+              "text": "Profit and loss account and balance sheet can be prepared."
+            },
+            {
+              "label": "Fraud and error",
+              "text": "Harder to commit and easier to trace."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Debit** (Dr.) is the left side of an account and **credit** (Cr.) the right. Neither word means increase or decrease by itself; that depends on the kind of account."
+        }
+      ]
+    },
+    {
+      "key": "golden",
+      "title": "Traditional classification and golden rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Covers",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Personal: natural",
+              "Individuals: Ram's account",
+              "Debit the receiver; credit the giver"
+            ],
+            [
+              "Personal: artificial",
+              "Firms, companies, banks, clubs",
+              "Same"
+            ],
+            [
+              "Personal: representative",
+              "Outstanding salary, prepaid rent, capital, drawings",
+              "Same"
+            ],
+            [
+              "Real: tangible",
+              "Cash, stock, furniture, building",
+              "Debit what comes in; credit what goes out"
+            ],
+            [
+              "Real: intangible",
+              "Goodwill, patents, trademarks",
+              "Same"
+            ],
+            [
+              "Nominal",
+              "Expenses, losses, incomes, gains: rent, salary, interest, discount",
+              "Debit all expenses and losses; credit all incomes and gains"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Real account",
+            "definition": "An asset or property; balance carried forward in the balance sheet."
+          },
+          "b": {
+            "term": "Nominal account",
+            "definition": "An expense, loss, income or gain; closed to profit and loss each year."
+          },
+          "difference": "Real accounts continue; nominal accounts are closed.",
+          "test": "Outstanding salary is personal; salary is nominal.",
+          "common_error": "Treating the bank account as a real account: it is personal."
+        }
+      ]
+    },
+    {
+      "key": "modern",
+      "title": "Modern (accounting equation) rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Increase",
+            "Decrease",
+            "Normal balance"
+          ],
+          "rows": [
+            [
+              "Asset",
+              "Debit",
+              "Credit",
+              "Debit"
+            ],
+            [
+              "Expense or loss",
+              "Debit",
+              "Credit",
+              "Debit"
+            ],
+            [
+              "Liability",
+              "Credit",
+              "Debit",
+              "Credit"
+            ],
+            [
+              "Capital",
+              "Credit",
+              "Debit",
+              "Credit"
+            ],
+            [
+              "Income or gain",
+              "Credit",
+              "Debit",
+              "Credit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These follow from **Assets = Liabilities + Capital**. Assets are on the left, so they increase on the debit side. Liabilities and capital are on the right, so they increase on the credit side. Income raises capital (credit); expenses and drawings reduce it (debit)."
+        }
+      ]
+    },
+    {
+      "key": "entries",
+      "title": "Journal entries",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Transaction",
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Started business with cash ₹2,00,000",
+              "Cash A/c",
+              "Capital A/c"
+            ],
+            [
+              "Bought goods on credit from Ravi ₹50,000",
+              "Purchases A/c",
+              "Ravi's A/c"
+            ],
+            [
+              "Sold goods for cash ₹30,000",
+              "Cash A/c",
+              "Sales A/c"
+            ],
+            [
+              "Paid rent ₹5,000",
+              "Rent A/c",
+              "Cash A/c"
+            ],
+            [
+              "Bought machinery by cheque ₹80,000",
+              "Machinery A/c",
+              "Bank A/c"
+            ],
+            [
+              "Withdrew cash for personal use ₹4,000",
+              "Drawings A/c",
+              "Cash A/c"
+            ],
+            [
+              "Received commission ₹2,000",
+              "Cash A/c",
+              "Commission A/c"
+            ],
+            [
+              "Paid Ravi ₹49,000 in full settlement",
+              "Ravi's A/c ₹50,000",
+              "Cash A/c ₹49,000; Discount received A/c ₹1,000"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Goods costing ₹6,000 are given away as free samples, and goods costing ₹3,000 are taken by the owner for personal use. Pass the entries.",
+          "steps": [
+            "Free samples are an advertising expense: debit Advertisement A/c ₹6,000; credit Purchases A/c ₹6,000.",
+            "Owner's withdrawal of goods: debit Drawings A/c ₹3,000; credit Purchases A/c ₹3,000."
+          ],
+          "answer": "In both cases purchases are reduced at cost, because the goods are not sold."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compound entry",
+              "text": "More than one debit or credit in a single entry."
+            },
+            {
+              "label": "Opening entry",
+              "text": "Debit all assets, credit all liabilities and capital."
+            },
+            {
+              "label": "Contra entry",
+              "text": "Affects cash and bank columns of the cash book only: cash deposited into or withdrawn from bank."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Double-entry system",
+            "definition": "Records both aspects of every transaction; all classes of accounts kept."
+          },
+          "b": {
+            "term": "Single-entry system",
+            "definition": "Incomplete records: usually only cash and personal accounts."
+          },
+          "difference": "Complete versus incomplete recording.",
+          "test": "No trial balance is possible under single entry.",
+          "common_error": "Thinking single entry means one entry per transaction."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is capital a personal account?",
+              "a": "Yes. It represents the owner as a person to whom the business owes money, so it is a representative personal account with a credit balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Personal account: debit the receiver, credit the giver."
+            },
+            {
+              "angle": "Real account: debit what comes in, credit what goes out."
+            },
+            {
+              "angle": "Nominal account: debit expenses and losses, credit incomes and gains."
+            },
+            {
+              "angle": "An increase in an asset is debited."
+            },
+            {
+              "angle": "Outstanding salary account is a personal account."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

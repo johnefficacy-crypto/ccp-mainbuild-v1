@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-issue-at-premium-securities-premium",
+  "title": "Issue at premium; securities premium reserve",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "156078da-9928-460b-9635-d17ef5db7483",
+    "microtopic_name": "Issue at premium; securities premium reserve"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Sections 52 and 53",
+    "ICAI Study Material, Accounting (Foundation)",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "A premium is the amount received above face value on issuing shares; it is credited to securities premium, a capital reserve usable only for the purposes in Section 52 of the Companies Act, 2013.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What is securities premium?",
+      "answer": "The excess of issue price over the face value of shares.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "section",
+      "prompt": "Which section governs securities premium?",
+      "answer": "Section 52 of the Companies Act, 2013.",
+      "section_key": "uses"
+    },
+    {
+      "key": "uses",
+      "prompt": "State the five uses under Section 52(2).",
+      "answer": "Issue of fully paid bonus shares; writing off preliminary expenses; writing off expenses, commission or discount on issue of shares or debentures; premium on redemption of preference shares or debentures; buy-back of own shares.",
+      "section_key": "uses"
+    },
+    {
+      "key": "dividend",
+      "prompt": "Can securities premium be used to pay dividend?",
+      "answer": "No. It is not a free reserve.",
+      "section_key": "uses"
+    },
+    {
+      "key": "discount",
+      "prompt": "Can shares be issued at a discount?",
+      "answer": "No (Section 53), except sweat equity shares; shares issued to creditors on conversion of debt under a statutory scheme are also permitted.",
+      "section_key": "discount"
+    },
+    {
+      "key": "bs",
+      "prompt": "Where is securities premium shown?",
+      "answer": "Under reserves and surplus (other equity) in shareholders' funds.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "indas",
+      "prompt": "Which uses are denied to prescribed classes of (Ind AS) companies?",
+      "answer": "Writing off preliminary expenses, and premium on redemption of preference shares or debentures; also issue expenses of debentures.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a company issues shares at a price **above their face (nominal) value**, the excess is **premium**. A share of ₹10 issued at ₹25 carries a premium of ₹15. The premium is a **capital receipt**. Section 52(1) requires it to be transferred to a **securities premium account**, and the provisions on reduction of share capital apply to it as if it were paid-up share capital."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No ceiling",
+              "text": "The Act sets no limit on the premium; listed issues follow SEBI's pricing rules."
+            },
+            {
+              "label": "Any security",
+              "text": "The section speaks of 'securities premium', but it arises on shares; premium on debentures is a capital profit shown separately."
+            },
+            {
+              "label": "Balance sheet",
+              "text": "Reserves and surplus, under shareholders' funds (Division I); other equity (Division II)."
+            },
+            {
+              "label": "When collected",
+              "text": "Usually with allotment; it may be collected with application or calls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "entries",
+      "title": "Entries",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Premium due with allotment",
+              "Share Allotment",
+              "Share Capital; Securities Premium"
+            ],
+            [
+              "Premium received with application",
+              "Share Application",
+              "Share Capital; Securities Premium (on allotment)"
+            ],
+            [
+              "Bonus shares out of premium",
+              "Securities Premium",
+              "Bonus to Shareholders; then Share Capital"
+            ],
+            [
+              "Share issue expenses written off",
+              "Securities Premium",
+              "Share Issue Expenses"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 20,000 shares of ₹10 at ₹14: ₹3 on application, ₹7 on allotment (including the premium of ₹4) and ₹4 on call. All amounts are received. Find the balances.",
+          "steps": [
+            "Application: 20,000 × 3 = ₹60,000 to share capital.",
+            "Allotment: 20,000 × 7 = ₹1,40,000: share capital ₹60,000; securities premium ₹80,000.",
+            "Call: 20,000 × 4 = ₹80,000 to share capital."
+          ],
+          "answer": "Share capital ₹2,00,000; securities premium ₹80,000; cash received ₹2,80,000."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "One shareholder holding 500 of those shares fails to pay allotment and call money; the shares are forfeited. Show the forfeiture entry.",
+          "steps": [
+            "Called up ₹10 a share: Share Capital Dr. 5,000.",
+            "Premium not received: Securities Premium Dr. 500 × 4 = 2,000.",
+            "Unpaid: allotment 500 × 7 = 3,500 and call 500 × 4 = 2,000: To Calls in Arrears (or allotment and call accounts) 5,500.",
+            "To Forfeited Shares 500 × 3 = 1,500."
+          ],
+          "answer": "Premium is reversed on forfeiture only if it was **not received**; premium already received is never debited."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Permitted uses: Section 52(2)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Use",
+            "All other companies",
+            "Prescribed class (companies following Ind AS)"
+          ],
+          "rows": [
+            [
+              "Issue of fully paid bonus shares to members",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Writing off preliminary expenses",
+              "Yes",
+              "No"
+            ],
+            [
+              "Writing off expenses of, commission paid or discount allowed on, issue of shares",
+              "Yes",
+              "Yes, for equity shares"
+            ],
+            [
+              "The same, on issue of debentures",
+              "Yes",
+              "No"
+            ],
+            [
+              "Premium payable on redemption of redeemable preference shares or debentures",
+              "Yes",
+              "No"
+            ],
+            [
+              "Buy-back of own shares or other securities under Section 68",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Any **other** use, such as paying dividends, writing off trading losses or goodwill, amounts to a **reduction of capital** and needs the procedure of Section 66 (special resolution and Tribunal confirmation)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Securities premium",
+            "definition": "A capital reserve created by law; use restricted to Section 52."
+          },
+          "b": {
+            "term": "General reserve",
+            "definition": "A free reserve built from profits; available for dividend and bonus."
+          },
+          "difference": "Restricted capital reserve versus free revenue reserve.",
+          "test": "Dividend cannot be paid from securities premium.",
+          "common_error": "Calling securities premium a capital profit available for any purpose."
+        }
+      ]
+    },
+    {
+      "key": "discount",
+      "title": "Issue at a discount",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 53",
+              "text": "A company shall **not issue shares at a discount**; any such issue is void."
+            },
+            {
+              "label": "Exceptions",
+              "text": "**Sweat equity shares** under Section 54; and shares issued to creditors when debt is converted into shares under a statutory resolution plan or debt restructuring scheme following RBI guidelines."
+            },
+            {
+              "label": "Debentures",
+              "text": "May be issued at a discount; the discount is a capital loss written off over the life of the debentures."
+            },
+            {
+              "label": "Reissue of forfeited shares",
+              "text": "May be at a discount up to the amount forfeited, since the total received is still at least face value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Premium received in kind (shares issued for assets at a premium) also goes to securities premium."
+            },
+            {
+              "text": "Under Section 55, premium on redemption of preference shares is provided out of profits or securities premium (out of profits only, for prescribed-class companies)."
+            },
+            {
+              "text": "Share premium is **not taxable income** of the company in general; the 'angel tax' provision (Section 56(2)(viib)) that taxed premium above fair value was withdrawn from 1 April 2025."
+            },
+            {
+              "text": "On a buy-back out of securities premium, a sum equal to the nominal value of shares bought back goes to **capital redemption reserve** (Section 69)."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is securities premium part of paid-up share capital?",
+              "a": "No. It is a reserve. But it is treated like share capital for the purpose of reduction: it cannot be returned to shareholders except by the capital reduction procedure or the uses in Section 52."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Securities premium is governed by Section 52."
+            },
+            {
+              "angle": "Securities premium can be used to issue fully paid bonus shares."
+            },
+            {
+              "angle": "Securities premium cannot be used to pay dividends."
+            },
+            {
+              "angle": "Shares cannot be issued at a discount, except sweat equity (Section 53)."
+            },
+            {
+              "angle": "Securities premium is shown under reserves and surplus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

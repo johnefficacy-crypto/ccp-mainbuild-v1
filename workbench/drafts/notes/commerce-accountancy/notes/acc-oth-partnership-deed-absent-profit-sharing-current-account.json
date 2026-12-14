@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-oth-partnership-deed-absent-profit-sharing-current-account",
+  "title": "Partnership accounts: deed absent, profit sharing, current account",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Other Accounting Topics",
+    "topic_id": "37d508c2-98ce-4e2b-9a41-bc4d058942f3",
+    "microtopic_id": "5ccd5a20-bc3e-446f-9ae6-f2714ae925ac",
+    "microtopic_name": "Partnership accounts — deed absent, profit sharing, current account"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Partnership Act, 1932, Sections 4, 13 and 48",
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "Where there is no partnership deed, the Indian Partnership Act, 1932 applies: profits are shared equally, no interest on capital or drawings, no salary, and 6% interest on partners' loans. Fixed capitals need current accounts.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define partnership.",
+      "answer": "The relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all (Section 4).",
+      "section_key": "basics"
+    },
+    {
+      "key": "ratio",
+      "prompt": "In what ratio are profits shared when the deed is silent?",
+      "answer": "Equally, whatever the capital contributions.",
+      "section_key": "absent"
+    },
+    {
+      "key": "ioc",
+      "prompt": "Is interest on capital allowed without a deed?",
+      "answer": "No. If the deed provides for it, it is payable only out of profits.",
+      "section_key": "absent"
+    },
+    {
+      "key": "loan",
+      "prompt": "What interest is allowed on a partner's loan to the firm without agreement?",
+      "answer": "6% per annum, and it is a charge against profit.",
+      "section_key": "absent"
+    },
+    {
+      "key": "salary",
+      "prompt": "Is a partner entitled to salary without agreement?",
+      "answer": "No.",
+      "section_key": "absent"
+    },
+    {
+      "key": "fixed",
+      "prompt": "Which accounts are kept under the fixed capital method?",
+      "answer": "A capital account and a current account for each partner.",
+      "section_key": "capital"
+    },
+    {
+      "key": "appropriation",
+      "prompt": "What does the profit and loss appropriation account show?",
+      "answer": "The division of net profit: interest on capital, salaries, commission, reserves and share of profit.",
+      "section_key": "appropriation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Basics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 4** of the Indian Partnership Act, 1932: partnership is 'the relation between persons who have agreed to **share the profits of a business** carried on by **all or any of them acting for all**'. The essentials are an agreement, a business, sharing of profits and **mutual agency**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Partnership deed",
+              "text": "The written agreement; it is not compulsory but avoids disputes. It covers capital, profit-sharing ratio, interest, salaries, drawings, admission, retirement and dissolution."
+            },
+            {
+              "label": "Number of partners",
+              "text": "Minimum two; maximum **50** (Rule 10 of the Companies (Miscellaneous) Rules, 2014, under Section 464 of the Companies Act, 2013)."
+            },
+            {
+              "label": "Liability",
+              "text": "Unlimited, joint and several."
+            },
+            {
+              "label": "Registration",
+              "text": "Optional, but an unregistered firm cannot sue to enforce contractual rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "absent",
+      "title": "When the deed is absent or silent",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule under Section 13 of the Act"
+          ],
+          "rows": [
+            [
+              "Sharing of profits and losses",
+              "**Equally**"
+            ],
+            [
+              "Interest on capital",
+              "**Not allowed**"
+            ],
+            [
+              "Interest on drawings",
+              "**Not charged**"
+            ],
+            [
+              "Salary, commission or remuneration to a partner",
+              "**Not allowed**"
+            ],
+            [
+              "Interest on loan or advance by a partner beyond capital",
+              "**6% per annum**"
+            ],
+            [
+              "Indemnity",
+              "Firm indemnifies a partner for payments made in the ordinary course of business or in an emergency"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interest on capital, where agreed",
+              "text": "Payable **only out of profits**: if there is a loss, none; if profit is insufficient, it is shared in the ratio of the interest due."
+            },
+            {
+              "label": "Interest on partner's loan",
+              "text": "A **charge** against profit: payable even if there is a loss, and debited to the profit and loss account, not the appropriation account."
+            },
+            {
+              "label": "Rent to a partner",
+              "text": "Also a charge."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A, B and C start a firm with capitals of ₹6,00,000, ₹3,00,000 and ₹1,00,000. There is no deed. C also lent the firm ₹2,00,000 on 1 October. Profit for the year to 31 March, before interest, is ₹1,26,000. A claims profit in the capital ratio and interest on capital at 10%; B, who manages the business, claims a salary of ₹5,000 a month. Distribute the profit.",
+          "steps": [
+            "No deed: no interest on capital, no salary, equal sharing.",
+            "Interest on C's loan = 2,00,000 × 6% × 6 ÷ 12 = ₹6,000 (a charge).",
+            "Divisible profit = 1,26,000 − 6,000 = ₹1,20,000.",
+            "Each partner's share = ₹40,000."
+          ],
+          "answer": "A ₹40,000; B ₹40,000; C ₹40,000 plus loan interest of ₹6,000."
+        }
+      ]
+    },
+    {
+      "key": "appropriation",
+      "title": "Profit and loss appropriation account",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Interest on capital",
+              "Net profit from profit and loss account"
+            ],
+            [
+              "Partners' salaries and commission",
+              "Interest on drawings"
+            ],
+            [
+              "Transfer to general reserve",
+              "—"
+            ],
+            [
+              "Share of profit to partners' capital or current accounts",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It is an extension of the profit and loss account, showing **how profit is divided**. Items here are **appropriations**; they are made only if there is profit."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Drawings pattern (fixed amount each month, for a year)",
+            "Average period for interest"
+          ],
+          "rows": [
+            [
+              "At the beginning of each month",
+              "6.5 months"
+            ],
+            [
+              "In the middle of each month",
+              "6 months"
+            ],
+            [
+              "At the end of each month",
+              "5.5 months"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A partner draws ₹10,000 at the end of each month. Interest on drawings is 12% a year. Find the interest for the year.",
+          "steps": [
+            "Total drawings = ₹1,20,000.",
+            "Average period = 5.5 months.",
+            "Interest = 1,20,000 × 12% × 5.5 ÷ 12."
+          ],
+          "answer": "Interest on drawings = ₹6,600."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Guarantee of profit",
+              "text": "If a partner is guaranteed a minimum share, the shortfall is borne by the guaranteeing partners in the agreed ratio."
+            },
+            {
+              "label": "Past adjustments",
+              "text": "Omitted interest or wrong ratios are corrected by a single adjusting entry between partners' accounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capital",
+      "title": "Fixed and fluctuating capital",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Fixed capital method",
+            "Fluctuating capital method"
+          ],
+          "rows": [
+            [
+              "Accounts per partner",
+              "Two: capital account and current account",
+              "One: capital account"
+            ],
+            [
+              "Capital account balance",
+              "Unchanged, except for capital introduced or withdrawn",
+              "Changes with every adjustment"
+            ],
+            [
+              "Interest, salary, drawings, share of profit",
+              "Recorded in the **current account**",
+              "Recorded in the capital account"
+            ],
+            [
+              "Debit balance",
+              "Possible in the current account only",
+              "Possible in the capital account"
+            ],
+            [
+              "Balance sheet",
+              "Capital and current accounts shown separately",
+              "One figure"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the fixed method, a **current account** with a credit balance is a liability of the firm to the partner; a debit balance appears on the assets side. In the absence of instruction, the **fluctuating** method is assumed."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Charge against profit",
+            "definition": "Deducted before arriving at divisible profit, even in a loss: interest on a partner's loan, rent to a partner."
+          },
+          "b": {
+            "term": "Appropriation of profit",
+            "definition": "Distribution of profit among partners: interest on capital, salary, commission."
+          },
+          "difference": "A charge is payable regardless of profit; an appropriation needs profit.",
+          "test": "Interest on loan: charge. Interest on capital: appropriation.",
+          "common_error": "Showing interest on a partner's loan in the appropriation account."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If one partner contributes far more capital, does he get more profit without a deed?",
+              "a": "No. Without an agreement, profits and losses are shared equally whatever the capitals. That is why a deed should fix the ratio and any interest on capital."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In the absence of a deed, profits are shared equally."
+            },
+            {
+              "angle": "Interest on a partner's loan: 6% per annum."
+            },
+            {
+              "angle": "No interest on capital is allowed in the absence of a deed."
+            },
+            {
+              "angle": "Under the fixed capital method, a current account is maintained."
+            },
+            {
+              "angle": "Interest on capital is payable only out of profits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

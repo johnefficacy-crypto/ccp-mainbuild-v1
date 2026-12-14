@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-oth-bills-of-exchange-account-current",
+  "title": "Bills of exchange and account current",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Other Accounting Topics",
+    "topic_id": "37d508c2-98ce-4e2b-9a41-bc4d058942f3",
+    "microtopic_id": "252bebff-0ce7-4dab-933a-fafb4c2719c7",
+    "microtopic_name": "Bills of exchange and account current"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Negotiable Instruments Act, 1881, Sections 4, 5, 22 and 25",
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "A bill of exchange is a written, unconditional order by a creditor to a debtor to pay a certain sum; an account current is a running statement between two parties, with interest.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "bill",
+      "prompt": "Define a bill of exchange.",
+      "answer": "An instrument in writing containing an unconditional order, signed by the maker, directing a certain person to pay a certain sum only to, or to the order of, a certain person or the bearer.",
+      "section_key": "bill"
+    },
+    {
+      "key": "parties",
+      "prompt": "Name the three parties to a bill.",
+      "answer": "Drawer, drawee (acceptor) and payee.",
+      "section_key": "bill"
+    },
+    {
+      "key": "grace",
+      "prompt": "How many days of grace are allowed?",
+      "answer": "Three, on instruments not payable on demand.",
+      "section_key": "dates"
+    },
+    {
+      "key": "noting",
+      "prompt": "What are noting charges?",
+      "answer": "Fees paid to a notary public for recording the dishonour of a bill; borne ultimately by the drawee.",
+      "section_key": "dishonour"
+    },
+    {
+      "key": "discount",
+      "prompt": "What is discounting a bill?",
+      "answer": "Getting it encashed with a bank before maturity; the bank deducts interest for the unexpired period.",
+      "section_key": "entries"
+    },
+    {
+      "key": "accommodation",
+      "prompt": "What is an accommodation bill?",
+      "answer": "A bill drawn and accepted without consideration, to raise money for one or both parties.",
+      "section_key": "dishonour"
+    },
+    {
+      "key": "products",
+      "prompt": "Name the methods of computing interest in an account current.",
+      "answer": "Product (interest table) method, forward and backward (epoque) methods, and the daily balance method; red-ink interest for items due after the closing date.",
+      "section_key": "account-current"
+    }
+  ],
+  "sections": [
+    {
+      "key": "bill",
+      "title": "Bill of exchange",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 5** of the Negotiable Instruments Act, 1881 defines a bill of exchange as 'an instrument in writing containing an **unconditional order**, signed by the maker, directing a certain person to pay a **certain sum of money only** to, or to the order of, a certain person or to the bearer of the instrument'. A **promissory note** (Section 4) is an unconditional **undertaking** by the debtor."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Bill of exchange",
+            "Promissory note"
+          ],
+          "rows": [
+            [
+              "Drawn by",
+              "Creditor",
+              "Debtor"
+            ],
+            [
+              "Nature",
+              "Order to pay",
+              "Promise to pay"
+            ],
+            [
+              "Parties",
+              "Three: drawer, drawee, payee",
+              "Two: maker, payee"
+            ],
+            [
+              "Acceptance",
+              "Needed",
+              "Not needed"
+            ],
+            [
+              "Liability of maker",
+              "Secondary and conditional",
+              "Primary and absolute"
+            ],
+            [
+              "Noting on dishonour",
+              "Usual",
+              "Not needed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "For the drawer",
+              "text": "The bill is a **bill receivable**, an asset."
+            },
+            {
+              "label": "For the acceptor",
+              "text": "It is a **bill payable**, a liability."
+            },
+            {
+              "label": "Trade bill",
+              "text": "Drawn for a genuine sale of goods."
+            },
+            {
+              "label": "Foreign bill",
+              "text": "Drawn in one country and payable in another; usually in sets of three."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dates",
+      "title": "Due date",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Days of grace",
+              "text": "**Three days** are added to the nominal due date of a bill not payable on demand (Section 22)."
+            },
+            {
+              "label": "After date and after sight",
+              "text": "The period runs from the date of the bill, or from the date of acceptance."
+            },
+            {
+              "label": "Holidays",
+              "text": "If the maturity date is a public holiday (including Sunday), the bill falls due on the **preceding business day** (Section 25). If the holiday is declared suddenly (emergency), it falls due on the next working day."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bill dated 12 March is payable three months after date. Find the maturity date. What if 15 June is a public holiday?",
+          "steps": [
+            "Nominal due date: 12 June.",
+            "Add 3 days of grace: 15 June.",
+            "If 15 June is a public holiday: the preceding business day."
+          ],
+          "answer": "15 June; if that is a holiday, 14 June."
+        }
+      ]
+    },
+    {
+      "key": "entries",
+      "title": "Entries in the drawer's books",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Bill received, accepted",
+              "Bills receivable",
+              "Drawee (debtor)"
+            ],
+            [
+              "Retained and honoured at maturity",
+              "Cash or bank",
+              "Bills receivable"
+            ],
+            [
+              "Discounted with bank",
+              "Bank; Discount",
+              "Bills receivable"
+            ],
+            [
+              "Endorsed to a creditor",
+              "Creditor",
+              "Bills receivable"
+            ],
+            [
+              "Sent to bank for collection",
+              "Bills sent for collection",
+              "Bills receivable"
+            ],
+            [
+              "Retired early with rebate",
+              "Cash; Rebate allowed",
+              "Bills receivable"
+            ],
+            [
+              "Renewed with interest",
+              "Drawee (old bill cancelled); then new Bills receivable",
+              "Bills receivable; then Drawee and Interest"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bill for ₹60,000 at 3 months is discounted with a bank one month after its date at 12% a year. Find the discount and the proceeds.",
+          "steps": [
+            "Unexpired period = 2 months.",
+            "Discount = 60,000 × 12% × 2 ÷ 12 = ₹1,200."
+          ],
+          "answer": "Bank credits ₹58,800; discount ₹1,200 is an expense of the drawer."
+        }
+      ]
+    },
+    {
+      "key": "dishonour",
+      "title": "Dishonour, noting and accommodation bills",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dishonour",
+              "text": "Non-payment (or non-acceptance) on the due date. Whatever was done with the bill, the drawer debits the drawee again."
+            },
+            {
+              "label": "Entry on dishonour",
+              "text": "Drawee Dr.; To Bills receivable (if retained), To Bank (if discounted) or To Endorsee (if endorsed), including noting charges."
+            },
+            {
+              "label": "Noting",
+              "text": "A **notary public** records the fact of dishonour on the bill; the fee is paid by the holder and recovered from the drawee."
+            },
+            {
+              "label": "Insolvency of acceptor",
+              "text": "The unrecovered amount is written off as bad debt."
+            },
+            {
+              "label": "Accommodation bill",
+              "text": "Drawn without any sale, to help one or both parties raise funds by discounting; proceeds and discount are shared as agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "account-current",
+      "title": "Account current and average due date",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **account current** is a statement in ledger form sent by one party to another (agent to principal, banker to customer, head office to branch) showing the transactions between them **with interest** up to the date of closing."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How"
+          ],
+          "rows": [
+            [
+              "Product method (interest table)",
+              "Amount × days from due date to closing date; interest on the net of debit and credit products"
+            ],
+            [
+              "Epoque (backward) method",
+              "Days counted from the opening date to each due date"
+            ],
+            [
+              "Daily balance method",
+              "Balance after each transaction × days it stood; used by banks"
+            ],
+            [
+              "Red-ink interest",
+              "Where an item falls due after the closing date, its product is entered in red (negative): interest is allowed back"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A owes B: ₹10,000 due 1 January and ₹20,000 due 31 January. He pays ₹15,000 on 16 January. Interest at 12% a year is computed to 31 March (take 365 days). Find the interest due.",
+          "steps": [
+            "₹10,000 from 1 January to 31 March: 89 days; product 8,90,000.",
+            "₹20,000 from 31 January: 59 days; product 11,80,000.",
+            "Payment ₹15,000 from 16 January: 74 days; product 11,10,000.",
+            "Net product = 8,90,000 + 11,80,000 − 11,10,000 = 9,60,000.",
+            "Interest = 9,60,000 × 12% ÷ 365."
+          ],
+          "answer": "Interest ≈ ₹316; balance due on 31 March = 15,000 + 316 = ₹15,316."
+        },
+        {
+          "type": "paragraph",
+          "text": "The **average due date** is the single equated date on which several amounts due on different dates can be paid without loss of interest to either party: base date + (sum of products ÷ sum of amounts)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Discounting a bill",
+            "definition": "Holder gets cash from a bank before maturity, bearing the discount."
+          },
+          "b": {
+            "term": "Retiring a bill",
+            "definition": "Acceptor pays before maturity and earns a rebate."
+          },
+          "difference": "Who acts and who bears or gains the interest.",
+          "test": "Discount is the drawer's cost; rebate is the acceptor's gain.",
+          "common_error": "Crediting discount received by the bank to the drawer."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a cheque a bill of exchange?",
+              "a": "Yes. Section 6 defines a cheque as a bill of exchange drawn on a specified banker and payable on demand. No days of grace apply to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A bill of exchange contains an unconditional order to pay."
+            },
+            {
+              "angle": "Three days of grace are allowed on a time bill."
+            },
+            {
+              "angle": "Noting charges are borne by the drawee."
+            },
+            {
+              "angle": "A bill drawn without consideration is an accommodation bill."
+            },
+            {
+              "angle": "Red-ink interest arises when the due date falls after the closing date."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

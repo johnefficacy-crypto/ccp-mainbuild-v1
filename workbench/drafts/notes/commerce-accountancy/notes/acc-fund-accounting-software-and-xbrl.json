@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-accounting-software-and-xbrl",
+  "title": "Accounting software and XBRL",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "9de63513-d031-468b-920d-f0ea7d84fe40",
+    "microtopic_name": "Accounting software and XBRL"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies (Accounts) Rules, 2014, Rule 3 (as amended)",
+    "Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015",
+    "XBRL International; MCA XBRL portal",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Accounting software automates recording and reporting, and from 1 April 2023 companies must use software with an audit trail; XBRL is a tagging language that makes financial statements machine-readable for filing with MCA and exchanges.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "xbrl",
+      "prompt": "Expand XBRL.",
+      "answer": "eXtensible Business Reporting Language.",
+      "section_key": "xbrl"
+    },
+    {
+      "key": "what",
+      "prompt": "What does XBRL do?",
+      "answer": "Tags each item of financial data so that computers can read, compare and analyse it.",
+      "section_key": "xbrl"
+    },
+    {
+      "key": "taxonomy",
+      "prompt": "What is an XBRL taxonomy?",
+      "answer": "The dictionary of defined tags (elements) and their relationships for a reporting framework.",
+      "section_key": "xbrl"
+    },
+    {
+      "key": "instance",
+      "prompt": "What is an instance document?",
+      "answer": "The XBRL file containing a company's actual reported facts, tagged using the taxonomy.",
+      "section_key": "xbrl"
+    },
+    {
+      "key": "audit-trail",
+      "prompt": "What does the audit trail rule require?",
+      "answer": "Accounting software must record an edit log of every change, with date, and the feature must not be disabled.",
+      "section_key": "software"
+    },
+    {
+      "key": "date",
+      "prompt": "From when is the audit trail mandatory?",
+      "answer": "Financial years beginning on or after 1 April 2023.",
+      "section_key": "software"
+    },
+    {
+      "key": "form",
+      "prompt": "Which MCA form carries XBRL financial statements?",
+      "answer": "Form AOC-4 XBRL.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "software",
+      "title": "Accounting software",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a **computerised accounting system**, transactions are entered once through **vouchers**; the software posts them to ledgers and produces the trial balance, final accounts, tax returns and management reports."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Features",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Ready-to-use (packaged)",
+              "Low cost, quick to install, limited flexibility",
+              "Small businesses"
+            ],
+            [
+              "Customised",
+              "Packaged software adapted to the user",
+              "Medium businesses"
+            ],
+            [
+              "Tailor-made",
+              "Built to specification; costly; fully integrated",
+              "Large organisations"
+            ],
+            [
+              "ERP",
+              "One database across finance, stores, sales, payroll, production",
+              "Large, multi-location entities"
+            ],
+            [
+              "Cloud-based (SaaS)",
+              "Accessed over the internet; subscription",
+              "All sizes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Advantages",
+              "text": "Speed, accuracy, automatic posting, real-time reports, easy compliance with GST and TDS, scalability."
+            },
+            {
+              "label": "Risks",
+              "text": "Data loss, unauthorised access, garbage in garbage out, dependence on vendor and power."
+            },
+            {
+              "label": "Controls",
+              "text": "Passwords and access rights, backups, input validation, audit trail."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule 3 of the Companies (Accounts) Rules, 2014",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Electronic books",
+              "Must remain accessible in India for later reference"
+            ],
+            [
+              "Backup",
+              "Back-up of books kept on servers physically located in India, on a daily basis"
+            ],
+            [
+              "Audit trail (edit log)",
+              "Software must record an audit trail of every transaction, creating an edit log of each change with its date, and the feature cannot be disabled"
+            ],
+            [
+              "Effective",
+              "Financial years commencing on or after 1 April 2023"
+            ],
+            [
+              "Auditor",
+              "Reports whether the audit trail operated through the year and was preserved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "xbrl",
+      "title": "What XBRL is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**XBRL (eXtensible Business Reporting Language)** is an open, XML-based standard for the **electronic communication of business and financial data**. Each number and text item is given a **tag** that tells a computer what it is: its meaning, period, currency and unit. A balance sheet in PDF is readable by people; in XBRL it is **readable by machines**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Taxonomy",
+              "definition": "The dictionary of elements (tags) and their relationships; MCA issues taxonomies based on Schedule III and the accounting standards."
+            },
+            {
+              "term": "Element (tag)",
+              "definition": "A defined concept such as 'TradeReceivables'."
+            },
+            {
+              "term": "Instance document",
+              "definition": "The file containing an entity's reported values, each linked to an element."
+            },
+            {
+              "term": "Context",
+              "definition": "The entity, period and scenario to which a value relates."
+            },
+            {
+              "term": "iXBRL (inline XBRL)",
+              "definition": "Embeds tags in a human-readable document."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "No re-keying; faster and cheaper analysis; fewer errors; comparability across companies and countries; better regulatory oversight."
+            },
+            {
+              "label": "Not an accounting standard",
+              "text": "XBRL changes the **format** of reporting, not what is reported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "XBRL filing in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regulator",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Ministry of Corporate Affairs",
+              "Financial statements in **Form AOC-4 XBRL** by: companies listed in India and their Indian subsidiaries; companies with paid-up capital of ₹5 crore or more; companies with turnover of ₹100 crore or more; all companies required to follow Ind AS"
+            ],
+            [
+              "MCA: exemptions",
+              "Banking, insurance, power sector companies and NBFCs (non-Ind AS) have been exempted from XBRL filing of financial statements"
+            ],
+            [
+              "MCA: other",
+              "Cost audit reports are also filed in XBRL"
+            ],
+            [
+              "SEBI and stock exchanges",
+              "Listed entities file financial results, shareholding patterns and other disclosures in XBRL"
+            ],
+            [
+              "RBI",
+              "Banks submit regulatory returns through an XBRL-based system"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MCA began XBRL filing in phases from the financial year **2010-11**. Filers use the MCA taxonomy and a validation tool before uploading."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Company A: unlisted, paid-up capital ₹6 crore, turnover ₹40 crore. Company B: unlisted, paid-up capital ₹1 crore, turnover ₹120 crore. Company C: unlisted, paid-up capital ₹2 crore, turnover ₹30 crore, follows AS. Which must file in XBRL?",
+          "steps": [
+            "A: paid-up capital is ₹5 crore or more: yes.",
+            "B: turnover is ₹100 crore or more: yes.",
+            "C: meets none of the tests: no; files Form AOC-4 with attachments."
+          ],
+          "answer": "A and B file AOC-4 XBRL; C does not."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "XBRL",
+            "definition": "A data-tagging format for reporting; says how information is exchanged."
+          },
+          "b": {
+            "term": "Accounting standards",
+            "definition": "Rules for recognition, measurement and disclosure; say what is reported."
+          },
+          "difference": "Format versus content.",
+          "test": "Adopting XBRL does not change any reported figure.",
+          "common_error": "Describing XBRL as accounting software."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "XBRL is maintained by **XBRL International**, a not-for-profit consortium."
+            },
+            {
+              "text": "'Extensible' means entities or regulators can add their own elements."
+            },
+            {
+              "text": "The audit trail rule applies to every company using accounting software, whatever its size."
+            },
+            {
+              "text": "Books of account must be preserved for **eight financial years** (Section 128(5))."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a small private company have to use accounting software?",
+              "a": "No law compels it to. But if it does keep its books in software, that software must have the audit trail feature."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "XBRL stands for eXtensible Business Reporting Language."
+            },
+            {
+              "angle": "An XBRL taxonomy is a dictionary of tags."
+            },
+            {
+              "angle": "Financial statements in XBRL are filed with MCA in Form AOC-4 XBRL."
+            },
+            {
+              "angle": "Audit trail (edit log) in accounting software is mandatory from 1 April 2023."
+            },
+            {
+              "angle": "Companies with turnover of ₹100 crore or more must file in XBRL."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

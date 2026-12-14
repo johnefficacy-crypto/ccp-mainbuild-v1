@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-users-objectives-of-accounting",
+  "title": "Users and objectives of accounting",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "56272686-677d-46a9-a852-e2c00371bbba",
+    "microtopic_name": "Users and objectives of accounting"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)",
+    "ICAI, Framework for the Preparation and Presentation of Financial Statements (2000)",
+    "Conceptual Framework for Financial Reporting under Indian Accounting Standards (ICAI, 2020)"
+  ],
+  "one_line": "Accounting records, classifies and summarises transactions and communicates the results; its aim is to give useful information on performance and position to internal users and to outsiders such as investors, lenders and government.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "How did the AICPA define accounting?",
+      "answer": "The art of recording, classifying and summarising, in terms of money, transactions and events of a financial character, and interpreting the results.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "objectives",
+      "prompt": "State three objectives of accounting.",
+      "answer": "Keep systematic records, ascertain profit or loss, show financial position, and provide information for decisions.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "internal",
+      "prompt": "Who are the internal users?",
+      "answer": "Owners, management and employees.",
+      "section_key": "users"
+    },
+    {
+      "key": "external",
+      "prompt": "Name four external users.",
+      "answer": "Investors, lenders, suppliers and other creditors, customers, government and regulators, the public.",
+      "section_key": "users"
+    },
+    {
+      "key": "primary",
+      "prompt": "Who are the primary users under the Conceptual Framework?",
+      "answer": "Existing and potential investors, lenders and other creditors.",
+      "section_key": "users"
+    },
+    {
+      "key": "branches",
+      "prompt": "Name the three main branches of accounting.",
+      "answer": "Financial accounting, cost accounting and management accounting.",
+      "section_key": "branches"
+    },
+    {
+      "key": "limit",
+      "prompt": "State one limitation of accounting.",
+      "answer": "It records only what can be measured in money and is based on historical cost.",
+      "section_key": "limits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Accounting** is often called the **language of business**. The American Institute of Certified Public Accountants defined it as 'the art of **recording, classifying and summarising** in a significant manner and in terms of money, transactions and events which are, in part at least, of a financial character, and **interpreting** the results thereof'. A later definition stresses **communication**: 'the process of identifying, measuring and communicating economic information to permit informed judgements and decisions by users'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "What happens",
+            "Record"
+          ],
+          "rows": [
+            [
+              "Identifying",
+              "Pick out transactions of a financial character",
+              "Vouchers"
+            ],
+            [
+              "Recording",
+              "Enter them in order of date",
+              "Journal and subsidiary books"
+            ],
+            [
+              "Classifying",
+              "Group items of one kind together",
+              "Ledger"
+            ],
+            [
+              "Summarising",
+              "Present the classified data",
+              "Trial balance, profit and loss account, balance sheet"
+            ],
+            [
+              "Analysing and interpreting",
+              "Draw meaning from the statements",
+              "Ratios, cash flow statement"
+            ],
+            [
+              "Communicating",
+              "Report to users",
+              "Annual report"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Book-keeping",
+            "definition": "Recording and classifying transactions; routine and clerical."
+          },
+          "b": {
+            "term": "Accounting",
+            "definition": "Summarising, analysing, interpreting and communicating; needs judgement."
+          },
+          "difference": "Book-keeping ends where accounting begins.",
+          "test": "Book-keeping stops at the ledger or trial balance.",
+          "common_error": "Using the two words interchangeably."
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Objectives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Systematic records",
+              "text": "A complete, permanent record replaces memory."
+            },
+            {
+              "label": "Profit or loss",
+              "text": "The profit and loss account shows the result of operations for a period."
+            },
+            {
+              "label": "Financial position",
+              "text": "The balance sheet shows assets, liabilities and capital on a date."
+            },
+            {
+              "label": "Information for decisions",
+              "text": "Owners, managers, lenders and others rely on accounts to decide."
+            },
+            {
+              "label": "Control and stewardship",
+              "text": "Safeguards assets and shows how management has used the resources entrusted to it."
+            },
+            {
+              "label": "Legal compliance",
+              "text": "Companies Act, tax laws and other statutes require accounts and audit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "users",
+      "title": "Users and what they need",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "User",
+            "Type",
+            "Interest"
+          ],
+          "rows": [
+            [
+              "Owners and shareholders",
+              "Internal / primary",
+              "Return on and safety of their investment"
+            ],
+            [
+              "Management",
+              "Internal",
+              "Planning, control and decision-making"
+            ],
+            [
+              "Employees",
+              "Internal",
+              "Stability, ability to pay wages, bonus and retirement benefits"
+            ],
+            [
+              "Potential investors",
+              "External / primary",
+              "Whether to buy, hold or sell"
+            ],
+            [
+              "Lenders (banks, debenture holders)",
+              "External / primary",
+              "Ability to pay interest and repay principal"
+            ],
+            [
+              "Suppliers and trade creditors",
+              "External / primary",
+              "Short-term ability to pay"
+            ],
+            [
+              "Customers",
+              "External",
+              "Continuity of supply"
+            ],
+            [
+              "Government and regulators",
+              "External",
+              "Taxation, regulation, national income statistics"
+            ],
+            [
+              "Public, researchers",
+              "External",
+              "Employment, local economy, environment; analysis"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Conceptual Framework** treats **existing and potential investors, lenders and other creditors** as the **primary users** of general purpose financial reports, because they cannot demand information directly. Management has access to whatever it needs internally."
+        }
+      ]
+    },
+    {
+      "key": "branches",
+      "title": "Branches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Branch",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Financial accounting",
+              "Profit and position for outsiders; governed by law and standards"
+            ],
+            [
+              "Cost accounting",
+              "Cost of products and services; cost control"
+            ],
+            [
+              "Management accounting",
+              "Information for internal planning and decisions"
+            ],
+            [
+              "Tax accounting",
+              "Computation of taxable income"
+            ],
+            [
+              "Social responsibility accounting",
+              "Social costs and benefits of the enterprise"
+            ],
+            [
+              "Human resource accounting",
+              "Valuation of people as a resource"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank is considering a three-year term loan to a firm. Which parts of the firm's accounts matter most to it, and why?",
+          "steps": [
+            "Cash flow statement: can operations generate cash to service the loan?",
+            "Balance sheet: existing debt, security available, net worth.",
+            "Profit and loss account: interest cover and the trend of profit."
+          ],
+          "answer": "A lender looks first at solvency and cash generation, where a shareholder looks first at return."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Records only **monetary** events: staff skill, reputation and customer loyalty are left out."
+            },
+            {
+              "text": "Based on **historical cost**: ignores changes in price levels and current values."
+            },
+            {
+              "text": "Involves **estimates and personal judgement**: depreciation, provisions, stock valuation."
+            },
+            {
+              "text": "Permits **alternative methods**, which reduces comparability."
+            },
+            {
+              "text": "Open to **window dressing**."
+            },
+            {
+              "text": "Shows the past, not the future."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is accounting an art or a science?",
+              "a": "Both. It is a science in that it follows systematic principles, and an art in that applying them calls for skill and judgement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Accounting is called the language of business."
+            },
+            {
+              "angle": "Management is an internal user of accounting information."
+            },
+            {
+              "angle": "Lenders are interested in the solvency of the enterprise."
+            },
+            {
+              "angle": "Book-keeping is mainly concerned with recording transactions."
+            },
+            {
+              "angle": "Accounting does not record non-monetary events."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
