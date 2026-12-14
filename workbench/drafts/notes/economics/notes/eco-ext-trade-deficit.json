@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ext-trade-deficit",
+  "title": "Trade deficit",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "External Sector",
+    "topic_id": "44e55f60-b81a-4666-ba02-6b39a8f2a96a",
+    "microtopic_id": "f03f944a-8afa-487a-ad73-975b87bacd7f",
+    "microtopic_name": "Trade deficit"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+    "Ministry of Commerce and Industry, monthly trade data (DGCI&S)",
+    "Standard texts (Dornbusch, Fischer and Startz, Macroeconomics; Krugman, Obstfeld and Melitz, International Economics)"
+  ],
+  "one_line": "A trade deficit is the excess of merchandise imports over exports; adding net services gives the goods-and-services balance, and it is only one part of the current account.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is a trade deficit?",
+      "answer": "The amount by which the value of goods imported exceeds the value of goods exported.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "vs-cad",
+      "prompt": "How does the trade deficit differ from the current account deficit?",
+      "answer": "The current account adds services, primary income and transfers to the trade balance.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "sources",
+      "prompt": "Which two agencies publish India's trade figures?",
+      "answer": "DGCI&S (customs basis, Commerce Ministry) and RBI (balance of payments basis).",
+      "section_key": "measurement"
+    },
+    {
+      "key": "ml",
+      "prompt": "State the Marshall–Lerner condition.",
+      "answer": "Devaluation improves the trade balance if the sum of the price elasticities of export and import demand exceeds one.",
+      "section_key": "exchange-rate"
+    },
+    {
+      "key": "jcurve",
+      "prompt": "What is the J-curve effect?",
+      "answer": "After a depreciation the trade balance first worsens, then improves as quantities adjust.",
+      "section_key": "exchange-rate"
+    },
+    {
+      "key": "imports",
+      "prompt": "What are India's largest imports?",
+      "answer": "Crude oil and petroleum products, electronics, gold, machinery and coal.",
+      "section_key": "india"
+    },
+    {
+      "key": "tot",
+      "prompt": "Define the terms of trade.",
+      "answer": "The ratio of export prices to import prices (× 100).",
+      "section_key": "exchange-rate"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Balance of trade",
+          "latex": "\\text{Trade balance} = \\text{Exports of goods} - \\text{Imports of goods}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A **trade deficit** arises when merchandise imports exceed exports; a surplus when exports are larger. The balance of trade is also called the **visible balance**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Balance",
+            "Covers"
+          ],
+          "rows": [
+            [
+              "Merchandise trade balance",
+              "Goods only"
+            ],
+            [
+              "Goods and services balance (overall trade balance)",
+              "Goods + services"
+            ],
+            [
+              "Current account balance",
+              "Goods + services + primary income + secondary income"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Merchandise exports are $440 billion and imports $720 billion; services exports $390 billion and imports $200 billion. Find the merchandise trade balance and the goods-and-services balance.",
+          "steps": [
+            "Merchandise balance = 440 − 720 = −$280 billion.",
+            "Services balance = 390 − 200 = +$190 billion.",
+            "Goods and services = −280 + 190 = −$90 billion."
+          ],
+          "answer": "A merchandise deficit of $280 billion shrinks to $90 billion once the services surplus is counted."
+        }
+      ]
+    },
+    {
+      "key": "measurement",
+      "title": "How it is measured",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Basis",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "DGCI&S, Ministry of Commerce and Industry",
+              "Customs: goods crossing the frontier; exports f.o.b., imports c.i.f.",
+              "Monthly, released around the 15th"
+            ],
+            [
+              "RBI",
+              "Balance of payments: change of ownership and actual payments",
+              "Quarterly; differs from customs data in coverage, valuation and timing"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "f.o.b.",
+              "definition": "Free on board: value at the exporter's port, excluding freight and insurance."
+            },
+            {
+              "term": "c.i.f.",
+              "definition": "Cost, insurance and freight: value at the importer's port."
+            },
+            {
+              "term": "Oil and non-oil deficit",
+              "definition": "The deficit split by petroleum trade; analysts also strip out gold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exchange-rate",
+      "title": "Causes, and the role of the exchange rate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes",
+              "text": "Strong domestic demand, dependence on imported energy and inputs, an overvalued currency, weak export competitiveness, low saving relative to investment, and high commodity prices."
+            },
+            {
+              "label": "Terms of trade",
+              "text": "A fall in export prices relative to import prices widens the deficit even with unchanged volumes; an oil price rise does this to India."
+            },
+            {
+              "label": "Marshall–Lerner condition",
+              "text": "A depreciation makes exports cheaper and imports dearer; the balance improves only if the **sum of the export and import demand elasticities is greater than one**."
+            },
+            {
+              "label": "J-curve",
+              "text": "In the short run contracts are fixed and quantities slow to respond, so a depreciation first **raises** the import bill and worsens the balance; it improves later."
+            },
+            {
+              "label": "Absorption approach",
+              "text": "The balance improves only if output rises relative to domestic spending (absorption)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Balance of trade",
+            "definition": "Exports minus imports of goods only."
+          },
+          "b": {
+            "term": "Balance of payments",
+            "definition": "The record of all transactions with the rest of the world: current, capital and financial accounts."
+          },
+          "difference": "Trade balance is one part of the BoP.",
+          "test": "Does it include services, income, transfers and capital flows? Then it is the BoP.",
+          "common_error": "Saying 'India's BoP is in deficit' when only the trade balance is meant."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Side",
+            "Main items",
+            "Main partners"
+          ],
+          "rows": [
+            [
+              "Imports",
+              "Crude oil and petroleum products, electronic goods, gold, machinery, coal, chemicals, vegetable oils",
+              "China, Russia, UAE, United States, Saudi Arabia"
+            ],
+            [
+              "Exports",
+              "Engineering goods, petroleum products, electronics (mobile phones), gems and jewellery, drugs and pharmaceuticals, chemicals, textiles",
+              "United States, UAE, Netherlands, China, United Kingdom"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Persistent deficit",
+              "text": "India has run a merchandise deficit almost every year since independence; 1972-73 and 1976-77 were the exceptions."
+            },
+            {
+              "label": "Largest bilateral deficit",
+              "text": "With China; India runs a surplus with the United States."
+            },
+            {
+              "label": "Offsets",
+              "text": "Net services exports and remittances cover most of the gap, so the current account deficit is a fraction of the trade deficit."
+            },
+            {
+              "label": "Policy",
+              "text": "Export promotion (RoDTEP, production-linked incentives, trade agreements), import substitution in electronics and defence, duties on gold, and oil diversification."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "trade-deficit",
+              "claim": "India's merchandise trade deficit, BoP basis",
+              "value": "Q2 2026-27: US$88.6 billion; April–September 2026: US$176.7 billion (US$158.0 billion a year earlier)",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64095"
+            },
+            {
+              "key": "invisibles",
+              "claim": "Net services receipts and private transfer receipts, Q2 2026-27",
+              "value": "Net services US$53.9 billion; remittances (gross private transfers) US$39.3 billion",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64095"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a trade deficit a sign of weakness?",
+              "a": "Not necessarily. A growing economy imports capital goods and energy. It becomes a concern when it is large relative to the services surplus and stable capital inflows, or when it reflects consumption and gold more than investment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Balance of trade covers only visible items (goods)."
+            },
+            {
+              "angle": "Marshall–Lerner condition: sum of elasticities greater than one."
+            },
+            {
+              "angle": "J-curve: the trade balance initially worsens after devaluation."
+            },
+            {
+              "angle": "India's largest import item is crude oil and petroleum products."
+            },
+            {
+              "angle": "Trade balance plus invisibles gives the current account balance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

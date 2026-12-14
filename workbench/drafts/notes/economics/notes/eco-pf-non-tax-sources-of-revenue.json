@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-non-tax-sources-of-revenue",
+  "title": "Non-tax sources of revenue",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "5e3f8952-3acb-45fa-8e28-b4e5ed0e3dc8",
+    "microtopic_name": "Non-tax sources of revenue"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance), Receipt Budget",
+    "RBI Act, 1934, Section 47 (transfer of surplus)",
+    "Standard texts (Musgrave and Musgrave, Public Finance in Theory and Practice; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "Non-tax revenue is the government's recurring income other than taxes: interest on loans, dividends and profits including RBI's surplus, fees and user charges, licence and spectrum fees, royalties, fines and grants.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is non-tax revenue?",
+      "answer": "Recurring government income from sources other than taxes; it is part of revenue receipts.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "heads",
+      "prompt": "Name the main heads of the Centre's non-tax revenue.",
+      "answer": "Interest receipts, dividends and profits, and other non-tax revenue (fees, licence fees, royalties), plus receipts of Union Territories.",
+      "section_key": "heads"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which is usually the largest head?",
+      "answer": "Dividends and profits, mainly RBI's surplus transfer and dividends from public sector enterprises and banks.",
+      "section_key": "heads"
+    },
+    {
+      "key": "disinvestment",
+      "prompt": "Is disinvestment a non-tax revenue?",
+      "answer": "No. It is a non-debt capital receipt.",
+      "section_key": "not-ntr"
+    },
+    {
+      "key": "fee-tax",
+      "prompt": "How does a fee differ from a tax?",
+      "answer": "A fee is paid for a specific service (quid pro quo); a tax is a compulsory payment without direct return.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "rbi",
+      "prompt": "Under which provision does RBI transfer its surplus?",
+      "answer": "Section 47 of the RBI Act, under the Economic Capital Framework (Bimal Jalan Committee, 2019).",
+      "section_key": "heads"
+    },
+    {
+      "key": "share",
+      "prompt": "Is non-tax revenue shared with the states?",
+      "answer": "No. Only the divisible pool of taxes is shared under the Finance Commission's award.",
+      "section_key": "not-ntr"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Revenue receipts** are receipts that neither create a liability nor reduce an asset. They have two parts: **tax revenue** and **non-tax revenue**. Non-tax revenue is what the government earns as a lender, owner, service provider and regulator."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Tax",
+            "Non-tax revenue"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Compulsory payment",
+              "Mostly a payment for a service, a return on an asset or a penalty"
+            ],
+            [
+              "Quid pro quo",
+              "None",
+              "Usually present (fee, user charge)"
+            ],
+            [
+              "Shared with states",
+              "Divisible pool is shared",
+              "Not shared"
+            ],
+            [
+              "Stability",
+              "Fairly predictable",
+              "Volatile: depends on dividends, auctions and one-off receipts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "heads",
+      "title": "Heads of the Centre's non-tax revenue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Interest receipts",
+              "Interest on loans to states, Union Territories, railways and public enterprises"
+            ],
+            [
+              "Dividends and profits",
+              "**RBI's surplus transfer**; dividends from public sector banks, financial institutions and central public sector enterprises"
+            ],
+            [
+              "Other non-tax revenue: economic services",
+              "**Telecom licence fees and spectrum usage charges**; royalty and profit petroleum from oil and gas; coal and mineral receipts; road and bridge tolls"
+            ],
+            [
+              "Other non-tax revenue: general and social services",
+              "Fees for passports and visas, examination fees, police services to states, sale of stationery, fines and penalties"
+            ],
+            [
+              "Receipts of Union Territories",
+              "Non-tax receipts of UTs without legislatures"
+            ],
+            [
+              "Grants-in-aid and contributions",
+              "External grants from foreign governments and agencies (shown in revenue receipts)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RBI surplus",
+              "text": "RBI transfers its surplus after provisions under **Section 47**. The amount depends on the **Economic Capital Framework** (Bimal Jalan Committee, 2019; revised 2025), which sets the contingent risk buffer."
+            },
+            {
+              "label": "Spectrum",
+              "text": "Auction proceeds are usually paid in instalments and appear under communication receipts."
+            },
+            {
+              "label": "Other classic sources",
+              "text": "Fines, escheat (property with no heir), special assessments (betterment levies), gifts and profits of departmental undertakings."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rbi-surplus",
+              "claim": "RBI surplus transferred to the Central Government for accounting year 2025-26",
+              "value": "₹2.87 lakh crore",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "net-tax",
+              "claim": "Centre's net tax revenue, for comparison",
+              "value": "₹28.66 lakh crore (2026-27 BE); ₹26.74 lakh crore (2025-26 RE)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the Centre receives: interest ₹0.4; RBI surplus ₹2.9; PSU dividends ₹0.7; telecom receipts ₹0.8; other fees ₹0.9; disinvestment ₹0.5; recovery of loans ₹0.3 (₹ lakh crore). What is non-tax revenue?",
+          "steps": [
+            "Include: 0.4 + 2.9 + 0.7 + 0.8 + 0.9 = 5.7.",
+            "Exclude disinvestment and recovery of loans: they are non-debt capital receipts."
+          ],
+          "answer": "Non-tax revenue is ₹5.7 lakh crore; the other ₹0.8 lakh crore is capital receipts."
+        }
+      ]
+    },
+    {
+      "key": "not-ntr",
+      "title": "What is not non-tax revenue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Receipt",
+            "Classification",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Disinvestment proceeds",
+              "Non-debt capital receipt",
+              "Reduces government's assets"
+            ],
+            [
+              "Recovery of loans",
+              "Non-debt capital receipt",
+              "Reduces government's assets (the principal); only the interest is revenue"
+            ],
+            [
+              "Borrowings",
+              "Debt capital receipt",
+              "Creates a liability"
+            ],
+            [
+              "Small savings, provident fund deposits",
+              "Public Account",
+              "Held in trust"
+            ],
+            [
+              "GST, customs, income tax, cesses",
+              "Tax revenue",
+              "Compulsory levies"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fee",
+            "definition": "A charge for a specific service or permission, such as a passport fee or licence fee."
+          },
+          "b": {
+            "term": "Tax",
+            "definition": "A compulsory payment with no direct, proportionate benefit to the payer."
+          },
+          "difference": "A fee has a quid pro quo; a tax does not.",
+          "test": "Did the payer get a specific service in return? Then it is a fee.",
+          "common_error": "Classifying a cess or surcharge as non-tax revenue."
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "States and significance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "States' non-tax revenue",
+              "text": "Interest, dividends, **royalties on minerals**, irrigation charges, forest receipts, lotteries and fees. **Grants from the Centre** are shown separately in states' revenue receipts."
+            },
+            {
+              "label": "Why it matters",
+              "text": "It reduces the deficit without raising tax rates. But it is uneven: a large RBI transfer or a spectrum auction can swing the fiscal deficit in a year."
+            },
+            {
+              "label": "User charges",
+              "text": "Economists favour charging users for services with private benefits, so that subsidies are explicit."
+            },
+            {
+              "label": "Asset monetisation",
+              "text": "Leasing public assets brings receipts; whether they are revenue or capital depends on the structure of the deal."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does the Centre like non-tax revenue and cesses?",
+              "a": "Neither is part of the divisible pool, so the Centre keeps the whole amount, while ordinary taxes are shared with the states."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Dividends from public sector enterprises are non-tax revenue."
+            },
+            {
+              "angle": "Disinvestment is a capital receipt, not non-tax revenue."
+            },
+            {
+              "angle": "Interest receipts on loans given by the Centre are non-tax revenue."
+            },
+            {
+              "angle": "The RBI surplus transfer is shown under dividends and profits."
+            },
+            {
+              "angle": "Fees and fines are non-tax revenue; a fee involves a quid pro quo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-inflation-cost-push",
+  "title": "Cost-push inflation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "35a95c33-0e7a-43fc-8ed3-1b79a7609209",
+    "microtopic_name": "Cost-push inflation"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "RBI, Monetary Policy Report (drivers of inflation)"
+  ],
+  "one_line": "Cost-push inflation starts on the supply side: higher wages, input prices or profit margins shift aggregate supply left, so prices rise while output falls.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is cost-push inflation?",
+      "answer": "A sustained rise in the price level caused by rising costs of production, which shift the aggregate supply curve to the left.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "output",
+      "prompt": "What happens to output and employment under cost-push inflation?",
+      "answer": "They fall, unlike under demand-pull inflation.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "sources",
+      "prompt": "Name three sources of cost-push inflation.",
+      "answer": "Wage rises above productivity growth, higher prices of imported inputs such as crude oil, and higher profit margins or indirect taxes.",
+      "section_key": "sources"
+    },
+    {
+      "key": "spiral",
+      "prompt": "What is a wage–price spiral?",
+      "answer": "Higher prices lead workers to demand higher wages, which raise costs and prices again.",
+      "section_key": "sources"
+    },
+    {
+      "key": "policy",
+      "prompt": "Why is demand restraint a costly cure for cost-push inflation?",
+      "answer": "It lowers inflation only by reducing output and employment further.",
+      "section_key": "policy"
+    },
+    {
+      "key": "curve",
+      "prompt": "Which curve shifts in cost-push inflation?",
+      "answer": "The short-run aggregate supply curve shifts left (up).",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "imported",
+      "prompt": "What is imported inflation?",
+      "answer": "Inflation caused by higher prices of imports or a depreciating currency.",
+      "section_key": "sources"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mechanism",
+      "title": "Mechanism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cost-push inflation** arises when firms' **costs of production rise** independently of demand. At every level of output firms now require a higher price, so the **short-run aggregate supply (SRAS) curve shifts to the left**. With an unchanged aggregate demand curve, the result is a **higher price level and lower output**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Cost-push",
+            "Demand-pull"
+          ],
+          "rows": [
+            [
+              "Curve that shifts",
+              "Aggregate supply, to the left",
+              "Aggregate demand, to the right"
+            ],
+            [
+              "Price level",
+              "Rises",
+              "Rises"
+            ],
+            [
+              "Output and employment",
+              "Fall",
+              "Rise (until full employment)"
+            ],
+            [
+              "Typical trigger",
+              "Oil price shock, crop failure, wage push",
+              "Excess money growth, fiscal expansion"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An oil price shock moves the economy from a price index of 100 and output of 500 to a price index of 108 and output of 480. Find inflation and the change in output, and classify the inflation.",
+          "steps": [
+            "Inflation = (108 − 100) ÷ 100 = 8%.",
+            "Output change = (480 − 500) ÷ 500 = −4%.",
+            "Prices up and output down together point to a leftward shift of aggregate supply."
+          ],
+          "answer": "8% inflation with a 4% fall in output: cost-push inflation (stagflation)."
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Sources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Cause",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Wage-push",
+              "Money wages rise faster than labour productivity, often through union power or indexation",
+              "Wage settlements in the 1970s in the UK"
+            ],
+            [
+              "Profit-push",
+              "Firms with market power raise margins (administered prices)",
+              "Oligopolies, cartels such as OPEC"
+            ],
+            [
+              "Material-cost push",
+              "Higher prices of key inputs",
+              "Crude oil, edible oils, metals, fertilisers"
+            ],
+            [
+              "Imported inflation",
+              "Dearer imports or a weaker currency",
+              "Rupee depreciation raising the landed cost of oil"
+            ],
+            [
+              "Supply shocks",
+              "Sudden fall in supply",
+              "Poor monsoon, war, pandemic disruptions"
+            ],
+            [
+              "Tax-push",
+              "Higher indirect taxes or administered prices",
+              "Higher fuel duties, power tariffs"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **wage–price spiral** can make a one-time shock persistent: workers seek higher wages to restore real incomes, firms pass them on in prices, and expectations of inflation rise. Economists call these **second-round effects**."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy dilemma",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Demand management works poorly here. **Tightening** money or fiscal policy brings inflation down only by cutting output and employment further. **Accommodating** the shock with easier policy protects output but lets inflation persist."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supply-side measures",
+              "text": "Raise productivity, release buffer stocks, cut import duties on scarce goods, restrict exports of essentials in short supply, and invest in storage and logistics."
+            },
+            {
+              "label": "Central bank practice",
+              "text": "Flexible inflation targeting lets a central bank **look through the first-round effect** of a temporary supply shock, and act if **core inflation and expectations** begin to rise."
+            },
+            {
+              "label": "Incomes policy",
+              "text": "Wage and price guidelines or controls; used in the 1970s, with limited success."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First-round effect",
+            "definition": "The direct rise in the prices of the goods hit by the shock, such as fuel or vegetables."
+          },
+          "b": {
+            "term": "Second-round effect",
+            "definition": "The spread of that rise to wages, other prices and inflation expectations."
+          },
+          "difference": "First-round effects fade; second-round effects make inflation persist.",
+          "test": "Is core inflation rising too? Then second-round effects have begun.",
+          "common_error": "Expecting interest rates to bring down vegetable prices."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Food and fuel",
+              "text": "Food has a large weight in India's CPI, so **monsoon failures and vegetable price spikes** are the most common cost-push source; crude oil is the second, since India imports most of its oil."
+            },
+            {
+              "label": "Core inflation",
+              "text": "CPI excluding food and fuel; watched to judge whether supply shocks are spreading."
+            },
+            {
+              "label": "Supply management",
+              "text": "Buffer stocks of foodgrains and pulses, open-market sales, stock limits, export restrictions and duty cuts are the usual tools; they belong to the Government, not RBI."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-inflation",
+              "claim": "All-India CPI inflation, year-on-year (base 2024 = 100), October 2026",
+              "value": "6.09% (5.54% in September 2026); food inflation 8.94%",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can cost-push inflation continue without a rise in the money supply?",
+              "a": "Not for long. A one-time cost shock raises the price level once. For prices to keep rising, demand must be allowed to grow, usually through monetary accommodation or a wage–price spiral."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cost-push inflation is caused by a leftward shift of the aggregate supply curve."
+            },
+            {
+              "angle": "A rise in crude oil prices leads to cost-push inflation."
+            },
+            {
+              "angle": "Under cost-push inflation, output falls while prices rise."
+            },
+            {
+              "angle": "A wage–price spiral is associated with cost-push inflation."
+            },
+            {
+              "angle": "Core inflation excludes food and fuel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

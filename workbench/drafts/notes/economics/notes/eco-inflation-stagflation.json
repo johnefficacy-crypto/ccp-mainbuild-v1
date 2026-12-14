@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-inflation-stagflation",
+  "title": "Stagflation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "e6e06ca6-432a-4cea-b2e1-da743833fd6f",
+    "microtopic_name": "Stagflation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "Blinder and Rudd (2013), 'The Supply-Shock Explanation of the Great Stagflation Revisited'"
+  ],
+  "one_line": "Stagflation is high inflation together with stagnant output and high unemployment, typically after an adverse supply shock; it defeats demand management because fighting one problem worsens the other.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is stagflation?",
+      "answer": "The simultaneous occurrence of high inflation, slow or falling output and high unemployment.",
+      "section_key": "definition"
+    },
+    {
+      "key": "coined",
+      "prompt": "Who coined the term, and when?",
+      "answer": "Iain Macleod, a British politician, in 1965.",
+      "section_key": "definition"
+    },
+    {
+      "key": "cause",
+      "prompt": "What is the main cause of stagflation?",
+      "answer": "An adverse supply shock that shifts aggregate supply to the left, such as the oil shocks of 1973 and 1979.",
+      "section_key": "causes"
+    },
+    {
+      "key": "phillips",
+      "prompt": "Why did stagflation challenge the Phillips curve?",
+      "answer": "The simple curve predicted that inflation and unemployment move in opposite directions, but both rose together.",
+      "section_key": "theory"
+    },
+    {
+      "key": "misery",
+      "prompt": "What is the misery index?",
+      "answer": "The sum of the inflation rate and the unemployment rate (Arthur Okun).",
+      "section_key": "definition"
+    },
+    {
+      "key": "dilemma",
+      "prompt": "What is the policy dilemma?",
+      "answer": "Tightening lowers inflation but raises unemployment; easing supports jobs but raises inflation.",
+      "section_key": "policy"
+    },
+    {
+      "key": "volcker",
+      "prompt": "How was US stagflation ended in the early 1980s?",
+      "answer": "By sharp monetary tightening under Paul Volcker, at the cost of a deep recession.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Stagflation** combines **stag**nation and in**flation**: prices rise quickly while output stagnates or falls and unemployment is high. **Iain Macleod** used the word in the British Parliament in **1965**; it became common during the 1970s."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Misery index",
+              "text": "Arthur Okun's measure of economic distress: **inflation rate + unemployment rate**."
+            },
+            {
+              "label": "Slumpflation",
+              "text": "A term for a deeper case: falling output with inflation."
+            },
+            {
+              "label": "Why it is unusual",
+              "text": "In a normal downturn weak demand lowers inflation; in stagflation inflation stays high or rises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cause",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Adverse supply shock",
+              "A jump in the price of a key input (oil, food) raises costs across the economy; aggregate supply shifts left: prices up, output down"
+            ],
+            [
+              "Entrenched expectations",
+              "After years of inflation, workers and firms build expected inflation into wages and prices, so inflation continues even when demand is weak"
+            ],
+            [
+              "Policy errors",
+              "Excessive monetary expansion that tries to hold unemployment below the natural rate; price and wage controls that distort supply"
+            ],
+            [
+              "Structural rigidities",
+              "Indexed wages, low productivity growth, heavy regulation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The textbook episodes are the **oil shocks**: OPEC's embargo in **1973–74** quadrupled oil prices, and the Iranian revolution in **1979** doubled them again. In the US, inflation and unemployment were both high through the decade."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Before a shock, inflation is 3% and unemployment 5%. After an oil shock, inflation is 9% and unemployment 8%. Compute the misery index before and after, and say what the change shows.",
+          "steps": [
+            "Before: 3 + 5 = 8.",
+            "After: 9 + 8 = 17.",
+            "Both components rose together."
+          ],
+          "answer": "The index rises from 8 to 17: stagflation, which cannot be a movement along a single Phillips curve."
+        }
+      ]
+    },
+    {
+      "key": "theory",
+      "title": "What it did to theory",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phillips curve",
+              "text": "A stable trade-off could not explain inflation and unemployment rising together. The **expectations-augmented** curve of Friedman and Phelps could: a supply shock and rising expected inflation **shift the short-run curve upward**."
+            },
+            {
+              "label": "Keynesian demand management",
+              "text": "Lost standing, since its models focused on demand."
+            },
+            {
+              "label": "Monetarism and supply-side economics",
+              "text": "Gained influence: control money growth; improve incentives and productivity."
+            },
+            {
+              "label": "AD–AS model",
+              "text": "Became standard in textbooks because it shows supply shocks clearly."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stagflation",
+            "definition": "Rising prices with falling or stagnant output; caused by a leftward shift of aggregate supply."
+          },
+          "b": {
+            "term": "Demand-pull inflation",
+            "definition": "Rising prices with rising output; caused by a rightward shift of aggregate demand."
+          },
+          "difference": "The direction of output tells them apart.",
+          "test": "Is unemployment rising along with inflation? Then it is stagflation.",
+          "common_error": "Calling any period of high inflation stagflation."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Option",
+            "Effect on inflation",
+            "Effect on output"
+          ],
+          "rows": [
+            [
+              "Tighten monetary or fiscal policy",
+              "Falls",
+              "Falls further in the short run"
+            ],
+            [
+              "Ease policy (accommodate)",
+              "Rises further; expectations may de-anchor",
+              "Supported in the short run"
+            ],
+            [
+              "Supply-side measures",
+              "Falls over time",
+              "Rises over time"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Volcker disinflation",
+              "text": "From 1979 the US Federal Reserve under **Paul Volcker** raised interest rates sharply; inflation fell from double digits to about 4% by 1983, with a severe recession in 1981–82."
+            },
+            {
+              "label": "Supply side",
+              "text": "Energy diversification and conservation, deregulation, tax and labour-market reform, buffer stocks."
+            },
+            {
+              "label": "Modern practice",
+              "text": "Central banks look through the first-round effect of a temporary supply shock, but tighten if expectations and core inflation rise. Credibility lowers the cost."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Has India experienced stagflation?",
+              "a": "India has had stagflation-like phases, when supply shocks pushed inflation up while growth slowed: after the oil shocks of the 1970s and the drought of 1979-80, and around 2012–13, when CPI inflation was near 10% and growth fell to about 5%. Open unemployment is not the usual marker in India; slowing growth is."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stagflation = stagnation + inflation: high inflation with high unemployment."
+            },
+            {
+              "angle": "Stagflation is caused by a leftward shift of the aggregate supply curve."
+            },
+            {
+              "angle": "The oil price shocks of the 1970s are the classic cause of stagflation."
+            },
+            {
+              "angle": "Stagflation contradicted the simple Phillips curve."
+            },
+            {
+              "angle": "The misery index adds inflation and unemployment rates."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

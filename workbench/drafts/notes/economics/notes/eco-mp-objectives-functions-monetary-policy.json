@@ -1,0 +1,314 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-mp-objectives-functions-monetary-policy",
+  "title": "Objectives and functions of monetary policy",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Monetary Policy",
+    "topic_id": "0160adef-dd03-4ccc-b435-1912a95604d3",
+    "microtopic_id": "35d2d884-83ef-474c-93d3-7114e70887b3",
+    "microtopic_name": "Objectives and functions of monetary policy"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Act, 1934, Preamble (as amended by the Finance Act, 2016)",
+    "RBI, 'Monetary Policy' overview and Monetary Policy Reports",
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "Monetary policy is the central bank's use of interest rates and liquidity to pursue price stability first and growth alongside; in India the RBI Act makes price stability the primary objective, keeping growth in mind.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define monetary policy.",
+      "answer": "The central bank's use of monetary instruments to regulate the availability, cost and use of money and credit to achieve its objectives.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "primary",
+      "prompt": "What is the primary objective of monetary policy in India?",
+      "answer": "To maintain price stability while keeping in mind the objective of growth.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "expansionary",
+      "prompt": "What is expansionary monetary policy?",
+      "answer": "Lowering interest rates or raising liquidity to stimulate demand; also called easy or cheap money policy.",
+      "section_key": "stances"
+    },
+    {
+      "key": "stance",
+      "prompt": "What does an 'accommodative' stance signal?",
+      "answer": "That the MPC is prepared to cut rates or keep them low to support growth; rate increases are off the table.",
+      "section_key": "stances"
+    },
+    {
+      "key": "trilemma",
+      "prompt": "State the impossible trinity.",
+      "answer": "A country cannot have a fixed exchange rate, free capital movement and an independent monetary policy all at once.",
+      "section_key": "limits"
+    },
+    {
+      "key": "taylor",
+      "prompt": "What does the Taylor rule prescribe?",
+      "answer": "A policy rate that rises when inflation is above target or output is above potential.",
+      "section_key": "limits"
+    },
+    {
+      "key": "corridor",
+      "prompt": "What is the operating target of RBI's monetary policy?",
+      "answer": "The weighted average call rate, kept near the repo rate.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What monetary policy is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Monetary policy** is the policy of the **central bank** on the use of the instruments under its control to influence the **cost and availability of money and credit**, in order to achieve the goals set for it. In India it is conducted by **RBI**, with the **Monetary Policy Committee** deciding the policy repo rate."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "India"
+          ],
+          "rows": [
+            [
+              "Final goal",
+              "Price stability (CPI inflation of 4% ± 2%), keeping growth in mind"
+            ],
+            [
+              "Operating target",
+              "Weighted average call rate (WACR)"
+            ],
+            [
+              "Policy instrument",
+              "Repo rate, with the SDF–MSF corridor"
+            ],
+            [
+              "Supporting tools",
+              "CRR, SLR, open market operations, variable rate auctions, forex swaps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Objectives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Objective",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Price stability",
+              "Low and stable inflation; protects the poor and savers, and supports long-run growth"
+            ],
+            [
+              "Economic growth",
+              "Adequate credit to productive sectors at reasonable cost"
+            ],
+            [
+              "Full employment",
+              "A formal goal in some countries: the US Federal Reserve has a **dual mandate** of maximum employment and stable prices"
+            ],
+            [
+              "Exchange rate stability",
+              "Avoiding excessive volatility of the currency"
+            ],
+            [
+              "Financial stability",
+              "A sound banking system and orderly markets; prominent since the 2008 crisis"
+            ],
+            [
+              "Equitable credit distribution",
+              "Credit for agriculture, small firms and weaker sections; important in developing economies"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Preamble to the RBI Act**, as amended in **2016**, states that 'the primary objective of the monetary policy is to **maintain price stability while keeping in mind the objective of growth**'. Before 2016 the stated aim, following the **Chakravarty Committee (1985)**, was 'price stability and ensuring adequate flow of credit to the productive sectors'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conflicts",
+              "text": "Growth and price stability can conflict in the short run (the Phillips curve); exchange rate goals can conflict with domestic goals."
+            },
+            {
+              "label": "Tinbergen rule",
+              "text": "One instrument cannot hit several independent targets, which is why a single primary objective is specified."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stances",
+      "title": "Types of policy and stances",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Policy",
+            "Actions",
+            "Used when"
+          ],
+          "rows": [
+            [
+              "Expansionary (easy, cheap money)",
+              "Cut repo rate, cut CRR, buy securities",
+              "Growth is weak and inflation low"
+            ],
+            [
+              "Contractionary (tight, dear money)",
+              "Raise repo rate, raise CRR, sell securities",
+              "Inflation is high or the economy is overheating"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "MPC stance",
+            "Signal about future rate moves"
+          ],
+          "rows": [
+            [
+              "Accommodative",
+              "Cuts or a hold; no increases"
+            ],
+            [
+              "Neutral",
+              "Either direction, depending on data"
+            ],
+            [
+              "Withdrawal of accommodation / calibrated tightening",
+              "Increases or a hold; no cuts"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-rates",
+              "claim": "RBI policy rates after the December 2026 policy",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Inflation is 6.5% against a 4% target, and growth is at its trend rate. What kind of policy and stance would you expect, and through which steps does it work?",
+          "steps": [
+            "Inflation is above the upper band, so policy should be contractionary.",
+            "The MPC raises the repo rate and signals a tightening stance.",
+            "Bank rates rise, credit and demand slow, and inflation expectations ease.",
+            "Inflation falls after a lag of several quarters."
+          ],
+          "answer": "Contractionary policy with a tightening stance; it lowers inflation through weaker demand and lower expectations."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Rules, discretion and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rules versus discretion",
+              "text": "Friedman proposed a fixed **money growth rule**; the **Taylor rule (1993)** sets the policy rate according to the inflation gap and the output gap. Inflation targeting is 'constrained discretion'."
+            },
+            {
+              "label": "Time inconsistency",
+              "text": "A central bank tempted to spring inflation surprises loses credibility; hence independence and clear mandates (Kydland and Prescott; Barro and Gordon)."
+            },
+            {
+              "label": "Impossible trinity",
+              "text": "With open capital flows, a country must choose between a fixed exchange rate and an independent monetary policy (Mundell–Fleming). India runs a managed float with partial capital controls."
+            },
+            {
+              "label": "Limits in India",
+              "text": "Supply-driven food inflation, a large informal sector, slow transmission and fiscal pressures."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Taylor rule",
+          "latex": "i = r^* + \\pi + 0.5\\,(\\pi - \\pi^*) + 0.5\\,(y - y^*)"
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monetary policy stance",
+            "definition": "Guidance on the likely direction of future rate changes."
+          },
+          "b": {
+            "term": "Monetary policy action",
+            "definition": "The actual decision on the repo rate at a meeting."
+          },
+          "difference": "A stance is a signal; an action is a decision.",
+          "test": "The MPC can hold the rate while changing the stance.",
+          "common_error": "Reading a change of stance as a change in the repo rate."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is promoting growth a legal objective of RBI's monetary policy?",
+              "a": "Growth is to be 'kept in mind', but the primary objective in law is price stability. The MPC is accountable only for the inflation target."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Primary objective of monetary policy in India: price stability, keeping in mind growth."
+            },
+            {
+              "angle": "A cheap money policy means low interest rates and easy credit."
+            },
+            {
+              "angle": "The operating target of monetary policy in India is the weighted average call rate."
+            },
+            {
+              "angle": "The impossible trinity: fixed exchange rate, free capital mobility, independent monetary policy."
+            },
+            {
+              "angle": "The Taylor rule relates the policy rate to the inflation gap and the output gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-inflation-supply-shocks-phillips-curve",
+  "title": "Supply shocks and the Phillips curve",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "b6e22913-d4a4-4e20-b2f7-05615084718c",
+    "microtopic_name": "Supply shocks and the Phillips curve"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "Gordon, R.J. (1977), triangle model of inflation",
+    "RBI, Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (2014)"
+  ],
+  "one_line": "An adverse supply shock shifts the short-run Phillips curve upward, giving more inflation at every unemployment rate; policy must choose how far to accommodate it, and the answer depends on inflation expectations.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "effect",
+      "prompt": "How does an adverse supply shock affect the short-run Phillips curve?",
+      "answer": "It shifts the curve upward (to the right): higher inflation at each rate of unemployment.",
+      "section_key": "shift"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give two examples of adverse supply shocks.",
+      "answer": "A sharp rise in crude oil prices and a failed monsoon that raises food prices.",
+      "section_key": "shift"
+    },
+    {
+      "key": "favourable",
+      "prompt": "What does a favourable supply shock do?",
+      "answer": "It shifts the curve downward: lower inflation and lower unemployment are possible together.",
+      "section_key": "shift"
+    },
+    {
+      "key": "accommodate",
+      "prompt": "What does it mean to accommodate a supply shock?",
+      "answer": "To ease policy so that output is protected, accepting higher inflation.",
+      "section_key": "responses"
+    },
+    {
+      "key": "triangle",
+      "prompt": "What are the three terms in Gordon's triangle model?",
+      "answer": "Inertia (expected inflation), demand (the unemployment gap) and supply shocks.",
+      "section_key": "shift"
+    },
+    {
+      "key": "lookthrough",
+      "prompt": "When can a central bank look through a supply shock?",
+      "answer": "When the shock is temporary and inflation expectations are well anchored.",
+      "section_key": "responses"
+    },
+    {
+      "key": "sacrifice",
+      "prompt": "What is the sacrifice ratio?",
+      "answer": "The output lost, as a percentage of annual GDP, to reduce inflation by one percentage point.",
+      "section_key": "responses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "shift",
+      "title": "How a supply shock enters the Phillips curve",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The modern Phillips curve has three parts, sometimes called Gordon's **triangle model**: **inertia**, **demand** and **supply**."
+        },
+        {
+          "type": "formula",
+          "label": "Phillips curve with a supply shock",
+          "latex": "\\pi = \\pi^e - \\beta\\,(u - u_n) + \\varepsilon"
+        },
+        {
+          "type": "paragraph",
+          "text": "The term ε is the **supply shock**. A change in demand moves the economy **along** the curve. A supply shock **shifts** it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Shock",
+            "Examples",
+            "Effect on the SRPC",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Adverse (ε > 0)",
+              "Oil price jump, poor monsoon, war, pandemic disruption, sharp currency depreciation",
+              "Shifts up",
+              "Higher inflation at each unemployment rate; in practice both rise: stagflation"
+            ],
+            [
+              "Favourable (ε < 0)",
+              "Fall in oil prices, bumper harvest, productivity surge",
+              "Shifts down",
+              "Lower inflation and lower unemployment together"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Let π = πᵉ − 0.5(u − 5) + ε, with πᵉ = 4. An oil shock adds ε = 3. What is inflation if unemployment stays at 5%? What unemployment would hold inflation at 4%?",
+          "steps": [
+            "At u = 5: π = 4 − 0 + 3 = 7%.",
+            "For π = 4: 4 = 4 − 0.5(u − 5) + 3, so 0.5(u − 5) = 3 and u = 11%."
+          ],
+          "answer": "Inflation rises to 7% at unchanged unemployment; holding inflation at 4% would require unemployment of 11%."
+        }
+      ]
+    },
+    {
+      "key": "responses",
+      "title": "Policy responses",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Response",
+            "Inflation",
+            "Unemployment",
+            "Risk"
+          ],
+          "rows": [
+            [
+              "Accommodate (ease policy)",
+              "Higher for longer",
+              "Protected",
+              "Expectations rise; the shift becomes permanent"
+            ],
+            [
+              "Neutral",
+              "Rises, then falls as the shock fades",
+              "Rises somewhat",
+              "Works only if the shock is temporary"
+            ],
+            [
+              "Extinguish (tighten)",
+              "Held near target",
+              "Rises sharply",
+              "Large output loss"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Temporary or persistent",
+              "text": "A one-time shock raises the **price level** once; inflation falls back when it passes. A persistent shock, or one that feeds into wages, calls for a response."
+            },
+            {
+              "label": "Second-round effects",
+              "text": "The danger is a rise in **expected inflation**, which shifts the curve up again even after the shock has gone."
+            },
+            {
+              "label": "Looking through",
+              "text": "With **anchored expectations**, a central bank can ignore the first-round effect and limit the output loss."
+            },
+            {
+              "label": "Sacrifice ratio",
+              "text": "If expectations de-anchor, bringing inflation down later costs output: the ratio of output lost to the fall in inflation."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Movement along the Phillips curve",
+            "definition": "Caused by a change in aggregate demand; inflation and unemployment move in opposite directions."
+          },
+          "b": {
+            "term": "Shift of the Phillips curve",
+            "definition": "Caused by a supply shock or a change in expected inflation; both can rise together."
+          },
+          "difference": "Demand moves you along the curve; supply and expectations move the curve.",
+          "test": "Did inflation and unemployment rise together? The curve shifted.",
+          "common_error": "Reading stagflation as proof that no Phillips relation exists."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Frequent shocks",
+              "text": "Food and fuel together make up a large share of India's CPI, and their prices depend on the monsoon and on global crude prices, so supply shocks drive much of the variation in headline inflation."
+            },
+            {
+              "label": "Framework",
+              "text": "RBI's flexible inflation targeting sets the target on **headline CPI** but allows a **±2% band** around 4% and treats the target as a medium-term goal, giving room to look through temporary shocks."
+            },
+            {
+              "label": "What RBI watches",
+              "text": "**Core inflation**, household inflation expectations (its bi-monthly survey) and wage growth, to judge whether a food or fuel shock is spreading."
+            },
+            {
+              "label": "Government's role",
+              "text": "Supply-side action: buffer stocks, imports, duty changes and stock limits."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-inflation",
+              "claim": "All-India CPI inflation, year-on-year (base 2024 = 100), October 2026",
+              "value": "6.09% (5.54% in September 2026); food inflation 8.94%",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            },
+            {
+              "key": "inflation-target",
+              "claim": "Inflation target under the RBI Act",
+              "value": "CPI inflation of 4% with a band of ±2%, for 1 April 2026 to 31 March 2031",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2031-03-31",
+              "institution": "Government of India, in consultation with RBI"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why not target core inflation, since supply shocks distort the headline rate?",
+              "a": "The Urjit Patel Committee (2014) chose headline CPI because food and fuel are about half of the consumption basket, households form expectations from the prices they see, and food shocks in India often persist and spill over into other prices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An adverse supply shock shifts the short-run Phillips curve upward."
+            },
+            {
+              "angle": "A fall in oil prices is a favourable supply shock."
+            },
+            {
+              "angle": "A supply shock can raise inflation and unemployment together."
+            },
+            {
+              "angle": "Accommodating a supply shock protects output at the cost of higher inflation."
+            },
+            {
+              "angle": "The sacrifice ratio measures the output cost of disinflation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

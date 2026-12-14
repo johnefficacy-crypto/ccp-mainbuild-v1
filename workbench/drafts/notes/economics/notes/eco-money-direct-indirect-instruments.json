@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-direct-indirect-instruments",
+  "title": "Direct vs indirect monetary instruments: OMO, CRR, SLR, repo, MSF",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "a5f18325-af4e-4040-95ca-5007d0ed75ab",
+    "microtopic_name": "Direct vs indirect monetary instruments — OMO, CRR, SLR, repo, MSF"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Monetary Policy: instruments (FAQs and Annual Report)",
+    "Alexander, Baliño and Enoch (1995), The Adoption of Indirect Instruments of Monetary Policy, IMF Occasional Paper 126",
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "Direct instruments act by regulation on banks' balance sheets (CRR, SLR, credit and rate controls); indirect instruments work through the market price of liquidity (repo, SDF, MSF, OMO).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "direct",
+      "prompt": "What are direct instruments of monetary policy?",
+      "answer": "Regulatory tools that fix quantities or prices directly: CRR, SLR, credit ceilings, directed credit and administered interest rates.",
+      "section_key": "classification"
+    },
+    {
+      "key": "indirect",
+      "prompt": "What are indirect instruments?",
+      "answer": "Market-based tools that influence liquidity and interest rates: repo and reverse repo, SDF, MSF, open market operations, Bank Rate.",
+      "section_key": "classification"
+    },
+    {
+      "key": "omo",
+      "prompt": "What is an open market operation?",
+      "answer": "RBI's outright purchase or sale of government securities to inject or absorb durable liquidity.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "corridor",
+      "prompt": "What forms RBI's policy corridor?",
+      "answer": "SDF as the floor, the repo rate in the middle and MSF as the ceiling; the corridor is 50 basis points wide.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "qualitative",
+      "prompt": "Give two qualitative (selective) credit controls.",
+      "answer": "Margin requirements and moral suasion (also credit rationing and direct action).",
+      "section_key": "classification"
+    },
+    {
+      "key": "shift",
+      "prompt": "Which way has Indian monetary policy moved since the 1990s?",
+      "answer": "From direct instruments to indirect, market-based instruments.",
+      "section_key": "classification"
+    },
+    {
+      "key": "mss",
+      "prompt": "What is the Market Stabilisation Scheme?",
+      "answer": "Special government securities issued since 2004 to absorb surplus liquidity from capital inflows; proceeds stay with RBI.",
+      "section_key": "indirect"
+    }
+  ],
+  "sections": [
+    {
+      "key": "classification",
+      "title": "Two ways to classify instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Group",
+            "Instruments"
+          ],
+          "rows": [
+            [
+              "How they work",
+              "Direct",
+              "CRR, SLR, ceilings on credit, directed credit (priority sector), administered interest rates, refinance quotas"
+            ],
+            [
+              "How they work",
+              "Indirect",
+              "Repo and reverse repo (LAF), SDF, MSF, Bank Rate, open market operations, Market Stabilisation Scheme, forex swaps"
+            ],
+            [
+              "What they target",
+              "Quantitative (general)",
+              "Bank Rate, repo, CRR, SLR, OMO: affect the total volume and cost of credit"
+            ],
+            [
+              "What they target",
+              "Qualitative (selective)",
+              "Margin requirements, credit rationing, regulation of consumer credit, moral suasion, direct action: affect the direction of credit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Direct instruments** work through **regulation**: RBI orders banks to hold a ratio or observe a limit. **Indirect instruments** work through **markets**: RBI changes the supply or price of bank reserves and lets banks respond. Before the 1990s India relied on direct tools: CRR reached 15% and SLR 38.5%, and interest rates were administered. After the **Narasimham Committee (1991)**, policy moved to indirect instruments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Usage varies: Indian texts and RBI material place CRR and SLR among direct instruments, as here; the IMF's classification treats reserve requirements as an indirect instrument because they act through banks' demand for reserves. Follow the Indian convention unless a question says otherwise."
+        }
+      ]
+    },
+    {
+      "key": "direct",
+      "title": "Direct instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "What it is",
+            "Effect of an increase"
+          ],
+          "rows": [
+            [
+              "Cash Reserve Ratio (CRR)",
+              "Share of net demand and time liabilities (NDTL) kept as cash with RBI; no interest; RBI Act s.42",
+              "Drains bank reserves; lowers the money multiplier"
+            ],
+            [
+              "Statutory Liquidity Ratio (SLR)",
+              "Share of NDTL held in cash, gold and approved securities; BR Act s.24",
+              "Locks funds into government securities; reduces lendable resources"
+            ],
+            [
+              "Selective credit controls",
+              "Margins and ceilings on advances against sensitive commodities",
+              "Restricts credit for speculation"
+            ],
+            [
+              "Directed credit",
+              "Priority sector lending targets",
+              "Steers credit, not its total"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indirect",
+      "title": "Indirect instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "What it is",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Repo rate",
+              "Rate at which RBI lends overnight to banks against government securities under the LAF",
+              "The **policy rate**, set by the MPC"
+            ],
+            [
+              "Standing Deposit Facility (SDF)",
+              "Banks park funds with RBI without collateral; introduced April 2022",
+              "**Floor** of the corridor (repo − 25 bps)"
+            ],
+            [
+              "Marginal Standing Facility (MSF)",
+              "Overnight borrowing at a penal rate, dipping into SLR securities; since 2011",
+              "**Ceiling** of the corridor (repo + 25 bps)"
+            ],
+            [
+              "Bank Rate",
+              "Rate for rediscounting bills; aligned with MSF",
+              "Used for penal rates"
+            ],
+            [
+              "Variable rate repo and reverse repo auctions",
+              "Auctions of different tenors",
+              "Fine-tuning liquidity"
+            ],
+            [
+              "Open market operations",
+              "Outright purchase or sale of government securities",
+              "**Durable** liquidity; purchases inject, sales absorb"
+            ],
+            [
+              "Market Stabilisation Scheme",
+              "Special securities issued to absorb liquidity; since 2004",
+              "Sterilising capital inflows"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-rates",
+              "claim": "RBI policy rates and reserve ratios after the December 2026 policy",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; CRR 3%; SLR 18%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "RBI wants to tighten liquidity by ₹50,000 crore. Banks' NDTL is ₹250 lakh crore. Compare using CRR with using an OMO sale.",
+          "steps": [
+            "CRR route: 50,000 ÷ 2,50,00,000 = 0.02%, so a CRR rise of 0.02 percentage points would do it; in practice CRR moves in steps of 25 or 50 basis points, each locking up ₹62,500 crore or more for every bank alike.",
+            "OMO route: RBI sells ₹50,000 crore of securities by auction; banks with surplus funds choose to buy."
+          ],
+          "answer": "Both absorb ₹50,000 crore. CRR is blunt and compulsory for all banks; the OMO is precise, voluntary and reversible."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Direct instrument",
+            "definition": "Works by regulation on each bank; compulsory; blunt."
+          },
+          "b": {
+            "term": "Indirect instrument",
+            "definition": "Works through market prices and quantities of liquidity; flexible."
+          },
+          "difference": "Direct tools command; indirect tools use incentives.",
+          "test": "Is the bank ordered to comply, or does it respond to a price?",
+          "common_error": "Calling the repo rate a direct instrument because RBI fixes it."
+        }
+      ]
+    },
+    {
+      "key": "why-indirect",
+      "title": "Why indirect instruments are preferred",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "They do not tax banks (CRR earns nothing) or distort credit allocation."
+            },
+            {
+              "text": "They can be adjusted daily and in small amounts."
+            },
+            {
+              "text": "They help develop money and government securities markets and improve transmission of the policy rate."
+            },
+            {
+              "text": "Direct tools remain useful for large, durable liquidity changes and where markets are thin."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is CRR decided by the Monetary Policy Committee?",
+              "a": "No. The MPC decides only the policy repo rate. CRR, SLR and liquidity operations are decided by RBI, though they are announced with the policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CRR and SLR are direct (and quantitative) instruments."
+            },
+            {
+              "angle": "Open market operations are an indirect instrument."
+            },
+            {
+              "angle": "Margin requirements are a qualitative (selective) credit control."
+            },
+            {
+              "angle": "The floor of the LAF corridor is the SDF rate; the ceiling is the MSF rate."
+            },
+            {
+              "angle": "Moral suasion is a qualitative tool."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
