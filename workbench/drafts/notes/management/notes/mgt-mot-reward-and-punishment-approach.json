@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-reward-and-punishment-approach",
+  "title": "Reward and punishment approach",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "3ed40431-0199-47c0-be2a-2f90dc092ff7",
+    "microtopic_name": "Reward and punishment approach"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Skinner, B.F. (1953), Science and Human Behavior",
+    "Luthans and Kreitner (1975), Organizational Behavior Modification",
+    "Thorndike, E.L., law of effect",
+    "Robbins and Judge, Organizational Behavior",
+    "Luthans, Organizational Behavior"
+  ],
+  "one_line": "The reward and punishment (carrot and stick) approach motivates by promising rewards for desired behaviour and penalties for undesired behaviour; reinforcement theory refines it into positive and negative reinforcement, punishment and extinction.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "carrot",
+      "prompt": "What is the carrot and stick approach?",
+      "answer": "Motivating by rewards (carrot) for good performance and punishment (stick) for poor performance.",
+      "section_key": "carrot"
+    },
+    {
+      "key": "law",
+      "prompt": "State the law of effect.",
+      "answer": "Behaviour followed by pleasant consequences tends to be repeated; behaviour followed by unpleasant consequences tends not to be (Thorndike).",
+      "section_key": "reinforcement"
+    },
+    {
+      "key": "four",
+      "prompt": "Name the four reinforcement strategies.",
+      "answer": "Positive reinforcement, negative reinforcement, punishment and extinction.",
+      "section_key": "reinforcement"
+    },
+    {
+      "key": "neg",
+      "prompt": "What is negative reinforcement?",
+      "answer": "Strengthening a behaviour by removing an unpleasant consequence when it occurs; it is not punishment.",
+      "section_key": "reinforcement"
+    },
+    {
+      "key": "ext",
+      "prompt": "What is extinction?",
+      "answer": "Weakening a behaviour by withholding the reinforcement that maintained it.",
+      "section_key": "reinforcement"
+    },
+    {
+      "key": "who",
+      "prompt": "Who is associated with reinforcement theory?",
+      "answer": "B.F. Skinner (operant conditioning).",
+      "section_key": "reinforcement"
+    },
+    {
+      "key": "limit",
+      "prompt": "State one drawback of punishment.",
+      "answer": "It suppresses behaviour temporarily, creates fear and resentment, and does not teach the right behaviour.",
+      "section_key": "punishment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "carrot",
+      "title": "The carrot and stick approach",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The oldest view of motivation: people work to **gain rewards** and to **avoid penalties**. The phrase pictures a donkey moved by a carrot held in front and a stick behind. It underlies **Taylor's** differential piece rates and **McGregor's Theory X**. Jeremy Bentham's idea that people seek pleasure and avoid pain is its philosophical root."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Carrot (reward)",
+            "Stick (punishment)"
+          ],
+          "rows": [
+            [
+              "Pay rise, bonus, incentive",
+              "Fine, pay cut, withholding increment"
+            ],
+            [
+              "Promotion, recognition, praise",
+              "Reprimand, demotion, transfer"
+            ],
+            [
+              "Better assignment, perquisites",
+              "Suspension, dismissal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Merits",
+              "text": "Simple; works for routine, measurable tasks; gives quick results."
+            },
+            {
+              "label": "Limits",
+              "text": "Treats people as passive; effect fades when reward or threat is removed; fear breeds minimum compliance, concealment of errors and hostility; ignores higher-order needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reinforcement",
+      "title": "Reinforcement theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**B.F. Skinner's operant conditioning** gives the approach a scientific form: **behaviour is a function of its consequences**. It builds on **Thorndike's law of effect**. It ignores inner states such as needs and looks only at what follows behaviour. Applied to work, it is called **organisational behaviour modification (OB Mod)**, developed by Luthans and Kreitner."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Strategy",
+            "What is done",
+            "Effect on behaviour",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Positive reinforcement",
+              "A pleasant consequence is **given**",
+              "Increases",
+              "Praise or bonus for meeting a deadline"
+            ],
+            [
+              "Negative reinforcement (avoidance learning)",
+              "An unpleasant consequence is **removed**",
+              "Increases",
+              "Supervisor stops close monitoring once reports come in on time"
+            ],
+            [
+              "Punishment",
+              "An unpleasant consequence is **given**",
+              "Decreases",
+              "Written warning for repeated lateness"
+            ],
+            [
+              "Extinction",
+              "A pleasant consequence is **withheld**",
+              "Decreases",
+              "Manager stops laughing at disruptive jokes in meetings"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Schedule of reinforcement",
+            "Reward given",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Continuous",
+              "Every time",
+              "Fast learning; fast extinction"
+            ],
+            [
+              "Fixed interval",
+              "After fixed time: monthly salary",
+              "Average, irregular performance"
+            ],
+            [
+              "Variable interval",
+              "At unpredictable times: surprise inspections",
+              "Steady performance"
+            ],
+            [
+              "Fixed ratio",
+              "After a fixed number of outputs: piece rate",
+              "High, stable performance"
+            ],
+            [
+              "Variable ratio",
+              "After a varying number: commission on sales",
+              "Very high performance; most resistant to extinction"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each: (a) a salesperson gets a ₹5,000 voucher on every tenth sale; (b) a manager ends the daily progress calls for teams that submit weekly reports on time; (c) an employee who habitually interrupts is no longer acknowledged when he does so; (d) a clerk who misposts entries has to stay back to correct them.",
+          "steps": [
+            "(a) Positive reinforcement, on a fixed ratio schedule.",
+            "(b) Negative reinforcement: an unpleasant thing is removed to strengthen timely reporting.",
+            "(c) Extinction.",
+            "(d) Punishment."
+          ],
+          "answer": "Two strategies strengthen behaviour (a, b) and two weaken it (c, d)."
+        }
+      ]
+    },
+    {
+      "key": "punishment",
+      "title": "Using reward and punishment well",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Guideline",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Prefer positive reinforcement",
+              "It builds desired behaviour and goodwill"
+            ],
+            [
+              "Reward promptly and specifically",
+              "The link between act and consequence must be clear"
+            ],
+            [
+              "Reward the behaviour you want, not something else",
+              "People do what is rewarded: 'the folly of rewarding A while hoping for B' (Kerr)"
+            ],
+            [
+              "Punish the act, not the person; in private",
+              "Protects dignity; reduces resentment"
+            ],
+            [
+              "Be consistent and immediate ('hot stove rule')",
+              "Warning, immediacy, consistency, impersonality"
+            ],
+            [
+              "Explain what the right behaviour is",
+              "Punishment alone does not teach it"
+            ],
+            [
+              "Use progressive discipline",
+              "Oral warning, written warning, suspension, dismissal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Side effects of punishment",
+              "text": "Temporary suppression only; fear and anxiety; hostility to the punisher; avoidance and cover-ups; lower morale."
+            },
+            {
+              "label": "When needed",
+              "text": "For serious or dangerous misconduct, where immediate stopping matters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons and assessment",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Negative reinforcement",
+            "definition": "Removes something unpleasant to **increase** a behaviour."
+          },
+          "b": {
+            "term": "Punishment",
+            "definition": "Applies something unpleasant to **decrease** a behaviour."
+          },
+          "difference": "Opposite effects on behaviour.",
+          "test": "Ending nagging when work is done is negative reinforcement.",
+          "common_error": "Calling negative reinforcement a form of punishment."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Punishment",
+            "definition": "Adds an unpleasant consequence."
+          },
+          "b": {
+            "term": "Extinction",
+            "definition": "Withholds the pleasant consequence that kept the behaviour going."
+          },
+          "difference": "Doing something versus stopping something.",
+          "test": "Ignoring attention-seeking is extinction.",
+          "common_error": "Treating extinction as mild punishment."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "View of motivation"
+          ],
+          "rows": [
+            [
+              "Reward and punishment / reinforcement",
+              "External: behaviour is shaped by consequences"
+            ],
+            [
+              "Need theories (Maslow, Herzberg)",
+              "Internal: behaviour is driven by needs"
+            ],
+            [
+              "Expectancy theory",
+              "Cognitive: behaviour is chosen on expected outcomes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Criticism of reinforcement theory",
+              "text": "Ignores feelings, attitudes and expectations; can be manipulative; rewards may undermine intrinsic interest; hard to apply to complex jobs."
+            },
+            {
+              "label": "Value",
+              "text": "Reminds managers that what they reward, ignore or punish in practice shapes behaviour more than what they say."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is reinforcement theory strictly a theory of motivation?",
+              "a": "Not in the strict sense, since it does not concern what starts behaviour. It explains what controls and sustains behaviour, which is why it is studied alongside motivation theories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Carrot and stick: reward and punishment approach to motivation."
+            },
+            {
+              "angle": "Reinforcement theory is associated with B.F. Skinner."
+            },
+            {
+              "angle": "Removing an unpleasant consequence to strengthen behaviour: negative reinforcement."
+            },
+            {
+              "angle": "Withholding reinforcement to weaken behaviour: extinction."
+            },
+            {
+              "angle": "The law of effect was stated by Thorndike."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

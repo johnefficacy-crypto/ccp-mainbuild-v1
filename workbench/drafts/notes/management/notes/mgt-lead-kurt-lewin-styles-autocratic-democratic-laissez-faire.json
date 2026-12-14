@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-kurt-lewin-styles-autocratic-democratic-laissez-faire",
+  "title": "Kurt Lewin styles: autocratic, democratic, laissez-faire",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "06c6dc13-3a3f-4af1-96a7-869e8708004e",
+    "microtopic_name": "Kurt Lewin styles — autocratic, democratic, laissez-faire"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Lewin, Lippitt and White (1939), 'Patterns of Aggressive Behavior in Experimentally Created Social Climates', Journal of Social Psychology",
+    "NCERT, Business Studies, Class XII",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Kurt Lewin identified three leadership styles: autocratic, where the leader decides alone; democratic, where the group takes part; and laissez-faire, where the group is left to itself.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who conducted the classic study of leadership styles?",
+      "answer": "Kurt Lewin, with Ronald Lippitt and Ralph White, at the University of Iowa, 1939.",
+      "section_key": "study"
+    },
+    {
+      "key": "autocratic",
+      "prompt": "Describe the autocratic style.",
+      "answer": "The leader centralises authority, decides alone and expects obedience; communication is one-way.",
+      "section_key": "styles"
+    },
+    {
+      "key": "democratic",
+      "prompt": "Describe the democratic style.",
+      "answer": "The leader consults the group, shares decision-making and encourages participation; communication is two-way.",
+      "section_key": "styles"
+    },
+    {
+      "key": "lf",
+      "prompt": "Describe the laissez-faire style.",
+      "answer": "The leader gives the group complete freedom and avoids interfering; also called free-rein.",
+      "section_key": "styles"
+    },
+    {
+      "key": "best",
+      "prompt": "Which style did Lewin's study find most effective?",
+      "answer": "Democratic: best quality and satisfaction; autocratic gave slightly more output; laissez-faire the least.",
+      "section_key": "study"
+    },
+    {
+      "key": "absent",
+      "prompt": "What happened in autocratic groups when the leader left the room?",
+      "answer": "Work stopped or fell sharply.",
+      "section_key": "study"
+    },
+    {
+      "key": "fit",
+      "prompt": "When is the autocratic style appropriate?",
+      "answer": "In emergencies, with new or unskilled staff, and where quick decisions and discipline are essential.",
+      "section_key": "choose"
+    }
+  ],
+  "sections": [
+    {
+      "key": "study",
+      "title": "The Iowa study",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In **1939**, **Kurt Lewin, Ronald Lippitt and Ralph K. White** at the **University of Iowa** ran boys' hobby clubs of ten-year-olds under adult leaders trained to behave in three ways. The clubs made masks and models; leaders were rotated so that results reflected the style, not the person."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Autocratic",
+            "Democratic",
+            "Laissez-faire"
+          ],
+          "rows": [
+            [
+              "Quantity of work",
+              "Highest, slightly",
+              "High",
+              "Lowest"
+            ],
+            [
+              "Quality of work",
+              "Lower",
+              "**Highest**",
+              "Poorest"
+            ],
+            [
+              "Satisfaction",
+              "Low; hostility or apathy",
+              "**Highest**",
+              "Low; frustration"
+            ],
+            [
+              "When the leader was absent",
+              "Work stopped",
+              "Work continued",
+              "Little change"
+            ],
+            [
+              "Group behaviour",
+              "Aggression, scapegoating, dependence",
+              "Friendly, 'we' feeling",
+              "Disorganised, more play"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The study concluded that the **democratic** style was the most effective overall. Later research finds that it reliably raises **satisfaction**, while its effect on **productivity** depends on the situation."
+        }
+      ]
+    },
+    {
+      "key": "styles",
+      "title": "The three styles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Autocratic (authoritarian)",
+            "Democratic (participative)",
+            "Laissez-faire (free-rein)"
+          ],
+          "rows": [
+            [
+              "Decision-making",
+              "By the leader alone",
+              "By leader with the group",
+              "By the group or individuals"
+            ],
+            [
+              "Authority",
+              "Centralised",
+              "Shared; delegated",
+              "Fully given up"
+            ],
+            [
+              "Communication",
+              "One-way, downward",
+              "Two-way",
+              "Free, in all directions"
+            ],
+            [
+              "Motivation",
+              "Fear, rewards and punishment",
+              "Involvement, recognition",
+              "Self-direction"
+            ],
+            [
+              "Leader's role",
+              "Commands and checks",
+              "Guides and consults",
+              "Provides resources; stays in the background"
+            ],
+            [
+              "Initiative of subordinates",
+              "Discouraged",
+              "Encouraged",
+              "Entirely theirs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "Autocratic",
+              "Quick decisions; clear direction; suits unskilled staff and crises",
+              "Low morale; no initiative; dependence on the leader; high turnover"
+            ],
+            [
+              "Democratic",
+              "Better decisions; high morale and commitment; develops subordinates",
+              "Slow; may dilute responsibility; unsuitable when staff lack knowledge or time is short"
+            ],
+            [
+              "Laissez-faire",
+              "Maximum freedom and creativity; develops self-reliance; suits experts",
+              "No direction or coordination; chaos with immature groups; leader abdicates"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benevolent autocrat",
+              "text": "Decides alone but explains and looks after subordinates."
+            },
+            {
+              "label": "Consultative and participative",
+              "text": "Shades of the democratic style: the leader consults and then decides, or lets the group decide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "Which style when",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Suitable style"
+          ],
+          "rows": [
+            [
+              "Fire, accident, military operation, tight deadline",
+              "Autocratic"
+            ],
+            [
+              "New recruits, unskilled or unwilling workers",
+              "Autocratic, moving to democratic as they learn"
+            ],
+            [
+              "Educated, experienced employees; problems needing varied inputs",
+              "Democratic"
+            ],
+            [
+              "Introducing a change that needs acceptance",
+              "Democratic"
+            ],
+            [
+              "Research scientists, senior professionals, creative teams",
+              "Laissez-faire"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A hospital emergency ward head, a software product team lead and the head of a university research group each ask which style to use. Advise.",
+          "steps": [
+            "Emergency ward during a cardiac arrest: seconds matter and roles must be clear: autocratic.",
+            "Product team planning the next release: members hold the knowledge and their commitment decides delivery: democratic.",
+            "Research group of senior scientists: each is expert and self-motivated; the head secures funds and removes obstacles: laissez-faire."
+          ],
+          "answer": "No style is best everywhere; the same leader may use all three in one week."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Democratic style",
+            "definition": "Leader stays involved: consults, guides, takes final responsibility."
+          },
+          "b": {
+            "term": "Laissez-faire style",
+            "definition": "Leader withdraws: the group sets its own goals and methods."
+          },
+          "difference": "Shared control versus no control.",
+          "test": "Does the leader take part in the decision? If yes, democratic.",
+          "common_error": "Treating laissez-faire as an extreme form of democracy."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Idea"
+          ],
+          "rows": [
+            [
+              "Tannenbaum and Schmidt's continuum (1958)",
+              "Seven positions from boss-centred to subordinate-centred leadership; choice depends on forces in the manager, the subordinates and the situation"
+            ],
+            [
+              "Likert's four systems",
+              "Exploitative-authoritative, benevolent-authoritative, consultative, participative-group"
+            ],
+            [
+              "McGregor",
+              "Theory X assumptions lead to autocratic style; Theory Y to democratic"
+            ],
+            [
+              "Paternalistic style",
+              "Leader acts as a father figure: protects and decides for the group"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the autocratic style always bad?",
+              "a": "No. It gives speed and clarity and is the right choice in emergencies or with inexperienced groups. Its cost is low morale and dependence, so it should not be the habitual style with capable people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Autocratic, democratic and laissez-faire styles: Kurt Lewin."
+            },
+            {
+              "angle": "One-way communication is a feature of the autocratic style."
+            },
+            {
+              "angle": "Free-rein leadership is another name for laissez-faire."
+            },
+            {
+              "angle": "Lewin's study found the democratic style most effective."
+            },
+            {
+              "angle": "Participative leadership is the democratic style."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-management-as-science-and-art",
+  "title": "Management as science and art",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "041bffcf-8994-47b0-877e-d0d29ddde75d",
+    "microtopic_name": "Management as science and art"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "L.M. Prasad, Principles and Practice of Management",
+    "Robbins and Coulter, Management"
+  ],
+  "one_line": "Management is a science because it has a systematic body of principles, and an art because applying them needs personal skill and practice; it is an inexact, social science and an emerging profession.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "science",
+      "prompt": "Why is management called a science?",
+      "answer": "It has a systematised body of knowledge with principles based on observation and experiment, showing cause and effect.",
+      "section_key": "science"
+    },
+    {
+      "key": "inexact",
+      "prompt": "Why is it an inexact science?",
+      "answer": "It deals with human behaviour, which cannot be predicted or tested under controlled conditions.",
+      "section_key": "science"
+    },
+    {
+      "key": "art",
+      "prompt": "Why is management called an art?",
+      "answer": "It involves personal skill, creativity and practice in applying knowledge to get results.",
+      "section_key": "art"
+    },
+    {
+      "key": "both",
+      "prompt": "How do science and art relate in management?",
+      "answer": "They are complementary: science gives the knowledge, art the skill of applying it.",
+      "section_key": "both"
+    },
+    {
+      "key": "profession",
+      "prompt": "Is management a full profession?",
+      "answer": "Not yet. It has a body of knowledge and formal education but no compulsory entry qualification or universally enforced code.",
+      "section_key": "profession"
+    },
+    {
+      "key": "quote",
+      "prompt": "Complete: 'Management is the oldest of arts and the youngest of ...'",
+      "answer": "Sciences.",
+      "section_key": "both"
+    },
+    {
+      "key": "universal",
+      "prompt": "What is meant by universality of management?",
+      "answer": "Its principles apply in all kinds of organisations: business, government, hospitals, clubs.",
+      "section_key": "nature"
+    }
+  ],
+  "sections": [
+    {
+      "key": "nature",
+      "title": "Nature of management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Management** is the process of getting things done **through and with people** to achieve goals **effectively and efficiently**. Its main features:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Goal-oriented",
+              "text": "It exists to achieve organisational objectives."
+            },
+            {
+              "label": "Universal (pervasive)",
+              "text": "Needed in every organisation and at every level."
+            },
+            {
+              "label": "Continuous process",
+              "text": "Planning, organising, staffing, directing and controlling go on all the time."
+            },
+            {
+              "label": "Group activity",
+              "text": "It coordinates the efforts of many people."
+            },
+            {
+              "label": "Intangible",
+              "text": "Seen only in its results: order, output, satisfied employees."
+            },
+            {
+              "label": "Dynamic",
+              "text": "It adapts to a changing environment."
+            },
+            {
+              "label": "Multidisciplinary",
+              "text": "Draws on economics, psychology, sociology, statistics and other fields."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Effectiveness",
+            "definition": "Doing the right things: achieving the goal."
+          },
+          "b": {
+            "term": "Efficiency",
+            "definition": "Doing things right: achieving it with the least resources."
+          },
+          "difference": "Ends versus means.",
+          "test": "Meeting the target at double the cost is effective but not efficient.",
+          "common_error": "Using the two words as synonyms."
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "title": "Management as a science",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature of a science",
+            "In management"
+          ],
+          "rows": [
+            [
+              "Systematised body of knowledge",
+              "Yes: principles, theories and concepts developed over a century"
+            ],
+            [
+              "Principles based on observation and experiment",
+              "Yes: Taylor's time studies, the Hawthorne experiments"
+            ],
+            [
+              "Cause and effect relationship",
+              "Yes: for example, lack of unity of command causes confusion"
+            ],
+            [
+              "Universal validity",
+              "Partly: principles are flexible guides and must be adapted to the situation"
+            ],
+            [
+              "Verifiable, exact prediction",
+              "No: people do not behave like chemicals in a test tube"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Management is therefore a **social science**, sometimes called a **soft, inexact or behavioural science**. Its principles are not absolute laws; they are guidelines whose results depend on the situation."
+        }
+      ]
+    },
+    {
+      "key": "art",
+      "title": "Management as an art",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature of an art",
+            "In management"
+          ],
+          "rows": [
+            [
+              "Existence of theoretical knowledge",
+              "Literature on finance, marketing, human behaviour"
+            ],
+            [
+              "Personalised application",
+              "Each manager applies principles in his or her own style"
+            ],
+            [
+              "Practice and creativity",
+              "Skill improves with experience; new situations need original solutions"
+            ],
+            [
+              "Result-oriented",
+              "Judged by what is achieved"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two managers with the same degree handle the same problem differently, and one succeeds where the other fails. That personal skill is the **art** of management."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A plant manager faces a sudden strike over a disputed incentive scheme. Which parts of her response are 'science' and which are 'art'?",
+          "steps": [
+            "Science: knowledge of labour law, the principles of motivation and negotiation, the cost data on the scheme.",
+            "Art: judging the mood of the workers, choosing whom to speak to first, the timing and tone of an offer.",
+            "A manager who knows the theory but handles people badly fails; so does one with charm and no knowledge."
+          ],
+          "answer": "The body of knowledge guides the decision; its skilful application decides the outcome."
+        }
+      ]
+    },
+    {
+      "key": "both",
+      "title": "Science and art together",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The two are **not mutually exclusive but complementary**. 'Science teaches us to know; art teaches us to do.' A doctor needs medical science and the skill of practice; so does a manager. Management is often described as **'the oldest of arts and the youngest of sciences'**: people have always managed, but systematic study began only around 1900."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Science",
+            "Art"
+          ],
+          "rows": [
+            [
+              "Concerned with",
+              "Knowing: why",
+              "Doing: how"
+            ],
+            [
+              "Acquired by",
+              "Study and research",
+              "Practice and experience"
+            ],
+            [
+              "Nature",
+              "Objective, general",
+              "Subjective, personal"
+            ],
+            [
+              "Expressed as",
+              "Principles and theories",
+              "Skill and judgement"
+            ],
+            [
+              "In management",
+              "The body of management knowledge",
+              "The practice of managing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "profession",
+      "title": "Management as a profession",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature of a profession",
+            "Management"
+          ],
+          "rows": [
+            [
+              "Well-defined body of knowledge",
+              "Present"
+            ],
+            [
+              "Formal education and training",
+              "Present (management institutes), but not compulsory"
+            ],
+            [
+              "Restricted entry by examination or licence",
+              "Absent: anyone can be a manager"
+            ],
+            [
+              "Professional association with statutory backing",
+              "Associations exist (AIMA in India) but membership is voluntary"
+            ],
+            [
+              "Enforceable code of conduct",
+              "Not universally binding"
+            ],
+            [
+              "Service motive",
+              "Growing, with emphasis on social responsibility"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike medicine, law or chartered accountancy, management has **no restricted entry and no licensing body**. It is best described as an **emerging profession**: the trend is towards professionally qualified managers, though ownership and experience still open the door."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Profession",
+            "definition": "Entry restricted by qualification; statutory body; binding code."
+          },
+          "b": {
+            "term": "Management",
+            "definition": "Open entry; voluntary associations; no binding code."
+          },
+          "difference": "Restricted entry and enforceable ethics.",
+          "test": "No degree is legally required to manage a company.",
+          "common_error": "Stating that management is a full-fledged profession."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which is more important for a manager: science or art?",
+              "a": "Neither alone. Knowledge without skill stays theory; skill without knowledge becomes trial and error. Effective managers combine both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Management is both a science and an art."
+            },
+            {
+              "angle": "Management is an inexact (social) science."
+            },
+            {
+              "angle": "Personalised application of knowledge makes management an art."
+            },
+            {
+              "angle": "Management lacks restricted entry, so it is not a full profession."
+            },
+            {
+              "angle": "Management is universal: it applies to all types of organisations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

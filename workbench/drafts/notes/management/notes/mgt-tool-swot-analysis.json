@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-swot-analysis",
+  "title": "SWOT analysis",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "a4718ddd-719c-4223-85d8-35c67265b958",
+    "microtopic_name": "SWOT analysis"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Wheelen and Hunger, Strategic Management and Business Policy",
+    "Weihrich, H. (1982), 'The TOWS Matrix: A Tool for Situational Analysis', Long Range Planning",
+    "Andrews, K.R. (1971), The Concept of Corporate Strategy",
+    "Koontz and Weihrich, Essentials of Management"
+  ],
+  "one_line": "SWOT analysis lists an organisation's internal strengths and weaknesses against the external opportunities and threats it faces, as a basis for choosing strategy; the TOWS matrix turns the lists into strategic options.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "expand",
+      "prompt": "Expand SWOT.",
+      "answer": "Strengths, Weaknesses, Opportunities, Threats.",
+      "section_key": "four"
+    },
+    {
+      "key": "internal",
+      "prompt": "Which SWOT elements are internal?",
+      "answer": "Strengths and weaknesses.",
+      "section_key": "four"
+    },
+    {
+      "key": "external",
+      "prompt": "Which SWOT elements are external?",
+      "answer": "Opportunities and threats.",
+      "section_key": "four"
+    },
+    {
+      "key": "tows",
+      "prompt": "Who proposed the TOWS matrix?",
+      "answer": "Heinz Weihrich, in 1982.",
+      "section_key": "tows"
+    },
+    {
+      "key": "so",
+      "prompt": "What is an SO strategy?",
+      "answer": "Using strengths to take advantage of opportunities (maxi–maxi).",
+      "section_key": "tows"
+    },
+    {
+      "key": "wt",
+      "prompt": "What is a WT strategy?",
+      "answer": "Minimising weaknesses and avoiding threats (mini–mini); defensive.",
+      "section_key": "tows"
+    },
+    {
+      "key": "control",
+      "prompt": "Which elements can the organisation control?",
+      "answer": "Strengths and weaknesses; opportunities and threats are outside its control.",
+      "section_key": "four"
+    }
+  ],
+  "sections": [
+    {
+      "key": "four",
+      "title": "The four elements",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**SWOT analysis** is a **situational analysis** tool used at the start of strategy formulation. It brings together the findings of **internal analysis** (the organisation's resources and capabilities) and **external analysis** (its environment). It is associated with the Harvard Business School's business policy group (Learned, Christensen, **Kenneth Andrews**) and with **Albert Humphrey's** work at the Stanford Research Institute in the 1960s."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Origin",
+            "Nature",
+            "Examples for a mid-sized private bank"
+          ],
+          "rows": [
+            [
+              "Strengths",
+              "Internal",
+              "Helpful",
+              "Strong digital platform; low NPAs; loyal urban customer base"
+            ],
+            [
+              "Weaknesses",
+              "Internal",
+              "Harmful",
+              "Few rural branches; high cost of deposits; dependence on a few large borrowers"
+            ],
+            [
+              "Opportunities",
+              "External",
+              "Helpful",
+              "Growth in MSME credit demand; rising digital payments; co-lending with NBFCs"
+            ],
+            [
+              "Threats",
+              "External",
+              "Harmful",
+              "Fintech competitors; tighter regulation; rising interest rates; cyber risk"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Internal factors",
+              "text": "Within management's control: finance, people, technology, brand, processes, location."
+            },
+            {
+              "label": "External factors",
+              "text": "Outside its control: economy, competitors, regulation, technology, demographics."
+            },
+            {
+              "label": "Strategic fit",
+              "text": "Good strategy matches internal capability with external opportunity."
+            },
+            {
+              "label": "Other names",
+              "text": "WOTS-UP; TOWS; the SW part is an internal audit, the OT part an environmental scan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tows",
+      "title": "From analysis to strategy: the TOWS matrix",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A SWOT list does not by itself say what to do. **Heinz Weihrich's TOWS matrix** (1982) pairs each internal factor with each external factor to generate **four sets of strategic alternatives**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "TOWS cell",
+            "Strengths (S)",
+            "Weaknesses (W)"
+          ],
+          "rows": [
+            [
+              "Opportunities (O)",
+              "**SO (maxi–maxi)**: use strengths to exploit opportunities; aggressive, growth",
+              "**WO (mini–maxi)**: overcome weaknesses to exploit opportunities; turnaround, development"
+            ],
+            [
+              "Threats (T)",
+              "**ST (maxi–mini)**: use strengths to counter threats; diversification",
+              "**WT (mini–mini)**: reduce weaknesses and avoid threats; defensive, retrenchment"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the bank's SWOT above, frame one strategy for each TOWS cell.",
+          "steps": [
+            "SO: use the digital platform to offer instant MSME loans as demand grows.",
+            "WO: enter co-lending tie-ups with NBFCs to reach rural borrowers without opening branches.",
+            "ST: use its strong asset quality and brand to hold customers against fintech rivals, adding app features.",
+            "WT: reduce concentration by capping exposure to the largest borrowers; build low-cost savings deposits before rates rise further."
+          ],
+          "answer": "Four strategies, each pairing an internal factor with an external one. SO is the position to aim for; WT is survival."
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Doing a SWOT analysis",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Define the objective or decision the analysis is for"
+            ],
+            [
+              "2",
+              "Internal analysis: resources, capabilities, value chain, financial ratios: list strengths and weaknesses **relative to competitors**"
+            ],
+            [
+              "3",
+              "External analysis: PESTEL and industry analysis (Porter's five forces): list opportunities and threats"
+            ],
+            [
+              "4",
+              "Prioritise: keep the few factors that matter most"
+            ],
+            [
+              "5",
+              "Match factors in a TOWS matrix; generate options"
+            ],
+            [
+              "6",
+              "Evaluate and select strategies; set objectives"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related tool",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "PESTEL",
+              "External macro-environment"
+            ],
+            [
+              "Porter's five forces",
+              "Industry competition"
+            ],
+            [
+              "Value chain analysis; VRIO",
+              "Internal resources and capabilities"
+            ],
+            [
+              "IFE and EFE matrices",
+              "Weighted scoring of internal and external factors"
+            ],
+            [
+              "SPACE matrix; BCG matrix",
+              "Strategic position; portfolio"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Merits and limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Merits",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Simple; needs no special training",
+              "Produces lists, not priorities or decisions"
+            ],
+            [
+              "Combines internal and external views",
+              "Subjective: the same fact can be a strength or a weakness"
+            ],
+            [
+              "Encourages discussion across functions",
+              "Static: a snapshot of a moving situation"
+            ],
+            [
+              "Applicable to firms, units, products, individuals",
+              "Factors are not weighted or verified"
+            ],
+            [
+              "Starting point for strategy",
+              "Tends to overstate strengths and miss weaknesses"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Weakness",
+            "definition": "Internal: a limitation in the organisation's own resources or capabilities."
+          },
+          "b": {
+            "term": "Threat",
+            "definition": "External: an unfavourable trend or event in the environment."
+          },
+          "difference": "Inside versus outside.",
+          "test": "High staff turnover is a weakness; a new competitor is a threat.",
+          "common_error": "Listing a competitor's action under weaknesses."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Strength",
+            "definition": "Internal capability the organisation has now."
+          },
+          "b": {
+            "term": "Opportunity",
+            "definition": "External condition it could exploit."
+          },
+          "difference": "What we have versus what the environment offers.",
+          "test": "'We could expand abroad' is an opportunity only if foreign demand exists; the ability to do so is a strength.",
+          "common_error": "Writing possible actions as opportunities."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is SWOT the same as TOWS?",
+              "a": "They use the same four elements. SWOT is the analysis: listing the factors. TOWS, in Weihrich's sense, is the matching step that turns the lists into strategies, and it starts from the external side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "SWOT: strengths, weaknesses, opportunities, threats."
+            },
+            {
+              "angle": "Strengths and weaknesses are internal factors."
+            },
+            {
+              "angle": "Opportunities and threats are external factors."
+            },
+            {
+              "angle": "The TOWS matrix was developed by Heinz Weihrich."
+            },
+            {
+              "angle": "SO strategies use strengths to exploit opportunities."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

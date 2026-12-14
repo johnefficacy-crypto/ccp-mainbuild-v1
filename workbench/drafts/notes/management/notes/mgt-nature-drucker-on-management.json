@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-drucker-on-management",
+  "title": "Drucker on management",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "d50b1145-01c8-46bc-b6d5-c835f4d71d6c",
+    "microtopic_name": "Drucker on management"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Drucker, P.F. (1954), The Practice of Management",
+    "Drucker, P.F. (1973), Management: Tasks, Responsibilities, Practices",
+    "Drucker, P.F. (1967), The Effective Executive"
+  ],
+  "one_line": "Peter Drucker saw management as a multi-purpose organ managing a business, managers, and workers and work; a business exists to create a customer. He introduced management by objectives.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "organ",
+      "prompt": "How did Drucker define management?",
+      "answer": "A multi-purpose organ that manages a business, manages managers, and manages workers and work.",
+      "section_key": "definition"
+    },
+    {
+      "key": "purpose",
+      "prompt": "What is the purpose of a business, according to Drucker?",
+      "answer": "To create a customer.",
+      "section_key": "business"
+    },
+    {
+      "key": "two",
+      "prompt": "Which two functions does every business have?",
+      "answer": "Marketing and innovation.",
+      "section_key": "business"
+    },
+    {
+      "key": "mbo",
+      "prompt": "Who introduced management by objectives?",
+      "answer": "Drucker, in The Practice of Management (1954).",
+      "section_key": "mbo"
+    },
+    {
+      "key": "five",
+      "prompt": "List Drucker's five basic operations of a manager.",
+      "answer": "Sets objectives, organises, motivates and communicates, measures, and develops people, including himself.",
+      "section_key": "manager"
+    },
+    {
+      "key": "knowledge",
+      "prompt": "Which term did Drucker coin for people who work with information?",
+      "answer": "Knowledge worker.",
+      "section_key": "ideas"
+    },
+    {
+      "key": "effect",
+      "prompt": "How did Drucker distinguish efficiency and effectiveness?",
+      "answer": "Efficiency is doing things right; effectiveness is doing the right things.",
+      "section_key": "ideas"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Drucker's view of management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Peter F. Drucker** (1909–2005), often called the **father of modern management**, treated management as a **practice** and a **social function**, not a science of techniques. In ***The Practice of Management*** (**1954**) he wrote: '**Management is a multi-purpose organ that manages a business and manages managers and manages workers and work.**'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Job of management",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Managing a business",
+              "Economic performance comes first; management must produce results"
+            ],
+            [
+              "Managing managers",
+              "Making a productive enterprise out of human and material resources; developing tomorrow's managers"
+            ],
+            [
+              "Managing workers and work",
+              "Organising work to suit people and people to do the work"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In *Management: Tasks, Responsibilities, Practices* (1973) he restated the tasks as: fulfilling the **specific purpose and mission** of the institution; making **work productive and the worker achieving**; and managing **social impacts and social responsibilities**. He added **time** as a dimension: management must balance the present and the future."
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "Purpose of a business",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'There is only one valid definition of business purpose: **to create a customer**.' Profit is not the purpose but a **test of validity** and a condition of survival. Because its purpose is to create a customer, a business has **two, and only two, basic functions: marketing and innovation**. These produce results; all the rest are costs."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Eight key result areas where objectives are needed",
+            "Group"
+          ],
+          "rows": [
+            [
+              "Market standing",
+              "Marketing"
+            ],
+            [
+              "Innovation",
+              "Innovation"
+            ],
+            [
+              "Productivity",
+              "Resources"
+            ],
+            [
+              "Physical and financial resources",
+              "Resources"
+            ],
+            [
+              "Profitability",
+              "Economic"
+            ],
+            [
+              "Manager performance and development",
+              "People"
+            ],
+            [
+              "Worker performance and attitude",
+              "People"
+            ],
+            [
+              "Public responsibility",
+              "Social"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mbo",
+      "title": "Management by objectives and self-control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Drucker introduced **management by objectives (MBO)** in 1954. Each manager's objectives are derived from the goals of the business and of the larger unit, agreed with the superior, and used by the manager to **direct and measure his or her own performance**: 'management by objectives **and self-control**'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Set organisational objectives"
+            ],
+            [
+              "2",
+              "Set unit and individual objectives jointly by superior and subordinate"
+            ],
+            [
+              "3",
+              "Agree action plans"
+            ],
+            [
+              "4",
+              "Subordinate works with freedom on methods"
+            ],
+            [
+              "5",
+              "Periodic review against objectives"
+            ],
+            [
+              "6",
+              "Appraisal and new objectives"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A branch head is told only to 'improve performance'. Under MBO, how would the instruction be reframed?",
+          "steps": [
+            "Derive from the bank's goals: growth in retail deposits and lower overdue loans.",
+            "Agree measurable objectives: deposits up 12% and overdue loans below 2% by 31 March.",
+            "Leave the method to the branch head; give monthly figures so that he can track himself.",
+            "Review at the half-year and year end."
+          ],
+          "answer": "A vague order becomes agreed, measurable objectives with self-control, which is the essence of MBO."
+        },
+        {
+          "type": "paragraph",
+          "text": "Related: **George Odiorne** developed MBO as a system; critics note the paperwork and the pressure for short-term, measurable targets."
+        }
+      ]
+    },
+    {
+      "key": "manager",
+      "title": "The manager's work",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basic operation",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Sets objectives",
+              "Decides what the goals should be and communicates them"
+            ],
+            [
+              "Organises",
+              "Analyses activities, classifies work, selects people"
+            ],
+            [
+              "Motivates and communicates",
+              "Makes a team out of the people responsible"
+            ],
+            [
+              "Measures",
+              "Establishes yardsticks; analyses and interprets performance"
+            ],
+            [
+              "Develops people, including himself",
+              "Brings out what is in them"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The manager is 'the dynamic, life-giving element in every business'. The manager's specific resource is **people**, who cannot be 'used' like other resources but must be developed."
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "title": "Other ideas",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Knowledge worker",
+              "text": "Coined around 1959: people whose main capital is knowledge; they must manage themselves and be treated as assets, not costs."
+            },
+            {
+              "label": "Effectiveness",
+              "text": "*The Effective Executive* (1967): know where time goes; focus on contribution; build on strengths; first things first; make effective decisions. 'Efficiency is doing things right; effectiveness is doing the right things.'"
+            },
+            {
+              "label": "Decentralisation",
+              "text": "*Concept of the Corporation* (1946), a study of General Motors, argued for federal decentralisation."
+            },
+            {
+              "label": "Planned abandonment",
+              "text": "Regularly ask: 'If we were not already doing this, would we start now?'"
+            },
+            {
+              "label": "Privatisation and the non-profit sector",
+              "text": "He popularised the first term and wrote on managing the second."
+            },
+            {
+              "label": "Social responsibility",
+              "text": "Institutions are organs of society and answerable for their impacts."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Drucker",
+            "definition": "Management as a practice judged by results; purpose is to create a customer."
+          },
+          "b": {
+            "term": "Fayol",
+            "definition": "Management as a process of five functions guided by principles."
+          },
+          "difference": "Results and purpose versus process and principles.",
+          "test": "MBO and 'knowledge worker' point to Drucker.",
+          "common_error": "Attributing POSDCORB or the 14 principles to Drucker."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did Drucker reject profit as a goal?",
+              "a": "No. He held that profit is essential: it is the test of performance, the premium for risk and the source of capital. But it is the result of serving customers well, not the definition of the business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Management is a multi-purpose organ...': Peter Drucker."
+            },
+            {
+              "angle": "The purpose of business is to create a customer: Drucker."
+            },
+            {
+              "angle": "MBO was introduced by Drucker in The Practice of Management (1954)."
+            },
+            {
+              "angle": "The two basic functions of business: marketing and innovation."
+            },
+            {
+              "angle": "The term 'knowledge worker' was coined by Drucker."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

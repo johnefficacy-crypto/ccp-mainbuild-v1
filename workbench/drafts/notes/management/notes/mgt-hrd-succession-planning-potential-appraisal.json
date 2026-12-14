@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-succession-planning-potential-appraisal",
+  "title": "Succession planning and potential appraisal",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "32864739-8555-4fed-86f3-01c0e267b86a",
+    "microtopic_name": "Succession planning and potential appraisal"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pareek and Rao, Designing and Managing Human Resource Systems",
+    "Dessler, G., Human Resource Management",
+    "Rothwell, W.J., Effective Succession Planning"
+  ],
+  "one_line": "Succession planning identifies and develops people to fill key positions when they fall vacant; potential appraisal, which assesses an employee's capacity for higher roles, supplies the data for it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "succession",
+      "prompt": "Define succession planning.",
+      "answer": "A systematic process of identifying and developing employees to fill key positions in the future.",
+      "section_key": "succession"
+    },
+    {
+      "key": "potential",
+      "prompt": "Define potential appraisal.",
+      "answer": "Assessment of an employee's latent abilities and capacity to take on higher responsibilities.",
+      "section_key": "potential"
+    },
+    {
+      "key": "diff",
+      "prompt": "How does potential appraisal differ from performance appraisal?",
+      "answer": "Performance appraisal reviews past performance in the present job; potential appraisal predicts future capability in a higher job.",
+      "section_key": "potential"
+    },
+    {
+      "key": "philips",
+      "prompt": "Name the four qualities in the Philips potential appraisal model.",
+      "answer": "Conceptual effectiveness, operational effectiveness, interpersonal effectiveness and achievement motivation.",
+      "section_key": "potential"
+    },
+    {
+      "key": "nine",
+      "prompt": "What are the two axes of the nine-box grid?",
+      "answer": "Performance and potential.",
+      "section_key": "succession"
+    },
+    {
+      "key": "replacement",
+      "prompt": "How does succession planning differ from replacement planning?",
+      "answer": "Replacement planning names stand-ins for emergencies; succession planning develops a pool over the long term.",
+      "section_key": "succession"
+    },
+    {
+      "key": "methods",
+      "prompt": "Name two methods of assessing potential.",
+      "answer": "Assessment centres, psychometric tests, 360-degree feedback, supervisor ratings on potential dimensions.",
+      "section_key": "potential"
+    }
+  ],
+  "sections": [
+    {
+      "key": "potential",
+      "title": "Potential appraisal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Potential** is the capacity a person has but may not yet be using. **Potential appraisal** assesses an employee's **capability to perform higher-level roles** in future. Good performance in the present job does not guarantee success in the next: the best analyst may be a poor manager."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Performance appraisal",
+            "Potential appraisal"
+          ],
+          "rows": [
+            [
+              "Looks at",
+              "Past: results in the present job",
+              "Future: capacity for a higher job"
+            ],
+            [
+              "Purpose",
+              "Feedback, rewards, training needs",
+              "Promotion, career and succession planning"
+            ],
+            [
+              "Criteria",
+              "Targets and job standards",
+              "Qualities needed at the next level"
+            ],
+            [
+              "Method",
+              "Rating against goals",
+              "Assessment centres, tests, simulations, ratings on potential dimensions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Philips (Netherlands) model",
+            "Quality assessed"
+          ],
+          "rows": [
+            [
+              "Conceptual effectiveness",
+              "Vision, business orientation, entrepreneurial sense of reality"
+            ],
+            [
+              "Operational effectiveness",
+              "Result orientation, individual effectiveness, risk-taking, control"
+            ],
+            [
+              "Interpersonal effectiveness",
+              "Network direction, negotiating power, personal influence, verbal behaviour"
+            ],
+            [
+              "Achievement motivation",
+              "Drive, professional ambition, innovativeness, stability"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Philips rated each on a five-point scale and used a **high-low matrix** of performance and potential (the **Philips Hi-Lo matrix**): low potential–low performance ('question marks'), low potential–high performance ('solid citizens'), high potential–low performance ('problem children') and high potential–high performance ('stars'). **Shell** used four qualities: **helicopter quality**, power of analysis, imagination and sense of reality."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Steps",
+              "text": "Define role requirements at the higher level; choose dimensions; choose methods; assess; give feedback; link to career plans."
+            },
+            {
+              "label": "Methods",
+              "text": "**Assessment centre** (in-basket, leaderless group discussion, role play, business games), psychometric tests, 360-degree feedback, performance in acting assignments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "succession",
+      "title": "Succession planning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Succession planning** is the **systematic identification, assessment and development** of people to ensure **leadership continuity** in key positions. It asks: if this post falls vacant tomorrow, in two years or in five, **who is ready**?"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Identify critical positions"
+            ],
+            [
+              "2",
+              "Define the competencies each position needs"
+            ],
+            [
+              "3",
+              "Identify possible successors, using performance and potential data"
+            ],
+            [
+              "4",
+              "Assess readiness: ready now, ready in 1–2 years, ready in 3–5 years"
+            ],
+            [
+              "5",
+              "Prepare development plans: job rotation, stretch assignments, mentoring, education"
+            ],
+            [
+              "6",
+              "Review the plan regularly; track moves"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Nine-box grid",
+            "Low potential",
+            "Medium potential",
+            "High potential"
+          ],
+          "rows": [
+            [
+              "High performance",
+              "Solid professional: retain in role",
+              "High performer: develop",
+              "Star: accelerate; succession candidate"
+            ],
+            [
+              "Medium performance",
+              "Effective: coach",
+              "Core player: develop",
+              "High potential: stretch"
+            ],
+            [
+              "Low performance",
+              "Under-performer: act",
+              "Inconsistent: coach",
+              "Enigma: find the right role"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Four of a bank's eight regional heads retire within three years. The HR head has performance ratings for 40 deputy general managers but nothing else. What should be done?",
+          "steps": [
+            "Ratings show performance in the present role only: add potential appraisal, for example an assessment centre built on the regional head's competencies.",
+            "Plot the 40 on a nine-box grid; pick about 12 high-potential, high-performing candidates.",
+            "Classify readiness: say 3 ready now, 5 in one to two years, 4 in three years.",
+            "Development: rotation through credit, operations and a rural region; acting charge; mentoring by current heads.",
+            "Review every six months; keep a pool, not one named heir per post."
+          ],
+          "answer": "Potential appraisal feeds the succession plan; development closes readiness gaps before the vacancies arise."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Related distinctions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Replacement planning",
+            "Succession planning"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Cover sudden vacancies",
+              "Ensure long-term leadership continuity"
+            ],
+            [
+              "Time",
+              "Short-term",
+              "Long-term"
+            ],
+            [
+              "Method",
+              "Name one or two back-ups per post",
+              "Build a pool and develop it"
+            ],
+            [
+              "Development",
+              "Little",
+              "Central"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Succession planning",
+            "definition": "The organisation's plan for filling its key positions."
+          },
+          "b": {
+            "term": "Career planning",
+            "definition": "The individual's plan for his own progression."
+          },
+          "difference": "Organisation's view versus individual's view.",
+          "test": "They meet where a person's aspirations match a vacancy.",
+          "common_error": "Treating the two as the same exercise."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Performance",
+            "definition": "What a person has delivered."
+          },
+          "b": {
+            "term": "Potential",
+            "definition": "What a person could deliver at a higher level."
+          },
+          "difference": "Evidence of the past versus prediction of the future.",
+          "test": "Promotion on performance alone leads to the Peter principle: people rise to their level of incompetence.",
+          "common_error": "Using last year's rating as a measure of potential."
+        }
+      ]
+    },
+    {
+      "key": "benefits",
+      "title": "Benefits and cautions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Continuity; shorter vacancies; lower recruitment cost; retention of talent through visible career paths; development focused on real needs."
+            },
+            {
+              "label": "Regulatory interest",
+              "text": "Boards and nomination committees of listed companies and banks are expected to oversee succession for directors and senior management."
+            },
+            {
+              "label": "Cautions",
+              "text": "Bias and favouritism in judging potential; 'crown prince' effects; demotivation of those left out; plans that sit in a file; secrecy versus transparency."
+            },
+            {
+              "label": "Good practice",
+              "text": "Multiple assessors, objective tools, feedback to employees, a pool approach, annual review."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should employees be told they are high-potential?",
+              "a": "Practice varies. Telling them aids retention and commitment to development but can create entitlement and demotivate others. Many organisations share the development plan without publishing the label."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Potential appraisal assesses capability for higher responsibilities."
+            },
+            {
+              "angle": "Succession planning ensures continuity in key positions."
+            },
+            {
+              "angle": "The nine-box grid plots performance against potential."
+            },
+            {
+              "angle": "Assessment centres are used for potential appraisal."
+            },
+            {
+              "angle": "Helicopter quality is part of Shell's potential appraisal model."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-organising-meaning-and-scope",
+  "title": "Organising: meaning and scope",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "46d3aced-cf67-4c05-b1c1-674912681c57",
+    "microtopic_name": "Organising — meaning and scope"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "Organising identifies and groups the work to be done, assigns duties, delegates authority and establishes reporting relationships, so that people can work together effectively towards the objectives.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define organising.",
+      "answer": "Identifying and grouping work, defining and delegating responsibility and authority, and establishing relationships to enable people to work together effectively (Louis Allen).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "steps",
+      "prompt": "State the four steps in organising.",
+      "answer": "Identification and division of work, departmentalisation, assignment of duties, establishing reporting relationships.",
+      "section_key": "steps"
+    },
+    {
+      "key": "span",
+      "prompt": "What is span of management?",
+      "answer": "The number of subordinates a superior can supervise effectively.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "delegation",
+      "prompt": "Name the three elements of delegation.",
+      "answer": "Authority, responsibility and accountability.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "functional",
+      "prompt": "What is a functional structure?",
+      "answer": "Grouping of activities by function: production, marketing, finance, personnel.",
+      "section_key": "structure"
+    },
+    {
+      "key": "divisional",
+      "prompt": "What is a divisional structure?",
+      "answer": "Grouping by product, territory or customer, each division being a largely self-contained profit centre.",
+      "section_key": "structure"
+    },
+    {
+      "key": "accountability",
+      "prompt": "Can accountability be delegated?",
+      "answer": "No. Authority can be delegated, responsibility is assumed, but accountability remains with the delegator.",
+      "section_key": "concepts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Louis Allen**: organising is 'the process of **identifying and grouping the work** to be performed, **defining and delegating responsibility and authority**, and **establishing relationships** for the purpose of enabling people to work most effectively together in accomplishing objectives'. Once plans are made, organising creates the **structure** through which they are carried out."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Organising",
+              "definition": "The process: a function of management."
+            },
+            {
+              "term": "Organisation",
+              "definition": "The result: the structure of roles and relationships; also the entity itself."
+            },
+            {
+              "term": "Organisation structure",
+              "definition": "The framework within which managerial and operating tasks are performed, shown on an organisation chart."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Steps in organising",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What is done"
+          ],
+          "rows": [
+            [
+              "1. Identification and division of work",
+              "Break the total work into manageable activities to allow specialisation and avoid duplication"
+            ],
+            [
+              "2. Departmentalisation",
+              "Group similar and related activities into departments"
+            ],
+            [
+              "3. Assignment of duties",
+              "Allocate work to positions according to skill; a manager heads each department"
+            ],
+            [
+              "4. Establishing reporting relationships",
+              "Define who reports to whom: the hierarchy and coordination between departments"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A two-person start-up selling handmade soaps grows to 40 employees. The founders are overwhelmed. Apply the steps of organising.",
+          "steps": [
+            "Divide work: sourcing, production, packing, online marketing, order fulfilment, accounts.",
+            "Departmentalise: operations (sourcing, production, packing), marketing and sales, finance and administration.",
+            "Assign duties: a head for each department; each employee given a defined job.",
+            "Reporting: staff report to department heads, heads to the founders; authority to approve spending up to a limit is delegated."
+          ],
+          "answer": "The founders move from doing everything to managing three heads: the structure now carries the workload."
+        }
+      ]
+    },
+    {
+      "key": "concepts",
+      "title": "Key concepts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Authority",
+              "The right to give orders and take decisions; flows downward"
+            ],
+            [
+              "Responsibility",
+              "The obligation to perform the assigned duty; flows upward"
+            ],
+            [
+              "Accountability",
+              "Answerability for the final outcome; cannot be delegated"
+            ],
+            [
+              "Delegation",
+              "Entrusting part of one's authority to a subordinate"
+            ],
+            [
+              "Decentralisation",
+              "Systematic dispersal of authority to the lowest levels: delegation extended throughout the organisation"
+            ],
+            [
+              "Span of management",
+              "Number of subordinates directly supervised; narrow span gives a tall structure, wide span a flat one"
+            ],
+            [
+              "Chain of command",
+              "The unbroken line of authority from top to bottom"
+            ],
+            [
+              "Line and staff",
+              "Line managers have direct authority over the main activities; staff specialists advise"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Delegation",
+            "definition": "A manager shares authority with an immediate subordinate; a routine act; accountability stays with the manager."
+          },
+          "b": {
+            "term": "Decentralisation",
+            "definition": "A policy of pushing decision-making down through all levels."
+          },
+          "difference": "Individual act versus organisation-wide policy.",
+          "test": "Delegation is compulsory for any manager; decentralisation is optional.",
+          "common_error": "Saying responsibility and accountability pass fully to the subordinate."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Scope: types of structure and departmentation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Structure",
+            "Basis",
+            "Suits",
+            "Weakness"
+          ],
+          "rows": [
+            [
+              "Functional",
+              "Functions: production, marketing, finance",
+              "Single-product or few-product firms",
+              "Departmental empires; slow coordination"
+            ],
+            [
+              "Divisional",
+              "Products, territories or customers",
+              "Large, diversified firms",
+              "Duplication of functions; costly"
+            ],
+            [
+              "Matrix",
+              "Function and project together",
+              "Project-based work",
+              "Dual command"
+            ],
+            [
+              "Network / virtual",
+              "Core firm with outsourced functions",
+              "Fast-changing industries",
+              "Dependence on partners"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis of departmentation",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Function",
+              "Finance department"
+            ],
+            [
+              "Product",
+              "Consumer loans division"
+            ],
+            [
+              "Territory",
+              "Western region"
+            ],
+            [
+              "Customer",
+              "Corporate and retail banking"
+            ],
+            [
+              "Process",
+              "Spinning, weaving, dyeing"
+            ],
+            [
+              "Time",
+              "Day and night shifts"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Importance",
+              "text": "Benefits of specialisation; clarity in working relationships; optimum use of resources; adaptation to change; effective administration; development of personnel; expansion and growth."
+            },
+            {
+              "label": "Principles",
+              "text": "Unity of objective, specialisation, span of control, scalar chain, unity of command, parity of authority and responsibility, flexibility."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is organising a one-time exercise?",
+              "a": "No. Structures are revised as strategy, size, technology and people change; reorganisation is a normal part of management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Identification and division of work is the first step in organising."
+            },
+            {
+              "angle": "Span of management: the number of subordinates under one superior."
+            },
+            {
+              "angle": "Accountability cannot be delegated."
+            },
+            {
+              "angle": "Functional structure groups activities by function."
+            },
+            {
+              "angle": "Organising follows planning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

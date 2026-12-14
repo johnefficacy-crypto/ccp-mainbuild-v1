@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-perception-and-selective-perception",
+  "title": "Perception and selective perception",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "4c7a95b5-d140-442c-81bf-f03d9a0544bf",
+    "microtopic_name": "Perception and selective perception"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Robbins and Judge, Organizational Behavior",
+    "Luthans, Organizational Behavior",
+    "Dearborn and Simon (1958), 'Selective Perception: A Note on the Departmental Identifications of Executives', Sociometry",
+    "Kelley, H.H. (1967), attribution theory"
+  ],
+  "one_line": "Perception is the process by which people organise and interpret sensory impressions to give meaning to their environment; selective perception means noticing only what fits one's interests, background and expectations.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define perception.",
+      "answer": "A process by which individuals organise and interpret their sensory impressions in order to give meaning to their environment.",
+      "section_key": "process"
+    },
+    {
+      "key": "factors",
+      "prompt": "Name the three sets of factors influencing perception.",
+      "answer": "The perceiver, the target and the situation.",
+      "section_key": "process"
+    },
+    {
+      "key": "selective",
+      "prompt": "Define selective perception.",
+      "answer": "The tendency to interpret what one sees selectively, on the basis of one's interests, background, experience and attitudes.",
+      "section_key": "selective"
+    },
+    {
+      "key": "halo",
+      "prompt": "What is the halo effect?",
+      "answer": "Drawing a general impression of a person on the basis of a single characteristic.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "attribution",
+      "prompt": "What three cues does Kelley's attribution theory use?",
+      "answer": "Distinctiveness, consensus and consistency.",
+      "section_key": "attribution"
+    },
+    {
+      "key": "fae",
+      "prompt": "What is the fundamental attribution error?",
+      "answer": "Underestimating external factors and overestimating internal factors when judging others' behaviour.",
+      "section_key": "attribution"
+    },
+    {
+      "key": "stereo",
+      "prompt": "What is stereotyping?",
+      "answer": "Judging someone on the basis of one's perception of the group to which that person belongs.",
+      "section_key": "shortcuts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "Perception",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Perception** is 'a process by which individuals **organise and interpret their sensory impressions** in order to give meaning to their environment' (Robbins). People behave according to **what they perceive reality to be**, not reality itself; so two people can see the same event differently."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Sensation / exposure",
+              "Stimuli reach the senses"
+            ],
+            [
+              "Selection (attention)",
+              "Some stimuli are noticed, most are screened out"
+            ],
+            [
+              "Organisation",
+              "Selected stimuli are grouped into patterns: figure–ground, similarity, proximity, closure"
+            ],
+            [
+              "Interpretation",
+              "Meaning is assigned"
+            ],
+            [
+              "Response",
+              "Attitude, feeling or behaviour"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Factors in the perceiver",
+            "Factors in the target",
+            "Factors in the situation"
+          ],
+          "rows": [
+            [
+              "Attitudes, motives, interests",
+              "Novelty, motion, sounds",
+              "Time"
+            ],
+            [
+              "Experience, expectations",
+              "Size, background, proximity, similarity",
+              "Work setting, social setting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "selective",
+      "title": "Selective perception",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "People cannot take in everything they see; they take in **bits and pieces**, and the bits are **not chosen at random**: they are chosen according to the perceiver's **interests, background, experience and attitudes**. This **selective perception** lets us 'speed-read' others, at the risk of drawing an inaccurate picture: we **see what we want to see**."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Dearborn and Simon (1958)** asked 23 executives to read a case about a steel company and name its most important problem. **Five of six sales executives** named sales; most production executives named organisation or production. Each saw the case through the lens of his own department."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "After a quarter of weak results, a bank's management committee meets. The head of credit says the cause is poor borrower selection; the head of operations blames slow processing; the head of HR says branch staff are under-trained; the marketing head points to weak branding. Explain, and say how the chief executive should proceed.",
+          "steps": [
+            "Each head has attended to the part of the data that concerns his own function: selective perception shaped by departmental identification.",
+            "None is necessarily wrong, but none has the full picture.",
+            "The chief executive should gather objective data across functions, ask each head to argue from another's viewpoint, and use a cross-functional team to rank causes."
+          ],
+          "answer": "Functional background filters perception. Structured data and deliberate exchange of perspectives counter it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In communication",
+              "text": "Receivers hear selectively: it is a psychological barrier."
+            },
+            {
+              "label": "In appraisal and selection",
+              "text": "Assessors notice evidence that confirms their first impression."
+            },
+            {
+              "label": "Perceptual defence",
+              "text": "People screen out stimuli that are threatening or uncomfortable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shortcuts",
+      "title": "Other shortcuts in judging others",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Halo effect",
+              "A general impression from a single trait",
+              "A fluent speaker is assumed to be competent in everything; the reverse is the 'horn effect'"
+            ],
+            [
+              "Contrast effect",
+              "Evaluation affected by comparison with others recently met",
+              "An average candidate looks strong after two weak ones"
+            ],
+            [
+              "Stereotyping",
+              "Judging by the group a person belongs to",
+              "'Older employees cannot learn new technology'"
+            ],
+            [
+              "Projection",
+              "Attributing one's own characteristics to others",
+              "An ambitious manager assumes everyone wants promotion"
+            ],
+            [
+              "Primacy and recency effects",
+              "Over-weighting first or latest information",
+              "First impressions in interviews; last month's work in appraisal"
+            ],
+            [
+              "Self-fulfilling prophecy (Pygmalion effect)",
+              "Expectations shape the other person's behaviour",
+              "Trainees labelled 'high potential' perform better"
+            ],
+            [
+              "Similar-to-me effect",
+              "Favouring people like oneself",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attribution",
+      "title": "Attribution theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Attribution theory** (Heider; **Harold Kelley**) explains how we judge whether someone's behaviour is **internally** caused (under the person's control) or **externally** caused (by the situation)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cue",
+            "Question",
+            "High suggests",
+            "Low suggests"
+          ],
+          "rows": [
+            [
+              "Distinctiveness",
+              "Does the person behave differently in other situations?",
+              "External",
+              "Internal"
+            ],
+            [
+              "Consensus",
+              "Do others behave the same way in this situation?",
+              "External",
+              "Internal"
+            ],
+            [
+              "Consistency",
+              "Does the person behave this way over time?",
+              "Internal",
+              "External"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Error or bias",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Fundamental attribution error",
+              "In judging **others**, we underestimate external factors and overestimate internal ones"
+            ],
+            [
+              "Self-serving bias",
+              "We attribute **our own** successes to internal factors and failures to external ones"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An officer arrives late today. He is rarely late in any setting (low consistency over time: this is unusual), several colleagues on the same route are also late today (high consensus), and he is punctual for all other engagements (high distinctiveness). What attribution should the manager make?",
+          "steps": [
+            "High consensus: others are late too.",
+            "High distinctiveness: he is not habitually late elsewhere.",
+            "Low consistency: this is not his pattern."
+          ],
+          "answer": "External cause, such as a traffic disruption. Blaming his attitude would be the fundamental attribution error."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Selective perception",
+            "definition": "Taking in only part of what is there, guided by one's interests."
+          },
+          "b": {
+            "term": "Halo effect",
+            "definition": "Letting one trait colour the judgement of all others."
+          },
+          "difference": "Filtering of information versus generalising from one piece.",
+          "test": "Noticing only sales data is selective perception; rating a punctual employee high on everything is halo.",
+          "common_error": "Using the two terms as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can perceptual errors be removed?",
+              "a": "Not entirely, since shortcuts are how the mind copes with too much information. They can be reduced by awareness, structured interviews and rating scales, multiple raters, seeking disconfirming evidence and delaying judgement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Perception is the process of organising and interpreting sensory impressions."
+            },
+            {
+              "angle": "Seeing only what fits one's interests and background: selective perception."
+            },
+            {
+              "angle": "General impression based on a single characteristic: halo effect."
+            },
+            {
+              "angle": "Judging a person by the group he belongs to: stereotyping."
+            },
+            {
+              "angle": "Attribution theory uses distinctiveness, consensus and consistency."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

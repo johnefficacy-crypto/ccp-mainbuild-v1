@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-morale-concept-of-morale",
+  "title": "Concept of morale",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Morale",
+    "topic_id": "fc9fceda-690d-439a-899a-76eaf582163b",
+    "microtopic_id": "ba588c32-a329-4290-9eed-4ac3978f8209",
+    "microtopic_name": "Concept of morale"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Flippo, E.B., Personnel Management",
+    "Davis, K., Human Behavior at Work",
+    "Yoder, D., Personnel Management and Industrial Relations",
+    "L.M. Prasad, Organisational Behaviour"
+  ],
+  "one_line": "Morale is the collective attitude of a group towards its work and organisation: the confidence, enthusiasm and willingness to cooperate that members share. It is a group state of mind, built over time.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define morale (Flippo).",
+      "answer": "A mental condition or attitude of individuals and groups which determines their willingness to cooperate.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "group",
+      "prompt": "Is morale an individual or a group concept?",
+      "answer": "Primarily a group concept: the sum of the attitudes of group members.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "origin",
+      "prompt": "From which field does the term come?",
+      "answer": "The military: the spirit of troops.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "signs",
+      "prompt": "Name three indicators of low morale.",
+      "answer": "High absenteeism and turnover, more grievances and disputes, low output, poor discipline.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "measure",
+      "prompt": "Name three methods of measuring morale.",
+      "answer": "Attitude (morale) surveys, interviews, observation, records of absenteeism and turnover, suggestion boxes.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "prod",
+      "prompt": "Does high morale always mean high productivity?",
+      "answer": "No. Usually they go together, but all four combinations are possible.",
+      "section_key": "productivity"
+    },
+    {
+      "key": "factors",
+      "prompt": "Name four factors affecting morale.",
+      "answer": "Nature of work, supervision, pay and working conditions, opportunities for advancement, group cohesion, the organisation's image.",
+      "section_key": "factors"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The word comes from the **military**, where it meant the fighting spirit of troops. In organisations, **morale** is the **attitude of employees, as a group, towards their work, their supervisors and the organisation**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Writer",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "Edwin Flippo",
+              "'A mental condition or attitude of individuals and groups which determines their willingness to cooperate'"
+            ],
+            [
+              "Dale Yoder",
+              "'A feeling, somewhat related to esprit de corps, enthusiasm or zeal'"
+            ],
+            [
+              "Keith Davis",
+              "'The attitudes of individuals and groups towards their work environment and towards voluntary cooperation to the full extent of their ability'"
+            ],
+            [
+              "Alexander Leighton",
+              "'The capacity of a group of people to pull together persistently and consistently in pursuit of a common purpose'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Psychological",
+              "text": "A state of mind and feeling; intangible."
+            },
+            {
+              "label": "Group phenomenon",
+              "text": "It describes the collective spirit, though individuals contribute to it."
+            },
+            {
+              "label": "Relative",
+              "text": "High or low; it varies with time and conditions."
+            },
+            {
+              "label": "Multi-dimensional",
+              "text": "A composite of attitudes to pay, work, supervisors and colleagues."
+            },
+            {
+              "label": "Long-term",
+              "text": "Built slowly; raising it is harder than lowering it."
+            },
+            {
+              "label": "Contagious",
+              "text": "Spreads from person to person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "factors",
+      "title": "Factors affecting morale",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "The organisation and its goals",
+              "Pride in a respected organisation with worthwhile goals raises morale"
+            ],
+            [
+              "Nature of the work",
+              "Meaningful, varied work raises it; monotony lowers it"
+            ],
+            [
+              "Supervision and leadership",
+              "Fair, supportive, competent supervisors are the strongest single influence"
+            ],
+            [
+              "Pay and rewards",
+              "Seen as fair relative to effort and to others"
+            ],
+            [
+              "Working conditions",
+              "Safety, comfort, reasonable hours"
+            ],
+            [
+              "Opportunities for growth",
+              "Training, promotion, recognition"
+            ],
+            [
+              "Co-workers and group cohesion",
+              "Friendly, cooperative colleagues"
+            ],
+            [
+              "Communication and participation",
+              "Being informed and heard"
+            ],
+            [
+              "Job security",
+              "Fear of loss lowers morale sharply"
+            ],
+            [
+              "Personal factors",
+              "Age, health, education, life outside work"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicators",
+      "title": "Indicators and measurement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "High morale",
+            "Low morale"
+          ],
+          "rows": [
+            [
+              "Enthusiasm, team spirit, pride",
+              "Apathy, quarrels, cynicism"
+            ],
+            [
+              "Willing cooperation and discipline",
+              "Indiscipline, resistance to orders"
+            ],
+            [
+              "Low absenteeism and turnover",
+              "High absenteeism, lateness and turnover"
+            ],
+            [
+              "Few grievances",
+              "Many grievances, disputes, strikes"
+            ],
+            [
+              "Good output and quality; initiative",
+              "Low output, wastage, accidents"
+            ],
+            [
+              "Loyalty to the organisation",
+              "Rumours and complaints"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method of measurement",
+            "How"
+          ],
+          "rows": [
+            [
+              "Observation",
+              "Managers watch behaviour and listen"
+            ],
+            [
+              "Attitude or morale surveys",
+              "Questionnaires giving an index by department"
+            ],
+            [
+              "Interviews, including exit interviews",
+              "Direct discussion of feelings and reasons for leaving"
+            ],
+            [
+              "Company records",
+              "Trends in absenteeism, turnover, grievances, accidents, output"
+            ],
+            [
+              "Suggestion boxes and open-door meetings",
+              "Volume and tone of suggestions and complaints"
+            ],
+            [
+              "Sociometry",
+              "Mapping of likes and dislikes within a group"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In one department over six months, absenteeism rises from 3% to 8%, grievances from 2 to 11 a month, and three experienced staff resign; output per person is unchanged. What do the indicators suggest, and what should the manager do first?",
+          "steps": [
+            "Three classic indicators of low morale have worsened together.",
+            "Unchanged output does not disprove it: fear or tight supervision can hold output for a while.",
+            "First step: find the cause, by an attitude survey, skip-level talks and exit interviews, before acting.",
+            "Then address the specific causes: often supervision, workload or perceived unfairness."
+          ],
+          "answer": "Morale is falling; diagnose before prescribing. Left alone, output and quality will follow the other indicators down."
+        }
+      ]
+    },
+    {
+      "key": "productivity",
+      "title": "Morale and productivity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Combination",
+            "When it occurs"
+          ],
+          "rows": [
+            [
+              "High morale, high productivity",
+              "Good leadership, fair rewards, goals accepted: the ideal"
+            ],
+            [
+              "High morale, low productivity",
+              "A happy group that directs its energy to its own satisfaction, or lacks skills, tools or direction"
+            ],
+            [
+              "Low morale, high productivity",
+              "Close supervision, fear, machine pacing; unlikely to last"
+            ],
+            [
+              "Low morale, low productivity",
+              "The usual result of prolonged dissatisfaction"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Michigan studies and later research show a **positive but not perfect** correlation. Morale is one determinant of productivity; technology, ability, methods and management also count."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Building morale",
+              "text": "Fair pay and incentives; sound supervision; job enrichment; two-way communication; participation; quick grievance redressal; welfare; recognition; job security; career planning."
+            },
+            {
+              "label": "Measure regularly",
+              "text": "A falling index is an early warning."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Morale",
+            "definition": "A group's overall attitude and spirit."
+          },
+          "b": {
+            "term": "Job satisfaction",
+            "definition": "An individual's feeling about his or her job."
+          },
+          "difference": "Group versus individual.",
+          "test": "Satisfied individuals contribute to high morale, but the two are measured differently.",
+          "common_error": "Using the terms as identical."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can morale be 'given' by management?",
+              "a": "No. Management can create the conditions for it: fair treatment, good supervision, meaningful work. Morale itself is the group's response to those conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Morale is basically a group phenomenon."
+            },
+            {
+              "angle": "Morale is a mental attitude that determines willingness to cooperate (Flippo)."
+            },
+            {
+              "angle": "High absenteeism and labour turnover indicate low morale."
+            },
+            {
+              "angle": "High morale does not always lead to high productivity."
+            },
+            {
+              "angle": "Attitude surveys are used to measure morale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

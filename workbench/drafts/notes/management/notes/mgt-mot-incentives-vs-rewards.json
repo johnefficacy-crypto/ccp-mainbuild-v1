@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-incentives-vs-rewards",
+  "title": "Incentives vs rewards",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "ebcf318b-3512-45ee-8449-68ac08265b0e",
+    "microtopic_name": "Incentives vs rewards"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Business Studies, Class XII",
+    "Armstrong, M., Armstrong's Handbook of Reward Management Practice",
+    "Dessler, G., Human Resource Management",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "An incentive is offered in advance to stimulate future performance; a reward is given afterwards in recognition of performance achieved. Both may be financial or non-financial, intrinsic or extrinsic.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "incentive",
+      "prompt": "Define an incentive.",
+      "answer": "A measure, monetary or non-monetary, offered to stimulate people to perform better: forward-looking.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "reward",
+      "prompt": "Define a reward.",
+      "answer": "Something given in return for work done or results achieved: backward-looking recognition.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "timing",
+      "prompt": "What is the key difference in timing?",
+      "answer": "An incentive is announced before performance; a reward follows performance.",
+      "section_key": "compare"
+    },
+    {
+      "key": "fin",
+      "prompt": "Name four financial incentives.",
+      "answer": "Pay and allowances, productivity-linked wage incentives, bonus, profit-sharing, co-partnership or stock options, retirement benefits, perquisites.",
+      "section_key": "types"
+    },
+    {
+      "key": "nonfin",
+      "prompt": "Name four non-financial incentives.",
+      "answer": "Status, organisational climate, career advancement, job enrichment, recognition, job security, participation, empowerment.",
+      "section_key": "types"
+    },
+    {
+      "key": "intrinsic",
+      "prompt": "Distinguish intrinsic and extrinsic rewards.",
+      "answer": "Intrinsic rewards come from the work itself; extrinsic rewards are given by others.",
+      "section_key": "types"
+    },
+    {
+      "key": "total",
+      "prompt": "What is total reward?",
+      "answer": "All financial and non-financial returns to employees: pay, benefits, learning, recognition and work environment.",
+      "section_key": "design"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Incentive",
+              "definition": "Anything that **induces** a person to act in a desired way. It is offered **before** the act, on the condition that a stated performance is achieved: 'reach 110% of target and earn 10% extra'."
+            },
+            {
+              "term": "Reward",
+              "definition": "What an employee **receives** for his contribution: pay, benefits, recognition, growth. In its narrower sense, something given **after** the act in appreciation of it."
+            },
+            {
+              "term": "Compensation",
+              "definition": "The financial part of rewards: wages, salaries, incentives and benefits."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every incentive, once earned, becomes a reward; but not every reward was announced as an incentive. A surprise award for an idea is a reward without a prior incentive. The term 'reward' is also used broadly for the **whole reward system** of an organisation."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Incentive",
+            "Reward"
+          ],
+          "rows": [
+            [
+              "Timing",
+              "Declared **before** performance",
+              "Given **after** performance"
+            ],
+            [
+              "Purpose",
+              "To **stimulate** future effort",
+              "To **recognise** and reinforce past effort"
+            ],
+            [
+              "Orientation",
+              "Forward-looking",
+              "Backward-looking"
+            ],
+            [
+              "Condition",
+              "Tied to a specified target or behaviour",
+              "May or may not be tied to a pre-set target"
+            ],
+            [
+              "Certainty for the employee",
+              "Known in advance: 'if X, then Y'",
+              "May be unexpected"
+            ],
+            [
+              "Usual form",
+              "Variable pay: piece rate, commission, bonus",
+              "Fixed pay, benefits, awards, promotion, praise"
+            ],
+            [
+              "Theory",
+              "Expectancy theory: effort follows expected reward",
+              "Reinforcement theory: rewarded behaviour is repeated"
+            ],
+            [
+              "Risk",
+              "May distort behaviour towards what is measured",
+              "If unrelated to performance, does not motivate"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Incentive",
+            "definition": "A promise: 'do this and you will get that'."
+          },
+          "b": {
+            "term": "Reward",
+            "definition": "A return: 'you did this, so here is that'."
+          },
+          "difference": "Before versus after performance.",
+          "test": "A sales commission plan is an incentive; the 'employee of the year' award is a reward.",
+          "common_error": "Treating fixed salary as an incentive."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Financial incentives",
+            "Non-financial incentives"
+          ],
+          "rows": [
+            [
+              "Pay and allowances",
+              "Status"
+            ],
+            [
+              "Productivity-linked wage incentives",
+              "Organisational climate"
+            ],
+            [
+              "Bonus",
+              "Career advancement opportunity"
+            ],
+            [
+              "Profit-sharing",
+              "Job enrichment"
+            ],
+            [
+              "Co-partnership / stock option",
+              "Employee recognition programmes"
+            ],
+            [
+              "Retirement benefits",
+              "Job security"
+            ],
+            [
+              "Perquisites",
+              "Employee participation; employee empowerment"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Classification",
+            "Types",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "By source",
+              "Intrinsic",
+              "Sense of achievement, autonomy, interesting work"
+            ],
+            [
+              "By source",
+              "Extrinsic",
+              "Pay, bonus, promotion, praise"
+            ],
+            [
+              "By recipient",
+              "Individual",
+              "Piece rate, commission, merit pay"
+            ],
+            [
+              "By recipient",
+              "Group or team",
+              "Gainsharing, team bonus"
+            ],
+            [
+              "By recipient",
+              "Organisation-wide",
+              "Profit-sharing, ESOPs"
+            ],
+            [
+              "By direction",
+              "Positive",
+              "Bonus, recognition"
+            ],
+            [
+              "By direction",
+              "Negative",
+              "Fines, demotion, withholding increment"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) 2% commission on sales above ₹10 lakh a month, announced in April; (b) a letter of appreciation from the chairman after an officer detects a fraud; (c) an annual increment given to all staff; (d) stock options vesting over four years; (e) a team dinner promised if the project goes live on time.",
+          "steps": [
+            "(a) Financial incentive: individual, announced in advance.",
+            "(b) Non-financial reward: not promised beforehand.",
+            "(c) A reward for membership and service; not an incentive, since it is not contingent on performance.",
+            "(d) Financial incentive: long-term, organisation-linked; also a retention tool.",
+            "(e) Non-financial group incentive."
+          ],
+          "answer": "(a), (d) and (e) are incentives; (b) and (c) are rewards."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Designing incentives and rewards",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Link to performance",
+              "text": "The link must be clear, measurable and trusted (instrumentality)."
+            },
+            {
+              "label": "Valued by employees",
+              "text": "Rewards must suit the needs of the people concerned (valence)."
+            },
+            {
+              "label": "Attainable",
+              "text": "Targets must be seen as achievable (expectancy)."
+            },
+            {
+              "label": "Equitable",
+              "text": "Fair in comparison with others, inside and outside (Adams's equity theory)."
+            },
+            {
+              "label": "Timely",
+              "text": "The closer the reward to the performance, the stronger the reinforcement."
+            },
+            {
+              "label": "Balanced",
+              "text": "Mix fixed and variable, individual and team, short and long term."
+            },
+            {
+              "label": "Watch side effects",
+              "text": "Incentives on quantity may harm quality, safety, cooperation or ethics; extrinsic rewards can crowd out intrinsic motivation."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Incentive plan",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Piece rate (Taylor, Merrick)",
+              "Units produced"
+            ],
+            [
+              "Time-saving bonus (Halsey, Rowan)",
+              "Time saved against standard"
+            ],
+            [
+              "Gainsharing (Scanlon plan)",
+              "Savings in labour cost shared with the group"
+            ],
+            [
+              "Profit-sharing",
+              "Share of company profit"
+            ],
+            [
+              "ESOP",
+              "Shares or options: ownership"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Total reward** combines pay and benefits with learning and development, recognition and the work environment."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do financial incentives always work?",
+              "a": "They work best for simple, measurable tasks and for people whose lower-order needs are pressing. For complex or creative work, and once pay is seen as fair, non-financial factors such as recognition, autonomy and growth matter more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Incentives are offered before performance; rewards follow it."
+            },
+            {
+              "angle": "Profit-sharing and bonus are financial incentives."
+            },
+            {
+              "angle": "Job enrichment and recognition are non-financial incentives."
+            },
+            {
+              "angle": "Intrinsic rewards arise from the job itself."
+            },
+            {
+              "angle": "Stock options are a financial incentive."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

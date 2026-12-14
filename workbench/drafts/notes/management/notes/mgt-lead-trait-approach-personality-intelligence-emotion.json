@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-trait-approach-personality-intelligence-emotion",
+  "title": "Trait approach: personality, intelligence, emotion",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "afd4a13d-c570-493d-8b6a-3923c701219f",
+    "microtopic_name": "Trait approach — personality, intelligence, emotion"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Stogdill, R.M. (1948), 'Personal Factors Associated with Leadership', Journal of Psychology",
+    "Judge, Bono, Ilies and Gerhardt (2002), 'Personality and Leadership', Journal of Applied Psychology",
+    "Goleman, D. (1998), 'What Makes a Leader?', Harvard Business Review",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "The trait approach holds that leaders differ from non-leaders in personal characteristics such as personality, intelligence and emotional competence; research finds real but modest links, strongest for extraversion.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "idea",
+      "prompt": "State the core idea of the trait approach.",
+      "answer": "Leaders possess certain inherent traits that distinguish them from non-leaders.",
+      "section_key": "idea"
+    },
+    {
+      "key": "greatman",
+      "prompt": "What is the Great Man theory?",
+      "answer": "The belief that leaders are born, not made; associated with Thomas Carlyle.",
+      "section_key": "idea"
+    },
+    {
+      "key": "stogdill",
+      "prompt": "What did Stogdill conclude in 1948?",
+      "answer": "No consistent set of traits differentiates leaders from non-leaders across situations.",
+      "section_key": "idea"
+    },
+    {
+      "key": "big5",
+      "prompt": "Which Big Five trait best predicts leadership?",
+      "answer": "Extraversion; conscientiousness and openness to experience also relate positively.",
+      "section_key": "personality"
+    },
+    {
+      "key": "iq",
+      "prompt": "How does intelligence relate to leadership?",
+      "answer": "Positively but modestly; a leader far more intelligent than the group may be less effective.",
+      "section_key": "intelligence"
+    },
+    {
+      "key": "ei",
+      "prompt": "Name Goleman's five components of emotional intelligence.",
+      "answer": "Self-awareness, self-regulation, motivation, empathy and social skill.",
+      "section_key": "emotion"
+    },
+    {
+      "key": "limit",
+      "prompt": "State the main limitation of the trait approach.",
+      "answer": "It ignores the situation and the followers.",
+      "section_key": "assessment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea and its history",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **trait approach** is the oldest theory of leadership. It grew out of the **Great Man theory**, linked with **Thomas Carlyle** (1840s): history is made by great men, and **leaders are born, not made**. Early 20th-century researchers tried to identify the traits of such people: physical (height, energy), intellectual, personality and social."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "Before 1948",
+              "Long, inconsistent lists of traits"
+            ],
+            [
+              "Stogdill's review (1948)",
+              "A person does not become a leader by possessing some combination of traits; the pattern must fit the situation and the followers"
+            ],
+            [
+              "1950s–1970s",
+              "Interest shifts to behaviour and situations"
+            ],
+            [
+              "1990s onward",
+              "Revival with the Big Five model and emotional intelligence: traits matter, but modestly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "personality",
+      "title": "Personality",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Big Five trait",
+            "Meaning",
+            "Link to leadership"
+          ],
+          "rows": [
+            [
+              "Extraversion",
+              "Sociable, assertive, energetic",
+              "**Strongest** predictor, especially of who emerges as leader"
+            ],
+            [
+              "Conscientiousness",
+              "Disciplined, dependable, achievement-oriented",
+              "Positive"
+            ],
+            [
+              "Openness to experience",
+              "Curious, creative, flexible",
+              "Positive"
+            ],
+            [
+              "Agreeableness",
+              "Cooperative, warm",
+              "Weak link"
+            ],
+            [
+              "Emotional stability (low neuroticism)",
+              "Calm, secure",
+              "Positive; neurotic leaders are less effective"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other traits found repeatedly",
+              "text": "Self-confidence, drive and ambition, integrity, the desire to lead, dominance."
+            },
+            {
+              "label": "Dark side",
+              "text": "Narcissism, Machiavellianism and excessive assertiveness can win leadership positions and then damage the group."
+            },
+            {
+              "label": "Charisma",
+              "text": "Vision, willingness to take risk, sensitivity to followers' needs, unconventional behaviour (Conger and Kanungo)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "intelligence",
+      "title": "Intelligence",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "General mental ability",
+              "text": "Leaders tend to be somewhat more intelligent than their followers; the relationship is **positive but modest**."
+            },
+            {
+              "label": "Not too far ahead",
+              "text": "A leader much more intelligent than the group may fail to communicate with it or be seen as remote."
+            },
+            {
+              "label": "Kinds of intelligence",
+              "text": "Verbal ability, reasoning, judgement and job-relevant knowledge matter more than abstract brilliance."
+            },
+            {
+              "label": "Under stress",
+              "text": "Fiedler's cognitive resource theory: under high stress, experience contributes more than intelligence; under low stress, intelligence contributes more."
+            },
+            {
+              "label": "Practical and social intelligence",
+              "text": "The ability to read situations and people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "emotion",
+      "title": "Emotion: emotional intelligence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Emotional intelligence (EI)** is the ability to perceive, understand and manage one's own emotions and those of others. **Daniel Goleman** (1995, 1998) argued that for leadership roles EI is the 'sine qua non': IQ and technical skill are entry requirements, EI sets leaders apart."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Meaning",
+            "Hallmark"
+          ],
+          "rows": [
+            [
+              "Self-awareness",
+              "Knowing one's moods, drives and their effect on others",
+              "Realistic self-assessment"
+            ],
+            [
+              "Self-regulation",
+              "Controlling disruptive impulses; thinking before acting",
+              "Trustworthiness, comfort with ambiguity"
+            ],
+            [
+              "Motivation",
+              "A passion for work beyond money or status",
+              "Optimism in the face of failure"
+            ],
+            [
+              "Empathy",
+              "Understanding others' emotional make-up",
+              "Skill in developing and retaining talent"
+            ],
+            [
+              "Social skill",
+              "Managing relationships and building networks",
+              "Persuasiveness, team leadership"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Two equally intelligent, extraverted project heads face the cancellation of a major project. X snaps at the team and blames the client. Y acknowledges the disappointment, asks what was learned and redeploys people with care. A year later Y's team has lower attrition and Y is given a larger project. Explain in trait terms.",
+          "steps": [
+            "Intelligence and extraversion are the same, so they do not explain the difference.",
+            "Y shows self-regulation (no outburst), empathy (acknowledging feelings) and social skill (redeployment).",
+            "These are components of emotional intelligence."
+          ],
+          "answer": "Emotional competence, not IQ or personality, separated the effective leader from the ineffective one."
+        },
+        {
+          "type": "paragraph",
+          "text": "Critics note that EI is hard to measure and overlaps with personality traits; evidence for its unique effect is mixed."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Intuitively appealing; long research base",
+              "No universal list of traits"
+            ],
+            [
+              "Gives benchmarks for selection",
+              "Ignores the situation: a trait useful in one setting fails in another"
+            ],
+            [
+              "Big Five gives a consistent framework",
+              "Ignores followers and their needs"
+            ],
+            [
+              "Explains leader emergence well",
+              "Predicts effectiveness poorly"
+            ],
+            [
+              "—",
+              "Unclear cause and effect; does not say how much of a trait is needed"
+            ],
+            [
+              "—",
+              "Implies leaders cannot be trained"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trait theory",
+            "definition": "What a leader is: personal characteristics."
+          },
+          "b": {
+            "term": "Behavioural theory",
+            "definition": "What a leader does: styles such as task and people orientation."
+          },
+          "difference": "Being versus doing.",
+          "test": "Behaviour can be taught; traits largely cannot.",
+          "common_error": "Classifying Lewin's styles under the trait approach."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trait theory",
+            "definition": "Looks only at the leader."
+          },
+          "b": {
+            "term": "Contingency theory",
+            "definition": "Looks at the fit between leader, followers and situation."
+          },
+          "difference": "One factor versus the match of several.",
+          "test": "Fiedler and Hersey–Blanchard are contingency theories.",
+          "common_error": "Expecting one set of traits to succeed everywhere."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Has the trait approach been discarded?",
+              "a": "No. It was set aside for some decades and has returned in a moderated form: traits such as extraversion, conscientiousness and emotional intelligence make leadership more likely, but the situation decides whether they translate into effectiveness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The trait theory assumes leaders are born, not made."
+            },
+            {
+              "angle": "The Great Man theory is associated with Thomas Carlyle."
+            },
+            {
+              "angle": "Extraversion is the Big Five trait most strongly related to leadership."
+            },
+            {
+              "angle": "Goleman's emotional intelligence has five components."
+            },
+            {
+              "angle": "The trait approach ignores situational factors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-koontz-odonnell-managers-function",
+  "title": "Koontz and O'Donnell on the manager's function",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "63d77db8-f362-4083-86f3-74293a2f5b78",
+    "microtopic_name": "Koontz and O'Donnell on the manager's function"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and O'Donnell (1955), Principles of Management: An Analysis of Managerial Functions",
+    "Koontz and Weihrich, Essentials of Management",
+    "Koontz, H. (1961), 'The Management Theory Jungle'"
+  ],
+  "one_line": "Koontz and O'Donnell defined management as getting things done through and with people in formally organised groups, by planning, organising, staffing, directing and controlling.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Give Koontz and O'Donnell's definition of management.",
+      "answer": "The art of getting things done through and with people in formally organised groups.",
+      "section_key": "definition"
+    },
+    {
+      "key": "task",
+      "prompt": "What is the manager's basic task in their view?",
+      "answer": "To design and maintain an environment in which individuals, working together in groups, efficiently accomplish selected aims.",
+      "section_key": "definition"
+    },
+    {
+      "key": "five",
+      "prompt": "List their five functions of management.",
+      "answer": "Planning, organising, staffing, directing (leading) and controlling.",
+      "section_key": "functions"
+    },
+    {
+      "key": "essence",
+      "prompt": "What do they call the essence of managership?",
+      "answer": "Coordination.",
+      "section_key": "coordination"
+    },
+    {
+      "key": "approach",
+      "prompt": "What is their approach to management theory called?",
+      "answer": "The management process (operational) school.",
+      "section_key": "approach"
+    },
+    {
+      "key": "universal",
+      "prompt": "What did they say about the universality of management?",
+      "answer": "Managers perform the same functions at all levels and in all kinds of enterprises.",
+      "section_key": "approach"
+    },
+    {
+      "key": "staffing",
+      "prompt": "Which function did they separate from organising?",
+      "answer": "Staffing.",
+      "section_key": "functions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Harold Koontz and Cyril O'Donnell**, in ***Principles of Management*** (**1955**), defined management as '**the art of getting things done through and with people in formally organised groups**'. In later editions, with Heinz Weihrich: 'Management is the process of **designing and maintaining an environment** in which individuals, working together in groups, **efficiently accomplish selected aims**.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "An environment for performance",
+              "text": "The manager does not do the operating work; he creates the conditions in which others can perform."
+            },
+            {
+              "label": "Through and with people",
+              "text": "People are partners in the effort, not merely instruments."
+            },
+            {
+              "label": "Formally organised groups",
+              "text": "Management applies where there is a deliberately structured group with roles."
+            },
+            {
+              "label": "Aim of all managers",
+              "text": "To create a **surplus**: to be productive, which implies effectiveness and efficiency."
+            },
+            {
+              "label": "Art",
+              "text": "They stress the practice of managing; the knowledge underlying it is the science."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "The five functions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Planning",
+              "Selecting missions and objectives and the actions to achieve them; deciding in advance; requires decision-making"
+            ],
+            [
+              "Organising",
+              "Establishing an intentional structure of roles for people to fill"
+            ],
+            [
+              "Staffing",
+              "Filling, and keeping filled, the positions in the structure: recruitment, selection, placement, appraisal, training, compensation"
+            ],
+            [
+              "Directing (leading)",
+              "Influencing people so that they contribute to group goals: motivation, leadership, communication"
+            ],
+            [
+              "Controlling",
+              "Measuring and correcting performance to ensure that events conform to plans"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "They classify managerial knowledge around these functions. **Staffing is treated as a separate function**, where earlier writers folded it into organising. **Coordination is not listed**: it is the purpose of all five."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Writer",
+            "Functions listed"
+          ],
+          "rows": [
+            [
+              "Fayol",
+              "Plan, organise, command, coordinate, control"
+            ],
+            [
+              "Gulick",
+              "POSDCORB"
+            ],
+            [
+              "Koontz and O'Donnell",
+              "Plan, organise, staff, direct, control"
+            ],
+            [
+              "George Terry",
+              "Plan, organise, actuate, control"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "coordination",
+      "title": "Coordination as the essence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'It seems more accurate to regard **coordination as the essence of managership**, for the achievement of harmony of individual efforts towards the accomplishment of group goals is the **purpose of management**. Each of the managerial functions is an exercise in coordination.' Individuals interpret goals differently and departments pull in different directions; the manager's central task is to reconcile these differences."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A hospital administrator spends the day approving a roster, settling a dispute between the laboratory and the wards over report timings, and reviewing the month's bed-occupancy report. Classify each under Koontz and O'Donnell's functions and identify the common thread.",
+          "steps": [
+            "Approving the roster: staffing (filling positions for the shifts).",
+            "Settling the dispute: directing, through communication and leadership.",
+            "Reviewing occupancy against target: controlling.",
+            "Common thread: each act aligns different people and units to the hospital's aim."
+          ],
+          "answer": "Three functions, one essence: coordination."
+        }
+      ]
+    },
+    {
+      "key": "approach",
+      "title": "The management process school",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Operational approach",
+              "text": "Management is a **process** that can be analysed by the functions managers perform; principles can be drawn from experience and taught."
+            },
+            {
+              "label": "Universality",
+              "text": "The functions are the same for a company president, a hospital administrator, a bishop or a military commander; what varies is the emphasis and the environment."
+            },
+            {
+              "label": "Eclectic",
+              "text": "The approach draws on other schools (behavioural, quantitative, systems) wherever they help a manager manage."
+            },
+            {
+              "label": "Management theory jungle",
+              "text": "In 1961 Koontz described the tangle of competing schools; in 1980 he found the jungle had grown from six to eleven approaches."
+            },
+            {
+              "label": "Managerial versus non-managerial work",
+              "text": "Managers at every level perform all the functions; time spent on planning and organising rises with level, on directing falls."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "More time on",
+            "Less time on"
+          ],
+          "rows": [
+            [
+              "Top management",
+              "Planning and organising",
+              "Directing day-to-day work"
+            ],
+            [
+              "First-line supervisors",
+              "Directing (leading)",
+              "Planning"
+            ],
+            [
+              "All levels",
+              "Controlling: broadly similar share",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Manager",
+            "definition": "Achieves results through others by performing the managerial functions."
+          },
+          "b": {
+            "term": "Operator (non-manager)",
+            "definition": "Performs the technical task directly."
+          },
+          "difference": "Working through people versus doing the work.",
+          "test": "A sales manager who only sells is acting as a salesperson.",
+          "common_error": "Counting personal technical work as management."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Administration",
+            "definition": "In older usage, the top-level setting of objectives and policy."
+          },
+          "b": {
+            "term": "Management",
+            "definition": "The execution of policy; in modern usage, the wider term covering both."
+          },
+          "difference": "Koontz and O'Donnell treat the two as the same.",
+          "test": "American writers (Oliver Sheldon, Spriegel) put administration above management; British writers (Brech) put it within management.",
+          "common_error": "Assuming there is one agreed distinction."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do Koontz and O'Donnell call management an art if they also state principles?",
+              "a": "Because managing is practice: applying knowledge to reach results in a particular situation. The organised knowledge behind that practice, the principles, is the science. In their words, the two are complementary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Management is the art of getting things done through and with people in formally organised groups': Koontz and O'Donnell."
+            },
+            {
+              "angle": "Functions per Koontz and O'Donnell: planning, organising, staffing, directing, controlling."
+            },
+            {
+              "angle": "Coordination is the essence of managership."
+            },
+            {
+              "angle": "'Management theory jungle' was coined by Koontz."
+            },
+            {
+              "angle": "Staffing is a separate function in their classification."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

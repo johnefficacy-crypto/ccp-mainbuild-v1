@@ -1,0 +1,393 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-oral-vs-written-communication",
+  "title": "Oral vs written communication",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "a9872c62-632f-4005-ab0e-439fc03d14db",
+    "microtopic_name": "Oral vs written communication"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Lesikar and Flatley, Basic Business Communication",
+    "Robbins and Judge, Organizational Behavior",
+    "NCERT, Business Studies, Class XII"
+  ],
+  "one_line": "Oral communication is spoken, fast and gives instant feedback but leaves no record; written communication is permanent, precise and verifiable but slower and less flexible. The choice depends on the message.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "oral",
+      "prompt": "Give three forms of oral communication.",
+      "answer": "Face-to-face conversation, meetings, telephone calls, presentations, video conferences.",
+      "section_key": "oral"
+    },
+    {
+      "key": "written",
+      "prompt": "Give three forms of written communication.",
+      "answer": "Letters, memos, reports, circulars, e-mails, notices, manuals.",
+      "section_key": "written"
+    },
+    {
+      "key": "oral-adv",
+      "prompt": "State the main advantage of oral communication.",
+      "answer": "Speed and immediate feedback.",
+      "section_key": "oral"
+    },
+    {
+      "key": "written-adv",
+      "prompt": "State the main advantage of written communication.",
+      "answer": "It provides a permanent, verifiable record.",
+      "section_key": "written"
+    },
+    {
+      "key": "oral-dis",
+      "prompt": "State the main disadvantage of oral communication.",
+      "answer": "No record; the message can be distorted as it passes from person to person.",
+      "section_key": "oral"
+    },
+    {
+      "key": "written-dis",
+      "prompt": "State the main disadvantage of written communication.",
+      "answer": "It is time-consuming and gives delayed or no feedback.",
+      "section_key": "written"
+    },
+    {
+      "key": "when",
+      "prompt": "When is written communication preferred?",
+      "answer": "For complex, lengthy or formal matters, and where a record or legal evidence is needed.",
+      "section_key": "choose"
+    }
+  ],
+  "sections": [
+    {
+      "key": "oral",
+      "title": "Oral communication",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Oral communication** uses **spoken words**: conversations, meetings, interviews, telephone and video calls, speeches, presentations. It is the main way people communicate at work."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "Fast: saves time",
+              "No permanent record; hard to fix responsibility"
+            ],
+            [
+              "Immediate feedback and clarification",
+              "Can be distorted when passed through several people"
+            ],
+            [
+              "Tone, facial expression and gesture add meaning",
+              "Not suitable for long or complex messages"
+            ],
+            [
+              "Flexible: can be adjusted as the listener reacts",
+              "Depends on the listener's attention and memory"
+            ],
+            [
+              "Personal touch; builds rapport",
+              "Less carefully thought out; slips cannot be withdrawn"
+            ],
+            [
+              "Economical for small groups",
+              "Little legal validity unless recorded"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "written",
+      "title": "Written communication",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Written communication** uses **written or printed words and symbols**: letters, memos, reports, notices, circulars, manuals, e-mail, text messages, minutes."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "Permanent record for reference and legal evidence",
+              "Slow to prepare and transmit; costly"
+            ],
+            [
+              "Precise and carefully considered",
+              "Feedback is delayed or absent"
+            ],
+            [
+              "Suitable for lengthy and complex messages",
+              "Rigid: cannot be adjusted to the reader's reaction"
+            ],
+            [
+              "Can reach many people at distant places in identical form",
+              "Impersonal; no tone or gesture"
+            ],
+            [
+              "Fixes responsibility",
+              "Depends on the reader's literacy and on clear writing"
+            ],
+            [
+              "Can be read and re-read at convenience",
+              "Secrecy is harder; red tape and paperwork"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Oral",
+            "Written"
+          ],
+          "rows": [
+            [
+              "Medium",
+              "Spoken words",
+              "Written words"
+            ],
+            [
+              "Speed",
+              "Fast",
+              "Slow"
+            ],
+            [
+              "Feedback",
+              "Immediate",
+              "Delayed"
+            ],
+            [
+              "Record",
+              "None, unless recorded",
+              "Permanent"
+            ],
+            [
+              "Flexibility",
+              "High",
+              "Low"
+            ],
+            [
+              "Formality",
+              "Usually informal",
+              "Usually formal"
+            ],
+            [
+              "Legal validity",
+              "Weak",
+              "Strong"
+            ],
+            [
+              "Cost",
+              "Low",
+              "Higher"
+            ],
+            [
+              "Length and complexity",
+              "Short, simple messages",
+              "Long, complex, technical messages"
+            ],
+            [
+              "Personal touch",
+              "High",
+              "Low"
+            ],
+            [
+              "Chance of distortion",
+              "High when relayed",
+              "Low"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Oral communication",
+            "definition": "Spoken; quick and interactive; leaves no trace."
+          },
+          "b": {
+            "term": "Written communication",
+            "definition": "Recorded; deliberate and durable; slow to get a response."
+          },
+          "difference": "Speed and feedback versus record and precision.",
+          "test": "Need a quick answer: speak. Need proof: write.",
+          "common_error": "Assuming e-mail has the immediacy of speech: it is written."
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "Choosing the medium",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Better medium",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Urgent instruction to a nearby team",
+              "Oral",
+              "Speed and clarification"
+            ],
+            [
+              "Counselling, reprimand, sensitive news",
+              "Oral, face-to-face",
+              "Tone and feedback matter"
+            ],
+            [
+              "Policy, contract, appointment letter",
+              "Written",
+              "Record and legal force"
+            ],
+            [
+              "Technical procedure or financial data",
+              "Written",
+              "Accuracy; reference"
+            ],
+            [
+              "Same message to many branches",
+              "Written",
+              "Uniformity"
+            ],
+            [
+              "Brainstorming or negotiation",
+              "Oral",
+              "Interaction"
+            ],
+            [
+              "Important decision taken in a meeting",
+              "Oral, then written minutes",
+              "Both understanding and record"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A manager needs to (a) tell a team that today's deadline has moved to 5 p.m.; (b) inform an employee that his promotion has been deferred; (c) introduce a new travel reimbursement policy; (d) settle the terms of a vendor contract. Choose the medium for each.",
+          "steps": [
+            "(a) Oral (or a quick message), since it is urgent and simple.",
+            "(b) Oral, face-to-face and private, followed by a written note: sensitive, needs explanation and feedback.",
+            "(c) Written circular for the record and uniformity, with a short briefing for questions.",
+            "(d) Oral negotiation, then a written contract."
+          ],
+          "answer": "Sensitive and urgent matters start orally; anything needing proof or uniformity ends in writing. Often the best answer is both."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Oral followed by written",
+              "text": "Confirm important oral instructions in writing."
+            },
+            {
+              "label": "Electronic media",
+              "text": "E-mail and messaging are written but fast; they lose tone, create overload and leave a permanent trail."
+            },
+            {
+              "label": "Non-verbal",
+              "text": "Accompanies oral communication and can reinforce or contradict the words."
+            },
+            {
+              "label": "Fayol's view",
+              "text": "He preferred oral communication for speed and harmony and warned against the abuse of written communication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skills",
+      "title": "Doing each well",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Oral",
+            "Written"
+          ],
+          "rows": [
+            [
+              "Plan what to say; speak clearly and at a moderate pace",
+              "Know the purpose and the reader"
+            ],
+            [
+              "Use simple words; avoid jargon",
+              "Be clear, concise, complete and correct"
+            ],
+            [
+              "Watch the listener; invite questions",
+              "Use short sentences and paragraphs; headings for long documents"
+            ],
+            [
+              "Listen actively",
+              "Check facts and figures; revise before sending"
+            ],
+            [
+              "Match tone and body language to the message",
+              "Use a courteous tone; state the action expected"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is written communication always more reliable than oral?",
+              "a": "It is more verifiable, not automatically better. A badly written circular misleads many people at once and cannot answer their questions. Reliability comes from clarity and feedback, whichever medium is used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Immediate feedback is an advantage of oral communication."
+            },
+            {
+              "angle": "A permanent record is an advantage of written communication."
+            },
+            {
+              "angle": "Written communication is suitable for lengthy and complex messages."
+            },
+            {
+              "angle": "Oral communication is not suitable where legal evidence is required."
+            },
+            {
+              "angle": "A memo and a circular are forms of written communication."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

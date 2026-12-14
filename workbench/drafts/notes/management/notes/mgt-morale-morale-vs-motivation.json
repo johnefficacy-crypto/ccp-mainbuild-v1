@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-morale-morale-vs-motivation",
+  "title": "Morale vs motivation",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Morale",
+    "topic_id": "fc9fceda-690d-439a-899a-76eaf582163b",
+    "microtopic_id": "a833010e-25da-4ed8-a779-984cc4920040",
+    "microtopic_name": "Morale vs motivation"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Flippo, E.B., Personnel Management",
+    "Davis, K., Human Behavior at Work",
+    "Robbins and Judge, Organizational Behavior",
+    "L.M. Prasad, Organisational Behaviour"
+  ],
+  "one_line": "Morale is a group's attitude and state of mind towards the organisation; motivation is the inner drive that moves an individual to act. One describes how people feel, the other why they work.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "morale",
+      "prompt": "Define morale.",
+      "answer": "The collective attitude of a group that determines its willingness to cooperate.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "motivation",
+      "prompt": "Define motivation.",
+      "answer": "The process of stimulating people to action to accomplish desired goals.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "level",
+      "prompt": "Which is a group concept and which an individual one?",
+      "answer": "Morale is a group concept; motivation is individual.",
+      "section_key": "compare"
+    },
+    {
+      "key": "nature",
+      "prompt": "Which is a state and which a process?",
+      "answer": "Morale is a state of mind; motivation is a process.",
+      "section_key": "compare"
+    },
+    {
+      "key": "link",
+      "prompt": "How are they related?",
+      "answer": "Motivated employees tend to raise group morale; high morale makes people easier to motivate.",
+      "section_key": "relation"
+    },
+    {
+      "key": "independent",
+      "prompt": "Can a person be highly motivated in a low-morale group?",
+      "answer": "Yes: for example, an ambitious individual working for promotion in a demoralised unit.",
+      "section_key": "relation"
+    },
+    {
+      "key": "priority",
+      "prompt": "Which does management act on directly?",
+      "answer": "Motivation, through incentives and job design; morale is an outcome to be built over time.",
+      "section_key": "relation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Definitions",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Morale",
+              "definition": "'A mental condition or attitude of individuals and groups which determines their willingness to cooperate' (Flippo). It answers: **how do people feel** about their work and organisation?"
+            },
+            {
+              "term": "Motivation",
+              "definition": "From the Latin *movere*, to move. 'The process of stimulating people to action to accomplish desired goals' (W.G. Scott). It answers: **what makes people act**, and with what energy and persistence?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Motivation starts with a **need**, which creates **tension** and a **drive**; the person searches for and performs **goal-directed behaviour**; achieving the goal **satisfies** the need and reduces tension."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Morale",
+            "Motivation"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Attitude and state of mind towards work and organisation",
+              "Inner drive that energises behaviour towards a goal"
+            ],
+            [
+              "Level",
+              "**Group** concept: team spirit",
+              "**Individual** concept"
+            ],
+            [
+              "Nature",
+              "A **state**: a composite of feelings",
+              "A **process**: need, drive, behaviour, goal"
+            ],
+            [
+              "Concerned with",
+              "Mobilising **sentiments**",
+              "Mobilising **energy**"
+            ],
+            [
+              "Source",
+              "The total work environment",
+              "Needs of the individual"
+            ],
+            [
+              "Time",
+              "Long-term; built slowly",
+              "Can change quickly with incentives"
+            ],
+            [
+              "Management's role",
+              "A by-product of good management over time",
+              "A function managers perform directly"
+            ],
+            [
+              "Effect",
+              "Willingness to cooperate",
+              "Willingness to work"
+            ],
+            [
+              "Measured by",
+              "Attitude surveys, absenteeism, turnover",
+              "Performance, effort, persistence"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Morale",
+            "definition": "How the group feels: its spirit."
+          },
+          "b": {
+            "term": "Motivation",
+            "definition": "Why the individual acts: his drive."
+          },
+          "difference": "Feeling of a group versus drive of a person.",
+          "test": "A cricket team's dressing-room mood is morale; a batsman's hunger for a century is motivation.",
+          "common_error": "Saying morale is individual and motivation is collective."
+        }
+      ]
+    },
+    {
+      "key": "relation",
+      "title": "How they relate",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The two are **different but interdependent**. Good motivation practices (fair rewards, recognition, challenging work) tend to raise morale over time; and where morale is high, people respond more readily to motivation. But they **can diverge**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Example"
+          ],
+          "rows": [
+            [
+              "High morale, high motivation",
+              "A cohesive, proud team with clear goals and fair rewards"
+            ],
+            [
+              "High morale, low motivation",
+              "A friendly, contented group with no targets or challenge: pleasant but unproductive"
+            ],
+            [
+              "Low morale, high motivation",
+              "Individuals working hard for a bonus or promotion in a unit that distrusts its management"
+            ],
+            [
+              "Low morale, low motivation",
+              "A unit facing closure, with no incentives"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A branch loses its popular manager; the replacement is curt and ignores suggestions. Head office meanwhile announces a generous incentive for cross-selling. For three months cross-selling rises, but grievances, transfer requests and quarrels also rise. Explain using the two concepts, and predict.",
+          "steps": [
+            "The incentive acts on individuals' needs: motivation for the specific task rises.",
+            "The change in supervision has damaged the group's attitude: morale has fallen.",
+            "The two have moved in opposite directions.",
+            "Prediction: as morale stays low, cooperation, service quality and retention fall; the incentive's effect fades or produces narrow, self-seeking behaviour."
+          ],
+          "answer": "Motivation can be bought for a while by incentives; morale cannot. Sustained performance needs both, so the supervisory problem must be fixed."
+        }
+      ]
+    },
+    {
+      "key": "management",
+      "title": "What management does about each",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "To motivate",
+            "To build morale"
+          ],
+          "rows": [
+            [
+              "Understand individual needs (Maslow, Herzberg)",
+              "Fair and consistent policies"
+            ],
+            [
+              "Financial incentives: pay, bonus, profit-sharing",
+              "Competent, considerate supervision"
+            ],
+            [
+              "Non-financial incentives: recognition, job enrichment, participation",
+              "Open two-way communication"
+            ],
+            [
+              "Clear, challenging goals with feedback",
+              "Grievance procedure; welfare and security"
+            ],
+            [
+              "Link rewards to performance",
+              "Team-building; pride in the organisation"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Morale",
+            "Job satisfaction",
+            "Motivation"
+          ],
+          "rows": [
+            [
+              "Unit",
+              "Group",
+              "Individual",
+              "Individual"
+            ],
+            [
+              "Looks at",
+              "Overall spirit",
+              "Feeling about past and present rewards",
+              "Drive towards future goals"
+            ],
+            [
+              "Kind",
+              "Attitude",
+              "Attitude",
+              "Process"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Motivation",
+            "definition": "Forward-looking: effort for a reward expected."
+          },
+          "b": {
+            "term": "Job satisfaction",
+            "definition": "Backward-looking: contentment with what the job has provided."
+          },
+          "difference": "Drive versus contentment.",
+          "test": "A satisfied employee may not be motivated to do more.",
+          "common_error": "Assuming satisfaction automatically produces effort."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which should a manager attend to first?",
+              "a": "They are attended to together, but in different ways. Motivation is managed directly through goals and rewards for individuals; morale is the climate that results from how consistently and fairly the group is treated. Neglecting either undermines the other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Morale is a group concept; motivation is an individual concept."
+            },
+            {
+              "angle": "Motivation is a process; morale is a state of mind."
+            },
+            {
+              "angle": "Motivation mobilises energy; morale mobilises sentiments."
+            },
+            {
+              "angle": "High morale and low motivation can exist together."
+            },
+            {
+              "angle": "Motivation comes from the Latin word movere."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

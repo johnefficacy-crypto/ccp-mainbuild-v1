@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-developmental-role-of-hrd",
+  "title": "Developmental role of HRD",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "66fd5cd7-6930-45cd-8428-92c65dac5de3",
+    "microtopic_name": "Developmental role of HRD"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pareek and Rao, Designing and Managing Human Resource Systems",
+    "T.V. Rao, Readings in Human Resource Development; HRD Audit",
+    "Nadler, L. (1970), Developing Human Resources; Nadler and Nadler (1989), Developing Human Resources (3rd ed.)",
+    "McLagan, P. (1989), Models for HRD Practice, ASTD"
+  ],
+  "one_line": "HRD's role is developmental, not regulatory: it builds individual competence, career growth, effective teams and an adaptive organisation, treating people as assets whose potential can be enlarged.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "contrast",
+      "prompt": "With what is HRD's developmental role contrasted?",
+      "answer": "The maintenance or regulatory role of traditional personnel management.",
+      "section_key": "role"
+    },
+    {
+      "key": "levels",
+      "prompt": "At which levels does HRD develop?",
+      "answer": "Individual, dyad, team and organisation.",
+      "section_key": "levels"
+    },
+    {
+      "key": "assumption",
+      "prompt": "State one basic assumption of HRD.",
+      "answer": "People have unlimited potential, which can be developed in a supportive climate.",
+      "section_key": "role"
+    },
+    {
+      "key": "functions",
+      "prompt": "Name the HRD manager's four roles (Rao).",
+      "answer": "Developing enabling capabilities, integrating HRD with strategy, building systems and culture, and serving as change agent and counsellor.",
+      "section_key": "manager"
+    },
+    {
+      "key": "three",
+      "prompt": "Name the three development areas in McLagan's HR wheel.",
+      "answer": "Training and development, organisation development and career development.",
+      "section_key": "levels"
+    },
+    {
+      "key": "change",
+      "prompt": "What is HRD's role in organisational change?",
+      "answer": "To prepare people for change and act as a change agent through OD.",
+      "section_key": "levels"
+    },
+    {
+      "key": "proactive",
+      "prompt": "Is HRD reactive or proactive?",
+      "answer": "Proactive: it anticipates future capability needs.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "role",
+      "title": "From maintenance to development",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Traditional **personnel management** was largely **regulatory and maintenance-oriented**: hiring, wage administration, discipline, welfare and compliance with labour law. **HRD** shifts the emphasis to **development**: enlarging what people and the organisation are **capable of**. It rests on certain beliefs."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Belief underlying HRD",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "People are the most important asset",
+              "Investment in them yields returns"
+            ],
+            [
+              "Human potential is unlimited and can be developed at any stage",
+              "Development is for everyone, not only the young or the senior"
+            ],
+            [
+              "People perform best when they feel they belong and are trusted",
+              "Build climate, not only skills"
+            ],
+            [
+              "Development is best when the individual's and the organisation's needs are both served",
+              "Link career aspirations with business plans"
+            ],
+            [
+              "Managers are responsible for developing their subordinates",
+              "HRD is a line function supported by staff"
+            ],
+            [
+              "A healthy climate is essential",
+              "Openness, trust, collaboration, autonomy"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Maintenance (regulatory) role",
+            "Developmental role"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Keep the system running; ensure compliance",
+              "Enhance capability and adaptability"
+            ],
+            [
+              "Time view",
+              "Present",
+              "Future"
+            ],
+            [
+              "Stance",
+              "Reactive: responds to problems",
+              "Proactive: anticipates needs"
+            ],
+            [
+              "Tools",
+              "Rules, procedures, discipline",
+              "Training, coaching, career planning, OD"
+            ],
+            [
+              "View of employee",
+              "A cost to be controlled",
+              "A resource to be developed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "What HRD develops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Developmental role",
+            "Means"
+          ],
+          "rows": [
+            [
+              "Individual",
+              "Competencies for present and future roles; self-awareness; motivation",
+              "Training, education, coaching, job rotation, self-learning"
+            ],
+            [
+              "Career",
+              "A sequence of roles matching aspirations and organisational needs",
+              "Career planning, potential appraisal, mentoring, succession planning"
+            ],
+            [
+              "Dyad",
+              "A helping relationship between each employee and supervisor",
+              "Appraisal discussions, feedback, counselling"
+            ],
+            [
+              "Team",
+              "Collaboration and problem-solving",
+              "Team building, quality circles, cross-functional projects"
+            ],
+            [
+              "Organisation",
+              "Capacity to change and renew itself; healthy culture",
+              "Organisation development, climate surveys, knowledge management"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**McLagan's HR wheel** places **training and development** (individual learning), **organisation development** (relationships and change) and **career development** (alignment of individual and organisational career processes) at the heart of HRD, with HR planning, selection, compensation and others around it."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A regional rural bank is to be merged with two others and move to a new technology platform. Describe HRD's developmental role, as against a purely administrative one.",
+          "steps": [
+            "Administrative role: issue transfer orders, harmonise pay scales, update service records.",
+            "Developmental role, individual: retrain staff on the new platform; build credit skills where gaps exist.",
+            "Career: map the new structure and show staff the paths open to them.",
+            "Team and organisation: integration workshops for the three workforces; a climate survey; change champions in each region.",
+            "Dyad: managers coached to hold candid conversations about roles."
+          ],
+          "answer": "Administration moves people; development makes them able and willing to work in the merged bank."
+        }
+      ]
+    },
+    {
+      "key": "manager",
+      "title": "Role of the HRD function and manager",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Strategic partner",
+              "Aligns people development with business strategy; advises top management"
+            ],
+            [
+              "System designer",
+              "Designs and monitors appraisal, training, career and reward systems"
+            ],
+            [
+              "Capability builder",
+              "Identifies competency gaps; arranges learning"
+            ],
+            [
+              "Culture builder",
+              "Promotes OCTAPACE values; reinforces desired behaviour"
+            ],
+            [
+              "Change agent",
+              "Diagnoses problems; leads OD interventions"
+            ],
+            [
+              "Counsellor and facilitator",
+              "Helps line managers and employees; trains managers in coaching"
+            ],
+            [
+              "Researcher and auditor",
+              "Surveys climate; evaluates the impact of HRD"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Qualities needed",
+              "text": "Credibility, knowledge of the business, behavioural science competence, a helping attitude, initiative."
+            },
+            {
+              "label": "Not a policeman",
+              "text": "The HRD manager influences through expertise and trust, not authority."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "outcomes",
+      "title": "Outcomes and limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "For employees",
+            "For the organisation"
+          ],
+          "rows": [
+            [
+              "Higher competence and employability",
+              "Higher productivity and quality"
+            ],
+            [
+              "Role clarity; job satisfaction",
+              "Lower turnover and absenteeism"
+            ],
+            [
+              "Career growth; recognition",
+              "Ready successors for key posts"
+            ],
+            [
+              "Self-confidence; sense of belonging",
+              "Adaptability to change; better image as an employer"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it fails",
+              "text": "Lack of top management support; HRD treated as a department's programme; systems copied without a fitting climate; no linkage with business needs; line managers uninvolved."
+            },
+            {
+              "label": "Developmental versus welfare",
+              "text": "Welfare provides for employees; development enables them."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Developmental role",
+            "definition": "Builds capability for the future; proactive."
+          },
+          "b": {
+            "term": "Maintenance role",
+            "definition": "Keeps current operations orderly; reactive."
+          },
+          "difference": "Enhancing versus preserving.",
+          "test": "Running payroll is maintenance; a leadership pipeline is development.",
+          "common_error": "Saying HRD replaces personnel administration: both are needed."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the developmental role only about the individual?",
+              "a": "No. HRD develops individuals, the relationship between each person and his supervisor, teams, and the organisation as a whole, including its culture and its capacity to change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "HRD is development-oriented; personnel management is maintenance-oriented."
+            },
+            {
+              "angle": "HRD is proactive and continuous."
+            },
+            {
+              "angle": "HRD assumes people have unlimited potential."
+            },
+            {
+              "angle": "HRD operates at individual, dyad, team and organisation levels."
+            },
+            {
+              "angle": "The HRD manager acts as a change agent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

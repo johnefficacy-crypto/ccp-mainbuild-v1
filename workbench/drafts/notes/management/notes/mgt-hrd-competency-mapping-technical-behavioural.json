@@ -1,0 +1,370 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-competency-mapping-technical-behavioural",
+  "title": "Competency mapping: technical and behavioural",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "6ac81505-9840-4714-8fc3-b92114f6cd2e",
+    "microtopic_name": "Competency mapping — technical and behavioural"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "McClelland, D.C. (1973), 'Testing for Competence Rather Than for Intelligence', American Psychologist",
+    "Boyatzis, R.E. (1982), The Competent Manager",
+    "Spencer and Spencer (1993), Competence at Work",
+    "Sanghi, S., The Handbook of Competency Mapping"
+  ],
+  "one_line": "Competency mapping identifies the knowledge, skills and attributes needed for superior performance in a role and assesses employees against them; competencies are technical (functional) or behavioural, threshold or differentiating.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define a competency.",
+      "answer": "An underlying characteristic of a person that is causally related to effective or superior performance in a job (Boyatzis; Spencer and Spencer).",
+      "section_key": "concept"
+    },
+    {
+      "key": "who",
+      "prompt": "Who started the competency movement?",
+      "answer": "David McClelland, with his 1973 paper.",
+      "section_key": "concept"
+    },
+    {
+      "key": "iceberg",
+      "prompt": "What does the iceberg model show?",
+      "answer": "Knowledge and skills are visible above the surface; self-concept, traits and motives are hidden below and harder to develop.",
+      "section_key": "iceberg"
+    },
+    {
+      "key": "types",
+      "prompt": "Distinguish technical and behavioural competencies.",
+      "answer": "Technical: job-specific knowledge and skills. Behavioural: how the person acts, such as teamwork, initiative and communication.",
+      "section_key": "types"
+    },
+    {
+      "key": "threshold",
+      "prompt": "Distinguish threshold and differentiating competencies.",
+      "answer": "Threshold: the minimum needed to do the job. Differentiating: what separates superior from average performers.",
+      "section_key": "types"
+    },
+    {
+      "key": "methods",
+      "prompt": "Name three methods used in competency mapping.",
+      "answer": "Behavioural event interview, assessment centre, 360-degree feedback, critical incident technique, repertory grid, expert panels.",
+      "section_key": "process"
+    },
+    {
+      "key": "uses",
+      "prompt": "Name three uses of a competency map.",
+      "answer": "Recruitment, training needs, performance management, career and succession planning, compensation.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**David McClelland** (1973) argued that aptitude and intelligence tests predicted job success poorly and that organisations should test for **competence**: the characteristics that actually distinguish outstanding performers. **Richard Boyatzis** (1982) defined a competency as 'an **underlying characteristic** of a person which results in **effective and/or superior performance** in a job'. **Spencer and Spencer** (1993) added that it is **causally related** to **criterion-referenced** performance."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Competency",
+              "definition": "A cluster of knowledge, skills, abilities and other attributes shown in behaviour."
+            },
+            {
+              "term": "Competency mapping",
+              "definition": "The process of identifying the key competencies for a role and an organisation, and assessing people against them."
+            },
+            {
+              "term": "Competency model (framework)",
+              "definition": "The set of competencies, with definitions and behavioural indicators at each proficiency level."
+            },
+            {
+              "term": "Competence",
+              "definition": "In UK usage, the standard of performance in a job; 'competency' is the behaviour behind it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "iceberg",
+      "title": "The iceberg model",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Characteristic",
+            "Visibility",
+            "Ease of development"
+          ],
+          "rows": [
+            [
+              "Above the surface",
+              "**Skills**: ability to perform a task",
+              "Visible",
+              "Easiest: by training"
+            ],
+            [
+              "Above the surface",
+              "**Knowledge**: information in a content area",
+              "Visible",
+              "Easy"
+            ],
+            [
+              "Below the surface",
+              "**Self-concept**: attitudes, values, self-image",
+              "Hidden",
+              "Harder: by experience, counselling"
+            ],
+            [
+              "Below the surface",
+              "**Traits**: consistent responses to situations",
+              "Hidden",
+              "Hard"
+            ],
+            [
+              "Below the surface",
+              "**Motives**: what a person consistently wants",
+              "Hidden",
+              "Hardest: best selected for"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The implication of Spencer and Spencer's model: **hire for motives and traits; train for knowledge and skills**."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of competencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Type",
+            "Meaning",
+            "Examples for a bank credit officer"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Technical (functional)",
+              "Job-specific knowledge and skills",
+              "Financial statement analysis, knowledge of RBI norms, loan documentation"
+            ],
+            [
+              "Nature",
+              "Behavioural",
+              "How the person behaves in doing the job",
+              "Customer orientation, integrity, analytical thinking, negotiation, teamwork"
+            ],
+            [
+              "Level",
+              "Threshold",
+              "Essential minimum to do the job",
+              "Basic numeracy, knowledge of products"
+            ],
+            [
+              "Level",
+              "Differentiating",
+              "Separates superior from average performers",
+              "Judgement of promoter quality, initiative in monitoring accounts"
+            ],
+            [
+              "Scope",
+              "Core (organisational)",
+              "Expected of everyone in the organisation",
+              "Customer focus, ethics"
+            ],
+            [
+              "Scope",
+              "Managerial / leadership",
+              "Needed to manage people and resources",
+              "Planning, developing others, decision-making"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Technical competency",
+            "definition": "What the person must know and be able to do; specific to the function."
+          },
+          "b": {
+            "term": "Behavioural competency",
+            "definition": "How the person goes about it; transferable across roles."
+          },
+          "difference": "'What' versus 'how'.",
+          "test": "Coding in a language is technical; persistence in debugging is behavioural.",
+          "common_error": "Listing only technical skills in a competency model."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Threshold competency",
+            "definition": "Needed by every job-holder to be minimally effective."
+          },
+          "b": {
+            "term": "Differentiating competency",
+            "definition": "Possessed by the best performers."
+          },
+          "difference": "Entry requirement versus mark of excellence.",
+          "test": "Training brings people to threshold; differentiators guide selection and promotion.",
+          "common_error": "Treating all listed competencies as equally important."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "The mapping process",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Clarify organisational strategy and the roles to be mapped"
+            ],
+            [
+              "2",
+              "Job analysis: identify key result areas and tasks"
+            ],
+            [
+              "3",
+              "Identify superior and average performers; collect data through **behavioural event interviews**, expert panels, observation, critical incidents"
+            ],
+            [
+              "4",
+              "Derive competencies and write behavioural indicators at proficiency levels (for example 1 to 5)"
+            ],
+            [
+              "5",
+              "Validate the model against performance data"
+            ],
+            [
+              "6",
+              "Assess employees: assessment centres, 360-degree feedback, tests, interviews"
+            ],
+            [
+              "7",
+              "Find gaps and use the results for development and other decisions"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "For the role of branch manager, the required level of 'credit appraisal' (technical) is 4 and of 'developing others' (behavioural) is 4, on a five-point scale. An officer is assessed at 5 and 2. What does the map suggest?",
+          "steps": [
+            "Credit appraisal: 5 against 4: exceeds the requirement.",
+            "Developing others: 2 against 4: a gap of two levels.",
+            "The technical competency is in place; the behavioural gap would limit him as a manager of people.",
+            "Action: coaching and a team-lead assignment before promotion; classroom training alone will not close a behavioural gap."
+          ],
+          "answer": "Strong specialist, not yet ready to manage. The map shows which competency, of which kind, needs development."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Uses and cautions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "HR process",
+            "Use of competencies"
+          ],
+          "rows": [
+            [
+              "Recruitment and selection",
+              "Competency-based interviews and tests"
+            ],
+            [
+              "Training and development",
+              "Gap analysis drives individual development plans"
+            ],
+            [
+              "Performance management",
+              "Assess the 'how' as well as the 'what'"
+            ],
+            [
+              "Career and succession planning",
+              "Compare profiles with requirements of target roles"
+            ],
+            [
+              "Compensation",
+              "Competency-based or skill-based pay"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "A common language of performance; objective decisions; integrated HR systems; focused development."
+            },
+            {
+              "label": "Cautions",
+              "text": "Costly and time-consuming; models go out of date; too many competencies make it unusable; describing past success may not fit future needs; risk of cloning."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is competency mapping the same as job analysis?",
+              "a": "No. Job analysis describes the job: its tasks and requirements. Competency mapping describes the person who does it excellently: the behaviours and characteristics behind superior performance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The competency approach was pioneered by David McClelland."
+            },
+            {
+              "angle": "Iceberg model: skills and knowledge are visible; motives and traits are hidden."
+            },
+            {
+              "angle": "Technical competencies are job-specific; behavioural competencies concern how work is done."
+            },
+            {
+              "angle": "Behavioural event interview is a tool of competency mapping."
+            },
+            {
+              "angle": "Differentiating competencies distinguish superior from average performers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

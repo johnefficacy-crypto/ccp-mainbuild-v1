@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-hrd-subsystems",
+  "title": "HRD subsystems",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "2e8ad9b9-a0ff-4451-b791-cb45e2ee11c7",
+    "microtopic_name": "HRD subsystems"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pareek and Rao, Designing and Managing Human Resource Systems",
+    "T.V. Rao, Readings in Human Resource Development; HRD Audit",
+    "Pareek and Rao (1975), HRD system report for Larsen & Toubro"
+  ],
+  "one_line": "HRD works through linked subsystems or mechanisms: performance appraisal, potential appraisal, career planning, training, feedback and counselling, organisation development, rewards, employee welfare and human resource information.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "list",
+      "prompt": "Name six HRD subsystems.",
+      "answer": "Performance appraisal, potential appraisal, career planning and development, training, feedback and performance coaching, organisation development, rewards, welfare and quality of work life, HR information.",
+      "section_key": "list"
+    },
+    {
+      "key": "who",
+      "prompt": "Who designed the integrated HRD system in India?",
+      "answer": "Udai Pareek and T.V. Rao.",
+      "section_key": "list"
+    },
+    {
+      "key": "potential",
+      "prompt": "What does potential appraisal assess?",
+      "answer": "An employee's capacity to perform higher-level roles in future.",
+      "section_key": "list"
+    },
+    {
+      "key": "od",
+      "prompt": "What is organisation development?",
+      "answer": "A planned, organisation-wide effort to improve effectiveness and health using behavioural science interventions.",
+      "section_key": "list"
+    },
+    {
+      "key": "linked",
+      "prompt": "Why are they called subsystems?",
+      "answer": "Each feeds the others: appraisal data drive training, career and reward decisions.",
+      "section_key": "linkage"
+    },
+    {
+      "key": "outcome",
+      "prompt": "What do the subsystems together produce?",
+      "answer": "HRD processes and climate, leading to competent, committed people and organisational effectiveness.",
+      "section_key": "linkage"
+    },
+    {
+      "key": "audit",
+      "prompt": "What is an HRD audit?",
+      "answer": "A comprehensive evaluation of HRD strategies, structure, systems, styles and competencies against business needs.",
+      "section_key": "linkage"
+    }
+  ],
+  "sections": [
+    {
+      "key": "list",
+      "title": "The subsystems",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Pareek and Rao** conceived HRD as an **integrated system**: a set of **mechanisms (instruments, subsystems)** that together produce development. No single mechanism is enough."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Subsystem",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Performance appraisal",
+              "Help employees understand their roles, strengths and weaknesses; set goals; identify development needs. Development-oriented, open, with self-appraisal"
+            ],
+            [
+              "Potential appraisal and development",
+              "Assess capability for future, higher roles; basis for promotion and succession"
+            ],
+            [
+              "Feedback and performance coaching (counselling)",
+              "Regular help from the supervisor to analyse performance and behaviour and to plan improvement"
+            ],
+            [
+              "Career planning and development",
+              "Match individual aspirations with organisational opportunities; show career paths"
+            ],
+            [
+              "Training",
+              "Build knowledge, skills and attitudes for present and future jobs, based on identified needs"
+            ],
+            [
+              "Organisation development (OD) and research",
+              "Diagnose and improve organisational health: team building, survey feedback, role clarification, process consultation"
+            ],
+            [
+              "Rewards",
+              "Recognise and reinforce performance and desired behaviour"
+            ],
+            [
+              "Employee welfare and quality of work life",
+              "Meet needs for security and well-being; create a sense of belonging"
+            ],
+            [
+              "Human resource information system",
+              "Store data on skills, training, performance and potential for decisions"
+            ],
+            [
+              "Job rotation, job enrichment, role analysis",
+              "Develop through varied and richer work; clarify roles"
+            ],
+            [
+              "Induction and mentoring",
+              "Integrate newcomers; guide growth"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lists vary by author: Rao's commonly cited core set is performance appraisal, potential appraisal, career planning, training, feedback and counselling, OD, rewards, welfare and quality of work life, and human resource information."
+        }
+      ]
+    },
+    {
+      "key": "linkage",
+      "title": "How the subsystems link",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "From",
+            "To",
+            "Link"
+          ],
+          "rows": [
+            [
+              "Performance appraisal",
+              "Training",
+              "Identifies training needs"
+            ],
+            [
+              "Performance appraisal",
+              "Rewards",
+              "Basis for recognition and increments"
+            ],
+            [
+              "Performance appraisal",
+              "Feedback and coaching",
+              "Supplies the data for the counselling discussion"
+            ],
+            [
+              "Potential appraisal",
+              "Career planning; succession planning",
+              "Shows who can move where"
+            ],
+            [
+              "Career planning",
+              "Training",
+              "Defines development for the next role"
+            ],
+            [
+              "HR information system",
+              "All",
+              "Supplies records"
+            ],
+            [
+              "OD and climate surveys",
+              "All",
+              "Show whether the systems are working and the climate is healthy"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rao's framework: **HRD mechanisms → HRD processes and climate** (role clarity, openness, trust, teamwork) → **HRD outcomes** (more competent, satisfied, committed people) → **organisational effectiveness** (productivity, growth, profit, image). Mechanisms without a supportive climate become rituals."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company runs an elaborate annual appraisal with ratings used only for increments; training is a fixed calendar of courses; promotions go by seniority; there is no record of skills. Employees call HRD 'paperwork'. Diagnose with the subsystem view.",
+          "steps": [
+            "Subsystems exist in name but are not linked.",
+            "Appraisal does not feed training needs, coaching or career plans; it only feeds rewards.",
+            "Potential appraisal and career planning are absent, so promotions ignore capability.",
+            "No HR information system connects the data.",
+            "Remedy: add development needs and a coaching discussion to appraisal; derive the training plan from it; introduce potential appraisal and career paths; build a skills database."
+          ],
+          "answer": "The failure is one of integration, not of forms: subsystems must feed one another."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Performance appraisal",
+            "definition": "Looks back: how well the person did the present job."
+          },
+          "b": {
+            "term": "Potential appraisal",
+            "definition": "Looks forward: how well the person could do a higher job."
+          },
+          "difference": "Past performance versus future capability.",
+          "test": "A top salesman is not automatically a good sales manager.",
+          "common_error": "Promoting solely on performance ratings."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Training",
+            "definition": "Develops individuals' knowledge and skills."
+          },
+          "b": {
+            "term": "Organisation development",
+            "definition": "Develops the organisation: its teams, processes and culture."
+          },
+          "difference": "Individual versus system-wide change.",
+          "test": "A negotiation course is training; a team-building intervention is OD.",
+          "common_error": "Listing OD as a kind of classroom training."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "OD intervention",
+            "Aim"
+          ],
+          "rows": [
+            [
+              "Survey feedback",
+              "Collect attitudes; discuss results; plan action"
+            ],
+            [
+              "Team building",
+              "Improve goals, roles and relationships in a team"
+            ],
+            [
+              "Process consultation",
+              "Help a group see and improve how it works"
+            ],
+            [
+              "Sensitivity (T-group) training",
+              "Increase awareness of self and others"
+            ],
+            [
+              "Role analysis and negotiation",
+              "Clarify mutual expectations"
+            ],
+            [
+              "Grid OD, MBO, quality circles",
+              "Organisation-wide improvement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effective",
+      "title": "Making the subsystems work",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Top management commitment** and example."
+            },
+            {
+              "text": "**Line managers' ownership**: they run appraisal, coaching and on-the-job development."
+            },
+            {
+              "text": "A supportive **HRD climate** (OCTAPACE)."
+            },
+            {
+              "text": "**Linkage** with business strategy and with each other."
+            },
+            {
+              "text": "A competent **HRD department** that designs, facilitates and monitors."
+            },
+            {
+              "text": "Periodic **HRD audit**: strategies, structure, systems, styles, skills and culture reviewed against business needs."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Must an organisation introduce all subsystems at once?",
+              "a": "No. Pareek and Rao advised phased introduction, starting with what the organisation most needs and can sustain, usually performance appraisal and training, and adding others as the climate matures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Performance appraisal, potential appraisal and career planning are HRD subsystems."
+            },
+            {
+              "angle": "Organisation development is an HRD mechanism."
+            },
+            {
+              "angle": "Potential appraisal assesses capability for future roles."
+            },
+            {
+              "angle": "The integrated HRD system in India: Pareek and Rao."
+            },
+            {
+              "angle": "HRD mechanisms lead to HRD climate and outcomes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
