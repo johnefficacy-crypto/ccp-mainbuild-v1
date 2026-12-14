@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-geographical-indication-tags-and-crafts",
+  "title": "Geographical indication tags and crafts",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "59e0da65-f5f2-4f13-a76a-8ba7d06d3d15",
+    "microtopic_name": "Geographical indication tags and crafts"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Geographical Indications Registry, Chennai (Controller General of Patents, Designs and Trade Marks)",
+    "Geographical Indications of Goods (Registration and Protection) Act, 1999",
+    "WTO, Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS)"
+  ],
+  "one_line": "A geographical indication identifies goods whose quality or reputation comes from their place of origin; India registers them under a 1999 Act, and Darjeeling Tea was the first, in 2004.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is a geographical indication?",
+      "answer": "A sign on goods that have a specific geographical origin and qualities or reputation due to that origin.",
+      "section_key": "law"
+    },
+    {
+      "key": "act",
+      "prompt": "Which Act governs GI tags in India?",
+      "answer": "The Geographical Indications of Goods (Registration and Protection) Act, 1999, in force from 15 September 2003.",
+      "section_key": "law"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was India's first GI-tagged product?",
+      "answer": "Darjeeling Tea, in 2004–05.",
+      "section_key": "law"
+    },
+    {
+      "key": "where",
+      "prompt": "Where is the GI Registry?",
+      "answer": "Chennai.",
+      "section_key": "law"
+    },
+    {
+      "key": "term",
+      "prompt": "For how long is a GI registration valid?",
+      "answer": "Ten years, renewable.",
+      "section_key": "law"
+    },
+    {
+      "key": "trips",
+      "prompt": "Under which international agreement are GIs protected?",
+      "answer": "The WTO's TRIPS Agreement, Articles 22 to 24.",
+      "section_key": "law"
+    },
+    {
+      "key": "owner",
+      "prompt": "Can a GI be sold or licensed?",
+      "answer": "No. It is a collective right of producers of the area.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "The law",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A **GI** indicates that goods **originate in a territory**, region or locality, and that a given **quality, reputation or other characteristic is essentially attributable to that origin**."
+            },
+            {
+              "text": "Law: **Geographical Indications of Goods (Registration and Protection) Act, 1999**, in force from **15 September 2003**; passed to meet India's **TRIPS** obligations."
+            },
+            {
+              "text": "Administered by the **Controller General of Patents, Designs and Trade Marks** (under DPIIT), who is the Registrar; **GI Registry at Chennai**."
+            },
+            {
+              "text": "Registration is valid for **ten years** and can be **renewed** indefinitely."
+            },
+            {
+              "text": "A GI is a **collective, public right**: it **cannot be assigned, licensed, pledged or mortgaged**; an authorised user's right passes to his successor."
+            },
+            {
+              "text": "Applicants are **associations of producers** or an organisation representing them."
+            },
+            {
+              "text": "Classes: agricultural, natural, manufactured, handicraft, foodstuff."
+            },
+            {
+              "text": "First registered: **Darjeeling Tea** (2004–05)."
+            },
+            {
+              "text": "**Uttar Pradesh** has the most GI products, followed by Tamil Nadu; Varanasi is a leading GI hub."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "Well-known GI products",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "State or UT",
+            "GI products"
+          ],
+          "rows": [
+            [
+              "West Bengal",
+              "Darjeeling Tea, Banglar Rasogolla, Santiniketan leather, Baluchari and Dhaniakhali sarees"
+            ],
+            [
+              "Odisha",
+              "Odisha Rasagola, Kandhamal Haladi, Pattachitra, Sambalpuri ikat"
+            ],
+            [
+              "Bihar",
+              "Madhubani painting, Shahi litchi, Bhagalpur silk, Mithila makhana, Jardalu mango"
+            ],
+            [
+              "Uttar Pradesh",
+              "Banaras brocades and sarees, Lucknow chikan, Agra petha, Kalanamak rice, Moradabad metal craft"
+            ],
+            [
+              "Rajasthan",
+              "Bikaneri bhujia, Kota doria, Blue pottery of Jaipur, Bagru and Sanganeri prints"
+            ],
+            [
+              "Gujarat",
+              "Gir Kesar mango, Kutch embroidery, Patan patola, Bhalia wheat"
+            ],
+            [
+              "Maharashtra",
+              "Alphonso mango, Nagpur orange, Kolhapuri chappal (with Karnataka), Paithani saree, Warli painting"
+            ],
+            [
+              "Karnataka",
+              "Mysore silk, Mysore sandal soap, Coorg orange, Channapatna toys, Bidriware, Byadgi chilli"
+            ],
+            [
+              "Kerala",
+              "Aranmula kannadi (metal mirror), Alleppey coir, Navara rice, Malabar pepper"
+            ],
+            [
+              "Tamil Nadu",
+              "Kancheepuram silk, Madurai malli, Thanjavur paintings, Palani panchamirtham, Erode turmeric"
+            ],
+            [
+              "Andhra Pradesh and Telangana",
+              "Tirupati laddu, Kondapalli toys, Guntur chilli; Pochampally ikat, Hyderabad haleem"
+            ],
+            [
+              "Jammu and Kashmir, Ladakh",
+              "Kashmir saffron, Pashmina, Kani shawl; Ladakh apricot (Raktsey Karpo)"
+            ],
+            [
+              "Himachal Pradesh",
+              "Kullu shawl, Kangra tea, Chamba rumal"
+            ],
+            [
+              "Punjab and neighbours",
+              "Phulkari; Basmati (Punjab, Haryana, Himachal, Uttarakhand, Delhi, western UP, parts of J&K)"
+            ],
+            [
+              "Madhya Pradesh",
+              "Chanderi and Maheshwari sarees, Ratlami sev, Kadaknath chicken"
+            ],
+            [
+              "North-east",
+              "Assam Muga silk and Orthodox tea; Naga Mircha; Manipur black rice (Chak-Hao); Tripura Queen pineapple; Sikkim large cardamom"
+            ],
+            [
+              "Goa",
+              "Feni; Khola chilli"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ip",
+      "title": "GIs among intellectual property rights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Right",
+            "Protects",
+            "Term",
+            "Law"
+          ],
+          "rows": [
+            [
+              "Patent",
+              "Inventions",
+              "20 years",
+              "Patents Act, 1970"
+            ],
+            [
+              "Trade mark",
+              "Brand names and logos",
+              "10 years, renewable",
+              "Trade Marks Act, 1999"
+            ],
+            [
+              "Copyright",
+              "Literary, artistic, musical works; software",
+              "Author's life + 60 years",
+              "Copyright Act, 1957"
+            ],
+            [
+              "Industrial design",
+              "Shape and appearance",
+              "10 + 5 years",
+              "Designs Act, 2000"
+            ],
+            [
+              "**Geographical indication**",
+              "Origin-linked goods",
+              "10 years, renewable",
+              "GI Act, 1999"
+            ],
+            [
+              "Plant variety",
+              "New varieties; farmers' rights",
+              "15 to 18 years",
+              "PPV&FR Act, 2001"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "International",
+              "text": "Paris Convention (1883); Lisbon Agreement on appellations of origin (1958); TRIPS (1995); WIPO in Geneva."
+            },
+            {
+              "label": "Foreign GIs registered in India",
+              "text": "Champagne, Scotch whisky, Tequila, Parma ham and others."
+            },
+            {
+              "label": "One District One Product",
+              "text": "Scheme promoting a signature product per district, many of them GI-tagged."
+            },
+            {
+              "label": "World Intellectual Property Day",
+              "text": "26 April."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the product to its State: (a) Madhubani painting; (b) Pochampally ikat; (c) Aranmula kannadi; (d) Kadaknath chicken; (e) Muga silk; (f) Channapatna toys; (g) Bikaneri bhujia; (h) Kandhamal haladi. Then say whether a trader in another State may sell locally made tea as 'Darjeeling Tea'.",
+          "steps": [
+            "(a) Bihar.",
+            "(b) Telangana.",
+            "(c) Kerala.",
+            "(d) Madhya Pradesh.",
+            "(e) Assam.",
+            "(f) Karnataka.",
+            "(g) Rajasthan.",
+            "(h) Odisha.",
+            "No: only authorised users producing in the defined area may use the name; misuse is an infringement under the Act."
+          ],
+          "answer": "Bihar; Telangana; Kerala; Madhya Pradesh; Assam; Karnataka; Rajasthan; Odisha. The name is protected."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Geographical indication",
+            "definition": "Belongs to all producers of a place; cannot be transferred."
+          },
+          "b": {
+            "term": "Trade mark",
+            "definition": "Belongs to one enterprise; can be sold or licensed."
+          },
+          "difference": "Community right versus private right.",
+          "test": "'Darjeeling' is a GI; a company's tea brand is a trade mark.",
+          "common_error": "Saying a company owns a GI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rasogolla (West Bengal)",
+            "definition": "GI as 'Banglar Rasogolla', 2017."
+          },
+          "b": {
+            "term": "Rasagola (Odisha)",
+            "definition": "GI as 'Odisha Rasagola', 2019."
+          },
+          "difference": "Two separate registrations for two distinct varieties.",
+          "test": "A GI protects a named variety, not the generic sweet.",
+          "common_error": "Saying only one State holds the GI for rasgulla."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a GI tag give a patent on the product?",
+              "a": "No. A patent protects a new invention for 20 years. A GI protects a name linked to a place, lasts as long as it is renewed, and belongs to the producers of that place collectively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Darjeeling Tea was the first GI-tagged product in India."
+            },
+            {
+              "angle": "The GI Registry is in Chennai."
+            },
+            {
+              "angle": "A GI registration is valid for ten years."
+            },
+            {
+              "angle": "The GI Act was passed in 1999."
+            },
+            {
+              "angle": "Madhubani painting belongs to Bihar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

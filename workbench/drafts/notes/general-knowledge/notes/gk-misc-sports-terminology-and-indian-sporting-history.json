@@ -1,0 +1,544 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-sports-terminology-and-indian-sporting-history",
+  "title": "Sports terminology and Indian sporting history",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "8e5aa145-440d-4db7-a3f4-9ee6e4aed196",
+    "microtopic_name": "Sports terminology and Indian sporting history"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Youth Affairs and Sports; Indian Olympic Association",
+    "International Olympic Committee; ICC; FIFA",
+    "Manorama Yearbook"
+  ],
+  "one_line": "Sports questions match terms and trophies to games, and test Indian milestones: eight Olympic hockey golds, Abhinav Bindra's first individual gold in 2008, Neeraj Chopra's javelin gold and cricket World Cup wins.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bindra",
+      "prompt": "Who won India's first individual Olympic gold?",
+      "answer": "Abhinav Bindra, 10 m air rifle, Beijing 2008.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "jadhav",
+      "prompt": "Who won independent India's first individual Olympic medal?",
+      "answer": "K.D. Jadhav, wrestling bronze, Helsinki 1952.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "hockey",
+      "prompt": "How many Olympic hockey golds has India won?",
+      "answer": "Eight, from 1928 to 1980.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "wc",
+      "prompt": "When did India win the men's cricket World Cup?",
+      "answer": "1983 under Kapil Dev and 2011 under M.S. Dhoni.",
+      "section_key": "cricket"
+    },
+    {
+      "key": "sportsday",
+      "prompt": "When is National Sports Day?",
+      "answer": "29 August, the birth anniversary of Major Dhyan Chand.",
+      "section_key": "india"
+    },
+    {
+      "key": "love",
+      "prompt": "In which sport is 'love' a score?",
+      "answer": "Tennis (and badminton): it means zero.",
+      "section_key": "terms"
+    },
+    {
+      "key": "thomas",
+      "prompt": "Which trophies are for men's and women's team badminton?",
+      "answer": "Thomas Cup and Uber Cup.",
+      "section_key": "trophies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms by sport",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sport",
+            "Terms",
+            "Players a side"
+          ],
+          "rows": [
+            [
+              "Cricket",
+              "LBW, googly, yorker, maiden, hat-trick, duck, silly point, powerplay",
+              "11"
+            ],
+            [
+              "Football",
+              "Offside, penalty, corner, free kick, dribble, hat-trick",
+              "11"
+            ],
+            [
+              "Hockey",
+              "Penalty corner, bully, scoop, dribble, sixteen-yard hit",
+              "11"
+            ],
+            [
+              "Tennis",
+              "Love, deuce, ace, volley, let, break point, grand slam",
+              "1 or 2"
+            ],
+            [
+              "Badminton",
+              "Smash, drop, shuttle, let, love",
+              "1 or 2"
+            ],
+            [
+              "Golf",
+              "Birdie, eagle, bogey, par, tee, putt, caddie",
+              "—"
+            ],
+            [
+              "Chess",
+              "Checkmate, stalemate, gambit, castling, en passant",
+              "—"
+            ],
+            [
+              "Boxing",
+              "Knockout, jab, hook, upper cut, bout",
+              "—"
+            ],
+            [
+              "Wrestling",
+              "Half nelson, hold, fall",
+              "—"
+            ],
+            [
+              "Basketball",
+              "Dunk, dribble, free throw, three-pointer",
+              "5"
+            ],
+            [
+              "Volleyball",
+              "Spike, block, libero, service",
+              "6"
+            ],
+            [
+              "Kabaddi",
+              "Raid, cant, lona, bonus line",
+              "7"
+            ],
+            [
+              "Kho-kho",
+              "Chaser, runner, pole dive",
+              "9"
+            ],
+            [
+              "Baseball",
+              "Pitcher, strike, home run, diamond",
+              "9"
+            ],
+            [
+              "Polo",
+              "Chukker, mallet",
+              "4"
+            ],
+            [
+              "Rugby union",
+              "Scrum, try",
+              "15"
+            ],
+            [
+              "Billiards and snooker",
+              "Cue, cannon, pot, break",
+              "—"
+            ],
+            [
+              "Shooting; archery",
+              "Bull's eye; quiver, recurve",
+              "—"
+            ],
+            [
+              "Swimming",
+              "Butterfly, freestyle, backstroke, breaststroke",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trophies",
+      "title": "Trophies and venues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sport",
+            "Trophies"
+          ],
+          "rows": [
+            [
+              "Cricket",
+              "Ranji, Duleep, Irani, Vijay Hazare, Deodhar, Syed Mushtaq Ali; the Ashes; Border–Gavaskar Trophy"
+            ],
+            [
+              "Football",
+              "Durand Cup (the oldest in Asia, 1888), Santosh Trophy, Federation Cup; FIFA World Cup; Copa América"
+            ],
+            [
+              "Hockey",
+              "Aga Khan Cup, Beighton Cup, Dhyan Chand Trophy, Rangaswami Cup, Sultan Azlan Shah Cup"
+            ],
+            [
+              "Tennis",
+              "Davis Cup (men), Billie Jean King Cup (women); four Grand Slams"
+            ],
+            [
+              "Badminton",
+              "Thomas Cup, Uber Cup, Sudirman Cup"
+            ],
+            [
+              "Golf",
+              "Ryder Cup, Walker Cup"
+            ],
+            [
+              "Table tennis",
+              "Swaythling Cup, Corbillon Cup"
+            ],
+            [
+              "Polo",
+              "Ezra Cup"
+            ],
+            [
+              "Yachting",
+              "America's Cup"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Grand Slam",
+            "City",
+            "Surface"
+          ],
+          "rows": [
+            [
+              "Australian Open",
+              "Melbourne",
+              "Hard"
+            ],
+            [
+              "French Open (Roland Garros)",
+              "Paris",
+              "Clay"
+            ],
+            [
+              "Wimbledon",
+              "London",
+              "Grass"
+            ],
+            [
+              "US Open",
+              "New York",
+              "Hard"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Venues",
+              "text": "Eden Gardens (Kolkata), Wankhede (Mumbai), Narendra Modi Stadium (Ahmedabad, the largest cricket stadium), Lord's (London), Melbourne Cricket Ground."
+            },
+            {
+              "label": "National sports",
+              "text": "Japan: sumo; United States: baseball; Canada: lacrosse and ice hockey; Spain: bullfighting; Bhutan: archery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "olympics",
+      "title": "India at the Olympics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Modern Olympics",
+              "Athens, 1896; founded by Pierre de Coubertin; motto 'Citius, Altius, Fortius – Communiter'"
+            ],
+            [
+              "Hockey golds",
+              "1928, 1932, 1936, 1948, 1952, 1956, 1964, 1980; bronze in 2020 and 2024"
+            ],
+            [
+              "First individual medal",
+              "K.D. Jadhav, 1952 (Norman Pritchard won two silvers in 1900)"
+            ],
+            [
+              "First woman medallist",
+              "Karnam Malleswari, weightlifting bronze, Sydney 2000"
+            ],
+            [
+              "First individual silver",
+              "Rajyavardhan Singh Rathore, shooting, Athens 2004"
+            ],
+            [
+              "First individual gold",
+              "Abhinav Bindra, 2008"
+            ],
+            [
+              "Athletics gold",
+              "**Neeraj Chopra**, javelin, Tokyo 2020; silver at Paris 2024"
+            ],
+            [
+              "Two individual medals",
+              "Sushil Kumar; P.V. Sindhu; Neeraj Chopra; Manu Bhaker (two at one Games, Paris 2024)"
+            ],
+            [
+              "Best haul",
+              "Seven medals at Tokyo 2020; six at Paris 2024 (one silver, five bronze)"
+            ],
+            [
+              "Paralympics",
+              "First gold: Murlikant Petkar (1972); 29 medals at Paris 2024"
+            ],
+            [
+              "Coming Games",
+              "Los Angeles 2028 (cricket returns); Brisbane 2032; Winter Games 2026 at Milan–Cortina"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "India's record"
+          ],
+          "rows": [
+            [
+              "Asian Games",
+              "First held at New Delhi in 1951; hosted again in 1982; 107 medals at Hangzhou"
+            ],
+            [
+              "Commonwealth Games",
+              "Hosted at Delhi in 2010; Ahmedabad to host in 2030"
+            ],
+            [
+              "Chess",
+              "Viswanathan Anand: first Indian Grandmaster (1988), five-time world champion; D. Gukesh: youngest world champion (2024)"
+            ],
+            [
+              "Badminton",
+              "Prakash Padukone: All England 1980; Pullela Gopichand 2001; Thomas Cup 2022"
+            ],
+            [
+              "Athletics",
+              "Milkha Singh, 'Flying Sikh'; P.T. Usha, fourth at Los Angeles 1984"
+            ],
+            [
+              "Tennis",
+              "Leander Paes: Olympic bronze 1996"
+            ],
+            [
+              "Boxing",
+              "Mary Kom: six world titles; Olympic bronze 2012"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cwg-2026",
+              "claim": "India at the 2026 Commonwealth Games, Glasgow",
+              "value": "Fourth on the table with 39 medals: 13 gold, 17 silver, 9 bronze",
+              "as_of": "2026-08-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2030-10-01",
+              "institution": "Commonwealth Games Federation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cricket",
+      "title": "Cricket",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Title",
+            "India's wins"
+          ],
+          "rows": [
+            [
+              "Men's ODI World Cup",
+              "1983 (Kapil Dev; beat West Indies at Lord's); 2011 (M.S. Dhoni; beat Sri Lanka at Mumbai)"
+            ],
+            [
+              "Men's T20 World Cup",
+              "2007 (Dhoni); 2024 (Rohit Sharma; beat South Africa at Bridgetown); retained in 2026 at home"
+            ],
+            [
+              "Champions Trophy",
+              "2002 (shared with Sri Lanka); 2013; 2025"
+            ],
+            [
+              "Women's ODI World Cup",
+              "2025: first title, beating South Africa at Navi Mumbai"
+            ],
+            [
+              "Under-19 World Cup",
+              "Five men's titles; inaugural women's T20 title in 2023"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "First Test",
+              "text": "1932 at Lord's, under C.K. Nayudu; first Test win 1952 at Madras."
+            },
+            {
+              "label": "Records",
+              "text": "Sachin Tendulkar: 100 international centuries, 200 Tests; Anil Kumble: 10 wickets in an innings (1999)."
+            },
+            {
+              "label": "Bodies",
+              "text": "BCCI (1928), Mumbai; ICC, Dubai."
+            },
+            {
+              "label": "Leagues",
+              "text": "Indian Premier League (2008); Women's Premier League (2023)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Sports administration and practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**National Sports Day**: 29 August (Dhyan Chand)."
+            },
+            {
+              "text": "**Khelo India** (2018); Target Olympic Podium Scheme (TOPS); Fit India Movement (2019)."
+            },
+            {
+              "text": "**Sports Authority of India** (1984); National Sports University, Manipur."
+            },
+            {
+              "text": "**National Sports Governance Act, 2025**: National Sports Board and a sports tribunal."
+            },
+            {
+              "text": "Hockey is popularly called the national game, though no game is officially notified."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match the term or trophy with the sport: (a) chukker; (b) deuce; (c) birdie; (d) Santosh Trophy; (e) Uber Cup; (f) castling; (g) libero; (h) Beighton Cup.",
+          "steps": [
+            "(a) Polo.",
+            "(b) Tennis.",
+            "(c) Golf.",
+            "(d) Football.",
+            "(e) Women's badminton.",
+            "(f) Chess.",
+            "(g) Volleyball.",
+            "(h) Hockey."
+          ],
+          "answer": "Polo; tennis; golf; football; badminton; chess; volleyball; hockey."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Thomas Cup",
+            "definition": "Men's team badminton."
+          },
+          "b": {
+            "term": "Davis Cup",
+            "definition": "Men's team tennis."
+          },
+          "difference": "Badminton versus tennis.",
+          "test": "Uber Cup and Billie Jean King Cup are the women's equivalents.",
+          "common_error": "Assigning the Thomas Cup to tennis."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Arjuna Award",
+            "definition": "For outstanding players."
+          },
+          "b": {
+            "term": "Dronacharya Award",
+            "definition": "For coaches."
+          },
+          "difference": "Player versus coach.",
+          "test": "Khel Ratna is the highest sporting honour.",
+          "common_error": "Giving the Dronacharya to athletes."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did India win Olympic medals before independence?",
+              "a": "Yes. Norman Pritchard won two athletics silvers in 1900, and the hockey team won gold in 1928, 1932 and 1936."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Abhinav Bindra won India's first individual Olympic gold."
+            },
+            {
+              "angle": "India has won eight Olympic hockey golds."
+            },
+            {
+              "angle": "National Sports Day is 29 August."
+            },
+            {
+              "angle": "The Thomas Cup is for badminton."
+            },
+            {
+              "angle": "India won the cricket World Cup in 1983 and 2011."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

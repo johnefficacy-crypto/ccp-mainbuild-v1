@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-solar-system-and-planetary-science",
+  "title": "Solar system and planetary science",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "47ccac5a-76d5-417d-9acf-7096df227bba",
+    "microtopic_name": "Solar system and planetary science"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science textbooks, Classes VI to X; NCERT Geography, Class XI (Fundamentals of Physical Geography)",
+    "NASA Solar System Exploration, planetary fact sheets",
+    "International Astronomical Union, naming conventions and resolutions"
+  ],
+  "one_line": "The solar system has the Sun, eight planets, dwarf planets, moons, asteroids and comets; the four inner planets are rocky and the four outer ones are gas or ice giants.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "order",
+      "prompt": "List the planets in order from the Sun.",
+      "answer": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+      "section_key": "planets"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which are the largest and smallest planets?",
+      "answer": "Jupiter is the largest; Mercury is the smallest.",
+      "section_key": "planets"
+    },
+    {
+      "key": "hottest",
+      "prompt": "Which is the hottest planet?",
+      "answer": "Venus, because of its dense carbon dioxide atmosphere.",
+      "section_key": "planets"
+    },
+    {
+      "key": "red",
+      "prompt": "Which is called the Red Planet, and why?",
+      "answer": "Mars, because of iron oxide on its surface.",
+      "section_key": "planets"
+    },
+    {
+      "key": "moon",
+      "prompt": "Which is the largest moon in the solar system?",
+      "answer": "Ganymede, a moon of Jupiter.",
+      "section_key": "moons"
+    },
+    {
+      "key": "venus",
+      "prompt": "Which planets rotate in the opposite direction to the others?",
+      "answer": "Venus (retrograde) and Uranus (tilted on its side).",
+      "section_key": "planets"
+    },
+    {
+      "key": "sun",
+      "prompt": "What is the Sun mainly made of?",
+      "answer": "Hydrogen (about 73%) and helium (about 25%).",
+      "section_key": "sun"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sun",
+      "title": "The Sun",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A medium-sized star (**yellow dwarf**) holding about **99.8%** of the solar system's mass."
+            },
+            {
+              "text": "Composition: about **73% hydrogen, 25% helium**; energy from **nuclear fusion** in the core."
+            },
+            {
+              "text": "Surface (photosphere) about **5,500 °C**; core about **15 million °C**; the outer **corona** is far hotter than the surface."
+            },
+            {
+              "text": "Layers: core, radiative zone, convective zone, **photosphere**, **chromosphere**, **corona**."
+            },
+            {
+              "text": "**Sunspots** are cooler dark patches; their number follows an **11-year cycle**. **Solar flares** and the **solar wind** cause auroras and can disrupt communications."
+            },
+            {
+              "text": "Light takes about **8 minutes 20 seconds** to reach Earth."
+            },
+            {
+              "text": "India's **Aditya-L1** observes the Sun from the L1 Lagrange point, 1.5 million km from Earth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "planets",
+      "title": "The eight planets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Planet",
+            "Type",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "**Mercury**",
+              "Terrestrial",
+              "**Smallest**; **nearest** to the Sun; **fastest** orbit (88 days); no moons; extreme temperatures"
+            ],
+            [
+              "**Venus**",
+              "Terrestrial",
+              "**Hottest**; **brightest**; 'Earth's twin'; morning and evening star; rotates **clockwise (retrograde)**; a day (243 Earth days) is longer than its year (225 days); no moons"
+            ],
+            [
+              "**Earth**",
+              "Terrestrial",
+              "**Densest**; the only known planet with life; the 'Blue Planet'; one moon; axis tilted 23.5°"
+            ],
+            [
+              "**Mars**",
+              "Terrestrial",
+              "**Red Planet**; **Olympus Mons**, the highest volcano in the solar system; two moons, **Phobos and Deimos**"
+            ],
+            [
+              "**Jupiter**",
+              "Gas giant",
+              "**Largest**; **fastest rotation** (about 10 hours); **Great Red Spot**; the four Galilean moons: Io, Europa, Ganymede, Callisto"
+            ],
+            [
+              "**Saturn**",
+              "Gas giant",
+              "Prominent **rings**; **least dense** (less than water); largest moon **Titan**; the most known moons"
+            ],
+            [
+              "**Uranus**",
+              "Ice giant",
+              "Axis tilted about **98°**: 'rolls' on its side; discovered by William Herschel (1781); appears blue-green from methane"
+            ],
+            [
+              "**Neptune**",
+              "Ice giant",
+              "**Farthest**; coldest; strongest winds; moon **Triton**; one orbit takes about 165 years"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inner (terrestrial) planets",
+              "text": "Mercury, Venus, Earth, Mars: rocky, small, few or no moons."
+            },
+            {
+              "label": "Outer (Jovian) planets",
+              "text": "Jupiter, Saturn, Uranus, Neptune: large, ringed, many moons."
+            },
+            {
+              "label": "Mnemonic",
+              "text": "**M**y **V**ery **E**ducated **M**other **J**ust **S**erved **U**s **N**oodles."
+            },
+            {
+              "label": "Size order, largest first",
+              "text": "Jupiter, Saturn, Uranus, Neptune, Earth, Venus, Mars, Mercury."
+            },
+            {
+              "label": "No moons",
+              "text": "Mercury and Venus."
+            },
+            {
+              "label": "Goldilocks zone",
+              "text": "The habitable zone where liquid water can exist; Earth lies in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "moons",
+      "title": "Moon and small bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fact about the Moon",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mean distance from Earth",
+              "About 3,84,400 km"
+            ],
+            [
+              "Revolution (sidereal) and rotation",
+              "About 27.3 days each, so the same face always points to Earth"
+            ],
+            [
+              "Phase cycle (synodic month)",
+              "About 29.5 days"
+            ],
+            [
+              "Gravity",
+              "About one-sixth of Earth's"
+            ],
+            [
+              "Atmosphere",
+              "Practically none; no sound; sky looks black"
+            ],
+            [
+              "First humans",
+              "Neil Armstrong and Buzz Aldrin, Apollo 11, 20 July 1969"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Region or body",
+            "Where and what"
+          ],
+          "rows": [
+            [
+              "Asteroid belt",
+              "Between Mars and Jupiter"
+            ],
+            [
+              "Kuiper belt",
+              "Beyond Neptune; home of Pluto and short-period comets"
+            ],
+            [
+              "Oort cloud",
+              "Far outer shell of icy bodies; source of long-period comets"
+            ],
+            [
+              "Dwarf planets",
+              "Ceres (asteroid belt); Pluto, Haumea, Makemake, Eris (beyond Neptune)"
+            ],
+            [
+              "Largest moons",
+              "Ganymede (Jupiter), then Titan (Saturn)"
+            ],
+            [
+              "Titan",
+              "The only moon with a dense atmosphere"
+            ],
+            [
+              "Europa, Enceladus",
+              "Icy moons thought to have oceans below the surface"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "moon-counts",
+              "claim": "Number of confirmed moons of Saturn and Jupiter",
+              "value": "Saturn about 274; Jupiter about 95 (counts rise as discoveries are confirmed)",
+              "as_of": "2025-03-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "International Astronomical Union, Minor Planet Center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the planet: (a) a year shorter than its day; (b) would float on water if a large enough ocean existed; (c) has the tallest volcano; (d) spins fastest; (e) is tipped on its side; (f) has the shortest year; (g) lies between the asteroid belt and Saturn; (h) was the first found by telescope.",
+          "steps": [
+            "(a) Venus.",
+            "(b) Saturn.",
+            "(c) Mars.",
+            "(d) Jupiter.",
+            "(e) Uranus.",
+            "(f) Mercury.",
+            "(g) Jupiter.",
+            "(h) Uranus (1781)."
+          ],
+          "answer": "Venus; Saturn; Mars; Jupiter; Uranus; Mercury; Jupiter; Uranus."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hottest planet",
+            "definition": "Venus: greenhouse effect of its thick atmosphere."
+          },
+          "b": {
+            "term": "Nearest planet to the Sun",
+            "definition": "Mercury: no atmosphere to hold heat."
+          },
+          "difference": "Distance alone does not decide temperature.",
+          "test": "Mercury's night side is very cold.",
+          "common_error": "Naming Mercury as the hottest planet."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rotation",
+            "definition": "Spinning on the axis: causes day and night."
+          },
+          "b": {
+            "term": "Revolution",
+            "definition": "Orbiting the Sun: with the axial tilt, causes seasons."
+          },
+          "difference": "Spin versus orbit.",
+          "test": "Earth: 24 hours and 365¼ days.",
+          "common_error": "Saying seasons are caused by distance from the Sun."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gas giants",
+            "definition": "Jupiter and Saturn: mostly hydrogen and helium."
+          },
+          "b": {
+            "term": "Ice giants",
+            "definition": "Uranus and Neptune: water, ammonia and methane ices."
+          },
+          "difference": "Composition differs.",
+          "test": "All four have rings.",
+          "common_error": "Saying only Saturn has rings."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How many planets have rings?",
+              "a": "All four outer planets: Jupiter, Saturn, Uranus and Neptune. Saturn's are the only ones bright enough to see easily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Jupiter is the largest planet; Mercury the smallest."
+            },
+            {
+              "angle": "Venus is the hottest and brightest planet."
+            },
+            {
+              "angle": "Mars is the Red Planet."
+            },
+            {
+              "angle": "Saturn is the least dense planet."
+            },
+            {
+              "angle": "Ganymede is the largest moon in the solar system."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

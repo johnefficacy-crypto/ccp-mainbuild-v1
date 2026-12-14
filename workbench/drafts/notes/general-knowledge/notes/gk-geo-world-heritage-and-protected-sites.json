@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-world-heritage-and-protected-sites",
+  "title": "World Heritage and protected sites",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "a966cebe-c5d9-4989-ad3f-1ebd16c23f89",
+    "microtopic_name": "World Heritage and protected sites"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNESCO World Heritage Centre, World Heritage List",
+    "Archaeological Survey of India, World Heritage Sites in India",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "UNESCO inscribes cultural, natural and mixed World Heritage Sites under its 1972 Convention; India's first four came in 1983, and Khangchendzonga National Park is its only mixed site.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "conv",
+      "prompt": "Under which convention are World Heritage Sites listed?",
+      "answer": "The 1972 UNESCO Convention concerning the Protection of the World Cultural and Natural Heritage.",
+      "section_key": "system"
+    },
+    {
+      "key": "first",
+      "prompt": "Which were India's first World Heritage Sites?",
+      "answer": "Ajanta Caves, Ellora Caves, Agra Fort and the Taj Mahal, in 1983.",
+      "section_key": "india"
+    },
+    {
+      "key": "mixed",
+      "prompt": "Which is India's only mixed World Heritage Site?",
+      "answer": "Khangchendzonga National Park, Sikkim (2016).",
+      "section_key": "india"
+    },
+    {
+      "key": "recent",
+      "prompt": "Name India's inscriptions of 2023, 2024 and 2025.",
+      "answer": "Santiniketan and the Hoysala temples (2023); Moidams of Assam (2024); Maratha Military Landscapes (2025).",
+      "section_key": "india"
+    },
+    {
+      "key": "natural",
+      "prompt": "Name three natural World Heritage Sites in India.",
+      "answer": "Kaziranga, Manas, Keoladeo, Sundarbans, Nanda Devi and Valley of Flowers, Western Ghats, Great Himalayan National Park.",
+      "section_key": "india"
+    },
+    {
+      "key": "hq",
+      "prompt": "Where is UNESCO headquartered?",
+      "answer": "Paris.",
+      "section_key": "system"
+    },
+    {
+      "key": "ich",
+      "prompt": "Name two Indian entries on UNESCO's intangible heritage list.",
+      "answer": "Yoga (2016), Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba of Gujarat (2023).",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The system",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**UNESCO** (United Nations Educational, Scientific and Cultural Organization) was founded in **1945**; headquarters **Paris**."
+            },
+            {
+              "text": "The **World Heritage Convention** was adopted in **1972**; India ratified it in 1977."
+            },
+            {
+              "text": "Sites must have **outstanding universal value** and meet at least one of ten criteria."
+            },
+            {
+              "text": "Categories: **cultural**, **natural** and **mixed**."
+            },
+            {
+              "text": "The **World Heritage Committee** of 21 members meets yearly; India hosted its **46th session in New Delhi in July 2024**, for the first time."
+            },
+            {
+              "text": "Advisory bodies: **ICOMOS** (cultural) and **IUCN** (natural)."
+            },
+            {
+              "text": "A **Tentative List** is the first step to nomination; the **List of World Heritage in Danger** flags threatened sites."
+            },
+            {
+              "text": "Italy and China have the most sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's sites",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Sites inscribed"
+          ],
+          "rows": [
+            [
+              "1983",
+              "**Ajanta Caves, Ellora Caves, Agra Fort, Taj Mahal**"
+            ],
+            [
+              "1984",
+              "Sun Temple, Konark; Group of Monuments at Mahabalipuram"
+            ],
+            [
+              "1985",
+              "**Kaziranga**, **Manas**, **Keoladeo** (natural)"
+            ],
+            [
+              "1986",
+              "Churches and Convents of Goa; Khajuraho; Hampi; Fatehpur Sikri"
+            ],
+            [
+              "1987",
+              "Elephanta Caves; Great Living Chola Temples; Pattadakal; **Sundarbans** (natural)"
+            ],
+            [
+              "1988",
+              "**Nanda Devi** (Valley of Flowers added in 2005)"
+            ],
+            [
+              "1989",
+              "Buddhist Monuments at Sanchi"
+            ],
+            [
+              "1993",
+              "Humayun's Tomb; Qutb Minar"
+            ],
+            [
+              "1999",
+              "Mountain Railways of India (Darjeeling; Nilgiri 2005; Kalka–Shimla 2008)"
+            ],
+            [
+              "2002 to 2010",
+              "Mahabodhi Temple; Bhimbetka; Champaner–Pavagadh; Chhatrapati Shivaji Terminus; Red Fort; Jantar Mantar, Jaipur"
+            ],
+            [
+              "2012 to 2014",
+              "**Western Ghats**; Hill Forts of Rajasthan; Rani-ki-Vav; **Great Himalayan National Park**"
+            ],
+            [
+              "2016",
+              "Nalanda Mahavihara; Capitol Complex, Chandigarh (Le Corbusier); **Khangchendzonga National Park** (mixed)"
+            ],
+            [
+              "2017 to 2019",
+              "Historic City of Ahmedabad (India's first World Heritage City); Victorian Gothic and Art Deco Ensembles of Mumbai; Jaipur City"
+            ],
+            [
+              "2021",
+              "Ramappa Temple, Telangana; Dholavira, Gujarat"
+            ],
+            [
+              "2023",
+              "Santiniketan; Sacred Ensembles of the Hoysalas"
+            ],
+            [
+              "2024",
+              "Moidams: mound-burial system of the Ahom dynasty, Assam"
+            ],
+            [
+              "2025",
+              "Maratha Military Landscapes of India (twelve forts)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "india-whs",
+              "claim": "Number of World Heritage Sites in India",
+              "value": "44 after the July 2025 session: 36 cultural, 7 natural, 1 mixed",
+              "as_of": "2025-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-08-31",
+              "institution": "UNESCO World Heritage Centre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other UNESCO lists",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "List",
+            "Indian entries include"
+          ],
+          "rows": [
+            [
+              "Intangible Cultural Heritage of Humanity",
+              "Kutiyattam, Vedic chanting, Ramlila; Chhau, Kalbelia, Mudiyettu; Sankirtana of Manipur; brass and copper craft of the Thatheras; Nowruz; **Yoga** (2016); **Kumbh Mela** (2017); **Durga Puja in Kolkata** (2021); **Garba of Gujarat** (2023)"
+            ],
+            [
+              "Creative Cities Network",
+              "Jaipur and Srinagar (crafts and folk art), Varanasi, Chennai and Gwalior (music), Mumbai (film), Hyderabad (gastronomy), Kozhikode (literature)"
+            ],
+            [
+              "World Network of Biosphere Reserves",
+              "Nilgiri, Sundarbans, Gulf of Mannar, Nanda Devi, Nokrek, Pachmarhi, Simlipal and others"
+            ],
+            [
+              "Memory of the World Register",
+              "Rigveda manuscripts; Bhagavad Gita and Natyashastra manuscripts (2025)"
+            ],
+            [
+              "Global Geoparks",
+              "No Indian site yet"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indian protected-monument terms",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Archaeological Survey of India",
+              "Founded 1861 by Alexander Cunningham; protects centrally protected monuments"
+            ],
+            [
+              "Ancient Monuments and Archaeological Sites and Remains Act",
+              "1958"
+            ],
+            [
+              "Adopt a Heritage",
+              "Scheme inviting 'Monument Mitras' to maintain amenities"
+            ],
+            [
+              "HRIDAY, PRASHAD",
+              "Heritage city and pilgrimage development schemes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify as cultural, natural or mixed and name the State: (a) Rani-ki-Vav; (b) Great Himalayan National Park; (c) Khangchendzonga National Park; (d) Ramappa Temple; (e) Moidams; (f) Manas; (g) Dholavira; (h) Santiniketan.",
+          "steps": [
+            "(a) Cultural; Gujarat.",
+            "(b) Natural; Himachal Pradesh.",
+            "(c) Mixed; Sikkim.",
+            "(d) Cultural; Telangana.",
+            "(e) Cultural; Assam.",
+            "(f) Natural; Assam.",
+            "(g) Cultural; Gujarat.",
+            "(h) Cultural; West Bengal."
+          ],
+          "answer": "Six cultural, two natural (b, f) and one mixed (c) in the list."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "World Heritage Site",
+            "definition": "A place: monument, city or natural area."
+          },
+          "b": {
+            "term": "Intangible cultural heritage",
+            "definition": "A living practice: festival, craft, performing art."
+          },
+          "difference": "Tangible versus intangible.",
+          "test": "The Taj Mahal versus Yoga.",
+          "common_error": "Calling Durga Puja a World Heritage Site."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ramsar site",
+            "definition": "Wetland of international importance; Ramsar Convention."
+          },
+          "b": {
+            "term": "World Heritage natural site",
+            "definition": "Natural area of outstanding universal value; UNESCO."
+          },
+          "difference": "Different conventions.",
+          "test": "Keoladeo and the Sundarbans are both.",
+          "common_error": "Saying Ramsar sites are declared by UNESCO."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which State has the most World Heritage Sites?",
+              "a": "Maharashtra, with Ajanta, Ellora, Elephanta, Chhatrapati Shivaji Terminus and the Mumbai ensembles, plus shares in the Western Ghats and the Maratha forts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's first World Heritage Sites were inscribed in 1983."
+            },
+            {
+              "angle": "Khangchendzonga National Park is India's only mixed site."
+            },
+            {
+              "angle": "Ahmedabad was India's first World Heritage City."
+            },
+            {
+              "angle": "UNESCO is headquartered in Paris."
+            },
+            {
+              "angle": "Kaziranga and Manas are natural World Heritage Sites."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

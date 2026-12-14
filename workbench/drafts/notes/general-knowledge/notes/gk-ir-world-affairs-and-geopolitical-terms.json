@@ -1,0 +1,433 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-ir-world-affairs-and-geopolitical-terms",
+  "title": "World affairs and geopolitical terms",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "1577d5f6-5f70-4394-8d24-c1c44d680124",
+    "microtopic_id": "23c0eda6-6163-457d-92b3-1fb9b06f4745",
+    "microtopic_name": "World affairs and geopolitical terms"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, briefs on multilateral organisations and annual report",
+    "Joseph S. Nye, Soft Power; standard international relations texts",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "Geopolitical vocabulary covers regions (Indo-Pacific, Global South), strategies (non-alignment, deterrence, soft power), economic statecraft (sanctions, friend-shoring) and India's own doctrines such as Act East and SAGAR.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "soft",
+      "prompt": "Who coined 'soft power', and what does it mean?",
+      "answer": "Joseph Nye: the ability to influence others through attraction, culture and values, not coercion.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "south",
+      "prompt": "What is the 'Global South'?",
+      "answer": "The developing countries of Asia, Africa, Latin America and Oceania, taken as a political grouping.",
+      "section_key": "regions"
+    },
+    {
+      "key": "acteast",
+      "prompt": "When did Look East become Act East?",
+      "answer": "2014; Look East dates from 1991.",
+      "section_key": "india"
+    },
+    {
+      "key": "sagar",
+      "prompt": "Expand SAGAR.",
+      "answer": "Security and Growth for All in the Region: India's Indian Ocean vision of 2015.",
+      "section_key": "india"
+    },
+    {
+      "key": "nfu",
+      "prompt": "What is 'no first use'?",
+      "answer": "A pledge not to use nuclear weapons unless first attacked with them; part of India's doctrine.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "friend",
+      "prompt": "What is friend-shoring?",
+      "answer": "Moving supply chains to politically friendly countries.",
+      "section_key": "economy"
+    },
+    {
+      "key": "pearls",
+      "prompt": "What is the 'String of Pearls'?",
+      "answer": "A term for China's network of ports and facilities around the Indian Ocean.",
+      "section_key": "regions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Power and security",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hard power",
+              "definition": "Coercion through military or economic force."
+            },
+            {
+              "term": "Soft power",
+              "definition": "Attraction through culture, values and policies (Joseph Nye, 1990)."
+            },
+            {
+              "term": "Smart power",
+              "definition": "A mix of the two."
+            },
+            {
+              "term": "Balance of power",
+              "definition": "States align so that none dominates."
+            },
+            {
+              "term": "Deterrence",
+              "definition": "Preventing attack by the threat of retaliation."
+            },
+            {
+              "term": "Mutually assured destruction",
+              "definition": "Nuclear stalemate between the superpowers."
+            },
+            {
+              "term": "No first use",
+              "definition": "India's and China's declared nuclear posture."
+            },
+            {
+              "term": "Cold War",
+              "definition": "US–Soviet rivalry, 1945 to 1991."
+            },
+            {
+              "term": "Détente",
+              "definition": "Easing of tension, as in the 1970s."
+            },
+            {
+              "term": "Glasnost and perestroika",
+              "definition": "Gorbachev's openness and restructuring."
+            },
+            {
+              "term": "Proxy war",
+              "definition": "Powers fight through third parties."
+            },
+            {
+              "term": "Hybrid and grey-zone warfare",
+              "definition": "Mix of military, cyber and information tactics below the threshold of war."
+            },
+            {
+              "term": "Unipolar, bipolar, multipolar",
+              "definition": "One, two or several centres of power."
+            },
+            {
+              "term": "Thucydides trap",
+              "definition": "Risk of war when a rising power threatens an established one."
+            },
+            {
+              "term": "Responsibility to protect",
+              "definition": "UN principle (2005) on preventing mass atrocities."
+            },
+            {
+              "term": "Non-refoulement",
+              "definition": "No return of refugees to a place of persecution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regions",
+      "title": "Regions and flashpoints",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Indo-Pacific**",
+              "The Indian and Pacific Oceans seen as one strategic space"
+            ],
+            [
+              "**Global South**",
+              "Developing countries; India hosts the Voice of Global South Summit"
+            ],
+            [
+              "Quad; AUKUS",
+              "India, US, Japan, Australia; Australia, UK, US security pact (2021)"
+            ],
+            [
+              "Belt and Road Initiative",
+              "China's infrastructure programme (2013)"
+            ],
+            [
+              "String of Pearls",
+              "Chinese-linked ports: Gwadar, Hambantota, Kyaukpyu, Djibouti"
+            ],
+            [
+              "Nine-dash line",
+              "China's claim line in the South China Sea"
+            ],
+            [
+              "First island chain",
+              "Japan–Taiwan–Philippines arc off East Asia"
+            ],
+            [
+              "Chokepoints",
+              "Hormuz, Malacca, Bab-el-Mandeb, Suez, Panama"
+            ],
+            [
+              "Two-state solution",
+              "Israel and Palestine as separate States"
+            ],
+            [
+              "Line of Control; Line of Actual Control",
+              "India–Pakistan; India–China"
+            ],
+            [
+              "Durand Line",
+              "Pakistan–Afghanistan"
+            ],
+            [
+              "Brexit",
+              "The United Kingdom's exit from the European Union (2020)"
+            ],
+            [
+              "Arab Spring",
+              "Uprisings across the Arab world from 2010–11"
+            ],
+            [
+              "Global commons",
+              "High seas, atmosphere, Antarctica, outer space"
+            ],
+            [
+              "P5; G4; Coffee Club",
+              "Permanent members; aspirants for permanent seats; group opposing new permanent seats"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Economic statecraft",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Sanctions",
+              "Trade or financial penalties on a State, entity or person"
+            ],
+            [
+              "SWIFT",
+              "Global bank messaging network, based in Belgium; exclusion is a sanction tool"
+            ],
+            [
+              "De-dollarisation",
+              "Reducing reliance on the US dollar in trade and reserves"
+            ],
+            [
+              "Decoupling; de-risking",
+              "Cutting economic ties with a rival; reducing dependence without cutting ties"
+            ],
+            [
+              "Friend-shoring; near-shoring; reshoring",
+              "Moving production to friendly countries; nearby countries; back home"
+            ],
+            [
+              "China plus one",
+              "Adding a production base outside China"
+            ],
+            [
+              "Trade war; reciprocal tariffs",
+              "Tit-for-tat tariffs; tariffs set to mirror the partner's"
+            ],
+            [
+              "Carbon Border Adjustment Mechanism",
+              "European Union levy on the carbon content of imports"
+            ],
+            [
+              "Debt-trap diplomacy",
+              "Lending that leaves the borrower dependent"
+            ],
+            [
+              "Washington Consensus",
+              "Market-oriented reform package of the IMF and World Bank"
+            ],
+            [
+              "Bretton Woods system",
+              "Post-war order of fixed exchange rates, to 1971"
+            ],
+            [
+              "Most favoured nation",
+              "Equal treatment to all WTO members"
+            ],
+            [
+              "IMEC; Global Gateway; PGII",
+              "India–Middle East–Europe corridor; EU and G7 infrastructure plans"
+            ],
+            [
+              "Weaponisation of interdependence",
+              "Using trade, finance or technology links as leverage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's doctrines",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Doctrine",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Non-alignment**",
+              "Nehru's policy of staying out of Cold War blocs; NAM (1961)"
+            ],
+            [
+              "**Panchsheel**",
+              "Five principles of peaceful coexistence (1954)"
+            ],
+            [
+              "Gujral Doctrine",
+              "Non-reciprocal goodwill to smaller neighbours (1996)"
+            ],
+            [
+              "Look East; **Act East**",
+              "1991; 2014: engagement with South-East and East Asia"
+            ],
+            [
+              "**Neighbourhood First**",
+              "Priority to immediate neighbours"
+            ],
+            [
+              "**SAGAR**; MAHASAGAR",
+              "2015; widened in 2025 to the Global South"
+            ],
+            [
+              "Strategic autonomy; multi-alignment",
+              "Independent choices; working with all major powers"
+            ],
+            [
+              "Vasudhaiva Kutumbakam",
+              "'The world is one family'; G20 theme, 2023"
+            ],
+            [
+              "Vaccine Maitri",
+              "Supply of COVID-19 vaccines abroad (2021)"
+            ],
+            [
+              "First responder; net security provider",
+              "India's role in disaster relief and maritime security in the Indian Ocean"
+            ],
+            [
+              "Necklace of Diamonds",
+              "India's counter-network: Chabahar, Duqm, Sabang, Changi, Assumption Island"
+            ],
+            [
+              "Link West",
+              "Outreach to West Asia"
+            ],
+            [
+              "Track II diplomacy",
+              "Unofficial dialogue through experts and former officials"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Name the term: (a) a firm shifts chip assembly from a rival country to an ally; (b) a film industry raises a country's image abroad; (c) banks of a sanctioned country are cut off from international payment messaging; (d) a pledge not to strike first with nuclear weapons; (e) a narrow strait through which a fifth of world oil passes; (f) retired diplomats of two rivals meet informally.",
+          "steps": [
+            "(a) Friend-shoring.",
+            "(b) Soft power.",
+            "(c) Exclusion from SWIFT.",
+            "(d) No first use.",
+            "(e) Chokepoint: the Strait of Hormuz.",
+            "(f) Track II diplomacy."
+          ],
+          "answer": "Friend-shoring; soft power; SWIFT ban; no first use; chokepoint; Track II."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Non-alignment",
+            "definition": "Keeping out of military blocs in a bipolar world."
+          },
+          "b": {
+            "term": "Multi-alignment",
+            "definition": "Engaging several powers at once on different issues."
+          },
+          "difference": "Distance from all versus partnership with many.",
+          "test": "India is in both the Quad and the SCO.",
+          "common_error": "Equating non-alignment with neutrality."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Decoupling",
+            "definition": "Severing economic links."
+          },
+          "b": {
+            "term": "De-risking",
+            "definition": "Diversifying to reduce exposure while trading on."
+          },
+          "difference": "Break versus hedge.",
+          "test": "The G7 adopted 'de-risking' in 2023.",
+          "common_error": "Using the two as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the 'Global South' a geographical term?",
+              "a": "Not strictly. Australia and New Zealand lie in the south but are not part of it, while India and China, in the northern hemisphere, are. It denotes a shared development position."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Soft power was coined by Joseph Nye."
+            },
+            {
+              "angle": "Act East Policy was launched in 2014."
+            },
+            {
+              "angle": "SAGAR stands for Security and Growth for All in the Region."
+            },
+            {
+              "angle": "The Belt and Road Initiative is China's programme."
+            },
+            {
+              "angle": "AUKUS comprises Australia, the United Kingdom and the United States."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

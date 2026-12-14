@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-self-help-groups-and-rural-women",
+  "title": "Self-help groups and rural women",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "5dcb9305-326f-4585-af0e-4ba1cb643b26",
+    "microtopic_name": "Self-help groups and rural women"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NABARD, Status of Microfinance in India",
+    "Ministry of Rural Development, annual report and scheme guidelines",
+    "Reserve Bank of India, Master Circular on DAY-NRLM"
+  ],
+  "one_line": "A self-help group is a voluntary group of 10 to 20 people, usually women, who save regularly and lend to one another; NABARD's SHG–Bank Linkage Programme of 1992 connects such groups to bank credit.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "size",
+      "prompt": "How many members does a self-help group have?",
+      "answer": "Usually 10 to 20.",
+      "section_key": "basics"
+    },
+    {
+      "key": "sblp",
+      "prompt": "When did the SHG–Bank Linkage Programme begin?",
+      "answer": "1992, as a NABARD pilot linking 500 groups.",
+      "section_key": "basics"
+    },
+    {
+      "key": "panch",
+      "prompt": "What are the Panchsutras?",
+      "answer": "Regular meetings, regular savings, regular internal lending, timely repayment and up-to-date books of accounts.",
+      "section_key": "basics"
+    },
+    {
+      "key": "jlg",
+      "prompt": "What is a joint liability group?",
+      "answer": "An informal group of 4 to 10 people who borrow against mutual guarantee, without a savings requirement.",
+      "section_key": "compare"
+    },
+    {
+      "key": "kudumb",
+      "prompt": "Which State runs Kudumbashree?",
+      "answer": "Kerala, since 1998.",
+      "section_key": "state"
+    },
+    {
+      "key": "collateral",
+      "prompt": "Up to what amount are SHG loans collateral-free under DAY-NRLM?",
+      "answer": "₹20 lakh.",
+      "section_key": "credit"
+    },
+    {
+      "key": "yunus",
+      "prompt": "Who founded Grameen Bank?",
+      "answer": "Muhammad Yunus of Bangladesh; Nobel Peace Prize 2006.",
+      "section_key": "state"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What an SHG is",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A **self-help group** is a small, voluntary, usually homogeneous group of **10 to 20** members from similar backgrounds, who pool **small regular savings** into a common fund and **lend to members** at rates they decide."
+            },
+            {
+              "text": "It may be registered or unregistered; it opens a **savings bank account** in the group's name."
+            },
+            {
+              "text": "After about six months of sound functioning it is **graded** and becomes eligible for **bank credit** as a multiple of its savings: the **SHG–Bank Linkage Programme**."
+            },
+            {
+              "text": "The programme grew from **NABARD's 1992 pilot**, building on work by MYRADA; RBI allowed banks to lend to SHGs without collateral and treats such loans as **priority sector**."
+            },
+            {
+              "text": "**Panchsutras**: regular meetings; regular savings; regular inter-loaning; timely repayment; up-to-date books. Under NRLM, **Dashasutras** add health, education, panchayat participation, entitlements and livelihoods."
+            },
+            {
+              "text": "It is called the world's largest microfinance programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Support under DAY-NRLM",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Support",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Revolving Fund",
+              "₹20,000 to ₹30,000 per group as corpus"
+            ],
+            [
+              "Community Investment Fund",
+              "Up to ₹2.5 lakh per group, through federations"
+            ],
+            [
+              "Bank credit",
+              "Term loans and cash credit, in successive doses"
+            ],
+            [
+              "Collateral",
+              "None up to **₹20 lakh** (raised from ₹10 lakh in 2021)"
+            ],
+            [
+              "Interest subvention",
+              "Loans up to ₹3 lakh at 7%; ₹3 lakh to ₹5 lakh at 10%; further relief for prompt repayment"
+            ],
+            [
+              "Federations",
+              "Village Organisation; Cluster Level Federation"
+            ],
+            [
+              "Community cadre",
+              "Bank Sakhi, BC Sakhi, Krishi Sakhi, Pashu Sakhi"
+            ],
+            [
+              "Markets",
+              "SARAS Aajeevika melas; e-SARAS; GeM"
+            ],
+            [
+              "E-Shakti",
+              "NABARD's digitisation of SHG records"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Lakhpati Didi",
+              "Three crore SHG women to earn ₹1 lakh a year"
+            ],
+            [
+              "Namo Drone Didi",
+              "Drones to 15,000 women's SHGs for farm services"
+            ],
+            [
+              "Mahila Samman Savings Certificate",
+              "2023–25; two-year deposit at 7.5%"
+            ],
+            [
+              "Stand-Up India",
+              "2016; loans of ₹10 lakh to ₹1 crore to women and SC/ST entrepreneurs"
+            ],
+            [
+              "Mudra",
+              "2015; Shishu, Kishor, Tarun, Tarun Plus"
+            ],
+            [
+              "Mission Shakti",
+              "Umbrella for women's safety and empowerment (Sambal and Samarthya)"
+            ],
+            [
+              "Beti Bachao Beti Padhao; Sukanya Samriddhi",
+              "2015"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "state",
+      "title": "State missions and microfinance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "State or country"
+          ],
+          "rows": [
+            [
+              "Kudumbashree",
+              "Kerala (1998)"
+            ],
+            [
+              "JEEViKA",
+              "Bihar"
+            ],
+            [
+              "SERP (Velugu / Indira Kranti Patham)",
+              "Andhra Pradesh and Telangana"
+            ],
+            [
+              "Mission Shakti",
+              "Odisha"
+            ],
+            [
+              "MAVIM",
+              "Maharashtra"
+            ],
+            [
+              "Mahalir Thittam",
+              "Tamil Nadu"
+            ],
+            [
+              "SEWA",
+              "Ela Bhatt, Ahmedabad, 1972"
+            ],
+            [
+              "Grameen Bank",
+              "Bangladesh; Muhammad Yunus, 1983"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Microfinance institutions",
+              "text": "NBFC-MFIs lend small collateral-free loans; under RBI's 2022 framework a microfinance loan is one to a household with annual income up to **₹3 lakh**."
+            },
+            {
+              "label": "Malegam Committee",
+              "text": "2011; on the microfinance sector."
+            },
+            {
+              "label": "SIDBI; MUDRA",
+              "text": "Refinance for micro-enterprises."
+            },
+            {
+              "label": "NABARD",
+              "text": "Promotes SHGs and JLGs; Micro Enterprise Development Programmes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "SHG and JLG",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Self-help group",
+            "Joint liability group"
+          ],
+          "rows": [
+            [
+              "Size",
+              "10 to 20",
+              "4 to 10"
+            ],
+            [
+              "Purpose",
+              "Savings first, then credit",
+              "Credit only"
+            ],
+            [
+              "Savings",
+              "Compulsory",
+              "Voluntary"
+            ],
+            [
+              "Loan",
+              "To the group, which on-lends",
+              "To individuals, on mutual guarantee"
+            ],
+            [
+              "Typical members",
+              "Poor women",
+              "Tenant farmers, sharecroppers, small artisans"
+            ],
+            [
+              "Collateral",
+              "None",
+              "None; joint undertaking"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Fifteen women each save ₹100 a month. After a year the group has lent ₹14,000 to members at 2% a month and all books are current. A bank grades it and sanctions credit at four times savings. (a) What are the savings? (b) How much credit? (c) Which Panchsutras are shown? (d) Is collateral needed?",
+          "steps": [
+            "(a) 15 × 100 × 12 = ₹18,000.",
+            "(b) 4 × 18,000 = ₹72,000.",
+            "(c) Regular savings, internal lending, up-to-date books; meetings and timely repayment are implied.",
+            "(d) No: SHG loans under DAY-NRLM are collateral-free up to ₹20 lakh."
+          ],
+          "answer": "Savings ₹18,000; credit ₹72,000; no collateral."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SHG–Bank Linkage",
+            "definition": "Bank lends to the group directly."
+          },
+          "b": {
+            "term": "MFI model",
+            "definition": "A microfinance institution borrows from banks and lends to individuals or JLGs."
+          },
+          "difference": "Community-owned versus intermediary-led.",
+          "test": "SHG interest stays with the group.",
+          "common_error": "Calling an SHG an MFI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SGSY",
+            "definition": "1999 self-employment scheme with subsidy."
+          },
+          "b": {
+            "term": "NRLM",
+            "definition": "2011 mission mode; universal mobilisation of poor households."
+          },
+          "difference": "Subsidy-led versus institution-led.",
+          "test": "NRLM was renamed DAY-NRLM in 2015–16.",
+          "common_error": "Saying NRLM began in 1999."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why are SHGs mostly women's groups?",
+              "a": "Experience showed higher repayment and better use of income for family welfare when women held the savings and loans; NRLM therefore mobilises one woman from each poor household."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A self-help group has 10 to 20 members."
+            },
+            {
+              "angle": "NABARD launched the SHG–Bank Linkage Programme in 1992."
+            },
+            {
+              "angle": "Kudumbashree belongs to Kerala."
+            },
+            {
+              "angle": "A joint liability group has 4 to 10 members."
+            },
+            {
+              "angle": "Muhammad Yunus founded Grameen Bank."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

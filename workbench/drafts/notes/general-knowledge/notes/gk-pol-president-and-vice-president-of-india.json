@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-president-and-vice-president-of-india",
+  "title": "President and Vice-President of India",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "4c7ab956-c83b-4308-8218-bcf571e7367e",
+    "microtopic_name": "President and Vice-President of India"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 52 to 73 and 123",
+    "M. Laxmikanth, Indian Polity",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "The President is the head of State, elected indirectly by an electoral college of elected MPs and MLAs for five years; the Vice-President is elected by both Houses of Parliament and chairs the Rajya Sabha.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "college",
+      "prompt": "Who elects the President?",
+      "answer": "Elected members of both Houses of Parliament and of the Legislative Assemblies of States, Delhi and Puducherry.",
+      "section_key": "president"
+    },
+    {
+      "key": "vp",
+      "prompt": "Who elects the Vice-President?",
+      "answer": "All members of both Houses of Parliament, elected and nominated.",
+      "section_key": "vice"
+    },
+    {
+      "key": "age",
+      "prompt": "What is the minimum age for President and Vice-President?",
+      "answer": "35 years.",
+      "section_key": "president"
+    },
+    {
+      "key": "impeach",
+      "prompt": "On what ground and how is the President impeached?",
+      "answer": "Violation of the Constitution; a two-thirds majority of the total membership of each House (Article 61).",
+      "section_key": "president"
+    },
+    {
+      "key": "ordinance",
+      "prompt": "Under which Article does the President issue ordinances?",
+      "answer": "Article 123.",
+      "section_key": "powers"
+    },
+    {
+      "key": "pardon",
+      "prompt": "Which Article gives the pardoning power?",
+      "answer": "Article 72.",
+      "section_key": "powers"
+    },
+    {
+      "key": "chair",
+      "prompt": "What is the Vice-President's ex officio role?",
+      "answer": "Chairman of the Rajya Sabha.",
+      "section_key": "vice"
+    }
+  ],
+  "sections": [
+    {
+      "key": "president",
+      "title": "The President",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Office",
+              "Article 52; executive power of the Union vests in the President (Article 53)"
+            ],
+            [
+              "Election",
+              "Articles 54, 55: **indirect**, by an **electoral college**; proportional representation by **single transferable vote**; secret ballot"
+            ],
+            [
+              "Not in the college",
+              "Nominated members; members of Legislative Councils"
+            ],
+            [
+              "Qualifications",
+              "Citizen; **35 years**; qualified to be a Lok Sabha member; no office of profit (Article 58)"
+            ],
+            [
+              "Term",
+              "**Five years**; eligible for re-election (Articles 56, 57)"
+            ],
+            [
+              "Oath",
+              "Administered by the **Chief Justice of India** (Article 60)"
+            ],
+            [
+              "Resignation",
+              "Addressed to the **Vice-President**"
+            ],
+            [
+              "Impeachment",
+              "Article 61: for **violation of the Constitution**; charge signed by one-fourth of a House, 14 days' notice; passed by **two-thirds of total membership**; investigated by the other House"
+            ],
+            [
+              "Vacancy",
+              "Election within **six months**; the Vice-President acts meanwhile, then the Chief Justice of India"
+            ],
+            [
+              "Disputes",
+              "Decided by the Supreme Court (Article 71)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Value of votes",
+              "text": "An MLA's vote = State population (1971 Census) ÷ elected MLAs ÷ 1,000. An MP's vote = total value of all MLAs' votes ÷ elected MPs."
+            },
+            {
+              "label": "Firsts",
+              "text": "Rajendra Prasad (first; two terms); S. Radhakrishnan; Zakir Husain (first to die in office); V.V. Giri; Neelam Sanjiva Reddy (elected unopposed); K.R. Narayanan (first Dalit); **Pratibha Patil** (first woman, 2007); **Droupadi Murmu** (first tribal President, 2022)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "Powers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Power",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Executive",
+              "Appoints the Prime Minister, ministers, Governors, judges, Attorney General, CAG, Election Commissioners, UPSC members; supreme commander of the armed forces"
+            ],
+            [
+              "Legislative",
+              "Summons and prorogues Parliament; dissolves the Lok Sabha; addresses the first session each year; nominates **12 members to the Rajya Sabha**; assents to Bills; **ordinances** (Article 123)"
+            ],
+            [
+              "Financial",
+              "Money Bills need prior recommendation; lays the Budget; constitutes the Finance Commission"
+            ],
+            [
+              "Judicial",
+              "**Pardon, reprieve, respite, remission, commutation** (Article 72), including death sentences and court-martial"
+            ],
+            [
+              "Emergency",
+              "National (Article 352), President's rule (356), financial (360)"
+            ],
+            [
+              "Diplomatic and military",
+              "Treaties in his name; declares war and peace, subject to Parliament"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Veto",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Absolute",
+              "Withholding assent"
+            ],
+            [
+              "Suspensive",
+              "Returning a Bill for reconsideration; not for Money Bills; must assent if passed again"
+            ],
+            [
+              "Pocket",
+              "Taking no action; Zail Singh on the Indian Post Office (Amendment) Bill, 1986"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The President acts on the **aid and advice of the Council of Ministers** (Article 74); advice may be returned once for reconsideration (44th Amendment)."
+        }
+      ]
+    },
+    {
+      "key": "vice",
+      "title": "The Vice-President",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Office",
+              "Article 63; second highest constitutional office"
+            ],
+            [
+              "Role",
+              "**Ex officio Chairman of the Rajya Sabha** (Article 64); acts as President during a vacancy, for up to six months"
+            ],
+            [
+              "Election",
+              "Article 66: by **members of both Houses** of Parliament, **including nominated members**; State legislatures take no part"
+            ],
+            [
+              "Qualifications",
+              "Citizen; 35 years; qualified to be a **Rajya Sabha** member"
+            ],
+            [
+              "Term",
+              "Five years; continues until the successor takes office"
+            ],
+            [
+              "Removal",
+              "Resolution of the Rajya Sabha passed by a majority of all its then members and agreed to by the Lok Sabha; 14 days' notice; no formal impeachment"
+            ],
+            [
+              "Resignation",
+              "Addressed to the President"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "president",
+              "claim": "President of India",
+              "value": "Droupadi Murmu, 15th President, in office since 25 July 2022",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-07-24",
+              "institution": "Rashtrapati Bhavan"
+            },
+            {
+              "key": "vice-president",
+              "claim": "Vice-President of India",
+              "value": "C.P. Radhakrishnan, 15th Vice-President, in office since 12 September 2025",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2030-09-11",
+              "institution": "Vice-President's Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Who votes in each election? (a) A nominated Rajya Sabha member; (b) an elected MLA of Puducherry; (c) a member of the Bihar Legislative Council; (d) an elected Lok Sabha member. Then: who administers the President's oath, to whom does the President resign, and who acts if both top offices are vacant?",
+          "steps": [
+            "(a) Vice-President only.",
+            "(b) President only.",
+            "(c) Neither.",
+            "(d) Both.",
+            "Oath: Chief Justice of India. Resignation: to the Vice-President. Acting: the Chief Justice of India, then the senior-most Supreme Court judge."
+          ],
+          "answer": "Nominated MPs vote only for the Vice-President; MLAs only for the President; MLCs for neither."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "President's election",
+            "definition": "MPs and MLAs; elected members only."
+          },
+          "b": {
+            "term": "Vice-President's election",
+            "definition": "MPs only; elected and nominated."
+          },
+          "difference": "States take part only in the first.",
+          "test": "Both use the single transferable vote.",
+          "common_error": "Saying MLAs elect the Vice-President."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "President's removal",
+            "definition": "Impeachment under Article 61; two-thirds of total membership in both Houses."
+          },
+          "b": {
+            "term": "Vice-President's removal",
+            "definition": "Rajya Sabha resolution by majority of all members, agreed to by the Lok Sabha."
+          },
+          "difference": "Impeachment versus resolution.",
+          "test": "No ground is specified for removing the Vice-President.",
+          "common_error": "Saying the Vice-President is impeached."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Has any President been impeached?",
+              "a": "No. No impeachment motion has ever been passed against a President of India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The President is elected by an electoral college."
+            },
+            {
+              "angle": "The Vice-President is the ex officio Chairman of the Rajya Sabha."
+            },
+            {
+              "angle": "The President can be impeached for violation of the Constitution."
+            },
+            {
+              "angle": "Article 123 gives the ordinance-making power."
+            },
+            {
+              "angle": "The minimum age for President is 35 years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

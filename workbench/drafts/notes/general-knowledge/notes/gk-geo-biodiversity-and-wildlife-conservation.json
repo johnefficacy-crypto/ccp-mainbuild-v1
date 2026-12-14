@@ -1,0 +1,454 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-biodiversity-and-wildlife-conservation",
+  "title": "Biodiversity and wildlife conservation",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "d1525b57-f332-4174-9f7d-b8edd11e0e8b",
+    "microtopic_name": "Biodiversity and wildlife conservation"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Environment, Forest and Climate Change, annual report and ENVIS data",
+    "NCERT Geography textbooks, Classes VI to XII (The Earth Our Habitat; Contemporary India; Fundamentals of Physical Geography; India: Physical Environment)",
+    "IUCN Red List of Threatened Species",
+    "National Tiger Conservation Authority, Status of Tigers 2022",
+    "Ramsar Convention Secretariat"
+  ],
+  "one_line": "India is one of 17 megadiverse countries with four of the world's 36 biodiversity hotspots; conservation rests on the Wildlife (Protection) Act, 1972, protected areas, species projects and conventions such as CBD, CITES and Ramsar.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hot",
+      "prompt": "How many biodiversity hotspots are there, and how many touch India?",
+      "answer": "36 worldwide; four in India: Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland (Nicobar).",
+      "section_key": "basics"
+    },
+    {
+      "key": "tiger",
+      "prompt": "When was Project Tiger launched?",
+      "answer": "1 April 1973, at Jim Corbett National Park.",
+      "section_key": "projects"
+    },
+    {
+      "key": "census",
+      "prompt": "What was India's tiger estimate in 2022?",
+      "answer": "3,682; Madhya Pradesh had the most.",
+      "section_key": "projects"
+    },
+    {
+      "key": "cheetah",
+      "prompt": "When were cheetahs reintroduced in India?",
+      "answer": "17 September 2022, at Kuno National Park, Madhya Pradesh, from Namibia.",
+      "section_key": "projects"
+    },
+    {
+      "key": "ramsar",
+      "prompt": "What is the Ramsar Convention?",
+      "answer": "The 1971 convention on wetlands of international importance, signed at Ramsar, Iran.",
+      "section_key": "law"
+    },
+    {
+      "key": "wpa",
+      "prompt": "Which Act protects wildlife in India?",
+      "answer": "The Wildlife (Protection) Act, 1972.",
+      "section_key": "law"
+    },
+    {
+      "key": "iucn",
+      "prompt": "Name the three threatened categories of the IUCN Red List.",
+      "answer": "Critically endangered, endangered and vulnerable.",
+      "section_key": "basics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Biodiversity",
+              "definition": "Variety of life at genetic, species and ecosystem levels."
+            },
+            {
+              "term": "Hotspot (Norman Myers)",
+              "definition": "A region with at least 1,500 endemic plant species that has lost 70% or more of its original vegetation."
+            },
+            {
+              "term": "Endemic species",
+              "definition": "Found only in one region."
+            },
+            {
+              "term": "In-situ conservation",
+              "definition": "In the natural habitat: national parks, sanctuaries, biosphere reserves."
+            },
+            {
+              "term": "Ex-situ conservation",
+              "definition": "Outside it: zoos, botanical gardens, seed and gene banks."
+            },
+            {
+              "term": "Keystone / flagship species",
+              "definition": "One on which an ecosystem depends / one chosen to rally conservation."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "IUCN Red List category",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Extinct (EX); Extinct in the wild (EW)",
+              "No individuals left; survives only in captivity"
+            ],
+            [
+              "**Critically endangered (CR)**",
+              "Extremely high risk: Great Indian Bustard, gharial, Jerdon's courser"
+            ],
+            [
+              "**Endangered (EN)**",
+              "Very high risk: tiger, Asiatic lion, Asian elephant, Ganges river dolphin, red panda"
+            ],
+            [
+              "**Vulnerable (VU)**",
+              "High risk: one-horned rhinoceros, snow leopard, leopard"
+            ],
+            [
+              "Near threatened; Least concern",
+              "Lower risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "projects",
+      "title": "Protected areas and species projects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Project",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Project Tiger**",
+              "1973",
+              "Started with nine reserves; run by the National Tiger Conservation Authority; census every four years"
+            ],
+            [
+              "Crocodile Conservation Project",
+              "1975",
+              "—"
+            ],
+            [
+              "Project Elephant",
+              "1992",
+              "Elephant is the national heritage animal"
+            ],
+            [
+              "Project Snow Leopard",
+              "2009",
+              "—"
+            ],
+            [
+              "Project Dolphin; Project Lion",
+              "Announced 2020",
+              "Ganges river dolphin is the national aquatic animal"
+            ],
+            [
+              "**Project Cheetah**",
+              "2022",
+              "Kuno National Park; from Namibia, then South Africa"
+            ],
+            [
+              "International Big Cat Alliance",
+              "2023",
+              "India-led; seven big cats: tiger, lion, leopard, snow leopard, cheetah, jaguar, puma"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Protected area",
+            "State",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Jim Corbett",
+              "Uttarakhand",
+              "India's first national park (1936)"
+            ],
+            [
+              "Kaziranga",
+              "Assam",
+              "One-horned rhinoceros"
+            ],
+            [
+              "Gir",
+              "Gujarat",
+              "Asiatic lion"
+            ],
+            [
+              "Sundarbans",
+              "West Bengal",
+              "Royal Bengal tiger; mangroves"
+            ],
+            [
+              "Keoladeo (Bharatpur)",
+              "Rajasthan",
+              "Birds"
+            ],
+            [
+              "Kanha",
+              "Madhya Pradesh",
+              "Barasingha"
+            ],
+            [
+              "Hemis",
+              "Ladakh",
+              "Largest national park; snow leopard"
+            ],
+            [
+              "Dachigam",
+              "Jammu and Kashmir",
+              "Hangul (Kashmir stag)"
+            ],
+            [
+              "Keibul Lamjao",
+              "Manipur",
+              "Floating park on Loktak; sangai deer"
+            ],
+            [
+              "Silent Valley",
+              "Kerala",
+              "Lion-tailed macaque"
+            ],
+            [
+              "Eravikulam",
+              "Kerala",
+              "Nilgiri tahr"
+            ],
+            [
+              "Desert National Park",
+              "Rajasthan",
+              "Great Indian Bustard"
+            ],
+            [
+              "Gahirmatha",
+              "Odisha",
+              "Olive Ridley turtle nesting"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tiger-estimate",
+              "claim": "All-India tiger estimate, 2022",
+              "value": "3,682 (range 3,167 to 3,925); Madhya Pradesh 785, Karnataka 563, Uttarakhand 560",
+              "as_of": "2023-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-07-29",
+              "institution": "National Tiger Conservation Authority"
+            },
+            {
+              "key": "tiger-reserves",
+              "claim": "Number of tiger reserves in India",
+              "value": "58 (Madhav National Park, Madhya Pradesh, notified as the 58th in March 2025)",
+              "as_of": "2025-03-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "National Tiger Conservation Authority"
+            },
+            {
+              "key": "ramsar-sites",
+              "claim": "Ramsar sites in India",
+              "value": "More than 90, the highest in Asia; the count has risen several times since 2022",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Laws and conventions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Wildlife (Protection) Act",
+              "1972",
+              "Schedules of protected species; sanctuaries, national parks; 2022 amendment cut the schedules to four and implemented CITES"
+            ],
+            [
+              "Forest (Conservation) Act",
+              "1980",
+              "Diversion of forest land; renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam in 2023"
+            ],
+            [
+              "Environment (Protection) Act",
+              "1986",
+              "Umbrella law after Bhopal"
+            ],
+            [
+              "Biological Diversity Act",
+              "2002",
+              "National Biodiversity Authority, Chennai"
+            ],
+            [
+              "**Ramsar Convention**",
+              "1971",
+              "Wetlands; India joined in 1982; Chilika and Keoladeo were the first Indian sites"
+            ],
+            [
+              "**CITES**",
+              "1973",
+              "Trade in endangered species; Washington Convention"
+            ],
+            [
+              "Convention on Migratory Species",
+              "1979",
+              "Bonn Convention"
+            ],
+            [
+              "**Convention on Biological Diversity**",
+              "1992",
+              "Rio Earth Summit; Cartagena (biosafety) and Nagoya (benefit sharing) Protocols"
+            ],
+            [
+              "Kunming–Montreal Global Biodiversity Framework",
+              "2022",
+              "'30 by 30': protect 30% of land and sea by 2030"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Biosphere reserves",
+              "text": "18 in India; Nilgiri (1986) was the first; several are in UNESCO's world network."
+            },
+            {
+              "label": "National symbols",
+              "text": "Animal: tiger. Bird: peacock. Tree: banyan. Flower: lotus. Aquatic animal: Ganges river dolphin."
+            },
+            {
+              "label": "Days",
+              "text": "World Wildlife Day 3 March; International Day for Biological Diversity 22 May; World Environment Day 5 June; International Tiger Day 29 July."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) wetland convention; (b) trade in ivory; (c) reserve where the Asiatic lion lives; (d) the species brought to Kuno; (e) State with most tigers in 2022; (f) method of conserving seeds in a gene bank; (g) first biosphere reserve.",
+          "steps": [
+            "(a) Ramsar.",
+            "(b) CITES.",
+            "(c) Gir.",
+            "(d) Cheetah.",
+            "(e) Madhya Pradesh.",
+            "(f) Ex-situ conservation.",
+            "(g) Nilgiri."
+          ],
+          "answer": "Ramsar; CITES; Gir; cheetah; Madhya Pradesh; ex-situ; Nilgiri."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National park",
+            "definition": "Stricter protection; no grazing or private rights; boundaries fixed by law."
+          },
+          "b": {
+            "term": "Wildlife sanctuary",
+            "definition": "Some human activity may be allowed."
+          },
+          "difference": "Degree of restriction.",
+          "test": "A sanctuary can be upgraded to a national park.",
+          "common_error": "Saying grazing is allowed in national parks."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Endangered",
+            "definition": "Very high risk of extinction in the wild."
+          },
+          "b": {
+            "term": "Vulnerable",
+            "definition": "High risk; one step lower."
+          },
+          "difference": "Order: CR, EN, VU.",
+          "test": "Tiger is endangered; rhino is vulnerable.",
+          "common_error": "Reversing the order of categories."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which State has the most tiger reserves?",
+              "a": "Madhya Pradesh, which also had the highest tiger numbers in the 2022 estimate and is called the 'Tiger State'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Project Tiger was launched in 1973."
+            },
+            {
+              "angle": "India has four biodiversity hotspots."
+            },
+            {
+              "angle": "Kaziranga is known for the one-horned rhinoceros."
+            },
+            {
+              "angle": "The Ramsar Convention is about wetlands."
+            },
+            {
+              "angle": "Cheetahs were reintroduced at Kuno National Park."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

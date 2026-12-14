@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-fundamental-rights",
+  "title": "Fundamental Rights",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "3fd989c1-f53a-42e5-b1f1-e18d34c21497",
+    "microtopic_name": "Fundamental Rights"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part III",
+    "M. Laxmikanth, Indian Polity",
+    "NCERT Political Science, Indian Constitution at Work (Class XI)"
+  ],
+  "one_line": "Part III of the Constitution (Articles 12 to 35) guarantees six groups of Fundamental Rights, enforceable through writs under Article 32, which Ambedkar called the heart and soul of the Constitution.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "part",
+      "prompt": "In which Part and Articles are Fundamental Rights?",
+      "answer": "Part III, Articles 12 to 35.",
+      "section_key": "six"
+    },
+    {
+      "key": "six",
+      "prompt": "Name the six Fundamental Rights.",
+      "answer": "Equality; freedom; against exploitation; freedom of religion; cultural and educational rights; constitutional remedies.",
+      "section_key": "six"
+    },
+    {
+      "key": "property",
+      "prompt": "What happened to the right to property?",
+      "answer": "The 44th Amendment, 1978 removed it from Part III; it is now a legal right under Article 300A.",
+      "section_key": "six"
+    },
+    {
+      "key": "heart",
+      "prompt": "Which Article did Ambedkar call the heart and soul of the Constitution?",
+      "answer": "Article 32: the right to constitutional remedies.",
+      "section_key": "writs"
+    },
+    {
+      "key": "writs",
+      "prompt": "Name the five writs.",
+      "answer": "Habeas corpus, mandamus, prohibition, certiorari and quo warranto.",
+      "section_key": "writs"
+    },
+    {
+      "key": "twentyone",
+      "prompt": "Which Articles cannot be suspended even in an emergency?",
+      "answer": "Articles 20 and 21.",
+      "section_key": "limits"
+    },
+    {
+      "key": "rte",
+      "prompt": "Which Article gives the right to education?",
+      "answer": "Article 21A, added by the 86th Amendment, 2002, for children aged 6 to 14.",
+      "section_key": "six"
+    }
+  ],
+  "sections": [
+    {
+      "key": "six",
+      "title": "The six rights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Right",
+            "Articles",
+            "Content"
+          ],
+          "rows": [
+            [
+              "**Equality**",
+              "14–18",
+              "14: equality before law and equal protection of laws. 15: no discrimination on religion, race, caste, sex, place of birth. 16: equal opportunity in public employment. 17: abolition of untouchability. 18: abolition of titles"
+            ],
+            [
+              "**Freedom**",
+              "19–22",
+              "19: six freedoms (speech and expression; assembly; association; movement; residence; profession). 20: protection in respect of conviction. 21: life and personal liberty. 21A: education. 22: protection against arbitrary arrest and detention"
+            ],
+            [
+              "**Against exploitation**",
+              "23–24",
+              "23: no traffic in human beings or forced labour. 24: no child below 14 in factories, mines or hazardous work"
+            ],
+            [
+              "**Freedom of religion**",
+              "25–28",
+              "Conscience and practice; managing religious affairs; no tax for promoting a religion; no religious instruction in State-funded institutions"
+            ],
+            [
+              "**Cultural and educational**",
+              "29–30",
+              "Minorities may conserve language and culture and run educational institutions"
+            ],
+            [
+              "**Constitutional remedies**",
+              "32",
+              "Right to move the Supreme Court for enforcement"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Article 12 defines the 'State'; Article 13 makes laws inconsistent with Fundamental Rights void: the basis of **judicial review**."
+            },
+            {
+              "text": "Originally there were **seven** rights; the **right to property** (Articles 19(1)(f) and 31) was removed by the **44th Amendment, 1978**."
+            },
+            {
+              "text": "The scheme was inspired by the **United States Bill of Rights**; the rights are **justiciable** but **not absolute**: reasonable restrictions apply."
+            },
+            {
+              "text": "Available **only to citizens**: Articles **15, 16, 19, 29 and 30**. The rest apply to all persons."
+            },
+            {
+              "text": "Article 21 has been read to include privacy (*Puttaswamy*, 2017), livelihood, a clean environment and speedy trial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "writs",
+      "title": "Writs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Writ",
+            "Meaning",
+            "Issued to"
+          ],
+          "rows": [
+            [
+              "Habeas corpus",
+              "'You may have the body'",
+              "Produce a detained person before the court; against the State or private persons"
+            ],
+            [
+              "Mandamus",
+              "'We command'",
+              "A public official or body to perform a legal duty"
+            ],
+            [
+              "Prohibition",
+              "'To forbid'",
+              "A lower court or tribunal, to stop it exceeding jurisdiction"
+            ],
+            [
+              "Certiorari",
+              "'To be certified'",
+              "A lower court or tribunal, to quash its order or transfer a case"
+            ],
+            [
+              "Quo warranto",
+              "'By what authority'",
+              "A person holding a public office unlawfully"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Supreme Court** issues writs under **Article 32** only for Fundamental Rights; **High Courts** under **Article 226** for Fundamental Rights and 'any other purpose', so their writ jurisdiction is wider."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits, amendment and related Parts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Emergency",
+              "Article 358 suspends Article 19 during a war or external-aggression emergency; under Article 359 the President may suspend enforcement of other rights, **except Articles 20 and 21** (44th Amendment)"
+            ],
+            [
+              "Armed forces",
+              "Article 33: Parliament may restrict their rights"
+            ],
+            [
+              "Amendment",
+              "*Golaknath* (1967): Parliament cannot abridge them. *Kesavananda Bharati* (1973): it can amend any part but not the **basic structure**. *Minerva Mills* (1980): balance between Parts III and IV"
+            ],
+            [
+              "*Maneka Gandhi* (1978)",
+              "Procedure under Article 21 must be just, fair and reasonable"
+            ],
+            [
+              "Directive Principles",
+              "Part IV, Articles 36–51; not enforceable in court; from the Irish Constitution"
+            ],
+            [
+              "Fundamental Duties",
+              "Part IVA, Article 51A; ten added by the 42nd Amendment, 1976 on the Swaran Singh Committee's advice; an eleventh by the 86th Amendment, 2002"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which Article or writ applies? (a) A person is held by the police for four days without being produced before a magistrate; (b) a State bars women from a class of government posts; (c) a factory employs twelve-year-olds; (d) a person is prosecuted under a law made after the act; (e) someone occupies a public office without the required qualification; (f) a municipal officer refuses to issue a licence he is bound to issue.",
+          "steps": [
+            "(a) Article 22; writ of habeas corpus.",
+            "(b) Articles 15 and 16.",
+            "(c) Article 24.",
+            "(d) Article 20(1): no ex post facto criminal law.",
+            "(e) Quo warranto.",
+            "(f) Mandamus."
+          ],
+          "answer": "Article 22 and habeas corpus; Articles 15 and 16; Article 24; Article 20; quo warranto; mandamus."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fundamental Rights",
+            "definition": "Justiciable; negative limits on the State; Part III."
+          },
+          "b": {
+            "term": "Directive Principles",
+            "definition": "Non-justiciable; positive goals for the State; Part IV."
+          },
+          "difference": "Enforceable versus guiding.",
+          "test": "Rights came from the US model; Directives from the Irish.",
+          "common_error": "Saying Directive Principles can be enforced by writ."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 32",
+            "definition": "Supreme Court; only for Fundamental Rights; itself a Fundamental Right."
+          },
+          "b": {
+            "term": "Article 226",
+            "definition": "High Courts; Fundamental Rights and other legal rights."
+          },
+          "difference": "Narrower versus wider writ jurisdiction.",
+          "test": "The High Court's power is discretionary.",
+          "common_error": "Saying the Supreme Court's writ power is wider."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the right to property still protected?",
+              "a": "Yes, as a constitutional legal right under Article 300A: no one can be deprived of property except by authority of law. It can be enforced in a High Court under Article 226, but not under Article 32."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fundamental Rights are in Part III, Articles 12 to 35."
+            },
+            {
+              "angle": "The right to property was removed by the 44th Amendment."
+            },
+            {
+              "angle": "Article 17 abolishes untouchability."
+            },
+            {
+              "angle": "Article 32 provides constitutional remedies."
+            },
+            {
+              "angle": "Article 21A guarantees education to children aged 6 to 14."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

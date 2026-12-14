@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-union-ministries-and-departments",
+  "title": "Union ministries and departments",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "6d0f52ab-fc19-4d0f-b039-cec519f82dea",
+    "microtopic_name": "Union ministries and departments"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India Year Book (Publications Division, Government of India)",
+    "Government of India (Allocation of Business) Rules, 1961",
+    "Constitution of India (as amended), Articles 74, 75 and 77",
+    "Press Information Bureau releases; Gazette of India"
+  ],
+  "one_line": "The Union Government works through ministries and departments under the Allocation of Business Rules, 1961; questions ask which ministry runs a scheme and which departments it has.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rules",
+      "prompt": "Under which rules is work allotted to ministries?",
+      "answer": "The Government of India (Allocation of Business) Rules, 1961, made under Article 77(3).",
+      "section_key": "structure"
+    },
+    {
+      "key": "fifteen",
+      "prompt": "What is the ceiling on the Council of Ministers?",
+      "answer": "15% of the strength of the Lok Sabha, including the Prime Minister: 91st Amendment, 2003.",
+      "section_key": "structure"
+    },
+    {
+      "key": "fin",
+      "prompt": "Name the departments of the Ministry of Finance.",
+      "answer": "Economic Affairs, Expenditure, Revenue, Financial Services, Investment and Public Asset Management, and Public Enterprises.",
+      "section_key": "depts"
+    },
+    {
+      "key": "pm",
+      "prompt": "Which departments are directly under the Prime Minister?",
+      "answer": "Atomic Energy and Space; also the Ministry of Personnel, Public Grievances and Pensions.",
+      "section_key": "depts"
+    },
+    {
+      "key": "coop",
+      "prompt": "When was the Ministry of Cooperation created?",
+      "answer": "July 2021.",
+      "section_key": "new"
+    },
+    {
+      "key": "jal",
+      "prompt": "Which ministry was formed in 2019 by merging water-related ministries?",
+      "answer": "The Ministry of Jal Shakti.",
+      "section_key": "new"
+    },
+    {
+      "key": "niti",
+      "prompt": "What replaced the Planning Commission?",
+      "answer": "NITI Aayog, on 1 January 2015.",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "Structure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Article 77**: all executive action is taken in the name of the President; the President makes rules for the transaction and **allocation of business**."
+            },
+            {
+              "text": "A **ministry** may have one or more **departments**, each headed by a **Secretary**; the **Cabinet Secretary** is the senior-most civil servant and heads the Cabinet Secretariat."
+            },
+            {
+              "text": "**Article 74**: Council of Ministers with the Prime Minister at the head to aid and advise the President. **Article 75**: ministers are appointed by the President on the Prime Minister's advice; **collectively responsible to the Lok Sabha**."
+            },
+            {
+              "text": "Three ranks: **Cabinet Minister**, **Minister of State (Independent Charge)**, **Minister of State**."
+            },
+            {
+              "text": "**91st Amendment, 2003**: the Council of Ministers, including the Prime Minister, shall not exceed **15%** of the Lok Sabha's strength; in a State, 15% of the Assembly, with a minimum of 12."
+            },
+            {
+              "text": "A minister who is not a member of Parliament must become one within **six months**."
+            },
+            {
+              "text": "**NITI Aayog** (1 January 2015) replaced the Planning Commission (1950); the Prime Minister is its chairperson."
+            },
+            {
+              "text": "**Prime Minister's Office** and **Cabinet Secretariat** coordinate; Cabinet Committees include those on Appointments, Economic Affairs, Security and Political Affairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "depts",
+      "title": "Ministries and their departments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ministry",
+            "Departments or note"
+          ],
+          "rows": [
+            [
+              "Finance",
+              "Economic Affairs; Expenditure; Revenue; Financial Services; DIPAM; Public Enterprises"
+            ],
+            [
+              "Home Affairs",
+              "Internal Security; States; Official Language; Home; Jammu, Kashmir and Ladakh Affairs; Border Management"
+            ],
+            [
+              "Defence",
+              "Defence; Defence Production; Defence Research and Development; Ex-Servicemen Welfare; Military Affairs (headed by the Chief of Defence Staff)"
+            ],
+            [
+              "Commerce and Industry",
+              "Commerce; Promotion of Industry and Internal Trade (DPIIT)"
+            ],
+            [
+              "Agriculture and Farmers Welfare",
+              "Agriculture and Farmers Welfare; Agricultural Research and Education"
+            ],
+            [
+              "Consumer Affairs, Food and Public Distribution",
+              "Consumer Affairs; Food and Public Distribution"
+            ],
+            [
+              "Health and Family Welfare",
+              "Health and Family Welfare; Health Research"
+            ],
+            [
+              "Science and Technology",
+              "Science and Technology; Biotechnology; Scientific and Industrial Research"
+            ],
+            [
+              "Jal Shakti",
+              "Water Resources, River Development and Ganga Rejuvenation; Drinking Water and Sanitation"
+            ],
+            [
+              "Rural Development",
+              "Rural Development; Land Resources"
+            ],
+            [
+              "Communications",
+              "Telecommunications; Posts"
+            ],
+            [
+              "Education",
+              "School Education and Literacy; Higher Education"
+            ],
+            [
+              "Personnel, Public Grievances and Pensions",
+              "Personnel and Training; Administrative Reforms and Public Grievances; Pension"
+            ],
+            [
+              "Chemicals and Fertilizers",
+              "Chemicals and Petrochemicals; Fertilizers; Pharmaceuticals"
+            ],
+            [
+              "Independent departments",
+              "Atomic Energy; Space"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "new",
+      "title": "New and renamed ministries; scheme mapping",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ministry",
+            "Change"
+          ],
+          "rows": [
+            [
+              "AYUSH; Skill Development and Entrepreneurship",
+              "Created 2014"
+            ],
+            [
+              "Agriculture and Farmers Welfare",
+              "Renamed 2015"
+            ],
+            [
+              "Jal Shakti; Fisheries, Animal Husbandry and Dairying",
+              "Created 2019"
+            ],
+            [
+              "Education",
+              "Renamed from Human Resource Development, 2020"
+            ],
+            [
+              "Ports, Shipping and Waterways",
+              "Renamed from Shipping, 2020"
+            ],
+            [
+              "Cooperation",
+              "Created July 2021"
+            ],
+            [
+              "Housing and Urban Affairs",
+              "Merged 2017"
+            ],
+            [
+              "Railway Budget",
+              "Merged with the General Budget from 2017–18"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Ministry"
+          ],
+          "rows": [
+            [
+              "PM-KISAN, PMFBY",
+              "Agriculture and Farmers Welfare"
+            ],
+            [
+              "PM Jan Dhan Yojana, Mudra, Atal Pension Yojana",
+              "Finance (Financial Services)"
+            ],
+            [
+              "Rural employment guarantee, PMGSY, PMAY-G, DAY-NRLM",
+              "Rural Development"
+            ],
+            [
+              "PMAY-U, Smart Cities, AMRUT, PM SVANidhi",
+              "Housing and Urban Affairs"
+            ],
+            [
+              "Jal Jeevan Mission, Swachh Bharat (Gramin), Namami Gange",
+              "Jal Shakti"
+            ],
+            [
+              "Ayushman Bharat PM-JAY",
+              "Health and Family Welfare"
+            ],
+            [
+              "Poshan, Mission Shakti, Beti Bachao Beti Padhao",
+              "Women and Child Development"
+            ],
+            [
+              "Ujjwala",
+              "Petroleum and Natural Gas"
+            ],
+            [
+              "Saubhagya; PM Surya Ghar",
+              "Power; New and Renewable Energy"
+            ],
+            [
+              "Digital India, UIDAI",
+              "Electronics and Information Technology"
+            ],
+            [
+              "Startup India, Make in India, PM Gati Shakti",
+              "Commerce and Industry (DPIIT)"
+            ],
+            [
+              "PM Vishwakarma, PMEGP",
+              "Micro, Small and Medium Enterprises"
+            ],
+            [
+              "Skill India, PMKVY",
+              "Skill Development and Entrepreneurship"
+            ],
+            [
+              "UDAN",
+              "Civil Aviation"
+            ],
+            [
+              "One Nation One Ration Card, PM Garib Kalyan Anna Yojana",
+              "Consumer Affairs, Food and Public Distribution"
+            ],
+            [
+              "e-Shram, EPFO",
+              "Labour and Employment"
+            ],
+            [
+              "Khelo India",
+              "Youth Affairs and Sports"
+            ],
+            [
+              "Mission Karmayogi",
+              "Personnel (DoPT)"
+            ],
+            [
+              "PM-JANMAN, Eklavya schools",
+              "Tribal Affairs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) The Lok Sabha has 543 members: what is the largest possible Council of Ministers? (b) Which department handles disinvestment? (c) Which department regulates banks' ownership policy and insurance? (d) Which ministry runs PMGSY? (e) Under whom is the Department of Space? (f) Which department frames FDI policy?",
+          "steps": [
+            "(a) 15% of 543 = 81.45: 81 ministers, including the Prime Minister.",
+            "(b) DIPAM, Ministry of Finance.",
+            "(c) Department of Financial Services.",
+            "(d) Rural Development.",
+            "(e) The Prime Minister.",
+            "(f) DPIIT."
+          ],
+          "answer": "81; DIPAM; Financial Services; Rural Development; the Prime Minister; DPIIT."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cabinet",
+            "definition": "The inner body of senior ministers that decides policy."
+          },
+          "b": {
+            "term": "Council of Ministers",
+            "definition": "All ministers of the three ranks."
+          },
+          "difference": "Part versus whole.",
+          "test": "The word 'Cabinet' entered the Constitution only in 1978 (Article 352).",
+          "common_error": "Using the two as the same."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ministry",
+            "definition": "Headed politically by a minister."
+          },
+          "b": {
+            "term": "Department",
+            "definition": "Administrative unit within a ministry, headed by a Secretary."
+          },
+          "difference": "Political versus administrative unit.",
+          "test": "A ministry may have several departments.",
+          "common_error": "Calling DPIIT a ministry."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which ministry runs the Swachh Bharat Mission?",
+              "a": "Two do. The rural component is with the Ministry of Jal Shakti (Department of Drinking Water and Sanitation); the urban component with the Ministry of Housing and Urban Affairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Council of Ministers cannot exceed 15% of the Lok Sabha's strength."
+            },
+            {
+              "angle": "The Ministry of Cooperation was created in 2021."
+            },
+            {
+              "angle": "The Department of Space is under the Prime Minister."
+            },
+            {
+              "angle": "PMGSY is run by the Ministry of Rural Development."
+            },
+            {
+              "angle": "NITI Aayog replaced the Planning Commission in 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

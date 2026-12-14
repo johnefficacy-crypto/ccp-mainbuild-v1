@@ -1,0 +1,543 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-defence-forces-exercises-and-expeditions",
+  "title": "Defence forces, exercises and expeditions",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "d7285f63-0e95-446a-ac3a-9b01fe376174",
+    "microtopic_name": "Defence forces, exercises and expeditions"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Defence, annual report",
+    "National Centre for Polar and Ocean Research",
+    "Press Information Bureau releases",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "Defence questions match joint exercises with partner countries (Malabar, Yudh Abhyas, Garuda), operations with events, commands with headquarters, and expeditions such as India's Antarctic stations and naval circumnavigations.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "malabar",
+      "prompt": "Which countries take part in Exercise Malabar?",
+      "answer": "India, the United States, Japan and Australia; a naval exercise begun in 1992.",
+      "section_key": "exercises"
+    },
+    {
+      "key": "yudh",
+      "prompt": "Yudh Abhyas is held between which armies?",
+      "answer": "India and the United States.",
+      "section_key": "exercises"
+    },
+    {
+      "key": "supreme",
+      "prompt": "Who is the Supreme Commander of the armed forces?",
+      "answer": "The President of India.",
+      "section_key": "forces"
+    },
+    {
+      "key": "fm",
+      "prompt": "Who were India's Field Marshals?",
+      "answer": "Sam Manekshaw (1973) and K.M. Cariappa (1986).",
+      "section_key": "forces"
+    },
+    {
+      "key": "antarctic",
+      "prompt": "Name India's Antarctic stations.",
+      "answer": "Dakshin Gangotri (1983, now abandoned), Maitri (1989) and Bharati (2012).",
+      "section_key": "expeditions"
+    },
+    {
+      "key": "meghdoot",
+      "prompt": "What was Operation Meghdoot?",
+      "answer": "The 1984 operation that secured the Siachen Glacier.",
+      "section_key": "ops"
+    },
+    {
+      "key": "days",
+      "prompt": "When are Army Day, Air Force Day and Navy Day?",
+      "answer": "15 January, 8 October and 4 December.",
+      "section_key": "forces"
+    }
+  ],
+  "sections": [
+    {
+      "key": "forces",
+      "title": "The forces",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **President** is the Supreme Commander (Article 53); the forces are under the **Ministry of Defence**."
+            },
+            {
+              "text": "**Chief of Defence Staff**: post created in **2019**; first holder **General Bipin Rawat** (1 January 2020); heads the **Department of Military Affairs**."
+            },
+            {
+              "text": "Five-star ranks: **Field Marshal** Sam Manekshaw and K.M. Cariappa; **Marshal of the Air Force** Arjan Singh."
+            },
+            {
+              "text": "**Agnipath** (2022): four-year service as Agniveers."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Commands",
+            "Headquarters of commands"
+          ],
+          "rows": [
+            [
+              "Army",
+              "7",
+              "Northern: Udhampur; Western: Chandimandir; Eastern: Kolkata; Southern: Pune; Central: Lucknow; South Western: Jaipur; Training: Shimla"
+            ],
+            [
+              "Navy",
+              "3",
+              "Western: Mumbai; Eastern: Visakhapatnam; Southern: Kochi"
+            ],
+            [
+              "Air Force",
+              "7",
+              "Western: New Delhi; Eastern: Shillong; Central: Prayagraj; Southern: Thiruvananthapuram; South Western: Gandhinagar; Training: Bengaluru; Maintenance: Nagpur"
+            ],
+            [
+              "Tri-service",
+              "2",
+              "Andaman and Nicobar Command, Port Blair (2001); Strategic Forces Command"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Force",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Border Security Force (1965)",
+              "Pakistan and Bangladesh borders"
+            ],
+            [
+              "Indo-Tibetan Border Police (1962)",
+              "China border"
+            ],
+            [
+              "Sashastra Seema Bal",
+              "Nepal and Bhutan borders"
+            ],
+            [
+              "Assam Rifles (1835)",
+              "Myanmar border; the oldest paramilitary force"
+            ],
+            [
+              "CRPF; CISF; NSG",
+              "Internal security; industrial and airport security; counter-terrorism"
+            ],
+            [
+              "Indian Coast Guard (1978)",
+              "Under the Ministry of Defence"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Day",
+            "Date",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "Army Day",
+              "15 January",
+              "Cariappa became the first Indian Commander-in-Chief, 1949"
+            ],
+            [
+              "Air Force Day",
+              "8 October",
+              "Founded 1932"
+            ],
+            [
+              "Navy Day",
+              "4 December",
+              "Operation Trident, 1971"
+            ],
+            [
+              "Vijay Diwas",
+              "16 December",
+              "1971 victory"
+            ],
+            [
+              "Kargil Vijay Diwas",
+              "26 July",
+              "1999"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exercises",
+      "title": "Joint exercises",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Partner",
+            "Army",
+            "Navy",
+            "Air"
+          ],
+          "rows": [
+            [
+              "United States",
+              "Yudh Abhyas; Vajra Prahar (special forces)",
+              "Malabar (with Japan and Australia)",
+              "Cope India"
+            ],
+            [
+              "Russia",
+              "Indra (tri-service)",
+              "Indra Navy",
+              "Avia Indra"
+            ],
+            [
+              "France",
+              "Shakti",
+              "Varuna",
+              "Garuda"
+            ],
+            [
+              "United Kingdom",
+              "Ajeya Warrior",
+              "Konkan",
+              "Indradhanush"
+            ],
+            [
+              "Japan",
+              "Dharma Guardian",
+              "JIMEX",
+              "Veer Guardian"
+            ],
+            [
+              "Australia",
+              "Austra Hind",
+              "AUSINDEX",
+              "Pitch Black (multilateral host)"
+            ],
+            [
+              "Nepal",
+              "Surya Kiran",
+              "—",
+              "—"
+            ],
+            [
+              "Bangladesh",
+              "Sampriti",
+              "Bongosagar",
+              "—"
+            ],
+            [
+              "Sri Lanka",
+              "Mitra Shakti",
+              "SLINEX",
+              "—"
+            ],
+            [
+              "Maldives",
+              "Ekuverin",
+              "Dosti (coast guards, with Sri Lanka)",
+              "—"
+            ],
+            [
+              "China",
+              "Hand-in-Hand",
+              "—",
+              "—"
+            ],
+            [
+              "Mongolia; Kazakhstan",
+              "Nomadic Elephant; Kazind",
+              "—",
+              "—"
+            ],
+            [
+              "Singapore; Indonesia; Thailand",
+              "Agni Warrior; Garuda Shakti; Maitree",
+              "SIMBEX; Samudra Shakti; —",
+              "—"
+            ],
+            [
+              "Oman; UAE",
+              "Al Nagah; Desert Cyclone",
+              "Naseem Al Bahr; Zayed Talwar",
+              "Eastern Bridge; Desert Flag"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multilateral",
+              "text": "MILAN (hosted by the Indian Navy), RIMPAC (United States), Tarang Shakti (India's first multinational air exercise, 2024), Red Flag, Cobra Gold."
+            },
+            {
+              "label": "Tri-service with the US",
+              "text": "Tiger Triumph."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ops",
+      "title": "Operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "Polo",
+              "1948",
+              "Hyderabad's integration"
+            ],
+            [
+              "Vijay",
+              "1961; 1999",
+              "Liberation of Goa; Kargil"
+            ],
+            [
+              "Trident; Python",
+              "1971",
+              "Naval attacks on Karachi"
+            ],
+            [
+              "Meghdoot",
+              "1984",
+              "Siachen"
+            ],
+            [
+              "Blue Star",
+              "1984",
+              "Golden Temple, Amritsar"
+            ],
+            [
+              "Pawan",
+              "1987",
+              "Indian Peace Keeping Force in Sri Lanka"
+            ],
+            [
+              "Cactus",
+              "1988",
+              "Foiled a coup in the Maldives"
+            ],
+            [
+              "Safed Sagar",
+              "1999",
+              "Air operations at Kargil"
+            ],
+            [
+              "Sindoor",
+              "May 2025",
+              "Strikes after the Pahalgam attack"
+            ],
+            [
+              "Raahat; Ganga; Kaveri; Ajay",
+              "2015; 2022; 2023; 2023",
+              "Evacuations from Yemen; Ukraine; Sudan; Israel"
+            ],
+            [
+              "Maitri; Dost; Brahma",
+              "2015; 2023; 2025",
+              "Earthquake relief in Nepal; Türkiye and Syria; Myanmar"
+            ],
+            [
+              "Samudra Setu; Vande Bharat",
+              "2020",
+              "COVID-19 repatriation by sea; by air"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Equipment",
+            "Note"
+          ],
+          "rows": [
+            [
+              "INS Vikrant (2022)",
+              "First indigenous aircraft carrier; Cochin Shipyard"
+            ],
+            [
+              "INS Arihant",
+              "First indigenous nuclear ballistic-missile submarine"
+            ],
+            [
+              "Tejas; Prachand",
+              "Light combat aircraft; light combat helicopter (HAL)"
+            ],
+            [
+              "BrahMos",
+              "Supersonic cruise missile; India–Russia"
+            ],
+            [
+              "Agni; Prithvi; Akash; Nag",
+              "Ballistic; surface-to-surface; surface-to-air; anti-tank missiles of the IGMDP"
+            ],
+            [
+              "Arjun; Pinaka",
+              "Main battle tank; rocket launcher"
+            ],
+            [
+              "Rafale; S-400",
+              "From France; from Russia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "expeditions",
+      "title": "Expeditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Expedition",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**Antarctica**",
+              "First Indian expedition 1981–82, led by S.Z. Qasim; stations Dakshin Gangotri, Maitri, Bharati"
+            ],
+            [
+              "Arctic",
+              "Himadri station, Svalbard (2008); observer in the Arctic Council since 2013"
+            ],
+            [
+              "Nodal body",
+              "National Centre for Polar and Ocean Research, Goa"
+            ],
+            [
+              "Sagar Parikrama",
+              "Cdr Dilip Donde: first Indian solo circumnavigation (2009–10); Cdr Abhilash Tomy: first non-stop (2012–13)"
+            ],
+            [
+              "Navika Sagar Parikrama",
+              "All-women naval crew on INSV Tarini (2017–18), led by Lt Cdr Vartika Joshi; second edition 2024–25 by a two-officer crew"
+            ],
+            [
+              "Mount Everest",
+              "Tenzing Norgay and Edmund Hillary, 29 May 1953; first Indian: Avtar Singh Cheema (1965); first Indian woman: Bachendri Pal (1984)"
+            ],
+            [
+              "Deep ocean",
+              "Samudrayaan: Matsya 6000 submersible under the Deep Ocean Mission"
+            ],
+            [
+              "Space",
+              "Rakesh Sharma (1984); Shubhanshu Shukla to the International Space Station (2025)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) Garuda; (b) Sampriti; (c) Nomadic Elephant; (d) SIMBEX; (e) Operation Cactus; (f) Bharati; (g) Navy Day; (h) Eastern Naval Command.",
+          "steps": [
+            "(a) India–France air exercise.",
+            "(b) India–Bangladesh army exercise.",
+            "(c) India–Mongolia.",
+            "(d) India–Singapore naval exercise.",
+            "(e) Maldives, 1988.",
+            "(f) Antarctic station, 2012.",
+            "(g) 4 December.",
+            "(h) Visakhapatnam."
+          ],
+          "answer": "France; Bangladesh; Mongolia; Singapore; Maldives; Antarctica; 4 December; Visakhapatnam."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Garuda",
+            "definition": "India–France air force exercise."
+          },
+          "b": {
+            "term": "Garuda Shakti",
+            "definition": "India–Indonesia special forces exercise."
+          },
+          "difference": "France versus Indonesia.",
+          "test": "Varuna is the India–France naval exercise.",
+          "common_error": "Pairing Garuda with Indonesia."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Maitri",
+            "definition": "Antarctic station on the Schirmacher Oasis."
+          },
+          "b": {
+            "term": "Himadri",
+            "definition": "Arctic station at Ny-Ålesund, Svalbard."
+          },
+          "difference": "South Pole region versus North.",
+          "test": "Bharati is the newer Antarctic station.",
+          "common_error": "Calling Himadri an Antarctic base."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who heads the three services?",
+              "a": "Each has a Chief of Staff of four-star rank. The Chief of Defence Staff is the principal military adviser and promotes jointness, but does not command the services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Exercise Malabar involves India, the US, Japan and Australia."
+            },
+            {
+              "angle": "Yudh Abhyas is an India–US army exercise."
+            },
+            {
+              "angle": "Operation Meghdoot secured Siachen."
+            },
+            {
+              "angle": "Maitri and Bharati are India's Antarctic stations."
+            },
+            {
+              "angle": "Navy Day is observed on 4 December."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

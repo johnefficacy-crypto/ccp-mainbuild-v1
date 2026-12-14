@@ -1,0 +1,402 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-crops-cropping-seasons-leading-producer-states",
+  "title": "Crops, cropping seasons and leading producer states",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "a19f6fb1-032a-4a8d-acf7-ebfddc401394",
+    "microtopic_name": "Crops, cropping seasons and leading producer states"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Agriculture and Farmers Welfare, Agricultural Statistics at a Glance",
+    "NCERT Geography textbooks, Classes X to XII (Contemporary India II; India: People and Economy)",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India has three cropping seasons: kharif with the monsoon, rabi in winter and zaid in summer; each major crop has a leading State, such as West Bengal for rice.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "kharif",
+      "prompt": "When are kharif crops sown and harvested?",
+      "answer": "Sown in June–July with the monsoon; harvested in September–October.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "rabi",
+      "prompt": "When are rabi crops sown and harvested?",
+      "answer": "Sown in October–December; harvested in March–April.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "zaid",
+      "prompt": "What is the zaid season?",
+      "answer": "The short summer season between rabi and kharif, March to June.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "rice",
+      "prompt": "Which State leads in rice production?",
+      "answer": "West Bengal (Uttar Pradesh and Punjab follow; Telangana has risen recently).",
+      "section_key": "states"
+    },
+    {
+      "key": "wheat",
+      "prompt": "Which State leads in wheat production?",
+      "answer": "Uttar Pradesh.",
+      "section_key": "states"
+    },
+    {
+      "key": "milk",
+      "prompt": "In which products does India rank first in the world?",
+      "answer": "Milk, pulses, millets and jute; second in rice, wheat, sugarcane, cotton, fruit and vegetables.",
+      "section_key": "states"
+    },
+    {
+      "key": "green",
+      "prompt": "Who is called the father of India's Green Revolution?",
+      "answer": "M.S. Swaminathan.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "seasons",
+      "title": "Cropping seasons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Season",
+            "Sown",
+            "Harvested",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "**Kharif** (monsoon)",
+              "June–July",
+              "September–October",
+              "Rice, maize, jowar, bajra, ragi, tur (arhar), moong, urad, cotton, jute, groundnut, soyabean, sugarcane (planted)"
+            ],
+            [
+              "**Rabi** (winter)",
+              "October–December",
+              "March–April",
+              "Wheat, barley, gram, peas, mustard, lentil (masur), linseed"
+            ],
+            [
+              "**Zaid** (summer)",
+              "March–April",
+              "May–June",
+              "Watermelon, muskmelon, cucumber, vegetables, fodder"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Kharif depends on the **south-west monsoon**; rabi on stored soil moisture, irrigation and **western disturbances**."
+            },
+            {
+              "text": "**Rice** is kharif in most of India; Assam, West Bengal and Odisha grow three crops: **aus, aman and boro**."
+            },
+            {
+              "text": "**Sugarcane** takes almost a year to mature."
+            },
+            {
+              "text": "**Minimum support prices** are announced for 22 mandated crops (14 kharif, 6 rabi, 2 commercial), plus a fair and remunerative price for sugarcane, on the recommendation of the **CACP**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "Crops, conditions and leading States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Conditions",
+            "Leading States"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Above 25 °C; over 100 cm rain; alluvial clayey soil",
+              "**West Bengal**, Uttar Pradesh, Punjab, Telangana"
+            ],
+            [
+              "Wheat",
+              "Cool growing season, bright sun at ripening; 50–75 cm rain",
+              "**Uttar Pradesh**, Madhya Pradesh, Punjab, Haryana"
+            ],
+            [
+              "Maize",
+              "Old alluvial soil; 21–27 °C",
+              "Karnataka, Madhya Pradesh, Maharashtra, Bihar"
+            ],
+            [
+              "Millets (Shree Anna)",
+              "Dry areas: jowar, bajra, ragi",
+              "Rajasthan (bajra), Maharashtra (jowar), Karnataka (ragi)"
+            ],
+            [
+              "Pulses",
+              "Fix nitrogen; little moisture",
+              "**Madhya Pradesh**, Rajasthan, Maharashtra"
+            ],
+            [
+              "Sugarcane",
+              "Hot, humid; 75–100 cm rain",
+              "**Uttar Pradesh**, Maharashtra, Karnataka"
+            ],
+            [
+              "Cotton",
+              "Black (regur) soil; 210 frost-free days",
+              "**Gujarat**, Maharashtra, Telangana"
+            ],
+            [
+              "Jute ('golden fibre')",
+              "Flood-plain soils; high temperature",
+              "**West Bengal**, Bihar, Assam"
+            ],
+            [
+              "Groundnut",
+              "Kharif oilseed",
+              "**Gujarat**, Rajasthan"
+            ],
+            [
+              "Mustard and rapeseed",
+              "Rabi oilseed",
+              "**Rajasthan**"
+            ],
+            [
+              "Soyabean",
+              "Kharif",
+              "**Madhya Pradesh**, Maharashtra"
+            ],
+            [
+              "Tea",
+              "Sloping, well-drained, acidic soil; warm, humid",
+              "**Assam**, West Bengal (Darjeeling), Tamil Nadu, Kerala"
+            ],
+            [
+              "Coffee",
+              "Hill slopes; Arabica and Robusta",
+              "**Karnataka** (Baba Budan hills), Kerala, Tamil Nadu"
+            ],
+            [
+              "Rubber",
+              "Equatorial; over 200 cm rain",
+              "**Kerala**"
+            ],
+            [
+              "Spices",
+              "—",
+              "Kerala (pepper, cardamom); Andhra Pradesh (chilli, Guntur)"
+            ],
+            [
+              "Coconut",
+              "Coastal",
+              "Kerala, Karnataka, Tamil Nadu"
+            ],
+            [
+              "Tobacco",
+              "—",
+              "Gujarat, Andhra Pradesh"
+            ],
+            [
+              "Milk",
+              "—",
+              "**Uttar Pradesh**, Rajasthan, Madhya Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "State ranks shift from year to year with rainfall and prices; the States in bold are the ones exam keys have used most consistently. In the world, India is **first** in milk, pulses, millets and jute, and **second** in rice, wheat, sugarcane, groundnut, cotton, vegetables and fruit."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Farming terms and revolutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of farming",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Subsistence",
+              "For the family's own needs; small holdings"
+            ],
+            [
+              "Shifting (slash and burn)",
+              "Jhum in the north-east; podu in Andhra Pradesh and Odisha; bewar in Madhya Pradesh"
+            ],
+            [
+              "Intensive",
+              "High inputs on small land"
+            ],
+            [
+              "Commercial and plantation",
+              "Single crop on large estates for sale: tea, coffee, rubber"
+            ],
+            [
+              "Mixed farming",
+              "Crops and livestock together"
+            ],
+            [
+              "Dryland farming",
+              "Rainfed areas with under 75 cm rain"
+            ],
+            [
+              "Organic and natural farming",
+              "Without synthetic inputs; Sikkim was declared fully organic in 2016"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Revolution",
+            "Product",
+            "Associated name"
+          ],
+          "rows": [
+            [
+              "Green",
+              "Foodgrains (wheat, rice)",
+              "M.S. Swaminathan; Norman Borlaug"
+            ],
+            [
+              "White (Operation Flood, 1970)",
+              "Milk",
+              "Verghese Kurien"
+            ],
+            [
+              "Blue",
+              "Fish",
+              "—"
+            ],
+            [
+              "Yellow",
+              "Oilseeds",
+              "—"
+            ],
+            [
+              "Golden",
+              "Horticulture, honey",
+              "—"
+            ],
+            [
+              "Pink",
+              "Prawns, onions",
+              "—"
+            ],
+            [
+              "Silver",
+              "Eggs",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify each as kharif, rabi or zaid and name a leading State: (a) wheat; (b) cotton; (c) mustard; (d) jute; (e) watermelon; (f) soyabean; (g) gram.",
+          "steps": [
+            "(a) Rabi; Uttar Pradesh.",
+            "(b) Kharif; Gujarat.",
+            "(c) Rabi; Rajasthan.",
+            "(d) Kharif; West Bengal.",
+            "(e) Zaid.",
+            "(f) Kharif; Madhya Pradesh.",
+            "(g) Rabi; Madhya Pradesh."
+          ],
+          "answer": "Rabi: wheat, mustard, gram. Kharif: cotton, jute, soyabean. Zaid: watermelon."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kharif",
+            "definition": "Monsoon crops; need warmth and plenty of water."
+          },
+          "b": {
+            "term": "Rabi",
+            "definition": "Winter crops; need a cool season to grow and warmth to ripen."
+          },
+          "difference": "Sown with the rains versus sown after them.",
+          "test": "Rice is kharif; wheat is rabi.",
+          "common_error": "Calling wheat a kharif crop."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Food crops",
+            "definition": "Grown mainly for consumption: rice, wheat, pulses."
+          },
+          "b": {
+            "term": "Cash crops",
+            "definition": "Grown mainly for sale: cotton, jute, sugarcane, tobacco."
+          },
+          "difference": "Consumption versus market.",
+          "test": "Sugarcane and cotton are cash crops.",
+          "common_error": "Listing jute as a food crop."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is sugarcane a kharif crop?",
+              "a": "It is planted in several seasons and stands in the field for ten to eighteen months, so it does not fit one season; it is usually grouped with kharif or treated separately as an annual crop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kharif crops are sown with the onset of the monsoon."
+            },
+            {
+              "angle": "Wheat, gram and mustard are rabi crops."
+            },
+            {
+              "angle": "West Bengal is the leading rice producer."
+            },
+            {
+              "angle": "Uttar Pradesh leads in sugarcane and wheat."
+            },
+            {
+              "angle": "Assam is the leading tea producer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

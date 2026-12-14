@@ -1,0 +1,397 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-judiciary-and-judicial-administration",
+  "title": "Judiciary and judicial administration",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "ba7bcb95-6dbb-4db1-b65b-e503f838f456",
+    "microtopic_name": "Judiciary and judicial administration"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 124 to 147 and 214 to 237",
+    "M. Laxmikanth, Indian Polity",
+    "Supreme Court of India; Department of Justice"
+  ],
+  "one_line": "India has a single integrated judiciary: the Supreme Court with 34 judges at the apex, 25 High Courts and the subordinate courts; judges are appointed by the President through the collegium system.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "strength",
+      "prompt": "What is the sanctioned strength of the Supreme Court?",
+      "answer": "34: the Chief Justice of India and 33 other judges.",
+      "section_key": "sc"
+    },
+    {
+      "key": "retire",
+      "prompt": "At what ages do Supreme Court and High Court judges retire?",
+      "answer": "65 and 62.",
+      "section_key": "sc"
+    },
+    {
+      "key": "hc",
+      "prompt": "How many High Courts are there?",
+      "answer": "25.",
+      "section_key": "hc"
+    },
+    {
+      "key": "removal",
+      "prompt": "How is a Supreme Court judge removed?",
+      "answer": "By the President on an address of each House passed by a special majority, for proved misbehaviour or incapacity.",
+      "section_key": "sc"
+    },
+    {
+      "key": "advisory",
+      "prompt": "Which Article gives the Supreme Court advisory jurisdiction?",
+      "answer": "Article 143.",
+      "section_key": "sc"
+    },
+    {
+      "key": "collegium",
+      "prompt": "What is the collegium?",
+      "answer": "The Chief Justice of India and the four senior-most Supreme Court judges, who recommend appointments and transfers.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "pil",
+      "prompt": "Who pioneered public interest litigation in India?",
+      "answer": "Justices P.N. Bhagwati and V.R. Krishna Iyer.",
+      "section_key": "admin"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sc",
+      "title": "Supreme Court",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Established",
+              "Inaugurated on 28 January 1950, replacing the Federal Court; Article 124"
+            ],
+            [
+              "Strength",
+              "**34** (CJI + 33); originally 8; raised by Parliament"
+            ],
+            [
+              "Appointment",
+              "By the **President**; a judge must be a citizen and a High Court judge for five years, or a High Court advocate for ten years, or a distinguished jurist"
+            ],
+            [
+              "Tenure",
+              "Until **65**"
+            ],
+            [
+              "Removal",
+              "Article 124(4): **proved misbehaviour or incapacity**; address by each House with a majority of total membership and two-thirds of members present and voting"
+            ],
+            [
+              "Seat",
+              "Delhi (Article 130)"
+            ],
+            [
+              "Original jurisdiction",
+              "Article 131: disputes between the Centre and States or between States"
+            ],
+            [
+              "Writ jurisdiction",
+              "Article 32"
+            ],
+            [
+              "Appellate jurisdiction",
+              "Articles 132–134; **special leave** under Article 136"
+            ],
+            [
+              "Advisory jurisdiction",
+              "Article 143: on a reference by the President"
+            ],
+            [
+              "Court of record",
+              "Article 129; power to punish for contempt"
+            ],
+            [
+              "Binding law",
+              "Article 141; Article 142: orders for **complete justice**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cji",
+              "claim": "Chief Justice of India",
+              "value": "Justice Surya Kant, 53rd Chief Justice, since 24 November 2025",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-09",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hc",
+      "title": "High Courts and subordinate courts",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**25 High Courts**; Article 214; judges retire at **62**; appointed by the President after consulting the Chief Justice of India and the Governor."
+            },
+            {
+              "text": "**Article 226**: writs for Fundamental Rights and other purposes. **Article 227**: superintendence over lower courts."
+            },
+            {
+              "text": "Oldest: **Calcutta, Bombay and Madras** (1862). Newest: **Andhra Pradesh** (2019)."
+            },
+            {
+              "text": "Common High Courts: **Bombay** (Maharashtra, Goa, Dadra and Nagar Haveli and Daman and Diu); **Gauhati** (Assam, Nagaland, Mizoram, Arunachal Pradesh); **Punjab and Haryana** (with Chandigarh); **Calcutta** (with Andaman and Nicobar); **Madras** (with Puducherry); **Kerala** (with Lakshadweep)."
+            },
+            {
+              "text": "Subordinate courts: **District and Sessions Judge** at the top (Articles 233–237); civil judges and judicial magistrates below."
+            },
+            {
+              "text": "**Parliament** may establish a common High Court for two or more States (Article 231)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appoint",
+      "title": "Appointments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case or law",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "First Judges Case (1981)",
+              "Executive had primacy"
+            ],
+            [
+              "Second Judges Case (1993)",
+              "'Consultation' means concurrence of the CJI: **collegium** born"
+            ],
+            [
+              "Third Judges Case (1998)",
+              "Collegium = CJI + four senior-most judges"
+            ],
+            [
+              "99th Amendment and NJAC Act (2014)",
+              "National Judicial Appointments Commission"
+            ],
+            [
+              "Fourth Judges Case (2015)",
+              "NJAC **struck down**; collegium restored"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Memorandum of Procedure",
+              "text": "The agreed process between the Government and the judiciary for appointments."
+            },
+            {
+              "label": "Ad hoc and retired judges",
+              "text": "Articles 127 and 128, 224A."
+            },
+            {
+              "label": "Acting Chief Justice",
+              "text": "Article 126."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "admin",
+      "title": "Judicial administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution or idea",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Public interest litigation",
+              "Relaxed *locus standi*; 1980s"
+            ],
+            [
+              "Judicial review",
+              "Power to strike down unconstitutional laws; Article 13; basic structure doctrine (1973)"
+            ],
+            [
+              "**Lok Adalat**",
+              "Legal Services Authorities Act, 1987; awards are final, with no appeal; no court fee"
+            ],
+            [
+              "NALSA",
+              "National Legal Services Authority; free legal aid (Article 39A); the CJI is patron-in-chief"
+            ],
+            [
+              "Gram Nyayalayas",
+              "Act of 2008; village courts"
+            ],
+            [
+              "Tribunals",
+              "Articles 323A and 323B; CAT, NGT, NCLT, ITAT, Armed Forces Tribunal"
+            ],
+            [
+              "Fast track courts; family courts; commercial courts",
+              "Special categories"
+            ],
+            [
+              "e-Courts project; National Judicial Data Grid",
+              "Digitisation and pendency data"
+            ],
+            [
+              "Attorney General",
+              "Article 76; first law officer of the Union"
+            ],
+            [
+              "Advocate General",
+              "Article 165; for a State"
+            ],
+            [
+              "Solicitor General",
+              "Statutory law officer, assisting the Attorney General"
+            ],
+            [
+              "New criminal laws",
+              "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, in force from 1 July 2024"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "First",
+            "Person"
+          ],
+          "rows": [
+            [
+              "First Chief Justice of India",
+              "H.J. Kania"
+            ],
+            [
+              "First woman Supreme Court judge",
+              "Fathima Beevi (1989)"
+            ],
+            [
+              "First woman Chief Justice of a High Court",
+              "Leila Seth (Himachal Pradesh, 1991)"
+            ],
+            [
+              "Longest-serving CJI",
+              "Y.V. Chandrachud"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which jurisdiction or forum? (a) Karnataka sues Tamil Nadu over a boundary; (b) the President seeks the Court's opinion on a Bill; (c) a citizen challenges a law as violating Article 19; (d) parties want a quick, final settlement of a motor accident claim without fees; (e) a litigant wants to appeal a High Court order for which no statutory appeal lies; (f) a government employee disputes his promotion.",
+          "steps": [
+            "(a) Original jurisdiction, Article 131.",
+            "(b) Advisory jurisdiction, Article 143.",
+            "(c) Writ jurisdiction: Article 32 or Article 226.",
+            "(d) Lok Adalat.",
+            "(e) Special leave petition, Article 136.",
+            "(f) Central or State Administrative Tribunal."
+          ],
+          "answer": "Original; advisory; writ; Lok Adalat; special leave; administrative tribunal."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Supreme Court judge",
+            "definition": "Retires at 65."
+          },
+          "b": {
+            "term": "High Court judge",
+            "definition": "Retires at 62."
+          },
+          "difference": "Three years apart.",
+          "test": "Both are removed by the same parliamentary process.",
+          "common_error": "Giving 65 for High Court judges."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Judicial review",
+            "definition": "Testing the validity of laws and executive action."
+          },
+          "b": {
+            "term": "Judicial activism",
+            "definition": "Courts stepping in proactively, often through public interest litigation."
+          },
+          "difference": "Power versus approach.",
+          "test": "Review is in the Constitution's design; activism is a style.",
+          "common_error": "Using the terms as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the Supreme Court bound by its own decisions?",
+              "a": "No. Article 141 binds all other courts. The Supreme Court can overrule its earlier rulings, usually through a larger bench, and can review or cure its own judgments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Supreme Court has 34 judges including the Chief Justice."
+            },
+            {
+              "angle": "Supreme Court judges retire at 65."
+            },
+            {
+              "angle": "There are 25 High Courts in India."
+            },
+            {
+              "angle": "Advisory jurisdiction is under Article 143."
+            },
+            {
+              "angle": "The NJAC was struck down in 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
