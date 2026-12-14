@@ -1,0 +1,40 @@
+{
+ "ticket": "OPS-PHASE-2",
+ "prepared_by": "PATTERN-DATA-5",
+ "endpoint": {
+  "cycle": "POST /api/admin/exam-intelligence-cms/exam-cycles (exam_id, year, cycle_name required)",
+  "phase": "POST /api/admin/exam-intelligence-cms/exam-phases (exam_id, exam_cycle_id, phase_name, phase_slug, phase_order, status, metadata)"
+ },
+ "notes": [
+  "Registry rows a PATTERN-DATA-5 pack needs before it can stage. A pack never creates cycles or phases (pattern_packs/models.py).",
+  "Create each phase with status 'expected', metadata.ticket 'OPS-PHASE-2' and metadata.schedule_note as below, the way OPS-PHASE-1 did.",
+  "No cycle is created: every exam with a pack already has a real cycle for the notice's year. RRB NTPC has no cycle, but no official notice is available to this run (BLOCKED-SOURCE), so none is planned."
+ ],
+ "cycles": [],
+ "phases": [
+  {
+   "exam_slug": "national-sbi-clerk-junior-associate",
+   "cycle_year": 2026,
+   "cycle_name": "SBI Clerk 2026",
+   "phase_name": "Preliminary Examination",
+   "phase_slug": "prelims",
+   "phase_order": 1,
+   "status": "expected",
+   "schedule_note": "Phase-I: online preliminary examination (CRPD/CR/2026-27/17)",
+   "source": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.txt p.5 L337: \"Phase-I: Preliminary Examination\"",
+   "needed_by": "workbench/pattern/packs/national-sbi-clerk-junior-associate/2026-prelims.json"
+  },
+  {
+   "exam_slug": "national-sbi-clerk-junior-associate",
+   "cycle_year": 2026,
+   "cycle_name": "SBI Clerk 2026",
+   "phase_name": "Main Examination",
+   "phase_slug": "mains",
+   "phase_order": 2,
+   "status": "expected",
+   "schedule_note": "Phase-II: online main examination (CRPD/CR/2026-27/17)",
+   "source": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.txt p.5 L361: \"Phase - II: Main Examination\"",
+   "needed_by": "workbench/pattern/packs/national-sbi-clerk-junior-associate/2026-mains.json"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-junior-engineer-je",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "3efcdd945ddbd6b72d84ae5124ed5e4e3571e81d93c0910c51b5ad6119e0156d",
+    "document_kind": "notification",
+    "title": "SSC Junior Engineer Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-ssc-junior-engineer-je/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-junior-engineer-je/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "paper-i",
+      "answer_mode": "objective",
+      "duration_mins": 120,
+      "negative_marking": {
+        "form": "absolute",
+        "value": "0.25"
+      },
+      "sections": [
+        {
+          "section_label": "General Intelligence and Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 50,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.25"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 50,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.25"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            }
+          ]
+        },
+        {
+          "section_label": "Part-A General Engineering (Civil & Structural)",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 100,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.25"
+          },
+          "subjects": [
+            {
+              "subject_slug": "civil-engineering"
+            }
+          ]
+        },
+        {
+          "section_label": "Part-B General Engineering (Electrical)",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 100,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.25"
+          },
+          "subjects": [
+            {
+              "subject_slug": "electrical-engineering"
+            }
+          ]
+        },
+        {
+          "section_label": "Part-C General Engineering (Mechanical)",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 100,
+          "negative_marking": {
+            "form": "absolute",
+            "value": "0.25"
+          },
+          "subjects": [
+            {
+              "subject_slug": "mechanical-engineering"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "50/ 50 2 Hours"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 50,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Intelligence and Reasoning 50/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 50,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Intelligence and Reasoning 50/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 50,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "(ii) General Awareness 50/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 50,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "(ii) General Awareness 50/ 50"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 100,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Part-G: Telecommunication 100/ 100"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "0.25",
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "negative marking of 0.25 marks for each wrong answer in Paper-I"
+    }
+  ]
+}
