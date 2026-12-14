@@ -1,0 +1,83 @@
+{
+ "ticket": "COV-WAVES-1",
+ "reason": "COV-WAVES-1: official syllabus coverage on the paper's section",
+ "source": "docs/audits/COV-WAVES-1-sources.md",
+ "notes": "HELD (COV-WAVES-1 D2, 2026-12-14): SSC JE coverage loads after PACK-SEL-1 re-authors the JE packs with elective branch sections. Run with --data on this file then; same ticket.",
+ "review_notes": "COV-WAVES-1 2026-12-14",
+ "reject_notes": {},
+ "subjects": {
+  "general-knowledge": "cf18392b-3ee8-4046-b6bf-8a0b415bf209",
+  "general-intelligence-reasoning": "55555555-5555-5555-5555-555555555553",
+  "civil-engineering": null,
+  "electrical-engineering": null,
+  "mechanical-engineering": null
+ },
+ "exams": [
+  {
+   "slug": "national-ssc-junior-engineer-je",
+   "label": "SSC Junior Engineer (JE)",
+   "source": "national-ssc-junior-engineer-je/2026.txt",
+   "topics": {
+    "general-intelligence-reasoning": [
+     "Analogy and Classification",
+     "Non-verbal Reasoning",
+     "Critical Reasoning",
+     "Blood Relation",
+     "Series",
+     "Coding-Decoding",
+     "Input-Output"
+    ],
+    "general-knowledge": [
+     "History",
+     "Geography",
+     "Indian Economy",
+     "Indian Polity and Constitution",
+     "General Science",
+     "International Relations",
+     "Miscellaneous"
+    ],
+    "civil-engineering": [
+     "Engineering Mechanics",
+     "Solid Mechanics",
+     "Structural Analysis",
+     "Construction Materials and Management",
+     "Estimating, Costing and Valuation",
+     "Concrete Structures",
+     "Steel Structures",
+     "Surveying",
+     "Soil Mechanics (Geotechnical Engineering)",
+     "Fluid Mechanics and Hydraulics",
+     "Hydrology and Irrigation Engineering",
+     "Environmental Engineering",
+     "Transportation (Traffic) Engineering"
+    ],
+    "electrical-engineering": [
+     "Fundamentals of Electrical Engineering",
+     "Magnetic Circuits",
+     "A.C. Fundamentals",
+     "Measurement and Measuring Instruments",
+     "Electrical Machines",
+     "Special Electric Machines and Synchronous Generators",
+     "Generation, Transmission and Distribution",
+     "Estimation & Costing",
+     "Utilization of Electrical Energy",
+     "Basic Electronics",
+     "Power Electronics"
+    ],
+    "mechanical-engineering": [
+     "Engineering Mechanics",
+     "Strength of Materials",
+     "Theory of Machines",
+     "Machine Design",
+     "Materials Science and Engineering",
+     "Thermal Engineering",
+     "Fluid Mechanics and Hydraulic Machinery",
+     "Industrial Engineering",
+     "Manufacturing Engineering",
+     "Metrology and Measurement",
+     "Advanced Manufacturing Processes"
+    ]
+   }
+  }
+ ]
+}
