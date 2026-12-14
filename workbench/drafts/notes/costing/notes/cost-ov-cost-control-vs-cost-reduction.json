@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-cost-control-vs-cost-reduction",
+  "title": "Cost control vs cost reduction",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "497f4d2b-bb23-445e-a094-5826fdc35a38",
+    "microtopic_name": "Cost control vs cost reduction"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Cost control keeps costs within set standards or budgets; cost reduction is a permanent, real cut in unit cost without harming quality or suitability, and it challenges the standards themselves.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "control",
+      "prompt": "Define cost control.",
+      "answer": "The regulation of costs by executive action so that they stay within predetermined standards or budgets.",
+      "section_key": "control"
+    },
+    {
+      "key": "reduction",
+      "prompt": "Define cost reduction.",
+      "answer": "A real and permanent reduction in unit cost of goods or services without impairing their suitability for the use intended.",
+      "section_key": "reduction"
+    },
+    {
+      "key": "steps",
+      "prompt": "State the steps in cost control.",
+      "answer": "Set standards, measure actual performance, compare and find variances, analyse causes, take corrective action.",
+      "section_key": "control"
+    },
+    {
+      "key": "nature",
+      "prompt": "Which is preventive and which is corrective?",
+      "answer": "Cost control is preventive; cost reduction is corrective.",
+      "section_key": "compare"
+    },
+    {
+      "key": "tools-control",
+      "prompt": "Name two tools of cost control.",
+      "answer": "Budgetary control and standard costing.",
+      "section_key": "control"
+    },
+    {
+      "key": "tools-reduction",
+      "prompt": "Name three tools of cost reduction.",
+      "answer": "Value analysis, work study, standardisation and simplification; also Kaizen, business process re-engineering.",
+      "section_key": "reduction"
+    },
+    {
+      "key": "standard",
+      "prompt": "How does each treat the standard?",
+      "answer": "Cost control accepts the standard as the target; cost reduction treats it as open to improvement.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "control",
+      "title": "Cost control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cost control** is 'the guidance and regulation by executive action of the costs of operating an undertaking' (CIMA). It aims to **achieve the target**, not to improve on it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Set standards or budgets for each element of cost and each responsibility centre"
+            ],
+            [
+              "2",
+              "Record actual performance"
+            ],
+            [
+              "3",
+              "Compare actual with standard and compute variances"
+            ],
+            [
+              "4",
+              "Analyse variances by cause and responsibility"
+            ],
+            [
+              "5",
+              "Take corrective action and revise plans"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tools",
+              "text": "Budgetary control, standard costing, inventory control (EOQ, ABC analysis), labour control, responsibility accounting."
+            },
+            {
+              "label": "Management by exception",
+              "text": "Attention goes only to significant variances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reduction",
+      "title": "Cost reduction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cost reduction** is the achievement of **real and permanent** reduction in unit cost **without impairing suitability or quality**. Three tests apply: the saving must be **genuine** (from better methods, not from a fall in input prices or tax), **lasting**, and it must **not reduce the product's fitness for use**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Techniques"
+          ],
+          "rows": [
+            [
+              "Product design",
+              "Value analysis and value engineering, standardisation, simplification, variety reduction"
+            ],
+            [
+              "Production",
+              "Work study (method study and work measurement), automation, quality control, better layout"
+            ],
+            [
+              "Materials",
+              "Substitution, better purchasing, inventory control, lower wastage"
+            ],
+            [
+              "Organisation",
+              "Business process re-engineering, Kaizen, benchmarking, outsourcing"
+            ],
+            [
+              "Finance and marketing",
+              "Cheaper sources of funds, better channels, market research"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A component costs ₹50: material ₹30, labour ₹12, overhead ₹8. (a) Supervision cuts material wastage so that actual cost, which had risen to ₹54, returns to ₹50. (b) Value analysis replaces a brass fitting with an equally good alloy, saving ₹4 per unit permanently. Classify each.",
+          "steps": [
+            "(a) Actual cost is brought back to the standard of ₹50: cost control.",
+            "(b) The standard itself falls from ₹50 to ₹46, permanently and with no loss of function: cost reduction."
+          ],
+          "answer": "(a) is cost control; (b) is cost reduction, and ₹46 becomes the new standard for control."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Cost control",
+            "Cost reduction"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Achieve the predetermined target",
+              "Lower the cost below the target"
+            ],
+            [
+              "Attitude to standards",
+              "Accepts them",
+              "Challenges them"
+            ],
+            [
+              "Nature",
+              "Preventive: acts before and while costs are incurred",
+              "Corrective: improves what already exists"
+            ],
+            [
+              "Duration",
+              "Routine, continuous operation",
+              "Continuous search, often through special projects"
+            ],
+            [
+              "Emphasis",
+              "Past and present performance",
+              "Present and future"
+            ],
+            [
+              "Scope",
+              "Applies to items with standards",
+              "Applies to every activity and function"
+            ],
+            [
+              "Quality",
+              "No guarantee about quality",
+              "Quality must be maintained"
+            ],
+            [
+              "Tools",
+              "Budgets, standard costing",
+              "Value analysis, work study, standardisation"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost control",
+            "definition": "Keeping actual cost within the standard."
+          },
+          "b": {
+            "term": "Cost reduction",
+            "definition": "Lowering the standard itself, permanently, without loss of quality."
+          },
+          "difference": "Control maintains; reduction improves.",
+          "test": "Did the target cost itself change? Then it is reduction.",
+          "common_error": "Counting a fall in raw material prices as cost reduction."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Related ideas",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Value analysis",
+              "definition": "Systematic study of a product's functions to provide them at the lowest cost."
+            },
+            {
+              "term": "Cost avoidance",
+              "definition": "Not incurring a cost in the first place."
+            },
+            {
+              "term": "Cost management",
+              "definition": "The wider term covering planning, control and reduction of cost."
+            },
+            {
+              "term": "Target costing",
+              "definition": "Target cost = target price − target profit; design to that cost."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dangers of cost reduction",
+              "text": "Quality may slip, staff may resist, and crash programmes give savings that do not last."
+            },
+            {
+              "label": "A cost reduction plan",
+              "text": "Needs top management backing, a committee, clear targets and a way to measure savings."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is cost control a part of cost reduction or the reverse?",
+              "a": "They are distinct. Cost reduction starts where cost control ends: once a lower cost is achieved, it becomes the new standard to be controlled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cost reduction is a permanent and real reduction in unit cost."
+            },
+            {
+              "angle": "Standard costing is a technique of cost control."
+            },
+            {
+              "angle": "Value analysis is a technique of cost reduction."
+            },
+            {
+              "angle": "Cost control is preventive; cost reduction is corrective."
+            },
+            {
+              "angle": "Cost reduction must not impair quality or suitability."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

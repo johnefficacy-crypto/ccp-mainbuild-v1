@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-meth-equivalent-production-fifo-weighted-average",
+  "title": "Equivalent production: FIFO and weighted average",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Methods of Costing",
+    "topic_id": "dfaf7614-f789-4647-9f30-d633091984f8",
+    "microtopic_id": "d6246251-b168-4972-9322-4ebcbd4c87bf",
+    "microtopic_name": "Equivalent production — FIFO and weighted average"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Equivalent production restates partly finished units as completed units; FIFO counts only work done in the current period and keeps opening stock cost separate, while weighted average merges opening cost with current cost.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What are equivalent units?",
+      "answer": "Partly completed units expressed as the number of fully completed units they represent.",
+      "section_key": "concept"
+    },
+    {
+      "key": "formula",
+      "prompt": "How are equivalent units computed?",
+      "answer": "Number of units × percentage of completion, separately for each cost element.",
+      "section_key": "concept"
+    },
+    {
+      "key": "fifo",
+      "prompt": "What does the FIFO method assume?",
+      "answer": "Opening work-in-progress is completed first; current costs are spread over current work only.",
+      "section_key": "fifo"
+    },
+    {
+      "key": "wa",
+      "prompt": "What does the weighted average method do?",
+      "answer": "Adds opening WIP cost to current cost and divides by total equivalent units, treating opening WIP as fully worked this period.",
+      "section_key": "average"
+    },
+    {
+      "key": "fifo-eu",
+      "prompt": "State the FIFO equivalent units formula.",
+      "answer": "Work to finish opening WIP + units started and completed + work done on closing WIP.",
+      "section_key": "fifo"
+    },
+    {
+      "key": "wa-eu",
+      "prompt": "State the weighted average equivalent units formula.",
+      "answer": "Units completed + work done on closing WIP.",
+      "section_key": "average"
+    },
+    {
+      "key": "when",
+      "prompt": "When do the two methods give the same result?",
+      "answer": "When there is no opening WIP, or unit costs are unchanged between periods.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At a period end some units are only partly processed. To average cost over output, **incomplete units are converted into equivalent complete units**. 1,000 units 40% complete equal 400 equivalent units. Completion is judged **separately for materials, labour and overheads**, because material is often added at the start while conversion accrues evenly."
+        },
+        {
+          "type": "formula",
+          "label": "Equivalent units",
+          "latex": "\\text{Physical units} \\times \\text{Degree of completion}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Statement"
+          ],
+          "rows": [
+            [
+              "1",
+              "Statement of equivalent production"
+            ],
+            [
+              "2",
+              "Statement of cost: cost per equivalent unit for each element"
+            ],
+            [
+              "3",
+              "Statement of evaluation: value of output, closing WIP, abnormal loss or gain"
+            ],
+            [
+              "4",
+              "Process account"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fifo",
+      "title": "FIFO method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Opening WIP is assumed to be **finished first**. Its brought-forward cost is kept apart; current costs are divided by the **work actually done this period**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Opening WIP 2,000 units: material 100% complete, conversion 40%; cost ₹60,000 (material ₹44,000, conversion ₹16,000). Introduced 10,000 units. Completed 9,000 units. Closing WIP 3,000 units: material 100%, conversion 50%. Current costs: material ₹2,00,000; conversion ₹1,94,000. No losses. Value output and closing WIP by FIFO.",
+          "steps": [
+            "Equivalent units, material: opening 0 + started and finished 7,000 + closing 3,000 = 10,000.",
+            "Equivalent units, conversion: opening 2,000 × 60% = 1,200 + 7,000 + closing 1,500 = 9,700.",
+            "Cost per unit: material 2,00,000 ÷ 10,000 = ₹20; conversion 1,94,000 ÷ 9,700 = ₹20.",
+            "Closing WIP = 3,000 × 20 + 1,500 × 20 = ₹90,000.",
+            "Completed = opening cost 60,000 + 1,200 × 20 + 7,000 × 40 = ₹3,64,000.",
+            "Check: 60,000 + 3,94,000 = 4,54,000 = 3,64,000 + 90,000."
+          ],
+          "answer": "FIFO: completed output ₹3,64,000; closing WIP ₹90,000."
+        }
+      ]
+    },
+    {
+      "key": "average",
+      "title": "Weighted average method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Opening WIP is **merged** with current input. Its cost is added to current cost, element by element, and the total is divided by completed units plus equivalent closing WIP. The stage of completion of opening WIP is **not needed**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Value the same process by the weighted average method.",
+          "steps": [
+            "Equivalent units, material: 9,000 + 3,000 = 12,000; conversion: 9,000 + 1,500 = 10,500.",
+            "Material cost = 44,000 + 2,00,000 = ₹2,44,000; per unit ₹20.33.",
+            "Conversion cost = 16,000 + 1,94,000 = ₹2,10,000; per unit ₹20.",
+            "Completed = 9,000 × 40.33 = ₹3,63,000.",
+            "Closing WIP = 3,000 × 20.33 + 1,500 × 20 = 61,000 + 30,000 = ₹91,000.",
+            "Check: 3,63,000 + 91,000 = 4,54,000."
+          ],
+          "answer": "Weighted average: completed output ₹3,63,000; closing WIP ₹91,000. The higher material cost in opening stock (₹22 a unit) is averaged into closing WIP."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "FIFO",
+            "Weighted average"
+          ],
+          "rows": [
+            [
+              "Opening WIP cost",
+              "Kept separate; goes wholly to completed units",
+              "Merged with current cost"
+            ],
+            [
+              "Equivalent units",
+              "Current period's work only",
+              "Completed units + closing WIP"
+            ],
+            [
+              "Completion stage of opening WIP",
+              "Required",
+              "Not required"
+            ],
+            [
+              "Closing WIP valued at",
+              "Current period cost",
+              "Average cost"
+            ],
+            [
+              "Suitable when",
+              "Prices are stable; performance of the period is to be measured",
+              "Prices fluctuate; simplicity is wanted"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "FIFO equivalent units",
+            "definition": "Exclude work done last period on opening WIP."
+          },
+          "b": {
+            "term": "Weighted average equivalent units",
+            "definition": "Include opening WIP as if wholly done in this period."
+          },
+          "difference": "The difference equals the equivalent units in opening WIP.",
+          "test": "Here: conversion 10,500 − 9,700 = 800 = 2,000 × 40%.",
+          "common_error": "Adding opening WIP cost to the numerator under FIFO."
+        }
+      ]
+    },
+    {
+      "key": "losses",
+      "title": "Losses in equivalent production",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Normal loss",
+              "text": "Not included in equivalent units; its scrap value is deducted from material cost."
+            },
+            {
+              "label": "Abnormal loss",
+              "text": "Included, at its stage of completion (100% if detected at the end)."
+            },
+            {
+              "label": "Abnormal gain",
+              "text": "Deducted, as 100% complete in all elements."
+            },
+            {
+              "label": "Transferred-in cost",
+              "text": "Treated as a material that is always 100% complete."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which method does the examiner expect?",
+              "a": "Follow the question. If the completion stage of opening WIP is given, FIFO is usually intended; if only its cost by element is given, weighted average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "1,000 units 60% complete = 600 equivalent units."
+            },
+            {
+              "angle": "Under FIFO, opening WIP cost is not merged with current cost."
+            },
+            {
+              "angle": "Weighted average equivalent units = units completed + equivalent units in closing WIP."
+            },
+            {
+              "angle": "Normal loss is excluded from equivalent production."
+            },
+            {
+              "angle": "Abnormal gain units are deducted in computing equivalent production."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

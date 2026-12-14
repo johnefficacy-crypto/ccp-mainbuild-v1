@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-mlo-abc-pareto-analysis-inventory-control",
+  "title": "ABC and Pareto analysis for inventory control",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Material, Labour & Overheads",
+    "topic_id": "67cb7ce3-a61f-4d91-87cb-13cefcd02efc",
+    "microtopic_id": "3faa19c8-0f16-4b61-ba30-6a127399c3a8",
+    "microtopic_name": "ABC and Pareto analysis for inventory control"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "ABC analysis ranks stock items by annual consumption value: a few A items carry most of the value and get tight control, the many C items simple control. It applies Pareto's rule.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "basis",
+      "prompt": "On what basis are items classified in ABC analysis?",
+      "answer": "Annual consumption value: annual usage quantity × unit price.",
+      "section_key": "idea"
+    },
+    {
+      "key": "a-items",
+      "prompt": "Describe A items.",
+      "answer": "About 10% of items accounting for about 70% of value; tight control.",
+      "section_key": "idea"
+    },
+    {
+      "key": "c-items",
+      "prompt": "Describe C items.",
+      "answer": "About 70% of items accounting for about 10% of value; loose, simple control.",
+      "section_key": "idea"
+    },
+    {
+      "key": "pareto",
+      "prompt": "What is the Pareto principle?",
+      "answer": "Roughly 80% of effects come from 20% of causes: the vital few and the trivial many.",
+      "section_key": "idea"
+    },
+    {
+      "key": "name",
+      "prompt": "What is ABC analysis also called?",
+      "answer": "Always Better Control; selective inventory control; proportional value analysis.",
+      "section_key": "idea"
+    },
+    {
+      "key": "ved",
+      "prompt": "What does VED analysis classify by?",
+      "answer": "Criticality: vital, essential, desirable; used for spare parts.",
+      "section_key": "others"
+    },
+    {
+      "key": "fsn",
+      "prompt": "What does FSN analysis classify by?",
+      "answer": "Rate of movement: fast-moving, slow-moving, non-moving.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**ABC analysis** is **selective inventory control**: control effort is matched to the **value** of each item. It applies the **Pareto principle** (Vilfredo Pareto's observation that a small share of causes accounts for most of the effect) to stores."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Share of items (approx.)",
+            "Share of annual usage value (approx.)",
+            "Control"
+          ],
+          "rows": [
+            [
+              "A",
+              "10%",
+              "70%",
+              "Strict: frequent review, low safety stock, exact records, senior approval"
+            ],
+            [
+              "B",
+              "20%",
+              "20%",
+              "Moderate: periodic review"
+            ],
+            [
+              "C",
+              "70%",
+              "10%",
+              "Loose: bulk orders, two-bin system, minimal records"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The percentages are indicative and vary between firms and textbooks. The method is not the same as **activity-based costing**, which shares the initials."
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Steps and an example",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Compute annual usage value of each item: quantity × unit cost"
+            ],
+            [
+              "2",
+              "Rank the items in descending order of value"
+            ],
+            [
+              "3",
+              "Compute cumulative value and cumulative percentage"
+            ],
+            [
+              "4",
+              "Draw the class boundaries: A up to about 70%, B the next 20%, C the rest"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Annual usage values (₹'000) of ten items: P 400, Q 300, R 90, S 60, T 50, U 40, V 25, W 15, X 12, Y 8. Classify them.",
+          "steps": [
+            "Total = 1,000.",
+            "P and Q: 700 = 70% of value from 2 of 10 items (20%): class A.",
+            "R, S, T: 200 = 20% of value from 30% of items: class B.",
+            "U to Y: 100 = 10% of value from 50% of items: class C."
+          ],
+          "answer": "A: P, Q. B: R, S, T. C: U, V, W, X, Y. Tight control of two items covers 70% of the money."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "A items",
+            "C items"
+          ],
+          "rows": [
+            [
+              "Stock level",
+              "Minimum; near just-in-time",
+              "Generous"
+            ],
+            [
+              "Ordering",
+              "Frequent, small lots",
+              "Bulk, once or twice a year"
+            ],
+            [
+              "Stock checks",
+              "Continuous, perpetual inventory",
+              "Annual"
+            ],
+            [
+              "Suppliers",
+              "Several, closely followed",
+              "One or two reliable sources"
+            ],
+            [
+              "Authority",
+              "Senior management",
+              "Storekeeper"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other selective control techniques",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Technique",
+            "Basis",
+            "Classes",
+            "Use"
+          ],
+          "rows": [
+            [
+              "VED",
+              "Criticality to production",
+              "Vital, essential, desirable",
+              "Spare parts"
+            ],
+            [
+              "FSN",
+              "Movement from stores",
+              "Fast, slow, non-moving",
+              "Spotting obsolete stock"
+            ],
+            [
+              "HML",
+              "Unit price",
+              "High, medium, low",
+              "Control of purchases"
+            ],
+            [
+              "SDE",
+              "Availability",
+              "Scarce, difficult, easy",
+              "Procurement planning"
+            ],
+            [
+              "XYZ",
+              "Value of stock held (closing inventory)",
+              "X high, Y medium, Z low",
+              "Reviewing investment in stock"
+            ],
+            [
+              "GOLF",
+              "Source",
+              "Government, ordinary, local, foreign",
+              "Procurement"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ABC analysis",
+            "definition": "Classifies by annual consumption value."
+          },
+          "b": {
+            "term": "VED analysis",
+            "definition": "Classifies by how critical the item is to keep production running."
+          },
+          "difference": "ABC looks at money; VED at criticality.",
+          "test": "A cheap but vital spare is C in ABC and V in VED.",
+          "common_error": "Neglecting a C item that can stop the plant."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because of this, firms often combine the two in an **ABC–VED matrix**."
+        }
+      ]
+    },
+    {
+      "key": "merits",
+      "title": "Merits and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Merits",
+              "text": "Attention goes where the money is; lower investment in stock; lower clerical cost for minor items; fewer stock-outs of important items."
+            },
+            {
+              "label": "Limits",
+              "text": "Ignores criticality; classes need regular review as prices and usage change; needs good records and coding."
+            },
+            {
+              "label": "Related controls",
+              "text": "Stock levels (reorder, minimum, maximum), EOQ, perpetual inventory and continuous stock-taking."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the classification at least once a year: a price rise or a new product can move an item from C to A without anyone noticing."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does ABC analysis mean C items can be ignored?",
+              "a": "No. They are controlled cheaply, by bulk buying and simple systems such as two-bin, so that a stock-out of a low-value item never holds up production."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "ABC analysis is based on annual consumption value."
+            },
+            {
+              "angle": "A items: small in number, high in value; strict control."
+            },
+            {
+              "angle": "ABC analysis is also known as Always Better Control."
+            },
+            {
+              "angle": "VED analysis is used for spare parts."
+            },
+            {
+              "angle": "FSN analysis classifies items by movement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

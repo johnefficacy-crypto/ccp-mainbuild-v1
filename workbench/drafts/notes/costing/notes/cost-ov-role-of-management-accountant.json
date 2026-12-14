@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-role-of-management-accountant",
+  "title": "Role of the management accountant",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "abe17c1b-eac6-429d-b021-7c40e7a60feb",
+    "microtopic_name": "Role of the management accountant"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology",
+    "Horngren, Datar and Rajan, Cost Accounting: A Managerial Emphasis",
+    "IMA, Statement of Ethical Professional Practice"
+  ],
+  "one_line": "The management accountant designs and runs the information system for planning, control and decisions, acting as adviser to line managers; the controller and treasurer functions divide the finance role.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "role",
+      "prompt": "What is the management accountant's basic role?",
+      "answer": "To provide and interpret information for planning, controlling and decision-making; a staff, advisory role.",
+      "section_key": "role"
+    },
+    {
+      "key": "three",
+      "prompt": "Name Horngren's three roles of accounting information.",
+      "answer": "Scorekeeping, attention directing and problem solving.",
+      "section_key": "role"
+    },
+    {
+      "key": "controller",
+      "prompt": "What does a controller do?",
+      "answer": "Planning and budgeting, cost and financial reporting, internal control, tax and performance evaluation.",
+      "section_key": "controller"
+    },
+    {
+      "key": "treasurer",
+      "prompt": "What does a treasurer do?",
+      "answer": "Raising funds, managing cash, banking, credit, investments and insurance.",
+      "section_key": "controller"
+    },
+    {
+      "key": "staff",
+      "prompt": "Is the management accountant a line or staff authority?",
+      "answer": "Staff: advises line managers but has line authority only within the accounts department.",
+      "section_key": "role"
+    },
+    {
+      "key": "ethics",
+      "prompt": "Name the four IMA ethical standards.",
+      "answer": "Competence, confidentiality, integrity and credibility.",
+      "section_key": "ethics"
+    },
+    {
+      "key": "partner",
+      "prompt": "What is meant by 'business partner'?",
+      "answer": "A management accountant who takes part in strategy and decisions, not only reporting.",
+      "section_key": "modern"
+    }
+  ],
+  "sections": [
+    {
+      "key": "role",
+      "title": "The role",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **management accountant** (often called the **controller**) is the manager's adviser on information. The role is **staff**, not line: the accountant advises and reports, and managers decide."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Role (Horngren)",
+            "Question answered",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Scorekeeping",
+              "How are we doing?",
+              "Recording and reporting results"
+            ],
+            [
+              "Attention directing",
+              "Which problems need looking into?",
+              "Variance reports, exception reports"
+            ],
+            [
+              "Problem solving",
+              "Which is the best alternative?",
+              "Make-or-buy and pricing studies"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planning",
+              "text": "Prepares budgets, forecasts and long-range plans with managers."
+            },
+            {
+              "label": "Controlling",
+              "text": "Sets standards, reports variances, designs responsibility accounting."
+            },
+            {
+              "label": "Decision support",
+              "text": "Supplies relevant costs for pricing, product mix, capital investment."
+            },
+            {
+              "label": "Reporting",
+              "text": "Designs reports for each level of management: detailed for supervisors, summarised for the board."
+            },
+            {
+              "label": "Coordination",
+              "text": "Brings departmental budgets together in the master budget."
+            },
+            {
+              "label": "Interpretation",
+              "text": "Explains what the figures mean, in terms managers can act on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "controller",
+      "title": "Controller and treasurer",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Controller",
+            "Treasurer"
+          ],
+          "rows": [
+            [
+              "Planning and control: budgets",
+              "Provision of capital"
+            ],
+            [
+              "Reporting and interpreting",
+              "Investor relations"
+            ],
+            [
+              "Evaluating and consulting",
+              "Short-term financing and banking"
+            ],
+            [
+              "Tax administration",
+              "Custody of cash"
+            ],
+            [
+              "Government reporting",
+              "Credit and collections"
+            ],
+            [
+              "Protection of assets: internal control and audit",
+              "Investments"
+            ],
+            [
+              "Economic appraisal",
+              "Insurance"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The list follows the classic statement of the **Financial Executives Institute**. Both report to the **chief financial officer**. The controller deals with **information and control**; the treasurer with **money**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Controller",
+            "definition": "Head of accounting: budgets, cost and financial reports, internal control."
+          },
+          "b": {
+            "term": "Treasurer",
+            "definition": "Head of finance operations: funds, cash, credit, investments."
+          },
+          "difference": "The controller looks after figures; the treasurer looks after funds.",
+          "test": "Is the task about information or about cash?",
+          "common_error": "Assigning credit and collections to the controller."
+        }
+      ]
+    },
+    {
+      "key": "modern",
+      "title": "The changing role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Business partner",
+              "text": "From 'bean counter' to member of the management team, involved in strategy."
+            },
+            {
+              "label": "Strategic management accounting",
+              "text": "Looks outward at competitors, customers and markets."
+            },
+            {
+              "label": "Tools",
+              "text": "Activity-based costing, balanced scorecard, target costing, life-cycle costing, benchmarking."
+            },
+            {
+              "label": "Technology",
+              "text": "ERP systems and analytics automate scorekeeping, leaving more time for analysis."
+            },
+            {
+              "label": "Non-financial measures",
+              "text": "Quality, delivery time, customer satisfaction and sustainability reporting."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A plant manager must choose between repairing a machine for ₹2 lakh or replacing it for ₹9 lakh. List what the management accountant contributes, under Horngren's three roles.",
+          "steps": [
+            "Scorekeeping: records of past repair costs and downtime for the machine.",
+            "Attention directing: a report showing that maintenance cost is 40% over budget.",
+            "Problem solving: a comparison of the relevant cash flows of repair and replacement."
+          ],
+          "answer": "The accountant supplies records, flags the problem and analyses the options; the plant manager decides."
+        }
+      ]
+    },
+    {
+      "key": "ethics",
+      "title": "Qualities and ethics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "IMA standard",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Competence",
+              "Maintain professional skill; follow laws and standards"
+            ],
+            [
+              "Confidentiality",
+              "Do not disclose or misuse confidential information"
+            ],
+            [
+              "Integrity",
+              "Avoid conflicts of interest; refuse to subvert the organisation's legitimate objectives"
+            ],
+            [
+              "Credibility",
+              "Communicate fairly and objectively; disclose all relevant information"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Knowledge of the business and its processes."
+            },
+            {
+              "text": "Analytical ability and communication skill."
+            },
+            {
+              "text": "Independence of judgement: reports must not be coloured to please."
+            },
+            {
+              "text": "Timeliness: late information has little value."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The accountant must also judge **how much information is worth producing**: a report is justified only if the decision it improves is worth more than the cost of preparing it. Reports should be **relevant, accurate enough for the purpose, timely and brief**, and addressed to the manager who can act on them."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the management accountant take the decisions?",
+              "a": "No. Decisions belong to line management. The accountant recommends and informs, and exercises line authority only over the accounting staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The management accountant performs a staff (advisory) function."
+            },
+            {
+              "angle": "Variance reporting is an attention-directing function."
+            },
+            {
+              "angle": "Custody of cash and banking are treasurer functions."
+            },
+            {
+              "angle": "Budgeting and internal control are controller functions."
+            },
+            {
+              "angle": "IMA standards: competence, confidentiality, integrity, credibility."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

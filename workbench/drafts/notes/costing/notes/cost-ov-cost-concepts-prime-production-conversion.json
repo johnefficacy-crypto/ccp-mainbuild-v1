@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-cost-concepts-prime-production-conversion",
+  "title": "Cost concepts: prime, production, conversion cost",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "64a0d03a-4bc1-4d43-9e1a-4fe2e748dc32",
+    "microtopic_name": "Cost concepts — prime, production, conversion cost"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "ICMAI, Cost Accounting Standards (CAS 1 to CAS 24), CAS 1 (Classification of Cost)"
+  ],
+  "one_line": "Prime cost is direct material plus direct labour plus direct expenses; adding factory overhead gives works cost; conversion cost is direct labour, direct expenses and factory overhead.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "prime",
+      "prompt": "Define prime cost.",
+      "answer": "Direct material + direct labour + direct expenses.",
+      "section_key": "elements"
+    },
+    {
+      "key": "works",
+      "prompt": "Define works (factory) cost.",
+      "answer": "Prime cost + factory overheads, adjusted for opening and closing work-in-progress.",
+      "section_key": "elements"
+    },
+    {
+      "key": "conversion",
+      "prompt": "Define conversion cost.",
+      "answer": "Direct labour + direct expenses + factory overheads: the cost of converting material into finished goods.",
+      "section_key": "conversion"
+    },
+    {
+      "key": "cop",
+      "prompt": "Define cost of production.",
+      "answer": "Works cost + administration overheads relating to production.",
+      "section_key": "elements"
+    },
+    {
+      "key": "cogs",
+      "prompt": "How is cost of goods sold found?",
+      "answer": "Cost of production + opening finished stock − closing finished stock.",
+      "section_key": "elements"
+    },
+    {
+      "key": "total",
+      "prompt": "Define cost of sales (total cost).",
+      "answer": "Cost of goods sold + selling and distribution overheads.",
+      "section_key": "elements"
+    },
+    {
+      "key": "excluded",
+      "prompt": "Name three items excluded from a cost sheet.",
+      "answer": "Income tax, dividends and interest on capital (purely financial items); also abnormal losses.",
+      "section_key": "excluded"
+    }
+  ],
+  "sections": [
+    {
+      "key": "elements",
+      "title": "The cost sheet ladder",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Add",
+            "Gives"
+          ],
+          "rows": [
+            [
+              "1",
+              "Direct material consumed + direct labour + direct expenses",
+              "**Prime cost**"
+            ],
+            [
+              "2",
+              "Factory (works, production) overheads; adjust work-in-progress",
+              "**Works cost / factory cost**"
+            ],
+            [
+              "3",
+              "Administration overheads relating to production",
+              "**Cost of production**"
+            ],
+            [
+              "4",
+              "Opening less closing stock of finished goods",
+              "**Cost of goods sold**"
+            ],
+            [
+              "5",
+              "Selling and distribution overheads",
+              "**Cost of sales / total cost**"
+            ],
+            [
+              "6",
+              "Profit",
+              "**Sales**"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Material consumed",
+          "latex": "\\text{Opening stock} + \\text{Purchases} + \\text{Carriage inwards} - \\text{Closing stock}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Opening raw material ₹20,000; purchases ₹1,50,000; closing raw material ₹30,000; direct wages ₹60,000; direct expenses ₹10,000; factory overhead ₹40,000; administration overhead ₹25,000; selling overhead ₹15,000. No WIP or finished stock. Sales ₹3,48,000. Prepare the cost ladder.",
+          "steps": [
+            "Material consumed = 20,000 + 1,50,000 − 30,000 = ₹1,40,000.",
+            "Prime cost = 1,40,000 + 60,000 + 10,000 = ₹2,10,000.",
+            "Works cost = 2,10,000 + 40,000 = ₹2,50,000.",
+            "Cost of production = 2,50,000 + 25,000 = ₹2,75,000.",
+            "Cost of sales = 2,75,000 + 15,000 = ₹2,90,000.",
+            "Profit = 3,48,000 − 2,90,000 = ₹58,000."
+          ],
+          "answer": "Prime cost ₹2,10,000; works cost ₹2,50,000; cost of production ₹2,75,000; total cost ₹2,90,000; profit ₹58,000 (20% on cost)."
+        }
+      ]
+    },
+    {
+      "key": "conversion",
+      "title": "Conversion cost and related terms",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Conversion cost",
+          "latex": "\\text{Direct labour} + \\text{Direct expenses} + \\text{Factory overheads} = \\text{Works cost} - \\text{Direct material}"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the example, conversion cost = 60,000 + 10,000 + 40,000 = **₹1,10,000**. Some texts define it more narrowly as direct labour plus factory overhead; where direct expenses are nil the two agree."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Product cost",
+              "definition": "Cost attached to units and carried in stock until sold: manufacturing cost."
+            },
+            {
+              "term": "Period cost",
+              "definition": "Cost charged to the period in which it is incurred: administration and selling."
+            },
+            {
+              "term": "Overheads",
+              "definition": "Indirect material, indirect labour and indirect expenses."
+            },
+            {
+              "term": "Added value",
+              "definition": "Sales less bought-in materials and services."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prime cost",
+            "definition": "All direct costs: material, labour and expenses."
+          },
+          "b": {
+            "term": "Conversion cost",
+            "definition": "Cost of turning material into product: labour, direct expenses and factory overhead."
+          },
+          "difference": "Prime cost includes material; conversion cost excludes it.",
+          "test": "Direct labour is in both.",
+          "common_error": "Adding administration overhead to conversion cost."
+        }
+      ]
+    },
+    {
+      "key": "excluded",
+      "title": "What is kept out of cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Excluded item",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Purely financial charges",
+              "Interest on capital and loans (commonly), discount on issue of shares, loss on sale of assets"
+            ],
+            [
+              "Appropriations of profit",
+              "Income tax, dividends, transfers to reserves"
+            ],
+            [
+              "Abnormal items",
+              "Abnormal waste, abnormal idle time: charged to the costing profit and loss account"
+            ],
+            [
+              "Purely financial incomes",
+              "Dividends and interest received, profit on sale of assets"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Work-in-progress",
+              "text": "Opening WIP is added and closing WIP deducted at the works cost stage."
+            },
+            {
+              "label": "Scrap",
+              "text": "The sale value of normal scrap is deducted from factory overhead or works cost."
+            },
+            {
+              "label": "CAS format",
+              "text": "Recent ICAI and ICMAI formats place quality control, research and packing cost within cost of production; follow the question's layout."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the same figures, suppose opening WIP is ₹12,000, closing WIP ₹18,000, opening finished stock ₹25,000 and closing finished stock ₹35,000. Recompute works cost and cost of goods sold.",
+          "steps": [
+            "Gross works cost = 2,10,000 + 40,000 = ₹2,50,000.",
+            "Works cost = 2,50,000 + 12,000 − 18,000 = ₹2,44,000.",
+            "Cost of production = 2,44,000 + 25,000 = ₹2,69,000.",
+            "Cost of goods sold = 2,69,000 + 25,000 − 35,000 = ₹2,59,000."
+          ],
+          "answer": "Works cost ₹2,44,000; cost of goods sold ₹2,59,000; adding selling overhead of ₹15,000 gives a cost of sales of ₹2,74,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "A **cost sheet** is a statement, not an account. It is prepared for a period or for a job and shows total and per-unit figures at each stage. A **tender or quotation** is a cost sheet prepared in advance, with overheads estimated as percentages: factory overhead usually on direct wages, administration overhead on works cost and selling overhead on works cost or cost of production."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is carriage inwards part of prime cost?",
+              "a": "Yes. It is part of the cost of material purchased. Carriage outwards is a distribution overhead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Prime cost = direct material + direct labour + direct expenses."
+            },
+            {
+              "angle": "Conversion cost = works cost − direct material."
+            },
+            {
+              "angle": "Works cost = prime cost + factory overheads."
+            },
+            {
+              "angle": "Income tax and dividends are excluded from cost."
+            },
+            {
+              "angle": "Selling overheads are added after cost of goods sold."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

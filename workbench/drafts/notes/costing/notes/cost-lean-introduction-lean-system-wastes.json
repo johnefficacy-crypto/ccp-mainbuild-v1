@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-introduction-lean-system-wastes",
+  "title": "Introduction to lean system and the wastes",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "93172e4d-0ec1-437b-9165-a4da8584b949",
+    "microtopic_name": "Introduction to lean system and the wastes"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Womack and Jones (1996), Lean Thinking",
+    "Ohno, T. (1988), Toyota Production System: Beyond Large-Scale Production",
+    "Womack, Jones and Roos (1990), The Machine That Changed the World"
+  ],
+  "one_line": "A lean system delivers what the customer values with the least resources by removing waste; it grew out of the Toyota Production System and targets seven classic wastes, plus unused talent.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is a lean system?",
+      "answer": "An approach that identifies and eliminates waste (non-value-adding activity) through continuous improvement, so the product flows at the pull of the customer.",
+      "section_key": "origin"
+    },
+    {
+      "key": "origin",
+      "prompt": "Where did lean originate?",
+      "answer": "In the Toyota Production System, developed by Taiichi Ohno and Eiji Toyoda after 1945.",
+      "section_key": "origin"
+    },
+    {
+      "key": "wastes",
+      "prompt": "List the seven wastes.",
+      "answer": "Transport, inventory, motion, waiting, overproduction, over-processing and defects (TIMWOOD).",
+      "section_key": "wastes"
+    },
+    {
+      "key": "worst",
+      "prompt": "Which waste did Ohno consider the worst?",
+      "answer": "Overproduction, because it creates and hides the other wastes.",
+      "section_key": "wastes"
+    },
+    {
+      "key": "three-m",
+      "prompt": "What are the 3 Ms?",
+      "answer": "Muda (waste), mura (unevenness) and muri (overburden).",
+      "section_key": "wastes"
+    },
+    {
+      "key": "principles",
+      "prompt": "State the five lean principles.",
+      "answer": "Specify value, map the value stream, create flow, establish pull and pursue perfection.",
+      "section_key": "principles"
+    },
+    {
+      "key": "pillars",
+      "prompt": "What are the two pillars of the Toyota Production System?",
+      "answer": "Just-in-time and jidoka (automation with a human touch).",
+      "section_key": "origin"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Lean** is a way of organising work so that **every step adds value for the customer** and everything else is progressively removed. It came from the **Toyota Production System (TPS)**, built by **Taiichi Ohno**, **Shigeo Shingo** and **Eiji Toyoda** in post-war Japan, when Toyota could not afford the large stocks of mass production. The word 'lean' was coined by **John Krafcik** in 1988 and popularised by **Womack, Jones and Roos** in *The Machine That Changed the World* (1990)."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Value",
+              "definition": "What the customer is willing to pay for."
+            },
+            {
+              "term": "Value-added activity",
+              "definition": "Changes the product or service in a way the customer wants, done right the first time."
+            },
+            {
+              "term": "Non-value-added activity",
+              "definition": "Consumes resources without adding value: waste."
+            },
+            {
+              "term": "Just-in-time",
+              "definition": "Make only what is needed, when needed, in the amount needed."
+            },
+            {
+              "term": "Jidoka",
+              "definition": "Build quality in: stop the line when a defect appears."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wastes",
+      "title": "The wastes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Waste",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Transport",
+              "Unnecessary movement of materials",
+              "Parts moved between distant departments"
+            ],
+            [
+              "Inventory",
+              "Stock beyond immediate need",
+              "Piles of work-in-progress"
+            ],
+            [
+              "Motion",
+              "Unnecessary movement of people",
+              "Walking to fetch tools"
+            ],
+            [
+              "Waiting",
+              "Idle people, machines or material",
+              "Waiting for a set-up or approval"
+            ],
+            [
+              "Overproduction",
+              "Making more, or earlier, than needed",
+              "Producing to keep machines busy"
+            ],
+            [
+              "Over-processing",
+              "More work than the customer requires",
+              "Tighter tolerances than needed; duplicate checks"
+            ],
+            [
+              "Defects",
+              "Scrap, rework, inspection",
+              "Rejected batches"
+            ],
+            [
+              "Unused talent (eighth waste)",
+              "Not using people's skills and ideas",
+              "Operators never asked for suggestions"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The mnemonic is **TIMWOOD** (with a final S for skills: TIMWOODS). Ohno ranked **overproduction** the worst, since it produces inventory, transport and waiting, and hides defects."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "The 3 Ms",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Muda",
+              "Waste",
+              "The seven wastes"
+            ],
+            [
+              "Mura",
+              "Unevenness",
+              "Idle in week one, overtime in week four"
+            ],
+            [
+              "Muri",
+              "Overburden",
+              "Running machines or people beyond capacity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Five principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1. Specify value",
+              "Define value from the customer's point of view"
+            ],
+            [
+              "2. Identify the value stream",
+              "Map every step; remove those that add no value"
+            ],
+            [
+              "3. Create flow",
+              "Make the remaining steps run without stoppage, queues or batches"
+            ],
+            [
+              "4. Establish pull",
+              "Produce only against actual demand"
+            ],
+            [
+              "5. Pursue perfection",
+              "Keep improving: Kaizen"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An order takes 20 days from receipt to despatch. Machining takes 3 hours, assembly 2 hours and testing 1 hour; the rest is queuing, moving and waiting for approval. Working time is 8 hours a day. Find the process cycle efficiency.",
+          "steps": [
+            "Value-added time = 3 + 2 + 1 = 6 hours.",
+            "Total lead time = 20 × 8 = 160 hours.",
+            "Efficiency = 6 ÷ 160 = 3.75%."
+          ],
+          "answer": "Only 3.75% of the lead time adds value; the remaining 96% is waste, which is where lean looks first."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools and effect on costing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "5S",
+              "Workplace organisation"
+            ],
+            [
+              "Value stream mapping",
+              "See material and information flow and its delays"
+            ],
+            [
+              "Kanban",
+              "Pull signal"
+            ],
+            [
+              "Cellular layout and one-piece flow",
+              "Remove batches and queues"
+            ],
+            [
+              "SMED",
+              "Quick changeovers"
+            ],
+            [
+              "Poka-yoke",
+              "Mistake-proofing"
+            ],
+            [
+              "Total productive maintenance",
+              "Reliable equipment"
+            ],
+            [
+              "Kaizen",
+              "Continuous improvement"
+            ],
+            [
+              "Heijunka",
+              "Level the production schedule"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lean accounting",
+              "text": "Costs are collected by **value stream**, not by product or department; stocks are small, so absorption distortions fall away; **backflush costing** simplifies records."
+            },
+            {
+              "label": "Measures",
+              "text": "Lead time, first-pass yield, on-time delivery, inventory turns."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Traditional (mass) production",
+            "definition": "Large batches, pushed by forecast; stock buffers problems."
+          },
+          "b": {
+            "term": "Lean production",
+            "definition": "Small lots or single pieces, pulled by demand; problems are exposed and solved."
+          },
+          "difference": "Push with buffers versus pull with flow.",
+          "test": "Is production triggered by a forecast or by an actual order?",
+          "common_error": "Equating lean with cutting staff."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is lean only for factories?",
+              "a": "No. The same ideas are applied in hospitals, banks, software and government offices, where waiting, rework and hand-offs are the main wastes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Lean aims at the elimination of waste (muda)."
+            },
+            {
+              "angle": "The seven wastes: transport, inventory, motion, waiting, overproduction, over-processing, defects."
+            },
+            {
+              "angle": "Lean originated from the Toyota Production System."
+            },
+            {
+              "angle": "Muda, mura, muri mean waste, unevenness, overburden."
+            },
+            {
+              "angle": "The fourth lean principle is pull."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

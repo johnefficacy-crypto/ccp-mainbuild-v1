@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-std-material-variances-price-usage-mix-yield",
+  "title": "Material variances: price, usage, mix, yield",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "3938fbb2-3914-4303-8c5b-3cd10171861a",
+    "microtopic_name": "Material variances — price, usage, mix, yield"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Material cost variance splits into price variance, on actual quantity, and usage variance, at standard price; where materials are mixed, usage variance divides further into mix and yield variances.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "mcv",
+      "prompt": "Give the material cost variance formula.",
+      "answer": "(Standard quantity for actual output × standard price) − (actual quantity × actual price).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "mpv",
+      "prompt": "Give the material price variance formula.",
+      "answer": "Actual quantity × (standard price − actual price).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "muv",
+      "prompt": "Give the material usage variance formula.",
+      "answer": "Standard price × (standard quantity for actual output − actual quantity).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "mix",
+      "prompt": "Give the material mix variance formula.",
+      "answer": "Standard price × (revised standard quantity − actual quantity).",
+      "section_key": "mix-yield"
+    },
+    {
+      "key": "yield",
+      "prompt": "Give the material yield variance formula.",
+      "answer": "Standard cost per unit of output × (actual yield − standard yield from actual input).",
+      "section_key": "mix-yield"
+    },
+    {
+      "key": "check",
+      "prompt": "State the two checks.",
+      "answer": "Cost variance = price + usage; usage variance = mix + yield.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "resp",
+      "prompt": "Who is usually responsible for price and usage variances?",
+      "answer": "Purchasing for price; production for usage.",
+      "section_key": "causes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formulae",
+      "title": "Formulae",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Material cost variance",
+          "latex": "\\text{MCV} = (SQ \\times SP) - (AQ \\times AP)"
+        },
+        {
+          "type": "formula",
+          "label": "Material price variance",
+          "latex": "\\text{MPV} = AQ \\times (SP - AP)"
+        },
+        {
+          "type": "formula",
+          "label": "Material usage variance",
+          "latex": "\\text{MUV} = SP \\times (SQ - AQ)"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "SQ",
+              "definition": "Standard quantity allowed for the **actual output**."
+            },
+            {
+              "term": "AQ, AP",
+              "definition": "Actual quantity used and actual price paid."
+            },
+            {
+              "term": "SP",
+              "definition": "Standard price."
+            },
+            {
+              "term": "Sign",
+              "definition": "Positive = favourable (F); negative = adverse (A)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard: 5 kg at ₹20 per unit. Actual output 1,000 units, using 5,200 kg bought at ₹19. Compute the variances.",
+          "steps": [
+            "SQ = 1,000 × 5 = 5,000 kg; standard cost = ₹1,00,000; actual cost = 5,200 × 19 = ₹98,800.",
+            "MCV = 1,00,000 − 98,800 = ₹1,200 F.",
+            "MPV = 5,200 × (20 − 19) = ₹5,200 F.",
+            "MUV = 20 × (5,000 − 5,200) = ₹4,000 A.",
+            "Check: 5,200 F − 4,000 A = 1,200 F."
+          ],
+          "answer": "Cost variance ₹1,200 F: a price gain of ₹5,200 offset by excess usage of ₹4,000. Cheaper material may have caused more waste."
+        }
+      ]
+    },
+    {
+      "key": "mix-yield",
+      "title": "Mix and yield",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Material mix variance",
+          "latex": "\\text{MMV} = SP \\times (RSQ - AQ)"
+        },
+        {
+          "type": "formula",
+          "label": "Material yield variance",
+          "latex": "\\text{MYV} = \\text{Standard cost per unit of output} \\times (\\text{Actual yield} - \\text{Standard yield})"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Revised standard quantity (RSQ)** is the actual total input divided in the standard proportions. **Standard yield** is the output expected from the actual input."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard mix for 100 kg of input: A 60 kg at ₹10 and B 40 kg at ₹15; standard loss 10%, so output is 90 kg. Actual: A 70 kg at ₹11, B 30 kg at ₹14; output 88 kg. Compute all variances.",
+          "steps": [
+            "Standard cost of 100 kg input = 600 + 600 = ₹1,200; per kg of output = 1,200 ÷ 90 = ₹13.33.",
+            "Standard cost of 88 kg output = ₹1,173.33; actual cost = 770 + 420 = ₹1,190. MCV = ₹16.67 A.",
+            "MPV: A 70 × (10 − 11) = 70 A; B 30 × (15 − 14) = 30 F; total ₹40 A.",
+            "Mix (RSQ: A 60, B 40): A 10 × (60 − 70) = 100 A; B 15 × (40 − 30) = 150 F; total ₹50 F.",
+            "Yield = 13.33 × (88 − 90) = ₹26.67 A.",
+            "MUV = 50 F − 26.67 A = ₹23.33 F. Check: 40 A + 23.33 F = 16.67 A."
+          ],
+          "answer": "MCV ₹16.67 A = price ₹40 A + mix ₹50 F + yield ₹26.67 A. Using more of the cheaper material A saved cost but output fell short."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mix variance",
+            "definition": "Effect of using materials in proportions different from standard."
+          },
+          "b": {
+            "term": "Yield variance",
+            "definition": "Effect of getting more or less output than the input should give."
+          },
+          "difference": "Mix is about input proportions; yield is about output obtained.",
+          "test": "Together they equal the usage variance.",
+          "common_error": "Computing mix variance with actual prices."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes and responsibility",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Variance",
+            "Possible causes",
+            "Usually responsible"
+          ],
+          "rows": [
+            [
+              "Price",
+              "Market price changes, bulk discounts gained or lost, emergency purchases, different quality, freight",
+              "Purchase manager"
+            ],
+            [
+              "Usage",
+              "Waste, poor quality material, careless handling, faulty machines, theft, change in method",
+              "Production manager"
+            ],
+            [
+              "Mix",
+              "Shortage of one material, deliberate substitution",
+              "Production manager"
+            ],
+            [
+              "Yield",
+              "Process inefficiency, poor material, wrong mix",
+              "Production manager"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interdependence",
+              "text": "A favourable price variance from buying cheaper material may cause an adverse usage or yield variance."
+            },
+            {
+              "label": "Point of calculation",
+              "text": "Price variance may be taken on quantity **purchased** (at receipt) or on quantity **used**; follow the question. Taking it at purchase reports it sooner."
+            },
+            {
+              "label": "Single plan",
+              "text": "Stock is then carried at standard price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "layout",
+      "title": "A quick layout",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Line",
+            "Computation",
+            "Difference with next line"
+          ],
+          "rows": [
+            [
+              "1",
+              "SQ × SP",
+              "1 − 2 = yield (in a mix) or part of usage"
+            ],
+            [
+              "2",
+              "RSQ × SP",
+              "2 − 3 = mix"
+            ],
+            [
+              "3",
+              "AQ × SP",
+              "3 − 4 = price"
+            ],
+            [
+              "4",
+              "AQ × AP",
+              "1 − 4 = cost variance"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is price variance computed on actual quantity?",
+              "a": "So that the purchasing department answers for the full price effect on everything used, while the usage variance, valued at standard price, isolates the production department's efficiency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MPV = actual quantity × (standard price − actual price)."
+            },
+            {
+              "angle": "MUV = standard price × (standard quantity − actual quantity)."
+            },
+            {
+              "angle": "Usage variance = mix variance + yield variance."
+            },
+            {
+              "angle": "The purchase manager is responsible for the material price variance."
+            },
+            {
+              "angle": "Standard quantity is computed for actual output."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

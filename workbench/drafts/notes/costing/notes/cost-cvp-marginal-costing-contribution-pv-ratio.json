@@ -1,0 +1,267 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-cvp-marginal-costing-contribution-pv-ratio",
+  "title": "Marginal costing: contribution and P/V ratio",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "d7552288-cec8-4bf0-a99a-1f546c81ad0c",
+    "microtopic_name": "Marginal costing — contribution and P/V ratio"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Marginal costing charges only variable costs to products and treats fixed costs as period costs; contribution is sales less variable cost, and the P/V ratio is contribution as a share of sales.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mc",
+      "prompt": "Define marginal cost.",
+      "answer": "The change in total cost from producing one more unit; in practice, the variable cost per unit.",
+      "section_key": "basics"
+    },
+    {
+      "key": "contribution",
+      "prompt": "Define contribution.",
+      "answer": "Sales − variable cost; equivalently fixed cost + profit.",
+      "section_key": "basics"
+    },
+    {
+      "key": "pv",
+      "prompt": "Give the P/V ratio formula.",
+      "answer": "Contribution ÷ sales × 100; also change in profit ÷ change in sales.",
+      "section_key": "pv"
+    },
+    {
+      "key": "profit",
+      "prompt": "State the marginal cost equation.",
+      "answer": "Sales − variable cost = fixed cost + profit (S − V = F + P).",
+      "section_key": "basics"
+    },
+    {
+      "key": "stock",
+      "prompt": "How is stock valued under marginal costing?",
+      "answer": "At variable production cost only; fixed overhead is excluded.",
+      "section_key": "basics"
+    },
+    {
+      "key": "improve",
+      "prompt": "How can the P/V ratio be improved?",
+      "answer": "Raise the selling price, lower variable cost per unit, or shift the sales mix to higher-margin products.",
+      "section_key": "pv"
+    },
+    {
+      "key": "key",
+      "prompt": "What is contribution per unit of key factor used for?",
+      "answer": "Ranking products when a resource is scarce.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "The technique",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Marginal costing** is a technique, not a method of costing. Costs are split into **fixed and variable**. Only **variable costs** are charged to units; **fixed costs are written off in full** against the period's contribution. Stock is therefore valued at variable cost."
+        },
+        {
+          "type": "formula",
+          "label": "Marginal cost equation",
+          "latex": "S - V = C = F + P"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Marginal cost",
+              "definition": "Prime cost plus variable overheads."
+            },
+            {
+              "term": "Contribution",
+              "definition": "The amount each sale contributes towards fixed costs and then profit."
+            },
+            {
+              "term": "Period cost",
+              "definition": "Fixed cost, charged to the period and not carried in stock."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Selling price ₹100; variable cost ₹60; fixed costs ₹2,00,000; sales 8,000 units. Find contribution, P/V ratio and profit.",
+          "steps": [
+            "Contribution per unit = 100 − 60 = ₹40.",
+            "Total contribution = 8,000 × 40 = ₹3,20,000.",
+            "P/V ratio = 40 ÷ 100 = 40%.",
+            "Profit = 3,20,000 − 2,00,000 = ₹1,20,000."
+          ],
+          "answer": "Contribution ₹3,20,000; P/V ratio 40%; profit ₹1,20,000."
+        }
+      ]
+    },
+    {
+      "key": "pv",
+      "title": "The P/V ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Profit-volume (contribution to sales) ratio",
+          "latex": "\\text{P/V ratio} = \\frac{C}{S}\\times 100 = \\frac{S - V}{S}\\times 100 = \\frac{\\Delta\\,\\text{Profit}}{\\Delta\\,\\text{Sales}}\\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "The ratio shows how much of each rupee of sales is left after variable cost. It is unaffected by the level of fixed cost and stays constant at all volumes so long as price and variable cost per unit are unchanged. Variable cost ratio = 1 − P/V ratio."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sales were ₹5,00,000 with profit ₹50,000 in one period and ₹7,00,000 with profit ₹1,10,000 in the next. Find the P/V ratio, fixed cost and break-even sales.",
+          "steps": [
+            "P/V ratio = (1,10,000 − 50,000) ÷ (7,00,000 − 5,00,000) = 30%.",
+            "Contribution in period 1 = 30% × 5,00,000 = ₹1,50,000.",
+            "Fixed cost = 1,50,000 − 50,000 = ₹1,00,000.",
+            "Break-even sales = 1,00,000 ÷ 0.30 = ₹3,33,333."
+          ],
+          "answer": "P/V ratio 30%; fixed cost ₹1,00,000; break-even sales ₹3,33,333."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Raising the ratio",
+              "text": "Increase price, reduce variable cost, or sell more of the products with higher ratios."
+            },
+            {
+              "label": "Uses",
+              "text": "Break-even point = F ÷ P/V; profit at any sales = sales × P/V − F; sales for a target profit = (F + P) ÷ P/V."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Uses in decisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Decision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Special order at a lower price",
+              "Accept if price exceeds marginal cost and spare capacity exists"
+            ],
+            [
+              "Make or buy",
+              "Buy if the purchase price is below marginal cost of making plus any contribution lost"
+            ],
+            [
+              "Product mix with a limiting factor",
+              "Rank by contribution per unit of the key factor"
+            ],
+            [
+              "Drop a product or department",
+              "Drop only if contribution lost is less than fixed cost saved"
+            ],
+            [
+              "Shut down or continue",
+              "Continue while contribution exceeds avoidable fixed cost"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Product X gives a contribution of ₹60 using 3 machine hours; Product Y gives ₹50 using 2 hours. Machine hours are limited. Which should be made first?",
+          "steps": [
+            "X: 60 ÷ 3 = ₹20 per hour.",
+            "Y: 50 ÷ 2 = ₹25 per hour."
+          ],
+          "answer": "Y first: it earns more per unit of the scarce hour, though X has the higher contribution per unit."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Contribution",
+            "definition": "Sales less variable cost; covers fixed cost and profit."
+          },
+          "b": {
+            "term": "Profit",
+            "definition": "Contribution less fixed cost."
+          },
+          "difference": "Contribution is before fixed cost; profit is after.",
+          "test": "At break-even, contribution equals fixed cost and profit is nil.",
+          "common_error": "Using profit per unit to rank products."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Advantages and limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Advantages",
+              "text": "Simple; no arbitrary apportionment of fixed overhead; profit moves with sales, not with stock changes; supports short-run decisions."
+            },
+            {
+              "label": "Limitations",
+              "text": "Splitting semi-variable costs is hard; stock is understated; fixed costs cannot be ignored in long-run pricing; not accepted for external reporting (Ind AS 2 requires absorption of fixed production overhead)."
+            },
+            {
+              "label": "Assumptions",
+              "text": "Price and variable cost per unit are constant; fixed cost is constant in total; volume is the only factor affecting cost."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is marginal cost the same as variable cost?",
+              "a": "In cost accounting they are treated as the same, as long as fixed costs do not change with the extra output. In economics marginal cost is the cost of the last unit and may vary with output."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Contribution = sales − variable cost = fixed cost + profit."
+            },
+            {
+              "angle": "P/V ratio = contribution ÷ sales."
+            },
+            {
+              "angle": "Under marginal costing, fixed costs are treated as period costs."
+            },
+            {
+              "angle": "P/V ratio = change in profit ÷ change in sales."
+            },
+            {
+              "angle": "With a limiting factor, rank by contribution per unit of that factor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

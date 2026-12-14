@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-cvp-margin-of-safety-angle-of-incidence",
+  "title": "Margin of safety and angle of incidence",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "308c9fd7-83fd-4fa7-ac7d-6dd132598da7",
+    "microtopic_name": "Margin of safety and angle of incidence"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Margin of safety is actual sales less break-even sales, and equals profit divided by the P/V ratio; the angle of incidence between the sales and cost lines shows how fast profit accrues.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mos",
+      "prompt": "Define margin of safety.",
+      "answer": "Actual (or budgeted) sales − break-even sales.",
+      "section_key": "mos"
+    },
+    {
+      "key": "mos-formula",
+      "prompt": "Give the profit-based formula.",
+      "answer": "Margin of safety = profit ÷ P/V ratio.",
+      "section_key": "mos"
+    },
+    {
+      "key": "mos-pct",
+      "prompt": "How is the margin of safety ratio calculated?",
+      "answer": "Margin of safety ÷ actual sales × 100.",
+      "section_key": "mos"
+    },
+    {
+      "key": "angle",
+      "prompt": "What is the angle of incidence?",
+      "answer": "The angle at which the sales line cuts the total cost line at the break-even point.",
+      "section_key": "angle"
+    },
+    {
+      "key": "large",
+      "prompt": "What does a large angle of incidence show?",
+      "answer": "A high rate of profit once fixed costs are covered: a high P/V ratio.",
+      "section_key": "angle"
+    },
+    {
+      "key": "best",
+      "prompt": "Which combination is the most favourable?",
+      "answer": "A high margin of safety with a large angle of incidence.",
+      "section_key": "together"
+    },
+    {
+      "key": "profit",
+      "prompt": "Express profit using the margin of safety.",
+      "answer": "Profit = margin of safety (₹) × P/V ratio.",
+      "section_key": "mos"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mos",
+      "title": "Margin of safety",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Margin of safety",
+          "latex": "\\text{MOS} = \\text{Actual sales} - \\text{Break-even sales} = \\frac{\\text{Profit}}{\\text{P/V ratio}}"
+        },
+        {
+          "type": "formula",
+          "label": "Margin of safety ratio",
+          "latex": "\\text{MOS \\%} = \\frac{\\text{Actual sales} - \\text{BEP sales}}{\\text{Actual sales}}\\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **margin of safety (MOS)** is the amount by which sales can fall before the firm starts making a loss. Since fixed costs are fully recovered at the BEP, the whole contribution from MOS sales is profit: **Profit = MOS × P/V ratio**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sales are 8,000 units at ₹100; variable cost ₹60; fixed cost ₹2,00,000. Find the margin of safety in units, value and percentage, and verify the profit.",
+          "steps": [
+            "BEP = 2,00,000 ÷ 40 = 5,000 units = ₹5,00,000.",
+            "MOS = 8,000 − 5,000 = 3,000 units = ₹3,00,000.",
+            "MOS ratio = 3,00,000 ÷ 8,00,000 = 37.5%.",
+            "Profit = 3,00,000 × 40% = ₹1,20,000 (check: 3,20,000 − 2,00,000)."
+          ],
+          "answer": "MOS is 3,000 units, ₹3,00,000 or 37.5% of sales; profit ₹1,20,000."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "To improve the margin of safety",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Increase sales volume",
+              "Actual sales move further above the BEP"
+            ],
+            [
+              "Raise the selling price",
+              "BEP falls"
+            ],
+            [
+              "Reduce variable cost",
+              "BEP falls"
+            ],
+            [
+              "Reduce fixed cost",
+              "BEP falls"
+            ],
+            [
+              "Change the mix towards high P/V products",
+              "BEP falls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "angle",
+      "title": "Angle of incidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a break-even chart, the **angle of incidence** is the angle formed where the **sales line** crosses the **total cost line** from below. It measures the **rate at which profit is earned** beyond the break-even point."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Large angle",
+              "text": "The lines diverge quickly: a high P/V ratio and low variable costs. Profit rises fast as sales rise, and losses mount fast if sales fall below the BEP."
+            },
+            {
+              "label": "Small angle",
+              "text": "A low P/V ratio: profit builds slowly; the business has high variable costs."
+            },
+            {
+              "label": "Widening the angle",
+              "text": "Raise the price or reduce variable cost per unit. Changing fixed cost moves the BEP but leaves the angle unchanged, since the slope of the total cost line is the variable cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "together",
+      "title": "Reading the two together",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Margin of safety",
+            "Angle of incidence",
+            "Position"
+          ],
+          "rows": [
+            [
+              "High",
+              "Large",
+              "Most favourable: sound and highly profitable; near-monopoly conditions"
+            ],
+            [
+              "High",
+              "Small",
+              "Safe but low rate of profit"
+            ],
+            [
+              "Low",
+              "Large",
+              "Profitable at the margin but vulnerable; high fixed costs"
+            ],
+            [
+              "Low",
+              "Small",
+              "Weakest position"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Firm P: sales ₹10,00,000, P/V ratio 50%, fixed cost ₹4,00,000. Firm Q: sales ₹10,00,000, P/V ratio 20%, fixed cost ₹1,00,000. Compare profit, BEP and margin of safety. Which gains more from a 20% rise in sales?",
+          "steps": [
+            "P: contribution 5,00,000; profit 1,00,000; BEP 8,00,000; MOS 2,00,000 (20%).",
+            "Q: contribution 2,00,000; profit 1,00,000; BEP 5,00,000; MOS 5,00,000 (50%).",
+            "Sales up 20% (₹2,00,000): P's profit rises by 1,00,000; Q's by 40,000."
+          ],
+          "answer": "Same profit today. Q is safer (MOS 50% against 20%); P has the larger angle of incidence and gains, or loses, faster."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Margin of safety",
+            "definition": "A distance: how far sales are above break-even."
+          },
+          "b": {
+            "term": "Angle of incidence",
+            "definition": "A slope: how quickly profit grows past break-even."
+          },
+          "difference": "One measures safety; the other the rate of profit.",
+          "test": "MOS depends on fixed cost; the angle does not.",
+          "common_error": "Reading a large angle as a sign of low risk."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Further points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Operating leverage",
+              "text": "Contribution ÷ profit = 1 ÷ MOS ratio. A low margin of safety means high operating leverage."
+            },
+            {
+              "label": "Budgeted MOS",
+              "text": "Use budgeted sales in place of actual sales when planning."
+            },
+            {
+              "label": "Negative MOS",
+              "text": "Sales below the BEP: the firm is making a loss."
+            },
+            {
+              "label": "Multi-product firms",
+              "text": "Compute with the composite P/V ratio for the given mix."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit is ₹60,000 and the P/V ratio is 25%. Fixed cost is ₹1,40,000. Find the margin of safety, break-even sales and actual sales.",
+          "steps": [
+            "MOS = 60,000 ÷ 0.25 = ₹2,40,000.",
+            "BEP = 1,40,000 ÷ 0.25 = ₹5,60,000.",
+            "Actual sales = 5,60,000 + 2,40,000 = ₹8,00,000."
+          ],
+          "answer": "MOS ₹2,40,000; break-even sales ₹5,60,000; actual sales ₹8,00,000."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does cutting fixed costs change the angle of incidence?",
+              "a": "No. It lowers the total cost line in parallel, bringing the break-even point down and raising the margin of safety, but the angle between the lines stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Margin of safety = actual sales − break-even sales."
+            },
+            {
+              "angle": "Margin of safety = profit ÷ P/V ratio."
+            },
+            {
+              "angle": "A large angle of incidence indicates a high rate of profit."
+            },
+            {
+              "angle": "High margin of safety with a large angle of incidence is the most favourable position."
+            },
+            {
+              "angle": "At the break-even point the margin of safety is zero."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

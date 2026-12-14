@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-mlo-waste-scrap-spoilage-defectives-treatment",
+  "title": "Waste, scrap, spoilage and defectives: treatment",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Material, Labour & Overheads",
+    "topic_id": "67cb7ce3-a61f-4d91-87cb-13cefcd02efc",
+    "microtopic_id": "0a1b5d12-e642-49a7-be68-9b545ac5e829",
+    "microtopic_name": "Waste, scrap, spoilage and defectives — treatment"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "ICMAI, Cost Accounting Standards, CAS 6 (Material Cost)"
+  ],
+  "one_line": "Waste has no value, scrap has a small recoverable value, spoilage cannot be rectified economically and defectives can be reworked; normal amounts are borne by good output, abnormal amounts go to costing profit and loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "waste",
+      "prompt": "Define waste.",
+      "answer": "Material lost in production through evaporation, shrinkage or similar causes, with no recoverable value.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "scrap",
+      "prompt": "Define scrap.",
+      "answer": "Incidental residue from manufacture, recoverable without further processing and of small value.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "spoilage",
+      "prompt": "Define spoilage.",
+      "answer": "Production that fails standards and cannot be rectified economically; sold as seconds or scrap.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "defectives",
+      "prompt": "Define defectives.",
+      "answer": "Production below standard that can be brought up to standard by rework.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "normal",
+      "prompt": "How is normal loss treated?",
+      "answer": "Its cost is absorbed by good units, net of any scrap value.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "abnormal",
+      "prompt": "How is abnormal loss treated?",
+      "answer": "Charged to the costing profit and loss account, net of realisable value.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "rework",
+      "prompt": "How is normal rework cost on defectives treated?",
+      "answer": "Charged to production overhead, or to the job if it arises from that job's special requirements.",
+      "section_key": "treatment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Definitions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning",
+            "Recoverable value",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Waste",
+              "Loss of material in the process",
+              "None; disposal may even cost money",
+              "Evaporation, smoke, dust, shrinkage, effluent"
+            ],
+            [
+              "Scrap",
+              "Residue of material, sold as it is",
+              "Small",
+              "Metal turnings, sawdust, off-cuts, short lengths"
+            ],
+            [
+              "Spoilage",
+              "Finished or part-finished output damaged beyond economic repair",
+              "Sold as seconds or scrap",
+              "Cracked castings, mis-printed fabric"
+            ],
+            [
+              "Defectives",
+              "Output not up to standard but rectifiable",
+              "Full value after rework",
+              "A garment needing re-stitching"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Spoilage",
+            "definition": "Cannot be rectified economically; removed from production and sold for what it fetches."
+          },
+          "b": {
+            "term": "Defectives",
+            "definition": "Can be rectified with extra material or labour and sold as good units or seconds."
+          },
+          "difference": "Whether rework is worth doing.",
+          "test": "Is it sent back for rework? Then it is a defective.",
+          "common_error": "Using 'scrap' for units that will be reworked."
+        }
+      ]
+    },
+    {
+      "key": "treatment",
+      "title": "Treatment in cost accounts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Normal",
+            "Abnormal"
+          ],
+          "rows": [
+            [
+              "Waste",
+              "Cost spread over good output",
+              "Costing profit and loss account"
+            ],
+            [
+              "Scrap: small value",
+              "Sale proceeds credited to profit and loss as other income",
+              "As for normal, with the abnormal cost written off"
+            ],
+            [
+              "Scrap: significant, identifiable with a job",
+              "Net sale value credited to the job or process",
+              "Costing profit and loss account"
+            ],
+            [
+              "Scrap: significant, not identifiable",
+              "Net sale value credited to factory overhead",
+              "Costing profit and loss account"
+            ],
+            [
+              "Spoilage",
+              "Cost, less disposal value, charged to production overhead or to the specific job",
+              "Costing profit and loss account"
+            ],
+            [
+              "Defectives: rework cost",
+              "Charged to good output, the department's overhead or general factory overhead",
+              "Costing profit and loss account"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rule throughout: **normal** loss is a cost of production; **abnormal** loss is not, and is kept out of product cost."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "1,000 units are put into a job at a total cost of ₹50,000. Normal spoilage is 5%; spoiled units sell at ₹8 each. Actual spoilage is 70 units. Find the cost per good unit and the abnormal loss.",
+          "steps": [
+            "Normal spoilage = 50 units; realisable value = 50 × 8 = ₹400.",
+            "Normal cost = 50,000 − 400 = ₹49,600 for 950 expected good units = ₹52.21 a unit.",
+            "Abnormal spoilage = 70 − 50 = 20 units, valued at 52.21 = ₹1,044.",
+            "Less realisable value 20 × 8 = ₹160: net loss ₹884 to costing profit and loss.",
+            "Good output 930 units × 52.21 = ₹48,556."
+          ],
+          "answer": "Cost per good unit ₹52.21; abnormal loss of ₹884 written off."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A batch of 500 units costs ₹40,000. On inspection 30 units are defective; 20 is normal. Rework costs ₹50 a unit. Show the treatment.",
+          "steps": [
+            "Total rework = 30 × 50 = ₹1,500.",
+            "Normal part = 20 × 50 = ₹1,000: added to the batch cost (or overhead).",
+            "Abnormal part = 10 × 50 = ₹500: costing profit and loss.",
+            "Batch cost = 41,000 ÷ 500 = ₹82 a unit."
+          ],
+          "answer": "Cost per unit ₹82; ₹500 written off as abnormal rework."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Control",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standards",
+              "text": "Set normal percentages of waste, scrap and spoilage for each process from past data and technical study."
+            },
+            {
+              "label": "Reports",
+              "text": "Report actual against normal by department, product and cause."
+            },
+            {
+              "label": "Design and materials",
+              "text": "Product design, material quality and worker training decide how much is lost."
+            },
+            {
+              "label": "Responsibility",
+              "text": "Fix responsibility: operator, machine, material or supervision."
+            },
+            {
+              "label": "Lean view",
+              "text": "Defects are one of the wastes of lean production; the aim is to remove the cause, not to budget for the loss."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Obsolescence",
+              "definition": "Loss in value of material from change in design or demand; written off to costing profit and loss."
+            },
+            {
+              "term": "By-product",
+              "definition": "Secondary output with saleable value; distinct from scrap, which is residue."
+            },
+            {
+              "term": "Seconds",
+              "definition": "Spoiled or sub-standard goods sold at a lower price."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is scrap the same as waste?",
+              "a": "No. Scrap has some sale value and physically exists; waste generally has no value and often cannot even be seen, as with evaporation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Material loss with no recoverable value is waste."
+            },
+            {
+              "angle": "Units that can be rectified by rework are defectives."
+            },
+            {
+              "angle": "Abnormal spoilage is charged to the costing profit and loss account."
+            },
+            {
+              "angle": "Sale value of normal scrap may be credited to factory overhead or to the job."
+            },
+            {
+              "angle": "Normal loss is absorbed by good units."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

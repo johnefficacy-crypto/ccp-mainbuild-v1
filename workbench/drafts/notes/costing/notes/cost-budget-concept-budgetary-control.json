@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-budget-concept-budgetary-control",
+  "title": "Budget concept and budgetary control",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "3ed821a4-b6bb-481a-959c-f97478564db3",
+    "microtopic_name": "Budget concept and budgetary control"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "A budget is a quantified plan for a future period; budgetary control sets budgets by responsibility, compares actual results with them and acts on the variances.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "budget",
+      "prompt": "Define a budget.",
+      "answer": "A financial and/or quantitative statement, prepared before a defined period, of the policy to be pursued to attain a given objective.",
+      "section_key": "concept"
+    },
+    {
+      "key": "control",
+      "prompt": "Define budgetary control.",
+      "answer": "Establishing budgets by responsibility and continuously comparing actual with budgeted results to act or revise.",
+      "section_key": "control"
+    },
+    {
+      "key": "master",
+      "prompt": "What is a master budget?",
+      "answer": "The summary budget combining all functional budgets into a budgeted profit and loss account and balance sheet.",
+      "section_key": "types"
+    },
+    {
+      "key": "key",
+      "prompt": "What is the principal budget factor?",
+      "answer": "The limiting factor that constrains activity, usually sales demand; its budget is prepared first.",
+      "section_key": "control"
+    },
+    {
+      "key": "zbb",
+      "prompt": "What is zero-based budgeting?",
+      "answer": "Every activity is justified from zero each period; nothing is carried forward from last year's figures.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "manual",
+      "prompt": "What is a budget manual?",
+      "answer": "A document setting out responsibilities, procedures, forms and timetable for budgeting.",
+      "section_key": "control"
+    },
+    {
+      "key": "forecast",
+      "prompt": "How does a budget differ from a forecast?",
+      "answer": "A forecast predicts what is likely to happen; a budget is a plan and a commitment.",
+      "section_key": "concept"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Budget, budgeting, budgetary control",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Budget",
+              "definition": "The plan itself, expressed in money or quantities, for a set period."
+            },
+            {
+              "term": "Budgeting",
+              "definition": "The process of preparing budgets."
+            },
+            {
+              "term": "Budgetary control",
+              "definition": "The system of using budgets to plan and control."
+            },
+            {
+              "term": "Budget period",
+              "definition": "Usually one year, split into months or quarters."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planning",
+              "text": "Forces managers to look ahead and set targets."
+            },
+            {
+              "label": "Coordination",
+              "text": "Brings sales, production, purchasing and finance into line."
+            },
+            {
+              "label": "Communication",
+              "text": "Tells each manager what is expected."
+            },
+            {
+              "label": "Motivation",
+              "text": "Targets that are fair and agreed encourage effort."
+            },
+            {
+              "label": "Control",
+              "text": "Actual results are measured against the budget."
+            },
+            {
+              "label": "Performance evaluation",
+              "text": "A basis for judging managers."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Budget",
+            "definition": "A plan and target that management commits to."
+          },
+          "b": {
+            "term": "Forecast",
+            "definition": "An estimate of what is likely to happen."
+          },
+          "difference": "A forecast predicts; a budget directs.",
+          "test": "Forecasts come first and feed the budget.",
+          "common_error": "Calling a sales estimate a budget before it is approved."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "How budgetary control works",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Define objectives and the organisation chart of responsibility"
+            ],
+            [
+              "2",
+              "Appoint a budget committee and budget officer; issue the budget manual"
+            ],
+            [
+              "3",
+              "Identify the **principal budget factor** and budget for it first"
+            ],
+            [
+              "4",
+              "Prepare functional budgets and combine them into the master budget"
+            ],
+            [
+              "5",
+              "Approve and communicate"
+            ],
+            [
+              "6",
+              "Record actuals, report variances, take action, revise if needed"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **principal (key, limiting) budget factor** is usually **sales demand**, but may be machine capacity, material, skilled labour or cash."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of budgets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Function",
+              "Sales, production, materials, purchases, labour, overheads, capital expenditure, cash; **master budget**"
+            ],
+            [
+              "Flexibility",
+              "Fixed and flexible"
+            ],
+            [
+              "Time",
+              "Long-term, short-term, current"
+            ],
+            [
+              "Method",
+              "Incremental, zero-based, rolling, activity-based, performance"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Budgeted sales for the quarter are 12,000 units. Opening finished stock is 2,000 units and the desired closing stock 3,000 units. Each unit needs 2 kg of material; opening material stock is 4,000 kg and desired closing stock 5,000 kg. Find the production and material purchase budgets.",
+          "steps": [
+            "Production = 12,000 + 3,000 − 2,000 = 13,000 units.",
+            "Material required = 13,000 × 2 = 26,000 kg.",
+            "Purchases = 26,000 + 5,000 − 4,000 = 27,000 kg."
+          ],
+          "answer": "Produce 13,000 units; buy 27,000 kg of material."
+        }
+      ]
+    },
+    {
+      "key": "approaches",
+      "title": "Approaches to budgeting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Idea",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Incremental",
+              "Last year's figure plus or minus a percentage",
+              "Simple; perpetuates inefficiency"
+            ],
+            [
+              "Zero-based (ZBB)",
+              "Every activity justified from scratch through decision packages ranked by priority",
+              "Developed by Peter Pyhrr at Texas Instruments; suits discretionary costs"
+            ],
+            [
+              "Rolling (continuous)",
+              "A new month or quarter is added as each one ends",
+              "Always a full year ahead"
+            ],
+            [
+              "Activity-based",
+              "Budgets built from the cost of activities and their drivers",
+              "Links to ABC"
+            ],
+            [
+              "Performance budgeting",
+              "Links spending to outputs and results",
+              "Common in government"
+            ],
+            [
+              "Participative (bottom-up)",
+              "Managers prepare their own budgets",
+              "Better motivation; risk of budgetary slack"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Budgetary slack",
+              "text": "Deliberately overstating costs or understating revenue to make targets easy."
+            },
+            {
+              "label": "Beyond budgeting",
+              "text": "Replaces fixed annual budgets with rolling forecasts and relative targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Advantages and limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Advantages",
+              "text": "Clear targets, coordination, cost consciousness, control by exception, basis for delegation."
+            },
+            {
+              "label": "Limitations",
+              "text": "Based on estimates; can become rigid; costly to run; may cause conflict or short-termism; no substitute for management."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Budgetary control",
+            "definition": "Covers the whole business in totals; budgets may be based on past figures."
+          },
+          "b": {
+            "term": "Standard costing",
+            "definition": "Works at unit level for products and operations, on technically set standards."
+          },
+          "difference": "Budgets are totals; standards are unit costs.",
+          "test": "A budget can exist without standards; standard costing usually runs within budgets.",
+          "common_error": "Treating a standard cost as the same thing as a budget."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which budget is prepared first?",
+              "a": "The budget for the principal budget factor. In most firms that is the sales budget; production, materials, labour and cash budgets follow from it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The master budget consolidates all functional budgets."
+            },
+            {
+              "angle": "The factor that limits the activities of the business is the principal budget factor."
+            },
+            {
+              "angle": "Zero-based budgeting starts each budget from scratch."
+            },
+            {
+              "angle": "Production budget = sales + closing stock − opening stock."
+            },
+            {
+              "angle": "A rolling budget is continuously updated by adding a further period."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
