@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-s124-seven-year-transfer-to-iepf",
+  "title": "s.124 seven-year transfer to the IEPF",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "b2306dca-e886-4b95-9a66-063afdc4b44e",
+    "microtopic_name": "s.124 seven-year transfer to the IEPF"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 124(5), (6), (7)",
+    "Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016"
+  ],
+  "one_line": "Money lying in the Unpaid Dividend Account for seven years goes with interest to the IEPF; so do shares on which dividend is unclaimed for seven consecutive years.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "seven",
+      "prompt": "When must money in the Unpaid Dividend Account go to the IEPF?",
+      "answer": "When it remains unpaid or unclaimed for seven years from the date of transfer to that account.",
+      "section_key": "money"
+    },
+    {
+      "key": "with",
+      "prompt": "What goes with the amount?",
+      "answer": "The interest accrued on it.",
+      "section_key": "money"
+    },
+    {
+      "key": "shares",
+      "prompt": "When are shares transferred to the IEPF?",
+      "answer": "When dividend on them has not been paid or claimed for seven consecutive years or more.",
+      "section_key": "shares"
+    },
+    {
+      "key": "exception",
+      "prompt": "When are shares not transferred despite unclaimed dividend?",
+      "answer": "If any dividend was paid or claimed in any year during the seven consecutive years.",
+      "section_key": "shares"
+    },
+    {
+      "key": "claim",
+      "prompt": "How does a claimant recover shares or money from the IEPF?",
+      "answer": "By applying to the IEPF Authority in Form IEPF-5.",
+      "section_key": "claim"
+    },
+    {
+      "key": "thirty",
+      "prompt": "Within what time after the due date must the company remit to the IEPF?",
+      "answer": "Within 30 days of the amount becoming due.",
+      "section_key": "money"
+    },
+    {
+      "key": "vote",
+      "prompt": "What happens to voting rights on shares held by the IEPF Authority?",
+      "answer": "They remain frozen until the rightful owner claims the shares.",
+      "section_key": "shares"
+    }
+  ],
+  "sections": [
+    {
+      "key": "money",
+      "title": "Money: s.124(5)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Any money transferred to the Unpaid Dividend Account of a company in pursuance of this section which **remains unpaid or unclaimed for a period of seven years from the date of such transfer** shall be transferred by the company **along with interest accrued, if any, thereon** to the **Fund established under sub-section (1) of section 125** and the company shall send a **statement in the prescribed form** of the details of such transfer to the authority which administers the said Fund and that authority shall issue a receipt to the company as evidence of such transfer.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The seven years run **from the date of transfer to the Unpaid Dividend Account**, not from the date of declaration."
+            },
+            {
+              "text": "The company remits online within **30 days** of the amount becoming due, and files **Form IEPF-1** with shareholder-wise details."
+            },
+            {
+              "text": "Three months before the due date it sends individual notices and publishes a notice in an English and a regional-language newspaper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shares",
+      "title": "Shares: s.124(6)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'All **shares in respect of which dividend has not been paid or claimed for seven consecutive years or more** shall be transferred by the company **in the name of Investor Education and Protection Fund** along with a statement containing such details as may be prescribed.' Any claimant of shares so transferred is entitled to claim them from the Fund. **Explanation**: in case **any dividend is paid or claimed for any year during the said period of seven consecutive years**, the share shall **not** be transferred."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Shares are credited to the **demat account of the IEPF Authority**; physical certificates are first converted by issuing duplicates."
+            },
+            {
+              "text": "Corporate benefits accruing later (bonus shares, split shares, dividends) are also credited to the Authority, except rights issues."
+            },
+            {
+              "text": "**Voting rights remain frozen** until the rightful owner claims the shares."
+            },
+            {
+              "text": "Shares are not transferred where a court, tribunal or statutory authority has restrained transfer, or where they are pledged or hypothecated under the Depositories Act."
+            },
+            {
+              "text": "Form **IEPF-4** records the transfer of shares."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "E Ltd transferred unpaid final dividend for 2018-19 to its Unpaid Dividend Account on 20 October 2019. Mr K holds 400 shares and has not encashed any dividend warrant from 2018-19 to 2024-25. Ms L, holding 250 shares, did not claim 2018-19 or the next four years but encashed the 2023-24 dividend. What happens in October and November 2026?",
+          "steps": [
+            "Money: seven years from 20 October 2019 end on 20 October 2026. The unclaimed 2018-19 dividend of both, with interest, goes to the IEPF within 30 days, by 19 November 2026.",
+            "Mr K: dividend unclaimed for seven consecutive years: his 400 shares are also transferred to the IEPF Authority's demat account.",
+            "Ms L: she claimed a dividend within the seven-year span, so the chain of seven consecutive years is broken; her shares are not transferred.",
+            "Both may claim their money, and Mr K his shares, from the Authority."
+          ],
+          "answer": "Both lose the 2018-19 dividend to the Fund for now; only Mr K's shares move."
+        }
+      ]
+    },
+    {
+      "key": "claim",
+      "title": "Claiming back from the Fund",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Claimant files **Form IEPF-5** online with the IEPF Authority"
+            ],
+            [
+              "2",
+              "Sends the signed form, indemnity bond, acknowledgement and documents to the company's **nodal officer**"
+            ],
+            [
+              "3",
+              "Company verifies and sends an online **verification report** to the Authority within **30 days** (earlier 15 days) of receiving the claim"
+            ],
+            [
+              "4",
+              "Authority refunds the money or credits the shares to the claimant's demat account, ordinarily within 60 days of the verification report"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Only **one consolidated claim** per company in a financial year."
+            },
+            {
+              "text": "There is **no time limit** for claiming from the IEPF."
+            },
+            {
+              "text": "Legal heirs and successors may claim with succession documents."
+            },
+            {
+              "text": "Every company must appoint a **nodal officer** and display the details on its website."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Default and related amounts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Penalty: s.124(7)",
+              "Company: **₹1 lakh**, plus **₹500 a day** for continuing failure, maximum **₹10 lakh**. Officer in default: **₹25,000**, plus **₹100 a day**, maximum **₹2 lakh**"
+            ],
+            [
+              "Other amounts that go to the IEPF after seven years (s.125(2))",
+              "Application money due for refund; matured deposits; matured debentures; interest on these; sale proceeds of fractional shares; redemption amount of preference shares"
+            ],
+            [
+              "Statement of amounts",
+              "Form **IEPF-2** each year, with details of unclaimed amounts as on the annual general meeting date"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transfer of money: s.124(5)",
+            "definition": "Each year's unclaimed dividend moves seven years after it entered the Unpaid Dividend Account."
+          },
+          "b": {
+            "term": "Transfer of shares: s.124(6)",
+            "definition": "The shares themselves move only when dividend is unclaimed for seven consecutive years."
+          },
+          "difference": "Money moves year by year; shares move only on an unbroken seven-year default.",
+          "test": "One claimed dividend saves the shares but not the old unclaimed money.",
+          "common_error": "Saying shares go to the IEPF whenever any dividend is seven years old."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seven days",
+            "definition": "To transfer unpaid dividend into the Unpaid Dividend Account."
+          },
+          "b": {
+            "term": "Seven years",
+            "definition": "For that money to stay there before going to the IEPF."
+          },
+          "difference": "Days at the start; years at the end.",
+          "test": "30 days + 7 days + 7 years.",
+          "common_error": "Counting seven years from the date of declaration."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the shareholder lose ownership when shares go to the IEPF?",
+              "a": "No. The Authority holds them in trust. The shareholder or heirs can reclaim the shares, with accrued benefits, at any time through Form IEPF-5; only voting is frozen meanwhile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Money unclaimed for seven years in the Unpaid Dividend Account goes to the IEPF."
+            },
+            {
+              "angle": "The seven years run from the date of transfer to the Unpaid Dividend Account."
+            },
+            {
+              "angle": "Shares with dividend unclaimed for seven consecutive years are transferred to the IEPF."
+            },
+            {
+              "angle": "Claims from the IEPF are made in Form IEPF-5."
+            },
+            {
+              "angle": "Interest accrued is transferred along with the amount."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

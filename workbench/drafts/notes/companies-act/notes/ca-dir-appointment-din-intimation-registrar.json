@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-appointment-din-intimation-registrar",
+  "title": "Appointment, DIN and intimation to the Registrar",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "0f381565-240a-4029-9e7b-4418da0abb5a",
+    "microtopic_name": "Appointment, DIN and intimation to the Registrar"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 152 to 159",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014, rules 8 to 12"
+  ],
+  "one_line": "A director is appointed in general meeting, must hold a DIN and give consent; he tells the company his DIN within one month, and the company tells the Registrar within fifteen days.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Who are the first directors if the articles name none?",
+      "answer": "The subscribers to the memorandum who are individuals; in a one person company, the member.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "gm",
+      "prompt": "Who appoints directors as a rule?",
+      "answer": "The company in general meeting.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "consent",
+      "prompt": "What must a person give before acting as director?",
+      "answer": "Consent in Form DIR-2, filed with the Registrar in DIR-12 within 30 days of appointment.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "allot",
+      "prompt": "Within what time does the Central Government allot a DIN?",
+      "answer": "Within one month of receiving the application.",
+      "section_key": "din"
+    },
+    {
+      "key": "one",
+      "prompt": "How many DINs may an individual hold?",
+      "answer": "Only one: s.155.",
+      "section_key": "din"
+    },
+    {
+      "key": "month",
+      "prompt": "Within what time must a director intimate his DIN to the company?",
+      "answer": "Within one month of receipt of the DIN: s.156.",
+      "section_key": "din"
+    },
+    {
+      "key": "fifteen",
+      "prompt": "Within what time must the company inform the Registrar?",
+      "answer": "Within fifteen days of receiving the director's intimation: s.157.",
+      "section_key": "din"
+    }
+  ],
+  "sections": [
+    {
+      "key": "appoint",
+      "title": "Appointment (s.152)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "152(1)",
+              "Where the articles make no provision for the first directors, the **subscribers to the memorandum who are individuals** are deemed first directors until directors are duly appointed; in a **one person company**, the individual member"
+            ],
+            [
+              "152(2)",
+              "Save as otherwise expressly provided, **every director shall be appointed by the company in general meeting**"
+            ],
+            [
+              "152(3)",
+              "No person shall be appointed director unless allotted a **Director Identification Number** (or another prescribed identification number)"
+            ],
+            [
+              "152(4)",
+              "A person proposed as director furnishes his DIN and a **declaration that he is not disqualified**"
+            ],
+            [
+              "152(5)",
+              "He shall not act as director unless he gives **consent** (Form **DIR-2**), filed with the Registrar within **30 days of appointment** (in Form **DIR-12**)"
+            ],
+            [
+              "152(6)",
+              "Public company: unless the articles provide for retirement of all directors at every annual general meeting, **not less than two-thirds** of the total number shall be **liable to retire by rotation**; **one-third** of those retire at each annual general meeting, longest in office first. Independent directors are excluded from 'total number'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointed otherwise than in general meeting",
+              "text": "Additional, alternate and nominee directors and casual vacancies: by the Board under s.161."
+            },
+            {
+              "label": "Voting individually: s.162",
+              "text": "In a public company, two or more directors cannot be appointed by a single resolution unless a motion to do so is first agreed **without any vote against it**."
+            },
+            {
+              "label": "Outsider's candidature: s.160",
+              "text": "Notice at least **14 days** before the meeting with a deposit of **₹1 lakh**, refunded if he is elected or gets more than 25% of valid votes. No deposit for independent directors or candidates recommended by the nomination and remuneration committee or the Board."
+            },
+            {
+              "label": "Disqualifications: s.164",
+              "text": "Unsound mind, undischarged insolvent, conviction with six months' imprisonment or more (five years after release), and the company's three-year filing default, among others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "din",
+      "title": "Director Identification Number (ss.153 to 159)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision",
+            "Time or form"
+          ],
+          "rows": [
+            [
+              "153",
+              "Every individual intending to be appointed director applies to the Central Government for a DIN",
+              "**DIR-3**; first directors of a new company apply through the incorporation form SPICe+"
+            ],
+            [
+              "154",
+              "The Central Government **allots** the DIN",
+              "Within **one month** of the application"
+            ],
+            [
+              "155",
+              "No individual who already has a DIN shall apply for, obtain or possess **another**",
+              "—"
+            ],
+            [
+              "156",
+              "Every existing director shall **intimate his DIN to the company** or all companies in which he is a director",
+              "Within **one month** of receipt of the DIN"
+            ],
+            [
+              "157",
+              "Every company shall **furnish the DIN of all its directors to the Registrar**",
+              "Within **fifteen days** of receipt of the intimation under s.156"
+            ],
+            [
+              "158",
+              "Every person or company shall **mention the DIN** in any return, information or particulars relating to a director",
+              "—"
+            ],
+            [
+              "159",
+              "Default under ss.152, 155 and 156: penalty up to **₹50,000**, and for continuing default **₹500 a day**",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Default by the company under s.157",
+              "text": "Company: **₹25,000**, plus **₹100 a day**, up to **₹1 lakh**. Every officer in default: not less than **₹25,000**, up to **₹1 lakh**."
+            },
+            {
+              "label": "Lifetime validity",
+              "text": "A DIN is unique and valid for life; changes in particulars are notified in **DIR-6**."
+            },
+            {
+              "label": "Annual KYC",
+              "text": "Every DIN holder files **DIR-3 KYC** each year by 30 September; otherwise the DIN is marked deactivated until a fee of ₹5,000 is paid."
+            },
+            {
+              "label": "Cancellation",
+              "text": "For duplication, fraud, death, unsound mind or insolvency (rule 11)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Ms S applies for a DIN on 2 January and is allotted one on 20 January. She is appointed director of T Ltd at a general meeting on 1 March. Give the last dates for (a) her intimation of DIN to T Ltd, treating receipt as 20 January if she was already a director elsewhere; (b) T Ltd informing the Registrar if it received her intimation on 10 February; (c) filing her consent with the Registrar.",
+          "steps": [
+            "(a) Section 156: within one month of receipt of DIN: by 20 February.",
+            "(b) Section 157: within fifteen days of receiving the intimation: by 25 February.",
+            "(c) Consent in DIR-2, filed through DIR-12 within 30 days of appointment on 1 March: by 31 March."
+          ],
+          "answer": "20 February; 25 February; 31 March."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Other modes of appointment (s.161)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Director",
+            "Appointed by",
+            "Tenure"
+          ],
+          "rows": [
+            [
+              "Additional director",
+              "Board, if the articles authorise; not a person who failed to get elected in general meeting",
+              "Up to the next annual general meeting or the last date it should have been held, whichever is earlier"
+            ],
+            [
+              "Alternate director",
+              "Board, if authorised by articles or a resolution",
+              "During the original director's absence from India of not less than three months"
+            ],
+            [
+              "Nominee director",
+              "Board, on nomination by an institution under law or agreement, or by government",
+              "As per nomination"
+            ],
+            [
+              "Casual vacancy (public company)",
+              "Board at a meeting; **subject to approval by members in the immediate next general meeting**",
+              "Up to the date the vacating director would have held office"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Numbers that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One month",
+            "definition": "For the Central Government to allot a DIN, and for a director to intimate it to the company."
+          },
+          "b": {
+            "term": "Fifteen days",
+            "definition": "For the company to pass the DIN on to the Registrar."
+          },
+          "difference": "Director: one month. Company: fifteen days.",
+          "test": "Consent (DIR-12) has its own 30 days.",
+          "common_error": "Stating 30 days for the company's intimation under s.157."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DIR-2",
+            "definition": "The director's consent to act."
+          },
+          "b": {
+            "term": "DIR-12",
+            "definition": "The company's return to the Registrar of appointment and changes among directors and key managerial personnel."
+          },
+          "difference": "Consent by the individual versus filing by the company.",
+          "test": "DIR-3 is the application for DIN; DIR-11 is a director's own notice of resignation.",
+          "common_error": "Calling DIR-3 the consent form."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a person be appointed director first and obtain a DIN later?",
+              "a": "No. Section 152(3) makes allotment of a DIN a precondition. The proposal for appointment must itself carry the DIN and the declaration of non-disqualification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Every director is appointed by the company in general meeting, unless otherwise provided."
+            },
+            {
+              "angle": "No person can be appointed director without a DIN."
+            },
+            {
+              "angle": "DIN is allotted within one month of application."
+            },
+            {
+              "angle": "Director intimates DIN to the company within one month."
+            },
+            {
+              "angle": "Company furnishes DIN to the Registrar within fifteen days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

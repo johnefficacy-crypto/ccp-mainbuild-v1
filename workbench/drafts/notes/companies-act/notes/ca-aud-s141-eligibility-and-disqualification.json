@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-s141-eligibility-and-disqualification",
+  "title": "s.141 eligibility and disqualification",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "19991d61-9aef-4be2-ba6b-1c28fb6a554b",
+    "microtopic_name": "s.141 eligibility and disqualification"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 141",
+    "Companies (Audit and Auditors) Rules, 2014, rule 10",
+    "Chartered Accountants Act, 1949"
+  ],
+  "one_line": "Only a chartered accountant, or a firm with a majority of partners practising in India who are chartered accountants, can be a company's auditor; s.141(3) lists nine disqualifications.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who is eligible for appointment as auditor of a company?",
+      "answer": "A chartered accountant; or a firm, appointed by its firm name, whose majority of partners practising in India are so qualified.",
+      "section_key": "eligible"
+    },
+    {
+      "key": "body",
+      "prompt": "Which body corporate can be an auditor?",
+      "answer": "Only a limited liability partnership registered under the LLP Act, 2008.",
+      "section_key": "disq"
+    },
+    {
+      "key": "security",
+      "prompt": "What security holding by a relative is tolerated?",
+      "answer": "Securities of face value not exceeding ₹1 lakh; excess must be corrected within 60 days.",
+      "section_key": "disq"
+    },
+    {
+      "key": "debt",
+      "prompt": "What level of indebtedness disqualifies?",
+      "answer": "Indebtedness to the company or its group in excess of ₹5 lakh.",
+      "section_key": "disq"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "What guarantee limit applies?",
+      "answer": "A guarantee or security for a third person's debt to the company in excess of ₹1 lakh.",
+      "section_key": "disq"
+    },
+    {
+      "key": "twenty",
+      "prompt": "What is the ceiling on audits per person?",
+      "answer": "Twenty companies, excluding one person, dormant and small companies and private companies with paid-up capital below ₹100 crore.",
+      "section_key": "disq"
+    },
+    {
+      "key": "fraud",
+      "prompt": "For how long does a fraud conviction disqualify?",
+      "answer": "Ten years from the date of conviction.",
+      "section_key": "disq"
+    }
+  ],
+  "sections": [
+    {
+      "key": "eligible",
+      "title": "Eligibility (s.141(1) and (2))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A person is eligible for appointment as auditor **only if he is a chartered accountant** (holding a certificate of practice under the Chartered Accountants Act, 1949)."
+            },
+            {
+              "text": "A **firm** whereof the **majority of partners practising in India** are qualified for appointment may be appointed **by its firm name**."
+            },
+            {
+              "text": "Where a firm, **including a limited liability partnership**, is appointed, **only the partners who are chartered accountants** are authorised to act and sign on its behalf."
+            },
+            {
+              "text": "Before appointment the auditor gives **written consent** and a **certificate** that the appointment is within the Act's conditions and limits and that he is not disqualified (s.139(1), rule 4)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disq",
+      "title": "Disqualifications (s.141(3))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Not eligible for appointment"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "A **body corporate** other than a **limited liability partnership**"
+            ],
+            [
+              "(b)",
+              "An **officer or employee** of the company"
+            ],
+            [
+              "(c)",
+              "A person who is a **partner, or in the employment, of an officer or employee** of the company"
+            ],
+            [
+              "(d)(i)",
+              "A person who, or whose **relative or partner**, holds any **security or interest** in the company, its subsidiary, holding or associate company, or a subsidiary of the holding company. A **relative** may hold securities of **face value up to ₹1 lakh**"
+            ],
+            [
+              "(d)(ii)",
+              "Is **indebted** to the company or such group company in excess of **₹5 lakh**"
+            ],
+            [
+              "(d)(iii)",
+              "Has given a **guarantee or provided security** for the indebtedness of a third person to the company or group in excess of **₹1 lakh**"
+            ],
+            [
+              "(e)",
+              "A person or firm who, directly or indirectly, has a **business relationship** with the company or group of the prescribed nature"
+            ],
+            [
+              "(f)",
+              "A person whose **relative is a director**, or is in the employment of the company as a **director or key managerial personnel**"
+            ],
+            [
+              "(g)",
+              "A person in **full-time employment elsewhere**; or a person, or partner of a firm, holding appointment as auditor of **more than twenty companies** at the date of appointment"
+            ],
+            [
+              "(h)",
+              "A person **convicted by a court of an offence involving fraud**, where **ten years** have not elapsed from the conviction"
+            ],
+            [
+              "(i)",
+              "A person who, directly or indirectly, renders any **service referred to in s.144** to the company, its holding or subsidiary company"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Twenty-company ceiling",
+              "text": "Excludes one person companies, dormant companies, small companies and **private companies with paid-up share capital below ₹100 crore** (notification of 5 June 2015). For a firm, the ceiling is twenty per partner."
+            },
+            {
+              "label": "Relative's holding above ₹1 lakh",
+              "text": "The auditor must take **corrective action within 60 days** of the acquisition (rule 10)."
+            },
+            {
+              "label": "Business relationship",
+              "text": "Any commercial transaction, except professional services permitted to an auditor and transactions in the ordinary course at arm's length, such as buying the company's goods as a customer."
+            },
+            {
+              "label": "Vacation: s.141(4)",
+              "text": "An auditor who incurs a disqualification after appointment shall **vacate office**; this is a **casual vacancy**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the section",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Decide eligibility as auditor of X Ltd: (a) CA P, whose wife holds X Ltd shares of face value ₹80,000; (b) CA Q, whose brother holds shares in X Ltd's subsidiary of face value ₹1.5 lakh; (c) CA R, who owes X Ltd ₹6 lakh; (d) CA S, whose son is X Ltd's chief financial officer; (e) M & Co LLP with five partners, three of them chartered accountants practising in India; (f) CA T, convicted of an offence involving fraud eight years ago; (g) CA U, who also keeps X Ltd's books.",
+          "steps": [
+            "(a) Eligible: relative's holding within ₹1 lakh.",
+            "(b) Disqualified unless corrected within 60 days: relative's holding exceeds ₹1 lakh in a subsidiary.",
+            "(c) Disqualified: indebted above ₹5 lakh.",
+            "(d) Disqualified: relative is key managerial personnel.",
+            "(e) Eligible: an LLP with a majority of qualified partners; only the three may sign.",
+            "(f) Disqualified: ten years not elapsed.",
+            "(g) Disqualified: book-keeping is a s.144 service."
+          ],
+          "answer": "Eligible: (a) and (e). Disqualified: (b) subject to correction, (c), (d), (f), (g)."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Thresholds and distinctions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Relative's security holding",
+              "₹1 lakh face value"
+            ],
+            [
+              "Indebtedness",
+              "₹5 lakh"
+            ],
+            [
+              "Guarantee or security for a third person",
+              "₹1 lakh"
+            ],
+            [
+              "Number of company audits",
+              "20"
+            ],
+            [
+              "Fraud conviction",
+              "10 years"
+            ],
+            [
+              "Correction period for relative's excess holding",
+              "60 days"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Holding by the auditor himself",
+            "definition": "Any security or interest disqualifies; no monetary tolerance."
+          },
+          "b": {
+            "term": "Holding by a relative",
+            "definition": "Tolerated up to ₹1 lakh face value."
+          },
+          "difference": "The ₹1 lakh concession is for relatives only.",
+          "test": "One share held by the auditor or his partner disqualifies.",
+          "common_error": "Applying the ₹1 lakh limit to the auditor's own holding."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Indebtedness limit",
+            "definition": "₹5 lakh owed to the company or group."
+          },
+          "b": {
+            "term": "Guarantee limit",
+            "definition": "₹1 lakh guaranteed for a third person's debt."
+          },
+          "difference": "Five lakh for debt; one lakh for guarantee.",
+          "test": "Both cover the auditor, relatives and partners.",
+          "common_error": "Reversing the two figures."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who is a 'relative' here?",
+              "a": "Section 2(77) and the rules: members of a Hindu undivided family, spouse, father, mother, son, son's wife, daughter, daughter's husband, brother and sister, including step relations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Only a chartered accountant can be appointed auditor of a company."
+            },
+            {
+              "angle": "A body corporate other than an LLP cannot be an auditor."
+            },
+            {
+              "angle": "An officer or employee of the company cannot be its auditor."
+            },
+            {
+              "angle": "Indebtedness exceeding ₹5 lakh disqualifies."
+            },
+            {
+              "angle": "Conviction for fraud disqualifies for ten years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

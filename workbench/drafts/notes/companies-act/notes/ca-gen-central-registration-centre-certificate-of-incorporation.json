@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-central-registration-centre-certificate-of-incorporation",
+  "title": "Central Registration Centre and certificate of incorporation",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Incorporation & Company Types",
+    "topic_id": "a9e89598-3faa-4590-8264-ca085b2bdefd",
+    "microtopic_id": "0b69e931-462a-45ae-a993-fcc71df11dfa",
+    "microtopic_name": "Central Registration Centre and certificate of incorporation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 4, 7, 9, 10A, 12, 396",
+    "Companies (Incorporation) Rules, 2014",
+    "MCA notification S.O. 218(E) of 22 January 2016"
+  ],
+  "one_line": "The Central Registration Centre processes name reservation and incorporation applications for the whole country; on registration the Registrar issues a certificate of incorporation with a Corporate Identity Number.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "crc",
+      "prompt": "What is the Central Registration Centre?",
+      "answer": "A centralised office of the Ministry of Corporate Affairs that processes name reservation and incorporation applications nationwide.",
+      "section_key": "crc"
+    },
+    {
+      "key": "when",
+      "prompt": "When and under which section was it set up?",
+      "answer": "By notification of 22 January 2016, under s.396 of the Companies Act, 2013.",
+      "section_key": "crc"
+    },
+    {
+      "key": "form",
+      "prompt": "Which form is used to incorporate a company?",
+      "answer": "SPICe+ (INC-32), with e-memorandum INC-33 and e-articles INC-34.",
+      "section_key": "process"
+    },
+    {
+      "key": "cert",
+      "prompt": "In which form is the certificate of incorporation issued?",
+      "answer": "Form INC-11.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "cin",
+      "prompt": "What does the Registrar allot with the certificate?",
+      "answer": "A Corporate Identity Number, a distinct identity for the company.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "effect",
+      "prompt": "What is the effect of registration under s.9?",
+      "answer": "The subscribers and later members become a body corporate with perpetual succession, able to hold property, contract, and sue and be sued.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "name",
+      "prompt": "For how long is a reserved name valid for a new company?",
+      "answer": "Twenty days from the date of approval.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "crc",
+      "title": "Central Registration Centre",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Established by the Central Government under **s.396** (registration offices) by notification dated **22 January 2016**; located at the **Indian Institute of Corporate Affairs, Manesar, Haryana**."
+            },
+            {
+              "text": "It has **territorial jurisdiction all over India** for the functions assigned."
+            },
+            {
+              "text": "Began with **reservation of names**; from March 2016 it also processes **incorporation** applications."
+            },
+            {
+              "text": "The **Registrar, Central Registration Centre** exercises the Registrar's functions for these applications; after incorporation the company falls under the **jurisdictional Registrar of Companies** of the State of its registered office."
+            },
+            {
+              "text": "Purpose: uniform, speedy processing and ease of doing business."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related central offices",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Centralised Processing Centre (CPC), 2024",
+              "Centralised processing of specified non-straight-through e-forms"
+            ],
+            [
+              "Centre for Processing Accelerated Corporate Exit (C-PACE), 2023",
+              "Voluntary strike-off applications under s.248(2)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Incorporation process",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "1. Name",
+              "Reserved through Part A of **SPICe+** (earlier RUN). Valid for **20 days** from approval for a new company; **60 days** for change of name of an existing company (s.4(5))"
+            ],
+            [
+              "2. Application: s.7(1)",
+              "**SPICe+ (INC-32)** with the **memorandum (INC-33)** and **articles (INC-34)**, signed by subscribers"
+            ],
+            [
+              "3. Declarations",
+              "By a professional (advocate, chartered accountant, cost accountant or company secretary in practice) and by a person named as director, manager or secretary, that all requirements are complied with; by subscribers and first directors of no conviction or fraud"
+            ],
+            [
+              "4. Particulars",
+              "Address for correspondence; subscribers' and first directors' details, DINs and consents; their interests in other firms"
+            ],
+            [
+              "5. Linked services",
+              "DIN for up to three directors, PAN and TAN, and through **AGILE-PRO-S**: GSTIN, EPFO and ESIC registration, profession tax in some States, and a bank account"
+            ],
+            [
+              "6. Registration: s.7(2)",
+              "The Registrar registers the documents and issues the **certificate of incorporation**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Registered office: s.12",
+              "text": "From the **thirtieth day** of incorporation the company must have a registered office; verification in **INC-22** within **30 days**."
+            },
+            {
+              "label": "Commencement of business: s.10A",
+              "text": "A company with share capital files a declaration in **INC-20A** within **180 days** of incorporation that subscribers have paid for their shares, before commencing business or borrowing."
+            },
+            {
+              "label": "Fees",
+              "text": "No fee for incorporation with authorised capital up to ₹15 lakh; stamp duty as per State law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "certificate",
+      "title": "Certificate of incorporation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "s.7(2)",
+              "The Registrar issues a certificate of incorporation in the prescribed form (**INC-11**) to the effect that the proposed company is **incorporated under this Act**"
+            ],
+            [
+              "s.7(3)",
+              "**On and from the date mentioned** in the certificate, the Registrar allots a **Corporate Identity Number (CIN)**, a distinct identity for the company, which is included in the certificate"
+            ],
+            [
+              "s.7(4)",
+              "The company maintains and preserves at its registered office copies of all documents and information as originally filed, **till its dissolution**"
+            ],
+            [
+              "s.9",
+              "From the date of incorporation, the subscribers and all who later become members are a **body corporate** by the name in the memorandum, capable of exercising all functions of an incorporated company, having **perpetual succession**, with power to acquire, hold and dispose of property, to contract, and to **sue and be sued**"
+            ],
+            [
+              "s.7(5), (6)",
+              "Furnishing **false or incorrect information** or suppressing material facts at incorporation: the person, and promoters, first directors and declarants, are liable under **s.447**"
+            ],
+            [
+              "s.7(7)",
+              "Where a company is got incorporated by false information or fraud, the **Tribunal** may regulate its management, make members' liability unlimited, **remove its name**, or order **winding up**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A CIN has **21 characters**: listing status (L or U), a five-digit industry code, a two-letter State code, the year of incorporation, the type of company (such as PLC, PTC, OPC, GOI, NPL) and a six-digit registration number."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A name is approved on 1 June; SPICe+ is filed on 15 June; the certificate is dated 22 June. A contract is signed in the company's name on 18 June. (a) Was the filing in time? (b) From when does the company exist? (c) What is the status of the contract? (d) By when must INC-22 and INC-20A be filed?",
+          "steps": [
+            "(a) Name valid for 20 days from 1 June: until 21 June. Filing on 15 June is in time.",
+            "(b) From the date mentioned in the certificate: 22 June.",
+            "(c) Pre-incorporation contract: the company did not exist on 18 June and is not bound unless it adopts the contract after incorporation, as the Specific Relief Act permits; the signatory may be personally liable meanwhile.",
+            "(d) Registered office within 30 days and INC-22 within 30 days of incorporation: by 22 July. INC-20A within 180 days: by 19 December."
+          ],
+          "answer": "In time; the company exists from 22 June; the 18 June contract needs adoption; INC-22 by 22 July and INC-20A by 19 December."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Companies Act, 1956",
+            "Companies Act, 2013"
+          ],
+          "rows": [
+            [
+              "Evidentiary value",
+              "s.35: certificate was **conclusive evidence** that all registration requirements were complied with",
+              "No such words in s.7; s.7(7) lets the Tribunal act where incorporation was obtained by fraud"
+            ],
+            [
+              "Commencement",
+              "Public company needed a certificate of commencement of business",
+              "Declaration under s.10A within 180 days"
+            ],
+            [
+              "Processing",
+              "State-wise Registrars",
+              "Central Registration Centre"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Central Registration Centre",
+            "definition": "Processes name and incorporation applications for all of India."
+          },
+          "b": {
+            "term": "Registrar of Companies",
+            "definition": "State-wise office with jurisdiction over the company after incorporation."
+          },
+          "difference": "Birth versus life of the company.",
+          "test": "Annual filings, charges and strike-off go to the jurisdictional Registrar or the specialised centres.",
+          "common_error": "Saying annual returns are filed with the Central Registration Centre."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Certificate of incorporation",
+            "definition": "Brings the company into existence as a legal person."
+          },
+          "b": {
+            "term": "Declaration of commencement",
+            "definition": "Permits a company with share capital to start business or borrow."
+          },
+          "difference": "Existence versus right to operate.",
+          "test": "Failure to file INC-20A can lead to strike-off under s.248.",
+          "common_error": "Treating incorporation as sufficient to commence business."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Where is the Central Registration Centre mentioned in the Act?",
+              "a": "Not by name. It is constituted by notification under s.396, which empowers the Central Government to establish registration offices and to appoint Registrars with such jurisdiction as it specifies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Central Registration Centre processes name reservation and incorporation."
+            },
+            {
+              "angle": "It was established in January 2016 at IICA, Manesar."
+            },
+            {
+              "angle": "Certificate of incorporation is issued in Form INC-11 under s.7."
+            },
+            {
+              "angle": "The Registrar allots a Corporate Identity Number."
+            },
+            {
+              "angle": "A reserved name is valid for 20 days for a new company."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

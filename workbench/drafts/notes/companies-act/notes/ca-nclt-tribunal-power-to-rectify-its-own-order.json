@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-tribunal-power-to-rectify-its-own-order",
+  "title": "Tribunal's power to rectify its own order",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "a5a897fe-3683-4945-b8d3-e7a65428d4fa",
+    "microtopic_name": "Tribunal's power to rectify its own order"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 420",
+    "National Company Law Tribunal Rules, 2016, rules 11 and 154",
+    "National Company Law Appellate Tribunal Rules, 2016, rule 11"
+  ],
+  "one_line": "Under s.420(2) the Tribunal may, within two years of its order, amend it to rectify a mistake apparent from the record, but not where an appeal has been preferred against that order.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "Within what time may the Tribunal rectify its order?",
+      "answer": "At any time within two years from the date of the order.",
+      "section_key": "rule"
+    },
+    {
+      "key": "what",
+      "prompt": "What kind of mistake can be rectified?",
+      "answer": "A mistake apparent from the record.",
+      "section_key": "rule"
+    },
+    {
+      "key": "shall",
+      "prompt": "When must the Tribunal make the amendment?",
+      "answer": "When the mistake is brought to its notice by the parties.",
+      "section_key": "rule"
+    },
+    {
+      "key": "appeal",
+      "prompt": "When is rectification barred?",
+      "answer": "In respect of any order against which an appeal has been preferred under the Act.",
+      "section_key": "rule"
+    },
+    {
+      "key": "heard",
+      "prompt": "What must the Tribunal do before passing any order?",
+      "answer": "Give the parties a reasonable opportunity of being heard: s.420(1).",
+      "section_key": "rule"
+    },
+    {
+      "key": "review",
+      "prompt": "Does the Tribunal have a power of review?",
+      "answer": "No. Rectification corrects apparent errors; it does not allow rehearing on merits.",
+      "section_key": "scope"
+    },
+    {
+      "key": "copy",
+      "prompt": "To whom must a copy of every order be sent?",
+      "answer": "To all the parties concerned: s.420(3).",
+      "section_key": "rule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 420",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "420(1)",
+              "The Tribunal may, after giving the parties to any proceeding before it a **reasonable opportunity of being heard**, pass such orders thereon as it thinks fit"
+            ],
+            [
+              "420(2)",
+              "The Tribunal may, **at any time within two years from the date of the order**, with a view to **rectifying any mistake apparent from the record**, **amend any order** passed by it, and **shall make such amendment, if the mistake is brought to its notice by the parties**"
+            ],
+            [
+              "420(2), proviso",
+              "**No such amendment** shall be made in respect of any order **against which an appeal has been preferred** under this Act"
+            ],
+            [
+              "420(3)",
+              "The Tribunal shall send a **copy of every order** passed under this section to **all the parties concerned**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "'May… amend'",
+              "The Tribunal can act **on its own motion**"
+            ],
+            [
+              "'Shall make such amendment'",
+              "Mandatory when a party points out the mistake"
+            ],
+            [
+              "'Two years from the date of the order'",
+              "Outer time limit"
+            ],
+            [
+              "'Mistake apparent from the record'",
+              "Obvious and patent; visible without long argument or fresh evidence"
+            ],
+            [
+              "'Appeal has been preferred'",
+              "Once an appeal is filed, correction lies with the appellate forum"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scope",
+      "title": "Scope: rectification is not review",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Falls within rectification",
+            "Falls outside"
+          ],
+          "rows": [
+            [
+              "Clerical or typographical errors: wrong name, date, section number",
+              "Re-appreciation of evidence"
+            ],
+            [
+              "Arithmetical errors in amounts or share computation",
+              "A different view on a debatable point of law"
+            ],
+            [
+              "Accidental slip or omission, such as a relief granted in the reasoning but left out of the operative part",
+              "New grounds or documents not on record"
+            ],
+            [
+              "Overlooking a statutory provision or binding decision cited on record, where the error is patent",
+              "Arguments that the decision is wrong on merits: the remedy is appeal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule 154, NCLT Rules",
+              "text": "Any clerical or arithmetical mistakes in any order, or error arising from any accidental slip or omission, may be corrected by the Tribunal **on its own motion or on application of any party** in **Form NCLT-9**, within **two years** from the date of the final order."
+            },
+            {
+              "label": "Inherent powers: rule 11",
+              "text": "Nothing limits the Tribunal's inherent power to make orders necessary for the ends of justice or to prevent abuse of process. It supports **recall** of an order passed without notice or obtained by fraud."
+            },
+            {
+              "label": "No review",
+              "text": "Neither the Act nor the rules confer a power to **review** on merits. A five-member Bench of the NCLAT in *Union Bank of India v. Dinkar T. Venkatasubramanian* (2023) held that the Appellate Tribunal can **recall** a judgment on limited procedural grounds but cannot **review** it."
+            },
+            {
+              "label": "Hearing",
+              "text": "Where rectification may affect a party, that party is heard first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The Tribunal passes an order on 10 March 2025 directing a company to pay a shareholder ₹14,50,000, though the body of the order computes ₹15,40,000. (a) On 2 February 2027 the shareholder applies for correction. (b) Alternatively, the company has filed an appeal to the NCLAT in April 2025 and the shareholder applies in June 2025. (c) Alternatively, the shareholder applies in May 2025 arguing that interest should also have been awarded.",
+          "steps": [
+            "(a) A transposition error is a mistake apparent from the record. Two years from 10 March 2025 end on 10 March 2027: the application is in time, and the Tribunal 'shall' amend.",
+            "(b) An appeal has been preferred against the order: the proviso bars amendment by the Tribunal; the point is taken before the NCLAT.",
+            "(c) Whether interest should be awarded is a matter of merits, not a mistake apparent from the record: outside s.420(2); the remedy is appeal within 45 days."
+          ],
+          "answer": "Rectify in (a); barred in (b); not rectification in (c)."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Provision",
+            "Time limit for rectification"
+          ],
+          "rows": [
+            [
+              "NCLT",
+              "Companies Act, s.420(2)",
+              "**2 years**"
+            ],
+            [
+              "NCLAT",
+              "NCLAT Rules, rule 11 (inherent powers)",
+              "No express period; limited to recall and correction"
+            ],
+            [
+              "Income Tax Appellate Tribunal",
+              "Income-tax Act, s.254(2)",
+              "6 months from the end of the month of the order"
+            ],
+            [
+              "Assessing Officer",
+              "Income-tax Act, s.154",
+              "4 years from the end of the financial year"
+            ],
+            [
+              "Civil court",
+              "Code of Civil Procedure, s.152",
+              "Any time, for clerical or arithmetical mistakes"
+            ],
+            [
+              "Competition Commission",
+              "Competition Act, s.38",
+              "Rectification of mistakes apparent from the record"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rectification",
+            "definition": "Correcting a patent error so that the order says what the Tribunal meant."
+          },
+          "b": {
+            "term": "Review",
+            "definition": "Reconsidering the decision itself; not available to the NCLT."
+          },
+          "difference": "Form versus substance.",
+          "test": "If the result would change after fresh argument, it is review.",
+          "common_error": "Describing s.420(2) as a power of review."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rectification: s.420(2)",
+            "definition": "Before the same Tribunal, within two years."
+          },
+          "b": {
+            "term": "Appeal: s.421",
+            "definition": "Before the NCLAT, within 45 days."
+          },
+          "difference": "Apparent mistake versus grievance on merits.",
+          "test": "Filing an appeal ends the Tribunal's power to rectify.",
+          "common_error": "Assuming a rectification application extends the appeal period."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a pending rectification application stop the appeal clock?",
+              "a": "No. The 45 days under s.421 run from the date the copy of the order is made available. A party who needs both should file the appeal in time; but once it does, the proviso removes the Tribunal's power to amend."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Tribunal may rectify a mistake apparent from the record within two years of the order."
+            },
+            {
+              "angle": "It shall amend if the mistake is brought to its notice by the parties."
+            },
+            {
+              "angle": "No amendment where an appeal has been preferred against the order."
+            },
+            {
+              "angle": "The power is contained in s.420(2)."
+            },
+            {
+              "angle": "A copy of every order is sent to all the parties concerned."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

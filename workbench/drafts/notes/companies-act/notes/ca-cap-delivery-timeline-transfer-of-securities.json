@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-delivery-timeline-transfer-of-securities",
+  "title": "Delivery timeline for transfer of securities",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "eb488d1b-ce82-46e1-905e-0e561053c404",
+    "microtopic_name": "Delivery timeline for transfer of securities"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 56(4), (6)",
+    "Companies (Share Capital and Debentures) Rules, 2014",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015"
+  ],
+  "one_line": "Section 56(4) fixes the time for delivering certificates: two months for subscribers and allottees of shares, one month for transfers and transmissions, and six months for debentures.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "subscribers",
+      "prompt": "Within what time must certificates be delivered to subscribers to the memorandum?",
+      "answer": "Two months from the date of incorporation.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "allotment",
+      "prompt": "Within what time after allotment of shares?",
+      "answer": "Two months from the date of allotment.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "transfer",
+      "prompt": "Within what time after a transfer or transmission is lodged?",
+      "answer": "One month from receipt of the instrument of transfer or intimation of transmission.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "debentures",
+      "prompt": "Within what time after allotment of debentures?",
+      "answer": "Six months from the date of allotment.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "unless",
+      "prompt": "What overrides these limits?",
+      "answer": "A prohibition by any provision of law or any order of a court, Tribunal or other authority.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for default?",
+      "answer": "₹50,000 on the company and on every officer in default.",
+      "section_key": "default"
+    },
+    {
+      "key": "demat",
+      "prompt": "What happens where securities are dealt with in a depository?",
+      "answer": "The company intimates the details of allotment to the depository immediately on allotment.",
+      "section_key": "timeline"
+    }
+  ],
+  "sections": [
+    {
+      "key": "timeline",
+      "title": "Section 56(4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Every company shall, **unless prohibited by any provision of law or any order of Court, Tribunal or other authority**, deliver the **certificates of all securities** allotted, transferred or transmitted':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Case",
+            "Time limit"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "**Subscribers to the memorandum**",
+              "Within **two months** from the date of **incorporation**"
+            ],
+            [
+              "(b)",
+              "**Allotment** of any of its **shares**",
+              "Within **two months** from the date of allotment"
+            ],
+            [
+              "(c)",
+              "**Transfer or transmission** of securities",
+              "Within **one month** from the date of receipt by the company of the **instrument of transfer** or the **intimation of transmission**"
+            ],
+            [
+              "(d)",
+              "**Allotment of debentures**",
+              "Within **six months** from the date of allotment"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Proviso**: where the securities are dealt with in a **depository**, the company shall **intimate the details of allotment** of securities to the depository **immediately on allotment**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mnemonic",
+            "Period"
+          ],
+          "rows": [
+            [
+              "Subscribers and Shares allotted",
+              "2 months"
+            ],
+            [
+              "Transfer and Transmission",
+              "1 month"
+            ],
+            [
+              "Debentures",
+              "6 months"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the limits",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A company is incorporated on 10 January. It allots shares to investors on 15 March and debentures on 1 April. A transfer deed for some shares is received on 20 June, and an intimation of transmission with a succession certificate on 5 July. By when must certificates be delivered in each case?",
+          "steps": [
+            "Subscribers: two months from 10 January: by 10 March.",
+            "Share allotment of 15 March: two months: by 15 May.",
+            "Debentures allotted 1 April: six months: by 1 October.",
+            "Transfer lodged 20 June: one month: by 20 July.",
+            "Transmission intimated 5 July: one month: by 5 August."
+          ],
+          "answer": "10 March; 15 May; 1 October; 20 July; 5 August."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company receives a transfer deed on 1 August but a civil court has restrained it from registering any transfer of those shares until further orders. On 15 September no certificate has been delivered. Is there a default?",
+          "steps": [
+            "Section 56(4) applies 'unless prohibited by any provision of law or any order of Court, Tribunal or other authority'.",
+            "The court's order prohibits action; the one-month limit does not run against the company while it subsists."
+          ],
+          "answer": "No default: the statutory exception applies."
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Default and remedies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Penalty: s.56(6)",
+              "Where any default is made in complying with sub-sections (1) to (5), the company and every officer in default shall be liable to a **penalty of ₹50,000** (before the 2020 amendment: fine of ₹25,000 to ₹5 lakh on the company and ₹10,000 to ₹1 lakh on officers)"
+            ],
+            [
+              "Depository or participant: s.56(7)",
+              "Where a depository or depository participant, **with an intention to defraud** a person, transfers shares, it is liable under **s.447**"
+            ],
+            [
+              "Refusal or delay",
+              "The transferee may appeal to the Tribunal under s.58, or apply for rectification of the register under s.59"
+            ],
+            [
+              "Earlier law",
+              "The 1956 Act (s.113) gave three months for allotment and two months for transfer"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Listed entities: SEBI overlay",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Transfers",
+              "Only in demat form; physical transfer deeds are not processed"
+            ],
+            [
+              "Transmission, transposition, duplicate, sub-division",
+              "Processed within SEBI's timelines; securities are issued in demat form through a letter of confirmation"
+            ],
+            [
+              "Credit after a public issue",
+              "Shares are credited to demat accounts before listing, within days of closure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Other time limits around share certificates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Limit",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Delivery of instrument of transfer to the company",
+              "60 days from execution",
+              "s.56(1)"
+            ],
+            [
+              "Transferee's no objection for partly paid shares",
+              "2 weeks from notice",
+              "s.56(3)"
+            ],
+            [
+              "Notice of refusal to register",
+              "30 days",
+              "s.58"
+            ],
+            [
+              "Duplicate certificate",
+              "3 months (unlisted); 45 days (listed)",
+              "Rule 6"
+            ],
+            [
+              "Return of allotment (PAS-3)",
+              "30 days of allotment; 15 days for private placement",
+              "ss.39, 42"
+            ],
+            [
+              "Delivery of certificates after allotment of shares",
+              "2 months",
+              "s.56(4)(b)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sixty days",
+            "definition": "Time for the parties to lodge the instrument of transfer with the company."
+          },
+          "b": {
+            "term": "One month",
+            "definition": "Time for the company to deliver the certificate after lodgment."
+          },
+          "difference": "The first binds transferor and transferee; the second binds the company.",
+          "test": "Both run in sequence on the same transfer.",
+          "common_error": "Stating that the company has 60 days to deliver the certificate."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shares on allotment",
+            "definition": "Certificates within two months."
+          },
+          "b": {
+            "term": "Debentures on allotment",
+            "definition": "Certificates within six months."
+          },
+          "difference": "Two months versus six months.",
+          "test": "The longer period reflects the trust deed and security creation that accompany debentures.",
+          "common_error": "Applying two months to debentures."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do these limits matter for demat allotments?",
+              "a": "No physical certificate is delivered. The proviso requires the company to inform the depository immediately on allotment so that the securities are credited to allottees' accounts; delay there is still a default under s.56."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Certificates to subscribers of the memorandum: within two months of incorporation."
+            },
+            {
+              "angle": "Certificates on allotment of shares: within two months."
+            },
+            {
+              "angle": "Certificates on transfer or transmission: within one month."
+            },
+            {
+              "angle": "Certificates on allotment of debentures: within six months."
+            },
+            {
+              "angle": "Penalty for default under s.56: ₹50,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

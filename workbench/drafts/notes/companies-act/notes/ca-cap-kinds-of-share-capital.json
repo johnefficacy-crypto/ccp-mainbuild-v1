@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-kinds-of-share-capital",
+  "title": "Kinds of share capital",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "8e1b57f5-f304-4e3c-8ca4-80e87ae2ae99",
+    "microtopic_name": "Kinds of share capital"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(8), 2(15), 2(50), 2(64), 2(86), 43, 47",
+    "Companies (Share Capital and Debentures) Rules, 2014, rule 4"
+  ],
+  "one_line": "Section 43 allows a company limited by shares two kinds of share capital: equity, with voting rights or with differential rights, and preference, which carries priority for dividend and for repayment of capital.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "Name the two kinds of share capital under s.43.",
+      "answer": "Equity share capital and preference share capital.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "equity",
+      "prompt": "What are the two types of equity share capital?",
+      "answer": "With voting rights; and with differential rights as to dividend, voting or otherwise.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "pref",
+      "prompt": "Which two preferential rights define preference share capital?",
+      "answer": "Payment of dividend at a fixed amount or rate, and repayment of capital on winding up.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "dvr",
+      "prompt": "What cap applies to shares with differential voting rights?",
+      "answer": "Voting power on such shares shall not exceed 74% of total voting power, including those shares, at any time.",
+      "section_key": "dvr"
+    },
+    {
+      "key": "prefvote",
+      "prompt": "When may preference shareholders vote on every resolution?",
+      "answer": "When dividend on their class has not been paid for two years or more.",
+      "section_key": "voting"
+    },
+    {
+      "key": "paidup",
+      "prompt": "Define paid-up share capital.",
+      "answer": "The aggregate amount credited as paid-up on shares issued, including amounts credited as paid-up, excluding any other amount received.",
+      "section_key": "terms"
+    },
+    {
+      "key": "private",
+      "prompt": "Do ss.43 and 47 bind a private company?",
+      "answer": "Not if its memorandum or articles so provide.",
+      "section_key": "voting"
+    }
+  ],
+  "sections": [
+    {
+      "key": "kinds",
+      "title": "Section 43",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Kind",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "(a) Equity share capital",
+              "All share capital which is **not preference share capital**. It may be (i) **with voting rights**; or (ii) **with differential rights** as to dividend, voting or otherwise, in accordance with the rules"
+            ],
+            [
+              "(b) Preference share capital",
+              "That part of issued share capital which carries or would carry a **preferential right** with respect to (a) **payment of dividend**, either as a fixed amount or at a fixed rate; and (b) **repayment**, on winding up or repayment of capital, of the amount paid-up or deemed paid-up"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Capital is still preference capital even if it carries further rights: to participate in surplus profits (**participating**) or in surplus assets on winding up. Section 43 applies to a **company limited by shares**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Preference share type",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Cumulative / non-cumulative",
+              "Unpaid dividend accumulates, or lapses"
+            ],
+            [
+              "Participating / non-participating",
+              "Shares in surplus profits, or not"
+            ],
+            [
+              "Convertible / non-convertible",
+              "Can be converted into equity, or not"
+            ],
+            [
+              "Redeemable",
+              "Repayable within 20 years; irredeemable preference shares cannot be issued (s.55)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Capital terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Authorised (nominal) capital: s.2(8)",
+              "definition": "The maximum share capital the memorandum authorises."
+            },
+            {
+              "term": "Issued capital: s.2(50)",
+              "definition": "Capital the company issues from time to time for subscription."
+            },
+            {
+              "term": "Subscribed capital: s.2(86)",
+              "definition": "The part of capital for the time being subscribed by members."
+            },
+            {
+              "term": "Called-up capital: s.2(15)",
+              "definition": "The part of capital called for payment."
+            },
+            {
+              "term": "Paid-up capital: s.2(64)",
+              "definition": "The aggregate amount credited as paid-up on shares issued."
+            },
+            {
+              "term": "Reserve capital: s.65",
+              "definition": "Uncalled capital that a special resolution reserves to be called only on winding up."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company's memorandum states capital of ₹50 crore in shares of ₹10. It has offered 3 crore shares, of which 2.8 crore were taken up. ₹8 per share has been called and all but ₹4 lakh received. State each capital figure.",
+          "steps": [
+            "Authorised: ₹50 crore.",
+            "Issued: 3 crore × ₹10 = ₹30 crore.",
+            "Subscribed: 2.8 crore × ₹10 = ₹28 crore.",
+            "Called-up: 2.8 crore × ₹8 = ₹22.40 crore.",
+            "Paid-up: ₹22.40 crore − ₹0.04 crore calls in arrears = ₹22.36 crore."
+          ],
+          "answer": "Authorised 50; issued 30; subscribed 28; called-up 22.40; paid-up 22.36 (₹ crore)."
+        }
+      ]
+    },
+    {
+      "key": "dvr",
+      "title": "Equity shares with differential rights (rule 4)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **articles** must authorise the issue."
+            },
+            {
+              "text": "An **ordinary resolution** at a general meeting; a listed company needs approval by **postal ballot**."
+            },
+            {
+              "text": "Voting power in respect of shares with differential rights shall not exceed **74% of the total voting power**, including voting power on such shares, at any time (before 2019 the cap was 26% of post-issue paid-up equity capital)."
+            },
+            {
+              "text": "No default in filing financial statements and annual returns for the **three preceding financial years**."
+            },
+            {
+              "text": "No subsisting default in payment of declared dividend, repayment of matured deposits, redemption of preference shares or debentures due, or statutory dues; no penalty by a court or tribunal in the last three years under specified laws."
+            },
+            {
+              "text": "The earlier condition of **distributable profits for three years** was removed in 2019."
+            },
+            {
+              "text": "Existing equity with voting rights **cannot be converted** into differential-rights shares, or the reverse."
+            },
+            {
+              "text": "Particulars are disclosed in the Board's report and entered in the register of members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "voting",
+      "title": "Voting rights (s.47)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shareholder",
+            "Right"
+          ],
+          "rows": [
+            [
+              "Equity",
+              "To vote on **every resolution**; on a poll, in proportion to the share in the paid-up equity capital"
+            ],
+            [
+              "Preference",
+              "Only on resolutions which **directly affect the rights** attached to preference shares, and on any resolution for **winding up** or for **repayment or reduction** of share capital; on a poll, in proportion to share in paid-up preference capital"
+            ],
+            [
+              "Preference, dividend in arrears",
+              "Where dividend on a class has **not been paid for two years or more**, that class may vote on **all resolutions**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The proportion of voting rights of equity to preference shareholders is the proportion of paid-up equity capital to paid-up preference capital. A **private company** is exempt from ss.43 and 47 where its memorandum or articles so provide (and it has not defaulted in filing financial statements or annual returns)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Equity share",
+            "definition": "Residual claim; votes on all matters; dividend not fixed."
+          },
+          "b": {
+            "term": "Preference share",
+            "definition": "Prior claim to a fixed dividend and to capital; restricted voting."
+          },
+          "difference": "Ownership risk versus priority.",
+          "test": "Preference holders vote on everything only after two years of unpaid dividend.",
+          "common_error": "Saying preference shareholders never vote."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Authorised capital",
+            "definition": "Ceiling fixed by the memorandum."
+          },
+          "b": {
+            "term": "Paid-up capital",
+            "definition": "Amount actually credited as paid on issued shares."
+          },
+          "difference": "Permission to issue versus money received.",
+          "test": "Fees to the Registrar are computed on authorised capital.",
+          "common_error": "Using authorised capital in threshold tests that refer to paid-up capital."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company issue non-voting equity shares?",
+              "a": "It can issue equity shares with differential voting rights under rule 4, including lower or nil voting rights, subject to the conditions. A listed company must also follow SEBI's framework for superior voting rights shares."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Two kinds of share capital: equity and preference (s.43)."
+            },
+            {
+              "angle": "Equity share capital may carry differential rights as to dividend, voting or otherwise."
+            },
+            {
+              "angle": "Preference shares carry preferential rights to dividend and repayment of capital."
+            },
+            {
+              "angle": "Preference shareholders vote on all resolutions if dividend is unpaid for two years or more."
+            },
+            {
+              "angle": "Paid-up share capital is defined in s.2(64)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

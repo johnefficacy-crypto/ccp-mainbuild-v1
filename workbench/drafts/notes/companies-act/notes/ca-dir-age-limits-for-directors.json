@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-age-limits-for-directors",
+  "title": "Age limits for directors",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "551d1a4c-3b8d-45aa-ab3f-871145b1f41a",
+    "microtopic_name": "Age limits for directors"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 152, 164, 196(3); Schedule V, Part I",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulations 16(1)(b) and 17(1A)",
+    "Indian Contract Act, 1872, s. 11"
+  ],
+  "one_line": "The Act sets no age limit for an ordinary director, but a managing director, whole-time director or manager must be at least 21 and below 70 unless a special resolution allows otherwise.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "md",
+      "prompt": "What is the age band for a managing director, whole-time director or manager?",
+      "answer": "Attained 21 years and not attained 70 years.",
+      "section_key": "md"
+    },
+    {
+      "key": "seventy",
+      "prompt": "How can a person aged 70 or more be appointed managing director?",
+      "answer": "By a special resolution, with the justification stated in the explanatory statement.",
+      "section_key": "md"
+    },
+    {
+      "key": "cg",
+      "prompt": "What if the special resolution fails?",
+      "answer": "If votes for exceed votes against and the Central Government is satisfied on the Board's application, the appointment may still be made.",
+      "section_key": "md"
+    },
+    {
+      "key": "ordinary",
+      "prompt": "Is there a statutory age limit for an ordinary director?",
+      "answer": "No maximum; no express minimum, though a minor cannot contract or obtain a DIN in practice.",
+      "section_key": "ordinary"
+    },
+    {
+      "key": "lodr",
+      "prompt": "What age rule does the LODR set for non-executive directors?",
+      "answer": "No appointment or continuation after 75 years unless a special resolution is passed with justification.",
+      "section_key": "listed"
+    },
+    {
+      "key": "id",
+      "prompt": "What is the minimum age of an independent director of a listed entity?",
+      "answer": "Twenty-one years.",
+      "section_key": "listed"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the maximum term of a managing director at one time?",
+      "answer": "Five years; reappointment not earlier than one year before expiry.",
+      "section_key": "md"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ordinary",
+      "title": "Ordinary directors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Companies Act, 2013 prescribes **no minimum or maximum age** for appointment as a director generally. (The 1956 Act's s.280 retirement age of 65 for directors of public companies was repealed in 1965.)"
+            },
+            {
+              "text": "A director must be an **individual** (s.149) with a **DIN** (s.152), must give **consent** and must be competent to contract: under s.11 of the Indian Contract Act a **minor** is not. In practice the DIN application requires the applicant to be **18 or above**."
+            },
+            {
+              "text": "Section **164** (disqualifications) lists unsound mind, insolvency, conviction and defaults, but **not age**."
+            },
+            {
+              "text": "A company's **articles** may set a retirement age for its directors; this binds as a matter of contract."
+            },
+            {
+              "text": "Public sector undertakings and banks follow age rules in their own governing guidelines and statutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "md",
+      "title": "Managing director, whole-time director and manager (s.196(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'No company shall appoint or continue the employment of any person as managing director, whole-time director or manager who':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Disqualification"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Is **below the age of twenty-one years** or has **attained the age of seventy years**"
+            ],
+            [
+              "(b)",
+              "Is an undischarged insolvent or has at any time been adjudged an insolvent"
+            ],
+            [
+              "(c)",
+              "Has at any time suspended payment to his creditors or makes, or has made, a composition with them"
+            ],
+            [
+              "(d)",
+              "Has at any time been convicted by a court of an offence and sentenced for a period of more than six months"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "First proviso",
+              "text": "Appointment of a person who has **attained the age of seventy years** may be made by passing a **special resolution**, in which case the **explanatory statement** annexed to the notice shall indicate the **justification** for appointing such person."
+            },
+            {
+              "label": "Second proviso (2017)",
+              "text": "Where no such special resolution is passed but **votes cast in favour exceed the votes cast against**, and the **Central Government is satisfied, on an application made by the Board**, that such appointment is **most beneficial to the company**, the appointment of the person who has attained seventy years may be made."
+            },
+            {
+              "label": "No relaxation below 21",
+              "text": "The provisos deal only with the upper limit."
+            },
+            {
+              "label": "'Continue the employment'",
+              "text": "A managing director who turns 70 mid-term needs a special resolution to continue."
+            },
+            {
+              "label": "Term: s.196(2)",
+              "text": "Not exceeding **five years at a time**; reappointment not earlier than **one year before** the expiry of the term."
+            },
+            {
+              "label": "Schedule V, Part I",
+              "text": "Repeats the 21 to 70 band as a condition for appointment without Central Government approval, along with residence in India for twelve months before appointment and no conviction under listed statutes."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Board of U Ltd proposes: (a) Mr V, aged 20, a promoter's son, as whole-time director; (b) Mrs W, aged 72, as managing director for five years; at the meeting the resolution for her gets 68% of votes; (c) Mr X, aged 74, as a non-executive director of this unlisted company; (d) Mr Y, managing director, who turns 70 in the third year of his term.",
+          "steps": [
+            "(a) Not permitted: below 21; no proviso relaxes this.",
+            "(b) A special resolution needs 75%; 68% falls short. Since votes in favour exceed those against, the Board may apply to the Central Government, which may allow the appointment if satisfied it is most beneficial to the company.",
+            "(c) Permitted: no statutory age limit for a non-executive director of an unlisted company.",
+            "(d) He cannot continue beyond 70 without a special resolution stating the justification."
+          ],
+          "answer": "V cannot be appointed; W needs Central Government satisfaction; X is fine; Y needs a special resolution to continue."
+        }
+      ]
+    },
+    {
+      "key": "listed",
+      "title": "Listed entities (LODR)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regulation",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "17(1A)",
+              "No listed entity shall **appoint a person or continue the directorship of any person as a non-executive director who has attained the age of seventy-five years**, unless a **special resolution** is passed, with the explanatory statement indicating the justification"
+            ],
+            [
+              "16(1)(b)",
+              "An **independent director** must be **not less than 21 years** of age"
+            ],
+            [
+              "17(1C)",
+              "Shareholders' approval for any director's appointment at the next general meeting or within three months, whichever is earlier"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "Minimum age",
+            "Maximum age"
+          ],
+          "rows": [
+            [
+              "Director (Companies Act)",
+              "None stated; 18 in practice",
+              "None"
+            ],
+            [
+              "Managing director, whole-time director, manager",
+              "21",
+              "70, unless special resolution"
+            ],
+            [
+              "Non-executive director, listed entity",
+              "—",
+              "75, unless special resolution"
+            ],
+            [
+              "Independent director, listed entity",
+              "21",
+              "75, as a non-executive director"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seventy years",
+            "definition": "Upper limit for managing and whole-time directors under s.196(3)."
+          },
+          "b": {
+            "term": "Seventy-five years",
+            "definition": "Upper limit for non-executive directors of listed entities under the LODR."
+          },
+          "difference": "Executive: 70, in the Act. Non-executive, listed: 75, in SEBI's regulations.",
+          "test": "Both can be crossed by special resolution with justification.",
+          "common_error": "Stating that the Act retires all directors at 70."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Disqualification under s.164",
+            "definition": "Applies to every director; age is not a ground."
+          },
+          "b": {
+            "term": "Disqualification under s.196(3)",
+            "definition": "Applies to managerial personnel; age is the first ground."
+          },
+          "difference": "General directorship versus executive office.",
+          "test": "A 75-year-old can be a director but not, without special resolution, a managing director.",
+          "common_error": "Listing age under s.164."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the age of 70 apply to a chief executive officer who is not a director?",
+              "a": "Section 196(3) names managing director, whole-time director and manager. A chief executive officer who is none of these is not covered by that sub-section, though the company's own policies may set a retirement age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Managing director, whole-time director or manager: not below 21 and not attained 70."
+            },
+            {
+              "angle": "Appointment after 70 requires a special resolution with justification."
+            },
+            {
+              "angle": "No minimum or maximum age is prescribed for an ordinary director in the Act."
+            },
+            {
+              "angle": "Listed entity: non-executive director beyond 75 needs a special resolution."
+            },
+            {
+              "angle": "Managing director's term cannot exceed five years at a time."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

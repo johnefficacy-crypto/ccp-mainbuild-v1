@@ -1,0 +1,368 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-schedules-of-the-companies-act-2013",
+  "title": "Schedules of the Companies Act 2013",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Incorporation & Company Types",
+    "topic_id": "a9e89598-3faa-4590-8264-ca085b2bdefd",
+    "microtopic_id": "8a4404f9-fddb-4bcd-88e7-4c0a1859acbe",
+    "microtopic_name": "Schedules of the Companies Act 2013"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), Schedules I to VII; ss. 4, 5, 55, 123, 129, 135, 149, 186, 196, 197, 467"
+  ],
+  "one_line": "The Companies Act, 2013 has 470 sections in 29 chapters and seven Schedules, covering model memorandum and articles, depreciation, financial statement formats, the independent directors' code, managerial remuneration, infrastructure and CSR activities.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many Schedules does the Companies Act, 2013 have?",
+      "answer": "Seven.",
+      "section_key": "list"
+    },
+    {
+      "key": "one",
+      "prompt": "What does Schedule I contain?",
+      "answer": "Tables A to J: model forms of memorandum and articles of association.",
+      "section_key": "list"
+    },
+    {
+      "key": "two",
+      "prompt": "What does Schedule II deal with?",
+      "answer": "Useful lives of assets for computing depreciation.",
+      "section_key": "list"
+    },
+    {
+      "key": "three",
+      "prompt": "What does Schedule III deal with?",
+      "answer": "General instructions for preparation of the balance sheet and statement of profit and loss.",
+      "section_key": "list"
+    },
+    {
+      "key": "four",
+      "prompt": "What does Schedule IV contain?",
+      "answer": "The code for independent directors.",
+      "section_key": "list"
+    },
+    {
+      "key": "five",
+      "prompt": "What does Schedule V deal with?",
+      "answer": "Conditions for appointing managerial personnel without Central Government approval, and their remuneration.",
+      "section_key": "list"
+    },
+    {
+      "key": "seven",
+      "prompt": "What does Schedule VII list?",
+      "answer": "Activities that may be included in a company's CSR policy.",
+      "section_key": "list"
+    }
+  ],
+  "sections": [
+    {
+      "key": "list",
+      "title": "The seven Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Subject",
+            "Linked section"
+          ],
+          "rows": [
+            [
+              "**I**",
+              "**Tables A to J**: forms of memorandum of association (A to E) and articles of association (F to J)",
+              "ss.4, 5"
+            ],
+            [
+              "**II**",
+              "**Useful lives to compute depreciation**",
+              "s.123"
+            ],
+            [
+              "**III**",
+              "**General instructions for preparation of balance sheet and statement of profit and loss** of a company",
+              "s.129"
+            ],
+            [
+              "**IV**",
+              "**Code for independent directors**",
+              "s.149(8)"
+            ],
+            [
+              "**V**",
+              "**Conditions to be fulfilled for the appointment of a managing or whole-time director or a manager without the approval of the Central Government**; remuneration",
+              "ss.196, 197"
+            ],
+            [
+              "**VI**",
+              "**Infrastructural projects and infrastructural facilities**",
+              "ss.55, 186"
+            ],
+            [
+              "**VII**",
+              "**Activities which may be included by companies in their Corporate Social Responsibility policies**",
+              "s.135"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Act received the President's assent on **29 August 2013** and has **470 sections** in **29 chapters** with **7 Schedules**. The Companies Act, 1956 had 658 sections and 15 Schedules."
+        }
+      ]
+    },
+    {
+      "key": "detail",
+      "title": "What each contains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule I table",
+            "Form"
+          ],
+          "rows": [
+            [
+              "A",
+              "Memorandum: company limited by shares"
+            ],
+            [
+              "B",
+              "Memorandum: limited by guarantee, no share capital"
+            ],
+            [
+              "C",
+              "Memorandum: limited by guarantee, with share capital"
+            ],
+            [
+              "D",
+              "Memorandum: unlimited company, no share capital"
+            ],
+            [
+              "E",
+              "Memorandum: unlimited company, with share capital"
+            ],
+            [
+              "F",
+              "Articles: company limited by shares"
+            ],
+            [
+              "G",
+              "Articles: limited by guarantee, with share capital"
+            ],
+            [
+              "H",
+              "Articles: limited by guarantee, no share capital"
+            ],
+            [
+              "I",
+              "Articles: unlimited company, with share capital"
+            ],
+            [
+              "J",
+              "Articles: unlimited company, no share capital"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "II",
+              "Part A: depreciation as systematic allocation of depreciable amount over useful life; residual value ordinarily not above 5%. Part B: useful life as notified by a regulatory authority prevails. Part C: indicative useful lives, for example buildings (RCC) 60 years, general plant and machinery 15, furniture 10, motor cars 8, computers 3, servers 6"
+            ],
+            [
+              "III",
+              "Division I: companies following Accounting Standards. Division II: companies following Ind AS. Division III: NBFCs following Ind AS"
+            ],
+            [
+              "IV",
+              "Guidelines of professional conduct; role and functions; duties; manner of appointment; reappointment; resignation or removal; separate meetings; evaluation mechanism"
+            ],
+            [
+              "V",
+              "Part I: conditions of appointment. Part II: remuneration, including limits where profits are absent or inadequate. Part III: provisions applicable to Parts I and II. Part IV: Central Government's power to exempt"
+            ],
+            [
+              "VI",
+              "Transportation; agriculture; water management; telecommunication; industrial, commercial and social development; power; petroleum and natural gas; housing; other miscellaneous facilities"
+            ],
+            [
+              "VII",
+              "Eradicating hunger and poverty, health care and sanitation; education; gender equality; environmental sustainability; national heritage; armed forces veterans; sports; PM's National Relief Fund, PM CARES and similar funds; research and incubators; rural development; slum area development; disaster management"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "How they operate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Table F",
+              "text": "A company limited by shares may adopt all or any of the regulations in Table F; so far as its registered articles do not exclude or modify them, Table F **applies automatically** (s.5(8))."
+            },
+            {
+              "label": "Schedule II",
+              "text": "A company may use a different useful life or residual value if it **discloses the justification**, backed by technical advice. No depreciation rates are prescribed, unlike Schedule XIV of the 1956 Act."
+            },
+            {
+              "label": "Schedule III",
+              "text": "Sets minimum disclosure; accounting standards **prevail** over the Schedule in case of conflict. Banking, insurance and electricity companies follow formats under their own laws."
+            },
+            {
+              "label": "Schedule V",
+              "text": "Where a company has no profits or inadequate profits, managerial remuneration within the Schedule's slabs (based on effective capital) needs no Central Government approval; beyond them, a special resolution."
+            },
+            {
+              "label": "Schedule VI",
+              "text": "Preference shares for infrastructure projects may run up to 30 years; infrastructure financing companies are exempt from s.186 limits."
+            },
+            {
+              "label": "Amendment: s.467",
+              "text": "The **Central Government may, by notification, alter** any of the regulations, rules, tables, forms and other provisions in the Schedules; every such alteration is **laid before each House of Parliament**. An alteration to Table F does not affect a company registered before it."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match each question to a Schedule: (a) the format in which an Ind AS company lists 'other equity'; (b) the useful life of a computer for depreciation; (c) whether a contribution to PM CARES counts as CSR; (d) model articles for a company limited by shares; (e) whether a managing director can be paid ₹90 lakh in a loss year without government approval; (f) how often independent directors must meet separately; (g) whether a toll-road project can issue 25-year preference shares.",
+          "steps": [
+            "(a) Schedule III, Division II.",
+            "(b) Schedule II, Part C: three years for end-user devices.",
+            "(c) Schedule VII.",
+            "(d) Schedule I, Table F.",
+            "(e) Schedule V, Part II.",
+            "(f) Schedule IV: at least once in a financial year.",
+            "(g) Schedule VI read with s.55."
+          ],
+          "answer": "III; II; VII; I; V; IV; VI."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Old and new",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Subject",
+            "Companies Act, 1956",
+            "Companies Act, 2013"
+          ],
+          "rows": [
+            [
+              "Model articles for a company limited by shares",
+              "Schedule I, **Table A**",
+              "Schedule I, **Table F**"
+            ],
+            [
+              "Form of financial statements",
+              "**Schedule VI**",
+              "**Schedule III**"
+            ],
+            [
+              "Depreciation",
+              "**Schedule XIV** (rates)",
+              "**Schedule II** (useful lives)"
+            ],
+            [
+              "Managerial remuneration",
+              "**Schedule XIII**",
+              "**Schedule V**"
+            ],
+            [
+              "Number of Schedules",
+              "15",
+              "7"
+            ],
+            [
+              "Number of sections",
+              "658",
+              "470"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Table A (2013 Act)",
+            "definition": "Model memorandum of a company limited by shares."
+          },
+          "b": {
+            "term": "Table F (2013 Act)",
+            "definition": "Model articles of a company limited by shares."
+          },
+          "difference": "A to E are memoranda; F to J are articles.",
+          "test": "Under the 1956 Act, Table A was the model articles.",
+          "common_error": "Calling Table A the model articles under the 2013 Act."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Schedule III",
+            "definition": "Format of financial statements under the 2013 Act."
+          },
+          "b": {
+            "term": "Schedule VI",
+            "definition": "Infrastructure projects under the 2013 Act; financial statement format under the 1956 Act."
+          },
+          "difference": "The numbers swapped meaning between the two Acts.",
+          "test": "'Revised Schedule VI' of 2011 became Schedule III.",
+          "common_error": "Citing Schedule VI for balance sheet format today."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can Schedules be changed without amending the Act?",
+              "a": "Yes. Section 467 lets the Central Government alter Schedules by notification, which is how Schedule III was amended in 2021 and Schedule VII has been expanded several times."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Companies Act, 2013 has seven Schedules."
+            },
+            {
+              "angle": "Schedule II: useful lives for depreciation."
+            },
+            {
+              "angle": "Schedule III: format of balance sheet and statement of profit and loss."
+            },
+            {
+              "angle": "Schedule IV: code for independent directors."
+            },
+            {
+              "angle": "Schedule VII: CSR activities."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

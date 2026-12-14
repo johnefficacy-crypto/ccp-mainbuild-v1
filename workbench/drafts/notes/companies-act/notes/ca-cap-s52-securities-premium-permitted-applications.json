@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-s52-securities-premium-permitted-applications",
+  "title": "s.52 securities premium: permitted applications",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "cb6ce678-0190-48be-975b-bef3b053a4b3",
+    "microtopic_name": "s.52 securities premium — permitted applications"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 52, 63, 66, 68",
+    "Companies (Share Capital and Debentures) Rules, 2014"
+  ],
+  "one_line": "Premium received on issue of shares goes to the securities premium account, which s.52 treats as paid-up capital and allows to be used only for five listed purposes, fewer for Ind AS companies.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "credit",
+      "prompt": "What must a company do with premium received on shares?",
+      "answer": "Transfer the aggregate premium to a securities premium account.",
+      "section_key": "rule"
+    },
+    {
+      "key": "treated",
+      "prompt": "How is the account treated?",
+      "answer": "As if it were paid-up share capital; provisions on reduction of capital apply, except as s.52 permits.",
+      "section_key": "rule"
+    },
+    {
+      "key": "five",
+      "prompt": "List the five permitted uses under s.52(2).",
+      "answer": "Fully paid bonus shares; preliminary expenses; issue expenses, commission or discount; premium on redemption of preference shares or debentures; buy-back.",
+      "section_key": "uses"
+    },
+    {
+      "key": "indas",
+      "prompt": "Which uses are open to prescribed (Ind AS) companies under s.52(3)?",
+      "answer": "Fully paid bonus shares; writing off expenses, commission or discount on issue of equity shares; buy-back.",
+      "section_key": "indas"
+    },
+    {
+      "key": "dividend",
+      "prompt": "Can the account be used to pay dividend?",
+      "answer": "No.",
+      "section_key": "uses"
+    },
+    {
+      "key": "cash",
+      "prompt": "Does s.52 apply to premium received otherwise than in cash?",
+      "answer": "Yes: 'whether for cash or otherwise'.",
+      "section_key": "rule"
+    },
+    {
+      "key": "other",
+      "prompt": "How can the account be used for any other purpose?",
+      "answer": "Only by following the procedure for reduction of share capital under s.66.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "The rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 52(1)**: 'Where a company issues shares at a **premium, whether for cash or otherwise**, a sum equal to the **aggregate amount of the premium** received on those shares shall be transferred to a \"**securities premium account**\" and the provisions of this Act relating to **reduction of share capital** of a company shall, **except as provided in this section**, apply as if the securities premium account were the **paid-up share capital** of the company.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Act does **not restrict the amount of premium**; listed companies follow SEBI's pricing rules, and unlisted companies' preferential issues need a registered valuer's report."
+            },
+            {
+              "text": "The account is a **capital reserve**, shown under 'Reserves and surplus' (Division I) or 'Other equity' (Division II) in the balance sheet."
+            },
+            {
+              "text": "Premium is **not profit** and is not available for dividend."
+            },
+            {
+              "text": "The same rule covers premium on shares issued for **consideration other than cash**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Permitted applications (s.52(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Paying up **unissued shares** to be issued to members as **fully paid bonus shares**"
+            ],
+            [
+              "(b)",
+              "Writing off the **preliminary expenses** of the company"
+            ],
+            [
+              "(c)",
+              "Writing off the **expenses of, or the commission paid or discount allowed on, any issue of shares or debentures** of the company"
+            ],
+            [
+              "(d)",
+              "Providing for the **premium payable on the redemption** of any redeemable **preference shares** or of any **debentures**"
+            ],
+            [
+              "(e)",
+              "For the **purchase of its own shares or other securities** under s.68 (buy-back)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Not permitted without a s.66 reduction",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Payment of dividend",
+              "It is capital, not divisible profit"
+            ],
+            [
+              "Writing off trading losses or accumulated losses",
+              "Not listed; needs the Tribunal's confirmation under s.66"
+            ],
+            [
+              "Writing off goodwill or fictitious assets other than those listed",
+              "Not listed"
+            ],
+            [
+              "Making partly paid shares fully paid",
+              "Bonus must be of **fully paid** shares"
+            ],
+            [
+              "Paying premium on redemption by an Ind AS company",
+              "Excluded for prescribed companies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indas",
+      "title": "Prescribed class of companies (s.52(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For classes of companies **prescribed** and whose financial statements comply with the accounting standards prescribed for them under s.133 (in practice, companies applying **Ind AS**), the account may be applied only:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "In paying up unissued **equity shares** to be issued as fully paid bonus shares"
+            ],
+            [
+              "(b)",
+              "In writing off the expenses of, or the commission paid or discount allowed on, any issue of **equity shares**"
+            ],
+            [
+              "(c)",
+              "For the purchase of its own shares or other securities under s.68"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dropped for such companies: preliminary expenses, issue costs of preference shares and debentures, and **premium on redemption** of preference shares and debentures. Under Ind AS these are financial-liability costs recognised through profit or loss by the effective interest method, so the law does not let them bypass the income statement."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "X Ltd (not an Ind AS company) has a securities premium account of ₹90 lakh. It proposes to: (i) write off share issue expenses ₹6 lakh; (ii) write off preliminary expenses ₹4 lakh; (iii) provide ₹10 lakh premium on redemption of debentures; (iv) issue fully paid bonus shares of ₹40 lakh; (v) pay a dividend of ₹15 lakh; (vi) write off a trading loss of ₹8 lakh. What is permitted and what balance remains? Would the answer differ for an Ind AS company?",
+          "steps": [
+            "Permitted: (i) 6 + (ii) 4 + (iii) 10 + (iv) 40 = ₹60 lakh.",
+            "Not permitted: (v) dividend and (vi) trading loss, unless capital is reduced under s.66.",
+            "Balance = 90 − 60 = ₹30 lakh.",
+            "Ind AS company: (ii) and (iii) are not permitted; (i) only if the expenses relate to equity shares. Permitted = 6 + 40 = ₹46 lakh; balance ₹44 lakh."
+          ],
+          "answer": "Non-Ind AS: ₹60 lakh applied, ₹30 lakh left. Ind AS: ₹46 lakh applied, ₹44 lakh left."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Related reserves",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Reserve",
+            "Source",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Securities premium account",
+              "Premium on issue of shares",
+              "The five purposes in s.52(2)"
+            ],
+            [
+              "Capital redemption reserve (s.55, s.69)",
+              "Profits, on redemption of preference shares or buy-back out of profits",
+              "Only **fully paid bonus shares**"
+            ],
+            [
+              "Free reserves (s.2(43))",
+              "Distributable profits",
+              "Dividend, bonus, buy-back and others"
+            ],
+            [
+              "Revaluation reserve",
+              "Upward revaluation of assets",
+              "Neither dividend nor bonus"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Securities premium account",
+            "definition": "Capital receipt from shareholders; five permitted uses."
+          },
+          "b": {
+            "term": "Capital redemption reserve",
+            "definition": "Created from profits to preserve capital; one permitted use."
+          },
+          "difference": "Both can fund fully paid bonus shares; only securities premium funds the other four.",
+          "test": "Neither can be used for dividend.",
+          "common_error": "Using capital redemption reserve to write off preliminary expenses."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Issue at a premium",
+            "definition": "Price above nominal value; no limit; excess to securities premium account."
+          },
+          "b": {
+            "term": "Issue at a discount",
+            "definition": "Price below nominal value; prohibited by s.53, with two exceptions."
+          },
+          "difference": "Premium is allowed and regulated in its use; discount is barred.",
+          "test": "Discount on issue of debentures is allowed and can be written off against securities premium.",
+          "common_error": "Saying the Act caps the premium."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is securities premium a free reserve?",
+              "a": "No. Section 2(43) defines free reserves as reserves available for distribution as dividend. Securities premium is not distributable, though it is added to free reserves in specific tests, such as the limits in ss.68 and 186."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Securities premium can be used to issue fully paid bonus shares."
+            },
+            {
+              "angle": "It can be used to write off preliminary expenses and share or debenture issue expenses."
+            },
+            {
+              "angle": "It can provide for premium payable on redemption of preference shares or debentures."
+            },
+            {
+              "angle": "It can be used for buy-back under s.68."
+            },
+            {
+              "angle": "It cannot be used to pay dividend."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

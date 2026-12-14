@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-transfer-to-unpaid-dividend-account",
+  "title": "Transfer to the Unpaid Dividend Account",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "015f7b09-a074-4d23-ad1c-be1e4826c881",
+    "microtopic_name": "Transfer to the Unpaid Dividend Account"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 124(1) to (4)",
+    "Companies (Declaration and Payment of Dividend) Rules, 2014",
+    "Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016"
+  ],
+  "one_line": "Dividend not paid or claimed within 30 days of declaration must be transferred within seven days to a special Unpaid Dividend Account in a scheduled bank.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "when",
+      "prompt": "When does the duty to transfer arise?",
+      "answer": "When dividend is declared but not paid or claimed within 30 days from declaration.",
+      "section_key": "rule"
+    },
+    {
+      "key": "seven",
+      "prompt": "Within what time must the transfer be made?",
+      "answer": "Seven days from the expiry of the 30 days.",
+      "section_key": "rule"
+    },
+    {
+      "key": "where",
+      "prompt": "Where is the Unpaid Dividend Account opened?",
+      "answer": "In any scheduled bank, as a special account.",
+      "section_key": "rule"
+    },
+    {
+      "key": "ninety",
+      "prompt": "What must be done within 90 days of the transfer?",
+      "answer": "Prepare a statement of names, last known addresses and unpaid amounts and place it on the company's website and any government-approved website.",
+      "section_key": "rule"
+    },
+    {
+      "key": "interest",
+      "prompt": "What interest applies on default in transfer?",
+      "answer": "Twelve per cent per annum from the date of default, accruing for the benefit of members.",
+      "section_key": "default"
+    },
+    {
+      "key": "claim",
+      "prompt": "How does a member get money from the account?",
+      "answer": "By applying to the company.",
+      "section_key": "claim"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for failing to comply with s.124?",
+      "answer": "Company: ₹1 lakh plus ₹500 a day, up to ₹10 lakh. Officer: ₹25,000 plus ₹100 a day, up to ₹2 lakh.",
+      "section_key": "default"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 124(1) to (4)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "124(1)",
+              "Where a dividend is **not paid or claimed within thirty days** of declaration, the company shall, **within seven days from the expiry of the thirty days**, transfer the **total amount unpaid or unclaimed** to a **special account** in **any scheduled bank**, called the **Unpaid Dividend Account**"
+            ],
+            [
+              "124(2)",
+              "Within **ninety days** of making the transfer, the company shall prepare a **statement containing the names, last known addresses and the unpaid dividend** to be paid to each person, and place it on the **website of the company, if any**, and on any other website approved by the Central Government"
+            ],
+            [
+              "124(3)",
+              "If any default is made in transferring the amount or any part, the company shall pay **interest at twelve per cent per annum** on the amount not transferred, from the date of default; the interest **enures to the benefit of the members** in proportion to the amount remaining unpaid to them"
+            ],
+            [
+              "124(4)",
+              "Any person claiming to be entitled to money in the account **may apply to the company** for payment"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Unpaid dividend",
+              "definition": "Declared but not paid: for example, the warrant was not sent, or the electronic credit failed."
+            },
+            {
+              "term": "Unclaimed dividend",
+              "definition": "Paid by warrant that the shareholder did not encash."
+            },
+            {
+              "term": "Unpaid Dividend Account",
+              "definition": "A special bank account, opened separately for each dividend, holding such amounts for seven years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "D Ltd declares dividend on 1 August. By 31 August, ₹14 lakh remains unpaid or unclaimed. The company transfers it to the Unpaid Dividend Account only on 7 November. (a) What was the due date? (b) What interest is payable? (c) By when must the website statement be placed? (d) When will the amount become due for transfer to the IEPF, had the transfer been made on time?",
+          "steps": [
+            "(a) 30 days from 1 August end on 31 August; seven days more: due by 7 September.",
+            "(b) Default from 7 September to 7 November: about 61 days. Interest = ₹14,00,000 × 12% × 61 ÷ 365 ≈ ₹28,077, for the benefit of the members concerned.",
+            "(c) Within 90 days of the transfer.",
+            "(d) Seven years from the date of transfer: 7 September seven years later; the company then has 30 days to remit to the IEPF."
+          ],
+          "answer": "Due 7 September; interest about ₹28,000; statement within 90 days; IEPF after seven years."
+        }
+      ]
+    },
+    {
+      "key": "claim",
+      "title": "Claims and duties while money is in the account",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A shareholder can claim from the **company** at any time during the **seven years**; the company pays out of the Unpaid Dividend Account."
+            },
+            {
+              "text": "The company files a yearly statement of unclaimed and unpaid amounts with the IEPF Authority (**Form IEPF-2**) within 60 days of the annual general meeting, and keeps the website statement current."
+            },
+            {
+              "text": "It sends reminders and, before transfer of shares to the IEPF, individual notices and a newspaper advertisement at least three months ahead."
+            },
+            {
+              "text": "The money cannot be used by the company for any other purpose."
+            },
+            {
+              "text": "After seven years the balance, with interest accrued, goes to the **IEPF**; the claim then lies against the IEPF Authority (Form IEPF-5), not the company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Default",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Default",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Late transfer to the Unpaid Dividend Account",
+              "Interest at **12% per annum** (s.124(3))"
+            ],
+            [
+              "Any failure to comply with s.124: s.124(7), after the 2020 amendment",
+              "**Company**: penalty of **₹1 lakh**, and for continuing failure **₹500 per day**, maximum **₹10 lakh**. **Every officer in default**: **₹25,000**, and for continuing failure **₹100 per day**, maximum **₹2 lakh**"
+            ],
+            [
+              "Before the 2020 amendment",
+              "Company: fine of ₹5 lakh to ₹25 lakh; officers: ₹1 lakh to ₹5 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Holds",
+            "From when",
+            "Until"
+          ],
+          "rows": [
+            [
+              "Separate dividend account (s.123(4))",
+              "Entire declared dividend",
+              "Within 5 days of declaration",
+              "Payment"
+            ],
+            [
+              "Unpaid Dividend Account (s.124(1))",
+              "Only unpaid or unclaimed dividend",
+              "Within 7 days after the 30-day period",
+              "7 years"
+            ],
+            [
+              "IEPF (s.125)",
+              "Amounts unclaimed for 7 years",
+              "After 7 years",
+              "Until claimed"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Unpaid Dividend Account",
+            "definition": "The company's special bank account; claims are made to the company."
+          },
+          "b": {
+            "term": "Investor Education and Protection Fund",
+            "definition": "A statutory fund of the Central Government; claims are made to the IEPF Authority."
+          },
+          "difference": "First seven years with the company; thereafter with the Fund.",
+          "test": "The shareholder's right to claim survives the transfer to the IEPF.",
+          "common_error": "Saying the money is forfeited after seven years."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Thirty days",
+            "definition": "Period for payment of dividend after declaration."
+          },
+          "b": {
+            "term": "Ninety days",
+            "definition": "Period for placing the statement of unpaid dividend on the website after transfer."
+          },
+          "difference": "Payment deadline versus disclosure deadline.",
+          "test": "30 + 7 for transfer; then 90 for the website.",
+          "common_error": "Counting the 90 days from the date of declaration."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a separate Unpaid Dividend Account needed for each year's dividend?",
+              "a": "In practice yes. The seven-year period runs separately for each dividend from its own date of transfer, so companies open a distinct account for each to track the due date for the IEPF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Unpaid or unclaimed dividend is transferred to the Unpaid Dividend Account."
+            },
+            {
+              "angle": "Transfer within seven days after the expiry of 30 days from declaration."
+            },
+            {
+              "angle": "The account is opened in a scheduled bank."
+            },
+            {
+              "angle": "Statement on the website within 90 days of the transfer."
+            },
+            {
+              "angle": "Interest for default in transfer: 12% per annum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

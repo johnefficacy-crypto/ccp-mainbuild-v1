@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-special-auditor-who-appoints",
+  "title": "Special auditor: who appoints",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "6df5a213-940b-4151-9138-2c92b0c6d81f",
+    "microtopic_name": "Special auditor — who appoints"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 1956, s. 233A (repealed)",
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 139(5), 140(5), 143(5) to (7), 148, 206 to 212",
+    "Banking Regulation Act, 1949, s. 30(1B)",
+    "Income-tax Act, 1961, s. 142(2A)",
+    "Central Goods and Services Tax Act, 2017, s. 66"
+  ],
+  "one_line": "A special audit is directed by an outside authority: the Central Government under the 1956 Act; today regulators, the CAG and tax authorities under their own statutes.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "old",
+      "prompt": "Who could direct a special audit under the Companies Act, 1956?",
+      "answer": "The Central Government, under s.233A.",
+      "section_key": "old"
+    },
+    {
+      "key": "grounds",
+      "prompt": "On what grounds under s.233A?",
+      "answer": "Affairs not managed on sound business principles; management likely to cause serious injury to the trade or industry; financial position endangering solvency.",
+      "section_key": "old"
+    },
+    {
+      "key": "whoold",
+      "prompt": "Whom could the Central Government appoint as special auditor?",
+      "answer": "A chartered accountant, whether or not in practice, or the company's own auditor.",
+      "section_key": "old"
+    },
+    {
+      "key": "bank",
+      "prompt": "Who directs a special audit of a bank?",
+      "answer": "The Reserve Bank of India, under s.30(1B) of the Banking Regulation Act.",
+      "section_key": "now"
+    },
+    {
+      "key": "tax",
+      "prompt": "Who directs a special audit under the Income-tax Act?",
+      "answer": "The Assessing Officer, with previous approval of the Principal Chief Commissioner, Chief Commissioner, Principal Commissioner or Commissioner.",
+      "section_key": "now"
+    },
+    {
+      "key": "gst",
+      "prompt": "Who nominates the special auditor under GST?",
+      "answer": "The Commissioner; the direction is by an officer not below Assistant Commissioner with the Commissioner's prior approval.",
+      "section_key": "now"
+    },
+    {
+      "key": "cost",
+      "prompt": "Who can direct a cost audit under the 2013 Act?",
+      "answer": "The Central Government, by order under s.148.",
+      "section_key": "now"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "Statutory audit and special audit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **statutory auditor** is appointed by the **members** (or the Board or CAG in defined cases) to report on the annual financial statements. A **special audit** is an **additional audit ordered by an outside authority** for a specific purpose, usually because that authority doubts the accounts or the way the entity is run. The answer to 'who appoints the special auditor' therefore depends on the statute."
+        }
+      ]
+    },
+    {
+      "key": "old",
+      "title": "Companies Act, 1956: section 233A",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 233A empowered the **Central Government** to direct a special audit where it was of the opinion that:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ground",
+            "Text in brief"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "The affairs of the company are **not being managed in accordance with sound business principles or prudent commercial practices**"
+            ],
+            [
+              "(b)",
+              "The company is being managed in a manner **likely to cause serious injury or damage to the interests of the trade, industry or business** to which it pertains"
+            ],
+            [
+              "(c)",
+              "The **financial position** of the company is such as to **endanger its solvency**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Central Government could appoint **a chartered accountant, whether or not in practice**, or **the company's auditor himself**, as **special auditor**."
+            },
+            {
+              "text": "He had the same **powers and duties** as an auditor under s.227, but reported **to the Central Government** instead of the members."
+            },
+            {
+              "text": "The report covered matters the Government directed and the period it specified."
+            },
+            {
+              "text": "On the report, the Government could take action under the Act or other law; if it took none **within four months**, it sent a copy or extract to the company for circulation to members or reading at the annual general meeting."
+            },
+            {
+              "text": "The **expenses** were fixed by the Government and paid by the company."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2013 Act has **no equivalent section**. Its tools are inspection, inquiry and investigation (Chapter XIV), cost audit, and the Tribunal's and CAG's powers."
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "Who directs special or additional audits today",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Authority",
+            "Special auditor"
+          ],
+          "rows": [
+            [
+              "Banking Regulation Act, s.30(1B)",
+              "**Reserve Bank of India**, in public interest or the interest of the banking company or depositors",
+              "The bank's auditor or another qualified person; reports to RBI; expenses borne by the bank"
+            ],
+            [
+              "RBI Act, s.45MA",
+              "RBI, for non-banking financial companies",
+              "An auditor appointed by RBI"
+            ],
+            [
+              "Income-tax Act, s.142(2A)",
+              "**Assessing Officer**, with **previous approval** of the Principal Chief Commissioner, Chief Commissioner, Principal Commissioner or Commissioner",
+              "An accountant nominated by the Commissioner; from April 2023, inventory valuation may go to a cost accountant"
+            ],
+            [
+              "CGST Act, s.66",
+              "Officer not below **Assistant Commissioner**, with prior approval of the **Commissioner**",
+              "A chartered accountant or cost accountant **nominated by the Commissioner**; report within 90 days, extendable by 90"
+            ],
+            [
+              "Companies Act 2013, s.148",
+              "**Central Government** directs **cost audit** for specified classes",
+              "A cost accountant appointed by the Board; report to the Board, then to the Government"
+            ],
+            [
+              "Companies Act 2013, s.143(5) to (7)",
+              "**CAG**, for government companies",
+              "Supplementary or test audit by the CAG"
+            ],
+            [
+              "Companies Act 2013, s.140(5)",
+              "**Tribunal** directs change; **Central Government** may appoint the replacement",
+              "On the Government's application in fraud cases"
+            ],
+            [
+              "Companies Act 2013, ss.210, 212",
+              "**Central Government** orders investigation, including by the **SFIO**",
+              "Inspectors, who may use forensic auditors"
+            ],
+            [
+              "SEBI Act and regulations",
+              "**SEBI**",
+              "Forensic or special-purpose auditor for listed entities and intermediaries"
+            ],
+            [
+              "Insolvency and Bankruptcy Code",
+              "Resolution professional or liquidator",
+              "Transaction or forensic auditor"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Who appoints or nominates the auditor in each case? (a) RBI suspects evergreening of loans at a private bank. (b) An Assessing Officer finds a company's accounts too complex and doubts their correctness. (c) A GST officer believes input tax credit has been over-claimed. (d) A State Government company's statutory audit is complete but the CAG wants more. (e) Under the 1956 Act, the Government believed a company's finances endangered its solvency.",
+          "steps": [
+            "(a) RBI directs a special audit under s.30(1B).",
+            "(b) The Assessing Officer directs it with prior approval; the Commissioner nominates the accountant.",
+            "(c) The Commissioner nominates a chartered accountant or cost accountant.",
+            "(d) The CAG conducts a supplementary audit within 60 days of receiving the report.",
+            "(e) The Central Government appointed a special auditor under s.233A."
+          ],
+          "answer": "RBI; the tax authorities; the GST Commissioner; the CAG; the Central Government."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Statutory audit",
+            "Special audit"
+          ],
+          "rows": [
+            [
+              "Appointed by",
+              "Members (Board or CAG in defined cases)",
+              "Government, regulator or tax authority"
+            ],
+            [
+              "Frequency",
+              "Every year",
+              "When directed"
+            ],
+            [
+              "Scope",
+              "Whole financial statements",
+              "Matters and period specified in the order"
+            ],
+            [
+              "Report to",
+              "Members",
+              "The directing authority"
+            ],
+            [
+              "Purpose",
+              "True and fair view",
+              "To test a specific doubt"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Special audit",
+            "definition": "An audit of accounts ordered by an authority."
+          },
+          "b": {
+            "term": "Investigation",
+            "definition": "A wider inquiry into affairs under ss.210 to 229, with powers to examine on oath."
+          },
+          "difference": "Audit of records versus inquiry into conduct.",
+          "test": "The 2013 Act relies on investigation where the 1956 Act had special audit.",
+          "common_error": "Citing s.233A as a section of the 2013 Act."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost audit",
+            "definition": "Audit of cost records, directed by the Central Government; cost auditor appointed by the Board."
+          },
+          "b": {
+            "term": "Special audit (1956 Act)",
+            "definition": "Audit directed and auditor appointed by the Central Government."
+          },
+          "difference": "In cost audit the Government directs but the Board appoints.",
+          "test": "Both report ultimately to the Government.",
+          "common_error": "Saying the Central Government appoints the cost auditor."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can shareholders demand a special audit?",
+              "a": "Not directly. Members holding the required stake may apply to the Tribunal for investigation (s.213) or for relief against oppression and mismanagement (ss.241, 244), and the Tribunal may order an investigation or audit as part of that relief."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Under the Companies Act, 1956, a special auditor was appointed by the Central Government."
+            },
+            {
+              "angle": "Special audit of a banking company is directed by the RBI."
+            },
+            {
+              "angle": "Special audit under the Income-tax Act: s.142(2A)."
+            },
+            {
+              "angle": "Special audit under GST: s.66, auditor nominated by the Commissioner."
+            },
+            {
+              "angle": "Cost audit is directed by the Central Government under s.148."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

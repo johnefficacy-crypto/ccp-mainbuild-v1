@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-removal-special-resolution-cg-approval",
+  "title": "Removal by special resolution with Central Government approval",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "b6f2b279-067c-4a86-8390-00344fe3bc2a",
+    "microtopic_name": "Removal by special resolution with Central Government approval"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 140(1), (4)",
+    "Companies (Audit and Auditors) Rules, 2014, rule 7"
+  ],
+  "one_line": "An auditor can be removed before his term ends only by special resolution, after previous approval of the Central Government and a hearing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "how",
+      "prompt": "How may an auditor be removed before expiry of his term?",
+      "answer": "Only by a special resolution, after previous approval of the Central Government.",
+      "section_key": "rule"
+    },
+    {
+      "key": "heard",
+      "prompt": "What right does the auditor have?",
+      "answer": "A reasonable opportunity of being heard before action is taken.",
+      "section_key": "rule"
+    },
+    {
+      "key": "form",
+      "prompt": "Which form is used to seek approval, and within what time?",
+      "answer": "Form ADT-2, within 30 days of the Board resolution.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "meeting",
+      "prompt": "When must the general meeting be held after approval?",
+      "answer": "Within 60 days of receipt of the Central Government's approval.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "delegated",
+      "prompt": "To whom has the Central Government's power been delegated?",
+      "answer": "The Regional Director.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "special",
+      "prompt": "What is needed to replace a retiring auditor at the annual general meeting?",
+      "answer": "Special notice of the resolution: s.140(4).",
+      "section_key": "notreappoint"
+    },
+    {
+      "key": "rep",
+      "prompt": "What may the auditor concerned do on receiving special notice?",
+      "answer": "Make a written representation and ask that it be notified to members.",
+      "section_key": "notreappoint"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 140(1)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The auditor appointed under section 139 may be **removed from his office before the expiry of his term only by a special resolution** of the company, **after obtaining the previous approval of the Central Government** in that behalf in the prescribed manner: Provided that before taking any action under this sub-section, the **auditor concerned shall be given a reasonable opportunity of being heard**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Safeguard",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Special resolution (three-fourths majority)",
+              "Management alone cannot dislodge the auditor"
+            ],
+            [
+              "Previous approval of the Central Government",
+              "An outside authority tests the reasons before members vote"
+            ],
+            [
+              "Opportunity of being heard",
+              "Natural justice; the auditor can put his side"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The auditor is appointed by shareholders to report on management's accounts. If the Board could remove him at will, his **independence** would be illusory; hence the double lock."
+        }
+      ]
+    },
+    {
+      "key": "procedure",
+      "title": "Procedure (rule 7)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action",
+            "Time"
+          ],
+          "rows": [
+            [
+              "1",
+              "Board resolution proposing removal",
+              "—"
+            ],
+            [
+              "2",
+              "Application to the Central Government in **Form ADT-2**, with fee",
+              "Within **30 days** of the Board resolution"
+            ],
+            [
+              "3",
+              "Approval of the Central Government (power delegated to the **Regional Director**)",
+              "—"
+            ],
+            [
+              "4",
+              "General meeting; **special resolution**",
+              "Within **60 days** of receipt of approval"
+            ],
+            [
+              "5",
+              "Auditor heard before action is taken",
+              "Before the resolution"
+            ],
+            [
+              "6",
+              "New auditor appointed to fill the vacancy",
+              "At the meeting"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Board of N Ltd resolves on 1 June to remove its auditor, who is in the third year of a five-year term, after he qualified the accounts. The managing director proposes to pass an ordinary resolution at an extraordinary general meeting on 20 June. Advise on validity and the correct timeline if approval is received on 10 August.",
+          "steps": [
+            "An ordinary resolution is insufficient, and no meeting can validly remove him before Central Government approval.",
+            "Application in ADT-2 within 30 days of 1 June: by 1 July.",
+            "Approval received 10 August: general meeting within 60 days: by 9 October.",
+            "Special resolution needed: votes in favour at least three times those against.",
+            "The auditor must be given a reasonable opportunity of being heard before the resolution."
+          ],
+          "answer": "The proposed removal is invalid. Correct route: ADT-2 by 1 July, approval, special resolution by 9 October, after hearing the auditor."
+        }
+      ]
+    },
+    {
+      "key": "notreappoint",
+      "title": "Not reappointing a retiring auditor (s.140(4))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is different from removal. At an annual general meeting, **special notice** is required for a resolution **appointing as auditor a person other than a retiring auditor**, or providing expressly that a **retiring auditor shall not be reappointed**, except where the retiring auditor has **completed a consecutive tenure of five or ten years**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Special notice (s.115): by members holding at least **1% of total voting power** or shares on which at least **₹5 lakh** is paid up; given to the company at least **14 days** before the meeting."
+            },
+            {
+              "text": "The company **forthwith sends a copy** to the retiring auditor."
+            },
+            {
+              "text": "The auditor may make a **representation in writing** (not exceeding a reasonable length) and request its notification to members."
+            },
+            {
+              "text": "The company states in the notice of the resolution that a representation has been made and **sends a copy to every member**; if not sent because received too late or through the company's default, the auditor may require it to be **read out at the meeting**, without prejudice to his right to be heard orally."
+            },
+            {
+              "text": "If a copy is not sent, it is filed with the Registrar."
+            },
+            {
+              "text": "The **Tribunal** may order that the representation need not be sent or read if satisfied the rights are being **abused** by the auditor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Removal: s.140(1)",
+            "Non-reappointment: s.140(4)"
+          ],
+          "rows": [
+            [
+              "When",
+              "During the term",
+              "At expiry, at the annual general meeting"
+            ],
+            [
+              "Resolution",
+              "Special",
+              "Ordinary, with special notice"
+            ],
+            [
+              "Central Government approval",
+              "Required",
+              "Not required"
+            ],
+            [
+              "Auditor's right",
+              "Opportunity of being heard",
+              "Written representation; oral hearing at the meeting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The four ways an auditor leaves early",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Provision",
+            "Key requirement"
+          ],
+          "rows": [
+            [
+              "Removal by the company",
+              "s.140(1)",
+              "Special resolution + Central Government approval"
+            ],
+            [
+              "Resignation",
+              "s.140(2)",
+              "ADT-3 within 30 days"
+            ],
+            [
+              "Removal by the Tribunal for fraud",
+              "s.140(5)",
+              "Tribunal's direction; five-year debarment"
+            ],
+            [
+              "Vacation on disqualification",
+              "s.141(4)",
+              "Automatic; casual vacancy"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Removal of auditor",
+            "definition": "Special resolution and prior Central Government approval."
+          },
+          "b": {
+            "term": "Removal of director",
+            "definition": "Ordinary resolution with special notice under s.169."
+          },
+          "difference": "The auditor is better protected than a director.",
+          "test": "No government approval is needed to remove a director.",
+          "common_error": "Saying an auditor is removed by ordinary resolution."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Previous approval",
+            "definition": "Central Government consent obtained before the resolution is passed."
+          },
+          "b": {
+            "term": "Subsequent ratification",
+            "definition": "Not recognised: a removal passed first cannot be cured later."
+          },
+          "difference": "Order matters: approval, then resolution.",
+          "test": "The 60 days run from receipt of approval.",
+          "common_error": "Holding the meeting first and applying afterwards."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the first auditor appointed by the Board be removed by the Board?",
+              "a": "No. Section 140(1) applies to any auditor 'appointed under section 139', which includes the first auditor. The 1956 Act had allowed removal of the first auditor by members without government approval; the 2013 Act dropped that exception."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An auditor may be removed before expiry of term only by special resolution."
+            },
+            {
+              "angle": "Previous approval of the Central Government is required."
+            },
+            {
+              "angle": "The auditor must be given a reasonable opportunity of being heard."
+            },
+            {
+              "angle": "Application is made in Form ADT-2 within 30 days of the Board resolution."
+            },
+            {
+              "angle": "The general meeting is held within 60 days of receiving approval."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

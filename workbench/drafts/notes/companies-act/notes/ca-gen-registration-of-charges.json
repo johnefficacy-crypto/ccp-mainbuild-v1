@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-registration-of-charges",
+  "title": "Registration of charges",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Incorporation & Company Types",
+    "topic_id": "a9e89598-3faa-4590-8264-ca085b2bdefd",
+    "microtopic_id": "1b4a4381-e321-42ae-aca3-59c2ef411043",
+    "microtopic_name": "Registration of charges"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(16), 77 to 87",
+    "Companies (Registration of Charges) Rules, 2014",
+    "Companies (Amendment) Act, 2019"
+  ],
+  "one_line": "Every charge created by a company on its property must be registered with the Registrar within 30 days of creation; an unregistered charge is not recognised by the liquidator or other creditors.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Define a charge.",
+      "answer": "An interest or lien created on the property or assets of a company or any of its undertakings as security; includes a mortgage: s.2(16).",
+      "section_key": "rule"
+    },
+    {
+      "key": "thirty",
+      "prompt": "Within what time must a charge be registered?",
+      "answer": "Thirty days from its creation.",
+      "section_key": "rule"
+    },
+    {
+      "key": "extend",
+      "prompt": "What extensions are available for charges created on or after 2 November 2018?",
+      "answer": "Up to 60 days from creation with additional fees; then a further 60 days with ad valorem fees: 120 days in all.",
+      "section_key": "time"
+    },
+    {
+      "key": "effect",
+      "prompt": "What is the effect of not registering?",
+      "answer": "The charge is not taken into account by the liquidator or any other creditor; the debt itself remains payable.",
+      "section_key": "effect"
+    },
+    {
+      "key": "notice",
+      "prompt": "What does registration give?",
+      "answer": "Deemed notice of the charge to any person acquiring the property, from the date of registration.",
+      "section_key": "effect"
+    },
+    {
+      "key": "satisfy",
+      "prompt": "Within what time is satisfaction reported?",
+      "answer": "Thirty days from payment or satisfaction in full; Form CHG-4.",
+      "section_key": "satisfaction"
+    },
+    {
+      "key": "forms",
+      "prompt": "Which forms register a charge?",
+      "answer": "CHG-1 generally; CHG-9 for debentures.",
+      "section_key": "rule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Duty to register (s.77)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 2(16)**: 'charge' means an **interest or lien created on the property or assets of a company or any of its undertakings or both as security** and includes a **mortgage**."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 77(1)**: it is the duty of **every company creating a charge**, within or outside India, on its property or assets or any of its undertakings, **whether tangible or otherwise, and situated in or outside India**, to **register the particulars of the charge** signed by the company and the charge-holder, together with the **instruments creating it**, with the **Registrar within thirty days of its creation**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Forms: **CHG-1** (other than debentures) and **CHG-9** (debentures)."
+            },
+            {
+              "text": "The Registrar issues a **certificate of registration** in **CHG-2** (CHG-3 for modification), which is **conclusive evidence** that the registration requirements have been complied with."
+            },
+            {
+              "text": "Unlike the 1956 Act (s.125), which listed nine registrable charges, the 2013 Act requires **all charges** to be registered."
+            },
+            {
+              "text": "Section 77 does not apply to charges that the Central Government exempts in consultation with RBI (s.77, proviso)."
+            },
+            {
+              "text": "**Section 79**: the same applies where a company **acquires property already subject to a charge**, and to any **modification** of a charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "title": "Time limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Charge created",
+            "Normal",
+            "With additional fees",
+            "With ad valorem fees"
+          ],
+          "rows": [
+            [
+              "On or after **2 November 2018**",
+              "30 days",
+              "Within **60 days** of creation (a further 30)",
+              "A further **60 days**: outer limit **120 days**"
+            ],
+            [
+              "Before 2 November 2018",
+              "30 days",
+              "Within **300 days** of creation",
+              "Within **six months** from 2 November 2018"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "If the company does not register: s.78",
+              "text": "The **charge-holder** may apply to the Registrar and recover the fees from the company; the Registrar registers after giving the company **14 days'** notice."
+            },
+            {
+              "label": "Beyond the outer limit: s.87",
+              "text": "The **Central Government** (power delegated to the Regional Director) may **extend time** or **rectify** an omission or misstatement, if it was accidental, due to inadvertence or other sufficient cause, or not prejudicial to creditors or shareholders, or it is just and equitable; for charges, this now covers satisfaction and misstatements, as time for creation is governed by s.77."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company executes a mortgage in favour of a bank on 1 July 2026. (a) What is the last date for filing CHG-1 without additional fee? (b) With additional fee? (c) With ad valorem fee? (d) If it is never registered and the company goes into liquidation in 2028, where does the bank stand?",
+          "steps": [
+            "(a) 30 days: by 31 July 2026.",
+            "(b) Within 60 days of creation: by 30 August 2026.",
+            "(c) A further 60 days: by 29 October 2026 (120 days in all).",
+            "(d) Section 77(3): the charge is not taken into account by the liquidator or any other creditor; the bank ranks as an unsecured creditor. Its debt remains payable."
+          ],
+          "answer": "31 July; 30 August; 29 October. Unregistered: the bank is treated as unsecured in liquidation."
+        }
+      ]
+    },
+    {
+      "key": "effect",
+      "title": "Effect of registration and non-registration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "s.77(3)",
+              "No charge created by a company shall be **taken into account by the liquidator** (or resolution professional or liquidator under the IBC) **or any other creditor** unless it is **duly registered** and a certificate of registration is given"
+            ],
+            [
+              "s.77(4)",
+              "This does **not prejudice any contract or obligation for repayment** of the money secured"
+            ],
+            [
+              "s.80",
+              "Where a charge is registered, any person **acquiring the property** or any part of it, or any share or interest in it, is **deemed to have notice** of the charge **from the date of such registration**"
+            ],
+            [
+              "s.81",
+              "The **Registrar keeps a register of charges** for each company, open to inspection on payment of fees"
+            ],
+            [
+              "s.85",
+              "The **company keeps a register of charges** at its registered office in **CHG-7**, with copies of the instruments; open to members and creditors without fee"
+            ],
+            [
+              "s.84",
+              "A person who obtains an order appointing a **receiver**, or appoints one under an instrument, gives notice to the company and the Registrar within **30 days**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Fixed charge",
+            "Floating charge"
+          ],
+          "rows": [
+            [
+              "Attaches to",
+              "Specific, identified assets: land, building, plant",
+              "A class of assets, present and future, that changes: stock, book debts"
+            ],
+            [
+              "Company's freedom",
+              "Cannot dispose of the asset without the holder's consent",
+              "Can deal with the assets in the ordinary course"
+            ],
+            [
+              "Crystallisation",
+              "Not applicable",
+              "Becomes fixed on default, winding up or appointment of a receiver"
+            ],
+            [
+              "Priority",
+              "Higher",
+              "Ranks after fixed charges"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "satisfaction",
+      "title": "Satisfaction and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "s.82(1)",
+              "The company gives **intimation of payment or satisfaction in full** to the Registrar within **30 days** from the date of payment or satisfaction (**CHG-4**); the Registrar may allow it within **300 days** on payment of additional fees"
+            ],
+            [
+              "s.82(2)",
+              "The Registrar sends a notice to the **charge-holder** to show cause within **14 days** why satisfaction should not be recorded; if no cause is shown, he enters a **memorandum of satisfaction** and informs the company"
+            ],
+            [
+              "CHG-5",
+              "Certificate of registration of satisfaction"
+            ],
+            [
+              "s.83",
+              "The Registrar may, on evidence, enter satisfaction or release **without intimation from the company**"
+            ],
+            [
+              "s.86(1)",
+              "Contravention of the Chapter: company **penalty of ₹5 lakh**; every officer in default **₹50,000**"
+            ],
+            [
+              "s.86(2)",
+              "**Wilfully** furnishing false or incorrect information or knowingly suppressing material information required under s.77: liable under **s.447**"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Unregistered charge",
+            "definition": "Void against the liquidator and other creditors."
+          },
+          "b": {
+            "term": "The debt secured",
+            "definition": "Still valid and recoverable as an unsecured debt."
+          },
+          "difference": "The security fails; the loan does not.",
+          "test": "The lender loses priority, not the claim.",
+          "common_error": "Saying an unregistered charge makes the loan void."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registrar's register: s.81",
+            "definition": "Public record for each company at the Registrar's office."
+          },
+          "b": {
+            "term": "Company's register: s.85",
+            "definition": "Kept by the company at its registered office in CHG-7."
+          },
+          "difference": "Two registers, two keepers.",
+          "test": "Deemed notice flows from the Registrar's registration.",
+          "common_error": "Assuming entry in the company's own register gives public notice."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a pledge of shares or goods a registrable charge?",
+              "a": "The definition is wide enough to cover any interest or lien created as security. A pledge was not registrable under the 1956 Act; under the 2013 Act's 'every charge' wording, practice is to register, though a possessory pledge is enforceable by possession in any case."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A charge must be registered within 30 days of its creation."
+            },
+            {
+              "angle": "Charge includes a mortgage: s.2(16)."
+            },
+            {
+              "angle": "An unregistered charge is not taken into account by the liquidator or other creditors."
+            },
+            {
+              "angle": "Registration is deemed notice from the date of registration."
+            },
+            {
+              "angle": "Satisfaction of charge is intimated within 30 days in Form CHG-4."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

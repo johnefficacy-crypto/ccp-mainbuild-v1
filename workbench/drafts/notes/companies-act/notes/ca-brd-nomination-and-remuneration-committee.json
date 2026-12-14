@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-nomination-and-remuneration-committee",
+  "title": "Nomination and Remuneration Committee",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "1fc9c1fa-d329-4776-afdc-38f2f6f0c1ab",
+    "microtopic_name": "Nomination and Remuneration Committee"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 178(1) to (4), (7), (8)",
+    "Companies (Meetings of Board and its Powers) Rules, 2014, rule 6",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 19 and Schedule II, Part D"
+  ],
+  "one_line": "Listed public companies and prescribed public companies must have a Nomination and Remuneration Committee of three or more non-executive directors, at least half independent, to identify directors and recommend remuneration policy.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "size",
+      "prompt": "What is the composition under s.178(1)?",
+      "answer": "Three or more non-executive directors, of whom not less than one-half shall be independent directors.",
+      "section_key": "composition"
+    },
+    {
+      "key": "chair",
+      "prompt": "Can the company's chairperson chair this committee?",
+      "answer": "No. He may be a member but shall not chair it.",
+      "section_key": "composition"
+    },
+    {
+      "key": "which",
+      "prompt": "Which companies must constitute it?",
+      "answer": "Listed public companies and public companies meeting the same thresholds as for the Audit Committee.",
+      "section_key": "composition"
+    },
+    {
+      "key": "identify",
+      "prompt": "What is its nomination function?",
+      "answer": "To identify persons qualified to become directors or senior management and recommend their appointment and removal.",
+      "section_key": "functions"
+    },
+    {
+      "key": "evaluate",
+      "prompt": "What is its evaluation function?",
+      "answer": "To specify the manner for effective evaluation of the Board, its committees and individual directors.",
+      "section_key": "functions"
+    },
+    {
+      "key": "policy",
+      "prompt": "What policy does it recommend?",
+      "answer": "A policy on remuneration for directors, key managerial personnel and other employees.",
+      "section_key": "functions"
+    },
+    {
+      "key": "lodr",
+      "prompt": "What does the LODR require for a listed entity?",
+      "answer": "At least three non-executive directors, two-thirds independent, with an independent chairperson.",
+      "section_key": "composition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "composition",
+      "title": "Constitution and composition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Companies Act, s.178(1)",
+            "LODR, regulation 19"
+          ],
+          "rows": [
+            [
+              "Who",
+              "Every **listed public company**; public companies with paid-up capital **₹10 crore or more**, turnover **₹100 crore or more**, or loans, debentures and deposits **exceeding ₹50 crore** (rule 6)",
+              "Every listed entity"
+            ],
+            [
+              "Size",
+              "**Three or more non-executive directors**",
+              "At least three directors, **all non-executive**"
+            ],
+            [
+              "Independence",
+              "**Not less than one-half independent**",
+              "At least **two-thirds independent**"
+            ],
+            [
+              "Chairperson",
+              "The **chairperson of the company** (executive or non-executive) may be appointed a **member** but shall **not chair** the committee",
+              "An **independent director**; same bar on the company's chairperson"
+            ],
+            [
+              "Meetings",
+              "—",
+              "At least **once a year**"
+            ],
+            [
+              "Quorum",
+              "—",
+              "Two members or one-third, whichever is greater, including at least **one independent director**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The chairperson of the committee, or in his absence another member authorised by him, shall **attend the general meetings** of the company (s.178(7))."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Functions (s.178(2) to (4))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Function"
+          ],
+          "rows": [
+            [
+              "178(2)",
+              "**Identify persons who are qualified to become directors** and who may be **appointed in senior management** in accordance with the criteria laid down; **recommend to the Board their appointment and removal**"
+            ],
+            [
+              "178(2)",
+              "**Specify the manner for effective evaluation of performance of the Board, its committees and individual directors**, to be carried out by the Board, by the committee or by an independent external agency, and **review its implementation and compliance**"
+            ],
+            [
+              "178(3)",
+              "**Formulate the criteria for determining qualifications, positive attributes and independence of a director**"
+            ],
+            [
+              "178(3)",
+              "**Recommend to the Board a policy relating to the remuneration** for the **directors, key managerial personnel and other employees**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "While formulating the policy, the committee ensures: s.178(4)",
+            "Principle"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "The **level and composition of remuneration is reasonable and sufficient to attract, retain and motivate** directors of the quality required to run the company successfully"
+            ],
+            [
+              "(b)",
+              "The **relationship of remuneration to performance is clear** and meets appropriate **performance benchmarks**"
+            ],
+            [
+              "(c)",
+              "Remuneration to directors, key managerial personnel and senior management involves a **balance between fixed and incentive pay**, reflecting short and long-term performance objectives appropriate to the company and its goals"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disclosure",
+              "text": "The policy is placed on the company's **website**, if any, and its **salient features**, changes and web address are disclosed in the **Board's report**."
+            },
+            {
+              "label": "Senior management",
+              "text": "Personnel who are members of the core management team excluding the Board, comprising all members of management **one level below the executive directors**, including functional heads."
+            },
+            {
+              "label": "LODR additions",
+              "text": "Evaluating the balance of skills, knowledge and experience for each independent director appointment; devising a policy on **Board diversity**; deciding whether to extend an independent director's term on the basis of performance evaluation; recommending all remuneration payable to senior management."
+            },
+            {
+              "label": "Outsider's candidature",
+              "text": "A director recommended by the committee need not deposit ₹1 lakh under s.160."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "S Ltd, a listed public company, forms a Nomination and Remuneration Committee with: Mr A (executive chairman of the company) as chair; Ms B and Mr C (independent directors); and Mr D (managing director). Identify the defects under the Act and the LODR and propose a compliant committee.",
+          "steps": [
+            "Members must be non-executive: Mr D, the managing director, cannot be a member.",
+            "Mr A is an executive director: the Act says 'non-executive directors', though it allows the company's chairperson, executive or not, to be a member; he cannot chair. Under the LODR all members must be non-executive.",
+            "Independence: with A and D removed, B and C alone are two; a third non-executive director is needed.",
+            "Compliant: Ms B (independent, chair), Mr C (independent), and Mr E (non-executive, independent or not). Two of three independent meets both one-half and two-thirds."
+          ],
+          "answer": "Remove the managing director, replace the chair with an independent director, and add a third non-executive member."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Audit Committee",
+            "Nomination and Remuneration Committee"
+          ],
+          "rows": [
+            [
+              "Section",
+              "177",
+              "178(1) to (4)"
+            ],
+            [
+              "Members",
+              "Three directors (executive allowed under the Act)",
+              "Three or more **non-executive** directors"
+            ],
+            [
+              "Independent",
+              "Majority",
+              "Not less than one-half"
+            ],
+            [
+              "LODR",
+              "Two-thirds independent",
+              "Two-thirds independent"
+            ],
+            [
+              "Focus",
+              "Financial reporting, auditors, controls",
+              "Board composition, evaluation, pay policy"
+            ],
+            [
+              "Meetings (LODR)",
+              "Four a year",
+              "One a year"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalty: s.178(8)",
+              "text": "Company **₹5 lakh**; every officer in default **₹1 lakh**. Non-consideration of a grievance in good faith by the Stakeholders Relationship Committee is not a contravention."
+            },
+            {
+              "label": "Managerial remuneration: s.197",
+              "text": "Overall ceiling of 11% of net profits for a public company; the committee's policy operates within it. Remuneration under Schedule V in case of inadequate profits needs the committee's approval."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One-half independent",
+            "definition": "Minimum under s.178(1) for this committee."
+          },
+          "b": {
+            "term": "Majority independent",
+            "definition": "Minimum under s.177 for the Audit Committee."
+          },
+          "difference": "Half is enough here; more than half is needed there.",
+          "test": "A four-member committee needs two independent here but three for audit.",
+          "common_error": "Stating 'majority' for the Nomination and Remuneration Committee."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chairperson of the company",
+            "definition": "May sit on the committee as a member."
+          },
+          "b": {
+            "term": "Chairperson of the committee",
+            "definition": "Must be someone else; under the LODR, an independent director."
+          },
+          "difference": "Member, yes; chair, no.",
+          "test": "The bar applies whether the company's chairperson is executive or non-executive.",
+          "common_error": "Saying the company's chairperson cannot be on the committee at all."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the committee fix each director's pay?",
+              "a": "It recommends the policy and, in listed entities, the remuneration of senior management. The Board approves individual remuneration within s.197 and Schedule V, and members approve where the Act requires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nomination and Remuneration Committee: three or more non-executive directors."
+            },
+            {
+              "angle": "Not less than one-half of its members shall be independent directors."
+            },
+            {
+              "angle": "The chairperson of the company may be a member but shall not chair the committee."
+            },
+            {
+              "angle": "It recommends a remuneration policy for directors, key managerial personnel and other employees."
+            },
+            {
+              "angle": "It formulates criteria for qualifications, positive attributes and independence of a director."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

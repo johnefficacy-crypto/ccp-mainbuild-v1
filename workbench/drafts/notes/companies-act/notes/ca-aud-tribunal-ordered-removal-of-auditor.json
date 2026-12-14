@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-tribunal-ordered-removal-of-auditor",
+  "title": "Tribunal-ordered removal of an auditor",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "ba9dd251-c02c-4c5e-83de-3192e75e8bd9",
+    "microtopic_name": "Tribunal-ordered removal of an auditor"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 140(5), 147, 447",
+    "Union of India v. Deloitte Haskins and Sells LLP (Supreme Court, 2023)"
+  ],
+  "one_line": "The Tribunal may direct a company to change an auditor who acted fraudulently or colluded in fraud; he is then barred from company audits for five years.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "ground",
+      "prompt": "On what ground may the Tribunal direct a change of auditor?",
+      "answer": "The auditor has, directly or indirectly, acted fraudulently, or abetted or colluded in any fraud by or in relation to the company, its directors or officers.",
+      "section_key": "rule"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can move the Tribunal?",
+      "answer": "The Tribunal suo motu, or on application by the Central Government or any person concerned.",
+      "section_key": "rule"
+    },
+    {
+      "key": "fifteen",
+      "prompt": "What must the Tribunal do on the Central Government's application?",
+      "answer": "If satisfied a change is required, order within 15 days that he shall not function as auditor; the Government may appoint another.",
+      "section_key": "rule"
+    },
+    {
+      "key": "five",
+      "prompt": "For how long is such an auditor debarred?",
+      "answer": "Five years from the date of the final order, from appointment as auditor of any company.",
+      "section_key": "effect"
+    },
+    {
+      "key": "s447",
+      "prompt": "What further liability arises?",
+      "answer": "Action under s.447 (punishment for fraud).",
+      "section_key": "effect"
+    },
+    {
+      "key": "firm",
+      "prompt": "How does liability fall where a firm is the auditor?",
+      "answer": "On the firm and on every partner who acted fraudulently or abetted or colluded in the fraud.",
+      "section_key": "effect"
+    },
+    {
+      "key": "resign",
+      "prompt": "Does resignation end s.140(5) proceedings?",
+      "answer": "No: the Supreme Court held in 2023 that they continue.",
+      "section_key": "effect"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 140(5)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Without prejudice to any action under the provisions of this Act or any other law for the time being in force, the **Tribunal either suo motu or on an application made to it by the Central Government or by any person concerned**, if it is satisfied that the **auditor of a company has, whether directly or indirectly, acted in a fraudulent manner or abetted or colluded in any fraud by, or in relation to, the company or its directors or officers**, it may, by order, **direct the company to change its auditors**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Proviso",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "First",
+              "If the application is made by the **Central Government** and the Tribunal is satisfied that a change is required, it shall **within fifteen days of receipt** of the application make an order that he **shall not function as an auditor**, and the **Central Government may appoint another auditor** in his place"
+            ],
+            [
+              "Second",
+              "An auditor, **individual or firm**, against whom a **final order** has been passed shall **not be eligible to be appointed as an auditor of any company for a period of five years** from the date of the order, and shall also be **liable for action under section 447**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Explanation**: 'auditor' includes a **firm of auditors**. Where a firm is appointed, the liability is of the **firm and of every partner or partners who acted in a fraudulent manner or abetted or colluded** in any fraud."
+        }
+      ]
+    },
+    {
+      "key": "effect",
+      "title": "Effect and scope",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No shareholder vote",
+              "text": "Unlike s.140(1), no special resolution or prior Central Government approval is involved; the Tribunal's order binds the company."
+            },
+            {
+              "label": "Trigger",
+              "text": "Fraud by the auditor, or his abetment of or collusion in fraud by or in relation to the company, its directors or officers. Negligence alone is not enough."
+            },
+            {
+              "label": "Five-year bar",
+              "text": "Applies to audits of **all companies**, not only the company concerned."
+            },
+            {
+              "label": "Section 447",
+              "text": "Imprisonment from six months to ten years and fine up to three times the amount involved, where the fraud involves at least ₹10 lakh or 1% of turnover."
+            },
+            {
+              "label": "Resignation is no escape",
+              "text": "In *Union of India v. Deloitte Haskins and Sells LLP* (2023), arising from the IL&FS group collapse, the Supreme Court upheld the validity of s.140(5) and held that proceedings **survive the auditor's resignation**, since the five-year debarment under the second proviso would otherwise be defeated."
+            },
+            {
+              "label": "Other action",
+              "text": "'Without prejudice' to action by the National Financial Reporting Authority under s.132, disciplinary action by ICAI, and criminal prosecution."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The Central Government applies to the Tribunal on 1 March alleging that A & Co, auditors of F Ltd, colluded with directors to conceal diverted loans. A & Co resigns on 5 March. The Tribunal is satisfied on 12 March that a change is required and later passes a final order on 30 September 2026. Trace the consequences.",
+          "steps": [
+            "On the Central Government's application, the Tribunal must order within 15 days of receipt, by 16 March, that A & Co shall not function as auditor; the order of 12 March meets this.",
+            "The Central Government may appoint another auditor.",
+            "The resignation of 5 March does not end the proceedings.",
+            "Final order 30 September 2026: A & Co, and the partners who colluded, cannot be appointed auditor of any company until 30 September 2031.",
+            "They are also liable under s.447; the firm and those partners bear liability."
+          ],
+          "answer": "Interim removal within 15 days; replacement by the Government; five-year debarment to 30 September 2031; prosecution for fraud."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Compared with other removals and sanctions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "s.140(1)",
+            "s.140(5)"
+          ],
+          "rows": [
+            [
+              "Who acts",
+              "Company",
+              "Tribunal"
+            ],
+            [
+              "Ground",
+              "Any reason the members and Government accept",
+              "Fraud, abetment or collusion"
+            ],
+            [
+              "Requirement",
+              "Special resolution and prior Central Government approval",
+              "Tribunal's satisfaction"
+            ],
+            [
+              "Auditor's safeguard",
+              "Opportunity of being heard",
+              "Hearing before the Tribunal"
+            ],
+            [
+              "Consequence",
+              "Ceases to be auditor of that company",
+              "Change of auditor, five-year bar for all companies, s.447"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Power over auditors"
+          ],
+          "rows": [
+            [
+              "Tribunal: s.140(5)",
+              "Direct change; five-year debarment"
+            ],
+            [
+              "NFRA: s.132",
+              "For professional misconduct: penalty of ₹1 lakh to five times fees (individuals) or ₹10 lakh to ten times fees (firms); debarment of six months to ten years"
+            ],
+            [
+              "ICAI disciplinary committee",
+              "Reprimand, removal from the register, fine"
+            ],
+            [
+              "Court: s.147",
+              "Fine and imprisonment for contraventions of ss.139, 143 to 145; damages to the company and others"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Debarment under s.140(5)",
+            "definition": "Five years, from the Tribunal's final order, for fraud."
+          },
+          "b": {
+            "term": "Debarment by NFRA",
+            "definition": "Six months to ten years, for professional or other misconduct."
+          },
+          "difference": "Fixed five years versus a range.",
+          "test": "The Tribunal acts on fraud; NFRA on misconduct in audit quality.",
+          "common_error": "Stating ten years under s.140(5)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifteen days",
+            "definition": "Time for the Tribunal's interim order on the Central Government's application."
+          },
+          "b": {
+            "term": "Five years",
+            "definition": "Period of ineligibility after the final order."
+          },
+          "difference": "Interim stop versus final bar.",
+          "test": "The 15 days apply only when the Central Government is the applicant.",
+          "common_error": "Applying the 15-day rule to every applicant."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a shareholder apply under s.140(5)?",
+              "a": "Yes. 'Any person concerned' may apply, which covers shareholders, creditors and regulators. Only the 15-day interim order and the Government's power to appoint a replacement are tied to an application by the Central Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Tribunal may direct a company to change its auditors for fraud or collusion."
+            },
+            {
+              "angle": "It may act suo motu or on application by the Central Government or any person concerned."
+            },
+            {
+              "angle": "On the Central Government's application, an order within 15 days."
+            },
+            {
+              "angle": "Such an auditor is ineligible for appointment in any company for five years."
+            },
+            {
+              "angle": "He is also liable under s.447."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

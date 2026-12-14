@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-resignation-and-intimation",
+  "title": "Resignation and intimation of resignation",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "84c2bc3e-7e4a-4dc2-9e33-93eebe8a9533",
+    "microtopic_name": "Resignation and intimation of resignation"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 139(8), 140(2), (3)",
+    "Companies (Audit and Auditors) Rules, 2014, rule 8",
+    "SEBI circular on resignation of statutory auditors from listed entities (18 October 2019)"
+  ],
+  "one_line": "An auditor who resigns must file a statement in Form ADT-3 with the company and the Registrar within 30 days, and with the CAG for government companies, giving reasons and other relevant facts.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "thirty",
+      "prompt": "Within what time must the resigning auditor file his statement?",
+      "answer": "Thirty days from the date of resignation.",
+      "section_key": "rule"
+    },
+    {
+      "key": "form",
+      "prompt": "In which form?",
+      "answer": "Form ADT-3.",
+      "section_key": "rule"
+    },
+    {
+      "key": "whom",
+      "prompt": "With whom is it filed?",
+      "answer": "The company and the Registrar; for government and government-controlled companies, also the CAG.",
+      "section_key": "rule"
+    },
+    {
+      "key": "content",
+      "prompt": "What must the statement indicate?",
+      "answer": "The reasons and other facts that may be relevant to the resignation.",
+      "section_key": "rule"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for not filing?",
+      "answer": "₹50,000 or the auditor's remuneration, whichever is less; plus ₹500 a day for continuing failure, up to ₹2 lakh.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "vacancy",
+      "prompt": "Who fills the vacancy caused by resignation?",
+      "answer": "The Board within 30 days, subject to approval by the company in general meeting within three months of the Board's recommendation.",
+      "section_key": "vacancy"
+    },
+    {
+      "key": "until",
+      "prompt": "Until when does the auditor so appointed hold office?",
+      "answer": "Till the conclusion of the next annual general meeting.",
+      "section_key": "vacancy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 140(2)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The auditor who has **resigned** from the company shall file **within a period of thirty days from the date of resignation**, a **statement in the prescribed form with the company and the Registrar**, and in case of companies referred to in sub-section (5) of section 139, the auditor shall also file such statement with the **Comptroller and Auditor-General of India**, indicating the **reasons and other facts as may be relevant** with regard to his resignation.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Form",
+              "**ADT-3** (rule 8)"
+            ],
+            [
+              "Time",
+              "**30 days** from the date of resignation"
+            ],
+            [
+              "Filed with",
+              "The **company** and the **Registrar**"
+            ],
+            [
+              "Additionally",
+              "The **CAG**, where the company is a government company or one owned or controlled by government (s.139(5))"
+            ],
+            [
+              "Contents",
+              "**Reasons** and **other relevant facts**"
+            ],
+            [
+              "Duty is on",
+              "The **auditor**, not the company"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The statement lets the Registrar, shareholders and, for government companies, the CAG learn why an auditor walked away. A mid-term resignation is often a warning sign: disagreement over accounts, lack of information, or suspected fraud."
+        }
+      ]
+    },
+    {
+      "key": "penalty",
+      "title": "Penalty (s.140(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the auditor does not comply, he is liable to a **penalty of ₹50,000 or an amount equal to the remuneration of the auditor, whichever is less**, and in case of continuing failure, a **further penalty of ₹500 for each day** after the first during which the failure continues, **subject to a maximum of ₹2 lakh** (as substituted in 2020; earlier a fine of ₹50,000 to ₹5 lakh, and before that an imprisonable offence)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An auditor whose annual audit fee is ₹40,000 resigns on 1 March and files ADT-3 only on 10 May. What is the maximum penalty? What if the fee had been ₹3 lakh?",
+          "steps": [
+            "Due date: 30 days from 1 March: 31 March.",
+            "Delay: 1 April to 10 May = 40 days.",
+            "Fee ₹40,000: base penalty = lower of ₹50,000 and ₹40,000 = ₹40,000; continuing failure ₹500 a day after the first day.",
+            "Continuing penalty ≈ 39 × 500 = ₹19,500; total about ₹59,500, within the ₹2 lakh cap.",
+            "Fee ₹3 lakh: base = lower of ₹50,000 and ₹3,00,000 = ₹50,000; total about ₹69,500."
+          ],
+          "answer": "About ₹59,500 in the first case and ₹69,500 in the second; never more than ₹2 lakh."
+        }
+      ]
+    },
+    {
+      "key": "vacancy",
+      "title": "Filling the vacancy (s.139(8))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Casual vacancy by resignation"
+          ],
+          "rows": [
+            [
+              "Other than a government company",
+              "Filled by the **Board within 30 days**; the appointment shall also be **approved by the company at a general meeting convened within three months of the recommendation of the Board**; the auditor holds office **till the conclusion of the next annual general meeting**"
+            ],
+            [
+              "Casual vacancy otherwise than by resignation (death, disqualification)",
+              "Filled by the Board within 30 days; no general meeting needed"
+            ],
+            [
+              "Government company",
+              "Filled by the **CAG within 30 days**; if he does not, by the Board within the next 30 days"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Company's filing",
+              "text": "Notice of the new appointment in Form ADT-1 within 15 days of the meeting."
+            },
+            {
+              "label": "Audit committee",
+              "text": "Where one exists, it recommends the new auditor."
+            },
+            {
+              "label": "Listed entities",
+              "text": "SEBI's 2019 circular: an auditor who has signed the limited review or audit report for the first three quarters must complete the annual audit before resigning; resignation within 45 days of a quarter-end requires the review for that quarter; the audit committee must be told of concerns and the resignation letter's reasons disclosed to stock exchanges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Distinctions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Resignation: s.140(2)",
+            "Removal: s.140(1)"
+          ],
+          "rows": [
+            [
+              "Initiative",
+              "Auditor",
+              "Company"
+            ],
+            [
+              "Approval",
+              "None",
+              "Central Government, then special resolution"
+            ],
+            [
+              "Filing",
+              "ADT-3 by the auditor within 30 days",
+              "ADT-2 by the company within 30 days of Board resolution"
+            ],
+            [
+              "Vacancy",
+              "Casual vacancy: Board, then members within three months",
+              "Filled at the general meeting"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ADT-1",
+            "definition": "Company's notice to the Registrar of appointment of auditor, within 15 days of the meeting."
+          },
+          "b": {
+            "term": "ADT-3",
+            "definition": "Auditor's statement of resignation, within 30 days."
+          },
+          "difference": "Appointment by the company versus resignation by the auditor.",
+          "test": "ADT-2 is the application to remove.",
+          "common_error": "Saying the company files ADT-3."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vacancy by resignation",
+            "definition": "Board fills; members must approve within three months."
+          },
+          "b": {
+            "term": "Vacancy by death",
+            "definition": "Board fills; no members' approval required."
+          },
+          "difference": "Resignation gets shareholder scrutiny.",
+          "test": "Both appointees serve only till the next annual general meeting.",
+          "common_error": "Treating every casual vacancy as needing a general meeting."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the resignation effective only on filing ADT-3?",
+              "a": "No. Resignation takes effect as per the auditor's letter to the company. ADT-3 is a reporting duty that follows within 30 days; failure attracts the penalty but does not undo the resignation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A resigning auditor files a statement within 30 days of resignation."
+            },
+            {
+              "angle": "The statement is in Form ADT-3."
+            },
+            {
+              "angle": "It is filed with the company and the Registrar, and with the CAG for government companies."
+            },
+            {
+              "angle": "It must indicate reasons and other relevant facts."
+            },
+            {
+              "angle": "Penalty: ₹50,000 or remuneration, whichever is less, plus ₹500 a day up to ₹2 lakh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

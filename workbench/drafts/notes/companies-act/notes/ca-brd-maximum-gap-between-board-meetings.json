@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-maximum-gap-between-board-meetings",
+  "title": "Maximum gap between consecutive Board meetings",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "97febe25-4c84-4cdf-a705-20178439146c",
+    "microtopic_name": "Maximum gap between consecutive Board meetings"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 173, 174",
+    "Companies (Meetings of Board and its Powers) Rules, 2014, rules 3 and 4",
+    "Secretarial Standard on Meetings of the Board of Directors (SS-1), ICSI",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 17(2)"
+  ],
+  "one_line": "A company must hold its first Board meeting within 30 days of incorporation and at least four meetings a year, with not more than 120 days between two consecutive meetings.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "gap",
+      "prompt": "What is the maximum gap between two consecutive Board meetings?",
+      "answer": "Not more than 120 days.",
+      "section_key": "rule"
+    },
+    {
+      "key": "four",
+      "prompt": "How many Board meetings must be held every year?",
+      "answer": "A minimum of four.",
+      "section_key": "rule"
+    },
+    {
+      "key": "first",
+      "prompt": "When must the first Board meeting be held?",
+      "answer": "Within 30 days of the date of incorporation.",
+      "section_key": "rule"
+    },
+    {
+      "key": "small",
+      "prompt": "What is the rule for a one person company, small company and dormant company?",
+      "answer": "At least one meeting in each half of a calendar year, with a gap of not less than 90 days between the two.",
+      "section_key": "relaxed"
+    },
+    {
+      "key": "s8",
+      "prompt": "What is the rule for a section 8 company?",
+      "answer": "At least one meeting within every six calendar months.",
+      "section_key": "relaxed"
+    },
+    {
+      "key": "quorum",
+      "prompt": "What is the quorum for a Board meeting?",
+      "answer": "One-third of total strength or two directors, whichever is higher.",
+      "section_key": "quorum"
+    },
+    {
+      "key": "vc",
+      "prompt": "Does attendance by video conferencing count for quorum?",
+      "answer": "Yes.",
+      "section_key": "quorum"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 173(1)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Every company shall hold the **first meeting of the Board of Directors within thirty days of the date of its incorporation** and thereafter hold a **minimum number of four meetings** of its Board of Directors **every year** in such a manner that **not more than one hundred and twenty days shall intervene between two consecutive meetings** of the Board.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "First meeting",
+              "Within **30 days** of incorporation"
+            ],
+            [
+              "Minimum per year",
+              "**Four**"
+            ],
+            [
+              "Maximum gap",
+              "**120 days** between two consecutive meetings"
+            ],
+            [
+              "'Year'",
+              "Calendar year, under SS-1"
+            ],
+            [
+              "Earlier law (1956 Act, s.285)",
+              "One meeting in every three months and at least four in a year"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Act does not require one meeting per quarter; a company could hold meetings on 1 January, 30 April, 27 August and 24 December. What matters is four in the year and no gap beyond 120 days. A **listed entity** follows the same numbers under LODR regulation 17(2). During the pandemic the gap was temporarily extended to 180 days."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company held Board meetings on 20 January, 15 May and 30 September. (a) Were the gaps within limits? (b) What is the last date for the next meeting? (c) If it meets on 15 December, has it complied for the year?",
+          "steps": [
+            "(a) 20 January to 15 May: 115 days. 15 May to 30 September: 138 days. The second gap exceeds 120 days: a contravention.",
+            "(b) 120 days from 30 September: not later than 28 January.",
+            "(c) Four meetings in the calendar year: the count is met; but the 138-day gap remains a default."
+          ],
+          "answer": "The count of four is met, but the May to September gap breached the 120-day limit."
+        }
+      ]
+    },
+    {
+      "key": "relaxed",
+      "title": "Relaxations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Requirement",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "One person company, small company, dormant company, and a private company that is a start-up",
+              "At least **one meeting in each half of a calendar year**, with a gap of **not less than 90 days** between the two meetings",
+              "s.173(5) and exemption notification"
+            ],
+            [
+              "One person company with only one director",
+              "Section 173(5) and s.174 (quorum) do not apply; decisions are entered in the minutes book, signed and dated",
+              "s.173(5), proviso; s.122"
+            ],
+            [
+              "Section 8 company",
+              "At least **one meeting within every six calendar months**",
+              "Notification of 5 June 2015"
+            ],
+            [
+              "Specified IFSC public and private companies",
+              "First meeting within 60 days; then at least one meeting in each half of a calendar year",
+              "IFSC notifications"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Not more than 120 days",
+            "definition": "Maximum gap for ordinary companies: meetings must not be too far apart."
+          },
+          "b": {
+            "term": "Not less than 90 days",
+            "definition": "Minimum gap for small companies' two meetings: they must not be bunched together."
+          },
+          "difference": "A ceiling for the first; a floor for the second.",
+          "test": "'120' goes with four meetings; '90' goes with two.",
+          "common_error": "Saying a small company must meet every 90 days."
+        }
+      ]
+    },
+    {
+      "key": "quorum",
+      "title": "Quorum and conduct (s.174)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Quorum",
+              "**One-third of total strength or two directors, whichever is higher**; any fraction is rounded off as one; 'total strength' excludes directors whose places are vacant"
+            ],
+            [
+              "Video conferencing",
+              "Participation by **video conferencing or other audio-visual means** counts for quorum"
+            ],
+            [
+              "Interested directors",
+              "Not counted on that item; where interested directors **equal or exceed two-thirds** of total strength, the **non-interested directors present, being not less than two**, are the quorum"
+            ],
+            [
+              "No quorum",
+              "Unless the articles provide otherwise, the meeting **stands adjourned to the same day in the next week, at the same time and place**, or if that day is a national holiday, to the next working day"
+            ],
+            [
+              "Numbers below quorum",
+              "Continuing directors may act only to **increase the number** to quorum or to **summon a general meeting**"
+            ],
+            [
+              "Section 8 company",
+              "Quorum is **eight members or 25% of total strength, whichever is less**, but not less than two"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Video conferencing: s.173(2)",
+              "text": "Directors may participate in person or through video conferencing capable of recording and recognising participation and of storing the proceedings with date and time. Rule 4, which reserved matters such as approval of annual financial statements and the Board's report for physical meetings, was **omitted in 2021**."
+            },
+            {
+              "label": "Venue",
+              "text": "No restriction on place; meetings may be held anywhere, on any day."
+            },
+            {
+              "label": "Minutes: s.118",
+              "text": "Entered within 30 days of the meeting; SS-1 requires circulation of draft minutes within 15 days."
+            },
+            {
+              "label": "Resolution by circulation: s.175",
+              "text": "Passed if approved by a **majority of directors** entitled to vote; if **not less than one-third** of the directors require it to be decided at a meeting, the chairperson shall put it to a meeting. It is noted at the next meeting. It does not count as a meeting."
+            },
+            {
+              "label": "Powers only at meetings: s.179(3)",
+              "text": "Calls, buy-back, issue of securities, borrowing, investing, loans, approval of financial statements and Board's report, diversification, amalgamation and takeover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Default and comparison",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalty",
+              "text": "Section 173 has a specific penalty only for failure to give notice (₹25,000 on the officer). Not holding meetings attracts the general penalty in **s.450**: up to ₹10,000, plus ₹1,000 a day for a continuing contravention, capped at ₹2 lakh for a company and ₹50,000 for an officer."
+            },
+            {
+              "label": "Director's absence: s.167(1)(b)",
+              "text": "A director who **absents himself from all Board meetings held during twelve months**, with or without leave of absence, **vacates office**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Meeting",
+            "Frequency",
+            "Maximum gap"
+          ],
+          "rows": [
+            [
+              "Board",
+              "Four a year",
+              "120 days"
+            ],
+            [
+              "Audit committee (LODR)",
+              "Four a year",
+              "120 days"
+            ],
+            [
+              "Annual general meeting",
+              "One each year",
+              "15 months between two; within 6 months of year-end (9 months for the first)"
+            ],
+            [
+              "Independent directors' separate meeting",
+              "One a year",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Board meeting",
+            "definition": "Meeting of directors; four a year; 120-day gap; quorum one-third or two."
+          },
+          "b": {
+            "term": "General meeting",
+            "definition": "Meeting of members; annual general meeting once a year; quorum by number of members."
+          },
+          "difference": "Directors manage; members decide reserved matters.",
+          "test": "'120 days' is Board; '15 months' is annual general meeting.",
+          "common_error": "Applying the 15-month rule to Board meetings."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a resolution passed by circulation count towards the four meetings?",
+              "a": "No. Section 175 is an alternative way of taking a decision without meeting. The minimum of four and the 120-day gap can be satisfied only by duly convened meetings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum gap between two consecutive Board meetings: 120 days."
+            },
+            {
+              "angle": "Minimum number of Board meetings in a year: four."
+            },
+            {
+              "angle": "First Board meeting: within 30 days of incorporation."
+            },
+            {
+              "angle": "One person, small and dormant companies: one meeting in each half-year with a gap of at least 90 days."
+            },
+            {
+              "angle": "Quorum: one-third of total strength or two directors, whichever is higher."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

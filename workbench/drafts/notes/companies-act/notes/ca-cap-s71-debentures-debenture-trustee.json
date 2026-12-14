@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-s71-debentures-debenture-trustee",
+  "title": "s.71 debentures and debenture trustee",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "e8250cac-5c8c-441a-9910-94b0d715fa98",
+    "microtopic_name": "s.71 debentures and debenture trustee"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(30), 71",
+    "Companies (Share Capital and Debentures) Rules, 2014, rule 18",
+    "SEBI (Debenture Trustees) Regulations, 1993"
+  ],
+  "one_line": "Section 71 lets a company issue debentures, convertible ones by special resolution, but never with voting rights; a debenture trustee is compulsory for a prospectus or an offer to more than 500 persons.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Define a debenture.",
+      "answer": "It includes debenture stock, bonds or any other instrument of a company evidencing a debt, whether or not a charge on its assets: s.2(30).",
+      "section_key": "issue"
+    },
+    {
+      "key": "convert",
+      "prompt": "What is needed to issue convertible debentures?",
+      "answer": "A special resolution passed at a general meeting.",
+      "section_key": "issue"
+    },
+    {
+      "key": "vote",
+      "prompt": "Can debentures carry voting rights?",
+      "answer": "No: s.71(2).",
+      "section_key": "issue"
+    },
+    {
+      "key": "trustee",
+      "prompt": "When is a debenture trustee mandatory?",
+      "answer": "Before issuing a prospectus, or making an offer or invitation to the public or to members exceeding 500, for debentures.",
+      "section_key": "trustee"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Which trust deed clause is void?",
+      "answer": "One exempting or indemnifying the trustee for breach of trust or failure to show due care; release needs three-fourths in value of debenture-holders.",
+      "section_key": "trustee"
+    },
+    {
+      "key": "drr",
+      "prompt": "From what is the debenture redemption reserve created?",
+      "answer": "Out of profits of the company available for payment of dividend.",
+      "section_key": "redemption"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the maximum tenure of secured debentures?",
+      "answer": "Ten years from the date of issue; up to 30 years for infrastructure and specified companies.",
+      "section_key": "redemption"
+    }
+  ],
+  "sections": [
+    {
+      "key": "issue",
+      "title": "Issue of debentures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "71(1)",
+              "A company may issue debentures with an **option to convert** them into shares, wholly or partly, at the time of redemption; such an issue must be approved by a **special resolution** at a general meeting"
+            ],
+            [
+              "71(2)",
+              "No company shall issue any debentures carrying any **voting rights**"
+            ],
+            [
+              "71(3)",
+              "**Secured debentures** may be issued subject to prescribed terms and conditions"
+            ],
+            [
+              "71(4)",
+              "On issue, the company shall create a **debenture redemption reserve account out of the profits available for payment of dividend**; the amount credited shall not be used except for redemption of debentures"
+            ],
+            [
+              "71(8)",
+              "The company shall **pay interest and redeem** the debentures in accordance with the terms and conditions of issue"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 2(30)**: 'debenture' includes debenture stock, bonds or any other instrument of a company **evidencing a debt**, whether constituting a charge on the assets or not (instruments under Chapter III-D of the RBI Act and others prescribed are excluded). A debenture-holder is a **creditor**, entitled to interest whether or not there are profits."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Classification",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Security",
+              "Secured; unsecured (naked)"
+            ],
+            [
+              "Convertibility",
+              "Fully, partly, optionally or non-convertible"
+            ],
+            [
+              "Redemption",
+              "Redeemable; perpetual"
+            ],
+            [
+              "Transfer",
+              "Registered; bearer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trustee",
+      "title": "Debenture trustee (s.71(5) to (9))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "When required",
+              "text": "No company shall issue a **prospectus** or make an **offer or invitation to the public or to its members exceeding five hundred** for the subscription of its debentures, unless it has, **before such issue or offer, appointed one or more debenture trustees**."
+            },
+            {
+              "label": "Duty",
+              "text": "To **protect the interests** of debenture-holders and **redress their grievances**."
+            },
+            {
+              "label": "No exemption clause",
+              "text": "Any provision in the trust deed or in a contract with holders **exempting the trustee from, or indemnifying him against, liability for breach of trust**, where he fails to show the degree of care and due diligence required, is **void**. A release may be given by a **majority of not less than three-fourths in value** of the debenture-holders present and voting at a meeting."
+            },
+            {
+              "label": "Insufficient assets",
+              "text": "Where the trustee concludes that the company's assets are or are likely to become insufficient to discharge the principal, he may **petition the Tribunal**, which may impose restrictions on the incurring of further liabilities."
+            },
+            {
+              "label": "Failure to redeem or pay interest",
+              "text": "On application by any or all debenture-holders or the trustee, the **Tribunal** may direct the company to redeem forthwith with interest (s.71(10))."
+            },
+            {
+              "label": "Default of the Tribunal's order",
+              "text": "Every officer in default: imprisonment up to **three years**, or fine of **₹2 lakh to ₹5 lakh**, or both (s.71(11))."
+            },
+            {
+              "label": "Specific performance",
+              "text": "A contract to take up and pay for debentures may be enforced by a decree for specific performance (s.71(12))."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule 18: trustee and trust deed",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Who cannot be trustee",
+              "A person who beneficially holds shares in the company; is a promoter, director, KMP or employee of the company or its holding, subsidiary or associate; is beneficially entitled to money from the company other than trustee fees; is indebted to it; has given a guarantee for the debentures; has a pecuniary relationship of 2% or more of turnover; or is a relative of a promoter, director or KMP"
+            ],
+            [
+              "Consent",
+              "Written consent before appointment, stated in the offer letter"
+            ],
+            [
+              "Trust deed",
+              "Form **SH-12**, executed within **60 days** of allotment (formerly three months of closure of the issue)"
+            ],
+            [
+              "Removal",
+              "With approval of holders of **three-fourths in value** of outstanding debentures"
+            ],
+            [
+              "Meeting of holders",
+              "Convened by the trustee on requisition by holders of **one-tenth in value**, or on a default event"
+            ],
+            [
+              "Casual vacancy",
+              "Filled by the Board; if by resignation, with written consent of the majority of holders"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "redemption",
+      "title": "Security, tenure and redemption reserve",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule 18"
+          ],
+          "rows": [
+            [
+              "Tenure of secured debentures",
+              "Redemption within **10 years** from the date of issue. Companies engaged in **infrastructure projects**, infrastructure finance companies, infrastructure debt fund NBFCs and companies permitted by a Ministry, RBI, National Housing Bank or other statutory authority: up to **30 years**"
+            ],
+            [
+              "Security",
+              "Charge or mortgage on specific movable or immovable property of the company, its holding, subsidiary or associate, of **value sufficient** for repayment and interest; created in favour of the trustee"
+            ],
+            [
+              "Debenture redemption reserve: who is exempt (after August 2019)",
+              "All India financial institutions and banking companies; **listed companies** for both public issues and private placements; **listed NBFCs and housing finance companies**; unlisted NBFCs and HFCs for privately placed debentures"
+            ],
+            [
+              "Who must create it",
+              "**Other unlisted companies**: **10% of the value of outstanding debentures**"
+            ],
+            [
+              "Investment",
+              "Specified companies must invest or deposit, on or before **30 April** each year, at least **15% of the amount of debentures maturing** during the year ending 31 March next, in government securities, scheduled bank deposits or other specified modes"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An unlisted manufacturing company has ₹40 crore of secured non-convertible debentures outstanding, of which ₹12 crore mature during the year ending 31 March 2028. It plans a new issue of ₹25 crore by offer to 620 of its members. State the redemption reserve, the investment required by 30 April 2027, and the trustee requirement.",
+          "steps": [
+            "Redemption reserve: 10% × ₹40 crore = ₹4 crore, out of profits available for dividend.",
+            "Investment by 30 April 2027: 15% × ₹12 crore = ₹1.8 crore in specified securities or deposits.",
+            "Offer to members exceeding 500: a debenture trustee must be appointed before the offer; trust deed in SH-12 within 60 days of allotment.",
+            "If any debentures are convertible, a special resolution is needed. None may carry votes."
+          ],
+          "answer": "Reserve ₹4 crore; investment ₹1.8 crore; trustee mandatory since 620 exceeds 500."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Shares",
+            "Debentures"
+          ],
+          "rows": [
+            [
+              "Status of holder",
+              "Member, owner",
+              "Creditor"
+            ],
+            [
+              "Return",
+              "Dividend, out of profits",
+              "Interest, a charge against profits"
+            ],
+            [
+              "Voting",
+              "Yes",
+              "**No**"
+            ],
+            [
+              "Issue at discount",
+              "Prohibited (s.53)",
+              "Permitted"
+            ],
+            [
+              "Security",
+              "None",
+              "Usually a charge on assets"
+            ],
+            [
+              "Winding up",
+              "Paid last",
+              "Paid in priority to shareholders"
+            ],
+            [
+              "Certificate after allotment",
+              "2 months",
+              "6 months"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Debenture trustee",
+            "definition": "Holds the security and acts for all debenture-holders."
+          },
+          "b": {
+            "term": "Debenture-holder",
+            "definition": "The individual creditor who lent the money."
+          },
+          "difference": "The trustee enforces collectively; holders act through him.",
+          "test": "Mandatory when the offer goes to the public or to over 500 members.",
+          "common_error": "Saying every debenture issue needs a trustee."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Debenture redemption reserve",
+            "definition": "Appropriation of profits; restricts dividend."
+          },
+          "b": {
+            "term": "Sinking fund investment",
+            "definition": "Actual earmarked investment of 15% of maturing debentures."
+          },
+          "difference": "A book reserve versus liquid assets set aside.",
+          "test": "A listed company is exempt from the reserve but not from the investment.",
+          "common_error": "Treating the reserve as cash."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a private company issue debentures?",
+              "a": "Yes, by private placement under s.42 and s.71. It cannot invite the public. A trustee is needed only if the offer goes to more than 500 members, which a private company with at most 200 members cannot reach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Debentures cannot carry voting rights."
+            },
+            {
+              "angle": "Convertible debentures require a special resolution."
+            },
+            {
+              "angle": "Debenture trustee is required for an offer to the public or to more than 500 members."
+            },
+            {
+              "angle": "Debenture redemption reserve is created out of profits available for dividend."
+            },
+            {
+              "angle": "Secured debentures: redemption within 10 years; 30 years for infrastructure companies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
