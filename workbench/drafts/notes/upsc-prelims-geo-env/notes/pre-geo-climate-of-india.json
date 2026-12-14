@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-climate-of-india",
+  "title": "Climate of India: monsoon mechanism, seasons and rainfall",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "7f80d70d-e525-46db-b404-cb612d427d34",
+    "microtopic_name": "Climate of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 4 (Climate)",
+    "India Meteorological Department, monsoon and cyclone FAQs and terminology",
+    "India Meteorological Department, Statement on Climate of India and long-period average rainfall (1971-2020)"
+  ],
+  "one_line": "The south-west monsoon, normally reaching Kerala on 1 June, gives India about three-quarters of its rain; western disturbances bring winter rain to the north-west and the north-east monsoon to Tamil Nadu.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "onset",
+      "prompt": "What is the normal onset date of the monsoon over Kerala?",
+      "answer": "1 June; the monsoon normally covers the whole country by early July.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "wd",
+      "prompt": "What are western disturbances?",
+      "answer": "Temperate cyclones from the Mediterranean region, steered by the subtropical westerly jet; they bring winter rain to north-west India, helping rabi crops.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "ne-monsoon",
+      "prompt": "Which coast receives most of its rain from the north-east monsoon?",
+      "answer": "The Coromandel coast of Tamil Nadu, in October to December.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "mango",
+      "prompt": "What are mango showers?",
+      "answer": "Pre-monsoon showers in Kerala and coastal Karnataka that help ripen mangoes.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "break",
+      "prompt": "What is a break in the monsoon?",
+      "answer": "A dry spell of a week or more in the rainy season, when the monsoon trough shifts towards the Himalayan foothills.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "mawsynram",
+      "prompt": "Why does Mawsynram receive very heavy rain?",
+      "answer": "The Bay of Bengal branch is trapped by the funnel-shaped Khasi hills and forced to rise.",
+      "section_key": "rainfall"
+    },
+    {
+      "key": "normal",
+      "prompt": "When does IMD call a season's rainfall normal?",
+      "answer": "When it is 96 to 104% of the long-period average.",
+      "section_key": "rainfall"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mechanism",
+      "title": "The monsoon mechanism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The classical explanation is differential heating of land and sea. Modern accounts add shifts in the upper-air circulation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ITCZ",
+              "text": "The low-pressure trough shifts to about 20 to 25 degrees North over the Ganga plain in July (the **monsoon trough**), drawing the south-east trades across the Equator; the Coriolis force turns them into south-westerlies."
+            },
+            {
+              "label": "Jet streams",
+              "text": "The subtropical westerly jet withdraws north of the Himalayas; the **tropical easterly jet** sets in over the peninsula, helped by the heating of the Tibetan Plateau."
+            },
+            {
+              "label": "Other controls",
+              "text": "High pressure east of Madagascar (the Mascarene High), the Somali jet, and ENSO: El Nino years tend to bring weaker monsoons."
+            },
+            {
+              "label": "Two branches",
+              "text": "The **Arabian Sea branch** strikes the Western Ghats, enters the Narmada-Tapi valleys and runs parallel to the Aravallis, which is why Rajasthan stays dry. The **Bay of Bengal branch** is deflected by the Arakan hills up the Ganga plain."
+            },
+            {
+              "label": "Burst and break",
+              "text": "The sudden onset is the burst; a dry spell within the season is a break."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seasons",
+      "title": "The four seasons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Season",
+            "Months",
+            "Features"
+          ],
+          "rows": [
+            [
+              "**Cold weather**",
+              "December to February",
+              "North-east trades blow offshore; **western disturbances** give rain in Punjab, Haryana, Delhi and western Uttar Pradesh and snow in the Himalayas"
+            ],
+            [
+              "**Hot weather**",
+              "March to May",
+              "**Loo** in the northern plains; dust storms; local pre-monsoon storms"
+            ],
+            [
+              "**South-west monsoon**",
+              "June to September",
+              "About 75% of annual rain; rainfall decreases westward up the Ganga plain"
+            ],
+            [
+              "**Retreating monsoon**",
+              "October to November",
+              "Clear skies, 'October heat'; cyclones from the Bay of Bengal; **north-east monsoon** rain in Tamil Nadu and south Andhra Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Local storm",
+            "Region",
+            "Use"
+          ],
+          "rows": [
+            [
+              "**Mango showers**",
+              "Kerala, coastal Karnataka",
+              "Ripening of mangoes"
+            ],
+            [
+              "**Blossom showers**",
+              "Kerala and nearby areas",
+              "Coffee flowers blossom"
+            ],
+            [
+              "**Norwesters (Kalbaisakhi)**",
+              "West Bengal and Assam",
+              "Good for tea, jute and rice; called Bardoli Chheerha in Assam"
+            ],
+            [
+              "**Loo**",
+              "Punjab to Bihar",
+              "Hot, dry, oppressive wind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rainfall",
+      "title": "Distribution of rainfall",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rainfall",
+            "Areas"
+          ],
+          "rows": [
+            [
+              "**Over 200 cm**",
+              "West coast and Western Ghats; sub-Himalayan north-east; Meghalaya hills"
+            ],
+            [
+              "**100 to 200 cm**",
+              "Southern Gujarat, east Tamil Nadu, Odisha, Jharkhand, Bihar, eastern Madhya Pradesh, northern Ganga plain, Cachar valley, Manipur"
+            ],
+            [
+              "**50 to 100 cm**",
+              "Western Uttar Pradesh, Delhi, Haryana, Punjab, eastern Rajasthan, Gujarat, Deccan plateau"
+            ],
+            [
+              "**Under 50 cm**",
+              "Western Rajasthan, Ladakh, parts of the Deccan interior"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Variability is highest where rainfall is lowest: western Rajasthan, northern Kashmir and the interior Deccan."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lpa",
+              "claim": "Long-period average of June to September rainfall for India",
+              "value": "87 cm (868.6 mm), based on 1971-2020",
+              "as_of": "2022-04-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "imd-cat",
+              "claim": "IMD categories for all-India seasonal rainfall",
+              "value": "Deficient below 90%; below normal 90-95%; normal 96-104%; above normal 105-110%; excess above 110% of LPA",
+              "as_of": "2022-04-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "onset-dates",
+              "claim": "Normal monsoon dates (revised 2020)",
+              "value": "Onset over Kerala 1 June; covers the country by 8 July; withdrawal from north-west India begins 17 September",
+              "as_of": "2020-05-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "koeppen",
+      "title": "Koeppen's climatic regions of India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Type",
+            "Area"
+          ],
+          "rows": [
+            [
+              "**Amw**",
+              "Monsoon with short dry season",
+              "West coast south of Goa"
+            ],
+            [
+              "**As**",
+              "Monsoon with dry summer",
+              "Coromandel coast of Tamil Nadu"
+            ],
+            [
+              "**Aw**",
+              "Tropical savanna",
+              "Most of the peninsular plateau south of the Tropic of Cancer"
+            ],
+            [
+              "**BShw**",
+              "Semi-arid steppe",
+              "North-west Gujarat, parts of western Rajasthan and Punjab"
+            ],
+            [
+              "**BWhw**",
+              "Hot desert",
+              "Extreme western Rajasthan"
+            ],
+            [
+              "**Cwg**",
+              "Monsoon with dry winter",
+              "Ganga plain, eastern Rajasthan, northern Madhya Pradesh, most of the north-east"
+            ],
+            [
+              "**Dfc**",
+              "Cold humid winter, short summer",
+              "Arunachal Pradesh"
+            ],
+            [
+              "**E**",
+              "Polar type",
+              "Jammu and Kashmir, Ladakh, Himachal Pradesh, Uttarakhand"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Western disturbances originate over the Bay of Bengal. (2) The Tamil Nadu coast receives most of its rainfall during October to December. (3) The Arabian Sea branch runs parallel to the Aravallis and so gives little rain to western Rajasthan. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: they originate over the Mediterranean and travel east across West Asia. Wrong.",
+            "Statement 2: the coast lies in the rain shadow of the south-west monsoon and gets rain from the north-east monsoon. Correct.",
+            "Statement 3: with no barrier across their path the winds do not rise. Correct.",
+            "Count: two. Origin statements are the trap: western disturbances are not monsoon systems at all."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "South-west monsoon",
+            "definition": "June to September; moist onshore winds; rain over most of India."
+          },
+          "b": {
+            "term": "North-east monsoon",
+            "definition": "October to December; winds offshore over most of India but moist over the Bay; rain in Tamil Nadu."
+          },
+          "difference": "Summer rain for the country versus winter rain for the south-east coast.",
+          "test": "Chennai's wettest months being October and November identifies the north-east monsoon.",
+          "common_error": "Saying the retreating monsoon gives rain to north-west India."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on mechanism: ITCZ, easterly jet, Tibetan Plateau. The trap makes the subtropical westerly jet responsible for the summer monsoon over the peninsula."
+            },
+            {
+              "angle": "Pair-matching of local storms with States: mango showers-Kerala, Kalbaisakhi-West Bengal, Bardoli Chheerha-Assam, loo-northern plains."
+            },
+            {
+              "angle": "Assertion-reason: the Tamil Nadu coast stays dry in June to September because it lies parallel to the Bay of Bengal branch and in the rain shadow of the Arabian Sea branch."
+            },
+            {
+              "angle": "Map-based: Koeppen codes for regions (As for Coromandel, BWhw for western Rajasthan, Cwg for the Ganga plain)."
+            },
+            {
+              "angle": "Statement set on IMD terms: long-period average, normal range, onset date."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-world-climate-and-climate-change",
+  "title": "World climate: Koeppen's types, natural regions and climate change",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "aa8350fa-27b5-47ba-b2a8-a640f18cdbe9",
+    "microtopic_name": "World climate and climate change"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 12 (World Climate and Climate Change)",
+    "IPCC Sixth Assessment Report (AR6), Synthesis Report 2023",
+    "World Meteorological Organization, State of the Global Climate reports"
+  ],
+  "one_line": "Koeppen's empirical scheme sorts climates into A, B, C, D, E and H by temperature and rainfall; global surface temperature is now about 1.1 degrees Celsius above 1850-1900.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "koeppen",
+      "prompt": "On what did Koeppen base his classification?",
+      "answer": "Mean monthly and annual temperature and precipitation, linked to the distribution of vegetation; it is an empirical scheme (1918).",
+      "section_key": "koeppen"
+    },
+    {
+      "key": "b-group",
+      "prompt": "Which Koeppen group is defined by moisture, not temperature?",
+      "answer": "Group B (dry climates), where potential evaporation exceeds precipitation.",
+      "section_key": "koeppen"
+    },
+    {
+      "key": "cs",
+      "prompt": "Where is the Mediterranean (Cs) climate found?",
+      "answer": "On western margins of continents between 30 and 40 degrees: Mediterranean basin, central California, central Chile, south-west South Africa and south-west Australia.",
+      "section_key": "types"
+    },
+    {
+      "key": "savanna",
+      "prompt": "What are the tropical grasslands of Venezuela and Brazil called?",
+      "answer": "Llanos in Venezuela and Colombia; Campos in Brazil.",
+      "section_key": "types"
+    },
+    {
+      "key": "temperate-grass",
+      "prompt": "Name the temperate grasslands of each continent.",
+      "answer": "Prairies (North America), Pampas (Argentina), Steppes (Eurasia), Veld (South Africa), Downs (Australia).",
+      "section_key": "types"
+    },
+    {
+      "key": "warming",
+      "prompt": "How much has global surface temperature risen according to IPCC AR6?",
+      "answer": "About 1.1 degrees Celsius in 2011-2020 above the 1850-1900 average.",
+      "section_key": "change"
+    },
+    {
+      "key": "milankovitch",
+      "prompt": "What are Milankovitch oscillations?",
+      "answer": "Cycles in the earth's orbit, axial tilt and wobble that alter insolation and pace the ice ages.",
+      "section_key": "change"
+    }
+  ],
+  "sections": [
+    {
+      "key": "koeppen",
+      "title": "Koeppen's scheme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vladimir Koeppen's classification (1918, later revised) is **empirical**: it uses observed temperature and precipitation. Thornthwaite's scheme, by contrast, uses the water balance. Capital letters mark the group; small letters mark the season of dryness and the degree of heat."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "**A** Tropical humid",
+              "Mean temperature of the coldest month **18 degrees Celsius or higher**"
+            ],
+            [
+              "**B** Dry",
+              "Potential evaporation exceeds precipitation"
+            ],
+            [
+              "**C** Warm temperate",
+              "Coldest month between **minus 3 and 18** degrees Celsius"
+            ],
+            [
+              "**D** Cold snow-forest",
+              "Coldest month minus 3 or below; found only in the northern hemisphere"
+            ],
+            [
+              "**E** Cold (polar)",
+              "All months below **10** degrees Celsius"
+            ],
+            [
+              "**H** Highland",
+              "Cold because of elevation"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "f, m, w, s",
+              "definition": "No dry season; monsoon (short dry season); winter dry; summer dry."
+            },
+            {
+              "term": "S and W",
+              "definition": "Steppe (semi-arid) and desert (arid), used with group B."
+            },
+            {
+              "term": "h and k",
+              "definition": "Hot (low latitude) and cold (mid-latitude), used with BS and BW."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types and where they occur",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Name",
+            "Where",
+            "Mark"
+          ],
+          "rows": [
+            [
+              "**Af**",
+              "Tropical wet",
+              "Amazon basin, Congo basin, Indonesia",
+              "Rain all year; small temperature range"
+            ],
+            [
+              "**Am**",
+              "Tropical monsoon",
+              "Indian subcontinent, north-east South America, northern Australia",
+              "Heavy summer rain"
+            ],
+            [
+              "**Aw**",
+              "Tropical wet and dry (savanna)",
+              "North and south of the Amazon and Congo forests; Sudan",
+              "Long dry winter; Llanos, Campos"
+            ],
+            [
+              "**BWh, BSh**",
+              "Hot desert and steppe",
+              "Sahara, Arabia, Thar, Kalahari, central Australia",
+              "15 to 35 degrees latitude; west of continents"
+            ],
+            [
+              "**Cs**",
+              "Mediterranean",
+              "30 to 40 degrees on west coasts",
+              "**Dry summer, wet winter**; olives, citrus, vines"
+            ],
+            [
+              "**Cfa**",
+              "Humid subtropical",
+              "East coasts: eastern USA, south China, southern Japan",
+              "Rain all year"
+            ],
+            [
+              "**Cwa**",
+              "Humid subtropical, dry winter",
+              "North Indian plains, south China interior",
+              "Hot summer"
+            ],
+            [
+              "**Cfb**",
+              "Marine west coast",
+              "North-west Europe, New Zealand, British Columbia",
+              "Mild; rain all year from westerlies"
+            ],
+            [
+              "**Df, Dw**",
+              "Cold snow-forest",
+              "Canada, Russia; north-east Asia",
+              "Taiga; severe winters"
+            ],
+            [
+              "**ET, EF**",
+              "Tundra and ice cap",
+              "Arctic coasts; Greenland, Antarctica",
+              "Permafrost; mosses and lichens"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Temperate grasslands: **Prairies**, **Pampas**, **Steppes**, **Veld**, **Downs**. Tropical grasslands: savanna of Africa, **Llanos** and **Campos**."
+        }
+      ]
+    },
+    {
+      "key": "change",
+      "title": "Climate change",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Past swings",
+              "text": "Glacial and interglacial periods; a warm, wet phase in India around 8,000 BCE; the **Little Ice Age** in Europe, about 1550 to 1850; the Dust Bowl drought of the 1930s on the Great Plains."
+            },
+            {
+              "label": "Natural causes",
+              "text": "**Sunspot** cycles of about 11 years; **Milankovitch** oscillations of orbit, tilt and wobble; **volcanism**, whose aerosols cool the surface for a few years (Pinatubo, 1991)."
+            },
+            {
+              "label": "Human cause",
+              "text": "Rising concentration of greenhouse gases: carbon dioxide, methane, nitrous oxide, chlorofluorocarbons and ozone."
+            },
+            {
+              "label": "Responses",
+              "text": "UNFCCC (1992), Kyoto Protocol (adopted 1997, in force 2005) and Paris Agreement (2015). The Environment notes on the greenhouse effect and on climate treaties carry the detail."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ar6-warming",
+              "claim": "Rise in global surface temperature, 2011-2020 over 1850-1900",
+              "value": "About 1.1 degrees Celsius (best estimate 1.09)",
+              "as_of": "2023-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPCC, AR6 Synthesis Report",
+              "source_url": "https://www.ipcc.ch/report/ar6/syr/"
+            },
+            {
+              "key": "wmo-2024",
+              "claim": "Warmest calendar year on record",
+              "value": "2024, about 1.55 degrees Celsius above 1850-1900; the first calendar year above 1.5",
+              "as_of": "2025-03-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Meteorological Organization"
+            },
+            {
+              "key": "slr",
+              "claim": "Global mean sea-level rise, 1901 to 2018",
+              "value": "About 0.20 m",
+              "as_of": "2023-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPCC, AR6 Synthesis Report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) In Koeppen's scheme, group B climates are defined by temperature thresholds. (2) The Mediterranean climate has dry summers and wet winters. (3) Group D climates are absent from the southern hemisphere. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: group B alone is defined by the balance of precipitation and evaporation. Wrong.",
+            "Statement 2: the subtropical high shifts over these coasts in summer and the westerlies arrive in winter. Correct.",
+            "Statement 3: the southern hemisphere has no large landmass in the 50 to 70 degree belt. Correct.",
+            "Count: two. One year exceeding 1.5 degrees is also not a breach of the Paris goal, which refers to a long-term average; examiners test that distinction."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mediterranean (Cs)",
+            "definition": "West coasts at 30 to 40 degrees; dry summer, wet winter."
+          },
+          "b": {
+            "term": "Humid subtropical (Cfa)",
+            "definition": "East coasts at similar latitudes; rain all year, summer maximum."
+          },
+          "difference": "Same latitude, opposite coasts and opposite rainfall seasons.",
+          "test": "West coast and winter rain mean Cs; east coast and summer rain mean Cfa.",
+          "common_error": "Placing the Mediterranean climate on east coasts or giving it summer rain."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: grassland with country (Pampas-Argentina, Veld-South Africa, Downs-Australia, Llanos-Venezuela); Llanos and Pampas are exchanged."
+            },
+            {
+              "angle": "Statement set on Koeppen letters: which group uses moisture, what 's' and 'w' mean."
+            },
+            {
+              "angle": "Map-based: five regions of Mediterranean climate; the trap adds the eastern coast of China or Florida."
+            },
+            {
+              "angle": "Assertion-reason: large volcanic eruptions cool the earth for a short period because aerosols reflect sunlight."
+            },
+            {
+              "angle": "Statement set on warming figures: 1.1 degrees for 2011-2020 against a single-year value above 1.5; the trap treats one hot year as crossing the Paris limit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

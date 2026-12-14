@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-energy-flow-and-ecological-pyramids",
+  "title": "Energy flow, food chains and ecological pyramids",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "f0f5a7e3-c23f-456c-b5ac-84b999fb3319",
+    "microtopic_name": "Energy flow and ecological pyramids"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Ecosystem (energy flow, ecological pyramids)",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (biomagnification)",
+    "R.L. Lindeman, The Trophic-Dynamic Aspect of Ecology (1942)"
+  ],
+  "one_line": "Energy flows one way and only about 10% passes to the next trophic level, so the pyramid of energy is always upright; pyramids of number and biomass can be inverted.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ten",
+      "prompt": "What is the ten per cent law?",
+      "answer": "Only about 10% of the energy at one trophic level is transferred to the next; proposed by Lindeman in 1942.",
+      "section_key": "flow"
+    },
+    {
+      "key": "upright",
+      "prompt": "Which ecological pyramid is always upright?",
+      "answer": "The pyramid of energy, because energy is lost as heat at every transfer.",
+      "section_key": "pyramids"
+    },
+    {
+      "key": "inverted",
+      "prompt": "Where is the pyramid of biomass inverted?",
+      "answer": "In the sea and other aquatic systems, where phytoplankton biomass is less than that of the zooplankton and fish it supports.",
+      "section_key": "pyramids"
+    },
+    {
+      "key": "detritus",
+      "prompt": "Which food chain carries most energy on land?",
+      "answer": "The detritus food chain; the grazing food chain is the major conduit in aquatic ecosystems.",
+      "section_key": "chains"
+    },
+    {
+      "key": "par",
+      "prompt": "How much of photosynthetically active radiation do plants capture?",
+      "answer": "About 2 to 10% of PAR, which itself is less than half of incident solar radiation.",
+      "section_key": "flow"
+    },
+    {
+      "key": "biomag",
+      "prompt": "What is biomagnification?",
+      "answer": "Increase in concentration of a persistent toxicant at successive trophic levels, as with DDT and mercury.",
+      "section_key": "toxic"
+    },
+    {
+      "key": "levels",
+      "prompt": "Why are food chains limited to four or five trophic levels?",
+      "answer": "Because about 90% of energy is lost at each step, too little remains to support further levels.",
+      "section_key": "flow"
+    }
+  ],
+  "sections": [
+    {
+      "key": "flow",
+      "title": "Energy flow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sun is the source of energy for all ecosystems except deep-sea hydrothermal vents. Less than half of incident solar radiation is **photosynthetically active radiation (PAR)**, and plants capture only **2 to 10%** of that. Energy then moves from producers to consumers in one direction and is never recycled, in keeping with the laws of thermodynamics."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Trophic level",
+              "definition": "Position of an organism in the food chain: producers first, herbivores second, primary carnivores third, top carnivores fourth."
+            },
+            {
+              "term": "Standing crop",
+              "definition": "Mass of living material at a trophic level at a given time, measured as biomass or number per unit area."
+            },
+            {
+              "term": "Ten per cent law",
+              "definition": "Roughly one-tenth of energy passes on; the rest is lost in respiration and as heat."
+            },
+            {
+              "term": "Ecological efficiency",
+              "definition": "Percentage of energy transferred from one trophic level to the next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chains",
+      "title": "Food chains and webs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Chain",
+            "Begins with",
+            "Example",
+            "Where dominant"
+          ],
+          "rows": [
+            [
+              "**Grazing food chain**",
+              "Producers",
+              "Grass, goat, man; phytoplankton, zooplankton, fish",
+              "Aquatic ecosystems"
+            ],
+            [
+              "**Detritus food chain**",
+              "Dead organic matter and decomposers",
+              "Leaf litter, earthworm, bird",
+              "Terrestrial ecosystems"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Food web",
+              "text": "Interlinked food chains; the more links, the more stable the ecosystem."
+            },
+            {
+              "label": "One species, many levels",
+              "text": "A sparrow is a primary consumer when it eats seeds and a secondary consumer when it eats insects; humans are omnivores."
+            },
+            {
+              "label": "Link",
+              "text": "The two chains are connected: organisms of the detritus chain are prey for animals of the grazing chain."
+            },
+            {
+              "label": "Decomposers",
+              "text": "Also called saprotrophs; they secrete enzymes on dead matter and absorb the products."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pyramids",
+      "title": "Ecological pyramids",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pyramid",
+            "Shows",
+            "Upright",
+            "Inverted"
+          ],
+          "rows": [
+            [
+              "**Number**",
+              "Count of individuals at each level",
+              "Grassland",
+              "A single tree with insects and their parasites"
+            ],
+            [
+              "**Biomass**",
+              "Dry weight at each level",
+              "Forest and grassland",
+              "Sea, pond: small standing crop of phytoplankton supports larger biomass of consumers"
+            ],
+            [
+              "**Energy**",
+              "Energy flow per unit area per unit time",
+              "Always",
+              "Never"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why aquatic biomass inverts",
+              "text": "Phytoplankton are tiny and short-lived but reproduce very fast, so a small standing crop sustains a larger consumer biomass."
+            },
+            {
+              "label": "Limitations",
+              "text": "A pyramid assumes a simple food chain; it does not allow for one species feeding at two or more levels, and it has no place for **saprophytes** despite their vital role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "toxic",
+      "title": "Bioaccumulation and biomagnification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Substances that are **persistent, fat-soluble and not excreted** build up in an organism (**bioaccumulation**) and then increase at each higher trophic level (**biomagnification**). The NCERT example is DDT in an aquatic chain:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "DDT concentration"
+          ],
+          "rows": [
+            [
+              "Water",
+              "0.003 parts per billion"
+            ],
+            [
+              "Zooplankton",
+              "0.04 parts per million"
+            ],
+            [
+              "Small fish",
+              "0.5 ppm"
+            ],
+            [
+              "Large fish",
+              "2 ppm"
+            ],
+            [
+              "Fish-eating birds",
+              "25 ppm"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "High DDT disturbs calcium metabolism in birds, thinning eggshells so that they break before hatching. Mercury behaves the same way; water-soluble pollutants that are excreted do not magnify. The note on persistent pollutants carries the regulatory side."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The pyramid of energy can be inverted in a pond ecosystem. (2) In a grassland, the pyramid of numbers is upright. (3) In terrestrial ecosystems, more energy flows through the detritus food chain than through the grazing food chain. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: energy decreases at every transfer in every ecosystem; this pyramid is never inverted. Wrong.",
+            "Statement 2: many grasses support fewer herbivores and still fewer carnivores. Correct.",
+            "Statement 3: most plant matter on land dies uneaten and is decomposed. Correct.",
+            "Count: two. The trap swaps 'biomass' for 'energy' in the pond statement."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Producers in a field fix 10,000 kilojoules. How much energy reaches the secondary consumers under the ten per cent law?",
+          "steps": [
+            "Primary consumers receive 10% of 10,000 = 1,000 kJ.",
+            "Secondary consumers receive 10% of 1,000 = 100 kJ."
+          ],
+          "answer": "100 kJ."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bioaccumulation",
+            "definition": "Build-up of a substance within one organism over its lifetime."
+          },
+          "b": {
+            "term": "Biomagnification",
+            "definition": "Rise in concentration from one trophic level to the next."
+          },
+          "difference": "Within an organism versus up the food chain.",
+          "test": "If the statement compares trophic levels, it is biomagnification.",
+          "common_error": "Saying every pollutant biomagnifies; only persistent, fat-soluble ones do."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on which pyramids can be inverted; the trap makes the energy pyramid inverted in the sea."
+            },
+            {
+              "angle": "Ordering organisms of a named food chain by trophic level, or by concentration of a biomagnified toxicant."
+            },
+            {
+              "angle": "Assertion-reason: food chains rarely exceed five links because energy available falls by about nine-tenths at each step."
+            },
+            {
+              "angle": "Statement set on grazing and detritus chains: which dominates on land and which in water."
+            },
+            {
+              "angle": "Simple arithmetic on the ten per cent law across two or three levels."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

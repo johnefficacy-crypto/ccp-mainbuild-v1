@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-habitat-niche-and-adaptations",
+  "title": "Habitat, niche and adaptations",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "fe6538f3-2110-4ae8-a43d-713659cb14b9",
+    "microtopic_name": "Habitat, niche and adaptations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Organisms and Populations",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 13 (organism and its environment)",
+    "IUCN Red List of Threatened Species (species categories and terms)"
+  ],
+  "one_line": "Habitat is where a species lives and niche is the role it plays; organisms cope with stress by regulating, conforming, migrating or suspending activity, and by inherited adaptations.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "niche",
+      "prompt": "What is an ecological niche?",
+      "answer": "The functional role of a species: the resources it uses, the conditions it tolerates and its interactions. No two species share exactly the same niche for long.",
+      "section_key": "terms"
+    },
+    {
+      "key": "allen",
+      "prompt": "State Allen's rule.",
+      "answer": "Mammals of colder climates have shorter ears and limbs, which reduces heat loss.",
+      "section_key": "adapt"
+    },
+    {
+      "key": "cam",
+      "prompt": "Which photosynthetic pathway do many desert plants use?",
+      "answer": "CAM (crassulacean acid metabolism); stomata stay closed by day and open at night.",
+      "section_key": "adapt"
+    },
+    {
+      "key": "conform",
+      "prompt": "What do most organisms do when the environment changes?",
+      "answer": "They conform: about 99% of animals and nearly all plants cannot maintain a constant internal environment.",
+      "section_key": "responses"
+    },
+    {
+      "key": "aestivation",
+      "prompt": "How does aestivation differ from hibernation?",
+      "answer": "Aestivation is dormancy to escape summer heat and dryness; hibernation is winter dormancy.",
+      "section_key": "responses"
+    },
+    {
+      "key": "keystone",
+      "prompt": "What is a keystone species?",
+      "answer": "A species whose effect on its community is far greater than its abundance suggests; its removal changes the ecosystem.",
+      "section_key": "terms"
+    },
+    {
+      "key": "pneumato",
+      "prompt": "What are pneumatophores?",
+      "answer": "Breathing roots of mangroves that grow upward out of the waterlogged, oxygen-poor mud.",
+      "section_key": "adapt"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Habitat, niche and species labels",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Habitat",
+              "definition": "The physical place where an organism lives: its 'address'."
+            },
+            {
+              "term": "Niche",
+              "definition": "The role of a species and the range of conditions and resources it uses: its 'profession'."
+            },
+            {
+              "term": "Fundamental and realised niche",
+              "definition": "What a species could occupy without competitors, and what it actually occupies with them."
+            },
+            {
+              "term": "Stenothermal and eurythermal",
+              "definition": "Tolerating a narrow or a wide range of temperature."
+            },
+            {
+              "term": "Stenohaline and euryhaline",
+              "definition": "Tolerating a narrow or a wide range of salinity."
+            },
+            {
+              "term": "Endemic species",
+              "definition": "Found naturally in one region and nowhere else."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Label",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Keystone**",
+              "Disproportionate effect on community structure",
+              "Tiger, elephant, fig trees, sea otter"
+            ],
+            [
+              "**Flagship**",
+              "Charismatic species used to rally conservation support",
+              "Tiger, giant panda, snow leopard"
+            ],
+            [
+              "**Umbrella**",
+              "Wide-ranging species whose protection covers many others",
+              "Tiger, elephant"
+            ],
+            [
+              "**Indicator**",
+              "Presence or absence signals environmental condition",
+              "Lichens for sulphur dioxide; amphibians for water quality"
+            ],
+            [
+              "**Foundation**",
+              "Creates or maintains habitat for others",
+              "Corals, kelp"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "responses",
+      "title": "Four responses to abiotic stress",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Response",
+            "What happens",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Regulate**",
+              "Maintain constant body temperature and osmotic concentration (homeostasis) at an energy cost",
+              "Birds and mammals; a few lower vertebrates and invertebrates"
+            ],
+            [
+              "**Conform**",
+              "Body conditions change with the surroundings",
+              "Almost all plants and the great majority of animals"
+            ],
+            [
+              "**Migrate**",
+              "Move temporarily to a more hospitable area",
+              "Siberian and other northern birds wintering at Keoladeo, Bharatpur"
+            ],
+            [
+              "**Suspend**",
+              "Reduce metabolism until conditions improve",
+              "Spores of bacteria and fungi; seed dormancy; hibernation of bears; aestivation of snails and fish; diapause of zooplankton"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Very small animals such as shrews and hummingbirds are rarely found in polar regions: their large surface area relative to volume loses heat too fast for thermoregulation to be affordable."
+        }
+      ]
+    },
+    {
+      "key": "adapt",
+      "title": "Adaptations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Habitat",
+            "Organism",
+            "Adaptation"
+          ],
+          "rows": [
+            [
+              "Desert",
+              "Many plants",
+              "Thick cuticle; sunken stomata; **CAM pathway**; leaves reduced to spines, with flattened green stems doing photosynthesis (Opuntia)"
+            ],
+            [
+              "Desert",
+              "Kangaroo rat",
+              "Meets water needs by internal fat oxidation; concentrates its urine"
+            ],
+            [
+              "Desert",
+              "Lizards",
+              "Behavioural: bask when cold, move to shade when hot"
+            ],
+            [
+              "Cold",
+              "Mammals",
+              "**Allen's rule**: short ears and limbs. **Bergmann's rule**: larger body size in colder regions"
+            ],
+            [
+              "Cold seas",
+              "Seals, whales",
+              "Thick layer of blubber below the skin"
+            ],
+            [
+              "Polar waters",
+              "Antarctic fish",
+              "Antifreeze proteins keep body fluids from freezing"
+            ],
+            [
+              "High altitude",
+              "Humans",
+              "More red blood cells, lower binding affinity of haemoglobin, faster breathing"
+            ],
+            [
+              "Mangrove swamp",
+              "Mangrove trees",
+              "**Pneumatophores**, stilt roots, salt-excreting glands, **vivipary** (seeds germinate on the parent)"
+            ],
+            [
+              "Water",
+              "Hydrophytes",
+              "Air-filled tissue (aerenchyma); thin cuticle"
+            ],
+            [
+              "Hot springs, deep-sea vents",
+              "Archaebacteria",
+              "Heat-stable enzymes; thrive above 100 degrees Celsius"
+            ],
+            [
+              "Great depths",
+              "Deep-sea fish and invertebrates",
+              "Biochemical adaptation to crushing pressure"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Xerophyte",
+              "definition": "Plant adapted to dry conditions."
+            },
+            {
+              "term": "Halophyte",
+              "definition": "Plant adapted to saline soil or water."
+            },
+            {
+              "term": "Epiphyte",
+              "definition": "Plant growing on another plant for support only, such as an orchid on a mango branch."
+            },
+            {
+              "term": "Ecotype",
+              "definition": "Genetically distinct local population adapted to its own conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Vivipary in mangroves is an adaptation to saline, waterlogged soil. (2) According to Allen's rule, animals in colder climates have longer limbs. (3) Most animals maintain a constant body temperature irrespective of surroundings. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: seedlings that germinate on the parent tree can establish quickly in tidal mud. Correct.",
+            "Statement 2: Allen's rule says extremities are shorter in the cold. Wrong.",
+            "Statement 3: regulators are a minority; most animals are conformers. Wrong.",
+            "Count: one. Rules named after people are tested by reversing their direction."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Habitat",
+            "definition": "The place an organism lives; many species can share one."
+          },
+          "b": {
+            "term": "Niche",
+            "definition": "The role and resource use of one species; unique to it."
+          },
+          "difference": "Address versus profession.",
+          "test": "If the statement says 'functional role' or 'resources used', it describes a niche.",
+          "common_error": "Saying two species sharing a habitat must share a niche."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on habitat and niche: 'the niche is the functional role' is offered alongside a statement that reverses the two terms."
+            },
+            {
+              "angle": "Pair-matching: adaptation with organism (pneumatophores-mangrove, CAM-desert succulents, blubber-seal, antifreeze protein-Antarctic fish)."
+            },
+            {
+              "angle": "Pair-matching: species label with example (keystone, flagship, indicator, umbrella); lichens as indicators of air quality is the reliable pair."
+            },
+            {
+              "angle": "Assertion-reason: small mammals are scarce in polar regions because a high surface-to-volume ratio makes heat loss costly."
+            },
+            {
+              "angle": "Statement set on hibernation, aestivation and diapause and which organisms show each."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

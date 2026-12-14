@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-transport-and-communication",
+  "title": "Transport and communication: roads, railways, pipelines and world routes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "e3cf11b7-f0b6-4f01-9689-2a1fc1ec94f8",
+    "microtopic_name": "Transport and communication"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 7 (Transport and Communication)",
+    "NCERT Class XII, Fundamentals of Human Geography, Chapter 7 (Transport and Communication)",
+    "Ministry of Road Transport and Highways and Ministry of Railways, annual reports"
+  ],
+  "one_line": "National Highways are about 2% of India's roads but carry about 40% of traffic; the North-South and East-West corridors cross at Jhansi; the first train ran from Mumbai to Thane in 1853.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gq",
+      "prompt": "Which cities does the Golden Quadrilateral connect?",
+      "answer": "Delhi, Mumbai, Chennai and Kolkata, with a length of 5,846 km.",
+      "section_key": "roads"
+    },
+    {
+      "key": "corridors",
+      "prompt": "What are the end points of the North-South and East-West corridors?",
+      "answer": "Srinagar to Kanyakumari (4,076 km) and Silchar to Porbandar (3,640 km); they cross at Jhansi.",
+      "section_key": "roads"
+    },
+    {
+      "key": "first-train",
+      "prompt": "When did the first train run in India?",
+      "answer": "In 1853, from Mumbai (Bori Bunder) to Thane, 34 km.",
+      "section_key": "rail"
+    },
+    {
+      "key": "gauge",
+      "prompt": "What is the width of broad gauge?",
+      "answer": "1.676 m; metre gauge is 1 m; narrow gauge is 0.762 m or 0.610 m.",
+      "section_key": "rail"
+    },
+    {
+      "key": "konkan",
+      "prompt": "What does the Konkan Railway connect?",
+      "answer": "Roha in Maharashtra and Mangaluru in Karnataka, 760 km, opened in 1998.",
+      "section_key": "rail"
+    },
+    {
+      "key": "hvj",
+      "prompt": "Which pipeline carries gas from Hazira to Jagdishpur?",
+      "answer": "The Hazira-Vijaipur-Jagdishpur (HVJ) pipeline, about 1,700 km, built by GAIL.",
+      "section_key": "others"
+    },
+    {
+      "key": "suez",
+      "prompt": "Which seas does the Suez Canal link, and does it have locks?",
+      "answer": "The Mediterranean and the Red Sea, between Port Said and Suez; it is a sea-level canal with no locks.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "roads",
+      "title": "Roads",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Built and maintained by",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**National Highways**",
+              "Union government: NHAI, NHIDCL, State PWDs, BRO",
+              "About 2% of road length, about 40% of traffic"
+            ],
+            [
+              "State Highways",
+              "State governments",
+              "Link State capitals with district headquarters"
+            ],
+            [
+              "District roads",
+              "Zila parishad or PWD",
+              "Link district headquarters with other places"
+            ],
+            [
+              "Rural roads",
+              "Panchayats; PMGSY (launched 2000)",
+              "Largest share of total length"
+            ],
+            [
+              "Border roads",
+              "**Border Roads Organisation** (1960)",
+              "Strategic roads in the north and north-east"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Highways Development Project",
+              "text": "**Golden Quadrilateral**, 5,846 km; **North-South corridor**, Srinagar to Kanyakumari, 4,076 km; **East-West corridor**, Silchar to Porbandar, 3,640 km."
+            },
+            {
+              "label": "Numbering since 2010",
+              "text": "North-south highways carry even numbers, rising from east to west; east-west highways carry odd numbers, rising from north to south. **NH 44** (Srinagar to Kanyakumari) is the longest."
+            },
+            {
+              "label": "Bharatmala",
+              "text": "Umbrella highway programme approved in 2017 for economic corridors, border and coastal roads."
+            },
+            {
+              "label": "Tunnels and bridges",
+              "text": "Atal Tunnel under Rohtang (9.02 km, 2020); Sela Tunnel, Arunachal Pradesh (2024); Atal Setu, Mumbai (21.8 km sea link, 2024); Bhupen Hazarika Setu on the Lohit (Dhola-Sadiya, 9.15 km)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nh-length",
+              "claim": "Length of National Highways",
+              "value": "About 1.46 lakh km",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Road Transport and Highways"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rail",
+      "title": "Railways",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Beginning",
+              "text": "1853, Mumbai to Thane, 34 km."
+            },
+            {
+              "label": "Gauges",
+              "text": "Broad **1.676 m**, metre 1 m, narrow 0.762 m and 0.610 m; Project Unigauge converts lines to broad gauge."
+            },
+            {
+              "label": "Konkan Railway",
+              "text": "1998; 760 km from Roha to Mangaluru through Maharashtra, Goa and Karnataka; many tunnels and bridges."
+            },
+            {
+              "label": "Dedicated Freight Corridors",
+              "text": "**Eastern** (Ludhiana to Sonnagar and beyond) and **Western** (Dadri to Jawaharlal Nehru Port)."
+            },
+            {
+              "label": "Mountain railways on the UNESCO list",
+              "text": "Darjeeling Himalayan (1999), Nilgiri Mountain (2005), Kalka-Shimla (2008)."
+            },
+            {
+              "label": "Recent structures",
+              "text": "Chenab rail bridge in Reasi, 359 m above the river, on the Udhampur-Srinagar-Baramulla line opened in June 2025; new Pamban vertical-lift bridge to Rameswaram, opened April 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rly-zones",
+              "claim": "Zones of Indian Railways",
+              "value": "17 zones in the standard list; an 18th, South Coast Railway (Visakhapatnam), has been created",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Railways"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Air, pipelines and communication",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Air",
+              "text": "Air transport was nationalised in 1953; the Airports Authority of India manages airspace and most airports; **UDAN** (2016) is the regional connectivity scheme."
+            },
+            {
+              "label": "Pipelines",
+              "text": "The first crude pipeline ran from Naharkatiya to Barauni; **HVJ** carries gas from Hazira through Vijaipur to Jagdishpur; Salaya-Mathura carries imported crude."
+            },
+            {
+              "label": "Satellites",
+              "text": "**INSAT** (from 1983) for telecommunication, broadcasting and weather; **IRS** (from 1988) for remote sensing; Aryabhata (1975) was the first Indian satellite."
+            },
+            {
+              "label": "Water",
+              "text": "See the note on ports and inland waterways."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World routes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Route",
+            "Connects",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Suez Canal**",
+              "Mediterranean and Red Sea; Port Said to Suez",
+              "Opened 1869; about 193 km; no locks; Egypt"
+            ],
+            [
+              "**Panama Canal**",
+              "Atlantic (Colon) and Pacific (Panama City)",
+              "Opened 1914; about 82 km; lock system; Gatun Lake"
+            ],
+            [
+              "**Trans-Siberian Railway**",
+              "Moscow (St Petersburg) to Vladivostok",
+              "Longest railway, over 9,000 km; double-tracked and electrified"
+            ],
+            [
+              "Trans-Canadian Railway",
+              "Halifax to Vancouver",
+              "Wheat and meat belt"
+            ],
+            [
+              "Orient Express",
+              "Paris to Istanbul",
+              "Historic trans-European line"
+            ],
+            [
+              "Rhine waterway",
+              "Basel to Rotterdam",
+              "Busiest inland waterway; Ruhr coalfield"
+            ],
+            [
+              "Big Inch",
+              "Gulf of Mexico to the north-eastern USA",
+              "Petroleum pipeline"
+            ],
+            [
+              "North Atlantic sea route",
+              "North-eastern USA and north-west Europe",
+              "Busiest ocean route: the Big Trunk Route"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Corridors in the news: the **International North-South Transport Corridor** (India-Iran-Russia) and the **India-Middle East-Europe Economic Corridor**, announced at the G20 summit in New Delhi in 2023."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The East-West corridor connects Silchar with Porbandar. (2) National Highways form about 40% of India's road length. (3) The Suez Canal uses a system of locks. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Silchar in Assam to Porbandar in Gujarat. Correct.",
+            "Statement 2: they are about 2% of length and carry about 40% of traffic; the statement merges the two figures. Wrong.",
+            "Statement 3: Suez is a sea-level canal; Panama has locks. Wrong.",
+            "Count: one. A share of length presented as a share of traffic is the standard trap."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Suez Canal",
+            "definition": "Sea-level canal in Egypt, 1869, linking the Mediterranean and the Red Sea."
+          },
+          "b": {
+            "term": "Panama Canal",
+            "definition": "Lock canal in Panama, 1914, linking the Atlantic and the Pacific."
+          },
+          "difference": "No locks and two seas versus locks and two oceans.",
+          "test": "Locks, Gatun Lake or Colon mean Panama.",
+          "common_error": "Saying the Suez Canal joins the Mediterranean to the Persian Gulf."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on highways: share of length against share of traffic; end points of the corridors; the crossing at Jhansi."
+            },
+            {
+              "angle": "Pair-matching: tunnel or bridge with State or river (Atal Tunnel-Himachal Pradesh, Sela-Arunachal Pradesh, Bhupen Hazarika Setu-Lohit, Chenab bridge-Reasi)."
+            },
+            {
+              "angle": "Map-based: States crossed by the Konkan Railway or by NH 44."
+            },
+            {
+              "angle": "Pair-matching of UNESCO mountain railways with year or State."
+            },
+            {
+              "angle": "Assertion-reason: pipelines are preferred for petroleum because running costs are low and supply is uninterrupted, though initial cost is high."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

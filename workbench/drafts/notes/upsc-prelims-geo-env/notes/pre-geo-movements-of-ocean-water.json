@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-movements-of-ocean-water",
+  "title": "Movements of ocean water: waves, tides and currents",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "9d62b3a9-8c7a-494d-a68c-5677d73c9e84",
+    "microtopic_name": "Movements of ocean water"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 14 (Movements of Ocean Water)",
+    "NOAA National Ocean Service, tides and currents tutorials",
+    "Oxford School Atlas; Survey of India physical and political maps"
+  ],
+  "one_line": "Spring tides come at new and full moon, neap tides at the quarters; warm currents hug east coasts and cold currents west coasts in low and middle latitudes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "spring",
+      "prompt": "When do spring tides occur?",
+      "answer": "At full moon and new moon, when the sun, moon and earth are in a straight line; they come twice a month.",
+      "section_key": "tides"
+    },
+    {
+      "key": "neap",
+      "prompt": "When do neap tides occur?",
+      "answer": "At the first and third quarters of the moon, when sun and moon pull at right angles; about seven days after a spring tide.",
+      "section_key": "tides"
+    },
+    {
+      "key": "fundy",
+      "prompt": "Where are the highest tides in the world?",
+      "answer": "In the Bay of Fundy, Nova Scotia, Canada, where the tidal bulge is 15 to 16 m.",
+      "section_key": "tides"
+    },
+    {
+      "key": "gyre",
+      "prompt": "In which direction do ocean gyres circulate?",
+      "answer": "Clockwise in the northern hemisphere and anticlockwise in the southern, because of the Coriolis force.",
+      "section_key": "currents"
+    },
+    {
+      "key": "humboldt",
+      "prompt": "Which cold current flows along the coast of Peru and Chile?",
+      "answer": "The Humboldt (Peru) Current; the Atacama Desert lies beside it.",
+      "section_key": "currents"
+    },
+    {
+      "key": "banks",
+      "prompt": "Which currents meet at the Grand Banks?",
+      "answer": "The warm Gulf Stream and the cold Labrador Current, off Newfoundland.",
+      "section_key": "currents"
+    },
+    {
+      "key": "waves",
+      "prompt": "What moves in a wave: water or energy?",
+      "answer": "Energy; the water particles only move in small circles as the wave passes.",
+      "section_key": "waves"
+    }
+  ],
+  "sections": [
+    {
+      "key": "waves",
+      "title": "Waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Waves are energy moving across the ocean surface; the water itself does not travel with them. Wind supplies the energy, and wave size depends on wind speed, its duration and the distance it blows over open water (the fetch). A wave breaks when the depth of water is less than half its wavelength."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Crest and trough",
+              "definition": "Highest and lowest points of a wave."
+            },
+            {
+              "term": "Wave height",
+              "definition": "Vertical distance from trough to crest; amplitude is half of it."
+            },
+            {
+              "term": "Wavelength and period",
+              "definition": "Horizontal distance between two crests; time between two crests passing a fixed point."
+            },
+            {
+              "term": "Tsunami",
+              "definition": "Not a wind wave: a long wave set off by an undersea earthquake, landslide or eruption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tides",
+      "title": "Tides",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tides are the periodic rise and fall of sea level, once or twice a day, caused by the gravitational pull of the **moon** (mainly) and the **sun**, together with centrifugal force. Two bulges form: one facing the moon, one on the opposite side."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Pattern"
+          ],
+          "rows": [
+            [
+              "**Semi-diurnal**",
+              "Two high and two low tides a day, of about equal height; the commonest pattern"
+            ],
+            [
+              "**Diurnal**",
+              "One high and one low tide a day"
+            ],
+            [
+              "**Mixed**",
+              "Two tides of unequal height; west coast of North America and many Pacific islands"
+            ],
+            [
+              "**Spring**",
+              "Highest range; sun, moon and earth aligned at **full and new moon**"
+            ],
+            [
+              "**Neap**",
+              "Lowest range; sun and moon at right angles at the **quarters**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Perigee and apogee",
+              "text": "Tidal range is greater when the moon is nearest the earth (perigee) and smaller at apogee."
+            },
+            {
+              "label": "Perihelion",
+              "text": "Around 3 January tidal ranges are also greater."
+            },
+            {
+              "label": "Timing",
+              "text": "High tides are about 12 hours 25 minutes apart; the flow of water in between is the ebb (falling) and the flow or flood (rising)."
+            },
+            {
+              "label": "Uses",
+              "text": "Navigation into tidal ports such as Kolkata and Kandla; desilting of estuaries; fishing; tidal power potential in the Gulf of Khambhat, Gulf of Kachchh and the Sundarbans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "currents",
+      "title": "Ocean currents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Primary forces start currents: heating by the sun, wind, gravity and the Coriolis force. Differences in density then steer them. Large circular systems are **gyres**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ocean",
+            "Warm currents",
+            "Cold currents"
+          ],
+          "rows": [
+            [
+              "**North Atlantic**",
+              "Gulf Stream, Florida, Antilles, North Atlantic Drift",
+              "Labrador, Canary, East Greenland"
+            ],
+            [
+              "**South Atlantic**",
+              "Brazil",
+              "Benguela, Falkland"
+            ],
+            [
+              "**North Pacific**",
+              "Kuroshio, North Pacific Drift, Alaska",
+              "Oyashio (Kurile), California"
+            ],
+            [
+              "**South Pacific**",
+              "East Australian",
+              "Humboldt (Peru)"
+            ],
+            [
+              "**Indian**",
+              "Agulhas, Mozambique, south-west monsoon current",
+              "West Australian; Somali (cold in summer, from upwelling)"
+            ],
+            [
+              "Southern Ocean",
+              "None",
+              "West Wind Drift (Antarctic Circumpolar Current)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule of coasts",
+              "text": "In low and middle latitudes warm currents flow along **east coasts** of continents and cold currents along **west coasts**; in the higher latitudes of the northern hemisphere the pattern reverses."
+            },
+            {
+              "label": "North Indian Ocean",
+              "text": "Currents reverse with the monsoon: clockwise in summer, anticlockwise in winter."
+            },
+            {
+              "label": "Fishing grounds",
+              "text": "Mixing of warm and cold water feeds plankton: **Grand Banks** (Gulf Stream and Labrador) and the seas off Japan (Kuroshio and Oyashio)."
+            },
+            {
+              "label": "Deserts",
+              "text": "Cold currents dry the adjoining coast: Atacama (Humboldt), Namib (Benguela), western Sahara (Canary), Western Australia."
+            },
+            {
+              "label": "Climate",
+              "text": "The North Atlantic Drift keeps the ports of north-west Europe ice-free in winter."
+            },
+            {
+              "label": "Sargasso Sea",
+              "text": "The calm centre of the North Atlantic gyre; a sea with no coast, named for its floating sargassum weed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of current and character: (1) Benguela - Cold. (2) Kuroshio - Cold. (3) Labrador - Cold. (4) Agulhas - Warm. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Benguela flows north along the west coast of southern Africa. Cold; correct.",
+            "Pair 2: Kuroshio is the warm western-boundary current off Japan; the cold one is Oyashio. Wrong.",
+            "Pair 3: Labrador flows south from the Arctic past Canada. Cold; correct.",
+            "Pair 4: Agulhas flows south along east Africa from the tropics. Warm; correct.",
+            "Count: three. Use the coast rule: west coast in low latitudes means cold, east coast means warm."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Spring tide",
+            "definition": "Highest tidal range; at new and full moon; sun and moon aligned."
+          },
+          "b": {
+            "term": "Neap tide",
+            "definition": "Lowest tidal range; at first and third quarter; sun and moon at right angles."
+          },
+          "difference": "Alignment adds the two pulls; a right angle sets them against each other.",
+          "test": "Full or new moon means spring; half moon means neap.",
+          "common_error": "Linking spring tides with the spring season."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of currents as warm or cold; Kuroshio-Oyashio and Brazil-Benguela are the swapped pairs."
+            },
+            {
+              "angle": "Map-based: which current flows past a named coast or desert (Namib, Atacama, California)."
+            },
+            {
+              "angle": "Statement set on tides: cause, spring and neap, perigee. The trap says spring tides occur at the quarter phases."
+            },
+            {
+              "angle": "Assertion-reason: the Grand Banks are rich fishing grounds because warm and cold currents meet there."
+            },
+            {
+              "angle": "Statement set on the North Indian Ocean: the only region where currents reverse direction seasonally."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

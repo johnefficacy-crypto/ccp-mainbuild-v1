@@ -1,0 +1,257 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-soils-of-india",
+  "title": "Soils of India: ICAR types, properties and conservation",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "8b0d90c2-009e-4981-8476-fd7114ba06ec",
+    "microtopic_name": "Soils of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 6 (Soils)",
+    "Indian Council of Agricultural Research, soil classification of India",
+    "National Bureau of Soil Survey and Land Use Planning, soil maps"
+  ],
+  "one_line": "Alluvial soil covers about 40% of India; black soil holds moisture and suits cotton; laterite forms by leaching under heavy rain; most Indian soils lack nitrogen and phosphorus.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "alluvial",
+      "prompt": "Which soil is most widespread in India?",
+      "answer": "Alluvial soil, about 40% of the area; rich in potash, poor in phosphorus.",
+      "section_key": "types"
+    },
+    {
+      "key": "regur",
+      "prompt": "Why is black soil called self-ploughing?",
+      "answer": "It swells when wet and develops wide cracks when dry, which loosens and aerates it.",
+      "section_key": "types"
+    },
+    {
+      "key": "laterite",
+      "prompt": "How does laterite soil form?",
+      "answer": "By intense leaching under high temperature and heavy rain: lime and silica are washed out, leaving iron oxide and aluminium.",
+      "section_key": "types"
+    },
+    {
+      "key": "red",
+      "prompt": "Why are red soils red, and when do they look yellow?",
+      "answer": "Because of iron diffused through crystalline and metamorphic rocks; they look yellow in hydrated form.",
+      "section_key": "types"
+    },
+    {
+      "key": "usar",
+      "prompt": "How are saline and alkaline soils reclaimed?",
+      "answer": "By adding gypsum and improving drainage.",
+      "section_key": "types"
+    },
+    {
+      "key": "gully",
+      "prompt": "Which form of erosion made the Chambal ravines?",
+      "answer": "Gully erosion, which cuts deep channels and produces badland topography.",
+      "section_key": "erosion"
+    },
+    {
+      "key": "horizons",
+      "prompt": "What are the soil horizons from the top?",
+      "answer": "Horizon A (topsoil with humus), B (subsoil, transition), C (weathered parent material), above the bedrock.",
+      "section_key": "formation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formation",
+      "title": "Formation and profile",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil forms from **parent material**, shaped by **relief, climate, natural vegetation and other life, and time**. A vertical section shows the **soil profile**: horizon A, the topsoil where organic matter mixes with minerals; horizon B, a transition zone; horizon C, loose weathered parent material; then bedrock. ICAR groups Indian soils into **eight** types on genesis, colour, composition and location."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The eight soil types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Soil",
+            "Where",
+            "Properties",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "**Alluvial**",
+              "Northern plains, river valleys, deltas of the east coast",
+              "Sandy loam to clay; **khadar** (new) and **bhangar** (old, with kankar); rich in potash, poor in phosphorus",
+              "Wheat, rice, sugarcane, jute"
+            ],
+            [
+              "**Black (regur)**",
+              "Deccan Trap: Maharashtra, Malwa, Gujarat, parts of Andhra Pradesh, Karnataka, Tamil Nadu",
+              "Clayey, deep, impermeable; retains moisture long; rich in lime, iron, magnesia, alumina, potash; poor in phosphorus, nitrogen, organic matter",
+              "**Cotton**, sugarcane, jowar"
+            ],
+            [
+              "**Red and yellow**",
+              "Low-rainfall eastern and southern Deccan; Odisha, Chhattisgarh, southern middle Ganga plain",
+              "On crystalline igneous rocks; poor in nitrogen, phosphorus, humus",
+              "Millets, pulses, groundnut"
+            ],
+            [
+              "**Laterite**",
+              "Summits of the Western and Eastern Ghats, Karnataka, Kerala, Tamil Nadu, Odisha, Assam hills",
+              "Leached; rich in iron oxide and aluminium; poor in organic matter, nitrogen, phosphate, calcium; hardens into brick",
+              "**Cashew**, tea, coffee with manuring"
+            ],
+            [
+              "**Arid**",
+              "Western Rajasthan",
+              "Sandy, saline; low moisture and humus; **kankar** layers restrict infiltration",
+              "Bajra, with irrigation"
+            ],
+            [
+              "**Saline (usar)**",
+              "Arid areas, waterlogged tracts, Rann of Kachchh, deltas, over-irrigated canal areas of Punjab and Haryana",
+              "Excess sodium, potassium, magnesium; infertile",
+              "None until reclaimed"
+            ],
+            [
+              "**Peaty**",
+              "Heavy-rain, humid areas: north Bihar, south Uttarakhand, coasts of West Bengal, Odisha, Tamil Nadu, Kerala",
+              "Organic matter up to 40 to 50%; heavy, black, often alkaline",
+              "Rice"
+            ],
+            [
+              "**Forest**",
+              "Himalayas and other forested hills",
+              "Loamy and silty on valley sides, coarse on upper slopes; acidic with low humus in the snow belt",
+              "Plantation crops, fruit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Laterite comes from the Latin *later*, brick. Black soils of the upland are less fertile than those of the valleys. Acidic soils dominate the wet east and south; alkaline and saline soils the dry north-west."
+        }
+      ]
+    },
+    {
+      "key": "erosion",
+      "title": "Erosion and conservation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "**Sheet erosion**",
+              "A thin top layer is removed evenly over a level surface after heavy rain; hard to notice but most harmful to fertility"
+            ],
+            [
+              "**Rill erosion**",
+              "Finger-like small channels"
+            ],
+            [
+              "**Gully erosion**",
+              "Rills deepen into gullies and **ravines**; the Chambal basin is the largest example, also Tamil Nadu and West Bengal"
+            ],
+            [
+              "**Wind erosion**",
+              "In arid and semi-arid areas"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes",
+              "text": "Deforestation, overgrazing, faulty ploughing, shifting cultivation, and over-irrigation that brings salts up by capillary action."
+            },
+            {
+              "label": "Farm measures",
+              "text": "**Contour bunding**, contour terracing, strip cropping, cover crops, mixed farming and crop rotation; check dams and gully plugging."
+            },
+            {
+              "label": "Area measures",
+              "text": "**Shelter belts** and stabilisation of dunes in arid areas (work of the Central Arid Zone Research Institute, Jodhpur); controlled grazing; afforestation."
+            },
+            {
+              "label": "Soil Health Card",
+              "text": "A Union scheme launched in 2015 that gives each holding a report on nutrient status with fertiliser advice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about black soil: (1) It is rich in phosphorus and nitrogen. (2) It retains moisture for a long time. (3) It is derived mainly from basaltic lava. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: black soil is rich in lime, iron, magnesia and alumina but poor in phosphorus, nitrogen and organic matter. Wrong.",
+            "Statement 2: its clay content holds water, which carries rain-fed crops through dry spells. Correct.",
+            "Statement 3: it develops on the Deccan Trap basalt. Correct.",
+            "Count: two. Nutrient statements are the trap: almost every Indian soil is deficient in nitrogen and phosphorus."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Laterite soil",
+            "definition": "Formed in place by leaching under heavy rain; rich in iron and aluminium."
+          },
+          "b": {
+            "term": "Red soil",
+            "definition": "Formed from crystalline rocks in low-rainfall areas; red from diffused iron."
+          },
+          "difference": "Leaching under heavy rain versus weathering of crystalline rock under low rain.",
+          "test": "Heavy rain, hill summits and brick-making point to laterite.",
+          "common_error": "Treating the two as one soil because both are red."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on nutrient status of a soil; the trap credits black or alluvial soil with abundant nitrogen or phosphorus."
+            },
+            {
+              "angle": "Pair-matching: soil with crop or region (black-cotton-Deccan, laterite-cashew, peaty-Kerala coast, arid-western Rajasthan)."
+            },
+            {
+              "angle": "Assertion-reason: over-irrigation makes soil saline because capillary action draws salts to the surface in dry climates."
+            },
+            {
+              "angle": "Statement set on khadar and bhangar: which is older, which carries kankar."
+            },
+            {
+              "angle": "Pair-matching of erosion form with example or remedy: gully-Chambal, wind-shelter belts, slopes-contour bunding and terracing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-drainage-system-of-india",
+  "title": "Drainage system of India: Himalayan and peninsular rivers",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "ebe20275-2b75-4a64-9871-ff700a0487e3",
+    "microtopic_name": "Drainage system of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 3 (Drainage System)",
+    "NCERT Class IX, Contemporary India I, Chapter 3 (Drainage)",
+    "Central Water Commission, river basin atlas of India"
+  ],
+  "one_line": "Himalayan rivers are perennial and antecedent; peninsular rivers are rain-fed and mostly flow east, except the Narmada and Tapi, which run west in rift valleys.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "devprayag",
+      "prompt": "Where does the Ganga get its name?",
+      "answer": "At Devprayag, where the Bhagirathi (from Gangotri) meets the Alaknanda (from Satopanth).",
+      "section_key": "himalayan"
+    },
+    {
+      "key": "chenab",
+      "prompt": "Which is the largest tributary of the Indus?",
+      "answer": "The Chenab, formed by the Chandra and Bhaga at Tandi in Himachal Pradesh.",
+      "section_key": "himalayan"
+    },
+    {
+      "key": "tsangpo",
+      "prompt": "By what names is the Brahmaputra known along its course?",
+      "answer": "Tsangpo in Tibet, Siang or Dihang in Arunachal Pradesh, Brahmaputra in Assam and Jamuna in Bangladesh.",
+      "section_key": "himalayan"
+    },
+    {
+      "key": "godavari",
+      "prompt": "Which is the longest peninsular river?",
+      "answer": "The Godavari, 1,465 km, rising near Nashik; called the Dakshin Ganga.",
+      "section_key": "peninsular"
+    },
+    {
+      "key": "narmada",
+      "prompt": "Where does the Narmada rise and how does it flow?",
+      "answer": "At Amarkantak, flowing west in a rift valley between the Satpura and Vindhya ranges; it forms an estuary.",
+      "section_key": "peninsular"
+    },
+    {
+      "key": "right-bank",
+      "prompt": "Which major tributaries join the Ganga from the south?",
+      "answer": "The Yamuna and the Son; the Chambal, Sind, Betwa and Ken reach it through the Yamuna.",
+      "section_key": "himalayan"
+    },
+    {
+      "key": "kosi",
+      "prompt": "Which rivers are called the sorrow of Bihar and of Bengal?",
+      "answer": "The Kosi (Bihar) and the Damodar (Bengal).",
+      "section_key": "himalayan"
+    }
+  ],
+  "sections": [
+    {
+      "key": "systems",
+      "title": "Two systems compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Himalayan rivers",
+            "Peninsular rivers"
+          ],
+          "rows": [
+            [
+              "Source",
+              "Glaciers and rain",
+              "Rain only"
+            ],
+            [
+              "Flow",
+              "**Perennial**",
+              "Seasonal"
+            ],
+            [
+              "Type",
+              "**Antecedent**: older than the ranges they cut, hence deep gorges",
+              "Consequent on the tilt of the plateau; some superimposed"
+            ],
+            [
+              "Course",
+              "Long, with meanders and shifting channels in the plain",
+              "Shorter, fixed courses in shallow, graded valleys"
+            ],
+            [
+              "Catchment",
+              "Very large",
+              "Smaller"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "About **77%** of the drainage area sends its water to the Bay of Bengal and 23% to the Arabian Sea. The water divide runs through the Delhi Ridge, the Aravallis and the Sahyadris. Patterns to recognise: **dendritic** (northern plain), **radial** (streams from the Amarkantak range), **trellis** and **centripetal**."
+        }
+      ]
+    },
+    {
+      "key": "himalayan",
+      "title": "Himalayan rivers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "River",
+            "Source",
+            "Tributaries and facts"
+          ],
+          "rows": [
+            [
+              "**Indus**",
+              "Near Bokhar Chu, Kailash range, Tibet",
+              "2,880 km (1,114 km in India). Left bank: Jhelum, Chenab, Ravi, Beas, Satluj (joining as the Panjnad). Right bank: Shyok, Gilgit, Kabul"
+            ],
+            [
+              "Jhelum",
+              "Verinag spring, Kashmir",
+              "Flows through Srinagar and Wular Lake"
+            ],
+            [
+              "Ravi; Beas",
+              "Near Rohtang Pass",
+              "The Beas meets the Satluj at Harike and lies wholly in India"
+            ],
+            [
+              "**Satluj**",
+              "Rakas Lake, Tibet",
+              "Enters at Shipki La; antecedent; Bhakra Nangal"
+            ],
+            [
+              "**Ganga**",
+              "Gangotri glacier (as Bhagirathi)",
+              "2,525 km. Left bank: Ramganga, Gomati, Ghaghara, Gandak, Kosi, Mahananda. Right bank: Yamuna, Son"
+            ],
+            [
+              "**Yamuna**",
+              "Yamunotri glacier",
+              "Joins at Prayagraj; Chambal, Sind, Betwa, Ken join from the south"
+            ],
+            [
+              "**Brahmaputra**",
+              "Chemayungdung glacier near Mansarovar",
+              "Enters near Namcha Barwa. Left bank: Dibang, Lohit, Burhi Dihing, Dhansiri. Right bank: Subansiri, Kameng, Manas, Sankosh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Panch Prayag** on the Alaknanda, in order downstream: Vishnuprayag (Dhauliganga), Nandaprayag (Nandakini), Karnaprayag (Pindar), Rudraprayag (Mandakini) and Devprayag (Bhagirathi). The Chambal is known for its badland ravines; the Tista joins the Brahmaputra in Bangladesh."
+        }
+      ]
+    },
+    {
+      "key": "peninsular",
+      "title": "Peninsular rivers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "River",
+            "Source",
+            "Length",
+            "Tributaries and facts"
+          ],
+          "rows": [
+            [
+              "**Godavari**",
+              "Trimbak, Nashik, Maharashtra",
+              "1,465 km",
+              "Penganga, Wardha, Wainganga (together the Pranhita), Indravati, Sabari, Manjra"
+            ],
+            [
+              "**Krishna**",
+              "Mahabaleshwar, Maharashtra",
+              "1,401 km",
+              "Koyna, Bhima, Tungabhadra, Musi"
+            ],
+            [
+              "**Mahanadi**",
+              "Sihawa, Chhattisgarh",
+              "851 km",
+              "Seonath, Hasdeo, Ib; Hirakud Dam"
+            ],
+            [
+              "**Kaveri**",
+              "Brahmagiri hills, Kodagu, Karnataka",
+              "800 km",
+              "Kabini, Hemavati, Bhavani, Amravati; gets rain from both monsoons"
+            ],
+            [
+              "**Narmada**",
+              "Amarkantak, Madhya Pradesh",
+              "1,312 km",
+              "West-flowing; Dhuandhar Falls; Sardar Sarovar"
+            ],
+            [
+              "**Tapi**",
+              "Multai, Betul district, Madhya Pradesh",
+              "724 km",
+              "West-flowing, south of the Satpura"
+            ],
+            [
+              "Luni",
+              "Near Pushkar, Aravallis",
+              "Short",
+              "Inland drainage; lost in the Rann of Kachchh"
+            ],
+            [
+              "Mahi",
+              "Vindhyas, Madhya Pradesh",
+              "Short",
+              "Crosses the Tropic of Cancer twice"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other west-flowing rivers: Sabarmati, Sharavati (Jog Falls), Periyar, Mandovi and Zuari. East-flowing smaller rivers: Subarnarekha, Brahmani, Baitarani, Penner, Vaigai."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of river and tributary: (1) Godavari - Indravati. (2) Krishna - Bhavani. (3) Ganga - Son. (4) Indus - Shyok. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the Indravati joins the Godavari from Bastar. Correct.",
+            "Pair 2: the Bhavani is a tributary of the Kaveri; the Krishna's are Koyna, Bhima, Tungabhadra, Musi. Wrong.",
+            "Pair 3: the Son joins the Ganga's right bank near Patna. Correct.",
+            "Pair 4: the Shyok is a right-bank tributary of the Indus in Ladakh. Correct.",
+            "Count: three. Tributaries of the Krishna and Kaveri are the ones exchanged."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Antecedent river",
+            "definition": "Older than the mountain it crosses; kept its course by cutting down as the land rose."
+          },
+          "b": {
+            "term": "Consequent river",
+            "definition": "Follows the general slope of the land surface."
+          },
+          "difference": "One defies the present relief; the other obeys it.",
+          "test": "A deep Himalayan gorge (Indus, Satluj, Brahmaputra) signals antecedent drainage.",
+          "common_error": "Calling the east-flowing peninsular rivers antecedent."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of rivers with tributaries, or of left-bank and right-bank tributaries of the Ganga; the Son and Gandak change sides."
+            },
+            {
+              "angle": "Ordering rivers north to south (Mahanadi, Godavari, Krishna, Penner, Kaveri, Vaigai) or the Panch Prayag downstream."
+            },
+            {
+              "angle": "Statement set on the Narmada and Tapi: rift valleys, estuaries, westward flow. The trap says they form deltas."
+            },
+            {
+              "angle": "Map-based: source regions (Amarkantak for the Narmada and Son; Mahabaleshwar for the Krishna; Brahmagiri for the Kaveri)."
+            },
+            {
+              "angle": "Assertion-reason: Himalayan rivers are perennial because they are fed by both snowmelt and rain."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

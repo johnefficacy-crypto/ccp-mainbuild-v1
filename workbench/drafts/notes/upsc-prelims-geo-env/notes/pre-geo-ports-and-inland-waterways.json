@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-ports-and-inland-waterways",
+  "title": "Ports and inland waterways of India",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "5a8bc4f5-ab1e-4cf1-9ae4-280d9f161b07",
+    "microtopic_name": "Ports and inland waterways"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 8 (International Trade: sea ports)",
+    "Major Port Authorities Act, 2021; National Waterways Act, 2016",
+    "Ministry of Ports, Shipping and Waterways, annual report; Inland Waterways Authority of India"
+  ],
+  "one_line": "India has 12 working major ports under the Union and about 200 non-major ports under States; National Waterway 1 runs 1,620 km from Prayagraj to Haldia.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many major ports does India have?",
+      "answer": "Twelve in operation, six on each coast; Vadhavan in Maharashtra was approved in 2024 as a new major port.",
+      "section_key": "ports"
+    },
+    {
+      "key": "kolkata",
+      "prompt": "Which major port is riverine?",
+      "answer": "Syama Prasad Mookerjee Port, Kolkata, on the Hugli about 128 km from the sea, with Haldia as its downstream dock.",
+      "section_key": "ports"
+    },
+    {
+      "key": "kandla",
+      "prompt": "Why was Kandla port developed?",
+      "answer": "To serve north-west India after Karachi went to Pakistan at Partition; it is a tidal port on the Gulf of Kachchh, now Deendayal Port.",
+      "section_key": "ports"
+    },
+    {
+      "key": "vizag",
+      "prompt": "Which is India's deepest landlocked major port?",
+      "answer": "Visakhapatnam, Andhra Pradesh.",
+      "section_key": "ports"
+    },
+    {
+      "key": "nw1",
+      "prompt": "What is the stretch of National Waterway 1?",
+      "answer": "Prayagraj to Haldia on the Ganga-Bhagirathi-Hugli, 1,620 km, declared in 1986.",
+      "section_key": "waterways"
+    },
+    {
+      "key": "nw2",
+      "prompt": "Which waterway runs on the Brahmaputra?",
+      "answer": "National Waterway 2, Sadiya to Dhubri, 891 km.",
+      "section_key": "waterways"
+    },
+    {
+      "key": "act2016",
+      "prompt": "How many national waterways did the 2016 Act declare?",
+      "answer": "111, including the five existing ones.",
+      "section_key": "waterways"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "Who controls what",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under the Constitution, **major ports** are in the Union List and other ports in the Concurrent List. Major ports are run by Boards under the **Major Port Authorities Act, 2021** (which replaced the Major Port Trusts Act, 1963); non-major ports are administered by State governments and their maritime boards. The **Sagarmala** programme (2015) promotes port-led development; the **Inland Waterways Authority of India**, set up in 1986 with headquarters at Noida, develops national waterways."
+        }
+      ]
+    },
+    {
+      "key": "ports",
+      "title": "Major ports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Port",
+            "State",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "**Deendayal (Kandla)**",
+              "Gujarat",
+              "Tidal port at the head of the Gulf of Kachchh; petroleum and fertiliser imports"
+            ],
+            [
+              "**Mumbai**",
+              "Maharashtra",
+              "Natural harbour"
+            ],
+            [
+              "**Jawaharlal Nehru (Nhava Sheva)**",
+              "Maharashtra",
+              "Satellite port to relieve Mumbai; largest container port among major ports"
+            ],
+            [
+              "**Mormugao**",
+              "Goa",
+              "At the entrance of the Zuari estuary; iron ore"
+            ],
+            [
+              "**New Mangalore**",
+              "Karnataka",
+              "Iron ore from Kudremukh"
+            ],
+            [
+              "**Kochi**",
+              "Kerala",
+              "Natural harbour at the head of Vembanad Kayal; 'Queen of the Arabian Sea'"
+            ],
+            [
+              "**V.O. Chidambaranar (Thoothukudi)**",
+              "Tamil Nadu",
+              "Southernmost major port of the east coast"
+            ],
+            [
+              "**Chennai**",
+              "Tamil Nadu",
+              "One of the oldest; artificial harbour, built in 1859"
+            ],
+            [
+              "**Kamarajar (Ennore)**",
+              "Tamil Nadu",
+              "North of Chennai; registered as a company"
+            ],
+            [
+              "**Visakhapatnam**",
+              "Andhra Pradesh",
+              "Landlocked; channel cut through rock and sand; Bailadila ore"
+            ],
+            [
+              "**Paradip**",
+              "Odisha",
+              "Mahanadi delta; deep harbour; iron ore"
+            ],
+            [
+              "**Syama Prasad Mookerjee (Kolkata-Haldia)**",
+              "West Bengal",
+              "Riverine; silting of the Hugli; serves Nepal and Bhutan too"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "major-ports",
+              "claim": "Major ports of India",
+              "value": "12 operating; Vadhavan (Palghar, Maharashtra) approved by the Cabinet in June 2024 as the 13th",
+              "as_of": "2024-06-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Ports, Shipping and Waterways"
+            },
+            {
+              "key": "vizhinjam",
+              "claim": "Vizhinjam International Seaport, Kerala",
+              "value": "Deep-water transhipment port (non-major, State-owned, operated by a private concessionaire); commissioned May 2025",
+              "as_of": "2025-05-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Government of Kerala"
+            },
+            {
+              "key": "galathea",
+              "claim": "Proposed transhipment port at Galathea Bay, Great Nicobar",
+              "value": "Planned in phases; first phase targeted for about 2028; its listing as a major port needs checking",
+              "as_of": "2026-11-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Ports, Shipping and Waterways"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Large non-major ports: **Mundra** (Gujarat, the largest by cargo), Pipavav, Hazira, Krishnapatnam, Gangavaram and Dhamra."
+        }
+      ]
+    },
+    {
+      "key": "waterways",
+      "title": "National waterways",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Waterway",
+            "Stretch",
+            "Length",
+            "River system"
+          ],
+          "rows": [
+            [
+              "**NW-1**",
+              "Prayagraj to Haldia",
+              "1,620 km",
+              "Ganga-Bhagirathi-Hugli"
+            ],
+            [
+              "**NW-2**",
+              "Sadiya to Dhubri",
+              "891 km",
+              "Brahmaputra"
+            ],
+            [
+              "**NW-3**",
+              "Kottapuram to Kollam",
+              "205 km",
+              "West Coast Canal with Champakara and Udyogmandal canals, Kerala"
+            ],
+            [
+              "**NW-4**",
+              "Kakinada to Puducherry canals with stretches of the Godavari and Krishna",
+              "1,078 km as first declared",
+              "Andhra Pradesh, Tamil Nadu, Puducherry"
+            ],
+            [
+              "**NW-5**",
+              "Brahmani and Mahanadi delta rivers with the East Coast Canal",
+              "588 km",
+              "Odisha, West Bengal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jal Marg Vikas Project",
+              "text": "Capacity augmentation of NW-1 with World Bank assistance; multimodal terminals at Varanasi, Sahibganj and Haldia."
+            },
+            {
+              "label": "Indo-Bangladesh Protocol route",
+              "text": "Lets vessels of each country use the other's rivers, linking NW-1 with NW-2 through Bangladesh."
+            },
+            {
+              "label": "Kaladan project",
+              "text": "Links Kolkata by sea to **Sittwe** port in Myanmar, then by river and road to Mizoram."
+            },
+            {
+              "label": "Chabahar",
+              "text": "Port in south-east Iran; an Indian company operates the Shahid Beheshti terminal under a ten-year contract signed in May 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of port",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Natural harbour",
+              "definition": "Sheltered by the coast's own shape: Mumbai, Kochi."
+            },
+            {
+              "term": "Artificial harbour",
+              "definition": "Protected by built breakwaters: Chennai."
+            },
+            {
+              "term": "Tidal port",
+              "definition": "Ships enter on the high tide: Kandla, Kolkata."
+            },
+            {
+              "term": "Entrepot",
+              "definition": "Collection centre where goods are brought for re-export: Singapore, Rotterdam."
+            },
+            {
+              "term": "Port of call",
+              "definition": "Developed for refuelling and provisioning on main sea routes: Aden, Honolulu, Singapore."
+            },
+            {
+              "term": "Out port",
+              "definition": "Deep-water port built away from the parent port: Piraeus for Athens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Paradip port is located in the Mahanadi delta. (2) National Waterway 2 lies on the Ganga. (3) Non-major ports are administered by the Union government. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Paradip lies in the Mahanadi delta, Odisha. Correct.",
+            "Statement 2: NW-2 is on the Brahmaputra; NW-1 is on the Ganga. Wrong.",
+            "Statement 3: non-major ports are under State governments. Wrong.",
+            "Count: one. Major versus non-major is an administrative label, not a measure of size; Mundra handles more cargo than most major ports."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Major port",
+            "definition": "Declared by the Union; run by a Board under the 2021 Act."
+          },
+          "b": {
+            "term": "Non-major port",
+            "definition": "Under a State government or maritime board; may be privately operated."
+          },
+          "difference": "Who controls it, not how much cargo it handles.",
+          "test": "Mundra and Vizhinjam are non-major despite their size.",
+          "common_error": "Counting Mundra or Vizhinjam among the 12 major ports."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Map-based: arrange ports north to south on either coast (Kandla, Mumbai, Mormugao, New Mangalore, Kochi; Kolkata, Paradip, Visakhapatnam, Chennai, Thoothukudi)."
+            },
+            {
+              "angle": "Pair-matching: port with description (riverine-Kolkata, tidal-Kandla, landlocked-Visakhapatnam, artificial-Chennai)."
+            },
+            {
+              "angle": "Pair-matching of national waterways with rivers and States; NW-1 and NW-2 are exchanged."
+            },
+            {
+              "angle": "Statement set on control of major and non-major ports and on the Acts of 2016 and 2021."
+            },
+            {
+              "angle": "Statement set on overseas projects: Chabahar (Iran), Sittwe (Myanmar). The trap places Chabahar on the Persian Gulf inside the Strait of Hormuz; it lies outside, on the Gulf of Oman."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

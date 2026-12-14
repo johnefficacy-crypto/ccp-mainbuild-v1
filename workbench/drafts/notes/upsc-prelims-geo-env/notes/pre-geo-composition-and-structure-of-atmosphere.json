@@ -1,0 +1,274 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-composition-and-structure-of-atmosphere",
+  "title": "Atmosphere: composition and layered structure",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "7556e6ac-71df-4dd1-b2e9-94c7e525bab5",
+    "microtopic_name": "Composition and structure of atmosphere"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 8 (Composition and Structure of Atmosphere)",
+    "World Meteorological Organization, Greenhouse Gas Bulletin",
+    "NOAA Global Monitoring Laboratory, Mauna Loa CO2 record"
+  ],
+  "one_line": "Nitrogen (78%) and oxygen (21%) dominate the air; weather stays in the troposphere, ozone sits in the stratosphere and radio waves are reflected by the ionosphere.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gases",
+      "prompt": "What are the three most abundant gases in dry air?",
+      "answer": "Nitrogen 78.08%, oxygen 20.95% and argon 0.93%; carbon dioxide is about 0.04%.",
+      "section_key": "composition"
+    },
+    {
+      "key": "tropo",
+      "prompt": "How thick is the troposphere?",
+      "answer": "About 13 km on average: about 8 km at the poles and 18 km at the Equator.",
+      "section_key": "layers"
+    },
+    {
+      "key": "lapse",
+      "prompt": "What is the normal lapse rate?",
+      "answer": "A fall of 1 degree Celsius for every 165 m of ascent, about 6.5 degrees per km.",
+      "section_key": "layers"
+    },
+    {
+      "key": "ozone",
+      "prompt": "In which layer is the ozone layer?",
+      "answer": "The stratosphere, which extends to about 50 km; ozone absorbs ultraviolet radiation, so temperature rises with height there.",
+      "section_key": "layers"
+    },
+    {
+      "key": "meso",
+      "prompt": "Which is the coldest layer?",
+      "answer": "The mesosphere; temperature falls to about minus 100 degrees Celsius at the mesopause, near 80 km.",
+      "section_key": "layers"
+    },
+    {
+      "key": "iono",
+      "prompt": "Which layer reflects radio waves?",
+      "answer": "The ionosphere, between 80 and 400 km, within the thermosphere.",
+      "section_key": "layers"
+    },
+    {
+      "key": "tropopause",
+      "prompt": "Where is the tropopause colder, over the Equator or the poles?",
+      "answer": "Over the Equator (about minus 80 degrees Celsius) because it is higher there; about minus 45 over the poles.",
+      "section_key": "layers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "composition",
+      "title": "Composition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Constituent",
+            "Share by volume",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**Nitrogen**",
+              "78.08%",
+              "Inert filler; fixed by bacteria and lightning for plant use"
+            ],
+            [
+              "**Oxygen**",
+              "20.95%",
+              "Respiration and combustion; almost negligible at 120 km"
+            ],
+            [
+              "**Argon**",
+              "0.93%",
+              "Inert"
+            ],
+            [
+              "**Carbon dioxide**",
+              "About 0.04%",
+              "Transparent to incoming solar radiation, opaque to outgoing terrestrial radiation; found up to about 90 km"
+            ],
+            [
+              "**Ozone**",
+              "Trace",
+              "Concentrated between 10 and 50 km; absorbs ultraviolet rays"
+            ],
+            [
+              "**Water vapour**",
+              "Up to 4% in the warm, wet tropics; under 1% in deserts and polar regions",
+              "Decreases with altitude and from Equator to poles; absorbs heat like a blanket"
+            ],
+            [
+              "**Dust particles**",
+              "Variable",
+              "Hygroscopic nuclei for condensation; more in subtropical and temperate regions with dry winds than at the Equator or poles"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The proportion of gases is uniform up to about 80 to 90 km (the **homosphere**) and changes above it (the **heterosphere**). About 99% of the mass of the atmosphere lies within 32 km of the surface."
+        }
+      ]
+    },
+    {
+      "key": "layers",
+      "title": "Layers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Height",
+            "Temperature",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "**Troposphere**",
+              "Surface to 8 km (poles) or 18 km (Equator)",
+              "Falls with height",
+              "All weather; contains the dust and water vapour; thickest at the Equator because of strong convection"
+            ],
+            [
+              "**Stratosphere**",
+              "To about 50 km",
+              "Rises with height",
+              "**Ozone layer**; calm and cloud-free, so jet aircraft fly in its lower part"
+            ],
+            [
+              "**Mesosphere**",
+              "50 to 80 km",
+              "Falls with height",
+              "Coldest layer; most meteors burn up here"
+            ],
+            [
+              "**Thermosphere**",
+              "Above 80 km",
+              "Rises with height",
+              "Contains the **ionosphere** (80 to 400 km) of charged particles; auroras; satellites in low orbit"
+            ],
+            [
+              "**Exosphere**",
+              "Uppermost",
+              "Little known",
+              "Air extremely rare; merges with outer space"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Boundaries",
+              "text": "Tropopause, stratopause and mesopause separate the layers; in each the temperature is nearly constant."
+            },
+            {
+              "label": "Tropopause",
+              "text": "About minus 80 degrees Celsius over the Equator and minus 45 over the poles."
+            },
+            {
+              "label": "Ionosphere",
+              "text": "Radio waves sent from the earth are reflected back by it, which makes long-distance radio communication possible."
+            },
+            {
+              "label": "Karman line",
+              "text": "100 km, the conventional boundary of outer space."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dated",
+      "title": "A figure that moves",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "co2-ppm",
+              "claim": "Annual mean carbon dioxide concentration at Mauna Loa",
+              "value": "About 424.6 parts per million for 2024; pre-industrial level about 280 ppm",
+              "as_of": "2025-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NOAA Global Monitoring Laboratory",
+              "source_url": "https://gml.noaa.gov/ccgg/trends/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Older textbooks print 0.03%. The concentration crossed 400 ppm (0.04%) in the middle of the 2010s and rises by two to three ppm a year."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The troposphere is thicker over the Equator than over the poles. (2) Temperature decreases with height throughout the atmosphere. (3) The ozone layer lies in the mesosphere. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: strong convection carries heat to about 18 km at the Equator against 8 km at the poles. Correct.",
+            "Statement 2: temperature falls in the troposphere and mesosphere but rises in the stratosphere and thermosphere. Wrong.",
+            "Statement 3: ozone is in the stratosphere. Wrong.",
+            "Count: one. Sweeping words such as 'throughout' usually mark the false statement."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Troposphere",
+            "definition": "Lowest layer; temperature falls with height; holds weather, water vapour and dust."
+          },
+          "b": {
+            "term": "Stratosphere",
+            "definition": "Second layer, to 50 km; temperature rises with height; holds the ozone layer."
+          },
+          "difference": "Weather and falling temperature below; ozone and rising temperature above.",
+          "test": "Clouds, rain or lapse rate point to the troposphere; ozone or jet flight to the stratosphere.",
+          "common_error": "Placing the ozone layer in the troposphere or the ionosphere."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ordering of layers from the surface upward: troposphere, stratosphere, mesosphere, thermosphere, exosphere. The trap swaps mesosphere and stratosphere."
+            },
+            {
+              "angle": "Pair-matching: layer with phenomenon (weather, ozone, meteors, auroras and radio reflection)."
+            },
+            {
+              "angle": "Statement set on gases by share; the trap ranks carbon dioxide above argon."
+            },
+            {
+              "angle": "Assertion-reason: the tropopause is colder over the Equator because the troposphere is taller there."
+            },
+            {
+              "angle": "Statement set on water vapour and dust: both are concentrated in the lower troposphere; dust is higher in subtropical than equatorial air."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

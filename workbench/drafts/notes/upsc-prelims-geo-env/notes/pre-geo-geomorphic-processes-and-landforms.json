@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-geomorphic-processes-and-landforms",
+  "title": "Geomorphic processes and landforms: agents, erosional and depositional features",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "9a055491-035b-48ef-8f6c-987fc4c9f417",
+    "microtopic_name": "Geomorphic processes and landforms"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 6 (Geomorphic Processes) and Chapter 7 (Landforms and their Evolution)",
+    "NCERT Class VII, Our Environment, Chapter 3 (Our Changing Earth)"
+  ],
+  "one_line": "Endogenic forces build relief and exogenic forces wear it down; each agent (river, groundwater, glacier, wave, wind) leaves a matched set of erosional and depositional landforms.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "denude",
+      "prompt": "Which four processes make up denudation?",
+      "answer": "Weathering, mass wasting, erosion and transportation.",
+      "section_key": "processes"
+    },
+    {
+      "key": "weather",
+      "prompt": "How does weathering differ from erosion?",
+      "answer": "Weathering breaks rock in place (in situ); erosion involves removal and transport by a moving agent.",
+      "section_key": "processes"
+    },
+    {
+      "key": "stalac",
+      "prompt": "Which cave deposit hangs from the roof?",
+      "answer": "Stalactite; stalagmites rise from the floor, and the two join into pillars.",
+      "section_key": "landforms"
+    },
+    {
+      "key": "cirque",
+      "prompt": "Which glacial landform holds a tarn lake?",
+      "answer": "A cirque, an armchair-shaped hollow at the head of a glacial valley.",
+      "section_key": "landforms"
+    },
+    {
+      "key": "barchan",
+      "prompt": "What is a barchan?",
+      "answer": "A crescent-shaped sand dune with its horns pointing downwind.",
+      "section_key": "landforms"
+    },
+    {
+      "key": "delta",
+      "prompt": "Why do deltas not form on India's west-flowing rivers?",
+      "answer": "The Narmada and Tapi flow in rift valleys with steep gradients and little silt, and form estuaries.",
+      "section_key": "landforms"
+    },
+    {
+      "key": "oxbow",
+      "prompt": "How is an oxbow lake formed?",
+      "answer": "A meander loop is cut off from the main channel when the river breaks through its neck.",
+      "section_key": "landforms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "processes",
+      "title": "Endogenic and exogenic processes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Energy",
+            "Processes",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "**Endogenic**",
+              "Heat from inside the earth: radioactivity, primordial heat, rotational and tidal friction",
+              "**Diastrophism** (orogenic, epeirogenic, earthquakes, plate tectonics) and **volcanism**",
+              "Builds relief"
+            ],
+            [
+              "**Exogenic**",
+              "The sun, through climate, and gravity",
+              "Weathering, mass wasting, erosion, deposition",
+              "Wears relief down (gradation)"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Orogeny",
+              "definition": "Mountain building through severe folding; affects long, narrow belts."
+            },
+            {
+              "term": "Epeirogeny",
+              "definition": "Uplift or warping of large parts of the crust; continent building."
+            },
+            {
+              "term": "Chemical weathering",
+              "definition": "Solution, carbonation, hydration, oxidation and reduction; dominant in warm, humid climates."
+            },
+            {
+              "term": "Physical weathering",
+              "definition": "Unloading and **exfoliation**, temperature change, frost wedging, salt weathering; dominant in deserts and cold regions."
+            },
+            {
+              "term": "Mass movement",
+              "definition": "Downslope transfer of debris under gravity alone: creep and solifluction (slow); earthflow, mudflow, landslide, slump and debris avalanche (rapid)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "landforms",
+      "title": "Landforms by agent",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Erosional",
+            "Depositional"
+          ],
+          "rows": [
+            [
+              "**Running water**",
+              "V-shaped valleys, gorges, canyons, potholes, plunge pools, incised meanders, river terraces",
+              "Alluvial fans, floodplains, natural levees, point bars, meanders, oxbow lakes, braided channels, deltas"
+            ],
+            [
+              "**Groundwater (karst)**",
+              "Swallow holes, sinkholes, dolines, uvalas, lapies, caves",
+              "Stalactites, stalagmites, pillars"
+            ],
+            [
+              "**Glaciers**",
+              "Cirques (with tarns), horns, aretes, U-shaped valleys, hanging valleys, fjords",
+              "Moraines, eskers, outwash plains, drumlins"
+            ],
+            [
+              "**Waves and currents**",
+              "Cliffs, wave-cut terraces, sea caves, arches, stacks",
+              "Beaches, dunes, bars, barriers, spits, lagoons, tombolos"
+            ],
+            [
+              "**Wind**",
+              "Pediments, pediplains, inselbergs, deflation hollows, mushroom rocks, yardangs",
+              "Barchans, seifs, parabolic and transverse dunes, loess; playas in basins"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gorge and canyon",
+              "text": "A gorge is almost as wide at the top as at the bottom; a canyon is wider at the top and usually cut in horizontal sedimentary rock."
+            },
+            {
+              "label": "Drumlin",
+              "text": "Oval ridge of glacial till, blunt end facing the ice; clusters give a 'basket of eggs' topography."
+            },
+            {
+              "label": "Seif",
+              "text": "A barchan with one wing; grows very long and high, parallel to the wind."
+            },
+            {
+              "label": "Peneplain",
+              "text": "The low, featureless plain left at the end of stream erosion; isolated resistant remnants are monadnocks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian and world examples",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Example",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "Gorge",
+              "Marble Rocks, Bhedaghat",
+              "Narmada near Jabalpur, Madhya Pradesh"
+            ],
+            [
+              "Karst caves",
+              "Borra Caves; Mawsmai and Krem Liat Prah",
+              "Andhra Pradesh; Meghalaya"
+            ],
+            [
+              "Riverine island",
+              "Majuli",
+              "Brahmaputra, Assam"
+            ],
+            [
+              "Lagoon",
+              "Chilika; Pulicat; Vembanad",
+              "Odisha; Andhra Pradesh-Tamil Nadu; Kerala"
+            ],
+            [
+              "Barchans",
+              "Thar Desert around Jaisalmer",
+              "Western Rajasthan"
+            ],
+            [
+              "Loess",
+              "Loess Plateau",
+              "North China, along the Huang He"
+            ],
+            [
+              "Fjords",
+              "Coast of Norway",
+              "Also Chile, New Zealand, Alaska"
+            ],
+            [
+              "Horn",
+              "Matterhorn",
+              "Alps, Switzerland-Italy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of landform and agent: (1) Drumlin - Glacier. (2) Uvala - Wind. (3) Tombolo - Sea waves. (4) Yardang - Groundwater. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: a drumlin is a ridge of glacial till. Correct.",
+            "Pair 2: uvalas form when sinkholes merge in limestone; the agent is groundwater. Wrong.",
+            "Pair 3: a tombolo is a bar joining an island to the mainland, built by waves. Correct.",
+            "Pair 4: yardangs are wind-cut ridges in deserts. Wrong.",
+            "Count: two. Karst and desert terms are the ones exchanged, since both sound unfamiliar."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stalactite",
+            "definition": "Icicle-like lime deposit hanging from a cave roof."
+          },
+          "b": {
+            "term": "Stalagmite",
+            "definition": "Lime deposit rising from the cave floor, below a stalactite."
+          },
+          "difference": "One hangs down, the other grows up.",
+          "test": "C in stalactite for ceiling; G in stalagmite for ground.",
+          "common_error": "Reversing the two in a statement about karst caves."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of landform with agent; karst terms (doline, uvala, lapies) are assigned to wind or glaciers."
+            },
+            {
+              "angle": "Statement set separating erosional from depositional features of the same agent: cirque and horn against moraine and esker."
+            },
+            {
+              "angle": "Assertion-reason: chemical weathering dominates humid tropics because water and heat speed reactions."
+            },
+            {
+              "angle": "Map-based: where in India are lagoons, karst caves, barchans or gorges found."
+            },
+            {
+              "angle": "Statement set on river stages: V-shaped valleys in youth, meanders and oxbow lakes in maturity and old age. The trap puts deltas in the upper course."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

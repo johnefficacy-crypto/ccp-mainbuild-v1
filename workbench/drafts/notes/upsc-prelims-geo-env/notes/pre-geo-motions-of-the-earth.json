@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-motions-of-the-earth",
+  "title": "Motions of the earth: rotation, revolution, seasons and time",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "1d225731-6fe5-4a1d-9a82-b95b85e6e1c1",
+    "microtopic_name": "Motions of the earth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, The Earth: Our Habitat, Chapters 2 and 3 (Latitudes and Longitudes; Motions of the Earth)",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 2",
+    "Oxford School Atlas; Survey of India physical and political maps"
+  ],
+  "one_line": "Rotation on an axis tilted 23.5 degrees gives day and night; revolution with that fixed tilt gives seasons; 15 degrees of longitude equal one hour of time.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tilt",
+      "prompt": "What is the inclination of the earth's axis?",
+      "answer": "23.5 degrees from the perpendicular to the orbital plane, that is 66.5 degrees with the plane itself.",
+      "section_key": "motions"
+    },
+    {
+      "key": "perihelion",
+      "prompt": "When is the earth nearest to the sun?",
+      "answer": "At perihelion, about 3 January (about 147 million km); aphelion is about 4 July (about 152 million km).",
+      "section_key": "motions"
+    },
+    {
+      "key": "solstice",
+      "prompt": "Where is the sun overhead on 21 June?",
+      "answer": "On the Tropic of Cancer; it is the summer solstice and longest day of the northern hemisphere.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "equinox",
+      "prompt": "When are day and night equal all over the world?",
+      "answer": "At the equinoxes, 21 March and 23 September, when the sun is overhead at the Equator.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "ist",
+      "prompt": "Which meridian fixes Indian Standard Time?",
+      "answer": "82 degrees 30 minutes East, passing near Mirzapur; IST is 5 hours 30 minutes ahead of GMT.",
+      "section_key": "time"
+    },
+    {
+      "key": "fifteen",
+      "prompt": "How much time corresponds to one degree of longitude?",
+      "answer": "Four minutes; 15 degrees make one hour. Places to the east are ahead in time.",
+      "section_key": "time"
+    },
+    {
+      "key": "cancer",
+      "prompt": "Through how many Indian States does the Tropic of Cancer pass?",
+      "answer": "Eight: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+      "section_key": "time"
+    }
+  ],
+  "sections": [
+    {
+      "key": "motions",
+      "title": "Rotation and revolution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Motion",
+            "Direction and period",
+            "Effects"
+          ],
+          "rows": [
+            [
+              "**Rotation**",
+              "West to east; **23 hours 56 minutes 4 seconds** (sidereal day); the solar day is 24 hours",
+              "Day and night; apparent movement of the sun; deflection of winds and currents (Coriolis effect); equatorial bulge; two tidal cycles a day"
+            ],
+            [
+              "**Revolution**",
+              "Anticlockwise seen from above the North Pole; **365 days 6 hours**; elliptical orbit",
+              "Seasons; changing length of day; shifting of pressure and wind belts"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Axis",
+              "text": "Tilted **23.5 degrees** from the vertical and always pointing the same way (towards the Pole Star). This fixed tilt, not distance from the sun, causes seasons."
+            },
+            {
+              "label": "Circle of illumination",
+              "text": "The line dividing day from night; it does not coincide with the axis."
+            },
+            {
+              "label": "Leap year",
+              "text": "The extra six hours a year add up to one day every four years, placed in February."
+            },
+            {
+              "label": "Speed",
+              "text": "Rotation is about 1,670 km an hour at the Equator and falls to zero at the poles; orbital speed is about 30 km a second, fastest near perihelion."
+            },
+            {
+              "label": "Perihelion and aphelion",
+              "text": "The earth is nearest the sun about **3 January** and farthest about **4 July**, so the northern winter falls when the earth is closest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seasons",
+      "title": "Solstices and equinoxes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Sun overhead at",
+            "Northern hemisphere",
+            "Poles"
+          ],
+          "rows": [
+            [
+              "**21 March** (spring equinox)",
+              "Equator",
+              "Equal day and night",
+              "Sun on the horizon at both"
+            ],
+            [
+              "**21 June** (summer solstice)",
+              "Tropic of Cancer, 23.5 N",
+              "Longest day, shortest night",
+              "Continuous day inside the Arctic Circle"
+            ],
+            [
+              "**23 September** (autumn equinox)",
+              "Equator",
+              "Equal day and night",
+              "Sun on the horizon at both"
+            ],
+            [
+              "**22 December** (winter solstice)",
+              "Tropic of Capricorn, 23.5 S",
+              "Shortest day, longest night",
+              "Continuous day inside the Antarctic Circle"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At the Equator day and night are about 12 hours each all year. The length of the longest day rises with latitude, reaching 24 hours at the Arctic and Antarctic Circles (**66.5 degrees**) and six months at the poles. The sun is never overhead outside the tropics."
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "title": "Latitude, longitude and time",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Latitude",
+              "definition": "Angular distance north or south of the Equator; parallels are full circles that shorten towards the poles. One degree is about 111 km."
+            },
+            {
+              "term": "Longitude",
+              "definition": "Angular distance east or west of the Prime Meridian (Greenwich); meridians are semicircles of equal length that meet at the poles."
+            },
+            {
+              "term": "Local time",
+              "definition": "Set by the sun's position at a meridian; noon is when the sun is highest."
+            },
+            {
+              "term": "Standard time",
+              "definition": "Local time of a chosen central meridian, normally a multiple of 7.5 degrees."
+            },
+            {
+              "term": "International Date Line",
+              "definition": "Follows 180 degrees with bends to avoid land; a traveller crossing it westward, from the Americas to Asia, moves the calendar forward a day."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Line",
+            "Passes through"
+          ],
+          "rows": [
+            [
+              "Tropic of Cancer in India",
+              "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram"
+            ],
+            [
+              "Standard Meridian of India (82 degrees 30 minutes E)",
+              "Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh"
+            ],
+            [
+              "Equator",
+              "Ecuador, Colombia, Brazil; Gabon, Congo, DR Congo, Uganda, Kenya, Somalia; Indonesia"
+            ],
+            [
+              "Prime Meridian",
+              "United Kingdom, France, Spain; Algeria, Mali, Burkina Faso, Togo, Ghana"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India stretches from about 68 E to 97 E, nearly 30 degrees, so sunrise in Arunachal Pradesh is about **two hours** earlier than in Gujarat, yet the country keeps one time zone."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The earth is closest to the sun in early January. (2) On 21 June the Arctic Circle has 24 hours of daylight. (3) A sidereal day is longer than a solar day. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: perihelion falls about 3 January. Correct, although it is winter in the north.",
+            "Statement 2: on the June solstice the whole area inside the Arctic Circle is in daylight. Correct.",
+            "Statement 3: the sidereal day is 23 hours 56 minutes, about four minutes shorter than the solar day. Wrong.",
+            "Count: two. Statement 1 is the one candidates reject, because they link seasons to distance."
+          ],
+          "answer": "Only two (statements 1 and 2)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "It is 12 noon at Greenwich. What is the local time at 90 degrees East?",
+          "steps": [
+            "Difference in longitude: 90 degrees.",
+            "Time difference: 90 x 4 minutes = 360 minutes = 6 hours.",
+            "The place is to the east, so it is ahead."
+          ],
+          "answer": "6 p.m."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Solstice",
+            "definition": "Sun overhead at a tropic; day and night most unequal. 21 June and 22 December."
+          },
+          "b": {
+            "term": "Equinox",
+            "definition": "Sun overhead at the Equator; day and night equal everywhere. 21 March and 23 September."
+          },
+          "difference": "Maximum inequality of day and night versus equality.",
+          "test": "Look for the word tropic (solstice) or Equator (equinox) in the statement.",
+          "common_error": "Saying the sun is overhead at the Equator on 21 June."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on perihelion and seasons; the trap is that summer occurs because the earth is nearer the sun."
+            },
+            {
+              "angle": "Longitude and time arithmetic: local time east or west of a given meridian; candidates subtract when they should add."
+            },
+            {
+              "angle": "Map-based: States crossed by the Tropic of Cancer, or the State it does not cross (Odisha, Bihar and Manipur are the usual wrong options)."
+            },
+            {
+              "angle": "Assertion-reason: days and nights are always equal at the Equator because the circle of illumination always bisects it."
+            },
+            {
+              "angle": "Statement set on the International Date Line and the direction in which a day is gained or lost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-world-agricultural-and-mineral-producers",
+  "title": "World agricultural and mineral producers: leading countries and regions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "58c3f676-0979-42f8-bd47-14f7ed00fb8b",
+    "microtopic_name": "World agricultural and mineral producers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Food and Agriculture Organization, FAOSTAT crop production data",
+    "United States Geological Survey, Mineral Commodity Summaries",
+    "NCERT Class XII, Fundamentals of Human Geography, Chapters 4 and 5 (Primary Activities; Secondary Activities)",
+    "Energy Institute, Statistical Review of World Energy"
+  ],
+  "one_line": "Rankings change, but the pattern holds: China and India lead food grains, Brazil leads coffee, soybean and sugarcane, and a few countries dominate each critical mineral.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "coffee",
+      "prompt": "Which countries lead in coffee production?",
+      "answer": "Brazil first, then Vietnam; Colombia and Indonesia follow.",
+      "section_key": "crops"
+    },
+    {
+      "key": "cocoa",
+      "prompt": "Which country produces the most cocoa?",
+      "answer": "Cote d'Ivoire, followed by Ghana.",
+      "section_key": "crops"
+    },
+    {
+      "key": "palm",
+      "prompt": "Which two countries dominate palm oil?",
+      "answer": "Indonesia and Malaysia.",
+      "section_key": "crops"
+    },
+    {
+      "key": "cobalt",
+      "prompt": "Which country mines most of the world's cobalt?",
+      "answer": "The Democratic Republic of the Congo.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "lithium",
+      "prompt": "What is the lithium triangle?",
+      "answer": "The salt-flat region shared by Chile, Argentina and Bolivia; Australia is the largest lithium miner.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "copper",
+      "prompt": "Which country is the largest producer of copper?",
+      "answer": "Chile; the DR Congo and Peru follow.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "uranium",
+      "prompt": "Which country is the largest producer of uranium?",
+      "answer": "Kazakhstan.",
+      "section_key": "minerals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basis",
+      "title": "How to hold these facts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Producer rankings come from yearly statistics (FAO for crops, USGS for minerals) and the first two places sometimes change hands. Learn the **top two or three** for each commodity and the famous producing regions; treat a question that turns on fourth or fifth place as unlikely. Distinguish three different lists: largest **producer**, largest **exporter** and largest **reserves**."
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Agricultural producers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commodity",
+            "Leading producers",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Rice**",
+              "China and India",
+              "India is the largest exporter; Thailand and Vietnam follow"
+            ],
+            [
+              "**Wheat**",
+              "China, India, Russia",
+              "Russia is the largest exporter"
+            ],
+            [
+              "**Maize**",
+              "United States, China, Brazil",
+              "US Corn Belt"
+            ],
+            [
+              "**Soybean**",
+              "Brazil, United States, Argentina",
+              "China is the largest importer"
+            ],
+            [
+              "**Sugarcane**",
+              "Brazil, India",
+              "Brazil diverts much to ethanol"
+            ],
+            [
+              "**Cotton**",
+              "China and India, then the United States and Brazil",
+              "India has the largest area"
+            ],
+            [
+              "**Coffee**",
+              "Brazil, Vietnam, Colombia",
+              "Vietnam grows mainly robusta"
+            ],
+            [
+              "**Tea**",
+              "China, India, Kenya, Sri Lanka",
+              "Kenya is a leading exporter"
+            ],
+            [
+              "**Cocoa**",
+              "Cote d'Ivoire, Ghana",
+              "West Africa"
+            ],
+            [
+              "**Natural rubber**",
+              "Thailand, Indonesia",
+              "South-east Asia"
+            ],
+            [
+              "**Palm oil**",
+              "Indonesia, Malaysia",
+              "India is a large importer"
+            ],
+            [
+              "**Milk; pulses; jute**",
+              "India",
+              "Bangladesh is second in jute"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agricultural regions",
+              "text": "Corn Belt and Wheat Belt (USA), Prairies (Canada), Pampas (Argentina), Ukrainian steppe, Murray-Darling basin (Australia)."
+            },
+            {
+              "label": "Types (Whittlesey, 1936)",
+              "text": "Nomadic herding, shifting cultivation, intensive subsistence, plantation, Mediterranean, commercial grain, mixed farming, dairying, livestock ranching, market gardening."
+            },
+            {
+              "label": "Truck farming",
+              "text": "Vegetable growing at an overnight truck's distance from the city market."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "minerals",
+      "title": "Mineral and energy producers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commodity",
+            "Leading producers",
+            "Region or note"
+          ],
+          "rows": [
+            [
+              "**Iron ore**",
+              "Australia, Brazil, China, India",
+              "Pilbara (Western Australia); Carajas (Brazil)"
+            ],
+            [
+              "**Coal**",
+              "China, India, Indonesia",
+              "Indonesia and Australia lead exports"
+            ],
+            [
+              "**Crude oil**",
+              "United States, Saudi Arabia, Russia",
+              "Largest proven reserves: Venezuela (Orinoco Belt)"
+            ],
+            [
+              "**Natural gas**",
+              "United States, Russia, Iran",
+              "Largest reserves: Russia"
+            ],
+            [
+              "**Bauxite**",
+              "Guinea, Australia, China",
+              "Guinea holds the largest reserves"
+            ],
+            [
+              "**Copper**",
+              "Chile, DR Congo, Peru",
+              "Chuquicamata and Escondida (Chile); Copperbelt of Zambia and DR Congo"
+            ],
+            [
+              "**Gold**",
+              "China, Russia, Australia",
+              "Witwatersrand (South Africa) was long the leader"
+            ],
+            [
+              "**Diamonds**",
+              "Russia, Botswana",
+              "Kimberley (South Africa) is the historic field"
+            ],
+            [
+              "**Uranium**",
+              "Kazakhstan, Canada, Namibia",
+              "Athabasca Basin (Canada)"
+            ],
+            [
+              "**Lithium**",
+              "Australia, Chile, China",
+              "Salar de Atacama (Chile); Salar de Uyuni (Bolivia)"
+            ],
+            [
+              "**Cobalt**",
+              "DR Congo",
+              "Katanga"
+            ],
+            [
+              "**Nickel**",
+              "Indonesia, Philippines",
+              "Indonesia restricts ore exports"
+            ],
+            [
+              "**Rare earths**",
+              "China",
+              "Bayan Obo; China also dominates processing"
+            ],
+            [
+              "**Platinum; chromium; manganese**",
+              "South Africa",
+              "Bushveld Complex"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dated",
+      "title": "Rankings to re-check",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rice-top",
+              "claim": "Largest rice producer",
+              "value": "China on the FAO series; estimates for 2024-25 put India level with or ahead of China",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "FAO; US Department of Agriculture"
+            },
+            {
+              "key": "bauxite-top",
+              "claim": "Largest bauxite producer",
+              "value": "Guinea, ahead of Australia, in 2024 estimates",
+              "as_of": "2025-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "US Geological Survey"
+            },
+            {
+              "key": "cobalt-share",
+              "claim": "DR Congo's share of mined cobalt",
+              "value": "About three-quarters of world output",
+              "as_of": "2025-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "US Geological Survey"
+            },
+            {
+              "key": "ree-share",
+              "claim": "China's share of rare-earth mine output",
+              "value": "About 70% of mining, and a larger share of refining",
+              "as_of": "2025-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "US Geological Survey"
+            },
+            {
+              "key": "oil-top",
+              "claim": "Largest crude oil producer",
+              "value": "United States, ahead of Saudi Arabia and Russia",
+              "as_of": "2025-06-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Energy Institute Statistical Review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of commodity and largest producer: (1) Cocoa - Ghana. (2) Cobalt - DR Congo. (3) Uranium - Kazakhstan. (4) Coffee - Vietnam. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Ghana is second; Cote d'Ivoire is first. Wrong.",
+            "Pair 2: the DR Congo dominates cobalt. Correct.",
+            "Pair 3: Kazakhstan leads uranium. Correct.",
+            "Pair 4: Vietnam is second; Brazil is first. Wrong.",
+            "Count: two. The examiner offers the second-ranked country because candidates remember it as 'a major producer'."
+          ],
+          "answer": "Only two pairs (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Largest producer",
+            "definition": "Country with the highest annual output."
+          },
+          "b": {
+            "term": "Largest reserves",
+            "definition": "Country with the most proven deposits in the ground."
+          },
+          "difference": "Flow per year versus stock in the ground.",
+          "test": "Venezuela leads oil reserves but not output; Chile leads copper in both.",
+          "common_error": "Naming Venezuela or Saudi Arabia as the largest oil producer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: commodity with leading producer; the second-ranked country is offered (Ghana for cocoa, Vietnam for coffee, Malaysia for palm oil)."
+            },
+            {
+              "angle": "Pair-matching: mining region with mineral and country (Pilbara-iron-Australia, Katanga-cobalt-DR Congo, Atacama-lithium-Chile, Bayan Obo-rare earths-China)."
+            },
+            {
+              "angle": "Statement set separating producer, exporter and reserve holder for oil, bauxite or rice."
+            },
+            {
+              "angle": "Map-based: the lithium triangle or the Copperbelt and the countries each covers; the trap adds Peru to the lithium triangle."
+            },
+            {
+              "angle": "Assertion-reason: plantation crops are concentrated in the humid tropics because they need high temperature and rainfall throughout the year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

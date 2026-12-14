@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-minerals-and-rocks",
+  "title": "Minerals and rocks: rock families, the rock cycle and India's rock systems",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "523f626e-1464-4bcf-bf5b-2d1b0e019531",
+    "microtopic_name": "Minerals and rocks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 5 (Minerals and Rocks)",
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)",
+    "Geological Survey of India, stratigraphy of India (overview)"
+  ],
+  "one_line": "Igneous rocks are primary, sedimentary rocks are layered and fossil-bearing, metamorphic rocks are recrystallised under heat and pressure; feldspar is the commonest mineral and diamond the hardest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "feldspar",
+      "prompt": "Which mineral group makes up about half of the earth's crust?",
+      "answer": "Feldspar; quartz is the next most important constituent of granite and sand.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "mohs",
+      "prompt": "What are the ends of the Mohs hardness scale?",
+      "answer": "Talc is 1 (softest) and diamond is 10 (hardest); quartz is 7.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "primary",
+      "prompt": "Why are igneous rocks called primary rocks?",
+      "answer": "They form directly from cooling magma or lava; all other rocks derive from them.",
+      "section_key": "rocks"
+    },
+    {
+      "key": "marble",
+      "prompt": "Which rocks do marble, slate and quartzite come from?",
+      "answer": "Marble from limestone, slate from shale, quartzite from sandstone.",
+      "section_key": "rocks"
+    },
+    {
+      "key": "fossils",
+      "prompt": "Which rock family contains fossils and most coal and petroleum?",
+      "answer": "Sedimentary rocks.",
+      "section_key": "rocks"
+    },
+    {
+      "key": "gondwana",
+      "prompt": "Which rock system holds most of India's coal?",
+      "answer": "The Gondwana system, about 98% of reserves, in the Damodar, Mahanadi, Son and Godavari valleys.",
+      "section_key": "india"
+    },
+    {
+      "key": "dharwar",
+      "prompt": "Which rock system is richest in metallic minerals in India?",
+      "answer": "The Dharwar system: iron ore, manganese, gold and copper.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "minerals",
+      "title": "Minerals",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mineral is a naturally occurring substance with a definite chemical composition and orderly atomic structure. About **98%** of the crust is made of eight elements, led by oxygen and silicon, so most rock-forming minerals are silicates."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mineral",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Feldspar**",
+              "About half of the crust; silicon and oxygen with sodium, potassium, calcium or aluminium; used in ceramics and glass"
+            ],
+            [
+              "**Quartz**",
+              "Silica; hard, almost insoluble in water; in sand and granite; used in radio and radar"
+            ],
+            [
+              "Pyroxene",
+              "About 10% of the crust; common in meteorites"
+            ],
+            [
+              "Amphibole",
+              "About 7% of the crust; used in the asbestos industry; hornblende is a form"
+            ],
+            [
+              "Mica",
+              "About 4%; splits into thin sheets; used in electrical instruments"
+            ],
+            [
+              "Olivine",
+              "Magnesium, iron and silica; in basalt; used in jewellery"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mohs scale of hardness**: talc 1, gypsum 2, calcite 3, fluorite 4, apatite 5, feldspar 6, quartz 7, topaz 8, corundum 9, diamond 10. Other identifying properties are crystal form, cleavage, fracture, lustre, colour and **streak** (the colour of the powdered mineral)."
+        }
+      ]
+    },
+    {
+      "key": "rocks",
+      "title": "Three families of rock",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Family",
+            "Formation",
+            "Features",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Igneous**",
+              "Cooling of magma or lava",
+              "Crystalline, no layers, no fossils; slow cooling at depth gives large grains",
+              "Granite, gabbro (intrusive); basalt (extrusive); dolerite"
+            ],
+            [
+              "**Sedimentary**",
+              "Deposition and **lithification** of sediments",
+              "Layered (stratified); hold fossils",
+              "Sandstone, shale, conglomerate, loess; limestone, coal, chalk; halite, potash"
+            ],
+            [
+              "**Metamorphic**",
+              "Change of existing rock under pressure, volume and temperature",
+              "Recrystallised; **foliation** or banding",
+              "Gneiss, slate, schist, marble, quartzite"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Parent rock",
+            "Metamorphic product"
+          ],
+          "rows": [
+            [
+              "Granite",
+              "Gneiss"
+            ],
+            [
+              "Shale",
+              "Slate, then phyllite and schist"
+            ],
+            [
+              "Limestone",
+              "Marble"
+            ],
+            [
+              "Sandstone",
+              "Quartzite"
+            ],
+            [
+              "Coal",
+              "Anthracite, then graphite"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sedimentary sub-types",
+              "text": "Mechanically formed (sandstone, shale), organically formed (limestone, coal, geyserite) and chemically formed (chert, halite, potash)."
+            },
+            {
+              "label": "Share",
+              "text": "Sedimentary rocks cover about three-quarters of the land surface but form only about 5% of the crust's volume; igneous and metamorphic rocks form the rest."
+            },
+            {
+              "label": "Rock cycle",
+              "text": "Igneous rock weathers into sediment; sediment lithifies; any rock can be metamorphosed; any rock carried down into the mantle melts into magma. Petrology is the science of rocks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Rock systems of India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Where",
+            "Resource"
+          ],
+          "rows": [
+            [
+              "**Archaean** gneisses and schists",
+              "Peninsular shield: Karnataka, Tamil Nadu, Jharkhand, Odisha",
+              "Oldest rocks; basement complex"
+            ],
+            [
+              "**Dharwar**",
+              "Karnataka, Odisha, Jharkhand, Aravallis",
+              "Iron ore, manganese, gold (Kolar), copper"
+            ],
+            [
+              "**Cuddapah**",
+              "Andhra Pradesh, Chhattisgarh",
+              "Building stone; inferior iron ore"
+            ],
+            [
+              "**Vindhyan**",
+              "Chittorgarh (Rajasthan) to Sasaram (Bihar)",
+              "Red sandstone, limestone; diamonds of Panna and Golconda"
+            ],
+            [
+              "**Gondwana**",
+              "Damodar, Son, Mahanadi, Godavari valleys",
+              "About 98% of India's coal"
+            ],
+            [
+              "**Deccan Traps**",
+              "Maharashtra, Malwa, Kathiawar",
+              "Basalt; weathers into black soil (regur)"
+            ],
+            [
+              "**Tertiary**",
+              "Assam, Gujarat, Himalayan foothills",
+              "Petroleum; lignite of Neyveli; Tertiary coal of the north-east"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Limestone - Marble. (2) Sandstone - Slate. (3) Granite - Gneiss. (4) Shale - Quartzite. How many pairs of parent rock and metamorphic rock are correctly matched?",
+          "steps": [
+            "Pair 1: limestone recrystallises into marble. Correct.",
+            "Pair 2: sandstone becomes quartzite, not slate. Wrong.",
+            "Pair 3: granite becomes gneiss. Correct.",
+            "Pair 4: shale becomes slate. Wrong; pairs 2 and 4 have exchanged products.",
+            "Count: two. Examiners swap two products and leave the rest intact."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Intrusive igneous rock",
+            "definition": "Cooled slowly below the surface; large crystals. Granite, gabbro."
+          },
+          "b": {
+            "term": "Extrusive igneous rock",
+            "definition": "Cooled quickly at the surface; fine grains or glassy. Basalt."
+          },
+          "difference": "Depth of cooling sets grain size: slow and coarse below, fast and fine above.",
+          "test": "Coarse visible crystals mean intrusive; a dark fine-grained lava rock means extrusive.",
+          "common_error": "Calling basalt a plutonic rock or granite a volcanic rock."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of parent and metamorphic rock; sandstone-quartzite and shale-slate are swapped."
+            },
+            {
+              "angle": "Statement set: sedimentary rocks cover most of the surface yet are a small part of crustal volume. The trap reverses the two shares."
+            },
+            {
+              "angle": "Ordering on the Mohs scale: gypsum, calcite, quartz, topaz, diamond."
+            },
+            {
+              "angle": "Pair-matching of Indian rock systems with minerals: Dharwar-metals, Gondwana-coal, Vindhyan-limestone and diamonds, Tertiary-petroleum."
+            },
+            {
+              "angle": "Assertion-reason: fossils are found in sedimentary rocks because heat destroys them in igneous and metamorphic rocks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

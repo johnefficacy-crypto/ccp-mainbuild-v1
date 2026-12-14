@@ -1,0 +1,415 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-lakes-waterfalls-inland-water-bodies",
+  "title": "Lakes, waterfalls and inland water bodies of India and the world",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "e468d421-7bcb-4a30-96f3-3ee9be1d69f3",
+    "microtopic_name": "Lakes, waterfalls and inland water bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 3 (Drainage System)",
+    "NCERT Class IX, Contemporary India I, Chapter 3 (lakes)",
+    "Oxford School Atlas; Survey of India physical and political maps",
+    "Ministry of Environment, Forest and Climate Change, National Wetland Atlas"
+  ],
+  "one_line": "Wular is India's largest freshwater lake, Chilika its largest brackish lagoon and Sambhar its largest inland salt lake; the Caspian is the world's largest lake and Baikal the deepest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wular",
+      "prompt": "Which is the largest freshwater lake in India?",
+      "answer": "Wular Lake in Kashmir, of tectonic origin, on the Jhelum.",
+      "section_key": "india"
+    },
+    {
+      "key": "chilika",
+      "prompt": "Which is India's largest brackish-water lagoon?",
+      "answer": "Chilika in Odisha, south of the Mahanadi delta.",
+      "section_key": "india"
+    },
+    {
+      "key": "loktak",
+      "prompt": "What is distinctive about Loktak Lake?",
+      "answer": "Its floating mats of vegetation (phumdis); Keibul Lamjao National Park, home of the sangai deer, floats on it. Manipur.",
+      "section_key": "india"
+    },
+    {
+      "key": "lonar",
+      "prompt": "How was Lonar Lake formed?",
+      "answer": "By a meteorite impact in the basalt of Buldhana district, Maharashtra.",
+      "section_key": "india"
+    },
+    {
+      "key": "jog",
+      "prompt": "On which river are the Jog Falls?",
+      "answer": "The Sharavati, in Karnataka.",
+      "section_key": "falls"
+    },
+    {
+      "key": "baikal",
+      "prompt": "Which is the deepest lake in the world?",
+      "answer": "Lake Baikal in Siberia, Russia; it also holds the largest volume of fresh water.",
+      "section_key": "world"
+    },
+    {
+      "key": "angel",
+      "prompt": "Which is the highest waterfall in the world?",
+      "answer": "Angel Falls in Venezuela, 979 m.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "How lakes form",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Origin",
+            "Process",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Tectonic**",
+              "Faulting or warping of the crust",
+              "Wular; Baikal; Tanganyika; the Dead Sea"
+            ],
+            [
+              "**Volcanic or impact crater**",
+              "Water fills a crater",
+              "Lonar (impact); Toba, Sumatra (caldera)"
+            ],
+            [
+              "**Glacial**",
+              "Scouring by ice or damming by moraine",
+              "Most Himalayan lakes; the Great Lakes of North America"
+            ],
+            [
+              "**Fluvial**",
+              "Cut-off meanders",
+              "Oxbow lakes of the Ganga plain"
+            ],
+            [
+              "**Coastal (lagoon)**",
+              "Bars and spits enclose sea water",
+              "Chilika, Pulicat, Vembanad"
+            ],
+            [
+              "**Aeolian and inland drainage**",
+              "Basins in arid land; water evaporates leaving salt",
+              "Sambhar, Didwana"
+            ],
+            [
+              "**Artificial**",
+              "Dams",
+              "Gobind Sagar (Bhakra), Indira Sagar, Hirakud"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most lakes of the Himalayan region are glacial; **Wular** is the exception, being tectonic. Lakes in regions of inland drainage are usually saline."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Lakes of India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lake",
+            "State or UT",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "**Wular**; Dal",
+              "Jammu and Kashmir",
+              "Wular on the Jhelum; Dal at Srinagar"
+            ],
+            [
+              "**Pangong Tso**; Tso Moriri",
+              "Ladakh",
+              "Pangong is saline and extends into Tibet; Tso Moriri is a Ramsar site"
+            ],
+            [
+              "**Sambhar**",
+              "Rajasthan",
+              "Largest inland salt lake; west of Jaipur"
+            ],
+            [
+              "**Chilika**",
+              "Odisha",
+              "Lagoon; Irrawaddy dolphins; Nalabana island"
+            ],
+            [
+              "**Kolleru**",
+              "Andhra Pradesh",
+              "Freshwater; between the Godavari and Krishna deltas"
+            ],
+            [
+              "**Pulicat**",
+              "Andhra Pradesh-Tamil Nadu",
+              "Lagoon; Sriharikota island separates it from the Bay of Bengal"
+            ],
+            [
+              "**Vembanad**; Ashtamudi; Sasthamkotta",
+              "Kerala",
+              "Vembanad is the longest lake in India; Sasthamkotta is freshwater"
+            ],
+            [
+              "**Loktak**",
+              "Manipur",
+              "Largest freshwater lake of the north-east"
+            ],
+            [
+              "**Lonar**",
+              "Maharashtra",
+              "Crater lake; saline and alkaline"
+            ],
+            [
+              "Bhimtal; Nainital",
+              "Uttarakhand",
+              "Kumaon lakes"
+            ],
+            [
+              "Gurudongmar; Tsomgo",
+              "Sikkim",
+              "High-altitude lakes"
+            ],
+            [
+              "Umiam",
+              "Meghalaya",
+              "Reservoir north of Shillong"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "falls",
+      "title": "Waterfalls of India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Waterfall",
+            "River",
+            "State"
+          ],
+          "rows": [
+            [
+              "**Jog (Gersoppa)**",
+              "Sharavati",
+              "Karnataka"
+            ],
+            [
+              "Kunchikal",
+              "Varahi",
+              "Karnataka; ranked India's highest"
+            ],
+            [
+              "Shivasamudram",
+              "Kaveri",
+              "Karnataka"
+            ],
+            [
+              "Hogenakkal",
+              "Kaveri",
+              "Tamil Nadu"
+            ],
+            [
+              "**Dudhsagar**",
+              "Mandovi",
+              "Goa"
+            ],
+            [
+              "**Dhuandhar**; Kapildhara",
+              "Narmada",
+              "Madhya Pradesh"
+            ],
+            [
+              "**Chitrakote**",
+              "Indravati",
+              "Chhattisgarh; 'Niagara of India'"
+            ],
+            [
+              "Hundru",
+              "Subarnarekha",
+              "Jharkhand"
+            ],
+            [
+              "Nohkalikai",
+              "Rain-fed stream near Cherrapunji",
+              "Meghalaya; tallest plunge fall"
+            ],
+            [
+              "Athirappilly",
+              "Chalakudy",
+              "Kerala"
+            ],
+            [
+              "Duduma",
+              "Machkund",
+              "Odisha-Andhra Pradesh border"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World lakes and waterfalls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Location",
+            "Record"
+          ],
+          "rows": [
+            [
+              "**Caspian Sea**",
+              "Russia, Kazakhstan, Turkmenistan, Iran, Azerbaijan",
+              "Largest lake; saline"
+            ],
+            [
+              "**Lake Superior**",
+              "USA-Canada",
+              "Largest freshwater lake by area"
+            ],
+            [
+              "**Lake Baikal**",
+              "Russia",
+              "Deepest and oldest"
+            ],
+            [
+              "**Lake Tanganyika**",
+              "Tanzania, DR Congo, Burundi, Zambia",
+              "Longest freshwater lake; second deepest"
+            ],
+            [
+              "**Lake Victoria**",
+              "Uganda, Kenya, Tanzania",
+              "Largest in Africa; source of the White Nile; the Equator crosses it"
+            ],
+            [
+              "**Lake Titicaca**",
+              "Peru-Bolivia",
+              "Highest large navigable lake"
+            ],
+            [
+              "**Dead Sea**",
+              "Israel, Jordan, West Bank",
+              "Lowest point on land"
+            ],
+            [
+              "Aral Sea",
+              "Kazakhstan-Uzbekistan",
+              "Shrunk after diversion of the Amu Darya and Syr Darya"
+            ],
+            [
+              "Lake Chad",
+              "Chad, Niger, Nigeria, Cameroon",
+              "Shrinking Sahel lake"
+            ],
+            [
+              "**Angel Falls**",
+              "Venezuela",
+              "Highest waterfall"
+            ],
+            [
+              "Victoria Falls",
+              "Zambezi; Zambia-Zimbabwe",
+              "Mosi-oa-Tunya"
+            ],
+            [
+              "Niagara Falls",
+              "Between Lakes Erie and Ontario; USA-Canada",
+              "On the Niagara River"
+            ],
+            [
+              "Iguazu Falls",
+              "Argentina-Brazil",
+              "On the Iguazu River"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Great Lakes from west to east: **Superior, Michigan, Huron, Erie, Ontario**. Lake Michigan alone lies wholly within the United States."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of lake and State: (1) Kolleru - Andhra Pradesh. (2) Loktak - Meghalaya. (3) Sambhar - Rajasthan. (4) Pulicat - Kerala. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Kolleru lies between the Krishna and Godavari deltas. Correct.",
+            "Pair 2: Loktak is in Manipur; Meghalaya has Umiam. Wrong.",
+            "Pair 3: Sambhar is in Rajasthan. Correct.",
+            "Pair 4: Pulicat straddles Andhra Pradesh and Tamil Nadu; Kerala has Vembanad and Ashtamudi. Wrong.",
+            "Count: two. North-eastern lakes and the east-coast lagoons are the usual mismatches."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chilika",
+            "definition": "Brackish lagoon in Odisha; India's largest; open to the Bay of Bengal."
+          },
+          "b": {
+            "term": "Kolleru",
+            "definition": "Freshwater lake in Andhra Pradesh between two river deltas."
+          },
+          "difference": "Brackish lagoon versus freshwater lake.",
+          "test": "Dolphins and a sea mouth mean Chilika; Krishna-Godavari means Kolleru.",
+          "common_error": "Calling Chilika India's largest freshwater lake."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: lake with State, or waterfall with river (Jog-Sharavati, Dhuandhar-Narmada, Chitrakote-Indravati, Hundru-Subarnarekha)."
+            },
+            {
+              "angle": "Statement set on superlatives: largest freshwater (Wular), largest brackish (Chilika), largest inland salt (Sambhar), longest (Vembanad)."
+            },
+            {
+              "angle": "Map-based: arranging lakes from north to south (Wular, Sambhar, Lonar, Kolleru, Pulicat, Vembanad)."
+            },
+            {
+              "angle": "Statement set on origin: tectonic, crater, glacial or lagoon. The trap calls Lonar a volcanic crater lake."
+            },
+            {
+              "angle": "Pair-matching of world lakes with countries; Titicaca and Tanganyika are exchanged between continents."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

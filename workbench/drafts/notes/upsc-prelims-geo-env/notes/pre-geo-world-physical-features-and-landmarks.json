@@ -1,0 +1,428 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-world-physical-features-and-landmarks",
+  "title": "World physical features: peaks, ranges, deserts, plateaus and records",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "6b2ca3a8-9659-48cb-9006-9d984b6da076",
+    "microtopic_name": "World physical features and landmarks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Oxford School Atlas; Survey of India physical and political maps",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapters 4 and 7",
+    "Encyclopaedia Britannica, entries on continental landforms",
+    "Survey Department of Nepal and China, joint statement on the height of Mount Everest (8 December 2020)"
+  ],
+  "one_line": "Know each continent's highest peak, the ranges that divide regions (Urals, Caucasus, Pyrenees), the deserts with their countries, and which records are by area, height or depth.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "aconcagua",
+      "prompt": "Which is the highest peak outside Asia?",
+      "answer": "Aconcagua (about 6,961 m) in the Andes of Argentina.",
+      "section_key": "peaks"
+    },
+    {
+      "key": "elbrus",
+      "prompt": "Which is the highest peak of Europe?",
+      "answer": "Mount Elbrus (5,642 m) in the Caucasus, Russia; Mont Blanc is the highest in the Alps.",
+      "section_key": "peaks"
+    },
+    {
+      "key": "urals",
+      "prompt": "Which ranges are taken as the boundary between Europe and Asia?",
+      "answer": "The Ural Mountains, and the Caucasus between the Black Sea and the Caspian Sea.",
+      "section_key": "ranges"
+    },
+    {
+      "key": "atacama",
+      "prompt": "Which is the driest desert?",
+      "answer": "The Atacama in northern Chile, beside the cold Humboldt Current.",
+      "section_key": "deserts"
+    },
+    {
+      "key": "gobi",
+      "prompt": "Where is the Gobi Desert?",
+      "answer": "In southern Mongolia and northern China; it is a cold desert.",
+      "section_key": "deserts"
+    },
+    {
+      "key": "greenland",
+      "prompt": "Which is the largest island?",
+      "answer": "Greenland, an autonomous territory of Denmark; New Guinea is second and Borneo third.",
+      "section_key": "records"
+    },
+    {
+      "key": "rift",
+      "prompt": "What is the extent of the Great Rift Valley?",
+      "answer": "From the Jordan valley through the Red Sea and East Africa to Mozambique.",
+      "section_key": "records"
+    }
+  ],
+  "sections": [
+    {
+      "key": "peaks",
+      "title": "Highest peak of each continent",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Continent",
+            "Peak",
+            "Height",
+            "Range and country"
+          ],
+          "rows": [
+            [
+              "Asia",
+              "**Mount Everest**",
+              "8,848.86 m",
+              "Himalaya; Nepal-China border"
+            ],
+            [
+              "South America",
+              "**Aconcagua**",
+              "About 6,961 m",
+              "Andes; Argentina"
+            ],
+            [
+              "North America",
+              "**Denali**",
+              "About 6,190 m",
+              "Alaska Range; United States"
+            ],
+            [
+              "Africa",
+              "**Kilimanjaro**",
+              "5,895 m",
+              "Isolated volcano; Tanzania"
+            ],
+            [
+              "Europe",
+              "**Elbrus**",
+              "5,642 m",
+              "Caucasus; Russia"
+            ],
+            [
+              "Antarctica",
+              "**Vinson Massif**",
+              "About 4,892 m",
+              "Ellsworth Mountains"
+            ],
+            [
+              "Australia",
+              "**Kosciuszko**",
+              "2,228 m",
+              "Great Dividing Range; New South Wales"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For Oceania as a whole the highest point is **Puncak Jaya** (about 4,884 m) on New Guinea, in Indonesia. **K2** (8,611 m, Karakoram) is the second-highest peak in the world and **Kanchenjunga** the third."
+        }
+      ]
+    },
+    {
+      "key": "ranges",
+      "title": "Mountain ranges and plateaus",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Range",
+            "Where",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "**Andes**",
+              "West coast of South America",
+              "Longest range on land, about 7,000 km; seven countries from Venezuela to Chile and Argentina"
+            ],
+            [
+              "**Rockies**",
+              "Western North America",
+              "Canada to New Mexico"
+            ],
+            [
+              "**Appalachians**",
+              "Eastern North America",
+              "Old, worn-down fold mountains; coal"
+            ],
+            [
+              "**Alps**",
+              "France, Switzerland, Italy, Austria and neighbours",
+              "Mont Blanc on the France-Italy border"
+            ],
+            [
+              "**Pyrenees**",
+              "France-Spain border",
+              "Andorra lies in them"
+            ],
+            [
+              "**Urals**",
+              "Russia",
+              "Europe-Asia divide"
+            ],
+            [
+              "**Caucasus**",
+              "Between the Black and Caspian Seas",
+              "Russia, Georgia, Armenia, Azerbaijan"
+            ],
+            [
+              "**Atlas**",
+              "Morocco, Algeria, Tunisia",
+              "North-west Africa"
+            ],
+            [
+              "**Drakensberg**",
+              "South Africa and Lesotho",
+              "Source region of the Orange River"
+            ],
+            [
+              "**Great Dividing Range**",
+              "Eastern Australia",
+              "Queensland to Victoria"
+            ],
+            [
+              "Hindu Kush; Tien Shan; Altai",
+              "Afghanistan-Pakistan; Kyrgyzstan-China; Russia-Mongolia-China-Kazakhstan",
+              "Radiate from the Pamir Knot (Hindu Kush, Tien Shan)"
+            ],
+            [
+              "Zagros; Elburz",
+              "Iran",
+              "Zagros in the south-west; Elburz south of the Caspian"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Plateaus",
+              "text": "**Tibetan** (highest and largest), Deccan, Colorado (Grand Canyon), **Altiplano** of Bolivia and Peru, Anatolian (Turkey), Ethiopian, Patagonian."
+            },
+            {
+              "label": "Old and young",
+              "text": "Aravallis, Appalachians and Urals are old fold mountains; Himalayas, Alps, Andes and Rockies are young."
+            },
+            {
+              "label": "Block mountains",
+              "text": "Vosges (France) and Black Forest (Germany) with the Rhine rift valley between them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deserts",
+      "title": "Deserts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Desert",
+            "Countries",
+            "Type and fact"
+          ],
+          "rows": [
+            [
+              "**Sahara**",
+              "Across North Africa",
+              "Largest hot desert"
+            ],
+            [
+              "**Arabian (Rub al Khali)**",
+              "Saudi Arabia, Oman, UAE, Yemen",
+              "The 'Empty Quarter'"
+            ],
+            [
+              "**Kalahari**",
+              "Botswana, Namibia, South Africa",
+              "Semi-arid basin"
+            ],
+            [
+              "**Namib**",
+              "Coast of Namibia",
+              "Coastal fog desert; Benguela Current"
+            ],
+            [
+              "**Atacama**",
+              "Chile",
+              "Driest; nitrate and copper"
+            ],
+            [
+              "**Patagonian**",
+              "Argentina",
+              "Rain shadow of the Andes"
+            ],
+            [
+              "**Gobi**",
+              "Mongolia, China",
+              "Cold desert"
+            ],
+            [
+              "**Taklamakan**",
+              "Tarim Basin, China",
+              "Between the Tien Shan and Kunlun"
+            ],
+            [
+              "Karakum; Kyzylkum",
+              "Turkmenistan; Uzbekistan and Kazakhstan",
+              "Either side of the Amu Darya"
+            ],
+            [
+              "Mojave; Sonoran",
+              "United States; United States and Mexico",
+              "Death Valley lies in the Mojave"
+            ],
+            [
+              "Great Victoria; Great Sandy",
+              "Australia",
+              "Western and southern interior"
+            ],
+            [
+              "**Thar**",
+              "India, Pakistan",
+              "East of the Indus"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Antarctica is the largest desert of all if cold deserts are counted, since it receives very little precipitation."
+        }
+      ]
+    },
+    {
+      "key": "records",
+      "title": "Records and landmarks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Record"
+          ],
+          "rows": [
+            [
+              "Dead Sea shore",
+              "Lowest land, about 430 m below sea level"
+            ],
+            [
+              "Challenger Deep, Mariana Trench",
+              "Deepest ocean point"
+            ],
+            [
+              "Nile; Amazon",
+              "Longest river; largest by discharge and basin"
+            ],
+            [
+              "Greenland; Indonesia; Arabia",
+              "Largest island; largest archipelago; largest peninsula"
+            ],
+            [
+              "Great Barrier Reef",
+              "Largest coral reef system; off Queensland, Australia"
+            ],
+            [
+              "Grand Canyon",
+              "Cut by the Colorado River in Arizona"
+            ],
+            [
+              "Death Valley; Lake Eyre",
+              "Lowest points of North America and Australia"
+            ],
+            [
+              "Borneo",
+              "Island shared by Indonesia, Malaysia and Brunei"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Isthmuses",
+              "text": "Panama (the two Americas), Suez (Africa and Asia), Kra (Malay Peninsula, Thailand)."
+            },
+            {
+              "label": "Capes",
+              "text": "Cape of Good Hope and Cape Agulhas (South Africa; Agulhas is Africa's southern tip), Cape Horn (South America), Cape Comorin (India)."
+            },
+            {
+              "label": "Lines",
+              "text": "The Equator, both Tropics and the Prime Meridian all cross **Africa**; the Tropic of Capricorn crosses Australia, and the Equator passes through South America, Africa and Asia (Indonesia)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of desert and country: (1) Atacama - Chile. (2) Gobi - Kazakhstan. (3) Namib - Namibia. (4) Taklamakan - China. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the Atacama lies in northern Chile. Correct.",
+            "Pair 2: the Gobi is in Mongolia and China; Kazakhstan has the Kyzylkum. Wrong.",
+            "Pair 3: the Namib runs along the Namibian coast. Correct.",
+            "Pair 4: the Taklamakan fills the Tarim Basin of Xinjiang. Correct.",
+            "Count: three. Central Asian deserts are the ones exchanged among neighbouring countries."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mont Blanc",
+            "definition": "Highest peak of the Alps, about 4,806 m, on the France-Italy border."
+          },
+          "b": {
+            "term": "Mount Elbrus",
+            "definition": "Highest peak of Europe, 5,642 m, in the Caucasus of Russia."
+          },
+          "difference": "Highest in the Alps versus highest in the continent.",
+          "test": "If the question says Europe, answer Elbrus; if Alps or western Europe, Mont Blanc.",
+          "common_error": "Naming Mont Blanc as Europe's highest peak."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: peak with continent or country (Aconcagua-Argentina, Denali-USA, Kilimanjaro-Tanzania, Elbrus-Russia)."
+            },
+            {
+              "angle": "Pair-matching of deserts with countries; Kalahari-Namib and Gobi-Taklamakan are exchanged."
+            },
+            {
+              "angle": "Map-based: ranges that separate regions (Pyrenees, Urals, Caucasus) or the countries the Andes cross."
+            },
+            {
+              "angle": "Statement set on records: longest against largest river, largest hot desert against largest desert."
+            },
+            {
+              "angle": "Statement set on lines of latitude and the continents they cross; the trap says the Equator crosses Australia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-mineral-and-energy-resources",
+  "title": "Mineral and energy resources of India: belts, mines and fuels",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "ca69ea82-a1ed-4dd3-a47e-d54de9ccc96f",
+    "microtopic_name": "Mineral and energy resources"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 5 (Mineral and Energy Resources)",
+    "Indian Bureau of Mines, Indian Minerals Yearbook",
+    "Ministry of Mines, list of critical minerals (2023); Ministry of Coal, annual report"
+  ],
+  "one_line": "India's minerals lie mainly in three plateau belts; Gondwana coal of the Damodar valley dominates energy, Digboi is the oldest oilfield and Mumbai High the largest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "belts",
+      "prompt": "Name the three main mineral belts of India.",
+      "answer": "The north-eastern plateau (Chotanagpur-Odisha), the south-western plateau (Karnataka-Goa-Tamil Nadu-Kerala) and the north-western belt (Aravallis of Rajasthan and Gujarat).",
+      "section_key": "belts"
+    },
+    {
+      "key": "jharia",
+      "prompt": "Which are the largest and the oldest coalfields of India?",
+      "answer": "Jharia (Jharkhand) is the largest; Raniganj (West Bengal) is the oldest.",
+      "section_key": "fuels"
+    },
+    {
+      "key": "bailadila",
+      "prompt": "Where are the Bailadila and Dalli-Rajhara iron ore mines?",
+      "answer": "In Chhattisgarh: Bailadila in Dantewada, Dalli-Rajhara in Balod (formerly Durg) district.",
+      "section_key": "metals"
+    },
+    {
+      "key": "khetri",
+      "prompt": "Name the three main copper areas of India.",
+      "answer": "Singhbhum (Jharkhand), Malanjkhand in Balaghat (Madhya Pradesh) and Khetri in Jhunjhunu (Rajasthan).",
+      "section_key": "metals"
+    },
+    {
+      "key": "digboi",
+      "prompt": "Which is India's oldest oilfield?",
+      "answer": "Digboi in Assam, producing since 1889.",
+      "section_key": "fuels"
+    },
+    {
+      "key": "monazite",
+      "prompt": "Where is thorium found in India?",
+      "answer": "In monazite sands, chiefly on the coasts of Kerala and Tamil Nadu, also Andhra Pradesh and Odisha.",
+      "section_key": "fuels"
+    },
+    {
+      "key": "tarapur",
+      "prompt": "Which was India's first nuclear power station?",
+      "answer": "Tarapur in Maharashtra, commissioned in 1969.",
+      "section_key": "fuels"
+    }
+  ],
+  "sections": [
+    {
+      "key": "belts",
+      "title": "Where minerals occur",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most metallic minerals lie in the old crystalline rocks of the peninsular plateau; over 97% of coal lies in the valleys of the Damodar, Son, Mahanadi and Godavari; petroleum lies in sedimentary basins of Assam, Gujarat and the offshore shelf. The northern plain is almost devoid of economic minerals."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Belt",
+            "Region",
+            "Minerals"
+          ],
+          "rows": [
+            [
+              "**North-eastern plateau**",
+              "Chotanagpur (Jharkhand), Odisha plateau, West Bengal, parts of Chhattisgarh",
+              "Iron ore, coal, manganese, bauxite, mica; the base of the steel industry"
+            ],
+            [
+              "**South-western plateau**",
+              "Karnataka, Goa, Tamil Nadu uplands, Kerala",
+              "Iron ore, manganese, limestone; lignite at Neyveli; monazite and thorium in Kerala"
+            ],
+            [
+              "**North-western**",
+              "Aravallis in Rajasthan, part of Gujarat",
+              "Copper, zinc; sandstone, granite, marble; gypsum; petroleum and salt in Gujarat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "metals",
+      "title": "Metallic and non-metallic minerals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mineral",
+            "State",
+            "Mines and districts"
+          ],
+          "rows": [
+            [
+              "**Iron ore**",
+              "Odisha",
+              "Gurumahisani, Sulaipat, Badampahar (Mayurbhanj); Kiruburu (Kendujhar); Bonai (Sundergarh)"
+            ],
+            [
+              "Iron ore",
+              "Jharkhand",
+              "Noamundi and Gua (Singhbhum)"
+            ],
+            [
+              "Iron ore",
+              "Chhattisgarh",
+              "**Bailadila**; **Dalli-Rajhara**"
+            ],
+            [
+              "Iron ore",
+              "Karnataka",
+              "Sandur-Hosapete (Ballari); Baba Budan hills and Kudremukh (Chikkamagaluru)"
+            ],
+            [
+              "**Manganese**",
+              "Odisha, Madhya Pradesh, Karnataka, Maharashtra",
+              "Balaghat-Nagpur-Bhandara belt; Bonai, Kendujhar"
+            ],
+            [
+              "**Bauxite**",
+              "Odisha",
+              "Kalahandi, Koraput, Sambalpur; also Lohardaga (Jharkhand), Amarkantak and Katni, Jamnagar"
+            ],
+            [
+              "**Copper**",
+              "Jharkhand, Madhya Pradesh, Rajasthan",
+              "Singhbhum; Malanjkhand; Khetri"
+            ],
+            [
+              "**Mica**",
+              "Jharkhand, Andhra Pradesh, Rajasthan",
+              "Koderma-Hazaribagh plateau; Nellore; Jaipur-Bhilwara belt"
+            ],
+            [
+              "Zinc and lead",
+              "Rajasthan",
+              "Zawar, Rampura Agucha"
+            ],
+            [
+              "Gold",
+              "Karnataka",
+              "Hutti; Kolar (closed)"
+            ],
+            [
+              "Diamond",
+              "Madhya Pradesh",
+              "Panna"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Iron ores: **haematite** and **magnetite** are the two main types in India; magnetite has the higher iron content."
+        }
+      ]
+    },
+    {
+      "key": "fuels",
+      "title": "Energy resources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Resource",
+            "Where",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Gondwana coal**",
+              "Jharia, Bokaro, Giridih, Karanpura (Jharkhand); Raniganj (West Bengal); Singrauli; Korba; Talcher; Singareni",
+              "Bituminous, non-coking mostly; Jharia has the best coking coal"
+            ],
+            [
+              "**Tertiary coal**",
+              "Assam, Arunachal Pradesh, Meghalaya, Nagaland",
+              "Younger, higher sulphur"
+            ],
+            [
+              "**Lignite**",
+              "Neyveli (Tamil Nadu); Gujarat; Rajasthan",
+              "Brown coal"
+            ],
+            [
+              "**Petroleum**",
+              "Digboi, Naharkatiya, Moran (Assam); Ankleshwar, Kalol, Mehsana (Gujarat); **Mumbai High**; Krishna-Godavari and Kaveri basins; Barmer (Rajasthan)",
+              "Mumbai High, 160 km off Mumbai, discovered 1973, producing from 1976"
+            ],
+            [
+              "**Natural gas**",
+              "With oil; Krishna-Godavari basin, Tripura, Rajasthan",
+              "Carried by the Hazira-Vijaipur-Jagdishpur pipeline"
+            ],
+            [
+              "**Uranium**",
+              "Jaduguda (Jharkhand); Tummalapalle (Andhra Pradesh)",
+              "In Dharwar rocks"
+            ],
+            [
+              "**Thorium**",
+              "Monazite beach sands of Kerala and Tamil Nadu",
+              "World-scale reserves"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Nuclear power station",
+            "State"
+          ],
+          "rows": [
+            [
+              "Tarapur",
+              "Maharashtra"
+            ],
+            [
+              "Rawatbhata",
+              "Rajasthan"
+            ],
+            [
+              "Kalpakkam",
+              "Tamil Nadu"
+            ],
+            [
+              "Narora",
+              "Uttar Pradesh"
+            ],
+            [
+              "Kaiga",
+              "Karnataka"
+            ],
+            [
+              "Kakrapar",
+              "Gujarat"
+            ],
+            [
+              "Kudankulam",
+              "Tamil Nadu (largest; Russian-design reactors)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dated",
+      "title": "Figures that move",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coal-1bt",
+              "claim": "Annual coal production of India",
+              "value": "Crossed 1 billion tonnes for the first time in 2024-25",
+              "as_of": "2025-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Coal"
+            },
+            {
+              "key": "critical",
+              "claim": "Critical minerals identified by the Union government",
+              "value": "30 minerals, including lithium, cobalt, nickel, graphite and rare earths",
+              "as_of": "2023-06-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "reasi",
+              "claim": "Lithium find at Salal-Haimana, Reasi district",
+              "value": "5.9 million tonnes of inferred resources (preliminary stage); not yet mined",
+              "as_of": "2023-02-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Geological Survey of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mines and Minerals (Development and Regulation) Act, 1957 was amended in 2023 to let the Union auction critical-mineral blocks. Renewable sources are covered in the Environment notes on renewable energy and cleaner fuels."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of mine and mineral: (1) Malanjkhand - Copper. (2) Bailadila - Bauxite. (3) Koderma - Mica. (4) Zawar - Zinc. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Malanjkhand in Balaghat is an open-cast copper mine. Correct.",
+            "Pair 2: Bailadila is iron ore, exported through Visakhapatnam. Wrong.",
+            "Pair 3: Koderma is the centre of the mica belt. Correct.",
+            "Pair 4: Zawar near Udaipur yields zinc and lead. Correct.",
+            "Count: three. One iron-ore mine is usually paired with bauxite or manganese."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gondwana coal",
+            "definition": "About 200 million years old; peninsular river valleys; nearly all of India's reserves."
+          },
+          "b": {
+            "term": "Tertiary coal",
+            "definition": "About 55 million years old; north-eastern States; small reserves, more sulphur."
+          },
+          "difference": "Age, location and quality all differ.",
+          "test": "A north-eastern State in the option means Tertiary coal.",
+          "common_error": "Placing Neyveli lignite among Gondwana coalfields."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: mine with mineral or State (Khetri-copper-Rajasthan; Kudremukh-iron-Karnataka; Jaduguda-uranium-Jharkhand)."
+            },
+            {
+              "angle": "Statement set on coal: Gondwana share, largest field, coking coal. The trap calls most Indian coal high-grade anthracite."
+            },
+            {
+              "angle": "Map-based: arrange coalfields west to east (Singrauli, Korba, Bokaro, Jharia, Raniganj)."
+            },
+            {
+              "angle": "Pair-matching of nuclear stations with States; Kaiga (Karnataka) and Kakrapar (Gujarat) are exchanged."
+            },
+            {
+              "angle": "Statement set on critical minerals and the Reasi lithium find; the trap says commercial mining has begun."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
