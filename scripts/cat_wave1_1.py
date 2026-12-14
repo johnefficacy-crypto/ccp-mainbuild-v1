@@ -28,6 +28,12 @@ Usage:
 
   python scripts/cat_wave1_1.py                          # dry run (default): prints the plan and its sha
   python scripts/cat_wave1_1.py --live --plan-sha <sha>  # creates; refuses unless the plan still has that sha
+  python scripts/cat_wave1_1.py --data workbench/catalogs/cat_waves_1_topics.json   # CAT-WAVES-1 (same flow)
+
+The ticket, the audit reason and the subjects a run may create come from the
+data file's "ticket" (default CAT-WAVE1-1): a create_if_missing subject outside
+LOCKED_NEW_SUBJECTS[ticket] STOPs. An item's optional "source" (official
+syllabus citation) is written to the created row's metadata.source.
 
 Runbook: docs/runbooks/cat-wave1-1-catalogue-additions.md
 """
@@ -48,6 +54,17 @@ from typing import Any
 
 TICKET = "CAT-WAVE1-1"
 REASON = f"{TICKET}: Wave 1 catalogue addition (INV-COV-WAVE1-01)"
+#: New subjects each ticket may create (create_if_missing). Anything else STOPs.
+LOCKED_NEW_SUBJECTS: dict[str, frozenset[str]] = {
+    "CAT-WAVE1-1": frozenset({"statistics"}),
+    # CAT-WAVES-1 brief, L3 (2026-12-14).
+    "CAT-WAVES-1": frozenset({
+        "child-development-pedagogy", "environmental-studies", "teaching-research-aptitude",
+        "mathematics-senior-secondary", "civil-engineering", "mechanical-engineering",
+        "electrical-engineering", "basic-science-engineering", "uttar-pradesh-gs", "bihar-gs",
+        "maharashtra-gs", "rajasthan-gs", "madhya-pradesh-gs",
+    }),
+}
 DEFAULT_BASE = "https://ccp-api-demo.onrender.com"
 DEFAULT_DATA = Path(__file__).resolve().parents[1] / "workbench" / "catalogs" / "cat_wave1_1_topics.json"
 CMS = "/api/admin/exam-intelligence-cms"
@@ -126,8 +143,22 @@ class Api:
 # ── Data file ─────────────────────────────────────────────────────────────
 
 
+def ticket_of(doc: dict) -> str:
+    return doc.get("ticket") or TICKET
+
+
+def reason_of(doc: dict) -> str:
+    """The audit reason for every write; the Wave 1 file keeps its original text."""
+    ticket = ticket_of(doc)
+    return REASON if ticket == TICKET else (doc.get("reason") or f"{ticket}: catalogue addition")
+
+
 def load_data(path: Path) -> dict:
     doc = json.loads(Path(path).read_text(encoding="utf-8"))
+    allowed = LOCKED_NEW_SUBJECTS.get(ticket_of(doc), frozenset())
+    for subj in doc.get("subjects", []):
+        if subj.get("create_if_missing") and subj["slug"] not in allowed:
+            raise Stop(f"data file: subject {subj['slug']!r} is not a locked new subject of {ticket_of(doc)}")
     seen: set[tuple] = set()
     for it in doc["items"]:
         if it["level"] not in LEVELS:
@@ -188,6 +219,7 @@ class Step:
 @dataclass
 class Plan:
     steps: list[Step]
+    ticket: str = TICKET
     warnings: list[str] = field(default_factory=list)
     siblings: dict[str, list[str]] = field(default_factory=dict)     # parent label -> existing child names
 
@@ -212,7 +244,7 @@ def _find_existing(children: list[dict], name: str, slug: str) -> dict | None:
 
 
 def build_plan(doc: dict, snap: Snapshot) -> Plan:
-    plan = Plan(steps=[])
+    plan = Plan(steps=[], ticket=ticket_of(doc))
     create_ok = {s["slug"]: s for s in doc.get("subjects", []) if s.get("create_if_missing")}
 
     # 1. Subjects.
@@ -290,7 +322,7 @@ def _warn_elsewhere(plan: Plan, topics: list[dict], it: dict, hit: dict | None, 
 
 
 def print_plan(plan: Plan, out=print) -> None:
-    out(f"\n{TICKET} plan")
+    out(f"\n{plan.ticket} plan")
     for s in plan.steps:
         where = f"under {s.parent_name} [{s.parent_ref}]" if s.parent_ref else ("(subject)" if s.kind == "subject" else "(topic-level)")
         state = f"skip (exists {s.existing_id})" if s.action == "skip" else "create"
@@ -321,7 +353,8 @@ def apply_plan(api: Api, doc: dict, plan: Plan, snap: Snapshot, log=print) -> di
     subject_ids = {slug: s["id"] for slug, s in snap.subjects.items()}
     for s in plan.creates("subject"):
         payload = {"slug": s.slug, "name": s.name, "is_active": True, "metadata": dict(doc.get("subject_metadata") or {})}
-        row = _created_row(api.post(f"{CMS}/subjects", {"reason": REASON, "payload": payload}), f"subject {s.slug}")
+        row = _created_row(api.post(f"{CMS}/subjects", {"reason": reason_of(doc), "payload": payload}),
+                           f"subject {s.slug}")
         subject_ids[s.slug] = row["id"]
         created[s.slug] = row["id"]
         log(f"  ✓ subject {s.name} ({row['id']})")
@@ -334,9 +367,11 @@ def apply_plan(api: Api, doc: dict, plan: Plan, snap: Snapshot, log=print) -> di
                 raise RuntimeError(f"parent {s.parent_ref} of {s.name!r} was not created in this run")
         else:
             parent_id = s.parent_ref
+        row_meta = dict(meta, source=s.item["source"]) if (s.item or {}).get("source") else meta
         payload = {"subject_id": subject_ids[s.subject_slug], "parent_topic_id": parent_id, "slug": s.slug,
-                   "name": s.name, "level": s.level, "is_active": True, "metadata": meta}
-        row = _created_row(api.post(f"{CMS}/topics", {"reason": REASON, "payload": payload}), f"topic {s.slug}")
+                   "name": s.name, "level": s.level, "is_active": True, "metadata": row_meta}
+        row = _created_row(api.post(f"{CMS}/topics", {"reason": reason_of(doc), "payload": payload}),
+                           f"topic {s.slug}")
         if row.get("parent_topic_id") != parent_id or row.get("name") != s.name:
             raise RuntimeError(f"create {s.slug} returned an unexpected row: {row}")
         created[s.slug] = row["id"]
@@ -403,7 +438,7 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
         return 3
 
     if not args.live:
-        print(f"\nDry run — nothing written. To apply:  python scripts/cat_wave1_1.py --live --plan-sha {plan.sha}")
+        print(f"\nDry run — nothing written. To apply:  python scripts/cat_wave1_1.py --data {args.data} --live --plan-sha {plan.sha}")
         return 0
 
     print("\nCreating …")

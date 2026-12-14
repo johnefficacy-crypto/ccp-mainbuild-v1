@@ -1,0 +1,5137 @@
+{
+ "ticket": "CAT-WAVES-1",
+ "reason": "CAT-WAVES-1: Wave 1-3 catalogue addition (official syllabus)",
+ "source": "docs/audits/COV-WAVES-1-sources.md (mapping tables and citations)",
+ "notes": [
+  "Created through the CMS API by scripts/cat_wave1_1.py --data workbench/catalogs/cat_waves_1_topics.json; never by migration.",
+  "Only the CAT-WAVES-1 locked new subjects (L3) are created; every existing shared topic is reused (mapping table in the audit doc).",
+  "Each item carries its official source citation; the script writes it to the row as metadata.source.",
+  "Body-agnostic shared subjects: no metadata.exams key."
+ ],
+ "subjects": [
+  {
+   "slug": "child-development-pedagogy",
+   "name": "Child Development and Pedagogy",
+   "create_if_missing": true
+  },
+  {
+   "slug": "environmental-studies",
+   "name": "Environmental Studies",
+   "create_if_missing": true
+  },
+  {
+   "slug": "mathematics-senior-secondary",
+   "name": "Mathematics (Senior Secondary)",
+   "create_if_missing": true
+  },
+  {
+   "slug": "civil-engineering",
+   "name": "Civil Engineering",
+   "create_if_missing": true
+  },
+  {
+   "slug": "electrical-engineering",
+   "name": "Electrical Engineering",
+   "create_if_missing": true
+  },
+  {
+   "slug": "mechanical-engineering",
+   "name": "Mechanical Engineering",
+   "create_if_missing": true
+  },
+  {
+   "slug": "teaching-research-aptitude",
+   "name": "Teaching and Research Aptitude",
+   "create_if_missing": true
+  }
+ ],
+ "row_metadata": {
+  "tier": "official",
+  "ticket": "CAT-WAVES-1"
+ },
+ "subject_metadata": {
+  "ticket": "CAT-WAVES-1"
+ },
+ "items": [
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Child Development",
+   "slug": "cdp-child-development-e9138044",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L593: Child Development (Primary School Child) / (Elementary School Child) — P2 L728"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Concept of Inclusive education and understanding children with special needs",
+   "slug": "cdp-concept-of-inclusive-education-and-understanding-children-wi-41b66aea",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L610: Concept of Inclusive education and understanding children with special needs"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Learning and Pedagogy",
+   "slug": "cdp-learning-and-pedagogy-31b3a22b",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L614: Learning and Pedagogy"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Pedagogy of Language",
+   "slug": "cdp-pedagogy-of-language-08065445",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L688: Pedagogy of Language Development"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Pedagogy of Mathematics",
+   "slug": "cdp-pedagogy-of-mathematics-4c48e74d",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L645: II Mathematics — b) Pedagogical issues"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Pedagogy of Environmental Studies",
+   "slug": "cdp-pedagogy-of-environmental-studies-11287529",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L669: III. Environmental Studies — b) Pedagogical Issues"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Pedagogy of Science",
+   "slug": "cdp-pedagogy-of-science-224d3e88",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L812: ii) Science — b) Pedagogical issues"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": null,
+   "name": "Pedagogy of Social Studies",
+   "slug": "cdp-pedagogy-of-social-studies-dbeac573",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L885: III. Social Studies/Social Sciences — Pedagogical issues"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Concept of development and its relationship with learning",
+   "slug": "cdp-concept-of-development-and-its-relationship-with-learning-a2756130",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L594: Concept of development and its relationship with learning"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Principles of the development of children",
+   "slug": "cdp-principles-of-the-development-of-children-e47cd94e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L595: Principles of the development of children"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Influence of Heredity & Environment",
+   "slug": "cdp-influence-of-heredity-environment-6c919c97",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L596: Influence of Heredity & Environment"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Socialization processes: Social world & children",
+   "slug": "cdp-socialization-processes-social-world-children-0c97a7a8",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L597: Socialization processes: Social world & children"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Piaget, Kohlberg and Vygotsky: constructs and critical perspectives",
+   "slug": "cdp-piaget-kohlberg-and-vygotsky-constructs-and-critical-perspec-b7b21e36",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L598: Piaget, Kohlberg and Vygotsky: constructs and critical perspectives"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Concepts of child-centered and progressive education",
+   "slug": "cdp-concepts-of-child-centered-and-progressive-education-98ac66d5",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L599: Concepts of child-centered and progressive education"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Critical perspective of the construct of Intelligence",
+   "slug": "cdp-critical-perspective-of-the-construct-of-intelligence-8a679ab2",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L600: Critical perspective of the construct of Intelligence"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Multi-Dimensional Intelligence",
+   "slug": "cdp-multi-dimensional-intelligence-f6386f79",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L601: Multi-Dimensional Intelligence"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Language & Thought",
+   "slug": "cdp-language-thought-cee4f9a1",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L602: Language & Thought"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Gender as a social construct; gender roles, gender-bias and educational practice",
+   "slug": "cdp-gender-as-a-social-construct-gender-roles-gender-bias-and-ed-4c9fea0c",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L603: Gender as a social construct; gender roles, gender-bias and educational practice"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Individual differences among learners",
+   "slug": "cdp-individual-differences-among-learners-a4951414",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L604: Individual differences among learners"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Assessment for learning vs assessment of learning; School-Based Assessment, CCE",
+   "slug": "cdp-assessment-for-learning-vs-assessment-of-learning-school-bas-7148a922",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L606: Assessment for learning vs assessment of learning; School-Based Assessment, CCE"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Child Development"
+   },
+   "name": "Formulating appropriate questions for assessing learners",
+   "slug": "cdp-formulating-appropriate-questions-for-assessing-learners-61471670",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L608: Formulating appropriate questions for assessing learners"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Concept of Inclusive education and understanding children with special needs"
+   },
+   "name": "Addressing learners from diverse backgrounds including disadvantaged and deprived",
+   "slug": "cdp-addressing-learners-from-diverse-backgrounds-including-disad-16f12afc",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L611: Addressing learners from diverse backgrounds including disadvantaged and deprived"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Concept of Inclusive education and understanding children with special needs"
+   },
+   "name": "Addressing the needs of children with learning difficulties, impairment etc.",
+   "slug": "cdp-addressing-the-needs-of-children-with-learning-difficulties-37bf037d",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L612: Addressing the needs of children with learning difficulties, impairment etc."
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Concept of Inclusive education and understanding children with special needs"
+   },
+   "name": "Addressing the Talented, Creative, Specially abled Learners",
+   "slug": "cdp-addressing-the-talented-creative-specially-abled-learners-e4d54681",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L613: Addressing the Talented, Creative, Specially abled Learners"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "How children think and learn; how and why children fail to achieve success in school performance",
+   "slug": "cdp-how-children-think-and-learn-how-and-why-children-fail-to-ac-1274151e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L615: How children think and learn; how and why children fail to achieve success in school performance"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Basic processes of teaching and learning; learning as a social activity",
+   "slug": "cdp-basic-processes-of-teaching-and-learning-learning-as-a-socia-ce1e857c",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L617: Basic processes of teaching and learning; learning as a social activity"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Child as a problem solver and a scientific investigator",
+   "slug": "cdp-child-as-a-problem-solver-and-a-scientific-investigator-6b3d8391",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L619: Child as a problem solver and a scientific investigator"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Alternative conceptions of learning; children's errors as significant steps",
+   "slug": "cdp-alternative-conceptions-of-learning-children-s-errors-as-sig-da1f796e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L620: Alternative conceptions of learning; children's errors as significant steps"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Cognition & Emotions",
+   "slug": "cdp-cognition-emotions-956bd72f",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L622: Cognition & Emotions"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Motivation and learning",
+   "slug": "cdp-motivation-and-learning-de7a7519",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L623: Motivation and learning"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Learning and Pedagogy"
+   },
+   "name": "Factors contributing to learning - personal & environmental",
+   "slug": "cdp-factors-contributing-to-learning-personal-environmental-2660b11e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.14 L624: Factors contributing to learning - personal & environmental"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Learning and acquisition",
+   "slug": "cdp-learning-and-acquisition-dd3f0e69",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L689: Learning and acquisition"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Principles of language Teaching",
+   "slug": "cdp-principles-of-language-teaching-21e552bf",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L690: Principles of language Teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Role of listening and speaking; function of language",
+   "slug": "cdp-role-of-listening-and-speaking-function-of-language-eb78079a",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L691: Role of listening and speaking; function of language"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Critical perspective on the role of grammar",
+   "slug": "cdp-critical-perspective-on-the-role-of-grammar-8070d131",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L692: Critical perspective on the role of grammar"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Challenges of teaching language in a diverse classroom",
+   "slug": "cdp-challenges-of-teaching-language-in-a-diverse-classroom-372f14e6",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.16 L695: Challenges of teaching language in a diverse classroom"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Language Skills",
+   "slug": "cdp-language-skills-9890dab0",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.16 L697: Language Skills"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Evaluating language comprehension and proficiency",
+   "slug": "cdp-evaluating-language-comprehension-and-proficiency-e52dcab0",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.16 L698: Evaluating language comprehension and proficiency"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Teaching-learning materials",
+   "slug": "cdp-teaching-learning-materials-e463244c",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.16 L699: Teaching-learning materials"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Language"
+   },
+   "name": "Remedial Teaching",
+   "slug": "cdp-remedial-teaching-55a1d18e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.16 L701: Remedial Teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Nature of Mathematics/ Logical thinking",
+   "slug": "cdp-nature-of-mathematics-logical-thinking-dfbc2756",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L646: Nature of Mathematics/ Logical thinking"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Place of Mathematics in Curriculum",
+   "slug": "cdp-place-of-mathematics-in-curriculum-1385d522",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L648: Place of Mathematics in Curriculum"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Language of Mathematics",
+   "slug": "cdp-language-of-mathematics-bf9f98da",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L649: Language of Mathematics"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Community Mathematics",
+   "slug": "cdp-community-mathematics-9e7fe6e6",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L650: Community Mathematics"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Evaluation through formal and informal methods",
+   "slug": "cdp-evaluation-through-formal-and-informal-methods-453dbdef",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L651: Evaluation through formal and informal methods"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Problems of Teaching",
+   "slug": "cdp-problems-of-teaching-9ddd5850",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L652: Problems of Teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Error analysis and related aspects of learning and teaching",
+   "slug": "cdp-error-analysis-and-related-aspects-of-learning-and-teaching-9746d091",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L653: Error analysis and related aspects of learning and teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Mathematics"
+   },
+   "name": "Diagnostic and Remedial Teaching",
+   "slug": "cdp-diagnostic-and-remedial-teaching-2b676460",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L654: Diagnostic and Remedial Teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Concept and scope of EVS",
+   "slug": "cdp-concept-and-scope-of-evs-48ec0b9b",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L670: Concept and scope of EVS"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Significance of EVS, integrated EVS",
+   "slug": "cdp-significance-of-evs-integrated-evs-7fdfa38c",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L671: Significance of EVS, integrated EVS"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Environmental Studies & Environmental Education",
+   "slug": "cdp-environmental-studies-environmental-education-991bb97d",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L672: Environmental Studies & Environmental Education"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Learning Principles",
+   "slug": "cdp-learning-principles-4ac6e8b3",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L673: Learning Principles"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Scope & relation to Science & Social Science",
+   "slug": "cdp-scope-relation-to-science-social-science-ac021ae9",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L674: Scope & relation to Science & Social Science"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Approaches of presenting concepts",
+   "slug": "cdp-approaches-of-presenting-concepts-1eb75313",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L675: Approaches of presenting concepts"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Activities",
+   "slug": "cdp-activities-c12ee848",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L676: Activities"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Experimentation/Practical Work",
+   "slug": "cdp-experimentation-practical-work-314a4bf2",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L677: Experimentation/Practical Work"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Discussion",
+   "slug": "cdp-discussion-795dca53",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L678: Discussion"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "CCE",
+   "slug": "cdp-cce-e666e480",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L679: CCE"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Teaching material/Aids",
+   "slug": "cdp-teaching-material-aids-c41e0243",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L680: Teaching material/Aids"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Environmental Studies"
+   },
+   "name": "Problems",
+   "slug": "cdp-problems-bad171ca",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L681: Problems"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Nature & Structure of Sciences",
+   "slug": "cdp-nature-structure-of-sciences-69819722",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L813: Nature & Structure of Sciences"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Natural Science/Aims & objectives",
+   "slug": "cdp-natural-science-aims-objectives-5662fefd",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L814: Natural Science/Aims & objectives"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Understanding & Appreciating Science",
+   "slug": "cdp-understanding-appreciating-science-7d0ac52c",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L815: Understanding & Appreciating Science"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Approaches/Integrated Approach",
+   "slug": "cdp-approaches-integrated-approach-b8e4f84e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L816: Approaches/Integrated Approach"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Observation/Experiment/Discovery (Method of Science)",
+   "slug": "cdp-observation-experiment-discovery-method-of-science-3c735a1d",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L817: Observation/Experiment/Discovery (Method of Science)"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Innovation",
+   "slug": "cdp-innovation-37ab0e8e",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L818: Innovation"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Text Material/Aids",
+   "slug": "cdp-text-material-aids-29338f3d",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L819: Text Material/Aids"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Evaluation - cognitive/psycho-motor/affective",
+   "slug": "cdp-evaluation-cognitive-psycho-motor-affective-956b3705",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L820: Evaluation - cognitive/psycho-motor/affective"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Problems",
+   "slug": "cdp-problems-fe6ecf37",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L821: Problems"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Science"
+   },
+   "name": "Remedial Teaching",
+   "slug": "cdp-remedial-teaching-8ce44717",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.18 L822: Remedial Teaching"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Concept & Nature of Social Science/Social Studies",
+   "slug": "cdp-concept-nature-of-social-science-social-studies-cdc9edf4",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L886: Concept & Nature of Social Science/Social Studies"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Class Room Processes, activities and discourse",
+   "slug": "cdp-class-room-processes-activities-and-discourse-23297e26",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L887: Class Room Processes, activities and discourse"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Developing Critical thinking",
+   "slug": "cdp-developing-critical-thinking-dd0d86da",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L888: Developing Critical thinking"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Enquiry/Empirical Evidence",
+   "slug": "cdp-enquiry-empirical-evidence-e445c827",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L889: Enquiry/Empirical Evidence"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Problems of teaching Social Science/Social Studies",
+   "slug": "cdp-problems-of-teaching-social-science-social-studies-3bee98d2",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L890: Problems of teaching Social Science/Social Studies"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Sources - Primary & Secondary",
+   "slug": "cdp-sources-primary-secondary-5f07579b",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L891: Sources - Primary & Secondary"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Projects Work",
+   "slug": "cdp-projects-work-6cfe32ad",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L892: Projects Work"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "child-development-pedagogy",
+   "parent": {
+    "name": "Pedagogy of Social Studies"
+   },
+   "name": "Evaluation",
+   "slug": "cdp-evaluation-33c97755",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.20 L893: Evaluation"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Family and Friends",
+   "slug": "evs-family-and-friends-0d50c49d",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L657: i. Family and Friends"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Food",
+   "slug": "evs-food-8f6f9a90",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L664: Food"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Shelter",
+   "slug": "evs-shelter-d05c77db",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L665: Shelter"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Water",
+   "slug": "evs-water-eef97c7b",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L666: Water"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Travel",
+   "slug": "evs-travel-902da303",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L667: Travel"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": null,
+   "name": "Things We Make and Do",
+   "slug": "evs-things-we-make-and-do-c543cbe3",
+   "level": "topic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L668: Things We Make and Do"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": {
+    "name": "Family and Friends"
+   },
+   "name": "Relationships",
+   "slug": "evs-relationships-c4cb52ff",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L658: Relationships"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": {
+    "name": "Family and Friends"
+   },
+   "name": "Work and Play",
+   "slug": "evs-work-and-play-aac8fedd",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L660: Work and Play"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": {
+    "name": "Family and Friends"
+   },
+   "name": "Animals",
+   "slug": "evs-animals-5c5e25ab",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L661: Animals"
+  },
+  {
+   "exam": "national-ctet-central-teacher-eligibility-test",
+   "subject": "environmental-studies",
+   "parent": {
+    "name": "Family and Friends"
+   },
+   "name": "Plants",
+   "slug": "evs-plants-05392020",
+   "level": "microtopic",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt p.15 L663: Plants"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Algebra",
+   "slug": "mss-algebra-60f38203",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1111: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Matrices and Determinants",
+   "slug": "mss-matrices-and-determinants-6694cfa4",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1127: Paper-I Mathematics — MATRICES AND DETERMINANTS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Trigonometry",
+   "slug": "mss-trigonometry-b3c2ac03",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1134: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Analytical Geometry of Two and Three Dimensions",
+   "slug": "mss-analytical-geometry-of-two-and-three-dimensions-8968dc98",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1141: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Differential Calculus",
+   "slug": "mss-differential-calculus-e7ca4322",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1151: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Integral Calculus and Differential Equations",
+   "slug": "mss-integral-calculus-and-differential-equations-d746bdeb",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1162: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Vector Algebra",
+   "slug": "mss-vector-algebra-cd9474be",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1174: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": null,
+   "name": "Statistics and Probability",
+   "slug": "mss-statistics-and-probability-916ea5da",
+   "level": "topic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1186: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Sets, operations on sets and Venn diagrams",
+   "slug": "mss-sets-operations-on-sets-and-venn-diagrams-f73349db",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1113: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "De Morgan laws, Cartesian product and relations",
+   "slug": "mss-de-morgan-laws-cartesian-product-and-relations-ee9b6a0e",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1113: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Representation of real numbers on a line",
+   "slug": "mss-representation-of-real-numbers-on-a-line-22d62952",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1116: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Complex numbers and cube roots of unity",
+   "slug": "mss-complex-numbers-and-cube-roots-of-unity-bc6f92a2",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1116: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Binary system of numbers",
+   "slug": "mss-binary-system-of-numbers-42d379a0",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1117: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Arithmetic, Geometric and Harmonic progressions",
+   "slug": "mss-arithmetic-geometric-and-harmonic-progressions-2102f5e7",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1119: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Quadratic equations with real coefficients",
+   "slug": "mss-quadratic-equations-with-real-coefficients-f7ae6681",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1119: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Linear inequations of two variables by graphs",
+   "slug": "mss-linear-inequations-of-two-variables-by-graphs-9e30a52b",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1120: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Permutation and Combination",
+   "slug": "mss-permutation-and-combination-cf7086df",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1120: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Binomial theorem and its applications",
+   "slug": "mss-binomial-theorem-and-its-applications-d4beb67e",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1121: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Algebra"
+   },
+   "name": "Logarithms and their applications",
+   "slug": "mss-logarithms-and-their-applications-cbb8ee70",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.20 L1121: Paper-I Mathematics — ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Matrices and Determinants"
+   },
+   "name": "Types of matrices and operations on matrices",
+   "slug": "mss-types-of-matrices-and-operations-on-matrices-9e914459",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1129: Paper-I Mathematics — MATRICES AND DETERMINANTS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Matrices and Determinants"
+   },
+   "name": "Determinants and their basic properties",
+   "slug": "mss-determinants-and-their-basic-properties-e8717267",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1129: Paper-I Mathematics — MATRICES AND DETERMINANTS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Matrices and Determinants"
+   },
+   "name": "Adjoint and inverse of a square matrix",
+   "slug": "mss-adjoint-and-inverse-of-a-square-matrix-cc36822d",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1130: Paper-I Mathematics — MATRICES AND DETERMINANTS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Matrices and Determinants"
+   },
+   "name": "Solution of linear equations by Cramer's rule and matrix method",
+   "slug": "mss-solution-of-linear-equations-by-cramer-s-rule-and-matrix-met-896d2336",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1131: Paper-I Mathematics — MATRICES AND DETERMINANTS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Angles in degrees and radians",
+   "slug": "mss-angles-in-degrees-and-radians-e09c9f87",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1136: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Trigonometrical ratios and identities",
+   "slug": "mss-trigonometrical-ratios-and-identities-97a9923f",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1136: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Sum and difference formulae",
+   "slug": "mss-sum-and-difference-formulae-e69d7fa0",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1137: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Multiple and sub-multiple angles",
+   "slug": "mss-multiple-and-sub-multiple-angles-9fc3f191",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1137: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Inverse trigonometric functions",
+   "slug": "mss-inverse-trigonometric-functions-6902f1b5",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1138: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Height and distance",
+   "slug": "mss-height-and-distance-ea1c30ed",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1138: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Trigonometry"
+   },
+   "name": "Properties of triangles",
+   "slug": "mss-properties-of-triangles-37a767fc",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1138: Paper-I Mathematics — TRIGONOMETRY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Rectangular Cartesian coordinate system and distance formula",
+   "slug": "mss-rectangular-cartesian-coordinate-system-and-distance-formula-b7c4ccb6",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1143: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Equation of a line and angle between two lines",
+   "slug": "mss-equation-of-a-line-and-angle-between-two-lines-bdc1afa2",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1143: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Distance of a point from a line",
+   "slug": "mss-distance-of-a-point-from-a-line-715483c5",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1144: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Equation of a circle",
+   "slug": "mss-equation-of-a-circle-a2e7defa",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1145: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Parabola, ellipse and hyperbola",
+   "slug": "mss-parabola-ellipse-and-hyperbola-c78e4e39",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1145: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Eccentricity and axis of a conic",
+   "slug": "mss-eccentricity-and-axis-of-a-conic-d8cd97c2",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1146: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Points and distance in three-dimensional space",
+   "slug": "mss-points-and-distance-in-three-dimensional-space-16577dac",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1146: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Direction cosines and direction ratios",
+   "slug": "mss-direction-cosines-and-direction-ratios-93e06ec5",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1147: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Equation of a plane and a line; angle between planes",
+   "slug": "mss-equation-of-a-plane-and-a-line-angle-between-planes-c2c520f7",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1148: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Analytical Geometry of Two and Three Dimensions"
+   },
+   "name": "Equation of a sphere",
+   "slug": "mss-equation-of-a-sphere-90b8784f",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1149: Paper-I Mathematics — ANALYTICAL GEOMETRY OF TWO AND THREE DIMENSIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Real valued functions: domain, range and graph",
+   "slug": "mss-real-valued-functions-domain-range-and-graph-a729ad6d",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1153: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Composite, one-one, onto and inverse functions",
+   "slug": "mss-composite-one-one-onto-and-inverse-functions-dc9b9c05",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1154: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Limits and standard limits",
+   "slug": "mss-limits-and-standard-limits-3ff561e9",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1154: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Continuity of functions",
+   "slug": "mss-continuity-of-functions-df6aff0c",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1155: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Derivative at a point and its interpretation",
+   "slug": "mss-derivative-at-a-point-and-its-interpretation-1cb495e3",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1156: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Derivatives of sum, product, quotient and composite functions",
+   "slug": "mss-derivatives-of-sum-product-quotient-and-composite-functions-3276ec2e",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1157: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Second order derivatives",
+   "slug": "mss-second-order-derivatives-ca338a25",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1159: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Increasing and decreasing functions",
+   "slug": "mss-increasing-and-decreasing-functions-f71d53fd",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1159: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Differential Calculus"
+   },
+   "name": "Maxima and minima",
+   "slug": "mss-maxima-and-minima-3a336fe5",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1160: Paper-I Mathematics — DIFFERENTIAL CALCULUS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Integration as inverse of differentiation",
+   "slug": "mss-integration-as-inverse-of-differentiation-a890e776",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1164: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Integration by substitution and by parts",
+   "slug": "mss-integration-by-substitution-and-by-parts-d0b20e10",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1164: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Standard integrals",
+   "slug": "mss-standard-integrals-cb483035",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1165: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Definite integrals and areas bounded by curves",
+   "slug": "mss-definite-integrals-and-areas-bounded-by-curves-4c8a6da1",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1166: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Order and degree of a differential equation",
+   "slug": "mss-order-and-degree-of-a-differential-equation-a3c297b8",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1169: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Formation of a differential equation",
+   "slug": "mss-formation-of-a-differential-equation-0db2549a",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1169: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "General and particular solutions",
+   "slug": "mss-general-and-particular-solutions-3a67475f",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1170: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "First order and first degree differential equations",
+   "slug": "mss-first-order-and-first-degree-differential-equations-a8ff4da4",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1171: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Integral Calculus and Differential Equations"
+   },
+   "name": "Growth and decay problems",
+   "slug": "mss-growth-and-decay-problems-e6cd8d3f",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1172: Paper-I Mathematics — INTEGRAL CALCULUS AND DIFFERENTIAL EQUATIONS"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Vectors in two and three dimensions; magnitude and direction",
+   "slug": "mss-vectors-in-two-and-three-dimensions-magnitude-and-direction-8609a150",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1176: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Unit and null vectors",
+   "slug": "mss-unit-and-null-vectors-d08d9f53",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1177: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Addition of vectors and scalar multiplication",
+   "slug": "mss-addition-of-vectors-and-scalar-multiplication-07836749",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1177: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Scalar (dot) product",
+   "slug": "mss-scalar-dot-product-256c8f01",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1177: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Vector (cross) product",
+   "slug": "mss-vector-cross-product-ae840ef7",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1178: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Vector Algebra"
+   },
+   "name": "Applications: work done and moment of a force",
+   "slug": "mss-applications-work-done-and-moment-of-a-force-4170ab9e",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.21 L1179: Paper-I Mathematics — VECTOR ALGEBRA"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Classification of data and frequency distribution",
+   "slug": "mss-classification-of-data-and-frequency-distribution-8c176b14",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1188: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Histogram, pie chart and frequency polygon",
+   "slug": "mss-histogram-pie-chart-and-frequency-polygon-fee75939",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1189: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Measures of central tendency",
+   "slug": "mss-measures-of-central-tendency-bf804cf7",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1190: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Variance and standard deviation",
+   "slug": "mss-variance-and-standard-deviation-fb24aa11",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1191: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Correlation and regression",
+   "slug": "mss-correlation-and-regression-d3c439fc",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1192: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Sample space and events",
+   "slug": "mss-sample-space-and-events-e94f727b",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1194: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Classical and statistical definitions of probability",
+   "slug": "mss-classical-and-statistical-definitions-of-probability-70eff250",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1197: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Conditional probability and Bayes' theorem",
+   "slug": "mss-conditional-probability-and-bayes-theorem-7612f083",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1198: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Random variable",
+   "slug": "mss-random-variable-a0970a36",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1199: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "subject": "mathematics-senior-secondary",
+   "parent": {
+    "name": "Statistics and Probability"
+   },
+   "name": "Binomial distribution",
+   "slug": "mss-binomial-distribution-7a805b6f",
+   "level": "microtopic",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt p.22 L1199: Paper-I Mathematics — STATISTICS AND PROBABILITY"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Engineering Mechanics",
+   "slug": "ce-engineering-mechanics-d48e9238",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1170: Engineering Mechanics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Solid Mechanics",
+   "slug": "ce-solid-mechanics-0895ba39",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1170: Solid Mechanics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Structural Analysis",
+   "slug": "ce-structural-analysis-364b8843",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1170: Structural Analysis"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Construction Materials and Management",
+   "slug": "ce-construction-materials-and-management-12824be1",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1171: Construction Materials and Management"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Estimating, Costing and Valuation",
+   "slug": "ce-estimating-costing-and-valuation-6cc14d0b",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1171: Estimating, Costing and Valuation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Concrete Structures",
+   "slug": "ce-concrete-structures-8477fe02",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1172: Concrete Structures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Steel Structures",
+   "slug": "ce-steel-structures-9a9c4e9a",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1172: Steel Structures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Surveying",
+   "slug": "ce-surveying-90875305",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1172: Surveying"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Soil Mechanics (Geotechnical Engineering)",
+   "slug": "ce-soil-mechanics-geotechnical-engineering-a3c89fde",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1173: Soil Mechanics (Geotechnical Engineering)"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Fluid Mechanics and Hydraulics",
+   "slug": "ce-fluid-mechanics-and-hydraulics-47d1dc08",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1173: Fluid Mechanics and Hydraulics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Hydrology and Irrigation Engineering",
+   "slug": "ce-hydrology-and-irrigation-engineering-4abb69ac",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1174: Hydrology and Irrigation Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Environmental Engineering",
+   "slug": "ce-environmental-engineering-08e66885",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1174: Environmental Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": null,
+   "name": "Transportation (Traffic) Engineering",
+   "slug": "ce-transportation-traffic-engineering-0139df3d",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1174: Transportation (Traffic) Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "System of forces, free-body diagrams, equilibrium equations",
+   "slug": "ce-system-of-forces-free-body-diagrams-equilibrium-equations-1a5a586d",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1223: System of forces, free-body diagrams, equilibrium equations"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Internal forces in structures",
+   "slug": "ce-internal-forces-in-structures-057cc453",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1224: Internal forces in structures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Friction and its applications",
+   "slug": "ce-friction-and-its-applications-ff79a589",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1224: Friction and its applications"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Centre of mass, Moment of Inertia",
+   "slug": "ce-centre-of-mass-moment-of-inertia-f62113e2",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1225: Centre of mass, Moment of Inertia"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Bending moment and shear force in statically determinate beams",
+   "slug": "ce-bending-moment-and-shear-force-in-statically-determinate-bea-95f55cdb",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1226: Bending moment and shear force in statically determinate beams"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Simple stress and strain relationships",
+   "slug": "ce-simple-stress-and-strain-relationships-dded95d5",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1227: Simple stress and strain relationships"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Simple bending theory, flexural and shear stresses",
+   "slug": "ce-simple-bending-theory-flexural-and-shear-stresses-3afea69f",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1227: Simple bending theory, flexural and shear stresses"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Uniform torsion",
+   "slug": "ce-uniform-torsion-298d082e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1228: Uniform torsion"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Buckling of column",
+   "slug": "ce-buckling-of-column-37673fec",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1228: Buckling of column"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Solid Mechanics"
+   },
+   "name": "Combined and direct bending stresses",
+   "slug": "ce-combined-and-direct-bending-stresses-f550ed3e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1229: Combined and direct bending stresses"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Structural Analysis"
+   },
+   "name": "Statically determinate and indeterminate structures",
+   "slug": "ce-statically-determinate-and-indeterminate-structures-1a5a61b7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1232: Statically determinate and indeterminate structures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Structural Analysis"
+   },
+   "name": "Method of superposition",
+   "slug": "ce-method-of-superposition-77cd1efb",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1233: Method of superposition"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Structural Analysis"
+   },
+   "name": "Analysis of trusses, arches, beams, cables and frames",
+   "slug": "ce-analysis-of-trusses-arches-beams-cables-and-frames-062a5309",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1233: Analysis of trusses, arches, beams, cables and frames"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Structural Analysis"
+   },
+   "name": "Slope deflection and moment distribution method",
+   "slug": "ce-slope-deflection-and-moment-distribution-method-0621c838",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1234: Slope deflection and moment distribution method"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Structural Analysis"
+   },
+   "name": "Influence lines",
+   "slug": "ce-influence-lines-bf313434",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1234: Influence lines"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Construction Materials and Management"
+   },
+   "name": "Construction materials",
+   "slug": "ce-construction-materials-914245d8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1236: Construction materials"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Construction Materials and Management"
+   },
+   "name": "Concrete mix design, testing of concrete",
+   "slug": "ce-concrete-mix-design-testing-of-concrete-7d9bb79e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1237: Concrete mix design, testing of concrete"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Construction Materials and Management"
+   },
+   "name": "Types of construction projects",
+   "slug": "ce-types-of-construction-projects-648994f5",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1238: Types of construction projects"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Construction Materials and Management"
+   },
+   "name": "Project planning and network analysis - PERT and CPM",
+   "slug": "ce-project-planning-and-network-analysis-pert-and-cpm-dc05f406",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1239: Project planning and network analysis - PERT and CPM"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Estimating, Costing and Valuation"
+   },
+   "name": "Fundamentals of estimating",
+   "slug": "ce-fundamentals-of-estimating-b0eb032a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1240: Fundamentals of estimating"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Estimating, Costing and Valuation"
+   },
+   "name": "Cost Estimates for works",
+   "slug": "ce-cost-estimates-for-works-b1c9dd06",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1241: Cost Estimates for works"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Estimating, Costing and Valuation"
+   },
+   "name": "Rate Analysis",
+   "slug": "ce-rate-analysis-aaa2ab8d",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1241: Rate Analysis"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Estimating, Costing and Valuation"
+   },
+   "name": "Valuation",
+   "slug": "ce-valuation-5bb9fdfb",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1241: Valuation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Estimating, Costing and Valuation"
+   },
+   "name": "Detailed Estimates",
+   "slug": "ce-detailed-estimates-a2453326",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1241: Detailed Estimates"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Concrete Structures"
+   },
+   "name": "Working stress and Limit State design concepts",
+   "slug": "ce-working-stress-and-limit-state-design-concepts-a63964e9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1242: Working stress and Limit State design concepts"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Concrete Structures"
+   },
+   "name": "Design of beams, slabs, columns",
+   "slug": "ce-design-of-beams-slabs-columns-50c1161b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1243: Design of beams, slabs, columns"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Concrete Structures"
+   },
+   "name": "Foundation and Retaining Walls",
+   "slug": "ce-foundation-and-retaining-walls-1988c2a9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1243: Foundation and Retaining Walls"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Concrete Structures"
+   },
+   "name": "Bond and development length",
+   "slug": "ce-bond-and-development-length-b470cf54",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1244: Bond and development length"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Steel Structures"
+   },
+   "name": "Working stress and Limit state design concepts",
+   "slug": "ce-working-stress-and-limit-state-design-concepts-fb897ad4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1245: Working stress and Limit state design concepts"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Steel Structures"
+   },
+   "name": "Bolted connections, Welds",
+   "slug": "ce-bolted-connections-welds-aa451778",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1245: Bolted connections, Welds"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Steel Structures"
+   },
+   "name": "Design of tension members, compression members and beams",
+   "slug": "ce-design-of-tension-members-compression-members-and-beams-4df1a438",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1246: Design of tension members, compression members and beams"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Steel Structures"
+   },
+   "name": "Concept of plastic analysis - beams and frames",
+   "slug": "ce-concept-of-plastic-analysis-beams-and-frames-28430258",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1247: Concept of plastic analysis - beams and frames"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Principles of surveying",
+   "slug": "ce-principles-of-surveying-acc1a138",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1248: Principles of surveying"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Errors and their adjustment",
+   "slug": "ce-errors-and-their-adjustment-d9bdd6d9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1248: Errors and their adjustment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Maps - scale, coordinate system",
+   "slug": "ce-maps-scale-coordinate-system-afbb5c27",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1248: Maps - scale, coordinate system"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Chain and Compass survey",
+   "slug": "ce-chain-and-compass-survey-427c998f",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1249: Chain and Compass survey"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Plane table surveying",
+   "slug": "ce-plane-table-surveying-4b06521b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1250: Plane table surveying"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Levelling and trigonometric levelling",
+   "slug": "ce-levelling-and-trigonometric-levelling-55e2cfa3",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1250: Levelling and trigonometric levelling"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Traversing and triangulation survey",
+   "slug": "ce-traversing-and-triangulation-survey-95c9a354",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1251: Traversing and triangulation survey"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Total station",
+   "slug": "ce-total-station-15e375c0",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1251: Total station"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Tacheometric surveying",
+   "slug": "ce-tacheometric-surveying-71b4debf",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1251: Tacheometric surveying"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Theodolite Surveying",
+   "slug": "ce-theodolite-surveying-45f09bde",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1251: Theodolite Surveying"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Surveying"
+   },
+   "name": "Advanced surveying equipment",
+   "slug": "ce-advanced-surveying-equipment-ec6fb8b9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1252: Advanced surveying equipment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Three-phase system and phase relationships, index properties",
+   "slug": "ce-three-phase-system-and-phase-relationships-index-properties-5efacf93",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1253: Three-phase system and phase relationships, index properties"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Soil classification system",
+   "slug": "ce-soil-classification-system-d19491b2",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1254: Soil classification system"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Permeability and seepage, flow nets",
+   "slug": "ce-permeability-and-seepage-flow-nets-7955bb14",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1254: Permeability and seepage, flow nets"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Principle of effective stress and quicksand condition",
+   "slug": "ce-principle-of-effective-stress-and-quicksand-condition-c911d150",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1256: Principle of effective stress and quicksand condition"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Compaction of soils",
+   "slug": "ce-compaction-of-soils-2b98d67b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1257: Compaction of soils"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "One-dimensional consolidation, time rate of consolidation",
+   "slug": "ce-one-dimensional-consolidation-time-rate-of-consolidation-18046a07",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1257: One-dimensional consolidation, time rate of consolidation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Shear Strength, Mohr's circle",
+   "slug": "ce-shear-strength-mohr-s-circle-e5197ae8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1258: Shear Strength, Mohr's circle"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Soil Mechanics (Geotechnical Engineering)"
+   },
+   "name": "Stress-Strain characteristics of clays and sand",
+   "slug": "ce-stress-strain-characteristics-of-clays-and-sand-d51e6902",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1259: Stress-Strain characteristics of clays and sand"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Properties of fluids, fluid statics",
+   "slug": "ce-properties-of-fluids-fluid-statics-c4fe1077",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1260: Properties of fluids, fluid statics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Continuity, momentum and energy equations",
+   "slug": "ce-continuity-momentum-and-energy-equations-879beb95",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1260: Continuity, momentum and energy equations"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Laminar and turbulent flow",
+   "slug": "ce-laminar-and-turbulent-flow-bc72cdac",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1261: Laminar and turbulent flow"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Flow in pipes, pipe networks",
+   "slug": "ce-flow-in-pipes-pipe-networks-8e789fd4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1262: Flow in pipes, pipe networks"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Concept of lift and drag",
+   "slug": "ce-concept-of-lift-and-drag-f00b75a3",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1262: Concept of lift and drag"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Forces on immersed bodies",
+   "slug": "ce-forces-on-immersed-bodies-46282f01",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1263: Forces on immersed bodies"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Flow measurement in channels and pipes",
+   "slug": "ce-flow-measurement-in-channels-and-pipes-64de722e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1263: Flow measurement in channels and pipes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulics"
+   },
+   "name": "Channel Hydraulics",
+   "slug": "ce-channel-hydraulics-feaf1058",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1264: Channel Hydraulics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Hydrologic cycle, precipitation, evaporation, infiltration",
+   "slug": "ce-hydrologic-cycle-precipitation-evaporation-infiltration-f0adcbd2",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1266: Hydrologic cycle, precipitation, evaporation, infiltration"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Unit hydrographs, hydrograph analysis",
+   "slug": "ce-unit-hydrographs-hydrograph-analysis-c32b1424",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1267: Unit hydrographs, hydrograph analysis"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Reservoir capacity, flood estimation and routing",
+   "slug": "ce-reservoir-capacity-flood-estimation-and-routing-cbf12db4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1268: Reservoir capacity, flood estimation and routing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Groundwater hydrology and Darcy's Law",
+   "slug": "ce-groundwater-hydrology-and-darcy-s-law-6c2b6523",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1268: Groundwater hydrology and Darcy's Law"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Types of irrigation systems and methods",
+   "slug": "ce-types-of-irrigation-systems-and-methods-65939dd2",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1270: Types of irrigation systems and methods"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Crop water requirements - Duty, delta",
+   "slug": "ce-crop-water-requirements-duty-delta-e1f18766",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1270: Crop water requirements - Duty, delta"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Gravity Dams and Spillways",
+   "slug": "ce-gravity-dams-and-spillways-16769a59",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1271: Gravity Dams and Spillways"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Hydrology and Irrigation Engineering"
+   },
+   "name": "Lined and unlined canals, cross drainage structures",
+   "slug": "ce-lined-and-unlined-canals-cross-drainage-structures-d10fb1f7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1271: Lined and unlined canals, cross drainage structures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Water and Wastewater Quality and Treatment",
+   "slug": "ce-water-and-wastewater-quality-and-treatment-c0dc06be",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1273: Water and Wastewater Quality and Treatment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Water quality standards and index",
+   "slug": "ce-water-quality-standards-and-index-327fc98c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1274: Water quality standards and index"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Water distribution system and drinking water treatment",
+   "slug": "ce-water-distribution-system-and-drinking-water-treatment-6e781ccd",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1275: Water distribution system and drinking water treatment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Sewerage system design and wastewater treatment",
+   "slug": "ce-sewerage-system-design-and-wastewater-treatment-f2880cdd",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1277: Sewerage system design and wastewater treatment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Effluent discharge standards and sludge disposal",
+   "slug": "ce-effluent-discharge-standards-and-sludge-disposal-e96bd3c8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1278: Effluent discharge standards and sludge disposal"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Air Pollution",
+   "slug": "ce-air-pollution-a2551218",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.25 L1282: Air Pollution"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Environmental Engineering"
+   },
+   "name": "Municipal Solid Wastes",
+   "slug": "ce-municipal-solid-wastes-354b2944",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1284: Municipal Solid Wastes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Transportation Infrastructure",
+   "slug": "ce-transportation-infrastructure-f34dc14b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1287: Transportation Infrastructure"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Geometric design of railway Track – Speed and Cant",
+   "slug": "ce-geometric-design-of-railway-track-speed-and-cant-b28e2f27",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1289: Geometric design of railway Track – Speed and Cant"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Highway Pavements",
+   "slug": "ce-highway-pavements-c83c945b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1290: Highway Pavements"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Traffic Engineering",
+   "slug": "ce-traffic-engineering-8dd7df6e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1293: Traffic Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Signal design by Webster's method",
+   "slug": "ce-signal-design-by-webster-s-method-db224508",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1295: Signal design by Webster's method"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "civil-engineering",
+   "parent": {
+    "name": "Transportation (Traffic) Engineering"
+   },
+   "name": "Types of intersections, Highway capacity",
+   "slug": "ce-types-of-intersections-highway-capacity-e19470fa",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1295: Types of intersections, Highway capacity"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Fundamentals of Electrical Engineering",
+   "slug": "ee-fundamentals-of-electrical-engineering-20bb3ab0",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1177: Fundamentals of Electrical Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Magnetic Circuits",
+   "slug": "ee-magnetic-circuits-b1864f0b",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1177: Magnetic Circuits"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "A.C. Fundamentals",
+   "slug": "ee-a-c-fundamentals-b119a9a1",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1177: A.C. Fundamentals"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Measurement and Measuring Instruments",
+   "slug": "ee-measurement-and-measuring-instruments-dcc166f4",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1178: Measurement and Measuring Instruments"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Electrical Machines",
+   "slug": "ee-electrical-machines-bdb812db",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1178: Electrical Machines"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Special Electric Machines and Synchronous Generators",
+   "slug": "ee-special-electric-machines-and-synchronous-generators-c55a4475",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1180: Special Electric Machines and Synchronous Generators"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Generation, Transmission and Distribution",
+   "slug": "ee-generation-transmission-and-distribution-89c8aaac",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.23 L1180: Generation, Transmission and Distribution"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Estimation & Costing",
+   "slug": "ee-estimation-costing-cd7914a8",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1181: Estimation & Costing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Utilization of Electrical Energy",
+   "slug": "ee-utilization-of-electrical-energy-023dfb83",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1181: Utilization of Electrical Energy"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Basic Electronics",
+   "slug": "ee-basic-electronics-7f388197",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1181: Basic Electronics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": null,
+   "name": "Power Electronics",
+   "slug": "ee-power-electronics-c37b9375",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1182: Power Electronics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Fundamentals of Electrical Engineering"
+   },
+   "name": "Electrical Circuit Elements - Resistors, Capacitors, Inductors, Batteries",
+   "slug": "ee-electrical-circuit-elements-resistors-capacitors-inductors-b-ca1ebd7e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1298: Electrical Circuit Elements - Resistors, Capacitors, Inductors, Batteries"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Fundamentals of Electrical Engineering"
+   },
+   "name": "Voltage, current, power, energy, flux and their units",
+   "slug": "ee-voltage-current-power-energy-flux-and-their-units-c0859e05",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1301: Voltage, current, power, energy, flux and their units"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Fundamentals of Electrical Engineering"
+   },
+   "name": "Network Solution Methods: KCL, KVL, Node and Mesh Analysis",
+   "slug": "ee-network-solution-methods-kcl-kvl-node-and-mesh-analysis-dd540149",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1302: Network Solution Methods: KCL, KVL, Node and Mesh Analysis"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Fundamentals of Electrical Engineering"
+   },
+   "name": "Network Theorems",
+   "slug": "ee-network-theorems-68bf7bb3",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1303: Network Theorems"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Magnetic Circuits"
+   },
+   "name": "Flux, Reluctance",
+   "slug": "ee-flux-reluctance-d45f3239",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1305: Flux, Reluctance"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Magnetic Circuits"
+   },
+   "name": "Self & Mutual Inductance",
+   "slug": "ee-self-mutual-inductance-d1f4e7b7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1305: Self & Mutual Inductance"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Magnetic Circuits"
+   },
+   "name": "Magnetomotive Force",
+   "slug": "ee-magnetomotive-force-75edddc7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1306: Magnetomotive Force"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "A.C. Fundamentals"
+   },
+   "name": "RMS and Average Values of Alternating Waves",
+   "slug": "ee-rms-and-average-values-of-alternating-waves-89e1f40f",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1307: RMS and Average Values of Alternating Waves"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "A.C. Fundamentals"
+   },
+   "name": "Series and parallel A.C. Circuits",
+   "slug": "ee-series-and-parallel-a-c-circuits-28d9038e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1308: Series and parallel A.C. Circuits"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "A.C. Fundamentals"
+   },
+   "name": "Resonance",
+   "slug": "ee-resonance-a363f3c7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1308: Resonance"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "A.C. Fundamentals"
+   },
+   "name": "Balanced three-phase circuits, Star-Delta transformation",
+   "slug": "ee-balanced-three-phase-circuits-star-delta-transformation-8e335ebb",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1308: Balanced three-phase circuits, Star-Delta transformation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "A.C. Fundamentals"
+   },
+   "name": "Complex power and Power Factor in AC circuits",
+   "slug": "ee-complex-power-and-power-factor-in-ac-circuits-6a577985",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1309: Complex power and Power Factor in AC circuits"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Measurement of Voltage, Current, Power and Power Factor",
+   "slug": "ee-measurement-of-voltage-current-power-and-power-factor-8306a1f4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1310: Measurement of Voltage, Current, Power and Power Factor"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Classification of Instruments, types of errors",
+   "slug": "ee-classification-of-instruments-types-of-errors-60b6e3f6",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1311: Classification of Instruments, types of errors"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Galvanometer, Ammeter, Voltmeter, Wattmeter",
+   "slug": "ee-galvanometer-ammeter-voltmeter-wattmeter-896a2195",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1312: Galvanometer, Ammeter, Voltmeter, Wattmeter"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Wheatstone Bridge, Kelvin's double bridge",
+   "slug": "ee-wheatstone-bridge-kelvin-s-double-bridge-a36dea8e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1312: Wheatstone Bridge, Kelvin's double bridge"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Energy Meter, Megger",
+   "slug": "ee-energy-meter-megger-c932c6a1",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1313: Energy Meter, Megger"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "Single-phase electronic energy meter",
+   "slug": "ee-single-phase-electronic-energy-meter-b33eccfa",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1314: Single-phase electronic energy meter"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Measurement and Measuring Instruments"
+   },
+   "name": "CT, PT and their uses",
+   "slug": "ee-ct-pt-and-their-uses-aa06c381",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1314: CT, PT and their uses"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Electrical Machines"
+   },
+   "name": "Single-Phase and Three-Phase Transformers",
+   "slug": "ee-single-phase-and-three-phase-transformers-e170d0d7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1315: Single-Phase and Three-Phase Transformers"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Electrical Machines"
+   },
+   "name": "DC Machines",
+   "slug": "ee-dc-machines-27d19d70",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1316: DC Machines"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Electrical Machines"
+   },
+   "name": "Single-Phase and Three-Phase Induction Motors",
+   "slug": "ee-single-phase-and-three-phase-induction-motors-768709d0",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1317: Single-Phase and Three-Phase Induction Motors"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Electrical Machines"
+   },
+   "name": "Starting, Speed Control, electrical Braking and Torque-Speed characteristics",
+   "slug": "ee-starting-speed-control-electrical-braking-and-torque-speed-c-9998b691",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1318: Starting, Speed Control, electrical Braking and Torque-Speed characteristics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Special Electric Machines and Synchronous Generators"
+   },
+   "name": "Fractional Motors, Servomotors",
+   "slug": "ee-fractional-motors-servomotors-726a6eda",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1319: Fractional Motors, Servomotors"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Special Electric Machines and Synchronous Generators"
+   },
+   "name": "Armature Reaction",
+   "slug": "ee-armature-reaction-3ded1908",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1320: Armature Reaction"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Special Electric Machines and Synchronous Generators"
+   },
+   "name": "Parallel Operation of Generators, Synchronization",
+   "slug": "ee-parallel-operation-of-generators-synchronization-e3fbea0c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1320: Parallel Operation of Generators, Synchronization"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Types of Power Stations",
+   "slug": "ee-types-of-power-stations-9731b8c1",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1322: Types of Power Stations"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Load Factor, Demand Factor, and Diversity Factor",
+   "slug": "ee-load-factor-demand-factor-and-diversity-factor-37b91d86",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1323: Load Factor, Demand Factor, and Diversity Factor"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Power Factor and its improvement",
+   "slug": "ee-power-factor-and-its-improvement-f783aacf",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1323: Power Factor and its improvement"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Transmission and Distribution lines, line parameters",
+   "slug": "ee-transmission-and-distribution-lines-line-parameters-0962285a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1324: Transmission and Distribution lines, line parameters"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Corona Effect and Ferranti Effect",
+   "slug": "ee-corona-effect-and-ferranti-effect-a79b2eed",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1325: Corona Effect and Ferranti Effect"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Circuit Breakers, Protection of Generators and Transformers",
+   "slug": "ee-circuit-breakers-protection-of-generators-and-transformers-ef33f2d8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1325: Circuit Breakers, Protection of Generators and Transformers"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Generation, Transmission and Distribution"
+   },
+   "name": "Coaxial Cables",
+   "slug": "ee-coaxial-cables-eb2ea33e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1326: Coaxial Cables"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Estimation & Costing"
+   },
+   "name": "Estimation of lighting schemes",
+   "slug": "ee-estimation-of-lighting-schemes-5d613247",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1327: Estimation of lighting schemes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Estimation & Costing"
+   },
+   "name": "Electric installation of machines and relevant IE Rules",
+   "slug": "ee-electric-installation-of-machines-and-relevant-ie-rules-bcdf350b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1327: Electric installation of machines and relevant IE Rules"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Estimation & Costing"
+   },
+   "name": "Earthing Practices and IE Rules",
+   "slug": "ee-earthing-practices-and-ie-rules-bb9b3ac6",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1328: Earthing Practices and IE Rules"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Utilization of Electrical Energy"
+   },
+   "name": "Illumination",
+   "slug": "ee-illumination-571d469d",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1331: Illumination"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Utilization of Electrical Energy"
+   },
+   "name": "Electric Heating",
+   "slug": "ee-electric-heating-f8c12815",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1331: Electric Heating"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Utilization of Electrical Energy"
+   },
+   "name": "Electric Welding",
+   "slug": "ee-electric-welding-3641026a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.26 L1331: Electric Welding"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Utilization of Electrical Energy"
+   },
+   "name": "Electroplating",
+   "slug": "ee-electroplating-a380cda9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1332: Electroplating"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Utilization of Electrical Energy"
+   },
+   "name": "Electric Traction and Drives",
+   "slug": "ee-electric-traction-and-drives-9d803cd5",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1332: Electric Traction and Drives"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Basic Electronics"
+   },
+   "name": "P-N Junction Diodes",
+   "slug": "ee-p-n-junction-diodes-968c611e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1333: P-N Junction Diodes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Basic Electronics"
+   },
+   "name": "Rectifiers and Wave-Shapers, Clipping, Clamping",
+   "slug": "ee-rectifiers-and-wave-shapers-clipping-clamping-75f3c5cc",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1333: Rectifiers and Wave-Shapers, Clipping, Clamping"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Basic Electronics"
+   },
+   "name": "BJT and FET Transistors",
+   "slug": "ee-bjt-and-fet-transistors-a210984a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1334: BJT and FET Transistors"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Basic Electronics"
+   },
+   "name": "Amplifiers, Oscillators",
+   "slug": "ee-amplifiers-oscillators-406bd673",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1334: Amplifiers, Oscillators"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Power Electronics"
+   },
+   "name": "Static V-I characteristics of Thyristor",
+   "slug": "ee-static-v-i-characteristics-of-thyristor-3ded612e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1335: Static V-I characteristics of Thyristor"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Power Electronics"
+   },
+   "name": "Firing & Gating circuits for Thyristor",
+   "slug": "ee-firing-gating-circuits-for-thyristor-416a4012",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1335: Firing & Gating circuits for Thyristor"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Power Electronics"
+   },
+   "name": "DC to DC conversion: Buck, Boost and Buck-Boost Converters",
+   "slug": "ee-dc-to-dc-conversion-buck-boost-and-buck-boost-converters-a2b26a9f",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1336: DC to DC conversion: Buck, Boost and Buck-Boost Converters"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "electrical-engineering",
+   "parent": {
+    "name": "Power Electronics"
+   },
+   "name": "Single-phase controlled rectifiers",
+   "slug": "ee-single-phase-controlled-rectifiers-bc7b2177",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1337: Single-phase controlled rectifiers"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Engineering Mechanics",
+   "slug": "me-engineering-mechanics-3c90a23d",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1186: Engineering Mechanics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Strength of Materials",
+   "slug": "me-strength-of-materials-fb13c152",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1186: Strength of Materials"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Theory of Machines",
+   "slug": "me-theory-of-machines-7f75b946",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1186: Theory of Machines"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Machine Design",
+   "slug": "me-machine-design-4063857b",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1187: Machine Design"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Materials Science and Engineering",
+   "slug": "me-materials-science-and-engineering-dd124705",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1187: Materials Science and Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Thermal Engineering",
+   "slug": "me-thermal-engineering-441b0b17",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1187: Thermal Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Fluid Mechanics and Hydraulic Machinery",
+   "slug": "me-fluid-mechanics-and-hydraulic-machinery-6af63f8e",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1188: Fluid Mechanics and Hydraulic Machinery"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Industrial Engineering",
+   "slug": "me-industrial-engineering-fcc046df",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1188: Industrial Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Manufacturing Engineering",
+   "slug": "me-manufacturing-engineering-5bfc3dfe",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1189: Manufacturing Engineering"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Metrology and Measurement",
+   "slug": "me-metrology-and-measurement-247b1920",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1189: Metrology and Measurement"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": null,
+   "name": "Advanced Manufacturing Processes",
+   "slug": "me-advanced-manufacturing-processes-0645d2f2",
+   "level": "topic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.24 L1190: Advanced Manufacturing Processes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Free Body Diagrams and Equilibrium",
+   "slug": "me-free-body-diagrams-and-equilibrium-d3ceaa03",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1341: Free Body Diagrams and Equilibrium"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Resultant of Forces",
+   "slug": "me-resultant-of-forces-bdf1c2c3",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1341: Resultant of Forces"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Lami's Theorem",
+   "slug": "me-lami-s-theorem-e0679042",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1342: Lami's Theorem"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Laws of Friction",
+   "slug": "me-laws-of-friction-1c9cd239",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1342: Laws of Friction"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Sliding and Rolling Friction",
+   "slug": "me-sliding-and-rolling-friction-9a9ec1e2",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1342: Sliding and Rolling Friction"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Centroid of geometrical plane figures",
+   "slug": "me-centroid-of-geometrical-plane-figures-c29020b9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1342: Centroid of geometrical plane figures"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Engineering Mechanics"
+   },
+   "name": "Centre of Gravity of Simple Solids",
+   "slug": "me-centre-of-gravity-of-simple-solids-487ccd4b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1343: Centre of Gravity of Simple Solids"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Simple Stress and Strain",
+   "slug": "me-simple-stress-and-strain-e6e122a7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1344: Simple Stress and Strain"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Types of beams",
+   "slug": "me-types-of-beams-be9f5b03",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1344: Types of beams"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Shear Force and Bending Moment",
+   "slug": "me-shear-force-and-bending-moment-ee94c49a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1344: Shear Force and Bending Moment"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Simple Bending and Deflection of Beam",
+   "slug": "me-simple-bending-and-deflection-of-beam-54c4d593",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1345: Simple Bending and Deflection of Beam"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Torsion of Shafts",
+   "slug": "me-torsion-of-shafts-0e97b242",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1345: Torsion of Shafts"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Strength of Materials"
+   },
+   "name": "Thin Cylindrical Shells",
+   "slug": "me-thin-cylindrical-shells-b8f6cfa5",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1346: Thin Cylindrical Shells"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Cams and Follower",
+   "slug": "me-cams-and-follower-1bbec729",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1347: Cams and Follower"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Belt, Chain, Rope and Gear Drives",
+   "slug": "me-belt-chain-rope-and-gear-drives-8bb56959",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1347: Belt, Chain, Rope and Gear Drives"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Gear Trains",
+   "slug": "me-gear-trains-c95b1ba0",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1348: Gear Trains"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Flywheels and Governors",
+   "slug": "me-flywheels-and-governors-7bef27ab",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1348: Flywheels and Governors"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Balancing and Vibration",
+   "slug": "me-balancing-and-vibration-4de2a061",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1348: Balancing and Vibration"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Brakes",
+   "slug": "me-brakes-d3d20f36",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1349: Brakes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Dynamometers",
+   "slug": "me-dynamometers-b0d169dc",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1349: Dynamometers"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Clutches",
+   "slug": "me-clutches-f221667c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1349: Clutches"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Theory of Machines"
+   },
+   "name": "Bearings",
+   "slug": "me-bearings-40636a24",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1349: Bearings"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Types of Loads and Stresses",
+   "slug": "me-types-of-loads-and-stresses-f91658e7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1350: Types of Loads and Stresses"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Creep and fatigue",
+   "slug": "me-creep-and-fatigue-93cd35e7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1350: Creep and fatigue"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Theories of Failure",
+   "slug": "me-theories-of-failure-3cffbe32",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1350: Theories of Failure"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Design of Cotter Joint, Knuckle Joint, Lever and Crank",
+   "slug": "me-design-of-cotter-joint-knuckle-joint-lever-and-crank-43230e12",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1351: Design of Cotter Joint, Knuckle Joint, Lever and Crank"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Antifriction Bearing",
+   "slug": "me-antifriction-bearing-3c902b87",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1351: Antifriction Bearing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Design of Sunk key, Shaft, Couplings, Spur Gear, Power Screw, Springs",
+   "slug": "me-design-of-sunk-key-shaft-couplings-spur-gear-power-screw-spr-5bddb9b4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1352: Design of Sunk key, Shaft, Couplings, Spur Gear, Power Screw, Springs"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Machine Design"
+   },
+   "name": "Design of Screw fasteners, Bolted Joints and Welded Joints",
+   "slug": "me-design-of-screw-fasteners-bolted-joints-and-welded-joints-e29f9360",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1353: Design of Screw fasteners, Bolted Joints and Welded Joints"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Crystal Structure and bonds",
+   "slug": "me-crystal-structure-and-bonds-3ab03808",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1354: Crystal Structure and bonds"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Iron Carbon Phase Diagram",
+   "slug": "me-iron-carbon-phase-diagram-a846c179",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1354: Iron Carbon Phase Diagram"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Heat Treatment of Steel",
+   "slug": "me-heat-treatment-of-steel-319780c8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1355: Heat Treatment of Steel"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Types of Cast Iron and Steels",
+   "slug": "me-types-of-cast-iron-and-steels-73b064cf",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1355: Types of Cast Iron and Steels"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Major Non-Ferrous Alloys",
+   "slug": "me-major-non-ferrous-alloys-c39df08e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1356: Major Non-Ferrous Alloys"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Material Properties and testing",
+   "slug": "me-material-properties-and-testing-74536567",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1357: Material Properties and testing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Non-Destructive Testing",
+   "slug": "me-non-destructive-testing-2aec3b15",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1357: Non-Destructive Testing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Materials Science and Engineering"
+   },
+   "name": "Corrosion",
+   "slug": "me-corrosion-b4a845c4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1357: Corrosion"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Sources of Energy",
+   "slug": "me-sources-of-energy-1e72a4f8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1358: Sources of Energy"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Laws of Thermodynamics",
+   "slug": "me-laws-of-thermodynamics-294bfe0c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1358: Laws of Thermodynamics"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Thermal Power Plant",
+   "slug": "me-thermal-power-plant-5613a2d5",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1358: Thermal Power Plant"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Heat Pump, Heat Engine and Refrigerator",
+   "slug": "me-heat-pump-heat-engine-and-refrigerator-fe180a8f",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1359: Heat Pump, Heat Engine and Refrigerator"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Steam Generators",
+   "slug": "me-steam-generators-795305dc",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1359: Steam Generators"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Steam Turbine-Impulse and Reaction Turbine",
+   "slug": "me-steam-turbine-impulse-and-reaction-turbine-88d88882",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1360: Steam Turbine-Impulse and Reaction Turbine"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Cooling Tower",
+   "slug": "me-cooling-tower-6b168d72",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1360: Cooling Tower"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Internal Combustion Engines-Auto, Diesel and Dual Cycles",
+   "slug": "me-internal-combustion-engines-auto-diesel-and-dual-cycles-0af426fa",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1360: Internal Combustion Engines-Auto, Diesel and Dual Cycles"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Types of IC Engines",
+   "slug": "me-types-of-ic-engines-615d0722",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1362: Types of IC Engines"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Air Compressor",
+   "slug": "me-air-compressor-d17dcb8c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1362: Air Compressor"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Refrigeration and Air Conditioning",
+   "slug": "me-refrigeration-and-air-conditioning-cebb61f8",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1362: Refrigeration and Air Conditioning"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Gas Turbine and Jet Propulsion",
+   "slug": "me-gas-turbine-and-jet-propulsion-4569a847",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1363: Gas Turbine and Jet Propulsion"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Properties of Steam",
+   "slug": "me-properties-of-steam-c9d2ccfc",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1363: Properties of Steam"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Steam Nozzle",
+   "slug": "me-steam-nozzle-00942337",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1364: Steam Nozzle"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Heat Transfer - Conduction, Convection and Radiation",
+   "slug": "me-heat-transfer-conduction-convection-and-radiation-cc7d2b47",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1364: Heat Transfer - Conduction, Convection and Radiation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Thermal Engineering"
+   },
+   "name": "Heat Exchanger",
+   "slug": "me-heat-exchanger-8114702e",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1365: Heat Exchanger"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Properties of Fluid",
+   "slug": "me-properties-of-fluid-d7c56e14",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1366: Properties of Fluid"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Fluid Flow",
+   "slug": "me-fluid-flow-e7753860",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1366: Fluid Flow"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Fluid Flow through pipes",
+   "slug": "me-fluid-flow-through-pipes-644cf391",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1367: Fluid Flow through pipes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Continuity Equation",
+   "slug": "me-continuity-equation-4837e083",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1367: Continuity Equation"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Impact of Jets on plate and curved vanes",
+   "slug": "me-impact-of-jets-on-plate-and-curved-vanes-3d5f7336",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1367: Impact of Jets on plate and curved vanes"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Hydraulic Turbine and Power Plant",
+   "slug": "me-hydraulic-turbine-and-power-plant-85855b1a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1368: Hydraulic Turbine and Power Plant"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Fluid Mechanics and Hydraulic Machinery"
+   },
+   "name": "Centrifugal and Reciprocating Pumps",
+   "slug": "me-centrifugal-and-reciprocating-pumps-d1410bd1",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1368: Centrifugal and Reciprocating Pumps"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Industrial Engineering"
+   },
+   "name": "Site Selection and Plant Layout",
+   "slug": "me-site-selection-and-plant-layout-b6e5a8f0",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1370: Site Selection and Plant Layout"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Industrial Engineering"
+   },
+   "name": "Work study and Work Measurement",
+   "slug": "me-work-study-and-work-measurement-21e2e09b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1370: Work study and Work Measurement"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Industrial Engineering"
+   },
+   "name": "Production Planning and Control",
+   "slug": "me-production-planning-and-control-a62421ae",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1371: Production Planning and Control"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Industrial Engineering"
+   },
+   "name": "Statistical Quality Control",
+   "slug": "me-statistical-quality-control-b0572ba7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1371: Statistical Quality Control"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Industrial Engineering"
+   },
+   "name": "Inventory Control",
+   "slug": "me-inventory-control-43d751dc",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1372: Inventory Control"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Pattern making",
+   "slug": "me-pattern-making-dc16babd",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1373: Pattern making"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Molding",
+   "slug": "me-molding-09db2b00",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1373: Molding"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Casting",
+   "slug": "me-casting-53b12195",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1373: Casting"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Metal Forming",
+   "slug": "me-metal-forming-2398cabf",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1373: Metal Forming"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Welding-Gas, Arc and Resistance Welding",
+   "slug": "me-welding-gas-arc-and-resistance-welding-5d378d86",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1374: Welding-Gas, Arc and Resistance Welding"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Types of lathe and Lathe Operations",
+   "slug": "me-types-of-lathe-and-lathe-operations-b191a821",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1374: Types of lathe and Lathe Operations"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Broaching Machine",
+   "slug": "me-broaching-machine-22cb31db",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1375: Broaching Machine"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Drilling",
+   "slug": "me-drilling-ed717f9c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1375: Drilling"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Milling",
+   "slug": "me-milling-cd4fea46",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1375: Milling"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Gear Making",
+   "slug": "me-gear-making-0942e905",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1375: Gear Making"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Grinding and Finishing",
+   "slug": "me-grinding-and-finishing-d4e76184",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1375: Grinding and Finishing"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Manufacturing Engineering"
+   },
+   "name": "Press Working",
+   "slug": "me-press-working-6460687c",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1376: Press Working"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Precision, Accuracy, Sensitivity, Repeatability, Range, Calibration",
+   "slug": "me-precision-accuracy-sensitivity-repeatability-range-calibrati-12e161c4",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1377: Precision, Accuracy, Sensitivity, Repeatability, Range, Calibration"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Linear and Angular Measurement",
+   "slug": "me-linear-and-angular-measurement-d910b6a9",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1378: Linear and Angular Measurement"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Comparators",
+   "slug": "me-comparators-8ce79003",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1378: Comparators"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Form and Surface Finish Measurement",
+   "slug": "me-form-and-surface-finish-measurement-4dd415d3",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1378: Form and Surface Finish Measurement"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "CMM",
+   "slug": "me-cmm-d234d42b",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1379: CMM"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Limit, Fits and Tolerances",
+   "slug": "me-limit-fits-and-tolerances-1103d86a",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1379: Limit, Fits and Tolerances"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Metrology and Measurement"
+   },
+   "name": "Interchangeability",
+   "slug": "me-interchangeability-8ab0ac77",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.27 L1382: Interchangeability"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "Jigs and Fixture",
+   "slug": "me-jigs-and-fixture-fb4529ca",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1383: Jigs and Fixture"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "CNC Milling Machine and Machining Centre",
+   "slug": "me-cnc-milling-machine-and-machining-centre-5aa810c6",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1383: CNC Milling Machine and Machining Centre"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "PLC",
+   "slug": "me-plc-c555c1b6",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1384: PLC"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "Special Purpose Machine",
+   "slug": "me-special-purpose-machine-f9be20f7",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1384: Special Purpose Machine"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "Non-Traditional Machining Processes (EDM, ECM, AJM, LBM, EBM)",
+   "slug": "me-non-traditional-machining-processes-edm-ecm-ajm-lbm-ebm-0a80a3be",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1384: Non-Traditional Machining Processes (EDM, ECM, AJM, LBM, EBM)"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "Fundamentals of CAD/CAM",
+   "slug": "me-fundamentals-of-cad-cam-271bc2fe",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1386: Fundamentals of CAD/CAM"
+  },
+  {
+   "exam": "national-ssc-junior-engineer-je",
+   "subject": "mechanical-engineering",
+   "parent": {
+    "name": "Advanced Manufacturing Processes"
+   },
+   "name": "Industrial Robot Configurations and FMS",
+   "slug": "me-industrial-robot-configurations-and-fms-50de3a92",
+   "level": "microtopic",
+   "source": "national-ssc-junior-engineer-je/2026.txt p.28 L1386: Industrial Robot Configurations and FMS"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Teaching Aptitude",
+   "slug": "tra-teaching-aptitude-d3d7c374",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L22: Unit-I          Teaching Aptitude"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Research Aptitude",
+   "slug": "tra-research-aptitude-a2ea0577",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L43: Unit-II        Research Aptitude"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Comprehension",
+   "slug": "tra-comprehension-335845da",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L54: Unit-III       Comprehension"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Communication",
+   "slug": "tra-communication-512a9f4e",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L59: Unit-IV        Communication"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Mathematical Reasoning and Aptitude",
+   "slug": "tra-mathematical-reasoning-and-aptitude-9908c67b",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L67: Unit-V         Mathematical Reasoning and Aptitude"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Logical Reasoning",
+   "slug": "tra-logical-reasoning-043751c8",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L77: Unit-VI         Logical Reasoning"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Data Interpretation",
+   "slug": "tra-data-interpretation-7ef680d7",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L94: Unit-VII        Data Interpretation"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Information and Communication Technology (ICT)",
+   "slug": "tra-information-and-communication-technology-ict-7a046f60",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L103: Unit-VIII       Information and Communication Technology (ICT)"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "People, Development and Environment",
+   "slug": "tra-people-development-and-environment-2b27d18a",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L113: Unit-IX        People, Development and Environment"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": null,
+   "name": "Higher Education System",
+   "slug": "tra-higher-education-system-9f176ee0",
+   "level": "topic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L132: Unit-X         Higher Education System"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Teaching: Concept, Objectives, Levels and Characteristics",
+   "slug": "tra-teaching-concept-objectives-levels-and-characteristics-af2e4114",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L23: Teaching:     Concept,     Objectives,   Levels    of   teaching     (Memory,"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Learner's characteristics",
+   "slug": "tra-learner-s-characteristics-5ec87c37",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L25: Learner’s characteristics: Characteristics of adolescent and adult learners"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Factors affecting teaching",
+   "slug": "tra-factors-affecting-teaching-0e70f01e",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L27: Factors affecting teaching related to: Teacher, Learner, Support material,"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Methods of teaching in Institutions of higher learning",
+   "slug": "tra-methods-of-teaching-in-institutions-of-higher-learning-83761af7",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L29: Methods of teaching in Institutions of higher learning: Teacher centred vs."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Teaching Support System",
+   "slug": "tra-teaching-support-system-95c2afcf",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.1 L37: Teaching Support System: Traditional, Modern and ICT based."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Teaching Aptitude"
+   },
+   "name": "Evaluation Systems",
+   "slug": "tra-evaluation-systems-03d98de0",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L38: Evaluation Systems: Elements and Types of evaluation, Evaluation in"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Research: Meaning, Types and Characteristics",
+   "slug": "tra-research-meaning-types-and-characteristics-4c79731d",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L44: Research: Meaning, Types, and Characteristics, Positivism and Post-"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Methods of Research",
+   "slug": "tra-methods-of-research-6b0d8984",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L46: Methods of Research: Experimental, Descriptive, Historical, Qualitative"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Steps of Research",
+   "slug": "tra-steps-of-research-8fce2aae",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L48: Steps of Research."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Thesis and Article writing",
+   "slug": "tra-thesis-and-article-writing-96b502f4",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L49: Thesis and Article writing: Format and styles of referencing."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Application of ICT in research",
+   "slug": "tra-application-of-ict-in-research-dec83f64",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L50: Application of ICT in research."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Research Aptitude"
+   },
+   "name": "Research ethics",
+   "slug": "tra-research-ethics-eee24ecb",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L51: Research ethics."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Communication"
+   },
+   "name": "Communication: Meaning, types and characteristics",
+   "slug": "tra-communication-meaning-types-and-characteristics-38d6887b",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L60: Communication: Meaning, types and characteristics of communication."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Communication"
+   },
+   "name": "Effective communication",
+   "slug": "tra-effective-communication-4ccd0fc2",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L61: Effective communication: Verbal and Non-verbal, Inter-Cultural and group"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Communication"
+   },
+   "name": "Barriers to effective communication",
+   "slug": "tra-barriers-to-effective-communication-0247d824",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L63: Barriers to effective communication."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Communication"
+   },
+   "name": "Mass-Media and Society",
+   "slug": "tra-mass-media-and-society-f0cc7e73",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L64: Mass-Media and Society."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Mathematical Reasoning and Aptitude"
+   },
+   "name": "Types of reasoning",
+   "slug": "tra-types-of-reasoning-420a5df7",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L68: Types of reasoning."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Mathematical Reasoning and Aptitude"
+   },
+   "name": "Number series, Letter series, Codes and Relationships",
+   "slug": "tra-number-series-letter-series-codes-and-relationships-84d2858c",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L69: Number series, Letter series, Codes and Relationships."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Mathematical Reasoning and Aptitude"
+   },
+   "name": "Mathematical Aptitude",
+   "slug": "tra-mathematical-aptitude-ff4d7315",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.2 L70: Mathematical Aptitude (Fraction, Time & Distance, Ratio, Proportion and"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Understanding the structure of arguments",
+   "slug": "tra-understanding-the-structure-of-arguments-40e3f3fe",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L78: Understanding the structure of arguments: argument forms, structure of"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Deductive and inductive reasoning",
+   "slug": "tra-deductive-and-inductive-reasoning-08d47708",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L82: Evaluating and distinguishing deductive and inductive reasoning."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Analogies",
+   "slug": "tra-analogies-0ea40102",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L83: Analogies."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Venn diagram",
+   "slug": "tra-venn-diagram-d7b8e602",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L84: Venn diagram: Simple and multiple use for establishing validity of"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Indian Logic: Means of knowledge",
+   "slug": "tra-indian-logic-means-of-knowledge-926d8dbb",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L86: Indian Logic: Means of knowledge."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Pramanas",
+   "slug": "tra-pramanas-066cf684",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L87: Pramanas: Pratyaksha (Perception), Anumana (Inference), Upamana"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Logical Reasoning"
+   },
+   "name": "Structure and kinds of Anumana",
+   "slug": "tra-structure-and-kinds-of-anumana-25459bb7",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L90: Structure and kinds of Anumana (inference), Vyapti (invariable relation),"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Data Interpretation"
+   },
+   "name": "Sources, acquisition and classification of Data",
+   "slug": "tra-sources-acquisition-and-classification-of-data-bc804dad",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L95: Sources, acquisition and classification of Data."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Data Interpretation"
+   },
+   "name": "Quantitative and Qualitative Data",
+   "slug": "tra-quantitative-and-qualitative-data-49caec04",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L96: Quantitative and Qualitative Data."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Data Interpretation"
+   },
+   "name": "Graphical representation and mapping of Data",
+   "slug": "tra-graphical-representation-and-mapping-of-data-7272430c",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L97: Graphical representation (Bar-chart, Histograms, Pie-chart, Table-chart"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Data Interpretation"
+   },
+   "name": "Data and Governance",
+   "slug": "tra-data-and-governance-ec67bbb5",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L100: Data and Governance."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Information and Communication Technology (ICT)"
+   },
+   "name": "ICT: General abbreviations and terminology",
+   "slug": "tra-ict-general-abbreviations-and-terminology-cf5f3ad4",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L104: ICT: General abbreviations and terminology."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Information and Communication Technology (ICT)"
+   },
+   "name": "Basics of Internet, Intranet, E-mail, Audio and Video-conferencing",
+   "slug": "tra-basics-of-internet-intranet-e-mail-audio-and-video-conferenc-29756601",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L105: Basics of Internet, Intranet, E-mail, Audio and Video-conferencing."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Information and Communication Technology (ICT)"
+   },
+   "name": "Digital initiatives in higher education",
+   "slug": "tra-digital-initiatives-in-higher-education-abbac033",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L106: Digital initiatives in higher education."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Information and Communication Technology (ICT)"
+   },
+   "name": "ICT and Governance",
+   "slug": "tra-ict-and-governance-7a6fd2e0",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.3 L107: ICT and Governance."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Development and environment: Millennium and Sustainable development goals",
+   "slug": "tra-development-and-environment-millennium-and-sustainable-devel-e693d9c4",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L114: Development and environment: Millennium development and Sustainable"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Human and environment interaction",
+   "slug": "tra-human-and-environment-interaction-51bd4aac",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L116: Human and environment interaction: Anthropogenic activities and their"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Environmental issues: Local, Regional and Global",
+   "slug": "tra-environmental-issues-local-regional-and-global-735057dd",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L118: Environmental issues: Local, Regional and Global; Air pollution, Water"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Impacts of pollutants on human health",
+   "slug": "tra-impacts-of-pollutants-on-human-health-3a638e93",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L122: Impacts of pollutants on human health."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Natural and energy resources",
+   "slug": "tra-natural-and-energy-resources-94e74b70",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L123: Natural and energy resources: Solar, Wind, Soil, Hydro, Geothermal,"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Natural hazards and disasters",
+   "slug": "tra-natural-hazards-and-disasters-5af127d3",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L125: Natural hazards and disasters: Mitigation strategies."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "People, Development and Environment"
+   },
+   "name": "Environmental Protection Act, National Action Plan on Climate Change and international agreements",
+   "slug": "tra-environmental-protection-act-national-action-plan-on-climate-f89f67d1",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L126: Environmental Protection Act (1986), National Action Plan on Climate"
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Institutions of higher learning and education in ancient India",
+   "slug": "tra-institutions-of-higher-learning-and-education-in-ancient-ind-1bea8268",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L133: Institutions of higher learning and education in ancient India."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Evolution of higher learning and research in Post Independence India",
+   "slug": "tra-evolution-of-higher-learning-and-research-in-post-independen-967b7df6",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L134: Evolution of higher learning and research in Post Independence India."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Oriental, Conventional and Non-conventional learning programmes in India",
+   "slug": "tra-oriental-conventional-and-non-conventional-learning-programm-f1b8a473",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L135: Oriental, Conventional and Non-conventional learning programmes in India."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Professional, Technical and Skill Based education",
+   "slug": "tra-professional-technical-and-skill-based-education-7102594c",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L136: Professional, Technical and Skill Based education."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Value education and environmental education",
+   "slug": "tra-value-education-and-environmental-education-9425d0b0",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L137: Value education and environmental education."
+  },
+  {
+   "exam": "national-ugc-net",
+   "subject": "teaching-research-aptitude",
+   "parent": {
+    "name": "Higher Education System"
+   },
+   "name": "Policies, Governance, and Administration",
+   "slug": "tra-policies-governance-and-administration-818bec3e",
+   "level": "microtopic",
+   "source": "national-ugc-net/paper-i-syllabus.txt p.4 L138: Policies, Governance, and Administration."
+  }
+ ]
+}
