@@ -1,0 +1,404 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-microbes-and-biological-classification",
+  "title": "Microbes and biological classification: kingdoms, domains, viruses and useful microbes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "59a26ffc-714a-49b3-8857-63d46e05d3ea",
+    "microtopic_name": "Microbes and biological classification"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Biology, Class XI, chapters 1 to 4",
+    "NCERT Biology, Class XII, chapter on microbes in human welfare",
+    "NCERT Science, Class IX, chapter on diversity in living organisms"
+  ],
+  "one_line": "Whittaker's five kingdoms (1969) are Monera, Protista, Fungi, Plantae and Animalia; viruses, viroids and prions sit outside them, and microbes give curd, antibiotics, biogas and nitrogen fixation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "whittaker",
+      "prompt": "Who proposed the five-kingdom classification, and when?",
+      "answer": "R. H. Whittaker, 1969.",
+      "section_key": "kingdoms"
+    },
+    {
+      "key": "woese",
+      "prompt": "What are the three domains of life?",
+      "answer": "Bacteria, Archaea and Eukarya (Carl Woese, 1990).",
+      "section_key": "kingdoms"
+    },
+    {
+      "key": "binomial",
+      "prompt": "Who introduced binomial nomenclature?",
+      "answer": "Carolus Linnaeus; genus name capitalised, species name not, both italicised: Homo sapiens.",
+      "section_key": "kingdoms"
+    },
+    {
+      "key": "viroid",
+      "prompt": "How does a viroid differ from a virus?",
+      "answer": "A viroid is naked RNA with no protein coat; it infects plants.",
+      "section_key": "acellular"
+    },
+    {
+      "key": "prion",
+      "prompt": "What is a prion?",
+      "answer": "An infectious misfolded protein with no nucleic acid; causes mad cow disease and Creutzfeldt–Jakob disease.",
+      "section_key": "acellular"
+    },
+    {
+      "key": "rhizobium",
+      "prompt": "Which bacterium fixes nitrogen in the root nodules of legumes?",
+      "answer": "Rhizobium, in symbiosis; Azotobacter fixes nitrogen while free-living.",
+      "section_key": "useful"
+    },
+    {
+      "key": "lichen",
+      "prompt": "What is a lichen?",
+      "answer": "A symbiotic association of an alga (or cyanobacterium) and a fungus; sensitive to sulphur dioxide.",
+      "section_key": "useful"
+    }
+  ],
+  "sections": [
+    {
+      "key": "kingdoms",
+      "title": "Systems of classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Linnaeus (Systema Naturae, 1758) used two kingdoms and gave every species a two-part Latin name. The ranks run **kingdom, phylum (division in plants), class, order, family, genus, species**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Kingdom",
+            "Cell type",
+            "Nutrition",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Monera",
+              "Prokaryotic, unicellular",
+              "Autotrophic or heterotrophic",
+              "Bacteria, cyanobacteria (blue-green algae), archaea"
+            ],
+            [
+              "Protista",
+              "Eukaryotic, unicellular",
+              "Both",
+              "Amoeba, Paramecium, Euglena, Plasmodium, diatoms"
+            ],
+            [
+              "Fungi",
+              "Eukaryotic; cell wall of **chitin**",
+              "Heterotrophic; absorb food (saprophytes or parasites)",
+              "Yeast, Penicillium, mushrooms, Rhizopus"
+            ],
+            [
+              "Plantae",
+              "Eukaryotic; cell wall of cellulose",
+              "Autotrophic",
+              "Algae to flowering plants"
+            ],
+            [
+              "Animalia",
+              "Eukaryotic; no cell wall",
+              "Heterotrophic; ingest food",
+              "Sponges to mammals"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Woese's three-domain system splits Monera into **Bacteria** and **Archaea**. Archaea live in extremes: halophiles (salt), thermoacidophiles (hot springs), methanogens (marshes, cattle rumen; make methane)."
+            },
+            {
+              "text": "Cyanobacteria such as Nostoc and Anabaena photosynthesise and fix nitrogen; they are bacteria, not true algae."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acellular",
+      "title": "Viruses, viroids and prions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Made of",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Virus",
+              "DNA or RNA in a protein coat",
+              "Obligate parasite; inert outside a host; Ivanovsky (1892) found tobacco mosaic virus; Stanley crystallised it (1935)"
+            ],
+            [
+              "Bacteriophage",
+              "Usually DNA virus",
+              "Infects bacteria"
+            ],
+            [
+              "Retrovirus",
+              "RNA with reverse transcriptase",
+              "HIV"
+            ],
+            [
+              "Viroid",
+              "Naked RNA",
+              "Potato spindle tuber disease; Diener, 1971"
+            ],
+            [
+              "Prion",
+              "Protein only",
+              "Mad cow disease, Creutzfeldt–Jakob disease, kuru"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Viruses are not placed in any kingdom because they are not cells. Antibiotics do not act on them."
+        }
+      ]
+    },
+    {
+      "key": "plants-animals",
+      "title": "Plant and animal groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Plant group",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Thallophyta (algae)",
+              "No true roots, stems or leaves",
+              "Spirogyra, Chlorella, kelp"
+            ],
+            [
+              "Bryophyta",
+              "'Amphibians of the plant kingdom'; no vascular tissue",
+              "Mosses, liverworts"
+            ],
+            [
+              "Pteridophyta",
+              "First vascular plants; spores, no seeds",
+              "Ferns, horsetails"
+            ],
+            [
+              "Gymnosperms",
+              "Naked seeds; no fruit",
+              "Pine, deodar, Cycas, Ginkgo"
+            ],
+            [
+              "Angiosperms",
+              "Seeds enclosed in fruit; monocots and dicots",
+              "Rice, mango"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Animal group",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Porifera",
+              "Pores; no tissues",
+              "Sponges"
+            ],
+            [
+              "Cnidaria",
+              "Stinging cells",
+              "Jellyfish, corals, Hydra"
+            ],
+            [
+              "Annelida",
+              "Segmented worms",
+              "Earthworm, leech"
+            ],
+            [
+              "Arthropoda",
+              "Jointed legs; **largest phylum**",
+              "Insects, spiders, crabs"
+            ],
+            [
+              "Mollusca",
+              "Soft body, often shelled",
+              "Snail, octopus, cuttlefish"
+            ],
+            [
+              "Echinodermata",
+              "Spiny skin; marine only",
+              "Starfish, sea urchin"
+            ],
+            [
+              "Chordata",
+              "Notochord",
+              "Fishes, amphibians, reptiles, birds, mammals"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Whales, dolphins and bats are **mammals**. Platypus and echidna are egg-laying mammals. Starfish, jellyfish, cuttlefish and silverfish are not fish; the seahorse is."
+            },
+            {
+              "text": "Birds and mammals are warm-blooded; fishes, amphibians and reptiles are cold-blooded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "useful",
+      "title": "Microbes in human welfare",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Microbe",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Lactobacillus",
+              "Milk to curd; raises vitamin B12"
+            ],
+            [
+              "Saccharomyces cerevisiae (yeast)",
+              "Bread, beer, wine, ethanol"
+            ],
+            [
+              "Penicillium notatum",
+              "Penicillin; Alexander Fleming, 1928"
+            ],
+            [
+              "Aspergillus niger",
+              "Citric acid"
+            ],
+            [
+              "Acetobacter aceti",
+              "Acetic acid (vinegar)"
+            ],
+            [
+              "Streptococcus",
+              "Streptokinase, a clot-buster"
+            ],
+            [
+              "Trichoderma polysporum",
+              "Cyclosporin A, an immunosuppressant"
+            ],
+            [
+              "Methanogens",
+              "Biogas (methane) from dung; sewage sludge digestion"
+            ],
+            [
+              "Rhizobium; Azotobacter; Azospirillum",
+              "Biological nitrogen fixation"
+            ],
+            [
+              "Bacillus thuringiensis",
+              "Biopesticide; source of Bt genes"
+            ],
+            [
+              "Trichoderma; baculoviruses",
+              "Biocontrol of plant pathogens and insects"
+            ],
+            [
+              "Mycorrhiza (fungus with roots)",
+              "Helps plants absorb phosphorus"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Lichens** do not grow in polluted air and serve as bio-indicators. **Azolla**, a water fern hosting Anabaena, is a biofertiliser in paddy."
+            },
+            {
+              "text": "In sewage treatment, aerobic microbes in flocs lower **biochemical oxygen demand (BOD)**; the higher the BOD, the more polluted the water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Bryophytes: first vascular plants. (2) Fungi: cell wall of chitin. (3) Viroid: protein without nucleic acid. (4) Archaea: methanogens. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: bryophytes lack vascular tissue; pteridophytes are the first vascular plants. Wrong.",
+            "Pair 2: fungal walls are chitin. Correct.",
+            "Pair 3: that describes a prion; a viroid is RNA without protein. Wrong.",
+            "Pair 4: methanogens are archaea. Correct."
+          ],
+          "answer": "Only two pairs (2 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Viroid",
+            "definition": "Infectious naked RNA without a protein coat; smaller than any virus; attacks plants."
+          },
+          "b": {
+            "term": "Prion",
+            "definition": "Infectious misfolded protein without nucleic acid; attacks the nervous system of animals."
+          },
+          "difference": "Viroid is RNA only; prion is protein only.",
+          "test": "Potato spindle tuber: viroid. Mad cow or Creutzfeldt–Jakob: prion.",
+          "common_error": "Swapping the two definitions, the standard pair-matching trap."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of microbe and product: Lactobacillus-curd, yeast-ethanol, Aspergillus-citric acid, Penicillium-antibiotic; the trap gives vinegar to Lactobacillus."
+            },
+            {
+              "angle": "Statement set on viruses: 'viruses can be cultured on a synthetic medium' or 'viruses have both DNA and RNA' are the traps."
+            },
+            {
+              "angle": "'Which of the following are mammals/fish' lists with whale, bat, seahorse, starfish and cuttlefish."
+            },
+            {
+              "angle": "Assertion-reason: lichens indicate air quality (A) because they are sensitive to sulphur dioxide (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on nitrogen fixers: 'Rhizobium is free-living' is the trap; it is symbiotic, Azotobacter is free-living."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

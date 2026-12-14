@@ -1,0 +1,368 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-space-science",
+  "title": "Space science: the universe, stars, the solar system and observatories",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "2f1b7047-23c4-4d42-8c18-7bcd43c81785",
+    "microtopic_name": "Space science"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Fundamentals of Physical Geography, Class XI, chapter 2",
+    "NCERT Physics, Class XI, chapter on gravitation",
+    "NASA Science, solar system and universe pages",
+    "International Astronomical Union, Resolution B5 (2006) on the definition of a planet"
+  ],
+  "one_line": "The universe is about 13.8 billion years old and expanding; a star's mass decides whether it ends as a white dwarf, neutron star or black hole, with the Chandrasekhar limit at 1.44 solar masses.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "age",
+      "prompt": "How old is the universe?",
+      "answer": "About 13.8 billion years, dated from the Big Bang.",
+      "section_key": "universe"
+    },
+    {
+      "key": "chandra",
+      "prompt": "What is the Chandrasekhar limit?",
+      "answer": "About 1.44 solar masses: the maximum mass of a stable white dwarf (S. Chandrasekhar, Physics Nobel 1983).",
+      "section_key": "stars"
+    },
+    {
+      "key": "ly",
+      "prompt": "What is a light year?",
+      "answer": "The distance light travels in a year, about 9.46 × 10¹² km; it measures distance, not time.",
+      "section_key": "universe"
+    },
+    {
+      "key": "au",
+      "prompt": "What is an astronomical unit?",
+      "answer": "The mean Earth-Sun distance, about 149.6 million km; sunlight takes about 8 minutes 20 seconds.",
+      "section_key": "universe"
+    },
+    {
+      "key": "venus",
+      "prompt": "Which planet is the hottest, and which way does it rotate?",
+      "answer": "Venus; it rotates east to west (retrograde), and its day is longer than its year.",
+      "section_key": "solar"
+    },
+    {
+      "key": "pluto",
+      "prompt": "When and why was Pluto reclassified?",
+      "answer": "In August 2006 the IAU made it a dwarf planet because it has not cleared its orbital neighbourhood.",
+      "section_key": "solar"
+    },
+    {
+      "key": "gw",
+      "prompt": "When were gravitational waves first detected?",
+      "answer": "14 September 2015, by LIGO, from two merging black holes; Physics Nobel 2017.",
+      "section_key": "stars"
+    }
+  ],
+  "sections": [
+    {
+      "key": "universe",
+      "title": "The universe",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Big Bang",
+              "text": "The universe began from a hot, dense state and has expanded since. Evidence: the red shift of galaxies (Hubble's law, 1929) and the cosmic microwave background found by Penzias and Wilson in 1965."
+            },
+            {
+              "label": "Composition",
+              "text": "Roughly 5% ordinary matter, 27% dark matter and 68% dark energy; dark energy drives the accelerating expansion."
+            },
+            {
+              "label": "Galaxies",
+              "text": "The Milky Way is a barred spiral; the Sun lies in the Orion arm, about 26,000 light years from the centre. Andromeda is the nearest large galaxy."
+            },
+            {
+              "label": "Units",
+              "text": "Astronomical unit for the solar system; light year and parsec (3.26 light years) for stars."
+            },
+            {
+              "label": "Nearest stars",
+              "text": "Proxima Centauri at 4.24 light years; Sirius is the brightest in the night sky."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stars",
+      "title": "Life of a star",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Starting mass",
+            "Sequence",
+            "End state"
+          ],
+          "rows": [
+            [
+              "Sun-like",
+              "Nebula, protostar, main sequence, red giant, planetary nebula",
+              "White dwarf"
+            ],
+            [
+              "Massive (above about 8 solar masses)",
+              "Main sequence, red supergiant, supernova",
+              "Neutron star (pulsar)"
+            ],
+            [
+              "Very massive",
+              "Supernova",
+              "Black hole"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Stars shine by fusing hydrogen into helium; the Sun is a main-sequence star about 4.6 billion years old."
+            },
+            {
+              "text": "A **black hole** has gravity so strong that light cannot escape from within its event horizon. The Event Horizon Telescope imaged M87* in 2019 and Sagittarius A*, at the Milky Way's centre, in 2022."
+            },
+            {
+              "text": "**Gravitational waves** are ripples in space-time predicted by Einstein in 1916."
+            },
+            {
+              "text": "A **neutron star** packs more than a solar mass into about 20 km; a rotating one seen as pulses is a pulsar."
+            },
+            {
+              "text": "Heavy elements beyond iron form in supernovae and neutron-star mergers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "solar",
+      "title": "The solar system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Sun",
+              "99.8% of the system's mass; surface about 5,500 °C, corona over a million degrees; 11-year sunspot cycle"
+            ],
+            [
+              "Mercury",
+              "Smallest; nearest the Sun; no moons"
+            ],
+            [
+              "Venus",
+              "Hottest (dense carbon dioxide atmosphere); brightest; retrograde rotation; no moons"
+            ],
+            [
+              "Earth",
+              "Densest planet"
+            ],
+            [
+              "Mars",
+              "Red from iron oxide; Olympus Mons, the tallest volcano; moons Phobos and Deimos"
+            ],
+            [
+              "Jupiter",
+              "Largest; Great Red Spot; Ganymede is the largest moon in the system"
+            ],
+            [
+              "Saturn",
+              "Least dense; prominent rings; Titan has a thick atmosphere"
+            ],
+            [
+              "Uranus",
+              "Axis tilted about 98°; rotates retrograde"
+            ],
+            [
+              "Neptune",
+              "Farthest; strongest winds"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Inner four planets are rocky (terrestrial); Jupiter and Saturn are gas giants, Uranus and Neptune ice giants."
+            },
+            {
+              "text": "The **asteroid belt** lies between Mars and Jupiter; the **Kuiper belt** beyond Neptune holds Pluto and Eris; the **Oort cloud** is the distant source of long-period comets."
+            },
+            {
+              "text": "A comet's tail always points away from the Sun. A meteoroid becomes a meteor in the atmosphere and a meteorite if it reaches the ground."
+            },
+            {
+              "text": "The **habitable ('Goldilocks') zone** is the range of orbits where liquid water can exist. The first planet round a Sun-like star was found in 1995 (Mayor and Queloz, Nobel 2019)."
+            },
+            {
+              "text": "**Lagrange points** are five positions where the pull of two bodies balances; Sun-Earth L1 and L2 lie 1.5 million km from Earth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eyes",
+      "title": "Telescopes and observatories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Facility",
+            "Type",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Hubble Space Telescope",
+              "Visible and ultraviolet; low Earth orbit",
+              "Launched 1990"
+            ],
+            [
+              "James Webb Space Telescope",
+              "Infrared; at Sun-Earth L2",
+              "Launched 25 December 2021; 6.5 m gold-coated mirror"
+            ],
+            [
+              "Chandra",
+              "X-ray",
+              "Named after S. Chandrasekhar; 1999"
+            ],
+            [
+              "AstroSat",
+              "Multi-wavelength",
+              "India's first space observatory, 2015"
+            ],
+            [
+              "GMRT",
+              "Radio; near Pune",
+              "Giant Metrewave Radio Telescope"
+            ],
+            [
+              "Indian Astronomical Observatory",
+              "Optical and infrared",
+              "Hanle, Ladakh; within India's first dark sky reserve"
+            ],
+            [
+              "Square Kilometre Array",
+              "Radio; South Africa and Australia",
+              "India a member"
+            ],
+            [
+              "Vera C. Rubin Observatory",
+              "Optical survey; Chile",
+              "First images released June 2025"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "atlas-3i",
+              "claim": "Interstellar objects detected so far",
+              "value": "Three: 1I/'Oumuamua (2017), 2I/Borisov (2019) and comet 3I/ATLAS (discovered 1 July 2025)",
+              "as_of": "2025-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NASA; International Astronomical Union"
+            },
+            {
+              "key": "eclipse",
+              "claim": "Total solar eclipses of 2026 and 2027",
+              "value": "12 August 2026 (Greenland, Iceland, Spain); 2 August 2027 (Spain, North Africa, Arabia); neither total in India",
+              "as_of": "2026-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-08-02",
+              "institution": "NASA eclipse predictions"
+            },
+            {
+              "key": "nobel-phys-2026",
+              "claim": "Nobel Prize in Physics, 2026 (as reported)",
+              "value": "Francis Halzen, for detection of high-energy cosmic neutrinos with IceCube",
+              "as_of": "2026-10-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Royal Swedish Academy of Sciences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A light year is a unit of time. (2) Venus has a longer day than its year. (3) A star of one solar mass ends as a black hole. How many are correct?",
+          "steps": [
+            "Statement 1: it is a unit of distance. Wrong.",
+            "Statement 2: Venus rotates once in about 243 Earth days and orbits in about 225. Correct.",
+            "Statement 3: a Sun-like star ends as a white dwarf; black holes need far more mass. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Meteor",
+            "definition": "The streak of light when a small body burns in the atmosphere; a 'shooting star'."
+          },
+          "b": {
+            "term": "Meteorite",
+            "definition": "The fragment that survives and lands on the surface."
+          },
+          "difference": "A meteor burns in the air; a meteorite reaches the ground.",
+          "test": "The body is a meteoroid in space, meteor in the air, meteorite on land.",
+          "common_error": "Using 'meteor' for the rock found in a crater."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on planets: 'Mercury is the hottest planet' is the trap; Venus is, because of its greenhouse atmosphere."
+            },
+            {
+              "angle": "Ordering stages of a star: nebula, main sequence, red giant, white dwarf; the trap inserts a supernova for a Sun-like star."
+            },
+            {
+              "angle": "Pair-matching of telescope and wavelength: Hubble-visible, Webb-infrared, Chandra-X-ray, GMRT-radio; the trap swaps Hubble and Webb."
+            },
+            {
+              "angle": "Assertion-reason: Pluto is a dwarf planet (A) because it has not cleared its orbit (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on location: the asteroid belt is 'between Jupiter and Saturn' (trap) or the Webb telescope 'orbits the Earth' (trap; it is at L2)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

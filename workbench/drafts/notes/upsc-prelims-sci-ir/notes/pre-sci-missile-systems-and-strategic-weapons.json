@@ -1,0 +1,412 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-missile-systems-and-strategic-weapons",
+  "title": "Missile systems and strategic weapons: Agni, Prithvi, BrahMos, air defence and nuclear doctrine",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "47eba1b6-51b8-46c4-a5e5-727343167cce",
+    "microtopic_name": "Missile systems and strategic weapons"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Defence Research and Development Organisation, press releases and technology pages",
+    "Ministry of Defence, annual report",
+    "Cabinet Committee on Security press release on India's nuclear doctrine, 4 January 2003",
+    "Missile Technology Control Regime, Equipment, Software and Technology Annex"
+  ],
+  "one_line": "A ballistic missile follows a high arc and is powered only at launch; a cruise missile flies within the atmosphere under power throughout; Agni-V ranges beyond 5,000 km and BrahMos is a supersonic cruise missile built with Russia.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "igmdp",
+      "prompt": "Which five missiles came from the Integrated Guided Missile Development Programme?",
+      "answer": "Prithvi, Agni, Trishul, Akash and Nag; the programme ran from 1983 to 2008 under A. P. J. Abdul Kalam.",
+      "section_key": "family"
+    },
+    {
+      "key": "agni5",
+      "prompt": "What is the range of Agni-V?",
+      "answer": "Over 5,000 km; three-stage, solid-fuelled, canister-launched; tested with MIRV on 11 March 2024 (Mission Divyastra).",
+      "section_key": "ballistic"
+    },
+    {
+      "key": "brahmos",
+      "prompt": "What does the name BrahMos come from?",
+      "answer": "The Brahmaputra and Moskva rivers; an India-Russia joint venture formed in 1998.",
+      "section_key": "cruise"
+    },
+    {
+      "key": "mtcr",
+      "prompt": "When did India join the MTCR?",
+      "answer": "27 June 2016, as the 35th member.",
+      "section_key": "doctrine"
+    },
+    {
+      "key": "nfu",
+      "prompt": "State the core of India's nuclear doctrine.",
+      "answer": "Credible minimum deterrence, no first use, and massive retaliation to a first strike; decisions rest with civilian political leadership.",
+      "section_key": "doctrine"
+    },
+    {
+      "key": "asat",
+      "prompt": "What was Mission Shakti?",
+      "answer": "India's anti-satellite test of 27 March 2019, destroying a satellite in low Earth orbit; India was the fourth country to do so.",
+      "section_key": "defence"
+    },
+    {
+      "key": "k4",
+      "prompt": "Which submarine-launched ballistic missiles has India developed?",
+      "answer": "K-15 'Sagarika' (about 750 km) and K-4 (about 3,500 km).",
+      "section_key": "ballistic"
+    }
+  ],
+  "sections": [
+    {
+      "key": "family",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Trajectory",
+              "Ballistic (arcs outside or high in the atmosphere, then falls) and cruise (level, powered flight)"
+            ],
+            [
+              "Speed",
+              "Subsonic (below Mach 1), supersonic (Mach 1–5), hypersonic (above Mach 5)"
+            ],
+            [
+              "Launch and target",
+              "Surface-to-surface, surface-to-air, air-to-air, air-to-surface, anti-tank, anti-ship, submarine-launched"
+            ],
+            [
+              "Ballistic range",
+              "Short (under 1,000 km), medium (1,000–3,000), intermediate (3,000–5,500), intercontinental (above 5,500)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A **MIRV** (multiple independently targetable re-entry vehicle) lets one missile carry several warheads to different targets."
+            },
+            {
+              "text": "A **canisterised** missile is stored and launched from a sealed tube, cutting launch time."
+            },
+            {
+              "text": "A **ramjet** needs forward speed to compress air and has no moving compressor; a **scramjet** burns fuel in supersonic airflow and powers hypersonic cruise missiles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ballistic",
+      "title": "Ballistic missiles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Missile",
+            "Range (km)",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Prithvi-II",
+              "350",
+              "Liquid-fuelled; first missile of the programme"
+            ],
+            [
+              "Pralay",
+              "150–500",
+              "Quasi-ballistic, conventional warhead"
+            ],
+            [
+              "Agni-I",
+              "700–900",
+              "Single stage, solid"
+            ],
+            [
+              "Agni-Prime (Agni-P)",
+              "1,000–2,000",
+              "Canisterised; rail-based launch demonstrated September 2025"
+            ],
+            [
+              "Agni-II",
+              "2,000+",
+              "Two-stage"
+            ],
+            [
+              "Agni-III",
+              "3,000+",
+              "—"
+            ],
+            [
+              "Agni-IV",
+              "About 4,000",
+              "—"
+            ],
+            [
+              "Agni-V",
+              "5,000+",
+              "Three-stage; MIRV-capable"
+            ],
+            [
+              "K-15 (B-05); K-4",
+              "750; 3,500",
+              "Submarine-launched; arm the Arihant class"
+            ],
+            [
+              "Shaurya",
+              "700–1,000",
+              "Land version of K-15; hypersonic glide"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All Agni missiles are solid-fuelled; only Prithvi and its naval version Dhanush use liquid fuel."
+        }
+      ]
+    },
+    {
+      "key": "cruise",
+      "title": "Cruise and tactical missiles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Missile",
+            "Type",
+            "Note"
+          ],
+          "rows": [
+            [
+              "BrahMos",
+              "Supersonic cruise, about Mach 2.8",
+              "Land, ship, submarine and Su-30MKI launched; range raised from 290 km after MTCR entry; exported to the Philippines"
+            ],
+            [
+              "Nirbhay; LRLACM",
+              "Subsonic land-attack cruise",
+              "About 1,000 km"
+            ],
+            [
+              "Astra",
+              "Beyond-visual-range air-to-air",
+              "Over 100 km"
+            ],
+            [
+              "Rudram",
+              "Anti-radiation",
+              "Homes on enemy radars"
+            ],
+            [
+              "Nag; Helina (Dhruvastra); MPATGM",
+              "Anti-tank guided missiles",
+              "Vehicle, helicopter and shoulder launched"
+            ],
+            [
+              "Long-range anti-ship missile",
+              "Hypersonic",
+              "First flight November 2024; over 1,500 km"
+            ],
+            [
+              "SMART",
+              "Supersonic missile-assisted torpedo",
+              "Anti-submarine"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "defence",
+      "title": "Air and missile defence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Range",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Akash; Akash-NG",
+              "About 25–30 km; 70–80 km",
+              "Indigenous surface-to-air; exported to Armenia"
+            ],
+            [
+              "MRSAM (Barak-8)",
+              "About 70 km",
+              "With Israel Aerospace Industries"
+            ],
+            [
+              "QRSAM; VSHORADS",
+              "About 30 km; under 6 km",
+              "Mobile and shoulder-fired"
+            ],
+            [
+              "S-400 Triumf",
+              "Up to 400 km",
+              "Russian"
+            ],
+            [
+              "Project Kusha",
+              "Planned up to about 350 km",
+              "Indigenous long-range system"
+            ],
+            [
+              "Ballistic missile defence",
+              "Two tiers",
+              "Prithvi Defence Vehicle outside the atmosphere; Advanced Air Defence inside it; Phase II interceptor AD-1"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Mission Shakti** used a modified missile-defence interceptor against a satellite at about 300 km; the United States, Russia and China had tested such weapons earlier."
+            },
+            {
+              "text": "**HSTDV**, a scramjet demonstrator, flew successfully in September 2020."
+            },
+            {
+              "text": "**Mission Sudarshan Chakra**, announced on 15 August 2025, aims at a layered national air-defence shield by 2035."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "doctrine",
+      "title": "Doctrine and control regimes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nuclear doctrine (January 2003)",
+              "text": "No first use; no use against non-nuclear-weapon States; retaliation will be massive; India retains the option of nuclear retaliation to a major chemical or biological attack."
+            },
+            {
+              "label": "Triad",
+              "text": "Delivery by land missiles, aircraft and submarines; INS Arihant completed its first deterrence patrol in November 2018."
+            },
+            {
+              "label": "MTCR",
+              "text": "Informal regime (1987) restricting transfer of missiles and drones able to carry 500 kg to 300 km or more; China is not a member."
+            },
+            {
+              "label": "Hague Code of Conduct",
+              "text": "Voluntary transparency code on ballistic missiles; India joined in June 2016."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tests-2026",
+              "claim": "Selected DRDO tests in 2026",
+              "value": "Agni with MIRV (8 May); Rudram-2 (2 June); Project Kusha maiden flight (23 July); Pralay salvo (5 November)",
+              "as_of": "2026-11-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Defence Research and Development Organisation"
+            },
+            {
+              "key": "drdo-chief",
+              "claim": "Chairman, DRDO",
+              "value": "Dr Jagannath Nayak, appointment approved 1 December 2026",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "sindoor",
+              "claim": "Operation Sindoor",
+              "value": "Indian military strikes of 7–10 May 2025, after the Pahalgam attack of 22 April 2025",
+              "as_of": "2025-05-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) BrahMos is a ballistic missile. (2) Agni-V is solid-fuelled and canister-launched. (3) India's nuclear doctrine allows first use against nuclear-armed adversaries. How many are correct?",
+          "steps": [
+            "Statement 1: BrahMos is a supersonic cruise missile. Wrong.",
+            "Statement 2: correct.",
+            "Statement 3: the doctrine is no first use. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ballistic missile",
+            "definition": "Rocket-powered only in the boost phase; follows a high, arching, largely unpowered path."
+          },
+          "b": {
+            "term": "Cruise missile",
+            "definition": "Jet-powered throughout; flies low within the atmosphere and can manoeuvre."
+          },
+          "difference": "Ballistic coasts on an arc; cruise flies powered all the way.",
+          "test": "Agni, Prithvi, K-4: ballistic. BrahMos, Nirbhay: cruise.",
+          "common_error": "Classing every long-range missile as ballistic."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of missile and type: Astra-air-to-air, Nag-anti-tank, Akash-surface-to-air, Rudram-anti-radiation; the trap makes Astra surface-to-air."
+            },
+            {
+              "angle": "Statement set on Agni-V or BrahMos; fuel, range and trajectory are altered one at a time."
+            },
+            {
+              "angle": "Ordering missiles by range: Prithvi-II, Agni-I, Agni-II, Agni-IV, Agni-V."
+            },
+            {
+              "angle": "Statement on regimes: India joined the MTCR in 2016 but is not in the NSG; 'China is an MTCR member' is the trap."
+            },
+            {
+              "angle": "Assertion-reason: BrahMos range could be extended after 2016 (A) because India joined the MTCR (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

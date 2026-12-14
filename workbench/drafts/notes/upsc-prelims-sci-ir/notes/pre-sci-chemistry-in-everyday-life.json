@@ -1,0 +1,450 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-chemistry-in-everyday-life",
+  "title": "Chemistry in everyday life: acids and bases, household chemicals, polymers, drugs and food additives",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "39f1a761-a01d-4f14-b0b5-9106e19581bf",
+    "microtopic_name": "Chemistry in everyday life"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class X, chapters on acids, bases and salts; metals and non-metals; carbon and its compounds",
+    "NCERT Chemistry, Class XII, chapters on polymers and chemistry in everyday life",
+    "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011"
+  ],
+  "one_line": "Everyday chemistry is asked through common names and uses: baking soda is sodium hydrogencarbonate, washing soda sodium carbonate, bleaching powder calcium oxychloride, and pH 7 is neutral.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ph",
+      "prompt": "What is the pH of pure water, human blood and gastric juice?",
+      "answer": "Water 7; blood about 7.4 (slightly alkaline); gastric juice about 1.5–2.",
+      "section_key": "acids"
+    },
+    {
+      "key": "baking",
+      "prompt": "What is baking soda, chemically?",
+      "answer": "Sodium hydrogencarbonate (sodium bicarbonate), NaHCO₃; washing soda is sodium carbonate decahydrate.",
+      "section_key": "household"
+    },
+    {
+      "key": "pop",
+      "prompt": "What is plaster of Paris?",
+      "answer": "Calcium sulphate hemihydrate; made by heating gypsum (calcium sulphate dihydrate) to about 100 °C (373 K).",
+      "section_key": "household"
+    },
+    {
+      "key": "vinegar",
+      "prompt": "Which acid is in vinegar?",
+      "answer": "Acetic (ethanoic) acid, about 5–8% in water.",
+      "section_key": "acids"
+    },
+    {
+      "key": "soap",
+      "prompt": "How do soaps differ from detergents?",
+      "answer": "Soaps are sodium or potassium salts of fatty acids and form scum in hard water; detergents work in hard water.",
+      "section_key": "cleaning"
+    },
+    {
+      "key": "teflon",
+      "prompt": "What is Teflon?",
+      "answer": "Polytetrafluoroethylene (PTFE), a non-stick, heat-resistant polymer.",
+      "section_key": "polymers"
+    },
+    {
+      "key": "ripening",
+      "prompt": "Which gas ripens fruit, and which agent is banned for ripening in India?",
+      "answer": "Ethylene ripens; calcium carbide is prohibited under food safety regulations.",
+      "section_key": "food"
+    }
+  ],
+  "sections": [
+    {
+      "key": "acids",
+      "title": "Acids, bases and pH",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The pH scale runs from 0 to 14: below 7 is acidic, 7 neutral, above 7 basic. Each unit is a tenfold change. Acids turn blue litmus red, bases turn red litmus blue. Acid plus base gives salt and water (neutralisation)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Substance",
+            "Approximate pH or acid present"
+          ],
+          "rows": [
+            [
+              "Gastric juice",
+              "1.5–2 (hydrochloric acid)"
+            ],
+            [
+              "Lemon; orange",
+              "Citric acid; ascorbic acid (vitamin C)"
+            ],
+            [
+              "Vinegar",
+              "Acetic acid"
+            ],
+            [
+              "Curd; sour milk",
+              "Lactic acid"
+            ],
+            [
+              "Tamarind; grapes",
+              "Tartaric acid"
+            ],
+            [
+              "Ant and bee sting",
+              "Formic (methanoic) acid"
+            ],
+            [
+              "Tomato; spinach",
+              "Oxalic acid"
+            ],
+            [
+              "Rain (normal)",
+              "About 5.6; **acid rain** is below 5.6 (sulphuric and nitric acids)"
+            ],
+            [
+              "Blood",
+              "7.35–7.45"
+            ],
+            [
+              "Milk of magnesia",
+              "About 10; an antacid"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Tooth enamel (calcium hydroxyapatite) starts to corrode below pH **5.5**; toothpaste is mildly basic."
+            },
+            {
+              "text": "**Aqua regia** is three parts hydrochloric acid to one part nitric acid; it dissolves gold and platinum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "household",
+      "title": "Common chemicals: names and uses",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Chemical",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Common salt",
+              "Sodium chloride",
+              "Food; raw material for caustic soda and chlorine"
+            ],
+            [
+              "Baking soda",
+              "Sodium hydrogencarbonate",
+              "Baking powder, antacid, soda-acid fire extinguisher"
+            ],
+            [
+              "Washing soda",
+              "Sodium carbonate decahydrate",
+              "Glass, soap, paper; removes permanent hardness"
+            ],
+            [
+              "Caustic soda",
+              "Sodium hydroxide",
+              "Soap, paper, drain cleaner"
+            ],
+            [
+              "Bleaching powder",
+              "Calcium oxychloride",
+              "Disinfecting water; bleaching cotton and paper"
+            ],
+            [
+              "Quicklime; slaked lime",
+              "Calcium oxide; calcium hydroxide",
+              "Cement; whitewash"
+            ],
+            [
+              "Limestone, marble, chalk",
+              "Calcium carbonate",
+              "Cement, antacid"
+            ],
+            [
+              "Gypsum; plaster of Paris",
+              "Calcium sulphate dihydrate; hemihydrate",
+              "Cement setting; casts and false ceilings"
+            ],
+            [
+              "Blue vitriol",
+              "Copper sulphate pentahydrate",
+              "Fungicide (Bordeaux mixture)"
+            ],
+            [
+              "Alum",
+              "Potassium aluminium sulphate",
+              "Clarifying water"
+            ],
+            [
+              "Laughing gas",
+              "Nitrous oxide",
+              "Anaesthetic; a greenhouse gas"
+            ],
+            [
+              "Dry ice",
+              "Solid carbon dioxide",
+              "Refrigerant"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cleaning",
+      "title": "Soaps, detergents, glass and cement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Soap",
+              "text": "Made by saponification of fats with alkali; glycerol is the by-product. Calcium and magnesium ions in hard water precipitate soap as scum."
+            },
+            {
+              "label": "Detergents",
+              "text": "Sulphonate or sulphate salts; lather in hard water. Branched-chain types biodegrade poorly and cause foam in rivers."
+            },
+            {
+              "label": "Hardness of water",
+              "text": "Temporary (bicarbonates; removed by boiling) or permanent (chlorides and sulphates; removed by washing soda or ion exchange)."
+            },
+            {
+              "label": "Glass",
+              "text": "Chiefly silica with sodium carbonate and limestone; borosilicate (Pyrex) resists heat."
+            },
+            {
+              "label": "Portland cement",
+              "text": "Limestone and clay heated to clinker; gypsum is added to slow setting."
+            },
+            {
+              "label": "Fire extinguishers",
+              "text": "Carbon dioxide smothers fire; water must not be used on oil or electrical fires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "polymers",
+      "title": "Polymers and fuels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Polymer",
+            "Monomer or type",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Polythene",
+              "Ethene",
+              "Bags, bottles"
+            ],
+            [
+              "PVC",
+              "Vinyl chloride",
+              "Pipes, cable insulation"
+            ],
+            [
+              "Teflon (PTFE)",
+              "Tetrafluoroethene",
+              "Non-stick cookware"
+            ],
+            [
+              "Nylon-6,6",
+              "Polyamide; first fully synthetic fibre",
+              "Ropes, fabrics"
+            ],
+            [
+              "PET (terylene)",
+              "Polyester",
+              "Bottles, fabric"
+            ],
+            [
+              "Bakelite; melamine",
+              "Thermosetting",
+              "Switches; crockery"
+            ],
+            [
+              "Natural rubber",
+              "Isoprene; hardened with sulphur (vulcanisation)",
+              "Tyres"
+            ],
+            [
+              "Kevlar",
+              "Aramid",
+              "Bullet-proof vests"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Thermoplastics soften on heating and can be remoulded; thermosetting plastics cannot."
+            },
+            {
+              "text": "LPG is mainly **butane and propane**, with ethyl mercaptan added for smell; CNG and biogas are mainly **methane**. Octane number rates petrol, cetane number diesel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "title": "Drugs and food additives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Action",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Analgesics",
+              "Relieve pain",
+              "Paracetamol, aspirin, ibuprofen; morphine (narcotic)"
+            ],
+            [
+              "Antipyretics",
+              "Reduce fever",
+              "Paracetamol"
+            ],
+            [
+              "Antibiotics",
+              "Kill or stop bacteria",
+              "Penicillin (Fleming, 1928), streptomycin, tetracycline"
+            ],
+            [
+              "Antiseptics",
+              "Applied to living tissue",
+              "Dettol, tincture of iodine, boric acid"
+            ],
+            [
+              "Disinfectants",
+              "Applied to objects",
+              "Phenol (1%), chlorine"
+            ],
+            [
+              "Antacids",
+              "Neutralise stomach acid",
+              "Magnesium hydroxide, sodium bicarbonate"
+            ],
+            [
+              "Antihistamines",
+              "Counter allergy",
+              "Cetirizine"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Preservatives",
+              "text": "Sodium benzoate, potassium metabisulphite, salt, sugar, vinegar."
+            },
+            {
+              "label": "Artificial sweeteners",
+              "text": "Saccharin, aspartame (not heat-stable), sucralose."
+            },
+            {
+              "label": "Antioxidants",
+              "text": "BHA and BHT stop fats turning rancid; chips packets are flushed with nitrogen."
+            },
+            {
+              "label": "Ripening",
+              "text": "Ethylene is the natural ripening hormone; calcium carbide, which releases acetylene, is prohibited."
+            },
+            {
+              "label": "Trans fats",
+              "text": "Formed in partial hydrogenation of vegetable oil; India caps industrial trans fat at **2%** of oils and fats, from January 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (A) Baking soda (B) Bleaching powder (C) Plaster of Paris (D) Washing soda with (1) calcium oxychloride (2) sodium carbonate (3) sodium hydrogencarbonate (4) calcium sulphate hemihydrate.",
+          "steps": [
+            "Baking soda is the bicarbonate: A-3.",
+            "Bleaching powder is the only chlorine compound listed: B-1.",
+            "Plaster of Paris comes from gypsum, a calcium sulphate: C-4.",
+            "Washing soda is the carbonate: D-2. Fixing A-3 and D-2 first removes options that swap the two sodas."
+          ],
+          "answer": "A-3, B-1, C-4, D-2."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Antiseptic",
+            "definition": "Kills or checks microbes on living tissue, such as wounds; safe on skin."
+          },
+          "b": {
+            "term": "Disinfectant",
+            "definition": "Kills microbes on floors, instruments and drains; harmful to living tissue."
+          },
+          "difference": "Living tissue versus non-living surfaces.",
+          "test": "Phenol at 0.2% is an antiseptic; at 1% it is a disinfectant.",
+          "common_error": "Treating the two as different chemicals always; concentration can decide."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of common name and chemical: baking soda, washing soda, caustic soda, bleaching powder; the trap swaps baking and washing soda."
+            },
+            {
+              "angle": "Pair-matching of natural source and acid: tamarind with tartaric, ant sting with formic, curd with lactic; the trap gives citric acid to vinegar."
+            },
+            {
+              "angle": "Statement set on pH: 'human blood is slightly acidic' is the trap; it is slightly alkaline."
+            },
+            {
+              "angle": "Assertion-reason: detergents clean in hard water (A) because their calcium and magnesium salts are soluble (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on fuels: 'LPG is mainly methane' is the trap; LPG is butane and propane, CNG is methane."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-blockchain-cryptocurrency-and-web3",
+  "title": "Blockchain, cryptocurrency and Web3: ledgers, consensus, digital assets and the e-rupee",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "e2e8bf83-c61e-4d97-92b3-3b4e89f05d1c",
+    "microtopic_name": "Blockchain, cryptocurrency and Web3"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Satoshi Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System' (2008)",
+    "Reserve Bank of India, Concept Note on Central Bank Digital Currency (October 2022)",
+    "Finance Act, 2022 (taxation of virtual digital assets)",
+    "Internet and Mobile Association of India v. Reserve Bank of India (Supreme Court, 2020)"
+  ],
+  "one_line": "A blockchain is a shared, append-only ledger whose blocks are linked by cryptographic hashes; cryptocurrencies are private tokens on such ledgers, whereas the e-rupee is legal tender issued by the RBI.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "genesis",
+      "prompt": "When was the first Bitcoin block mined?",
+      "answer": "3 January 2009 (the genesis block), after the white paper of 31 October 2008.",
+      "section_key": "crypto"
+    },
+    {
+      "key": "cap",
+      "prompt": "What is the maximum supply of Bitcoin?",
+      "answer": "21 million coins; the mining reward halves about every four years.",
+      "section_key": "crypto"
+    },
+    {
+      "key": "pos",
+      "prompt": "How does proof of stake differ from proof of work?",
+      "answer": "Validators lock up coins as stake, not computing power; it uses far less energy.",
+      "section_key": "ledger"
+    },
+    {
+      "key": "smart",
+      "prompt": "What is a smart contract?",
+      "answer": "Self-executing code stored on a blockchain that runs when set conditions are met.",
+      "section_key": "ledger"
+    },
+    {
+      "key": "tax",
+      "prompt": "How are virtual digital assets taxed in India?",
+      "answer": "30% on gains from 1 April 2022, with no set-off of losses, and 1% TDS on transfers from 1 July 2022.",
+      "section_key": "india"
+    },
+    {
+      "key": "cbdc",
+      "prompt": "When did the e-rupee pilots begin?",
+      "answer": "Wholesale on 1 November 2022; retail on 1 December 2022.",
+      "section_key": "india"
+    },
+    {
+      "key": "sc2020",
+      "prompt": "What did the Supreme Court decide on crypto in March 2020?",
+      "answer": "It set aside the RBI's April 2018 circular barring banks from serving crypto businesses, as disproportionate.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ledger",
+      "title": "How a blockchain works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A blockchain is one form of **distributed ledger technology**: every participating node holds a copy of the record. Transactions are grouped into blocks; each block stores the hash of the one before, so altering an old entry would break every later link."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hash",
+              "definition": "A fixed-length fingerprint of data; a small change in input gives a very different output."
+            },
+            {
+              "term": "Consensus mechanism",
+              "definition": "The rule by which nodes agree on the next valid block."
+            },
+            {
+              "term": "Proof of work",
+              "definition": "Miners compete to solve a computational puzzle; secure but energy-hungry; used by Bitcoin."
+            },
+            {
+              "term": "Proof of stake",
+              "definition": "Validators are chosen in proportion to coins staked; Ethereum moved to it in September 2022 ('the Merge')."
+            },
+            {
+              "term": "Public and private keys",
+              "definition": "The public key is the address; the private key signs transactions. Losing it means losing the asset."
+            },
+            {
+              "term": "Smart contract",
+              "definition": "Program on the chain that executes automatically."
+            },
+            {
+              "term": "Permissionless and permissioned",
+              "definition": "Anyone can join a public chain such as Bitcoin; a permissioned chain admits known parties, as in bank consortia."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Properties: decentralised, transparent, tamper-evident, pseudonymous (addresses are visible, names are not)."
+            },
+            {
+              "text": "Uses beyond currency: land records, supply-chain tracing, trade finance, certificates, cross-border payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "title": "Crypto-assets and Web3",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Bitcoin",
+              "First cryptocurrency (2009); pseudonymous creator Satoshi Nakamoto; capped at 21 million"
+            ],
+            [
+              "Ether (Ethereum)",
+              "Launched 2015; proposed by Vitalik Buterin; platform for smart contracts"
+            ],
+            [
+              "Stablecoin",
+              "Token pegged to an asset such as the US dollar: USDT, USDC"
+            ],
+            [
+              "NFT",
+              "Non-fungible token: a unique token recording ownership of a digital item"
+            ],
+            [
+              "DeFi",
+              "Decentralised finance: lending and trading through smart contracts without intermediaries"
+            ],
+            [
+              "DAO",
+              "Decentralised autonomous organisation run by token-holder votes"
+            ],
+            [
+              "Mining; halving",
+              "Creating blocks for a reward; the Bitcoin reward halved to 3.125 coins in April 2024"
+            ],
+            [
+              "Web 1.0, 2.0, 3.0",
+              "Read-only; read-write on platforms; read-write-own on blockchains"
+            ],
+            [
+              "Wallet",
+              "Software or hardware holding keys: 'hot' if online, 'cold' if offline"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's position",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Step"
+          ],
+          "rows": [
+            [
+              "April 2018",
+              "RBI circular bars regulated entities from dealing with crypto businesses"
+            ],
+            [
+              "4 March 2020",
+              "Supreme Court sets the circular aside"
+            ],
+            [
+              "1 April 2022",
+              "30% tax on income from virtual digital assets; losses cannot be set off"
+            ],
+            [
+              "1 July 2022",
+              "1% tax deducted at source on transfers"
+            ],
+            [
+              "1 November and 1 December 2022",
+              "Wholesale and retail e-rupee pilots"
+            ],
+            [
+              "7 March 2023",
+              "Virtual digital asset service providers brought under the Prevention of Money Laundering Act; they register with FIU-IND"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cryptocurrencies are **not legal tender** in India, and trading them is not prohibited; taxing them does not confer legal status. The Reserve Bank has repeatedly said that private crypto-assets threaten monetary and financial stability and has favoured prohibition; exchanges and industry bodies argue for regulation as an asset class. No dedicated law has been passed."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "vda-tax",
+              "claim": "Tax on virtual digital assets",
+              "value": "30% on gains plus 1% TDS; retained in Budget 2026 and carried into the Income-tax Act, 2025",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance; Income Tax Department"
+            },
+            {
+              "key": "erupee",
+              "claim": "Retail e-rupee in circulation",
+              "value": "About ₹772 crore at end-March 2026; still at pilot stage",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "genius-act",
+              "claim": "United States stablecoin law",
+              "value": "GENIUS Act signed 18 July 2025; payment stablecoins must be fully backed by reserves",
+              "as_of": "2025-07-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United States Congress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbdc",
+      "title": "Central bank digital currency",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "e-rupee (CBDC)",
+            "Cryptocurrency",
+            "UPI"
+          ],
+          "rows": [
+            [
+              "Issuer",
+              "Reserve Bank of India",
+              "No central issuer",
+              "Not money; a payment rail (NPCI)"
+            ],
+            [
+              "Legal tender",
+              "Yes",
+              "No",
+              "Moves bank deposits"
+            ],
+            [
+              "Liability of",
+              "The central bank",
+              "Nobody",
+              "Commercial banks"
+            ],
+            [
+              "Value",
+              "Par with the rupee",
+              "Market-determined; volatile",
+              "Rupee"
+            ],
+            [
+              "Needs a bank account to pay",
+              "No; held in a wallet",
+              "No",
+              "Yes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Wholesale CBDC settles inter-bank and government securities transactions; retail CBDC is for the public and merchants."
+            },
+            {
+              "text": "The Bahamas 'Sand Dollar' (2020) was the first nationwide CBDC. El Salvador made Bitcoin legal tender in September 2021 and withdrew that status in 2025 under an IMF programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the e-rupee: (1) It is a liability of commercial banks. (2) It is legal tender. (3) Its value fluctuates with market demand like Bitcoin. Which are correct?",
+          "steps": [
+            "Statement 1: a CBDC is a direct liability of the central bank, like a banknote. Wrong.",
+            "Statement 2: it is sovereign currency in digital form. Correct.",
+            "Statement 3: it is exchangeable one-for-one with the rupee. Wrong.",
+            "Options containing 1 or 3 fall away."
+          ],
+          "answer": "Statement 2 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Proof of work",
+            "definition": "Miners expend computing power to add blocks; high electricity use; Bitcoin."
+          },
+          "b": {
+            "term": "Proof of stake",
+            "definition": "Validators lock coins as collateral and are chosen to add blocks; low energy; Ethereum since 2022."
+          },
+          "difference": "Work uses computation; stake uses locked coins.",
+          "test": "'Mining rigs' and 'hash rate' signal proof of work; 'validators' and 'staking' signal proof of stake.",
+          "common_error": "Saying Ethereum is still mined."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set separating CBDC from cryptocurrency; 'the e-rupee is based on a decentralised public blockchain with no issuer' is the trap."
+            },
+            {
+              "angle": "Statement on legal status: 'cryptocurrencies are banned in India' and 'crypto is legal tender in India' are both false."
+            },
+            {
+              "angle": "Pair-matching of term and meaning: NFT, stablecoin, smart contract, halving; the trap defines an NFT as interchangeable."
+            },
+            {
+              "angle": "Assertion-reason: a blockchain record is hard to alter (A) because each block holds the hash of the previous block (R); both true, R explains A."
+            },
+            {
+              "angle": "Chronological ordering: Bitcoin white paper (2008), Ethereum (2015), Supreme Court ruling (2020), 30% tax and e-rupee pilots (2022)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

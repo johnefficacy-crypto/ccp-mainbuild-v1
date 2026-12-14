@@ -1,0 +1,372 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-nanotechnology",
+  "title": "Nanotechnology: scale, nanomaterials, applications and risks",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "814ac6fd-babe-49b4-821e-576dbc465f65",
+    "microtopic_name": "Nanotechnology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Science and Technology, annual report and mission documents (Nano Mission)",
+    "NCERT Chemistry, Class XI and XII (carbon allotropes; surface chemistry)",
+    "Nobel Prize outreach, press releases for Chemistry 1996 and 2023 and Physics 2010",
+    "Department of Biotechnology, Guidelines for Evaluation of Nanopharmaceuticals in India (2019)"
+  ],
+  "one_line": "Nanotechnology works at 1–100 nanometres (a nanometre is 10⁻⁹ m), where a high surface-to-volume ratio and quantum effects give materials new properties; graphene, nanotubes and quantum dots are the standard examples.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scale",
+      "prompt": "What size range defines the nanoscale?",
+      "answer": "1 to 100 nanometres; one nanometre is a billionth of a metre.",
+      "section_key": "basics"
+    },
+    {
+      "key": "feynman",
+      "prompt": "Whose 1959 lecture is seen as the origin of nanotechnology?",
+      "answer": "Richard Feynman's 'There's Plenty of Room at the Bottom'; Norio Taniguchi coined the term in 1974.",
+      "section_key": "basics"
+    },
+    {
+      "key": "graphene",
+      "prompt": "What is graphene, and who isolated it?",
+      "answer": "A single layer of carbon atoms in a hexagonal lattice; Andre Geim and Konstantin Novoselov, 2004 (Physics Nobel 2010).",
+      "section_key": "materials"
+    },
+    {
+      "key": "c60",
+      "prompt": "What is buckminsterfullerene?",
+      "answer": "A cage of 60 carbon atoms shaped like a football; discovered 1985 (Chemistry Nobel 1996).",
+      "section_key": "materials"
+    },
+    {
+      "key": "qdots",
+      "prompt": "Why do quantum dots of one material glow in different colours?",
+      "answer": "Their colour depends on particle size, a quantum confinement effect; Chemistry Nobel 2023.",
+      "section_key": "materials"
+    },
+    {
+      "key": "mission",
+      "prompt": "When was India's Nano Mission launched?",
+      "answer": "2007, by the Department of Science and Technology.",
+      "section_key": "india"
+    },
+    {
+      "key": "nanourea",
+      "prompt": "Who introduced nano urea in India?",
+      "answer": "IFFCO, in 2021, as a liquid sprayed on leaves.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Scale and principles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A human hair is about 80,000–100,000 nm wide; a DNA helix about 2 nm; a red blood cell about 7,000 nm. Matter behaves differently at the nanoscale for two reasons: a far larger share of atoms sits on the **surface**, raising reactivity, and **quantum effects** change optical, electrical and magnetic behaviour. Gold, yellow and inert in bulk, is red or purple and catalytically active as nanoparticles."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Milestone"
+          ],
+          "rows": [
+            [
+              "1959",
+              "Feynman's lecture"
+            ],
+            [
+              "1974",
+              "Norio Taniguchi uses the word 'nanotechnology'"
+            ],
+            [
+              "1981",
+              "Scanning tunnelling microscope (Binnig and Rohrer; Nobel 1986)"
+            ],
+            [
+              "1985",
+              "Fullerene C₆₀ (Kroto, Curl, Smalley)"
+            ],
+            [
+              "1991",
+              "Carbon nanotubes described by Sumio Iijima"
+            ],
+            [
+              "2004",
+              "Graphene isolated with adhesive tape"
+            ],
+            [
+              "2023",
+              "Chemistry Nobel for quantum dots (Bawendi, Brus, Ekimov)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Top-down",
+              "text": "Carving bulk material down to nano size: lithography, milling."
+            },
+            {
+              "label": "Bottom-up",
+              "text": "Building from atoms and molecules: chemical synthesis, self-assembly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "materials",
+      "title": "Nanomaterials",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Material",
+            "Structure",
+            "Property or use"
+          ],
+          "rows": [
+            [
+              "Graphene",
+              "One-atom-thick carbon sheet",
+              "Strongest known material by weight; excellent conductor; flexible displays, sensors"
+            ],
+            [
+              "Carbon nanotubes",
+              "Rolled graphene cylinders",
+              "High strength; composites, electronics"
+            ],
+            [
+              "Fullerenes",
+              "Hollow carbon cages",
+              "Drug delivery; lubricants"
+            ],
+            [
+              "Quantum dots",
+              "Semiconductor nanocrystals",
+              "QLED displays, bio-imaging, solar cells"
+            ],
+            [
+              "Silver nanoparticles",
+              "—",
+              "Antibacterial coatings, dressings, water filters"
+            ],
+            [
+              "Titanium dioxide; zinc oxide",
+              "—",
+              "Transparent sunscreens; self-cleaning glass and paint"
+            ],
+            [
+              "Gold nanoparticles",
+              "—",
+              "Rapid diagnostic test strips; targeted therapy"
+            ],
+            [
+              "Lipid nanoparticles; liposomes",
+              "Fat-based capsules",
+              "Carry mRNA in vaccines; deliver drugs"
+            ],
+            [
+              "Aerogels",
+              "Highly porous solids",
+              "Ultralight insulation"
+            ],
+            [
+              "Nano-clays; nano-silica",
+              "—",
+              "Stronger packaging and concrete"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Graphene, nanotubes, fullerene, graphite and diamond are all **allotropes of carbon**. Metal-organic frameworks, porous crystals with vast internal surface for storing gases and harvesting water, earned the 2025 Chemistry Nobel for Susumu Kitagawa, Richard Robson and Omar Yaghi."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Applications by sector",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sector",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Targeted drug delivery that spares healthy tissue; imaging contrast agents; nano-sensors; antimicrobial surfaces"
+            ],
+            [
+              "Agriculture",
+              "Nano urea and nano DAP; slow-release pesticides; soil sensors"
+            ],
+            [
+              "Water",
+              "Nano-filtration membranes; removal of arsenic and fluoride"
+            ],
+            [
+              "Energy",
+              "Better battery electrodes; perovskite and quantum-dot solar cells; hydrogen storage"
+            ],
+            [
+              "Electronics",
+              "Transistors at a few nanometres; memory; flexible screens"
+            ],
+            [
+              "Textiles and coatings",
+              "Stain-resistant fabric; 'lotus effect' water-repellent surfaces"
+            ],
+            [
+              "Defence and space",
+              "Light, strong composites; stealth coatings; sensors"
+            ],
+            [
+              "Environment",
+              "Nano-catalysts; nano-iron for cleaning groundwater"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Risks and regulation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nanotoxicity",
+              "text": "Particles small enough to cross cell membranes, the blood-brain barrier or lung tissue may cause harm; long-term effects are not fully known."
+            },
+            {
+              "label": "Environment",
+              "text": "Nano-silver released from products can harm aquatic microbes; nanoparticles are hard to filter out."
+            },
+            {
+              "label": "Regulation",
+              "text": "India has no nano-specific statute; guidelines exist for nanopharmaceuticals (2019) and for nano-based agri-inputs and food products (2020)."
+            },
+            {
+              "label": "'Grey goo'",
+              "text": "A hypothetical runaway of self-replicating nanomachines; a thought experiment, not a present risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nano Mission",
+              "text": "Launched 2007 by the Department of Science and Technology for research, infrastructure and human resources; an earlier Nano Science and Technology Initiative ran from 2001."
+            },
+            {
+              "label": "Institutes",
+              "text": "Institute of Nano Science and Technology, Mohali; Centre for Nano and Soft Matter Sciences, Bengaluru; nano centres at IISc and the IITs."
+            },
+            {
+              "label": "Nano urea",
+              "text": "A liquid foliar fertiliser from IFFCO, notified under the Fertiliser Control Order in 2021; nano DAP followed in 2023."
+            },
+            {
+              "label": "Fertiliser claim",
+              "text": "The manufacturer states that a 500 ml bottle can replace a 45 kg bag of urea; some agricultural scientists and field studies have questioned the yield equivalence."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nano-urea",
+              "claim": "Nano fertilisers notified in India",
+              "value": "Nano urea (liquid) in 2021; nano DAP in 2023; both under the Fertiliser Control Order, 1985",
+              "as_of": "2023-03-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Fertilizers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Graphene is a three-dimensional allotrope of carbon. (2) The colour emitted by a quantum dot depends on its size. (3) Nanoparticles have a lower surface-to-volume ratio than bulk material. How many are correct?",
+          "steps": [
+            "Statement 1: graphene is a single, two-dimensional layer. Wrong.",
+            "Statement 2: smaller dots emit bluer light, larger ones redder. Correct.",
+            "Statement 3: the ratio is far higher, which is why they are so reactive. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Graphene",
+            "definition": "A flat, one-atom-thick sheet of carbon atoms in hexagons; two-dimensional."
+          },
+          "b": {
+            "term": "Carbon nanotube",
+            "definition": "A graphene sheet rolled into a hollow cylinder; one-dimensional; single- or multi-walled."
+          },
+          "difference": "A sheet versus a tube of the same lattice.",
+          "test": "Graphite is stacked graphene; a nanotube is rolled graphene; a fullerene is a closed cage.",
+          "common_error": "Calling graphene and graphite the same substance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on graphene: 'good conductor of electricity', 'two-dimensional', 'highest optical opacity'; the last is the trap, as it is nearly transparent."
+            },
+            {
+              "angle": "Pair-matching of discovery and year or scientist: Feynman 1959, fullerene 1985, nanotubes 1991, graphene 2004."
+            },
+            {
+              "angle": "'Which of the following are applications of nanotechnology?' lists in which every item (sunscreen, drug delivery, water filters) is correct; do not over-eliminate."
+            },
+            {
+              "angle": "Assertion-reason: nanoparticles are more reactive than the bulk (A) because of a higher surface-to-volume ratio (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on scale: 'a nanometre is 10⁻⁶ m' is the trap; that is a micrometre."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

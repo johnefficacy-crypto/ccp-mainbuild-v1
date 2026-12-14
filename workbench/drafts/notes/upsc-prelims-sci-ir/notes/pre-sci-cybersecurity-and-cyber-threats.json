@@ -1,0 +1,398 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-cybersecurity-and-cyber-threats",
+  "title": "Cybersecurity and cyber threats: attack types, Indian institutions and the IT Act",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "9ae14a1c-b352-469a-a214-faf0770d16fa",
+    "microtopic_name": "Cybersecurity and cyber threats"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Information Technology Act, 2000 (as amended in 2008)",
+    "CERT-In Directions of 28 April 2022 under Section 70B(6)",
+    "National Cyber Security Policy, 2013",
+    "United Nations Convention against Cybercrime (General Assembly resolution 79/243, 2024)"
+  ],
+  "one_line": "CERT-In is the national agency for cyber incident response under Section 70B of the IT Act, NCIIPC protects critical information infrastructure under Section 70A, and I4C in the Home Ministry coordinates action on cybercrime.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "certin",
+      "prompt": "Under which provision does CERT-In function, and within which ministry?",
+      "answer": "Section 70B of the IT Act, 2000; Ministry of Electronics and Information Technology; operational since 2004.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "nciipc",
+      "prompt": "Which body protects critical information infrastructure?",
+      "answer": "The National Critical Information Infrastructure Protection Centre, under Section 70A; it sits within the NTRO.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "helpline",
+      "prompt": "What is the national cybercrime helpline number?",
+      "answer": "1930; complaints are also filed at cybercrime.gov.in, run by I4C.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "sixhour",
+      "prompt": "Within what time must cyber incidents be reported to CERT-In?",
+      "answer": "Six hours of noticing the incident, under the Directions of April 2022.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "s66f",
+      "prompt": "Which section of the IT Act deals with cyber terrorism?",
+      "answer": "Section 66F; punishable with imprisonment that may extend to life.",
+      "section_key": "law"
+    },
+    {
+      "key": "s66a",
+      "prompt": "What happened to Section 66A of the IT Act?",
+      "answer": "Struck down in Shreya Singhal v. Union of India (2015) for violating Article 19(1)(a).",
+      "section_key": "law"
+    },
+    {
+      "key": "ransom",
+      "prompt": "What is ransomware?",
+      "answer": "Malware that encrypts a victim's files and demands payment for the key; WannaCry (May 2017) is the standard example.",
+      "section_key": "threats"
+    }
+  ],
+  "sections": [
+    {
+      "key": "threats",
+      "title": "Threats and attack types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Virus",
+              "Malicious code that attaches to a file and needs a user action to spread"
+            ],
+            [
+              "Worm",
+              "Self-replicating; spreads across networks without a host file"
+            ],
+            [
+              "Trojan",
+              "Malware disguised as legitimate software"
+            ],
+            [
+              "Ransomware",
+              "Encrypts data and demands payment: WannaCry, Petya"
+            ],
+            [
+              "Spyware",
+              "Secretly gathers data; Pegasus is a 'zero-click' spyware for phones"
+            ],
+            [
+              "Phishing",
+              "Fraudulent messages to steal credentials; vishing by voice call, smishing by SMS, spear phishing when targeted"
+            ],
+            [
+              "DDoS",
+              "Distributed denial of service: a botnet floods a server with traffic"
+            ],
+            [
+              "Man-in-the-middle",
+              "Attacker intercepts communication between two parties"
+            ],
+            [
+              "SQL injection",
+              "Malicious database commands entered through a web form"
+            ],
+            [
+              "Zero-day",
+              "Exploit of a flaw unknown to the vendor"
+            ],
+            [
+              "Social engineering",
+              "Manipulating people, not machines, into giving access"
+            ],
+            [
+              "SIM swap; juice jacking",
+              "Fraudulent duplicate SIM; data theft through public USB charging ports"
+            ],
+            [
+              "'Digital arrest'",
+              "Fraudsters posing as police on video calls; no such procedure exists in Indian law"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Stuxnet** (found in 2010) damaged centrifuges at Iran's Natanz plant; it is the standard example of malware causing physical harm."
+            },
+            {
+              "text": "The dark web is the part of the internet reached only through tools such as Tor; it is a subset of the deep web, which is simply content not indexed by search engines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "defence",
+      "title": "Defences",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Encryption",
+              "definition": "Scrambling data with a key. Symmetric uses one shared key; asymmetric uses a public-private pair. End-to-end encryption keeps even the service provider out."
+            },
+            {
+              "term": "Firewall",
+              "definition": "Filters traffic between a trusted network and the internet."
+            },
+            {
+              "term": "Two-factor authentication",
+              "definition": "A second proof, such as an OTP or biometric, beyond the password."
+            },
+            {
+              "term": "Digital signature",
+              "definition": "Asymmetric-key signature recognised by the IT Act; issued by certifying authorities under the Controller of Certifying Authorities."
+            },
+            {
+              "term": "VPN",
+              "definition": "An encrypted tunnel over a public network."
+            },
+            {
+              "term": "Zero trust",
+              "definition": "No user or device is trusted by default, even inside the network."
+            },
+            {
+              "term": "Ethical (white-hat) hacking",
+              "definition": "Authorised testing of systems; bug bounties reward it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Indian institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Parent",
+            "Role"
+          ],
+          "rows": [
+            [
+              "CERT-In",
+              "Electronics and IT Ministry",
+              "National nodal agency for incident response; issues advisories; six-hour reporting rule"
+            ],
+            [
+              "NCIIPC",
+              "National Technical Research Organisation",
+              "Protects critical sectors: power, banking, telecom, transport, government, strategic enterprises"
+            ],
+            [
+              "I4C (Indian Cyber Crime Coordination Centre)",
+              "Home Ministry",
+              "Coordinates police action; runs the reporting portal and helpline 1930"
+            ],
+            [
+              "National Cyber Security Coordinator",
+              "National Security Council Secretariat",
+              "Coordinates agencies at national level"
+            ],
+            [
+              "Cyber Swachhta Kendra",
+              "CERT-In",
+              "Botnet cleaning and malware analysis centre"
+            ],
+            [
+              "Defence Cyber Agency",
+              "Integrated Defence Staff",
+              "Tri-service cyber operations"
+            ],
+            [
+              "CERT-In sectoral teams",
+              "Regulators",
+              "For example CSIRT-Fin for finance and CSIRT-Power"
+            ],
+            [
+              "Sanchar Saathi; Chakshu",
+              "Department of Telecommunications",
+              "Block lost phones; report suspected fraud calls and messages"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Police and public order are State subjects, so cybercrime is investigated by State police; the centre coordinates and builds capacity. The National Cyber Security Policy dates from **2013**."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision (IT Act, 2000)",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Section 43",
+              "Compensation for unauthorised access or damage to a computer"
+            ],
+            [
+              "Section 66",
+              "Computer-related offences"
+            ],
+            [
+              "Sections 66C and 66D",
+              "Identity theft; cheating by personation using a computer"
+            ],
+            [
+              "Section 66E",
+              "Violation of privacy"
+            ],
+            [
+              "Section 66F",
+              "Cyber terrorism"
+            ],
+            [
+              "Sections 67, 67A, 67B",
+              "Obscene, sexually explicit and child sexual abuse material"
+            ],
+            [
+              "Section 69; 69A",
+              "Interception and decryption; blocking public access to information"
+            ],
+            [
+              "Sections 70, 70A, 70B",
+              "Protected systems; NCIIPC; CERT-In"
+            ],
+            [
+              "Section 79",
+              "'Safe harbour' for intermediaries, subject to due diligence"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Budapest Convention** (2001) of the Council of Europe is the first treaty on cybercrime; India is not a party."
+            },
+            {
+              "text": "The Bharatiya Nyaya Sanhita, 2023 lists cybercrime within organised crime (Section 111)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "un-cybercrime",
+              "claim": "UN Convention against Cybercrime",
+              "value": "Adopted 24 December 2024; opened for signature at Hanoi, 25 October 2025; needs 40 ratifications to enter into force",
+              "as_of": "2025-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United Nations Office on Drugs and Crime"
+            },
+            {
+              "key": "india-sign",
+              "claim": "India and the UN Convention against Cybercrime",
+              "value": "Reported signed in New York in late September 2026; not yet in force",
+              "as_of": "2026-09-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "cyber-policy",
+              "claim": "National cybersecurity policy in force",
+              "value": "National Cyber Security Policy, 2013; no successor strategy officially notified",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) CERT-In functions under the Ministry of Home Affairs. (2) The NCIIPC was created under Section 70A of the IT Act. (3) I4C is a wing of the Ministry of Home Affairs. How many are correct?",
+          "steps": [
+            "Statement 1: CERT-In is under the Electronics and IT Ministry. Wrong; the ministry swap is the trap.",
+            "Statement 2: correct; Section 70A, notified in 2014.",
+            "Statement 3: correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Virus",
+            "definition": "Needs a host file and a user action, such as opening an attachment, to spread."
+          },
+          "b": {
+            "term": "Worm",
+            "definition": "Stand-alone program that copies itself across networks with no user action."
+          },
+          "difference": "A virus needs a host and a trigger; a worm does neither.",
+          "test": "If it 'spread automatically across the network', it is a worm.",
+          "common_error": "Calling WannaCry only a virus; it spread as a worm and acted as ransomware."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of body and parent ministry: CERT-In, NCIIPC, I4C; the trap places CERT-In under Home."
+            },
+            {
+              "angle": "Pair-matching of attack and description: phishing, ransomware, DDoS, zero-day; 'DDoS: encrypting files for payment' is the wrong pair."
+            },
+            {
+              "angle": "Statement on the IT Act: 'Section 66A penalises offensive messages' as current law is the trap; it was struck down in 2015."
+            },
+            {
+              "angle": "Statement on treaties: 'India is a party to the Budapest Convention' is the trap."
+            },
+            {
+              "angle": "Assertion-reason: State police investigate cybercrime (A) because police is a State subject (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

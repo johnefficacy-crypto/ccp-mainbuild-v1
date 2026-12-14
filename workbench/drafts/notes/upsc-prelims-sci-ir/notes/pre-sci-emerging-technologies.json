@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-emerging-technologies",
+  "title": "Emerging technologies: quantum, semiconductors, supercomputing, drones and deep-ocean exploration",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "ae80b3ab-d22a-4224-bfc7-07144b78637e",
+    "microtopic_name": "Emerging technologies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Science and Technology, annual report and mission documents (National Quantum Mission, 2023)",
+    "Ministry of Electronics and Information Technology, India Semiconductor Mission and National Supercomputing Mission documents",
+    "Drone Rules, 2021 (Ministry of Civil Aviation)",
+    "Ministry of Earth Sciences, Deep Ocean Mission (2021)"
+  ],
+  "one_line": "A qubit can hold 0 and 1 in superposition; India's National Quantum Mission (2023) has an outlay of ₹6,003.65 crore to 2030–31, and the India Semiconductor Mission dates from December 2021.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "qubit",
+      "prompt": "How does a qubit differ from a bit?",
+      "answer": "A bit is 0 or 1; a qubit can be in a superposition of both, and qubits can be entangled.",
+      "section_key": "quantum"
+    },
+    {
+      "key": "nqm",
+      "prompt": "What are the outlay and period of the National Quantum Mission?",
+      "answer": "₹6,003.65 crore, 2023–24 to 2030–31; approved April 2023.",
+      "section_key": "quantum"
+    },
+    {
+      "key": "hubs",
+      "prompt": "Name the four thematic hubs of the National Quantum Mission.",
+      "answer": "Computing (IISc Bengaluru), communication (IIT Madras with C-DOT), sensing and metrology (IIT Bombay), materials and devices (IIT Delhi).",
+      "section_key": "quantum"
+    },
+    {
+      "key": "ism",
+      "prompt": "When was the India Semiconductor Mission approved, and with what outlay?",
+      "answer": "December 2021; ₹76,000 crore under the Semicon India programme.",
+      "section_key": "chips"
+    },
+    {
+      "key": "nano",
+      "prompt": "What is the weight limit of a nano drone under the Drone Rules, 2021?",
+      "answer": "Up to 250 grams; micro is above 250 g up to 2 kg.",
+      "section_key": "drones"
+    },
+    {
+      "key": "matsya",
+      "prompt": "What is Matsya 6000?",
+      "answer": "India's crewed submersible under Samudrayaan, designed to carry three people to 6,000 metres.",
+      "section_key": "ocean"
+    },
+    {
+      "key": "exa",
+      "prompt": "What is exascale computing?",
+      "answer": "At least 10¹⁸ floating-point operations a second.",
+      "section_key": "chips"
+    }
+  ],
+  "sections": [
+    {
+      "key": "quantum",
+      "title": "Quantum technologies",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Superposition",
+              "definition": "A quantum system exists in several states at once until measured."
+            },
+            {
+              "term": "Entanglement",
+              "definition": "Two particles share one state; measuring one fixes the other, however far apart."
+            },
+            {
+              "term": "Qubit",
+              "definition": "The unit of quantum information; built from superconducting circuits, trapped ions, photons or neutral atoms."
+            },
+            {
+              "term": "Decoherence",
+              "definition": "Loss of the quantum state through noise; the reason qubits need extreme cold and error correction."
+            },
+            {
+              "term": "Quantum key distribution",
+              "definition": "Sharing encryption keys with photons; eavesdropping disturbs the state and is detected."
+            },
+            {
+              "term": "Post-quantum cryptography",
+              "definition": "Classical algorithms designed to resist attack by a quantum computer."
+            },
+            {
+              "term": "Quantum advantage",
+              "definition": "A quantum machine doing a task no classical computer can do in practical time; Google claimed it in 2019 with the 53-qubit Sycamore."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The National Quantum Mission aims at quantum computers of 50–1,000 physical qubits within eight years, satellite-based secure communication over 2,000 km, and atomic clocks and magnetometers."
+            },
+            {
+              "text": "The United Nations marked **2025** as the International Year of Quantum Science and Technology."
+            },
+            {
+              "text": "The 2025 Physics Nobel went to John Clarke, Michel Devoret and John Martinis for macroscopic quantum tunnelling in an electric circuit; the 2022 prize (Aspect, Clauser, Zeilinger) was for entanglement experiments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chips",
+      "title": "Semiconductors and supercomputing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chip value chain",
+              "text": "Design, wafer fabrication ('fab'), then assembly, testing, marking and packaging (ATMP or OSAT). India is strong in design, new in fabrication."
+            },
+            {
+              "label": "Node size",
+              "text": "Expressed in nanometres; smaller nodes pack more transistors. Moore's law: transistor counts double about every two years."
+            },
+            {
+              "label": "Projects",
+              "text": "Tata Electronics with PSMC is building a fab at Dholera, Gujarat; Micron has an assembly and test plant at Sanand; other units are at Jagiroad (Assam) and Sanand."
+            },
+            {
+              "label": "National Supercomputing Mission",
+              "text": "Launched 2015; run jointly by the IT Ministry and the Department of Science and Technology through C-DAC and IISc; PARAM machines. PARAM 8000 (1991) was India's first supercomputer."
+            },
+            {
+              "label": "Flops",
+              "text": "Floating-point operations per second; peta is 10¹⁵, exa 10¹⁸. The TOP500 list is published every June and November."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ism2",
+              "claim": "India Semiconductor Mission 2.0",
+              "value": "Approved by the Cabinet on 15 July 2026 with an outlay of about ₹1.27 lakh crore",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "top500",
+              "claim": "India's fastest system in the TOP500 list of November 2026",
+              "value": "Yotta 'Shakti Cloud', ranked 35th",
+              "as_of": "2026-11-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "TOP500",
+              "source_url": "https://top500.org/site/51112"
+            },
+            {
+              "key": "nqm-budget",
+              "claim": "National Quantum Mission allocation, 2026–27",
+              "value": "About ₹900 crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Union Budget 2026–27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drones",
+      "title": "Drones, robotics and manufacturing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Drone category",
+            "All-up weight"
+          ],
+          "rows": [
+            [
+              "Nano",
+              "Up to 250 g"
+            ],
+            [
+              "Micro",
+              "Above 250 g to 2 kg"
+            ],
+            [
+              "Small",
+              "Above 2 kg to 25 kg"
+            ],
+            [
+              "Medium",
+              "Above 25 kg to 150 kg"
+            ],
+            [
+              "Large",
+              "Above 150 kg"
+            ]
+          ],
+          "caption": "Drone Rules, 2021"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Airspace map",
+              "text": "Green (no permission up to 400 feet), yellow (permission from air traffic control) and red (Central Government permission) zones on the Digital Sky platform."
+            },
+            {
+              "label": "Exemptions",
+              "text": "No pilot certificate is needed for nano drones or for non-commercial micro drones."
+            },
+            {
+              "label": "Schemes",
+              "text": "Production-linked incentive for drones (2021); Namo Drone Didi supplies drones to women's self-help groups for farm spraying."
+            },
+            {
+              "label": "3D printing",
+              "text": "Additive manufacturing: objects are built layer by layer from a digital model."
+            },
+            {
+              "label": "Digital twin",
+              "text": "A live virtual replica of a physical asset or system."
+            },
+            {
+              "label": "AR, VR and XR",
+              "text": "Augmented reality overlays digital content on the real view; virtual reality replaces the view; extended reality covers both."
+            },
+            {
+              "label": "Brain-computer interface",
+              "text": "Reads neural signals to control devices; implants are in human trials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ocean",
+      "title": "Deep ocean and research funding",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deep Ocean Mission",
+              "text": "Approved June 2021; about ₹4,077 crore over five years; Ministry of Earth Sciences. Six components include a crewed submersible, deep-sea mining technology for polymetallic nodules, and ocean climate services."
+            },
+            {
+              "label": "Samudrayaan",
+              "text": "The crewed part; Matsya 6000 has a titanium-alloy sphere and was built by the National Institute of Ocean Technology, Chennai."
+            },
+            {
+              "label": "Anusandhan National Research Foundation",
+              "text": "Set up by an Act of 2023; replaced the Science and Engineering Research Board; the Prime Minister chairs its governing board."
+            },
+            {
+              "label": "Research, Development and Innovation scheme",
+              "text": "₹1 lakh crore fund for private-sector research, approved 1 July 2025."
+            },
+            {
+              "label": "LIGO-India",
+              "text": "Gravitational-wave observatory at Hingoli, Maharashtra; the third LIGO detector."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "matsya-trial",
+              "claim": "Matsya 6000 sea trials",
+              "value": "Uncrewed open-ocean trial to about 500 m reported December 2026; crewed deep dive still to come",
+              "as_of": "2026-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Earth Sciences"
+            },
+            {
+              "key": "ligo-india",
+              "claim": "LIGO-India schedule",
+              "value": "Construction under way at Hingoli; first observations targeted for 2030",
+              "as_of": "2026-04-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Atomic Energy; LIGO Laboratory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A qubit can represent 0 and 1 simultaneously. (2) Quantum key distribution makes eavesdropping detectable. (3) The National Quantum Mission is implemented by the Ministry of Electronics and Information Technology. How many are correct?",
+          "steps": [
+            "Statement 1: superposition. Correct.",
+            "Statement 2: measuring a photon disturbs it. Correct.",
+            "Statement 3: the Department of Science and Technology implements it. Wrong; the ministry swap is the trap.",
+            "Two statements stand."
+          ],
+          "answer": "Only two (statements 1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Quantum key distribution",
+            "definition": "Uses quantum physics (photons) to share keys; needs special hardware and links."
+          },
+          "b": {
+            "term": "Post-quantum cryptography",
+            "definition": "New mathematical algorithms that run on ordinary computers and resist quantum attack."
+          },
+          "difference": "One is physics-based hardware; the other is software mathematics.",
+          "test": "Photons, satellites or fibre links signal QKD; 'new encryption standards' signals post-quantum cryptography.",
+          "common_error": "Assuming post-quantum cryptography needs a quantum computer to run."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on quantum terms; 'entangled particles let information travel faster than light' is the trap."
+            },
+            {
+              "angle": "Pair-matching of mission and ministry: Quantum-Science and Technology, Semiconductor-Electronics and IT, Deep Ocean-Earth Sciences."
+            },
+            {
+              "angle": "Statement on drone categories: weight limits of nano and micro drones are swapped, or a pilot certificate is said to be needed for nano drones."
+            },
+            {
+              "angle": "Pair-matching of quantum hub and institute: computing-IISc, communication-IIT Madras, sensing-IIT Bombay, materials-IIT Delhi."
+            },
+            {
+              "angle": "Statement on Samudrayaan: depth (6,000 m) and crew (three) are altered, or it is placed under ISRO."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

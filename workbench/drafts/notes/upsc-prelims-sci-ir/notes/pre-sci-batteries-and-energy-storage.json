@@ -1,0 +1,409 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-batteries-and-energy-storage",
+  "title": "Batteries and energy storage: cell chemistries, critical minerals and India's storage policy",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "1abf068e-3a8e-45d9-a239-54987dee3085",
+    "microtopic_name": "Batteries and energy storage"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Chemistry, Class XII, chapter on electrochemistry",
+    "Ministry of Heavy Industries, PLI scheme for Advanced Chemistry Cell battery storage (2021)",
+    "Battery Waste Management Rules, 2022",
+    "Ministry of Mines, National Critical Mineral Mission (2025)"
+  ],
+  "one_line": "A lithium-ion cell shuttles lithium ions between a graphite anode and a metal-oxide or phosphate cathode; India's ACC production-linked incentive targets 50 GWh of cell manufacturing with ₹18,100 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "primary",
+      "prompt": "What is the difference between primary and secondary cells?",
+      "answer": "Primary cells cannot be recharged (dry cell); secondary cells can (lead-acid, lithium-ion).",
+      "section_key": "basics"
+    },
+    {
+      "key": "nobel",
+      "prompt": "Who won the 2019 Chemistry Nobel for lithium-ion batteries?",
+      "answer": "John Goodenough, Stanley Whittingham and Akira Yoshino.",
+      "section_key": "chem"
+    },
+    {
+      "key": "leadacid",
+      "prompt": "What are the electrodes and electrolyte of a lead-acid battery?",
+      "answer": "Lead anode, lead dioxide cathode, dilute sulphuric acid.",
+      "section_key": "chem"
+    },
+    {
+      "key": "triangle",
+      "prompt": "Which countries form the 'lithium triangle'?",
+      "answer": "Chile, Argentina and Bolivia; Australia is the largest producer.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "reasi",
+      "prompt": "Where did the Geological Survey of India report lithium in February 2023?",
+      "answer": "Salal-Haimana, Reasi district, Jammu and Kashmir; 5.9 million tonnes of inferred resources.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "pli",
+      "prompt": "What does the ACC PLI scheme offer?",
+      "answer": "₹18,100 crore to build 50 GWh of advanced chemistry cell capacity; approved May 2021.",
+      "section_key": "policy"
+    },
+    {
+      "key": "pumped",
+      "prompt": "Which technology provides most of the world's grid storage capacity?",
+      "answer": "Pumped hydro storage.",
+      "section_key": "grid"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "How a cell works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cell converts chemical energy to electrical energy by a redox reaction. Oxidation occurs at the **anode** (negative terminal while discharging), reduction at the **cathode**; ions move through the electrolyte and electrons through the external circuit. Alessandro Volta built the first battery, the voltaic pile, in **1800**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Energy density",
+              "definition": "Energy stored per kilogram (Wh/kg) or per litre; decides range."
+            },
+            {
+              "term": "Power density",
+              "definition": "How fast energy can be delivered."
+            },
+            {
+              "term": "Cycle life",
+              "definition": "Number of charge-discharge cycles before capacity fades to a set level."
+            },
+            {
+              "term": "C-rate",
+              "definition": "Charging or discharging speed relative to capacity."
+            },
+            {
+              "term": "Thermal runaway",
+              "definition": "Self-accelerating overheating of a cell that can end in fire."
+            },
+            {
+              "term": "Battery management system",
+              "definition": "Electronics that monitor voltage, temperature and state of charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chem",
+      "title": "Chemistries",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Key materials",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Dry cell (zinc-carbon)",
+              "Zinc can, carbon rod, ammonium chloride paste",
+              "Primary; torches, clocks"
+            ],
+            [
+              "Alkaline",
+              "Zinc, manganese dioxide, potassium hydroxide",
+              "Primary; longer life"
+            ],
+            [
+              "Lead-acid",
+              "Lead, lead dioxide, sulphuric acid",
+              "Rechargeable; vehicles, inverters; heavy; highly recycled"
+            ],
+            [
+              "Nickel-metal hydride",
+              "Nickel, hydrogen-absorbing alloy",
+              "Early hybrid cars"
+            ],
+            [
+              "Lithium-ion: NMC",
+              "Nickel-manganese-cobalt cathode, graphite anode",
+              "High energy density; costlier; uses cobalt"
+            ],
+            [
+              "Lithium-ion: LFP",
+              "Lithium iron phosphate cathode",
+              "Safer, longer life, cheaper; lower energy density; no cobalt or nickel"
+            ],
+            [
+              "Solid-state",
+              "Solid electrolyte, often lithium-metal anode",
+              "Promise of higher density and safety; early commercial stage"
+            ],
+            [
+              "Sodium-ion",
+              "Sodium in place of lithium",
+              "Abundant raw material; lower density; suits stationary storage"
+            ],
+            [
+              "Flow battery",
+              "Liquid electrolytes in tanks (vanadium redox)",
+              "Long-duration grid storage"
+            ],
+            [
+              "Metal-air",
+              "Aluminium or zinc with oxygen from air",
+              "Very high theoretical density; hard to recharge"
+            ],
+            [
+              "Supercapacitor",
+              "Stores charge electrostatically",
+              "Very fast charge and discharge; low energy density"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A hydrogen fuel cell is not a battery: it makes electricity as long as fuel is supplied. The note on hydrogen and fuel cells covers it."
+        }
+      ]
+    },
+    {
+      "key": "minerals",
+      "title": "Critical minerals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mineral",
+            "Use in cell",
+            "Main sources"
+          ],
+          "rows": [
+            [
+              "Lithium",
+              "Cathode and electrolyte",
+              "Australia (hard rock); Chile and Argentina (brine); Bolivia holds large resources"
+            ],
+            [
+              "Cobalt",
+              "NMC cathode",
+              "Democratic Republic of the Congo"
+            ],
+            [
+              "Nickel",
+              "NMC cathode",
+              "Indonesia"
+            ],
+            [
+              "Graphite",
+              "Anode",
+              "China dominates mining and processing"
+            ],
+            [
+              "Manganese",
+              "Cathode",
+              "South Africa, Gabon"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**KABIL** (Khanij Bidesh India Ltd, 2019) is a joint venture of NALCO, Hindustan Copper and MECL to acquire mineral assets abroad; it holds lithium brine blocks in Catamarca, Argentina."
+            },
+            {
+              "text": "India listed **30 critical minerals** in 2023 and amended the Mines and Minerals (Development and Regulation) Act that year to let the Centre auction critical mineral blocks."
+            },
+            {
+              "text": "India is a member of the Minerals Security Partnership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "India's policy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "FAME-II",
+              "2019–March 2024",
+              "Demand incentives for electric vehicles"
+            ],
+            [
+              "PLI for ACC",
+              "2021",
+              "50 GWh cell manufacturing"
+            ],
+            [
+              "Battery Waste Management Rules",
+              "2022",
+              "Extended producer responsibility; recovery targets; recycled content in new batteries"
+            ],
+            [
+              "Viability gap funding for battery storage",
+              "2023",
+              "Up to 40% of capital cost for grid-scale projects"
+            ],
+            [
+              "PM E-DRIVE",
+              "2024",
+              "₹10,900 crore; succeeded FAME-II"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Exploration, overseas acquisition, recycling and stockpiling"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "acc-pli",
+              "claim": "Progress under the ACC PLI scheme",
+              "value": "40 of 50 GWh awarded; about 1.4 GWh commissioned by March 2026",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Heavy Industries"
+            },
+            {
+              "key": "ncmm",
+              "claim": "National Critical Mineral Mission outlay",
+              "value": "₹16,300 crore from the budget plus about ₹18,000 crore expected from public sector undertakings; to 2030–31",
+              "as_of": "2025-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Mines"
+            },
+            {
+              "key": "bess-vgf",
+              "claim": "Second viability gap funding tranche for battery storage",
+              "value": "₹5,400 crore for 30 GWh, at ₹18 lakh per MWh",
+              "as_of": "2025-06-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Power"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grid",
+      "title": "Grid-scale storage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why needed",
+              "text": "Solar and wind are variable; storage shifts energy to evening peaks and steadies frequency."
+            },
+            {
+              "label": "Pumped hydro",
+              "text": "Water is pumped to an upper reservoir when power is surplus and released through turbines at peak; the largest form of storage worldwide."
+            },
+            {
+              "label": "Battery energy storage systems",
+              "text": "Fast response; typically two to four hours of supply."
+            },
+            {
+              "label": "Others",
+              "text": "Compressed air, flywheels, gravity storage, thermal storage in molten salt, and green hydrogen for long-duration and seasonal storage."
+            },
+            {
+              "label": "Energy storage obligation",
+              "text": "The Power Ministry has set a rising share of consumption that distribution companies must meet from stored renewable energy."
+            },
+            {
+              "label": "Vehicle-to-grid",
+              "text": "Electric vehicles feeding power back to the grid when parked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Lithium iron phosphate cells contain cobalt. (2) In a discharging cell, oxidation takes place at the anode. (3) A supercapacitor stores more energy per kilogram than a lithium-ion cell. How many are correct?",
+          "steps": [
+            "Statement 1: LFP has neither cobalt nor nickel; that is its selling point. Wrong.",
+            "Statement 2: correct by definition.",
+            "Statement 3: supercapacitors have high power density and low energy density. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NMC lithium-ion",
+            "definition": "Nickel-manganese-cobalt cathode; higher energy density; longer vehicle range."
+          },
+          "b": {
+            "term": "LFP lithium-ion",
+            "definition": "Lithium iron phosphate cathode; cheaper, safer, longer cycle life; lower energy density."
+          },
+          "difference": "NMC gives range; LFP gives safety and cost.",
+          "test": "Cobalt and nickel in the supply-chain question point to NMC.",
+          "common_error": "Treating 'lithium-ion' as a single chemistry."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on lithium-ion chemistries; 'all lithium-ion batteries use cobalt' is the trap."
+            },
+            {
+              "angle": "Pair-matching of mineral and leading producer: cobalt-DR Congo, nickel-Indonesia, lithium-Australia; the trap gives cobalt to Chile."
+            },
+            {
+              "angle": "Map question: the lithium triangle countries, or Reasi (Jammu and Kashmir) and Catamarca (Argentina)."
+            },
+            {
+              "angle": "Assertion-reason: sodium-ion batteries are pursued for grid storage (A) because sodium is abundant and cheap (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on policy: KABIL's constituents (NALCO, Hindustan Copper, MECL) or the ACC PLI capacity (50 GWh) are altered."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
