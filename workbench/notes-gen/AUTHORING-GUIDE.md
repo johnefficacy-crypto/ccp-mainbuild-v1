@@ -1,6 +1,6 @@
 # Topic notes: authoring guide (NOTES-GEN)
 
-Read this fully before writing a note. Notes are learner-facing revision content for aspirants of SEBI Grade A, PFRDA Grade A, IFSCA Grade A, RBI Grade B and NABARD Grade A. Every note is reviewed by a human before it goes live; your job is to make that review fast by being exact, sourced and consistent.
+Read this fully before writing a note. Notes are learner-facing revision content for aspirants of SEBI Grade A, PFRDA Grade A, IFSCA Grade A, RBI Grade B and NABARD Grade A, and (from December 2026) UPSC Civil Services General Studies. For any `upsc-cse-*` subject, §9 applies on top of §1–§8 and wins where they differ. Every note is reviewed by a human before it goes live; your job is to make that review fast by being exact, sourced and consistent.
 
 ## 1. What a note is
 
@@ -84,3 +84,52 @@ workbench/drafts/notes/<subject-slug>/
 ```
 
 Commit all four. The PR is a draft and is never merged by you.
+
+## 9. UPSC Civil Services General Studies (subjects `upsc-cse-*`)
+
+Five subjects: `upsc-cse-prelims-gs` (246 units), `upsc-cse-mains-gs1` (166), `-gs2` (84), `-gs3` (109), `-gs4` (67). `units('<subject-slug>', topics=[...])` returns only the topics your run owns.
+
+**Audience and sources.** The reader is a UPSC aspirant who has read the NCERTs once. Do not explain what Parliament or a monsoon is; do give the exact article, year, committee, place or term. Sources to name in `source_refs`: the Constitution (articles), NCERT textbooks (class and title), the relevant Act or policy document, Economic Survey, Union Budget documents, NITI Aayog and ministry reports, ARC and Law Commission reports, named committee reports, Supreme Court judgments, UN and treaty texts. Not coaching sites.
+
+**card_code prefixes.** `pre` prelims, `gs1`, `gs2`, `gs3`, `gs4`, then a short topic tag and the slug: `pre-pol-writs-and-constitutional-remedies`, `gs2-ir-india-and-neighbours`. Unique in the repo, ≤ 60 chars.
+
+### 9.1 Prelims notes (`upsc-cse-prelims-gs`)
+
+- Purpose: fast, exact recall for an objective paper. Tables of provisions, lists, locations, firsts, years, species, treaties. §4 pattern applies as written.
+- `how-asked` carries five angles in UPSC styles: statement sets ("consider the following statements … how many are correct"), pair-matching, assertion–reason, chronological ordering, map/location. Say which statement is the usual trap and why.
+- One `worked_example` that walks through eliminating options on a statement-type question for the unit.
+- Where maps matter (rivers, straits, national parks, passes), give a table with State or neighbouring country and one locating fact.
+
+### 9.2 Mains notes (`-gs1`, `-gs2`, `-gs3`)
+
+- Purpose: material for a 150- or 250-word analytical answer. Section order: (1) context and definition, with the constitutional, legal or historical anchor; (2) dimensions (a table works: social, economic, political, administrative, environmental, as relevant); (3) issues and challenges; (4) what has been done: Acts, schemes, committees, judgments, with years; (5) way forward, attributed to a named committee, court or policy wherever possible; (6) `how-asked`.
+- The `worked_example` is an answer skeleton for one likely question: the prompt in UPSC wording with a directive (discuss, examine, critically analyse), steps = introduction line, three or four body heads with the one fact that belongs under each, conclusion line; `answer` = the one-sentence thesis.
+- `how-asked` (`mcq_angles` block) lists five likely question framings, each with its directive word and what the question is really asking for.
+- For GS1 history and culture units the dimensions table may be replaced by a chronology or a features table; keep the answer skeleton.
+- §7's limit on case law is relaxed for GS2: up to five landmark judgments per note, each with year and the point decided.
+
+### 9.3 Ethics notes (`-gs4`)
+
+- Define each term in one line, then show it in administration. Use `key_terms` for definitions and thinkers' positions.
+- Theory units: thinker or concept, core idea, one real administrative illustration, one limitation.
+- "Case studies:" units: the `worked_example` is a full case: a short fact pattern, then steps = stakeholders, ethical issues, options with merits and demerits, chosen course of action with the values it upholds. Add a reusable answer frame in a table.
+- Quotations only where you are sure of wording and author; otherwise paraphrase and attribute.
+- Few dated facts are needed; do not force a `figures` block where nothing can change.
+
+### 9.4 "Recent developments:" and "in news" units
+
+These units are current affairs by design. Write the standing background first (the institution, law or phenomenon), then the developments you can source, every one in a `figures` block with `stale_by` no later than six months from today. List each in `REVIEW.md` under "Facts to verify". If you cannot source at least three developments, write the background note, say so in "Facts to verify", and do not pad.
+
+### 9.5 Overlap between the Prelims and Mains trees
+
+The same theme appears in both trees (Fundamental Rights, drainage, monetary policy, Indo-Islamic architecture). They are separate units and each gets its own note: the Prelims note holds the provisions and facts; the Mains note holds the issues, debates and answer structure and repeats only the handful of facts an answer needs. Each names the other in one sentence. Do not copy text between them, or from the existing notes in other subjects (`economics`, `economic-social-issues`, `general-knowledge`, `agriculture-rural-development`).
+
+### 9.6 Neutrality
+
+Many units are politically contested (communalism, secularism, reservation, federalism, judicial overreach, internal security, foreign policy, honour killing, treating juveniles as adults). State what the Constitution, the statute, the court or the committee says; where there is a live debate, give the strongest version of each side with who holds it. No verdicts of your own, no partisan labels, no adjectives about parties, governments or leaders. Describe government schemes by what they provide and what official evaluations found.
+
+### 9.7 Known catalogue defects (write as told; do not rename)
+
+- `upsc-cse-mains-gs1`, Modern Indian History, id `5fbcda9e-…`: the unit name is cut off ("East India Company's administrative expansions (Regulating Act 1773"). Cover the Regulating Act 1773 through the Charter Acts to 1853.
+- `upsc-cse-mains-gs2`, Union and State Executive…: two units named "Constitutional bodies" (`a2c93b38-…`) and "Constitutional Bodies" (`e957f7b7-…`). Write the first on the Election Commission, UPSC and State PSCs, and Finance Commission; the second on the CAG, Attorney General and Advocate General, the National Commissions for SCs, STs and Backward Classes, and the GST Council. Flag both in `REVIEW.md`.
+- `upsc-cse-mains-gs3`, Internal Security: "Data protection, trafficking and the credit cycle" mixes three subjects; cover data protection and human/drug trafficking as security issues and treat the credit cycle in one short section. Flag it.

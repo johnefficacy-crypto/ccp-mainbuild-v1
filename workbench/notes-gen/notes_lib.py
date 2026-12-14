@@ -8,9 +8,11 @@ REV = "2026-12-13T10:00:00+05:30"  # revised_at for figures; bump when a batch i
 CAT = {r['microtopic_id']: r for r in csv.DictReader(open(HERE/'notes_catalogue.csv', encoding='utf-8-sig')) if r['microtopic_id']}
 DONE = {r['microtopic_id'] for r in csv.DictReader(open(HERE/'done.csv', encoding='utf-8-sig'))}
 
-def units(subject_slug):
-    """Catalogue rows for a subject that still need a note, in catalogue order."""
-    return [r for r in CAT.values() if r['subject_slug'] == subject_slug and r['microtopic_id'] not in DONE and r['has_note'] != 't']
+def units(subject_slug, topics=None):
+    """Catalogue rows for a subject that still need a note, in catalogue order.
+    Pass topics=[topic_name, ...] to limit the list to those topics (used by the UPSC runs)."""
+    return [r for r in CAT.values() if r['subject_slug'] == subject_slug and r['microtopic_id'] not in DONE and r['has_note'] != 't'
+            and (topics is None or r['topic_name'] in topics)]
 
 def fig(key, claim, value, as_of, stale_by, inst, unit=None, url=None):
     d = {"key": key, "claim": claim, "value": value, "as_of": as_of, "revised_at": REV, "stale_by": stale_by, "institution": inst}
