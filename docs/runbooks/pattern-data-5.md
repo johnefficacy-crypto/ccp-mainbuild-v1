@@ -47,9 +47,9 @@ quarter penalty is accepted as normalised (D3).
 
 | exam | missing from the notice |
 |---|---|
-| SBI PO prelims | per-section marks |
+| SBI PO prelims | per-section marks (the Prelims handout is not on sbi.bank.in; only the Mains handout is, FIX1 F5) |
 | RBI Grade B Phase I and II | negative marking; Phase I per-test counts |
-| CTET | the notice in the repo is for 2026 (I); the current cycle is 2026 (II) |
+| CTET 2026 (II) | nothing missing: the bulletin is staged as `workbench/eligibility/sources/national-ctet-central-teacher-eligibility-test/2026-ii.*` (FIX1 F5; manifest `cycle_name` CTET 2026 (II)). Not written because Paper II's "Mathematics and Science 60 OR Social Studies 60" and the Language I/II choice are electives (PACK-SEL-1, as SSC JE under D2), and there are no live science, social-science or non-English language subjects. The pattern (server text p.9–10) is two papers × 150 one-mark MCQs, 2½ hours each, no negative marking |
 
 The drafts are not in the repo.
 
