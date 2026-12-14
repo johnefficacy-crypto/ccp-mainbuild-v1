@@ -16,6 +16,16 @@
     {
       "phase_slug": "written-exam",
       "answer_mode": "objective",
+      "papers": [
+        {
+          "label": "Paper I: Mathematics",
+          "duration_mins": 150
+        },
+        {
+          "label": "Paper II: General Ability Test",
+          "duration_mins": 150
+        }
+      ],
       "sections": [
         {
           "section_label": "Mathematics",
@@ -27,6 +37,7 @@
             "form": "fraction",
             "value": "1/3"
           },
+          "paper": "Paper I: Mathematics",
           "subjects": [
             {
               "subject_slug": "mathematics-senior-secondary"
@@ -34,21 +45,36 @@
           ]
         },
         {
-          "section_label": "General Ability Test",
+          "section_label": "Part A — English",
           "sort_order": 2,
           "answer_mode": "objective",
-          "question_count": 150,
-          "marks": 600,
+          "question_count": 50,
+          "marks": 200,
           "negative_marking": {
             "form": "fraction",
             "value": "1/3"
           },
+          "paper": "Paper II: General Ability Test",
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Part B — General Knowledge",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 400,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "paper": "Paper II: General Ability Test",
           "subjects": [
             {
               "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
-            },
-            {
-              "subject_id": "55555555-5555-5555-5555-555555555552"
             }
           ]
         }
@@ -57,10 +83,27 @@
   ],
   "evidence": [
     {
+      "field_path": "phases.0.papers.0.duration_mins",
+      "claim_value": 150,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Mathematics 01 2½ Hours 300"
+    },
+    {
+      "field_path": "phases.0.papers.1.duration_mins",
+      "claim_value": 150,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "General Ability Test 02 2½ Hours 600"
+    },
+    {
       "field_path": "phases.0.sections.0.question_count",
       "claim_value": 120,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-MATHEMATICS-140926.pdf",
+      "pdf_sha256": "d13465126ccb065122dc8f36a203d2fdddebc3aa8e17f1dc4d42f45e3fe72158",
+      "page_start": 48,
+      "page_end": 48,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 120 items (questions). Each item is printed both in Hindi and English."
@@ -81,22 +124,59 @@
     },
     {
       "field_path": "phases.0.sections.1.question_count",
-      "claim_value": 150,
-      "kind": "secondary_web",
+      "claim_value": 50,
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-GENERAL-ABILITY-TEST-140926.pdf",
+      "pdf_sha256": "cc524b288fb4136f50ae648face0bd648a8a0c1f0753e9e8c5130f723cc9a987",
+      "page_start": 7,
+      "page_end": 7,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
-      "quote": "This Test Booklet contains 150 items (questions) in two parts : PART - A and PART - B."
+      "item_range": [
+        1,
+        50
+      ],
+      "quote": "50. Fill in the blanks with the most appropriate phrasal verb and mark your response on the Answer Sheet accordingly."
     },
     {
       "field_path": "phases.0.sections.1.marks",
-      "claim_value": 600,
-      "page_start": 20,
-      "page_end": 20,
-      "quote": "General Ability Test 02 2½ Hours 600"
+      "claim_value": 200,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "Part ‘A’—ENGLISH (Maximum Marks—200)"
     },
     {
       "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "one third (0.33) of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 100,
+      "kind": "official_document",
+      "url": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-GENERAL-ABILITY-TEST-140926.pdf",
+      "pdf_sha256": "cc524b288fb4136f50ae648face0bd648a8a0c1f0753e9e8c5130f723cc9a987",
+      "page_start": 9,
+      "page_end": 9,
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "item_range": [
+        51,
+        150
+      ],
+      "quote": "PART - B 51. A bicycle racing track is a level circular road of radius 10 m."
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 400,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "Part ‘B’—GENERAL KNOWLEDGE (Maximum Marks—400)"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
       "claim_value": "1/3",
       "page_start": 26,
       "page_end": 26,

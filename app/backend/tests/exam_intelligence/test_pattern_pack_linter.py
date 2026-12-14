@@ -409,11 +409,54 @@ def test_carried_forward_packs_cite_the_earlier_notice():
         assert "pattern_carried_forward" in [w["code"] for w in report["warnings"]]
 
 
-def test_upsc_question_counts_cite_upsc_question_papers():
-    for name in ["national-upsc-combined-defence-services-cds/2027-written-exam.json",
-                 "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
-                 "national-upsc-capf-assistant-commandant/2027-written.json",
-                 "national-upsc-indian-forest-service/2027-cse-prelims.json"]:
-        for ev in _authored(name)["evidence"]:
-            if ev.get("kind") == "secondary_web":
-                assert ev["url"].startswith("https://www.upsc.gov.in/uploads/"), (name, ev["url"])
+_UPSC_2027 = ["national-upsc-combined-defence-services-cds/2027-written-exam.json",
+              "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
+              "national-upsc-capf-assistant-commandant/2027-written.json",
+              "national-upsc-indian-forest-service/2027-cse-prelims.json"]
+
+
+def test_upsc_question_counts_cite_upsc_question_papers_as_official_documents():
+    """F3: the counts the notices do not state come from UPSC's own question papers, cited as
+    official_document (url, sha256, page), never secondary_web."""
+    for name in _UPSC_2027:
+        pack = _authored(name)
+        external = [ev for ev in pack["evidence"] if ev.get("kind", "pdf") != "pdf"]
+        assert external and all(ev["kind"] == "official_document" for ev in external), name
+        for ev in external:
+            assert ev["url"].startswith("https://www.upsc.gov.in/uploads/"), (name, ev["url"])
+        counts = {ev["field_path"] for ev in external if ev["field_path"].endswith(".question_count")}
+        sections = {f"phases.0.sections.{j}.question_count" for j, sec in enumerate(pack["phases"][0]["sections"])
+                    if sec.get("question_count") is not None}
+        assert counts == sections, name
+
+
+#: The source rule (F3, locked 2026-12-14): secondary_web never proves a pack field. The one pack that
+#: predates it keeps its two question counts until it is re-authored; no other pack may carry one.
+_SECONDARY_WEB_GRANDFATHERED = {"upsc-cse/2026-prelims.json"}
+
+
+def test_no_new_pack_proves_a_field_with_secondary_web():
+    for path in _AUTHORED + _HELD:
+        name = f"{path.parent.name}/{path.name}"
+        kinds = {ev.get("kind", "pdf") for ev in json.loads(path.read_text(encoding="utf-8"))["evidence"]}
+        if name in _SECONDARY_WEB_GRANDFATHERED:
+            continue
+        assert "secondary_web" not in kinds, name
+
+
+def test_nda_general_ability_test_is_two_parts_of_one_paper():
+    pack = _authored("national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json")
+    phase = pack["phases"][0]
+    assert [(p["label"], p["duration_mins"]) for p in phase["papers"]] == [
+        ("Paper I: Mathematics", 150), ("Paper II: General Ability Test", 150)]
+    rows = [(s["section_label"], s["question_count"], s["marks"], s["paper"],
+             [r.get("subject_id") or r.get("subject_slug") for r in s["subjects"]]) for s in phase["sections"]]
+    assert rows == [
+        ("Mathematics", 120, 300, "Paper I: Mathematics", ["mathematics-senior-secondary"]),
+        ("Part A — English", 50, 200, "Paper II: General Ability Test", ["55555555-5555-5555-5555-555555555552"]),
+        ("Part B — General Knowledge", 100, 400, "Paper II: General Ability Test",
+         ["cf18392b-3ee8-4046-b6bf-8a0b415bf209"])]
+    ranges = {ev["field_path"]: ev.get("item_range") for ev in pack["evidence"]
+              if ev.get("kind") == "official_document"}
+    assert ranges["phases.0.sections.1.question_count"] == [1, 50]
+    assert ranges["phases.0.sections.2.question_count"] == [51, 150]

@@ -8,7 +8,8 @@
  "notes": [
   "Registry rows a PATTERN-DATA-5 pack needs before it can stage. A pack never creates cycles or phases (pattern_packs/models.py).",
   "Create each phase with status 'expected', metadata.ticket 'OPS-PHASE-2' and metadata.schedule_note as below, the way OPS-PHASE-1 did.",
-  "No cycle is created: every exam with a pack already has a real cycle for the notice's year. RRB NTPC has no cycle, but no official notice is available to this run (BLOCKED-SOURCE), so none is planned."
+  "No cycle is created: every exam with a pack already has a real cycle for the notice's year. RRB NTPC has no cycle, but no official notice is available to this run (BLOCKED-SOURCE), so none is planned.",
+  "COV-WAVES-1-FIX1 F4 (2026-12-14, read-only): the UPSC 2027 packs need phases that already exist on their target cycles - CDS 2027 (I) written-exam, NDA & NA 2027 (I) written-exam, CAPF AC 2027 written, IFoS 2027 cse-prelims - so none is added. Check query: docs/runbooks/pattern-data-5.md."
  ],
  "cycles": [],
  "phases": [

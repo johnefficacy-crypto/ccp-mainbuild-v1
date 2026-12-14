@@ -78,8 +78,11 @@
     {
       "field_path": "phases.0.sections.0.question_count",
       "claim_value": 120,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-ENGLISH-140926.pdf",
+      "pdf_sha256": "4093c1488b00f38cb59bb43cf644ef7ea202b9dacbe1474d31c04097810af68d",
+      "page_start": 1,
+      "page_end": 1,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 120 items (questions). Each item comprises four responses (answers)."
@@ -108,8 +111,11 @@
     {
       "field_path": "phases.0.sections.1.question_count",
       "claim_value": 120,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+      "pdf_sha256": "27a42785cd72ce81264ecaeacbef1e85c0f111c215c7e57c443ade10af48ba8b",
+      "page_start": 56,
+      "page_end": 56,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 120 items (questions). Each item is printed both in Hindi and English."
@@ -138,8 +144,11 @@
     {
       "field_path": "phases.0.sections.2.question_count",
       "claim_value": 100,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-ELEMENTARY-MATHEMATICS-140926.pdf",
+      "pdf_sha256": "76ba727df62cc9ede113f44b9d032fe97059273f1102011a82b4d121e10fd557",
+      "page_start": 40,
+      "page_end": 40,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 100 items (questions). Each item is printed both in Hindi and English."

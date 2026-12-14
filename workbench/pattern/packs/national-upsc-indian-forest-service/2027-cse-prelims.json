@@ -68,8 +68,11 @@
     {
       "field_path": "phases.0.sections.0.question_count",
       "claim_value": 100,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
+      "pdf_sha256": "d97caf47ee36f15ecb052e575b349f07483f3a7fa7db80680fa9650a5c9cac33",
+      "page_start": 56,
+      "page_end": 56,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 100 items (questions). Each item is printed both in Hindi and English."
@@ -98,8 +101,11 @@
     {
       "field_path": "phases.0.sections.1.question_count",
       "claim_value": 80,
-      "kind": "secondary_web",
+      "kind": "official_document",
       "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf",
+      "pdf_sha256": "a89deb777b6a97cd16b9eb184a0659eb582bec5f9ce891f9e056b62b3adfd3ae",
+      "page_start": 48,
+      "page_end": 48,
       "retrieved_on": "2026-12-14",
       "publisher": "Union Public Service Commission (question paper)",
       "quote": "This Test Booklet contains 80 items (questions). Each item is printed both in Hindi and English."
