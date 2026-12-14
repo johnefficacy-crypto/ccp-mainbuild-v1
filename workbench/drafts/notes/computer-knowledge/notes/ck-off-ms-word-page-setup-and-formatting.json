@@ -1,0 +1,383 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-off-ms-word-page-setup-and-formatting",
+  "title": "MS Word page setup and formatting",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Office Productivity Software",
+    "topic_id": "01ecba9b-396c-482c-8121-d970ae144f85",
+    "microtopic_id": "465e2c9f-9232-42d7-b851-7c3024403720",
+    "microtopic_name": "MS Word page setup and formatting"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation for Word (keyboard shortcuts; page setup)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Page setup in Word covers margins, orientation, paper size, columns and breaks; formatting works at character, paragraph and page level through fonts, alignment, indents, spacing, styles, headers and footers.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "orient",
+      "prompt": "What are the two page orientations?",
+      "answer": "Portrait (tall) and landscape (wide).",
+      "section_key": "page"
+    },
+    {
+      "key": "margin",
+      "prompt": "What is the default margin in Word?",
+      "answer": "Normal: 1 inch (2.54 cm) on all four sides.",
+      "section_key": "page"
+    },
+    {
+      "key": "gutter",
+      "prompt": "What is a gutter margin?",
+      "answer": "Extra space added to the side or top of a page for binding.",
+      "section_key": "page"
+    },
+    {
+      "key": "align",
+      "prompt": "Name the four paragraph alignments.",
+      "answer": "Left, centre, right and justified.",
+      "section_key": "para"
+    },
+    {
+      "key": "font",
+      "prompt": "What is the default font in recent versions of Word?",
+      "answer": "Aptos, 12 pt, in Microsoft 365 from 2024; earlier Calibri 11 pt.",
+      "section_key": "char"
+    },
+    {
+      "key": "size",
+      "prompt": "What is the range of font size in Word?",
+      "answer": "1 to 1638 points; the drop-down list shows 8 to 72.",
+      "section_key": "char"
+    },
+    {
+      "key": "header",
+      "prompt": "Where do headers and footers appear?",
+      "answer": "In the top and bottom margins of every page.",
+      "section_key": "page"
+    }
+  ],
+  "sections": [
+    {
+      "key": "page",
+      "title": "Page setup",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Setting",
+            "Options",
+            "Where"
+          ],
+          "rows": [
+            [
+              "**Margins**",
+              "Normal (1 inch all round), Narrow (0.5 inch), Moderate, Wide, Mirrored, Custom; **gutter** for binding",
+              "Layout → Margins"
+            ],
+            [
+              "**Orientation**",
+              "**Portrait** (vertical, default) or **Landscape** (horizontal)",
+              "Layout → Orientation"
+            ],
+            [
+              "**Size**",
+              "Letter (8.5 × 11 inch, default in US settings), **A4 (210 × 297 mm)**, Legal (8.5 × 14 inch), A3, A5",
+              "Layout → Size"
+            ],
+            [
+              "**Columns**",
+              "One, two, three, left, right; newspaper-style",
+              "Layout → Columns"
+            ],
+            [
+              "**Breaks**",
+              "Page break, column break; **section breaks**: next page, continuous, even page, odd page",
+              "Layout → Breaks"
+            ],
+            [
+              "Line numbers, hyphenation",
+              "—",
+              "Layout"
+            ],
+            [
+              "Page borders, page colour, watermark",
+              "—",
+              "Design"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Header and footer",
+              "text": "Text in the top and bottom margins repeated on each page: title, date, **page numbers**. Insert tab; double-click the margin to edit. Options: different first page; different odd and even pages."
+            },
+            {
+              "label": "Section",
+              "text": "A part of the document that can have its own margins, orientation, columns, headers and page numbering."
+            },
+            {
+              "label": "Page break shortcut",
+              "text": "Ctrl + Enter."
+            },
+            {
+              "label": "Print Preview",
+              "text": "Ctrl + P or Ctrl + F2 shows how pages will print."
+            },
+            {
+              "label": "Mirror margins",
+              "text": "Inside and outside margins for facing pages, as in a book."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "char",
+      "title": "Character formatting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Font (typeface)",
+              "Default **Calibri 11 pt** from Word 2007 to 2023; **Aptos** in Microsoft 365 since 2024; Times New Roman 12 pt before 2007"
+            ],
+            [
+              "Font size",
+              "In **points**; 72 points = 1 inch; range **1 to 1638**; list shows 8 to 72"
+            ],
+            [
+              "Font style",
+              "Regular, **bold**, *italic*, underline"
+            ],
+            [
+              "Effects",
+              "Strikethrough, double strikethrough, **superscript** (x²), **subscript** (H₂O), small caps, all caps, hidden"
+            ],
+            [
+              "Colour and highlight",
+              "Font colour; text highlight colour"
+            ],
+            [
+              "Change case",
+              "Sentence case, lowercase, UPPERCASE, Capitalize Each Word, tOGGLE cASE (Shift + F3)"
+            ],
+            [
+              "Serif and sans-serif",
+              "Serif fonts have small strokes at letter ends (Times New Roman); sans-serif do not (Arial, Calibri)"
+            ],
+            [
+              "Drop cap",
+              "A large first letter spanning several lines (Insert tab)"
+            ],
+            [
+              "WordArt",
+              "Decorative text"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "para",
+      "title": "Paragraph formatting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Options",
+            "Shortcut"
+          ],
+          "rows": [
+            [
+              "Alignment",
+              "Left (default), centre, right, justify",
+              "Ctrl + L, E, R, J"
+            ],
+            [
+              "Line spacing",
+              "Single (1.0), 1.15, 1.5, double (2.0), exactly, at least, multiple",
+              "Ctrl + 1, 5, 2"
+            ],
+            [
+              "Paragraph spacing",
+              "Space before and after, in points",
+              "—"
+            ],
+            [
+              "Indentation",
+              "Left, right, **first line**, **hanging** (all lines except the first are indented)",
+              "Ctrl + M; Ctrl + T for hanging"
+            ],
+            [
+              "Bullets and numbering",
+              "Bulleted, numbered, multilevel lists",
+              "—"
+            ],
+            [
+              "Tab stops",
+              "Left, centre, right, decimal, bar; default every 0.5 inch",
+              "Tab key"
+            ],
+            [
+              "Borders and shading",
+              "Lines around and colour behind a paragraph",
+              "—"
+            ],
+            [
+              "Styles",
+              "Named sets of formatting: Normal, Heading 1, Title; drive the table of contents",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Word wrap",
+              "Text moves to the next line automatically at the margin"
+            ],
+            [
+              "Widow and orphan",
+              "A paragraph's last line alone at the top of a page; its first line alone at the bottom"
+            ],
+            [
+              "Thesaurus",
+              "Gives synonyms and antonyms"
+            ],
+            [
+              "Template",
+              "A pre-designed document (.dotx)"
+            ],
+            [
+              "Format Painter",
+              "Copies formatting"
+            ],
+            [
+              "Clear formatting",
+              "Removes all formatting from the selection"
+            ],
+            [
+              "Table",
+              "Rows and columns; cells can be merged or split; Tab moves to the next cell"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A report must be on A4 paper with 1-inch margins and an extra 0.5 inch for binding; one wide table must be on a landscape page while the rest stays portrait; page numbers at the bottom, but none on the cover; body text justified with 1.5 line spacing; references listed with a hanging indent. State the settings.",
+          "steps": [
+            "Layout → Size → A4; Margins → Custom: 1 inch all round, gutter 0.5 inch.",
+            "Insert section breaks (next page) before and after the table, and set Orientation → Landscape for that section only.",
+            "Insert → Page Number → Bottom of Page; tick 'Different First Page' so the cover shows none.",
+            "Select the body: Ctrl + J and Ctrl + 5.",
+            "Select references: Ctrl + T, or Paragraph → Special → Hanging."
+          ],
+          "answer": "A4 with gutter; section breaks for the landscape page; different first page; Ctrl+J and Ctrl+5; hanging indent."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Portrait",
+            "definition": "Page taller than wide; default."
+          },
+          "b": {
+            "term": "Landscape",
+            "definition": "Page wider than tall; suits wide tables and charts."
+          },
+          "difference": "Vertical versus horizontal.",
+          "test": "Orientation can differ between sections.",
+          "common_error": "Saying a document can have only one orientation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Page break",
+            "definition": "Starts a new page; formatting unchanged."
+          },
+          "b": {
+            "term": "Section break",
+            "definition": "Starts a new section that can have its own page setup."
+          },
+          "difference": "New page versus new layout zone.",
+          "test": "Mixing portrait and landscape needs section breaks.",
+          "common_error": "Using page breaks to change orientation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First-line indent",
+            "definition": "Only the first line of the paragraph is indented."
+          },
+          "b": {
+            "term": "Hanging indent",
+            "definition": "Every line except the first is indented."
+          },
+          "difference": "Opposite patterns.",
+          "test": "Bibliographies use hanging indents.",
+          "common_error": "Interchanging the two."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the default paper size A4 or Letter?",
+              "a": "It depends on the regional settings: Letter in the United States, A4 in India and most other countries. Exam questions framed on Word's standard defaults usually expect Letter, 8.5 by 11 inches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Portrait and landscape are page orientations."
+            },
+            {
+              "angle": "Normal margins are 1 inch on all sides."
+            },
+            {
+              "angle": "Gutter margin is space for binding."
+            },
+            {
+              "angle": "Headers and footers appear at the top and bottom of each page."
+            },
+            {
+              "angle": "Font size is measured in points."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-os-file-and-folder-management",
+  "title": "File and folder management",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Operating Systems and File Management",
+    "topic_id": "cc87af89-1910-4c6e-bd1c-81d761d0c1ea",
+    "microtopic_id": "858ee570-f7d8-48c3-8f58-9248f8e4200a",
+    "microtopic_name": "File and folder management"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation (Windows keyboard shortcuts; File Explorer)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)",
+    "Silberschatz, Galvin and Gagne, Operating System Concepts"
+  ],
+  "one_line": "Files are named collections of data kept in folders in a tree structure; a file name has a name and an extension, and File Explorer is used to copy, move, rename, delete and search.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "file",
+      "prompt": "What is a file?",
+      "answer": "A named collection of related data stored on a storage device.",
+      "section_key": "basics"
+    },
+    {
+      "key": "ext",
+      "prompt": "What does a file extension show?",
+      "answer": "The file's type and the program that opens it.",
+      "section_key": "basics"
+    },
+    {
+      "key": "chars",
+      "prompt": "Which characters cannot be used in a Windows file name?",
+      "answer": "\\ / : * ? \" < > |",
+      "section_key": "basics"
+    },
+    {
+      "key": "bin",
+      "prompt": "What happens to a file deleted with the Delete key?",
+      "answer": "It goes to the Recycle Bin and can be restored.",
+      "section_key": "ops"
+    },
+    {
+      "key": "perm",
+      "prompt": "Which keys delete a file permanently?",
+      "answer": "Shift + Delete.",
+      "section_key": "ops"
+    },
+    {
+      "key": "move",
+      "prompt": "How does Cut differ from Copy?",
+      "answer": "Cut moves the item, removing it from the source; Copy duplicates it.",
+      "section_key": "ops"
+    },
+    {
+      "key": "fs",
+      "prompt": "Name two file systems used by Windows.",
+      "answer": "NTFS and FAT32 (also exFAT).",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Files, folders and paths",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "File",
+              "definition": "A named collection of data: a document, picture, program."
+            },
+            {
+              "term": "Folder (directory)",
+              "definition": "A container for files and other folders (sub-folders)."
+            },
+            {
+              "term": "Root directory",
+              "definition": "The top of the tree on a drive, such as C:\\."
+            },
+            {
+              "term": "Path",
+              "definition": "The route to a file: C:\\Users\\Asha\\Documents\\Report.docx."
+            },
+            {
+              "term": "Drive",
+              "definition": "A storage volume identified by a letter: C: is usually the system drive; A: and B: were floppy drives."
+            },
+            {
+              "term": "File name",
+              "definition": "Name + dot + **extension**: Report.docx."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "File-naming rule in Windows",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Length",
+              "Up to **255 characters** for a name; the full path is traditionally limited to 260"
+            ],
+            [
+              "Forbidden characters",
+              "**\\ / : * ? \" < > |**"
+            ],
+            [
+              "Case",
+              "Not case-sensitive: REPORT.docx and report.docx are the same"
+            ],
+            [
+              "Reserved names",
+              "CON, PRN, AUX, NUL, COM1 to COM9, LPT1 to LPT9"
+            ],
+            [
+              "Same folder",
+              "Two files cannot share the same name and extension"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Wildcard",
+            "Stands for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "*",
+              "Any number of characters",
+              "*.docx finds all Word documents"
+            ],
+            [
+              "?",
+              "Exactly one character",
+              "file?.txt finds file1.txt, fileA.txt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ops",
+      "title": "Operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "Mouse or menu",
+            "Shortcut"
+          ],
+          "rows": [
+            [
+              "Select all",
+              "—",
+              "Ctrl + A"
+            ],
+            [
+              "Select several non-adjacent items",
+              "Hold **Ctrl** and click",
+              "—"
+            ],
+            [
+              "Select a continuous range",
+              "Click the first, hold **Shift**, click the last",
+              "—"
+            ],
+            [
+              "Copy",
+              "Right-click → Copy",
+              "Ctrl + C"
+            ],
+            [
+              "Cut (move)",
+              "Right-click → Cut",
+              "Ctrl + X"
+            ],
+            [
+              "Paste",
+              "Right-click → Paste",
+              "Ctrl + V"
+            ],
+            [
+              "Rename",
+              "Right-click → Rename",
+              "F2"
+            ],
+            [
+              "Delete to Recycle Bin",
+              "Right-click → Delete",
+              "Delete"
+            ],
+            [
+              "Delete permanently",
+              "—",
+              "Shift + Delete"
+            ],
+            [
+              "Undo / redo",
+              "—",
+              "Ctrl + Z / Ctrl + Y"
+            ],
+            [
+              "New folder",
+              "Right-click → New → Folder",
+              "Ctrl + Shift + N"
+            ],
+            [
+              "Properties",
+              "Right-click → Properties",
+              "Alt + Enter"
+            ],
+            [
+              "Search",
+              "Search box",
+              "Ctrl + F or F3"
+            ],
+            [
+              "Open File Explorer",
+              "—",
+              "Windows + E"
+            ],
+            [
+              "Refresh",
+              "—",
+              "F5"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Drag and drop",
+              "text": "Within the **same drive**, dragging **moves**; to a **different drive**, it **copies**. Holding Ctrl forces copy; Shift forces move."
+            },
+            {
+              "label": "Recycle Bin",
+              "text": "Holds deleted files from the hard disk until emptied; files can be **restored** to their original location. Files deleted from **removable drives or network locations** bypass it."
+            },
+            {
+              "label": "Clipboard",
+              "text": "Temporary memory holding what was cut or copied; Windows + V shows clipboard history."
+            },
+            {
+              "label": "Shortcut",
+              "text": "A small link (.lnk) pointing to a file or program; deleting it does not delete the original."
+            },
+            {
+              "label": "Attributes",
+              "text": "Read-only, hidden, archive, system."
+            },
+            {
+              "label": "Compressed (zipped) folder",
+              "text": "Reduces size and bundles files: .zip."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "title": "File systems and views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "File system",
+            "Features"
+          ],
+          "rows": [
+            [
+              "FAT32",
+              "File Allocation Table; maximum file size **4 GB**; widely compatible"
+            ],
+            [
+              "NTFS",
+              "New Technology File System; default for Windows; permissions, encryption, compression, large files"
+            ],
+            [
+              "exFAT",
+              "For flash drives and SD cards; large files; cross-platform"
+            ],
+            [
+              "ext4",
+              "Linux"
+            ],
+            [
+              "APFS, HFS+",
+              "macOS"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Windows folder",
+            "Holds"
+          ],
+          "rows": [
+            [
+              "Desktop, Documents, Downloads, Pictures, Music, Videos",
+              "User files"
+            ],
+            [
+              "Program Files",
+              "Installed applications"
+            ],
+            [
+              "Windows",
+              "Operating system files"
+            ],
+            [
+              "This PC (My Computer)",
+              "Drives and devices"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In C:\\Data there are files A.docx, B.xlsx, C.docx, D.pdf and E.docx. (a) How do you select A, C and E only? (b) What search finds all three? (c) You drag C.docx to D:\\Backup: is it moved or copied? (d) You press Delete on D.pdf, then Shift + Delete on B.xlsx: which can be recovered from the Recycle Bin? (e) Can you rename E.docx to Report:2026.docx?",
+          "steps": [
+            "(a) Click A, then hold Ctrl and click C and E.",
+            "(b) *.docx.",
+            "(c) Different drive: copied.",
+            "(d) D.pdf can be restored; B.xlsx is permanently deleted.",
+            "(e) No: a colon is not allowed in a file name."
+          ],
+          "answer": "Ctrl-click; *.docx; copied; only D.pdf; no."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Copy",
+            "definition": "Leaves the original and makes a duplicate."
+          },
+          "b": {
+            "term": "Cut",
+            "definition": "Removes the original after pasting: a move."
+          },
+          "difference": "Duplicate versus relocate.",
+          "test": "Ctrl + C versus Ctrl + X; both use Ctrl + V to paste.",
+          "common_error": "Saying Cut deletes the file immediately."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Delete",
+            "definition": "Sends the file to the Recycle Bin."
+          },
+          "b": {
+            "term": "Shift + Delete",
+            "definition": "Removes it without the Recycle Bin."
+          },
+          "difference": "Recoverable versus permanent.",
+          "test": "Emptying the bin has the same final effect.",
+          "common_error": "Assuming every deleted file goes to the Recycle Bin."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "File",
+            "definition": "Holds data."
+          },
+          "b": {
+            "term": "Folder",
+            "definition": "Holds files and other folders."
+          },
+          "difference": "Content versus container.",
+          "test": "A folder has no extension.",
+          "common_error": "Calling a folder a kind of file extension."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a file really gone after Shift + Delete?",
+              "a": "Its entry is removed and the space marked free, but the data stays on the disk until overwritten. Recovery tools can sometimes retrieve it, which is why sensitive disks are wiped or shredded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Deleted files go to the Recycle Bin."
+            },
+            {
+              "angle": "Shift + Delete removes a file permanently."
+            },
+            {
+              "angle": "F2 is used to rename a file."
+            },
+            {
+              "angle": "Windows + E opens File Explorer."
+            },
+            {
+              "angle": "Ctrl-click selects non-adjacent files."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

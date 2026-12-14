@@ -1,0 +1,444 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-network-types-and-scale",
+  "title": "Network types and scale",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "aaf95cbb-9b3e-4685-8cf6-4dee4ab48ef2",
+    "microtopic_name": "Network types and scale"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "Andrew S. Tanenbaum, Computer Networks",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Networks are classified by area covered: PAN for a person, LAN for a building, MAN for a city and WAN for countries; the internet is the largest WAN.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pan",
+      "prompt": "What is a PAN?",
+      "answer": "Personal Area Network: devices around one person, within about 10 metres, such as Bluetooth.",
+      "section_key": "types"
+    },
+    {
+      "key": "lan",
+      "prompt": "What area does a LAN cover?",
+      "answer": "A room, building or campus; usually owned by one organisation.",
+      "section_key": "types"
+    },
+    {
+      "key": "man",
+      "prompt": "What area does a MAN cover?",
+      "answer": "A city or large town; cable TV networks are an example.",
+      "section_key": "types"
+    },
+    {
+      "key": "wan",
+      "prompt": "Which is the largest WAN?",
+      "answer": "The internet.",
+      "section_key": "types"
+    },
+    {
+      "key": "intranet",
+      "prompt": "Distinguish intranet and extranet.",
+      "answer": "An intranet is a private network for an organisation's own staff; an extranet opens part of it to outside partners.",
+      "section_key": "nets"
+    },
+    {
+      "key": "p2p",
+      "prompt": "Distinguish client-server and peer-to-peer networks.",
+      "answer": "Client-server has a central server serving clients; in peer-to-peer every node is equal and shares directly.",
+      "section_key": "nets"
+    },
+    {
+      "key": "ethernet",
+      "prompt": "Which standard defines Ethernet and Wi-Fi?",
+      "answer": "IEEE 802.3 for Ethernet; IEEE 802.11 for Wi-Fi.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Networks by scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **computer network** is a set of computers and devices connected to **share resources and information**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Network",
+            "Full form",
+            "Range",
+            "Ownership",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**PAN**",
+              "Personal Area Network",
+              "About 10 m",
+              "Individual",
+              "Bluetooth headset, phone hotspot, smartwatch"
+            ],
+            [
+              "**LAN**",
+              "Local Area Network",
+              "Room, building, campus: up to a few km",
+              "One organisation",
+              "Office or school network; **Ethernet (IEEE 802.3)**; **Wi-Fi (IEEE 802.11)** is a wireless LAN (WLAN)"
+            ],
+            [
+              "**CAN**",
+              "Campus Area Network",
+              "Several buildings",
+              "One institution",
+              "University campus"
+            ],
+            [
+              "**MAN**",
+              "Metropolitan Area Network",
+              "A city: up to about 50 km",
+              "Organisation or service provider",
+              "Cable TV network, city-wide broadband"
+            ],
+            [
+              "**WAN**",
+              "Wide Area Network",
+              "Countries and continents",
+              "Many; leased lines",
+              "The **internet**; a bank's national network; NICNET"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "LAN",
+            "MAN",
+            "WAN"
+          ],
+          "rows": [
+            [
+              "Area",
+              "Small",
+              "Medium",
+              "Largest"
+            ],
+            [
+              "Speed",
+              "Highest",
+              "Moderate",
+              "Lowest"
+            ],
+            [
+              "Cost of setting up",
+              "Lowest",
+              "Moderate",
+              "Highest"
+            ],
+            [
+              "Error rate and delay",
+              "Lowest",
+              "Moderate",
+              "Highest"
+            ],
+            [
+              "Media",
+              "Twisted pair, Wi-Fi",
+              "Fibre, cable",
+              "Fibre, satellite, leased lines"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other network",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "SAN",
+              "Storage Area Network: connects storage devices to servers"
+            ],
+            [
+              "VPN",
+              "Virtual Private Network: an encrypted private tunnel over a public network"
+            ],
+            [
+              "WLAN",
+              "Wireless LAN"
+            ],
+            [
+              "VLAN",
+              "Virtual LAN: logical grouping within a switch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nets",
+      "title": "Network models and related terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Client-server",
+            "Peer-to-peer (P2P)"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "A central **server** provides services to **clients**",
+              "All nodes are equal; each can be client and server"
+            ],
+            [
+              "Control and security",
+              "Centralised; stronger",
+              "Decentralised; weaker"
+            ],
+            [
+              "Cost",
+              "Higher: dedicated server",
+              "Lower"
+            ],
+            [
+              "Suits",
+              "Large networks: banks, web",
+              "Small offices, file sharing"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Internet",
+              "The global public network of networks, using TCP/IP"
+            ],
+            [
+              "Intranet",
+              "A **private** network inside an organisation using internet technology"
+            ],
+            [
+              "Extranet",
+              "An intranet partly opened to **authorised outsiders** such as suppliers"
+            ],
+            [
+              "Node",
+              "Any device on a network"
+            ],
+            [
+              "Host",
+              "A computer that provides services on a network"
+            ],
+            [
+              "Server",
+              "A computer that serves others: file, mail, web, print, database servers"
+            ],
+            [
+              "Bandwidth",
+              "Data-carrying capacity of a channel; in bps"
+            ],
+            [
+              "Protocol",
+              "A set of rules for communication"
+            ],
+            [
+              "Topology",
+              "The layout of a network"
+            ],
+            [
+              "ISP",
+              "Internet Service Provider"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Transmission mode",
+            "Direction",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Simplex",
+              "One way only",
+              "Radio, TV broadcast, keyboard to CPU"
+            ],
+            [
+              "Half-duplex",
+              "Both ways, one at a time",
+              "Walkie-talkie"
+            ],
+            [
+              "Full-duplex",
+              "Both ways at once",
+              "Telephone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "media",
+      "title": "Transmission media",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Medium",
+            "Type",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Twisted pair (UTP, STP)",
+              "Guided",
+              "Cheap; common in LANs; RJ-45 connector; Cat 5e, Cat 6"
+            ],
+            [
+              "Coaxial cable",
+              "Guided",
+              "Cable TV; better shielding"
+            ],
+            [
+              "Optical fibre",
+              "Guided",
+              "Light pulses in glass; highest speed and bandwidth; immune to electromagnetic interference; costly"
+            ],
+            [
+              "Radio waves",
+              "Unguided",
+              "Wi-Fi, Bluetooth, mobile networks"
+            ],
+            [
+              "Microwaves",
+              "Unguided",
+              "Line-of-sight links; satellites"
+            ],
+            [
+              "Infrared",
+              "Unguided",
+              "Short range; remote controls"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each network: (a) a smartwatch paired with a phone; (b) forty PCs in a regional office sharing a printer; (c) a cable operator's network across a city; (d) a bank linking 3,000 branches nationwide; (e) a company portal that lets its dealers check stock; (f) two home PCs sharing files directly without a server.",
+          "steps": [
+            "(a) PAN.",
+            "(b) LAN.",
+            "(c) MAN.",
+            "(d) WAN.",
+            "(e) Extranet.",
+            "(f) Peer-to-peer network (a small LAN)."
+          ],
+          "answer": "PAN; LAN; MAN; WAN; extranet; peer-to-peer."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "LAN",
+            "definition": "Small area; privately owned; high speed."
+          },
+          "b": {
+            "term": "WAN",
+            "definition": "Large area; uses public or leased links; slower."
+          },
+          "difference": "Local versus wide.",
+          "test": "A WAN is typically made of many LANs joined by routers.",
+          "common_error": "Calling the internet a LAN."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internet",
+            "definition": "Public and open to all."
+          },
+          "b": {
+            "term": "Intranet",
+            "definition": "Private, restricted to an organisation."
+          },
+          "difference": "Public versus private.",
+          "test": "Both use the same protocols and browsers.",
+          "common_error": "Saying an intranet uses different technology."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Wi-Fi",
+            "definition": "Wireless LAN, range of tens of metres, IEEE 802.11."
+          },
+          "b": {
+            "term": "Bluetooth",
+            "definition": "Wireless PAN, range of about 10 metres, IEEE 802.15."
+          },
+          "difference": "LAN versus PAN.",
+          "test": "Wi-Fi carries more data over longer distance.",
+          "common_error": "Classifying Bluetooth as a LAN."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the internet owned by anyone?",
+              "a": "No single body owns it. It is a collection of independently owned networks that agree to common protocols. Bodies such as ICANN, IETF and W3C coordinate names, standards and web technologies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "LAN covers a small area such as a building."
+            },
+            {
+              "angle": "The internet is the largest WAN."
+            },
+            {
+              "angle": "Bluetooth is an example of a PAN."
+            },
+            {
+              "angle": "An intranet is a private network within an organisation."
+            },
+            {
+              "angle": "A cable TV network is an example of a MAN."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-ports-connectors-expansion-interfaces",
+  "title": "Ports, connectors and expansion interfaces",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "c61a0c4e-425f-4879-aeb4-a6445cab0daa",
+    "microtopic_name": "Ports, connectors and expansion interfaces"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)",
+    "USB Implementers Forum specifications"
+  ],
+  "one_line": "Ports are the sockets through which peripherals connect to a computer: USB, HDMI, VGA, Ethernet (RJ-45), audio jacks and older serial, parallel and PS/2 ports; expansion slots take add-on cards.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "usb",
+      "prompt": "Expand USB.",
+      "answer": "Universal Serial Bus.",
+      "section_key": "ports"
+    },
+    {
+      "key": "hdmi",
+      "prompt": "What does HDMI carry?",
+      "answer": "Uncompressed digital video and audio on one cable.",
+      "section_key": "ports"
+    },
+    {
+      "key": "vga",
+      "prompt": "How many pins does a VGA connector have, and what signal does it carry?",
+      "answer": "15 pins; analog video.",
+      "section_key": "ports"
+    },
+    {
+      "key": "rj45",
+      "prompt": "Which connector is used for Ethernet LAN cables?",
+      "answer": "RJ-45; telephone lines use RJ-11.",
+      "section_key": "ports"
+    },
+    {
+      "key": "serial",
+      "prompt": "How does a serial port differ from a parallel port?",
+      "answer": "Serial sends one bit at a time; parallel sends several bits together.",
+      "section_key": "ports"
+    },
+    {
+      "key": "ps2",
+      "prompt": "What were PS/2 ports used for, and how were they coloured?",
+      "answer": "Keyboard (purple) and mouse (green).",
+      "section_key": "ports"
+    },
+    {
+      "key": "pnp",
+      "prompt": "What is plug and play?",
+      "answer": "The system detects and configures a new device automatically, without manual setup.",
+      "section_key": "slots"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ports",
+      "title": "Ports and connectors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **port** is a point of connection between the computer and an external device. An **interface** is the standard governing that connection."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Port",
+            "Full form / pins",
+            "Carries",
+            "Typical device"
+          ],
+          "rows": [
+            [
+              "Serial (COM)",
+              "RS-232; 9 or 25 pins",
+              "One bit at a time",
+              "Old modems, mice"
+            ],
+            [
+              "Parallel (LPT)",
+              "Centronics; 25 pins",
+              "Eight bits at a time",
+              "Old printers"
+            ],
+            [
+              "PS/2",
+              "6-pin mini-DIN",
+              "—",
+              "Keyboard (**purple**), mouse (**green**)"
+            ],
+            [
+              "USB",
+              "Universal Serial Bus",
+              "Data and power; hot-swappable; up to 127 devices per host",
+              "Almost all peripherals"
+            ],
+            [
+              "VGA",
+              "Video Graphics Array; **15 pins**",
+              "**Analog** video",
+              "Older monitors, projectors"
+            ],
+            [
+              "DVI",
+              "Digital Visual Interface",
+              "Digital (and analog) video",
+              "Monitors"
+            ],
+            [
+              "HDMI",
+              "High-Definition Multimedia Interface",
+              "**Digital video and audio**",
+              "TVs, monitors, projectors"
+            ],
+            [
+              "DisplayPort",
+              "—",
+              "Digital video and audio",
+              "High-resolution monitors"
+            ],
+            [
+              "Ethernet",
+              "**RJ-45**; 8 pins",
+              "Network data",
+              "LAN cable"
+            ],
+            [
+              "Modem / telephone",
+              "**RJ-11**; 4 or 6 pins",
+              "Telephone line",
+              "Dial-up modem"
+            ],
+            [
+              "Audio jacks",
+              "3.5 mm",
+              "Pink: microphone; green: line out; blue: line in",
+              "Headphones, speakers"
+            ],
+            [
+              "FireWire",
+              "IEEE 1394",
+              "High-speed serial data",
+              "Camcorders"
+            ],
+            [
+              "Thunderbolt",
+              "—",
+              "Data, video and power",
+              "High-speed docks, displays"
+            ],
+            [
+              "eSATA",
+              "External SATA",
+              "Storage data",
+              "External drives"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "usb",
+      "title": "USB in detail",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Version",
+            "Year",
+            "Maximum speed",
+            "Name"
+          ],
+          "rows": [
+            [
+              "USB 1.1",
+              "1998",
+              "12 Mbps",
+              "Full Speed"
+            ],
+            [
+              "USB 2.0",
+              "2000",
+              "480 Mbps",
+              "High Speed"
+            ],
+            [
+              "USB 3.0 (3.2 Gen 1)",
+              "2008",
+              "5 Gbps",
+              "SuperSpeed; blue connector"
+            ],
+            [
+              "USB 3.1 (3.2 Gen 2)",
+              "2013",
+              "10 Gbps",
+              "SuperSpeed+"
+            ],
+            [
+              "USB 3.2 Gen 2×2",
+              "2017",
+              "20 Gbps",
+              "—"
+            ],
+            [
+              "USB4",
+              "2019",
+              "40 Gbps",
+              "Based on Thunderbolt 3; Type-C only"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Connectors",
+              "text": "Type-A (flat, host side), Type-B (printers), Mini and Micro USB (older phones), **Type-C** (reversible; now the common charging standard)."
+            },
+            {
+              "label": "Hot swapping",
+              "text": "Devices can be connected and removed while the computer is on."
+            },
+            {
+              "label": "Bus powered",
+              "text": "USB supplies power, so small devices need no separate adapter."
+            },
+            {
+              "label": "USB OTG",
+              "text": "On-The-Go: lets a phone act as host for a pen drive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "slots",
+      "title": "Internal interfaces and expansion slots",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Interface",
+            "Full form",
+            "Connects"
+          ],
+          "rows": [
+            [
+              "PCI",
+              "Peripheral Component Interconnect",
+              "Sound, network cards (older)"
+            ],
+            [
+              "AGP",
+              "Accelerated Graphics Port",
+              "Graphics cards (older)"
+            ],
+            [
+              "PCIe",
+              "PCI Express",
+              "Graphics cards, NVMe SSDs"
+            ],
+            [
+              "IDE / PATA",
+              "Integrated Drive Electronics / Parallel ATA",
+              "Older hard disks; ribbon cable"
+            ],
+            [
+              "SATA",
+              "Serial Advanced Technology Attachment",
+              "Hard disks, SSDs, optical drives"
+            ],
+            [
+              "M.2 / NVMe",
+              "Non-Volatile Memory Express",
+              "Fast SSDs"
+            ],
+            [
+              "SCSI",
+              "Small Computer System Interface",
+              "Servers, scanners"
+            ],
+            [
+              "DIMM slot",
+              "Dual In-line Memory Module",
+              "RAM"
+            ],
+            [
+              "CPU socket",
+              "—",
+              "Processor"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Wireless interface",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Bluetooth",
+              "Short-range personal devices"
+            ],
+            [
+              "Wi-Fi (IEEE 802.11)",
+              "Wireless LAN"
+            ],
+            [
+              "NFC",
+              "Near Field Communication: contactless payments"
+            ],
+            [
+              "Infrared (IrDA)",
+              "Remote controls"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Plug and play",
+              "text": "The operating system detects a new device and loads its driver automatically."
+            },
+            {
+              "label": "Device driver",
+              "text": "Software that lets the operating system communicate with a hardware device."
+            },
+            {
+              "label": "Expansion card",
+              "text": "A circuit board inserted in a slot to add a function: graphics, sound, network."
+            },
+            {
+              "label": "SMPS",
+              "text": "Switched Mode Power Supply: converts AC mains to the DC voltages the computer needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Choose the port or connector: (a) connecting a laptop to a projector with sound through one cable; (b) an old CRT monitor; (c) a wired office LAN; (d) a pen drive; (e) a landline modem; (f) a new fast SSD on the motherboard; (g) a keyboard on a 2003 desktop with round coloured sockets.",
+          "steps": [
+            "(a) HDMI.",
+            "(b) VGA, 15-pin, analog.",
+            "(c) Ethernet, RJ-45.",
+            "(d) USB.",
+            "(e) RJ-11.",
+            "(f) M.2 slot with NVMe (PCIe).",
+            "(g) PS/2, purple."
+          ],
+          "answer": "HDMI; VGA; RJ-45; USB; RJ-11; M.2 NVMe; PS/2."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Serial port",
+            "definition": "Transmits bits one after another over one line."
+          },
+          "b": {
+            "term": "Parallel port",
+            "definition": "Transmits several bits at once over several lines."
+          },
+          "difference": "One bit at a time versus many.",
+          "test": "USB and SATA are serial, yet faster than old parallel ports.",
+          "common_error": "Assuming parallel is always faster."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "VGA",
+            "definition": "Analog video only; 15 pins; no audio."
+          },
+          "b": {
+            "term": "HDMI",
+            "definition": "Digital video and audio together."
+          },
+          "difference": "Analog versus digital.",
+          "test": "HDMI replaced VGA and DVI for displays.",
+          "common_error": "Saying VGA carries sound."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RJ-45",
+            "definition": "8-pin connector for Ethernet cables."
+          },
+          "b": {
+            "term": "RJ-11",
+            "definition": "Smaller 4- or 6-pin connector for telephone lines."
+          },
+          "difference": "Network versus telephone.",
+          "test": "RJ-45 is wider.",
+          "common_error": "Naming RJ-11 for LAN cables."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is USB a serial or a parallel interface?",
+              "a": "Serial: the 'S' in USB stands for Serial. It sends bits one at a time but at very high rates, which is simpler and more reliable than sending many bits in parallel over long cables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "USB stands for Universal Serial Bus."
+            },
+            {
+              "angle": "HDMI carries both audio and video."
+            },
+            {
+              "angle": "A VGA connector has 15 pins."
+            },
+            {
+              "angle": "RJ-45 is used for Ethernet."
+            },
+            {
+              "angle": "PS/2 ports connect keyboard and mouse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

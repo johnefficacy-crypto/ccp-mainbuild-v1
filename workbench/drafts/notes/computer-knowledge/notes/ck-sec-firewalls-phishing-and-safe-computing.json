@@ -1,0 +1,469 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-sec-firewalls-phishing-and-safe-computing",
+  "title": "Firewalls, phishing and safe computing",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Cyber Security and Digital Literacy",
+    "topic_id": "c9388e72-c686-415c-9a70-020953d0ced5",
+    "microtopic_id": "9b195905-5d1c-467c-bbc4-c9ab118ecc20",
+    "microtopic_name": "Firewalls, phishing and safe computing"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CERT-In advisories and Cyber Swachhta Kendra guidance",
+    "RBI, BE(A)WARE booklet on financial frauds",
+    "Information Technology Act, 2000",
+    "William Stallings, Cryptography and Network Security"
+  ],
+  "one_line": "A firewall filters traffic between a trusted network and an untrusted one; phishing tricks users into giving up credentials through fake messages and sites; safe computing rests on strong authentication, encryption, updates and backups.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "fw",
+      "prompt": "What is a firewall?",
+      "answer": "Hardware or software that monitors and filters incoming and outgoing network traffic by security rules.",
+      "section_key": "firewall"
+    },
+    {
+      "key": "phish",
+      "prompt": "What is phishing?",
+      "answer": "Fraudulent emails or sites posing as a trusted entity to steal passwords, card details or OTPs.",
+      "section_key": "social"
+    },
+    {
+      "key": "vish",
+      "prompt": "Distinguish vishing and smishing.",
+      "answer": "Vishing uses voice calls; smishing uses SMS or text messages.",
+      "section_key": "social"
+    },
+    {
+      "key": "cia",
+      "prompt": "What is the CIA triad?",
+      "answer": "Confidentiality, integrity and availability.",
+      "section_key": "safe"
+    },
+    {
+      "key": "twofa",
+      "prompt": "What is two-factor authentication?",
+      "answer": "Verifying identity with two different factors, such as a password and an OTP.",
+      "section_key": "safe"
+    },
+    {
+      "key": "dos",
+      "prompt": "What is a DDoS attack?",
+      "answer": "Flooding a server with traffic from many machines so that legitimate users cannot reach it.",
+      "section_key": "attacks"
+    },
+    {
+      "key": "report",
+      "prompt": "Where is cyber fraud reported in India?",
+      "answer": "Helpline 1930 and the portal cybercrime.gov.in.",
+      "section_key": "safe"
+    }
+  ],
+  "sections": [
+    {
+      "key": "firewall",
+      "title": "Firewalls",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **firewall** is a security system, **hardware, software or both**, placed between a **trusted internal network** and an **untrusted external network** such as the internet. It **allows or blocks traffic according to rules**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Packet-filtering",
+              "Checks each packet's source and destination address, port and protocol"
+            ],
+            [
+              "Stateful inspection",
+              "Tracks the state of connections; allows only packets that belong to a valid session"
+            ],
+            [
+              "Proxy (application-level gateway)",
+              "Stands between client and server; inspects content at the application layer"
+            ],
+            [
+              "Next-generation firewall",
+              "Adds deep packet inspection, intrusion prevention and application control"
+            ],
+            [
+              "Hardware firewall",
+              "A dedicated device guarding a whole network"
+            ],
+            [
+              "Software (host) firewall",
+              "Runs on one computer: Windows Defender Firewall"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related tool",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "IDS / IPS",
+              "Intrusion Detection / Prevention System: detects, or detects and blocks, attacks"
+            ],
+            [
+              "DMZ",
+              "Demilitarised zone: a buffer network for public-facing servers"
+            ],
+            [
+              "VPN",
+              "Encrypted tunnel over a public network"
+            ],
+            [
+              "Proxy server",
+              "Intermediary that hides internal addresses and can filter content"
+            ],
+            [
+              "Honeypot",
+              "A decoy system to attract and study attackers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A firewall does **not** remove viruses already on the computer and cannot stop an attack that the user lets in, such as a phishing email; antivirus and user awareness cover those gaps."
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Phishing and social engineering",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Attack",
+            "Method"
+          ],
+          "rows": [
+            [
+              "**Phishing**",
+              "Fake emails and websites imitating a bank, employer or government to capture credentials"
+            ],
+            [
+              "**Spear phishing**",
+              "Targeted at a specific person or organisation"
+            ],
+            [
+              "**Whaling**",
+              "Aimed at senior executives"
+            ],
+            [
+              "**Vishing**",
+              "Voice phishing: phone calls from fake 'bank officials' asking for OTP or card details"
+            ],
+            [
+              "**Smishing**",
+              "SMS phishing: text messages with malicious links"
+            ],
+            [
+              "**Pharming**",
+              "Redirects users from a genuine site to a fake one by corrupting DNS, without any click"
+            ],
+            [
+              "**Quishing**",
+              "Malicious QR codes"
+            ],
+            [
+              "**Spoofing**",
+              "Faking a sender address, caller ID, IP address or website"
+            ],
+            [
+              "**Skimming**",
+              "A hidden device copies card data at an ATM or POS terminal"
+            ],
+            [
+              "**SIM swap**",
+              "Fraudster gets a duplicate SIM to receive the victim's OTPs"
+            ],
+            [
+              "**Shoulder surfing**",
+              "Watching someone enter a PIN or password"
+            ],
+            [
+              "**Baiting / tailgating**",
+              "Leaving infected USB drives; following staff into a secure area"
+            ],
+            [
+              "**Identity theft**",
+              "Using another person's personal data to commit fraud"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Sign of phishing",
+            "Check"
+          ],
+          "rows": [
+            [
+              "Urgency or threat: 'account will be blocked'",
+              "Banks never ask for PIN, CVV, OTP or password"
+            ],
+            [
+              "Misspelt or look-alike address",
+              "Read the domain carefully; type the URL yourself"
+            ],
+            [
+              "Generic greeting; poor grammar",
+              "Verify through the official number"
+            ],
+            [
+              "Unexpected attachment or link",
+              "Hover to see the real link; do not open"
+            ],
+            [
+              "No HTTPS or padlock on a login page",
+              "Do not enter credentials"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attacks",
+      "title": "Other attacks and terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Hacker / cracker",
+              "One who gains unauthorised access; white hat (ethical), black hat (malicious), grey hat"
+            ],
+            [
+              "DoS / DDoS",
+              "Denial of Service: overwhelming a system; distributed when launched from many machines"
+            ],
+            [
+              "Man-in-the-middle",
+              "Attacker secretly intercepts communication between two parties"
+            ],
+            [
+              "SQL injection",
+              "Malicious database commands entered through input fields"
+            ],
+            [
+              "Brute-force attack",
+              "Trying every possible password"
+            ],
+            [
+              "Dictionary attack",
+              "Trying common words and passwords"
+            ],
+            [
+              "Zero-day exploit",
+              "Attack on a flaw unknown to the vendor"
+            ],
+            [
+              "Salami attack",
+              "Stealing tiny amounts from many accounts"
+            ],
+            [
+              "Cyber stalking / bullying",
+              "Harassment using electronic means"
+            ],
+            [
+              "Eavesdropping (sniffing)",
+              "Capturing data in transit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "safe",
+      "title": "Safe computing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle (CIA triad)",
+            "Meaning",
+            "Tools"
+          ],
+          "rows": [
+            [
+              "Confidentiality",
+              "Only authorised persons can read data",
+              "Encryption, access control"
+            ],
+            [
+              "Integrity",
+              "Data is not altered without authorisation",
+              "Hashing, digital signatures"
+            ],
+            [
+              "Availability",
+              "Systems are usable when needed",
+              "Backups, redundancy, DDoS protection"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Practice",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Strong passwords",
+              "At least 8 to 12 characters, mixing upper and lower case, digits and symbols; not reused; changed after a breach"
+            ],
+            [
+              "Two-factor / multi-factor authentication",
+              "Something you **know** (password), **have** (phone, token), **are** (fingerprint)"
+            ],
+            [
+              "Encryption",
+              "Converts plaintext to ciphertext. Symmetric: one shared key (AES). Asymmetric: public and private key pair (RSA)"
+            ],
+            [
+              "Digital signature",
+              "Verifies the sender and integrity, using the sender's private key; legally valid under the IT Act, 2000"
+            ],
+            [
+              "SSL/TLS and HTTPS",
+              "Encrypt data between browser and server"
+            ],
+            [
+              "Updates and patches",
+              "Close known vulnerabilities"
+            ],
+            [
+              "Backups",
+              "3-2-1 rule: three copies, two media, one off-site"
+            ],
+            [
+              "Public Wi-Fi",
+              "Avoid banking on it; use a VPN"
+            ],
+            [
+              "Log out and lock",
+              "Especially on shared devices"
+            ],
+            [
+              "CAPTCHA",
+              "Test to tell humans from bots"
+            ],
+            [
+              "OTP",
+              "One-time password, valid for a single session"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A customer gets an SMS: 'Your KYC has expired. Click bit.ly/xyz within 2 hours or your account will be frozen.' The link opens a page like the bank's, asking for user ID, password and OTP. (a) Name the attack. (b) List the warning signs. (c) What should the customer do? (d) If money has already gone, what next?",
+          "steps": [
+            "(a) Smishing leading to a phishing site.",
+            "(b) Urgency and threat; shortened link; a request for password and OTP; a non-official domain.",
+            "(c) Not click; verify through the bank's official app or number; report the message.",
+            "(d) Call 1930 at once and report on cybercrime.gov.in; inform the bank to block the account or card; under RBI rules, reporting within three working days limits the customer's liability."
+          ],
+          "answer": "Smishing; do not click or share OTP; report to 1930 and the bank immediately."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Phishing",
+            "definition": "Lures the victim to a fake site through a message."
+          },
+          "b": {
+            "term": "Pharming",
+            "definition": "Silently redirects the victim to a fake site by tampering with DNS."
+          },
+          "difference": "Bait versus redirection.",
+          "test": "Pharming needs no click on a link.",
+          "common_error": "Using the two terms as the same."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Firewall",
+            "definition": "Controls network traffic entering and leaving."
+          },
+          "b": {
+            "term": "Antivirus",
+            "definition": "Finds and removes malicious programs on the device."
+          },
+          "difference": "Gatekeeper versus cleaner.",
+          "test": "Both are needed.",
+          "common_error": "Saying a firewall deletes viruses."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Authentication",
+            "definition": "Proving who you are."
+          },
+          "b": {
+            "term": "Authorisation",
+            "definition": "Deciding what you may do."
+          },
+          "difference": "Identity versus permission.",
+          "test": "Login is authentication; access rights are authorisation.",
+          "common_error": "Treating a password as authorisation."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a site with a padlock always genuine?",
+              "a": "No. The padlock means the connection is encrypted. Fraudsters can obtain certificates for look-alike domains, so the address itself must be checked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A firewall protects a network from unauthorised access."
+            },
+            {
+              "angle": "Phishing steals sensitive information through fake emails and websites."
+            },
+            {
+              "angle": "Vishing is phishing over voice calls; smishing over SMS."
+            },
+            {
+              "angle": "CIA stands for confidentiality, integrity and availability."
+            },
+            {
+              "angle": "The cybercrime helpline in India is 1930."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

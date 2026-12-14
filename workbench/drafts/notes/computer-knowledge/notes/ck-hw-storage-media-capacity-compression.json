@@ -1,0 +1,449 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-storage-media-capacity-compression",
+  "title": "Storage media, capacity and compression",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "4478ba75-c79a-4eaa-aac9-043630438e3b",
+    "microtopic_name": "Storage media, capacity and compression"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Secondary storage is magnetic (hard disk, tape), optical (CD, DVD, Blu-ray) or solid-state (SSD, pen drive, memory card); capacity is counted in multiples of 1,024 bytes, and compression is lossless or lossy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cd",
+      "prompt": "What is the capacity of a standard CD?",
+      "answer": "About 700 MB.",
+      "section_key": "optical"
+    },
+    {
+      "key": "dvd",
+      "prompt": "What is the capacity of a single-layer DVD?",
+      "answer": "4.7 GB; dual-layer 8.5 GB.",
+      "section_key": "optical"
+    },
+    {
+      "key": "bluray",
+      "prompt": "What is the capacity of a single-layer Blu-ray disc?",
+      "answer": "25 GB; dual-layer 50 GB.",
+      "section_key": "optical"
+    },
+    {
+      "key": "ssd",
+      "prompt": "Why is an SSD faster than a hard disk?",
+      "answer": "It has no moving parts and uses flash memory.",
+      "section_key": "magnetic"
+    },
+    {
+      "key": "tape",
+      "prompt": "What kind of access does magnetic tape give?",
+      "answer": "Sequential access; used for backup and archives.",
+      "section_key": "magnetic"
+    },
+    {
+      "key": "units",
+      "prompt": "How many megabytes make a gigabyte?",
+      "answer": "1,024.",
+      "section_key": "capacity"
+    },
+    {
+      "key": "lossless",
+      "prompt": "Name a lossless and a lossy format.",
+      "answer": "Lossless: ZIP, PNG, FLAC. Lossy: JPEG, MP3, MP4.",
+      "section_key": "compress"
+    }
+  ],
+  "sections": [
+    {
+      "key": "magnetic",
+      "title": "Magnetic and solid-state storage",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Medium",
+            "Type",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Hard disk drive (HDD)",
+              "Magnetic",
+              "Rotating **platters** coated with magnetic material; **read/write heads**; data in **tracks** (concentric circles) and **sectors**; a **cylinder** is the same track on all platters; speed in **RPM** (5,400, 7,200)"
+            ],
+            [
+              "Floppy disk",
+              "Magnetic",
+              "3.5 inch: **1.44 MB**; obsolete"
+            ],
+            [
+              "Magnetic tape",
+              "Magnetic",
+              "**Sequential access**; cheap; very large capacity; backup and archival"
+            ],
+            [
+              "Solid-state drive (SSD)",
+              "Flash",
+              "**No moving parts**; faster, silent, shock-resistant, costlier per GB"
+            ],
+            [
+              "Pen drive (USB flash drive)",
+              "Flash",
+              "Portable; plug and play"
+            ],
+            [
+              "Memory card (SD, microSD)",
+              "Flash",
+              "Cameras, phones"
+            ],
+            [
+              "Zip disk",
+              "Magnetic",
+              "100 MB to 750 MB; obsolete"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Hard-disk term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Seek time",
+              "Time to move the head to the right track"
+            ],
+            [
+              "Latency (rotational delay)",
+              "Time for the sector to rotate under the head"
+            ],
+            [
+              "Access time",
+              "Seek time + latency + transfer time"
+            ],
+            [
+              "Formatting",
+              "Preparing a disk by creating tracks, sectors and a file system"
+            ],
+            [
+              "Partition",
+              "A logical division of a disk"
+            ],
+            [
+              "Defragmentation",
+              "Rearranging scattered file fragments into contiguous blocks; not needed for SSDs"
+            ],
+            [
+              "Head crash",
+              "Head touching the platter, damaging data"
+            ],
+            [
+              "RAID",
+              "Redundant Array of Independent Disks: several disks for speed or fault tolerance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "optical",
+      "title": "Optical storage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Optical discs store data as **pits and lands** on a reflective surface, read by a **laser**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Disc",
+            "Full form",
+            "Capacity",
+            "Laser"
+          ],
+          "rows": [
+            [
+              "CD",
+              "Compact Disc",
+              "**700 MB** (about 80 minutes of audio)",
+              "Infrared, 780 nm"
+            ],
+            [
+              "DVD",
+              "Digital Versatile (Video) Disc",
+              "**4.7 GB** single-layer; **8.5 GB** dual-layer",
+              "Red, 650 nm"
+            ],
+            [
+              "Blu-ray (BD)",
+              "—",
+              "**25 GB** single-layer; **50 GB** dual-layer",
+              "Blue-violet, 405 nm"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Suffix",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ROM",
+              "Read only; pressed at the factory"
+            ],
+            [
+              "R",
+              "Recordable **once**: WORM (write once, read many)"
+            ],
+            [
+              "RW / RE",
+              "Rewritable many times"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capacity",
+      "title": "Units of capacity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Equals",
+            "Bytes (power of 2)"
+          ],
+          "rows": [
+            [
+              "1 nibble",
+              "4 bits",
+              "—"
+            ],
+            [
+              "1 byte",
+              "8 bits",
+              "2⁰"
+            ],
+            [
+              "1 kilobyte (KB)",
+              "1,024 bytes",
+              "2¹⁰"
+            ],
+            [
+              "1 megabyte (MB)",
+              "1,024 KB",
+              "2²⁰"
+            ],
+            [
+              "1 gigabyte (GB)",
+              "1,024 MB",
+              "2³⁰"
+            ],
+            [
+              "1 terabyte (TB)",
+              "1,024 GB",
+              "2⁴⁰"
+            ],
+            [
+              "1 petabyte (PB)",
+              "1,024 TB",
+              "2⁵⁰"
+            ],
+            [
+              "1 exabyte (EB)",
+              "1,024 PB",
+              "2⁶⁰"
+            ],
+            [
+              "1 zettabyte (ZB)",
+              "1,024 EB",
+              "2⁷⁰"
+            ],
+            [
+              "1 yottabyte (YB)",
+              "1,024 ZB",
+              "2⁸⁰"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Order to remember: **K**ilo, **M**ega, **G**iga, **T**era, **P**eta, **E**xa, **Z**etta, **Y**otta. Data transfer speed is in **bits per second** (bps, Kbps, Mbps, Gbps): note the small 'b'."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) How many 4.7 GB DVDs are needed to back up 40 GB? (b) How many 700 MB CDs hold the contents of one single-layer DVD? (c) Convert 3 TB to MB. (d) A 2 GB file is compressed to 500 MB: what is the compression ratio and the space saved?",
+          "steps": [
+            "(a) 40 ÷ 4.7 = 8.5: nine DVDs.",
+            "(b) 4.7 GB = 4.7 × 1,024 ≈ 4,813 MB; ÷ 700 ≈ 6.9: seven CDs.",
+            "(c) 3 × 1,024 × 1,024 = 31,45,728 MB.",
+            "(d) 2 GB = 2,048 MB. Ratio = 2,048 : 500 ≈ 4.1 : 1. Saved = 1,548 MB, about 75.6%."
+          ],
+          "answer": "Nine DVDs; seven CDs; 31,45,728 MB; about 4:1, saving 75.6%."
+        }
+      ]
+    },
+    {
+      "key": "compress",
+      "title": "Compression and backup",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Lossless compression",
+            "Lossy compression"
+          ],
+          "rows": [
+            [
+              "Data after decompression",
+              "**Identical** to the original",
+              "Some data **permanently removed**"
+            ],
+            [
+              "Compression ratio",
+              "Lower",
+              "Higher"
+            ],
+            [
+              "Used for",
+              "Text, programs, spreadsheets, archives",
+              "Photos, audio, video"
+            ],
+            [
+              "Formats",
+              "ZIP, RAR, 7z, PNG, GIF, FLAC, TIFF (LZW)",
+              "JPEG, MP3, AAC, MPEG, MP4"
+            ],
+            [
+              "Techniques",
+              "Run-length encoding, Huffman coding, LZW",
+              "Discarding detail the eye or ear misses"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Backup term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Full backup",
+              "Copies everything"
+            ],
+            [
+              "Incremental backup",
+              "Copies only what changed since the **last backup** of any kind"
+            ],
+            [
+              "Differential backup",
+              "Copies what changed since the **last full backup**"
+            ],
+            [
+              "Cloud storage",
+              "Data kept on remote servers: Google Drive, OneDrive, iCloud, DigiLocker"
+            ],
+            [
+              "Archive",
+              "Long-term storage of rarely used data"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HDD",
+            "definition": "Spinning magnetic platters; cheaper; slower; fragile."
+          },
+          "b": {
+            "term": "SSD",
+            "definition": "Flash chips; faster; silent; shock-resistant; costlier."
+          },
+          "difference": "Mechanical versus electronic.",
+          "test": "Boot time falls sharply with an SSD.",
+          "common_error": "Saying an SSD has platters."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CD-R",
+            "definition": "Can be written once."
+          },
+          "b": {
+            "term": "CD-RW",
+            "definition": "Can be erased and rewritten."
+          },
+          "difference": "Write once versus rewritable.",
+          "test": "CD-ROM cannot be written by the user at all.",
+          "common_error": "Treating R and RW as the same."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MB",
+            "definition": "Megabyte: a unit of storage."
+          },
+          "b": {
+            "term": "Mb",
+            "definition": "Megabit: a unit used in transfer speed (Mbps)."
+          },
+          "difference": "Byte versus bit; 1 byte = 8 bits.",
+          "test": "A 100 Mbps link moves about 12.5 MB per second.",
+          "common_error": "Reading 100 Mbps as 100 megabytes per second."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a '1 TB' disk show about 931 GB?",
+              "a": "Manufacturers count 1 TB as 1,000,000,000,000 bytes, while the operating system divides by 1,024 three times. The bytes are the same; the unit differs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A CD holds about 700 MB; a DVD 4.7 GB; a Blu-ray disc 25 GB."
+            },
+            {
+              "angle": "1 GB = 1,024 MB."
+            },
+            {
+              "angle": "Magnetic tape is a sequential access device."
+            },
+            {
+              "angle": "SSDs have no moving parts."
+            },
+            {
+              "angle": "JPEG and MP3 use lossy compression."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-off-ms-excel-cell-references-shortcuts-display",
+  "title": "MS Excel cell references, shortcuts and display behaviour",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Office Productivity Software",
+    "topic_id": "01ecba9b-396c-482c-8121-d970ae144f85",
+    "microtopic_id": "0af84c96-012b-4e72-8f94-03b958789be3",
+    "microtopic_name": "MS Excel cell references, shortcuts and display behaviour"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation for Excel (functions; cell references; charts; macros)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "An Excel worksheet is a grid of 1,048,576 rows and 16,384 columns; cell references are relative, absolute or mixed, and cells show ##### or error values when content cannot be displayed or computed.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grid",
+      "prompt": "How many rows and columns does a worksheet have?",
+      "answer": "1,048,576 rows and 16,384 columns (last column XFD), since Excel 2007.",
+      "section_key": "sheet"
+    },
+    {
+      "key": "abs",
+      "prompt": "How is an absolute reference written?",
+      "answer": "With dollar signs before column and row: $A$1.",
+      "section_key": "refs"
+    },
+    {
+      "key": "f4",
+      "prompt": "Which key cycles through reference types?",
+      "answer": "F4.",
+      "section_key": "refs"
+    },
+    {
+      "key": "hash",
+      "prompt": "What does ##### in a cell mean?",
+      "answer": "The column is too narrow to show the number or date, or the date or time is negative.",
+      "section_key": "display"
+    },
+    {
+      "key": "align",
+      "prompt": "How are text and numbers aligned by default?",
+      "answer": "Text to the left; numbers and dates to the right.",
+      "section_key": "display"
+    },
+    {
+      "key": "f2",
+      "prompt": "Which key edits the active cell?",
+      "answer": "F2.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "div",
+      "prompt": "What does #DIV/0! mean?",
+      "answer": "A number is being divided by zero or by an empty cell.",
+      "section_key": "display"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sheet",
+      "title": "Workbook and worksheet",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Workbook",
+              "An Excel file, extension **.xlsx**; macro-enabled **.xlsm**; template .xltx"
+            ],
+            [
+              "Worksheet",
+              "A single sheet of cells; a new workbook has **one** sheet by default in recent versions (three up to Excel 2010)"
+            ],
+            [
+              "Rows",
+              "Numbered **1 to 1,048,576**"
+            ],
+            [
+              "Columns",
+              "Lettered **A to XFD: 16,384**"
+            ],
+            [
+              "Excel 2003 and earlier",
+              "65,536 rows and 256 columns (IV)"
+            ],
+            [
+              "Cell",
+              "Intersection of a row and a column; address such as **B5** (column first)"
+            ],
+            [
+              "Active cell",
+              "The selected cell, with a thick border; its address shows in the **Name Box**"
+            ],
+            [
+              "Range",
+              "A block of cells: **A1:C10**"
+            ],
+            [
+              "Formula bar",
+              "Shows the content or formula of the active cell"
+            ],
+            [
+              "Fill handle",
+              "Small square at the bottom-right of the selection; drag to copy or extend a series"
+            ],
+            [
+              "Sheet tabs",
+              "At the bottom; renamed by double-click"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "refs",
+      "title": "Cell references",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Form",
+            "When copied"
+          ],
+          "rows": [
+            [
+              "**Relative**",
+              "A1",
+              "Both column and row **adjust**"
+            ],
+            [
+              "**Absolute**",
+              "$A$1",
+              "**Nothing** changes"
+            ],
+            [
+              "**Mixed**: column fixed",
+              "$A1",
+              "Column fixed; row adjusts"
+            ],
+            [
+              "**Mixed**: row fixed",
+              "A$1",
+              "Row fixed; column adjusts"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Press **F4** while editing a reference to cycle A1 → $A$1 → A$1 → $A1 → A1."
+            },
+            {
+              "text": "Reference to another sheet: **Sheet2!A1**; to another workbook: **[Book1.xlsx]Sheet1!A1**."
+            },
+            {
+              "text": "**3-D reference** across sheets: =SUM(Sheet1:Sheet3!B2)."
+            },
+            {
+              "text": "**Named range**: a name such as TaxRate given to a cell or range; absolute by default."
+            },
+            {
+              "text": "Range operators: **colon** for a range (A1:A5), **comma** for union (A1,C1), **space** for intersection."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Cell C2 contains =A2*$B$1. It is copied to C3 and then to D2. What does each copy contain? Separately, E5 contains =$B5+C$3 and is copied to F7: what results?",
+          "steps": [
+            "Copy down one row to C3: relative A2 becomes A3; $B$1 stays. Result: =A3*$B$1.",
+            "Copy right one column to D2: A2 becomes B2; $B$1 stays. Result: =B2*$B$1.",
+            "E5 to F7 is one column right, two rows down.",
+            "$B5: column fixed, row moves to 7: $B7. C$3: column moves to D, row fixed: D$3.",
+            "Result in F7: =$B7+D$3."
+          ],
+          "answer": "=A3*$B$1; =B2*$B$1; =$B7+D$3."
+        }
+      ]
+    },
+    {
+      "key": "display",
+      "title": "Display behaviour and errors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "What you see",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "**#####**",
+              "Column **too narrow** for a number or date, or a **negative date/time**; widen the column"
+            ],
+            [
+              "Text spilling into the next cell or cut off",
+              "Long text overflows if the adjacent cell is empty; otherwise it is truncated on screen"
+            ],
+            [
+              "1.23E+11",
+              "A large number shown in **scientific notation** in a General-format cell"
+            ],
+            [
+              "Number aligned left",
+              "It has been entered or stored as **text** (for example with a leading apostrophe)"
+            ],
+            [
+              "A leading zero disappears",
+              "Numbers drop leading zeros; format the cell as Text or type an apostrophe first"
+            ],
+            [
+              "Green triangle in the corner",
+              "Error-checking indicator"
+            ],
+            [
+              "Red triangle in the corner",
+              "The cell has a comment or note"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Error value",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "#DIV/0!",
+              "Division by zero or an empty cell"
+            ],
+            [
+              "#N/A",
+              "Value not available; lookup found no match"
+            ],
+            [
+              "#NAME?",
+              "Unrecognised text: misspelt function or undefined name"
+            ],
+            [
+              "#VALUE!",
+              "Wrong type of argument, such as text in arithmetic"
+            ],
+            [
+              "#REF!",
+              "Invalid cell reference, as after deleting cells"
+            ],
+            [
+              "#NUM!",
+              "Invalid numeric value"
+            ],
+            [
+              "#NULL!",
+              "Intersection of ranges that do not intersect"
+            ],
+            [
+              "#SPILL!",
+              "A dynamic array result is blocked"
+            ],
+            [
+              "Circular reference",
+              "A formula refers to its own cell"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "By default **text is left-aligned**, **numbers, dates and times are right-aligned**, and **logical values and errors are centred**. A formula always begins with **=**."
+        }
+      ]
+    },
+    {
+      "key": "shortcuts",
+      "title": "Shortcuts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Action"
+          ],
+          "rows": [
+            [
+              "F2",
+              "Edit the active cell"
+            ],
+            [
+              "F4",
+              "Toggle reference type; repeat the last action"
+            ],
+            [
+              "F9",
+              "Recalculate"
+            ],
+            [
+              "F11",
+              "Create a chart on a new sheet"
+            ],
+            [
+              "Alt + F1",
+              "Create an embedded chart"
+            ],
+            [
+              "Alt + =",
+              "**AutoSum**"
+            ],
+            [
+              "Ctrl + ; / Ctrl + Shift + ;",
+              "Insert current **date** / **time**"
+            ],
+            [
+              "Ctrl + ` (grave accent)",
+              "Show or hide formulas"
+            ],
+            [
+              "Ctrl + 1",
+              "Format Cells dialog"
+            ],
+            [
+              "Ctrl + Shift + $ / % / #",
+              "Currency / percentage / date format"
+            ],
+            [
+              "Ctrl + Space / Shift + Space",
+              "Select the column / the row"
+            ],
+            [
+              "Ctrl + Home / Ctrl + End",
+              "Go to A1 / the last used cell"
+            ],
+            [
+              "Ctrl + Arrow key",
+              "Jump to the edge of the data region"
+            ],
+            [
+              "Ctrl + Page Down / Page Up",
+              "Next / previous worksheet"
+            ],
+            [
+              "Shift + F11",
+              "Insert a new worksheet"
+            ],
+            [
+              "Ctrl + D / Ctrl + R",
+              "Fill down / fill right"
+            ],
+            [
+              "Alt + Enter",
+              "New line within a cell"
+            ],
+            [
+              "Ctrl + T",
+              "Create a table"
+            ],
+            [
+              "Ctrl + Shift + L",
+              "Toggle filter"
+            ],
+            [
+              "Ctrl + 9 / Ctrl + 0",
+              "Hide rows / hide columns"
+            ],
+            [
+              "Tab / Enter",
+              "Move right / move down"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Relative reference",
+            "definition": "Changes when the formula is copied."
+          },
+          "b": {
+            "term": "Absolute reference",
+            "definition": "Stays fixed, marked by $ signs."
+          },
+          "difference": "Adjusts versus anchored.",
+          "test": "A fixed tax rate cell should be absolute.",
+          "common_error": "Putting the $ after the letter and number."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "#NAME?",
+            "definition": "Excel does not recognise a name or function."
+          },
+          "b": {
+            "term": "#VALUE!",
+            "definition": "The formula has the wrong kind of data."
+          },
+          "difference": "Unknown word versus wrong type.",
+          "test": "=SUMM(A1:A3) gives #NAME?; =A1+\"abc\" gives #VALUE!.",
+          "common_error": "Interchanging the two errors."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does ##### mean the data is lost?",
+              "a": "No. The value is intact; the column is simply too narrow to show it. Double-clicking the column border auto-fits the width."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A worksheet has 1,048,576 rows and 16,384 columns."
+            },
+            {
+              "angle": "$A$1 is an absolute reference."
+            },
+            {
+              "angle": "F4 toggles between reference types."
+            },
+            {
+              "angle": "##### means the column is too narrow."
+            },
+            {
+              "angle": "Numbers are right-aligned and text left-aligned by default."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-networking-devices",
+  "title": "Networking devices",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "638f1a41-9d72-4325-8986-dac31e30e02d",
+    "microtopic_name": "Networking devices"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "Andrew S. Tanenbaum, Computer Networks",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Networking devices work at different OSI layers: repeaters and hubs at the physical layer, bridges and switches at the data link layer, routers at the network layer and gateways across all layers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hub",
+      "prompt": "What does a hub do?",
+      "answer": "Broadcasts incoming data to all its ports; a physical-layer device.",
+      "section_key": "devices"
+    },
+    {
+      "key": "switch",
+      "prompt": "How does a switch differ from a hub?",
+      "answer": "It forwards frames only to the destination port, using MAC addresses.",
+      "section_key": "devices"
+    },
+    {
+      "key": "router",
+      "prompt": "What does a router do?",
+      "answer": "Connects different networks and chooses the best path for packets, using IP addresses.",
+      "section_key": "devices"
+    },
+    {
+      "key": "modem",
+      "prompt": "Expand modem and state its function.",
+      "answer": "Modulator-demodulator: converts digital signals to analog and back.",
+      "section_key": "devices"
+    },
+    {
+      "key": "repeater",
+      "prompt": "What does a repeater do?",
+      "answer": "Regenerates a weak signal to extend the distance it can travel.",
+      "section_key": "devices"
+    },
+    {
+      "key": "gateway",
+      "prompt": "What does a gateway do?",
+      "answer": "Connects networks that use different protocols, translating between them.",
+      "section_key": "devices"
+    },
+    {
+      "key": "mac",
+      "prompt": "How long is a MAC address?",
+      "answer": "48 bits, written as 12 hexadecimal digits.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "devices",
+      "title": "The devices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "OSI layer",
+            "Function",
+            "Addresses used"
+          ],
+          "rows": [
+            [
+              "**Repeater**",
+              "Physical (1)",
+              "Regenerates and retransmits a weakened signal; extends cable length",
+              "None"
+            ],
+            [
+              "**Hub**",
+              "Physical (1)",
+              "Multi-port repeater; **broadcasts** data to all ports; one collision domain",
+              "None"
+            ],
+            [
+              "**Bridge**",
+              "Data link (2)",
+              "Connects two LAN segments; filters by MAC address",
+              "MAC"
+            ],
+            [
+              "**Switch**",
+              "Data link (2)",
+              "Multi-port bridge; forwards frames **only to the destination port**; each port its own collision domain",
+              "MAC"
+            ],
+            [
+              "**Router**",
+              "Network (3)",
+              "Connects **different networks**; selects the best path using a routing table",
+              "IP"
+            ],
+            [
+              "**Gateway**",
+              "All layers (up to 7)",
+              "Connects networks with **different protocols**; protocol converter",
+              "—"
+            ],
+            [
+              "**Modem**",
+              "Physical (1)",
+              "**Mo**dulator-**dem**odulator: digital to analog and back, for telephone or cable lines",
+              "—"
+            ],
+            [
+              "**NIC** (network interface card)",
+              "Physical and data link",
+              "Connects a computer to the network; carries the MAC address",
+              "MAC"
+            ],
+            [
+              "**Access point**",
+              "Data link (2)",
+              "Connects wireless devices to a wired LAN",
+              "MAC"
+            ],
+            [
+              "**Brouter**",
+              "2 and 3",
+              "Combines bridge and router",
+              "MAC and IP"
+            ],
+            [
+              "**Firewall**",
+              "Network and above",
+              "Filters traffic by security rules",
+              "IP, ports"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Related terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "MAC address",
+              "Media Access Control: **48-bit physical address** burned into the NIC, written as six pairs of hex digits (such as 00:1A:2B:3C:4D:5E)"
+            ],
+            [
+              "IP address",
+              "Logical address: IPv4 is 32-bit, IPv6 is 128-bit"
+            ],
+            [
+              "Collision domain",
+              "The set of devices whose transmissions can collide; a switch splits it per port"
+            ],
+            [
+              "Broadcast domain",
+              "The set of devices that receive a broadcast; a router splits it"
+            ],
+            [
+              "Routing table",
+              "The router's list of paths to networks"
+            ],
+            [
+              "Bandwidth",
+              "Capacity of a link"
+            ],
+            [
+              "Baud rate",
+              "Signal changes per second"
+            ],
+            [
+              "Wi-Fi router",
+              "A home device combining router, switch and access point; often with a modem"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Data unit",
+            "Layer",
+            "Device"
+          ],
+          "rows": [
+            [
+              "Bits",
+              "Physical",
+              "Hub, repeater"
+            ],
+            [
+              "Frames",
+              "Data link",
+              "Switch, bridge"
+            ],
+            [
+              "Packets",
+              "Network",
+              "Router"
+            ],
+            [
+              "Segments",
+              "Transport",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Choosing a device",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Choose the device: (a) a signal fades over a 400-metre cable run; (b) twenty PCs in one office must be connected efficiently; (c) the office LAN must be connected to the internet; (d) a legacy mainframe network using a different protocol must talk to a TCP/IP network; (e) laptops must join the wired LAN wirelessly; (f) a home wants broadband over a telephone line.",
+          "steps": [
+            "(a) Repeater.",
+            "(b) Switch (a hub would work but floods every port).",
+            "(c) Router.",
+            "(d) Gateway.",
+            "(e) Wireless access point.",
+            "(f) Modem (DSL), usually with a built-in router."
+          ],
+          "answer": "Repeater; switch; router; gateway; access point; modem."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Hub",
+            "Switch",
+            "Router"
+          ],
+          "rows": [
+            [
+              "Layer",
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "Sends data to",
+              "All ports",
+              "Destination port only",
+              "Best path to another network"
+            ],
+            [
+              "Address used",
+              "None",
+              "MAC",
+              "IP"
+            ],
+            [
+              "Intelligence",
+              "None",
+              "Learns MAC addresses",
+              "Maintains routing tables"
+            ],
+            [
+              "Connects",
+              "Devices in one LAN",
+              "Devices in one LAN",
+              "Different networks"
+            ],
+            [
+              "Transmission",
+              "Half-duplex",
+              "Full-duplex",
+              "Full-duplex"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hub",
+            "definition": "Dumb device; broadcasts to every port."
+          },
+          "b": {
+            "term": "Switch",
+            "definition": "Intelligent; forwards to the right port by MAC address."
+          },
+          "difference": "Broadcast versus targeted forwarding.",
+          "test": "Switches have replaced hubs.",
+          "common_error": "Saying a hub uses MAC addresses."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Switch",
+            "definition": "Joins devices within one network."
+          },
+          "b": {
+            "term": "Router",
+            "definition": "Joins different networks."
+          },
+          "difference": "Within a LAN versus between networks.",
+          "test": "Switch: frames and MAC. Router: packets and IP.",
+          "common_error": "Saying a switch connects a LAN to the internet."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bridge",
+            "definition": "Connects similar LAN segments using the same protocol."
+          },
+          "b": {
+            "term": "Gateway",
+            "definition": "Connects dissimilar networks, converting protocols."
+          },
+          "difference": "Same protocol versus different protocols.",
+          "test": "A gateway can work at all seven layers.",
+          "common_error": "Using 'gateway' and 'bridge' as synonyms."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a modem have to modulate?",
+              "a": "Telephone and cable lines were built for analog signals. The modem converts the computer's digital bits into an analog carrier for sending, and converts incoming analog signals back into bits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A router connects different networks and works at the network layer."
+            },
+            {
+              "angle": "A switch works at the data link layer using MAC addresses."
+            },
+            {
+              "angle": "A hub broadcasts data to all ports."
+            },
+            {
+              "angle": "A modem converts digital signals to analog and vice versa."
+            },
+            {
+              "angle": "A repeater regenerates weak signals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

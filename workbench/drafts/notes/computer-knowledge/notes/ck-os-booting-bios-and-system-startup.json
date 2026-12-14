@@ -1,0 +1,388 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-os-booting-bios-and-system-startup",
+  "title": "Booting, BIOS and system startup",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Operating Systems and File Management",
+    "topic_id": "cc87af89-1910-4c6e-bd1c-81d761d0c1ea",
+    "microtopic_id": "35913209-6eed-4b06-b8cf-e97f7e953d40",
+    "microtopic_name": "Booting, BIOS and system startup"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Silberschatz, Galvin and Gagne, Operating System Concepts",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "UEFI Forum specifications overview"
+  ],
+  "one_line": "Booting loads the operating system into memory: BIOS or UEFI firmware runs the power-on self-test, finds the boot device and starts the bootloader. Cold boot is from power-off; warm boot is a restart.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "boot",
+      "prompt": "What is booting?",
+      "answer": "The process of starting a computer and loading the operating system into main memory.",
+      "section_key": "sequence"
+    },
+    {
+      "key": "bios",
+      "prompt": "Expand BIOS and say where it is stored.",
+      "answer": "Basic Input Output System; stored in ROM (flash) on the motherboard.",
+      "section_key": "firmware"
+    },
+    {
+      "key": "post",
+      "prompt": "Expand POST and state its job.",
+      "answer": "Power-On Self-Test: checks hardware such as memory, keyboard and disks at start-up.",
+      "section_key": "sequence"
+    },
+    {
+      "key": "cold",
+      "prompt": "What is a cold boot?",
+      "answer": "Starting the computer from a completely powered-off state.",
+      "section_key": "types"
+    },
+    {
+      "key": "warm",
+      "prompt": "What is a warm boot?",
+      "answer": "Restarting a computer that is already on, without cutting power; Ctrl + Alt + Del or Restart.",
+      "section_key": "types"
+    },
+    {
+      "key": "cmos",
+      "prompt": "What does CMOS store, and what powers it?",
+      "answer": "BIOS settings such as date, time and boot order; a small battery.",
+      "section_key": "firmware"
+    },
+    {
+      "key": "uefi",
+      "prompt": "What is replacing the BIOS?",
+      "answer": "UEFI: Unified Extensible Firmware Interface.",
+      "section_key": "firmware"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sequence",
+      "title": "The boot sequence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Booting** (from 'bootstrap') is the sequence by which a computer **loads its operating system from secondary storage into RAM** when switched on."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1. Power on",
+              "The power supply (SMPS) stabilises and signals the processor"
+            ],
+            [
+              "2. BIOS / UEFI starts",
+              "The CPU runs the firmware stored in ROM"
+            ],
+            [
+              "3. POST",
+              "**Power-On Self-Test** checks CPU, RAM, keyboard, video card and drives; errors are signalled by **beep codes** or messages"
+            ],
+            [
+              "4. Boot device search",
+              "Firmware looks for a bootable device in the **boot order** set in CMOS: SSD or hard disk, USB, optical drive, network"
+            ],
+            [
+              "5. Bootstrap loader",
+              "A small program in the **Master Boot Record** (or the EFI system partition) loads the **bootloader** (Windows Boot Manager, GRUB)"
+            ],
+            [
+              "6. Kernel loads",
+              "The operating system's kernel is loaded into RAM and takes control"
+            ],
+            [
+              "7. System configuration",
+              "Drivers and services start"
+            ],
+            [
+              "8. Login and desktop",
+              "The user interface appears"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Bootstrap loader",
+              "definition": "The small program that starts loading the operating system."
+            },
+            {
+              "term": "Master Boot Record (MBR)",
+              "definition": "The first sector of a disk, holding boot code and the partition table."
+            },
+            {
+              "term": "Bootloader",
+              "definition": "Software that loads the OS kernel: GRUB for Linux, Boot Manager for Windows."
+            },
+            {
+              "term": "Dual boot",
+              "definition": "Two operating systems installed on one computer, chosen at start-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "firmware",
+      "title": "BIOS, CMOS and UEFI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "**BIOS**",
+              "Basic Input Output System: firmware in a **ROM/flash chip** on the motherboard; runs POST, initialises hardware and starts the boot process"
+            ],
+            [
+              "**CMOS**",
+              "Complementary Metal Oxide Semiconductor: a small memory chip holding BIOS settings (date, time, boot order, passwords), kept alive by a **coin-cell battery**"
+            ],
+            [
+              "**UEFI**",
+              "Unified Extensible Firmware Interface: modern replacement for BIOS; graphical setup, mouse support, faster boot, **Secure Boot**, disks larger than 2 TB through GPT"
+            ],
+            [
+              "**Firmware**",
+              "Software permanently held in hardware"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Legacy BIOS",
+            "UEFI"
+          ],
+          "rows": [
+            [
+              "Partition scheme",
+              "MBR",
+              "GPT (GUID Partition Table)"
+            ],
+            [
+              "Maximum boot disk",
+              "About 2 TB",
+              "Far larger"
+            ],
+            [
+              "Interface",
+              "Text, keyboard only",
+              "Graphical, mouse"
+            ],
+            [
+              "Security",
+              "None built in",
+              "Secure Boot"
+            ],
+            [
+              "Mode",
+              "16-bit",
+              "32- or 64-bit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "To enter setup, press a key such as **Del, F2, F10 or Esc** during start-up."
+            },
+            {
+              "text": "A dead CMOS battery makes the computer **lose date and time** and settings each time it is switched off."
+            },
+            {
+              "text": "**Flashing** the BIOS means updating the firmware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of booting and power states",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Cold boot (hard boot)",
+            "Warm boot (soft boot)"
+          ],
+          "rows": [
+            [
+              "Starting state",
+              "Power is off",
+              "Computer is already on"
+            ],
+            [
+              "How",
+              "Pressing the power button",
+              "Restart command; **Ctrl + Alt + Del**; reset"
+            ],
+            [
+              "POST",
+              "Full POST runs",
+              "POST is skipped or shortened"
+            ],
+            [
+              "Time",
+              "Longer",
+              "Shorter"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Power state",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Shut down",
+              "Closes all programs and turns off power"
+            ],
+            [
+              "Restart",
+              "Shuts down and starts again: a warm boot"
+            ],
+            [
+              "Sleep (standby)",
+              "Keeps the session in **RAM** with low power; resumes quickly; lost if power fails"
+            ],
+            [
+              "Hibernate",
+              "Saves the session to the **hard disk** and powers off; resumes later with no power used"
+            ],
+            [
+              "Log off / sign out",
+              "Closes the user's session; computer stays on"
+            ],
+            [
+              "Lock",
+              "Hides the session behind the password: Windows + L"
+            ],
+            [
+              "Safe mode",
+              "Starts Windows with minimum drivers, for troubleshooting"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) A PC shows the wrong date every morning and asks to press F1. (b) A PC gives a series of beeps and no display at power-on. (c) A user presses Ctrl + Alt + Del and chooses Restart after a program hangs. (d) A laptop user wants to stop work for two days and resume exactly where she left off without using battery. Identify the concept in each.",
+          "steps": [
+            "(a) The CMOS battery is dead: settings are lost when power is off.",
+            "(b) POST has failed; the beep code points to faulty RAM or video card.",
+            "(c) Warm boot.",
+            "(d) Hibernate: the session is written to disk and power is cut."
+          ],
+          "answer": "CMOS battery; POST failure; warm boot; hibernate."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BIOS",
+            "definition": "The firmware program that starts the computer."
+          },
+          "b": {
+            "term": "CMOS",
+            "definition": "The chip that stores the BIOS's settings, backed by a battery."
+          },
+          "difference": "Program versus its saved settings.",
+          "test": "BIOS is in ROM; CMOS settings need power.",
+          "common_error": "Saying BIOS is stored in RAM."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sleep",
+            "definition": "Session held in RAM; small power draw; instant resume."
+          },
+          "b": {
+            "term": "Hibernate",
+            "definition": "Session saved to disk; no power; slower resume."
+          },
+          "difference": "RAM versus disk.",
+          "test": "A power cut ends sleep but not hibernation.",
+          "common_error": "Treating the two as identical."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cold boot",
+            "definition": "From power-off; full hardware check."
+          },
+          "b": {
+            "term": "Warm boot",
+            "definition": "Restart without power-off; quicker."
+          },
+          "difference": "Power button versus restart.",
+          "test": "Reset button and Ctrl + Alt + Del give warm boots.",
+          "common_error": "Calling a restart a cold boot."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Where is the operating system before booting?",
+              "a": "On secondary storage, usually the SSD or hard disk. RAM is empty at power-on because it is volatile, which is why a small program in ROM is needed to begin loading the operating system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Booting is the process of loading the operating system into memory."
+            },
+            {
+              "angle": "POST stands for Power-On Self-Test."
+            },
+            {
+              "angle": "BIOS is stored in ROM."
+            },
+            {
+              "angle": "Restarting a running computer is a warm boot."
+            },
+            {
+              "angle": "CMOS settings are kept by a battery."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

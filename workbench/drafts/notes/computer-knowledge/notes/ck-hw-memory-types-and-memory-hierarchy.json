@@ -1,0 +1,404 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-memory-types-and-memory-hierarchy",
+  "title": "Memory types and the memory hierarchy",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "f34c9bed-217a-4fe7-82d9-c7d8ab5adfb1",
+    "microtopic_name": "Memory types and the memory hierarchy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "William Stallings, Computer Organization and Architecture"
+  ],
+  "one_line": "Computer memory is arranged in a hierarchy: registers and cache are fastest and costliest, RAM and ROM form the main memory, and secondary storage is slowest, cheapest and largest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ram",
+      "prompt": "Why is RAM called volatile?",
+      "answer": "Its contents are lost when power is switched off.",
+      "section_key": "primary"
+    },
+    {
+      "key": "rom",
+      "prompt": "What does ROM hold?",
+      "answer": "Permanent instructions such as the BIOS; it is non-volatile.",
+      "section_key": "primary"
+    },
+    {
+      "key": "cache",
+      "prompt": "What is cache memory?",
+      "answer": "Very fast memory between the CPU and RAM that holds frequently used data and instructions.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "sram",
+      "prompt": "How does SRAM differ from DRAM?",
+      "answer": "SRAM uses flip-flops, needs no refresh and is faster and costlier; DRAM uses capacitors and needs constant refreshing.",
+      "section_key": "primary"
+    },
+    {
+      "key": "eeprom",
+      "prompt": "How is EEPROM erased?",
+      "answer": "Electrically; EPROM is erased by ultraviolet light.",
+      "section_key": "primary"
+    },
+    {
+      "key": "virtual",
+      "prompt": "What is virtual memory?",
+      "answer": "Use of hard-disk space as an extension of RAM when RAM is full.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "fastest",
+      "prompt": "Which is the fastest memory?",
+      "answer": "CPU registers, followed by cache.",
+      "section_key": "hierarchy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "hierarchy",
+      "title": "The hierarchy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Memory",
+            "Speed",
+            "Cost per bit",
+            "Capacity"
+          ],
+          "rows": [
+            [
+              "1",
+              "**CPU registers**",
+              "Fastest",
+              "Highest",
+              "Smallest"
+            ],
+            [
+              "2",
+              "**Cache** (L1, L2, L3)",
+              "Very fast",
+              "Very high",
+              "Small"
+            ],
+            [
+              "3",
+              "**Main (primary) memory**: RAM, ROM",
+              "Fast",
+              "Moderate",
+              "Medium"
+            ],
+            [
+              "4",
+              "**Secondary storage**: SSD, hard disk",
+              "Slower",
+              "Low",
+              "Large"
+            ],
+            [
+              "5",
+              "**Tertiary / offline**: optical discs, magnetic tape",
+              "Slowest",
+              "Lowest",
+              "Largest"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Moving **down** the hierarchy: speed and cost per bit **fall**, capacity and access time **rise**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cache memory",
+              "text": "High-speed semiconductor memory between the CPU and main memory; stores frequently used instructions and data. **L1** is inside the processor core (smallest, fastest), **L2** is larger, **L3** is shared between cores."
+            },
+            {
+              "label": "Virtual memory",
+              "text": "A technique in which the operating system uses part of the **hard disk** (page file or swap space) as if it were RAM, by moving pages in and out; slower than real RAM. Too much swapping is called **thrashing**."
+            },
+            {
+              "label": "Buffer",
+              "text": "Temporary storage that holds data while it moves between devices of different speeds."
+            },
+            {
+              "label": "Flash memory",
+              "text": "Non-volatile, electrically erasable memory used in pen drives, memory cards and SSDs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "primary",
+      "title": "Primary memory",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "RAM (Random Access Memory)",
+            "ROM (Read Only Memory)"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "**Volatile**",
+              "**Non-volatile**"
+            ],
+            [
+              "Operations",
+              "Read and write",
+              "Read only (in normal use)"
+            ],
+            [
+              "Holds",
+              "Programs and data currently in use",
+              "Firmware: BIOS, bootstrap loader"
+            ],
+            [
+              "Speed",
+              "Faster",
+              "Slower"
+            ],
+            [
+              "Size",
+              "Larger (gigabytes)",
+              "Smaller (megabytes)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of RAM",
+            "Features"
+          ],
+          "rows": [
+            [
+              "**SRAM** (static)",
+              "Uses **flip-flops**; holds data while power is on **without refreshing**; faster, costlier, less dense; used for **cache**"
+            ],
+            [
+              "**DRAM** (dynamic)",
+              "Uses **capacitors and transistors**; must be **refreshed** constantly; slower, cheaper, denser; used for **main memory**"
+            ],
+            [
+              "SDRAM, DDR, DDR2 to DDR5",
+              "Synchronous DRAM generations used in PCs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of ROM",
+            "Full form",
+            "Features"
+          ],
+          "rows": [
+            [
+              "MROM",
+              "Masked ROM",
+              "Programmed during manufacture"
+            ],
+            [
+              "PROM",
+              "Programmable ROM",
+              "Written once by the user; cannot be erased"
+            ],
+            [
+              "EPROM",
+              "Erasable Programmable ROM",
+              "Erased by **ultraviolet light**; reprogrammable"
+            ],
+            [
+              "EEPROM",
+              "Electrically Erasable Programmable ROM",
+              "Erased **electrically**, byte by byte"
+            ],
+            [
+              "Flash ROM",
+              "—",
+              "A fast form of EEPROM erased in blocks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "secondary",
+      "title": "Secondary and other memory",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Primary memory",
+            "Secondary memory"
+          ],
+          "rows": [
+            [
+              "Access by CPU",
+              "Direct",
+              "Through input and output channels"
+            ],
+            [
+              "Volatility",
+              "RAM is volatile",
+              "Non-volatile"
+            ],
+            [
+              "Speed",
+              "Fast",
+              "Slow"
+            ],
+            [
+              "Cost per bit",
+              "High",
+              "Low"
+            ],
+            [
+              "Capacity",
+              "Limited",
+              "Very large"
+            ],
+            [
+              "Examples",
+              "RAM, ROM, cache",
+              "Hard disk, SSD, pen drive, CD, DVD, magnetic tape"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Access method",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Sequential",
+              "Data read in order",
+              "Magnetic tape"
+            ],
+            [
+              "Direct (random)",
+              "Any location reached directly",
+              "Hard disk, RAM"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A PC has 8 GB of RAM, a 512 GB SSD, 12 MB of L3 cache and a 16 MB flash ROM holding the firmware. The user opens many programs until the system slows sharply and the disk light stays on. Rank these memories by speed, say which lose data on power-off, and explain the slowdown.",
+          "steps": [
+            "Speed, fastest first: registers, L3 cache, RAM, SSD.",
+            "Volatile: registers, cache and RAM. Non-volatile: flash ROM and SSD.",
+            "When RAM fills, the operating system uses virtual memory on the SSD, swapping pages in and out.",
+            "Constant swapping (thrashing) slows the system; adding RAM or closing programs fixes it."
+          ],
+          "answer": "Registers > cache > RAM > SSD. The slowdown is thrashing through virtual memory."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SRAM",
+            "definition": "Flip-flop based; no refresh; fast; used as cache."
+          },
+          "b": {
+            "term": "DRAM",
+            "definition": "Capacitor based; needs refresh; cheaper; used as main memory."
+          },
+          "difference": "Static holds; dynamic leaks and is refreshed.",
+          "test": "Cache is SRAM; the RAM sticks in a PC are DRAM.",
+          "common_error": "Saying DRAM is faster because it is 'dynamic'."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "EPROM",
+            "definition": "Erased by exposure to ultraviolet light through a quartz window."
+          },
+          "b": {
+            "term": "EEPROM",
+            "definition": "Erased by an electrical signal, without removing the chip."
+          },
+          "difference": "Ultraviolet versus electrical erasure.",
+          "test": "PROM cannot be erased at all.",
+          "common_error": "Interchanging the two erasure methods."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cache memory",
+            "definition": "Real, very fast hardware memory close to the CPU."
+          },
+          "b": {
+            "term": "Virtual memory",
+            "definition": "Disk space made to behave like RAM; slow."
+          },
+          "difference": "One speeds up; the other extends capacity.",
+          "test": "Cache is the fastest after registers; virtual memory is the slowest 'RAM'.",
+          "common_error": "Describing virtual memory as a kind of cache."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is ROM never writable?",
+              "a": "Basic masked ROM cannot be changed. PROM can be written once, and EPROM, EEPROM and flash can be erased and rewritten, which is how firmware updates work. All remain non-volatile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "RAM is volatile memory; ROM is non-volatile."
+            },
+            {
+              "angle": "Cache memory lies between the CPU and main memory."
+            },
+            {
+              "angle": "EPROM is erased using ultraviolet light."
+            },
+            {
+              "angle": "The fastest memory is the CPU register."
+            },
+            {
+              "angle": "Virtual memory uses hard-disk space as RAM."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
