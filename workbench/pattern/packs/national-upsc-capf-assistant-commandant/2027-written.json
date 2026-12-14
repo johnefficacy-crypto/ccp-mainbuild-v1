@@ -1,0 +1,99 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-capf-assistant-commandant",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC CAPF AC 2027",
+    "pattern_from_year": 2026
+  },
+  "source": {
+    "pdf_sha256": "3eb12de7f6f63bd80bc643427617f21cbd069946c96a71f1aeb85648aed953d7",
+    "document_kind": "notification",
+    "title": "UPSC Central Armed Police Forces (Assistant Commandants) Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-upsc-capf-assistant-commandant/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-capf-assistant-commandant/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "written",
+      "answer_mode": "mixed",
+      "sections": [
+        {
+          "section_label": "Paper I: General Ability and Intelligence",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 125,
+          "marks": 250,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            },
+            {
+              "subject_id": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859"
+            }
+          ]
+        },
+        {
+          "section_label": "Paper II: General Studies, Essay and Comprehension",
+          "sort_order": 2,
+          "answer_mode": "descriptive",
+          "marks": 200,
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            },
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 125,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "This Test Booklet contains 125 items (questions). Each item is printed both in Hindi and English."
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 250,
+      "page_start": 13,
+      "page_end": 13,
+      "quote": "Paper-I: General Ability and Intelligence - 250 Marks"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 120,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "Time Allowed : Two Hours Maximum Marks : 250"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 16,
+      "page_end": 16,
+      "quote": "one third (0.33) of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 200,
+      "page_start": 13,
+      "page_end": 13,
+      "quote": "Paper-II: General Studies, Essay and Comprehension - 200 Marks"
+    }
+  ]
+}

@@ -507,7 +507,10 @@ def stage(
             sb, admin, exam_id=exam_id, exam_cycle_id=cycle_id,
             document_kind=ASSET_DOCUMENT_KIND, title=pack.source.title,
             filename=pdf_filename or "notification.pdf", data=pdf_bytes,
-            source_kind="official_archive", extra_metadata={"pattern_pack_import_id": import_id})
+            source_kind="official_archive",
+            extra_metadata={"pattern_pack_import_id": import_id,
+                            **({"pattern_note": pack.cycle.pattern_note()}
+                               if pack.cycle.pattern_from_year is not None else {})})
         doc_report = {"document_id": str(document["id"]), "reused": False}
     else:
         doc_report = {"document_id": str(document["id"]), "reused": True}
@@ -525,6 +528,8 @@ def stage(
         "status": "awaiting_extraction", "pack": raw, "created_by": admin.get("id"),
         "report": {"lint": lint, "plan": summary, "document": doc_report,
                    "superseded_imports": [str(r["id"]) for r in older],
+                   **({"pattern_note": pack.cycle.pattern_note()}
+                      if pack.cycle.pattern_from_year is not None else {}),
                    **_secondary_report(pack)},
     }
     inserted = _rows(sb.table(TABLE).insert(row))

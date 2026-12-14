@@ -310,9 +310,32 @@ def test_only_upsc_prelims_carries_secondary_values_and_only_the_question_counts
             carrying[f"{path.parent.name}/{path.name}"] = sorted(
                 (e["field_path"], e["claim_value"], e["url"]) for e in secondary)
     url = "https://vajiramandravi.com/upsc-exam/upsc-exam-pattern/"
-    assert carrying == {"upsc-cse/2026-prelims.json": [
-        ("phases.0.sections.0.question_count", 100, url),
-        ("phases.0.sections.1.question_count", 80, url)]}
+    qp = "https://www.upsc.gov.in/uploads/"
+    # COV-WAVES-1 D4/D5: UPSC's own question papers (upsc.gov.in) for the question counts the
+    # CDS / NDA / CAPF / IFoS notices do not state, and CAPF Paper I's time (the notice gives clock times).
+    capf = qp + "2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf"
+    assert carrying == {
+        "upsc-cse/2026-prelims.json": [
+            ("phases.0.sections.0.question_count", 100, url),
+            ("phases.0.sections.1.question_count", 80, url)],
+        "national-upsc-combined-defence-services-cds/2027-written-exam.json": [
+            ("phases.0.sections.0.question_count", 120, qp + "2026/09/QP-CDSE-II-26-ENGLISH-140926.pdf"),
+            ("phases.0.sections.1.question_count", 120, qp + "2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf"),
+            ("phases.0.sections.2.question_count", 100,
+             qp + "2026/09/QP-CDSE-II-26-ELEMENTARY-MATHEMATICS-140926.pdf")],
+        "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json": [
+            ("phases.0.sections.0.question_count", 120, qp + "2026/09/QP-NDANA-II-26-MATHEMATICS-140926.pdf"),
+            ("phases.0.sections.1.question_count", 150,
+             qp + "2026/09/QP-NDANA-II-26-GENERAL-ABILITY-TEST-140926.pdf")],
+        "national-upsc-capf-assistant-commandant/2027-written.json": [
+            ("phases.0.sections.0.duration_mins", 120, capf),
+            ("phases.0.sections.0.question_count", 125, capf)],
+        "national-upsc-indian-forest-service/2027-cse-prelims.json": [
+            ("phases.0.sections.0.question_count", 100,
+             qp + "2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf"),
+            ("phases.0.sections.1.question_count", 80,
+             qp + "2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf")],
+    }
 
 
 def test_upsc_prelims_official_values_come_from_the_notification():

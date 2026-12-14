@@ -1,0 +1,106 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-national-defence-academy-naval-academy-nda-na",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC NDA & NA 2027 (I)"
+  },
+  "source": {
+    "pdf_sha256": "6afd06e833c9482eb091cbf9aa856410db8a34d7bb9c78dba4daf3c6b6324698",
+    "document_kind": "notification",
+    "title": "UPSC National Defence Academy and Naval Academy Examination (I) 2027 - Notification",
+    "manifest_path": "workbench/eligibility/sources/national-upsc-national-defence-academy-naval-academy-nda-na/2027.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "written-exam",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "Mathematics",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 120,
+          "marks": 300,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_slug": "mathematics-senior-secondary"
+            }
+          ]
+        },
+        {
+          "section_label": "General Ability Test",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 150,
+          "marks": 600,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 120,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-MATHEMATICS-140926.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "This Test Booklet contains 120 items (questions). Each item is printed both in Hindi and English."
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 300,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Mathematics 01 2½ Hours 300"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "one third (0.33) of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 150,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/09/QP-NDANA-II-26-GENERAL-ABILITY-TEST-140926.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "This Test Booklet contains 150 items (questions) in two parts : PART - A and PART - B."
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 600,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "General Ability Test 02 2½ Hours 600"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 26,
+      "page_end": 26,
+      "quote": "one third (0.33) of the marks assigned to that question will be deducted as penalty."
+    }
+  ]
+}

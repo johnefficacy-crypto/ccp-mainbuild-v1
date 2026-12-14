@@ -67,7 +67,8 @@ The sums are checked only when both sides are present. Phase-level
 (SSC CGL Tier-II: 1 mark vs 0.50) records them per section.
 
 Warnings: ``phase_unverified`` (offline, phase slugs not checked against the
-cycle).
+cycle); ``pattern_carried_forward`` (``cycle.pattern_from_year`` is set: the
+notice is for an earlier cycle and the manifest is checked against that year).
 """
 from __future__ import annotations
 
@@ -454,12 +455,17 @@ def lint_pack(
     except ValidationError as exc:
         errors.extend(_schema_errors(exc))
         return report
-    report.update(pack_version=pack.pack_version, exam_slug=pack.exam_slug, cycle=pack.cycle.model_dump())
+    report.update(pack_version=pack.pack_version, exam_slug=pack.exam_slug, cycle=pack.cycle.model_dump(
+        exclude={"pattern_from_year"} if pack.cycle.pattern_from_year is None else None))
 
     slugs = None if phase_slugs is None else set(phase_slugs)
     if slugs is None:
         warnings.append(_issue("phase_unverified", "phases",
                                "phase slugs were not checked against the cycle's phases"))
+    if pack.cycle.pattern_from_year is not None:
+        warnings.append(_issue("pattern_carried_forward", "cycle.pattern_from_year",
+                               f"{pack.cycle.pattern_note()} carried to the {pack.cycle.year} cycle; "
+                               "re-check when that cycle's notice lands"))
     errors.extend(_structure_errors(pack, slugs))
     errors.extend(_coverage_errors(pack))
 
@@ -480,8 +486,9 @@ def lint_pack(
                               "pdf_filename": manifest.pdf_filename, "official_url": manifest.official_url}
         if manifest.exam_slug != pack.exam_slug:
             errors.append(_issue("manifest_mismatch", "exam_slug", f"manifest is for '{manifest.exam_slug}'"))
-        if manifest.cycle_year != pack.cycle.year:
-            errors.append(_issue("manifest_mismatch", "cycle.year", f"manifest is for {manifest.cycle_year}"))
+        if manifest.cycle_year != pack.cycle.notice_year:
+            field = "cycle.pattern_from_year" if pack.cycle.pattern_from_year is not None else "cycle.year"
+            errors.append(_issue("manifest_mismatch", field, f"manifest is for {manifest.cycle_year}"))
         if manifest.pdf_sha256.lower() != pack.source.pdf_sha256.lower():
             errors.append(_issue("manifest_mismatch", "source.pdf_sha256",
                                  "the pack and the manifest name different PDFs"))

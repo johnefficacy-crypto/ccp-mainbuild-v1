@@ -287,10 +287,18 @@ _PATTERN_DATA_5 = [
     "national-ibps-rrb-officer-scale-i-ii-iii/2026-prelims.json",
     "national-rbi-assistant/2025-mains.json", "national-rbi-assistant/2025-prelims.json",
     "national-sbi-clerk-junior-associate/2026-mains.json", "national-sbi-clerk-junior-associate/2026-prelims.json",
-    "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
-    "national-ugc-net/2026-cbt.json",
     "sbi-po/2026-mains.json",
+    # COV-WAVES-1 D4: question counts from UPSC's own question papers (secondary_web, upsc.gov.in).
+    "national-upsc-combined-defence-services-cds/2027-written-exam.json",
+    "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
+    # COV-WAVES-1 D5: the 2026 notice's pattern carried to the 2027 cycle (cycle.pattern_from_year).
+    "national-upsc-capf-assistant-commandant/2027-written.json",
+    "national-upsc-indian-forest-service/2027-cse-prelims.json",
 ]
+
+#: Held out of staging (workbench/pattern/held, see its README): SSC JE until PACK-SEL-1 (D2), UGC NET until
+#: teaching-research-aptitude exists (D7). They must still lint clean.
+_HELD = sorted(WORKBENCH.parent.glob("held/*/*.json"))
 
 
 @pytest.mark.parametrize("path", _AUTHORED, ids=lambda p: f"{p.parent.name}/{p.stem}")
@@ -362,8 +370,9 @@ def test_nabard_phase_ii_objective_paper_is_never_averaged():
 
 #: Subjects CAT-WAVES-1 creates (not live when PATTERN-DATA-5 was written): a pack may name only these by
 #: slug, and the importer resolves them at stage time (422 subject_not_resolved until CAT-WAVES-1 has run).
-_SLUG_SUBJECTS_ALLOWED = {"teaching-research-aptitude", "civil-engineering", "mechanical-engineering",
-                          "electrical-engineering"}
+_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary"}
+_HELD_SLUG_SUBJECTS_ALLOWED = {"teaching-research-aptitude", "civil-engineering", "mechanical-engineering",
+                               "electrical-engineering"}
 
 
 def test_no_authored_pack_names_a_subject_by_slug():
@@ -372,3 +381,39 @@ def test_no_authored_pack_names_a_subject_by_slug():
         slugs = {s["subject_slug"] for ph in pack["phases"] for sec in ph["sections"] for s in sec["subjects"]
                  if "subject_slug" in s}
         assert slugs <= _SLUG_SUBJECTS_ALLOWED, (path.name, slugs - _SLUG_SUBJECTS_ALLOWED)
+    for path in _HELD:
+        pack = json.loads(path.read_text(encoding="utf-8"))
+        slugs = {s["subject_slug"] for ph in pack["phases"] for sec in ph["sections"] for s in sec["subjects"]
+                 if "subject_slug" in s}
+        assert slugs <= _HELD_SLUG_SUBJECTS_ALLOWED, (path.name, slugs - _HELD_SLUG_SUBJECTS_ALLOWED)
+
+
+def test_held_packs_are_the_expected_set_and_lint_clean():
+    assert [f"{p.parent.name}/{p.name}" for p in _HELD] == [
+        "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
+        "national-ugc-net/2026-cbt.json",
+    ]
+    for path in _HELD:
+        report = lint_file(path, repo_root=REPO_ROOT)
+        assert report["ok"], (path.name, report["errors"])
+
+
+def test_carried_forward_packs_cite_the_earlier_notice():
+    for name, year, notice in [("national-upsc-capf-assistant-commandant/2027-written.json", 2027, 2026),
+                               ("national-upsc-indian-forest-service/2027-cse-prelims.json", 2027, 2026)]:
+        pack = Pack.model_validate(_authored(name))
+        assert (pack.cycle.year, pack.cycle.pattern_from_year) == (year, notice)
+        assert pack.source.manifest_path.endswith(f"/{notice}.manifest.json")
+        assert pack.cycle.pattern_note() == f"pattern from {notice} notice"
+        report = lint_file(WORKBENCH / name, repo_root=REPO_ROOT)
+        assert "pattern_carried_forward" in [w["code"] for w in report["warnings"]]
+
+
+def test_upsc_question_counts_cite_upsc_question_papers():
+    for name in ["national-upsc-combined-defence-services-cds/2027-written-exam.json",
+                 "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
+                 "national-upsc-capf-assistant-commandant/2027-written.json",
+                 "national-upsc-indian-forest-service/2027-cse-prelims.json"]:
+        for ev in _authored(name)["evidence"]:
+            if ev.get("kind") == "secondary_web":
+                assert ev["url"].startswith("https://www.upsc.gov.in/uploads/"), (name, ev["url"])

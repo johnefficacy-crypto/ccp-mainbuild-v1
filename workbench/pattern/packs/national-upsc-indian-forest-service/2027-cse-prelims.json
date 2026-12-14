@@ -1,0 +1,129 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-indian-forest-service",
+  "cycle": {
+    "year": 2027,
+    "cycle_name": "UPSC IFoS 2027",
+    "pattern_from_year": 2026
+  },
+  "source": {
+    "pdf_sha256": "43ebdf4a95e4c54f6e8478a25bda83c5bdf63331505ce04ba3580f088844ad35",
+    "document_kind": "notification",
+    "title": "UPSC Indian Forest Service (Preliminary) Examination 2026 through CSP Examination 2026 - Notice",
+    "manifest_path": "workbench/eligibility/sources/national-upsc-indian-forest-service/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-indian-forest-service/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "cse-prelims",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "General Studies Paper I",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 200,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        },
+        {
+          "section_label": "General Studies Paper II / CSAT",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 80,
+          "marks": 200,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 100,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "This Test Booklet contains 100 items (questions). Each item is printed both in Hindi and English."
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 200,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Paper I - (200 marks) Duration : Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Paper I - (200 marks) Duration : Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "one-third of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 80,
+      "kind": "secondary_web",
+      "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf",
+      "retrieved_on": "2026-12-14",
+      "publisher": "Union Public Service Commission (question paper)",
+      "quote": "This Test Booklet contains 80 items (questions). Each item is printed both in Hindi and English."
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 200,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Paper II- (200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 120,
+      "page_start": 20,
+      "page_end": 20,
+      "quote": "Paper II- (200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 17,
+      "page_end": 17,
+      "quote": "one-third of the marks assigned to that question will be deducted as penalty."
+    }
+  ]
+}

@@ -36,6 +36,15 @@ PATTERN-DATA-3 adds, all optional (packs without them read exactly as before):
   phase ``papers``       ``[{label, duration_mins}]``: a paper whose time is
                          stated for the paper, not per section (PAPER-TIME-1).
   section ``paper``      the label of the phase paper the section belongs to.
+
+COV-WAVES-1 (D5) adds, optional:
+
+  cycle ``pattern_from_year``  the pattern is carried forward from an earlier
+                         cycle's notice: ``cycle.year`` is the cycle the pack
+                         writes to, ``pattern_from_year`` the year of the notice
+                         it cites (the manifest's ``cycle_year``). The source
+                         document is stored with the note "pattern from <year>
+                         notice"; re-check the pack when the later notice lands.
 """
 from __future__ import annotations
 
@@ -93,6 +102,24 @@ def marking_claim(marking: FractionMarking | AbsoluteMarking | NoMarking) -> str
 class PackCycle(_Strict):
     year: int
     cycle_name: NonBlank | None = None
+    #: The year of the earlier notice whose pattern this pack carries forward
+    #: to ``year`` (COV-WAVES-1 D5). Absent: the notice is for ``year`` itself.
+    pattern_from_year: int | None = None
+
+    @model_validator(mode="after")
+    def _carried_from_earlier(self) -> "PackCycle":
+        if self.pattern_from_year is not None and self.pattern_from_year >= self.year:
+            raise ValueError("pattern_from_year must be earlier than year")
+        return self
+
+    @property
+    def notice_year(self) -> int:
+        """The cycle year of the notice the pack cites."""
+        return self.pattern_from_year if self.pattern_from_year is not None else self.year
+
+    def pattern_note(self) -> str | None:
+        """'pattern from <year> notice' for a carried-forward pack, else None."""
+        return None if self.pattern_from_year is None else f"pattern from {self.pattern_from_year} notice"
 
 
 class PackSource(_Strict):
